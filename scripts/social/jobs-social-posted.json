@@ -215230,6 +215230,35 @@
       "attemptId": "9b5003b4-6ec6-4da4-8029-afcaecd117ee",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "mkt180",
+      "company": "Robinhood",
+      "title": "Marketing Program Manager",
+      "platform": "facebook",
+      "postedAt": "2026-11-28T19:06:45.054Z",
+      "expectedText": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/fb?og=7",
+      "snapshot": {
+        "id": "8400293",
+        "title": "Marketing Program Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8400293?t=gh_src=&gh_jid=8400293",
+        "date": "2026-11-23T10:46:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "New York, NY",
+        "department": "Marketing Division",
+        "active": true,
+        "salary": "$119k – $140k/yr",
+        "dateVerified": true,
+        "slug": "mkt180"
+      },
+      "payload": {
+        "message": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/fb?og=7",
+        "link": "https://hashtagweb3.com/mkt180/fb?og=7"
+      },
+      "attemptId": "0147cfa8-a17f-43d1-b728-b8440c3a56f4",
+      "verification": "creating"
     }
   ]
 }
