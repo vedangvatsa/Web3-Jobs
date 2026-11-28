@@ -213960,7 +213960,8 @@
       },
       "account": "channel:founders",
       "attemptId": "f75d7fe7-de59-4e25-9f54-1d65164cbfbf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3bf99b5b1dea4bb8dea1b64b29d35fe6419ae5c0"
     }
   ]
 }
