@@ -216958,6 +216958,35 @@
       "attemptId": "fa77f34d-22d6-4694-b430-5c396b9fa3f3",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng828",
+      "company": "Ramp",
+      "title": "Research Engineer, Agentic Systems",
+      "platform": "threads",
+      "postedAt": "2026-11-28T22:02:40.899Z",
+      "expectedText": "Ramp is hiring Research Engineer, Agentic Systems: https://hashtagweb3.com/eng828/th?og=7",
+      "snapshot": {
+        "id": "f90d32c1-7c10-4161-8913-075e1b423697",
+        "title": "Research Engineer, Agentic Systems",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697",
+        "date": "2026-11-18T21:30:13.928+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Remote (US)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng828"
+      },
+      "payload": {
+        "text": "Ramp is hiring Research Engineer, Agentic Systems: https://hashtagweb3.com/eng828/th?og=7",
+        "link_attachment": "https://hashtagweb3.com/eng828/th?og=7"
+      },
+      "attemptId": "8af1853a-3cc8-4959-80a4-5953c057cc50",
+      "verification": "creating"
     }
   ]
 }
