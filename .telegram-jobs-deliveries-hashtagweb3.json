@@ -4544,7 +4544,7 @@
     "sentAt": "2026-11-28T12:14:09.982Z"
   },
   "40337bfe-6e30-428f-9efc-0f4e43c6fa2e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-28T21:56:58.221Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -4669,6 +4669,8 @@
       }
     ],
     "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/mkt86?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Account Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/decm?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Equity Capital Markets</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/eng717?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Machine Learning Compiler Engineer</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/sls320?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development</a>\n- Moon is hiring <a href=\"https://hashtagweb3.com/mkt182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>",
-    "slotKey": "2026-11-28:evening"
+    "slotKey": "2026-11-28:evening",
+    "messageId": 156558,
+    "sentAt": "2026-11-28T21:57:03.562Z"
   }
 }
