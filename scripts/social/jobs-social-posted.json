@@ -213820,7 +213820,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "7ae3e540-bbbe-45ad-af64-dd08a31429f6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x046a56cfbf41cc0fb40d156268a962910b129e23"
     }
   ]
 }
