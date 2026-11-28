@@ -215390,7 +215390,8 @@
       },
       "account": "profile",
       "attemptId": "59b8d263-b850-49ea-896a-682171f39855",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1bca7e281d19ea737d06c1d40f9e5a603d5b0d88"
     }
   ]
 }
