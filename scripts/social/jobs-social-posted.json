@@ -213525,6 +213525,34 @@
       "attemptId": "c64354af-55de-4e48-9a05-0fe660011398",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "eng782",
+      "company": "StraitsX",
+      "title": "Engineering Manager, Unified API",
+      "platform": "facebook",
+      "postedAt": "2026-11-28T16:04:31.266Z",
+      "expectedText": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/fb?og=7",
+      "snapshot": {
+        "id": "5028801101",
+        "title": "Engineering Manager, Unified API",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5028801101",
+        "date": "2026-11-13T01:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng782"
+      },
+      "payload": {
+        "message": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/fb?og=7",
+        "link": "https://hashtagweb3.com/eng782/fb?og=7"
+      },
+      "attemptId": "bf12382e-6ab3-4940-9554-58dcd0df99f9",
+      "verification": "creating"
     }
   ]
 }
