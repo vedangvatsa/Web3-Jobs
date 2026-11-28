@@ -1444,5 +1444,42 @@
     "slotKey": "2026-11-28:afternoon",
     "messageId": 193600,
     "sentAt": "2026-11-28T12:14:30.434Z"
+  },
+  "21002423-d370-491a-9168-c086c720b6ab": {
+    "status": "reserved",
+    "reservedAt": "2026-11-28T21:57:20.694Z",
+    "stories": [
+      {
+        "index": 4,
+        "original_title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+        "headline": "UK study reveals AI safety monitors fail adversarial tests",
+        "summary": "Researchers found safety monitors missed nearly 23 percent of harmful agent actions during targeted adversarial attacks.",
+        "event_rationale": "This research evaluates automated AI monitor vulnerabilities, distinct from policy debates or model benchmark announcements.",
+        "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "source": "The Decoder",
+        "originalTitle": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
+      },
+      {
+        "index": 9,
+        "original_title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+        "headline": "UK Parliament demands unredacted safety report from Anthropic",
+        "summary": "Lawmakers set a December deadline for unredacted findings after the company removed key evidence regarding automated model risks.",
+        "event_rationale": "This covers direct legislative oversight and enforcement action regarding redacted model safety documentation, distinct from other regulatory filings.",
+        "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "source": "The Decoder",
+        "originalTitle": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence"
+      },
+      {
+        "index": 18,
+        "original_title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+        "headline": "UK regulator criticizes Meta over unvetted AI agent launch",
+        "summary": "The financial authority warned of systemic risks after the company declined joint pre-launch testing for its autonomous agent.",
+        "event_rationale": "This details a specific regulatory dispute over pre-deployment agent testing, distinct from general product integrations or commercial partnerships.",
+        "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+        "source": "Wired",
+        "originalTitle": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains"
+      }
+    ],
+    "slotKey": "2026-11-28:evening"
   }
 }
