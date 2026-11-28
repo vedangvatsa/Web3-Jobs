@@ -214777,7 +214777,8 @@
       },
       "account": "channel:build",
       "attemptId": "b61face4-4a49-432c-b214-ae4e49f9d6d0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0733ba538d83c7b5e9682c43e6dbdc0d8919b9b"
     }
   ]
 }
