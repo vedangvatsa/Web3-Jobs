@@ -215323,6 +215323,39 @@
       "attemptId": "9b4ee7db-6f18-461f-afdf-1b647a3b6f3e",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 28-Nov-26 11:11:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUpBNaAYeFTvt0Eckurbb6f\"}"
+    },
+    {
+      "slug": "sdi",
+      "company": "Kraken",
+      "title": "SOX Director - ITGC",
+      "platform": "bluesky",
+      "postedAt": "2026-11-28T19:10:48.994Z",
+      "expectedText": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/bsky?og=7",
+      "snapshot": {
+        "id": "2d6568d4-98bd-4852-9551-698851e1b608",
+        "title": "SOX Director - ITGC",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/2d6568d4-98bd-4852-9551-698851e1b608",
+        "date": "2026-11-18T13:44:38.038+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Finance & Accounting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sdi"
+      },
+      "payload": {
+        "text": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/sdi/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sdi.png?v=7",
+        "company": "Kraken",
+        "title": "SOX Director - ITGC",
+        "description": "Join Kraken as SOX Director - ITGC. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "bc4b8ccf-3dfe-44ac-9177-29351af8e8da",
+      "verification": "creating"
     }
   ]
 }
