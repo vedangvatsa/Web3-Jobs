@@ -213294,7 +213294,8 @@
       },
       "account": "channel:ai",
       "attemptId": "71ca130d-c616-4aa0-a5fa-361098b1f45a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa74fd508bf5ae5e6cfa2fcec6a605ae6e6e6b0e0"
     }
   ]
 }
