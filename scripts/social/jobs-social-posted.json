@@ -213442,6 +213442,46 @@
       "attemptId": "cd251723-5f03-4e89-bc40-27f0caea967c",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng782",
+      "company": "StraitsX",
+      "title": "Engineering Manager, Unified API",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T16:04:31.266Z",
+      "expectedText": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/li?og=7",
+      "snapshot": {
+        "id": "5028801101",
+        "title": "Engineering Manager, Unified API",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5028801101",
+        "date": "2026-11-13T01:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng782"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/eng782/li?og=7",
+          "title": "Engineering Manager, Unified API at StraitsX | Hashtag Web3",
+          "description": "Join StraitsX as Engineering Manager, Unified API. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng782.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "12b3646d-95f4-4f97-8645-8fbe2ed54e40",
+      "verification": "creating"
     }
   ]
 }
