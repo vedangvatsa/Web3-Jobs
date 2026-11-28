@@ -213890,7 +213890,8 @@
       },
       "account": "channel:developers",
       "attemptId": "8c479131-e435-4aa7-aeca-6355c9c22869",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x08c2ea6f03671e592079593d86fac398bc85d041"
     }
   ]
 }
