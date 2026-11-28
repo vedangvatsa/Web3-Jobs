@@ -216813,6 +216813,46 @@
       "attemptId": "d503fdee-8164-4fa4-9b38-0b523cd51b28",
       "verification": "verified",
       "postId": "0x8b92093d4668089fbf79f5c18db43696d1aab844"
+    },
+    {
+      "slug": "ops189",
+      "company": "Crypto.com",
+      "title": "Exchange Operations Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T21:58:19.971Z",
+      "expectedText": "Crypto​.com is hiring Exchange Operations Specialist: https://hashtagweb3.com/ops189/li?og=7",
+      "snapshot": {
+        "id": "bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+        "title": "Exchange Operations Specialist",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+        "date": "2026-11-17T07:41:11.033Z",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Bangalore)",
+        "workplaceType": "hybrid",
+        "department": "Corporate",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops189"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring Exchange Operations Specialist: https://hashtagweb3.com/ops189/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/ops189/li?og=7",
+          "title": "Exchange Operations Specialist at Crypto.com | Hashtag Web3",
+          "description": "Join Crypto.com as Exchange Operations Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops189.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "5f2f7133-4795-41fb-8f51-adaa74ef6fbe",
+      "verification": "creating"
     }
   ]
 }
