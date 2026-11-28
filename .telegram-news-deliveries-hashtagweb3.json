@@ -1257,7 +1257,7 @@
     "sentAt": "2026-11-28T12:17:07.070Z"
   },
   "1845b480-a84f-40b2-8cf2-f92ea870f967": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-28T21:59:43.604Z",
     "stories": [
       {
@@ -1285,6 +1285,8 @@
         "originalTitle": "Liquid Network restores full bitcoin backing two months after exploit"
       }
     ],
-    "slotKey": "2026-11-28:evening"
+    "slotKey": "2026-11-28:evening",
+    "messageId": 156559,
+    "sentAt": "2026-11-28T21:59:47.607Z"
   }
 }

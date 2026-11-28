@@ -113,6 +113,9 @@
   "https://hashtagweb3.com/dcmaccess?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mexcorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aztectierra?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/yaroch?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ldkprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/liquidbacking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -341,6 +344,12 @@
   "Treasury orders US banks to stop transfers to MEXC over $16 billion in illicit transactions",
   "Aztec Releases Tierra Upgrade to Fix Network Vulnerability",
   "Aztec Launches Tierra Upgrade, Patching Critical Flaw in Privacy Network",
+  "Former FBI agent pleads guilty to $2.47 million crypto theft",
+  "Former FBI agent pleads guilty to stealing $2.47 million in crypto from bureau cases",
+  "LDK Update Protects Privacy of Unannounced Lightning Channels",
+  "LDK Patch Blocks Probe Linking Private Channels to Their Funding Output",
+  "Liquid Network restores 1:1 Bitcoin reserves after exploit",
+  "Liquid Network restores full bitcoin backing two months after exploit",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -454,5 +463,8 @@
   "fp:canton|cntn|complet|cumberland|drw|exemption|fiv|flowdesk|issuer|north",
   "fp:cftc|complianc|day|domestic|drop|eliminat|end|exchang|exchanges30|explain",
   "fp:16b|accus|bank|block|cybercrim|evasion|exchang|fincen|illicit|link",
-  "fp:add|as12|aztec|critical|cryptographic|cut|delivery|fix|flaw|littl"
+  "fp:add|as12|aztec|critical|cryptographic|cut|delivery|fix|flaw|littl",
+  "fp:247m|bureau|cas|credential|digital|fbi|former|from35|guilty|his",
+  "fp:block|chain|channel|cod|ldk|lightn|link|messag|onion|output",
+  "fp:600|back|btc|cover|direct|exploit|federation|full|liquid|month"
 ]
