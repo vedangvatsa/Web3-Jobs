@@ -113,6 +113,9 @@
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
   "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
   "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+  "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+  "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+  "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -341,6 +344,12 @@
   "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
   "Ant Group releases open-source medical AI model",
   "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+  "UK study reveals AI safety monitors fail adversarial tests",
+  "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+  "UK Parliament demands unredacted safety report from Anthropic",
+  "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+  "UK regulator criticizes Meta over unvetted AI agent launch",
+  "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -454,5 +463,8 @@
   "fp:aim|ant|bre|calculation|chip|consumption|develop|electricity|energy|hardwar",
   "fp:benchmark|consistent|dur|everyday|exam|execution|fail|failur|gap|googl",
   "fp:110m|autonomous|dollar|embo|general|physical|purpos|robot|robotic|world",
-  "fp:25b|560b|activation|ant|availabl|benchmark|flash|fre|group|licens"
+  "fp:25b|560b|activation|ant|availabl|benchmark|flash|fre|group|licens",
+  "fp:action|adversarial|attack|cast|check|doubt|dur|fail|found|harmful",
+  "fp:anthropic|automat|deadlin|december|demand|evidenc|find|lawmaker|metr|most",
+  "fp:authority|autonomous|complain|criticiz|declin|financial|joint|meta|mus|pre"
 ]

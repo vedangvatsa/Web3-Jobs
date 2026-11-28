@@ -1446,7 +1446,7 @@
     "sentAt": "2026-11-28T12:14:30.434Z"
   },
   "21002423-d370-491a-9168-c086c720b6ab": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-28T21:57:20.694Z",
     "stories": [
       {
@@ -1480,6 +1480,8 @@
         "originalTitle": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains"
       }
     ],
-    "slotKey": "2026-11-28:evening"
+    "slotKey": "2026-11-28:evening",
+    "messageId": 193603,
+    "sentAt": "2026-11-28T21:57:24.731Z"
   }
 }
