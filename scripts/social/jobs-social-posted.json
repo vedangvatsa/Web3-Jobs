@@ -216496,7 +216496,8 @@
       },
       "account": "channel:build",
       "attemptId": "d50d033b-06fa-44fc-9f1c-db9ca2670834",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcb15281e813e0532a0469eac6a1f9c0d0d4a9b1b"
     }
   ]
 }
