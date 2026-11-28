@@ -215714,7 +215714,8 @@
       },
       "account": "channel:base",
       "attemptId": "36a0f8b3-88f4-4a1f-878b-0998cbd89b63",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb781922ec646915cc45e62a6b34296768c94d3cb"
     }
   ]
 }
