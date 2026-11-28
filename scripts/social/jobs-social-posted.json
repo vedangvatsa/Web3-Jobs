@@ -214324,6 +214324,47 @@
       "attemptId": "272b74fe-c1fe-47dc-92ef-b79c7b3fe027",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm367",
+      "company": "BitGo",
+      "title": "Head of Design, Product Design",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T16:09:41.839Z",
+      "expectedText": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/li?og=7",
+      "snapshot": {
+        "id": "8931389002",
+        "title": "Head of Design, Product Design",
+        "company": "BitGo",
+        "link": "https://job-boards.greenhouse.io/bitgo/jobs/8931389002",
+        "date": "2026-11-04T19:28:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: BitGo [bitgo]",
+        "location": "Palo Alto, CA",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm367"
+      },
+      "payload": {
+        "text": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/pm367/li?og=7",
+          "title": "Head of Design, Product Design at BitGo | Hashtag Web3",
+          "description": "Join BitGo as Head of Design, Product Design. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm367.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "76e149db-a78e-4372-b218-3e79f8f3049a",
+      "verification": "creating"
     }
   ]
 }
