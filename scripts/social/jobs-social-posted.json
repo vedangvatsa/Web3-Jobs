@@ -216956,7 +216956,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "fa77f34d-22d6-4694-b430-5c396b9fa3f3",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Buffer X request failed: HTTP 429"
     }
   ]
 }
