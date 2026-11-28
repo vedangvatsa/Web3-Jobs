@@ -215570,7 +215570,8 @@
       },
       "account": "channel:dev",
       "attemptId": "7d5549df-736a-4e38-a8ea-63535292e9a2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x146d66ec8eea068c67b2e61b82f7c574547697df"
     }
   ]
 }
