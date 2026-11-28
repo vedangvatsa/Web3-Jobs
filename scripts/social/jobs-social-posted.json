@@ -215896,6 +215896,41 @@
       "attemptId": "8d6f2dcc-4305-492d-a272-e24f50241850",
       "verification": "verified",
       "postId": "0xf1d2d81e07b11a8488a6838a34b4d1e71d1d9d5e"
+    },
+    {
+      "slug": "sdi",
+      "company": "Kraken",
+      "title": "SOX Director - ITGC",
+      "platform": "farcaster",
+      "postedAt": "2026-11-28T19:10:48.994Z",
+      "expectedText": "Kraken is hiring SOX Director\n\nhttps://hashtagweb3.com/sdi/fc?og=7",
+      "snapshot": {
+        "id": "2d6568d4-98bd-4852-9551-698851e1b608",
+        "title": "SOX Director - ITGC",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/2d6568d4-98bd-4852-9551-698851e1b608",
+        "date": "2026-11-18T13:44:38.038+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Finance & Accounting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sdi"
+      },
+      "payload": {
+        "text": "Kraken is hiring SOX Director\n\nhttps://hashtagweb3.com/sdi/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sdi/fc?og=7"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "2ea2ad09-8c2e-4918-a164-1ecb00822e67",
+      "verification": "creating"
     }
   ]
 }
