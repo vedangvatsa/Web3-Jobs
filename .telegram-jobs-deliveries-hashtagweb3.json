@@ -4542,5 +4542,133 @@
     "slotKey": "2026-11-28:afternoon",
     "messageId": 156554,
     "sentAt": "2026-11-28T12:14:09.982Z"
+  },
+  "40337bfe-6e30-428f-9efc-0f4e43c6fa2e": {
+    "status": "reserved",
+    "reservedAt": "2026-11-28T21:56:58.221Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "814edb3c-fa7a-452f-bde6-91daa9ffdd86",
+          "title": "Manager, Account Manager | Growth",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/814edb3c-fa7a-452f-bde6-91daa9ffdd86",
+          "date": "2026-11-05T02:27:54.494+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt86"
+        },
+        "key": "814edb3c-fa7a-452f-bde6-91daa9ffdd86",
+        "slug": "mkt86",
+        "url": "https://hashtagweb3.com/mkt86?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Manager, Account Manager | Growth"
+      },
+      {
+        "snapshot": {
+          "id": "6264810004",
+          "title": "Director, Equity Capital Markets",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6264810004",
+          "date": "2026-11-20T16:02:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "decm"
+        },
+        "key": "6264810004",
+        "slug": "decm",
+        "url": "https://hashtagweb3.com/decm?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Director, Equity Capital Markets"
+      },
+      {
+        "snapshot": {
+          "id": "8922042002",
+          "title": "Machine Learning Compiler Engineer",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8922042002?gh_jid=8922042002",
+          "date": "2026-11-03T15:15:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "New York, NY",
+          "department": "Machine Learning",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng717"
+        },
+        "key": "8922042002",
+        "slug": "eng717",
+        "url": "https://hashtagweb3.com/eng717?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Machine Learning Compiler Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "df8cc1ce-6850-4231-a5d0-97f55d9248a8",
+          "title": "Business Development, VIP Acquisition Lead",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/df8cc1ce-6850-4231-a5d0-97f55d9248a8",
+          "date": "2026-11-19T16:20:00.165+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations & Strategy",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls320"
+        },
+        "key": "df8cc1ce-6850-4231-a5d0-97f55d9248a8",
+        "slug": "sls320",
+        "url": "https://hashtagweb3.com/sls320?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Business Development"
+      },
+      {
+        "snapshot": {
+          "id": "wellfound-5101765",
+          "title": "Head of Growth Marketing",
+          "company": "Moon",
+          "link": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
+          "applyUrl": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
+          "date": "2026-11-18T13:43:10Z",
+          "dateVerified": true,
+          "dateSource": "Wellfound.JobPosting.datePosted",
+          "source": "Wellfound: Moon [paywithmoon]",
+          "location": "Buenos Aires, Argentina (Remote)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "type": "Full-time",
+          "skills": [
+            "Growth Marketing",
+            "Bitcoin",
+            "Stablecoins",
+            "Payments",
+            "Fintech",
+            "Social Media"
+          ],
+          "active": true,
+          "slug": "mkt182"
+        },
+        "key": "wellfound-5101765",
+        "slug": "mkt182",
+        "url": "https://hashtagweb3.com/mkt182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Moon",
+        "title": "Head of Growth Marketing"
+      }
+    ],
+    "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/mkt86?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Account Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/decm?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Equity Capital Markets</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/eng717?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Machine Learning Compiler Engineer</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/sls320?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development</a>\n- Moon is hiring <a href=\"https://hashtagweb3.com/mkt182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>",
+    "slotKey": "2026-11-28:evening"
   }
 }
