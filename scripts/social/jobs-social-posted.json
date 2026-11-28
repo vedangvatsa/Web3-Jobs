@@ -214242,6 +214242,46 @@
       "attemptId": "0c585812-47f8-4cc3-90b0-a20095f2202e",
       "verification": "verified",
       "postId": "0xfdb9c173868a8f1d3af498a8bea320be7f341204"
+    },
+    {
+      "slug": "pm367",
+      "company": "BitGo",
+      "title": "Head of Design, Product Design",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T16:09:41.839Z",
+      "expectedText": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/li?og=7",
+      "snapshot": {
+        "id": "8931389002",
+        "title": "Head of Design, Product Design",
+        "company": "BitGo",
+        "link": "https://job-boards.greenhouse.io/bitgo/jobs/8931389002",
+        "date": "2026-11-04T19:28:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: BitGo [bitgo]",
+        "location": "Palo Alto, CA",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm367"
+      },
+      "payload": {
+        "text": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/pm367/li?og=7",
+          "title": "Head of Design, Product Design at BitGo | Hashtag Web3",
+          "description": "Join BitGo as Head of Design, Product Design. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm367.png?v=7"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "7f09529d-1643-49b0-9686-cb00be24f6e0",
+      "verification": "creating"
     }
   ]
 }
