@@ -217345,6 +217345,41 @@
       "attemptId": "76b3ab3c-cac7-4990-ac2e-78dc88392c43",
       "verification": "verified",
       "postId": "0xbe2d7f766c1d8064bbfe441f2b91de9603fa5b3b"
+    },
+    {
+      "slug": "eng828",
+      "company": "Ramp",
+      "title": "Research Engineer, Agentic Systems",
+      "platform": "farcaster",
+      "postedAt": "2026-11-28T22:02:40.899Z",
+      "expectedText": "Ramp is hiring Research Engineer, Agentic Systems\n\nhttps://hashtagweb3.com/eng828/fc?og=7",
+      "snapshot": {
+        "id": "f90d32c1-7c10-4161-8913-075e1b423697",
+        "title": "Research Engineer, Agentic Systems",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697",
+        "date": "2026-11-18T21:30:13.928+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Remote (US)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng828"
+      },
+      "payload": {
+        "text": "Ramp is hiring Research Engineer, Agentic Systems\n\nhttps://hashtagweb3.com/eng828/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng828/fc?og=7"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "2a54a5b5-91e9-4859-821a-651eca4dbd63",
+      "verification": "creating"
     }
   ]
 }
