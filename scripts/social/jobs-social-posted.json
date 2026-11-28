@@ -215065,7 +215065,8 @@
       },
       "account": "channel:design",
       "attemptId": "53372ead-b9a4-4ab6-8d81-83b5ad779993",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
