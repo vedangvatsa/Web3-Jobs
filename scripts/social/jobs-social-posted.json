@@ -216531,7 +216531,8 @@
       },
       "account": "channel:founders",
       "attemptId": "53cb5fed-3acc-4535-8960-90744e03695e",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
