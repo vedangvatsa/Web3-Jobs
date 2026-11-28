@@ -216010,6 +216010,47 @@
       "attemptId": "7b643ac0-ebd8-435d-bd9a-a44199c3711e",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sdi",
+      "company": "Kraken",
+      "title": "SOX Director - ITGC",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T19:10:48.994Z",
+      "expectedText": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/li?og=7",
+      "snapshot": {
+        "id": "2d6568d4-98bd-4852-9551-698851e1b608",
+        "title": "SOX Director - ITGC",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/2d6568d4-98bd-4852-9551-698851e1b608",
+        "date": "2026-11-18T13:44:38.038+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Finance & Accounting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sdi"
+      },
+      "payload": {
+        "text": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sdi/li?og=7",
+          "title": "SOX Director - ITGC at Kraken | Hashtag Web3",
+          "description": "Join Kraken as SOX Director - ITGC. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sdi.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "8156d388-d449-4fac-bfd7-69063cfd2526",
+      "verification": "creating"
     }
   ]
 }
