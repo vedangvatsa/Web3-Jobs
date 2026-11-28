@@ -214170,7 +214170,8 @@
       },
       "account": "channel:product",
       "attemptId": "af966fc8-e6ba-4c71-a5ed-06cc6ead2930",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8c67c55781501457515804cebf4c660501577b71"
     }
   ]
 }
