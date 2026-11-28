@@ -214597,7 +214597,8 @@
       },
       "account": "channel:web3",
       "attemptId": "4ee60267-4de4-41ca-98c6-c6e1de591a7a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3b78f327eed3eaf6708c11f1e23023118241a59f"
     }
   ]
 }
