@@ -217760,6 +217760,35 @@
       "attemptId": "089fbdd7-a249-4737-8c75-26178041f2e1",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "eng828",
+      "company": "Ramp",
+      "title": "Research Engineer, Agentic Systems",
+      "platform": "facebook",
+      "postedAt": "2026-11-28T22:02:40.899Z",
+      "expectedText": "Ramp is hiring Research Engineer, Agentic Systems: https://hashtagweb3.com/eng828/fb?og=7",
+      "snapshot": {
+        "id": "f90d32c1-7c10-4161-8913-075e1b423697",
+        "title": "Research Engineer, Agentic Systems",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697",
+        "date": "2026-11-18T21:30:13.928+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Remote (US)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng828"
+      },
+      "payload": {
+        "message": "Ramp is hiring Research Engineer, Agentic Systems: https://hashtagweb3.com/eng828/fb?og=7",
+        "link": "https://hashtagweb3.com/eng828/fb?og=7"
+      },
+      "attemptId": "e583d8c4-583f-440e-880f-fa79b85838f0",
+      "verification": "creating"
     }
   ]
 }
