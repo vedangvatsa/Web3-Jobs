@@ -1533,6 +1533,21 @@
         "rolloutId": "daily-20261128-46179157860-1",
         "buildState": "FAILED",
         "observedAt": "2026-11-28T19:18:01.774Z"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "46194021155-1",
+        "sourceCommit": "bfc8c8791dcb037b1d5b931aa7be31010c683c71",
+        "jobsCheckedAt": "2026-11-26T02:30:02.950Z",
+        "newsCompletedAt": "2026-11-28T03:03:32.805Z",
+        "articleSlugs": [
+          "franklinhype",
+          "binancewithdrawals"
+        ],
+        "phase": "building",
+        "startedAt": "2026-11-28T22:03:58.069Z",
+        "buildId": "daily-20261128-46194021155-1",
+        "rolloutId": "daily-20261128-46194021155-1"
       }
     ]
   }
