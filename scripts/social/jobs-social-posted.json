@@ -216095,6 +216095,35 @@
       "attemptId": "46c601bd-e6c8-4ecd-b49f-3ef6112a78bf",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "sdi",
+      "company": "Kraken",
+      "title": "SOX Director - ITGC",
+      "platform": "facebook",
+      "postedAt": "2026-11-28T19:10:48.994Z",
+      "expectedText": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/fb?og=7",
+      "snapshot": {
+        "id": "2d6568d4-98bd-4852-9551-698851e1b608",
+        "title": "SOX Director - ITGC",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/2d6568d4-98bd-4852-9551-698851e1b608",
+        "date": "2026-11-18T13:44:38.038+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Finance & Accounting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sdi"
+      },
+      "payload": {
+        "message": "Kraken is hiring SOX Director: https://hashtagweb3.com/sdi/fb?og=7",
+        "link": "https://hashtagweb3.com/sdi/fb?og=7"
+      },
+      "attemptId": "d91539f5-d458-4332-98b9-125a64039600",
+      "verification": "creating"
     }
   ]
 }
