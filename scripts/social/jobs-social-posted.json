@@ -213680,7 +213680,8 @@
       },
       "account": "profile",
       "attemptId": "4dd9dc36-105d-4aeb-ba71-0c43a49f5323",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6de74a0ca2d4631e9675aae669c96bef0f8755dc"
     }
   ]
 }
