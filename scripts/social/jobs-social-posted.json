@@ -213555,6 +213555,36 @@
       "attemptId": "bf12382e-6ab3-4940-9554-58dcd0df99f9",
       "verification": "verified",
       "postId": "691827047618629_1160255069915060"
+    },
+    {
+      "slug": "pm367",
+      "company": "BitGo",
+      "title": "Head of Design, Product Design",
+      "platform": "x",
+      "postedAt": "2026-11-28T16:09:41.839Z",
+      "expectedText": "BitGo is hiring Head of Design\n\nhttps://hashtagweb3.com/pm367/x?og=7",
+      "snapshot": {
+        "id": "8931389002",
+        "title": "Head of Design, Product Design",
+        "company": "BitGo",
+        "link": "https://job-boards.greenhouse.io/bitgo/jobs/8931389002",
+        "date": "2026-11-04T19:28:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: BitGo [bitgo]",
+        "location": "Palo Alto, CA",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm367"
+      },
+      "payload": {
+        "text": "BitGo is hiring Head of Design\n\nhttps://hashtagweb3.com/pm367/x?og=7",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "893a10f6-d7cd-4dc2-ba19-72c1cec9f4fe",
+      "verification": "creating"
     }
   ]
 }
