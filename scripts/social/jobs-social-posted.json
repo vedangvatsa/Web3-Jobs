@@ -215858,7 +215858,8 @@
       },
       "account": "channel:ai",
       "attemptId": "38ad246c-88fd-4624-81f1-dae7b85e0e51",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc47f82488f89ff62a4df99e5a899f902be2410dc"
     }
   ]
 }
