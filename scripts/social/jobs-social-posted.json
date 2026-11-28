@@ -213715,7 +213715,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "33389d93-dd39-4867-b11f-fb4b99efce93",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6959012a97c33e9025123670fb1f8e9a8e5777fc"
     }
   ]
 }
