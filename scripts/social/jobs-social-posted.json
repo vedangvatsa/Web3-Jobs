@@ -214428,6 +214428,35 @@
       "attemptId": "6a56540d-7184-4b41-b30d-af62ebf54141",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "mkt180",
+      "company": "Robinhood",
+      "title": "Marketing Program Manager",
+      "platform": "threads",
+      "postedAt": "2026-11-28T19:06:45.054Z",
+      "expectedText": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/th?og=7",
+      "snapshot": {
+        "id": "8400293",
+        "title": "Marketing Program Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8400293?t=gh_src=&gh_jid=8400293",
+        "date": "2026-11-23T10:46:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "New York, NY",
+        "department": "Marketing Division",
+        "active": true,
+        "salary": "$119k – $140k/yr",
+        "dateVerified": true,
+        "slug": "mkt180"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/th?og=7",
+        "link_attachment": "https://hashtagweb3.com/mkt180/th?og=7"
+      },
+      "attemptId": "3f295219-a5f8-423b-a774-ee514b8bd96e",
+      "verification": "creating"
     }
   ]
 }
