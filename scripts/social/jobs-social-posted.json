@@ -214957,7 +214957,8 @@
       },
       "account": "channel:defi",
       "attemptId": "e17f9a87-1154-42ee-a999-900fd4a03301",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4cdd9d5e91c427c5fc0491ac821b5406bbab80d6"
     }
   ]
 }
