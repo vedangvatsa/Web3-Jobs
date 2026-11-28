@@ -216638,6 +216638,40 @@
       "attemptId": "b7e63d96-16e4-474a-8617-3984d638a30b",
       "verification": "verified",
       "postId": "0x4222e823a8090015e32a7712671ab9146526feca"
+    },
+    {
+      "slug": "ops189",
+      "company": "Crypto.com",
+      "title": "Exchange Operations Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-11-28T21:58:19.971Z",
+      "expectedText": "Crypto​.com is hiring Exchange Operations Specialist\n\nhttps://hashtagweb3.com/ops189/fc?og=7",
+      "snapshot": {
+        "id": "bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+        "title": "Exchange Operations Specialist",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+        "date": "2026-11-17T07:41:11.033Z",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Bangalore)",
+        "workplaceType": "hybrid",
+        "department": "Corporate",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops189"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring Exchange Operations Specialist\n\nhttps://hashtagweb3.com/ops189/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops189/fc?og=7"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "5e84e171-cf8d-491e-842d-9a8b59d65b40",
+      "verification": "creating"
     }
   ]
 }
