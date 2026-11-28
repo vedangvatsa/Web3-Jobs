@@ -214366,6 +214366,34 @@
       "attemptId": "76e149db-a78e-4372-b218-3e79f8f3049a",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "pm367",
+      "company": "BitGo",
+      "title": "Head of Design, Product Design",
+      "platform": "facebook",
+      "postedAt": "2026-11-28T16:09:41.839Z",
+      "expectedText": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/fb?og=7",
+      "snapshot": {
+        "id": "8931389002",
+        "title": "Head of Design, Product Design",
+        "company": "BitGo",
+        "link": "https://job-boards.greenhouse.io/bitgo/jobs/8931389002",
+        "date": "2026-11-04T19:28:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: BitGo [bitgo]",
+        "location": "Palo Alto, CA",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm367"
+      },
+      "payload": {
+        "message": "BitGo is hiring Head of Design: https://hashtagweb3.com/pm367/fb?og=7",
+        "link": "https://hashtagweb3.com/pm367/fb?og=7"
+      },
+      "attemptId": "df7aaa8e-018c-4723-a759-2032b0f5dc55",
+      "verification": "creating"
     }
   ]
 }
