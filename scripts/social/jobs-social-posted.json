@@ -212774,6 +212774,38 @@
       "attemptId": "d8c231f9-574a-4f24-8de6-add408276e41",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 28-Nov-26 08:04:44 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWm8aIK5UeB65BKROYhrfKD\"}"
+    },
+    {
+      "slug": "eng782",
+      "company": "StraitsX",
+      "title": "Engineering Manager, Unified API",
+      "platform": "bluesky",
+      "postedAt": "2026-11-28T16:04:31.266Z",
+      "expectedText": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/bsky?og=7",
+      "snapshot": {
+        "id": "5028801101",
+        "title": "Engineering Manager, Unified API",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5028801101",
+        "date": "2026-11-13T01:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng782"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Engineering Manager, Unified API: https://hashtagweb3.com/eng782/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/eng782/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng782.png?v=7",
+        "company": "StraitsX",
+        "title": "Engineering Manager, Unified API",
+        "description": "Join StraitsX as Engineering Manager, Unified API. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "8207d438-89aa-4697-835a-f71b34ee8caa",
+      "verification": "creating"
     }
   ]
 }
