@@ -215103,6 +215103,47 @@
       "attemptId": "2ee91176-79c1-4bef-8fda-765469d7713e",
       "verification": "verified",
       "postId": "0xd3ca01d76ac8c3e4cd2dbbf18d0879d099cca356"
+    },
+    {
+      "slug": "mkt180",
+      "company": "Robinhood",
+      "title": "Marketing Program Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-11-28T19:06:45.054Z",
+      "expectedText": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/li?og=7",
+      "snapshot": {
+        "id": "8400293",
+        "title": "Marketing Program Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8400293?t=gh_src=&gh_jid=8400293",
+        "date": "2026-11-23T10:46:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "New York, NY",
+        "department": "Marketing Division",
+        "active": true,
+        "salary": "$119k – $140k/yr",
+        "dateVerified": true,
+        "slug": "mkt180"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Marketing Program Manager: https://hashtagweb3.com/mkt180/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt180/li?og=7",
+          "title": "Marketing Program Manager at Robinhood | Hashtag Web3",
+          "description": "Join Robinhood as Marketing Program Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt180.png?v=7"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "fe60e814-fb0f-4952-8bd4-240e00c865d6",
+      "verification": "creating"
     }
   ]
 }
