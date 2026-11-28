@@ -216356,7 +216356,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "9fed27b4-95db-43cc-b535-8aa383270925",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
