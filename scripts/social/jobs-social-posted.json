@@ -213750,7 +213750,8 @@
       },
       "account": "channel:web3",
       "attemptId": "f1131a46-9db2-43ce-992d-3853b525b866",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x11dfbf3a00c055b918d11c36de53173ed4b17dfd"
     }
   ]
 }
