@@ -1510,10 +1510,12 @@
           "franklinhype",
           "binancewithdrawals"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-11-28T16:10:31.435Z",
         "buildId": "daily-20261128-46162948500-1",
-        "rolloutId": "daily-20261128-46162948500-1"
+        "rolloutId": "daily-20261128-46162948500-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-11-28T16:14:08.137Z"
       }
     ]
   }
