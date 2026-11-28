@@ -1,12 +1,36 @@
 {
-  "generatedAt": "2026-11-28T16:03:06.448Z",
+  "generatedAt": "2026-11-28T19:04:48.683Z",
   "items": [
+    {
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "pubDate": "Sat, 28 Nov 2026 18:01:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption be...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "pubDate": "Sat, 28 Nov 2026 17:01:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Binance Expands to Multi-Asset Trading with Stocks and Tokenized Securities",
+      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-tokenized-securities",
+      "pubDate": "Sat, 28 Nov 2026 16:44:08 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance now offers 7,000+ U.S. stocks and ETFs alongside crypto, introducing tokenized securities and stablecoin settlements for global accessibility...",
+      "source": "Blockchain.News"
+    },
     {
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "pubDate": "Sat, 28 Nov 2026 16:01:54 +0000",
       "creator": "Francisco Rodrigues",
-      "contentSnippet": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilu...",
+      "contentSnippet": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dil...",
       "source": "Coindesk"
     },
     {
@@ -210,36 +234,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "pubDate": "Fri, 27 Nov 2026 11:22:42 +0000",
-      "creator": "Olivier Acuna",
-      "contentSnippet": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and ban...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
       "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 27 Nov 2026 11:14:28 +0000",
       "creator": "William Suberg",
       "contentSnippet": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "pubDate": "Fri, 27 Nov 2026 11:07:17 +0000",
-      "creator": "Olivier Acuna",
-      "contentSnippet": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to o...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-      "link": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-      "pubDate": "Fri, 27 Nov 2026 10:45:02 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "Japan’s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system.",
-      "source": "The Block"
     },
     {
       "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
@@ -426,6 +426,14 @@
       "source": "Coindesk"
     },
     {
+      "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
+      "link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 26 Nov 2026 16:40:44 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.",
+      "source": "Cointelegraph"
+    },
+    {
       "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
       "link": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 26 Nov 2026 15:45:07 +0000",
@@ -591,14 +599,6 @@
       "pubDate": "Wed, 25 Nov 2026 16:52:50 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin fell below $58,000 as stronger U.S. growth, accelerating inflation and proposed tariffs coincided with a renewed AI stock selloff and bets on ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
-      "link": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
-      "pubDate": "Wed, 25 Nov 2026 16:07:35 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The law taxes crypto profits at 18% plus a 5% military levy, cuts the rate for older holdings and puts stablecoins under the central bank.",
       "source": "Decrypt"
     },
     {
