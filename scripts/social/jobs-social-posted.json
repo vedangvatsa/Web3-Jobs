@@ -214813,7 +214813,8 @@
       },
       "account": "channel:founders",
       "attemptId": "1abb1165-6c38-4979-939e-de9e8b3925f2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1d8cfab454b3a683adcaf9227ba87019848b68b7"
     }
   ]
 }
