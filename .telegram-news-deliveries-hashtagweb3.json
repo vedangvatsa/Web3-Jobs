@@ -1288,5 +1288,36 @@
     "slotKey": "2026-11-28:evening",
     "messageId": 156559,
     "sentAt": "2026-11-28T21:59:47.607Z"
+  },
+  "a0769ae1-c088-4521-a9d5-e0936b7776f3": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T03:39:24.136Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Hackers Compromised Binance Device Weeks Before October Exploit",
+        "summary": "A fake recruitment attempt compromised an engineer's device weeks before Binance detected unauthorized access to its wallets.",
+        "link": "https://hashtagweb3.com/binanceseal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEAL Says Binance Hackers Had an Eight-Week Intrusion Window"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC approves stock perpetual futures despite industry group lawsuit",
+        "summary": "Trading started November 3 after a court rejected an industry group's request for an emergency halt.",
+        "link": "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC clears stock perpetual futures as an industry group sues to stop them"
+      },
+      {
+        "index": -1,
+        "headline": "NEAR holders approve reducing annual token issuance to 1.6%",
+        "summary": "The 24-month reduction from 2.5% awaits a Security Council review and a mandatory upgrade by network validators.",
+        "link": "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NEAR holders approve 1.6% issuance cap, with validators still to act"
+      }
+    ],
+    "slotKey": "2026-11-29:morning"
   }
 }
