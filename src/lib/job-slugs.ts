@@ -47,6 +47,25 @@ export function normalizeJobLink(link: string): string {
       : undefined;
     if (freshteamId) return `freshteam:${hostname.replace('.freshteam.com', '')}:${freshteamId.toLowerCase()}`;
 
+    const comeetId = hostname.includes('comeet.com')
+      ? url.pathname.match(/\/([a-z0-9.]+)(?:\/|$)/i)?.[1]
+      : undefined;
+    if (comeetId && url.pathname.includes('/jobs/')) {
+      const parts = url.pathname.split('/').filter(Boolean);
+      const posUid = parts[parts.length - 1];
+      if (posUid) return `comeet:${parts[1] || 'jobs'}:${posUid.toLowerCase()}`;
+    }
+
+    const joinId = hostname.includes('join.com')
+      ? url.pathname.match(/\/jobs\/([a-z0-9_-]+)(?:\/|$)/i)?.[1]
+      : undefined;
+    if (joinId) return `join:${joinId.toLowerCase()}`;
+
+    const gemId = hostname.includes('jobs.gem.com')
+      ? url.pathname.match(/\/([a-z0-9_-]+)\/([a-z0-9_-]+)(?:\/|$)/i)
+      : undefined;
+    if (gemId) return `gem:${gemId[1].toLowerCase()}:${gemId[2].toLowerCase()}`;
+
     url.hash = '';
     for (const param of [...url.searchParams.keys()]) {
       if (TRACKING_QUERY_PARAMS.has(param.toLowerCase())) {

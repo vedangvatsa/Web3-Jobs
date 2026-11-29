@@ -669,7 +669,14 @@ async function refreshJobsCache() {
       let added = 0;
       for (const job of data.jobs) {
         const title = cleanTitle(job.title);
-        const company = normalizeCompany(gh.company);
+        let company = normalizeCompany(gh.company);
+        if (gh.board === 'stripe') {
+          if (/\bbridge\b/i.test(title)) {
+            company = 'Bridge';
+          } else if (/\bprivy\b/i.test(title)) {
+            company = 'Privy';
+          }
+        }
         const link = job.absolute_url;
         const date = job.first_published;
         // Skip internal/hidden postings

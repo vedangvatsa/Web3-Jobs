@@ -5378,5 +5378,53 @@
       "twitter": "https://x.com/tazapay"
     },
     "logo": "/logo/companies/tazapay.png"
+  },
+  "bridge": {
+    "name": "Bridge",
+    "website": "https://bridge.xyz/",
+    "description": "Bridge (acquired by Stripe) provides API-first stablecoin orchestration and issuance infrastructure, enabling businesses to move money globally and integrate custom stablecoin rails.",
+    "published": true,
+    "verified": true,
+    "checkedAt": "2026-11-29T09:07:08.331Z",
+    "socialLinks": {
+      "twitter": "https://x.com/stablecoin"
+    },
+    "logo": "/logo/companies/bridge.png"
+  },
+  "privy": {
+    "name": "Privy",
+    "website": "https://privy.io/",
+    "description": "Privy provides developer-friendly embedded wallets and authentication infrastructure for consumer crypto and fintech applications.",
+    "published": true,
+    "verified": true,
+    "checkedAt": "2026-11-29T09:07:08.331Z",
+    "socialLinks": {
+      "twitter": "https://x.com/privy_io"
+    },
+    "logo": "/logo/companies/privy.png"
+  },
+  "utila": {
+    "name": "Utila",
+    "website": "https://utila.io/",
+    "description": "Utila is an enterprise digital asset operations and custody platform providing MPC wallet infrastructure, automated transaction workflows, and multi-chain support for institutions and fintechs.",
+    "published": true,
+    "verified": true,
+    "checkedAt": "2026-11-29T09:07:08.331Z",
+    "socialLinks": {
+      "twitter": "https://x.com/utila_io"
+    },
+    "logo": "/logo/companies/utila.png"
+  },
+  "agora": {
+    "name": "Agora",
+    "website": "https://agora.finance/",
+    "description": "Agora is an institutional-grade stablecoin issuance platform and protocol behind AUSD, a digital dollar fully backed by cash and short-term US Treasury bills.",
+    "published": true,
+    "verified": true,
+    "checkedAt": "2026-11-29T09:07:08.331Z",
+    "socialLinks": {
+      "twitter": "https://x.com/agora"
+    },
+    "logo": "/logo/companies/agora.png"
   }
 }

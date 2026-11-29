@@ -1,5 +1,214 @@
 [
   {
+    "id": "agora-am9icG9zdDqmwaC39xjW3uJ0ozs6COsc",
+    "title": "Senior Product Manager",
+    "company": "Agora",
+    "location": "Jersey City, USA",
+    "type": "Full-time",
+    "date": "2026-11-03",
+    "source": "Gem: Agora",
+    "link": "https://jobs.gem.com/agora/am9icG9zdDqmwaC39xjW3uJ0ozs6COsc",
+    "applyUrl": "https://jobs.gem.com/agora/am9icG9zdDqmwaC39xjW3uJ0ozs6COsc",
+    "department": "Product",
+    "skills": [
+      "Stablecoins",
+      "AUSD",
+      "Web3",
+      "Payments",
+      "Crypto Infrastructure",
+      "Fintech"
+    ],
+    "slug": "product-s6cosc"
+  },
+  {
+    "id": "agora-am9icG9zdDoF1cMzss_cq-fdFqxDCgzz",
+    "title": "VP of Operations",
+    "company": "Agora",
+    "location": "Jersey City, USA",
+    "type": "Full-time",
+    "date": "2026-11-03",
+    "source": "Gem: Agora",
+    "link": "https://jobs.gem.com/agora/am9icG9zdDoF1cMzss_cq-fdFqxDCgzz",
+    "applyUrl": "https://jobs.gem.com/agora/am9icG9zdDoF1cMzss_cq-fdFqxDCgzz",
+    "department": "Operations",
+    "skills": [
+      "Stablecoins",
+      "AUSD",
+      "Web3",
+      "Payments",
+      "Crypto Infrastructure",
+      "Fintech"
+    ],
+    "slug": "operations-xdcgzz"
+  },
+  {
+    "id": "taurus-16903751",
+    "title": "Senior Project Manager",
+    "company": "Taurus",
+    "location": "Geneva, Switzerland",
+    "type": "Employee",
+    "date": "2026-11-02",
+    "source": "Join.com: Taurus",
+    "link": "https://join.com/companies/taurusgroup/jobs/16962790-senior-project-manager",
+    "applyUrl": "https://join.com/companies/taurusgroup/jobs/16962790-senior-project-manager",
+    "department": "Project Management",
+    "skills": [
+      "Tokenization",
+      "Custody",
+      "Web3",
+      "Digital Assets",
+      "Banking Infrastructure"
+    ],
+    "slug": "manager-03751"
+  },
+  {
+    "id": "utila-D8.B6A",
+    "title": "Senior Product Manager",
+    "company": "Utila",
+    "location": "Tel Aviv-Yafo, IL (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-18",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-product-manager/D8.B6A",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/senior-product-manager/D8.B6A",
+    "department": "Product Management",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "product-d8b6a"
+  },
+  {
+    "id": "utila-60.D60",
+    "title": "Senior DevOps Engineer",
+    "company": "Utila",
+    "location": "Tel Aviv-Yafo, IL (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-18",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-devops-engineer/60.D60",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/senior-devops-engineer/60.D60",
+    "department": "R&D",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "devops-60d60"
+  },
+  {
+    "id": "utila-2A.271",
+    "title": "Senior Backend Engineer",
+    "company": "Utila",
+    "location": "Tel Aviv-Yafo, IL (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-24",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-backend-engineer/2A.271",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/senior-backend-engineer/2A.271",
+    "department": "R&D",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "backend-2a271"
+  },
+  {
+    "id": "utila-DE.47A",
+    "title": "Sales Engineer, Partnerships & Bids",
+    "company": "Utila",
+    "location": "UK (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-22",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/sales-engineer-partnerships--bids/DE.47A",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/sales-engineer-partnerships--bids/DE.47A",
+    "department": "Sales",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "engineer-de47a"
+  },
+  {
+    "id": "utila-2C.172",
+    "title": "Sales Director, USA",
+    "company": "Utila",
+    "location": "NY, US (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-22",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/sales-director-usa/2C.172",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/sales-director-usa/2C.172",
+    "department": "Sales",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "sales-2c172"
+  },
+  {
+    "id": "utila-F4.47B",
+    "title": "QA Team Lead",
+    "company": "Utila",
+    "location": "Tel Aviv-Yafo, IL (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-22",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/qa-team-lead/F4.47B",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/qa-team-lead/F4.47B",
+    "department": "R&D",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "qa-f447b"
+  },
+  {
+    "id": "utila-37.A6E",
+    "title": "Principal Software Engineer, CTO Office",
+    "company": "Utila",
+    "location": "Tel Aviv-Yafo, IL (Remote)",
+    "type": "Full-time",
+    "date": "2026-11-18",
+    "source": "Comeet: Utila",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/principal-software-engineer-cto-office/37.A6E",
+    "applyUrl": "https://www.comeet.com/jobs/utila/D9.00F/principal-software-engineer-cto-office/37.A6E",
+    "department": "R&D",
+    "skills": [
+      "MPC",
+      "Web3",
+      "Custody",
+      "Crypto Infrastructure",
+      "Fintech",
+      "Digital Assets"
+    ],
+    "slug": "engineer-37a6e"
+  },
+  {
     "id": "mercuryo-462",
     "title": "Treasury Assistant",
     "company": "Mercuryo",
@@ -5033,7 +5242,7 @@
   {
     "id": "8403659",
     "title": "Senior Treasury Specialist, Bridge Capital & Liquidity Risk – Digital Assets",
-    "company": "Stripe",
+    "company": "Bridge",
     "link": "https://stripe.com/jobs/search?gh_jid=8403659",
     "date": "2026-11-19T16:02:21-05:00",
     "dateSource": "Greenhouse.first_published",
@@ -5209,7 +5418,7 @@
   {
     "id": "8350917",
     "title": "Activations Specialist, Bridge",
-    "company": "Stripe",
+    "company": "Bridge",
     "link": "https://stripe.com/jobs/search?gh_jid=8350917",
     "date": "2026-11-19T12:50:34-05:00",
     "dateSource": "Greenhouse.first_published",
@@ -19313,7 +19522,7 @@
   {
     "id": "8306475",
     "title": "Security Engineer, Privy",
-    "company": "Stripe",
+    "company": "Privy",
     "link": "https://stripe.com/jobs/search?gh_jid=8306475",
     "date": "2026-11-04T14:00:09-05:00",
     "dateSource": "Greenhouse.first_published",
@@ -21905,7 +22114,7 @@
   {
     "id": "8346417",
     "title": "Engineering Manager, Infrastructure (Privy)",
-    "company": "Stripe",
+    "company": "Privy",
     "link": "https://stripe.com/jobs/search?gh_jid=8346417",
     "date": "2026-11-02T14:26:47-05:00",
     "dateSource": "Greenhouse.first_published",
@@ -23285,7 +23494,7 @@
   {
     "id": "8335758",
     "title": "Commercial Counsel, Bridge",
-    "company": "Stripe",
+    "company": "Bridge",
     "link": "https://stripe.com/jobs/search?gh_jid=8335758",
     "date": "2026-10-30T12:53:11-04:00",
     "dateSource": "Greenhouse.first_published",
@@ -23534,7 +23743,7 @@
   {
     "id": "8336819",
     "title": "Blockchain Security Engineer, Bridge",
-    "company": "Stripe",
+    "company": "Bridge",
     "link": "https://stripe.com/jobs/search?gh_jid=8336819",
     "date": "2026-10-30T10:27:02-04:00",
     "dateSource": "Greenhouse.first_published",

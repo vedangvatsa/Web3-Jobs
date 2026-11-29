@@ -50,6 +50,18 @@ jobs:
         run: npx tsx scripts/ingest-tazapay-freshteam.ts
         continue-on-error: true
 
+      - name: Ingest Utila Comeet jobs
+        run: npx tsx scripts/ingest-utila-comeet.ts
+        continue-on-error: true
+
+      - name: Ingest Taurus Join.com jobs
+        run: npx tsx scripts/ingest-taurus-join.ts
+        continue-on-error: true
+
+      - name: Ingest Agora Gem jobs
+        run: npx tsx scripts/ingest-agora-gem.ts
+        continue-on-error: true
+
       - name: Ingest Open Standard Ashby jobs
         run: npx tsx scripts/ingest-ashby-board.ts openstandard "Open Standard"
         continue-on-error: true
