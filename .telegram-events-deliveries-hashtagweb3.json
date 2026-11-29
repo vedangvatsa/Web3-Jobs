@@ -1849,5 +1849,58 @@
     "slotKey": "2026-11-28:evening",
     "messageId": 156557,
     "sentAt": "2026-11-28T21:56:54.753Z"
+  },
+  "2f2f56d0-70dc-495b-9bd9-a1bff0335246": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T03:36:49.857Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-Pw2KHoEp30Hlsz4",
+        "slug": "xrplhack",
+        "name": "ブロックチェーン・ハッカソン 2026 | XRPL Hackathon at Blockchain Kaigi 2026 (Tokyo)",
+        "startDate": "2026-12-09T05:00:00.000Z",
+        "keys": [
+          "luma-crypto-pw2khoep30hlsz4",
+          "xrpl-hacka",
+          "page:xrplhack:2026-12-09",
+          "luma:evt-pw2khoep30hlsz4",
+          "luma-url:/l55q8bdw",
+          "event:ブロックチェーンハッカソン2026xrplhackathonatblockchainkaigi2026tokyo:2026-12-09:tokyo"
+        ]
+      },
+      {
+        "id": "luma-crypto-2qRbWMbiiSABCLw",
+        "slug": "web3undergr",
+        "name": "Monthly Meetup of the Web3 Developers Underground community",
+        "startDate": "2026-12-09T16:00:00.000Z",
+        "keys": [
+          "luma-crypto-2qrbwmbiisabclw",
+          "monthly-me",
+          "page:web3undergr:2026-12-09",
+          "luma:evt-2qrbwmbiisabclw",
+          "luma-url:/us0rtp4u",
+          "event:monthlymeetupoftheweb3developersundergroundcommunity:2026-12-09:tel aviv"
+        ]
+      },
+      {
+        "id": "premier-gbshow",
+        "slug": "gbsad",
+        "name": "Global Blockchain Show Abu Dhabi 2026",
+        "startDate": "2026-12-10",
+        "keys": [
+          "premier-gbshow",
+          "global",
+          "w3v-global-blockchain-show-2026-abu-dhabi",
+          "global-blockchain-show-abu-dhabi-2026",
+          "global-blockchain-show-abu-dhabi",
+          "page:gbsad:2026-12-10",
+          "url:globalblockchainshow.com/abu-dhabi:2026-12-10",
+          "event:globalblockchainshowabudhabi2026:2026-12-10:abu dhabi"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-29:morning"
   }
 }
