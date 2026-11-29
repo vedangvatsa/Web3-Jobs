@@ -218462,6 +218462,41 @@
       "attemptId": "40bc3ad2-2df0-4869-b9df-cbd4e76d8263",
       "verification": "verified",
       "postId": "0xd35495ce9c6c2e6e936b043d1c174c36a49f0c44"
+    },
+    {
+      "slug": "sec147",
+      "company": "Rain",
+      "title": "Senior Security Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T00:45:46.304Z",
+      "expectedText": "Rain is hiring Senior Security Engineer\n\nhttps://hashtagweb3.com/sec147/fc?og=7",
+      "snapshot": {
+        "id": "6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "title": "Senior Security Engineer",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "date": "2026-11-03T22:13:56.857+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Technology and Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec147"
+      },
+      "payload": {
+        "text": "Rain is hiring Senior Security Engineer\n\nhttps://hashtagweb3.com/sec147/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec147/fc?og=7"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "d31f842c-7f56-43ad-b860-974c147dc17d",
+      "verification": "creating"
     }
   ]
 }
