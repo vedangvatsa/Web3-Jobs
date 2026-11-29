@@ -100,7 +100,7 @@ export default function CbdcsPage() {
       <div className="flex flex-col min-h-screen">
         <main className="flex-1" data-cbdcs-page>
           <PageShell>
-            <PageHeader title="Global CBDC Tracker" />
+            <PageHeader title="CBDC Tracker" />
             <LogoStrip
               title="Tracking Central Bank Digital Currency Projects from Countries Like:"
               logos={majorCountryFlags}
