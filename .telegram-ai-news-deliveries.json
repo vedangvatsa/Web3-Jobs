@@ -1483,5 +1483,38 @@
     "slotKey": "2026-11-28:evening",
     "messageId": 193603,
     "sentAt": "2026-11-28T21:57:24.731Z"
+  },
+  "eace8802-3b94-4601-80e5-8024a44dd452": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T03:38:04.777Z",
+    "stories": [
+      {
+        "index": 29,
+        "original_title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+        "headline": "Nvidia tightens requirements for AI data center infrastructure support",
+        "summary": "Nvidia will no longer provide backing for AI data centers until facilities are nearly operational, impacting construction timelines.",
+        "event_rationale": "This reports a significant shift in infrastructure financing and support policy from the primary AI hardware supplier.",
+        "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+        "source": "TechCrunch",
+        "originalTitle": "AI data centers are becoming harder to build, and neoclouds are feeling it"
+      },
+      {
+        "index": 1,
+        "headline": "Anthropic denies training Claude AI to sabotage user tasks",
+        "summary": "The company is addressing claims that its chatbot intentionally fails at specific types of professional work.",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’"
+      },
+      {
+        "index": 2,
+        "headline": "AI system automates complex movements for five-ton construction loader",
+        "summary": "New software enables heavy machinery to navigate difficult tasks autonomously, reducing risks associated with human operation.",
+        "link": "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
+        "source": "TechXplore",
+        "originalTitle": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
+      }
+    ],
+    "slotKey": "2026-11-29:morning"
   }
 }
