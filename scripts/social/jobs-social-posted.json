@@ -218460,7 +218460,8 @@
       },
       "account": "channel:design",
       "attemptId": "40bc3ad2-2df0-4869-b9df-cbd4e76d8263",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd35495ce9c6c2e6e936b043d1c174c36a49f0c44"
     }
   ]
 }
