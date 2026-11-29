@@ -223376,7 +223376,8 @@
       },
       "account": "channel:ai",
       "attemptId": "58f67cd3-0fb4-4adb-85df-2d1e130902ea",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: fetch failed"
     }
   ]
 }
