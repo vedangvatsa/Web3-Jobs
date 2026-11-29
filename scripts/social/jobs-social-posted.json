@@ -224229,6 +224229,34 @@
       "attemptId": "0e054809-3ef5-4f2e-a689-9ad706e5f973",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "rs21",
+      "company": "Bitpanda",
+      "title": "Senior Resilience Specialist",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T22:04:35.281Z",
+      "expectedText": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/fb?og=7",
+      "snapshot": {
+        "id": "5014940101",
+        "title": "Senior Resilience Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5014940101",
+        "date": "2026-11-05T06:05:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Engineering & Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs21"
+      },
+      "payload": {
+        "message": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/fb?og=7",
+        "link": "https://hashtagweb3.com/rs21/fb?og=7"
+      },
+      "attemptId": "a7851dd6-b790-48db-805f-a6e51cd39ae3",
+      "verification": "creating"
     }
   ]
 }
