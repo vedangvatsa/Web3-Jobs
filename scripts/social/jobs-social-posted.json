@@ -217992,7 +217992,8 @@
       },
       "account": "channel:web3",
       "attemptId": "bca5ca28-3b8b-4026-a1a8-3e7e7e26420e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9f971866611b2bb296cee05595c61da4965689be"
     }
   ]
 }
