@@ -119,6 +119,9 @@
   "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
   "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
+  "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+  "https://techxplore.com/news/2026-11-china-aging-villages-play-host.html",
+  "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -359,6 +362,12 @@
   "Anthropic denies that Claude is ‘trained to sabotage work’",
   "AI system automates complex movements for five-ton construction loader",
   "AI teaches a 5-metric-ton construction loader to perform acrobatics",
+  "LlamaIndex releases open-source OCR model for CPUs",
+  "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+  "Young Tech Professionals Work from Rural Shanghai Village",
+  "China's aging villages play host to AI talent hubs",
+  "AI Model Solves 1808 Sketchbook Mystery in 22 Minutes",
+  "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -478,5 +487,8 @@
   "fp:authority|autonomous|complain|criticiz|declin|financial|joint|meta|mus|pre",
   "fp:are|back|becom|center|construction|facility|feel|harder|impact|infrastructur",
   "fp:address|anthropic|chatbot|claim|deny|fail|intentionally|professional|sabotag|specific",
-  "fp:acrobatic|associat|automat|autonomously|complex|construction|difficult|enabl|fiv|heavy"
+  "fp:acrobatic|associat|automat|autonomously|complex|construction|difficult|enabl|fiv|heavy",
+  "fp:cpus|directly|document|graphic|hardwar|layout|llamaindex|nano1|ocr|ocria",
+  "fp:are|china|dozen|farm|host|hub|laptop|library|locat|millennial",
+  "fp:anonymous1808|archiv|arriv|artist|astra|diary|discover|find|gpt62|historian"
 ]

@@ -1520,7 +1520,7 @@
     "sentAt": "2026-11-29T03:38:07.310Z"
   },
   "8b39427c-e106-4212-8163-41095eb791ca": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T12:28:21.311Z",
     "stories": [
       {
@@ -1550,6 +1550,8 @@
         "originalTitle": "AI's 22-minute archive find has historians wondering whether their math moment has arrived"
       }
     ],
-    "slotKey": "2026-11-29:afternoon"
+    "slotKey": "2026-11-29:afternoon",
+    "messageId": 193607,
+    "sentAt": "2026-11-29T12:28:27.310Z"
   }
 }
