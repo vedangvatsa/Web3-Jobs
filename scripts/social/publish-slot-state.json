@@ -1641,10 +1641,12 @@
           "novatechruling",
           "wlfirepay"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-11-29T19:30:17.613Z",
         "buildId": "daily-20261129-46301129280-1",
-        "rolloutId": "daily-20261129-46301129280-1"
+        "rolloutId": "daily-20261129-46301129280-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-11-29T19:32:54.940Z"
       }
     ]
   }
