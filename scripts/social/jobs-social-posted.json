@@ -218100,7 +218100,8 @@
       },
       "account": "channel:dev",
       "attemptId": "28298f84-5550-48f4-8ca7-fdbbda1b4933",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x88eae07887381da868c979617a989deba4dc1b55"
     }
   ]
 }
