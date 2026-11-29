@@ -229375,7 +229375,31 @@
       "firstSeenAt": "2026-11-27T02:19:28.239Z",
       "attempts": 0,
       "expiresAt": "2026-11-29T14:05:58.000Z",
-      "lastSeenAt": "2026-11-28T02:05:08.508Z"
+      "lastSeenAt": "2026-11-28T02:05:08.508Z",
+      "articleSlug": "spainsepblac",
+      "draftProgress": {
+        "id": "36c983ef13b3516c97ae",
+        "day": "2026-11-29",
+        "articleSlug": "spainsepblac",
+        "note": "Read Cointelegraph, Decrypt and Bitcoin Magazine on Royal Decree-Law 44/2026; drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-11-29T00:51:07.953Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "adb4e0e9c53e79c9c5ab": {
       "source": "Chainwire",
