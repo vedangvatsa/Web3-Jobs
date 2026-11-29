@@ -220009,6 +220009,40 @@
       "attemptId": "48a50157-5632-466a-8b9f-a68ab288604e",
       "verification": "verified",
       "postId": "0xcc164e43950e1edd95eac49013199a13949b9317"
+    },
+    {
+      "slug": "eng429",
+      "company": "Galaxy Digital",
+      "title": "Network & Controls Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T12:27:46.902Z",
+      "expectedText": "Galaxy Digital is hiring Network & Controls Engineer\n\nhttps://hashtagweb3.com/eng429/fc?og=7",
+      "snapshot": {
+        "id": "6250915004",
+        "title": "Network & Controls Engineer",
+        "company": "Galaxy Digital",
+        "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250915004",
+        "date": "2026-11-05T16:08:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+        "location": "Dallas, TX",
+        "department": "Data Centers",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng429"
+      },
+      "payload": {
+        "text": "Galaxy Digital is hiring Network & Controls Engineer\n\nhttps://hashtagweb3.com/eng429/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng429/fc?og=7"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "b0152a6d-5ca5-4b15-877a-a3a73ff2c1d5",
+      "verification": "creating"
     }
   ]
 }
