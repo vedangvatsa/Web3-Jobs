@@ -218747,7 +218747,8 @@
         "description": "Join Hut 8 as Principal, Mechanical SME. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "67eb6034-fea9-49b4-a7ea-91428c0cd975",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3fyom2g7p24"
     }
   ]
 }
