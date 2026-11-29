@@ -221704,7 +221704,8 @@
       },
       "account": "channel:solana",
       "attemptId": "69c4ee21-a121-4cb2-bb80-c55ff1e23fa3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x637969fd7b4d846508ce0f5d5d03ef92968262f8"
     }
   ]
 }
