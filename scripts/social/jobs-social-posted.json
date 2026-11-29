@@ -220308,6 +220308,34 @@
       "attemptId": "8d3d482d-c6c3-4fdb-86df-64091e807a2b",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "eng429",
+      "company": "Galaxy Digital",
+      "title": "Network & Controls Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T12:27:46.902Z",
+      "expectedText": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/fb?og=7",
+      "snapshot": {
+        "id": "6250915004",
+        "title": "Network & Controls Engineer",
+        "company": "Galaxy Digital",
+        "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250915004",
+        "date": "2026-11-05T16:08:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+        "location": "Dallas, TX",
+        "department": "Data Centers",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng429"
+      },
+      "payload": {
+        "message": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/fb?og=7",
+        "link": "https://hashtagweb3.com/eng429/fb?og=7"
+      },
+      "attemptId": "402425af-9b27-4221-b611-c5f3356b5750",
+      "verification": "creating"
     }
   ]
 }
