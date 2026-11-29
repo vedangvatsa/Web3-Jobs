@@ -119,6 +119,9 @@
   "https://hashtagweb3.com/binanceseal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -359,6 +362,12 @@
   "CFTC clears stock perpetual futures as an industry group sues to stop them",
   "NEAR holders approve reducing annual token issuance to 1.6%",
   "NEAR holders approve 1.6% issuance cap, with validators still to act",
+  "Moscow Exchange to Launch Crypto Trading Dec. 1",
+  "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading",
+  "South Korea Reviews Plan for Central Cybersecurity Agency",
+  "South Korea's president orders a review of a government-wide cybersecurity czar",
+  "BitGo Enables Institutional Bitcoin Staking on Stacks",
+  "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -478,5 +487,8 @@
   "fp:600|back|btc|cover|direct|exploit|federation|full|liquid|month",
   "fp:access|attempt|binanc|compromis|detect|devic|eight|engineer|exploit|fak",
   "fp:approv|cftc|clear|court|despit|emergency|futur|group|halt|lawsuit",
-  "fp:act|annual|approv|approve16|await|cap|council|from25|holder|issuanc"
+  "fp:act|annual|approv|approve16|await|cap|council|from25|holder|issuanc",
+  "fp:center|clear|dec1|ether|exchang|legislation|moscow|national|trad|usdt",
+  "fp:agency|binanc|breach|central|cit|cybersecurity|czar|domestic|effort|fragment",
+  "fp:approv|bitgo|bond|client|custody|earn|enabl|institutional|month|pair"
 ]
