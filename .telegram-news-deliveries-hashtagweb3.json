@@ -1356,7 +1356,7 @@
     "sentAt": "2026-11-29T12:29:30.944Z"
   },
   "eee61eea-ca38-411a-a8c4-12bf72586ce7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T22:02:37.129Z",
     "stories": [
       {
@@ -1384,6 +1384,8 @@
         "originalTitle": "Mercado Bitcoin to restore account access Monday after $46M hack"
       }
     ],
-    "slotKey": "2026-11-29:evening"
+    "slotKey": "2026-11-29:evening",
+    "messageId": 156570,
+    "sentAt": "2026-11-29T22:02:46.455Z"
   }
 }

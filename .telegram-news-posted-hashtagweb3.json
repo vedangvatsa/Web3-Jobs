@@ -122,6 +122,9 @@
   "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xrplaunder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -368,6 +371,12 @@
   "South Korea's president orders a review of a government-wide cybersecurity czar",
   "BitGo Enables Institutional Bitcoin Staking on Stacks",
   "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients",
+  "Hackers swap $50 million of stolen XRP for Bitcoin",
+  "Hackers Swap About $50 Million of Stolen XRP Into Bitcoin, Elliptic Says",
+  "Justin Sun seeks $264,000 sanctions over late UAE disclosure",
+  "Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure",
+  "Mercado Bitcoin to restore account access after $46 million hack",
+  "Mercado Bitcoin to restore account access Monday after $46M hack",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -490,5 +499,8 @@
   "fp:act|annual|approv|approve16|await|cap|council|from25|holder|issuanc",
   "fp:center|clear|dec1|ether|exchang|legislation|moscow|national|trad|usdt",
   "fp:agency|binanc|breach|central|cit|cybersecurity|czar|domestic|effort|fragment",
-  "fp:approv|bitgo|bond|client|custody|earn|enabl|institutional|month|pair"
+  "fp:approv|bitgo|bond|client|custody|earn|enabl|institutional|month|pair",
+  "fp:192m|50m|currently|digital|elliptic|exchang|group|hacker|leav|stolen",
+  "fp:000|264|add|citizenship|disclosur|dur|fee|financial|founder|justin",
+  "fp:46m|access|account|balanc|can|customer|hack|later|mercado|monday"
 ]
