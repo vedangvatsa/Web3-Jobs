@@ -93,8 +93,8 @@ export function CbdcCard({ cbdc }: { cbdc: CbdcProfile }) {
               >
                 {cbdc.digitalCurrency}
               </CardTitle>
-              <p className="text-xs text-muted-foreground truncate mt-0.5" title={`${cbdc.centralBank} · ${cbdc.country}`}>
-                {cbdc.country} · {cbdc.centralBank}
+              <p className="text-xs text-muted-foreground truncate mt-0.5" title={cbdc.centralBank}>
+                {cbdc.centralBank}
               </p>
               <div className="mt-1 flex items-center gap-2 text-xs text-muted-foreground truncate">
                 <span className={`shrink-0 ${statusColor}`}>
