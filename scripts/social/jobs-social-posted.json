@@ -222913,6 +222913,39 @@
       "attemptId": "ee6f8899-4952-430a-8f20-fb7e496bd329",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 14:01:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ArLsixdAoEux9hGh7UahZY5\"}"
+    },
+    {
+      "slug": "mgr257",
+      "company": "Ripple",
+      "title": "Manager, Technical Recruiting",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T22:00:45.077Z",
+      "expectedText": "Ripple is hiring Manager, Technical Recruiting: https://hashtagweb3.com/mgr257/bsky?og=7",
+      "snapshot": {
+        "id": "8381507",
+        "title": "Manager, Technical Recruiting",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8381507?gh_jid=8381507",
+        "date": "2026-11-11T17:15:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "San Francisco, CA, United States",
+        "department": "Recruiting",
+        "active": true,
+        "salary": "$165k – $185k/yr",
+        "dateVerified": true,
+        "slug": "mgr257"
+      },
+      "payload": {
+        "text": "Ripple is hiring Manager, Technical Recruiting: https://hashtagweb3.com/mgr257/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/mgr257/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mgr257.png?v=7",
+        "company": "Ripple",
+        "title": "Manager, Technical Recruiting",
+        "description": "Join Ripple as Manager, Technical Recruiting. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6f7ad57b-4dae-485b-a370-edad2111dffe",
+      "verification": "creating"
     }
   ]
 }
