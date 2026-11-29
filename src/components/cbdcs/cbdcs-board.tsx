@@ -131,7 +131,6 @@ export function CbdcsBoard({
         searchPlaceholder="Search country, currency, or central bank"
         searchAriaLabel="Search CBDCs"
         selects={selects}
-        resultCount={filteredCbdcs.length}
       />
 
       {visibleCbdcs.length > 0 ? (

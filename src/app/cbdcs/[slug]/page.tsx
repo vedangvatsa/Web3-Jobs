@@ -17,8 +17,13 @@ export async function generateStaticParams() {
   return slugs.map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const cbdc = getCbdcBySlug(params.slug);
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const cbdc = getCbdcBySlug(slug);
   if (!cbdc) return {};
 
   const titleSegment = `${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile & Status`;
@@ -47,8 +52,13 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-export default function CbdcDetailPage({ params }: { params: { slug: string } }) {
-  const cbdc = getCbdcBySlug(params.slug);
+export default async function CbdcDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const cbdc = getCbdcBySlug(slug);
   if (!cbdc) {
     notFound();
   }
