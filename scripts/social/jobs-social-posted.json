@@ -221596,7 +221596,8 @@
       },
       "account": "channel:founders",
       "attemptId": "39572367-06f6-4ae5-aed2-7f645fa19d8d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x150f5687762b07a2536c95b0dea481e565ffe06b"
     }
   ]
 }
