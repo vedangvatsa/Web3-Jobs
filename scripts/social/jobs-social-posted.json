@@ -222694,7 +222694,8 @@
       },
       "account": "channel:growth",
       "attemptId": "5e484fe1-825c-4992-a13a-88f6eb45cc23",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
