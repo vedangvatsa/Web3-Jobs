@@ -218498,6 +218498,47 @@
       "attemptId": "d31f842c-7f56-43ad-b860-974c147dc17d",
       "verification": "verified",
       "postId": "0xc30dca183674f392799d6135b30d787c0f000571"
+    },
+    {
+      "slug": "sec147",
+      "company": "Rain",
+      "title": "Senior Security Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T00:45:46.304Z",
+      "expectedText": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/li?og=7",
+      "snapshot": {
+        "id": "6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "title": "Senior Security Engineer",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "date": "2026-11-03T22:13:56.857+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Technology and Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec147"
+      },
+      "payload": {
+        "text": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sec147/li?og=7",
+          "title": "Senior Security Engineer at Rain | Hashtag Web3",
+          "description": "Join Rain as Senior Security Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec147.png?v=7"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "657a1b85-f324-44ab-84ea-db52954041ef",
+      "verification": "creating"
     }
   ]
 }
