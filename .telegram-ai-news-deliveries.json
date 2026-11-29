@@ -1553,5 +1553,36 @@
     "slotKey": "2026-11-29:afternoon",
     "messageId": 193607,
     "sentAt": "2026-11-29T12:28:27.310Z"
+  },
+  "045e787e-6512-4a2e-b46b-6e9858fe3bfa": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T22:03:43.733Z",
+    "stories": [
+      {
+        "index": 1,
+        "headline": "Startups build wearable electronics for human eyes and skin",
+        "summary": "Two companies are creating contact lenses and bandages that integrate circuits onto the body.",
+        "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "source": "TechCrunch",
+        "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+      },
+      {
+        "index": 2,
+        "headline": "Nvidia CEO Jensen Huang to Testify Before Congress",
+        "summary": "Nvidia General Counsel Tim Teter will also answer questions from House committees in closed-door sessions.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "source": "The Verge",
+        "originalTitle": "Jensen Huang scheduled to testify before Congress this week"
+      },
+      {
+        "index": 3,
+        "headline": "Hedge fund manager secretly recorded dates using AI",
+        "summary": "He captured audio of private romantic encounters without consent to analyze and improve his dating performance.",
+        "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch",
+        "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates"
+      }
+    ],
+    "slotKey": "2026-11-29:evening"
   }
 }
