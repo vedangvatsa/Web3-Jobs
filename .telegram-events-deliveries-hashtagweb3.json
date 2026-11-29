@@ -1955,5 +1955,56 @@
     "slotKey": "2026-11-29:afternoon",
     "messageId": 156565,
     "sentAt": "2026-11-29T12:27:37.471Z"
+  },
+  "e2e93fa8-ce2d-4731-8919-f4542618925f": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T21:59:14.450Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-MVwDRG3qHUDIzVf",
+        "slug": "btcbookclub",
+        "name": "Bitcoin Book Club: Resistance Money",
+        "startDate": "2026-12-10T23:30:00.000Z",
+        "keys": [
+          "luma-crypto-mvwdrg3qhudizvf",
+          "9q2by4vu",
+          "bitcoin-book-club-resistance-money",
+          "page:btcbookclub:2026-12-10",
+          "luma-url:/9q2by4vu",
+          "event:bitcoinbookclubresistancemoney:2026-12-10:washington dc"
+        ]
+      },
+      {
+        "id": "luma-crypto-6pCYONZWHKPcQyZ",
+        "slug": "cyberworkshop",
+        "name": "Workshop: Navigating Cyber Threats Across the Onchain Ecosystem",
+        "startDate": "2026-12-11T22:00:00.000Z",
+        "keys": [
+          "luma-crypto-6pcyonzwhkpcqyz",
+          "workshop-n",
+          "page:cyberworkshop:2026-12-11",
+          "luma:evt-6pcyonzwhkpcqyz",
+          "luma-url:/0tb6x2v6",
+          "event:workshopnavigatingcyberthreatsacrosstheonchainecosystem:2026-12-11:new york"
+        ]
+      },
+      {
+        "id": "luma-crypto-h9yibmt0W1iCgYL",
+        "slug": "bullrunstrat",
+        "name": "Crypto Bullrun 2027 Strategy (Offline Meetup)",
+        "startDate": "2026-12-12T04:00:00.000Z",
+        "keys": [
+          "luma-crypto-h9yibmt0w1icgyl",
+          "crypto-bul",
+          "page:bullrunstrat:2026-12-12",
+          "luma:evt-h9yibmt0w1icgyl",
+          "luma-url:/8ys4wfr6",
+          "event:cryptobullrun2027strategyofflinemeetup:2026-12-12:"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-29:evening"
   }
 }
