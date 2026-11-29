@@ -229665,14 +229665,22 @@
         "id": "ccc00526d3ebb11deaec",
         "day": "2026-11-29",
         "articleSlug": "novatechruling",
-        "note": "Read Decrypt, Cointelegraph and Bitcoin Magazine reports of the Nov 24 order.",
+        "note": "Read Decrypt, Cointelegraph and Bitcoin Magazine reports of the Nov 24 order; drafting now.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
             "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-11-29T00:47:31.360Z",
+        "updatedAt": "2026-11-29T00:47:45.830Z",
         "approved": false,
         "mustReview": true
       }
