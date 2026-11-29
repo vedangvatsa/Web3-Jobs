@@ -221560,7 +221560,8 @@
       },
       "account": "channel:build",
       "attemptId": "b1593845-0c9a-4927-8790-fef3382f9a93",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x391f80bea8314f4c69c9dc576680c295816f5443"
     }
   ]
 }
