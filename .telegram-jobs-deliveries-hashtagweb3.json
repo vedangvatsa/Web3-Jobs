@@ -4789,5 +4789,119 @@
     "slotKey": "2026-11-29:morning",
     "messageId": 156561,
     "sentAt": "2026-11-29T03:37:03.540Z"
+  },
+  "fdbb3de2-00b3-4373-bb1f-76e28fc7be9f": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T12:27:37.733Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8332888",
+          "title": "Events Lead, Product & Financial Services",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8332888",
+          "date": "2026-11-05T13:36:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "South San Francisco, New York City, or Remote",
+          "department": "2311 Marketing - AMER",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm231"
+        },
+        "key": "8332888",
+        "slug": "pm231",
+        "url": "https://hashtagweb3.com/pm231?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Events Lead"
+      },
+      {
+        "snapshot": {
+          "id": "4505082009",
+          "title": "Senior Security Engineer",
+          "company": "Securitize",
+          "link": "https://job-boards.greenhouse.io/securitize/jobs/4505082009",
+          "date": "2026-11-12T11:52:30-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Securitize [securitize]",
+          "location": "Argentina",
+          "department": "Information & Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec171"
+        },
+        "key": "4505082009",
+        "slug": "sec171",
+        "url": "https://hashtagweb3.com/sec171?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Securitize",
+        "title": "Senior Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "74f37d2f-ddef-45e2-af4c-ff6c10bca028",
+          "title": "Senior Engineer, Cyber Engineering",
+          "company": "Riot Platforms",
+          "link": "https://ats.rippling.com/riot-platforms-careers/jobs/74f37d2f-ddef-45e2-af4c-ff6c10bca028",
+          "date": "2026-11-12T08:53:32.529000-08:00",
+          "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+          "location": "Remote (United States)",
+          "department": "Cybersecurity",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng774"
+        },
+        "key": "74f37d2f-ddef-45e2-af4c-ff6c10bca028",
+        "slug": "eng774",
+        "url": "https://hashtagweb3.com/eng774?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Riot Platforms",
+        "title": "Senior Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "045ee728-2cfe-4e32-84fc-059c3fbb67a0",
+          "title": "Administrative Associate (Finance & Treasury Team Support)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/045ee728-2cfe-4e32-84fc-059c3fbb67a0",
+          "date": "2026-11-22T04:13:00.635Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso101"
+        },
+        "key": "045ee728-2cfe-4e32-84fc-059c3fbb67a0",
+        "slug": "aso101",
+        "url": "https://hashtagweb3.com/aso101?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Administrative Associate"
+      },
+      {
+        "snapshot": {
+          "id": "4701706006",
+          "title": "Sales Director",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4701706006",
+          "date": "2026-11-23T09:30:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "New York",
+          "department": "Sales",
+          "active": true,
+          "salary": "$140k – $180.8k/yr",
+          "dateVerified": true,
+          "slug": "sls554"
+        },
+        "key": "4701706006",
+        "slug": "sls554",
+        "url": "https://hashtagweb3.com/sls554?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Sales Director"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/pm231?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Lead</a>\n- Securitize is hiring <a href=\"https://hashtagweb3.com/sec171?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Engineer</a>\n- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/eng774?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Engineer, Cyber Engineering</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/aso101?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Administrative Associate</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/sls554?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director</a>",
+    "slotKey": "2026-11-29:afternoon"
   }
 }
