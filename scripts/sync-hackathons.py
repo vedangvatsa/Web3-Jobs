@@ -309,6 +309,10 @@ for p in range(1, 15):
                 elif 'near' in t_lower: eco = "NEAR"
                 elif 'base' in t_lower: eco = "Base"
 
+                thumb = h.get('thumbnail_url')
+                if thumb and thumb.startswith('//'):
+                    thumb = 'https:' + thumb
+
                 hackathons.append({
                     "id": f"devpost-{h.get('id')}",
                     "title": title,
@@ -321,6 +325,7 @@ for p in range(1, 15):
                     "format": "Online" if is_online else "Hybrid / In-Person",
                     "description": f"Global hackathon and developer challenge hosted on Devpost. Compete for {clean_prize} in prizes and ecosystem recognition.",
                     "tags": ["Devpost", eco, "Hackathon", "Developers"],
+                    "thumbnailUrl": thumb,
                     "featured": True if clean_prize and any(k in clean_prize for k in ['100,000', '120,000', '50,000', '250,000']) else False
                 })
     except Exception as e:

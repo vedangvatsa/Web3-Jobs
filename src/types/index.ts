@@ -277,6 +277,8 @@ export interface Hackathon {
   description: string;
   tags: string[];
   featured?: boolean;
+  logo?: string;
+  thumbnailUrl?: string;
 }
 
 export interface CbdcProfile {

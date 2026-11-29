@@ -17,16 +17,31 @@ export function HackathonCard({ hackathon }: { hackathon: Hackathon }) {
   const domain = getDomain(hackathon.url);
   const [srcAttempt, setSrcAttempt] = useState(0);
 
-  const initial = (hackathon.ecosystem || hackathon.organizer || 'W3').trim().slice(0, 2).toUpperCase();
+  const initial = (hackathon.organizer || hackathon.ecosystem || 'W3').trim().slice(0, 2).toUpperCase();
 
-  const faviconUrls = domain
-    ? [
-        `https://icons.duckduckgo.com/ip3/${domain}.ico`,
-        `https://www.google.com/s2/favicons?domain=${domain}&sz=64`,
-      ]
-    : [];
+  // Primary sources:
+  // 1. Explicit hackathon.logo (e.g. curated ecosystem logos /brand.png)
+  // 2. hackathon.thumbnailUrl (e.g. Devpost hackathon challenge thumbnail image)
+  // 3. Domain favicon from duckduckgo (only if not a devpost subdomain that returns Devpost D icon)
+  // 4. Domain favicon from google
+  const isDevpostSubdomain = domain ? domain.endsWith('devpost.com') : false;
 
-  const currentFavicon = srcAttempt < faviconUrls.length ? faviconUrls[srcAttempt] : null;
+  const candidateSources: string[] = [];
+  if (hackathon.logo) {
+    candidateSources.push(hackathon.logo);
+  }
+  if (hackathon.thumbnailUrl) {
+    candidateSources.push(hackathon.thumbnailUrl);
+  }
+  if (domain && !isDevpostSubdomain) {
+    candidateSources.push(`https://icons.duckduckgo.com/ip3/${domain}.ico`);
+    candidateSources.push(`https://www.google.com/s2/favicons?domain=${domain}&sz=64`);
+  } else if (domain) {
+    // If devpost and no thumbnail was provided, fallback to google s2 / duckduckgo
+    candidateSources.push(`https://www.google.com/s2/favicons?domain=${domain}&sz=64`);
+  }
+
+  const currentSrc = srcAttempt < candidateSources.length ? candidateSources[srcAttempt] : null;
 
   const handleNextAttempt = () => {
     setSrcAttempt((prev) => prev + 1);
@@ -43,14 +58,14 @@ export function HackathonCard({ hackathon }: { hackathon: Hackathon }) {
         <CardHeader className="px-4 pb-3 pt-4 min-w-0">
           <div className="flex min-w-0 items-start gap-3">
             <div className="h-10 w-10 shrink-0 flex items-center justify-center bg-transparent overflow-hidden">
-              {currentFavicon ? (
+              {currentSrc ? (
                 <img
-                  key={currentFavicon}
-                  src={currentFavicon}
-                  alt={`${hackathon.organizer} favicon`}
-                  width={32}
-                  height={32}
-                  className="h-8 w-8 rounded-sm object-contain"
+                  key={currentSrc}
+                  src={currentSrc}
+                  alt={`${hackathon.organizer} logo`}
+                  width={36}
+                  height={36}
+                  className="h-9 w-9 rounded-md object-contain"
                   loading="lazy"
                   onError={handleNextAttempt}
                   onLoad={(e) => {
@@ -61,7 +76,7 @@ export function HackathonCard({ hackathon }: { hackathon: Hackathon }) {
                   }}
                 />
               ) : (
-                <div className="flex h-8 w-8 items-center justify-center rounded-sm bg-muted/40 font-bold text-foreground/70 select-none text-xs">
+                <div className="flex h-9 w-9 items-center justify-center rounded-md bg-muted/40 font-bold text-foreground/70 select-none text-xs">
                   <span>{initial}</span>
                 </div>
               )}

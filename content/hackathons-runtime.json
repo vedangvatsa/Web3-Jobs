@@ -17,7 +17,8 @@
       "DeFi",
       "Payments"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/solana-foundation.png"
   },
   {
     "id": "encode-web3-ai-hackathon",
@@ -36,7 +37,8 @@
       "Accelerators",
       "DeFi"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/encode-brand.png"
   },
   {
     "id": "chainlink-constellation",
@@ -55,7 +57,8 @@
       "Cross-Chain",
       "Smart Contracts"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/chainlink-labs.png"
   },
   {
     "id": "base-buildathon",
@@ -74,7 +77,8 @@
       "Consumer Crypto",
       "Onchain"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/base.png"
   },
   {
     "id": "arbitrum-stylus",
@@ -94,7 +98,8 @@
       "WASM",
       "L2"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/arbitrum.png"
   },
   {
     "id": "monad-madness",
@@ -113,7 +118,8 @@
       "DeFi",
       "High-Throughput"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/monad.png"
   },
   {
     "id": "berachain-pol-buildathon",
@@ -132,7 +138,8 @@
       "DeFi",
       "EVM"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/berachain.png"
   },
   {
     "id": "near-chain-signatures",
@@ -151,7 +158,8 @@
       "User-Owned AI",
       "Rust"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/near-brand.png"
   },
   {
     "id": "polygon-village-hackathon",
@@ -170,7 +178,8 @@
       "ZK",
       "EVM"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/polygon.png"
   },
   {
     "id": "avalanche-summit-hackathon",
@@ -189,7 +198,8 @@
       "Teleporter",
       "Solidity"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/ava-labs-avalanche.png"
   },
   {
     "id": "sui-overflow-hackathon",
@@ -208,7 +218,8 @@
       "Gaming",
       "DeFi"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/sui-foundation.png"
   },
   {
     "id": "aptos-code-collision",
@@ -227,7 +238,8 @@
       "Ecosystem",
       "DeFi"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/aptos-foundation.png"
   },
   {
     "id": "filecoin-data-economy",
@@ -246,7 +258,8 @@
       "DePIN",
       "Storage"
     ],
-    "featured": true
+    "featured": true,
+    "logo": "/logo/companies/filecoin-foundation.png"
   },
   {
     "id": "event-dev3pack-global-hackathon-2026",
@@ -303,7 +316,8 @@
       "Paris",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "logo": "/logo/companies/google.png"
   },
   {
     "id": "event-miningdisc",
@@ -398,7 +412,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": true
+    "featured": true,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png"
   },
   {
     "id": "devpost-31572",
@@ -417,7 +432,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": true
+    "featured": true,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png"
   },
   {
     "id": "devpost-31808",
@@ -436,7 +452,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/784/130/datas/medium_square.png",
+    "logo": "/logo/companies/google.png"
   },
   {
     "id": "devpost-31644",
@@ -455,7 +473,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/533/494/datas/medium_square.png"
   },
   {
     "id": "devpost-32026",
@@ -474,7 +493,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png"
   },
   {
     "id": "devpost-31083",
@@ -493,7 +513,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": true
+    "featured": true,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/522/477/datas/medium_square.jpg"
   },
   {
     "id": "devpost-31973",
@@ -512,7 +533,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/779/699/datas/medium_square.png",
+    "logo": "/logo/companies/google.png"
   },
   {
     "id": "devpost-31571",
@@ -531,7 +554,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png"
   },
   {
     "id": "devpost-31642",
@@ -550,7 +574,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
+    "logo": "/logo/companies/aws.png"
   },
   {
     "id": "devpost-30789",
@@ -569,7 +595,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg"
   },
   {
     "id": "devpost-31886",
@@ -588,7 +615,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": true
+    "featured": true,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/941/845/datas/medium_square.png"
   },
   {
     "id": "devpost-32079",
@@ -607,7 +635,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/837/067/datas/medium_square.png"
   },
   {
     "id": "devpost-32024",
@@ -626,7 +655,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/838/437/datas/medium_square.png"
   },
   {
     "id": "devpost-30740",
@@ -645,7 +675,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/909/585/datas/medium_square.png"
   },
   {
     "id": "devpost-31907",
@@ -664,7 +695,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png"
   },
   {
     "id": "devpost-31787",
@@ -683,7 +715,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png"
   },
   {
     "id": "devpost-31972",
@@ -702,7 +735,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png"
   },
   {
     "id": "devpost-31789",
@@ -721,7 +755,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png"
   },
   {
     "id": "devpost-31773",
@@ -740,7 +775,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/592/065/datas/medium_square.png"
   },
   {
     "id": "devpost-31480",
@@ -759,7 +795,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png"
   },
   {
     "id": "devpost-31826",
@@ -797,7 +834,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png"
   },
   {
     "id": "devpost-30764",
@@ -816,7 +854,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png"
   },
   {
     "id": "devpost-31108",
@@ -835,7 +874,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/163/349/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32009",
@@ -854,7 +894,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/362/datas/medium_square.png"
   },
   {
     "id": "devpost-31682",
@@ -873,7 +914,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/557/957/datas/medium_square.png"
   },
   {
     "id": "devpost-31795",
@@ -892,7 +934,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/268/datas/medium_square.png"
   },
   {
     "id": "devpost-32060",
@@ -911,7 +954,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/168/datas/medium_square.png"
   },
   {
     "id": "devpost-31994",
@@ -930,7 +974,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/560/datas/medium_square.png"
   },
   {
     "id": "devpost-31794",
@@ -949,7 +994,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/822/datas/medium_square.png"
   },
   {
     "id": "devpost-31960",
@@ -968,7 +1014,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png"
   },
   {
     "id": "devpost-31797",
@@ -987,7 +1034,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/618/250/datas/medium_square.png"
   },
   {
     "id": "devpost-31798",
@@ -1006,7 +1054,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/618/083/datas/medium_square.png"
   },
   {
     "id": "devpost-32072",
@@ -1025,7 +1074,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31775",
@@ -1044,7 +1094,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/622/204/datas/medium_square.png"
   },
   {
     "id": "devpost-31905",
@@ -1063,7 +1114,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/903/863/datas/medium_square.jpg"
   },
   {
     "id": "devpost-31873",
@@ -1082,7 +1134,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/705/871/datas/medium_square.jpg"
   },
   {
     "id": "devpost-31993",
@@ -1101,7 +1154,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/096/datas/medium_square.png"
   },
   {
     "id": "devpost-32133",
@@ -1120,7 +1174,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png"
   },
   {
     "id": "devpost-31484",
@@ -1139,7 +1194,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31958",
@@ -1158,7 +1214,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/103/datas/medium_square.png",
+    "logo": "/logo/companies/aws.png"
   },
   {
     "id": "devpost-32017",
@@ -1177,7 +1235,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-32215",
@@ -1196,7 +1255,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31733",
@@ -1215,7 +1275,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/578/105/datas/medium_square.png",
+    "logo": "/logo/companies/google.png"
   },
   {
     "id": "devpost-32222",
@@ -1234,7 +1296,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/995/262/datas/medium_square.png",
+    "logo": "/logo/companies/aws.png"
   },
   {
     "id": "devpost-31504",
@@ -1253,7 +1317,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/414/751/datas/medium_square.png"
   },
   {
     "id": "devpost-31956",
@@ -1291,7 +1356,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/983/037/datas/medium_square.png"
   },
   {
     "id": "devpost-32061",
@@ -1310,7 +1376,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/212/datas/medium_square.png"
   },
   {
     "id": "devpost-28603",
@@ -1329,7 +1396,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-32218",
@@ -1348,7 +1416,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/987/844/datas/medium_square.jpeg"
   },
   {
     "id": "devpost-32141",
@@ -1367,7 +1436,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/928/718/datas/medium_square.png"
   },
   {
     "id": "devpost-31974",
@@ -1386,7 +1456,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/274/datas/medium_square.png"
   },
   {
     "id": "devpost-32208",
@@ -1405,7 +1476,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/979/169/datas/medium_square.png"
   },
   {
     "id": "devpost-32182",
@@ -1443,7 +1515,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+    "logo": "/logo/companies/aws.png"
   },
   {
     "id": "devpost-32236",
@@ -1462,7 +1536,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-32207",
@@ -1481,7 +1556,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/978/534/datas/medium_square.png"
   },
   {
     "id": "devpost-32201",
@@ -1500,7 +1576,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/976/037/datas/medium_square.png"
   },
   {
     "id": "devpost-31581",
@@ -1538,7 +1615,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/836/498/datas/medium_square.png"
   },
   {
     "id": "devpost-32246",
@@ -1557,7 +1635,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/004/046/datas/medium_square.png"
   },
   {
     "id": "devpost-32253",
@@ -1595,7 +1674,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "logo": "/logo/companies/aws.png"
   },
   {
     "id": "devpost-32160",
@@ -1614,7 +1694,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/013/159/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32252",
@@ -1633,7 +1714,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-30455",
@@ -1652,7 +1734,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/321/162/datas/medium_square.png"
   },
   {
     "id": "devpost-30463",
@@ -1671,7 +1754,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/828/557/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32042",
@@ -1690,7 +1774,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/796/876/datas/medium_square.png"
   },
   {
     "id": "devpost-30340",
@@ -1709,7 +1794,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31222",
@@ -1728,7 +1814,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/540/datas/medium_square.png"
   },
   {
     "id": "devpost-27097",
@@ -1747,7 +1834,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/003/858/918/datas/medium_square.jpeg"
   },
   {
     "id": "devpost-31655",
@@ -1766,7 +1854,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/774/255/datas/medium_square.png"
   },
   {
     "id": "devpost-31602",
@@ -1785,7 +1874,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/490/884/datas/medium_square.png"
   },
   {
     "id": "devpost-31297",
@@ -1804,7 +1894,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/271/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32057",
@@ -1823,7 +1914,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/975/028/datas/medium_square.png"
   },
   {
     "id": "devpost-31535",
@@ -1842,7 +1934,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/500/480/datas/medium_square.png"
   },
   {
     "id": "devpost-29135",
@@ -1861,7 +1954,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": true
+    "featured": true,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/427/203/datas/medium_square.jpeg"
   },
   {
     "id": "devpost-32132",
@@ -1880,7 +1974,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/901/622/datas/medium_square.png"
   },
   {
     "id": "devpost-28629",
@@ -1899,7 +1994,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/303/066/datas/medium_square.png"
   },
   {
     "id": "devpost-32093",
@@ -1918,7 +2014,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/855/318/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32103",
@@ -1937,7 +2034,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png"
   },
   {
     "id": "devpost-31800",
@@ -1956,7 +2054,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/700/868/datas/medium_square.png"
   },
   {
     "id": "devpost-31827",
@@ -1975,7 +2074,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/248/datas/medium_square.png"
   },
   {
     "id": "devpost-32231",
@@ -1994,7 +2094,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png"
   },
   {
     "id": "devpost-32019",
@@ -2013,7 +2114,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/792/650/datas/medium_square.png"
   },
   {
     "id": "devpost-31141",
@@ -2032,7 +2134,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-30689",
@@ -2051,7 +2154,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/874/689/datas/medium_square.png"
   },
   {
     "id": "devpost-28304",
@@ -2070,7 +2174,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/778/923/datas/medium_square.png"
   },
   {
     "id": "devpost-29980",
@@ -2089,7 +2194,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/646/118/datas/medium_square.png"
   },
   {
     "id": "devpost-31722",
@@ -2108,7 +2214,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/959/088/datas/medium_square.jpg"
   },
   {
     "id": "devpost-31882",
@@ -2127,7 +2234,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31134",
@@ -2146,7 +2254,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png"
   },
   {
     "id": "devpost-30163",
@@ -2165,7 +2274,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31843",
@@ -2203,7 +2313,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-32220",
@@ -2222,7 +2333,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/980/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32230",
@@ -2241,7 +2353,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png"
   },
   {
     "id": "devpost-32261",
@@ -2260,7 +2373,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/016/115/datas/medium_square.png"
   },
   {
     "id": "devpost-31681",
@@ -2279,7 +2393,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/824/481/datas/medium_square.png"
   },
   {
     "id": "devpost-32161",
@@ -2298,7 +2413,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/970/903/datas/medium_square.png"
   },
   {
     "id": "devpost-31734",
@@ -2317,7 +2433,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/578/109/datas/medium_square.png"
   },
   {
     "id": "devpost-31522",
@@ -2336,7 +2453,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-30110",
@@ -2355,7 +2473,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/619/670/datas/medium_square.png"
   },
   {
     "id": "devpost-32213",
@@ -2374,7 +2493,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/997/404/datas/medium_square.png"
   },
   {
     "id": "devpost-29927",
@@ -2393,7 +2513,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/969/465/datas/medium_square.png"
   },
   {
     "id": "devpost-31340",
@@ -2412,7 +2533,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31918",
@@ -2431,7 +2553,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png"
   },
   {
     "id": "devpost-30885",
@@ -2450,7 +2573,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31924",
@@ -2469,7 +2593,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/734/193/datas/medium_square.jpg"
   },
   {
     "id": "devpost-32166",
@@ -2488,7 +2613,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/945/667/datas/medium_square.png"
   },
   {
     "id": "devpost-31162",
@@ -2507,7 +2633,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/185/253/datas/medium_square.png"
   },
   {
     "id": "devpost-32082",
@@ -2526,7 +2653,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-32062",
@@ -2545,7 +2673,9 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
+    "logo": "/logo/companies/ethereum-brand.png"
   },
   {
     "id": "devpost-32149",
@@ -2564,7 +2694,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-27509",
@@ -2583,7 +2714,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/714/459/datas/medium_square.png"
   },
   {
     "id": "devpost-31674",
@@ -2602,7 +2734,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/288/datas/medium_square.png"
   },
   {
     "id": "devpost-30608",
@@ -2621,7 +2754,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/603/datas/medium_square.png"
   },
   {
     "id": "devpost-32027",
@@ -2640,7 +2774,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-31945",
@@ -2659,7 +2794,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/756/685/datas/medium_square.png"
   },
   {
     "id": "devpost-32066",
@@ -2678,7 +2814,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/828/797/datas/medium_square.png"
   },
   {
     "id": "devpost-31188",
@@ -2697,7 +2834,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-30988",
@@ -2716,7 +2854,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/119/040/datas/medium_square.png"
   },
   {
     "id": "devpost-30359",
@@ -2735,7 +2874,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/001/987/datas/medium_square.png"
   },
   {
     "id": "devpost-30853",
@@ -2754,7 +2894,8 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif"
   },
   {
     "id": "devpost-30263",
@@ -2773,6 +2914,7 @@
       "Hackathon",
       "Developers"
     ],
-    "featured": false
+    "featured": false,
+    "thumbnailUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/719/992/datas/medium_square.png"
   }
 ]
