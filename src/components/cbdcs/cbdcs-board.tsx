@@ -85,8 +85,8 @@ export function CbdcsBoard({
         setSelectedStatus(val || 'All');
         setVisibleCount(PAGE_SIZE);
       },
-      label: 'Status',
-      placeholder: 'All Project Stages',
+      label: 'Stage',
+      placeholder: 'Stage',
       options: statusOptions
         .filter((s) => s !== 'All')
         .map((s) => ({ value: s, label: s })),
