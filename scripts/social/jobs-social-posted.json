@@ -222880,7 +222880,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "69443627-a6fa-4157-acad-f401a35c14b5",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0ca09129c771e720df407d"
     }
   ]
 }
