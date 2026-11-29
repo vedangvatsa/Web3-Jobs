@@ -221524,7 +221524,8 @@
       },
       "account": "channel:developers",
       "attemptId": "42723cff-ffb4-409f-9fa1-a34b3cabfd20",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcdd80aface25c69f2d32385b953bb96d00da17a1"
     }
   ]
 }
