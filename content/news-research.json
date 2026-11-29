@@ -233570,7 +233570,27 @@
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
       "attempts": 0,
       "expiresAt": "2026-12-02T00:05:14.000Z",
-      "lastSeenAt": "2026-11-29T00:44:33.021Z"
+      "lastSeenAt": "2026-11-29T00:44:33.021Z",
+      "articleSlug": "wlfirepay",
+      "draftProgress": {
+        "id": "19945600a3817d0d513b",
+        "day": "2026-11-29",
+        "articleSlug": "wlfirepay",
+        "note": "Read Crypto Briefing (sale details) and Cointelegraph (Sun delisting call, Lookonchain sale). Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-11-29T01:01:10.822Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a365e11c0803f626d373": {
       "source": "Crypto Briefing",
