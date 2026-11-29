@@ -221778,6 +221778,41 @@
       "attemptId": "d2b0766f-6338-4a52-9aaa-4821970af082",
       "verification": "verified",
       "postId": "0x737b0d8af50e95510f3b6587671c7ca26df42359"
+    },
+    {
+      "slug": "fe29",
+      "company": "Kalshi",
+      "title": "UX Researcher",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T16:07:04.445Z",
+      "expectedText": "Kalshi is hiring UX Researcher\n\nhttps://hashtagweb3.com/fe29/fc?og=7",
+      "snapshot": {
+        "id": "aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "title": "UX Researcher",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "date": "2026-11-04T19:12:10.698+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe29"
+      },
+      "payload": {
+        "text": "Kalshi is hiring UX Researcher\n\nhttps://hashtagweb3.com/fe29/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/fe29/fc?og=7"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "021a56b3-4c0a-42cf-90f0-601ecbeee7ae",
+      "verification": "creating"
     }
   ]
 }
