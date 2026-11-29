@@ -219692,7 +219692,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ed5c0e4f-57d6-4ba4-8283-c4b527361787",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7bfcec3dbe7970ca32d0ffcc961afbc1f214213b"
     }
   ]
 }
