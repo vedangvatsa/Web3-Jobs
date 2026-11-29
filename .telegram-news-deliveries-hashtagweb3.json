@@ -1354,5 +1354,36 @@
     "slotKey": "2026-11-29:afternoon",
     "messageId": 156567,
     "sentAt": "2026-11-29T12:29:30.944Z"
+  },
+  "eee61eea-ca38-411a-a8c4-12bf72586ce7": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T22:02:37.129Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Hackers swap $50 million of stolen XRP for Bitcoin",
+        "summary": "The group used THORChain for the exchange, leaving 192 million XRP currently unmoved in their digital wallets.",
+        "link": "https://hashtagweb3.com/xrplaunder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hackers Swap About $50 Million of Stolen XRP Into Bitcoin, Elliptic Says"
+      },
+      {
+        "index": -1,
+        "headline": "Justin Sun seeks $264,000 sanctions over late UAE disclosure",
+        "summary": "The Tron founder requested legal fees after World Liberty Financial added UAE citizenship to its ownership records during litigation.",
+        "link": "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure"
+      },
+      {
+        "index": -1,
+        "headline": "Mercado Bitcoin to restore account access after $46 million hack",
+        "summary": "Customers can view balances starting Monday, with trading and withdrawals resuming in later phases.",
+        "link": "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Mercado Bitcoin to restore account access Monday after $46M hack"
+      }
+    ],
+    "slotKey": "2026-11-29:evening"
   }
 }
