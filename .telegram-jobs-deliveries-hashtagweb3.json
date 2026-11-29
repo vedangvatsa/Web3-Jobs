@@ -4672,5 +4672,120 @@
     "slotKey": "2026-11-28:evening",
     "messageId": 156558,
     "sentAt": "2026-11-28T21:57:03.562Z"
+  },
+  "a9a50b50-47b9-44c9-b97e-bb6806798d1f": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T03:37:00.271Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5183293008",
+          "title": "Channel Sales Support Agent",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5183293008?gh_jid=5183293008",
+          "date": "2026-11-17T12:59:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "20258 Channel Sales Support",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls532"
+        },
+        "key": "5183293008",
+        "slug": "sls532",
+        "url": "https://hashtagweb3.com/sls532?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Channel Sales Support Agent"
+      },
+      {
+        "snapshot": {
+          "id": "4758258005",
+          "title": "Junior Trading Operations Analyst",
+          "company": "DV Trading",
+          "link": "https://job-boards.greenhouse.io/dvtrading/jobs/4758258005",
+          "date": "2026-11-24T09:37:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DV Trading [dvtrading]",
+          "location": "Chicago",
+          "department": "Template Job ",
+          "active": true,
+          "salary": "$80k – $100k/yr",
+          "dateVerified": true,
+          "slug": "ops208"
+        },
+        "key": "4758258005",
+        "slug": "ops208",
+        "url": "https://hashtagweb3.com/ops208?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DV Trading",
+        "title": "Junior Trading Operations Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "0377eb17-81a9-426d-b2d9-eec27809935a",
+          "title": "Senior Sales Associate, API (L3)",
+          "company": "CoinGecko",
+          "link": "https://jobs.lever.co/coingecko/0377eb17-81a9-426d-b2d9-eec27809935a",
+          "date": "2026-11-13T08:53:39.115Z",
+          "source": "Lever: CoinGecko [coingecko]",
+          "location": "Remote (Singapore)",
+          "workplaceType": "remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls485"
+        },
+        "key": "0377eb17-81a9-426d-b2d9-eec27809935a",
+        "slug": "sls485",
+        "url": "https://hashtagweb3.com/sls485?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinGecko",
+        "title": "Senior Sales Associate"
+      },
+      {
+        "snapshot": {
+          "id": "5032978101",
+          "title": "Senior Recommendation Algorithm Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5032978101",
+          "date": "2026-11-11T01:51:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "Growth Platform",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng580"
+        },
+        "key": "5032978101",
+        "slug": "eng580",
+        "url": "https://hashtagweb3.com/eng580?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Senior Recommendation Algorithm Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4009844201",
+          "title": "Application Support Engineer",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009844201",
+          "date": "2026-11-20T06:31:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Production Support",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng866"
+        },
+        "key": "4009844201",
+        "slug": "eng866",
+        "url": "https://hashtagweb3.com/eng866?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Application Support Engineer"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/sls532?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Channel Sales Support Agent</a>\n- DV Trading is hiring <a href=\"https://hashtagweb3.com/ops208?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Trading Operations Analyst</a>\n- CoinGecko is hiring <a href=\"https://hashtagweb3.com/sls485?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Sales Associate, API</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng580?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Recommendation Algorithm Engineer</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/eng866?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Application Support Engineer</a>",
+    "slotKey": "2026-11-29:morning"
   }
 }
