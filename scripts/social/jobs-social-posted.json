@@ -221107,6 +221107,47 @@
       "attemptId": "ee3faf39-ad1a-4794-aa86-0ff53db44cb0",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm299",
+      "company": "StraitsX",
+      "title": "Senior Product Manager, Treasury",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T12:32:02.558Z",
+      "expectedText": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/li?og=7",
+      "snapshot": {
+        "id": "5034413101",
+        "title": "Senior Product Manager, Treasury",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5034413101",
+        "date": "2026-11-12T00:45:57-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm299"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/pm299/li?og=7",
+          "title": "Senior Product Manager, Treasury at StraitsX | Hashtag Web3",
+          "description": "Join StraitsX as Senior Product Manager, Treasury. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm299.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "c624f67a-0d76-4b76-9542-b8d256ff77b7",
+      "verification": "creating"
     }
   ]
 }
