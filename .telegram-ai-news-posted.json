@@ -122,6 +122,9 @@
   "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
   "https://techxplore.com/news/2026-11-china-aging-villages-play-host.html",
   "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -368,6 +371,12 @@
   "China's aging villages play host to AI talent hubs",
   "AI Model Solves 1808 Sketchbook Mystery in 22 Minutes",
   "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+  "Startups build wearable electronics for human eyes and skin",
+  "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "Nvidia CEO Jensen Huang to Testify Before Congress",
+  "Jensen Huang scheduled to testify before Congress this week",
+  "Hedge fund manager secretly recorded dates using AI",
+  "Whatever you do with AI, don’t use it to secretly record your dates",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -490,5 +499,8 @@
   "fp:acrobatic|associat|automat|autonomously|complex|construction|difficult|enabl|fiv|heavy",
   "fp:cpus|directly|document|graphic|hardwar|layout|llamaindex|nano1|ocr|ocria",
   "fp:are|china|dozen|farm|host|hub|laptop|library|locat|millennial",
-  "fp:anonymous1808|archiv|arriv|artist|astra|diary|discover|find|gpt62|historian"
+  "fp:anonymous1808|archiv|arriv|artist|astra|diary|discover|find|gpt62|historian",
+  "fp:are|bandag|body|circuit|closer|contact|creat|electronic|eye|gett",
+  "fp:also|answer|ceo|committe|congress|counsel|door|general|hous|huang",
+  "fp:analyz|audio|captur|consent|dat|don|encounter|hedg|his|improv"
 ]

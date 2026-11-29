@@ -1555,7 +1555,7 @@
     "sentAt": "2026-11-29T12:28:27.310Z"
   },
   "045e787e-6512-4a2e-b46b-6e9858fe3bfa": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T22:03:43.733Z",
     "stories": [
       {
@@ -1583,6 +1583,8 @@
         "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates"
       }
     ],
-    "slotKey": "2026-11-29:evening"
+    "slotKey": "2026-11-29:evening",
+    "messageId": 193609,
+    "sentAt": "2026-11-29T22:03:46.664Z"
   }
 }
