@@ -116,6 +116,9 @@
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
   "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+  "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -350,6 +353,12 @@
   "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
   "UK regulator criticizes Meta over unvetted AI agent launch",
   "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+  "Nvidia tightens requirements for AI data center infrastructure support",
+  "AI data centers are becoming harder to build, and neoclouds are feeling it",
+  "Anthropic denies training Claude AI to sabotage user tasks",
+  "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "AI system automates complex movements for five-ton construction loader",
+  "AI teaches a 5-metric-ton construction loader to perform acrobatics",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -466,5 +475,8 @@
   "fp:25b|560b|activation|ant|availabl|benchmark|flash|fre|group|licens",
   "fp:action|adversarial|attack|cast|check|doubt|dur|fail|found|harmful",
   "fp:anthropic|automat|deadlin|december|demand|evidenc|find|lawmaker|metr|most",
-  "fp:authority|autonomous|complain|criticiz|declin|financial|joint|meta|mus|pre"
+  "fp:authority|autonomous|complain|criticiz|declin|financial|joint|meta|mus|pre",
+  "fp:are|back|becom|center|construction|facility|feel|harder|impact|infrastructur",
+  "fp:address|anthropic|chatbot|claim|deny|fail|intentionally|professional|sabotag|specific",
+  "fp:acrobatic|associat|automat|autonomously|complex|construction|difficult|enabl|fiv|heavy"
 ]

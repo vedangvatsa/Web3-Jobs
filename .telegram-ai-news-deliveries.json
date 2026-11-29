@@ -1485,7 +1485,7 @@
     "sentAt": "2026-11-28T21:57:24.731Z"
   },
   "eace8802-3b94-4601-80e5-8024a44dd452": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T03:38:04.777Z",
     "stories": [
       {
@@ -1515,6 +1515,8 @@
         "originalTitle": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
       }
     ],
-    "slotKey": "2026-11-29:morning"
+    "slotKey": "2026-11-29:morning",
+    "messageId": 193605,
+    "sentAt": "2026-11-29T03:38:07.310Z"
   }
 }
