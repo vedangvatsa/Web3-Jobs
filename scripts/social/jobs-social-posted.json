@@ -222847,7 +222847,8 @@
         "link": "https://hashtagweb3.com/sec125/fb?og=7"
       },
       "attemptId": "7690417a-a58d-4586-9734-1d276be9b271",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
