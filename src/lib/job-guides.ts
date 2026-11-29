@@ -1194,15 +1194,27 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
 
   // Format pay transparency containers (e.g. Greenhouse .content-pay-transparency)
   // so "Pay Range" and the range amount become a clean bold labeled line.
-  $('.content-pay-transparency, .pay-input').each((_, el) => {
+  // Handle individual .pay-input first to prevent outer container from concatenating multiple zones into one text node.
+  $('.pay-input').each((_, el) => {
     const $el = $(el);
     const $title = $el.find('.title');
     const $range = $el.find('.pay-range');
     if ($title.length && $range.length) {
-      const title = $title.text().trim() || 'Pay Range';
+      const title = $title.text().trim().replace(/:+$/, '') || 'Pay Range';
+      let range = $range.text().trim().replace(/[—–]/g, ' - ').replace(/\s+-\s+/g, ' - ');
+      $el.replaceWith(`\n<p><strong>${title}:</strong> ${range}</p>\n`);
+    }
+  });
+
+  $('.content-pay-transparency').each((_, el) => {
+    const $el = $(el);
+    const $title = $el.find('.title');
+    const $range = $el.find('.pay-range');
+    if ($title.length && $range.length) {
+      const title = $title.text().trim().replace(/:+$/, '') || 'Pay Range';
       let range = $range.text().trim().replace(/[—–]/g, ' - ').replace(/\s+-\s+/g, ' - ');
       $title.remove();
-      $range.replaceWith(`\n**${title}:** ${range}\n`);
+      $range.replaceWith(`\n<p><strong>${title}:</strong> ${range}</p>\n`);
     }
   });
 

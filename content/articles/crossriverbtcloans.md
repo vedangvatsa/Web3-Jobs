@@ -2,7 +2,9 @@
 title: Cross River Bank enters Bitcoin-backed lending with $250K loans
 ogTitle: "CROSS RIVER BANK LAUNCHES $250K BITCOIN-BACKED LOANS"
 description: U.S. chartered Cross River Bank has launched a Bitcoin-backed lending product offering loans up to $250,000 for qualifying borrowers.
-image: /og-news.png
+image: /images/news/jeonbuk-loans.jpg
+imageCaption: "Banking headquarters and institutional lending infrastructure. Photo: Mobius6 via Wikimedia Commons (CC BY-SA 4.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Jeonju%20City%20Hall%2020230408%20004.jpg
 category: News
 publishedDate: '2026-11-26'
 lastUpdated: '2026-11-27'

@@ -2,7 +2,9 @@
 title: Standard Chartered projects Japan bond tokenization could drive RWAs to $2T
 ogTitle: "STANDARD CHARTERED SEES JAPAN BONDS DRIVING RWAS TO $2T"
 description: Standard Chartered analysts estimate that tokenized Japanese government and corporate bonds could help propel the real-world asset market toward $2 trillion.
-image: /og-news.png
+image: /images/news/bojspeech.jpg
+imageCaption: "Financial district in Tokyo, center of Japanese government bond markets. Photo: Wiiii via Wikimedia Commons (CC BY-SA 3.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_extension_part_2010.jpg
 category: News
 publishedDate: '2026-11-26'
 lastUpdated: '2026-11-27'

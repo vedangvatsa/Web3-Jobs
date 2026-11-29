@@ -4,72 +4,6 @@ import type { EventEditorialArticle } from "./events";
 // Facts sourced from each event's official website / organizer announcements.
 export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
 
-  swell: {
-    summaryLead:
-      "Ripple Swell comes to New York City on October 27 to 29, the annual gathering for Ripple's institutional network: banks, payment providers, remittance companies, and financial institutions working on cross-border settlement, RLUSD stablecoin rails, custody, and the XRP Ledger.",
-    sections: [
-      {
-        heading: "Institutional by design",
-        content: [
-          "Swell is where Ripple announces enterprise partnerships and product direction, typically including adoption metrics for RLUSD, new payment corridors, custody wins, and XRP Ledger capability releases such as AMM and tokenization features. Keynotes feature Ripple leadership alongside bank executives and regulators willing to discuss digital-asset policy on the record.",
-          "The audience composition separates Swell from crypto-native conferences: regional banks exploring settlement modernization, remittance operators managing corridor costs, fintech product leads, and policymakers outnumber retail traders substantially. Conversations run toward integration timelines, counterparty risk, and compliance posture rather than price.",
-        ],
-      },
-      {
-        heading: "Developer and ecosystem track",
-        content: [
-          "Alongside the main program, XRPL developer sessions cover ledger features, tooling, and grants for teams building on the ledger, making Swell a rare moment when the XRPL community gathers physically at scale.",
-          "New York hosting aligns with the heart of US institutional activity, and late-October slots mean competing events are plentiful; plan meeting calendars early. Venue details and pass tiers release through Ripple's official events page, and passes historically tier upward as the date approaches.",
-        ],
-      },
-      {
-        heading: "XRP Ledger ecosystem gathering",
-        content: [
-          "Beyond Ripple's corporate announcements, Swell convenes the XRPL developer community at scale: validator operators, AMM liquidity providers, and teams building on ledger-native features like issued currencies and decentralized exchange functionality. Developer track sessions cover tooling maturation, EVM-compatible sidechain developments, and grants programs supporting ledger-native projects.",
-          "New York late October can swing from mild to raw, so pack layers for harbor breezes. Institutional attendees often combine Swell with bank meetings across the city, compressing quarterly travel into one trip. Venue announcements release through Ripple's official events page, with early-registration pricing rewarding prompt action.",
-                  "Swell's rotating history through Dubai, Amsterdam, Las Vegas, and beyond means each edition calibrates to regional institutional priorities, and the NYC return reflects American market reopening under clarified federal regulation. Ripple's US expansion, including RLUSD issuance under NYDFS trust oversight and institutional custody acquisitions, features prominently in expected programming. XRP Ledger sessions attract a distinct developer demographic: financial infrastructure engineers valuing ledger determinism, low fees, and more than a decade of uninterrupted operation over smart-contract expressiveness. Cross-border corridor case studies quantify outcomes rigorously, with participating banks presenting transfer-cost reductions measured across millions of transactions rather than pilot-scale demonstrations.",
-                  "Ripple announces Swell programming through its official events page and executive social channels in phases, with institutional partner reveals clustering near the date. XRP Ledger developers should watch for dedicated workshop registrations separate from general admission, which cap independently.",
-                  "RippleNet customers receive dedicated programming tracks, and XRP Ledger community awards presented at Swell recognize the volunteer contributors maintaining infrastructure that financial institutions ultimately depend upon daily.",
-                  "Bring questions about RLUSD reserve transparency, corridor economics, and custody integration specifics; Swell's institutional speakers answer operational questions with unusual directness for executives of their seniority.",
-                  "Attendees combining Swell with New York's overlapping institutional calendar should anchor their schedules around Ripple's official programming first, since corridor-partner announcements historically cluster there.",
-        ],
-      },
-    ],
-  },
-
-  smartcon: {
-    summaryLead:
-      "Chainlink SmartCon takes place October 28 and 29, gathering the oracle network's ecosystem: DeFi protocols consuming price feeds, enterprises piloting CCIP cross-chain messaging, capital-markets institutions working with Chainlink infrastructure, and the developer community integrating data streams and automation.",
-    sections: [
-      {
-        heading: "Oracles became infrastructure",
-        content: [
-          "SmartCon has evolved from a DeFi-niche meetup into an event where banks and market-infrastructure firms announce tokenization pilots built on Chainlink services. Recent editions have featured SWIFT collaboration milestones, asset-manager NAV data delivery, proof-of-reserves implementations, and cross-chain settlement demonstrations that would have sounded theoretical three years earlier.",
-          "Technical tracks serve two audiences: DeFi developers integrating feeds, functions, and VRF, and enterprise engineers evaluating CCIP for interbank messaging patterns. Both tracks are taught by Chainlink Labs engineers and ecosystem integrators who own the code paths involved.",
-        ],
-      },
-      {
-        heading: "What to prepare",
-        content: [
-          "For teams deciding on oracle architecture or cross-chain messaging, SmartCon compresses vendor comparison into days: the people maintaining alternative approaches attend, and hallway debate is informed and blunt. Bring specific integration questions; office-hours-style access to solutions engineers is a quiet highlight.",
-          "Venue and pass details release through the official chain.link events page, with early tiers selling through quickly given the breadth of the Data Provider and institutional sponsor presence. Budget an extra day for sponsor-hosted workshops that typically follow the main program.",
-        ],
-      },
-      {
-        heading: "Chainlink integration deep-dives",
-        content: [
-          "Solutions engineers host office-hours formats where teams bring actual integration code for review, covering feed consumption patterns, Functions request architecture, VRF randomness implementation, and CCIP message lifecycle management. Bring repository access rather than slideware; the engineers answering are the ones committing to the repositories.",
-          "Data-provider booths let teams compare market-data vendors directly, and enterprise pilots announced on stage translate into partnership opportunities for adjacent service providers. Early-bird tiers sell quickly given Chainlink's broad ecosystem reach, and sponsor-hosted workshops following main programming often contain the deepest technical content of the week.",
-                  "Chainlink's positioning as neutral infrastructure makes SmartCon unusually multi-chain in character. Sessions span Ethereum L2s consuming feeds, banking-message experiments connecting traditional rails, and alternative L1 integrations, reflecting the oracle layer's role beneath chain rivalries. Low-latency data stream products bringing market data on-chain receive particular attention from trading firms entering on-chain markets, and cross-chain messaging sessions address institutional requirements like private transactions and compliance controls that public messaging protocols historically lacked. Attendance skews senior accordingly: infrastructure decision-makers evaluating dependencies their systems will rely on for years choose SmartCon over promotional alternatives, and hallway debate runs informed accordingly.",
-                  "Chainlink's ecosystem scale makes SmartCon one of few events where oracle integration questions get answered by protocol maintainers directly rather than developer-relations intermediaries. Workshop registrations open separately from general passes and fill faster, so register for both simultaneously when purchasing.",
-                  "Chainlink's hackathon-adjacent workshops award prizes for integration quality, and past participants describe office-hours access as worth the trip alone given how rarely oracle engineers surface publicly elsewhere.",
-                  "Register early through chain.link's official events page, watch for the data-provider workshop add-ons released separately, and budget a buffer day since sponsor deep-dives extend past main programming.",
-                  "First-time attendees consistently report the hallway-track density surprised them; Chainlink's ecosystem spans enough industries that random encounters frequently turn into the week's most valuable conversations.",
-        ],
-      },
-    ],
-  },
-
 
 
   cosmoverse: {
@@ -540,63 +474,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
         heading: "Institutional digital assets and banking integration",
         content: [
           "Australian banks and payments networks are pioneers in tokenized deposit pilots, real-world asset trials, and stablecoin settlements. Panels highlight bank-grade security, enterprise compliance, and institutional DeFi integration.",
-        ],
-      },
-    ],
-  },
-  "ripple-swell-2026": {
-    summaryLead:
-      "Ripple Swell runs October 27 to 29 in New York City at The Shed, 545 West 30th Street. The site describes it as Ripple's annual event and says the 2026 edition combines the Swell and Apex conferences for the first time, with tracks on payments, stablecoins, tokenization, policy, and the XRP Ledger. Listed figures are 1,500 attendees, more than 80 sessions, more than 100 speakers, and three stages. Announced keynote speakers are Water.org co-founder Matt Damon and Bullish chairman and CEO Tom Farley. Passes are tiered from a $600 Super Early Bird to a $1,500 Last Chance rate.",
-    ticketPricing: "Super Early Bird $600 / Early Bird $1,000 / Standard $1,200 / Last Chance $1,500",
-    speakers: "Matt Damon (Water.org co-founder), Tom Farley (Bullish chairman and CEO)",
-    expectedAttendance: "1,500+ attendees, 80+ sessions, 100+ speakers, 3 stages",
-    sections: [
-      {
-        heading: "Swell and Apex combined",
-        content: [
-          "The 2026 edition merges two Ripple conferences into one experience across multiple programming tracks. The stated theme is the meeting point of traditional finance and the onchain economy, aimed at financial leaders, fintech founders, developers, and researchers. Topic tracks include AI and agentic finance, capital markets and settlement, crypto markets and ETFs, DeFi, interoperability, payments, policy and regulation, stablecoins, tokenization, and XRP utility.",
-          "The full agenda is posted on the site with a sessions page to browse. A call for speakers, a hackathon, and an institutional summit run alongside the main program. The audience is grouped into finance leaders, developers, researchers, community members, and press.",
-        ],
-      },
-      {
-        heading: "Speakers and scale",
-        content: [
-          "The two announced keynote speakers are Matt Damon, co-founder of Water.org, and Tom Farley, chairman and CEO of Bullish. The site notes more speaker announcements are coming. A dedicated 2026 speakers page carries the full list as it grows.",
-          "The published scale figures are more than 1,500 attendees, more than 80 sessions, more than 100 speakers, and three stages. That makes Swell a mid-sized institutional event rather than a mass expo, with finance, developer, and policy content sharing one venue.",
-        ],
-      },
-      {
-        heading: "Tickets and venue",
-        content: [
-          "Four pricing windows are listed. The Super Early Bird at $600 covered April 22 to May 31, Early Bird at $1,000 ran June 1 to July 11, Standard at $1,200 runs July 12 to October 5, and Last Chance at $1,500 runs October 6 to 20. Registration goes through the official Ripple registration page.",
-          "The venue is The Shed in Hudson Yards, with the address given as 545 West 30th Street and a map link on the page. Hotels and travel plus an FAQ page are linked for trip planning. Parties interested in exhibiting go through the partnerships page.",
-        ],
-      },
-    ],
-  },
-  chainlink: {
-    summaryLead:
-      "Chainlink SmartCon is Chainlink's annual conference, and the official site currently presents the 2025 edition rather than 2026 details. That edition ran November 4 and 5 at the Metropolitan Pavilion in New York, with recorded talks now posted. The 2025 agenda centered on tokenized funds, stablecoins, cross-chain infrastructure, and bank pilots, with speakers including Chainlink's Sergey Nazarov and guests from Swift, UBS, and Aave Labs. No verified 2026 dates, venue, prices, or speakers appear on the site today, so treat this guide as provisional until organizers publish the next edition.",
-    sections: [
-      {
-        heading: "What the site shows today",
-        content: [
-          "The SmartCon homepage is a recap of the November 2025 gathering, headlined as a thank-you to attendees. Session recordings are linked through YouTube, and a recap blog plus product announcements for the Runtime Environment, Confidential Compute, and Chainlink Rewards are posted. Navigation covers recordings, speakers, agenda, sponsors, visits, and FAQs for the past edition.",
-          "No 2026 edition page, dates, or ticket link appears on the site. The safest reading is that organizers have not yet published the next edition. Anyone planning travel should wait for an official announcement rather than assuming a repeat slot.",
-        ],
-      },
-      {
-        heading: "The 2025 program as context",
-        content: [
-          "The 2025 agenda leaned institutional, with tokenized funds, stablecoin infrastructure, collateral mobility, delivery versus payment, and unified ledgers among the session titles. Bank and market voices appeared throughout, including a Swift keynote, a UBS tokenization session, and a Lido session on adopting CCIP as cross-chain infrastructure. A White House fireside and an Aave Labs fireside with Sergey Nazarov drew attention.",
-          "Sponsors listed for 2025 include Swift, Euroclear, Space and Time, Aptos, OKX, Plasma, Polygon, The Graph, and X Layer. That roster signals where the conference sits in the market, at the overlap of banks, market infrastructure, and oracle and interoperability providers.",
-        ],
-      },
-      {
-        heading: "Planning for the next edition",
-        content: [
-          "With no verified 2026 facts on the official pages, there is nothing firm to book around. Past form points to New York in the fall, but that is pattern rather than confirmation and should not be treated as a date. Watch the SmartCon site and Chainlink's official channels for the announcement.",
-          "When the next edition posts, check the same details that made 2025 plannable, namely the venue, the dated ticket tiers, and whether main-stage sessions stream. Until then, this guide stays deliberately thin.",
         ],
       },
     ],

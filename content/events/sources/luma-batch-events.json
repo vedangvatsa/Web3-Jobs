@@ -721,36 +721,6 @@
     ]
   },
   {
-    "id": "luma-batch-evtrN879vRTa1NBn",
-    "slug": "yjhzi8vg",
-    "name": "Crypto Compliance and Legal Community Drinks - Hong Kong",
-    "description": "## Hong Kong Crypto Compliance & Legal Community Drinks\n\nJoin us on Thursday, October 29, from 6pm onwards for a relaxed evening of drinks and conversation with the Hong Kong Crypto Compliance & Legal Community.\n\nThis informal meetup is all about bringing together compliance, legal, policy, financial crime and regulatory professionals working across the digital asset ecosystem. It's a chance to connect with peers, exchange ideas, share experiences and build meaningful relationships; and this time you want to add some pre-Halloween vibes lol.\n\nThere's no agenda, no panels - just good conversations and a welcoming crowd.\n\n Expect:\n\n- A friendly and relaxed atmosphere\n- Conversations on crypto compliance, legal and regulatory developments\n- Opportunities to connect with professionals from across the digital asset ecosystem\n- A chance to unwind after work over a glass of wine or a beer\n\nWhether you're working at a crypto company, bank, law firm, regulator or advisory firm, we'd love to have you join us.\n\nDrinks are pay-as-you-go. Come by, bring a colleague, and let's continue growing the Hong Kong Crypto Compliance & Legal Community together.\n\nAbout the Crypto Compliance & Legal Community\n\nThe Crypto Compliance & Legal Community brings together compliance, legal, policy and regulatory professionals from across the digital asset industry.\n\nOur ambition is simple: bring together the right people in the room to have honest conversations, share experiences and build meaningful relationships. Through regular meetups and our global Telegram community of more than 3,300 members, we're building a trusted network for professionals shaping the future of digital assets.",
-    "startDate": "2026-10-29T10:00:00.000Z",
-    "endDate": "2026-10-29T14:00:00.000Z",
-    "city": "Hong Kong Island, Hong Kong",
-    "country": "Hong Kong",
-    "location": "Hong Kong Island, Hong Kong, Hong Kong Island, Hong Kong",
-    "url": "https://luma.com/yjhzi8vg",
-    "registrationUrl": "https://luma.com/yjhzi8vg",
-    "coverImage": "/events/luma-batch-evtrN879vRTa1NBn-60066db2.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Personal"
-    ],
-    "price": "Free",
-    "timezone": "Asia/Hong_Kong",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "meetup",
-    "sourceVerification": {
-      "url": "https://luma.com/yjhzi8vg",
-      "eventId": "evt-rN879vRTa1NBn6A",
-      "fetchedAt": "2026-09-23T10:03:56.000Z",
-      "method": "luma-page",
-      "apifyRunId": "Ffaa1kYaomR8FZ23t"
-    }
-  },
-  {
     "id": "luma-batch-evtSK22Vhvj9z3xv",
     "slug": "webflea",
     "name": "WEB FLEA",
@@ -805,36 +775,6 @@
     "sourceVerification": {
       "url": "https://luma.com/lukka-mugi",
       "eventId": "evt-IbEJtZTwhozeczq",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evtMJacaICJiBqTU",
-    "slug": "oz4zmqjc",
-    "name": "BCNL x VBNL x PwC - CARF & DAC8 Roundtable",
-    "description": "The regulatory landscape for digital assets continues to evolve. With CARF and DAC8, crypto businesses and financial institutions face a new set of tax transparency, due diligence, data, and reporting requirements.\n\nTogether with PwC Netherlands, BCNL and VBNL are organizing an exclusive and highly interactive session focused entirely on what CARF and DAC8 mean in practice.\n\nDate: 28-10-26\n15:30 - 19:00\nPwC Netherlands\nLimited & curated attendance\n\n## From regulation to implementation\n\nThe session will be led by PwC's team of operational tax experts, specializing in areas including FATCA/CRS, CESOP and Digital Services Taxes. The team includes a former OECD member who contributed to the development of CARF, complemented by operational tax professionals with more than 10 years of experience in the financial sector.\n\nRather than focusing solely on the technical regulation, this session is designed to answer the practical questions:\n\nWhat does CARF/DAC8 actually mean for your organization? What do you need to prepare? Where are the known pitfalls? And what challenges are other organizations already encountering?\n\n## The 5 Building Blocks of CARF\n\nDuring the roundtable, PwC will take participants through five key areas:\n\n1. Entity Management\nDetermining whether your organization falls within the scope of the regulation.\n\n2. Product Analysis\nIdentifying which products and services are in scope.\n\n3. Due Diligence\nUnderstanding the requirements, how to implement them, and how they align with existing AML/KYC processes.\n\n4. Reporting\nWhat needs to be reported, where and when, which data points are required, and what this means for your organization and systems.\n\n5. Governance Set-up\nEstablishing the right policies, procedures, responsibilities, and internal governance.\n\nFor each building block, we'll connect the regulatory requirements with real-world implementation, known pitfalls, and challenges PwC is seeing across the market.\n\n## An interactive roundtable\n\nThis is deliberately a small-scale and interactive session, not a traditional conference.\n\nThe core roundtable will last approximately two hours, with plenty of room for discussion, practical cases, and questions from participants. Attendees will also have the opportunity to submit questions and topics in advance, allowing the PwC team to tailor the conversation to the challenges organizations are actually facing.\n\nFollowing the session, we'll continue with drinks and networking, giving participants the opportunity to exchange experiences and connect with peers.\n\n## Who should attend?\n\nThe session is particularly relevant for finance, tax, compliance and operational professionals working at:\n\nCrypto exchanges - Brokers - Payment providers & PSPs - E-money institutions - Market makers - Banks & financial institutions - Other organizations active in or expanding into digital assets\n\nProfessionals from traditional financial institutions exploring or expanding their crypto activities are also very welcome.\n\nAbout PwC Netherlands\n\nPwC Netherlands supports crypto businesses in navigating evolving tax transparency and reporting requirements, including CARF, CESOP, DAC7, and relevant domestic obligations. By combining tax, regulatory, and technology capabilities, PwC helps organizations assess their scope and build the data, systems, processes, and governance required for sustainable compliance.\n\nAbout BCNL Foundation\n\nBCNL Foundation connects and strengthens the Dutch digital asset ecosystem by bringing together companies, financial institutions, policymakers, investors, and industry professionals through events, education, advocacy, and strategic collaboration.\n\nAbout NVC (VBNL)\nNVC is the Dutch CASP Association, formerly known as VBNL. Founded in 2014, NVC has a long history advocating for the interests of bitcoin- and crypto companies, promoting self-regulation, coordination with stakeholders such as legislators, regulators and law enforcement, and maintaining the highest standards of reputation and integrity. Members are: Bitvavo, MoonPay, Coinmerce, zerohash, Blockrise, BTC Direct, Bitmymoney, Blox, Fiat Republic, Acheron Trading & Finst.\n\nCapacity is limited and registrations will be curated.\n\nIf CARF/DAC8 could impact your organization, this is an opportunity to discuss the implications directly with experts and peers before the requirements become part of day-to-day operations.",
-    "startDate": "2026-10-28T14:30:00.000Z",
-    "endDate": "2026-10-28T17:30:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "url": "https://luma.com/oz4zmqjc",
-    "registrationUrl": "https://luma.com/oz4zmqjc",
-    "coverImage": "/events/luma-batch-evtMJacaICJiBqTU-8af5d337.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "BCNL Foundation"
-    ],
-    "price": "Free",
-    "timezone": "Europe/Amsterdam",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "conference",
-    "sourceVerification": {
-      "url": "https://luma.com/oz4zmqjc",
-      "eventId": "evt-MJacaICJiBqTUNc",
       "fetchedAt": "2026-09-23T10:57:48.000Z",
       "method": "luma-page",
       "apifyRunId": "sbhxusCJ6JIsbZQtg"
@@ -990,66 +930,6 @@
     }
   },
   {
-    "id": "luma-batch-evtEMssqLAKyB5Cb",
-    "slug": "4w2zk12q",
-    "name": "Bit2Me Side Event en MERGE Madrid 2026",
-    "description": "En el corazón de MERGE Madrid 2026, Bit2Me organiza su propio espacio: un encuentro para hablar de cripto, blockchain y el futuro del dinero con quienes lo están construyendo.\n\nUna oportunidad para conectar con el equipo de Bit2Me, conocer de cerca la plataforma líder en España y compartir el momento con la comunidad que está dando forma a la próxima revolución financiera.\n\nUn evento pensado para quienes ya están en el cambio y quieren seguir avanzando rodeados de los suyos.\n\nResponsable: Bitcoinforme, S.L. (Bit2Me). Finalidad: gestionar tu inscripción y participación en el Bit2Me Side Event - MERGE Madrid 2026, incluidas comunicaciones relacionadas con el evento (por email o Telegram). Legitimación: interés legítimo del responsable (art. 6.1.f RGPD). Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a rgpd@bit2me.com. Consulta la información ampliada sobre este tratamiento, destinatarios y plazo de conservación en nuestra Política de Privacidad.",
-    "startDate": "2026-10-28T18:30:00.000Z",
-    "endDate": "2026-10-28T20:30:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Madrid, Comunidad de Madrid, Spain",
-    "url": "https://luma.com/4w2zk12q",
-    "registrationUrl": "https://luma.com/4w2zk12q",
-    "coverImage": "/events/luma-batch-evtEMssqLAKyB5Cb-ba577520.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Personal"
-    ],
-    "price": "Free",
-    "timezone": "Europe/Madrid",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "party",
-    "sourceVerification": {
-      "url": "https://luma.com/4w2zk12q",
-      "eventId": "evt-EMssqLAKyB5CbJi",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evt6EvkOXhufIAua",
-    "slug": "xpe5txzj",
-    "name": "AWIC x MERGE Madrid: Breakfast, Panel & Networking",
-    "description": "AWIC x MERGE Madrid: Panel & Networking\n\nJoin the Association for Women in Cryptocurrency for a morning gathering during MERGE Madrid, bringing together professionals and industry leaders from across the digital asset ecosystem.\n\nHosted at the iconic Palacio de Cibeles, the gathering will begin with breakfast and registration, followed by a panel discussion led by industry professionals from TaxBit, Hedera and Inca Digital.\n\nThe discussion will explore key developments and perspectives shaping the future of the digital asset industry, drawing on the expertise and experience of professionals working across the ecosystem.\n\nFollowing the panel, attendees will have the opportunity to continue the conversation over coffee and connect with fellow industry professionals.\n\nPanelists:\n\nDr. Agata Slater - Hashgraph\nPamela Clegg - Inca Digital\nTiburcio Sanz - TaxBit\n\nModerator:\nSol Cinosi - Association for Women in Cryptocurrency\n\nWe look forward to welcoming you to Madrid for a morning of discussion, exchange, and connection during MERGE Madrid.",
-    "startDate": "2026-10-29T08:30:00.000Z",
-    "endDate": "2026-10-29T10:00:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Palacio de Cibeles (sede del Ayuntamiento de Madrid), Palacio de Cibeles (sede del Ayuntamiento de Madrid), Pl. Cibeles, 1, Retiro, 28014 Madrid, Spain",
-    "url": "https://luma.com/xpe5txzj",
-    "registrationUrl": "https://luma.com/xpe5txzj",
-    "coverImage": "/events/luma-batch-evt6EvkOXhufIAua-1d99cb7c.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "AWIC"
-    ],
-    "price": "Free",
-    "timezone": "Europe/Madrid",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "other",
-    "sourceVerification": {
-      "url": "https://luma.com/xpe5txzj",
-      "eventId": "evt-6EvkOXhufIAuasZ",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
     "id": "luma-batch-evt4MMdjvkDdqk5f",
     "slug": "mydv5rsq",
     "name": "💻 AI Startup Rodeo @ Austin Tech Week '26 October 30th",
@@ -1073,36 +953,6 @@
     "sourceVerification": {
       "url": "https://luma.com/mydv5rsq",
       "eventId": "evt-4MMdjvkDdqk5fEF",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evt869aA865WPNn0",
-    "slug": "dalist2026",
-    "name": "[DA] Top 50 Impact List 2026",
-    "description": "The Benchmark for Influence in Australia's Digital Asset Sector\n\nDigital assets are no longer developing at the edge of the financial system. Banks are engaging. Payment providers are adapting. Institutional capital is moving. Regulators are setting the boundaries.\n\nThe question is no longer who is building the sector, but who determines how it connects to the wider financial system.\n\nThe [DA] Top 50 identifies impact. Change-makers. Builders. Gatekeepers. Decision-makers. Enablers. They sit across digital asset businesses, banking, payments, market infrastructure, investment, technology, regulation and public policy.\n\nWe do not rank influence; we map it.\n\n50 Names. One Countdown.\n\nThe ranking is revealed live from #50 to #1 in front of the people shaping Australia's digital asset sector.\n\nThe Evening\n\nAn invitation-only evening bringing together the people shaping Australia's digital asset sector. Designed for recognition, discussion, strategic connection and the live reveal of the 2026 [DA] Top 50.\n\n- Date: 29 October 2026\n- Time: 6:00 - 11:00pm\n- Location: Sydney, NSW\n- Dress: Business attire\n- Attendance: Strictly by invitation\n\nThe room is a curated guest list of senior stakeholders across digital assets, payments and financial services. The common thread is not industry category. It is the ability to influence where the market goes next.\n\nTake Part\n\nAttendance is by invitation. Register your interest and we will be in touch as the list is finalised.\n\nFind out more at dalist.com.au",
-    "startDate": "2026-10-29T07:00:00.000Z",
-    "endDate": "2026-10-29T12:00:00.000Z",
-    "city": "Surry Hills",
-    "country": "Australia",
-    "location": "Surry Hills, New South Wales, Australia",
-    "url": "https://luma.com/dalist2026",
-    "registrationUrl": "https://luma.com/dalist2026",
-    "coverImage": "/events/luma-batch-evt869aA865WPNn0-aa17d6d0.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "BlockchainAPAC"
-    ],
-    "price": "Free",
-    "timezone": "Australia/Sydney",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "other",
-    "sourceVerification": {
-      "url": "https://luma.com/dalist2026",
-      "eventId": "evt-869aA865WPNn0bh",
       "fetchedAt": "2026-09-23T10:57:48.000Z",
       "method": "luma-page",
       "apifyRunId": "sbhxusCJ6JIsbZQtg"

@@ -2,7 +2,9 @@
 title: Ethereum Foundation doubles security team for post-quantum overhaul
 ogTitle: "ETHEREUM FOUNDATION DOUBLES POST-QUANTUM SECURITY TEAM"
 description: The Ethereum Foundation has doubled its dedicated security engineering headcount to accelerate post-quantum cryptography research and protocol upgrades.
-image: /og-news.png
+image: /images/news/vitalikquantum.jpg
+imageCaption: "Vitalik Buterin speaking on Ethereum core research and development. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg
 category: News
 publishedDate: '2026-11-26'
 lastUpdated: '2026-11-27'

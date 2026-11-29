@@ -40,67 +40,6 @@
       ]
     },
     {
-      "id": "premier-swell-2026",
-      "slug": "ripple-swell-2026",
-      "name": "Ripple Swell 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://ripple.com/events/swell/",
-        "fetchedAt": "2026-09-22T12:14:29.000Z"
-      },
-      "sections": [
-        "About the event",
-        "Program",
-        "Tickets"
-      ]
-    },
-    {
-      "id": "premier-meridian",
-      "slug": "meridian",
-      "name": "Meridian 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://meridian.stellar.org/",
-        "fetchedAt": "2026-09-20T00:20:18.763Z"
-      },
-      "sections": [
-        "Two days of insights, connections, and opportunities shaping the future of global finance",
-        "Meet the speakers driving the dialogue",
-        "Ginger Baker",
-        "HackMeridian is coming to Lisbon",
-        "Get your tickets now"
-      ]
-    },
-    {
-      "id": "luma-batch-evtMJacaICJiBqTU",
-      "slug": "oz4zmqjc",
-      "name": "BCNL x VBNL x PwC - CARF & DAC8 Roundtable",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/oz4zmqjc",
-        "fetchedAt": "2026-09-23T10:57:48.000Z"
-      },
-      "sections": [
-        "About the event",
-        "Who should attend?",
-        "About PwC Netherlands",
-        "About BCNL Foundation"
-      ]
-    },
-    {
-      "id": "luma-batch-evtEMssqLAKyB5Cb",
-      "slug": "4w2zk12q",
-      "name": "Bit2Me Side Event en MERGE Madrid 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/4w2zk12q",
-        "fetchedAt": "2026-09-23T10:57:48.000Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "luma-batch-evt9GgBM7ScK61zT",
       "slug": "tbc26",
       "name": "TUM Blockchain Conference 26 + Hackathon",
@@ -111,46 +50,6 @@
       },
       "sections": [
         "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-evt869aA865WPNn0",
-      "slug": "dalist2026",
-      "name": "[DA] Top 50 Impact List 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/dalist2026",
-        "fetchedAt": "2026-09-23T10:57:48.000Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-evt6EvkOXhufIAua",
-      "slug": "xpe5txzj",
-      "name": "AWIC x MERGE Madrid: Breakfast, Panel & Networking",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/xpe5txzj",
-        "fetchedAt": "2026-09-23T10:57:48.000Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-evtrN879vRTa1NBn",
-      "slug": "yjhzi8vg",
-      "name": "Crypto Compliance and Legal Community Drinks - Hong Kong",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/yjhzi8vg",
-        "fetchedAt": "2026-09-23T10:03:56.000Z"
-      },
-      "sections": [
-        "About the event",
-        "About the Crypto Compliance & Legal Community"
       ]
     },
     {
@@ -183,44 +82,6 @@
         "The idea",
         "Program",
         "Tickets"
-      ]
-    },
-    {
-      "id": "luma-crypto-5FMmAfCas90BSxo",
-      "slug": "ccm1tyj",
-      "name": "Codex Community Meetup-San Francisco #11",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/tyjq8g49",
-        "fetchedAt": "2026-09-19T23:49:12.416Z"
-      },
-      "sections": [
-        "Codex Community Meetup in San Francisco",
-        "Invited Panelists",
-        "Invited Speaker",
-        "What to Expect",
-        "Who Should Attend?",
-        "Agenda",
-        "Speaker Opportunities",
-        "Special Giveaways",
-        "About Codex",
-        "Upcoming Codex Community Events and Pitch Nights",
-        "Host",
-        "Venue",
-        "Volunteering, Sponsorship & Community Support"
-      ]
-    },
-    {
-      "id": "token2049-evt-6PaUG2QqaTu8EqJ",
-      "slug": "plug-play",
-      "name": "Plug and Play APAC Summit",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/fazra9qw",
-        "fetchedAt": "2026-09-27T20:19:34.670Z"
-      },
-      "sections": [
-        "About the event"
       ]
     },
     {

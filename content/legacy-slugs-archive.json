@@ -161375,5 +161375,599 @@
     "link": "https://job-boards.greenhouse.io/okx/jobs/8045415003",
     "title": "Software Engineer, Mobile (Android)",
     "company": "OKX"
+  },
+  "product-d8b6a": {
+    "id": "utila-D8.B6A",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-product-manager/D8.B6A",
+    "title": "Senior Product Manager",
+    "company": "Utila"
+  },
+  "devops-60d60": {
+    "id": "utila-60.D60",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-devops-engineer/60.D60",
+    "title": "Senior DevOps Engineer",
+    "company": "Utila"
+  },
+  "backend-2a271": {
+    "id": "utila-2A.271",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-backend-engineer/2A.271",
+    "title": "Senior Backend Engineer",
+    "company": "Utila"
+  },
+  "engineer-de47a": {
+    "id": "utila-DE.47A",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/sales-engineer-partnerships--bids/DE.47A",
+    "title": "Sales Engineer, Partnerships & Bids",
+    "company": "Utila"
+  },
+  "sales-2c172": {
+    "id": "utila-2C.172",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/sales-director-usa/2C.172",
+    "title": "Sales Director, USA",
+    "company": "Utila"
+  },
+  "qa-f447b": {
+    "id": "utila-F4.47B",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/qa-team-lead/F4.47B",
+    "title": "QA Team Lead",
+    "company": "Utila"
+  },
+  "engineer-37a6e": {
+    "id": "utila-37.A6E",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/principal-software-engineer-cto-office/37.A6E",
+    "title": "Principal Software Engineer, CTO Office",
+    "company": "Utila"
+  },
+  "sls372": {
+    "id": "8330815",
+    "link": "https://stripe.com/jobs/search?gh_jid=8330815",
+    "title": "Account Executive Platforms, Grower",
+    "company": "Stripe"
+  },
+  "mgr212": {
+    "id": "8093059003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8093059003",
+    "title": "Affiliate Manager",
+    "company": "OKX"
+  },
+  "mgr211": {
+    "id": "990a52f7-77f8-43ee-9cdc-1f930eb6a945",
+    "link": "https://jobs.ashbyhq.com/rain/990a52f7-77f8-43ee-9cdc-1f930eb6a945",
+    "title": "IT Manager",
+    "company": "Rain"
+  },
+  "sls371": {
+    "id": "8330801",
+    "link": "https://stripe.com/jobs/search?gh_jid=8330801",
+    "title": "Enterprise Account Executive, Hunter",
+    "company": "Stripe"
+  },
+  "sls370": {
+    "id": "5aa7e212-37a1-4743-8e04-76d879c71778",
+    "link": "https://jobs.ashbyhq.com/trm-labs/5aa7e212-37a1-4743-8e04-76d879c71778",
+    "title": "Account Director, Financial Institutions",
+    "company": "TRM Labs"
+  },
+  "sls369": {
+    "id": "5467707008",
+    "link": "http://block.xyz/careers/jobs/5467707008?gh_jid=5467707008",
+    "title": "SMB Account Executive",
+    "company": "Block"
+  },
+  "int50": {
+    "id": "JR101650",
+    "link": "https://brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers/job/Israel/XMLNAME-6-Month-Internship---Trading--Tel-Aviv_JR101650",
+    "title": "6-Month Internship – Trading, Tel Aviv",
+    "company": "Brevan Howard"
+  },
+  "qa96": {
+    "id": "75D41F3ABD",
+    "link": "https://apply.workable.com/j/75D41F3ABD",
+    "title": "Quality Assurance Engineer",
+    "company": "Crypto Finance"
+  },
+  "pm348": {
+    "id": "F9B5CD37E4",
+    "link": "https://apply.workable.com/j/F9B5CD37E4",
+    "title": "Product Manager Internship",
+    "company": "Ajaib Crypto"
+  },
+  "ffda": {
+    "id": "ey-1453131833",
+    "link": "https://careers.ey.com/ey/job/Boston-FSO-FAAS-Digital-Assets-Senior-MA-02116/1453131833/",
+    "title": "FSO FAAS - Digital Assets - Senior",
+    "company": "EY"
+  },
+  "pm347": {
+    "id": "8316059",
+    "link": "https://stripe.com/jobs/search?gh_jid=8316059",
+    "title": "Account Executive, Product Sales (Terminal), Enterprise Retail",
+    "company": "Stripe"
+  },
+  "sls368": {
+    "id": "8330813",
+    "link": "https://stripe.com/jobs/search?gh_jid=8330813",
+    "title": "Account Executive - SMB (Grower)",
+    "company": "Stripe"
+  },
+  "sls367": {
+    "id": "8330791",
+    "link": "https://stripe.com/jobs/search?gh_jid=8330791",
+    "title": "Commercial Account Executive - Grower",
+    "company": "Stripe"
+  },
+  "dsc": {
+    "id": "356c681c-d5b9-4078-8530-d29520987a34",
+    "link": "https://jobs.ashbyhq.com/trm-labs/356c681c-d5b9-4078-8530-d29520987a34",
+    "title": "Deployment Strategist, CTI",
+    "company": "TRM Labs"
+  },
+  "coo": {
+    "id": "c2582588-49e0-4a92-b618-8d3e5286aec3",
+    "link": "https://jobs.lever.co/airtm/c2582588-49e0-4a92-b618-8d3e5286aec3",
+    "title": "VP of operations",
+    "company": "Airtm"
+  },
+  "pm346": {
+    "id": "8046894003",
+    "link": "https://boards.greenhouse.io/drivewealth/jobs/8046894003?gh_jid=8046894003",
+    "title": "Product Marketing Lead",
+    "company": "DriveWealth"
+  },
+  "pm345": {
+    "id": "8046890003",
+    "link": "https://boards.greenhouse.io/drivewealth/jobs/8046890003?gh_jid=8046890003",
+    "title": "Product Marketing Analyst",
+    "company": "DriveWealth"
+  },
+  "cmp193": {
+    "id": "jpm-oracle-210788038",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788038",
+    "title": "Compliance Risk Management Lead - Payments - Vice President",
+    "company": "JPMorgan Chase"
+  },
+  "ccm2": {
+    "id": "8332458",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8332458?t=gh_src=&gh_jid=8332458",
+    "title": "Senior Counsel, Corporate & M&A",
+    "company": "Robinhood"
+  },
+  "str": {
+    "id": "dd612889-7e10-4f9a-bcb0-fae2ec26ed66",
+    "link": "https://jobs.ashbyhq.com/ellipsislabs/dd612889-7e10-4f9a-bcb0-fae2ec26ed66",
+    "title": "Head of Strategy",
+    "company": "Ellipsis Labs"
+  },
+  "sls365": {
+    "id": "6238284004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6238284004",
+    "title": "Senior Accountant",
+    "company": "Alpaca"
+  },
+  "vh": {
+    "id": "5270003007",
+    "link": "https://boards.greenhouse.io/parallel/jobs/5270003007?gh_jid=5270003007",
+    "title": "VP of Hardware",
+    "company": "Parallel"
+  },
+  "bfi": {
+    "id": "183426cb-4795-432b-bce2-bcf178282aa9",
+    "link": "https://jobs.ashbyhq.com/openstandard/183426cb-4795-432b-bce2-bcf178282aa9",
+    "title": "Banking and Financial Institutions Lead",
+    "company": "Open Standard"
+  },
+  "infra56": {
+    "id": "5467200008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5467200008",
+    "title": "Civil & Structural Engineering Intern, Data Center Infrastructure",
+    "company": "Hut 8"
+  },
+  "infra55": {
+    "id": "5467197008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5467197008",
+    "title": "Electrical Engineering Intern, Data Center Infrastructure",
+    "company": "Hut 8"
+  },
+  "eng737": {
+    "id": "e66cb9c3-1c6d-4e08-9c67-65bf235e5265",
+    "link": "https://jobs.eu.lever.co/coinspaid/e66cb9c3-1c6d-4e08-9c67-65bf235e5265",
+    "title": "Engineering Manager",
+    "company": "CoinsPaid"
+  },
+  "sa": {
+    "id": "8334532",
+    "link": "https://job-boards.greenhouse.io/consensys/jobs/8334532",
+    "title": "Senior Systems Administrator",
+    "company": "Consensys"
+  },
+  "de": {
+    "id": "6238470004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6238470004",
+    "title": "Director, Head of Execution",
+    "company": "Galaxy Digital"
+  },
+  "cm15": {
+    "id": "jpm-oracle-210789620",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789620",
+    "title": "Wires & International Payments - Consumer & Community Banking Control Management - Vice President",
+    "company": "JPMorgan Chase"
+  },
+  "tr136": {
+    "id": "d2d0a311-b102-4fda-b537-1a8e926b55c7",
+    "link": "https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7",
+    "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels",
+    "company": "Keyrock"
+  },
+  "pts2": {
+    "id": "8324648",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648",
+    "title": "Senior Payroll Tax Specialist",
+    "company": "Robinhood"
+  },
+  "dsps": {
+    "id": "fbba5535-fcc7-4350-ba81-6b6eeddb41c7",
+    "link": "https://jobs.ashbyhq.com/trm-labs/fbba5535-fcc7-4350-ba81-6b6eeddb41c7",
+    "title": "Deployment Strategist, Public Sector (EMEA)",
+    "company": "TRM Labs"
+  },
+  "an115": {
+    "id": "8333973",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8333973",
+    "title": "US Trading Analyst",
+    "company": "DRW"
+  },
+  "an162": {
+    "id": "8288652",
+    "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8288652",
+    "title": "Business Analyst",
+    "company": "Flow Traders"
+  },
+  "ops145": {
+    "id": "8049676003",
+    "link": "https://job-boards.greenhouse.io/metropolis/jobs/8049676003",
+    "title": "VP, Treasury Operations",
+    "company": "Metropolis"
+  },
+  "fds2": {
+    "id": "c463c363-b2e2-425f-bc7f-332a53955ded",
+    "link": "https://jobs.ashbyhq.com/Coinflow/c463c363-b2e2-425f-bc7f-332a53955ded",
+    "title": "Fraud Data Scientist",
+    "company": "Coinflow"
+  },
+  "tr135": {
+    "id": "6b46ce15-7e6b-4213-9eb4-41cc64577e24",
+    "link": "https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24",
+    "title": "DeFi Quant Trader Intern (Credit) - Brussels",
+    "company": "Keyrock"
+  },
+  "aso115": {
+    "id": "5466785008",
+    "link": "https://job-boards.greenhouse.io/openfx/jobs/5466785008",
+    "title": "Executive Assistant to COO",
+    "company": "OpenFX"
+  },
+  "sls452": {
+    "id": "5c374137-ac44-47e8-8f21-21ec08c057b9",
+    "link": "https://jobs.eu.lever.co/coinspaid/5c374137-ac44-47e8-8f21-21ec08c057b9",
+    "title": "Head of Accounting",
+    "company": "CoinsPaid"
+  },
+  "do22": {
+    "id": "5020274101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5020274101",
+    "title": "Lead Devops Engineer",
+    "company": "Bybit"
+  },
+  "an114": {
+    "id": "5ce7afce-2a92-42dc-adf5-26baa4e8b904",
+    "link": "https://jobs.ashbyhq.com/Augustus/5ce7afce-2a92-42dc-adf5-26baa4e8b904",
+    "title": "Customer Due Diligence Analyst",
+    "company": "Augustus"
+  },
+  "aso85": {
+    "id": "46e396ba-b056-4679-b4a4-c2984c346c6b",
+    "link": "https://jobs.lever.co/BTSE/46e396ba-b056-4679-b4a4-c2984c346c6b",
+    "title": "[Fintech] Settlement Associate (Mandarin Speaking, Shifting Required)",
+    "company": "BTSE"
+  },
+  "infra92": {
+    "id": "8155912",
+    "link": "https://www.jumptrading.com/hr/job?gh_jid=8155912",
+    "title": "Site Reliability Engineer | Production Infrastructure | Weekend Warrior",
+    "company": "Jump Trading"
+  },
+  "aso76": {
+    "id": "8061249003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8061249003",
+    "title": "Senior Executive Assistant - CEO Office",
+    "company": "OKX"
+  },
+  "ob13": {
+    "id": "5465180008",
+    "link": "http://block.xyz/careers/jobs/5465180008?gh_jid=5465180008",
+    "title": "Implementation Specialist",
+    "company": "Block"
+  },
+  "eng682": {
+    "id": "8248320",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8248320?t=gh_src=&gh_jid=8248320",
+    "title": "Senior Web Engineer, Options",
+    "company": "Robinhood"
+  },
+  "ssep": {
+    "id": "JR101193",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/Singapore---remote-first-in-Singapore/Senior-Specialist--Strategic-Events---Partnerships_JR101193",
+    "title": "Senior Specialist, Strategic Events & Partnerships",
+    "company": "Circle"
+  },
+  "ob14": {
+    "id": "JR101190",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Senior-Manager--Engineering---Onboarding_JR101190",
+    "title": "Senior Manager, Engineering - Onboarding",
+    "company": "Circle"
+  },
+  "cmp170": {
+    "id": "c090dece2ac9",
+    "link": "https://bitdeer.breezy.hr/p/c090dece2ac9-legal-secretary",
+    "title": "Legal Secretary",
+    "company": "Bitdeer"
+  },
+  "fss": {
+    "id": "8287914",
+    "link": "https://stripe.com/jobs/search?gh_jid=8287914",
+    "title": "Finance & Strategy Specialist",
+    "company": "Stripe"
+  },
+  "pm169": {
+    "id": "8154295",
+    "link": "https://stripe.com/jobs/search?gh_jid=8154295",
+    "title": "Account Executive, Product Sales, Metronome",
+    "company": "Stripe"
+  },
+  "pbpg": {
+    "id": "a5c7c68a-33f9-4f78-929e-29b58f26d22a",
+    "link": "https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a",
+    "title": "People Business Partner, G&A",
+    "company": "Ramp"
+  },
+  "sec135": {
+    "id": "369c6fb3-6214-478e-870e-f57d3b234481",
+    "link": "https://jobs.ashbyhq.com/trm-labs/369c6fb3-6214-478e-870e-f57d3b234481",
+    "title": "Deployment Strategist, National Security",
+    "company": "TRM Labs"
+  },
+  "sec134": {
+    "id": "5457192008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457192008",
+    "title": "Principal, Internal Audit",
+    "company": "Hut 8"
+  },
+  "sls359": {
+    "id": "8f1aa562-5599-491b-b94c-128511ac40b2",
+    "link": "https://jobs.ashbyhq.com/ramp/8f1aa562-5599-491b-b94c-128511ac40b2",
+    "title": "Manager, Account Manager, Commercial",
+    "company": "Ramp"
+  },
+  "es5": {
+    "id": "5278630007",
+    "link": "https://boards.greenhouse.io/parallel/jobs/5278630007?gh_jid=5278630007",
+    "title": "Senior EHS Specialist",
+    "company": "Parallel"
+  },
+  "dev36": {
+    "id": "6237975004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6237975004",
+    "title": "Senior Software Engineer – Agent Developer Platform",
+    "company": "Alpaca"
+  },
+  "pm168": {
+    "id": "8331852",
+    "link": "https://stripe.com/jobs/search?gh_jid=8331852",
+    "title": "Staff Product Manager, Risk",
+    "company": "Stripe"
+  },
+  "eng680": {
+    "id": "6237960004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6237960004",
+    "title": "Senior Software Engineer – Agent Experiences",
+    "company": "Alpaca"
+  },
+  "cre2": {
+    "id": "202b6424-db46-4a96-bb63-bb54c4326c96",
+    "link": "https://jobs.ashbyhq.com/story/202b6424-db46-4a96-bb63-bb54c4326c96",
+    "title": "Head of Video",
+    "company": "Story Protocol"
+  },
+  "pm435": {
+    "id": "a9ef4783-0da5-45d2-b8e0-bfa10b051c2a",
+    "link": "https://jobs.ashbyhq.com/story/a9ef4783-0da5-45d2-b8e0-bfa10b051c2a",
+    "title": "Head of Production",
+    "company": "Story Protocol"
+  },
+  "pro3": {
+    "id": "fb993a2e-62f8-4bef-aa5b-4e26c5bd8f79",
+    "link": "https://jobs.ashbyhq.com/story/fb993a2e-62f8-4bef-aa5b-4e26c5bd8f79",
+    "title": "Producer",
+    "company": "Story Protocol"
+  },
+  "fe26": {
+    "id": "4471345009",
+    "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4471345009",
+    "title": "Senior UX Researcher, Quantitative",
+    "company": "Ondo Finance"
+  },
+  "eng863": {
+    "id": "5278427007",
+    "link": "https://boards.greenhouse.io/parallel/jobs/5278427007?gh_jid=5278427007",
+    "title": "Lead Electrical Engineer",
+    "company": "Parallel"
+  },
+  "eng679": {
+    "id": "8304788",
+    "link": "https://stripe.com/jobs/search?gh_jid=8304788",
+    "title": "Staff Software Engineer, Link - Consumer Identity",
+    "company": "Stripe"
+  },
+  "eng678": {
+    "id": "8331571",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571",
+    "title": "Senior Software Engineer, Capacity & Efficiency",
+    "company": "Robinhood"
+  },
+  "eng677": {
+    "id": "6237795004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6237795004",
+    "title": "Site Reliability Engineer",
+    "company": "Galaxy Digital"
+  },
+  "sls358": {
+    "id": "59eba898-881b-4a81-8b0b-79066c0c8838",
+    "link": "https://jobs.ashbyhq.com/Talos-Trading/59eba898-881b-4a81-8b0b-79066c0c8838",
+    "title": "Technical Accounting & Financial Reporting Manager",
+    "company": "Talos"
+  },
+  "dev35": {
+    "id": "6237780004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6237780004",
+    "title": "VP, Data Engineer (KDB Developer)",
+    "company": "Galaxy Digital"
+  },
+  "eng676": {
+    "id": "6237761004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6237761004",
+    "title": "VP, Data Engineer",
+    "company": "Galaxy Digital"
+  },
+  "cmp137": {
+    "id": "a72b3123-7a08-4cc4-a00b-18c61a42d5c1",
+    "link": "https://jobs.ashbyhq.com/polymarket/a72b3123-7a08-4cc4-a00b-18c61a42d5c1",
+    "title": "Sanctions Compliance Officer",
+    "company": "Polymarket"
+  },
+  "eng675": {
+    "id": "ad373640-b44e-4a28-8886-013431e9cdec",
+    "link": "https://jobs.ashbyhq.com/morpho/ad373640-b44e-4a28-8886-013431e9cdec",
+    "title": "Senior IT Engineer",
+    "company": "Morpho"
+  },
+  "ob12": {
+    "id": "8919585002",
+    "link": "https://www.janestreet.com/join-jane-street/apply/8919585002?gh_jid=8919585002",
+    "title": "AML Onboarding Analyst",
+    "company": "Jane Street"
+  },
+  "pm166": {
+    "id": "8318557",
+    "link": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557",
+    "title": "Senior Enterprise Product Manager, FP&A",
+    "company": "Coinbase"
+  },
+  "fra": {
+    "id": "b7c17b49-aef7-4d30-a441-ddd143a88f35",
+    "link": "https://jobs.ashbyhq.com/polymarket/b7c17b49-aef7-4d30-a441-ddd143a88f35",
+    "title": "Head of Fraud",
+    "company": "Polymarket"
+  },
+  "ai": {
+    "id": "c6c2f6d4-0d22-454a-89e1-df4b399bc4fd",
+    "link": "https://jobs.ashbyhq.com/polymarket/c6c2f6d4-0d22-454a-89e1-df4b399bc4fd",
+    "title": "Senior AML Investigator",
+    "company": "Polymarket"
+  },
+  "eng673": {
+    "id": "8325351",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8325351",
+    "title": "Trading Systems Engineer - Global Options",
+    "company": "DRW"
+  },
+  "pm164": {
+    "id": "acb89ce6-040d-4cdb-8d01-451cb2d07702",
+    "link": "https://jobs.ashbyhq.com/chainalysis-careers/acb89ce6-040d-4cdb-8d01-451cb2d07702",
+    "title": "Sr. Product Marketing Manager, Government",
+    "company": "Chainalysis"
+  },
+  "pm163": {
+    "id": "8331124",
+    "link": "https://stripe.com/jobs/search?gh_jid=8331124",
+    "title": "Product Marketing Manager, Subscriptions",
+    "company": "Stripe"
+  },
+  "pm162": {
+    "id": "c3ad81f0-701a-42c7-b008-76fa4076a2dd",
+    "link": "https://jobs.ashbyhq.com/chainalysis-careers/c3ad81f0-701a-42c7-b008-76fa4076a2dd",
+    "title": "Sr Product Marketing Manager, Platform",
+    "company": "Chainalysis"
+  },
+  "tr134": {
+    "id": "4cae20e0-f315-4ccb-aa8e-df0e87969313",
+    "link": "https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313",
+    "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+    "company": "Keyrock"
+  },
+  "tr133": {
+    "id": "2665c2ed-9131-46d9-9a05-564e7a719d33",
+    "link": "https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33",
+    "title": "Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels",
+    "company": "Keyrock"
+  },
+  "an127": {
+    "id": "5019037101",
+    "link": "https://job-boards.eu.greenhouse.io/flowdesk/jobs/5019037101",
+    "title": "Trading | DeFi Trading Analyst | Dubai",
+    "company": "Flowdesk"
+  },
+  "cssc2": {
+    "id": "8275558",
+    "link": "https://stripe.com/jobs/search?gh_jid=8275558",
+    "title": "Customer Support Specialist, Clerky",
+    "company": "Stripe"
+  },
+  "pm161": {
+    "id": "fe077952-7493-42b2-a5d8-e1543c773fba",
+    "link": "https://jobs.ashbyhq.com/kraken.com/fe077952-7493-42b2-a5d8-e1543c773fba",
+    "title": "Senior Director of Product - P2P Marketplace & Platform",
+    "company": "Kraken"
+  },
+  "pm160": {
+    "id": "202fadfb-a054-4ef0-addb-5f27c9c0c78d",
+    "link": "https://jobs.ashbyhq.com/chainalysis-careers/202fadfb-a054-4ef0-addb-5f27c9c0c78d",
+    "title": "Sr. Product Marketing Manager, Government",
+    "company": "Chainalysis"
+  },
+  "fgrd": {
+    "id": "8314318",
+    "link": "https://stripe.com/jobs/search?gh_jid=8314318",
+    "title": "Federal Government Relations Director",
+    "company": "Stripe"
+  },
+  "peo3": {
+    "id": "f15310dd-0b01-4976-87de-5d82af00acac",
+    "link": "https://jobs.ashbyhq.com/PrimeIntellect/f15310dd-0b01-4976-87de-5d82af00acac",
+    "title": "Head of People",
+    "company": "Prime Intellect"
+  },
+  "pm159": {
+    "id": "8047041003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8047041003",
+    "title": "Principal/Senior VIP Product Manager, Onshore Markets",
+    "company": "OKX"
+  },
+  "an129": {
+    "id": "E3.47D",
+    "link": "https://www.comeet.com/jobs/hypernative/8A.00E/fpa-analyst/E3.47D",
+    "title": "FP&A Analyst",
+    "company": "Hypernative"
+  },
+  "pm158": {
+    "id": "7800112003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/7800112003",
+    "title": "Senior Product Manager, Advanced Trading (Onshore)",
+    "company": "OKX"
+  },
+  "sls443": {
+    "id": "04.07E",
+    "link": "https://www.etoro.com/about/careers/position/04.07e/",
+    "title": "Senior Account Manager, Spanish Desk",
+    "company": "eToro"
   }
 }

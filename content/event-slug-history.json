@@ -60,45 +60,9 @@
       "bitshala-boss-summit"
     ]
   },
-  "premier-swell-2026": {
-    "slug": "ripple-swell-2026",
-    "aliases": []
-  },
-  "premier-meridian": {
-    "slug": "meridian",
-    "aliases": []
-  },
-  "luma-batch-evtMJacaICJiBqTU": {
-    "slug": "oz4zmqjc",
-    "aliases": [
-      "bcnl-vbnl-pwc-carf-dac8-roundtable"
-    ]
-  },
-  "luma-batch-evtEMssqLAKyB5Cb": {
-    "slug": "4w2zk12q",
-    "aliases": [
-      "bit2me-merge-madrid"
-    ]
-  },
   "luma-batch-evt9GgBM7ScK61zT": {
     "slug": "tbc26",
     "aliases": []
-  },
-  "luma-batch-evt869aA865WPNn0": {
-    "slug": "dalist2026",
-    "aliases": []
-  },
-  "luma-batch-evt6EvkOXhufIAua": {
-    "slug": "xpe5txzj",
-    "aliases": [
-      "awic-merge-madrid-breakfast"
-    ]
-  },
-  "luma-batch-evtrN879vRTa1NBn": {
-    "slug": "yjhzi8vg",
-    "aliases": [
-      "crypto-compliance-legal-drinks-hong-kong"
-    ]
   },
   "premier-labitconf-2026": {
     "slug": "labitconf",
@@ -106,16 +70,6 @@
   },
   "premier-bitmela-2026": {
     "slug": "bitmela",
-    "aliases": []
-  },
-  "luma-crypto-5FMmAfCas90BSxo": {
-    "slug": "ccm1tyj",
-    "aliases": [
-      "codex-community-meetup-san-francisco-11"
-    ]
-  },
-  "token2049-evt-6PaUG2QqaTu8EqJ": {
-    "slug": "plug-play",
     "aliases": []
   },
   "luma-batch-k8AK0WzF9fIxpCI": {
@@ -994,10 +948,6 @@
     "slug": "alchemy-devcon-meetings",
     "aliases": []
   },
-  "token2049-evt-k5CCYE5vIpcBRt6": {
-    "slug": "get-down-for",
-    "aliases": []
-  },
   "curated-edge-city-india-2026": {
     "slug": "edge-city-india-village",
     "aliases": []
@@ -1056,78 +1006,12 @@
     "slug": "bitcoin-beginners-2026-10-25",
     "aliases": []
   },
-  "curated-zcon-7-2026-10-27": {
-    "slug": "zcon-7",
-    "aliases": []
-  },
   "discovery-evt-4GbxA81G5iwo5UA": {
     "slug": "bitcoin-en-las-universidades-en-universidad-de-belgrano",
     "aliases": []
   },
-  "luma-host-evt-evt-aIh5owwCOVedwMw": {
-    "slug": "superteam-poland-co-work-krakow-2026-10-28",
-    "aliases": []
-  },
-  "discovery-evt-1DcDrdOjAH9DBML": {
-    "slug": "future-value-ai-tokenised-assets",
-    "aliases": []
-  },
-  "mu-316768752": {
-    "slug": "oslo-blockchain-meetup-nexa",
-    "aliases": []
-  },
-  "discovery-evt-BSnrt893V7uhtCu": {
-    "slug": "community-roundtable-2026-10-28",
-    "aliases": []
-  },
-  "discovery-evt-b30Bmhw4B0gQehq": {
-    "slug": "founders-society-meetup",
-    "aliases": []
-  },
-  "w3v-linknyc": {
-    "slug": "link-nyc",
-    "aliases": []
-  },
-  "mu-316905431": {
-    "slug": "crypto-halloween-chill-socialize-discuss-learn-about-crypto",
-    "aliases": []
-  },
-  "luma-evt-rLBYBxQDjgYF9wR": {
-    "slug": "labitconf-bitcoin-college",
-    "aliases": []
-  },
   "curated-crafting-cryptoeconomy-conference-2026-10-29": {
     "slug": "crafting-cryptoeconomy-conference",
-    "aliases": []
-  },
-  "luma-host-evt-evt-S1a3G141Dsg60pk": {
-    "slug": "sec",
-    "aliases": [
-      "solana-ecosystem-call-october"
-    ]
-  },
-  "mu-316859645": {
-    "slug": "measuring-ledgers-blockchain-decentralisation-index-lab",
-    "aliases": []
-  },
-  "mu-316802767": {
-    "slug": "zk-learning-group-quantum-resistance-zkp",
-    "aliases": []
-  },
-  "mu-316754646": {
-    "slug": "gaming-ethereum-how-trading-bots-cut-line-threaten-consensus",
-    "aliases": []
-  },
-  "mu-316914263": {
-    "slug": "bitcoin-manchester-monthly",
-    "aliases": []
-  },
-  "mu-316836791": {
-    "slug": "bitcoin-builder-miami",
-    "aliases": []
-  },
-  "mu-313246741": {
-    "slug": "bitcoin-bay-sauga-meetup",
     "aliases": []
   },
   "discovery-evt-VGgpJ5y4iCEv7z0": {

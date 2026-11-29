@@ -742,33 +742,6 @@
       }
     ]
   },
-  "premier-meridian": {
-    "summaryLead": "Meridian, the Stellar Development Foundation's annual flagship gathering, returns October 27-29 for three days centered on the network's home turf: payments, tokenization, and remittances - the problems Stellar was architected to solve.",
-    "sections": [
-      {
-        "heading": "Stellar's yearly checkpoint",
-        "content": [
-          "Every serious network has one conference where its roadmap, partnerships, and community converge in person, and for Stellar that event is Meridian. Convened annually by the Stellar Development Foundation, it functions as the ecosystem's checkpoint: where the previous year's corridor launches get dissected, where the foundation frames its priorities for the next one, and where the builders, businesses, and institutions running on the network finally share a room instead of a release channel.",
-          "The event's own description names the territory plainly - payments, tokenization, remittances - and that focus shapes everything about who attends. This is not a generalist chain conference with a payments panel bolted on. It is a payments-native gathering where the average attendee can discuss settlement finality, anchor operations, and corridor economics without anyone reaching for introductory slides. Three days is enough time for those conversations to move past pleasantries and into specifics, which is precisely what the format is designed for.",
-          "For anyone evaluating Stellar as infrastructure - as a builder, a financial institution, or a partner ecosystem - Meridian is the single most efficient way to see the network's real state, unfiltered by press releases. Announcements made here tend to come with named partners and timelines attached, not just ambition."
-        ]
-      },
-      {
-        "heading": "Payments are the product",
-        "content": [
-          "Unlike ecosystems that treat money movement as one use case among dozens, Stellar's gathering orbits it entirely. Stablecoin settlement, cross-border corridors, and the unglamorous plumbing that moves value between fiat ramps and on-chain assets are the core material. Expect the conversations that matter to be about liquidity, compliance integration, and last-mile delivery in specific corridors - the difference between a partnership announcement and a service people actually send wages through.",
-          "Tokenization and remittances complete the triangle, and they connect naturally. Tokenized assets need the same reliable issuance-and-exchange machinery that remittance corridors already demand, and Stellar's design has always emphasized cheap, fast, compliant transfer over throughput bragging rights. Remittances remain one of the sharpest proofs of value in crypto: fees that matter to a worker sending home two hundred dollars, delivery times measured in minutes, recipients who need local currency at the other end. For institutions evaluating where tokenized value flows in practice rather than in whitepapers, three days inside this community is efficient due diligence."
-        ]
-      },
-      {
-        "heading": "Getting three days to pay off",
-        "content": [
-          "Decide before arrival which of the three audiences you belong to, because Meridian serves each differently. Builders should prioritize technical sessions and the SDF engineers walking the floor, since direct access to the people maintaining network infrastructure is rare the rest of the year. Institutions and fintech operators should book corridor meetings in advance - the useful executives here are perpetually double-booked, and the calendar fills weeks out. Policy-adjacent attendees will find the regulatory conversations unusually substantive for a chain event, given how much of Stellar's work touches licensed money transmission.",
-          "Check the official Meridian channels for venue, registration, and programme details as October approaches, since specifics finalize late. And budget real time for hallways. Stellar's ecosystem is compact enough that the person who wrote the SDK and the executive routing millions through a corridor are often ten feet apart - an intimacy larger conferences cannot manufacture at any ticket price."
-        ]
-      }
-    ]
-  },
   "premier-cypherpunk": {
     "summaryLead": "For one day in Mumbai on November 2 - timed alongside India Blockchain Week - the Ethereum Cypherpunk Congress puts privacy, censorship resistance, and the cypherpunk ethos at the center of the agenda rather than at the margins of someone else's conference.",
     "sections": [

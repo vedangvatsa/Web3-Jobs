@@ -2,7 +2,9 @@
 title: UK bars crypto exchanges from market making on their own platforms
 ogTitle: "UK BARS CRYPTO EXCHANGES FROM SELF-MARKET MAKING"
 description: UK regulators have introduced rules prohibiting centralized crypto exchanges from acting as market makers on their own trading venues to prevent conflicts of interest.
-image: /og-news.png
+image: /images/news/uk-sanctions.jpg
+imageCaption: "Canary Wharf in London, center of UK financial market operations. Photo: King of Hearts via Wikimedia Commons (CC BY-SA 4.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Canary%20Wharf%20from%20Limehouse%20London%20June%202016%20HDR.jpg
 category: News
 publishedDate: '2026-11-26'
 lastUpdated: '2026-11-27'

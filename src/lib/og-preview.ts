@@ -43,6 +43,8 @@ export function normalizePreviewTitle(title: string): string {
 }
 const COMPANY_SLUGS = new Set([...slugTypes.companies, ...REMEDIATED_COMPANY_SLUGS]);
 
+import { getAllCbdcSlugs, getCbdcBySlug } from './cbdcs';
+
 export type OgPreviewMeta = {
   title: string;
   description: string;
@@ -144,6 +146,21 @@ const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
       description:
         'Browse crypto data, RPC, and execution APIs with documented free tiers. Filter by category, keyless access, MCP, and x402.',
       ogImageUrl: STATIC_OG.tools,
+    },
+    '/cbdcs': {
+      title: normalizePreviewTitle('CBDC Tracker 2026: Global Central Bank Digital Currencies'),
+      description: 'Explore active, pilot, and research central bank digital currency projects worldwide. Track retail and wholesale CBDC developments across 130+ nations.',
+      ogImageUrl: STATIC_OG.tools,
+    },
+    '/dashboard': {
+      title: `Web3 Ecosystem Dashboard | ${SITE_NAME}`,
+      description: 'Comprehensive metrics, hiring indicators, salary benchmarks, and developer activity across Web3.',
+      ogImageUrl: STATIC_OG.tools,
+    },
+    '/hackathons': {
+      title: normalizePreviewTitle('Web3 Hackathons 2026'),
+      description: 'Discover top Web3, blockchain, and crypto hackathons. Compete for global prize pools, developer grants, and VC accelerator pathways.',
+      ogImageUrl: `${SITE_URL}/og/pages/events.png`,
     },
     '/blog': {
       title: `Web3 Career Playbook | ${SITE_NAME}`,
@@ -351,6 +368,20 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
   const jobSlug = path.match(/^\/jobs\/([^/]+)$/)?.[1];
   if (jobSlug) return resolveJobMetadata(jobSlug);
 
+  const cbdcSlug = path.match(/^\/cbdcs\/([^/]+)$/)?.[1];
+  if (cbdcSlug) {
+    const cbdc = getCbdcBySlug(cbdcSlug);
+    if (cbdc) {
+      return {
+        title: normalizePreviewTitle(`${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile`),
+        description: `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Architecture: ${cbdc.dlt}. Type: ${cbdc.type}.`,
+        ogImageUrl: `${SITE_URL}/og/pages/grants.png`,
+        canonicalUrl: `${SITE_URL}/cbdcs/${cbdc.slug}`,
+      };
+    }
+    return null;
+  }
+
   const hub = PAGE_META[path];
   if (hub) return { ...hub, title: normalizePreviewTitle(hub.title), canonicalUrl };
 
@@ -498,6 +529,7 @@ export async function collectOgPreviewPaths(): Promise<string[]> {
     paths.add(`/${company.slug}`);
   }
   for (const category of categories) paths.add(`/glossary/${category}`);
+  for (const cbdcSlug of getAllCbdcSlugs()) paths.add(`/cbdcs/${cbdcSlug}`);
 
   return Array.from(paths).filter(path => !isRemovedJobPath(path) && !isExpiredJobPath(path));
 }

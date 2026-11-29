@@ -2,7 +2,9 @@
 title: CFTC staff advisory allows crypto assets toward derivatives financial resources
 ogTitle: "CFTC ALLOWS CRYPTO ASSETS TOWARD DERIVATIVES RESOURCES"
 description: CFTC staff issued an advisory permitting registered derivatives firms to count Bitcoin and Ether toward financial resource requirements under specific conditions.
-image: /og-news.png
+image: /images/news/cftchearing.jpg
+imageCaption: "The Dirksen Senate Office Building in Washington, where CFTC oversight hearings are conducted. Photo: ajay_suresh via Wikimedia Commons (CC BY 2.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg
 category: News
 publishedDate: '2026-11-26'
 lastUpdated: '2026-11-27'

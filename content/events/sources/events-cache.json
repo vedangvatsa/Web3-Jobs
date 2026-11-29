@@ -1,75 +1,5 @@
 [
   {
-    "id": "luma-host-evt-evt-S1a3G141Dsg60pk",
-    "name": "The Solana Ecosystem Call | October",
-    "description": "SOL BROTHERS hosts the October Solana Ecosystem Call with interviews, data segments and commentary on developments across Solana. The live show is listed on X, with updates also available through its YouTube channel.",
-    "startDate": "2026-10-29T14:00:00.000Z",
-    "endDate": "2026-10-29T15:00:00.000Z",
-    "city": "",
-    "country": "",
-    "location": "Online on X",
-    "url": "https://luma.com/0j8gx7i1",
-    "coverImage": "/events/luma-host-evt-evt-s1a3g141dsg60pk-028f17b6.webp",
-    "source": "curated-reviewed",
-    "month": "October 2026",
-    "timezone": "Etc/GMT",
-    "organizer": {
-      "type": "Organization",
-      "name": "SOL BROTHERS Studio and Solana Foundation",
-      "url": "https://www.ecosystemcall.com/"
-    },
-    "approvalRequired": false,
-    "locationHidden": false,
-    "visibility": "public",
-    "attendanceMode": "online",
-    "sourceVerification": {
-      "url": "https://luma.com/0j8gx7i1",
-      "eventId": "evt-S1a3G141Dsg60pk",
-      "fetchedAt": "2026-10-20T09:31:15.271Z",
-      "method": "luma-page"
-    },
-    "registrationAvailability": "open",
-    "price": "Free",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/0j8gx7i1",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "hosts": [
-      "Solana Foundation",
-      "Eno",
-      "Simon Molitor"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/0j8gx7i1",
-      "fetchedAt": "2026-10-20T09:31:15.271Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "The Solana Ecosystem Call | October · Luma",
-      "sha256": "9afa85cf9e1b3bb2c650b35618eb701a180619e2c4b8c46bbdf5570018d444ab",
-      "evidence": [
-        {
-          "url": "https://luma.com/0j8gx7i1",
-          "fetchedAt": "2026-10-20T08:53:45.978Z",
-          "sha256": "f0d3e9a723d240ba23d15a0e629613f64e700257299060b6f605799b24cd8ee3",
-          "retrievedVia": "Public primary HTML and __NEXT_DATA__ field excerpts; SHA-256 of fetched HTML",
-          "representation": "html"
-        },
-        {
-          "url": "https://luma.com/0j8gx7i1",
-          "fetchedAt": "2026-10-20T09:31:15.271Z",
-          "sha256": "27204130027e9d34168e394a9fb106fb3ee4c51f4ac89569003a3193eb7ddc71",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "registrationUrl": "https://luma.com/0j8gx7i1",
-    "slug": "sec"
-  },
-  {
     "id": "luma-host-evt-evt-T1nhxzU2JSJPAgq",
     "name": "A Global Living Lab: Light DAO's Next International Gathering",
     "description": "Members of Light DAO's leadership recently participated in Edge Esmeralda and came away feeling it was one of the most impressive, inspiring and transformative business gatherings we had ever experienced - because it was not a conference, retreat or summit.\n\nIt was a Society Incubator - an extraordinary integration of worlds that are rarely found in one place.\n\nIn a single day, you might:\n\n Begin the morning with a tea ceremony, breathwork or yoga\n\n Move into a talk with brilliant researchers, founders and investors on frontier science and emerging technology\n\n Spend a few hours building software, testing experimental health wearables, collaborating in a maker space, or creating in a media lab\n\n Head into nature, join a wellness session, or get absorbed in a discussion on the latest in AI agents, fintech or longevity\n\n Continue the conversations over dinner late into the evening - or end the night with music, ecstatic dance or a calming sound bath\n\n For families, dedicated programs for kids and teens, starting at age 4, offer opportunities to play, learn, create and build within their own community\n\n Alongside all of this are deep conversations about consciousness, philosophy, society and human flourishing\n\nIt felt like stepping into a living laboratory for the future - a temporary village designed to explore and experiment with how we might live, work, learn, build and thrive differently.\n\nIt offered a glimpse of what the world could look like when innovation, human flourishing and community are developed together.\n\n## This is Edge City.\n\nEdge Cities are 3-4-week Living Labs and Society Incubators - international popup villages where frontier technology, science, entrepreneurship, consciousness, culture, art, well-being and community are not separate tracks, but part of one shared environment.\n\nEdge Cities have already taken place in Patagonia, Chiang Mai, Cape Town and Esmeralda, two hours north of San Francisco.\n\nEdge Esmeralda - June 2026\n\n- 850 residents from 60+ countries\n- Nearly 300 stayed for the full month\n- 800+ sessions and experiments\n- Families came with 48 kids\n\nWhat made it so extraordinary was being surrounded by brilliant, conscious innovators genuinely committed to advancing humanity - with enough time together for real relationships, collaborations and radical ideas to develop.\n\nwww.EdgeEsmeralda.com\n\nThat experience convinced us that Edge City offers something unusually valuable for the Light DAO community.\n\nSo this October, we're taking our community to the next Edge City.\n\n## The Next Edge City: Goa, India\n\nOctober 11 - November 1, 2026\n\nWe're taking our community to Edge India in Goa - a three-week Living Lab and Society Incubator with hundreds of participants, approximately 65% coming from outside India.\n\nLight DAO will have our own RESIDENCY within the larger Edge India community, so our members can take part in the full Edge experience while also connecting more intimately with our own community.\n\n## A Living Lab Created by Its Community\n\nOne of the things that make Edge Cities especially unique and powerful is their unconference-style format. Much of the experience is created by the participants themselves - through the talks, demos, experiments and working groups they lead around the ideas and projects they care most about.\n\nLight DAO will also host more intimate gatherings within our own Residency, led by our guests.\n\nOnce registered, Light DAO Owner Members are welcome to contact us with ideas you might like to lead or contribute to. We can't guarantee a place in either the Light DAO or Edge programming, but we'd love to hear what you are most excited to share.\n\nThat participatory spirit is part of what makes Edge a true Living Lab: the community does not simply attend the experience - it helps create it.\n\n## A Special Light DAO + SingularityNET Residency\n\nWe're delighted to be partnering with SingularityNET for a 3-week Light DAO + SingularityNET Residency at Edge India. This is the first collaboration of its kind we've run with the SingularityNET team.\n\nEveryone racing toward AGI is making the same bet: that a bigger model gets there. SingularityNET is not.\n\nLed by Dr. Ben Goertzel, who launched the term and concept of Artificial General Intelligence, the team scales Beneficial General Intelligence on Hyperon, a cognitive architecture with two decades of research behind it. It holds knowledge, goals and decisions in a form you can inspect, shows its reasoning, and runs under explicit permissions - which is what makes it deployable inside real institutions.\n\nThe residency puts you in the room with the people building it. Talks, working sessions and open build time for developers, founders, researchers, investors, and anyone serious about AGI, ASI and beneficial technology.\n\nBring what you are already building. Leave with something concrete: a technical integration, a partnership, an investment conversation, or a prototype you put together on-site at Edge India.\n\n## Why Join the Light DAO + SingularityNET Residency?\n\nIn addition to the full Edge India experience, our Residency gives you a more intimate community to connect, collaborate and build with throughout your stay, including:\n\n Light DAO + SingularityNET talks, working sessions and open build time\n\n More intimate conversations and collaborations within our residency group, particularly with SingularityNET's leadership and tech team.\n\n Light DAO-organized meals, including opportunities for participants to lead topic conversations\n\n Optional group outings and shared experiences\n\n Opportunities for Light DAO Owner Members to propose topics they may want to lead or contribute to\n\n A shared home base at our beachfront resort\n\nThink of our residency as your home community within the larger Edge India Living Lab.\n\n## What Makes Edge Cities a Unique Living Lab + Society Incubator\n\nHear Edge Cities co-founder Timour Kosters talk about the multidisciplinary, multigenerational and global vision behind Edge Cities - including its unconference format and experiments.\n\nHe shares how the experience stretches people's sense of what is possible, helps them embody that expansion, and activates new collaborations and directions. In 1-3 weeks, many participants accelerate results that might otherwise have taken months or longer.\n\nThe Edge experience is designed around focused work, collaboration, wellness, community and time to enjoy Goa.\n\nYour Edge Pass includes the full Edge India experience - programming, coworking, wellness, community gatherings and more.\n\n## Pricing\n\nEdge India Pass\n\nPrices increase weekly\n\n- 2-3 weeks (same price): $1,500-$2,000\n- 1 week: $750-$1,000\n- Day pass: $150-$200\n- Indian citizens: 50% discount\n\n Our Beachfront 4-Star Resort\n\nwww.RivaResorts.com\n\nOur Light DAO + SingularityNET Residency will be based at Edge India's central hotel.\n\n- Private room + breakfast: $100 per room/night\n- Lunch + dinner: approximately $30 - 50/day\n Your choice - at the resort or anywhere in Goa\n\nYes - you get your own private room. At $100/night including breakfast, this is an exceptional value for a beachfront 4-star resort.\n\nIf you're coming as a couple, it is the same $100/night including breakfast for 2!\n\nRoommates also the same $100/night!\n\nLunches, dinners and excursions are paid for individually, giving you the flexibility to join our residency plans, other Edge activities, or your own plans in Goa.\n\n## Joining the Light DAO + SingularityNET Residency\n\nEdge Cities are curated communities with an application and approval process.\n\nLight DAO Owner Members and friends we already know:\nPlease RSVP here on Luma. You will automatically be approved for Edge India through our Residency.\n\nIf you are new to us:\nPlease RSVP here on Luma and complete the registration questions thoughtfully. Thank you.\n\nOnce approved through the Light DAO + SingularityNET Residency, you will not need to complete a separate Edge City application.\n\nReady to Join?\nChoose one of the two ticket options above.\nOnce approved, we'll send you:\n\n- the direct link to purchase your Edge ticket at the current lowest price\n- the resort reservation link\n\nCome experience our collaboration between Edge Cities, SingularityNET and Light DAO - where frontier ideas, deep community and real opportunities to build and collaborate come together in one Living Lab.\n\nYou may leave with a partnership, a prototype, a new collaborator, or an entirely new direction you had not imagined before joining this unique Society Incubator.",
@@ -121,50 +51,6 @@
       "method": "luma-api",
       "apifyRunId": "uAC0NtYT5fM5WLkuu"
     }
-  },
-  {
-    "name": "Link:NYC 2026",
-    "description": "Chainlink's one-day forum for institutional finance leaders covers real-world assets, agentic finance, interoperability, financial-market infrastructure, and stablecoins and payments. Attendance is invitation-only through an application process. The organizer says programming will be livestreamed on its official social channels.",
-    "startDate": "2026-10-29",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "organizer": {
-      "type": "Organization",
-      "name": "Chainlink",
-      "url": "https://chain.link/"
-    },
-    "approvalRequired": true,
-    "visibility": "public",
-    "attendanceMode": "mixed",
-    "coverImage": "/events/w3v-linknyc-ff09102b.webp",
-    "descriptionSource": {
-      "url": "https://chain.link/events/linknyc",
-      "fetchedAt": "2026-10-20T09:29:46.017Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Link:NYC",
-      "sha256": "e7a3b6cd2c9d46075d6edc48db12fdd351656937021cb9bbafc219f1518535b9",
-      "evidence": [
-        {
-          "url": "https://chain.link/events/linknyc",
-          "fetchedAt": "2026-10-20T08:07:28.067Z",
-          "sha256": "487e62aa4fe591fe65093473408f3376f1d9e2e0e08381b4811e5dfb90a062c5",
-          "retrievedVia": "HTTP response HTML",
-          "representation": "html"
-        },
-        {
-          "url": "https://chain.link/events/linknyc",
-          "fetchedAt": "2026-10-20T09:29:46.017Z",
-          "sha256": "487e62aa4fe591fe65093473408f3376f1d9e2e0e08381b4811e5dfb90a062c5",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "id": "w3v-linknyc",
-    "url": "https://chain.link/events/linknyc",
-    "registrationUrl": "https://chain.link/events/linknyc",
-    "source": "curated-reviewed"
   },
   {
     "id": "w3v-india-blockchain-week-2026",
@@ -1346,32 +1232,6 @@
     "month": "October 2026"
   },
   {
-    "id": "w3v-apex-invest-europe-26-10-27",
-    "name": "Apex Invest Europe 2026",
-    "description": "Apex Invest Europe 2026: institutional investor conference on capital allocation, private markets, and digital assets in Zurich.",
-    "startDate": "2026-10-27T08:00:00.000Z",
-    "endDate": "2026-10-28T20:00:00.000Z",
-    "city": "Zürich",
-    "country": "CH",
-    "location": "Zürich, CH",
-    "url": "https://events.apexinvest.io/europe2026",
-    "coverImage": "/events/w3v-apex-invest-europe-26-10-27-ab20da0a.webp",
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-swell-26-10-27",
-    "name": "Swell 2026",
-    "description": "Swell 2026: Ripple's conference on traditional finance and blockchain infrastructure, October 27-29 in New York.",
-    "startDate": "2026-10-27T13:00:00.000Z",
-    "endDate": "2026-10-30T01:00:00.000Z",
-    "city": "New York",
-    "country": "US",
-    "location": "New York, US",
-    "url": "https://swell.ripple.com/",
-    "coverImage": "/events/w3v-swell-26-10-27-a26fc268.webp",
-    "month": "October 2026"
-  },
-  {
     "id": "w3v-hacker-house-goa-26-10-28",
     "name": "Hacker House Goa 2026",
     "description": "Builders and founders gather in Goa ahead of Devcon India for a multi-day residency focused on product development, smart contracts and community collaboration. The house brings together developers, designers and protocol contributors to prototype decentralized applications, conduct technical peer reviews and prepare for the upcoming Ethereum hackathons in Mumbai\n\nWhat to expect\n\nParticipants take part in daily co-working sprints, technical workshops and evening demo circles. The program covers smart contract security, account abstraction, layer-2 infrastructure and decentralized finance integrations. Seasoned mentors provide feedback on architecture and project roadmaps. High-speed connectivity, ergonomic workstations, and communal meals are provided throughout the residency\n\nWho should attend\n\nThe residency welcomes Web3 developers, Solidity engineers, UX designers and founders actively building open-source projects or preparing submissions for Devcon and India Blockchain Week hackathons\n\nVenue and schedule\n\nThe hacker house runs in Goa from October 31 to November 4, 2026. The exact residential villa address is shared directly with accepted participants upon application approval\n\nRegistration and admission\n\nParticipation is free with application review required. Applications are evaluated based on project proposals, GitHub contributions, and community impact. Confirmed guests receive onboarding packages and arrival instructions.",
@@ -1434,20 +1294,6 @@
     "location": "München, DE",
     "url": "https://conference26.tum-blockchain.com/",
     "coverImage": "/events/w3v-tum-blockchain-conference-26-26-10-29-aa43daee.webp",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-PTzVHlRUwSZLQfH",
-    "name": "[AI Week] Fireside Chat with David McJannet, ex-CEO HashiCorp",
-    "description": "David McJannet has helped take three infrastructure companies from early stage to hundreds of millions in revenue.\nHe opens Startup to Enterprise Day with a conversation about what scaling really takes, and how AI is changing that path.\nFeaturing\nDavid McJannet, Founder & CEO, Dome Systems\nDavid has spent the past 18 years focused on the 0 to hundreds of millions in revenue phase at three sequential companies.\nHe has held leadership roles at some of the most influential infrastructure companies in tech, including HashiCorp, GitHub, Hortonworks, and VMware, and spent 5+ years on Microsoft's Server and Cloud team.\nToday he is building Dome Systems as Founder and CEO.\nSaptak Sen, Founder & CEO, Oikyo.ai (Moderator)\nSeattle founder and product leader who has helped scale early-stage businesses at Microsoft, AWS, Hortonworks and several startups with successful exits.\nHe has worked alongside David McJannet at Microsoft, AWS and Hortonworks as a peer, alliance partner and direct report.\nToday he is building in applied AI, including oikyo.ai, a platform for customizing open-weight language models.\nAgenda\n- 10:00 Fireside chat\n- Audience Q&A\nWho should attend: founders scaling toward enterprise customers, plus infrastructure and platform leaders.\nThinkspace Seattle, 1700 Westlake Ave N #200, Seattle, WA 98109, on Lake Union\nPart of Seattle AI Week, hosted at Thinkspace in partnership with Skillsheet.\nFull calendar: \nPlease note:\n1.\nBy participating in the event, you agree to being in pictures or videos that may be published on our website, our partner's website or social media.\n2.\nOur sponsors may message you about their offerings before or after the event.\nBy RSVPing or attending the event, you agree to being contacted.\nYou can opt out at any time.",
-    "startDate": "2026-10-29T17:00:00.000Z",
-    "endDate": "2026-10-29T18:00:00.000Z",
-    "city": "Seattle",
-    "country": "United States",
-    "location": "Seattle, United States",
-    "url": "https://lu.ma/seaaiweek-thu-keynote",
-    "coverImage": "/events/luma-evt-ptzvhlruwszlqfh-7a71e8cd.webp",
-    "source": "luma",
     "month": "October 2026"
   },
   {
@@ -3286,94 +3132,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-2PiQbQ4qVHcWOzn",
-    "name": "Offline ATX: A Happy Hour by Aikido Security",
-    "description": "We're rounding up security pros, developers, engineers, and tech folks from around town for drinks, bites, and good conversation. No panels, no presentations, and no sales pitch - just a chance to get off the clock, meet some new faces, and kick off LASCON.\n\nWe'll have an open bar, light bites, and some seriously good swag waiting for you.\n\nSpace is limited, so secure your spot ASAP!\n\n## Your Host\n\nAikido Security Aikido builds category-leading security products across code, cloud, runtime, and penetration testing, connected through a central platform that shares context to improve accuracy and remediation.",
-    "startDate": "2026-10-28T23:00:00.000Z",
-    "endDate": "2026-10-29T02:00:00.000Z",
-    "city": "Austin",
-    "country": "United States",
-    "location": "Austin, United States",
-    "url": "https://lu.ma/offline-atx",
-    "coverImage": "/events/luma-evt-2piqbq4qvhcwozn-e0fcf841.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-host-evt-evt-cfzsveZDjVONFEA",
-    "name": "Solana Ecosystem Club",
-    "description": "Solana Ecosystem Club\n\nDate: 29 October, Thursday Meetup Time: 17:30. 20:00 Live Stream: 18:00. 19:00 Location: To be shared upon approval\n\nSolana moves fast. Come catch up with the people building it.\n\nJoin Superteam UAE for a live screening of the Solana Ecosystem Call, hosted by SOL BROTHERS.\n\nCatch the latest updates, meet builders, founders, creators, and community members, and connect with the Solana ecosystem in the UAE.\n\nWhat to Expect: Live Solana Ecosystem Call Meet the UAE Solana community Connect, share & discover Food, drinks & good vibes\n\nPlease Note: This is an invite-only event. RSVP required. no +1s, no walk-ins. This event has limited capacity and follows a first-come, first-served policy. Kindly arrive on time to secure your spot.\n\nPhotos will be taken during the event. By participating, you agree to their use for promotional purposes.\n\nFollow us on X: @SuperteamAE\n\nPull up. Plug in. See you there.",
-    "startDate": "2026-10-29T13:30:00.000Z",
-    "endDate": "2026-10-29T16:30:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://luma.com/SolanaEcosystemClubDXB",
-    "coverImage": "/events/luma-host-evt-evt-cfzsvezdjvonfea-df89d4d1.webp",
-    "source": "luma-trusted",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316859645",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "An online introduction to the Blockchain Decentralisation Index Lab's open-source tools. The session explains how the tools collect blockchain data, convert it into a common format and calculate decentralization metrics across consensus, tokenomics, network and software layers. Participants can learn how to use the toolkit and contribute. LFDT chapters share the same global session.",
-    "startDate": "2026-10-29T11:00:00-04:00",
-    "endDate": "2026-10-29T11:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-north-carolina/events/316859645/",
-    "coverImage": "/events/mu-316859645-e5a94e7a.webp",
-    "source": "meetup",
-    "month": "October 2026",
-    "descriptionSource": {
-      "url": "https://www.meetup.com/lfdt-kenya/events/316859632/",
-      "fetchedAt": "2026-10-20T09:30:53.684Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Measuring Ledgers With The Blockchain Decentralisation Index Lab, Thu, Oct 29, 2026, 6:00 PM   | Meetup",
-      "sha256": "d84e6ca76ddb6d3dd11cdf3e4371d0f927073470dcb24b8dd467c56e4a44360f",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/lfdt-kenya/events/316859632/",
-          "fetchedAt": "2026-10-20T09:30:53.684Z",
-          "sha256": "17e2372a5142926838c9bb94478b7bf5a9928b6559413a3dae2ce0dd9c970ed4",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  {
-    "id": "mu-316802767",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "Linux Foundation Decentralized Trust's ZK Learning Group holds an online session on quantum resistance and zero-knowledge proofs. The group studies zero-knowledge and SNARK application development and publishes its learning material in an open-source repository. This is a shared global session advertised by multiple LFDT chapters, including Cape Town.",
-    "startDate": "2026-10-29T13:00:00-04:00",
-    "endDate": "2026-10-29T13:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-north-carolina/events/316802767/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026",
-    "descriptionSource": {
-      "url": "https://www.meetup.com/lfdt-cape-town/events/316802769/",
-      "fetchedAt": "2026-10-20T09:30:52.700Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "ZK Learning Group: Quantum resistance and ZKP, Thu, Oct 29, 2026, 7:00 PM   | Meetup",
-      "sha256": "20075886da920431d040dc6851b59e6212ffa4adcce612b9fd1340a7fbfcce94",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/lfdt-cape-town/events/316802769/",
-          "fetchedAt": "2026-10-20T09:30:52.700Z",
-          "sha256": "7d54b485e38c8bb31143a48ee5cf1b5dbcba60d979b8faba505cc09bdc8c7fcd",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  {
     "id": "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi",
     "name": "MIP-20: Road to Devcon",
     "description": "ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions\n\nWhat to expect\n\nThe session features technical presentations and community discussions:\n- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.\n- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.\n- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.\n- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking\n\nWho should attend\n\nThe meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins\n\nVenue and schedule\n\nThe meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)\n\nRegistration and admission\n\nRegistration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.",
@@ -3730,118 +3488,6 @@
     "url": "https://ai-future.com/?utm_source=web3voyager.com&utm_medium=referral&utm_campaign=voyager#tickets",
     "coverImage": "/events/w3v-ai-future-forum-dubai-2026-340d6dcc.webp",
     "month": "December 2026"
-  },
-  {
-    "id": "mu-316898768",
-    "name": "Peninsula - Bitcoin Meetup",
-    "description": "Please join us at St James Gate for a causal evening to connect with other Bitcoin enthusiasts and curious newcomers! We encourage participants to share topics they're passionate about, dive into the",
-    "startDate": "2026-10-28T17:30:00-07:00",
-    "endDate": "2026-10-28T17:30:00-07:00",
-    "city": "Belmont",
-    "country": "us",
-    "location": "Belmont, us",
-    "url": "https://www.meetup.com/bay-area-bitcoiners/events/316898768/",
-    "coverImage": "/events/mu-316898768-2130638a.webp",
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316859718",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T08:00:00-07:00",
-    "endDate": "2026-10-29T08:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-sf/events/316859718/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802689",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T10:00:00-07:00",
-    "endDate": "2026-10-29T10:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-sf/events/316802689/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802686",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T10:00:00-07:00",
-    "endDate": "2026-10-29T10:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-silicon-valley/events/316802686/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316859677",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T08:00:00-07:00",
-    "endDate": "2026-10-29T08:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-seattle-chapter/events/316859677/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802693",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T10:00:00-07:00",
-    "endDate": "2026-10-29T10:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-seattle-chapter/events/316802693/",
-    "coverImage": "/events/mu-316802693-f266f227.webp",
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316859694",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T10:00:00-05:00",
-    "endDate": "2026-10-29T10:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-austin/events/316859694/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802775",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T12:00:00-05:00",
-    "endDate": "2026-10-29T12:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-austin/events/316802775/",
-    "coverImage": "/events/mu-316802775-00c0322a.webp",
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "w3v-run-rave-26-11-01",
@@ -4272,134 +3918,6 @@
     "month": "November 2026"
   },
   {
-    "id": "mu-316859714",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T10:00:00-05:00",
-    "endDate": "2026-10-29T10:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-chicago/events/316859714/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-host-evt-evt-aIh5owwCOVedwMw",
-    "name": "Superteam Poland Co-work: Kraków",
-    "description": "A Superteam Poland coworking session for working on projects alongside local developers, designers and Solana enthusiasts. Participants can exchange ideas and discuss grants, jobs and hackathons. Host approval is required.",
-    "startDate": "2026-10-28T08:00:00.000Z",
-    "endDate": "2026-10-28T17:00:00.000Z",
-    "city": "Kraków",
-    "country": "Poland",
-    "location": "Kraków, Poland",
-    "url": "https://luma.com/co-work38",
-    "coverImage": "/events/luma-host-evt-evt-cgjasxd2tk5pxtq-b8eca81a.webp",
-    "source": "curated-reviewed",
-    "month": "October 2026",
-    "timezone": "Europe/Warsaw",
-    "organizer": {
-      "type": "Organization",
-      "name": "Superteam Poland",
-      "url": "https://www.pl.superteam.fun"
-    },
-    "approvalRequired": true,
-    "locationHidden": true,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "sourceVerification": {
-      "url": "https://luma.com/co-work38",
-      "eventId": "evt-aIh5owwCOVedwMw",
-      "fetchedAt": "2026-10-20T09:30:40.899Z",
-      "method": "luma-page"
-    },
-    "registrationAvailability": "open",
-    "price": "Free",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/co-work38",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "hosts": [
-      "Superteam Poland"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/co-work38",
-      "fetchedAt": "2026-10-20T09:30:40.899Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Superteam Poland Co-work: Kraków · Luma",
-      "sha256": "793f3d3dfc314fda1b7a11bf77a233f6e0c1abdf1293a5c4143282036e26c97d",
-      "evidence": [
-        {
-          "url": "https://luma.com/co-work38",
-          "fetchedAt": "2026-10-20T09:30:40.899Z",
-          "sha256": "dabd65ebea922a67c1df35077a0772f97f4a79c8e1130fc6ca49cbfad25b0632",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "registrationUrl": "https://luma.com/co-work38",
-    "slug": "superteam-poland-co-work-krakow-2026-10-28"
-  },
-  {
-    "id": "w3v-merge-x-optimism-vip-cocktail-lunch",
-    "name": "MERGE x Optimism VIP Cocktail Lunch",
-    "description": "MERGE x Optimism VIP Cocktail Lunch: a private rooftop networking lunch in Madrid for MERGE speakers and Business & Pro ticket holders.",
-    "startDate": "2026-10-28T12:00:00.000Z",
-    "endDate": "2026-10-28T14:30:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/m7hhy05h",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-riserva-madrid--stablecoins-over-wine-at-merge-madrid",
-    "name": "Riserva Madrid | Stablecoins over wine at MERGE Madrid",
-    "description": "Riserva Madrid: a small MERGE Madrid side event for senior finance, treasury, compliance and payments leaders working with stablecoins.",
-    "startDate": "2026-10-28T17:30:00.000Z",
-    "endDate": "2026-10-28T19:30:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/hhu8bhta",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-bit2me-side-event-at-merge-madrid-2026",
-    "name": "Bit2Me Side Event at MERGE Madrid 2026",
-    "description": "Bit2Me Side Event at MERGE Madrid 2026: an informal networking event focused on crypto, blockchain and the future of money.",
-    "startDate": "2026-10-28T18:30:00.000Z",
-    "endDate": "2026-10-28T20:30:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/4w2zk12q",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-bA1lGLmurQ2V4Vm",
-    "name": "Inference Hardware That Keeps Up With the Models: Serving Frontier LLMs on Reconfigurable Silicon",
-    "description": "Frontier LLMs are getting bigger and changing shape faster than the chips built to run them. The result is inference that costs too much, runs too slow, or both.\n\nSaman Naderiparizi CTO of Elastix.ai will walk through why legacy inference accelerators hit a wall with today's models, and how reconfigurable silicon changes the math. This is a 30-minute technical talk for people who build, deploy or pay for AI infrastructure.\n\nWhat you'll take away:\n\n- Where the bottlenecks are: why fixed-function accelerators struggle as model architectures evolve\n- How reconfigurable silicon works: dynamic hardware flexibility that adapts execution to the model at runtime\n- What this means in production: practical approaches to cutting latency and raising throughput at scale\n\nWho this is for: ML engineers, infrastructure leads, CTOs and technical founders running or evaluating LLM inference.\n\nSpeaker: Saman Naderiparizi, Elastix.ai Format: 30-minute talk with time for questions Track: AI Systems & Infrastructure\n\nAI Systems & Infrastructure day is made possible with the support of Elastix.ai.\n\nElastix.ai is a Seattle startup building inference infrastructure for frontier LLMs on reconfigurable silicon. Founded by former Apple and Meta machine learning engineers, Elastix runs large models on off-the-shelf FPGA servers that fit a standard air-cooled rack and plug in through a vLLM back end with an OpenAI-compatible API. The company reports up to 50x lower total cost of ownership and 80% less power than GPU deployments. Learn more at elastix.ai.\n\nPart of SURF x SWELL Seattle AI Week. Full calendar at luma.com/surfaiweek\n\nFAQ: Q: Is there on-site parking? Yes, secure garage parking is available $10 parking pass is available from the front desk at SURF Incubator on Floor 7.",
-    "startDate": "2026-10-29T17:30:00.000Z",
-    "endDate": "2026-10-29T18:00:00.000Z",
-    "city": "Seattle",
-    "country": "United States",
-    "location": "Seattle, United States",
-    "url": "https://lu.ma/ilonzhkx",
-    "coverImage": "/events/luma-evt-ba1lglmurq2v4vm-1fbee779.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
     "id": "w3v-ai-economic-forum-mumbai-2026",
     "name": "AI Economic Forum Mumbai 2026",
     "description": "AI Economic Forum Mumbai 2026: an AI side event during India Blockchain Week and Devcon 8 covering infrastructure, agents, AI x Web3.",
@@ -4700,34 +4218,6 @@
     "month": "November 2026"
   },
   {
-    "id": "mu-316859713",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T08:00:00-07:00",
-    "endDate": "2026-10-29T08:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-phoenix/events/316859713/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802761",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T10:00:00-07:00",
-    "endDate": "2026-10-29T10:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-phoenix/events/316802761/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
     "id": "w3v-btc-balkans-2026",
     "name": "BTC Balkans 2026",
     "description": "BTC Balkans brings regional Bitcoin communities and open-source contributors together in Sofia. The announced formats are keynotes, panels and hands-on workshops for developers, educators and newcomers, covering Bitcoin technology, money and practical adoption.",
@@ -4770,48 +4260,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-host-evt-evt-ItZJjbEZhnJ1BsB",
-    "name": "Lido Poolside: Decentralization, October 2026",
-    "description": "Join the October edition of Lido Poolside: Decentralization to explore the latest protocol developments advancing Ethereum's decentralization, staking infrastructure excellence, and on-chain finance accessibility. The call will feature guests from Lionscraft, Ethereum Institutional, EY Australia and TheDAO.\n\nRegister above to add this Call to your calendar. Watch on YouTube, also streamed on Lido X (Twitter) and LinkedIn.\n\n## Agenda:\n\n- Unveiling Lido Lend: Security-First Lending\n- Panel \"ValOS: The Blueprint for Staking Excellence\" with Lionscraft, EY, Ethereum Institutional, and TheDAO\n- 0x02 CSM: A Permissionless Path to Running Higher-Balance Validators\n\n## Speakers:\n\n- Hosted by Sven, Node Operator Mechanisms at Lido Labs\n- Adi Hussien, CEO and Сo-founder at Lionscraft\n- Ben Thalman, Research Lead at Ethereum Institutional\n- Isaac, Product Manager at Lido Labs\n- Izzy, Head of Lido Lend at Lido Ecosystem\n- Griff Green, Security Fund Curator and Operations Lead at TheDAO and Co-Founder at Giveth\n- Scott Waller, Associate Partner, Assurance Technology Risk at EY Australia\n\nMissed the previous calls? Check the curated collection of best moments and key insights in the Lido Poolside Spotlight playlist.",
-    "startDate": "2026-10-29T14:00:00.000Z",
-    "endDate": "2026-10-29T15:00:00.000Z",
-    "city": "",
-    "country": "",
-    "location": "TBA",
-    "url": "https://luma.com/c6t2hftd",
-    "coverImage": "/events/luma-host-evt-evt-itzjjbezhnj1bsb-8908b126.webp",
-    "source": "luma-trusted",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316859689",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T09:00:00-06:00",
-    "endDate": "2026-10-29T09:00:00-06:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-denver/events/316859689/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802785",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T11:00:00-06:00",
-    "endDate": "2026-10-29T11:00:00-06:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-denver/events/316802785/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
     "id": "mu-316966313",
     "name": "Online Bitcoin Hangout",
     "description": "**Online Bitcoin Hangout** This virtual meetup is perfect for anyone interested in Bitcoin who can't (or prefers not to) attend our in-person events in Charlotte. This is an informal hangout where we",
@@ -4837,34 +4285,6 @@
     "url": "https://hackathon.qie.digital",
     "coverImage": null,
     "month": "August 2026"
-  },
-  {
-    "id": "mu-316859623",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T11:00:00-04:00",
-    "endDate": "2026-10-29T11:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-montreal/events/316859623/",
-    "coverImage": "/events/mu-316859623-339e1335.webp",
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802708",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T13:00:00-04:00",
-    "endDate": "2026-10-29T13:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-montreal/events/316802708/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "mu-316423209",
@@ -4962,176 +4382,6 @@
       "addressCountry": "US",
       "location": "Big Time Brewery back room, 4133 University Wy NE, Seattle, WA 98105, USA"
     }
-  },
-  {
-    "id": "luma-evt-Krruc09WsoWUkk3",
-    "name": "Programmatic 360° | Futuro, Eficiência & Escala",
-    "description": "Um café da manhã exclusivo, das 8h30 às 11h, para líderes de agências e profissionais de mídia programática que buscam escalar resultados com mais eficiência financeira.\n\nVamos explorar como IA, privacidade, CTV e retail media estão transformando o mercado, além de discutir o impacto dos pagamentos internacionais nos custos das operações de ADS. Com comparativos entre BMs nacionais e internacionais e cases reais do mercado, vamos apresentar caminhos para otimizar custos e sustentar o crescimento com uma estrutura financeira mais eficiente.\n\nA programação inclui um painel-relâmpago sobre eficiência e custos, uma apresentação da Payoneer e networking entre profissionais do setor.\n\nPara completar a experiência, cada participante terá acesso a um Efficiency Check, com uma estimativa ilustrativa de oportunidades de otimização financeira por meio da Payoneer, sem garantia de economia.\n\nVocê já otimiza cada impressão. Está otimizando também o dinheiro por trás delas?",
-    "startDate": "2026-10-28T11:30:00.000Z",
-    "endDate": "2026-10-28T14:00:00.000Z",
-    "city": "São Paulo",
-    "country": "Brazil",
-    "location": "São Paulo, Brazil",
-    "url": "https://lu.ma/1wrxno9z",
-    "coverImage": "/events/luma-evt-krruc09wsowukk3-7fb3bc61.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-bVCkBH9J2aAYuIq",
-    "name": "Moonshot Trade Roundtable:Redefining the Long Game of Digital Trade in Africa",
-    "description": "Africa has spent years building the policy architecture for a continental digital market. The AfCFTA Digital Trade Protocol, adopted in 2024, provides a framework for issues including cross-border digital payments, digital identity, data flows, consumer protection, and the wider digital trade ecosystem. Yet the defining test for 2026 is no longer whether the protocols exist - it is whether they work in the commercial lives of African businesses.\n\nFor a startup expanding from Lagos to Nairobi, a manufacturer paying regional suppliers, a creative agency invoicing global clients, or a professional services firm hiring across borders, \"digital trade\" is experienced through practical questions such as: Can they receive money quickly and transparently? Can they pay suppliers and teams across markets? Can they manage multiple currencies and FX volatility? Can they comply without being locked out of the financial system? And can they build an export business without losing margin, time and trust at every border?\n\nFrom Protocols to Payouts: Redefining the Long Game of Digital Trade in Africa convenes trade ministers, digital-economy leaders, central banks and regulators, payment-infrastructure builders, and business operators to examine the missing middle between continental commitments and commercial outcomes. The session will move beyond announcements to explore the systems, partnerships and policy choices needed to make Africa's digital trade agenda tangible: products sold, payments settled, jobs created and value retained on the continent.",
-    "startDate": "2026-10-28T13:00:00.000Z",
-    "endDate": "2026-10-28T14:30:00.000Z",
-    "city": "Lagos",
-    "country": "Nigeria",
-    "location": "Lagos, Nigeria",
-    "url": "https://lu.ma/gnz04s51",
-    "coverImage": "/events/luma-evt-bvckbh9j2aayuiq-9312d59d.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-72e121LXudoIz6k",
-    "name": "Men's Wellness: Get clear, Move forward in life and business",
-    "description": "",
-    "startDate": "2026-10-28T16:30:00.000Z",
-    "endDate": "2026-10-28T18:00:00.000Z",
-    "city": "Stockholm",
-    "country": "Sweden",
-    "location": "Stockholm, Sweden",
-    "url": "https://lu.ma/2vyl07t3",
-    "coverImage": "/events/luma-evt-72e121lxudoiz6k-33fd4d68.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-MG5qjFuBEBYwuLj",
-    "name": "Robotics x Ballet - Zabidou Lab-warming Party",
-    "description": "The team at Zabidou have closed our seed round, and we're growing to deploy even more Ultra-vision systems across the country and then expand overseas! To make all that hardware, we need more hardware space, so we've taken over an entire level of an abandoned office building in North Sydney, and we invite you to the lab-warming party.\n\nExcept this is a collision between robotics people and dancers from the Kalirena Pointe studio upstairs, so expect good times, professional dancers, Cibby's deadly margaritas and our own ballet-DJ!",
-    "startDate": "2026-10-29T07:00:00.000Z",
-    "endDate": "2026-10-29T10:30:00.000Z",
-    "city": "North Sydney",
-    "country": "Australia",
-    "location": "North Sydney, Australia",
-    "url": "https://lu.ma/4l6kgodc",
-    "coverImage": "/events/luma-evt-mg5qjfubebywulj-84deb8cc.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-rN879vRTa1NBn6A",
-    "name": "Crypto Compliance and Legal Community Drinks - Hong Kong",
-    "description": "## Hong Kong Crypto Compliance & Legal Community Drinks\n\nJoin us on Thursday, October 29 from 6pm onwards for a relaxed evening of drinks and conversation with the Hong Kong Crypto Compliance & Legal Community.\n\nThis informal meetup is all about bringing together compliance, legal, policy, financial crime and regulatory professionals working across the digital asset ecosystem. It's a chance to connect with peers, exchange ideas, share experiences and build meaningful relationships; and this time you want to add some pre Halloween vibes lol\n\nThere's no agenda, no panels - just good conversations and a welcoming crowd.\n\nExpect:\n\n- A friendly and relaxed atmosphere\n- Conversations on crypto compliance, legal and regulatory developments\n- Opportunities to connect with professionals from across the digital asset ecosystem\n- A chance to unwind after work over a glass of wine or a beer\n\nWhether you're working at a crypto company, bank, law firm, regulator or advisory firm, we'd love to have you join us.\n\nDrinks are pay-as-you-go. Come by, bring a colleague, and let's continue growing the Hong Kong Crypto Compliance & Legal Community together.\n\nAbout the Crypto Compliance & Legal Community\n\nThe Crypto Compliance & Legal Community brings together compliance, legal, policy and regulatory professionals from across the digital asset industry.\n\nOur ambition is simple: bring together the right people in the room to have honest conversations, share experiences and build meaningful relationships. Through regular meetups and our global Telegram community of more than 3,300 members, we're building a trusted network for professionals shaping the future of digital assets.",
-    "startDate": "2026-10-29T10:00:00.000Z",
-    "endDate": "2026-10-29T14:00:00.000Z",
-    "city": "",
-    "country": "Hong Kong",
-    "location": "Hong Kong",
-    "url": "https://lu.ma/yjhzi8vg",
-    "coverImage": "/events/luma-evt-rn879vrta1nbn6a-0745f337.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "name": "LABITCONF Bitcoin College",
-    "description": "A full day of Bitcoin education taught and certified jointly by Escuelita Bitcoin and Universidad Champagnat. The program includes theory, practical classes, digital study materials, refreshments and lunch. It is open to students, alumni and teachers from Argentina and neighboring countries, with approval required for\n\nregistration.",
-    "startDate": "2026-10-29T12:00:00.000Z",
-    "endDate": "2026-10-29T22:00:00.000Z",
-    "timezone": "America/Argentina/Buenos_Aires",
-    "city": "Buenos Aires",
-    "country": "Argentina",
-    "location": "Viamonte 1816, Buenos Aires, Argentina",
-    "streetAddress": "Viamonte 1816",
-    "addressLocality": "Buenos Aires",
-    "addressRegion": "Ciudad Autónoma de Buenos Aires",
-    "postalCode": "C1056ABB",
-    "addressCountry": "AR",
-    "organizer": {
-      "type": "Organization",
-      "name": "LABITCONF OFICIAL, Club Blockchain UCH and Carolina Canessa"
-    },
-    "approvalRequired": true,
-    "locationHidden": false,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "coverImage": "/events/luma-evt-rlbybxqdjgyf9wr-285484ea.webp",
-    "sourceVerification": {
-      "url": "https://luma.com/cqk6i6vd",
-      "eventId": "evt-rLBYBxQDjgYF9wR",
-      "fetchedAt": "2026-10-20T09:30:14.340Z",
-      "method": "luma-page"
-    },
-    "registrationAvailability": "open",
-    "price": "Free",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/cqk6i6vd",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "hosts": [
-      "LABITCONF OFICIAL",
-      "Club Blockchain UCH",
-      "Carolina Canessa"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/cqk6i6vd",
-      "fetchedAt": "2026-10-20T09:30:14.340Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "LABITCONF Bitcoin College · Luma",
-      "sha256": "93c3a432e56c174ab6359db3dc3b54dd04e2521bf78f6607d796f95175c5db3b",
-      "evidence": [
-        {
-          "url": "https://luma.com/cqk6i6vd",
-          "fetchedAt": "2026-10-20T08:05:06.343Z",
-          "sha256": "67d9bdb63f9b629d78f551d53d7d33bd7005975d9a5b9df03dc1c5ce4bd908d7",
-          "retrievedVia": "html; __NEXT_DATA__ and Spanish description",
-          "representation": "html"
-        },
-        {
-          "url": "https://luma.com/cqk6i6vd",
-          "fetchedAt": "2026-10-20T09:30:14.340Z",
-          "sha256": "26be90bc384cc1bacfba618278797332cac8ccfa41caef0acaf833fd62ceae2c",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "id": "luma-evt-rLBYBxQDjgYF9wR",
-    "url": "https://luma.com/cqk6i6vd",
-    "registrationUrl": "https://luma.com/cqk6i6vd",
-    "source": "curated-reviewed"
-  },
-  {
-    "id": "luma-evt-cfzsveZDjVONFEA",
-    "name": "Solana Ecosystem Club",
-    "description": "Solana Ecosystem Club\n\nDate: 29 October, Thursday Meetup Time: 17:30. 20:00 Live Stream: 18:00. 19:00 Location: To be shared upon approval\n\nSolana moves fast. Come catch up with the people building it.\n\nJoin Superteam UAE for a live screening of the Solana Ecosystem Call, hosted by SOL BROTHERS.\n\nCatch the latest updates, meet builders, founders, creators, and community members, and connect with the Solana ecosystem in the UAE.\n\nWhat to Expect: Live Solana Ecosystem Call Meet the UAE Solana community Connect, share & discover Food, drinks & good vibes\n\nPlease Note: This is an invite-only event. RSVP required. no +1s, no walk-ins. This event has limited capacity and follows a first-come, first-served policy. Kindly arrive on time to secure your spot.\n\nPhotos will be taken during the event. By participating, you agree to their use for promotional purposes.\n\nFollow us on X: @SuperteamAE\n\nPull up. Plug in. See you there.",
-    "startDate": "2026-10-29T13:30:00.000Z",
-    "endDate": "2026-10-29T16:30:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://lu.ma/SolanaEcosystemClubDXB",
-    "coverImage": "/events/luma-evt-cfzsvezdjvonfea-a7d31b73.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-auW455Sx8Ji8ay4",
-    "name": "TEXAS INNOVATION CORRIDOR: 항공·우주·방산 기업을 위한 미국 시장 진출 기회",
-    "description": "TEXAS INNOVATION CORRIDOR: 항공-우주-방산 기업을 위한 미국 시장 진출 기회\n\n한국의 항공우주, 방산 및 우주 분야 스타트업, 중소기업, 중견-대기업 관계자 여러분을 텍사스 이노베이션 코리도어를 중심으로 미국 시장 진출 기회를 모색하는 비즈니스 포럼에 초청합니다.\n\n부다 경제개발공사(BEDC)와 헤이스-콜드웰 경제개발 파트너십(HCEDP)이 주최하고 스타버스트가 기획하는 이번 포럼에서는 투자자와의 연결 기회를 모색하고, 텍사스 중부의 고성장 산업-혁신 중심지인 이노베이션 코리도어를 기반으로 미국 시장 진출과 사업 확장을 위한 구체적인 가능성을 살펴보실 수 있습니다.\n\n투자자 및 경제개발기관 관계자들과 직접 만나 기업의 성장 전략을 논의하고, 오스틴과 샌안토니오를 연결하는 이노베이션 코리도어 내 부다 지역을 사무-생산-시험 거점으로 활용해 미국 시장에 진출할 수 있는 가능성을 확인해 보시기 바랍니다.\n\n이번 행사에서는\n\n한국 투자자들의 투자 전략을 직접 확인할 수 있습니다. 벤처캐피털(VC) 및 사모펀드(PE) 관계자들이 리버스 피치를 통해 현재 주목하고 있는 기술과 사업 분야, 투자 검토 시 중요하게 고려하는 요소, 그리고 제공 가능한 자본 및 전략적 지원에 대해 소개합니다.\n\n텍사스 진출 가능성을 구체적으로 살펴볼 수 있습니다. 지역의 비즈니스 환경, 인재 풀, 시설 및 경제개발 지원 제도를 확인하고, 이러한 자원이 미국 시장 진출 및 사업 확장에 어떻게 활용될 수 있는지 논의할 수 있습니다.\n\n실질적인 비즈니스 네트워크를 구축할 수 있습니다. 투자자, 한국 기업 및 미국 측 관계자들과의 체계적인 네트워킹을 통해 미국 시장 진출을 위한 맞춤형 소개와 후속 논의의 기회를 마련할 수 있습니다.\n\n참가 대상\n\n한국의 항공우주, 방산, 우주 및 관련 첨단기술 기업의 창업자, CEO 및 사업개발 담당자를 대상으로 합니다.\n\n- 차별화된 기술 또는 역량을 보유한 기업\n- 고객 및 투자자와의 협업을 본격적으로 추진할 준비가 된 기업\n- 해외 및 미국 시장 진출과 사업 확장에 관심이 있는 기업\n\n주요 프로그램\n\n환영 및 참석자 소개 - 텍사스 이노베이션 코리도어 소개 - 투자자 리버스 피치 - 네트워킹 및 비즈니스 미팅\n\n주최 및 후원 Buda Economic Development Corporation (BEDC) Hays-Caldwell Economic Development Partnership (HCEDP)\n\n프로그램 및 콘텐츠 기획 Starburst\n\n장소협찬 마루 180 AXMOS",
-    "startDate": "2026-10-30T05:00:00.000Z",
-    "endDate": "2026-10-30T08:00:00.000Z",
-    "city": "",
-    "country": "South Korea",
-    "location": "South Korea",
-    "url": "https://lu.ma/xgx9jaj4",
-    "coverImage": "/events/luma-evt-auw455sx8ji8ay4-d6a7ff7d.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "luma-evt-3ViKtGhH3Kfrsy3",
@@ -6333,87 +5583,6 @@
     }
   },
   {
-    "id": "luma-evt-NSRzN2C60fRfFEK",
-    "name": "Proof of Work",
-    "description": "",
-    "startDate": "2026-10-29T22:00:00.000Z",
-    "endDate": "2026-10-30T01:00:00.000Z",
-    "city": "Toronto",
-    "country": "Canada",
-    "location": "Toronto, Canada",
-    "url": "https://lu.ma/ffglcmtz",
-    "coverImage": "/events/luma-evt-nsrzn2c60frffek-8d00b3b6.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-FGXy3n11ExYjQVx",
-    "name": "The Future of AI Computing: Why Photonic Infrastructure Could Redefine the Next Generation of Semiconductors",
-    "description": "",
-    "startDate": "2026-10-28T23:00:00.000Z",
-    "endDate": "2026-10-29T02:00:00.000Z",
-    "city": "Newport Beach",
-    "country": "United States",
-    "location": "Newport Beach, United States",
-    "url": "https://lu.ma/ry42ksz5",
-    "coverImage": "/events/luma-evt-fgxy3n11exyjqvx-d4b9f0dd.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-tritemius-side-event",
-    "name": "Tritemius Side Event",
-    "description": "Tritemius Side Event: a private MERGE Madrid cocktail for institutional players, investors and digital asset industry partners.",
-    "startDate": "2026-10-28T17:00:00.000Z",
-    "endDate": "2026-10-28T22:30:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/3mxml91b",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-la-velada-madrid",
-    "name": "La Velada Madrid",
-    "description": "La Velada Madrid: an invite-only MERGE Madrid dinner hosted by Figment for institutional digital asset leaders.",
-    "startDate": "2026-10-28T19:00:00.000Z",
-    "endDate": "2026-10-28T22:00:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/LaVeladaMadrid",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "w3v-beyond-the-wallet-a-dinner-on-stablecoin-spend-cards--global-payments",
-    "name": "Beyond the Wallet: A Dinner on Stablecoin Spend, Cards & Global Payments",
-    "description": "Beyond the Wallet: an invite-only MERGE Madrid dinner for finance leaders working with stablecoins, cards and cross-border payments.",
-    "startDate": "2026-10-28T19:00:00.000Z",
-    "endDate": "2026-10-28T22:00:00.000Z",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://luma.com/926hkusn",
-    "coverImage": null,
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-46F3Ceg0DTqqh8u",
-    "name": "Crypto Halloween And Chill",
-    "description": "",
-    "startDate": "2026-10-29T01:00:00.000Z",
-    "endDate": "2026-10-29T03:00:00.000Z",
-    "city": "Newport Beach",
-    "country": "United States",
-    "location": "Newport Beach, United States",
-    "url": "https://lu.ma/hy4fwizj",
-    "coverImage": "/events/luma-evt-46f3ceg0dtqqh8u-148d3c44.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
     "id": "mu-316576727",
     "name": "The CS Talent Shift: What Our AI Survey Reveals About Titles, Hiring, and Skills",
     "description": "AI is changing Customer Success faster than most organizations know how to respond. Titles are shifting, hiring priorities are evolving, and the skills that mattered two years ago are being redefined",
@@ -6468,20 +5637,6 @@
     "coverImage": "/events/luma-evt-valcyyfo783xayn-b21460d0.webp",
     "source": "luma",
     "month": "November 2026"
-  },
-  {
-    "id": "mu-317090132",
-    "name": "Post Quantum Cryptography on IBM LinuxONE",
-    "description": "The quantum computing threat to current cryptographic systems is no longer theoretical - it's an imminent reality requiring immediate action. This session explores how IBM LinuxONE provides a unique pla",
-    "startDate": "2026-10-28T10:00:00-05:00",
-    "endDate": "2026-10-28T10:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/kansas-city-open-source-meetup/events/317090132/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "w3v-india-blockchain-tour-mumbai-node-26-10-31",
@@ -6591,20 +5746,6 @@
     "month": "October 2026"
   },
   {
-    "id": "mu-316919950",
-    "name": "Crypto talk - Money is Freedom; currency is slavery ",
-    "description": "Join me in a fun hour talking about crypto. Know nothing? Great. Are you an expert? Great. I will limit myself to presenting some key ideas for 15 minutes (to give you some context) and then throw it",
-    "startDate": "2026-10-29T19:00:00-07:00",
-    "endDate": "2026-10-29T19:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/cashflow-271/events/316919950/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
     "id": "mu-317014775",
     "name": "Live AI Crypto Trading Demo + Founder Q&A",
     "description": "Crypto markets never stop moving, but that doesn't mean you have to watch charts all day.\n\nJoin me for a live online session with the founder and programmer of a fully automated AI-enhanced trading pl",
@@ -6656,34 +5797,6 @@
     "url": "https://luma.com/solanareset",
     "coverImage": null,
     "month": "November 2026"
-  },
-  {
-    "id": "mu-316047223",
-    "name": "Open Bitcoin Discussion",
-    "description": "Our weekly **open Bitcoin discussion**. To join, RSVP for the event that you can make\n\nThe usual format: live market dashboard to open, \\~20 minutes of curated slides, then open discussion. Bring your",
-    "startDate": "2026-10-28T20:00:00-04:00",
-    "endDate": "2026-10-28T20:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/meetup-group-cttlfnfm/events/316047223/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316802758",
-    "name": "ZK Learning Group: Quantum resistance and ZKP",
-    "description": "A learning group for zero knowledge and SNARK application development.\n\nDuring the year we will systematically explore different aspects of zero knowledge and SNARK programming in application developm",
-    "startDate": "2026-10-29T12:00:00-05:00",
-    "endDate": "2026-10-29T12:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-chicago/events/316802758/",
-    "coverImage": "/events/mu-316802758-07e90219.webp",
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "mu-316231918",
@@ -6980,34 +6093,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-host-evt-evt-MAC07JTiRCcFAfP",
-    "name": "Solana Ecoyststem Call Pune - Private Gathering",
-    "description": "",
-    "startDate": "2026-10-29T13:30:00.000Z",
-    "endDate": "2026-10-29T16:30:00.000Z",
-    "city": "Pune",
-    "country": "India",
-    "location": "Pune, India",
-    "url": "https://luma.com/sol-eco-call-pune",
-    "coverImage": "/events/luma-host-evt-evt-mac07jtirccfafp-f17aa568.webp",
-    "source": "luma-trusted",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-KR0ua1SuHzxdq0B",
-    "name": "ANATOMY OF A FAKE INTERVIEW: Social Engineering Campaigns Targeting Crypto Developers",
-    "description": "",
-    "startDate": "2026-10-29T16:00:00.000Z",
-    "endDate": "2026-10-29T17:30:00.000Z",
-    "city": "Zug",
-    "country": "Switzerland",
-    "location": "Zug, Switzerland",
-    "url": "https://lu.ma/fake_interview",
-    "coverImage": "/events/luma-evt-kr0ua1suhzxdq0b-05868477.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
     "id": "luma-evt-xkVemq58zKdXG7y",
     "name": "Dinner & Dialogue with Confido Health",
     "description": "",
@@ -7018,34 +6103,6 @@
     "location": "Chicago, United States",
     "url": "https://lu.ma/clsw8t57",
     "coverImage": "/events/luma-evt-xkvemq58zkdxg7y-ec29b94f.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-JXzfkwS2fWUDCBG",
-    "name": "Buildathon: Las Rozas x NocodeHackers",
-    "description": "",
-    "startDate": "2026-10-28T16:00:00.000Z",
-    "endDate": "2026-10-28T19:00:00.000Z",
-    "city": "Las Rozas de Madrid",
-    "country": "Spain",
-    "location": "Las Rozas de Madrid, Spain",
-    "url": "https://lu.ma/4ihrutqx",
-    "coverImage": "/events/luma-evt-jxzfkws2fwudcbg-357b0521.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-ZaYcNRc6ZdzOUbG",
-    "name": "Riserva Madrid | Stablecoins over wine at MERGE Madrid",
-    "description": "",
-    "startDate": "2026-10-28T17:30:00.000Z",
-    "endDate": "2026-10-28T19:30:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Madrid, Spain",
-    "url": "https://lu.ma/hhu8bhta",
-    "coverImage": "/events/luma-evt-zaycnrc6zdzoubg-46ec4186.webp",
     "source": "luma",
     "month": "October 2026"
   },
@@ -7077,48 +6134,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-xgUZIVLPS436ydR",
-    "name": "Joc psicomotriu en família a Mamaloa",
-    "description": "",
-    "startDate": "2026-10-27T16:00:00.000Z",
-    "endDate": "2026-10-28T17:15:00.000Z",
-    "city": "Barcelona",
-    "country": "Spain",
-    "location": "Barcelona, Spain",
-    "url": "https://lu.ma/w92uaq75",
-    "coverImage": "/events/luma-evt-xguzivlps436ydr-a5e44e4d.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-DQb4cHdgCuOFzGM",
-    "name": "Inovamente | IA e psicologia, na prática com Francisco Valente Gonçalves (Rumo)",
-    "description": "",
-    "startDate": "2026-10-28T17:00:00.000Z",
-    "endDate": "2026-10-28T19:00:00.000Z",
-    "city": "Lisboa",
-    "country": "Portugal",
-    "location": "Lisboa, Portugal",
-    "url": "https://lu.ma/a0fjio4u",
-    "coverImage": "/events/luma-evt-dqb4chdgcuofzgm-db8a2ba1.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316047304",
-    "name": "Open Bitcoin Q&A Chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* \n* \n* https",
-    "startDate": "2026-10-28T19:00:00-05:00",
-    "endDate": "2026-10-28T19:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/satoshi-service-center/events/316047304/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
     "id": "luma-evt-fzVRPcojiogUBkS",
     "name": "FIRST TASTE: The Carry in a New Shade of Strong",
     "description": "",
@@ -7145,20 +6160,6 @@
     "coverImage": "/events/mu-317049329-37faed72.webp",
     "source": "meetup",
     "month": "January 2027"
-  },
-  {
-    "id": "mu-316859696",
-    "name": "Measuring Ledgers With The Blockchain Decentralisation Index Lab",
-    "description": "The new Blockchain Decentralisation Index Lab is an open source tool kit for measuring the decentralisation of distributed ledgers, layer by layer. consensus, tokenomics, network, software, and beyon",
-    "startDate": "2026-10-29T08:00:00-07:00",
-    "endDate": "2026-10-29T08:00:00-07:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/lfdt-silicon-valley/events/316859696/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "mu-317014772",
@@ -7229,48 +6230,6 @@
     "coverImage": "/events/luma-host-evt-evt-fhp8uoaf4t7kegc-b77d2ea0.webp",
     "source": "luma-trusted",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-ooMqgHEqhm7sdaH",
-    "name": "ETHEREUM @ MOZFEST",
-    "description": "",
-    "startDate": "2026-10-28T17:00:00.000Z",
-    "endDate": "2026-10-28T20:00:00.000Z",
-    "city": "Barcelona",
-    "country": "Spain",
-    "location": "Barcelona, Spain",
-    "url": "https://lu.ma/jov27syn",
-    "coverImage": "/events/luma-evt-oomqgheqhm7sdah-3a464ef1.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-317090133",
-    "name": "Post Quantum Cryptography on IBM LinuxONE",
-    "description": "The quantum computing threat to current cryptographic systems is no longer theoretical - it's an imminent reality requiring immediate action. This session explores how IBM LinuxONE provides a unique pla",
-    "startDate": "2026-10-28T11:00:00-04:00",
-    "endDate": "2026-10-28T11:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/herndon-open-source-linuxone-meetup-group/events/317090133/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
-  },
-  {
-    "id": "mu-316047397",
-    "name": "Open Bitcoin Q&A chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.\n\nGuide\n* The",
-    "startDate": "2026-10-28T20:00:00-04:00",
-    "endDate": "2026-10-28T20:00:00-04:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047397/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "October 2026"
   },
   {
     "id": "w3v-mlh-solana-hackathon",
@@ -7405,20 +6364,6 @@
     "coverImage": "/events/luma-evt-57dppju8l0bt0hd-679acc69.webp",
     "source": "luma",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-K0DzJXeKMnW7OEb",
-    "name": "NYC Executive Digital Assets Dinner w/ Halborn",
-    "description": "",
-    "startDate": "2026-10-28T21:20:00.000Z",
-    "endDate": "2026-10-29T01:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/nycexecutivedinner",
-    "coverImage": "/events/luma-evt-k0dzjxekmnw7oeb-c00499a0.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "luma-evt-n4oeAU3jGTgSj8t",
@@ -7607,48 +6552,6 @@
     "url": "https://luma.com/j6gxeshu",
     "coverImage": "/events/w3v-signal-evening-reception-das-london-63f6ffec.webp",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-xEHE9rEbbSAUVFm",
-    "name": "Fordham Blockchain x Solana",
-    "description": "",
-    "startDate": "2026-10-28T21:30:00.000Z",
-    "endDate": "2026-10-28T22:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/z4m3kl0k",
-    "coverImage": "/events/luma-evt-xehe9rebbsauvfm-c4b95104.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-LYWLfsm5oEAnBgf",
-    "name": "Arch Lending x DAG | Private VIP Dinner During Ripple Swell",
-    "description": "",
-    "startDate": "2026-10-28T22:00:00.000Z",
-    "endDate": "2026-10-29T01:00:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/37nexy8l",
-    "coverImage": "/events/luma-evt-lywlfsm5oeanbgf-cf2c4c11.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-oIsCXlqIhis7mlt",
-    "name": "Assets on Blockchain (AOB) by RealAssets",
-    "description": "",
-    "startDate": "2026-10-29T12:30:00.000Z",
-    "endDate": "2026-10-29T22:00:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/0dlcm856",
-    "coverImage": "/events/luma-evt-oiscxlqihis7mlt-f0d07a97.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "mu-317147004",
@@ -8138,20 +7041,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-2YBbtVpmxXahbY1",
-    "name": "The Layer in Between by DeFindex and Soroswap",
-    "description": "",
-    "startDate": "2026-10-28T20:00:00.000Z",
-    "endDate": "2026-10-29T00:00:00.000Z",
-    "city": "Lisboa",
-    "country": "Portugal",
-    "location": "Lisboa, Portugal",
-    "url": "https://lu.ma/5nyu8ekr",
-    "coverImage": "/events/luma-evt-2ybbtvpmxxahby1-c1ee8f3f.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
     "id": "luma-evt-mEHaJ8Nh0grIZFv",
     "name": "HackTheGap Hackathon by WINZ and the Analytics Club at ETH",
     "description": "",
@@ -8162,90 +7051,6 @@
     "location": "Zürich, Switzerland",
     "url": "https://lu.ma/6xyy1mul",
     "coverImage": "/events/luma-evt-mehaj8nh0grizfv-593e36d5.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-hbGaHUEqWV485Bi",
-    "name": "Lovable Buildathon with YFL & Imperial Entrepreneurs",
-    "description": "",
-    "startDate": "2026-10-28T18:00:00.000Z",
-    "endDate": "2026-10-28T22:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/fncgfgwq",
-    "coverImage": "/events/luma-evt-hbgahueqwv485bi-4efdd7da.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-iaaEH1PvoS1vEEz",
-    "name": "The Road to Growth | Lessons from Giant Ventures, Atomico & OMERS",
-    "description": "",
-    "startDate": "2026-10-28T18:00:00.000Z",
-    "endDate": "2026-10-28T21:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/novabook-0uce",
-    "coverImage": "/events/luma-evt-iaaeh1pvos1veez-1510a266.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-TMLTgzNP5vlRwYB",
-    "name": "Boston DAO Monthly Meetup",
-    "description": "",
-    "startDate": "2026-10-29T21:00:00.000Z",
-    "endDate": "2026-10-29T23:00:00.000Z",
-    "city": "Boston",
-    "country": "United States",
-    "location": "Boston, United States",
-    "url": "https://lu.ma/m0p6qg0u",
-    "coverImage": "/events/luma-evt-tmltgznp5vlrwyb-f0f8dc46.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-fYFPo80PScs5Gfs",
-    "name": "Capital Markets, Onchain with Stellar",
-    "description": "",
-    "startDate": "2026-10-29T22:30:00.000Z",
-    "endDate": "2026-10-30T00:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/stellar-qcxn",
-    "coverImage": "/events/luma-evt-fyfpo80pscs5gfs-4a476837.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-zJsCvA6Ehqk9yYl",
-    "name": "Afore x TVG x Silicon Hills Project",
-    "description": "",
-    "startDate": "2026-10-29T23:00:00.000Z",
-    "endDate": "2026-10-30T00:00:00.000Z",
-    "city": "Austin",
-    "country": "United States",
-    "location": "Austin, United States",
-    "url": "https://lu.ma/cxw8qt5b",
-    "coverImage": "/events/luma-evt-zjscva6ehqk9yyl-1048b0c9.webp",
-    "source": "luma",
-    "month": "October 2026"
-  },
-  {
-    "id": "luma-evt-vuqRJzUqFytlJJk",
-    "name": "Silicon Valley Medtech Threat Briefing",
-    "description": "",
-    "startDate": "2026-10-30T00:30:00.000Z",
-    "endDate": "2026-10-30T04:00:00.000Z",
-    "city": "Sunnyvale",
-    "country": "United States",
-    "location": "Sunnyvale, United States",
-    "url": "https://lu.ma/gkjbpgg6",
-    "coverImage": "/events/luma-evt-vuqrjzuqfytljjk-328ac458.webp",
     "source": "luma",
     "month": "October 2026"
   },
@@ -8304,20 +7109,6 @@
     "coverImage": "/events/luma-evt-zb7vesj2liuqthb-0db0bc27.webp",
     "source": "luma",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-kZCncbwm1vVy8mc",
-    "name": "Crypto Drinks - Amsterdam",
-    "description": "",
-    "startDate": "2026-10-28T17:30:00.000Z",
-    "endDate": "2026-10-28T21:30:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/votd9syq",
-    "coverImage": "/events/luma-evt-kzcncbwm1vvy8mc-ebc75945.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "luma-host-evt-evt-exnIDqGPyino5BQ",
@@ -8400,20 +7191,6 @@
     "coverImage": "/events/luma-evt-w1tqutnmve1wrxq-186914e0.webp",
     "source": "luma",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-oJ9YktHRuxWRlRn",
-    "name": "House of Sol Workshops: Cryptoeconomics and Governance: SRI x Jito",
-    "description": "",
-    "startDate": "2026-10-29T17:00:00.000Z",
-    "endDate": "2026-10-29T19:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/HoS-Workshops-Jito",
-    "coverImage": "/events/luma-evt-oj9ykthruxwrlrn-d13efe1a.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "luma-evt-9CFbAGi9OaV4inK",
@@ -8582,20 +7359,6 @@
     "coverImage": "/events/mu-317064975-0dc78544.webp",
     "source": "meetup",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-1YkeGIX5PJN3Q9d",
-    "name": "UNICORN REUNION",
-    "description": "",
-    "startDate": "2026-10-30T03:00:00.000Z",
-    "endDate": "2026-10-30T09:00:00.000Z",
-    "city": "Richmond",
-    "country": "Canada",
-    "location": "Richmond, Canada",
-    "url": "https://lu.ma/q5bfk6n3",
-    "coverImage": "/events/luma-evt-1ykegix5pjn3q9d-1acd7d8f.webp",
-    "source": "luma",
-    "month": "October 2026"
   },
   {
     "id": "luma-evt-qCiObjKvEDsyVeF",

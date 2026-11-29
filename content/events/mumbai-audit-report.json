@@ -1364,14 +1364,7 @@
         "ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o",
         "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi"
       ],
-      "before": [
-        {
-          "id": "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi",
-          "startDate": "2026-10-30T00:00:00.000Z",
-          "endDate": "",
-          "name": "MeetupMIP-20: Road to DevconOctober 30Mumbai, India (opens in a new tab)"
-        }
-      ],
+      "before": [],
       "startDate": "2026-10-30T09:30:00.000Z",
       "endDate": "2026-10-30T12:30:00.000Z",
       "timezone": "Asia/Kolkata",

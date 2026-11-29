@@ -773,47 +773,6 @@
       "applied": false
     },
     {
-      "id": "premier-meridian",
-      "status": "verified",
-      "patch": {
-        "venueName": "Convento do Beato",
-        "streetAddress": "Alameda do Beato",
-        "addressLocality": "Lisboa",
-        "postalCode": "1950-042",
-        "addressCountry": "PT",
-        "location": "Convento do Beato, Alameda do Beato, 1950-042 Lisboa, Portugal",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:55:26.943Z",
-          "urls": [
-            "https://meridian.stellar.org/event-details",
-            "https://www.conventodobeato.com/contact/"
-          ],
-          "venueName": "Convento do Beato",
-          "streetAddress": "Alameda do Beato",
-          "addressLocality": "Lisboa",
-          "addressCountry": "PT",
-          "location": "Convento do Beato, Alameda do Beato, 1950-042 Lisboa, Portugal"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://meridian.stellar.org/event-details",
-          "fetchedAt": "2026-10-19T19:55:26.943Z",
-          "claim": "event-to-venue: the current organizer FAQ explicitly assigns the 2026 conference to Convento do Beato",
-          "excerpt": "Meridian 2026 is a two-day in-person conference taking place October 28–29, 2026 at Convento do Beato in Lisbon, Portugal."
-        },
-        {
-          "url": "https://www.conventodobeato.com/contact/",
-          "fetchedAt": "2026-10-19T19:54:52.058Z",
-          "claim": "venue-to-address: the venue's official contact page publishes its full address without a house number",
-          "excerpt": "Address. Convento do Beato. Alameda do Beato. 1950-042 Lisboa."
-        }
-      ],
-      "note": "Alameda do Beato is the venue's published named-street address, not a city-only stub. No house number or region is added. Lisboa is the locality spelling on the venue's address; the organizer calls the same city Lisbon. This address is verified for the October 28–29 conference only.",
-      "name": "Meridian 2026",
-      "applied": true
-    },
-    {
       "id": "ma-aibc-world",
       "status": "verified",
       "patch": {
@@ -2198,54 +2157,6 @@
       "applied": false
     },
     {
-      "id": "luma-batch-evtMJacaICJiBqTU",
-      "url": "https://luma.com/oz4zmqjc",
-      "fetchedAt": "2026-10-19T20:14:25.668Z",
-      "sourceEventId": "evt-MJacaICJiBqTUNc",
-      "sourceName": "BCNL x VBNL x PwC - CARF & DAC8 Roundtable",
-      "sourceStartDate": "2026-10-28T14:30:00.000Z",
-      "sourceEndDate": "2026-10-28T17:30:00.000Z",
-      "sourceTimezone": "Europe/Amsterdam",
-      "sha256": "2e80fb620677daddb7cbb498aa15739c434dbd950c0fd9c7ba11c3b3a3089422",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "BCNL x VBNL x PwC - CARF & DAC8 Roundtable",
-      "applied": false
-    },
-    {
-      "id": "luma-batch-evtEMssqLAKyB5Cb",
-      "url": "https://luma.com/4w2zk12q",
-      "fetchedAt": "2026-10-19T20:14:26.045Z",
-      "sourceEventId": "evt-EMssqLAKyB5CbJi",
-      "sourceName": "Bit2Me Side Event en MERGE Madrid 2026",
-      "sourceStartDate": "2026-10-28T18:30:00.000Z",
-      "sourceEndDate": "2026-10-28T20:30:00.000Z",
-      "sourceTimezone": "Europe/Madrid",
-      "sha256": "21ecc0356727eb4f7e02ba6b32719e62644d7efc0a1cbb88b3c38611afec22e4",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Bit2Me Side Event en MERGE Madrid 2026",
-      "applied": false
-    },
-    {
-      "id": "luma-batch-evt869aA865WPNn0",
-      "url": "https://luma.com/dalist2026",
-      "fetchedAt": "2026-10-19T20:14:27.419Z",
-      "sourceEventId": "evt-869aA865WPNn0bh",
-      "sourceName": "[DA] Top 50 Impact List 2026",
-      "sourceStartDate": "2026-10-29T07:00:00.000Z",
-      "sourceEndDate": "2026-10-29T12:00:00.000Z",
-      "sourceTimezone": "Australia/Sydney",
-      "sha256": "1ac329fb45790f724ea3ca53b4c0e7271040e2f761743c8d62b16385ec5e17d5",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "[DA] Top 50 Impact List 2026",
-      "applied": false
-    },
-    {
       "id": "luma-batch-evt9GgBM7ScK61zT",
       "url": "https://luma.com/tbc26",
       "fetchedAt": "2026-10-19T20:14:27.080Z",
@@ -2288,54 +2199,6 @@
       "note": "Public organizer page and explicit public/shown flags agree. Registration restrictions are not changed.",
       "name": "TUM Blockchain Conference 26 / Digital Assets Day + Hackathon",
       "applied": true
-    },
-    {
-      "id": "luma-batch-evtrN879vRTa1NBn",
-      "url": "https://luma.com/yjhzi8vg",
-      "fetchedAt": "2026-10-19T20:14:28.471Z",
-      "sourceEventId": "evt-rN879vRTa1NBn6A",
-      "sourceName": "Crypto Compliance and Legal Community Drinks - Hong Kong",
-      "sourceStartDate": "2026-10-29T10:00:00.000Z",
-      "sourceEndDate": "2026-10-29T14:00:00.000Z",
-      "sourceTimezone": "Asia/Hong_Kong",
-      "sha256": "ab75c1203f06db800c5ce5fa1aa982d07ccbef6111d798f242836ea7bf000bc0",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Crypto Compliance and Legal Community Drinks - Hong Kong",
-      "applied": false
-    },
-    {
-      "id": "luma-crypto-5FMmAfCas90BSxo",
-      "url": "https://luma.com/tyjq8g49",
-      "fetchedAt": "2026-10-19T20:14:28.613Z",
-      "sourceEventId": "evt-5FMmAfCas90BSxo",
-      "sourceName": "☕️ Codex Community Meetup-San Francisco #11",
-      "sourceStartDate": "2026-10-30T00:00:00.000Z",
-      "sourceEndDate": "2026-10-30T03:00:00.000Z",
-      "sourceTimezone": "America/Los_Angeles",
-      "sha256": "737689ee02a94fdae23c51816f7ab9e520716d062cc437e6e2f9ec51e1cb4bed",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Codex Community Meetup-San Francisco #11",
-      "applied": false
-    },
-    {
-      "id": "token2049-evt-6PaUG2QqaTu8EqJ",
-      "url": "https://luma.com/fazra9qw",
-      "fetchedAt": "2026-10-19T20:14:29.538Z",
-      "sourceEventId": "evt-6PaUG2QqaTu8EqJ",
-      "sourceName": "Plug and Play APAC Summit",
-      "sourceStartDate": "2026-10-30T02:00:00.000Z",
-      "sourceEndDate": "2026-10-30T10:00:00.000Z",
-      "sourceTimezone": "Asia/Singapore",
-      "sha256": "b04df3c13eb42dce767a7a62c0b2ca1cdf0e3780be49097a87d26132c992492d",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Plug and Play APAC Summit",
-      "applied": false
     },
     {
       "id": "ibw-official-mip-20-road-to-devcon-10-24",

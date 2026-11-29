@@ -1,42 +1,42 @@
 [
   {
-    "slug": "bbitlisting",
-    "title": "Switzerland's first spot Bitcoin ETF starts trading on SIX",
-    "description": "BIT Asset Management's Bitcoin Fund ETF began trading on SIX Swiss Exchange with 350 bitcoin in assets after FINMA approved the fund in October.",
+    "slug": "bojspeech",
+    "title": "Bank of Japan executive calls for stablecoin reserve rules in IMF speech",
+    "description": "Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need regulation of reserves and links to central bank money, while no decision has been made on issuing a retail digital yen.",
     "category": "News",
-    "publishedDate": "2026-11-27",
-    "image": "/images/news/bbitlisting.jpg"
+    "publishedDate": "2026-11-29",
+    "image": "/images/news/bojspeech.jpg"
   },
   {
-    "slug": "hashratehijack",
-    "title": "Braiins Says Bitcoin Mining Hijacks Hit More Than 1,000 Sites at Once",
-    "description": "Bitcoin mining pool Braiins reported that attackers rerouted traffic to unsecured mining connections in 24 incidents between Nov. 7 and Nov. 20, with four episodes on Nov. 20 each affecting 1,050 to 1,600 sites.",
+    "slug": "novatechruling",
+    "title": "New York court orders NovaTech founders to pay $1.37 billion",
+    "description": "A New York Supreme Court justice signed an order holding NovaTech founders Cynthia and Eddy Petion and their companies liable for $1.37 billion over a crypto Ponzi scheme that collapsed in 2023.",
     "category": "News",
-    "publishedDate": "2026-11-27",
-    "image": "/images/news/hashratehijack.jpg"
+    "publishedDate": "2026-11-29",
+    "image": "/images/news/novatechruling.jpg"
   },
   {
-    "slug": "swisscarf",
-    "title": "Swiss Federal Council approves 57 partners for crypto tax data exchange from 2028",
-    "description": "Switzerland's Federal Council approved 57 jurisdictions for automatic exchange of cryptoasset tax data starting in 2028 under the OECD reporting framework.",
+    "slug": "spainsepblac",
+    "title": "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge",
+    "description": "Royal Decree-Law 44/2026 lets Spain's Sepblac freeze crypto, bank and payment accounts for up to five business days on its own authority, with court ratification required to extend.",
     "category": "News",
-    "publishedDate": "2026-11-27",
-    "image": "/images/news/swisscarf.jpg"
+    "publishedDate": "2026-11-29",
+    "image": "/images/news/spainsepblac.jpg"
   },
   {
-    "slug": "xbotsued",
-    "title": "UK Court Enters Default Judgment Against Two in X Bitcoin Account Case",
-    "description": "London's High Court entered judgment for X against Vivek Kumar Sen and Zamyang Sherpa on Nov. 20 after neither responded to the creator-payout fraud claim, with damages to be fixed at a later hearing.",
+    "slug": "wlfirepay",
+    "title": "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low",
+    "description": "The Trump family-linked project sold about $20 million of crypto on Nov. 27-28 to cut its Dolomite debt, lowering its WLFI liquidation trigger to roughly $0.00631 while the token fell more than half.",
     "category": "News",
-    "publishedDate": "2026-11-27",
-    "image": "/images/news/xbotsued.jpg"
+    "publishedDate": "2026-11-29",
+    "image": "/images/news/wlfirepay.jpg"
   },
   {
-    "slug": "bithumbnotice",
-    "title": "Bithumb says October breach ran 15 days and exposed passports and wallet addresses",
-    "description": "In a Nov. 25 update, Bithumb said intruders had its internal groupware for about 15 days, not one hour, and that up to 19 categories of personal data were taken.",
+    "slug": "binancewithdrawals",
+    "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack",
+    "description": "Binance said it fully lifted the withdrawal suspension from the October 29 hack, reopening nearly all networks while about $2.85 billion of the stolen crypto stays frozen and the Justice Department pursues a $1.1 billion forfeiture case.",
     "category": "News",
-    "publishedDate": "2026-11-26",
-    "image": "/images/news/bithumbnotice.jpg"
+    "publishedDate": "2026-11-28",
+    "image": "/images/news/binancewithdrawals.jpg"
   }
 ]

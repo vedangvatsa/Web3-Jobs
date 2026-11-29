@@ -54260,5 +54260,42 @@
     "date": "2026-11-25",
     "dateVerified": true,
     "dateSource": "BambooHR.careers.datePosted"
+  },
+  "gem:agora:am9icg9zddqmwac39xjw3uj0ozs6cosc": {
+    "date": "2026-11-03",
+    "dateVerified": true
+  },
+  "gem:agora:am9icg9zddof1cmzss_cq-fdfqxdcgzz": {
+    "date": "2026-11-03",
+    "dateVerified": true
+  },
+  "join:16962790-senior-project-manager": {
+    "date": "2026-11-02",
+    "dateVerified": true
+  },
+  "comeet:hypernative:9f.47c": {
+    "date": "2026-11-10T08:38:06Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "comeet:hypernative:4f.479": {
+    "date": "2026-11-10T04:47:19Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "comeet:hypernative:21.f6b": {
+    "date": "2026-11-03T09:44:27Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "comeet:hypernative:ab.47c": {
+    "date": "2026-11-03T09:44:19Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "comeet:hypernative:e3.47d": {
+    "date": "2026-10-28T09:29:03Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
   }
 }

@@ -183,63 +183,6 @@
     }
   },
   {
-    "id": "premier-swell-2026",
-    "slug": "ripple-swell-2026",
-    "name": "Ripple Swell 2026",
-    "description": "Ripple's annual conference where traditional finance meets the onchain economy. Swell 2026 runs October 27-29 in New York City at The Shed, 545 W 30th St - three days with 1,500+ leaders, 75+ speakers, and 50+ sessions\n\nProgram\n\nSwell brings together financial leaders, fintech founders, developers, and researchers to explore the intersection of traditional finance and the onchain economy. The full agenda is published on the official site, with tracks for finance leaders, developers, and academia and researchers, plus keynote speakers. More speaker announcements land soon\n\nTickets\n\nPasses run from a Super Early Bird through Early Bird to Last Chance tiers.",
-    "startDate": "2026-10-27T09:00:00.000Z",
-    "endDate": "2026-10-29T18:00:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "The Shed, Hudson Yards, New York, NY",
-    "url": "https://ripple.com/events/swell/",
-    "website": "https://ripple.com/events/swell/",
-    "coverImage": "/events/premier-swell-2026-231ce434.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "venueName": "The Shed",
-    "streetAddress": "545 W 30th St",
-    "speakers": [
-      "Matt Damon",
-      "Tom Farley"
-    ],
-    "speakerDetails": [
-      {
-        "name": "Matt Damon",
-        "organization": "Water.org",
-        "title": "Co-founder"
-      },
-      {
-        "name": "Tom Farley",
-        "organization": "Bullish",
-        "title": "Chairman and CEO"
-      }
-    ],
-    "descriptionSource": {
-      "url": "https://ripple.com/events/swell/",
-      "fetchedAt": "2026-09-22T12:14:29.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Swell 2026 | New York City, October 27-29",
-      "sha256": "1a315126b4a3183274a3e33a43da3cee07bb3c5da92344d7663e8848c9e19915"
-    }
-  },
-  {
-    "id": "premier-smartcon-2026",
-    "slug": "chainlink",
-    "name": "Chainlink SmartCon 2026",
-    "description": "The premier Web3 conference bridging DeFi, real-world assets (RWAs), cross-chain interoperability, and traditional finance.",
-    "startDate": "2026-10-28T09:00:00.000Z",
-    "endDate": "2026-10-29T18:00:00.000Z",
-    "city": "",
-    "country": "",
-    "location": "Location TBA",
-    "url": "https://smartcon.chain.link",
-    "website": "https://smartcon.chain.link",
-    "coverImage": "/events/chainlink-040de990.webp",
-    "twitter": null,
-    "source": "curated-premier"
-  },
-  {
     "id": "premier-indiabw-2026",
     "slug": "ibw",
     "name": "India Blockchain Week 2026",
@@ -703,33 +646,6 @@
       "url": "https://dubai.token2049.com",
       "fetchedAt": "2026-09-22T08:21:52.153Z",
       "method": "reviewed-primary-sources"
-    }
-  },
-  {
-    "id": "premier-meridian",
-    "slug": "meridian",
-    "name": "Meridian 2026",
-    "description": "## Two days of insights, connections, and opportunities shaping the future of global finance.\n\nAssembling the visionaries of tomorrow. Industry leaders, innovators, developers, builders, and policymakers shaping Stellar\n\nMeet the speakers driving the dialogue.\n\nThrough keynote presentations, panel discussions, and in-depth sessions, they explore emerging trends, practical challenges, and new opportunities\n\nAnthony Scaramucc\n\nJamie Walke\n\nNadine Chaka\n\nMichael Shaulo\n\nGinger Bake\n\nMeridian focuses on how the Stellar network is used in the real world. The program balances learning, collaboration, and product discovery, giving attendees direct access to the people and organizations actively building the ecosystem\n\nHackMeridian is coming to Lisbon.\n\nTwo days of building alongside developers, founders, designers, and technical teams in Lisbon. HackMeridian brings together builders from around the world to turn ambitious ideas into working products on Stellar\n\nGet your tickets now.\n\nFull access to Meridian 2026 content, networking, experiences, and social gatherings.\n\nFor policymakers, regulators, and public sector leaders shaping the future of finance. Full access to Meridian 2026 content, networking, experiences, and social gatherings.\n\nFor engineers, technologists, and students actively building the future of finance. Full access to Meridian 2026 content, networking, experiences, and social gatherings.",
-    "startDate": "2026-10-28T09:00:00+01:00",
-    "endDate": "2026-10-29T18:00:00+01:00",
-    "city": "Lisbon",
-    "country": "Portugal",
-    "location": "Convento do Beato, Lisbon, Portugal",
-    "url": "https://meridian.stellar.org/",
-    "website": "https://meridian.stellar.org/",
-    "coverImage": "/events/meridian.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "venueName": "Convento do Beato",
-    "addressLocality": "Lisbon",
-    "addressCountry": "Portugal",
-    "registrationUrl": "https://meridian.stellar.org/",
-    "descriptionSource": {
-      "url": "https://meridian.stellar.org/",
-      "fetchedAt": "2026-09-20T00:20:18.763Z",
-      "method": "official-section",
-      "pageTitle": "Meridian 2026 - Meridian 2026",
-      "sha256": "22a34a39a4588a62a23587ab72ed310d8df04dc2a0ef78b226ac5751f9968cac"
     }
   },
   {

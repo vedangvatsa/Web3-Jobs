@@ -69,29 +69,6 @@
     }
   },
   {
-    "name": "Ripple Swell 2026",
-    "url": "https://ripple.com/events/swell/",
-    "emails": [
-      "excite@home.com"
-    ],
-    "event": {
-      "id": "premier-swell-2026",
-      "slug": "ripple-swell-2026",
-      "name": "Ripple Swell 2026",
-      "description": "Ripple's annual flagship for institutional crypto and cross-border payments, returning to New York City.",
-      "startDate": "2026-10-27T09:00:00.000Z",
-      "endDate": "2026-10-29T18:00:00.000Z",
-      "city": "New York",
-      "country": "United States",
-      "location": "New York City, USA",
-      "url": "https://ripple.com/events/swell/",
-      "website": "https://ripple.com/events/swell/",
-      "coverImage": "https://cdn.prod.website-files.com/69fdabd33a6b8e8e1cf71a23/6a174321acf41661f83a1aa0_Swell%202026_OpenGraph%20Image_1200x630.jpg",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
     "name": "India Blockchain Week 2026",
     "url": "https://www.indiablockchainweek.com",
     "emails": [
@@ -556,29 +533,6 @@
       "source": "curated-premier",
       "slug": "quantstamp-common-defense-mumbai-lounge",
       "coverImage": "/events/ibw.png"
-    }
-  },
-  {
-    "name": "Link:NYC",
-    "url": "https://chain.link/events/linknyc",
-    "emails": [
-      "press@chain.link",
-      "press@chainlink.com",
-      "email@address.com"
-    ],
-    "event": {
-      "id": "w3v-linknyc",
-      "name": "Link:NYC",
-      "description": "Link:NYC: a Chainlink event covering institutional RWAs, agentic finance, interoperability, stablecoins and infrastructure.",
-      "startDate": "2026-10-29T08:00:00.000Z",
-      "endDate": "2026-10-29T20:00:00.000Z",
-      "city": "New York",
-      "country": "US",
-      "location": "New York, US",
-      "url": "https://chain.link/events/linknyc",
-      "coverImage": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/69f8ab29b10f10e2b5697672_07a9cedbd9234b2ab782ff49cfce38bf_Link-NYC-OG.png",
-      "bypassedFilter": true,
-      "month": "October 2026"
     }
   },
   {

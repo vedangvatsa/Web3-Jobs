@@ -202,30 +202,6 @@
       }
     }
   },
-  "premier-meridian": {
-    "expectedStartDate": "2026-10-28T09:00:00+01:00",
-    "checkedAt": "2026-10-19T19:55:26.943Z",
-    "patch": {
-      "venueName": "Convento do Beato",
-      "streetAddress": "Alameda do Beato",
-      "addressLocality": "Lisboa",
-      "postalCode": "1950-042",
-      "addressCountry": "PT",
-      "location": "Convento do Beato, Alameda do Beato, 1950-042 Lisboa, Portugal",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:55:26.943Z",
-        "urls": [
-          "https://meridian.stellar.org/event-details",
-          "https://www.conventodobeato.com/contact/"
-        ],
-        "venueName": "Convento do Beato",
-        "streetAddress": "Alameda do Beato",
-        "addressLocality": "Lisboa",
-        "addressCountry": "PT",
-        "location": "Convento do Beato, Alameda do Beato, 1950-042 Lisboa, Portugal"
-      }
-    }
-  },
   "premier-bitcoin-amsterdam-2026": {
     "expectedStartDate": "2026-11-05T09:00:00+01:00",
     "checkedAt": "2026-10-19T19:54:53.238Z",

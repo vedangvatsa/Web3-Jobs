@@ -20,6 +20,7 @@ import { generateGlossaryMetaDescription } from '../src/lib/seo-utils';
 import { classifySlug } from '../src/lib/slug-classifier';
 import { canonicalSocialPagePath, isResourcePath, PUBLIC_PAGE_ALIASES, SOCIAL_PATH_SUFFIXES } from '../src/lib/social-share';
 import { isRemovedJobPath } from '../src/lib/removed-job-path';
+import { getAllCbdcSlugs } from '../src/lib/cbdcs';
 import { buildOgPreviewHtml, collectOgPreviewPaths, normalizePreviewTitle, previewAssetPath, resolveKnownOgPreviewMeta, resolveOgPreviewMeta } from '../src/lib/og-preview';
 import { assertStaticPagePreviewCoverage, discoverAppPageRoutes } from './lib/og-preview-discovery';
 import { precomputeOgPreviews } from './precompute-og-previews';
@@ -47,12 +48,14 @@ const publicRegistries = Promise.all([
   nomads: nomadRoutes().map(route => route.path),
   popups: getPopupSlugs().map(getPopupPath),
   learning: learnRoutes.map(route => `/${route.slug}`),
+  cbdcs: getAllCbdcSlugs().map(slug => `/cbdcs/${slug}`),
 }));
 
 test('every public Next page has preview coverage or an explicit dynamic owner', async t => {
   const routes = discoverAppPageRoutes();
   assert.deepEqual(routes.filter(route => route.includes('[')).sort(), [
     '/[slug]',
+    '/cbdcs/[slug]',
     '/glossary/[category]',
     '/job-listing-cache/[epoch]/[[...path]]', // Internal rewrite target for job expiry cache boundaries.
   ].sort(), 'A new dynamic page must add its canonical registry to this coverage test');

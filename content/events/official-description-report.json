@@ -35,21 +35,6 @@
       "preview": "The Bridge Between TradFi & Digital Assets. The Institutional Summit for Digital Assets. Paris, July 6-7, 2027."
     },
     {
-      "id": "premier-swell-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://swell.ripple.com/",
-        "fetchedAt": "2026-09-20T00:20:07.852Z",
-        "method": "official-meta",
-        "pageTitle": "Swell 2026 | New York City, October 27-29",
-        "sha256": "a49447793eee045ac4a0748241075bc6d29700e08a25a6d3394a3e0b83c831fc"
-      },
-      "previousStartDate": "2026-10-27T09:00:00.000Z",
-      "characters": 150,
-      "preview": "Ripple’s premier conference where industry pioneers, developers, and innovators to bridge traditional finance and the onchain economy. Register today."
-    },
-    {
       "id": "premier-indiabw-2026",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -228,21 +213,6 @@
       "previousStartDate": "2027-04-21T09:00:00.000Z",
       "characters": 190,
       "preview": "TOKEN2049 Dubai brings together the global Web3 industry, uniting entrepreneurs, investors, developers, industry insiders and global media, and creates unparalleled networking opportunities."
-    },
-    {
-      "id": "premier-meridian",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://meridian.stellar.org/",
-        "fetchedAt": "2026-09-20T00:20:18.763Z",
-        "method": "official-section",
-        "pageTitle": "Meridian 2026 - Meridian 2026",
-        "sha256": "41e819c900f69d9c91fab0532a425696cd4c63868088a2e2d6ce5491fa73c8f9"
-      },
-      "previousStartDate": "2026-10-28T09:00:00+01:00",
-      "characters": 1458,
-      "preview": "## Two days of insights, connections, and opportunities shaping the future of global finance.\n\nAssembling the visionaries of tomorrow. Industry leaders, innovators, developers, builders, and policymakers shaping Stellar.\n\n## Meet the speakers driving the dialogue.\n\nThrough keynote presentations, panel discussions, and in-depth sessions, they explore emerging trends, practical challenges, and new opportunities.\n\n## Anthony Scaramucci\n\n## Jamie Walker\n\n## Nadine Chakar\n\n## Michael Shaulov\n\n## Ginger Baker\n\n## Meridian focuses on how the Stellar network is used in the real world. The program balances learning, collaboration, and product discovery, giving attendees direct access to the people and organizations actively building the ecosystem.\n\n## HackMeridian is coming to Lisbon.\n\nTwo days of "
     },
     {
       "id": "premier-cypherpunk",
