@@ -135,6 +135,18 @@ export default function ResourcesPage() {
           </section>
 
           <div className="space-y-12">
+            <section aria-labelledby="ecosystem-resources-title">
+              <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <h2 id="ecosystem-resources-title" className="text-base font-bold tracking-tight">Market Intelligence & CBDCs</h2>
+                </div>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                <ToolCard href="/cbdcs" label="CBDC Tracker" description="Track 180+ global Central Bank Digital Currency projects, pilot stages, architecture, and central banks." />
+                <ToolCard href="/dashboard" label="Web3 Ecosystem Dashboard" description="Live on-chain metrics, stablecoins volume, DeFi TVL, Layer 1 & Layer 2 performance data." />
+              </div>
+            </section>
+
             <section aria-labelledby="nomad-resources-title">
               <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
                 <div>

@@ -29,6 +29,8 @@ import {
   Instagram,
   Youtube,
   Mail,
+  Landmark,
+  LayoutDashboard,
 } from 'lucide-react';
 import { XBrandIcon } from '@/components/x-brand-icon';
 import { getGrantsSitelinkDescription } from '@/lib/grant-count';
@@ -57,6 +59,8 @@ export const SITELINK_NAVIGATION_ITEMS: { label: string; href: string; descripti
     href: '/cryptoapis',
     description: 'Compare free tiers for RPC, market data, and swap APIs for builders.',
   },
+  { label: 'CBDCs', href: '/cbdcs', description: 'Central Bank Digital Currency tracker across 180+ global economies.' },
+  { label: 'Dashboard', href: '/dashboard', description: 'On-chain ecosystem analytics, stablecoins, DeFi TVL, and metrics.' },
   { label: 'Web3 Companies', href: '/companies', description: 'Directory of top Web3 companies, protocols, and crypto startups.' },
   { label: 'Web3 Events', href: '/events', description: 'Global Web3 conferences, hackathons, and crypto summits.' },
   { label: 'Web3 News', href: '/news', description: 'Curated crypto news and blockchain industry developments.' },
@@ -68,6 +72,8 @@ export const SITELINK_NAVIGATION_ITEMS: { label: string; href: string; descripti
 
 export const RESOURCE_LINKS: NavLinkItem[] = [
   { href: '/resources', label: 'All Resources', icon: ListChecks },
+  { href: '/cbdcs', label: 'CBDCs', icon: Landmark, description: 'Track 180+ global Central Bank Digital Currency developments.' },
+  { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard, description: 'Live ecosystem metrics, stablecoins, L1/L2 activity, and TVL.' },
   { href: '/grants', label: 'Grants & Perks', icon: DollarSign },
   { href: '/cryptoapis', label: 'Crypto APIs', icon: Code2, description: 'Compare free tiers for RPC, market data, and execution APIs.' },
   { href: '/top100', label: 'Top 100 Companies', icon: Trophy },
