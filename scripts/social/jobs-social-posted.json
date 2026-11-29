@@ -217920,7 +217920,8 @@
       },
       "account": "profile",
       "attemptId": "b40ccf2d-359f-4c60-9bd6-7192211ba4ef",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf5f849b2719fd0448265d2884d13668fa98e1aa3"
     }
   ]
 }
