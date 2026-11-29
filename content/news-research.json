@@ -229371,9 +229371,9 @@
         "Decrypt"
       ],
       "id": "36c983ef13b3516c97ae",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-27T02:19:28.239Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-11-29T14:05:58.000Z",
       "lastSeenAt": "2026-11-28T02:05:08.508Z",
       "articleSlug": "spainsepblac",
@@ -229399,7 +229399,25 @@
         "updatedAt": "2026-11-29T00:51:07.953Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Royal Decree-Law 44/2026 freeze powers, time limits and Jan 25 2027 effective date across Cointelegraph, Decrypt and Bitcoin Magazine.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-29T00:52:27.167Z",
+      "lastReviewedDay": "2026-11-29"
     },
     "adb4e0e9c53e79c9c5ab": {
       "source": "Chainwire",
@@ -457434,6 +457452,27 @@
           ],
           "reviewedAt": "2026-11-29T00:49:59.657Z",
           "articleSlug": "novatechruling"
+        },
+        "36c983ef13b3516c97ae": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Royal Decree-Law 44/2026 freeze powers, time limits and Jan 25 2027 effective date across Cointelegraph, Decrypt and Bitcoin Magazine.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-29T00:52:27.167Z",
+          "articleSlug": "spainsepblac"
         }
       },
       "baselineSlugs": [
