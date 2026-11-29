@@ -219425,6 +219425,47 @@
       "attemptId": "26b18840-e881-437b-90ff-6dce56b352d8",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ms4",
+      "company": "Hut 8",
+      "title": "Principal, Mechanical SME",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T00:48:49.154Z",
+      "expectedText": "Hut 8 is hiring Principal, Mechanical SME: https://hashtagweb3.com/ms4/li?og=7",
+      "snapshot": {
+        "id": "5457187008",
+        "title": "Principal, Mechanical SME",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457187008",
+        "date": "2026-11-10T00:41:16-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "St. Francisville, LA",
+        "department": "Managed Services / Digital Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ms4"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Mechanical SME: https://hashtagweb3.com/ms4/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/ms4/li?og=7",
+          "title": "Principal, Mechanical SME at Hut 8 | Hashtag Web3",
+          "description": "Join Hut 8 as Principal, Mechanical SME. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ms4.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "03f18ed7-75f1-4319-a556-e5501d67b9d9",
+      "verification": "creating"
     }
   ]
 }
