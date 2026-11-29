@@ -218582,6 +218582,48 @@
       "attemptId": "c4457180-7044-461d-b2c4-cf01898d73d2",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec147",
+      "company": "Rain",
+      "title": "Senior Security Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T00:45:46.304Z",
+      "expectedText": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/li?og=7",
+      "snapshot": {
+        "id": "6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "title": "Senior Security Engineer",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "date": "2026-11-03T22:13:56.857+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Technology and Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec147"
+      },
+      "payload": {
+        "text": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sec147/li?og=7",
+          "title": "Senior Security Engineer at Rain | Hashtag Web3",
+          "description": "Join Rain as Senior Security Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec147.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "ee7bf4aa-4eb9-468f-baa6-65db769d761c",
+      "verification": "creating"
     }
   ]
 }
