@@ -116,6 +116,9 @@
   "https://hashtagweb3.com/yaroch?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ldkprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/liquidbacking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binanceseal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -350,6 +353,12 @@
   "LDK Patch Blocks Probe Linking Private Channels to Their Funding Output",
   "Liquid Network restores 1:1 Bitcoin reserves after exploit",
   "Liquid Network restores full bitcoin backing two months after exploit",
+  "Hackers Compromised Binance Device Weeks Before October Exploit",
+  "SEAL Says Binance Hackers Had an Eight-Week Intrusion Window",
+  "CFTC approves stock perpetual futures despite industry group lawsuit",
+  "CFTC clears stock perpetual futures as an industry group sues to stop them",
+  "NEAR holders approve reducing annual token issuance to 1.6%",
+  "NEAR holders approve 1.6% issuance cap, with validators still to act",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -466,5 +475,8 @@
   "fp:add|as12|aztec|critical|cryptographic|cut|delivery|fix|flaw|littl",
   "fp:247m|bureau|cas|credential|digital|fbi|former|from35|guilty|his",
   "fp:block|chain|channel|cod|ldk|lightn|link|messag|onion|output",
-  "fp:600|back|btc|cover|direct|exploit|federation|full|liquid|month"
+  "fp:600|back|btc|cover|direct|exploit|federation|full|liquid|month",
+  "fp:access|attempt|binanc|compromis|detect|devic|eight|engineer|exploit|fak",
+  "fp:approv|cftc|clear|court|despit|emergency|futur|group|halt|lawsuit",
+  "fp:act|annual|approv|approve16|await|cap|council|from25|holder|issuanc"
 ]

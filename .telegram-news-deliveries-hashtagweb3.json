@@ -1290,7 +1290,7 @@
     "sentAt": "2026-11-28T21:59:47.607Z"
   },
   "a0769ae1-c088-4521-a9d5-e0936b7776f3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T03:39:24.136Z",
     "stories": [
       {
@@ -1318,6 +1318,8 @@
         "originalTitle": "NEAR holders approve 1.6% issuance cap, with validators still to act"
       }
     ],
-    "slotKey": "2026-11-29:morning"
+    "slotKey": "2026-11-29:morning",
+    "messageId": 156562,
+    "sentAt": "2026-11-29T03:39:27.137Z"
   }
 }
