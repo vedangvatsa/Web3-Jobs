@@ -224066,7 +224066,8 @@
       },
       "account": "channel:design",
       "attemptId": "195f0b56-0305-41f6-ab4b-6c3e2fea38bc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1e2108ae37a4310d3fcf4d39a69358e634afc71a"
     }
   ]
 }
