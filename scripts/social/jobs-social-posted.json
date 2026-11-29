@@ -222820,6 +222820,34 @@
       "attemptId": "963efef4-7fce-45d7-9d7b-dbb4e253aff0",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "sec125",
+      "company": "Robinhood",
+      "title": "Internal Audit Manager",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T16:11:06.628Z",
+      "expectedText": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/fb?og=7",
+      "snapshot": {
+        "id": "8402673",
+        "title": "Internal Audit Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
+        "date": "2026-11-20T13:48:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Luxembourg, Luxembourg (Bitstamp)",
+        "department": "Internal Audit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec125"
+      },
+      "payload": {
+        "message": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/fb?og=7",
+        "link": "https://hashtagweb3.com/sec125/fb?og=7"
+      },
+      "attemptId": "7690417a-a58d-4586-9734-1d276be9b271",
+      "verification": "creating"
     }
   ]
 }
