@@ -223786,7 +223786,8 @@
       },
       "account": "channel:build",
       "attemptId": "595cca41-7e63-4c4f-bfc4-028b470af8da",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3562043e774caeed886a54ce0594c9599c40b795"
     }
   ]
 }
