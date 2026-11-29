@@ -49,12 +49,12 @@ export const metadata: Metadata = {
 };
 
 const majorCountryFlags = [
-  { name: 'India', src: '/logo/flags/india-lockup.svg', maxHeight: 22 },
-  { name: 'China', src: '/logo/flags/china-lockup.svg', maxHeight: 22 },
-  { name: 'Euro Area', src: '/logo/flags/euro-area-lockup.svg', maxHeight: 22 },
-  { name: 'Brazil', src: '/logo/flags/brazil-lockup.svg', maxHeight: 22 },
-  { name: 'UAE', src: '/logo/flags/uae-lockup.svg', maxHeight: 22 },
-  { name: 'Singapore', src: '/logo/flags/singapore-lockup.svg', maxHeight: 22 },
+  { name: 'India', src: '/logo/flags/india-badge.svg', maxHeight: 24 },
+  { name: 'China', src: '/logo/flags/china-badge.svg', maxHeight: 24 },
+  { name: 'Euro Area', src: '/logo/flags/euro-area-badge.svg', maxHeight: 24 },
+  { name: 'Brazil', src: '/logo/flags/brazil-badge.svg', maxHeight: 24 },
+  { name: 'UAE', src: '/logo/flags/uae-badge.svg', maxHeight: 24 },
+  { name: 'Singapore', src: '/logo/flags/singapore-badge.svg', maxHeight: 24 },
 ];
 
 export default function CbdcsPage() {
