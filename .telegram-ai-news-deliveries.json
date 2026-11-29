@@ -1518,5 +1518,38 @@
     "slotKey": "2026-11-29:morning",
     "messageId": 193605,
     "sentAt": "2026-11-29T03:38:07.310Z"
+  },
+  "8b39427c-e106-4212-8163-41095eb791ca": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T12:28:21.311Z",
+    "stories": [
+      {
+        "index": 4,
+        "original_title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+        "headline": "LlamaIndex releases open-source OCR model for CPUs",
+        "summary": "The 8.1-million-parameter model parses document layouts directly on standard processors without requiring specialized graphics hardware.",
+        "event_rationale": "Covers the release of LlamaIndex's open-weights OCR model, distinct from all recently posted model releases.",
+        "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+        "source": "MarkTechPost",
+        "originalTitle": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
+      },
+      {
+        "index": 1,
+        "headline": "Young Tech Professionals Work from Rural Shanghai Village",
+        "summary": "A dozen millennials are using laptops and artificial intelligence in a library located in Shanghai's farming suburbs.",
+        "link": "https://techxplore.com/news/2026-11-china-aging-villages-play-host.html",
+        "source": "TechXplore",
+        "originalTitle": "China's aging villages play host to AI talent hubs"
+      },
+      {
+        "index": 3,
+        "headline": "AI Model Solves 1808 Sketchbook Mystery in 22 Minutes",
+        "summary": "GPT-6.2 Astra identified an anonymous 1808 sketchbook artist and discovered a previously unknown travel diary.",
+        "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "source": "The Decoder",
+        "originalTitle": "AI's 22-minute archive find has historians wondering whether their math moment has arrived"
+      }
+    ],
+    "slotKey": "2026-11-29:afternoon"
   }
 }
