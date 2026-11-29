@@ -220920,6 +220920,40 @@
       "attemptId": "3e81d530-808a-4064-8a67-73ff87337a4c",
       "verification": "verified",
       "postId": "0x8649bc9333a6ab950df3d44c1cf3c65e2807867f"
+    },
+    {
+      "slug": "pm299",
+      "company": "StraitsX",
+      "title": "Senior Product Manager, Treasury",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T12:32:02.558Z",
+      "expectedText": "StraitsX is hiring Senior Product Manager, Treasury\n\nhttps://hashtagweb3.com/pm299/fc?og=7",
+      "snapshot": {
+        "id": "5034413101",
+        "title": "Senior Product Manager, Treasury",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5034413101",
+        "date": "2026-11-12T00:45:57-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm299"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Senior Product Manager, Treasury\n\nhttps://hashtagweb3.com/pm299/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm299/fc?og=7"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "71bc9678-68f3-45ed-a0d3-7497285bcd86",
+      "verification": "creating"
     }
   ]
 }
