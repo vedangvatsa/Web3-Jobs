@@ -223718,6 +223718,40 @@
       "attemptId": "89236a41-030a-4330-b7e4-8cb7509729e1",
       "verification": "verified",
       "postId": "0xc994b1fdae9e31348881f85fab86fb5b0db05220"
+    },
+    {
+      "slug": "rs21",
+      "company": "Bitpanda",
+      "title": "Senior Resilience Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T22:04:35.281Z",
+      "expectedText": "Bitpanda is hiring Senior Resilience Specialist\n\nhttps://hashtagweb3.com/rs21/fc?og=7",
+      "snapshot": {
+        "id": "5014940101",
+        "title": "Senior Resilience Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5014940101",
+        "date": "2026-11-05T06:05:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Engineering & Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs21"
+      },
+      "payload": {
+        "text": "Bitpanda is hiring Senior Resilience Specialist\n\nhttps://hashtagweb3.com/rs21/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rs21/fc?og=7"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "1b365dc4-64a9-4e2d-a6a3-a15720bd0547",
+      "verification": "creating"
     }
   ]
 }
