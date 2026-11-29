@@ -223126,6 +223126,41 @@
       "attemptId": "cfd416dc-6bc1-4b45-955a-f24f3f7923b7",
       "verification": "verified",
       "postId": "0xf9f0e44fb2332aaf32272e3d75f29dc0a4f82d4e"
+    },
+    {
+      "slug": "mgr257",
+      "company": "Ripple",
+      "title": "Manager, Technical Recruiting",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T22:00:45.077Z",
+      "expectedText": "Ripple is hiring Manager, Technical Recruiting\n\nhttps://hashtagweb3.com/mgr257/fc?og=7",
+      "snapshot": {
+        "id": "8381507",
+        "title": "Manager, Technical Recruiting",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8381507?gh_jid=8381507",
+        "date": "2026-11-11T17:15:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "San Francisco, CA, United States",
+        "department": "Recruiting",
+        "active": true,
+        "salary": "$165k – $185k/yr",
+        "dateVerified": true,
+        "slug": "mgr257"
+      },
+      "payload": {
+        "text": "Ripple is hiring Manager, Technical Recruiting\n\nhttps://hashtagweb3.com/mgr257/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr257/fc?og=7"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "fe789e2a-5fe2-4630-8c64-072e300ee94d",
+      "verification": "creating"
     }
   ]
 }
