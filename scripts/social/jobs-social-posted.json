@@ -220398,6 +220398,38 @@
       "attemptId": "beb9dbc4-cc35-4210-a96b-2c7942ee0ce2",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 04:32:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ar8EvPCDLucq7NFxVrn7Gpo\"}"
+    },
+    {
+      "slug": "pm299",
+      "company": "StraitsX",
+      "title": "Senior Product Manager, Treasury",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T12:32:02.558Z",
+      "expectedText": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/bsky?og=7",
+      "snapshot": {
+        "id": "5034413101",
+        "title": "Senior Product Manager, Treasury",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5034413101",
+        "date": "2026-11-12T00:45:57-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm299"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/pm299/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm299.png?v=7",
+        "company": "StraitsX",
+        "title": "Senior Product Manager, Treasury",
+        "description": "Join StraitsX as Senior Product Manager, Treasury. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "4e962e29-c6eb-4576-8748-750c5b3a23f3",
+      "verification": "creating"
     }
   ]
 }
