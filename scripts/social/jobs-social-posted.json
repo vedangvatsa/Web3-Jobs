@@ -223444,7 +223444,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "4bacd42e-9f3d-46e0-8c60-27fb6bdca5bf",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0ca177ccd886702834303d"
     }
   ]
 }
