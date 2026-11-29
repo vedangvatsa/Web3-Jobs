@@ -222624,7 +222624,8 @@
       },
       "account": "channel:product",
       "attemptId": "6a0a5f13-14b2-4aa7-85e2-cd79ab0c0234",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x40973ea2804c2bd31cc402879760efa112fba642"
     }
   ]
 }
