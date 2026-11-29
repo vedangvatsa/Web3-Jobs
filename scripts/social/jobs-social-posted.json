@@ -222104,6 +222104,38 @@
       "attemptId": "68611115-7f93-4877-8925-d5b219abd606",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 08:11:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAM1IGbsXhC_m3EN4EwKQ4b\"}"
+    },
+    {
+      "slug": "sec125",
+      "company": "Robinhood",
+      "title": "Internal Audit Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T16:11:06.628Z",
+      "expectedText": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/bsky?og=7",
+      "snapshot": {
+        "id": "8402673",
+        "title": "Internal Audit Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
+        "date": "2026-11-20T13:48:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Luxembourg, Luxembourg (Bitstamp)",
+        "department": "Internal Audit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec125"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/sec125/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sec125.png?v=7",
+        "company": "Robinhood",
+        "title": "Internal Audit Manager",
+        "description": "Join Robinhood as Internal Audit Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "4cb18f48-6378-4190-a14f-c7e2170f2385",
+      "verification": "creating"
     }
   ]
 }
