@@ -1571,6 +1571,23 @@
         "rolloutId": "daily-20261129-46207751260-1",
         "buildState": "FAILED",
         "observedAt": "2026-11-29T01:47:38.948Z"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "46221043316-1",
+        "sourceCommit": "8c3d3a920c46ce078f89fa32b1ae4744e2f1e5ca",
+        "jobsCheckedAt": "2026-11-26T02:30:02.950Z",
+        "newsCompletedAt": "2026-11-29T01:43:14.217Z",
+        "articleSlugs": [
+          "bojspeech",
+          "spainsepblac",
+          "novatechruling",
+          "wlfirepay"
+        ],
+        "phase": "building",
+        "startedAt": "2026-11-29T03:45:12.246Z",
+        "buildId": "daily-20261129-46221043316-1",
+        "rolloutId": "daily-20261129-46221043316-1"
       }
     ]
   }
