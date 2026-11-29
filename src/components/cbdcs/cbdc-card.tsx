@@ -76,7 +76,7 @@ export function CbdcCard({ cbdc }: { cbdc: CbdcProfile }) {
 
   return (
     <Link
-      href={`/cbdcs/${cbdc.slug}`}
+      href={`/${cbdc.slug}`}
       prefetch={false}
       className="block h-full min-w-0"
     >

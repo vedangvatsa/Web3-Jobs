@@ -51,6 +51,8 @@ import { getGrantById } from '@/lib/grants';
 import { GrantDetailView } from '@/components/grants/grant-detail-view';
 import { getFreeCryptoApiBySlug } from '@/lib/free-crypto-apis';
 import { FreeCryptoApiDetailView } from '@/components/free-crypto-apis/free-crypto-api-detail-view';
+import { getCbdcBySlug } from '@/lib/cbdcs';
+import { CbdcDetailView } from '@/components/cbdcs/cbdc-detail-view';
 import { Button } from '@/components/ui/button';
 import { DetailPrimaryActionLink } from '@/components/primary-action-link';
 import { Calendar, MapPin, ExternalLink, ArrowRight } from 'lucide-react';
@@ -474,6 +476,38 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     }
   }
 
+  if (slugType === 'cbdc') {
+    const cbdc = getCbdcBySlug(slug);
+    if (cbdc) {
+      const siteUrl = 'https://hashtagweb3.com';
+      const canonicalUrl = `${siteUrl}/${cbdc.slug}`;
+      const titleSegment = `${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile & Status`;
+      const socialTitle = seoSocialTitle(titleSegment);
+      const description = `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Architecture: ${cbdc.dlt}. Type: ${cbdc.type}.`;
+
+      return {
+        title: seoTitleSegment(titleSegment),
+        description,
+        alternates: {
+          canonical: canonicalUrl,
+        },
+        openGraph: {
+          type: 'article',
+          title: socialTitle,
+          description,
+          url: canonicalUrl,
+          images: [{ url: 'https://hashtagweb3.com/og/pages/grants.png', width: 1200, height: 630, alt: cbdc.digitalCurrency }],
+        },
+        twitter: {
+          card: 'summary_large_image',
+          title: socialTitle,
+          description,
+          images: ['https://hashtagweb3.com/og/pages/grants.png'],
+        },
+      };
+    }
+  }
+
   notFound();
 }
 
@@ -556,6 +590,16 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       permanentRedirect(`/${api.slug}`);
     }
     return <FreeCryptoApiDetailView listing={api} />;
+  }
+
+  // CBDC page
+  if (slugType === 'cbdc') {
+    const cbdc = getCbdcBySlug(slug);
+    if (!cbdc) notFound();
+    if (slug !== cbdc.slug) {
+      permanentRedirect(`/${cbdc.slug}`);
+    }
+    return <CbdcDetailView cbdc={cbdc} />;
   }
 
   // Event page

@@ -8,7 +8,7 @@ import { resolveLearnRoute } from '@/lib/learn-routes';
 import { hasLiveJobRootOwner } from '@/lib/job-root-ownership';
 import type { ArchivedSlugRecord } from '@/lib/job-guides';
 
-export type SlugType = 'event' | 'company' | 'popup' | 'glossary' | 'resource' | 'article' | 'job' | 'learn' | 'grant' | 'api';
+export type SlugType = 'event' | 'company' | 'popup' | 'glossary' | 'resource' | 'article' | 'job' | 'learn' | 'grant' | 'api' | 'cbdc';
 
 type SlugTypesData = {
   events: string[];
@@ -19,6 +19,7 @@ type SlugTypesData = {
   popups: string[];
   grants?: string[];
   apis?: string[];
+  cbdcs?: string[];
 };
 
 const data = (slugTypesJson as SlugTypesData) || {
@@ -30,6 +31,7 @@ const data = (slugTypesJson as SlugTypesData) || {
   popups: [],
   grants: [],
   apis: [],
+  cbdcs: [],
 };
 
 const eventSet = new Set(data.events);
@@ -40,6 +42,7 @@ const resourceSet = new Set(data.resources);
 const articleSet = new Set(data.articles);
 const grantSet = new Set((data.grants ?? []).map((s) => s.toLowerCase().trim()));
 const apiSet = new Set((data.apis ?? []).map((s) => s.toLowerCase().trim()));
+const cbdcSet = new Set((data.cbdcs ?? []).map((s) => s.toLowerCase().trim()));
 const legacyGrantSlugSet = new Set(
   Object.keys(legacyGrantSlugsJson as Record<string, string>).map((s) => s.toLowerCase().trim()),
 );
@@ -55,6 +58,7 @@ export function classifySlug(slug: string): SlugType {
   if (eventSet.has(norm)) return 'event';
   if (companySet.has(norm)) return 'company';
   if (popupSet.has(norm)) return 'popup';
+  if (cbdcSet.has(norm)) return 'cbdc';
   // An archive reservation alone cannot shadow published content. Keep job
   // precedence only while its canonical posting or identity-verified alias resolves.
   if (legacyJobSlugSet.has(norm) && (

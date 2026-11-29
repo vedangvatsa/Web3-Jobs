@@ -4,25 +4,29 @@ import * as React from 'react';
 import type { CbdcProfile } from '@/types';
 import { CbdcCard } from './cbdc-card';
 import { ListingEmptyState, ListingToolbar } from '@/components/listing-toolbar';
+import { LayoutGrid, Map as MapIcon } from 'lucide-react';
+import dynamic from 'next/dynamic';
+
+const CbdcMap = dynamic(
+  () => import('@/components/cbdcs/cbdc-map').then((mod) => mod.CbdcMap),
+  { ssr: false }
+);
 
 const PAGE_SIZE = 36;
 
 export function CbdcsBoard({
   initialCbdcs,
   statusOptions,
-  typeOptions,
-  techOptions,
 }: {
   initialCbdcs: CbdcProfile[];
   statusOptions: string[];
-  typeOptions: string[];
-  techOptions: string[];
+  typeOptions?: string[];
+  techOptions?: string[];
 }) {
   const [inputValue, setInputValue] = React.useState('');
   const [searchQuery, setSearchQuery] = React.useState('');
   const [selectedStatus, setSelectedStatus] = React.useState('All');
-  const [selectedType, setSelectedType] = React.useState('All');
-  const [selectedTech, setSelectedTech] = React.useState('All');
+  const [viewMode, setViewMode] = React.useState<'grid' | 'map'>('grid');
   const [visibleCount, setVisibleCount] = React.useState(PAGE_SIZE);
   const sentinelRef = React.useRef<HTMLDivElement>(null);
 
@@ -39,12 +43,6 @@ export function CbdcsBoard({
       if (selectedStatus !== 'All' && c.status.toLowerCase() !== selectedStatus.toLowerCase()) {
         return false;
       }
-      if (selectedType !== 'All' && c.type !== selectedType) {
-        return false;
-      }
-      if (selectedTech !== 'All' && c.dlt !== selectedTech) {
-        return false;
-      }
 
       if (!searchQuery) {
         return true;
@@ -56,14 +54,14 @@ export function CbdcsBoard({
       const goalsMatch = c.goals.toLowerCase().includes(searchQuery);
       return countryMatch || nameMatch || bankMatch || goalsMatch;
     });
-  }, [initialCbdcs, searchQuery, selectedStatus, selectedType, selectedTech]);
+  }, [initialCbdcs, searchQuery, selectedStatus]);
 
   const visibleCbdcs = filteredCbdcs.slice(0, visibleCount);
   const hasMore = visibleCount < filteredCbdcs.length;
 
   React.useEffect(() => {
     const sentinel = sentinelRef.current;
-    if (!sentinel || !hasMore) return;
+    if (!sentinel || !hasMore || viewMode === 'map') return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -76,13 +74,9 @@ export function CbdcsBoard({
 
     observer.observe(sentinel);
     return () => observer.disconnect();
-  }, [hasMore, filteredCbdcs.length]);
+  }, [hasMore, filteredCbdcs.length, viewMode]);
 
-  const isFiltered =
-    Boolean(searchQuery) ||
-    selectedStatus !== 'All' ||
-    selectedType !== 'All' ||
-    selectedTech !== 'All';
+  const isFiltered = Boolean(searchQuery) || selectedStatus !== 'All';
 
   const selects = [
     {
@@ -92,48 +86,56 @@ export function CbdcsBoard({
         setVisibleCount(PAGE_SIZE);
       },
       label: 'Status',
-      placeholder: 'All Statuses',
+      placeholder: 'All Project Stages',
       options: statusOptions
         .filter((s) => s !== 'All')
         .map((s) => ({ value: s, label: s })),
-    },
-    {
-      value: selectedType === 'All' ? '' : selectedType,
-      onChange: (val: string) => {
-        setSelectedType(val || 'All');
-        setVisibleCount(PAGE_SIZE);
-      },
-      label: 'Type',
-      placeholder: 'All Types',
-      options: typeOptions
-        .filter((t) => t !== 'All')
-        .map((t) => ({ value: t, label: t })),
-    },
-    {
-      value: selectedTech === 'All' ? '' : selectedTech,
-      onChange: (val: string) => {
-        setSelectedTech(val || 'All');
-        setVisibleCount(PAGE_SIZE);
-      },
-      label: 'Technology',
-      placeholder: 'All Architectures',
-      options: techOptions
-        .filter((t) => t !== 'All')
-        .map((t) => ({ value: t, label: t })),
     },
   ];
 
   return (
     <div className="space-y-6">
-      <ListingToolbar
-        searchValue={inputValue}
-        onSearchChange={setInputValue}
-        searchPlaceholder="Search country, currency, or central bank"
-        searchAriaLabel="Search CBDCs"
-        selects={selects}
-      />
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex-1">
+          <ListingToolbar
+            searchValue={inputValue}
+            onSearchChange={setInputValue}
+            searchPlaceholder="Search country, currency, or central bank"
+            searchAriaLabel="Search CBDCs"
+            selects={selects}
+          />
+        </div>
+        <div className="flex items-center gap-1 self-end sm:self-auto rounded-lg border border-border/80 bg-muted/40 p-1">
+          <button
+            onClick={() => setViewMode('grid')}
+            className={`p-1.5 rounded transition-colors ${
+              viewMode === 'grid'
+                ? 'bg-background text-foreground shadow-xs'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+            title="Grid View"
+            aria-label="Grid View"
+          >
+            <LayoutGrid className="w-4 h-4" />
+          </button>
+          <button
+            onClick={() => setViewMode('map')}
+            className={`p-1.5 rounded transition-colors ${
+              viewMode === 'map'
+                ? 'bg-background text-foreground shadow-xs'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+            title="Map View"
+            aria-label="Map View"
+          >
+            <MapIcon className="w-4 h-4" />
+          </button>
+        </div>
+      </div>
 
-      {visibleCbdcs.length > 0 ? (
+      {viewMode === 'map' ? (
+        <CbdcMap cbdcs={filteredCbdcs} />
+      ) : visibleCbdcs.length > 0 ? (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visibleCbdcs.map((cbdc) => (
             <CbdcCard key={cbdc.id} cbdc={cbdc} />
@@ -153,8 +155,6 @@ export function CbdcsBoard({
                   setInputValue('');
                   setSearchQuery('');
                   setSelectedStatus('All');
-                  setSelectedType('All');
-                  setSelectedTech('All');
                   setVisibleCount(PAGE_SIZE);
                 }
               : undefined
@@ -162,7 +162,7 @@ export function CbdcsBoard({
         />
       )}
 
-      {hasMore && (
+      {viewMode === 'grid' && hasMore && (
         <div ref={sentinelRef} className="py-6 text-center text-sm text-muted-foreground">
           Loading more central bank digital currencies...
         </div>

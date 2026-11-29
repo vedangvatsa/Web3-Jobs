@@ -48,13 +48,13 @@ export const metadata: Metadata = {
   },
 };
 
-const centralBankLogos = [
-  { name: 'Solana', src: '/logo/companies/solana-real.svg', maxHeight: 18 },
-  { name: 'Consensys', src: '/logo/companies/consensys.webp', maxHeight: 20 },
-  { name: 'Polygon', src: '/logo/companies/polygon.webp', maxHeight: 20 },
-  { name: 'Alchemy', src: '/logo/companies/alchemy.png', maxHeight: 20 },
-  { name: 'Google Cloud', src: '/logo/companies/google.webp', maxHeight: 20 },
-  { name: 'AWS', src: '/logo/companies/aws.webp', maxHeight: 22 },
+const majorCountryFlags = [
+  { name: 'India', src: '/logo/flags/india-lockup.svg', maxHeight: 22 },
+  { name: 'China', src: '/logo/flags/china-lockup.svg', maxHeight: 22 },
+  { name: 'Euro Area', src: '/logo/flags/euro-area-lockup.svg', maxHeight: 22 },
+  { name: 'Brazil', src: '/logo/flags/brazil-lockup.svg', maxHeight: 22 },
+  { name: 'UAE', src: '/logo/flags/uae-lockup.svg', maxHeight: 22 },
+  { name: 'Singapore', src: '/logo/flags/singapore-lockup.svg', maxHeight: 22 },
 ];
 
 export default function CbdcsPage() {
@@ -101,7 +101,10 @@ export default function CbdcsPage() {
         <main className="flex-1" data-cbdcs-page>
           <PageShell>
             <PageHeader title="Global CBDC Tracker" />
-            <LogoStrip title="Ecosystems & institutions shaping digital currency:" logos={centralBankLogos} />
+            <LogoStrip
+              title="Tracking Central Bank Digital Currency Projects from Countries Like:"
+              logos={majorCountryFlags}
+            />
             <CommunityFeedBanner variant="community" />
             <CbdcsBoard
               initialCbdcs={cbdcs}
