@@ -219528,6 +219528,34 @@
       "attemptId": "432ebd72-e48c-49f3-a6ee-ba3451cdc6d0",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng429",
+      "company": "Galaxy Digital",
+      "title": "Network & Controls Engineer",
+      "platform": "threads",
+      "postedAt": "2026-11-29T12:27:46.902Z",
+      "expectedText": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/th?og=7",
+      "snapshot": {
+        "id": "6250915004",
+        "title": "Network & Controls Engineer",
+        "company": "Galaxy Digital",
+        "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250915004",
+        "date": "2026-11-05T16:08:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+        "location": "Dallas, TX",
+        "department": "Data Centers",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng429"
+      },
+      "payload": {
+        "text": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/th?og=7",
+        "link_attachment": "https://hashtagweb3.com/eng429/th?og=7"
+      },
+      "attemptId": "1b68ccb8-0d31-4f4f-9205-1557131ce355",
+      "verification": "creating"
     }
   ]
 }
