@@ -222416,6 +222416,40 @@
       "attemptId": "668e2018-63a6-4ceb-8d3c-068491bfaa47",
       "verification": "verified",
       "postId": "0xb902a6a280345e72d7666cdc4aff57749a9f1806"
+    },
+    {
+      "slug": "sec125",
+      "company": "Robinhood",
+      "title": "Internal Audit Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T16:11:06.628Z",
+      "expectedText": "Robinhood is hiring Internal Audit Manager\n\nhttps://hashtagweb3.com/sec125/fc?og=7",
+      "snapshot": {
+        "id": "8402673",
+        "title": "Internal Audit Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
+        "date": "2026-11-20T13:48:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Luxembourg, Luxembourg (Bitstamp)",
+        "department": "Internal Audit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec125"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Internal Audit Manager\n\nhttps://hashtagweb3.com/sec125/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec125/fc?og=7"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "34746c13-9542-4cfb-9de6-fd47147aebe3",
+      "verification": "creating"
     }
   ]
 }
