@@ -11,7 +11,7 @@
     "dlt": "DLT",
     "announcementYear": "2019",
     "goals": "It is anticipated that the Digital Dirham as a blockchain based platform with cutting edge capabilities shall substantially enhance financial stability, inclusion, resilience, and combatting financial crime. It will further enable the development of innovative digital products, services, and new business models, while reducing cost and increasing access to international markets.",
-    "announcementLink": "https://web.archive.org/web/20261111183053/https://fintechnews.ae/34875/payments/digital-dirham-cbd-bank-of-china-jisr/",
+    "announcementLink": "https://fintechnews.ae/34875/payments/digital-dirham-cbd-bank-of-china-jisr/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -59,7 +59,7 @@
     "dlt": "DLT",
     "announcementYear": "2020",
     "goals": "The main motive is increase efficiency and decrease risks by utilizing instant settlement and programmability to return funds at specific times without delays.",
-    "announcementLink": "https://www.livemint.com/industry/banking/rbi-said-to-allow-e-rupee-wallets-within-banking-apps-to-boost-adoption-11794563082395.html",
+    "announcementLink": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54487",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -411,7 +411,7 @@
     "dlt": "Traditional",
     "announcementYear": "2021",
     "goals": "",
-    "announcementLink": "https://web.archive.org/web/20260705190107/https://cryptobriefing.com/peru-cbdc-pilot-extended-2027/",
+    "announcementLink": "https://cryptobriefing.com/peru-cbdc-pilot-extended-2027/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -442,8 +442,8 @@
     "type": "Retail",
     "dlt": "DLT",
     "announcementYear": "2020",
-    "goals": "National Bank of Kazakhstan perceives a multitude of possibilities arising from the harmonization of conventional and decentralized finance, as well as the interplay between regulators and the market. It aims to foster a sound and equitable regulatory atmosphere for digital assets and cryptocurrencies that guarantees their innovative capacity while safeguarding consumer rights and maintaining macro-financial stability, as the main objectives of the Digital Tenge project is to test the concept\u2019s feasibility through experimental confirmation of the retail platform\u2019s technological viability based on distributed ledger technology, as well as to determine the main parameters of the CBDC Model for Kazakhstan in cooperation with all stakeholders.",
-    "announcementLink": "https://web.archive.org/web/20260705185724/https://www.linkedin.com/posts/binur-zhalenov_digitalfinance-kazakhstan-fintech-share-7472953067685212161-zuY8/",
+    "goals": "National Bank of Kazakhstan perceives a multitude of possibilities arising from the harmonization of conventional and decentralized finance, as well as the interplay between regulators and the market. It aims to foster a sound and equitable regulatory atmosphere for digital assets and cryptocurrencies that guarantees their innovative capacity while safeguarding consumer rights and maintaining macro-financial stability, as the main objectives of the Digital Tenge project is to test the concept’s feasibility through experimental confirmation of the retail platform’s technological viability based on distributed ledger technology, as well as to determine the main parameters of the CBDC Model for Kazakhstan in cooperation with all stakeholders.",
+    "announcementLink": "https://www.linkedin.com/posts/binur-zhalenov_digitalfinance-kazakhstan-fintech-share-7472953067685212161-zuY8/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -459,7 +459,7 @@
     "dlt": "Traditional",
     "announcementYear": "2024",
     "goals": "",
-    "announcementLink": "https://web.archive.org/web/20260705185043/https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/06/20260618-8/",
+    "announcementLink": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/06/20260618-8/",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -523,7 +523,7 @@
     "dlt": "DLT",
     "announcementYear": "2020",
     "goals": "Understand potential new business model thet CBDC might support",
-    "announcementLink": "https://web.archive.org/web/20260519141039/https://www.rba.gov.au/media-releases/2026/mr-26-13.html",
+    "announcementLink": "https://www.rba.gov.au/media-releases/2026/mr-26-13.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -539,7 +539,7 @@
     "dlt": "DLT",
     "announcementYear": "2017",
     "goals": "The Bank of Israel is considering the issuance of a Central Bank Digital Currency (CBDC), and several variables will determine the Steering Committee's recommendation. One factor is the issuance of CBDCs by other countries. A decline in cash usage and an increase in electronic payment adoption may also prompt the need for a digital currency. The presence of stablecoins and the competition within the payment system will also be considered. Technological advancements could also lead to the need for a digital shekel. The Steering Committee will continually monitor these factors to determine whether to issue a digital currency in the future.",
-    "announcementLink": "https://web.archive.org/web/20260520185351/https://boi.org.il/en/communication-and-publications/press-releases/the-bank-of-israel-publishes-a-2025-progress-report-on-the-digital-shekel-project/",
+    "announcementLink": "https://boi.org.il/en/communication-and-publications/press-releases/the-bank-of-israel-publishes-a-2025-progress-report-on-the-digital-shekel-project/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -564,14 +564,14 @@
     "slug": "euro-area-project-agora",
     "country": "Euro Area",
     "countryCode": "",
-    "digitalCurrency": "Project Agor\u00e1",
+    "digitalCurrency": "Project Agorá",
     "centralBank": "European Central Bank",
     "status": "Proof of concept",
     "type": "Wholesale",
     "dlt": "Traditional",
     "announcementYear": "",
     "goals": "",
-    "announcementLink": "https://web.archive.org/web/20260527184449/https://www.bis.org/press/p260527.htm",
+    "announcementLink": "https://www.bis.org/press/p260527.htm",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -682,7 +682,7 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2022",
-    "goals": "The Central Bank of Iraq aims to introduce a digital currency as a strategic shift to modernize the national payments system, enhance financial transparency, and reduce reliance on physical cash. The goals include lowering currency production costs, curbing money laundering, improving oversight of financial flows, and promoting financial inclusion\u2014especially for underserved populations\u2014while fostering a more efficient and secure economic environment.",
+    "goals": "The Central Bank of Iraq aims to introduce a digital currency as a strategic shift to modernize the national payments system, enhance financial transparency, and reduce reliance on physical cash. The goals include lowering currency production costs, curbing money laundering, improving oversight of financial flows, and promoting financial inclusion—especially for underserved populations—while fostering a more efficient and secure economic environment.",
     "announcementLink": "https://www.iraq-businessnews.com/2025/12/02/cbi-on-banking-reform-digital-dinar-dollar-transactions/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -715,7 +715,7 @@
     "dlt": "DLT",
     "announcementYear": "2024",
     "goals": "Project Guardian, launched in 2022, convened over 40 financial institutions, industry associations and international policymakers across seven jurisdictions to carry out industry trials on the use of asset tokenization in capital markets. More than 15 industry trials were conducted in six currencies across multiple financial products.",
-    "announcementLink": "https://cbdctracker.org",
+    "announcementLink": "https://www.mas.gov.sg/schemes-and-initiatives/project-guardian",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -842,7 +842,7 @@
     "type": "Retail",
     "dlt": "DLT",
     "announcementYear": "2017",
-    "goals": "The development and implementation of the e-hryvnia can become the next step in the evolution of Ukraine\u2019s payment infrastructure, advance the digitalization of the economy, further promote cashless settlements and reduce their price, improve transparency of settlements, and boost overall confidence in the national currency. ",
+    "goals": "The development and implementation of the e-hryvnia can become the next step in the evolution of Ukraine’s payment infrastructure, advance the digitalization of the economy, further promote cashless settlements and reduce their price, improve transparency of settlements, and boost overall confidence in the national currency. ",
     "announcementLink": "https://newsukraine.rbc.ua/news/ukraine-to-test-digital-currency-national-1754556144.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -875,7 +875,7 @@
     "dlt": "Traditional",
     "announcementYear": "2019",
     "goals": "Goal of issuing a CBDC would be to promote financial inclusion and reduce corruption, and inefficiency.",
-    "announcementLink": "https://asia.nikkei.com/business/markets/currencies/pakistan-s-digital-currency-effort-gets-support-from-japan https://www.ledgerinsights.com/pakistan-planning-cbdc-pilot/",
+    "announcementLink": "https://asia.nikkei.com/business/markets/currencies/pakistan-s-digital-currency-effort-gets-support-from-japan",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -906,7 +906,7 @@
     "type": "Retail, Wholesale",
     "dlt": "Traditional",
     "announcementYear": "2024",
-    "goals": "Enhance transparency and traceability of transactions, offer tools to reach underserved populations, and support evolution of the country\u2019s digital economy.",
+    "goals": "Enhance transparency and traceability of transactions, offer tools to reach underserved populations, and support evolution of the country’s digital economy.",
     "announcementLink": "https://www.montran.com/resources/bctl-partners-with-montran-to-accelerate-national-digital-payments-and-cbdc-strategy/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1003,7 +1003,7 @@
     "dlt": "Traditional",
     "announcementYear": "2021",
     "goals": "A digital euro could support the Eurosystem's objectives by providing citizens with access to a safe form of money in the fast-changing digital world.",
-    "announcementLink": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews250409.en.html ",
+    "announcementLink": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews250409.en.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1013,7 +1013,7 @@
     "country": "Colombia",
     "countryCode": "",
     "digitalCurrency": "Colombia CBDC",
-    "centralBank": "Banco de la Rep\u00fablica",
+    "centralBank": "Banco de la República",
     "status": "Research",
     "type": "Retail, Wholesale",
     "dlt": "DLT",
@@ -1051,7 +1051,7 @@
     "dlt": "Traditional",
     "announcementYear": "2024",
     "goals": "",
-    "announcementLink": "https://www.bankpng.gov.pg/central-bank-digital-currency-cbdc-proof-concept ",
+    "announcementLink": "https://www.bankpng.gov.pg/central-bank-digital-currency-cbdc-proof-concept",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1066,8 +1066,8 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2021",
-    "goals": "The central bank\u2019s strategic direction and the rapid digitisation of the financial system have prompted it to think critically about a potential Namibia Dollar CBDC in the digital payment landscape of the future.",
-    "announcementLink": "https://www.imf.org/en/Publications/high-level-summary-technical-assistance-reports/Issues/2025/02/10/Namibia-Retail-Central-Bank-Digital-Currency-Exploration-and-Roadmap-561841 ",
+    "goals": "The central bank’s strategic direction and the rapid digitisation of the financial system have prompted it to think critically about a potential Namibia Dollar CBDC in the digital payment landscape of the future.",
+    "announcementLink": "https://www.imf.org/en/Publications/high-level-summary-technical-assistance-reports/Issues/2025/02/10/Namibia-Retail-Central-Bank-Digital-Currency-Exploration-and-Roadmap-561841",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1099,7 +1099,7 @@
     "dlt": "DLT",
     "announcementYear": "2022",
     "goals": "Main motivations are to (i) consolidate and further develop the ongoing work of Eurosystem central banks in this area, and (ii) gain insight into how different solutions could facilitate interaction between TARGET real-time gross settlement (RTGS) services and DLT platforms.",
-    "announcementLink": "Eurosystem expands initiative to settle DLT-based transactions in central bank money",
+    "announcementLink": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews240705.en.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1243,7 +1243,7 @@
     "dlt": "Traditional",
     "announcementYear": "2017",
     "goals": "The Bank will consider launching a CBDC if certain scenarios materialize or appear as if they are likely to. A CBDC could become beneficial or even necessary, if 1) the use of banknotes were to continue to decline to a point where Canadians no longer had the option of using them for a wide range of transactions; or 2) one or more alternative digital currencies - likely issued by private sector entities - were to become widely used as an alternative to the Canadian dollar as a method of payment, store of value and unit of account.",
-    "announcementLink": "https://www.bankofcanada.ca/digitaldollar/\nhttps://www.cbc.ca/news/business/bakx-boc-cbdc-digital-currency-1.7326887",
+    "announcementLink": "https://www.bankofcanada.ca/digitaldollar/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1306,7 +1306,7 @@
     "type": "Wholesale",
     "dlt": "DLT",
     "announcementYear": "2018",
-    "goals": "The central bank says that the CBDC will complement existing banknotes and coins and will develop \u201cnational financial systems and the integration of national digital economy and finance.The project complements the preceding Bank Indonesia initiatives to spur national digital transformation agenda i.e., the Blueprint for Indonesian Payment System (IPSB) 2025 and Blueprint for Money Market Development 2025.",
+    "goals": "The central bank says that the CBDC will complement existing banknotes and coins and will develop “national financial systems and the integration of national digital economy and finance.The project complements the preceding Bank Indonesia initiatives to spur national digital transformation agenda i.e., the Blueprint for Indonesian Payment System (IPSB) 2025 and Blueprint for Money Market Development 2025.",
     "announcementLink": "https://www.bi.go.id/id/publikasi/kajian/Pages/Blueprint-Sistem-Pembayaran-Indonesia-2030.aspx",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1322,7 +1322,7 @@
     "type": "Wholesale",
     "dlt": "DLT",
     "announcementYear": "2019",
-    "goals": "Project Ensemble forms a key part of the HKMA\u2019s broader portfolio of initiatives to facilitate the development of the tokenisation market, comprising e-HKD and collaboration with the BIS Innovation Hub Hong Kong Centre such as mBridge, Dynamo and Genesis.",
+    "goals": "Project Ensemble forms a key part of the HKMA’s broader portfolio of initiatives to facilitate the development of the tokenisation market, comprising e-HKD and collaboration with the BIS Innovation Hub Hong Kong Centre such as mBridge, Dynamo and Genesis.",
     "announcementLink": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2024/08/20240828-3/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1333,7 +1333,7 @@
     "country": "Dominican Republic",
     "countryCode": "",
     "digitalCurrency": "Dominican Republic CBDC",
-    "centralBank": "Banco Central de la Rep\u00fablica Dominicana",
+    "centralBank": "Banco Central de la República Dominicana",
     "status": "Research",
     "type": "Retail",
     "dlt": "Traditional",
@@ -1483,7 +1483,7 @@
     "dlt": "Non-DLT",
     "announcementYear": "2024",
     "goals": "",
-    "announcementLink": "https://cbdctracker.org",
+    "announcementLink": "https://www.ecb.europa.eu/paym/target/tips/html/index.en.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1595,7 +1595,7 @@
     "dlt": "DLT",
     "announcementYear": "2023",
     "goals": "",
-    "announcementLink": "https://www.ledgerinsights.com/korea-exchange-bank-of-korea-dlt-cbdc-carbon-credit/\nhttp://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10080261&pageIndex=1",
+    "announcementLink": "https://www.ledgerinsights.com/korea-exchange-bank-of-korea-dlt-cbdc-carbon-credit/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -1637,7 +1637,7 @@
     "country": "Argentina",
     "countryCode": "",
     "digitalCurrency": "Digital Peso",
-    "centralBank": "Banco Central de la Rep\u00fablica Argentina",
+    "centralBank": "Banco Central de la República Argentina",
     "status": "Research",
     "type": "Retail",
     "dlt": "Traditional",
@@ -1754,7 +1754,7 @@
     "type": "Wholesale",
     "dlt": "DLT",
     "announcementYear": "2020",
-    "goals": "National Bank of Kazakhstan perceives a multitude of possibilities arising from the harmonization of conventional and decentralized finance, as well as the interplay between regulators and the market. It aims to foster a sound and equitable regulatory atmosphere for digital assets and cryptocurrencies that guarantees their innovative capacity while safeguarding consumer rights and maintaining macro-financial stability, as the main objectives of the Digital Tenge project is to test the concept\u2019s feasibility through experimental confirmation of the retail platform\u2019s technological viability based on distributed ledger technology, as well as to determine the main parameters of the CBDC Model for Kazakhstan in cooperation with all stakeholders.",
+    "goals": "National Bank of Kazakhstan perceives a multitude of possibilities arising from the harmonization of conventional and decentralized finance, as well as the interplay between regulators and the market. It aims to foster a sound and equitable regulatory atmosphere for digital assets and cryptocurrencies that guarantees their innovative capacity while safeguarding consumer rights and maintaining macro-financial stability, as the main objectives of the Digital Tenge project is to test the concept’s feasibility through experimental confirmation of the retail platform’s technological viability based on distributed ledger technology, as well as to determine the main parameters of the CBDC Model for Kazakhstan in cooperation with all stakeholders.",
     "announcementLink": "https://www.swift.com/news-events/press-releases/swift-advances-cbdc-innovation-interlinking-solution-begins-beta-testing",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
@@ -1781,7 +1781,7 @@
     "country": "Economic and Monetary Community of Central Africa (EMCCA)",
     "countryCode": "",
     "digitalCurrency": "EMCCA CBDC",
-    "centralBank": "Banque des \u00c9tats de l'Afrique Centrale",
+    "centralBank": "Banque des États de l'Afrique Centrale",
     "status": "Research",
     "type": "Retail",
     "dlt": "Traditional",
@@ -1883,7 +1883,7 @@
     "dlt": "DLT",
     "announcementYear": "2022",
     "goals": "Project Cedar Phase II x Ubin+ will enhance designs for atomic settlement of cross-border cross-currency transactions, leveraging wCBDCs (wholesale CBDC)  as a settlement asset. The effort, which entails establishing connectivity across multiple heterogeneous simulated currency ledgers, aims to significantly reduce settlement risk, a key pain point in cross-border cross-currency transactions.\n",
-    "announcementLink": "https://www.bis.org/about/bisih/locations/nyic.htm \nhttps://twitter.com/joshualipsky/status/1570729430817075203 \nhttps://www.atlantafed.org/rprf/events/talk-about-payments/2022/06/09/all-about-project-hamilton/transcript.aspx ",
+    "announcementLink": "https://www.bis.org/about/bisih/locations/nyic.htm",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -1898,7 +1898,7 @@
     "type": "Retail",
     "dlt": "DLT",
     "announcementYear": "2023",
-    "goals": "The goal is to analyze the advantages and risks that CBDCs or national stablecoins could pose concerning electronic means of payment availability, security, efficiency, compliance with regulations, and most importantly, the protection of end users\u2019 rights and privacy.",
+    "goals": "The goal is to analyze the advantages and risks that CBDCs or national stablecoins could pose concerning electronic means of payment availability, security, efficiency, compliance with regulations, and most importantly, the protection of end users’ rights and privacy.",
     "announcementLink": "https://www.coindesk.com/policy/2023/04/11/montenegros-central-bank-to-develop-cbdc-pilot-with-ripple/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1914,7 +1914,7 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2019",
-    "goals": "The bank is researching CBDC and stated that any such issuance would need to be accomplished in a way that preserves monetary and financial stability, while maintaining confidence in Kuwait\u2019s payment system.",
+    "goals": "The bank is researching CBDC and stated that any such issuance would need to be accomplished in a way that preserves monetary and financial stability, while maintaining confidence in Kuwait’s payment system.",
     "announcementLink": "https://www.kfh.com/dam/jcr:fcf731eb-b3d0-4a71-8ef6-80c54448b4c6/Kuwait-Banking-Report-2019.pdf",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1962,7 +1962,7 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2019",
-    "goals": "The FIT Programme aims to support financial services sector, promote digital transactions, and enable the UAE\u2019s competitiveness to become the financial and digital payment hub and a centre of excellence for innovation and digital transformation through encouraging innovation and collaboration as well as competition in the financial sector.",
+    "goals": "The FIT Programme aims to support financial services sector, promote digital transactions, and enable the UAE’s competitiveness to become the financial and digital payment hub and a centre of excellence for innovation and digital transformation through encouraging innovation and collaboration as well as competition in the financial sector.",
     "announcementLink": "https://www.centralbank.ae/media/mdupathy/cbuae-launches-a-financial-infrastructure-transformation-programme-to-accelerate-the-digital-transformation-of-the-financial-services-sector-en.pdf",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -1979,7 +1979,7 @@
     "dlt": "Traditional",
     "announcementYear": "2021",
     "goals": "The objectives of a CBDC implementation by the Bank of the Lao PDR are:\n1) Financial inclusion to the broader population, in order to provide digital financial services to people who do not have access to bank accounts;\n2) Cross-border remittances, to reduce remittance times and costs from migrant destinations such as neighboring countries;\n3) CBDC is a way to advance the sophistication of payment systems, as well as ensuring economic security through a local currency that does not depend on other countries.",
-    "announcementLink": " https://soramitsu.co.jp/dlak-cbdc",
+    "announcementLink": "https://soramitsu.co.jp/dlak-cbdc",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2005,7 +2005,7 @@
     "country": "Algeria",
     "countryCode": "",
     "digitalCurrency": "Algerian Digital Dinar",
-    "centralBank": "Banque d\u2019Alg\u00e9rie",
+    "centralBank": "Banque d’Algérie",
     "status": "Research",
     "type": "Retail",
     "dlt": "Traditional",
@@ -2037,7 +2037,7 @@
     "country": "Mexico",
     "countryCode": "MX",
     "digitalCurrency": "Moneda digital del banco central (MDBC)",
-    "centralBank": "Banco de M\u00e9xico",
+    "centralBank": "Banco de México",
     "status": "Research",
     "type": "Retail",
     "dlt": "Traditional",
@@ -2154,7 +2154,7 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2022",
-    "goals": "Exploring CBDC as an alternative to \u2018risky\u2019 private digital currencies.",
+    "goals": "Exploring CBDC as an alternative to ‘risky’ private digital currencies.",
     "announcementLink": "https://coingeek.com/bangladesh-exploring-cbdc-as-an-alternative-to-risky-private-digital-currencies/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -2187,7 +2187,7 @@
     "dlt": "DLT",
     "announcementYear": "2019",
     "goals": "Project Khokha was launched to assess the performance, scalability, privacy, resilience and finality of a DLT solution under conditions as realistic as possible to those in the banking sector.",
-    "announcementLink": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2022/Project-Khokha-2-Report-Release ",
+    "announcementLink": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2022/Project-Khokha-2-Report-Release",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2315,7 +2315,7 @@
     "dlt": "Traditional",
     "announcementYear": "2022",
     "goals": "",
-    "announcementLink": "https://www.amf.org.ae/en/content/arab-monetary-fund-releases-study-trends-issuing-central-bank-digital-currencies-cbdcs-arabb\nhttps://thepeninsulaqatar.com/article/16/03/2022/qcb-studying-digital-currencies-and-digital-banking-official",
+    "announcementLink": "https://www.amf.org.ae/en/content/arab-monetary-fund-releases-study-trends-issuing-central-bank-digital-currencies-cbdcs-arabb",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2331,7 +2331,7 @@
     "dlt": "Traditional",
     "announcementYear": "2022",
     "goals": "",
-    "announcementLink": "Expert opinion through LinkedIn",
+    "announcementLink": "https://www.nationalbanken.dk/en/what-we-do/stable-and-efficient-payments/cbdc",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2379,7 +2379,7 @@
     "dlt": "DLT",
     "announcementYear": "2021",
     "goals": "The main goal of the project is to explore how wholesale CBDCs can increase efficiency for cross-border payments and for security settlement.",
-    "announcementLink": "https://www.bis.org/about/bisih/topics/cbdc/jura.htm ",
+    "announcementLink": "https://www.bis.org/about/bisih/topics/cbdc/jura.htm",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -2459,7 +2459,7 @@
     "dlt": "Traditional",
     "announcementYear": "2021",
     "goals": "The purpose of this study is to chart a path for the Pacific Island countries into the age of digital finance. It will systematically investigate financial infrastructures in four countries: Fiji, Solomon Islands, Tonga, and Vanuatu. In addition to assessing current procedures for wholesale settlements (i.e., between financial institutions) and cash-based and cashless retail settlements (e.g., between end users), SORAMITSU will evaluate the potential risks and benefits of introducing central bank digital currencies (CBDCs) and other novel digital assets.",
-    "announcementLink": "https://soramitsu.co.jp/digital-currency-oceania/ https://www.imf.org/en/publications/fintech-notes/issues/2022/09/27/towards-central-bank-digital-currencies-in-asia-and-the-pacific-results-of-a-regional-survey-523914",
+    "announcementLink": "https://soramitsu.co.jp/digital-currency-oceania/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2507,7 +2507,7 @@
     "dlt": "Traditional",
     "announcementYear": "2017",
     "goals": "Palestine projects to issue digital currency to circumvent Israel's control.",
-    "announcementLink": "https://me-confidential.com/15872-palestine-projects-to-issue-digital-currency-to-circumvent-israels-control.html https://www.bloomberg.com/news/articles/2021-06-24/palestinian-monetary-authority-mulls-digital-currency-launch",
+    "announcementLink": "https://me-confidential.com/15872-palestine-projects-to-issue-digital-currency-to-circumvent-israels-control.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2522,7 +2522,7 @@
     "type": "Wholesale",
     "dlt": "DLT",
     "announcementYear": "2021",
-    "goals": "The project explores digital bond issuance and related processes. DELPHI is also going to address the legal requirements for such a solution \u2013 with a view to assessing compatibility with applicable EU and national law. As part of this project milestone, DELPHI will highlight where the current legal framework may need to be changed to facilitate the implementation of a blockchain-based solution.",
+    "goals": "The project explores digital bond issuance and related processes. DELPHI is also going to address the legal requirements for such a solution – with a view to assessing compatibility with applicable EU and national law. As part of this project milestone, DELPHI will highlight where the current legal framework may need to be changed to facilitate the implementation of a blockchain-based solution.",
     "announcementLink": "https://www.oenb.at/en/Media/20210630.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
@@ -2603,7 +2603,7 @@
     "dlt": "Traditional",
     "announcementYear": "2020",
     "goals": "The CBDC project is part of a \"regulatory mechanism\" to restore confidence in Lebanon's troubled banking sector. CBDC will also help Lebanon move to a \"cashless system\" that enables more seamless cash movement locally and abroad.",
-    "announcementLink": "https://cointelegraph.com/news/lebanese-central-bank-governor-criticizes-bitcoin-as-unregulated-commodities\nhttps://www.ledgerinsights.com/lebanon-planning-central-bank-digital-currency-in-2021-cbdc/\nhttps://www.coindesk.com/lebanon-digital-currency-2021",
+    "announcementLink": "https://cointelegraph.com/news/lebanese-central-bank-governor-criticizes-bitcoin-as-unregulated-commodities",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2619,7 +2619,7 @@
     "dlt": "DLT",
     "announcementYear": "2019",
     "goals": "The main goal of Aber is to create a digital currency that can be used between the two central banks of each nation and limited banks that are hand-selected by the central banks.",
-    "announcementLink": "https://www.sama.gov.sa/en-US/News/Pages/news29012019.aspx\nhttps://www.sama.gov.sa/en-US/News/Pages/news-630.aspx\n",
+    "announcementLink": "https://www.sama.gov.sa/en-US/News/Pages/news29012019.aspx",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -2635,7 +2635,7 @@
     "dlt": "DLT",
     "announcementYear": "2019",
     "goals": "",
-    "announcementLink": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2020/11/20201102-3/\nhttps://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/Report_on_Project_Inthanon-LionRock.pdf ",
+    "announcementLink": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2020/11/20201102-3/",
     "crossBorderProject": true,
     "verifiedOn": "2026-11-28"
   },
@@ -2683,7 +2683,7 @@
     "dlt": "Traditional",
     "announcementYear": "2018",
     "goals": "To evaluate the impact of digital currencies on the economy. Also, payment eddicency and financial inclusion.",
-    "announcementLink": "https://www.arabianbusiness.com/banking-finance/438417-bahrain-to-pilot-toolkit-for-central-bank-digital-currency\n\nhttps://www.newsofbahrain.com/bahrain/42742.html\n\nhttps://www.cbb.gov.bh/ar/media-center/%D8%AA%D8%B1%D8%AA%D9%83%D8%B2-%D8%B9%D9%84%D9%89-5-%D8%A3%D9%88%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%B7%D9%85%D9%88%D8%AD%D8%A9-%D9%88%D8%AD%D8%B2%D9%85%D8%A9-%D9%85%D8%AA%D9%86%D9%88%D8%B9%D8%A9-%D9%85/",
+    "announcementLink": "https://www.arabianbusiness.com/banking-finance/438417-bahrain-to-pilot-toolkit-for-central-bank-digital-currency",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2699,7 +2699,7 @@
     "dlt": "Traditional",
     "announcementYear": "2019",
     "goals": "",
-    "announcementLink": "https://www.efd.admin.ch/efd/en/home/dokumentation/nsb-news_list.msg-id-77527.html\nhttps://www.ledgerinsights.com/switzerland-digital-currency-federal-council-cbdc/",
+    "announcementLink": "https://www.efd.admin.ch/efd/en/home/dokumentation/nsb-news_list.msg-id-77527.html",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2715,7 +2715,7 @@
     "dlt": "Traditional",
     "announcementYear": "2019",
     "goals": "",
-    "announcementLink": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=638\nhttps://www.amf.org.ae/en/content/arab-monetary-fund-releases-study-trends-issuing-central-bank-digital-currencies-cbdcs-arab",
+    "announcementLink": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=638",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2747,7 +2747,7 @@
     "dlt": "DLT",
     "announcementYear": "2016",
     "goals": "The aim of this initiative is to understand how the use of DLT might deliver greater benefits to interbank payments.",
-    "announcementLink": "https://www.payments.ca/sites/default/files/jasper_phase_iii_whitepaper_final_0.pdf \n",
+    "announcementLink": "https://www.payments.ca/sites/default/files/jasper_phase_iii_whitepaper_final_0.pdf",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2795,7 +2795,7 @@
     "dlt": "Non-DLT",
     "announcementYear": "2014",
     "goals": "Central banks should be part of the new digital paradigm. They should be prepared to fulfill their mandates in this digital era and ready to exploit new technologies in their favor. Central banks need to be proactive in order not to arrive too late to this digital revolution, to be able to fulfill their mandates, and to contribute to a healthy development of financial systems.",
-    "announcementLink": "https://beincrypto.com/uruguays-e-peso-how-a-small-nation-built-the-worlds-first-cbdc/\nhttps://www.bcu.gub.uy/Comunicaciones/Paginas/Sistema%20de%20pagos_octubre%202020.aspx\nhttps://iris.unibocconi.it/retrieve/handle/11565/4014058/92065/Masciandaro%20SUERF%20book%20%2B%20SUERF%20book%20chapter.pdf#page=86",
+    "announcementLink": "https://beincrypto.com/uruguays-e-peso-how-a-small-nation-built-the-worlds-first-cbdc/",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2827,7 +2827,7 @@
     "dlt": "Non-DLT",
     "announcementYear": "2017",
     "goals": "Electronic money will not only help the poor, he added, but will act as a cost-saving mechanism for the government: Ecuador spends more than $3 million every year to exchange deteriorating old notes for new dollars.",
-    "announcementLink": "https://cointelegraph.com/news/state-issued-digital-currencies-the-countries-which-adopted-rejected-or-researched-the-concept\nhttps://www.alt-m.org/2018/03/29/the-worlds-first-central-bank-electronic-money-has-come-and-gone-ecuador-2014-2018/",
+    "announcementLink": "https://cointelegraph.com/news/state-issued-digital-currencies-the-countries-which-adopted-rejected-or-researched-the-concept",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2843,7 +2843,7 @@
     "dlt": "DLT",
     "announcementYear": "2016",
     "goals": "It explores the opportunity for DLT to improve financial market infrastructure to support payment and securities settlement.",
-    "announcementLink": "https://www.boj.or.jp/en/announcements/release_2020/data/rel201009e1.pdf\nhttps://www.boj.or.jp/en/announcements/release_2020/data/rel200212a1.pdf\nhttps://www.tbstat.com/wp/uploads/2020/08/KPMG-CBDC-Report.FINAL_.v.1.02.pdf",
+    "announcementLink": "https://www.boj.or.jp/en/announcements/release_2020/data/rel201009e1.pdf",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2859,7 +2859,7 @@
     "dlt": "DLT",
     "announcementYear": "2016",
     "goals": "It explores the opportunity for using DLT to improve financial market infrastructure to support payment and securities settlement.",
-    "announcementLink": "https://www.boj.or.jp/en/announcements/release_2020/data/rel201009e1.pdf\nhttps://www.boj.or.jp/en/announcements/release_2020/data/rel200212a1.pdf\nhttps://www.tbstat.com/wp/uploads/2020/08/KPMG-CBDC-Report.FINAL_.v.1.02.pdf",
+    "announcementLink": "https://www.boj.or.jp/en/announcements/release_2020/data/rel201009e1.pdf",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },
@@ -2875,7 +2875,7 @@
     "dlt": "Traditional",
     "announcementYear": "2015",
     "goals": "The architecture of the CBDC is currently undecided. The BOE is still exploring the tradeoffs between a direct model and a hybrid model, but according to the latest discussion paper, is leaning towards a hybrid model.",
-    "announcementLink": "https://www.bankofengland.co.uk/paper/2021/responses-to-the-bank-of-englands-march-2020-discussion-paper-on-cbdc\nhttps://www.bankofengland.co.uk/news/2021/september/membership-of-cbdc-engagement-and-technology-forums",
+    "announcementLink": "https://www.bankofengland.co.uk/paper/2021/responses-to-the-bank-of-englands-march-2020-discussion-paper-on-cbdc",
     "crossBorderProject": false,
     "verifiedOn": "2026-11-28"
   },

@@ -95,43 +95,41 @@ export function CbdcsBoard({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex-1">
-          <ListingToolbar
-            searchValue={inputValue}
-            onSearchChange={setInputValue}
-            searchPlaceholder="Search country, currency, or central bank"
-            searchAriaLabel="Search CBDCs"
-            selects={selects}
-          />
-        </div>
-        <div className="flex items-center gap-1 self-end sm:self-auto rounded-lg border border-border/80 bg-muted/40 p-1">
-          <button
-            onClick={() => setViewMode('grid')}
-            className={`p-1.5 rounded transition-colors ${
-              viewMode === 'grid'
-                ? 'bg-background text-foreground shadow-xs'
-                : 'text-muted-foreground hover:text-foreground'
-            }`}
-            title="Grid View"
-            aria-label="Grid View"
-          >
-            <LayoutGrid className="w-4 h-4" />
-          </button>
-          <button
-            onClick={() => setViewMode('map')}
-            className={`p-1.5 rounded transition-colors ${
-              viewMode === 'map'
-                ? 'bg-background text-foreground shadow-xs'
-                : 'text-muted-foreground hover:text-foreground'
-            }`}
-            title="Map View"
-            aria-label="Map View"
-          >
-            <MapIcon className="w-4 h-4" />
-          </button>
-        </div>
-      </div>
+      <ListingToolbar
+        searchValue={inputValue}
+        onSearchChange={setInputValue}
+        searchPlaceholder="Search country, currency, or central bank"
+        searchAriaLabel="Search CBDCs"
+        selects={selects}
+        trailing={
+          <div className="flex items-center gap-0.5 p-1 bg-muted/60 border border-border/60 rounded-md shrink-0 h-10">
+            <button
+              onClick={() => setViewMode('grid')}
+              className={`p-1.5 rounded transition-colors cursor-pointer ${
+                viewMode === 'grid'
+                  ? 'bg-background text-foreground shadow-xs'
+                  : 'text-muted-foreground hover:text-foreground'
+              }`}
+              title="Grid View"
+              aria-label="Grid View"
+            >
+              <LayoutGrid className="w-4 h-4" />
+            </button>
+            <button
+              onClick={() => setViewMode('map')}
+              className={`p-1.5 rounded transition-colors cursor-pointer ${
+                viewMode === 'map'
+                  ? 'bg-background text-foreground shadow-xs'
+                  : 'text-muted-foreground hover:text-foreground'
+              }`}
+              title="Map View"
+              aria-label="Map View"
+            >
+              <MapIcon className="w-4 h-4" />
+            </button>
+          </div>
+        }
+      />
 
       {viewMode === 'map' ? (
         <CbdcMap cbdcs={filteredCbdcs} />
