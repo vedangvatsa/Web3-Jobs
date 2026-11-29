@@ -220147,7 +220147,8 @@
       },
       "account": "channel:design",
       "attemptId": "f1c9b671-c86f-4a02-98fa-3c4dc77d5208",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1aabed2967dae5acbd9a06afd1fbe3e10a155af6"
     }
   ]
 }
