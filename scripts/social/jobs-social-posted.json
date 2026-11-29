@@ -222013,6 +222013,35 @@
       "attemptId": "e833e27b-2a25-4e6a-b567-5aaea74a9fd2",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "fe29",
+      "company": "Kalshi",
+      "title": "UX Researcher",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T16:07:04.445Z",
+      "expectedText": "Kalshi is hiring UX Researcher: https://hashtagweb3.com/fe29/fb?og=7",
+      "snapshot": {
+        "id": "aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "title": "UX Researcher",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "date": "2026-11-04T19:12:10.698+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe29"
+      },
+      "payload": {
+        "message": "Kalshi is hiring UX Researcher: https://hashtagweb3.com/fe29/fb?og=7",
+        "link": "https://hashtagweb3.com/fe29/fb?og=7"
+      },
+      "attemptId": "a7bebb79-716c-4aaa-96d3-55b3fec3080e",
+      "verification": "creating"
     }
   ]
 }
