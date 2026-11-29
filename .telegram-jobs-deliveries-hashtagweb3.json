@@ -4905,5 +4905,130 @@
     "slotKey": "2026-11-29:afternoon",
     "messageId": 156566,
     "sentAt": "2026-11-29T12:27:45.220Z"
+  },
+  "f183dddb-9ad7-4c03-9809-9478bd809329": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T21:59:28.736Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5044187101",
+          "title": "Technical Branding & Operations Specialist",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044187101",
+          "date": "2026-11-24T23:08:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+          "department": "CTO Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops209"
+        },
+        "key": "5044187101",
+        "slug": "ops209",
+        "url": "https://hashtagweb3.com/ops209?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Technical Branding & Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "959a9226-816b-4894-80e6-feaa79018d03",
+          "title": "DeFi Quant Trader Intern (Credit) - London",
+          "company": "Keyrock",
+          "link": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
+          "date": "2026-11-16T13:02:21.716+00:00",
+          "source": "Ashby: Keyrock [keyrock]",
+          "location": "London",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Trading & Research",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr146"
+        },
+        "key": "959a9226-816b-4894-80e6-feaa79018d03",
+        "slug": "tr146",
+        "url": "https://hashtagweb3.com/tr146?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Keyrock",
+        "title": "DeFi Quant Trader Intern"
+      },
+      {
+        "snapshot": {
+          "id": "abb2cdba3285",
+          "title": "Principal Construction Manager",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/abb2cdba3285-principal-construction-manager",
+          "date": "2026-11-10",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Wenatchee, WA",
+          "isRemote": false,
+          "department": null,
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/abb2cdba3285-principal-construction-manager",
+            "checkedAt": "2026-11-11T00:09:50.602Z",
+            "bodySha256": "a9b507e76feff7b5288ea9b66280befbf7485aff7883063775432a60c87e23f5",
+            "provider": "breezy",
+            "datePosted": "2026-11-10"
+          },
+          "slug": "mgr246"
+        },
+        "key": "abb2cdba3285",
+        "slug": "mgr246",
+        "url": "https://hashtagweb3.com/mgr246?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Principal Construction Manager"
+      },
+      {
+        "snapshot": {
+          "id": "f47d560e-02eb-48e0-b6f9-3b8c66e031bb",
+          "title": "Senior Software Engineer, Liquidity",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/f47d560e-02eb-48e0-b6f9-3b8c66e031bb",
+          "date": "2026-11-25T20:10:58.144+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng892",
+          "dateVerified": true
+        },
+        "key": "f47d560e-02eb-48e0-b6f9-3b8c66e031bb",
+        "slug": "eng892",
+        "url": "https://hashtagweb3.com/eng892?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6f32e747-4b9b-45cc-ad74-d5a99cddc332",
+          "title": "Senior Incident Responder",
+          "company": "Ledger",
+          "link": "https://jobs.ashbyhq.com/ledger/6f32e747-4b9b-45cc-ad74-d5a99cddc332",
+          "date": "2026-11-16T16:37:39.543+00:00",
+          "source": "Ashby: Ledger [ledger]",
+          "location": "Hybrid (Paris, France)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Tech",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ir2"
+        },
+        "key": "6f32e747-4b9b-45cc-ad74-d5a99cddc332",
+        "slug": "ir2",
+        "url": "https://hashtagweb3.com/ir2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ledger",
+        "title": "Senior Incident Responder"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/ops209?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Branding &amp; Operations Specialist</a>\n- Keyrock is hiring <a href=\"https://hashtagweb3.com/tr146?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DeFi Quant Trader Intern</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/mgr246?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Construction Manager</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/eng892?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Liquidity</a>\n- Ledger is hiring <a href=\"https://hashtagweb3.com/ir2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Incident Responder</a>",
+    "slotKey": "2026-11-29:evening"
   }
 }
