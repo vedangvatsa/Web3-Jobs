@@ -133,6 +133,11 @@ npm install @hashtag_web3_/sdk
 - [Web3 Jobs](https://hashtagweb3.com/jobs): Browse thousands of open positions in blockchain, crypto, DeFi, and DAOs.
 - [Web3 Companies Hiring](https://hashtagweb3.com/companies): Directory of Web3-native companies and crypto startups actively recruiting.
 - [Web3 Events & Conferences](https://hashtagweb3.com/events): Global calendar of crypto conferences, hackathons, and summits.
+- [Web3 Hackathons & Grants](https://hashtagweb3.com/hackathons): Live Web3 hackathons, developer bounties, and ecosystem grant programs.
+- [Global CBDC Tracker](https://hashtagweb3.com/cbdcs): Comprehensive database of 180+ Central Bank Digital Currency (CBDC) projects worldwide across 100+ countries with interactive map and architecture specifications.
+- [Web3 On-Chain Dashboard](https://hashtagweb3.com/dashboard): Visual analytics dashboard covering stablecoin velocity, Visa agentic payments, DeFi lending rates, tokenized Treasuries (RWA), and DEX volumes.
+- [Crypto Grants & Credits](https://hashtagweb3.com/grants): Active blockchain ecosystem funding, protocol grants, and cloud credits for Web3 builders.
+- [Free Crypto APIs](https://hashtagweb3.com/cryptoapis): Curated index of free blockchain RPC endpoints, market data APIs, and on-chain intelligence tools.
 - [Web3 Popups](https://hashtagweb3.com/popups): Directory of popup cities, permanent nodes, SEZs, and builder villages.
 - [Web3 Glossary](https://hashtagweb3.com/glossary): 200+ term reference covering blockchain fundamentals, DeFi protocols, NFTs, smart contracts, Layer 2 scaling, and tokenomics.
 - [The Web3 Playbook](https://hashtagweb3.com/blog): In-depth career guides and industry analysis for Web3 professionals.

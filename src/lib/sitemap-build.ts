@@ -10,6 +10,9 @@ import { getAllJobsWithSlugs } from '@/lib/job-guides';
 import { getEvents } from '@/lib/events-server';
 import { getEventSlug } from '@/lib/events';
 import { nomadRoutes } from '@/lib/nomads/metadata';
+import { getAllCbdcSlugs } from '@/lib/cbdcs';
+import { getGrantsSync } from '@/lib/grants';
+import { getFreeCryptoApisSync } from '@/lib/free-crypto-apis';
 
 const siteUrl = 'https://hashtagweb3.com';
 
@@ -258,6 +261,36 @@ const staticRoutes: MetadataRoute.Sitemap = [
     changeFrequency: 'daily',
     priority: 0.8,
   },
+  {
+    url: `${siteUrl}/cbdcs`,
+    lastModified: new Date(),
+    changeFrequency: 'daily',
+    priority: 0.8,
+  },
+  {
+    url: `${siteUrl}/dashboard`,
+    lastModified: new Date(),
+    changeFrequency: 'daily',
+    priority: 0.8,
+  },
+  {
+    url: `${siteUrl}/hackathons`,
+    lastModified: new Date(),
+    changeFrequency: 'daily',
+    priority: 0.8,
+  },
+  {
+    url: `${siteUrl}/grants`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    url: `${siteUrl}/cryptoapis`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
 ];
 
 export async function buildSitemapRoutes(): Promise<MetadataRoute.Sitemap> {
@@ -369,6 +402,27 @@ export async function buildSitemapRoutes(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
+  const cbdcRoutes: MetadataRoute.Sitemap = getAllCbdcSlugs().map((slug) => ({
+    url: `${siteUrl}/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.7,
+  }));
+
+  const grantRoutes: MetadataRoute.Sitemap = getGrantsSync().map((grant) => ({
+    url: `${siteUrl}/${grant.id}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
+  const apiRoutes: MetadataRoute.Sitemap = getFreeCryptoApisSync().map((api) => ({
+    url: `${siteUrl}/${api.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
   return uniqueRoutes([
     { url: `${siteUrl}/citizenship`, lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.6 },
     ...nomadRoutes().map(route => ({ url: `${siteUrl}${route.path}`, lastModified: route.lastModified, changeFrequency: 'monthly' as const, priority: 0.6 })),
@@ -383,5 +437,8 @@ export async function buildSitemapRoutes(): Promise<MetadataRoute.Sitemap> {
     ...learnCategoryRoutes,
     ...learnLessonRoutes,
     ...popupRoutes,
+    ...cbdcRoutes,
+    ...grantRoutes,
+    ...apiRoutes,
   ]);
 }
