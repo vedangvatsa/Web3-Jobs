@@ -222169,7 +222169,8 @@
       },
       "account": "profile",
       "attemptId": "e7be08a7-2e72-4453-8687-887a6694e787",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x95b66502281d6c37422191b639eeda7557b797e9"
     }
   ]
 }
