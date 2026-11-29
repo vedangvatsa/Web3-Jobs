@@ -218749,6 +218749,39 @@
       "attemptId": "67eb6034-fea9-49b4-a7ea-91428c0cd975",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3fyom2g7p24"
+    },
+    {
+      "slug": "ms4",
+      "company": "Hut 8",
+      "title": "Principal, Mechanical SME",
+      "platform": "farcaster",
+      "postedAt": "2026-11-29T00:48:49.154Z",
+      "expectedText": "Hut 8 is hiring Principal, Mechanical SME\n\nhttps://hashtagweb3.com/ms4/fc?og=7",
+      "snapshot": {
+        "id": "5457187008",
+        "title": "Principal, Mechanical SME",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457187008",
+        "date": "2026-11-10T00:41:16-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "St. Francisville, LA",
+        "department": "Managed Services / Digital Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ms4"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Mechanical SME\n\nhttps://hashtagweb3.com/ms4/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ms4/fc?og=7"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "1e83a4d8-1db6-4f25-8f50-36254e4d8ecc",
+      "verification": "creating"
     }
   ]
 }
