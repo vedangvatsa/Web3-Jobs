@@ -222980,7 +222980,8 @@
       },
       "account": "profile",
       "attemptId": "ac31b6ff-51fc-4cfc-8db3-705db1b7ee6c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0a78385cfe749bd8c1aa9829a0a31995248554b"
     }
   ]
 }
