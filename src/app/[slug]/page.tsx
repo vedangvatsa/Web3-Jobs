@@ -488,6 +488,15 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
       return {
         title: seoTitleSegment(titleSegment),
         description,
+        keywords: [
+          `${cbdc.digitalCurrency} cbdc`,
+          `${cbdc.country} digital currency`,
+          `${cbdc.centralBank} cbdc`,
+          `${cbdc.status.toLowerCase()} cbdc`,
+          `${cbdc.type.toLowerCase()} cbdc`,
+          `${cbdc.dlt} central bank`,
+          'central bank digital currency',
+        ],
         alternates: {
           canonical: canonicalUrl,
         },
@@ -496,13 +505,13 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           title: socialTitle,
           description,
           url: canonicalUrl,
-          images: [{ url: 'https://hashtagweb3.com/og/pages/grants.png', width: 1200, height: 630, alt: cbdc.digitalCurrency }],
+          images: [{ url: 'https://hashtagweb3.com/og/pages/cbdcs.png', width: 1200, height: 630, alt: `${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile` }],
         },
         twitter: {
           card: 'summary_large_image',
           title: socialTitle,
           description,
-          images: ['https://hashtagweb3.com/og/pages/grants.png'],
+          images: ['https://hashtagweb3.com/og/pages/cbdcs.png'],
         },
       };
     }

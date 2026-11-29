@@ -8,7 +8,7 @@ import { LayoutGrid, Map as MapIcon } from 'lucide-react';
 import dynamic from 'next/dynamic';
 
 const CbdcMap = dynamic(
-  () => import('@/components/cbdcs/cbdc-map').then((mod) => mod.CbdcMap),
+  () => import('@/components/cbdcs/cbdc-map').then((module) => module.CbdcMap),
   { ssr: false }
 );
 

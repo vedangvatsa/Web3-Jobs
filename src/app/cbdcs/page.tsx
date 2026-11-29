@@ -23,6 +23,20 @@ const cbdcsDesc =
 export const metadata: Metadata = {
   title: seoTitleSegment(cbdcsTitleSegment),
   description: cbdcsDesc,
+  keywords: [
+    'cbdc tracker',
+    'central bank digital currency',
+    'digital euro',
+    'digital rupee',
+    'e-cny',
+    'digital dollar',
+    'wholesale cbdc',
+    'retail cbdc',
+    'central bank blockchain',
+    'tokenised deposits',
+    'project agora',
+    'bis innovation hub',
+  ],
   alternates: {
     canonical: 'https://hashtagweb3.com/cbdcs',
   },
@@ -33,10 +47,10 @@ export const metadata: Metadata = {
     url: 'https://hashtagweb3.com/cbdcs',
     images: [
       {
-        url: 'https://hashtagweb3.com/og/pages/grants.png',
+        url: 'https://hashtagweb3.com/og/pages/cbdcs.png',
         width: 1200,
         height: 630,
-        alt: 'Hashtag Web3 CBDC Tracker',
+        alt: 'Global CBDC Tracker 2026',
       },
     ],
   },
@@ -44,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: cbdcsSocialTitle,
     description: cbdcsDesc,
-    images: ['https://hashtagweb3.com/og/pages/grants.png'],
+    images: ['https://hashtagweb3.com/og/pages/cbdcs.png'],
   },
 };
 

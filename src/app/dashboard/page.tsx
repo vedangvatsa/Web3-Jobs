@@ -18,6 +18,18 @@ const desc =
 export const metadata: Metadata = {
   title: seoTitleSegment(titleSegment),
   description: desc,
+  keywords: [
+    'web3 dashboard',
+    'onchain analytics',
+    'stablecoin velocity',
+    'visa agentic payments',
+    'defi lending rates',
+    'tokenized treasuries',
+    'rwa analytics',
+    'dex volumes',
+    'protocol fees',
+    'crypto market intelligence',
+  ],
   alternates: {
     canonical: 'https://hashtagweb3.com/dashboard',
   },
@@ -28,10 +40,10 @@ export const metadata: Metadata = {
     url: 'https://hashtagweb3.com/dashboard',
     images: [
       {
-        url: 'https://hashtagweb3.com/og/pages/grants.png',
+        url: 'https://hashtagweb3.com/og/pages/dashboard.png',
         width: 1200,
         height: 630,
-        alt: 'Hashtag Web3 Multi-Source On-Chain Analytics Dashboard',
+        alt: 'Hashtag Web3 On-Chain Visual Dashboard',
       },
     ],
   },
@@ -39,7 +51,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: socialTitle,
     description: desc,
-    images: ['https://hashtagweb3.com/og/pages/grants.png'],
+    images: ['https://hashtagweb3.com/og/pages/dashboard.png'],
   },
 };
 

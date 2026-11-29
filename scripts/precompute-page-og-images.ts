@@ -27,6 +27,9 @@ type Manifest = Record<string, string>;
 
 /** slug + single big heading shown on the card. */
 const PAGE_CARDS: Array<{ slug: string; heading: string }> = [
+  { slug: 'cbdcs', heading: 'Global CBDC Tracker 2026' },
+  { slug: 'dashboard', heading: 'Web3 On-Chain Intelligence' },
+  { slug: 'hackathons', heading: 'Web3 Hackathons & Grants' },
   { slug: 'grants', heading: 'Grants & Credits 2026' },
   { slug: 'popups', heading: 'Startup Societies' },
   { slug: 'events', heading: 'Web3 Events Calendar 2026' },
