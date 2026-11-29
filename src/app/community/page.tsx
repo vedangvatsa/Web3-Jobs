@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Web3 Community | Hashtag Web3',
+    title: 'Web3 Community',
     description: 'Your hub for Web3 careers. Explore thousands of crypto jobs, get career advice, and connect with a global community of blockchain professionals.',
     url: 'https://hashtagweb3.com/community',
     images: [{
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web3 Community | Hashtag Web3',
+    title: 'Web3 Community',
     description: 'Join 60,000+ Web3 professionals. Access exclusive jobs, career guides, salary data, and connect with the global blockchain community.',
     images: ['https://hashtagweb3.com/og/pages/community.png'],
   },

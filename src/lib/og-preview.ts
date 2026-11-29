@@ -150,12 +150,12 @@ const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
     '/cbdcs': {
       title: normalizePreviewTitle('CBDC Tracker 2026: Global Central Bank Digital Currencies'),
       description: 'Explore active, pilot, and research central bank digital currency projects worldwide. Track retail and wholesale CBDC developments across 130+ nations.',
-      ogImageUrl: STATIC_OG.tools,
+      ogImageUrl: `${SITE_URL}/og/pages/cbdcs.png`,
     },
     '/dashboard': {
       title: `Web3 Ecosystem Dashboard | ${SITE_NAME}`,
       description: 'Comprehensive metrics, hiring indicators, salary benchmarks, and developer activity across Web3.',
-      ogImageUrl: STATIC_OG.tools,
+      ogImageUrl: `${SITE_URL}/og/pages/dashboard.png`,
     },
     '/hackathons': {
       title: normalizePreviewTitle('Web3 Hackathons 2026'),

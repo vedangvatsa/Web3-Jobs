@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Startup Societies | Hashtag Web3',
+    title: 'Startup Societies',
     description:
       'Directory of popup cities, permanent nodes, SEZs, and builder villages for Web3 and frontier tech.',
     url: 'https://hashtagweb3.com/popups',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Startup Societies | Hashtag Web3',
+    title: 'Startup Societies',
     description:
       'Directory of popup cities, permanent nodes, SEZs, and builder villages for Web3 and frontier tech.',
     images: ['https://hashtagweb3.com/og/pages/popups.png'],

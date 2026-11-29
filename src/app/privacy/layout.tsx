@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     canonical: 'https://hashtagweb3.com/privacy',
   },
   openGraph: {
-    title: 'Privacy Policy | Hashtag Web3',
+    title: 'Privacy Policy',
     description: 'Hashtag Web3 Privacy Policy. Data protection and user rights.',
     url: 'https://hashtagweb3.com/privacy',
     images: [{ url: 'https://hashtagweb3.com/og/pages/privacy.png', width: 1200, height: 630 }],

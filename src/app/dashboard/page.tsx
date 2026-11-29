@@ -9,10 +9,10 @@ import { DashboardClient } from '@/components/dashboard/dashboard-client';
 export const dynamic = 'force-static';
 export const revalidate = 3600;
 
-const titleSegment = 'Web3 Intelligence & On-Chain Visual Dashboard';
+const titleSegment = 'On-Chain Dashboard';
 const socialTitle = seoSocialTitle(titleSegment);
 const desc =
-  'The single source of knowledge for Web3 data visualisations: live stablecoin velocity, Visa Agentic Payments, Lending, Signal vs Noise, RWA tokenized Treasuries, DEX trading volumes, and protocol fees.';
+  'Real-time Web3 metrics & visual intelligence: stablecoin velocity, Visa agentic payments, DeFi lending, DEX volume, tokenized treasuries, and protocol fees.';
 
 export const metadata: Metadata = {
   title: seoTitleSegment(titleSegment),

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Web3 Glossary | Hashtag Web3',
+    title: 'Web3 Glossary',
     description: 'Complete guide to Web3 terminology. Understand blockchain, DeFi, NFTs, and cryptocurrency concepts.',
     url: 'https://hashtagweb3.com/glossary',
     images: [{
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web3 Glossary | Hashtag Web3',
+    title: 'Web3 Glossary',
     description: 'Explore 200+ Web3 and cryptocurrency terms. Complete guide to blockchain, DeFi, NFTs, and decentralized technology concepts.',
     images: ['https://hashtagweb3.com/og/pages/glossary.png'],
   },

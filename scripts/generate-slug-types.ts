@@ -93,6 +93,22 @@ async function main() {
     }
   }
 
+  const cbdcsFile = path.join(process.cwd(), 'content', 'cbdc-catalog.json');
+  const cbdcsData = fs.existsSync(cbdcsFile)
+    ? JSON.parse(fs.readFileSync(cbdcsFile, 'utf-8'))
+    : [];
+  const cbdcSlugs = new Set<string>();
+  if (Array.isArray(cbdcsData)) {
+    for (const c of cbdcsData) {
+      if (c.slug) cbdcSlugs.add(c.slug.toLowerCase().trim());
+      if (Array.isArray(c.aliases)) {
+        for (const alias of c.aliases) {
+          cbdcSlugs.add(alias.toLowerCase().trim());
+        }
+      }
+    }
+  }
+
   const grantsMetaFile = path.join(process.cwd(), 'content', 'grants-meta.json');
   fs.writeFileSync(
     grantsMetaFile,
@@ -126,6 +142,7 @@ async function main() {
     popups: Array.from(popupSlugs),
     grants: Array.from(grantSlugs).sort(),
     apis: Array.from(apiSlugs).sort(),
+    cbdcs: Array.from(cbdcSlugs).sort(),
     jobs: Array.from(jobSlugs).sort(),
     staticPages: Array.from(staticPageSlugs).sort(),
     pages: Array.from(pageSlugs).sort(),

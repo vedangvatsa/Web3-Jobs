@@ -11,7 +11,7 @@ import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 
 export const revalidate = 86400;
 
-const developersTitleSegment = 'Developer Portal & Integrations';
+const developersTitleSegment = 'Developer Portal';
 const developersSocialTitle = seoSocialTitle(developersTitleSegment);
 
 export const metadata: Metadata = {

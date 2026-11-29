@@ -443,18 +443,19 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     if (api) {
       const siteUrl = 'https://hashtagweb3.com';
       const canonicalUrl = `${siteUrl}/${api.slug}`;
-      const title = `${api.name} Free API Tier & Limits | Hashtag Web3`;
+      const titleSegment = `${api.name} Free API`;
+      const socialTitle = seoSocialTitle(titleSegment);
       const description = `${api.name} free crypto API limits: ${api.freeTier}. Check access requirements, rate limits, network coverage, and endpoints.`;
 
       return {
-        title,
+        title: seoTitleSegment(titleSegment),
         description,
         alternates: {
           canonical: canonicalUrl,
         },
         openGraph: {
           type: 'article',
-          title,
+          title: socialTitle,
           description,
           url: canonicalUrl,
           images: [
@@ -468,7 +469,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
         },
         twitter: {
           card: 'summary_large_image',
-          title,
+          title: socialTitle,
           description,
           images: ['https://hashtagweb3.com/og-image-tools.png'],
         },
@@ -481,7 +482,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     if (cbdc) {
       const siteUrl = 'https://hashtagweb3.com';
       const canonicalUrl = `${siteUrl}/${cbdc.slug}`;
-      const titleSegment = `${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile & Status`;
+      const titleSegment = `${cbdc.digitalCurrency} (${cbdc.country}) CBDC`;
       const socialTitle = seoSocialTitle(titleSegment);
       const description = `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Architecture: ${cbdc.dlt}. Type: ${cbdc.type}.`;
 

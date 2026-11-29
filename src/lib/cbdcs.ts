@@ -8,7 +8,10 @@ export function getCbdcsSync(): CbdcProfile[] {
 }
 
 export function getCbdcBySlug(slug: string): CbdcProfile | undefined {
-  return cbdcs.find((c) => c.slug === slug || c.id === slug);
+  const norm = slug.toLowerCase().trim();
+  return cbdcs.find(
+    (c) => c.slug === norm || c.id === norm || (c.aliases && c.aliases.includes(norm))
+  );
 }
 
 export function getAllCbdcSlugs(): string[] {

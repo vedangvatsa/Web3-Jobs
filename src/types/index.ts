@@ -284,6 +284,7 @@ export interface Hackathon {
 export interface CbdcProfile {
   id: string;
   slug: string;
+  aliases?: string[];
   country: string;
   countryCode?: string;
   digitalCurrency: string;

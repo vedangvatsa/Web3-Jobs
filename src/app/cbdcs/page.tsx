@@ -15,10 +15,10 @@ import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 export const dynamic = 'force-static';
 export const revalidate = 3600;
 
-const cbdcsTitleSegment = 'CBDC Tracker 2026: Global Central Bank Digital Currencies';
+const cbdcsTitleSegment = 'CBDC Tracker 2026';
 const cbdcsSocialTitle = seoSocialTitle(cbdcsTitleSegment);
 const cbdcsDesc =
-  'Track 180+ Central Bank Digital Currency (CBDC) projects worldwide across 100+ nations. Monitor live status, retail vs wholesale pilots, DLT technology, and central bank developments.';
+  'Track 180+ Central Bank Digital Currency (CBDC) projects worldwide. Monitor status, retail vs wholesale pilots, DLT technology, and central bank initiatives.';
 
 export const metadata: Metadata = {
   title: seoTitleSegment(cbdcsTitleSegment),
