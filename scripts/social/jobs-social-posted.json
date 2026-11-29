@@ -219557,6 +219557,38 @@
       "attemptId": "1b68ccb8-0d31-4f4f-9205-1557131ce355",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 04:28:06 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ATppN2meRG26iU28rl_P8XM\"}"
+    },
+    {
+      "slug": "eng429",
+      "company": "Galaxy Digital",
+      "title": "Network & Controls Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T12:27:46.902Z",
+      "expectedText": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/bsky?og=7",
+      "snapshot": {
+        "id": "6250915004",
+        "title": "Network & Controls Engineer",
+        "company": "Galaxy Digital",
+        "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250915004",
+        "date": "2026-11-05T16:08:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+        "location": "Dallas, TX",
+        "department": "Data Centers",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng429"
+      },
+      "payload": {
+        "text": "Galaxy Digital is hiring Network & Controls Engineer: https://hashtagweb3.com/eng429/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/eng429/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng429.png?v=7",
+        "company": "Galaxy Digital",
+        "title": "Network & Controls Engineer",
+        "description": "Join Galaxy Digital as Network & Controls Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6c8ddb0b-6e93-4842-8aa0-f6087c9e82d1",
+      "verification": "creating"
     }
   ]
 }
