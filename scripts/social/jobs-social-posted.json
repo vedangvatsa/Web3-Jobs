@@ -218625,6 +218625,35 @@
       "attemptId": "ee7bf4aa-4eb9-468f-baa6-65db769d761c",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "sec147",
+      "company": "Rain",
+      "title": "Senior Security Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T00:45:46.304Z",
+      "expectedText": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/fb?og=7",
+      "snapshot": {
+        "id": "6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "title": "Senior Security Engineer",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/6e303e8c-9d97-485a-9676-e0471e4bdc70",
+        "date": "2026-11-03T22:13:56.857+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Technology and Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec147"
+      },
+      "payload": {
+        "message": "Rain is hiring Senior Security Engineer: https://hashtagweb3.com/sec147/fb?og=7",
+        "link": "https://hashtagweb3.com/sec147/fb?og=7"
+      },
+      "attemptId": "e7041f66-fbad-4b89-b30e-058c859286c8",
+      "verification": "creating"
     }
   ]
 }
