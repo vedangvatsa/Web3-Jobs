@@ -1321,5 +1321,36 @@
     "slotKey": "2026-11-29:morning",
     "messageId": 156562,
     "sentAt": "2026-11-29T03:39:27.137Z"
+  },
+  "d70437bf-2790-47f3-bf23-e202007d536a": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T12:29:23.895Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Moscow Exchange to Launch Crypto Trading Dec. 1",
+        "summary": "The market will trade bitcoin, ether, and USDT, cleared by the National Clearing Center under new legislation.",
+        "link": "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea Reviews Plan for Central Cybersecurity Agency",
+        "summary": "President Lee Jae Myung cited domestic breaches and a major Binance hack to justify unifying fragmented security efforts.",
+        "link": "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's president orders a review of a government-wide cybersecurity czar"
+      },
+      {
+        "index": -1,
+        "headline": "BitGo Enables Institutional Bitcoin Staking on Stacks",
+        "summary": "Approved clients earn rewards on timelocked custody holdings under six-month bonds requiring a 5% STX pairing.",
+        "link": "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients"
+      }
+    ],
+    "slotKey": "2026-11-29:afternoon"
   }
 }
