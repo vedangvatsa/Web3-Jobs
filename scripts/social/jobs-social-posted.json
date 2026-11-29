@@ -222737,6 +222737,46 @@
       "attemptId": "dd233357-bb34-4f6b-8bdf-161f8764455c",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec125",
+      "company": "Robinhood",
+      "title": "Internal Audit Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T16:11:06.628Z",
+      "expectedText": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/li?og=7",
+      "snapshot": {
+        "id": "8402673",
+        "title": "Internal Audit Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
+        "date": "2026-11-20T13:48:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Luxembourg, Luxembourg (Bitstamp)",
+        "department": "Internal Audit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec125"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Internal Audit Manager: https://hashtagweb3.com/sec125/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sec125/li?og=7",
+          "title": "Internal Audit Manager at Robinhood | Hashtag Web3",
+          "description": "Join Robinhood as Internal Audit Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec125.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "64e153f0-a3d2-47db-a818-c0ba8b777205",
+      "verification": "creating"
     }
   ]
 }
