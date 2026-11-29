@@ -1904,5 +1904,54 @@
     "slotKey": "2026-11-29:morning",
     "messageId": 156560,
     "sentAt": "2026-11-29T03:36:53.328Z"
+  },
+  "c29f283c-b3cd-4f85-818a-452822e588f0": {
+    "status": "reserved",
+    "reservedAt": "2026-11-29T12:27:32.766Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-gts-2026",
+        "slug": "gts",
+        "name": "Global Trading Show 2026",
+        "startDate": "2026-12-10",
+        "keys": [
+          "premier-gts-2026",
+          "global-trading-show",
+          "page:gts:2026-12-10",
+          "url:globaltradingshow.com/tickets:2026-12-10",
+          "event:globaltradingshow2026:2026-12-10:abu dhabi"
+        ]
+      },
+      {
+        "id": "luma-crypto-CKQ1hP5qJ9yvNDH",
+        "slug": "solanasocial",
+        "name": "Solana Social Mixer",
+        "startDate": "2026-12-10T15:00:00.000Z",
+        "keys": [
+          "luma-crypto-ckq1hp5qj9yvndh",
+          "solana-soc",
+          "page:solanasocial:2026-12-10",
+          "luma-url:/solanasocialmixer",
+          "event:solanasocialmixer:2026-12-10:"
+        ]
+      },
+      {
+        "id": "luma-crypto-gCDn7nd6NRM9yAB",
+        "slug": "beldexvip",
+        "name": "Beldex Presents: The exclusive VIP Rooftop Dinner Party | Colombian Blockchain Week",
+        "startDate": "2026-12-10T23:00:00.000Z",
+        "keys": [
+          "luma-crypto-gcdn7nd6nrm9yab",
+          "beldex-pre",
+          "page:beldexvip:2026-12-10",
+          "luma:evt-gcdn7nd6nrm9yab",
+          "luma-url:/eco7i6u8",
+          "event:beldexpresentstheexclusiveviprooftopdinnerpartycolombianblockchainweek:2026-12-10:medellin"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-29:afternoon"
   }
 }
