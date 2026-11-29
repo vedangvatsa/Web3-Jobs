@@ -221776,7 +221776,8 @@
       },
       "account": "channel:ai",
       "attemptId": "d2b0766f-6338-4a52-9aaa-4821970af082",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x737b0d8af50e95510f3b6587671c7ca26df42359"
     }
   ]
 }
