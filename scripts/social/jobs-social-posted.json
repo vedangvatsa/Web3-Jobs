@@ -220463,7 +220463,8 @@
       },
       "account": "profile",
       "attemptId": "42bbca16-1e58-4756-9202-717028e45678",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcc61f7e34fa80dc224623a9ebed888d5589d2c49"
     }
   ]
 }
