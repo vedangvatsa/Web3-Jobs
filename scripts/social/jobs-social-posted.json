@@ -223611,7 +223611,8 @@
       },
       "account": "channel:web3",
       "attemptId": "35df0ae9-dd17-4cc2-b18d-7c53f362fcef",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3692430ed595cbaa718a6a98b21f852a57df9cf0"
     }
   ]
 }
