@@ -1,9 +1,26 @@
 {
-  "checkedAt": "2026-11-26T02:25:00.835Z",
+  "checkedAt": "2026-11-29T12:32:35.046Z",
   "dryRun": false,
-  "before": 1842,
-  "after": 1842,
-  "added": [],
+  "before": 1649,
+  "after": 1651,
+  "added": [
+    {
+      "id": "170538",
+      "title": "Arquitecto/a de Soluciones Google Cloud (GCP)",
+      "company": "Bit2Me",
+      "link": "https://empleo.bit2me.com/jobs/arquitecto-a-de-soluciones-google-cloud-gcp",
+      "date": "2026-11-27T16:17:03+01:00",
+      "slug": "adsg"
+    },
+    {
+      "id": "170538",
+      "title": "Analista GRC–Resiliencia Operativa Digital (DORA)",
+      "company": "Bit2Me",
+      "link": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+      "date": "2026-11-27T12:50:14+01:00",
+      "slug": "agro"
+    }
+  ],
   "removed": [],
   "failures": 7,
   "reports": [
@@ -14,15 +31,15 @@
         "url": "https://www.coinmotion.com/careers/",
         "finalUrl": "https://careers.coinmotion.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:44.400Z",
-        "bodySha256": "96f26ca50e7492a26e0b9947a0949b92ffe4826027c4fb6eec40e1b2e4a10b25"
+        "checkedAt": "2026-11-29T12:31:22.099Z",
+        "bodySha256": "777a3e0c77efe270a0a8a7544a63bcfcc871055cb19e3b74c87e95e14e3a1a1d"
       },
       "board": {
         "url": "https://www.coinmotion.com/careers/",
         "finalUrl": "https://careers.coinmotion.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:44.400Z",
-        "bodySha256": "96f26ca50e7492a26e0b9947a0949b92ffe4826027c4fb6eec40e1b2e4a10b25"
+        "checkedAt": "2026-11-29T12:31:22.099Z",
+        "bodySha256": "777a3e0c77efe270a0a8a7544a63bcfcc871055cb19e3b74c87e95e14e3a1a1d"
       },
       "fetched": 0,
       "roles": []
@@ -34,14 +51,14 @@
         "url": "https://pdax.ph/careers/",
         "finalUrl": "https://pdax.ph/careers/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:46.408Z",
-        "bodySha256": "78eabefa3a4e09bca71cfc10b062c3977892e2116d99f5065e2c49b46f111592"
+        "checkedAt": "2026-11-29T12:31:23.803Z",
+        "bodySha256": "52e08209e0a2d9fc20054141ec217b28dc9f83f97bfdec9836ae8615791d6e84"
       },
       "board": {
         "url": "https://pdax.darwinbox.com/ms/candidate/careers",
         "finalUrl": "https://pdax.darwinbox.com/ms/candidate/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:46.998Z",
+        "checkedAt": "2026-11-29T12:31:24.477Z",
         "bodySha256": "64123d6ebd07aeef58922464186dbffe68dfc041c2ef30b9e053dbb252a66bc5"
       },
       "fetched": null,
@@ -60,15 +77,15 @@
         "url": "https://www.finoa.io/careers",
         "finalUrl": "https://www.finoa.io/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:47.473Z",
+        "checkedAt": "2026-11-29T12:31:24.931Z",
         "bodySha256": "3600e3b48cdef819ca827dda92e9de4d0bf5cd892ea387ce36e6de076057a42e"
       },
       "board": {
         "url": "https://finoa.jobs.personio.com/",
         "finalUrl": "https://finoa.jobs.personio.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:48.333Z",
-        "bodySha256": "73c62a1e755d6d0f43cc6c3e1814a0a9ece6ae50278255e199570b29457c3a38"
+        "checkedAt": "2026-11-29T12:31:25.783Z",
+        "bodySha256": "b1f14ab6f18dacd7f0ddb9ab81d1fa1a0d23c521c836612b646b5b1cf8fcedf0"
       },
       "fetched": null,
       "eligible": null
@@ -80,15 +97,15 @@
         "url": "https://www.taurushq.com/careers/",
         "finalUrl": "https://www.taurushq.com/careers/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:48.578Z",
+        "checkedAt": "2026-11-29T12:31:26.127Z",
         "bodySha256": "070829535259986244afc999e2499ba16741812abfa5a3d37c4337a3e7b2cc4c"
       },
       "board": {
         "url": "https://join.com/companies/taurusgroup",
         "finalUrl": "https://join.com/companies/taurusgroup",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:48.686Z",
-        "bodySha256": "7541f0feca31a7ef66302b3b0f7ef969cc7765c4ccaa5c4c6d8f94d472d8a43e"
+        "checkedAt": "2026-11-29T12:31:26.218Z",
+        "bodySha256": "f68ee2cfe9787ef9ade9ae689740df55d5675f1c0a61dd4df8ef5f0fb1af8245"
       },
       "fetched": null,
       "eligible": null
@@ -100,15 +117,15 @@
         "url": "https://xrex.io/careers",
         "finalUrl": "https://xrex.io/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:49.322Z",
+        "checkedAt": "2026-11-29T12:31:26.873Z",
         "bodySha256": "dc502fc11683679c7cd872fcc6eb458c152b9afd6c869f115e76e1ce176afe03"
       },
       "board": {
         "url": "https://xrex.breezy.hr/",
         "finalUrl": "https://xrex.breezy.hr/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:49.803Z",
-        "bodySha256": "d9ff6aaf31ee64610610106e00e1ac4d27a4ab8b5e7cbb31e28e5959dca6fbfc"
+        "checkedAt": "2026-11-29T12:31:27.330Z",
+        "bodySha256": "ec1a3624837bacad12aada43a4f3bd288211b93f8aab92cb63c6c068c028fe85"
       },
       "fetched": 6,
       "roles": [
@@ -121,8 +138,8 @@
             "url": "https://xrex.breezy.hr/p/fd5dd21c190a-aml-specialist",
             "finalUrl": "https://xrex.breezy.hr/p/fd5dd21c190a-aml-specialist",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:50.945Z",
-            "bodySha256": "cbb467e410b26a2a05865a865bad4811121d39f72249464c4bde3069d5ad5e0e"
+            "checkedAt": "2026-11-29T12:31:28.472Z",
+            "bodySha256": "aea8f4e359e1206d688960819e291e0e02ee69c00895353730973eb73fde9566"
           }
         },
         {
@@ -134,8 +151,8 @@
             "url": "https://xrex.breezy.hr/p/4735d65a323f-security-engineer",
             "finalUrl": "https://xrex.breezy.hr/p/4735d65a323f-security-engineer",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:51.689Z",
-            "bodySha256": "51043c3ce9c3ecb2a6d7a984fb738c6b4aa98ecc7aa49f907a32ccc1361b005a"
+            "checkedAt": "2026-11-29T12:31:29.200Z",
+            "bodySha256": "f259c8b80e049a710fb2e9baa1a2e1fdc07925bac37dac0e3f80cc6e52bee1d3"
           }
         },
         {
@@ -147,8 +164,8 @@
             "url": "https://xrex.breezy.hr/p/34773f42b610-senior-compliance-specialist",
             "finalUrl": "https://xrex.breezy.hr/p/34773f42b610-senior-compliance-specialist",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:52.417Z",
-            "bodySha256": "c4ac32192f1b0c1aba52e7fc32475d6698202aeadd9e987eb9c5a65e828c7c52"
+            "checkedAt": "2026-11-29T12:31:29.939Z",
+            "bodySha256": "760e1c499e69ab1295ae44a946bb435eedc9cb79ee1737924f18d3eaa69d247e"
           }
         },
         {
@@ -160,8 +177,8 @@
             "url": "https://xrex.breezy.hr/p/3fafbab506c4-senior-java-backend-developer",
             "finalUrl": "https://xrex.breezy.hr/p/3fafbab506c4-senior-java-backend-developer",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:53.151Z",
-            "bodySha256": "5173a63f90e89f2ea2b26720ab76002693100949758c7ca869dae42cc12e89cc"
+            "checkedAt": "2026-11-29T12:31:30.680Z",
+            "bodySha256": "51f1c601dd5f5ce838f27d7746eb03e07fb8c15b2d2ea209c5f3cdfd23845dd7"
           }
         },
         {
@@ -173,8 +190,8 @@
             "url": "https://xrex.breezy.hr/p/0c272538f064-senior-project-manager",
             "finalUrl": "https://xrex.breezy.hr/p/0c272538f064-senior-project-manager",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:53.881Z",
-            "bodySha256": "1a53b324c79e8727b7614c30d660b6b2bac893e845a390ff8bc9cf06c709e6de"
+            "checkedAt": "2026-11-29T12:31:31.406Z",
+            "bodySha256": "29b46b3bb975d3d1d01976881012342de11fabd70c41d2f7e100d00813c1cea1"
           }
         },
         {
@@ -186,8 +203,8 @@
             "url": "https://xrex.breezy.hr/p/16372b5314e8-senior-sre-engineer",
             "finalUrl": "https://xrex.breezy.hr/p/16372b5314e8-senior-sre-engineer",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:54.603Z",
-            "bodySha256": "fab70ecff63523be99598655fa821587520eab2f4d28b73ddcdd2e28a3c857de"
+            "checkedAt": "2026-11-29T12:31:32.116Z",
+            "bodySha256": "3a6b6ed723ff9f668930562d0601c152057a70f015a9a56dfa8c86fe49c5d96f"
           }
         }
       ]
@@ -199,15 +216,15 @@
         "url": "https://finst.com/en",
         "finalUrl": "https://finst.com/en",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:55.227Z",
-        "bodySha256": "69268348f3ab82d53ed44bf22a62d56cd9c162cb2e125d3f9a57c41002c181db"
+        "checkedAt": "2026-11-29T12:31:32.769Z",
+        "bodySha256": "2209d092aca8be3f41b96c722f2724e1e0cf119c3845ff5a3055a3de9e7a3632"
       },
       "board": {
         "url": "https://finst.welcomekit.co/",
         "finalUrl": "https://finst.welcomekit.co/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:55.680Z",
-        "bodySha256": "f202b2dd793ccb5434496090c3c3980cff8b8160e1007c860b556ea976c5c314"
+        "checkedAt": "2026-11-29T12:31:33.233Z",
+        "bodySha256": "ece2fe6a5b528bc7cfd772b9bb496116945f5e200fdee3ac496538276367d7a3"
       },
       "fetched": null,
       "eligible": null
@@ -219,14 +236,14 @@
         "url": "https://breet.io/career",
         "finalUrl": "https://breet.io/career",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:56.651Z",
+        "checkedAt": "2026-11-29T12:31:34.218Z",
         "bodySha256": "bdc3533112984e27878346abe729ee428ca53113744ad9f9ac9d195a52255524"
       },
       "board": {
         "url": "https://breet.io/career",
         "finalUrl": "https://breet.io/career",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:56.651Z",
+        "checkedAt": "2026-11-29T12:31:34.218Z",
         "bodySha256": "bdc3533112984e27878346abe729ee428ca53113744ad9f9ac9d195a52255524"
       },
       "fetched": null,
@@ -239,18 +256,60 @@
         "url": "https://bit2me.com/",
         "finalUrl": "https://bit2me.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:56.888Z",
-        "bodySha256": "96abcc1d7db55f9762ae612cddcb0553628b01a4ccfead5c00d904fda76a54c0"
+        "checkedAt": "2026-11-29T12:31:34.406Z",
+        "bodySha256": "1ea632f1d6a7cc10a719942670a5680fb64038c96829d6e74c5e31bdc58b6591"
       },
       "board": {
         "url": "https://empleo.bit2me.com/jobs",
         "finalUrl": "https://empleo.bit2me.com/jobs",
         "status": 200,
-        "checkedAt": "2026-11-26T02:23:57.510Z",
-        "bodySha256": "b263274d435a6af95f975b4c8c3aac7b50bac0dcd45e01987db13932723f4ab8"
+        "checkedAt": "2026-11-29T12:31:34.995Z",
+        "bodySha256": "a70c74ab61ac8b907d94af657673b18d12746f2da192c7c3674a3dd73dcd6f30"
       },
-      "fetched": 2,
+      "fetched": 4,
       "roles": [
+        {
+          "identity": "https://empleo.bit2me.com/jobs/arquitecto-a-de-soluciones-google-cloud-gcp",
+          "title": "Arquitecto/a de Soluciones Google Cloud (GCP)",
+          "link": "https://empleo.bit2me.com/jobs/arquitecto-a-de-soluciones-google-cloud-gcp",
+          "date": "2026-11-27T16:17:03+01:00",
+          "outcome": "added",
+          "primary": {
+            "url": "https://empleo.bit2me.com/jobs/arquitecto-a-de-soluciones-google-cloud-gcp",
+            "finalUrl": "https://empleo.bit2me.com/jobs/arquitecto-a-de-soluciones-google-cloud-gcp",
+            "status": 200,
+            "checkedAt": "2026-11-29T12:31:37.602Z",
+            "bodySha256": "ca00a7acb1197a3c2fba455b49f33f0ba1af22ee57ae773df3e9248f1dfbad70"
+          },
+          "application": {
+            "url": "https://empleo.bit2me.com/registration/new?job_id=arquitecto-a-de-soluciones-google-cloud-gcp",
+            "finalUrl": "https://empleo.bit2me.com/registration/new?job_id=arquitecto-a-de-soluciones-google-cloud-gcp",
+            "status": 200,
+            "checkedAt": "2026-11-29T12:31:38.106Z",
+            "bodySha256": "175e549f1e54696dea638387291db41a7a8c2558b959fcc6c88526166b0880e5"
+          }
+        },
+        {
+          "identity": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+          "title": "Analista GRC–Resiliencia Operativa Digital (DORA)",
+          "link": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+          "date": "2026-11-27T12:50:14+01:00",
+          "outcome": "added",
+          "primary": {
+            "url": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+            "finalUrl": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+            "status": 200,
+            "checkedAt": "2026-11-29T12:31:38.734Z",
+            "bodySha256": "096af1a1f33b86630d83e26e88a70d6c14a6f4e87928323e72f1b90749b9fbd6"
+          },
+          "application": {
+            "url": "https://empleo.bit2me.com/registration/new?job_id=analista-grc-resiliencia-operativa-digital-dora",
+            "finalUrl": "https://empleo.bit2me.com/registration/new?job_id=analista-grc-resiliencia-operativa-digital-dora",
+            "status": 200,
+            "checkedAt": "2026-11-29T12:31:39.284Z",
+            "bodySha256": "fe8e6fbf6c0a4281a1d4acd4de2628755b4426141e613bb527893b9b1f7c3c2c"
+          }
+        },
         {
           "identity": "https://empleo.bit2me.com/jobs/sales-development-representative-sdr-a29a9a44-b814-4335-ac43-5410e07d1ec0",
           "title": "🚀 Sales Development Representative (SDR)",
@@ -259,15 +318,15 @@
             "url": "https://empleo.bit2me.com/jobs/sales-development-representative-sdr-a29a9a44-b814-4335-ac43-5410e07d1ec0",
             "finalUrl": "https://empleo.bit2me.com/jobs/sales-development-representative-sdr-a29a9a44-b814-4335-ac43-5410e07d1ec0",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:59.154Z",
-            "bodySha256": "e0377bf95fd9cabb9f1d3168d45e41b6a47440777c873c73ef1fc40b42794060"
+            "checkedAt": "2026-11-29T12:31:39.954Z",
+            "bodySha256": "0334a433caaed23ea56e96e37313569665ec341a98237b506b69348a0a22c672"
           },
           "application": {
             "url": "https://empleo.bit2me.com/registration/new?job_id=sales-development-representative-sdr-a29a9a44-b814-4335-ac43-5410e07d1ec0",
             "finalUrl": "https://empleo.bit2me.com/registration/new?job_id=sales-development-representative-sdr-a29a9a44-b814-4335-ac43-5410e07d1ec0",
             "status": 200,
-            "checkedAt": "2026-11-26T02:23:59.708Z",
-            "bodySha256": "6bf0a8e32780174705abb80367f77900e87fee20fb71f935851a94dc549381fd"
+            "checkedAt": "2026-11-29T12:31:40.669Z",
+            "bodySha256": "c2cc37b434bf451feedbe040c5736d6b70f8fa5702ffd29a05c69635440674ef"
           }
         },
         {
@@ -278,15 +337,15 @@
             "url": "https://empleo.bit2me.com/jobs/legal-engineer-ia-y-automatizacion-legal",
             "finalUrl": "https://empleo.bit2me.com/jobs/legal-engineer-ia-y-automatizacion-legal",
             "status": 200,
-            "checkedAt": "2026-11-26T02:24:00.350Z",
-            "bodySha256": "dec5c35e858d9c4e70451860293bd6cf2ddaf176c918bab3d1828461fe3b1910"
+            "checkedAt": "2026-11-29T12:31:41.190Z",
+            "bodySha256": "06856e85b181fba3a0723989c310ea65370bbeb8737e012f5e7d5c33e28c1570"
           },
           "application": {
             "url": "https://empleo.bit2me.com/registration/new?job_id=legal-engineer-ia-y-automatizacion-legal",
             "finalUrl": "https://empleo.bit2me.com/registration/new?job_id=legal-engineer-ia-y-automatizacion-legal",
             "status": 200,
-            "checkedAt": "2026-11-26T02:24:00.876Z",
-            "bodySha256": "7cb10aff965adda58ed1bc0ad0a0d75afadff4bec888cc591eb77346aeaca354"
+            "checkedAt": "2026-11-29T12:31:41.913Z",
+            "bodySha256": "4dd03f5292d958d4f7d181f8e248213f8778b01f3124bef06c2b1f88e30384f9"
           }
         }
       ]
@@ -298,15 +357,15 @@
         "url": "https://honeycoin.app/",
         "finalUrl": "https://honeycoin.app/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:01.158Z",
-        "bodySha256": "3eb44d33b02da5d6b1820fa05191c14275fed8e95ac3e5b1b83131a4d1f0c49c"
+        "checkedAt": "2026-11-29T12:31:42.166Z",
+        "bodySha256": "5f8c108eee3020c0c418a37425adf4f528a4e0f03c8fbb4e4c44932c3d9207e9"
       },
       "board": {
         "url": "https://honeycoin.careers.hibob.com/",
         "finalUrl": "https://honeycoin.careers.hibob.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:01.783Z",
-        "bodySha256": "18afc60d56238362ca9b8d961713fa4ef880fbf1f242f39aae91ab0ee09ba85a"
+        "checkedAt": "2026-11-29T12:31:42.796Z",
+        "bodySha256": "aa64490a642b0f8995e034c79780d6e3929db026d248310a2775f51110ed8cd2"
       },
       "fetched": null,
       "eligible": null
@@ -324,14 +383,14 @@
         "url": "https://21bitcoin.app",
         "finalUrl": "https://21bitcoin.app",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:02.120Z",
+        "checkedAt": "2026-11-29T12:31:43.072Z",
         "bodySha256": "d7b9d1ed50e83de12942d48cb631a76b29ed869a4cc20a389c9fdb3883d3a6f4"
       },
       "board": {
         "url": "https://21bitcoin.app/karriere",
         "finalUrl": "https://21bitcoin.app/karriere",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:02.490Z",
+        "checkedAt": "2026-11-29T12:31:43.433Z",
         "bodySha256": "524708ffb01a21e707bb6833a034ecdb212468f180437b2d089632f9586328ca"
       },
       "fetched": null,
@@ -344,14 +403,14 @@
         "url": "https://aquanow.io",
         "finalUrl": "https://www.aquanow.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:02.868Z",
+        "checkedAt": "2026-11-29T12:31:43.803Z",
         "bodySha256": "49d0d9a2fc7b722a949b4050401b6aabbed6ad9cea0194dfd531cee1b9b6673c"
       },
       "board": {
         "url": "https://www.aquanow.com/careers",
         "finalUrl": "https://www.aquanow.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:03.251Z",
+        "checkedAt": "2026-11-29T12:31:44.168Z",
         "bodySha256": "6df062daaa1e516b93ed5c1ad641bac3b25e58153965838cd224b53e303a41a3"
       },
       "fetched": null,
@@ -364,15 +423,15 @@
         "url": "https://bisonapp.com",
         "finalUrl": "https://bisonapp.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:03.536Z",
-        "bodySha256": "9f5724d90871d7d79f2c0855cc0d5df55a2689a0120a6a75795723403d4681a5"
+        "checkedAt": "2026-11-29T12:31:44.375Z",
+        "bodySha256": "4a90dea2596ef38eb3e7d302d36457a54dab998ccfccb7a15666e5e181ee61db"
       },
       "board": {
         "url": "https://bisonapp.com/karriere/",
         "finalUrl": "https://bisonapp.com/karriere/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:03.857Z",
-        "bodySha256": "6b0ddba074dd68ec89a1f6c4f49bb6f3a43dc3fc79f88588c7e3d49bd6968120"
+        "checkedAt": "2026-11-29T12:31:44.842Z",
+        "bodySha256": "1be83656a83f4cd996c4e9981b534f1737654fd80cd6ef05e19777546493e65c"
       },
       "fetched": null,
       "eligible": null
@@ -384,15 +443,15 @@
         "url": "https://corporate.bitbank.cc/recruit?utm_source=service&utm_medium=referral&utm_campaign=cc",
         "finalUrl": "https://corporate.bitbank.cc/recruit?utm_source=service&utm_medium=referral&utm_campaign=cc",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:04.309Z",
-        "bodySha256": "2b8363fb68b1dab1497ef126017014de5f5667a24945aac1137fc77fd1ac7be4"
+        "checkedAt": "2026-11-29T12:31:45.620Z",
+        "bodySha256": "4d7fdab0b0533237da165075137f7464cdef6d1ca6a3a00a083fc154d18064c2"
       },
       "board": {
         "url": "https://hrmos.co/pages/bitbank/jobs",
         "finalUrl": "https://hrmos.co/pages/bitbank/jobs",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:05.182Z",
-        "bodySha256": "743a89c46174f8ae0236d4b58e4f45e9b94c8c54f6a25479afc163ef8caecc36"
+        "checkedAt": "2026-11-29T12:31:46.381Z",
+        "bodySha256": "d93023d9d9f9961a3e004bd13aec2936afe5a7cbf4d366637f45662af3ae0380"
       },
       "fetched": null,
       "eligible": null
@@ -404,15 +463,15 @@
         "url": "https://bitcoinsuisse.com",
         "finalUrl": "https://bitcoinsuisse.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:06.502Z",
-        "bodySha256": "6b85725ef01c702b04ddc1dddcff74acde3d94a756e00da1db54a4bc0e5cf597"
+        "checkedAt": "2026-11-29T12:31:47.748Z",
+        "bodySha256": "5f1ab8f33f6df78bec9917dd1cae5c6bf2fdf6bdc91f9cb0f3587f5acc49a5e8"
       },
       "board": {
         "url": "https://bitcoinsuisse.com/careers",
         "finalUrl": "https://bitcoinsuisse.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:07.082Z",
-        "bodySha256": "165ed670881c60a951770d944c6f129a190360ff2084da16abea8729aa38eec4"
+        "checkedAt": "2026-11-29T12:31:48.456Z",
+        "bodySha256": "576072a8a031e0a277fef1965bfed567d72a57301753a5e281b0d5e8eaf2ecde"
       },
       "fetched": null,
       "eligible": null
@@ -424,15 +483,15 @@
         "url": "https://bitmama.io",
         "finalUrl": "https://bitmama.io",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:07.240Z",
-        "bodySha256": "6e274499a44eae894c06bb9568bc2ac13b15d7439f25fd9ccbf3219cc4c15e3d"
+        "checkedAt": "2026-11-29T12:31:48.585Z",
+        "bodySha256": "352523575d3b030b6e86a58cd395cbe2bf92e2200829ade2493fbcfc476d4cde"
       },
       "board": {
         "url": "https://bitmama.io/career/",
         "finalUrl": "https://bitmama.io/career/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:07.621Z",
-        "bodySha256": "5e3f6f3fe0c673d3c040bceba857f6b2548c182324677ca57e366baff7a998b7"
+        "checkedAt": "2026-11-29T12:31:48.964Z",
+        "bodySha256": "c7cb44c77d30cdd2a0f62e1dfe28204cc17fa20a8400cf93bb3ce03be44efdfb"
       },
       "fetched": null,
       "eligible": null
@@ -444,14 +503,14 @@
         "url": "https://bitnovo.com",
         "finalUrl": "https://www.bitnovo.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:08.533Z",
+        "checkedAt": "2026-11-29T12:31:50.270Z",
         "bodySha256": "94914329e8acc663828dc746367567d285483b9055d9cd6e31195bf3285135c9"
       },
       "board": {
         "url": "https://www.bitnovo.com/careers",
         "finalUrl": "https://www.bitnovo.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:09.394Z",
+        "checkedAt": "2026-11-29T12:31:51.148Z",
         "bodySha256": "771913b244cb760cd41213faf6badedb2fb583a89ff9f21cf381f8b2530b048d"
       },
       "fetched": null,
@@ -464,15 +523,15 @@
         "url": "https://cashlink.de",
         "finalUrl": "https://cashlink.de/de/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:13.389Z",
-        "bodySha256": "cdb19c75a313156685f782fa9af6203a42d0a7e112977f1c1c12a7e44f878e5d"
+        "checkedAt": "2026-11-29T12:31:53.536Z",
+        "bodySha256": "03a617c4793ae836ba20bb052a0ddf1dca0b1f416e3e2aaf98327573ff0e1ac3"
       },
       "board": {
         "url": "https://cashlink.de/de/jobs/",
         "finalUrl": "https://cashlink.de/de/jobs/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:13.843Z",
-        "bodySha256": "f8539148c4d79ad437465817ff2900006179279fcc808f4551041a0642865f19"
+        "checkedAt": "2026-11-29T12:31:54.425Z",
+        "bodySha256": "bd9c7d3e534e4c3306c62ddee5b86c7307f97c9dcdb46599faa2c06c2780832b"
       },
       "fetched": null,
       "eligible": null
@@ -484,36 +543,23 @@
         "url": "https://changeinvest.com",
         "finalUrl": "https://www.changeinvest.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:14.246Z",
+        "checkedAt": "2026-11-29T12:31:54.775Z",
         "bodySha256": "b954c3ef0f0ea66e968943def807b9c1cdad865a8832102e93b01a8f3fd1438f"
       },
       "board": {
         "url": "https://careers.changeinvest.com",
         "finalUrl": "https://careers.changeinvest.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:14.381Z",
-        "bodySha256": "53c9f9e48febef4f301819ab55ff2c35756ca598a1b4b773a036ac568ca16928"
+        "checkedAt": "2026-11-29T12:31:54.941Z",
+        "bodySha256": "02deb58f3583506aea13c9644c2c47a02f8b50b0450b7a32dc6e489465190850"
       },
-      "fetched": 3,
+      "fetched": 2,
       "roles": [
-        {
-          "title": "Compliance Specialist (MiFID / Crypto)",
-          "link": "https://careers.changeinvest.com/jobs/8310585-compliance-specialist-mifid-crypto",
-          "outcome": "unverified",
-          "error": "Error: Primary job/employer mismatch"
-        },
         {
           "title": "Senior Engineer",
           "link": "https://careers.changeinvest.com/jobs/7732147-senior-engineer",
-          "date": "2026-05-13T15:16:20+03:00",
-          "outcome": "expired",
-          "primary": {
-            "url": "https://careers.changeinvest.com/jobs/7732147-senior-engineer",
-            "finalUrl": "https://careers.changeinvest.com/jobs/7732147-senior-engineer",
-            "status": 200,
-            "checkedAt": "2026-11-26T02:24:15.842Z",
-            "bodySha256": "4ee671f942d682cd818be64adf5ad35a4dc4328a7848bbcd86d87f0b2ebb3aed"
-          }
+          "outcome": "unverified",
+          "error": "Error: Primary job/employer mismatch"
         },
         {
           "title": "Senior Engineer",
@@ -530,15 +576,15 @@
         "url": "https://coincash.eu/career",
         "finalUrl": "https://coincash.eu/career",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:16.982Z",
-        "bodySha256": "3d5b4f94ce4845fc2e94d99fc4e9fc74154b7a6002a6b50465f74b5c015247af"
+        "checkedAt": "2026-11-29T12:31:57.041Z",
+        "bodySha256": "dee7d06239044f639fccb5463dc03116bccb8b6be14585d1148043ef8756046b"
       },
       "board": {
         "url": "https://coincash.eu/career",
         "finalUrl": "https://coincash.eu/career",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:16.982Z",
-        "bodySha256": "3d5b4f94ce4845fc2e94d99fc4e9fc74154b7a6002a6b50465f74b5c015247af"
+        "checkedAt": "2026-11-29T12:31:57.041Z",
+        "bodySha256": "dee7d06239044f639fccb5463dc03116bccb8b6be14585d1148043ef8756046b"
       },
       "fetched": null,
       "eligible": null
@@ -550,15 +596,15 @@
         "url": "https://coincorner.com",
         "finalUrl": "https://www.coincorner.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:17.871Z",
-        "bodySha256": "376c3cea6a74302c7e17c2624e5752ee2e7973dba10b890c0f289bca5d8606a5"
+        "checkedAt": "2026-11-29T12:31:57.847Z",
+        "bodySha256": "632ca249dc8c6013b62c5a9a0661b57a3964ed3ad4a10cb43866ec4f330e6de1"
       },
       "board": {
         "url": "https://www.coincorner.com/jobs",
         "finalUrl": "https://www.coincorner.com/jobs",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:18.572Z",
-        "bodySha256": "7be07617ce56bbd79aec84ad8dc00572075aca89b99231244a592dedab8f5141"
+        "checkedAt": "2026-11-29T12:31:58.549Z",
+        "bodySha256": "1b00248d36b9351de86d6b7ca0c8928fde789520e52d8023069483622d66ac8a"
       },
       "fetched": null,
       "eligible": null
@@ -576,14 +622,14 @@
         "url": "https://coinfinity.co",
         "finalUrl": "https://coinfinity.co",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:19.003Z",
-        "bodySha256": "2d5d1cc72372fbae34e9c5a7410bc47066aa702f5ced79c5bee5c62cd2be18af"
+        "checkedAt": "2026-11-29T12:31:59.084Z",
+        "bodySha256": "1e6de22be7ff2d81396ddbda52b3c89f3971a7c10519fdc9b504bb2feb1d2f85"
       },
       "board": {
         "url": "https://coinfinity.co/karriere",
         "finalUrl": "https://coinfinity.co/karriere",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:19.380Z",
+        "checkedAt": "2026-11-29T12:31:59.464Z",
         "bodySha256": "9bcbf864a88ebc20e52b45229465b7416f05d457b47670537e37d4ee70fcd610"
       },
       "fetched": null,
@@ -596,15 +642,15 @@
         "url": "https://deblock.com",
         "finalUrl": "https://deblock.com/en",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:20.460Z",
-        "bodySha256": "2f13c8ef6c3d57b9beba38c9802142c56315d738f8c98cfc2baf104ba8db532f"
+        "checkedAt": "2026-11-29T12:32:00.482Z",
+        "bodySha256": "d86bd9774ba6e7363732ec74473d4ece28fa5690b0181057b48425a3e7f44dc6"
       },
       "board": {
         "url": "https://apply.workable.com/deblock",
         "finalUrl": "https://apply.workable.com/deblock",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:20.568Z",
-        "bodySha256": "3b60e9c379e4f6e6f0b3df1db4102bd8afd97b39223959d8ccf120cdab43fbec"
+        "checkedAt": "2026-11-29T12:32:00.592Z",
+        "bodySha256": "05bad181aafd99a0e2f5af32eef16d5abc988ecc2d8b7027261b4c34c9af3c97"
       },
       "fetched": null,
       "eligible": null
@@ -616,14 +662,14 @@
         "url": "https://doublejump.tokyo",
         "finalUrl": "https://www.doublejump.tokyo/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:20.876Z",
+        "checkedAt": "2026-11-29T12:32:00.853Z",
         "bodySha256": "4bbbe1f60ae95b7048225f55dbc7841df73cba483092307e45dc908a04e82e77"
       },
       "board": {
         "url": "https://herp.careers/v1/doublejump",
         "finalUrl": "https://herp.careers/v1/doublejump",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:21.337Z",
+        "checkedAt": "2026-11-29T12:32:01.519Z",
         "bodySha256": "a5396ecb27810f5309098966767f017ce525280877da186c3c3c7d4b60c94098"
       },
       "fetched": null,
@@ -636,15 +682,15 @@
         "url": "https://flitpay.com",
         "finalUrl": "https://www.flitpay.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:25.359Z",
-        "bodySha256": "97f67da03986befa16d77561d2976100b81227ee4a69519e146dd46550d402a4"
+        "checkedAt": "2026-11-29T12:32:05.431Z",
+        "bodySha256": "ffb42abd10ef29e527a5a19f4f8c20eb9e3045c7b9bcb819589e4c565ca0875f"
       },
       "board": {
         "url": "https://www.flitpay.com/careers",
         "finalUrl": "https://www.flitpay.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:34.976Z",
-        "bodySha256": "68014fd35937ac3768ffcd5a736fdfb136bcbc83b680ff940aebebf352003346"
+        "checkedAt": "2026-11-29T12:32:11.108Z",
+        "bodySha256": "7368d9024c0a335fedbbe8dde1531d6a83d3882ea8567fa4ee5bd0e8fd3bfdc3"
       },
       "fetched": null,
       "eligible": null
@@ -656,14 +702,14 @@
         "url": "https://fomopay.com",
         "finalUrl": "https://www.fomopay.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:35.403Z",
+        "checkedAt": "2026-11-29T12:32:11.466Z",
         "bodySha256": "ef1ee5288c7ba21652d251214041dc9e230df3a4268f304175fb13d29a1834e5"
       },
       "board": {
         "url": "https://www.fomopay.com/careers",
         "finalUrl": "https://www.fomopay.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:35.816Z",
+        "checkedAt": "2026-11-29T12:32:11.849Z",
         "bodySha256": "917011c06b456180bb412dd38408f6ac045652c21301cef4026bf1e28e43fb8f"
       },
       "fetched": null,
@@ -676,14 +722,14 @@
         "url": "https://fuze.finance",
         "finalUrl": "https://fuze.finance",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:35.981Z",
+        "checkedAt": "2026-11-29T12:32:12.000Z",
         "bodySha256": "29bdfbba533d27adae52c490bd725f89dfbcb02b09cbd6d5b1b34a176fb261aa"
       },
       "board": {
         "url": "https://fuze.finance/careers",
         "finalUrl": "https://fuze.finance/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:36.353Z",
+        "checkedAt": "2026-11-29T12:32:12.372Z",
         "bodySha256": "c8d3537b33fa3f0618cf849dd44e34874e2c05f962a7e53e5a31b364522aeb8e"
       },
       "fetched": null,
@@ -696,14 +742,14 @@
         "url": "https://ginco.co.jp",
         "finalUrl": "https://www.ginco.co.jp/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:36.913Z",
+        "checkedAt": "2026-11-29T12:32:13.067Z",
         "bodySha256": "5bf2af2d1af7f739f9813fa769a097b6729d5ab6733d36705bfcee5719ee4660"
       },
       "board": {
         "url": "https://www.ginco.co.jp/company/recruit",
         "finalUrl": "https://www.ginco.co.jp/company/recruit",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:37.661Z",
+        "checkedAt": "2026-11-29T12:32:13.686Z",
         "bodySha256": "f76f4ae06900648e5941518c87b88d69fa47657f2cb8462580bbcfc259dac954"
       },
       "fetched": null,
@@ -716,14 +762,14 @@
         "url": "https://hata.io",
         "finalUrl": "https://hata.io/en/gb/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:39.473Z",
+        "checkedAt": "2026-11-29T12:32:15.454Z",
         "bodySha256": "b34632de10e2f3414b82b88af76d7f6d6f304f8c2b5c0884238c3db5dc7d3dcb"
       },
       "board": {
         "url": "https://explore.hata.io/careers",
         "finalUrl": "https://explore.hata.io/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:40.064Z",
+        "checkedAt": "2026-11-29T12:32:15.791Z",
         "bodySha256": "ccd569ea9fa071f922c5b09af75d7385dcf6bb2b9973b3f18f6bcf890cb57c19"
       },
       "fetched": null,
@@ -742,15 +788,15 @@
         "url": "https://lemon.me",
         "finalUrl": "https://lemon.me",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:40.950Z",
-        "bodySha256": "a0a93ccb0a96dc8d38988845c1a8ebd7a17603b25330ff22c8a28d64e558d3d1"
+        "checkedAt": "2026-11-29T12:32:16.832Z",
+        "bodySha256": "28acb613b8a01772dff1a484b5720bdc50a86aa69edc450edf6a942465e9a6c9"
       },
       "board": {
         "url": "https://lemon.me/careers",
         "finalUrl": "https://lemon.me/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:41.304Z",
-        "bodySha256": "45270cca1f8ac90f4d6d3d801e24bb6ca1a8bd3a6adc4404fbca61061adf9bef"
+        "checkedAt": "2026-11-29T12:32:17.265Z",
+        "bodySha256": "c7eea6816753039a34352b45808cc4d1b51f0808907ae44817043b4a07a84f27"
       },
       "fetched": null,
       "eligible": null
@@ -762,15 +808,15 @@
         "url": "https://liminalcustody.com",
         "finalUrl": "https://www.liminalcustody.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:44.092Z",
-        "bodySha256": "e47238848dc851bee9d29f36f7127f6e34290d18f7fee4d41568d9705b4492c5"
+        "checkedAt": "2026-11-29T12:32:20.844Z",
+        "bodySha256": "8cb36502135ebfdf241a6e473ad138a127e63b859397c864b33cd79fa35a1457"
       },
       "board": {
         "url": "https://apply.workable.com/liminalcustody/",
         "finalUrl": "https://apply.workable.com/liminalcustody/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:44.289Z",
-        "bodySha256": "2ebd04f2b5d1e0cce33ae1b47e9c1946eb4276da9e56d17431fcd17e8964e60f"
+        "checkedAt": "2026-11-29T12:32:21.021Z",
+        "bodySha256": "ff4cfd249cd51b178c6da863d7fd77adc6b81e07bd0ef4838ef6301d1b90b88a"
       },
       "fetched": null,
       "eligible": null
@@ -788,15 +834,15 @@
         "url": "https://mtpelerin.com",
         "finalUrl": "https://www.mtpelerin.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:44.914Z",
-        "bodySha256": "dbcd397082f8d149db716f6e4cec0d0773a5334a7b6788b1b677d4d9a2826b64"
+        "checkedAt": "2026-11-29T12:32:21.495Z",
+        "bodySha256": "2a918fa5a2fa02d11eb5135b48ac1f60319d03aaf25e39a0293f02de24840f15"
       },
       "board": {
         "url": "https://www.mtpelerin.com:443/careers",
         "finalUrl": "https://www.mtpelerin.com:443/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:45.325Z",
-        "bodySha256": "4206e438cd56851fc9698828d3a111e12bdc3696271272fd1344758ecd19346c"
+        "checkedAt": "2026-11-29T12:32:21.876Z",
+        "bodySha256": "9229017069bd900958242212830885725d4a78cea6bba29e957c6d2215ca13e5"
       },
       "fetched": null,
       "eligible": null
@@ -808,15 +854,15 @@
         "url": "https://nbx.com",
         "finalUrl": "https://nbx.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:45.495Z",
-        "bodySha256": "557ccde0c9518d5057dbb056f3afee0413f7344b04dbd9c440ab428e60f7c6d7"
+        "checkedAt": "2026-11-29T12:32:22.050Z",
+        "bodySha256": "57bda3862623be179e6d179926a4b5d2355c379b461382e10a1a96daf417006d"
       },
       "board": {
         "url": "https://nbx.com/en/careers",
         "finalUrl": "https://nbx.com/en/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:45.883Z",
-        "bodySha256": "87818cd92405deed96206a567201902a6642477c4ab6313c310b3283985ea9cb"
+        "checkedAt": "2026-11-29T12:32:22.433Z",
+        "bodySha256": "fa3ec7d5cd6b65963ff90ca57714cec9cbb8f390f9da808e4a861d13fd148523"
       },
       "fetched": null,
       "eligible": null
@@ -828,15 +874,15 @@
         "url": "https://netcoins.com",
         "finalUrl": "https://netcoins.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:46.029Z",
-        "bodySha256": "58725970a44131fe7766e71c8a83e7e3248a217fb8318de9b5650510d4baab2b"
+        "checkedAt": "2026-11-29T12:32:22.608Z",
+        "bodySha256": "04c8c0b8f5a8c51cc0705bf45d5ff4e4df6d0ef466b624f5ca77f4ee6da5379b"
       },
       "board": {
         "url": "https://netcoins.com/careers",
         "finalUrl": "https://netcoins.com/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:46.409Z",
-        "bodySha256": "4da90f5fed0740c41c7f0485348b5bd566fad5634a358a58543c808083d55ff4"
+        "checkedAt": "2026-11-29T12:32:22.972Z",
+        "bodySha256": "ddcce57a81eeab2c090d9da4b3dc4fa6377d84e6a6d59ae96dbaa7573021b7a6"
       },
       "fetched": null,
       "eligible": null
@@ -854,15 +900,15 @@
         "url": "https://relai.app",
         "finalUrl": "https://relai.app",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:49.352Z",
-        "bodySha256": "1219542cb6c720b69e1131efa4faf47ed9ef946390c9d02b6134e12a083f9d11"
+        "checkedAt": "2026-11-29T12:32:25.903Z",
+        "bodySha256": "039fbad37c1bb03a6075a5cb2f9dd8fb4ce3637bba4c7921493bc95dbf46e4d8"
       },
       "board": {
         "url": "https://relai.app/career/",
         "finalUrl": "https://relai.app/career/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:49.906Z",
-        "bodySha256": "41c7f91d8f4deb1cc0a49f09df0339ca9ecb46f0492652b418e60941b6a842c2"
+        "checkedAt": "2026-11-29T12:32:26.419Z",
+        "bodySha256": "0cf3072b52ad050ebb294d58fcf222fd4338be9c0e9a2db49b92045b58a4c00b"
       },
       "fetched": null,
       "eligible": null
@@ -880,14 +926,14 @@
         "url": "https://sbivc.co.jp",
         "finalUrl": "https://www.sbivc.co.jp/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:52.748Z",
+        "checkedAt": "2026-11-29T12:32:28.876Z",
         "bodySha256": "e286a9947b905609fd7317d88f995cc069b78a69f2ef63b8ac4825fef099f0f1"
       },
       "board": {
         "url": "https://www.sbivc.co.jp:443/adoption",
         "finalUrl": "https://www.sbivc.co.jp:443/adoption",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:53.604Z",
+        "checkedAt": "2026-11-29T12:32:29.710Z",
         "bodySha256": "4fb397beb3cd94258bda311b0e7f3203eea612e8e039c63507b54178d9577e5b"
       },
       "fetched": null,
@@ -900,14 +946,14 @@
         "url": "https://tangany.com",
         "finalUrl": "https://tangany.com",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:54.733Z",
+        "checkedAt": "2026-11-29T12:32:30.595Z",
         "bodySha256": "94bb2b666b44af6eadaa9e332274bff327f821b050602e4f3b5003d355e99572"
       },
       "board": {
         "url": "https://tangany.com/jobs",
         "finalUrl": "https://tangany.com/jobs",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:54.888Z",
+        "checkedAt": "2026-11-29T12:32:30.750Z",
         "bodySha256": "ab807a7e598b0ce3b456290adf933ffae436f3ae9228fc9b5f4a6c6bb1b74cec"
       },
       "fetched": null,
@@ -920,15 +966,15 @@
         "url": "https://www.waltio.com/",
         "finalUrl": "https://www.waltio.com/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:55.691Z",
-        "bodySha256": "0ac07db1050a8f6d51ab005be1f30df983b822e34de21148e99bf12077f6445b"
+        "checkedAt": "2026-11-29T12:32:31.600Z",
+        "bodySha256": "75643e875fe4fc63334e7d092e27f0eaac518296ba0caa2972ae718f5f25deb5"
       },
       "board": {
         "url": "https://waltio2.odoo.com/en",
         "finalUrl": "https://waltio2.odoo.com/en",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:56.315Z",
-        "bodySha256": "26fa6cda4dc621e1878ada60f33598fc8e91523e137673acbf0ffe5fedf4fa04"
+        "checkedAt": "2026-11-29T12:32:32.245Z",
+        "bodySha256": "8e366a623beae7fd0949d639a920101c79f26f6c6495f808d97aed1503aff02d"
       },
       "fetched": null,
       "eligible": null
@@ -940,15 +986,15 @@
         "url": "https://zumo.tech",
         "finalUrl": "https://zumo.co.uk/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:57.513Z",
-        "bodySha256": "09dd0978fee78e8abfcb91fc6fbc283e4e727d72ffa7b13f4e74e7e42e8bbe50"
+        "checkedAt": "2026-11-29T12:32:33.365Z",
+        "bodySha256": "16cdf7a046b4be7fab047eaf162eb8d52c8b7273e583d09308c1a120e0318b09"
       },
       "board": {
         "url": "https://zumo.co.uk/careers/",
         "finalUrl": "https://zumo.co.uk/careers/",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:59.325Z",
-        "bodySha256": "6c283803b2a045207241d2dfb7288f38ae3b436b16e0eeea1140c7ad51343452"
+        "checkedAt": "2026-11-29T12:32:33.725Z",
+        "bodySha256": "e40636328034c201b31dd6fa0de78a62b0eed5cb2ad01e2a94a41e8bb2b850d2"
       },
       "fetched": null,
       "eligible": null
@@ -960,15 +1006,15 @@
         "url": "https://www.swissquote.com/en/careers",
         "finalUrl": "https://www.swissquote.com/en/careers",
         "status": 200,
-        "checkedAt": "2026-11-26T02:24:59.592Z",
-        "bodySha256": "4a23571c119b4ebfec6b33144995c3bb7d1579c8b6348ea0dcee9df8d75fb153"
+        "checkedAt": "2026-11-29T12:32:34.056Z",
+        "bodySha256": "4446e1dc15560017b9c8670c51f673905d65a3ca2d5554a6b131e066a647cf7b"
       },
       "board": {
         "url": "https://careers.smartrecruiters.com/Swissquote/all-jobs",
         "finalUrl": "https://careers.smartrecruiters.com/Swissquote/all-jobs",
         "status": 200,
-        "checkedAt": "2026-11-26T02:25:00.367Z",
-        "bodySha256": "4a7a227882a89861280cccabbb58227bce13c803042ea7204e10d0ba7987a3f2"
+        "checkedAt": "2026-11-29T12:32:34.488Z",
+        "bodySha256": "a0dfe76e6adc614637b231653581e6734165ba0189d3cc82f583ee41ceebd6a4"
       },
       "fetched": null,
       "eligible": null

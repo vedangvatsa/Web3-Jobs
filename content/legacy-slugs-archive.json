@@ -161969,5 +161969,260 @@
     "link": "https://www.etoro.com/about/careers/position/04.07e/",
     "title": "Senior Account Manager, Spanish Desk",
     "company": "eToro"
+  },
+  "sls378": {
+    "id": "1012",
+    "link": "https://bitso.bamboohr.com/careers/1012",
+    "company": "Bitso",
+    "title": "Head of VIP Accounts",
+    "newSlug": "sls576"
+  },
+  "cmp156": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp215"
+  },
+  "an174": {
+    "id": "8418037",
+    "link": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
+    "company": "Coinbase",
+    "title": "Risk & Monitoring Analyst III"
+  },
+  "dsps2": {
+    "id": "aecf779d-8058-4b2a-93cb-755441897383",
+    "link": "https://jobs.ashbyhq.com/trm-labs/aecf779d-8058-4b2a-93cb-755441897383",
+    "company": "TRM Labs",
+    "title": "Deployment Strategist, Public Sector EMEA (French Speaking)"
+  },
+  "eng861": {
+    "id": "8411988",
+    "link": "https://stripe.com/jobs/search?gh_jid=8411988",
+    "company": "Stripe",
+    "title": "Software Engineer, Core Technology"
+  },
+  "mlro5": {
+    "id": "4a18faf8-2bee-4cf5-bd5f-9fed3d8eebb0",
+    "link": "https://jobs.lever.co/unlimit/4a18faf8-2bee-4cf5-bd5f-9fed3d8eebb0",
+    "company": "Unlimit",
+    "title": "Money Laundering Reporting Officer ( Kenya/Tanzania/EAC )"
+  },
+  "prs3": {
+    "id": "8370695",
+    "link": "https://job-boards.greenhouse.io/luno/jobs/8370695",
+    "company": "Luno",
+    "title": "Global Payroll & Reward Specialist"
+  },
+  "sls439": {
+    "id": "3686cf8f-4a7e-4a17-9ec8-3afc4153f4ba",
+    "link": "https://jobs.ashbyhq.com/luxor/3686cf8f-4a7e-4a17-9ec8-3afc4153f4ba",
+    "company": "Luxor Technology",
+    "title": "Business Development – Energy"
+  },
+  "int53": {
+    "id": "6250004004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004",
+    "company": "Galaxy Digital",
+    "title": "2027 Research Intern - NYC"
+  },
+  "infra101": {
+    "id": "8197695003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8197695003",
+    "company": "OKX",
+    "title": "Senior Management, Platform & Infrastructure Audit"
+  },
+  "dev44": {
+    "id": "infosys-infsys-external-253485",
+    "link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-253485&sourceId=1",
+    "company": "Infosys",
+    "title": "Blockchain Developer"
+  },
+  "dev45": {
+    "id": "infosys-infsys-external-253489",
+    "link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-253489&sourceId=1",
+    "company": "Infosys",
+    "title": "Blockchain Developer"
+  },
+  "dev46": {
+    "id": "infosys-infsys-external-253494",
+    "link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-253494&sourceId=1",
+    "company": "Infosys",
+    "title": "Blockchain Developer"
+  },
+  "dev47": {
+    "id": "infosys-infsys-external-253496",
+    "link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-253496&sourceId=1",
+    "company": "Infosys",
+    "title": "Senior Blockchain Developer"
+  },
+  "fsbc": {
+    "id": "infosys-infsys-external-253530",
+    "link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-253530&sourceId=1",
+    "company": "Infosys",
+    "title": "Financial Services Business Consultant"
+  },
+  "trcr": {
+    "id": "5024527101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5024527101",
+    "company": "Bybit",
+    "title": "Trading Risk Control Lead- Regulated Risk"
+  },
+  "pfss": {
+    "id": "8222642",
+    "link": "https://stripe.com/jobs/search?gh_jid=8222642",
+    "company": "Stripe",
+    "title": "Payments F&S Specialist"
+  },
+  "ffs": {
+    "id": "5027191101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5027191101",
+    "company": "Bybit",
+    "title": "Finance Lead/ Senior Finance Specialist"
+  },
+  "qa103": {
+    "id": "1902068b-6097-43aa-966c-7af035cc6998",
+    "link": "https://jobs.lever.co/BTSE/1902068b-6097-43aa-966c-7af035cc6998",
+    "company": "BTSE",
+    "title": "Senior QA Engineer"
+  },
+  "eng898": {
+    "id": "keka-dcx-145832",
+    "link": "https://dcx.keka.com/careers/jobdetails/145832",
+    "company": "BitOasis",
+    "title": "Senior Software Engineer - Android"
+  },
+  "tm": {
+    "id": "5025176101",
+    "link": "https://job-boards.eu.greenhouse.io/bcbgroup/jobs/5025176101",
+    "company": "BCB Group",
+    "title": "Transaction Monitoring Lead"
+  },
+  "mgr127": {
+    "id": "5020051101",
+    "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5020051101",
+    "company": "StraitsX",
+    "title": "Financial Crime Manager"
+  },
+  "ops135": {
+    "id": "5024600101",
+    "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5024600101",
+    "company": "StraitsX",
+    "title": "Commercial Strategy & Ops Lead"
+  },
+  "ops134": {
+    "id": "5024599101",
+    "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5024599101",
+    "company": "StraitsX",
+    "title": "Commercial Revenue Operations Manager"
+  },
+  "pm350": {
+    "id": "5022514101",
+    "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5022514101",
+    "company": "StraitsX",
+    "title": "Product Manager, Internal Tools"
+  },
+  "pm349": {
+    "id": "5017286101",
+    "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5017286101",
+    "company": "StraitsX",
+    "title": "Product Manager, Internal Tools"
+  },
+  "sls373": {
+    "id": "8318694",
+    "link": "https://stripe.com/jobs/search?gh_jid=8318694",
+    "company": "Stripe",
+    "title": "Manager, Enterprise Sales - UK"
+  },
+  "pm477": {
+    "id": "c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "link": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "company": "HIFI",
+    "title": "Product Manager, Cards",
+    "newSlug": "pm480"
+  },
+  "aso118": {
+    "id": "gs-oracle-188114",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/188114",
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru",
+    "newSlug": "aso122"
+  },
+  "mgr308": {
+    "id": "bnbchain-99621295",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99621295-content-creator-partnerships-manager",
+    "company": "BNB Chain",
+    "title": "Content & Creator Partnerships Manager",
+    "newSlug": "mgr317"
+  },
+  "cmp210": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp217"
+  },
+  "sls570": {
+    "id": "bnbchain-99384686",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384686-payments-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Payments Business Development Lead",
+    "newSlug": "sls580"
+  },
+  "sls572": {
+    "id": "bnbchain-99384685",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384685-institutional-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Institutional Business Development Lead",
+    "newSlug": "sls579"
+  },
+  "mgr307": {
+    "id": "bnbchain-99384653",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384653-events-manager",
+    "company": "BNB Chain",
+    "title": "Events Manager",
+    "newSlug": "mgr316"
+  },
+  "mgr306": {
+    "id": "bnbchain-99384652",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384652-media-kol-manager",
+    "company": "BNB Chain",
+    "title": "Media & KOL Manager",
+    "newSlug": "mgr315"
+  },
+  "cmp209": {
+    "id": "6c4683cd-d6e6-4cf6-a021-5db9f3f7f82d",
+    "link": "https://jobs.ashbyhq.com/hifi/6c4683cd-d6e6-4cf6-a021-5db9f3f7f82d",
+    "company": "HIFI",
+    "title": "Compliance Officer",
+    "newSlug": "cmp216"
+  },
+  "eng899": {
+    "id": "202b2b8b-afe5-40b1-9c4b-2817d01419ca",
+    "link": "https://jobs.ashbyhq.com/hifi/202b2b8b-afe5-40b1-9c4b-2817d01419ca",
+    "company": "HIFI",
+    "title": "Software Engineer, Blockchain",
+    "newSlug": "eng908"
+  },
+  "mkt191": {
+    "id": "3d52bffc-749a-4130-b3c8-476c3215743e",
+    "link": "https://jobs.ashbyhq.com/hifi/3d52bffc-749a-4130-b3c8-476c3215743e",
+    "company": "HIFI",
+    "title": "Marketing Lead",
+    "newSlug": "mkt195"
+  },
+  "sls568": {
+    "id": "3e23cea8-0e01-47dc-b662-41745f76fff7",
+    "link": "https://jobs.ashbyhq.com/hifi/3e23cea8-0e01-47dc-b662-41745f76fff7",
+    "company": "HIFI",
+    "title": "Account Executive, Stablecoins",
+    "newSlug": "sls578"
+  },
+  "sec207": {
+    "id": "b87454db-52cb-44a2-931b-cfbd49c80d03",
+    "link": "https://jobs.ashbyhq.com/hifi/b87454db-52cb-44a2-931b-cfbd49c80d03",
+    "company": "HIFI",
+    "title": "Security Software Engineer",
+    "newSlug": "sec209"
   }
 }
