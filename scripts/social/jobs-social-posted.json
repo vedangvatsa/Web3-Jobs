@@ -221149,6 +221149,34 @@
       "attemptId": "c624f67a-0d76-4b76-9542-b8d256ff77b7",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "pm299",
+      "company": "StraitsX",
+      "title": "Senior Product Manager, Treasury",
+      "platform": "facebook",
+      "postedAt": "2026-11-29T12:32:02.558Z",
+      "expectedText": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/fb?og=7",
+      "snapshot": {
+        "id": "5034413101",
+        "title": "Senior Product Manager, Treasury",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5034413101",
+        "date": "2026-11-12T00:45:57-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm299"
+      },
+      "payload": {
+        "message": "StraitsX is hiring Senior Product Manager, Treasury: https://hashtagweb3.com/pm299/fb?og=7",
+        "link": "https://hashtagweb3.com/pm299/fb?og=7"
+      },
+      "attemptId": "fc07a204-9394-4169-bf27-26fe5b975b52",
+      "verification": "creating"
     }
   ]
 }
