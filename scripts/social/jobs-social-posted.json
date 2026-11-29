@@ -224145,6 +224145,46 @@
       "verification": "verified",
       "postId": "6b0ca229f3fb6202566fc8d6",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532928370616008704"
+    },
+    {
+      "slug": "rs21",
+      "company": "Bitpanda",
+      "title": "Senior Resilience Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-11-29T22:04:35.281Z",
+      "expectedText": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/li?og=7",
+      "snapshot": {
+        "id": "5014940101",
+        "title": "Senior Resilience Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5014940101",
+        "date": "2026-11-05T06:05:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Engineering & Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs21"
+      },
+      "payload": {
+        "text": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/rs21/li?og=7",
+          "title": "Senior Resilience Specialist at Bitpanda | Hashtag Web3",
+          "description": "Join Bitpanda as Senior Resilience Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/rs21.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "0c930f2d-ba1d-47cf-b87d-12e9420a6c60",
+      "verification": "creating"
     }
   ]
 }
