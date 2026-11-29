@@ -229655,9 +229655,9 @@
         "Decrypt"
       ],
       "id": "ccc00526d3ebb11deaec",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-27T02:19:28.239Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-11-29T10:40:33.000Z",
       "lastSeenAt": "2026-11-28T02:05:08.508Z",
       "articleSlug": "novatechruling",
@@ -229683,7 +229683,25 @@
         "updatedAt": "2026-11-29T00:47:45.830Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Nov 24 default money judgment of $1,367,023,585 across Decrypt, Cointelegraph and Bitcoin Magazine; distinct new development from the existing October-motion article novatechjudgment.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-29T00:49:59.657Z",
+      "lastReviewedDay": "2026-11-29"
     },
     "6343fea7a15f6c2b06d0": {
       "source": "Chainwire",
@@ -457371,6 +457389,27 @@
             "Find independent reporting confirming the event in: Justin Sun Was 10 Minutes Too Late to Save FTX, Former COO Reveals",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "ccc00526d3ebb11deaec": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Nov 24 default money judgment of $1,367,023,585 across Decrypt, Cointelegraph and Bitcoin Magazine; distinct new development from the existing October-motion article novatechjudgment.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-29T00:49:59.657Z",
+          "articleSlug": "novatechruling"
         }
       },
       "baselineSlugs": [
