@@ -222414,7 +222414,8 @@
       },
       "account": "channel:founders",
       "attemptId": "668e2018-63a6-4ceb-8d3c-068491bfaa47",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb902a6a280345e72d7666cdc4aff57749a9f1806"
     }
   ]
 }
