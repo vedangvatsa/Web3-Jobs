@@ -220533,7 +220533,8 @@
       },
       "account": "channel:web3",
       "attemptId": "703ab1b1-3fdb-4a30-a0f9-1558534a5a08",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x00372a8c8e304c7d9b5cf037d35ebd7815cb314b"
     }
   ]
 }
