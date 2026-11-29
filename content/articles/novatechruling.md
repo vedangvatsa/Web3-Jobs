@@ -1,0 +1,28 @@
+---
+title: New York court orders NovaTech founders to pay $1.37 billion
+ogTitle: "NEW YORK COURT ORDERS NOVATECH FOUNDERS TO PAY $1.37 BILLION"
+description: A New York Supreme Court justice signed an order holding NovaTech founders Cynthia and Eddy Petion and their companies liable for $1.37 billion over a crypto Ponzi scheme that collapsed in 2023.
+image: /images/news/novatechruling.jpg
+imageCaption: "New York Attorney General Letitia James. Photo: Freelancers Union via Wikimedia Commons (CC BY 2.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Council_Member_Letitia_James.jpg
+category: News
+data-ai-hint: attorney general portrait
+publishedDate: '2026-11-29'
+lastUpdated: '2026-11-29'
+---
+
+Justice Anar Rathod Patel of the New York County Supreme Court signed an order on Nov. 24 holding NovaTech founders Cynthia and Eddy Petion and their companies jointly liable for $1,367,023,585 over the collapse of the crypto and forex trading platform, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion). New York Attorney General Letitia James announced the judgment on Wednesday. "Today's historic judgment finally delivers some semblance of justice for the thousands of New Yorkers who were targeted by this merciless scam," she said in a statement quoted by [Cointelegraph](https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech).
+
+The award matches the amount the attorney general's office asked for in October. It breaks into $1.13 billion in disgorgement and $232.5 million in interest, according to [court documents cited by Decrypt](https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us). The calculation starts with about $1.16 billion investors sent to NovaTech's wallet at payment processor CoinPayments between August 2019 and May 2023, then subtracts the roughly $26 million the company moved to its trading platform, [Bitcoin Magazine noted](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion). Nine percent annual interest from June 2023 through September 2025 added $232.5 million to the total.
+
+NovaTech Ltd, NovaTech Advisors and NovaPay share the liability with the founders. The court also ordered the Petions' earlier venture, AWS Mining, to pay about $1.46 million, and separately held Cynthia Petion responsible for another $4.69 million tied to her promotion of that scheme, [the report said](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion). Decrypt put the AWS Mining component at about $6.2 million combined.
+
+James said NovaTech "cruelly targeted immigrant families through faith and community groups with the promise of a better life while robbing them of their life savings," a line [Bitcoin Magazine also quoted](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion). NovaTech falsely presented itself as a registered hedge fund broker and advertised trading profits of about 2 to 4 percent a week, the state alleged. The filing describes NovaTech as a Ponzi scheme in which so-called returns and recruitment bonuses were paid out of later investors' deposits rather than trading gains. NovaTech's traders lost about $18.2 million of the money they did move to the platform, and Cynthia Petion, the sole authorized user on the CoinPayments account, approved at least $134.5 million in crypto withdrawals into wallets held by her and her husband.
+
+The money award follows a default judgment entered in August 2025, after the Petions fled the country and failed to respond to the lawsuit. That ruling found them liable under New York's Martin Act and banned them from the securities, commodities and cryptocurrency industries. The couple also never produced the investor accounting the court ordered, [court documents show](https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us). In October, James' office asked the court to fix the damages at about $1.37 billion. Because the award also came by default, the founders never contested the figures.
+
+James' office sued NovaTech and AWS Mining in June 2024, alleging the platforms targeted immigrant communities, particularly Haitian New Yorkers, through prayer groups, social media and WhatsApp chats while promising high returns. More than 11,000 New Yorkers invested, and the attorney general's office described hundreds of thousands of investors worldwide, [Cointelegraph reported](https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech). AWS Mining collapsed in 2019 after promising 15 to 20 percent monthly returns, and NovaTech collapsed in May 2023, stranding tens of thousands of investors who could not withdraw their crypto.
+
+In a parallel case, the Securities and Exchange Commission charged the Petions and NovaTech promoters in August 2024, alleging the firm raised more than $650 million from over 200,000 investors, according to [Decrypt](https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us).
+
+Collecting the money remains uncertain. The couple was allegedly living in Panama when James first sued, and the new order lets the state docket it as a money judgment and begin collection, though [it is unclear how much can be recovered](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion) from defendants who left the United States. Four of NovaTech's top promoters settled in October; Martin Zizi, Frantz Ciceron, Ricardo Roy Sr. and James Corbett agreed to pay nearly $6 million combined for the benefit of victims and accepted permanent industry bans.
