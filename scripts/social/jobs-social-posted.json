@@ -221023,7 +221023,8 @@
       },
       "account": "channel:growth",
       "attemptId": "1ee93739-7d15-4ac3-a4b9-5f81ebb4c3ac",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd4f5f3c5d341c990da7b497d2902e18632877293"
     }
   ]
 }
