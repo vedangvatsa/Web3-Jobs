@@ -221241,6 +221241,39 @@
       "attemptId": "a94d57c1-21fb-4f49-b911-ff4854c15cdb",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 08:07:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXpO2x3F__LGYHa10VnL281\"}"
+    },
+    {
+      "slug": "fe29",
+      "company": "Kalshi",
+      "title": "UX Researcher",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T16:07:04.445Z",
+      "expectedText": "Kalshi is hiring UX Researcher: https://hashtagweb3.com/fe29/bsky?og=7",
+      "snapshot": {
+        "id": "aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "title": "UX Researcher",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/aa50fb06-0ada-40cd-a69b-e2e74f8ba922",
+        "date": "2026-11-04T19:12:10.698+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Product",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe29"
+      },
+      "payload": {
+        "text": "Kalshi is hiring UX Researcher: https://hashtagweb3.com/fe29/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/fe29/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/fe29.png?v=7",
+        "company": "Kalshi",
+        "title": "UX Researcher",
+        "description": "Join Kalshi as UX Researcher. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "3611fbdb-9e21-4ca0-8e09-c2d896c950e4",
+      "verification": "creating"
     }
   ]
 }
