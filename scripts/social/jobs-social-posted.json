@@ -223476,6 +223476,38 @@
       "attemptId": "4c3104fe-1f7b-47ed-be3f-26d97faee1a9",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 14:04:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3aSVtkRkm739Y3v0Xdnn5G\"}"
+    },
+    {
+      "slug": "rs21",
+      "company": "Bitpanda",
+      "title": "Senior Resilience Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-11-29T22:04:35.281Z",
+      "expectedText": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/bsky?og=7",
+      "snapshot": {
+        "id": "5014940101",
+        "title": "Senior Resilience Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5014940101",
+        "date": "2026-11-05T06:05:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Engineering & Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs21"
+      },
+      "payload": {
+        "text": "Bitpanda is hiring Senior Resilience Specialist: https://hashtagweb3.com/rs21/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/rs21/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/rs21.png?v=7",
+        "company": "Bitpanda",
+        "title": "Senior Resilience Specialist",
+        "description": "Join Bitpanda as Senior Resilience Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "24f8ba3b-05e3-4e81-b011-6a639d4a0d39",
+      "verification": "creating"
     }
   ]
 }
