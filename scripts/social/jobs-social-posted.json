@@ -218781,7 +218781,8 @@
       },
       "account": "profile",
       "attemptId": "1e83a4d8-1db6-4f25-8f50-36254e4d8ecc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x076140e186f51b9929b9d450adc32597b12c52e6"
     }
   ]
 }
