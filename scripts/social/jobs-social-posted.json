@@ -221380,7 +221380,8 @@
       },
       "account": "channel:web3",
       "attemptId": "028a7be1-c26f-4394-98ce-7b43f6988970",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xffad43909419687e2933832480d522c1901b67ca"
     }
   ]
 }
