@@ -220953,7 +220953,8 @@
       },
       "account": "channel:product",
       "attemptId": "71bc9678-68f3-45ed-a0d3-7497285bcd86",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x35e0983e0be2a16b8c08a8fd75bb6b3d7582b2f8"
     }
   ]
 }
