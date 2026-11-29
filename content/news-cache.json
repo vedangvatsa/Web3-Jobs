@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-11-29T03:36:28.818Z",
+  "generatedAt": "2026-11-29T12:27:23.167Z",
   "items": [
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 29 Nov 2026 10:38:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance Expands Multi-Asset Super App with U.S. Stocks and ETFs",
+      "link": "https://blockchain.news/news/binance-expands-multi-asset-super-app",
+      "pubDate": "Sun, 29 Nov 2026 05:37:58 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance integrates over 7,000 U.S. stocks and ETFs alongside crypto trading, enabling 24/5 access and tokenized securities on blockchain rails. (Read ...",
+      "source": "Blockchain.News"
+    },
     {
       "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
       "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
@@ -40,14 +56,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Binance Expands to Multi-Asset Trading with Stocks and Tokenized Securities",
-      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-tokenized-securities",
-      "pubDate": "Sat, 28 Nov 2026 16:44:08 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers 7,000+ U.S. stocks and ETFs alongside crypto, introducing tokenized securities and stablecoin settlements for global accessibility...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -266,6 +274,14 @@
       "source": "Cointelegraph"
     },
     {
+      "title": "Injective asks SEC to allow order books for tokenized stock trading",
+      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
+      "pubDate": "Fri, 27 Nov 2026 11:07:17 +0000",
+      "creator": "Olivier Acuna",
+      "contentSnippet": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to o...",
+      "source": "Coindesk"
+    },
+    {
       "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
       "link": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 27 Nov 2026 10:26:06 +0000",
@@ -448,22 +464,6 @@
       "creator": "James Van Straten",
       "contentSnippet": "More bitcoin is sitting untouched onchain as the price holds around $60,000, some 50% below its peak,",
       "source": "Coindesk"
-    },
-    {
-      "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
-      "link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 26 Nov 2026 16:40:44 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-      "link": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 26 Nov 2026 15:45:07 +0000",
-      "creator": "Adrian Zmudzinski",
-      "contentSnippet": "A vote on Kyrgyzstan could make an exchange’s home country the deciding factor in whether a European broker can use it to settle a trade.",
-      "source": "Cointelegraph"
     },
     {
       "title": "PrimeXBT Celebrates 8 Years of Redefining Crypto Trading with 50% Deposit Bonus",
