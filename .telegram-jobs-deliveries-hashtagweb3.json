@@ -4907,7 +4907,7 @@
     "sentAt": "2026-11-29T12:27:45.220Z"
   },
   "f183dddb-9ad7-4c03-9809-9478bd809329": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-29T21:59:28.736Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -5029,6 +5029,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/ops209?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Branding &amp; Operations Specialist</a>\n- Keyrock is hiring <a href=\"https://hashtagweb3.com/tr146?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DeFi Quant Trader Intern</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/mgr246?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Construction Manager</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/eng892?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Liquidity</a>\n- Ledger is hiring <a href=\"https://hashtagweb3.com/ir2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Incident Responder</a>",
-    "slotKey": "2026-11-29:evening"
+    "slotKey": "2026-11-29:evening",
+    "messageId": 156569,
+    "sentAt": "2026-11-29T21:59:31.537Z"
   }
 }
