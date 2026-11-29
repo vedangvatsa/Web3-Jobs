@@ -233566,9 +233566,9 @@
         "The Defiant"
       ],
       "id": "19945600a3817d0d513b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-02T00:05:14.000Z",
       "lastSeenAt": "2026-11-29T00:44:33.021Z",
       "articleSlug": "wlfirepay",
@@ -233590,7 +233590,21 @@
         "updatedAt": "2026-11-29T01:01:10.822Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Crypto Briefing (Nov 28) and Cointelegraph (Nov 28). Verified the ~0M ETH/mETH sale on Nov 27-28, Dolomite restructuring, ~70% cut in liquidation trigger to ~0.00631, ~9.3M estimated loss, WLFI record lows and USD1 peg slip, and Sun's delisting call. Draft passed quality, formatting, image and duplicate audits; links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-29T01:07:28.882Z",
+      "lastReviewedDay": "2026-11-29"
     },
     "a365e11c0803f626d373": {
       "source": "Crypto Briefing",
@@ -457564,6 +457578,23 @@
           ],
           "reviewedAt": "2026-11-29T00:57:17.949Z",
           "articleSlug": "bojspeech"
+        },
+        "19945600a3817d0d513b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Crypto Briefing (Nov 28) and Cointelegraph (Nov 28). Verified the ~0M ETH/mETH sale on Nov 27-28, Dolomite restructuring, ~70% cut in liquidation trigger to ~0.00631, ~9.3M estimated loss, WLFI record lows and USD1 peg slip, and Sun's delisting call. Draft passed quality, formatting, image and duplicate audits; links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-29T01:07:28.882Z",
+          "articleSlug": "wlfirepay"
         }
       },
       "baselineSlugs": [
