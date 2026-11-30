@@ -224910,7 +224910,8 @@
       },
       "account": "channel:design",
       "attemptId": "c5b387dc-f9e4-47d6-924a-367ad85af2ff",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xba56e941700e4bb246e8b6d72a7a8b9a0b0ae2f9"
     }
   ]
 }
