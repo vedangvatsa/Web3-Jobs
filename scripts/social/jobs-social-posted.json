@@ -227490,8 +227490,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "cc528faa-f243-4c7d-a90f-a24c8bd7a96a",
-      "verification": "pending",
-      "postId": "6b0d86fe859bea0553180a19"
+      "verification": "verified",
+      "postId": "6b0d86fe859bea0553180a19",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533174092867403777"
     }
   ]
 }
