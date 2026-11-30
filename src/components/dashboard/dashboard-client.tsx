@@ -10,6 +10,9 @@ interface DashboardClientProps {
   data: DashboardMetrics;
 }
 
+const SOURCE_LINK_CLASS =
+  'inline-flex shrink-0 items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors';
+
 function protocolShareLabel(
   protocols: NonNullable<DashboardMetrics['agenticPayments']>['protocolBreakdown']
 ): { primary: (typeof protocols)[0]; secondary?: (typeof protocols)[0] } | null {
@@ -18,11 +21,20 @@ function protocolShareLabel(
   return { primary: sorted[0], secondary: sorted[1] };
 }
 
+function parsePercentValue(raw?: string): number | null {
+  if (!raw) return null;
+  const n = Number.parseFloat(raw.replace('%', '').trim());
+  return Number.isFinite(n) ? n : null;
+}
+
 export function DashboardClient({ data }: DashboardClientProps) {
   const agenticProtocols = data.agenticPayments
     ? protocolShareLabel(data.agenticPayments.protocolBreakdown)
     : null;
   const formattedDate = formatDashboardDatasetDate(data.updatedAt);
+  const botFilteredPct = parsePercentValue(data.transactionsSignal?.botFilteredRatio);
+  const organicSignalPct =
+    botFilteredPct !== null ? Math.max(0, Math.min(100, Math.round((100 - botFilteredPct) * 10) / 10)) : null;
 
   return (
     <div className="space-y-10">
@@ -127,20 +139,20 @@ export function DashboardClient({ data }: DashboardClientProps) {
           {/* Stablecoins Card */}
           <Card className="border-border/70 bg-card shadow-none">
             <CardHeader className="p-4 pb-2 border-b border-border/50">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex min-w-0 flex-wrap items-center gap-2">
                   <CardTitle className="text-sm font-semibold">Stablecoin Market Share</CardTitle>
                   <a
                     href="https://defillama.com/stablecoins"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     DefiLlama <ExternalLink className="w-2.5 h-2.5" />
                   </a>
                 </div>
-                <span className="text-xs text-muted-foreground font-mono">
-                  Total: {data.overview.totalStablecoinMarketCap}
+                <span className="shrink-0 text-[11px] text-muted-foreground font-mono whitespace-nowrap tabular-nums">
+                  Total · {data.overview.totalStablecoinMarketCap}
                 </span>
               </div>
             </CardHeader>
@@ -148,10 +160,10 @@ export function DashboardClient({ data }: DashboardClientProps) {
               {/* Visual Segmented Share Bar */}
               <div>
                 <div className="flex items-center justify-between text-[11px] text-muted-foreground mb-1.5">
-                  <span>Market Dominance Breakdown</span>
-                  <span>Proportional %</span>
+                  <span>Share by asset</span>
+                  <span>% of circulating</span>
                 </div>
-                <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                   {data.topStablecoins.map((coin) => (
                     <div
                       key={coin.symbol}
@@ -206,29 +218,31 @@ export function DashboardClient({ data }: DashboardClientProps) {
           {/* Settlement Chains Card */}
           <Card className="border-border/70 bg-card shadow-none">
             <CardHeader className="p-4 pb-2 border-b border-border/50">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex min-w-0 flex-wrap items-center gap-2">
                   <CardTitle className="text-sm font-semibold">Top Settlement Blockchains</CardTitle>
                   <a
                     href="https://defillama.com/chains"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     DefiLlama <ExternalLink className="w-2.5 h-2.5" />
                   </a>
                 </div>
-                <span className="text-xs text-muted-foreground">Stablecoin Velocity</span>
+                <span className="shrink-0 text-[11px] text-muted-foreground whitespace-nowrap">
+                  Stablecoin deposits by chain
+                </span>
               </div>
             </CardHeader>
             <CardContent className="p-4 pt-3 space-y-3.5">
               {/* Visual Segmented Share Bar */}
               <div>
                 <div className="flex items-center justify-between text-[11px] text-muted-foreground mb-1.5">
-                  <span>Chain Settlement Share</span>
-                  <span>Proportional %</span>
+                  <span>Share by chain</span>
+                  <span>% of total</span>
                 </div>
-                <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                   {data.topSettlementChains.map((chain) => (
                     <div
                       key={chain.name}
@@ -290,7 +304,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                   href="https://app.rwa.xyz/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                  className={SOURCE_LINK_CLASS}
                 >
                   RWA.xyz <ExternalLink className="w-2.5 h-2.5" />
                 </a>
@@ -313,14 +327,14 @@ export function DashboardClient({ data }: DashboardClientProps) {
                   {data.tokenizedTreasuries.map((rwa) => (
                     <tr key={`${rwa.name}-${rwa.symbol}`} className="hover:bg-muted/30 transition-colors">
                       <td className="py-2.5 text-foreground font-semibold">
-                        <span className="rounded bg-primary/10 px-1.5 py-0.5 text-[11px] font-bold text-primary mr-2">
+                        <span className="mr-2 font-mono text-[11px] font-semibold text-foreground">
                           {rwa.symbol}
                         </span>
                         {rwa.name}
                       </td>
                       <td className="py-2.5 text-muted-foreground text-[11px]">{rwa.issuer}</td>
                       <td className="py-2.5 text-right text-foreground font-semibold font-mono">{rwa.tvl}</td>
-                      <td className="py-2.5 text-right text-emerald-600 dark:text-emerald-400 font-semibold font-mono">
+                      <td className="py-2.5 text-right font-semibold font-mono text-foreground tabular-nums">
                         {rwa.yieldApy ?? '—'}
                       </td>
                       <td className="py-2.5 text-right">
@@ -377,15 +391,15 @@ export function DashboardClient({ data }: DashboardClientProps) {
             <Card className="border-border/70 bg-card shadow-none">
               <CardContent className="p-3.5">
                 <div className="text-[11px] text-muted-foreground mb-1">Organic Volume</div>
-                <div className="text-xl font-bold text-emerald-600 dark:text-emerald-400 font-mono leading-tight">{data.agenticPayments.organicVolume}</div>
-                <div className="text-[10px] text-muted-foreground mt-1">Filtered utility volume</div>
+                <div className="text-xl font-bold text-foreground font-mono leading-tight">{data.agenticPayments.organicVolume}</div>
+                <div className="text-[10px] text-muted-foreground mt-1">After Visa filter rules</div>
               </CardContent>
             </Card>
             <Card className="border-border/70 bg-card shadow-none">
               <CardContent className="p-3.5">
                 <div className="text-[11px] text-muted-foreground mb-1">Median Txn Size</div>
                 <div className="text-xl font-bold text-foreground font-mono leading-tight">{data.agenticPayments.medianTxnSize}</div>
-                <div className="text-[10px] text-muted-foreground mt-1">Micropayment baseline</div>
+                <div className="text-[10px] text-muted-foreground mt-1">Median in snapshot</div>
               </CardContent>
             </Card>
             <Card className="border-border/70 bg-card shadow-none">
@@ -422,7 +436,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://visaonchainanalytics.com/agentic-payments"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     Visa Agentic <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -441,7 +455,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                           : ''}
                       </span>
                     </div>
-                    <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                    <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                       <div
                         style={{
                           width: `${Math.max(agenticProtocols.primary.share, 1)}%`,
@@ -484,7 +498,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                           </td>
                           <td className="py-2.5 text-right font-semibold text-foreground font-mono">{p.totalVolume}</td>
                           <td className="py-2.5 text-right text-muted-foreground font-mono">{p.transactions}</td>
-                          <td className="py-2.5 text-right text-emerald-600 dark:text-emerald-400 font-semibold font-mono">{p.medianTxn}</td>
+                          <td className="py-2.5 text-right font-semibold font-mono text-foreground tabular-nums">{p.medianTxn}</td>
                           <td className="py-2.5 text-right text-foreground font-bold font-mono">{p.share}%</td>
                         </tr>
                       ))}
@@ -507,7 +521,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://visaonchainanalytics.com/agentic-payments"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     Visa Labeled <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -517,10 +531,10 @@ export function DashboardClient({ data }: DashboardClientProps) {
                 {/* Stacked Proportional Bar */}
                 <div>
                   <div className="flex items-center justify-between text-[11px] text-muted-foreground mb-1.5">
-                    <span>Autonomous Resource Utilization</span>
-                    <span>Percentage Breakdown</span>
+                    <span>Spend by category</span>
+                    <span>% of volume</span>
                   </div>
-                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                     {data.agenticPayments.serviceCategories.map((cat) => (
                       <div
                         key={cat.name}
@@ -597,14 +611,14 @@ export function DashboardClient({ data }: DashboardClientProps) {
             <Card className="border-border/70 bg-card shadow-none">
               <CardContent className="p-3.5">
                 <div className="text-[11px] text-muted-foreground mb-1">Total Repaid</div>
-                <div className="text-xl font-bold text-emerald-600 dark:text-emerald-400 font-mono leading-tight">{data.stablecoinLending.totalRepaid}</div>
-                <div className="text-[10px] text-muted-foreground mt-1">Healthy repayment cycle</div>
+                <div className="text-xl font-bold text-foreground font-mono leading-tight">{data.stablecoinLending.totalRepaid}</div>
+                <div className="text-[10px] text-muted-foreground mt-1">Cumulative repaid</div>
               </CardContent>
             </Card>
             <Card className="border-border/70 bg-card shadow-none">
               <CardContent className="p-3.5">
                 <div className="text-[11px] text-muted-foreground mb-1">Outstanding Loans</div>
-                <div className="text-xl font-bold text-primary font-mono leading-tight">{data.stablecoinLending.outstandingLoans}</div>
+                <div className="text-xl font-bold text-foreground font-mono leading-tight">{data.stablecoinLending.outstandingLoans}</div>
                 <div className="text-[10px] text-muted-foreground mt-1">Active borrowed debt</div>
               </CardContent>
             </Card>
@@ -635,7 +649,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://visaonchainanalytics.com/lending"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     Visa Lending <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -648,7 +662,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     <span>Lending Protocol Dominance</span>
                     <span>Loan Volume Share</span>
                   </div>
-                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                     {data.stablecoinLending.topProtocols.map((proto) => (
                       <div
                         key={proto.name}
@@ -700,7 +714,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://visaonchainanalytics.com/lending"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     Visa Lending <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -713,7 +727,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     <span>Borrow Asset Allocation</span>
                     <span>Percentage Share</span>
                   </div>
-                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                     {data.stablecoinLending.topStablecoinsBorrowed.map((coin) => (
                       <div
                         key={coin.symbol}
@@ -797,7 +811,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
             <Card className="border-border/70 bg-card shadow-none">
               <CardContent className="p-3.5">
                 <div className="text-[11px] text-muted-foreground mb-1">Adjusted Organic Volume</div>
-                <div className="text-xl font-bold text-emerald-600 dark:text-emerald-400 font-mono leading-tight">{data.transactionsSignal.adjustedVolume}</div>
+                <div className="text-xl font-bold text-foreground font-mono leading-tight">{data.transactionsSignal.adjustedVolume}</div>
                 <div className="text-[10px] text-muted-foreground mt-1">True economic transfer</div>
               </CardContent>
             </Card>
@@ -830,7 +844,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://visaonchainanalytics.com/transactions"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     Visa Transactions <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -843,7 +857,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     <span>Organic Asset-Chain Pair Volume Share</span>
                     <span>Adjusted %</span>
                   </div>
-                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+                  <div className="h-3.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                     {data.transactionsSignal.topPairsAdjusted.map((pair) => (
                       <div
                         key={pair.pair}
@@ -891,12 +905,12 @@ export function DashboardClient({ data }: DashboardClientProps) {
               <div>
                 <CardHeader className="p-4 pb-2 border-b border-border/50">
                   <div className="flex items-center justify-between">
-                    <CardTitle className="text-sm font-semibold">Visa Bot & Noise Filter</CardTitle>
+                    <CardTitle className="text-sm font-semibold">Visa transaction filter</CardTitle>
                     <a
                       href="https://visaonchainanalytics.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                      className={SOURCE_LINK_CLASS}
                     >
                       Visa <ExternalLink className="w-2.5 h-2.5" />
                     </a>
@@ -907,27 +921,34 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     Filters programmatic MEV loops, flash-loans and exchange rebalancing to isolate genuine end-user payments.
                   </p>
 
-                  {/* Noise vs Signal Gauge Bar */}
-                  <div className="space-y-1.5 p-3 rounded-lg bg-muted/30 border border-border/40">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="text-muted-foreground">Bot Noise vs Organic Signal</span>
-                      <span className="font-bold text-foreground">97.6% filtered</span>
+                  {botFilteredPct !== null && organicSignalPct !== null ? (
+                    <div className="space-y-1.5 p-3 rounded-md border border-border/40 bg-muted/20">
+                      <div className="flex items-center justify-between gap-2 text-xs">
+                        <span className="text-muted-foreground">Share removed by filter</span>
+                        <span className="font-medium text-foreground font-mono tabular-nums whitespace-nowrap">
+                          {data.transactionsSignal?.botFilteredRatio ?? '—'}
+                        </span>
+                      </div>
+                      <div className="flex h-2.5 w-full overflow-hidden rounded-md bg-muted/50">
+                        <div
+                          className="h-full bg-muted-foreground/35"
+                          style={{ width: `${botFilteredPct}%` }}
+                          title={`Filtered from gross (${botFilteredPct}%)`}
+                        />
+                        <div
+                          className="h-full bg-foreground/25"
+                          style={{ width: `${organicSignalPct}%` }}
+                          title={`Adjusted share (${organicSignalPct}%)`}
+                        />
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] text-muted-foreground">
+                        <span className="font-mono tabular-nums">Filtered {botFilteredPct}%</span>
+                        <span className="font-mono tabular-nums">Adjusted {organicSignalPct}%</span>
+                      </div>
                     </div>
-                    <div className="h-2.5 w-full bg-emerald-500/20 rounded-full overflow-hidden flex">
-                      <div className="h-full bg-muted-foreground/30" style={{ width: '97.6%' }} title="Automated & bot volume (97.6%)" />
-                      <div className="h-full bg-emerald-500" style={{ width: '2.4%' }} title="Organic user settlement (2.4%)" />
-                    </div>
-                    <div className="flex items-center justify-between text-[10px] text-muted-foreground pt-0.5">
-                      <span className="flex items-center gap-1">
-                        <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground/50" />
-                        Wash / Bot Loops (97.6%)
-                      </span>
-                      <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-semibold">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                        Organic Signal (2.4%)
-                      </span>
-                    </div>
-                  </div>
+                  ) : (
+                    <p className="text-[11px] text-muted-foreground">Filter ratio not in snapshot.</p>
+                  )}
 
                   <div className="space-y-2 text-xs">
                     <div className="flex items-center justify-between p-2 rounded bg-muted/20 border border-border/30">
@@ -935,8 +956,8 @@ export function DashboardClient({ data }: DashboardClientProps) {
                       <span className="font-bold text-foreground font-mono">{data.overview.visaAdjustedVolume30d}</span>
                     </div>
                     <div className="flex items-center justify-between p-2 rounded bg-muted/20 border border-border/30">
-                      <span className="text-muted-foreground">All-Time Organic Volume:</span>
-                      <span className="font-bold text-emerald-600 dark:text-emerald-400 font-mono">
+                      <span className="text-muted-foreground">Adjusted volume (cumulative):</span>
+                      <span className="font-semibold text-foreground font-mono tabular-nums">
                         {data.transactionsSignal?.adjustedVolume ??
                           data.overview.cumulativeAdjustedVolume ??
                           '—'}
@@ -995,7 +1016,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://defillama.com/dexs"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     DefiLlama <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -1037,7 +1058,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://defillama.com/fees"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     DefiLlama <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -1079,7 +1100,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     href="https://defillama.com/categories"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-0.5 text-[10px] font-medium text-muted-foreground hover:text-foreground bg-muted/60 hover:bg-muted px-1.5 py-0.5 rounded transition-colors"
+                    className={SOURCE_LINK_CLASS}
                   >
                     DefiLlama <ExternalLink className="w-2.5 h-2.5" />
                   </a>
@@ -1090,7 +1111,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
               </div>
             </CardHeader>
             <CardContent className="p-4 pt-3 space-y-3">
-              <div className="h-2.5 w-full rounded-md overflow-hidden flex bg-muted/40 shadow-inner">
+              <div className="h-2.5 w-full rounded-md overflow-hidden flex bg-muted/40">
                 {data.topSectors?.map((s) => (
                   <div
                     key={s.name}
@@ -1132,7 +1153,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                   href="https://defillama.com/hacks"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-0.5 text-[10px] font-medium text-rose-500 hover:text-rose-600 bg-rose-500/10 hover:bg-rose-500/20 px-1.5 py-0.5 rounded transition-colors"
+                  className={SOURCE_LINK_CLASS}
                 >
                   DefiLlama Hacks <ExternalLink className="w-2.5 h-2.5" />
                 </a>
@@ -1155,12 +1176,8 @@ export function DashboardClient({ data }: DashboardClientProps) {
                     <tr key={`${hack.name}-${idx}`} className="hover:bg-muted/30 transition-colors">
                       <td className="py-2.5 text-foreground font-semibold">{hack.name}</td>
                       <td className="py-2.5 text-muted-foreground text-[11px] font-mono">{hack.date}</td>
-                      <td className="py-2.5 text-muted-foreground text-[11px]">
-                        <span className="rounded bg-rose-500/10 px-1.5 py-0.5 text-[10px] font-medium text-rose-600 dark:text-rose-400">
-                          {hack.technique}
-                        </span>
-                      </td>
-                      <td className="py-2.5 text-right text-rose-600 dark:text-rose-400 font-semibold font-mono tabular-nums">{hack.amount}</td>
+                      <td className="py-2.5 text-muted-foreground text-[11px]">{hack.technique}</td>
+                      <td className="py-2.5 text-right font-semibold text-foreground font-mono tabular-nums">{hack.amount}</td>
                     </tr>
                   ))}
                 </tbody>
