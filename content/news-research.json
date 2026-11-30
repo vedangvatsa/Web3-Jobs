@@ -233015,7 +233015,7 @@
         "id": "e0168c8f262addbacbf7",
         "day": "2026-11-30",
         "articleSlug": "nvidiaholdings",
-        "note": "Read Decrypt and both Crypto Briefing pieces; Bloomberg primary and The Defiant returned 403. Draft/image pending.",
+        "note": "Read Decrypt and both Crypto Briefing pieces; Bloomberg primary and The Defiant 403. Image and draft still pending; time ran out this round.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
@@ -233024,21 +233024,9 @@
           {
             "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
             "outcome": "read"
-          },
-          {
-            "url": "https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
-            "outcome": "read"
-          },
-          {
-            "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-            "outcome": "blocked"
-          },
-          {
-            "url": "https://thedefiant.io/frontier/ai/nvidia-blackwell-chips-found-in-shanghai-bloomberg-says",
-            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-11-30T01:36:46.538Z",
+        "updatedAt": "2026-11-30T01:44:31.820Z",
         "approved": false,
         "mustReview": true
       }
