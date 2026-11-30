@@ -8986,5 +8986,120 @@
     ],
     "message": "- Block is hiring <a href=\"https://hashtagweb3.com/sls454?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng710?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Crypto Expansion</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/arc35?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Fraud &amp; Risk</a>\n- Rain is hiring <a href=\"https://hashtagweb3.com/eng421?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr207?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, CIS Region</a>",
     "slotKey": "2026-11-28:afternoon"
+  },
+  "d35cb076-2653-4116-a790-a3b8ab1fc8c8": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T14:18:16.647Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+          "title": "Senior Legal Counsel (Technology & AI)",
+          "company": "CoinsPaid",
+          "link": "https://jobs.eu.lever.co/coinspaid/2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+          "date": "2026-11-24T12:05:24.143Z",
+          "source": "Lever: CoinsPaid [coinspaid]",
+          "location": "Hybrid (Remote - European Region)",
+          "workplaceType": "hybrid",
+          "department": "Finance and Accounting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp198"
+        },
+        "key": "2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+        "slug": "cmp198",
+        "url": "https://hashtagweb3.com/cmp198?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinsPaid",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "5492141008",
+          "title": "Preconstruction Intern",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5492141008",
+          "date": "2026-11-23T11:41:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Pre-Construction",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int65"
+        },
+        "key": "5492141008",
+        "slug": "int65",
+        "url": "https://hashtagweb3.com/int65?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Preconstruction Intern"
+      },
+      {
+        "snapshot": {
+          "id": "3bf06717-9ebc-4a19-b4d9-841588097c5c",
+          "title": "Chief Trust & Treasury Officer - Digital Asset Custody",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/3bf06717-9ebc-4a19-b4d9-841588097c5c",
+          "date": "2026-11-06T22:06:28.140Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Chicago,IL",
+          "workplaceType": "onsite",
+          "department": "Corporate",
+          "salary": "USD 225,000 - USD 275,000 per year",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rs23"
+        },
+        "key": "3bf06717-9ebc-4a19-b4d9-841588097c5c",
+        "slug": "rs23",
+        "url": "https://hashtagweb3.com/rs23?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Chief Trust & Treasury Officer"
+      },
+      {
+        "snapshot": {
+          "id": "5040312101",
+          "title": "Operations Analyst - Singapore",
+          "company": "GSR Markets",
+          "link": "https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/5040312101",
+          "date": "2026-11-24T08:51:13-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: GSR Markets [gsrmarkets]",
+          "location": "Singapore",
+          "department": "Trading Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops207"
+        },
+        "key": "5040312101",
+        "slug": "ops207",
+        "url": "https://hashtagweb3.com/ops207?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "GSR Markets",
+        "title": "Operations Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "64ecc485-f6fb-4052-ad47-f50aeda07edd",
+          "title": "Portfolio Manager & Director (ADGM / VARA)",
+          "company": "Animoca Brands",
+          "link": "https://jobs.lever.co/animocabrands/64ecc485-f6fb-4052-ad47-f50aeda07edd",
+          "date": "2026-11-09T06:35:05.848Z",
+          "source": "Lever: Animoca Brands [animocabrands]",
+          "location": "Hybrid (Dubai)",
+          "workplaceType": "hybrid",
+          "department": "Animoca Brands Limited",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr238"
+        },
+        "key": "64ecc485-f6fb-4052-ad47-f50aeda07edd",
+        "slug": "mgr238",
+        "url": "https://hashtagweb3.com/mgr238?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Animoca Brands",
+        "title": "Portfolio Manager & Director"
+      }
+    ],
+    "message": "- CoinsPaid is hiring <a href=\"https://hashtagweb3.com/cmp198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/int65?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Preconstruction Intern</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/rs23?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Trust &amp; Treasury Officer</a>\n- GSR Markets is hiring <a href=\"https://hashtagweb3.com/ops207?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations Analyst</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mgr238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Portfolio Manager &amp; Director</a>",
+    "slotKey": "2026-11-30:afternoon"
   }
 }
