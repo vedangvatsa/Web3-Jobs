@@ -125,6 +125,9 @@
   "https://hashtagweb3.com/xrplaunder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bankchecks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherbtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -377,6 +380,12 @@
   "Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure",
   "Mercado Bitcoin to restore account access after $46 million hack",
   "Mercado Bitcoin to restore account access Monday after $46M hack",
+  "US Regulators Contact Banks Following Binance Hack",
+  "Fed and OCC Contact Banks About Unusual Activity After the Binance Hack",
+  "European Entity Loses $106 Million in Exchange Theft",
+  "Mystery $106 million theft drains EU entity exchange accounts",
+  "Tether CEO Claims Company Holds 150,000 Bitcoin",
+  "Tether CEO Says Company Holds About 150,000 Bitcoin",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -502,5 +511,8 @@
   "fp:approv|bitgo|bond|client|custody|earn|enabl|institutional|month|pair",
   "fp:192m|50m|currently|digital|elliptic|exchang|group|hacker|leav|stolen",
   "fp:000|264|add|citizenship|disclosur|dur|fee|financial|founder|justin",
-  "fp:46m|access|account|balanc|can|customer|hack|later|mercado|monday"
+  "fp:46m|access|account|balanc|can|customer|hack|later|mercado|monday",
+  "fp:activity|ask|bank|binanc|contact|disruption|dollar|exploit|follow|hack",
+  "fp:106m|account|drain|entity|european|exchang|instant|launder|los|monero",
+  "fp:000|about150|amount|attestation|ceo|claim|figur|higher|holds150|is50"
 ]
