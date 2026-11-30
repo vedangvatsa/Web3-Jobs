@@ -230013,7 +230013,8 @@
       },
       "account": "channel:design",
       "attemptId": "1e30fd8a-1e76-48f0-adce-4d4e997ecdd9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x947a98d0e5447d3dfcd0f1668d7c3c78275afb88"
     }
   ]
 }
