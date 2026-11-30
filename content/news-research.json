@@ -231278,7 +231278,27 @@
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 0,
       "expiresAt": "2026-11-30T10:26:06.000Z",
-      "lastSeenAt": "2026-11-28T02:05:08.508Z"
+      "lastSeenAt": "2026-11-28T02:05:08.508Z",
+      "articleSlug": "bluefinperps",
+      "draftProgress": {
+        "id": "b71137da75768c15cd40",
+        "day": "2026-11-30",
+        "articleSlug": "bluefinperps",
+        "note": "Read Cointelegraph and crypto.news; image and draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/bluefin-perps-shutdown-sui-december-4",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-11-30T02:08:32.981Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "eeb06bbf4c06924782d0": {
       "source": "Cointelegraph",
@@ -234780,11 +234800,33 @@
       ],
       "alsoCoveredBy": [],
       "id": "a1bc604b03c39b5886a8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-01T19:37:37.000Z",
-      "lastSeenAt": "2026-11-29T00:44:33.021Z"
+      "lastSeenAt": "2026-11-29T00:44:33.021Z",
+      "reason": "source-blocked",
+      "note": "The three queued URLs are all Crypto Briefing pieces on the same Aschenbrenner fund story, so they are one outlet, not independent corroboration. Need a second site that opened and read.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/leopold-aschenbrenner-fund-loss-claude-spend/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://cryptobriefing.com/situational-awareness-hedge-fund-claude-spending/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://cryptobriefing.com/aschenbrenner-fund-robot-work-22-per-hour/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-11-30T02:07:23.644Z",
+      "retrySearches": [
+        "Find independent coverage of Leopold Aschenbrenner's Situational Awareness fund quarterly losses and Claude spending in November 2026 from a second outlet"
+      ],
+      "lastReviewedDay": "2026-11-30",
+      "nextReviewDate": "2026-12-01"
     },
     "2adc0dee207ed045f945": {
       "source": "Crypto Briefing",
@@ -462891,6 +462933,29 @@
           "reviewedAt": "2026-11-30T02:07:20.733Z",
           "retrySearches": [
             "Find independent reporting on Senate Democrats blocking the CLARITY Act quantum-security assistance provisions in September 2026, ideally from a non-BeInCrypto outlet or a congressional record"
+          ]
+        },
+        "a1bc604b03c39b5886a8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The three queued URLs are all Crypto Briefing pieces on the same Aschenbrenner fund story, so they are one outlet, not independent corroboration. Need a second site that opened and read.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/leopold-aschenbrenner-fund-loss-claude-spend/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://cryptobriefing.com/situational-awareness-hedge-fund-claude-spending/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://cryptobriefing.com/aschenbrenner-fund-robot-work-22-per-hour/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T02:07:23.644Z",
+          "retrySearches": [
+            "Find independent coverage of Leopold Aschenbrenner's Situational Awareness fund quarterly losses and Claude spending in November 2026 from a second outlet"
           ]
         }
       },
