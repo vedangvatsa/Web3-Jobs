@@ -1252,5 +1252,36 @@
     "slotKey": "2026-11-30:afternoon",
     "messageId": 65862,
     "sentAt": "2026-11-30T14:23:35.963Z"
+  },
+  "3fc38cca-9886-40dd-bd94-a08a7d62e4eb": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T20:04:50.115Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bank of Japan official calls for stablecoin reserve rules",
+        "summary": "Kazushige Kamiyama said stablecoins require reserve oversight, though Japan has not decided on issuing a retail digital yen.",
+        "link": "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of Japan executive calls for stablecoin reserve rules in IMF speech"
+      },
+      {
+        "index": -1,
+        "headline": "World Liberty sells $20 million ETH to pay debt",
+        "summary": "The Trump-linked project reduced its Dolomite debt to lower liquidation risks as the WLFI token price fell sharply.",
+        "link": "https://hashtagweb3.com/wlfirepay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low"
+      },
+      {
+        "index": -1,
+        "headline": "Franklin Crypto ETF to add HYPE token in December 2026",
+        "summary": "The EZPZ fund will buy the asset when CF Benchmarks updates its underlying index.",
+        "link": "https://hashtagweb3.com/franklinhype?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance"
+      }
+    ],
+    "slotKey": "2026-11-30:evening"
   }
 }
