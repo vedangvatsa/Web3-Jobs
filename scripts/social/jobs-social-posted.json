@@ -227140,7 +227140,8 @@
       },
       "account": "channel:base",
       "attemptId": "d4aa6b42-dd19-4d50-a8d5-5c282e5776e1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8c5785b31a92f3cf9a9500db80cbf9c0f7441d39"
     }
   ]
 }
