@@ -225131,7 +225131,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "fe8a0618-b2a7-4ca2-aa7f-6fd3670c5230",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0cd3523e3c74012206139c"
     }
   ]
 }
