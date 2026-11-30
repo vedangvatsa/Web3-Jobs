@@ -110,6 +110,9 @@
   "https://hashtagweb3.com/xlsvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/novatechruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spainsepblac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wlfirepay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/franklinhype?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -332,6 +335,12 @@
   "New York court orders NovaTech founders to pay $1.37 billion",
   "Spain grants agency authority to freeze crypto accounts temporarily",
   "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge",
+  "Bank of Japan official calls for stablecoin reserve rules",
+  "Bank of Japan executive calls for stablecoin reserve rules in IMF speech",
+  "World Liberty sells $20 million ETH to pay debt",
+  "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low",
+  "Franklin Crypto ETF to add HYPE token in December 2026",
+  "Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -442,5 +451,8 @@
   "fp:192m|42m|50m|attacker|convert|elliptic|exchang|hacker|original|remain",
   "fp:activation|amendment|approv|clear|countdown|day|dec11|december11|ledger|lend",
   "fp:137b|collaps|court|cryptocurrency|cynthia|eddy|found|founder|fraud|judg",
-  "fp:account|agency|approval|authority|block|business|can|day|decre|financial"
+  "fp:account|agency|approval|authority|block|business|can|day|decre|financial",
+  "fp:bank|call|decid|digital|executiv|imf|issu|japan|kamiyama|kazushig",
+  "fp:20m|debt|dolomit|eth|fell|liberty|link|liquidation|loan|low",
+  "fp:add|asset|benchmark|buy|dec1|december2026|etf|ezpz|franklin|hyp"
 ]
