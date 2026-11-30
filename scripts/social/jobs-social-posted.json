@@ -228697,6 +228697,40 @@
       "attemptId": "dfe4eeba-dfbd-47c8-b9e9-865520229ee8",
       "verification": "verified",
       "postId": "0xe26e58cc2650bb9c1751ef2a669b25cce6da52f6"
+    },
+    {
+      "slug": "an133",
+      "company": "Alpaca",
+      "title": "Cyber & AI Risk Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T20:04:00.674Z",
+      "expectedText": "Alpaca is hiring Cyber & AI Risk Analyst\n\nhttps://hashtagweb3.com/an133/fc?og=7",
+      "snapshot": {
+        "id": "6254372004",
+        "title": "Cyber & AI Risk Analyst",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6254372004",
+        "date": "2026-11-10T14:44:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - EMEA",
+        "department": "Information Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an133"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Cyber & AI Risk Analyst\n\nhttps://hashtagweb3.com/an133/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an133/fc?og=7"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "3a0bf497-3324-44bb-986c-07af8a6723bc",
+      "verification": "creating"
     }
   ]
 }
