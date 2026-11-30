@@ -128,6 +128,9 @@
   "https://hashtagweb3.com/bankchecks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tetherbtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xlsvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/novatechruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -386,6 +389,12 @@
   "Mystery $106 million theft drains EU entity exchange accounts",
   "Tether CEO Claims Company Holds 150,000 Bitcoin",
   "Tether CEO Says Company Holds About 150,000 Bitcoin",
+  "XRP Ledger validators approve native lending for December 11 activation",
+  "XRP Ledger lending vote clears threshold, activation eyed Dec. 11",
+  "Bank of Japan official calls for stablecoin reserve rules",
+  "Bank of Japan executive calls for stablecoin reserve rules in IMF speech",
+  "Court Orders NovaTech Founders to Pay $1.37 Billion",
+  "New York court orders NovaTech founders to pay $1.37 billion",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -514,5 +523,8 @@
   "fp:46m|access|account|balanc|can|customer|hack|later|mercado|monday",
   "fp:activity|ask|bank|binanc|contact|disruption|dollar|exploit|follow|hack",
   "fp:106m|account|drain|entity|european|exchang|instant|launder|los|monero",
-  "fp:000|about150|amount|attestation|ceo|claim|figur|higher|holds150|is50"
+  "fp:000|about150|amount|attestation|ceo|claim|figur|higher|holds150|is50",
+  "fp:activation|after30|amendment|approv|began|clear|countdown|day|dec11|december11",
+  "fp:bank|call|decid|digital|executiv|imf|japan|kamiyama|kazushig|not",
+  "fp:137b|collaps|court|cynthia|eddy|found|founder|fraudulent|in2023|investment"
 ]
