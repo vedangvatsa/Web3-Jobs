@@ -224877,6 +224877,40 @@
       "attemptId": "c4178f54-a795-477f-a20b-47750d8710f7",
       "verification": "verified",
       "postId": "0x059fe1ecef47424222f6f6af6061c99a513eaa5e"
+    },
+    {
+      "slug": "mgr248",
+      "company": "Hut 8",
+      "title": "Principal, Field Manager CXQC",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T01:31:47.151Z",
+      "expectedText": "Hut 8 is hiring Principal, Field Manager CXQC\n\nhttps://hashtagweb3.com/mgr248/fc?og=7",
+      "snapshot": {
+        "id": "5457205008",
+        "title": "Principal, Field Manager CXQC",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457205008",
+        "date": "2026-11-10T00:26:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Nueces County, TX",
+        "department": "Managed Services / Digital Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr248"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Field Manager CXQC\n\nhttps://hashtagweb3.com/mgr248/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr248/fc?og=7"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "c5b387dc-f9e4-47d6-924a-367ad85af2ff",
+      "verification": "creating"
     }
   ]
 }
