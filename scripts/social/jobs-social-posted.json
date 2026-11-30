@@ -225667,7 +225667,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a5e92326-ca4d-4ee1-bbba-93d4e7590239",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7006e5121423f071881b4083d31368a5c39766d7"
     }
   ]
 }
