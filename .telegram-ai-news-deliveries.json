@@ -1623,5 +1623,42 @@
     "slotKey": "2026-11-30:morning",
     "messageId": 193611,
     "sentAt": "2026-11-30T04:05:42.272Z"
+  },
+  "5d1ba6f9-78d0-492b-a638-0c6cba20b38e": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T14:21:43.993Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "headline": "Nuvacore raises $200 million for AI-focused CPU development",
+        "summary": "The startup secured a $2.2 billion valuation to accelerate the production of processors designed specifically for AI workloads.",
+        "event_rationale": "This covers a major funding round for AI-specific hardware infrastructure, distinct from software or model-focused news.",
+        "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "source": "TechCrunch",
+        "originalTitle": "Next-gen CPU startup Nuvacore hits $2.2B valuation"
+      },
+      {
+        "index": 3,
+        "original_title": "TechCrunch: Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "headline": "Amazon launches agentic AI productivity suite for enterprise",
+        "summary": "AWS introduced Quick Docs, Sheets, and Slides to integrate agentic AI capabilities directly into standard office document workflows.",
+        "event_rationale": "This represents a significant industry shift as a major cloud provider launches a direct competitive response to existing AI-integrated productivity suites.",
+        "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "source": "TechCrunch",
+        "originalTitle": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+      },
+      {
+        "index": 7,
+        "original_title": "SiliconANGLE: Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+        "headline": "Reflection AI releases open-source safety benchmarks for AI agents",
+        "summary": "The company launched tools to monitor cyber misuse and content safety specifically for open-weight artificial intelligence models.",
+        "event_rationale": "This is a distinct development in AI safety and regulation, focusing on open-source model governance and adversarial monitoring.",
+        "link": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards"
+      }
+    ],
+    "slotKey": "2026-11-30:afternoon"
   }
 }
