@@ -230584,7 +230584,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "f7e564052d1f3464049e",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 1,
       "expiresAt": "2026-11-30T16:47:04.000Z",
@@ -230638,7 +230638,8 @@
         }
       ],
       "reviewedAt": "2026-11-30T01:41:16.378Z",
-      "lastReviewedDay": "2026-11-30"
+      "lastReviewedDay": "2026-11-30",
+      "publishedAt": "2026-11-30T03:17:27.150Z"
     },
     "31de581d8bd88c2b8055": {
       "source": "Bitcoin Magazine",
@@ -230938,7 +230939,7 @@
         "Decrypt"
       ],
       "id": "c7a0e3a0817199fc0ad4",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 1,
       "expiresAt": "2026-11-30T04:29:47.000Z",
@@ -230971,8 +230972,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: hoodischedule.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
@@ -230987,8 +230988,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-11-30T01:52:51.953Z",
-      "lastReviewedDay": "2026-11-30"
+      "reviewedAt": "2026-11-30T03:17:10.070Z",
+      "lastReviewedDay": "2026-11-30",
+      "retrySearches": [
+        "Repair and revalidate the preserved hoodischedule draft against its original sources: hoodischedule.md: under 600 words"
+      ],
+      "nextReviewDate": "2026-12-01",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/ethereum/pm/issues/2305",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:52:51.953Z",
+          "articleSlug": "hoodischedule"
+        },
+        "validationErrors": [
+          "hoodischedule.md: under 600 words"
+        ],
+        "isolatedAt": "2026-11-30T03:17:10.070Z"
+      }
     },
     "93eb22ed4309b4b7bbde": {
       "source": "Crypto Briefing",
@@ -231187,7 +231219,7 @@
         "The Defiant"
       ],
       "id": "11fff39dd03e336cde4c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 1,
       "expiresAt": "2026-11-30T10:51:27.000Z",
@@ -231245,7 +231277,8 @@
         }
       ],
       "reviewedAt": "2026-11-30T01:35:27.566Z",
-      "lastReviewedDay": "2026-11-30"
+      "lastReviewedDay": "2026-11-30",
+      "publishedAt": "2026-11-30T03:17:27.150Z"
     },
     "e0651e38ddd8c1ff76a1": {
       "source": "Chainwire",
@@ -231833,13 +231866,13 @@
       ],
       "alsoCoveredBy": [],
       "id": "61dfa54890f159ef4d45",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 2,
       "expiresAt": "2026-11-30T16:00:00.000Z",
       "lastSeenAt": "2026-11-29T00:44:33.021Z",
-      "reason": "verified-event",
-      "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: tetherbitdeer.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
@@ -231854,11 +231887,9 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-30T02:00:21.959Z",
+      "reviewedAt": "2026-11-30T03:17:10.070Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: Tether Is Buying Bitdeer Again After an 87% Crash: Is a Rebound Coming?",
-        "Find independent reporting confirming the event in: Tether Is Buying Bitdeer Again After an 87% Crash: Is a Rebound Coming?",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Repair and revalidate the preserved tetherbitdeer draft against its original sources: tetherbitdeer.md: under 600 words"
       ],
       "lastReviewedDay": "2026-11-30",
       "articleSlug": "tetherbitdeer",
@@ -231884,6 +231915,34 @@
         "updatedAt": "2026-11-30T01:43:09.333Z",
         "approved": false,
         "mustReview": true
+      },
+      "nextReviewDate": "2026-12-01",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T02:00:21.959Z",
+          "articleSlug": "tetherbitdeer"
+        },
+        "validationErrors": [
+          "tetherbitdeer.md: under 600 words"
+        ],
+        "isolatedAt": "2026-11-30T03:17:10.070Z"
       }
     },
     "4db041f1cab31c57da92": {
@@ -233117,7 +233176,7 @@
         "The Defiant"
       ],
       "id": "e0168c8f262addbacbf7",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 1,
       "expiresAt": "2026-11-30T17:09:30.000Z",
@@ -233142,8 +233201,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: nvidiaholdings.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
@@ -233154,8 +233213,35 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-11-30T01:56:20.619Z",
-      "lastReviewedDay": "2026-11-30"
+      "reviewedAt": "2026-11-30T03:17:10.070Z",
+      "lastReviewedDay": "2026-11-30",
+      "retrySearches": [
+        "Repair and revalidate the preserved nvidiaholdings draft against its original sources: nvidiaholdings.md: under 600 words"
+      ],
+      "nextReviewDate": "2026-12-01",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:56:20.619Z",
+          "articleSlug": "nvidiaholdings"
+        },
+        "validationErrors": [
+          "nvidiaholdings.md: under 600 words"
+        ],
+        "isolatedAt": "2026-11-30T03:17:10.070Z"
+      }
     },
     "eda788241bc4e93a1518": {
       "source": "The Defiant",
@@ -460915,7 +461001,7 @@
     "2026-11-30": {
       "day": "2026-11-30",
       "startedAt": "2026-11-30T01:30:40.800Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "d2bf6b975193ebaff061",
         "d9d846c13c44de397d50",
@@ -462748,7 +462834,7 @@
           ]
         },
         "11fff39dd03e336cde4c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Nov 27 Open BRL announcement against B3's primary release, Cointelegraph, Valor's interview with Masagão and CryptoSlate; read Broadcast Noticias via Investalk for reserve and settlement detail. Wrote openbrl with self-hosted Sao Paulo Stock Exchange photo.",
           "sourceChecks": [
@@ -462774,10 +462860,11 @@
             }
           ],
           "reviewedAt": "2026-11-30T01:35:27.566Z",
-          "articleSlug": "openbrl"
+          "articleSlug": "openbrl",
+          "publishedAt": "2026-11-30T03:17:27.150Z"
         },
         "f7e564052d1f3464049e": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Nov 27 validator vote (30/35) and Dec 11 earliest activation across Crypto Briefing and CryptoSlate; The Defiant stayed behind Cloudflare. Cross-checked amendment rules on xrpl.org. Wrote xlsvote with self-hosted data center photo.",
           "sourceChecks": [
@@ -462807,7 +462894,8 @@
             }
           ],
           "reviewedAt": "2026-11-30T01:41:16.378Z",
-          "articleSlug": "xlsvote"
+          "articleSlug": "xlsvote",
+          "publishedAt": "2026-11-30T03:17:27.150Z"
         },
         "d051d81616777a51f446": {
           "status": "deferred",
@@ -462848,9 +462936,9 @@
           ]
         },
         "c7a0e3a0817199fc0ad4": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: hoodischedule.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
@@ -462865,8 +462953,38 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-11-30T01:52:51.953Z",
-          "articleSlug": "hoodischedule"
+          "reviewedAt": "2026-11-30T03:17:10.070Z",
+          "articleSlug": "hoodischedule",
+          "retrySearches": [
+            "Repair and revalidate the preserved hoodischedule draft against its original sources: hoodischedule.md: under 600 words"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+              "sourceChecks": [
+                {
+                  "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://github.com/ethereum/pm/issues/2305",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-11-30T01:52:51.953Z",
+              "articleSlug": "hoodischedule"
+            },
+            "validationErrors": [
+              "hoodischedule.md: under 600 words"
+            ],
+            "isolatedAt": "2026-11-30T03:17:10.070Z"
+          }
         },
         "e0fbc6dd7f3f20fc9b6a": {
           "status": "rejected",
@@ -462883,9 +463001,9 @@
           "mergedInto": "c7a0e3a0817199fc0ad4"
         },
         "e0168c8f262addbacbf7": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: nvidiaholdings.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
@@ -462896,13 +463014,39 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-11-30T01:56:20.619Z",
-          "articleSlug": "nvidiaholdings"
+          "reviewedAt": "2026-11-30T03:17:10.070Z",
+          "articleSlug": "nvidiaholdings",
+          "retrySearches": [
+            "Repair and revalidate the preserved nvidiaholdings draft against its original sources: nvidiaholdings.md: under 600 words"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+              "sourceChecks": [
+                {
+                  "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-11-30T01:56:20.619Z",
+              "articleSlug": "nvidiaholdings"
+            },
+            "validationErrors": [
+              "nvidiaholdings.md: under 600 words"
+            ],
+            "isolatedAt": "2026-11-30T03:17:10.070Z"
+          }
         },
         "61dfa54890f159ef4d45": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: tetherbitdeer.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
@@ -462917,8 +463061,38 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-11-30T02:00:21.959Z",
-          "articleSlug": "tetherbitdeer"
+          "reviewedAt": "2026-11-30T03:17:10.070Z",
+          "articleSlug": "tetherbitdeer",
+          "retrySearches": [
+            "Repair and revalidate the preserved tetherbitdeer draft against its original sources: tetherbitdeer.md: under 600 words"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
+              "sourceChecks": [
+                {
+                  "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-11-30T02:00:21.959Z",
+              "articleSlug": "tetherbitdeer"
+            },
+            "validationErrors": [
+              "tetherbitdeer.md: under 600 words"
+            ],
+            "isolatedAt": "2026-11-30T03:17:10.070Z"
+          }
         },
         "b4852d33d3649af50689": {
           "status": "rejected",
@@ -463569,6 +463743,249 @@
         ],
         "total": 68,
         "checkedAt": "2026-11-30T01:30:40.800Z"
+      },
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-11-30T03:17:27.150Z",
+        "publishedIds": [
+          "f7e564052d1f3464049e",
+          "11fff39dd03e336cde4c"
+        ],
+        "articleSlugs": [
+          "xlsvote",
+          "openbrl"
+        ],
+        "pendingIds": [
+          "7f6a3deb0416982c5883",
+          "dee7912d7b4ced93f994",
+          "a0562fdcbb47e9f500f3",
+          "32c951eb37dbfeecf644",
+          "264c65a167ed26665edf",
+          "a864de31ce17484475cb",
+          "74509d15d2ffb1244369",
+          "72a5368eda7e0a9b884a",
+          "2c7f8369b0bbf0215083",
+          "ca0b021d8da7d5ac77a3",
+          "d2538f216e0bb482ec7d",
+          "44eaa22659248a555f96",
+          "8cd1b25cf0e02644c4a4",
+          "31de581d8bd88c2b8055",
+          "a8a41ec39b78a99b9286",
+          "452ddc20134a8a737e39",
+          "2bdb4b85513ac4935d2d",
+          "7b197eda4b08329a2f05",
+          "80b4635ba577e41f2efb",
+          "7f00f2b116cc6eb562f9",
+          "6ea5572bca54c674721a",
+          "c7a0e3a0817199fc0ad4",
+          "93eb22ed4309b4b7bbde",
+          "6c41830d6b1955e33dcd",
+          "6ed2af863ef5e900b876",
+          "7760beb10e2f6a5e6613",
+          "6e9246124bdcff4510ad",
+          "88333f4e727f0688aed7",
+          "e0651e38ddd8c1ff76a1",
+          "b71137da75768c15cd40",
+          "eeb06bbf4c06924782d0",
+          "06af89786b9ad0dd259c",
+          "c33a5562181a3bf66e3e",
+          "063036138474f9d30cec",
+          "5463610bcb9ac1512b26",
+          "6bedee937ab1b4532867",
+          "e04bf6b575a4622365c4",
+          "fc66bfe0150b3ee338c9",
+          "38df78bf6aed35ec3919",
+          "0fecadc3b7cd5b420631",
+          "3dbaa3c408e17ec19aaa",
+          "7c48ae5f5c1e4a32036c",
+          "7e2dc19649db0626144d",
+          "913469bbaf7e8dd57097",
+          "ad4ea849117b9a25f514",
+          "d051d81616777a51f446",
+          "8cf29e99ff24f3f3fb9e",
+          "61dfa54890f159ef4d45",
+          "4db041f1cab31c57da92",
+          "94a44484e19e628ed0b8",
+          "da76e8ec39969c399c35",
+          "8b5e79de009a391297e6",
+          "6bd76bf84298885bb2b4",
+          "55457402ebbddb9b5548",
+          "e9d4af3a066aeb4e4b8f",
+          "be6bc1adf10965b336c0",
+          "ba4c587a5b7d7af8dcf1",
+          "e5f0ea5997a5e6be8d45",
+          "370d11681c59625fc57a",
+          "90c609a56db5cef7539d",
+          "4f7e44331d56df3fd597",
+          "03965667fbccefe85cdf",
+          "0dc171807656bfd7a5ec",
+          "765cafc3093e9db5846e",
+          "1b8bc33770302d6e3eba",
+          "d582d6b4cb47d9c50f07",
+          "4f07d3aecb2ab5a9821f",
+          "b7844bd0ff053a87030f",
+          "ae91e6a4b5cb34822403",
+          "5d028550f9b08bd49380",
+          "e8450e0bc1994f936305",
+          "94285c79c466e77ab613",
+          "a81e440c77d59687ba8b",
+          "931cf4a9a1ed335bdf93",
+          "9de91f2859821f9454e3",
+          "f1c9b7f16503dc4a9afc",
+          "ae379c3953d4f03c48f0",
+          "3527ddc6e019ae4a9fa9",
+          "e28e4fc6433623e58b17",
+          "42cd22735348485581f9",
+          "058abb079da8dc1eb33f",
+          "149cb4b18c2dcbc72c2c",
+          "b381b0278581e7c930f8",
+          "c278e336570fcfa311b7",
+          "25322ed4719b67a0f7ad",
+          "e13c139c178eb6e32554",
+          "453d884131f007cccc98",
+          "a3b72a4a338a71332d62",
+          "505dbe7cd92c9b5220bf",
+          "e0168c8f262addbacbf7",
+          "eda788241bc4e93a1518",
+          "9dbbae2b9d6ee4c429c2",
+          "bf0fa2faa9fa8bed80b4",
+          "397b689745450828d785",
+          "9179a8c716ae763030be",
+          "bf5e348c8d8bac9e6363",
+          "99e812deedf8a435c03a",
+          "98e23eb7ed81d5d2dfaa",
+          "19bf612fd7b19d2f42ff",
+          "d9329dab145acc4f0821",
+          "76326e53022d290d726c",
+          "074c509f02567ace6959",
+          "1515a8811a4732b1db85",
+          "98fbd4a23588c9e68177",
+          "b8a9564aab408d6c9656",
+          "4f79a3029787d5bdec85",
+          "9187107e5ebfce319a9a",
+          "971fcf3dd366058178e8",
+          "ea42b1f7038c7824402f",
+          "39dafe3fc63e325de156",
+          "76945b824031b476497d",
+          "51192ddaa57640babde8",
+          "4df6f7a0277078b682cd",
+          "60164656b460bfbb8c25",
+          "b047395457aedec955f3",
+          "eb8a70f615e43eb20d95",
+          "1a12ab1556bba3fa71db",
+          "09fcfbe43990031c8042",
+          "328e5ff98520ffbf412e",
+          "4489ea880ca6f7134cbe",
+          "705e013e29ef295f555a",
+          "5c2c62da482956c40382",
+          "097044bffa67d333e5e6",
+          "b99d5e759a393675ae4e",
+          "478f5a0ed1a4b6e9b496",
+          "ae4d12b64f10a35e4b1c",
+          "90e3b695a7ad4dff2aeb",
+          "4d40956f24544766e4d8",
+          "9d0d71bf452e86e799ff",
+          "128d5b1b3d245db414bd",
+          "7b3361feae8ac2b4fc78",
+          "bcb67f366c59107fa33a",
+          "e7a95569dd047f2b23db",
+          "098a51e11d594c471138",
+          "41fca35ba133a83033cc",
+          "a5ef348c3fcd0a2d0b0b",
+          "c05fdbce88e56fabc2dc",
+          "f6cd119972d164c1e525",
+          "23d53b7ecc863ddf46f7",
+          "ac54e429ffcfe37c208d",
+          "92e8046b937ad99ee2d1",
+          "b055691d268c1ec1c1de",
+          "fbf426f0710fdb27f5dd",
+          "a365e11c0803f626d373",
+          "f6a6ed16b0d3a0cf5d8d",
+          "66892f43c7d9250c3220",
+          "e6a6a3ae5f0fecc1661a",
+          "4fb5185fda9b9019d547",
+          "500eab1789e78f9f1d5e",
+          "11ce4248fbe31754df4e",
+          "7d1a673f0b7b54667722",
+          "ce2584d1e312a6ce2764",
+          "a1bc604b03c39b5886a8",
+          "2adc0dee207ed045f945",
+          "74a6a5ab61977e77bd14",
+          "17ad86c5e4e220909850",
+          "b136fd2fe3e3cda0b7b7",
+          "a69243a3d8ab7c0cf7ca",
+          "172634ca039904a7a503",
+          "ed870586b37fa09f173c",
+          "6cf176b26316f831972c",
+          "468253c7ea9150bc7152",
+          "f96ef25a084b471b038b",
+          "1bc937cdd47bd393bb24",
+          "dc819ee85bb353d63945",
+          "553b44555a8b629db083",
+          "7cca7e90160f415fda59",
+          "dc0510a9bd9a9d025958",
+          "a021fc70b34a269f0764",
+          "221fd2e8585b2c27fbc2",
+          "7865da5cf61bf3e087ae",
+          "0f021b2810919fd20c84",
+          "4f87d4d750411dff0fa4",
+          "86e66d455129332a03ae",
+          "3f492afcfc9dd50355e2",
+          "ac6d8cafb12a33138b0a",
+          "c248bc75654b8831604e",
+          "e15845a2674402c17d0d",
+          "addc53d1c78b865e9d3e",
+          "30ebc73b5eb707e326ae",
+          "4e648fd93eb5ff7ae705",
+          "0ac382792e28b0fd7df7",
+          "e28aa1661127bdca1b15",
+          "adee6e8abb9c8f1a5874",
+          "df5836ea72e00baeff75",
+          "dd5e994b3d4afe396e43",
+          "fa8263f00a7e6d7a8e66",
+          "97b9666b42f10cb304d9",
+          "a42797500438009c863a",
+          "9999c4f26328cbda3ce1",
+          "c880d900d3e32f9e89ac",
+          "a27bc40c626fe30630d6",
+          "4b5db0c089fc9746623b",
+          "f5369b21c19798476d9d",
+          "c8e9e3ed2acd4f552318",
+          "db6f4f36e8d4a8131af8",
+          "53755d0ddbec667fc92d",
+          "d84891474b8f36450a98",
+          "5961a2b91ef5db6833b2",
+          "54fd42ff6cd6fcbe2e81",
+          "9acb180f39b8c65319ff",
+          "e8ee60132d2a1814d60f",
+          "94a38ad71355d5a4577a",
+          "974fd659181693a53ea0",
+          "03f62897d6023ae35180",
+          "30156d60b1ddc084784c",
+          "b19e3fab1e152e5aba3b",
+          "a44d882441075a163074",
+          "1e6bbdf3ff3b1aeff933",
+          "3088b58dbde7c5333ef8",
+          "1f03c8bb8b9262f06e8b",
+          "03f0c4e051ea16003a0e",
+          "919d791285978dde8521",
+          "261432f0532e849f0437",
+          "e7cacc1f9d0a239d1316",
+          "8efa87ec92b6587989ea",
+          "2d67f8eaf992f0f83b0e",
+          "f7886a644c925b86c0af",
+          "f463c6de8042459d2f32",
+          "8d5d7a743850aab23845",
+          "8aedcd564d874558ad82",
+          "d532360ea17e2d391e15",
+          "a22d937144ece1e0c36e",
+          "50e644ef90647568cc2d",
+          "80588c0cf76a7f2c1ca3",
+          "2a7ef4723dd07f60f3b2",
+          "9297198e21c68af803b7",
+          "f35cc6fa83703d85e148"
+        ]
       }
     }
   }
