@@ -2108,5 +2108,47 @@
     "slotKey": "2026-11-30:afternoon",
     "messageId": 156576,
     "sentAt": "2026-11-30T14:18:26.809Z"
+  },
+  "212f47c1-b5ce-4f20-83d3-898f0fde06bd": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T20:03:22.268Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-global-banking-summit",
+        "slug": "global-banking-summit-2026",
+        "name": "Global Banking Summit 2026",
+        "startDate": "2026-12-01T09:00:00.000Z",
+        "keys": [
+          "premier-global-banking-summit",
+          "page:global-banking-summit-2026:2026-12-01",
+          "event:globalbankingsummit2026:2026-12-01:"
+        ]
+      },
+      {
+        "id": "premier-education-2-0-conference-singapore",
+        "slug": "education-2-0-conference-singapore-2026",
+        "name": "Education 2 0 Conference Singapore 2026",
+        "startDate": "2026-12-02T08:00:00.000Z",
+        "keys": [
+          "premier-education-2-0-conference-singapore",
+          "page:education-2-0-conference-singapore-2026:2026-12-02",
+          "event:education20conferencesingapore2026:2026-12-02:singapore"
+        ]
+      },
+      {
+        "id": "premier-finwell-summit",
+        "slug": "finwell-summit-berlin",
+        "name": "FinWell Summit 2026",
+        "startDate": "2026-12-02T08:15:00.000Z",
+        "keys": [
+          "premier-finwell-summit",
+          "page:finwell-summit-berlin:2026-12-02",
+          "event:finwellsummit2026:2026-12-02:berlin"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-30:evening"
   }
 }
