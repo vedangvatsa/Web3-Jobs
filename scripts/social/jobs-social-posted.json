@@ -230094,6 +230094,47 @@
       "verification": "verified",
       "postId": "6b0dd90479029636643936bf",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533262148458844160"
+    },
+    {
+      "slug": "der",
+      "company": "Kraken",
+      "title": "Sr. Director, Enterprise Risk",
+      "platform": "linkedin",
+      "postedAt": "2026-11-30T20:10:14.645Z",
+      "expectedText": "Kraken is hiring Sr. Director, Enterprise Risk: https://hashtagweb3.com/der/li?og=7",
+      "snapshot": {
+        "id": "4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "title": "Sr. Director, Enterprise Risk",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "date": "2026-11-23T07:42:24.480+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Legal",
+        "active": true,
+        "dateVerified": true,
+        "slug": "der"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr. Director, Enterprise Risk: https://hashtagweb3.com/der/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/der/li?og=7",
+          "title": "Sr. Director, Enterprise Risk at Kraken | Hashtag Web3",
+          "description": "Join Kraken as Sr. Director, Enterprise Risk. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/der.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "9fd8031e-8dac-4e0d-a73d-8054a729aa51",
+      "verification": "creating"
     }
   ]
 }
