@@ -1453,5 +1453,36 @@
     "slotKey": "2026-11-30:afternoon",
     "messageId": 156578,
     "sentAt": "2026-11-30T14:23:40.577Z"
+  },
+  "1cad41b6-0329-4abc-9aef-7a9113203e74": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T20:12:17.566Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "World Liberty Financial sells $20 million ETH to repay debt",
+        "summary": "The project reduced its Dolomite loan balance to lower liquidation risks after the WLFI token price dropped.",
+        "link": "https://hashtagweb3.com/wlfirepay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Restores Withdrawals Four Weeks After Crypto Hack",
+        "summary": "Most networks are active while authorities seek a $1.1 billion forfeiture and $2.85 billion remains frozen.",
+        "link": "https://hashtagweb3.com/binancewithdrawals?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack"
+      },
+      {
+        "index": 1,
+        "headline": "AI System Automatically Bypasses National Internet Censorship",
+        "summary": "The CircumVolve tool uses AI to identify and create workarounds for internet filters in several countries.",
+        "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+        "source": "Decrypt",
+        "originalTitle": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship"
+      }
+    ],
+    "slotKey": "2026-11-30:evening"
   }
 }
