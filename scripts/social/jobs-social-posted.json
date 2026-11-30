@@ -225850,7 +225850,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "a95ed3ee-3c01-4696-bce1-b8088585c56c",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0cd41ef3fb62025687c726"
     }
   ]
 }
