@@ -232578,7 +232578,27 @@
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
       "attempts": 0,
       "expiresAt": "2026-11-30T21:46:03.000Z",
-      "lastSeenAt": "2026-11-28T02:05:08.508Z"
+      "lastSeenAt": "2026-11-28T02:05:08.508Z",
+      "articleSlug": "openaicounter",
+      "draftProgress": {
+        "id": "a81e440c77d59687ba8b",
+        "day": "2026-11-30",
+        "articleSlug": "openaicounter",
+        "note": "Read Decrypt and BeInCrypto; image and draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/openai-countersuit-apple-stock-reaction/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-11-30T02:08:37.673Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "931cf4a9a1ed335bdf93": {
       "source": "Crypto Briefing",
