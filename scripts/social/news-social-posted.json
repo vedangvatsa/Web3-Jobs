@@ -369,6 +369,26 @@
       "slot": "afternoon",
       "date": "2026-11-30",
       "queuedAt": "2026-11-30T14:18:42.676Z"
+    },
+    {
+      "slug": "novatechruling",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b0dd692be4569860bb7f164",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-11-30",
+      "queuedAt": "2026-11-30T20:03:30.030Z"
+    },
+    {
+      "slug": "novatechruling",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b0dd693234bf7a8fe457b6f",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-11-30",
+      "queuedAt": "2026-11-30T20:03:30.030Z"
     }
   ]
 }
