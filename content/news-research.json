@@ -231783,30 +231783,34 @@
       ],
       "alsoCoveredBy": [],
       "id": "61dfa54890f159ef4d45",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-11-30T16:00:00.000Z",
       "lastSeenAt": "2026-11-29T00:44:33.021Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Tether Is Buying Bitdeer Again After an 87% Crash: Is a Rebound Coming?\": https://beincrypto.com/tether-buys-bitdeer-again-rebound/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "verified-event",
+      "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
       "sourceChecks": [
         {
           "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-11-28T02:05:34.990Z"
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-28T02:05:53.618Z",
+      "reviewedAt": "2026-11-30T02:00:21.959Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Tether Is Buying Bitdeer Again After an 87% Crash: Is a Rebound Coming?",
         "Find independent reporting confirming the event in: Tether Is Buying Bitdeer Again After an 87% Crash: Is a Rebound Coming?",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-11-28",
-      "nextReviewDate": "2026-11-29",
+      "lastReviewedDay": "2026-11-30",
       "articleSlug": "tetherbitdeer",
       "draftProgress": {
         "id": "61dfa54890f159ef4d45",
@@ -462746,6 +462750,27 @@
           ],
           "reviewedAt": "2026-11-30T01:56:20.619Z",
           "articleSlug": "nvidiaholdings"
+        },
+        "61dfa54890f159ef4d45": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read BeInCrypto and Crypto Briefing (2 independent sites); SEC 13D figures cross-check: 3,715,943 shares Nov 25 at $2.69 average, 41.45M total, 17.9% stake, share count 191.2M to 231.8M. CoinDesk still 429 but not needed. Draft and hero image written.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T02:00:21.959Z",
+          "articleSlug": "tetherbitdeer"
         }
       },
       "baselineSlugs": [
