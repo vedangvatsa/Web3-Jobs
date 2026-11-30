@@ -228195,6 +228195,41 @@
       "attemptId": "edf02457-751b-4a67-bc46-ef46386a6974",
       "verification": "verified",
       "postId": "0xca103c0fbc25d46c771db0a8cb397b5884a9c5e3"
+    },
+    {
+      "slug": "sec140",
+      "company": "TRM Labs",
+      "title": "Security Manager, Enterprise",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T14:26:49.959Z",
+      "expectedText": "TRM Labs is hiring Security Manager, Enterprise\n\nhttps://hashtagweb3.com/sec140/fc?og=7",
+      "snapshot": {
+        "id": "aa556714-ddd0-4d78-b420-9612962ff7bf",
+        "title": "Security Manager, Enterprise",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/aa556714-ddd0-4d78-b420-9612962ff7bf",
+        "date": "2026-11-13T17:43:26.710+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec140"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Security Manager, Enterprise\n\nhttps://hashtagweb3.com/sec140/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec140/fc?og=7"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "2f298e9c-9745-4347-949e-7d7cd7ec26fe",
+      "verification": "creating"
     }
   ]
 }
