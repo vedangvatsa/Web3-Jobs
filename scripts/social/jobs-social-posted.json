@@ -224986,7 +224986,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "26ec6660-9a44-46dd-9366-ab1373b4828a",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0cd2b0f3fb6202568730a2"
     }
   ]
 }
