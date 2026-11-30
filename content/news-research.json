@@ -230918,18 +230918,26 @@
         "id": "c7a0e3a0817199fc0ad4",
         "day": "2026-11-30",
         "articleSlug": "hoodischedule",
-        "note": "Resumed draftProgress: Decrypt and Unchained already read (Hoodi fork Dec 15 19:12 UTC epoch 143616, EIP-8037 unchanged, no mainnet date). Draft and image still pending; time ran out this round.",
+        "note": "Re-read Decrypt; Cointelegraph now readable as second independent source. Unchained and The Block 403. Facts: Hoodi fork Dec 15 19:12 UTC epoch 143616, EIP-8037 shipped as-is, no mainnet date (mid-Jan per Kothari). Draft and image pending.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
             "outcome": "read"
           },
           {
-            "url": "https://unchainedcrypto.com/ethereum-devs-lock-in-glamsterdams-gas-repricing-set-hoodi-testnet-fork-for-dec-15/",
+            "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
             "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/ethereum-devs-lock-in-glamsterdams-gas-repricing-set-hoodi-testnet-fork-for-dec-15/",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
+            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-11-30T01:44:13.910Z",
+        "updatedAt": "2026-11-30T01:48:56.294Z",
         "approved": false,
         "mustReview": true
       }
