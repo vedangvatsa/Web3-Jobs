@@ -1667,6 +1667,23 @@
         "buildState": "FAILED",
         "observedAt": "2026-11-29T22:02:49.187Z"
       }
+    ],
+    "2026-11-30": [
+      {
+        "date": "2026-11-30",
+        "id": "46335158013-1",
+        "sourceCommit": "db4b7bf6c770aa12012166afa31355b5223a9562",
+        "jobsCheckedAt": "2026-11-30T01:41:23.407Z",
+        "newsCompletedAt": "2026-11-30T03:17:27.150Z",
+        "articleSlugs": [
+          "xlsvote",
+          "openbrl"
+        ],
+        "phase": "building",
+        "startedAt": "2026-11-30T03:18:23.576Z",
+        "buildId": "daily-20261130-46335158013-1",
+        "rolloutId": "daily-20261130-46335158013-1"
+      }
     ]
   }
 }
