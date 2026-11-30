@@ -231689,28 +231689,27 @@
       "id": "d051d81616777a51f446",
       "status": "deferred",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-11-30T18:13:45.000Z",
       "lastSeenAt": "2026-11-29T00:44:33.021Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"CryptoQuant says bitcoin price recovery needs USDT supply growth\": https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Re-attempted: CryptoSlate article readable (USDT supply on Ethereum+Tron down .1B over 60 days to Nov 23, 74.5B total, CryptoQuant data cited); The Block primary still HTTP 403. Only one independent outlet readable so far; need a second source for the CryptoQuant liquidity claim before drafting.",
       "sourceChecks": [
         {
+          "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+          "outcome": "read"
+        },
+        {
           "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-11-28T02:05:25.293Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-28T02:05:53.618Z",
+      "reviewedAt": "2026-11-30T01:43:42.402Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: CryptoQuant says bitcoin price recovery needs USDT supply growth",
-        "Find independent reporting confirming the event in: CryptoQuant says bitcoin price recovery needs USDT supply growth",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Find independent reporting corroborating CryptoQuant's claim that USDT supply growth is needed for a bitcoin price recovery, with the same supply figures"
       ],
-      "lastReviewedDay": "2026-11-28",
-      "nextReviewDate": "2026-11-29"
+      "lastReviewedDay": "2026-11-30",
+      "nextReviewDate": "2026-12-01"
     },
     "8cf29e99ff24f3f3fb9e": {
       "source": "CryptoSlate",
@@ -462618,6 +462617,25 @@
           ],
           "reviewedAt": "2026-11-30T01:41:16.378Z",
           "articleSlug": "xlsvote"
+        },
+        "d051d81616777a51f446": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Re-attempted: CryptoSlate article readable (USDT supply on Ethereum+Tron down .1B over 60 days to Nov 23, 74.5B total, CryptoQuant data cited); The Block primary still HTTP 403. Only one independent outlet readable so far; need a second source for the CryptoQuant liquidity claim before drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:43:42.402Z",
+          "retrySearches": [
+            "Find independent reporting corroborating CryptoQuant's claim that USDT supply growth is needed for a bitcoin price recovery, with the same supply figures"
+          ]
         }
       },
       "baselineSlugs": [
