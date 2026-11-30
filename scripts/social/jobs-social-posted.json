@@ -230180,6 +230180,35 @@
       "attemptId": "6af09781-641c-40aa-9796-3108828d76a9",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "der",
+      "company": "Kraken",
+      "title": "Sr. Director, Enterprise Risk",
+      "platform": "facebook",
+      "postedAt": "2026-11-30T20:10:14.645Z",
+      "expectedText": "Kraken is hiring Sr. Director, Enterprise Risk: https://hashtagweb3.com/der/fb?og=7",
+      "snapshot": {
+        "id": "4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "title": "Sr. Director, Enterprise Risk",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "date": "2026-11-23T07:42:24.480+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Legal",
+        "active": true,
+        "dateVerified": true,
+        "slug": "der"
+      },
+      "payload": {
+        "message": "Kraken is hiring Sr. Director, Enterprise Risk: https://hashtagweb3.com/der/fb?og=7",
+        "link": "https://hashtagweb3.com/der/fb?og=7"
+      },
+      "attemptId": "ca386787-746f-488b-a5e8-3aa0c683869c",
+      "verification": "creating"
     }
   ]
 }
