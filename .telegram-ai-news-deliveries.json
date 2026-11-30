@@ -1586,5 +1586,40 @@
     "slotKey": "2026-11-29:evening",
     "messageId": 193609,
     "sentAt": "2026-11-29T22:03:46.664Z"
+  },
+  "4df683f5-a129-40e4-87bd-d737de15926f": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T04:05:36.874Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "[The Decoder] An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+        "headline": "AI labs reportedly achieve breakthrough in theoretical cryptanalysis",
+        "summary": "Researchers indicate that advanced models have successfully bypassed a significant theoretical barrier in the field of cryptography.",
+        "event_rationale": "This covers a major research breakthrough in AI capabilities that could impact global security standards, distinct from any other listed event.",
+        "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+        "source": "The Decoder",
+        "originalTitle": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+      },
+      {
+        "index": 5,
+        "original_title": "[The Decoder] Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "headline": "Stripe reports surge in AI agent-driven consumer spending",
+        "summary": "Transaction volume from autonomous shopping agents rose 36 percent, with one-third of consumers utilizing AI for holiday purchases.",
+        "event_rationale": "This reports on a notable deployment at scale of autonomous AI agents in the consumer economy, distinct from enterprise or research news.",
+        "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "source": "The Decoder",
+        "originalTitle": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
+      },
+      {
+        "index": 2,
+        "headline": "Indian coding startup Rocket shuts down",
+        "summary": "The company will close after investors withdrew from a planned investment round, leaving it with limited cash.",
+        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch",
+        "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+      }
+    ],
+    "slotKey": "2026-11-30:morning"
   }
 }
