@@ -226670,7 +226670,8 @@
         "link_attachment": "https://hashtagweb3.com/cmp83/th?og=7"
       },
       "attemptId": "c7b392b5-7afa-450f-96c0-181564018c8b",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 30-Nov-26 06:20:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMvDWsOk2u1AqAhnIGAJg2m\"}"
     }
   ]
 }
