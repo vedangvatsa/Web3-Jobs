@@ -226487,6 +226487,41 @@
       "attemptId": "6fddc1db-bb7d-4630-990e-b155552d1d0e",
       "verification": "verified",
       "postId": "0x5bac10f9a7aefdc2b48c73eb2b24cee1cb64079f"
+    },
+    {
+      "slug": "as3",
+      "company": "TRM Labs",
+      "title": "AI Scientist",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T04:05:27.558Z",
+      "expectedText": "TRM Labs is hiring AI Scientist\n\nhttps://hashtagweb3.com/as3/fc?og=7",
+      "snapshot": {
+        "id": "db8831de-af2d-4c74-a6d7-2652984e176f",
+        "title": "AI Scientist",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/db8831de-af2d-4c74-a6d7-2652984e176f",
+        "date": "2026-11-11T20:11:07.444+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "as3"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring AI Scientist\n\nhttps://hashtagweb3.com/as3/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/as3/fc?og=7"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "5c0daa80-a858-4e29-a23c-6b7c6e37b898",
+      "verification": "creating"
     }
   ]
 }
