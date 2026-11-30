@@ -228085,7 +228085,8 @@
       },
       "account": "channel:base",
       "attemptId": "3c619cb5-8188-48c1-8e94-69e4d08abe7c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9f8a5ef637dfba191f71bb8e01863e3a52f2cdd6"
     }
   ]
 }
