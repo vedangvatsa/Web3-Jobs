@@ -229268,8 +229268,9 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "62351f05-c80e-4a39-833c-546399d69f91",
-      "verification": "pending",
-      "postId": "6b0dd7dbbe4569860bb8fa09"
+      "verification": "verified",
+      "postId": "6b0dd7dbbe4569860bb8fa09",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533260903727681536"
     }
   ]
 }
