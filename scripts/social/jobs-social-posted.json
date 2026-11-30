@@ -224875,7 +224875,8 @@
       },
       "account": "channel:product",
       "attemptId": "c4178f54-a795-477f-a20b-47750d8710f7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x059fe1ecef47424222f6f6af6061c99a513eaa5e"
     }
   ]
 }
