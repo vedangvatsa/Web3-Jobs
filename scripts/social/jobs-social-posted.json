@@ -229080,7 +229080,8 @@
       },
       "account": "channel:ai",
       "attemptId": "6840f3f7-1453-4704-828b-cb19fbe91a33",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf23498c762cb6a8419b5ae7b2f36ec549285851a"
     }
   ]
 }
