@@ -226557,7 +226557,8 @@
       },
       "account": "channel:product",
       "attemptId": "07c36ffa-2748-4d93-ae20-13ad6b0c8649",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe9061639f500dbdd05a82adac065db59a9d2585a"
     }
   ]
 }
