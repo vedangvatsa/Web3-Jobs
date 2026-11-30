@@ -235469,7 +235469,31 @@
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
       "attempts": 0,
       "expiresAt": "2026-12-02T10:38:00.000Z",
-      "lastSeenAt": "2026-11-30T01:30:40.800Z"
+      "lastSeenAt": "2026-11-30T01:30:40.800Z",
+      "articleSlug": "potsmoney",
+      "draftProgress": {
+        "id": "addc53d1c78b865e9d3e",
+        "day": "2026-11-30",
+        "articleSlug": "potsmoney",
+        "note": "Read Cointelegraph, BeInCrypto, OnchainBeat. Image and draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/pots-money-ibs-mint-exploit",
+            "outcome": "read"
+          },
+          {
+            "url": "https://onchainbeat.com/news/2026/11/pots-money-ibs-pool-drained-of-5-72m-by-its-own-mint-wallet/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-11-30T02:03:43.758Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "30ebc73b5eb707e326ae": {
       "source": "CryptoSlate",
