@@ -98,8 +98,6 @@ export type CbdcSourceMeta = {
   keyFactsActionText: string;
   /** Subtitle note under the Key Facts button explaining destination */
   destinationNote: string;
-  /** Badge text for source verification box */
-  badgeLabel: string;
 };
 
 export function resolveCbdcSource(
@@ -116,7 +114,6 @@ export function resolveCbdcSource(
       headerActionText: 'Source Document',
       keyFactsActionText: 'View Source Details',
       destinationNote: '',
-      badgeLabel: 'Reference Information',
     };
   }
 
@@ -158,27 +155,22 @@ export function resolveCbdcSource(
 
     let headerActionText: string;
     let keyFactsActionText: string;
-    let badgeLabel: string;
 
     if (isGovOrCentralBank) {
       if (isPdf) {
         headerActionText = 'Official Whitepaper';
         keyFactsActionText = 'Read Whitepaper (PDF)';
-        badgeLabel = 'Official Central Bank Publication';
       } else {
         headerActionText = 'Official Release';
         keyFactsActionText = 'Read Official Release';
-        badgeLabel = 'Official Central Bank Announcement';
       }
     } else {
       if (isPdf) {
         headerActionText = 'Research Report';
         keyFactsActionText = 'Read Research Report (PDF)';
-        badgeLabel = 'Ecosystem Research Publication';
       } else {
         headerActionText = 'Source Coverage';
         keyFactsActionText = 'Read Coverage Article';
-        badgeLabel = 'Industry News & Coverage';
       }
     }
 
@@ -195,7 +187,6 @@ export function resolveCbdcSource(
       headerActionText,
       keyFactsActionText,
       destinationNote,
-      badgeLabel,
     };
   } catch {
     return {
@@ -207,7 +198,6 @@ export function resolveCbdcSource(
       headerActionText: 'External Source',
       keyFactsActionText: 'Visit Source',
       destinationNote: '',
-      badgeLabel: 'Reference Information',
     };
   }
 }

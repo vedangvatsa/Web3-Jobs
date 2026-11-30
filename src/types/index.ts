@@ -294,8 +294,16 @@ export interface CbdcProfile {
   dlt: string;
   announcementYear: string;
   goals: string;
+  /** Shorter summary from cbdctracker when `goals` is empty. */
+  description?: string;
+  technologyName?: string;
+  structure?: string;
+  governanceStructure?: string;
+  whitepaperLink?: string;
   announcementLink: string;
   crossBorderProject: boolean;
   verifiedOn: string;
+  /** ISO date when announcement copy was last enriched from official URL. */
+  goalsEnrichedOn?: string;
 }
 

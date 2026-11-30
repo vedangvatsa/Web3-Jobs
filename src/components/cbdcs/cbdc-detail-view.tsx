@@ -8,7 +8,8 @@ import { DetailPrimaryActionLink } from '@/components/primary-action-link';
 import { DirectoryDisclaimer } from '@/components/directory-disclaimer';
 import { getCbdcsSync } from '@/lib/cbdcs';
 import { resolveCbdcSource } from '@/lib/cbdc-source';
-import { ExternalLink, ArrowRight, ShieldCheck, Cpu, Layers, Landmark, Calendar, Globe, FileText, Newspaper } from 'lucide-react';
+import { buildCbdcOverview, getCbdcDisplayCurrency } from '@/lib/cbdc-display';
+import { ExternalLink, ArrowRight, Cpu, Layers, Landmark, Calendar, Globe, FileText, Newspaper } from 'lucide-react';
 
 const COUNTRY_ISO: Record<string, string> = {
   'united arab emirates': 'AE', 'singapore': 'SG', 'russian federation': 'RU', 'russia': 'RU',
@@ -77,6 +78,9 @@ function getRelatedCbdcs(current: CbdcProfile, count = 3): CbdcProfile[] {
 
 export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
   const flag = getCountryFlag(cbdc.country);
+  const displayCurrency = getCbdcDisplayCurrency(cbdc);
+  const overview = buildCbdcOverview(cbdc);
+  const overviewParagraphs = overview.split(/\n\n+/).filter(Boolean);
   const sourceMeta = resolveCbdcSource(cbdc.announcementLink, cbdc.centralBank);
   const related = getRelatedCbdcs(cbdc, 3);
   const siteUrl = 'https://hashtagweb3.com';
@@ -88,17 +92,15 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
       { '@type': 'ListItem', position: 2, name: 'CBDC Tracker', item: `${siteUrl}/cbdcs` },
-      { '@type': 'ListItem', position: 3, name: cbdc.digitalCurrency, item: canonicalUrl },
+      { '@type': 'ListItem', position: 3, name: displayCurrency, item: canonicalUrl },
     ],
   };
 
   const productSchema = {
     '@context': 'https://schema.org',
     '@type': 'FinancialProduct',
-    name: `${cbdc.digitalCurrency} (${cbdc.country})`,
-    description:
-      cbdc.goals ||
-      `Central Bank Digital Currency project developed by ${cbdc.centralBank} in ${cbdc.country}.`,
+    name: `${displayCurrency} (${cbdc.country})`,
+    description: overview,
     url: canonicalUrl,
     provider: {
       '@type': 'Organization',
@@ -128,7 +130,7 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                   <span aria-hidden="true">{flag}</span>
                 </div>
               }
-              title={cbdc.digitalCurrency}
+              title={displayCurrency}
               subtitle={
                 <p className="text-base font-medium text-muted-foreground">
                   {cbdc.country} · {cbdc.centralBank}
@@ -175,10 +177,11 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                   <h2 className="text-lg font-semibold tracking-tight text-foreground mb-3">
                     Project Overview & Strategic Motives
                   </h2>
-                  <p className="text-sm leading-relaxed text-muted-foreground">
-                    {cbdc.goals ||
-                      `The ${cbdc.digitalCurrency} is an initiative led by ${cbdc.centralBank} to explore national digital currency architecture, settlement efficiency, payment sovereignty, and financial infrastructure modernization in ${cbdc.country}.`}
-                  </p>
+                  <div className="space-y-3 text-sm leading-relaxed text-muted-foreground">
+                    {overviewParagraphs.map((paragraph) => (
+                      <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+                    ))}
+                  </div>
                 </div>
 
                 <div className="rounded-xl border border-border/70 bg-card p-6 shadow-none">
@@ -227,7 +230,46 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                         <span className="truncate">{cbdc.centralBank}</span>
                       </dd>
                     </div>
+
+                    {cbdc.technologyName ? (
+                      <div className="p-3 rounded-lg bg-muted/30 border border-border/50 sm:col-span-2">
+                        <dt className="text-muted-foreground text-xs uppercase tracking-wider font-semibold">
+                          Reported Technology
+                        </dt>
+                        <dd className="font-semibold text-foreground mt-1">{cbdc.technologyName}</dd>
+                      </div>
+                    ) : null}
+
+                    {cbdc.structure ? (
+                      <div className="p-3 rounded-lg bg-muted/30 border border-border/50">
+                        <dt className="text-muted-foreground text-xs uppercase tracking-wider font-semibold">
+                          Ledger Structure
+                        </dt>
+                        <dd className="font-semibold text-foreground mt-1">{cbdc.structure}</dd>
+                      </div>
+                    ) : null}
+
+                    {cbdc.governanceStructure ? (
+                      <div className="p-3 rounded-lg bg-muted/30 border border-border/50">
+                        <dt className="text-muted-foreground text-xs uppercase tracking-wider font-semibold">
+                          Governance Model
+                        </dt>
+                        <dd className="font-semibold text-foreground mt-1">{cbdc.governanceStructure}</dd>
+                      </div>
+                    ) : null}
                   </dl>
+
+                  {cbdc.whitepaperLink ? (
+                    <div className="mt-4">
+                      <Button asChild variant="outline" size="sm" className="gap-1.5">
+                        <a href={cbdc.whitepaperLink} target="_blank" rel="noopener noreferrer nofollow">
+                          <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                          Whitepaper / technical paper
+                          <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                        </a>
+                      </Button>
+                    </div>
+                  ) : null}
                 </div>
               </div>
 
@@ -277,14 +319,6 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                       )}
                     </div>
                   )}
-                </div>
-
-                <div className="rounded-xl border border-border/70 bg-muted/30 p-4 text-xs text-muted-foreground">
-                  <div className="flex items-center gap-1.5 font-medium text-foreground mb-1">
-                    <ShieldCheck className="h-4 w-4 text-emerald-500" />
-                    {sourceMeta.badgeLabel}
-                  </div>
-                  Data cross-referenced against official central bank announcements, Bank for International Settlements (BIS) publications, and national monetary authorities.
                 </div>
               </div>
             </div>

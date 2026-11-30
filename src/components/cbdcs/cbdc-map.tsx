@@ -3,20 +3,22 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import L from 'leaflet';
-import { CircleMarker, MapContainer, Popup, TileLayer, useMap } from 'react-leaflet';
+import { CircleMarker, MapContainer, Popup, useMap } from 'react-leaflet';
 import type { CbdcProfile } from '@/types';
 import { groupCbdcsForMap, type CbdcMapGroup } from '@/lib/cbdc-map-locations';
+import { VectorBasemap } from '@/components/nomads/vector-basemap';
+
+const worldBounds = L.latLngBounds([[-85, -180], [85, 180]]);
 
 function fitMapToGroups(map: L.Map, groups: CbdcMapGroup[], selected: CbdcMapGroup | null) {
   map.invalidateSize({ pan: false, animate: false });
   if (selected) {
     map.setView(selected.coordinates, 6, { animate: false });
   } else if (groups.length) {
-    map.fitBounds(
-      groups.map((group) => group.coordinates),
-      { padding: [32, 32], maxZoom: 4, animate: false },
-    );
+    const bounds = L.latLngBounds(groups.map((group) => group.coordinates));
+    map.fitBounds(bounds.pad(0.12), { padding: [32, 32], maxZoom: 4, animate: false });
   }
+  map.panInsideBounds(worldBounds, { animate: false });
 }
 
 /** Leaflet keeps a #ddd backdrop visible until tiles fill the pane; remeasure after layout. */
@@ -61,16 +63,17 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
         <MapContainer
           center={[20, 0]}
           zoom={2}
+          minZoom={2}
           className="!size-full"
           scrollWheelZoom
           attributionControl={false}
           zoomAnimation={false}
           fadeAnimation={false}
+          worldCopyJump={false}
+          maxBounds={worldBounds}
+          maxBoundsViscosity={1}
         >
-          <TileLayer
-            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-            url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-          />
+          <VectorBasemap />
           <MapViewport groups={groups} selected={selected} />
           {groups.map((group) => (
             <CircleMarker
@@ -107,12 +110,12 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
           ))}
         </MapContainer>
         <a
-          href="https://www.openstreetmap.org/copyright"
+          href="https://carto.com/attributions"
           target="_blank"
           rel="noreferrer"
           className="absolute bottom-1 right-1 z-10 rounded bg-background/85 px-1.5 py-0.5 text-[10px] text-muted-foreground shadow-xs"
         >
-          © OpenStreetMap contributors
+          © CARTO · OpenStreetMap
         </a>
       </div>
 

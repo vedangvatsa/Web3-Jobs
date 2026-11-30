@@ -53,6 +53,7 @@ import { getFreeCryptoApiBySlug } from '@/lib/free-crypto-apis';
 import { FreeCryptoApiDetailView } from '@/components/free-crypto-apis/free-crypto-api-detail-view';
 import { getCbdcBySlug } from '@/lib/cbdcs';
 import { CbdcDetailView } from '@/components/cbdcs/cbdc-detail-view';
+import { buildCbdcOverview, getCbdcDisplayCurrency } from '@/lib/cbdc-display';
 import { Button } from '@/components/ui/button';
 import { DetailPrimaryActionLink } from '@/components/primary-action-link';
 import { Calendar, MapPin, ExternalLink, ArrowRight } from 'lucide-react';
@@ -482,15 +483,20 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     if (cbdc) {
       const siteUrl = 'https://hashtagweb3.com';
       const canonicalUrl = `${siteUrl}/${cbdc.slug}`;
-      const titleSegment = `${cbdc.digitalCurrency} (${cbdc.country}) CBDC`;
+      const displayCurrency = getCbdcDisplayCurrency(cbdc);
+      const titleSegment = `${displayCurrency} (${cbdc.country}) CBDC`;
       const socialTitle = seoSocialTitle(titleSegment);
-      const description = `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Architecture: ${cbdc.dlt}. Type: ${cbdc.type}.`;
+      const overview = buildCbdcOverview(cbdc);
+      const description =
+        overview.length > 320
+          ? `${overview.slice(0, 297).trim()}…`
+          : overview;
 
       return {
         title: seoTitleSegment(titleSegment),
         description,
         keywords: [
-          `${cbdc.digitalCurrency} cbdc`,
+          `${displayCurrency} cbdc`,
           `${cbdc.country} digital currency`,
           `${cbdc.centralBank} cbdc`,
           `${cbdc.status.toLowerCase()} cbdc`,
@@ -506,7 +512,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           title: socialTitle,
           description,
           url: canonicalUrl,
-          images: [{ url: 'https://hashtagweb3.com/og/pages/cbdcs.png', width: 1200, height: 630, alt: `${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile` }],
+          images: [{ url: 'https://hashtagweb3.com/og/pages/cbdcs.png', width: 1200, height: 630, alt: `${displayCurrency} (${cbdc.country}) CBDC Profile` }],
         },
         twitter: {
           card: 'summary_large_image',
