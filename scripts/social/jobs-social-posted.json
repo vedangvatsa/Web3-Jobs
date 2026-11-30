@@ -227540,8 +227540,9 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "a72866e0-7630-4984-9feb-5ff3a4a77c54",
-      "verification": "pending",
-      "postId": "6b0d8725f36df5fff1d4ac1d"
+      "verification": "verified",
+      "postId": "6b0d8725f36df5fff1d4ac1d",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533174241685450752"
     }
   ]
 }
