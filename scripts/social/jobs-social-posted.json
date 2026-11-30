@@ -229373,7 +229373,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "9e29adf7-3b37-44b2-8d30-f9f950cc0499",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0dd82bfad90e59d851578f"
     }
   ]
 }
