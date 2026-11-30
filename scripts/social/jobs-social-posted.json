@@ -226632,7 +226632,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "ad8f8a52-33ba-46f1-b43f-f6c4ec0e3d4f",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0d8618e3ada334c9cecf6a"
     }
   ]
 }
