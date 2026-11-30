@@ -225293,7 +225293,8 @@
       },
       "account": "channel:web3",
       "attemptId": "de738515-ed63-4dc6-9748-9a6efcfba1fe",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc167bb803d2e650e4672f8782af28a61b58b679c"
     }
   ]
 }
