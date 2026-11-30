@@ -131,6 +131,9 @@
   "https://hashtagweb3.com/xlsvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/novatechruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wlfirepay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancewithdrawals?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -395,6 +398,12 @@
   "Bank of Japan executive calls for stablecoin reserve rules in IMF speech",
   "Court Orders NovaTech Founders to Pay $1.37 Billion",
   "New York court orders NovaTech founders to pay $1.37 billion",
+  "World Liberty Financial sells $20 million ETH to repay debt",
+  "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low",
+  "Binance Restores Withdrawals Four Weeks After Crypto Hack",
+  "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack",
+  "AI System Automatically Bypasses National Internet Censorship",
+  "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -526,5 +535,8 @@
   "fp:000|about150|amount|attestation|ceo|claim|figur|higher|holds150|is50",
   "fp:activation|after30|amendment|approv|began|clear|countdown|day|dec11|december11",
   "fp:bank|call|decid|digital|executiv|imf|japan|kamiyama|kazushig|not",
-  "fp:137b|collaps|court|cynthia|eddy|found|founder|fraudulent|in2023|investment"
+  "fp:137b|collaps|court|cynthia|eddy|found|founder|fraudulent|in2023|investment",
+  "fp:20m|balanc|debt|dolomit|dropp|eth|financial|liberty|liquidation|loan",
+  "fp:11b|285b|activ|are|authority|binanc|forfeitur|four|frozen|fully",
+  "fp:automatically|beat|bypass|censorship|circumvolv|country|creat|filter|find|identify"
 ]
