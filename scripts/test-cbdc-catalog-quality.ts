@@ -12,6 +12,7 @@ import {
   cbdcOverviewWordCount,
 } from '../src/lib/cbdc-display';
 import { parseCbdcOverviewBlocks, stripCbdcOverviewMarkdown } from '../src/lib/cbdc-overview-format';
+import { assertCleanCbdcProse } from '../src/lib/cbdc-prose-sanitize';
 
 const catalog = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), 'content/cbdc-catalog.json'), 'utf-8')
@@ -45,6 +46,9 @@ for (const row of catalog) {
 
   const display = getCbdcDisplayCurrency(row);
   assert.ok(!isGenericCbdcCurrencyName(display), `${row.slug}: display name still generic`);
+
+  assertCleanCbdcProse(markdown, row.slug);
+  assertCleanCbdcProse(row.goals || '', row.slug);
 }
 
 assert.equal(genericNames, 0, `generic digitalCurrency rows: ${genericNames}`);

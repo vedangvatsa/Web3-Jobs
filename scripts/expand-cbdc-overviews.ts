@@ -22,7 +22,8 @@ function main() {
   let belowMin = 0;
 
   const next = catalog.map((row) => {
-    const formatted = formatCbdcOverviewMarkdown(row);
+    const introOnly = (row.goals || '').split(/\n(?=## )/)[0]?.trim() || '';
+    const formatted = formatCbdcOverviewMarkdown({ ...row, goals: introOnly });
     const words = cbdcOverviewWordCount(stripCbdcOverviewMarkdown(formatted));
     if (words < CBDC_MIN_OVERVIEW_WORDS) belowMin++;
     if (formatted !== (row.goals || '').trim()) updated++;

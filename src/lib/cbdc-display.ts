@@ -67,14 +67,14 @@ export function isPollutedCbdcOverview(text: string): boolean {
 
 function cbdcFallbackParagraph(cbdc: CbdcProfile): string {
   const name = deriveCbdcCurrencyName(cbdc);
-  const type = cbdc.type?.trim() || 'digital currency';
+  const type = cbdc.type?.trim() || 'digital';
   const status = cbdc.status?.trim() || 'in development';
-  const dlt = cbdc.dlt?.trim() || 'distributed ledger technology';
+  const dlt = cbdc.dlt?.trim() || 'distributed ledger';
   const crossBorder = cbdc.crossBorderProject
-    ? 'The initiative includes cross-border settlement or multi-central-bank experimentation.'
-    : 'The work focuses on domestic clearing, settlement, and payment rails.';
+    ? 'The listing also notes cross-border or multi-bank settlement work.'
+    : 'The listing focuses on domestic clearing and payment rails.';
 
-  return `${name} is a ${type.toLowerCase()} central bank digital currency programme led by ${cbdc.centralBank} in ${cbdc.country}. The project is currently in the "${status}" phase and is built on a ${dlt.toLowerCase()} architecture. ${crossBorder}`;
+  return `${name} is a ${type.toLowerCase()} CBDC led by ${cbdc.centralBank} in ${cbdc.country}. Status on file is ${status}. Ledger type is ${dlt.toLowerCase()}. ${crossBorder}`;
 }
 
 /** Formatted markdown for detail pages (≥250 words when expanded). */
