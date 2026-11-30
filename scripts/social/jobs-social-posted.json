@@ -224351,7 +224351,8 @@
         "description": "Join Hut 8 as Principal, Field Manager CXQC. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "a782ff98-f5a2-448d-b588-f0df48d171a2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3ilkmll2m23"
     }
   ]
 }
