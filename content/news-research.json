@@ -230916,9 +230916,9 @@
       "articleSlug": "hoodischedule",
       "draftProgress": {
         "id": "c7a0e3a0817199fc0ad4",
-        "day": "2026-11-29",
+        "day": "2026-11-30",
         "articleSlug": "hoodischedule",
-        "note": "Read Decrypt and Unchained (both Nov 27): Hoodi fork set Dec 15 19:12 UTC epoch 143616, EIP-8037 shipped unchanged, no mainnet date. Draft/image pending.",
+        "note": "Resumed draftProgress: Decrypt and Unchained already read (Hoodi fork Dec 15 19:12 UTC epoch 143616, EIP-8037 unchanged, no mainnet date). Draft and image still pending; time ran out this round.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
@@ -230929,7 +230929,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-11-29T01:08:23.396Z",
+        "updatedAt": "2026-11-30T01:44:13.910Z",
         "approved": false,
         "mustReview": true
       }
