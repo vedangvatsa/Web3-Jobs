@@ -5269,7 +5269,7 @@
     "sentAt": "2026-11-30T14:18:39.389Z"
   },
   "85e30272-d232-499a-865e-40e2849945e5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-30T20:03:24.457Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -5382,6 +5382,8 @@
       }
     ],
     "message": "- StraitsX is hiring <a href=\"https://hashtagweb3.com/mgr247?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Finance Senior Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls538?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounts Receivable Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rec73?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, HR Business Partner, Sales &amp; Prime Brokerage</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp178?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, Compliance</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm423?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Designer - Visual Focus</a>",
-    "slotKey": "2026-11-30:evening"
+    "slotKey": "2026-11-30:evening",
+    "messageId": 156585,
+    "sentAt": "2026-11-30T20:03:32.933Z"
   }
 }
