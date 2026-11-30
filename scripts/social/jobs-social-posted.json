@@ -225894,6 +225894,33 @@
       "attemptId": "f8b69e5f-0296-419e-8b70-fe5de5566c10",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "vsa2",
+      "company": "Riot Platforms",
+      "title": "VP, Site Acquisition",
+      "platform": "facebook",
+      "postedAt": "2026-11-30T01:37:17.908Z",
+      "expectedText": "Riot Platforms is hiring VP, Site Acquisition: https://hashtagweb3.com/vsa2/fb?og=7",
+      "snapshot": {
+        "id": "89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+        "title": "VP, Site Acquisition",
+        "company": "Riot Platforms",
+        "link": "https://ats.rippling.com/riot-platforms-careers/jobs/89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+        "date": "2026-11-02T11:56:38.249000-08:00",
+        "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+        "location": "Remote",
+        "department": "Corporate Development",
+        "active": true,
+        "dateVerified": true,
+        "slug": "vsa2"
+      },
+      "payload": {
+        "message": "Riot Platforms is hiring VP, Site Acquisition: https://hashtagweb3.com/vsa2/fb?og=7",
+        "link": "https://hashtagweb3.com/vsa2/fb?og=7"
+      },
+      "attemptId": "4c84bd08-58b7-4178-a6a9-a2bf3f94c112",
+      "verification": "creating"
     }
   ]
 }
