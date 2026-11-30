@@ -235320,11 +235320,29 @@
       ],
       "alsoCoveredBy": [],
       "id": "0f021b2810919fd20c84",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-02T15:13:58.000Z",
-      "lastSeenAt": "2026-11-30T01:30:40.800Z"
+      "lastSeenAt": "2026-11-30T01:30:40.800Z",
+      "reason": "source-blocked",
+      "note": "Read the BeInCrypto report on Lummis's disclosure that Democrats blocked the quantum-security provisions in the CLARITY Act. The second queued URL is also BeInCrypto, so there is no independent outlet yet to corroborate the vote record and the provision's scope.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/senate-democrats-crypto-bill-quantum-security-plan/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/dormant-2010-bitcoin-wallet-quantum-speculation/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-11-30T02:07:20.733Z",
+      "retrySearches": [
+        "Find independent reporting on Senate Democrats blocking the CLARITY Act quantum-security assistance provisions in September 2026, ideally from a non-BeInCrypto outlet or a congressional record"
+      ],
+      "lastReviewedDay": "2026-11-30",
+      "nextReviewDate": "2026-12-01"
     },
     "4f87d4d750411dff0fa4": {
       "source": "CoinDesk",
@@ -462855,6 +462873,25 @@
             }
           ],
           "reviewedAt": "2026-11-30T02:05:01.906Z"
+        },
+        "0f021b2810919fd20c84": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the BeInCrypto report on Lummis's disclosure that Democrats blocked the quantum-security provisions in the CLARITY Act. The second queued URL is also BeInCrypto, so there is no independent outlet yet to corroborate the vote record and the provision's scope.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/senate-democrats-crypto-bill-quantum-security-plan/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/dormant-2010-bitcoin-wallet-quantum-speculation/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T02:07:20.733Z",
+          "retrySearches": [
+            "Find independent reporting on Senate Democrats blocking the CLARITY Act quantum-security assistance provisions in September 2026, ideally from a non-BeInCrypto outlet or a congressional record"
+          ]
         }
       },
       "baselineSlugs": [
