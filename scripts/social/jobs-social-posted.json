@@ -228382,6 +228382,47 @@
       "verification": "verified",
       "postId": "6b0d885df36df5fff1d539dd",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533175549767233536"
+    },
+    {
+      "slug": "sec140",
+      "company": "TRM Labs",
+      "title": "Security Manager, Enterprise",
+      "platform": "linkedin",
+      "postedAt": "2026-11-30T14:26:49.959Z",
+      "expectedText": "TRM Labs is hiring Security Manager, Enterprise: https://hashtagweb3.com/sec140/li?og=7",
+      "snapshot": {
+        "id": "aa556714-ddd0-4d78-b420-9612962ff7bf",
+        "title": "Security Manager, Enterprise",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/aa556714-ddd0-4d78-b420-9612962ff7bf",
+        "date": "2026-11-13T17:43:26.710+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec140"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Security Manager, Enterprise: https://hashtagweb3.com/sec140/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sec140/li?og=7",
+          "title": "Security Manager, Enterprise at TRM Labs | Hashtag Web3",
+          "description": "Join TRM Labs as Security Manager, Enterprise. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec140.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "18a943d5-7f47-4cf0-a976-aa669cda5e0a",
+      "verification": "creating"
     }
   ]
 }
