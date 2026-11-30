@@ -1221,7 +1221,7 @@
     "slotKey": "2026-11-28:morning"
   },
   "a5b93c41-e233-4929-be1a-9f26e67e1065": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-30T14:23:09.345Z",
     "stories": [
       {
@@ -1249,6 +1249,8 @@
         "originalTitle": "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge"
       }
     ],
-    "slotKey": "2026-11-30:afternoon"
+    "slotKey": "2026-11-30:afternoon",
+    "messageId": 65862,
+    "sentAt": "2026-11-30T14:23:35.963Z"
   }
 }
