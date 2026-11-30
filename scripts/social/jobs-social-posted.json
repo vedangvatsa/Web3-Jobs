@@ -224630,7 +224630,8 @@
       },
       "account": "channel:build",
       "attemptId": "2cf0829a-7fc4-42c2-8748-e228c45d9213",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6cd62f6d1647fcb6f81069ec05bddd793991a598"
     }
   ]
 }
