@@ -227013,6 +227013,48 @@
       "attemptId": "fe91a5db-6a99-4af5-b77c-83aa864c6352",
       "verification": "verified",
       "postId": "0xd4d512c08197010a6852f6f7fa5175e546a8d48a"
+    },
+    {
+      "slug": "cmp83",
+      "company": "Bitdeer",
+      "title": "Legal Counsel - Norway",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T14:20:02.922Z",
+      "expectedText": "Bitdeer is hiring Legal Counsel\n\nhttps://hashtagweb3.com/cmp83/fc?og=7",
+      "snapshot": {
+        "id": "e8a7c1b900b1",
+        "title": "Legal Counsel - Norway",
+        "company": "Bitdeer",
+        "link": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+        "date": "2026-11-03",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Bitdeer [bitdeer]",
+        "location": "Oslo, NO",
+        "isRemote": false,
+        "department": "",
+        "active": true,
+        "dateEvidence": {
+          "url": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+          "checkedAt": "2026-11-04T00:07:24.645Z",
+          "bodySha256": "fff1eefc4718a6255d20076c7901d7469ca2140555bfd25f0562d13f6be16de8",
+          "provider": "breezy",
+          "datePosted": "2026-11-03"
+        },
+        "slug": "cmp83"
+      },
+      "payload": {
+        "text": "Bitdeer is hiring Legal Counsel\n\nhttps://hashtagweb3.com/cmp83/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp83/fc?og=7"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "2c986c15-6497-443b-811f-df31c7a22a76",
+      "verification": "creating"
     }
   ]
 }
