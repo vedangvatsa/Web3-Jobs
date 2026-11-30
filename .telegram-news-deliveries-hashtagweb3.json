@@ -1420,5 +1420,36 @@
     "slotKey": "2026-11-30:morning",
     "messageId": 156573,
     "sentAt": "2026-11-30T04:06:40.873Z"
+  },
+  "5be9a502-01b0-4c8e-bd51-195f693b5f90": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T14:23:25.745Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "XRP Ledger validators approve native lending for December 11 activation",
+        "summary": "The 14-day countdown for uncollateralized lending began after 30 of 35 validators approved the amendment on November 27.",
+        "link": "https://hashtagweb3.com/xlsvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "XRP Ledger lending vote clears threshold, activation eyed Dec. 11"
+      },
+      {
+        "index": -1,
+        "headline": "Bank of Japan official calls for stablecoin reserve rules",
+        "summary": "Kazushige Kamiyama said stablecoins need reserve oversight, though Japan has not decided on a retail digital yen.",
+        "link": "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of Japan executive calls for stablecoin reserve rules in IMF speech"
+      },
+      {
+        "index": -1,
+        "headline": "Court Orders NovaTech Founders to Pay $1.37 Billion",
+        "summary": "A New York judge found Cynthia and Eddy Petion liable for a fraudulent investment scheme that collapsed in 2023.",
+        "link": "https://hashtagweb3.com/novatechruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "New York court orders NovaTech founders to pay $1.37 billion"
+      }
+    ],
+    "slotKey": "2026-11-30:afternoon"
   }
 }
