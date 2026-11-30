@@ -2008,5 +2008,56 @@
     "slotKey": "2026-11-29:evening",
     "messageId": 156568,
     "sentAt": "2026-11-29T21:59:16.979Z"
+  },
+  "0855f00e-ff30-40b9-9dfd-d183882e30d6": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T04:04:07.910Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-AhWkzWCrBlruGDq",
+        "slug": "btcbrunch",
+        "name": "Bitcoin Brunch - The Boro",
+        "startDate": "2026-12-12T16:00:00.000Z",
+        "keys": [
+          "luma-crypto-ahwkzwcrblrugdq",
+          "8bwrwh40",
+          "bitcoin-brunch-boro",
+          "page:btcbrunch:2026-12-12",
+          "luma-url:/8bwrwh40",
+          "event:bitcoinbrunchtheboro:2026-12-12:mclean"
+        ]
+      },
+      {
+        "id": "luma-crypto-eGwYlrIxy6MU9Jy",
+        "slug": "chrismukkuh",
+        "name": "Crypto Chrismukkuh | Hosted by Eden",
+        "startDate": "2026-12-15T00:00:00.000Z",
+        "keys": [
+          "luma-crypto-egwylrixy6mu9jy",
+          "crypto-chr",
+          "page:chrismukkuh:2026-12-14",
+          "luma:evt-egwylrixy6mu9jy",
+          "luma-url:/cryptochrismukkuh",
+          "event:cryptochrismukkuhhostedbyeden:2026-12-14:new york"
+        ]
+      },
+      {
+        "id": "luma-crypto-XOCqSWLeOXlQAzH",
+        "slug": "roadtoethprg",
+        "name": "Road to ETHPrague: Christmas party",
+        "startDate": "2026-12-16T17:00:00.000Z",
+        "keys": [
+          "luma-crypto-xocqswleoxlqazh",
+          "road-ethpr",
+          "page:roadtoethprg:2026-12-16",
+          "luma:evt-xocqswleoxlqazh",
+          "luma-url:/4uuukqoc",
+          "event:roadtoethpraguechristmasparty:2026-12-16:prague"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-30:morning"
   }
 }
