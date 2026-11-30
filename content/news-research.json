@@ -234198,28 +234198,27 @@
       "id": "41fca35ba133a83033cc",
       "status": "deferred",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-01T17:33:51.000Z",
       "lastSeenAt": "2026-11-30T01:30:40.800Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Binance Founder CZ Could Sue Netflix Over Its FTX Series\": https://beincrypto.com/binance-cz-netflix-lawsuit-ftx-the-altruists/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Re-attempted: BeInCrypto readable (CZ consulting lawyers over Netflix's The Altruists, Binance Blockchain Week Bangkok Nov 28, defamation claim, Moore admitted invented scene in Vulture); CoinDesk independent piece still HTTP 429. One outlet read; need second independent source before drafting.",
       "sourceChecks": [
         {
           "url": "https://beincrypto.com/binance-cz-netflix-lawsuit-ftx-the-altruists/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-11-29T00:44:46.826Z"
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-29T00:45:06.826Z",
+      "reviewedAt": "2026-11-30T01:43:47.275Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: Binance Founder CZ Could Sue Netflix Over Its FTX Series",
-        "Find independent reporting confirming the event in: Binance Founder CZ Could Sue Netflix Over Its FTX Series",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
       ],
-      "lastReviewedDay": "2026-11-29",
-      "nextReviewDate": "2026-11-30"
+      "lastReviewedDay": "2026-11-30",
+      "nextReviewDate": "2026-12-01"
     },
     "a5ef348c3fcd0a2d0b0b": {
       "source": "CryptoSlate",
@@ -462635,6 +462634,25 @@
           "reviewedAt": "2026-11-30T01:43:42.402Z",
           "retrySearches": [
             "Find independent reporting corroborating CryptoQuant's claim that USDT supply growth is needed for a bitcoin price recovery, with the same supply figures"
+          ]
+        },
+        "41fca35ba133a83033cc": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Re-attempted: BeInCrypto readable (CZ consulting lawyers over Netflix's The Altruists, Binance Blockchain Week Bangkok Nov 28, defamation claim, Moore admitted invented scene in Vulture); CoinDesk independent piece still HTTP 429. One outlet read; need second independent source before drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/binance-cz-netflix-lawsuit-ftx-the-altruists/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:43:47.275Z",
+          "retrySearches": [
+            "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
           ]
         }
       },
