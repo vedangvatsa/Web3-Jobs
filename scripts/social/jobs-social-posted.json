@@ -229977,7 +229977,8 @@
       },
       "account": "channel:product",
       "attemptId": "a6e99458-0bf1-4f10-9b7a-fa74fec5c5a2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbe84be3b0551d7be909f8c5448a2a76d7a53a5b7"
     }
   ]
 }
