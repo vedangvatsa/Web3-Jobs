@@ -225028,7 +225028,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "9289967a-f5c9-477a-8dc5-901dcd10badd",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0cd2cffdca5b489420ef71"
     }
   ]
 }
