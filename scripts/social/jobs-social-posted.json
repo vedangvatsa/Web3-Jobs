@@ -229150,7 +229150,8 @@
       },
       "account": "channel:design",
       "attemptId": "b7fa4942-c931-4d1c-9bfa-398c03846565",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa6410133ae2d264f5d497b8ecdc0139e10f6f096"
     }
   ]
 }
