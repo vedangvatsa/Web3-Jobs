@@ -225463,7 +225463,8 @@
       },
       "account": "channel:build",
       "attemptId": "785cd862-5312-4bc8-ab61-f81bb8a098ea",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x60f5d614654b13b0e2619f0450824a164e46bec8"
     }
   ]
 }
