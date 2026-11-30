@@ -162224,5 +162224,241 @@
     "company": "HIFI",
     "title": "Security Software Engineer",
     "newSlug": "sec209"
+  },
+  "sls380": {
+    "id": "1012",
+    "link": "https://bitso.bamboohr.com/careers/1012",
+    "company": "Bitso",
+    "title": "Head of VIP Accounts",
+    "newSlug": "sls379"
+  },
+  "cmp159": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp215"
+  },
+  "an176": {
+    "id": "8415597",
+    "link": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597",
+    "company": "Coinbase",
+    "title": "Risk & Monitoring Analyst III"
+  },
+  "cmp207": {
+    "id": "8414893",
+    "link": "https://www.coinbase.com/careers/positions/8414893?gh_jid=8414893",
+    "company": "Coinbase",
+    "title": "EDD Compliance Analyst III"
+  },
+  "mkt185": {
+    "id": "aa7356bf-95da-4554-bcb1-346663b2e836",
+    "link": "https://jobs.ashbyhq.com/kraken.com/aa7356bf-95da-4554-bcb1-346663b2e836",
+    "company": "Kraken",
+    "title": "Marketing Operations Specialist, SEO/AEO"
+  },
+  "mkt184": {
+    "id": "fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
+    "link": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
+    "company": "Kraken",
+    "title": "Marketing Operations Specialist, SEO/AEO"
+  },
+  "cssl17": {
+    "id": "8337049",
+    "link": "https://www.coinbase.com/careers/positions/8337049?gh_jid=8337049",
+    "company": "Coinbase",
+    "title": "Customer Support Specialist ll"
+  },
+  "eng688": {
+    "id": "8919490002",
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8919490002",
+    "company": "Figure",
+    "title": "Senior Solutions Engineer"
+  },
+  "sls381": {
+    "id": "9e4b9f32-a4f6-47e6-89f1-8b8d4ebc7892",
+    "link": "https://jobs.ashbyhq.com/rain/9e4b9f32-a4f6-47e6-89f1-8b8d4ebc7892",
+    "company": "Rain",
+    "title": "Business Development Lead, Agentic Commerce"
+  },
+  "mgr220": {
+    "id": "398a73d4-e10f-491f-884e-4ab0b5560bc6",
+    "link": "https://jobs.ashbyhq.com/ramp/398a73d4-e10f-491f-884e-4ab0b5560bc6",
+    "company": "Ramp",
+    "title": "Manager, Enterprise Technical Consulting"
+  },
+  "mgr282": {
+    "id": "9e9d8f03-a8eb-4510-8607-d719bdaeb04f",
+    "link": "https://jobs.ashbyhq.com/sapiom/9e9d8f03-a8eb-4510-8607-d719bdaeb04f",
+    "company": "Sapiom",
+    "title": "Workplace Manager"
+  },
+  "mgr219": {
+    "id": "8338076",
+    "link": "https://www.coinbase.com/careers/positions/8338076?gh_jid=8338076",
+    "company": "Coinbase",
+    "title": "Manager, Tax Information Reporting and Withholding Advisory"
+  },
+  "eng687": {
+    "id": "bd4f73d1-08b5-410a-9c7a-34a2f65ac45a",
+    "link": "https://jobs.ashbyhq.com/polygon-labs/bd4f73d1-08b5-410a-9c7a-34a2f65ac45a",
+    "company": "Polygon Labs",
+    "title": "Platform Engineer"
+  },
+  "sec138": {
+    "id": "6737cb1d-d03b-406c-9d13-70546fc0504d",
+    "link": "https://jobs.ashbyhq.com/allium/6737cb1d-d03b-406c-9d13-70546fc0504d",
+    "company": "Allium",
+    "title": "Head of Security & IT"
+  },
+  "mgr218": {
+    "id": "1a848261-5b5b-414b-9771-0dad2d45300c",
+    "link": "https://jobs.ashbyhq.com/sardine/1a848261-5b5b-414b-9771-0dad2d45300c",
+    "company": "Sardine",
+    "title": "Partnerships Manager"
+  },
+  "mgr217": {
+    "id": "f0b10b18-91a7-4348-bbb9-0c2ef697611f",
+    "link": "https://jobs.ashbyhq.com/sardine/f0b10b18-91a7-4348-bbb9-0c2ef697611f",
+    "company": "Sardine",
+    "title": "Partnerships Manager"
+  },
+  "sls379": {
+    "id": "aa0c645d-7aa0-40b0-bdfa-9b3fb19da404",
+    "link": "https://jobs.ashbyhq.com/ramp/aa0c645d-7aa0-40b0-bdfa-9b3fb19da404",
+    "company": "Ramp",
+    "title": "Customer Activation Manager | Stack Accounting"
+  },
+  "eng686": {
+    "id": "8337715",
+    "link": "https://www.coinbase.com/careers/positions/8337715?gh_jid=8337715",
+    "company": "Coinbase",
+    "title": "Senior Software Engineer, Tax Engineering"
+  },
+  "infra58": {
+    "id": "8108181003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8108181003",
+    "company": "OKX",
+    "title": "Infrastructure Architect"
+  },
+  "infra57": {
+    "id": "8107996003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8107996003",
+    "company": "OKX",
+    "title": "Infrastructure Architect"
+  },
+  "mkt135": {
+    "id": "260f0e0c-a600-4108-9293-cc6e574847ee",
+    "link": "https://jobs.ashbyhq.com/walrus/260f0e0c-a600-4108-9293-cc6e574847ee",
+    "company": "Walrus Foundation",
+    "title": "Integrated Marketing Lead"
+  },
+  "vf": {
+    "id": "efbb65e5-0878-4435-94fd-314f02eec83e",
+    "link": "https://jobs.ashbyhq.com/Talos-Trading/efbb65e5-0878-4435-94fd-314f02eec83e",
+    "company": "Talos",
+    "title": "VP, Finance"
+  },
+  "mgr215": {
+    "id": "5f478541-124e-4a56-b85c-72ea3567511b",
+    "link": "https://jobs.lever.co/certik/5f478541-124e-4a56-b85c-72ea3567511b",
+    "company": "CertiK",
+    "title": "Project Manager and Customer Support (Account Executive)"
+  },
+  "ccb": {
+    "id": "8335758",
+    "link": "https://stripe.com/jobs/search?gh_jid=8335758",
+    "company": "Bridge",
+    "title": "Commercial Counsel, Bridge"
+  },
+  "mgr239": {
+    "id": "e41dd011-021e-4d47-bc62-49734e78475b",
+    "link": "https://jobs.eu.lever.co/coinspaid/e41dd011-021e-4d47-bc62-49734e78475b",
+    "company": "CoinsPaid",
+    "title": "Customer Success Manager"
+  },
+  "eng685": {
+    "id": "8328662",
+    "link": "https://stripe.com/jobs/search?gh_jid=8328662",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern"
+  },
+  "eng683": {
+    "id": "8333074",
+    "link": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern"
+  },
+  "gd": {
+    "id": "bca280c9-b272-49f6-aa14-67f29bf5a6aa",
+    "link": "https://jobs.ashbyhq.com/Talos-Trading/bca280c9-b272-49f6-aa14-67f29bf5a6aa",
+    "company": "Talos",
+    "title": "GM, Head of Data"
+  },
+  "aso77": {
+    "id": "6238377004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6238377004",
+    "company": "Galaxy Digital",
+    "title": "Associate, Social Media Lead"
+  },
+  "pm353": {
+    "id": "8336982",
+    "link": "https://job-boards.greenhouse.io/blockchain/jobs/8336982",
+    "company": "Blockchain.com",
+    "title": "Product Communications Lead"
+  },
+  "tr137": {
+    "id": "0f752c3b-418d-43e8-91d3-658d08b5b2c6",
+    "link": "https://jobs.ashbyhq.com/polymarket/0f752c3b-418d-43e8-91d3-658d08b5b2c6",
+    "company": "Polymarket",
+    "title": "Quant Risk Analyst - Derivatives & Clearing"
+  },
+  "sls377": {
+    "id": "52117eb8-a8c0-45d5-ad74-fe31a347a15b",
+    "link": "https://jobs.ashbyhq.com/trm-labs/52117eb8-a8c0-45d5-ad74-fe31a347a15b",
+    "company": "TRM Labs",
+    "title": "Account Director, Defense"
+  },
+  "sls541": {
+    "id": "4725490006",
+    "link": "https://www.fireblocks.com/careers/position?gh_jid=4725490006",
+    "company": "Fireblocks",
+    "title": "Sales Director, Payments"
+  },
+  "pm444": {
+    "id": "4748733005",
+    "link": "https://www.proofserve.com/careers/4748733005?gh_jid=4748733005",
+    "company": "Proof",
+    "title": "Product Manager, Server Experience & Fulfillment (Canada)"
+  },
+  "do24": {
+    "id": "8330754",
+    "link": "https://ripple.com/careers/all-jobs/job/8330754?gh_jid=8330754",
+    "company": "Ripple",
+    "title": "Senior DevOps Engineer"
+  },
+  "do23": {
+    "id": "8330752",
+    "link": "https://ripple.com/careers/all-jobs/job/8330752?gh_jid=8330752",
+    "company": "Ripple",
+    "title": "Senior DevOps Engineer"
+  },
+  "pm352": {
+    "id": "8248415",
+    "link": "https://stripe.com/jobs/search?gh_jid=8248415",
+    "company": "Stripe",
+    "title": "Startup Products Strategy & Operations, Product Strategy"
+  },
+  "pm351": {
+    "id": "8234710",
+    "link": "https://stripe.com/jobs/search?gh_jid=8234710",
+    "company": "Stripe",
+    "title": "Startup Products Strategy & Operations, Insights & Analytics"
+  },
+  "eng740": {
+    "id": "8288690",
+    "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8288690",
+    "company": "Flow Traders",
+    "title": "Senior Data Platform Engineer"
   }
 }
