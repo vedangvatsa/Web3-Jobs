@@ -9338,5 +9338,121 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 16691,
     "sentAt": "2026-11-30T20:03:13.285Z"
+  },
+  "961b5b96-50b8-4d4f-8ac7-65ff05180d71": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T20:03:15.678Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "58a6d423-10c2-4e14-8d0f-f99e990e1fa7",
+          "title": "Operations Associate",
+          "company": "CoinGecko",
+          "link": "https://jobs.lever.co/coingecko/58a6d423-10c2-4e14-8d0f-f99e990e1fa7",
+          "date": "2026-11-12T03:45:24.792Z",
+          "source": "Lever: CoinGecko [coingecko]",
+          "location": "Remote (Selangor)",
+          "workplaceType": "remote",
+          "department": "Freelance Roles",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops108"
+        },
+        "key": "58a6d423-10c2-4e14-8d0f-f99e990e1fa7",
+        "slug": "ops108",
+        "url": "https://hashtagweb3.com/ops108?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinGecko",
+        "title": "Operations Associate"
+      },
+      {
+        "snapshot": {
+          "id": "66076eb5-9204-4059-87ac-87228682d205",
+          "title": "Enterprise Account Executive",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/66076eb5-9204-4059-87ac-87228682d205",
+          "date": "2026-11-20T16:40:15.303+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (Frankfurt)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls546"
+        },
+        "key": "66076eb5-9204-4059-87ac-87228682d205",
+        "slug": "sls546",
+        "url": "https://hashtagweb3.com/sls546?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Enterprise Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "6268371004",
+          "title": "Associate, Vendor Management & Procurement Specialist",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6268371004",
+          "date": "2026-11-23T04:23:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "India",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso112"
+        },
+        "key": "6268371004",
+        "slug": "aso112",
+        "url": "https://hashtagweb3.com/aso112?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "Associate, Vendor Management & Procurement Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "4748886005",
+          "title": "Senior Institutional Sales & Coverage Executive",
+          "company": "FalconX",
+          "link": "https://job-boards.greenhouse.io/falconx/jobs/4748886005",
+          "date": "2026-11-04T10:26:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: FalconX [falconx]",
+          "location": "New York City, NY",
+          "department": "Revenue Sales and Coverage",
+          "active": true,
+          "salary": "$128k – $162k/yr",
+          "dateVerified": true,
+          "slug": "sls412"
+        },
+        "key": "4748886005",
+        "slug": "sls412",
+        "url": "https://hashtagweb3.com/sls412?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "FalconX",
+        "title": "Senior Institutional Sales & Coverage Executive"
+      },
+      {
+        "snapshot": {
+          "id": "8368645",
+          "title": "Technical Account Manager, German Speaking",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8368645",
+          "date": "2026-11-16T11:05:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Berlin, Germany",
+          "department": "4147 Technical Account Management, Support & Services - EMEA",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls508"
+        },
+        "key": "8368645",
+        "slug": "sls508",
+        "url": "https://hashtagweb3.com/sls508?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Technical Account Manager"
+      }
+    ],
+    "message": "- CoinGecko is hiring <a href=\"https://hashtagweb3.com/ops108?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations Associate</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/sls546?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Account Executive</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/aso112?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate, Vendor Management &amp; Procurement Specialist</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/sls412?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Institutional Sales &amp; Coverage Executive</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Account Manager, German Speaking</a>",
+    "slotKey": "2026-11-30:evening"
   }
 }
