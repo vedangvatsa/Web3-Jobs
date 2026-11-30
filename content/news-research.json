@@ -231081,9 +231081,9 @@
         "The Defiant"
       ],
       "id": "11fff39dd03e336cde4c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-11-30T10:51:27.000Z",
       "lastSeenAt": "2026-11-30T01:30:40.800Z",
       "articleSlug": "openbrl",
@@ -231113,7 +231113,33 @@
         "updatedAt": "2026-11-30T01:32:28.000Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Nov 27 Open BRL announcement against B3's primary release, Cointelegraph, Valor's interview with Masagão and CryptoSlate; read Broadcast Noticias via Investalk for reserve and settlement detail. Wrote openbrl with self-hosted Sao Paulo Stock Exchange photo.",
+      "sourceChecks": [
+        {
+          "url": "https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027",
+          "outcome": "read"
+        },
+        {
+          "url": "https://valor.globo.com/financas/criptomoedas/noticia/2026/11/27/bolsa-e-bancos-se-unem-para-criar-stablecoin-em-reais.ghtml",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://investalk.bb.com.br/radar/open-brl-sera-nova-stablecoin-da-b3-para-liquidacao-de-acoes-tokenizadas",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-30T01:35:27.566Z",
+      "lastReviewedDay": "2026-11-30"
     },
     "e0651e38ddd8c1ff76a1": {
       "source": "Chainwire",
@@ -462424,6 +462450,35 @@
             "Find independent reporting confirming the event in: Can You Run a One-Man Hedge Fund Using AI Agents? Former Chief Citadel Quant Says Yes",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "11fff39dd03e336cde4c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Nov 27 Open BRL announcement against B3's primary release, Cointelegraph, Valor's interview with Masagão and CryptoSlate; read Broadcast Noticias via Investalk for reserve and settlement detail. Wrote openbrl with self-hosted Sao Paulo Stock Exchange photo.",
+          "sourceChecks": [
+            {
+              "url": "https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027",
+              "outcome": "read"
+            },
+            {
+              "url": "https://valor.globo.com/financas/criptomoedas/noticia/2026/11/27/bolsa-e-bancos-se-unem-para-criar-stablecoin-em-reais.ghtml",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://investalk.bb.com.br/radar/open-brl-sera-nova-stablecoin-da-b3-para-liquidacao-de-acoes-tokenizadas",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:35:27.566Z",
+          "articleSlug": "openbrl"
         }
       },
       "baselineSlugs": [
