@@ -227593,6 +227593,42 @@
       "attemptId": "df2d6b7d-60ec-446d-940c-906809a106d0",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "cmp83",
+      "company": "Bitdeer",
+      "title": "Legal Counsel - Norway",
+      "platform": "facebook",
+      "postedAt": "2026-11-30T14:20:02.922Z",
+      "expectedText": "Bitdeer is hiring Legal Counsel: https://hashtagweb3.com/cmp83/fb?og=7",
+      "snapshot": {
+        "id": "e8a7c1b900b1",
+        "title": "Legal Counsel - Norway",
+        "company": "Bitdeer",
+        "link": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+        "date": "2026-11-03",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Bitdeer [bitdeer]",
+        "location": "Oslo, NO",
+        "isRemote": false,
+        "department": "",
+        "active": true,
+        "dateEvidence": {
+          "url": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+          "checkedAt": "2026-11-04T00:07:24.645Z",
+          "bodySha256": "fff1eefc4718a6255d20076c7901d7469ca2140555bfd25f0562d13f6be16de8",
+          "provider": "breezy",
+          "datePosted": "2026-11-03"
+        },
+        "slug": "cmp83"
+      },
+      "payload": {
+        "message": "Bitdeer is hiring Legal Counsel: https://hashtagweb3.com/cmp83/fb?og=7",
+        "link": "https://hashtagweb3.com/cmp83/fb?og=7"
+      },
+      "attemptId": "735b3a64-3714-4dfc-a411-bf55614152bf",
+      "verification": "creating"
     }
   ]
 }
