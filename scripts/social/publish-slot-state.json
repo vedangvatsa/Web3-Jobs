@@ -1679,10 +1679,12 @@
           "xlsvote",
           "openbrl"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-11-30T03:18:23.576Z",
         "buildId": "daily-20261130-46335158013-1",
-        "rolloutId": "daily-20261130-46335158013-1"
+        "rolloutId": "daily-20261130-46335158013-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-11-30T03:22:30.736Z"
       }
     ]
   }
