@@ -227490,7 +227490,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "cc528faa-f243-4c7d-a90f-a24c8bd7a96a",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0d86fe859bea0553180a19"
     }
   ]
 }
