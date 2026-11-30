@@ -224700,7 +224700,8 @@
       },
       "account": "channel:base",
       "attemptId": "5c95f1a5-db2d-4a41-bb7a-07c8d81a377e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd68bab7f77160be5599657b597cd378b3ab4c589"
     }
   ]
 }
