@@ -98,6 +98,9 @@ export const dynamic = 'force-static';
 export const dynamicParams = true;
 export const revalidate = 3600;
 
+// Prebuild only the finite learning set. Jobs, events, articles, and CBDC
+// profiles stay on-demand ISR. Returning a catalog here blows the 300-route
+// prerender budget and fails the Firebase build.
 export async function generateStaticParams(): Promise<{ slug: string }[]> {
   return learnRoutes.map(({ slug }) => ({ slug }));
 }

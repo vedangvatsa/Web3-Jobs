@@ -10,6 +10,17 @@ type PrerenderManifest = {
 const manifest = JSON.parse(fs.readFileSync('.next/prerender-manifest.json', 'utf8')) as PrerenderManifest;
 const routes = Object.entries(manifest.routes);
 assert.ok(routes.length <= 300, `Unexpected static generation growth: ${routes.length} routes (budget: 300)`);
+const allowedDynamicSources = new Set([
+  '/[slug]',
+  '/glossary/[category]',
+  '/job-listing-cache/[epoch]/[[...path]]',
+]);
+for (const [pathname, route] of routes) {
+  const source = route.srcRoute ?? '';
+  if (source.includes('[')) {
+    assert.ok(allowedDynamicSources.has(source), `${pathname} came from unexpected dynamic source ${source}. Catalogs such as CBDC must stay on-demand ISR.`);
+  }
+}
 const rootStaticPaths = routes.filter(([, route]) => route.srcRoute === '/[slug]').map(([pathname]) => pathname);
 assert.deepEqual(new Set(rootStaticPaths), new Set(learnRoutes.map(route => `/${route.slug}`)), 'Only finite learning pages should be prebuilt under /[slug]');
 assert.equal(routes.filter(([, route]) => route.srcRoute === '/jobs/[slug]').length, 0, 'Job aliases must not be bulk-prerendered');

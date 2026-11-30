@@ -55,7 +55,6 @@ test('every public Next page has preview coverage or an explicit dynamic owner',
   const routes = discoverAppPageRoutes();
   assert.deepEqual(routes.filter(route => route.includes('[')).sort(), [
     '/[slug]',
-    '/cbdcs/[slug]',
     '/glossary/[category]',
     '/job-listing-cache/[epoch]/[[...path]]', // Internal rewrite target for job expiry cache boundaries.
   ].sort(), 'A new dynamic page must add its canonical registry to this coverage test');

@@ -170,6 +170,7 @@
     "generate:site-favicons": "node scripts/generate-site-favicons.mjs",
     "test:header-browser": "tsx scripts/test-header-navigation.ts",
     "test:prerender-budget": "tsx scripts/test-prerender-budget.ts",
+    "test:static-route-sources": "tsx scripts/test-static-route-sources.ts",
     "test:production-detail-cache": "tsx scripts/test-production-detail-cache.ts",
     "ingest:enterprise": "npx tsx scripts/ingest-enterprise-jobs.ts"
   },

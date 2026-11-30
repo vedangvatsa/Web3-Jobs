@@ -28,6 +28,8 @@ npm run test:prerender-budget
 
 The check reads the actual Next.js prerender manifest, enforces a 300-route budget, checks that directory pages are static, and rejects bulk generation of detail pages or job redirects. Changing back to exhaustive generation will fail this check.
 
+`npm run test:static-route-sources` runs in prebuild, including Firebase fast builds, before `next build`. It allows only three dynamic pages (`/[slug]`, glossary categories, and the four job-listing cache windows) and rejects a `src/app/cbdcs/[slug]` page. CBDC profiles render through `/[slug]` on demand. Legacy `/cbdcs/:slug` URLs redirect in `next.config.mjs`. That is what stopped the 30 Nov App Hosting failure (`315` static routes against a budget of `300`).
+
 `Generating static pages` will still appear in build logs. Its total should be a small, fixed set of pages, not tens of thousands of catalog entries. Build/prebuild caches and this route budget solve different problems: restoring prepared JSON does not stop Next.js from rendering every URL returned by `generateStaticParams`.
 
 For self-hosted Next.js, keep the standalone server's incremental cache writable. Each instance initially has a cold cache unless the hosting platform supplies a shared incremental cache. Do not set `dynamicParams = false` as a speed fix; that would turn unbuilt job, event, and article URLs into 404s.
