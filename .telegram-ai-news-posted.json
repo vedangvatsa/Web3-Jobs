@@ -125,6 +125,9 @@
   "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
   "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+  "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -377,6 +380,12 @@
   "Jensen Huang scheduled to testify before Congress this week",
   "Hedge fund manager secretly recorded dates using AI",
   "Whatever you do with AI, don’t use it to secretly record your dates",
+  "AI labs reportedly achieve breakthrough in theoretical cryptanalysis",
+  "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+  "Stripe reports surge in AI agent-driven consumer spending",
+  "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+  "Indian coding startup Rocket shuts down",
+  "Rocket, an Indian rival to Lovable and Replit, is shutting down",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -502,5 +511,8 @@
   "fp:anonymous1808|archiv|arriv|artist|astra|diary|discover|find|gpt62|historian",
   "fp:are|bandag|body|circuit|closer|contact|creat|electronic|eye|gett",
   "fp:also|answer|ceo|committe|congress|counsel|door|general|hous|huang",
-  "fp:analyz|audio|captur|consent|dat|don|encounter|hedg|his|improv"
+  "fp:analyz|audio|captur|consent|dat|don|encounter|hedg|his|improv",
+  "fp:achiev|advanc|barrier|breakthrough|bypass|crack|cryptanalysis|cryptography|expert|field",
+  "fp:000|autonomous|black|consumer|driven|friday|holiday|let|one|percent",
+  "fp:cash|cod|down|indian|investment|investor|leav|limit|lovabl|replit"
 ]
