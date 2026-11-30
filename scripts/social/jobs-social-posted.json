@@ -226753,7 +226753,8 @@
       },
       "account": "profile",
       "attemptId": "09ae9981-3ed0-49b8-8314-e44613586d2d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x96265117b4147f2d83615905d854f6034631cf60"
     }
   ]
 }
