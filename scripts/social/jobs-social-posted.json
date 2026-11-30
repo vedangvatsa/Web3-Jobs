@@ -228695,7 +228695,8 @@
       },
       "account": "channel:web3",
       "attemptId": "dfe4eeba-dfbd-47c8-b9e9-865520229ee8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe26e58cc2650bb9c1751ef2a669b25cce6da52f6"
     }
   ]
 }
