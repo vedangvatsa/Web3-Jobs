@@ -224320,6 +224320,38 @@
       "attemptId": "725f132e-6756-4631-99d5-fd57afc158c3",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 29-Nov-26 17:32:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUVoJWvDIdu8JQQk3D8E3Lu\"}"
+    },
+    {
+      "slug": "mgr248",
+      "company": "Hut 8",
+      "title": "Principal, Field Manager CXQC",
+      "platform": "bluesky",
+      "postedAt": "2026-11-30T01:31:47.151Z",
+      "expectedText": "Hut 8 is hiring Principal, Field Manager CXQC: https://hashtagweb3.com/mgr248/bsky?og=7",
+      "snapshot": {
+        "id": "5457205008",
+        "title": "Principal, Field Manager CXQC",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457205008",
+        "date": "2026-11-10T00:26:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Nueces County, TX",
+        "department": "Managed Services / Digital Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr248"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Field Manager CXQC: https://hashtagweb3.com/mgr248/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/mgr248/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mgr248.png?v=7",
+        "company": "Hut 8",
+        "title": "Principal, Field Manager CXQC",
+        "description": "Join Hut 8 as Principal, Field Manager CXQC. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "a782ff98-f5a2-448d-b588-f0df48d171a2",
+      "verification": "creating"
     }
   ]
 }
