@@ -224840,7 +224840,8 @@
       },
       "account": "channel:ai",
       "attemptId": "f9501816-2f74-4e45-b348-a0a224de5c6b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xab723130f13c4b103d8cf4cdf56c474a7c33c4af"
     }
   ]
 }
