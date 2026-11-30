@@ -231781,7 +231781,31 @@
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
       "lastReviewedDay": "2026-11-28",
-      "nextReviewDate": "2026-11-29"
+      "nextReviewDate": "2026-11-29",
+      "articleSlug": "tetherbitdeer",
+      "draftProgress": {
+        "id": "61dfa54890f159ef4d45",
+        "day": "2026-11-30",
+        "articleSlug": "tetherbitdeer",
+        "note": "Re-attempted after 403 deferral: BeInCrypto and Crypto Briefing now readable (2 independent sources, SEC 13D figures match: 3.715M shares at .69, 41.45M total, 17.9%). CoinDesk still 429. Draft/image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://beincrypto.com/tether-buys-bitdeer-again-rebound/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-11-30T01:43:09.333Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "4db041f1cab31c57da92": {
       "source": "The Block",
