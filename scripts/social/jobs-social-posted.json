@@ -227761,7 +227761,8 @@
       },
       "account": "profile",
       "attemptId": "5f72d5e4-3bfa-4860-97b6-537c140a37eb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x98fec6865d77cb4db7611646eeacbd98c27d345d"
     }
   ]
 }
