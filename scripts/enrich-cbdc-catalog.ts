@@ -10,9 +10,11 @@ import type { CbdcProfile } from '../src/types';
 import {
   isGenericCbdcCurrencyName,
   isPollutedCbdcOverview,
+  isBelowMinimumCbdcOverview,
   isThinCbdcOverview,
   synthesizeCatalogGoals,
 } from '../src/lib/cbdc-display';
+import { formatCbdcOverviewMarkdown } from '../src/lib/cbdc-overview-format';
 import {
   extractGrantPageMarkdown,
   grantFetchUserAgent,
@@ -125,9 +127,9 @@ function composeOverview(extracted: NonNullable<ReturnType<typeof extractGrantPa
   for (const section of extracted.sections) {
     for (const p of section.paragraphs) {
       tryPush(p);
-      if (chunks.join(' ').split(/\s+/).length >= 120) break;
+      if (chunks.join(' ').split(/\s+/).length >= 280) break;
     }
-    if (chunks.join(' ').split(/\s+/).length >= 120) break;
+    if (chunks.join(' ').split(/\s+/).length >= 280) break;
   }
   return chunks.join('\n\n').trim().slice(0, 2800);
 }
@@ -138,7 +140,8 @@ function needsEnrichment(cbdc: CbdcProfile): boolean {
     isGenericCbdcCurrencyName(cbdc.digitalCurrency) ||
     !goals ||
     isPollutedCbdcOverview(goals) ||
-    isThinCbdcOverview(goals)
+    isThinCbdcOverview(goals) ||
+    isBelowMinimumCbdcOverview(goals)
   );
 }
 
@@ -252,8 +255,9 @@ async function main() {
   if (apply) {
     const merged = catalog.map((c) => {
       const row = byId.get(c.id) || c;
-      if (needsEnrichment(row) || isPollutedCbdcOverview(row.goals || '')) {
-        const synthesized = synthesizeCatalogGoals(row);
+      if (needsEnrichment(row) || isPollutedCbdcOverview(row.goals || '') || isBelowMinimumCbdcOverview(row.goals)) {
+        const base = needsEnrichment(row) ? synthesizeCatalogGoals(row) : row.goals || '';
+        const synthesized = formatCbdcOverviewMarkdown({ ...row, goals: base });
         return {
           ...row,
           goals: synthesized,

@@ -9,6 +9,7 @@ import { DirectoryDisclaimer } from '@/components/directory-disclaimer';
 import { getCbdcsSync } from '@/lib/cbdcs';
 import { resolveCbdcSource } from '@/lib/cbdc-source';
 import { buildCbdcOverview, getCbdcDisplayCurrency } from '@/lib/cbdc-display';
+import { CbdcOverviewBody } from '@/components/cbdcs/cbdc-overview-body';
 import { ExternalLink, ArrowRight, Cpu, Layers, Landmark, Calendar, Globe, FileText, Newspaper } from 'lucide-react';
 
 const COUNTRY_ISO: Record<string, string> = {
@@ -80,7 +81,6 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
   const flag = getCountryFlag(cbdc.country);
   const displayCurrency = getCbdcDisplayCurrency(cbdc);
   const overview = buildCbdcOverview(cbdc);
-  const overviewParagraphs = overview.split(/\n\n+/).filter(Boolean);
   const sourceMeta = resolveCbdcSource(cbdc.announcementLink, cbdc.centralBank);
   const related = getRelatedCbdcs(cbdc, 3);
   const siteUrl = 'https://hashtagweb3.com';
@@ -177,11 +177,7 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                   <h2 className="text-lg font-semibold tracking-tight text-foreground mb-3">
                     Project Overview & Strategic Motives
                   </h2>
-                  <div className="space-y-3 text-sm leading-relaxed text-muted-foreground">
-                    {overviewParagraphs.map((paragraph) => (
-                      <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-                    ))}
-                  </div>
+                  <CbdcOverviewBody cbdc={cbdc} />
                 </div>
 
                 <div className="rounded-xl border border-border/70 bg-card p-6 shadow-none">

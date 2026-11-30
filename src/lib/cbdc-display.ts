@@ -1,4 +1,9 @@
 import type { CbdcProfile } from '@/types';
+import {
+  CBDC_MIN_OVERVIEW_WORDS,
+  formatCbdcOverviewMarkdown,
+  stripCbdcOverviewMarkdown,
+} from '@/lib/cbdc-overview-format';
 
 const GENERIC_CURRENCY = /^digital currency$/i;
 
@@ -40,8 +45,17 @@ export function isThinCbdcOverview(goals: string | undefined): boolean {
   const t = (goals || '').trim();
   if (!t) return true;
   if (isPollutedCbdcOverview(t)) return true;
-  return cbdcOverviewWordCount(t) < 35;
+  return cbdcOverviewWordCount(stripCbdcOverviewMarkdown(t)) < 35;
 }
+
+export function isBelowMinimumCbdcOverview(goals: string | undefined): boolean {
+  const t = (goals || '').trim();
+  if (!t) return true;
+  if (isPollutedCbdcOverview(t)) return true;
+  return cbdcOverviewWordCount(stripCbdcOverviewMarkdown(t)) < CBDC_MIN_OVERVIEW_WORDS;
+}
+
+export { CBDC_MIN_OVERVIEW_WORDS };
 
 const POLLUTED_OVERVIEW =
   /gov\.sg|trusted websites|how to identify|back to home|a singapore government agency|official website links end with|share sensitive information only on official|mas[''] approach to supervision|find out (?:about|how)|get information on ssb|read about mas|view data on singapore['']s financial sector/i;
@@ -63,32 +77,28 @@ function cbdcFallbackParagraph(cbdc: CbdcProfile): string {
   return `${name} is a ${type.toLowerCase()} central bank digital currency programme led by ${cbdc.centralBank} in ${cbdc.country}. The project is currently in the "${status}" phase and is built on a ${dlt.toLowerCase()} architecture. ${crossBorder}`;
 }
 
-/** Primary narrative block for detail pages and SEO. */
-export function buildCbdcOverview(cbdc: CbdcProfile): string {
-  const goals = (cbdc.goals || '').trim();
-  if (goals && !isThinCbdcOverview(goals)) return goals;
+/** Formatted markdown for detail pages (≥250 words when expanded). */
+export function buildCbdcOverviewMarkdown(cbdc: CbdcProfile): string {
+  return formatCbdcOverviewMarkdown(cbdc);
+}
 
+/** Plain text for SEO and schema (derived from formatted overview). */
+export function buildCbdcOverview(cbdc: CbdcProfile): string {
+  const markdown = buildCbdcOverviewMarkdown(cbdc);
+  const plain = stripCbdcOverviewMarkdown(markdown);
+  if (cbdcOverviewWordCount(plain) >= 80) return plain;
+
+  const goals = (cbdc.goals || '').trim();
   const parts: string[] = [];
-  if (goals && !isPollutedCbdcOverview(goals)) parts.push(goals);
+  if (goals && !isPollutedCbdcOverview(goals)) parts.push(stripCbdcOverviewMarkdown(goals));
 
   const desc = (cbdc.description || '').trim();
   if (desc && desc !== goals && !parts.includes(desc)) parts.push(desc);
 
-  const techBits: string[] = [];
-  if (cbdc.technologyName?.trim()) techBits.push(`Technology stack: ${cbdc.technologyName.trim()}`);
-  if (cbdc.structure?.trim()) techBits.push(`Ledger model: ${cbdc.structure.trim()}`);
-  if (cbdc.governanceStructure?.trim()) techBits.push(`Governance: ${cbdc.governanceStructure.trim()}`);
-  if (techBits.length) parts.push(techBits.join('. ') + '.');
-
-  const combined = parts.join('\n\n').trim();
-  if (cbdcOverviewWordCount(combined) >= 80) return combined;
-
   const fallback = cbdcFallbackParagraph(cbdc);
+  const combined = parts.join('\n\n').trim();
   if (!combined) return fallback;
-  if (cbdcOverviewWordCount(combined) < 50) {
-    return `${combined}\n\n${fallback}`;
-  }
-  return combined.length >= 80 ? combined : `${combined}\n\n${fallback}`;
+  return cbdcOverviewWordCount(combined) < 50 ? `${combined}\n\n${fallback}` : combined;
 }
 
 export function getCbdcDisplayCurrency(cbdc: CbdcProfile): string {
@@ -97,17 +107,9 @@ export function getCbdcDisplayCurrency(cbdc: CbdcProfile): string {
 
 /** Persisted catalog text when enrichment/API leave `goals` empty or polluted. */
 export function synthesizeCatalogGoals(cbdc: CbdcProfile): string {
-  const parts: string[] = [];
-  const desc = (cbdc.description || '').trim();
-  if (desc && !isPollutedCbdcOverview(desc)) parts.push(desc);
-
-  const techBits: string[] = [];
-  if (cbdc.technologyName?.trim()) techBits.push(`Technology stack: ${cbdc.technologyName.trim()}`);
-  if (cbdc.structure?.trim()) techBits.push(`Ledger model: ${cbdc.structure.trim()}`);
-  if (cbdc.governanceStructure?.trim()) techBits.push(`Governance: ${cbdc.governanceStructure.trim()}`);
-  if (techBits.length) parts.push(techBits.join('. ') + '.');
-
-  const combined = parts.join('\n\n').trim();
-  if (cbdcOverviewWordCount(combined) >= 35) return combined;
-  return cbdcFallbackParagraph(cbdc);
+  const draft: CbdcProfile = {
+    ...cbdc,
+    goals: cbdc.goals?.trim() || cbdcFallbackParagraph(cbdc),
+  };
+  return formatCbdcOverviewMarkdown(draft);
 }
