@@ -169,7 +169,7 @@ async function run() {
         from: "Alex from Hashtag Web3 <contact@hashtagweb3.com>",
         to: [t.to],
         cc: t.cc,
-        reply_to: "contact@hashtagweb3.com",
+        reply_to: "vatsvedang@gmail.com",
         subject: `Community Partnership with ${t.eventName}`,
         text: generateEmailText(t.eventName),
         html: generateEmailHtml(t.eventName)

@@ -157,7 +157,7 @@ async function main() {
         from: "Alex from Hashtag Web3 <contact@hashtagweb3.com>",
         to: target.to,
         cc: target.cc && target.cc.length > 0 ? target.cc : undefined,
-        replyTo: "contact@hashtagweb3.com",
+        replyTo: "vatsvedang@gmail.com",
         subject: subject,
         text: generateEmailText(target.eventName),
         html: generateEmailHtml(target.eventName),

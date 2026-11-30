@@ -447,7 +447,7 @@ async function run() {
       const resp = await resend.emails.send({
         from: "Alex from Hashtag Web3 <alex@hashtagweb3.com>",
         to: [t.to],
-        replyTo: "alex@hashtagweb3.com",
+        replyTo: "vatsvedang@gmail.com",
         subject: `Web3 events feed for ${t.siteName}`,
         text: generateEmailText(t.siteName),
         html: generateEmailHtml(t.siteName)

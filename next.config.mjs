@@ -172,6 +172,8 @@ const nextConfig = {
         destination: '/:slug',
         permanent: true,
       },
+      // Legacy /cbdcs/:slug bookmarks → canonical root CBDC pages (content only on /[slug]).
+      { source: '/cbdcs/:slug((?!(?:' + socialSuffixPattern + ')(?:/|$))[^/]+)', destination: '/:slug', permanent: true },
       // Legacy /popups/:slug bookmarks → canonical root popup pages (content only on /[slug]).
       { source: `/popups/:slug((?!(?:${socialSuffixPattern})(?:/|$))[^/]+)`, destination: '/:slug', permanent: true },
       { source: `/jio/:platform(${socialSuffixPattern})`, destination: '/jio-perpetuals/:platform', permanent: true },
