@@ -228013,7 +228013,8 @@
       },
       "account": "channel:build",
       "attemptId": "d84acdf4-4049-473e-ac23-9d24980613f8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1d4c81e5f235d6b5fcdf21ce3a89d247dc0d6a58"
     }
   ]
 }
