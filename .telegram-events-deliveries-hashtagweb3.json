@@ -2061,5 +2061,50 @@
     "slotKey": "2026-11-30:morning",
     "messageId": 156571,
     "sentAt": "2026-11-30T04:04:11.870Z"
+  },
+  "e4479799-bbf0-471f-8170-662be3b4fc2c": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T14:18:17.771Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-clo-summit",
+        "slug": "clo-summit-dana-point",
+        "name": "CLO Summit 2026",
+        "startDate": "2026-12-01T08:49:00.000Z",
+        "keys": [
+          "premier-clo-summit",
+          "page:clo-summit-dana-point:2026-12-01",
+          "url:opalgroup.net/finance/clo-summit-2026:2026-12-01",
+          "event:closummit2026:2026-12-01:dana point"
+        ]
+      },
+      {
+        "id": "premier-dealmakers-club-f-matching",
+        "slug": "dealmakers-club-f-matching-milan",
+        "name": "DealMakers Club F Matching",
+        "startDate": "2026-12-01T09:00:00.000Z",
+        "keys": [
+          "premier-dealmakers-club-f-matching",
+          "page:dealmakers-club-f-matching-milan:2026-12-01",
+          "url:fintech24h.com/dealmakers/ss3:2026-12-01",
+          "event:dealmakersclubfmatching:2026-12-01:milan"
+        ]
+      },
+      {
+        "id": "premier-fintech-poland-expo",
+        "slug": "fintech-poland-expo-warsaw",
+        "name": "FINTECH Poland Expo 2026",
+        "startDate": "2026-12-01T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-poland-expo",
+          "page:fintech-poland-expo-warsaw:2026-12-01",
+          "url:fintechexpopoland.com/en:2026-12-01",
+          "event:fintechpolandexpo2026:2026-12-01:warsaw"
+        ]
+      }
+    ],
+    "slotKey": "2026-11-30:afternoon"
   }
 }
