@@ -225031,6 +225031,47 @@
       "verification": "verified",
       "postId": "6b0cd2cffdca5b489420ef71",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532980605853085696"
+    },
+    {
+      "slug": "mgr248",
+      "company": "Hut 8",
+      "title": "Principal, Field Manager CXQC",
+      "platform": "linkedin",
+      "postedAt": "2026-11-30T01:31:47.151Z",
+      "expectedText": "Hut 8 is hiring Principal, Field Manager CXQC: https://hashtagweb3.com/mgr248/li?og=7",
+      "snapshot": {
+        "id": "5457205008",
+        "title": "Principal, Field Manager CXQC",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457205008",
+        "date": "2026-11-10T00:26:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Nueces County, TX",
+        "department": "Managed Services / Digital Technology",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr248"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Field Manager CXQC: https://hashtagweb3.com/mgr248/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/mgr248/li?og=7",
+          "title": "Principal, Field Manager CXQC at Hut 8 | Hashtag Web3",
+          "description": "Join Hut 8 as Principal, Field Manager CXQC. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mgr248.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "f4153126-9efb-48ce-8b44-97882500c447",
+      "verification": "creating"
     }
   ]
 }
