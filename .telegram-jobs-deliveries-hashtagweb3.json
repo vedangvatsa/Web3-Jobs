@@ -5149,5 +5149,121 @@
     "slotKey": "2026-11-30:morning",
     "messageId": 156572,
     "sentAt": "2026-11-30T04:04:23.141Z"
+  },
+  "c2f7405d-cc0d-477a-83eb-16cbed89082f": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T14:18:35.978Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "cc643f9e-0862-4cc6-a4dd-60683966c7fe",
+          "title": "Staff Protocol Engineer",
+          "company": "Fomo Labs",
+          "link": "https://jobs.ashbyhq.com/fomo-labs/cc643f9e-0862-4cc6-a4dd-60683966c7fe",
+          "date": "2026-11-12T21:33:53.726+00:00",
+          "source": "Ashby: Fomo Labs [fomo-labs]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng852"
+        },
+        "key": "cc643f9e-0862-4cc6-a4dd-60683966c7fe",
+        "slug": "eng852",
+        "url": "https://hashtagweb3.com/eng852?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fomo Labs",
+        "title": "Staff Protocol Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "d584c9ce-68f2-4ec6-bc98-29726915d309",
+          "title": "Web3 Business Development",
+          "company": "CertiK",
+          "link": "https://jobs.lever.co/certik/d584c9ce-68f2-4ec6-bc98-29726915d309",
+          "date": "2026-11-09T17:26:18.633Z",
+          "source": "Lever: CertiK [certik]",
+          "location": "US / Remote",
+          "workplaceType": "remote",
+          "department": "Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls445"
+        },
+        "key": "d584c9ce-68f2-4ec6-bc98-29726915d309",
+        "slug": "sls445",
+        "url": "https://hashtagweb3.com/sls445?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CertiK",
+        "title": "Web3 Business Development"
+      },
+      {
+        "snapshot": {
+          "id": "8354754",
+          "title": "Solutions Architect (Japan)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8354754",
+          "date": "2026-11-08T22:19:31-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Japan",
+          "department": "1153 Solutions Architecture (APAC)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc37"
+        },
+        "key": "8354754",
+        "slug": "arc37",
+        "url": "https://hashtagweb3.com/arc37?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Solutions Architect"
+      },
+      {
+        "snapshot": {
+          "id": "8927083002",
+          "title": "Formal Methods Research and Development",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002",
+          "date": "2026-11-09T11:45:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "New York, NY",
+          "department": "Software Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fmrd2"
+        },
+        "key": "8927083002",
+        "slug": "fmrd2",
+        "url": "https://hashtagweb3.com/fmrd2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Formal Methods Research and Development"
+      },
+      {
+        "snapshot": {
+          "id": "24a142de-4b42-43fb-8372-c8d2a22e5d7b",
+          "title": "Third-Party Risk Management (TPRM) Analyst",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/24a142de-4b42-43fb-8372-c8d2a22e5d7b",
+          "date": "2026-11-19T13:57:12.403+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote (California)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Corporate Functions",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an149"
+        },
+        "key": "24a142de-4b42-43fb-8372-c8d2a22e5d7b",
+        "slug": "an149",
+        "url": "https://hashtagweb3.com/an149?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Third-Party Risk Management"
+      }
+    ],
+    "message": "- Fomo Labs is hiring <a href=\"https://hashtagweb3.com/eng852?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Protocol Engineer</a>\n- CertiK is hiring <a href=\"https://hashtagweb3.com/sls445?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Web3 Business Development</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/arc37?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Architect</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/fmrd2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Formal Methods Research and Development</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/an149?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Third-Party Risk Management Analyst</a>",
+    "slotKey": "2026-11-30:afternoon"
   }
 }
