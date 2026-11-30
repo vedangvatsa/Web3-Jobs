@@ -1188,7 +1188,9 @@
     "sentAt": "2026-11-27T20:13:14.803Z"
   },
   "f31a4508-016f-4510-b006-85e91c2e346a": {
-    "status": "reserved",
+    "status": "rejected",
+    "rejectedAt": "2026-11-28T04:45:00.000Z",
+    "rejectedReason": "stale reservation cleared",
     "reservedAt": "2026-11-28T04:43:01.959Z",
     "stories": [
       {

@@ -101,6 +101,8 @@ async function main() {
       location: locationStr,
       type: pos.employment_type || 'Full-time',
       date: jobDate,
+      dateSource: 'Comeet.positions.datePosted',
+      dateVerified: true,
       source: 'Comeet: Utila',
       link,
       applyUrl: link,

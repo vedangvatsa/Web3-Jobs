@@ -8870,7 +8870,9 @@
     "sentAt": "2026-11-28T04:39:29.622Z"
   },
   "665367e9-5de8-4b78-9cfb-a06062331e73": {
-    "status": "reserved",
+    "status": "rejected",
+    "rejectedAt": "2026-11-28T12:15:00.000Z",
+    "rejectedReason": "stale reservation cleared",
     "reservedAt": "2026-11-28T12:14:03.263Z",
     "chatId": "@web3hiring",
     "jobs": [
