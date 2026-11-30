@@ -229907,6 +229907,41 @@
       "attemptId": "a98dd90e-484d-47bf-811d-310f87e6b90e",
       "verification": "verified",
       "postId": "0xeed4ca4147d48bb8ff2ae657da6b5312dfc90ec9"
+    },
+    {
+      "slug": "der",
+      "company": "Kraken",
+      "title": "Sr. Director, Enterprise Risk",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T20:10:14.645Z",
+      "expectedText": "Kraken is hiring Sr. Director, Enterprise Risk\n\nhttps://hashtagweb3.com/der/fc?og=7",
+      "snapshot": {
+        "id": "4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "title": "Sr. Director, Enterprise Risk",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+        "date": "2026-11-23T07:42:24.480+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Legal",
+        "active": true,
+        "dateVerified": true,
+        "slug": "der"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr. Director, Enterprise Risk\n\nhttps://hashtagweb3.com/der/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/der/fc?og=7"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "1a02413c-1226-4dc8-ac91-c4518d4626ef",
+      "verification": "creating"
     }
   ]
 }
