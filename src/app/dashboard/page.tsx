@@ -12,7 +12,7 @@ export const revalidate = 3600;
 const titleSegment = 'On-Chain Dashboard';
 const socialTitle = seoSocialTitle(titleSegment);
 const desc =
-  'Real-time Web3 metrics & visual intelligence: stablecoin velocity, Visa agentic payments, DeFi lending, DEX volume, tokenized treasuries, and protocol fees.';
+  'Web3 on-chain metrics dashboard with stablecoin data from DefiLlama, Visa Onchain Analytics snapshots, tokenized treasury benchmarks, DEX volume, and protocol fees. Updated when the site sync runs.';
 
 export const metadata: Metadata = {
   title: seoTitleSegment(titleSegment),

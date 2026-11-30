@@ -2,6 +2,12 @@ import dashboardData from '../../content/dashboard-metrics.json';
 
 export interface DashboardMetrics {
   updatedAt: string;
+  /** How each block is produced during sync-onchain-dashboard.py */
+  freshness?: {
+    defillamaBlocks: 'fetched-at-sync';
+    visaModules: 'script-snapshot';
+    rwaTreasuries: 'script-snapshot';
+  };
   overview: {
     totalStablecoinMarketCap: string;
     tokenizedTreasuriesMarketCap: string;

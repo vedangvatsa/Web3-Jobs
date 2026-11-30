@@ -48,6 +48,8 @@
     "enrich:cbdcs": "npx tsx scripts/enrich-cbdc-catalog.ts --apply --refresh",
     "expand:cbdcs": "tsx scripts/expand-cbdc-overviews.ts --apply",
     "test:cbdcs": "tsx scripts/test-cbdc-catalog-quality.ts",
+    "test:dashboard-copy": "tsx scripts/test-dashboard-copy.ts",
+    "sync:dashboard-metrics": "python3 scripts/sync-onchain-dashboard.py",
     "prune:thin-grants": "tsx scripts/prune-thin-grants.ts",
     "prune:closed-grants": "tsx scripts/prune-closed-grants.ts",
     "verify:grant-applications": "tsx scripts/verify-grant-applications.ts",

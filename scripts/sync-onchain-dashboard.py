@@ -3,7 +3,8 @@ import json
 import os
 from datetime import datetime, timezone
 
-REPO = "/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs"
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+REPO = os.environ.get("GITHUB_WORKSPACE") or os.path.dirname(SCRIPT_DIR)
 CONTENT_DIR = os.path.join(REPO, "content")
 OUT_FILE = os.path.join(CONTENT_DIR, "dashboard-metrics.json")
 
@@ -323,6 +324,11 @@ transactions_signal = {
 # 12. Assemble complete dataset
 data = {
     'updatedAt': datetime.now(timezone.utc).isoformat(),
+    'freshness': {
+        'defillamaBlocks': 'fetched-at-sync',
+        'visaModules': 'script-snapshot',
+        'rwaTreasuries': 'script-snapshot',
+    },
     'overview': {
         'totalStablecoinMarketCap': f"${total_stablecoin_mcap/1e9:.2f} Billion",
         'tokenizedTreasuriesMarketCap': "$14.80 Billion",
