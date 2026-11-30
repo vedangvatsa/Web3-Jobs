@@ -233043,9 +233043,9 @@
         "The Defiant"
       ],
       "id": "e0168c8f262addbacbf7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-11-30T17:09:30.000Z",
       "lastSeenAt": "2026-11-30T01:30:40.800Z",
       "articleSlug": "nvidiaholdings",
@@ -233067,7 +233067,21 @@
         "updatedAt": "2026-11-30T01:44:31.820Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-30T01:56:20.619Z",
+      "lastReviewedDay": "2026-11-30"
     },
     "eda788241bc4e93a1518": {
       "source": "The Defiant",
@@ -462715,6 +462729,23 @@
           "reviewedAt": "2026-11-30T01:53:10.371Z",
           "duplicateOf": "hoodischedule",
           "mergedInto": "c7a0e3a0817199fc0ad4"
+        },
+        "e0168c8f262addbacbf7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read Decrypt and Crypto Briefing (2 independent sites); facts include Yangtze River Delta filings, GB300 collateral loans, Megaspeed blacklist, Trump stake comments, Nov 16 overseas data center licensing rules. The Defiant 403, Bloomberg not directly opened.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:56:20.619Z",
+          "articleSlug": "nvidiaholdings"
         }
       },
       "baselineSlugs": [
