@@ -230908,9 +230908,9 @@
         "Decrypt"
       ],
       "id": "c7a0e3a0817199fc0ad4",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-28T02:05:08.508Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-11-30T04:29:47.000Z",
       "lastSeenAt": "2026-11-28T02:05:08.508Z",
       "articleSlug": "hoodischedule",
@@ -230940,7 +230940,25 @@
         "updatedAt": "2026-11-30T01:48:56.294Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/ethereum/pm/issues/2305",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-11-30T01:52:51.953Z",
+      "lastReviewedDay": "2026-11-30"
     },
     "93eb22ed4309b4b7bbde": {
       "source": "Crypto Briefing",
@@ -462650,6 +462668,27 @@
           "retrySearches": [
             "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
           ]
+        },
+        "c7a0e3a0817199fc0ad4": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Dec 15 19:12 UTC epoch 143616 Hoodi fork against Decrypt, Cointelegraph and the ACDC #192 primary agenda; Unchained and The Block returned 403. Wrote draft with hero image.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/ethereum/pm/issues/2305",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-11-30T01:52:51.953Z",
+          "articleSlug": "hoodischedule"
         }
       },
       "baselineSlugs": [
