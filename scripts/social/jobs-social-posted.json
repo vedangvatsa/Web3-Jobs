@@ -225465,6 +225465,39 @@
       "attemptId": "785cd862-5312-4bc8-ab61-f81bb8a098ea",
       "verification": "verified",
       "postId": "0x60f5d614654b13b0e2619f0450824a164e46bec8"
+    },
+    {
+      "slug": "vsa2",
+      "company": "Riot Platforms",
+      "title": "VP, Site Acquisition",
+      "platform": "farcaster",
+      "postedAt": "2026-11-30T01:37:17.908Z",
+      "expectedText": "Riot Platforms is hiring VP, Site Acquisition\n\nhttps://hashtagweb3.com/vsa2/fc?og=7",
+      "snapshot": {
+        "id": "89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+        "title": "VP, Site Acquisition",
+        "company": "Riot Platforms",
+        "link": "https://ats.rippling.com/riot-platforms-careers/jobs/89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+        "date": "2026-11-02T11:56:38.249000-08:00",
+        "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+        "location": "Remote",
+        "department": "Corporate Development",
+        "active": true,
+        "dateVerified": true,
+        "slug": "vsa2"
+      },
+      "payload": {
+        "text": "Riot Platforms is hiring VP, Site Acquisition\n\nhttps://hashtagweb3.com/vsa2/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/vsa2/fc?og=7"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "55b4a9a4-5b58-4a61-b6a1-4cfc782bb501",
+      "verification": "creating"
     }
   ]
 }
