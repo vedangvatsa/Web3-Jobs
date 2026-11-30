@@ -225531,7 +225531,8 @@
       },
       "account": "channel:base",
       "attemptId": "12b37281-c297-46c8-be36-b05901bff089",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9b00505dd7e82ee79c42146d092c7a78e898cb13"
     }
   ]
 }
