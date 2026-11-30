@@ -1387,5 +1387,36 @@
     "slotKey": "2026-11-29:evening",
     "messageId": 156570,
     "sentAt": "2026-11-29T22:02:46.455Z"
+  },
+  "ab3a517e-a7e4-48c5-b66c-c3335cffedfe": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T04:06:32.194Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "US Regulators Contact Banks Following Binance Hack",
+        "summary": "Reuters reported officials asked lenders about potential disruptions and suspicious transfers following the multibillion-dollar exploit.",
+        "link": "https://hashtagweb3.com/bankchecks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Fed and OCC Contact Banks About Unusual Activity After the Binance Hack"
+      },
+      {
+        "index": -1,
+        "headline": "European Entity Loses $106 Million in Exchange Theft",
+        "summary": "ZachXBT reported that stolen crypto funds were laundered using instant exchanges and Monero on November 1.",
+        "link": "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Mystery $106 million theft drains EU entity exchange accounts"
+      },
+      {
+        "index": -1,
+        "headline": "Tether CEO Claims Company Holds 150,000 Bitcoin",
+        "summary": "This figure is 50,000 tokens higher than the amount reported in the company's third-quarter reserve attestation.",
+        "link": "https://hashtagweb3.com/tetherbtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether CEO Says Company Holds About 150,000 Bitcoin"
+      }
+    ],
+    "slotKey": "2026-11-30:morning"
   }
 }
