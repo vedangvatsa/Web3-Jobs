@@ -228870,7 +228870,8 @@
       },
       "account": "channel:build",
       "attemptId": "dc8b0f92-1a2d-4c77-a40d-aa5991f2855b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2985450623a0926d91fe8dd650766a2d5df900cc"
     }
   ]
 }
