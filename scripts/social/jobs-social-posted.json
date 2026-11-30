@@ -228528,7 +228528,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "9eb64d8f-2237-42d1-aa30-3ac0801d8b88",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0dd6bd234bf7a8fe459a40"
     }
   ]
 }
