@@ -226672,6 +226672,46 @@
       "attemptId": "c7b392b5-7afa-450f-96c0-181564018c8b",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 30-Nov-26 06:20:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMvDWsOk2u1AqAhnIGAJg2m\"}"
+    },
+    {
+      "slug": "cmp83",
+      "company": "Bitdeer",
+      "title": "Legal Counsel - Norway",
+      "platform": "bluesky",
+      "postedAt": "2026-11-30T14:20:02.922Z",
+      "expectedText": "Bitdeer is hiring Legal Counsel: https://hashtagweb3.com/cmp83/bsky?og=7",
+      "snapshot": {
+        "id": "e8a7c1b900b1",
+        "title": "Legal Counsel - Norway",
+        "company": "Bitdeer",
+        "link": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+        "date": "2026-11-03",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Bitdeer [bitdeer]",
+        "location": "Oslo, NO",
+        "isRemote": false,
+        "department": "",
+        "active": true,
+        "dateEvidence": {
+          "url": "https://bitdeer.breezy.hr/p/e8a7c1b900b1-legal-counsel-norway",
+          "checkedAt": "2026-11-04T00:07:24.645Z",
+          "bodySha256": "fff1eefc4718a6255d20076c7901d7469ca2140555bfd25f0562d13f6be16de8",
+          "provider": "breezy",
+          "datePosted": "2026-11-03"
+        },
+        "slug": "cmp83"
+      },
+      "payload": {
+        "text": "Bitdeer is hiring Legal Counsel: https://hashtagweb3.com/cmp83/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/cmp83/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cmp83.png?v=7",
+        "company": "Bitdeer",
+        "title": "Legal Counsel - Norway",
+        "description": "Join Bitdeer as Legal Counsel - Norway. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "29f125de-7c0f-4abd-bfcd-08106f3e0fd1",
+      "verification": "creating"
     }
   ]
 }
