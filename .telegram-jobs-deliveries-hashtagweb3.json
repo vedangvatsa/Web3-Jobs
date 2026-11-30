@@ -5267,5 +5267,121 @@
     "slotKey": "2026-11-30:afternoon",
     "messageId": 156577,
     "sentAt": "2026-11-30T14:18:39.389Z"
+  },
+  "85e30272-d232-499a-865e-40e2849945e5": {
+    "status": "reserved",
+    "reservedAt": "2026-11-30T20:03:24.457Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5031536101",
+          "title": "Strategic Finance Senior Manager",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5031536101",
+          "date": "2026-11-09T23:15:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Singapore",
+          "department": "Corporate - Strategic Finance ",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr247"
+        },
+        "key": "5031536101",
+        "slug": "mgr247",
+        "url": "https://hashtagweb3.com/mgr247?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Strategic Finance Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8375966",
+          "title": "Accounts Receivable Analyst",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8375966",
+          "date": "2026-11-18T14:01:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "SEA, NYC",
+          "department": "6426 Monetization Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls538"
+        },
+        "key": "8375966",
+        "slug": "sls538",
+        "url": "https://hashtagweb3.com/sls538?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Accounts Receivable Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8396624",
+          "title": "Senior Manager, HR Business Partner, Sales & Prime Brokerage",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8396624?gh_jid=8396624",
+          "date": "2026-11-17T14:03:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "New York, NY, United States",
+          "department": "People Operations",
+          "active": true,
+          "salary": "$172k – $193.5k/yr",
+          "dateVerified": true,
+          "slug": "rec73"
+        },
+        "key": "8396624",
+        "slug": "rec73",
+        "url": "https://hashtagweb3.com/rec73?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "b4dc8249-5e6d-4c64-a4e8-cce3dd2be239",
+          "title": "VP, Compliance (Global Financial Intelligence Unit)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/b4dc8249-5e6d-4c64-a4e8-cce3dd2be239",
+          "date": "2026-11-16T19:18:29.884Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Chicago,IL)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "salary": "USD 180,000 - USD 250,000 per year",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp178"
+        },
+        "key": "b4dc8249-5e6d-4c64-a4e8-cce3dd2be239",
+        "slug": "cmp178",
+        "url": "https://hashtagweb3.com/cmp178?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "VP, Compliance"
+      },
+      {
+        "snapshot": {
+          "id": "4008823201",
+          "title": "Senior/Product Designer - Visual Focus",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4008823201",
+          "date": "2026-11-03T07:41:56-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Hong Kong; Malaysia; Singapore",
+          "department": "Design Studio",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm423"
+        },
+        "key": "4008823201",
+        "slug": "pm423",
+        "url": "https://hashtagweb3.com/pm423?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior/Product Designer"
+      }
+    ],
+    "message": "- StraitsX is hiring <a href=\"https://hashtagweb3.com/mgr247?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Finance Senior Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls538?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounts Receivable Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rec73?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, HR Business Partner, Sales &amp; Prime Brokerage</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp178?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, Compliance</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm423?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Designer - Visual Focus</a>",
+    "slotKey": "2026-11-30:evening"
   }
 }
