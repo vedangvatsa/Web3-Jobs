@@ -227797,7 +227797,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "1d5fa0f9-9080-4ea7-a459-a811abf11254",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcd3b0bf95adb633b694e1bf330455f19e0d4a6f4"
     }
   ]
 }
