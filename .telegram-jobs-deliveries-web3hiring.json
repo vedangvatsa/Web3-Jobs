@@ -8988,7 +8988,7 @@
     "slotKey": "2026-11-28:afternoon"
   },
   "d35cb076-2653-4116-a790-a3b8ab1fc8c8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-11-30T14:18:16.647Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -9100,6 +9100,8 @@
       }
     ],
     "message": "- CoinsPaid is hiring <a href=\"https://hashtagweb3.com/cmp198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/int65?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Preconstruction Intern</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/rs23?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Trust &amp; Treasury Officer</a>\n- GSR Markets is hiring <a href=\"https://hashtagweb3.com/ops207?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations Analyst</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mgr238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Portfolio Manager &amp; Director</a>",
-    "slotKey": "2026-11-30:afternoon"
+    "slotKey": "2026-11-30:afternoon",
+    "messageId": 16690,
+    "sentAt": "2026-11-30T14:18:19.734Z"
   }
 }
