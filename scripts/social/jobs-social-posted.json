@@ -230337,7 +230337,8 @@
       },
       "account": "profile",
       "attemptId": "f9d0f097-10de-46af-94d0-c8c1cac871fc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb16e20f16c6188a1a91e4ebd4df8af5da94ae5c6"
     }
   ]
 }
