@@ -131,6 +131,9 @@
   "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
   "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
   "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -395,6 +398,12 @@
   "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
   "Reflection AI releases open-source safety benchmarks for AI agents",
   "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+  "Cryptographers form group to address AI-driven security threats",
+  "A mystery cybersecurity paper is sowing panic in the AI world",
+  "Anthropic pauses model training to advocate for AI regulation",
+  "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "Google and Molecule.one use AI to discover chemical reactions",
+  "New AI-driven chemistry discovery points the way to ‘alien science’",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -526,5 +535,8 @@
   "fp:cash|cod|down|indian|investment|investor|leav|limit|lovabl|replit",
   "fp:200m|22b|accelerat|cpu|design|focus|gen|hit|next|nuvacor",
   "fp:agentic|amazon|capability|challeng|directly|doc|document|googl|integrat|introduc",
-  "fp:beam|benchmark|content|cyber|misus|monitor|nist|open|pitch|reflection"
+  "fp:beam|benchmark|content|cyber|misus|monitor|nist|open|pitch|reflection",
+  "fp:address|advanc|caus|coalition|cryptographer|cybersecurity|driven|encryption|form|group",
+  "fp:advocat|amodei|anthropic|call|delay|frontier|law|legislativ|lobby|next",
+  "fp:accelerat|alien|automat|breakthrough|chemical|chemistry|collaboration|commercially|discover|discovery"
 ]
