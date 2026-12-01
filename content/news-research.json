@@ -234596,27 +234596,27 @@
       "id": "41fca35ba133a83033cc",
       "status": "deferred",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-01T17:33:51.000Z",
       "lastSeenAt": "2026-11-30T01:30:40.800Z",
       "reason": "source-blocked",
-      "note": "Re-attempted: BeInCrypto readable (CZ consulting lawyers over Netflix's The Altruists, Binance Blockchain Week Bangkok Nov 28, defamation claim, Moore admitted invented scene in Vulture); CoinDesk independent piece still HTTP 429. One outlet read; need second independent source before drafting.",
+      "note": "Retry: BeInCrypto returned HTTP 403 via curl and WebFetch; CoinDesk independent report returned HTTP 429 via both. Prior review read BeInCrypto only; still need a second readable independent source before drafting.",
       "sourceChecks": [
         {
           "url": "https://beincrypto.com/binance-cz-netflix-lawsuit-ftx-the-altruists/",
-          "outcome": "read"
+          "outcome": "blocked"
         },
         {
           "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-30T01:43:47.275Z",
+      "reviewedAt": "2026-12-01T00:23:30.744Z",
       "retrySearches": [
         "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
       ],
-      "lastReviewedDay": "2026-11-30",
-      "nextReviewDate": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "a5ef348c3fcd0a2d0b0b": {
       "source": "CryptoSlate",
@@ -470248,6 +470248,25 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:23:02.997Z"
+        },
+        "41fca35ba133a83033cc": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Retry: BeInCrypto returned HTTP 403 via curl and WebFetch; CoinDesk independent report returned HTTP 429 via both. Prior review read BeInCrypto only; still need a second readable independent source before drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/binance-cz-netflix-lawsuit-ftx-the-altruists/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:23:30.744Z",
+          "retrySearches": [
+            "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
+          ]
         }
       },
       "baselineSlugs": [
