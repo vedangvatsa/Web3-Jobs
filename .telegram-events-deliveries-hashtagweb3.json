@@ -2152,5 +2152,48 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 156584,
     "sentAt": "2026-11-30T20:03:26.842Z"
+  },
+  "0dcc40b0-ea91-4eb6-9468-8eabd13a6606": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:17:30.015Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-enterprise-ai-expo",
+        "slug": "enterprise-ai-expo-muscat",
+        "name": "Enterprise AI Expo 2026",
+        "startDate": "2026-12-02T09:00:00.000Z",
+        "keys": [
+          "premier-enterprise-ai-expo",
+          "page:enterprise-ai-expo-muscat:2026-12-02",
+          "event:enterpriseaiexpo2026:2026-12-02:muscat"
+        ]
+      },
+      {
+        "id": "premier-ai-digital-tech-blockchain-revolution-summit",
+        "slug": "ai-digital-tech-blockchain-revolution-summit-bergamo",
+        "name": "AI Digital Tech and Blockchain Revolution Summit 2026",
+        "startDate": "2026-12-02T09:00:00.000Z",
+        "keys": [
+          "premier-ai-digital-tech-blockchain-revolution-summit",
+          "page:ai-digital-tech-blockchain-revolution-summit-bergamo:2026-12-02",
+          "event:aidigitaltechandblockchainrevolutionsummit2026:2026-12-02:bergamo"
+        ]
+      },
+      {
+        "id": "premier-insurtech-insights-asia",
+        "slug": "insurtech-insights-asia-2026",
+        "name": "Insurtech Insights Asia 2026",
+        "startDate": "2026-12-02T16:23:00.000Z",
+        "keys": [
+          "premier-insurtech-insights-asia",
+          "page:insurtech-insights-asia-2026:2026-12-02",
+          "url:insurtechinsights.com/asia:2026-12-02",
+          "event:insurtechinsightsasia2026:2026-12-02:"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-01:morning"
   }
 }
