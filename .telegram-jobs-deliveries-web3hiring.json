@@ -9456,5 +9456,120 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 229,
     "sentAt": "2026-11-30T20:03:18.633Z"
+  },
+  "466f3697-5c61-41f5-bf4d-a54ec7b14c51": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:17:26.189Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "3390c091-12df-4b17-8b2b-9e3d642d7832",
+          "title": "Senior Engineering Manager, PEG",
+          "company": "Ava Labs",
+          "link": "https://jobs.ashbyhq.com/ava-labs/3390c091-12df-4b17-8b2b-9e3d642d7832",
+          "date": "2026-11-16T22:48:16.870+00:00",
+          "source": "Ashby: Ava Labs [ava-labs]",
+          "location": "Remote (USA)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng799"
+        },
+        "key": "3390c091-12df-4b17-8b2b-9e3d642d7832",
+        "slug": "eng799",
+        "url": "https://hashtagweb3.com/eng799?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ava Labs",
+        "title": "Senior Engineering Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8324997",
+          "title": "Account Executive, Platforms Enterprise ( Hunter ) Japan",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8324997",
+          "date": "2026-11-02T08:21:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Tokyo",
+          "department": "1195 Account Executives (APAC)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls383"
+        },
+        "key": "8324997",
+        "slug": "sls383",
+        "url": "https://hashtagweb3.com/sls383?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "8370740",
+          "title": "Senior Recruiting Coordinator",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8370740?gh_jid=8370740",
+          "date": "2026-11-10T06:00:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Recruiting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rc5"
+        },
+        "key": "8370740",
+        "slug": "rc5",
+        "url": "https://hashtagweb3.com/rc5?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Senior Recruiting Coordinator"
+      },
+      {
+        "snapshot": {
+          "id": "8922042002",
+          "title": "Machine Learning Compiler Engineer",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8922042002?gh_jid=8922042002",
+          "date": "2026-11-03T15:15:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "New York, NY",
+          "department": "Machine Learning",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng717"
+        },
+        "key": "8922042002",
+        "slug": "eng717",
+        "url": "https://hashtagweb3.com/eng717?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Machine Learning Compiler Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5048919101",
+          "title": "Head of Financial Cloud Product",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
+          "date": "2026-11-26T23:34:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Dubai, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+          "department": "Financial Cloud",
+          "active": true,
+          "slug": "pm350",
+          "dateVerified": true
+        },
+        "key": "5048919101",
+        "slug": "pm350",
+        "url": "https://hashtagweb3.com/pm350?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Head of Financial Cloud Product"
+      }
+    ],
+    "message": "- Ava Labs is hiring <a href=\"https://hashtagweb3.com/eng799?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Engineering Manager, PEG</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls383?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Platforms Enterprise Japan</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rc5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Recruiting Coordinator</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/eng717?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Machine Learning Compiler Engineer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm350?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Financial Cloud Product</a>",
+    "slotKey": "2026-12-01:morning"
   }
 }
