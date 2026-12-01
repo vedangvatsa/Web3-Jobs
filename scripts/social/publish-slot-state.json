@@ -1761,10 +1761,12 @@
           "strive48",
           "stusds"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-01T05:17:06.260Z",
         "buildId": "daily-20261201-46581681569-1",
-        "rolloutId": "daily-20261201-46581681569-1"
+        "rolloutId": "daily-20261201-46581681569-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-01T05:35:58.959Z"
       }
     ]
   }
