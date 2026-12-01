@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PersonalLinkedInClient, type PersonalLinkedInConfig } from './linkedin-personal';
 import { authorizationUrl, callbackCode, SCOPES } from './authorize-linkedin-personal';
-import { linkedInTargets, publishLinkedInTargets, hasLinkedInReceipt, type LinkedInReceipt } from './linkedin-targets';
+import { linkedInTargets, activeLinkedInTargets, publishLinkedInTargets, hasLinkedInReceipt, type LinkedInReceipt } from './linkedin-targets';
 
 const config: PersonalLinkedInConfig = { token: 'test-token', memberId: 'authorized-member', expiresAt: '2099-01-01T00:00:00Z', version: '202609' };
 const link = { url: 'https://hashtagweb3.com/engineer/li?og=7', title: 'Engineer at Example', description: 'Remote engineering role' };
@@ -20,6 +20,12 @@ function mockClient(responses: Response[], settings = config) {
 const json = (body: unknown) => Response.json(body);
 const receipt = () => new Response(null, { status: 201, headers: { 'x-restli-id': 'urn:li:share:123456' } });
 
+test('an expired personal token is not a required LinkedIn destination', () => {
+  const env = { LINKEDIN_PERSONAL_ENABLED: 'true', LINKEDIN_PERSONAL_MEMBER_ID: config.memberId, LINKEDIN_PERSONAL_TOKEN_EXPIRES_AT: '2000-01-01T00:00:00Z' };
+  assert.equal(linkedInTargets(env).some(target => target.transport === 'direct'), true);
+  assert.equal(activeLinkedInTargets(env, Date.parse('2026-12-01T00:00:00Z')).some(target => target.transport === 'direct'), false);
+  assert.equal(activeLinkedInTargets({ ...env, LINKEDIN_PERSONAL_TOKEN_EXPIRES_AT: '2099-01-01T00:00:00Z' }).some(target => target.transport === 'direct'), true);
+});
 test('personal posting is opt-in and uses the OAuth member ID, not the vanity URL', () => {
   assert.equal(linkedInTargets({}).length, 2);
   const targets = linkedInTargets({ LINKEDIN_PERSONAL_ENABLED: 'true', LINKEDIN_PERSONAL_MEMBER_ID: config.memberId });

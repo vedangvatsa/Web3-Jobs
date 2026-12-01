@@ -43,7 +43,7 @@
 import * as path from 'path';
 import dotenv from 'dotenv';
 import { BufferXClient, BUFFER_X_CHANNEL_ID, BUFFER_X_ACCOUNT } from './buffer-x';
-import { linkedInTargets, hasLinkedInReceipt, type LinkedInTarget } from './linkedin-targets';
+import { linkedInTargets, activeLinkedInTargets, hasLinkedInReceipt, type LinkedInTarget } from './linkedin-targets';
 import { verifyLinkedInBuffer } from './job-linkedin-verification';
 export { verifyLinkedInBuffer } from './job-linkedin-verification';
 import { PersonalLinkedInClient, personalLinkedInConfig } from './linkedin-personal';
@@ -121,7 +121,7 @@ function verifiedPlatformsForSlug(state: SocialState, slug: string): Set<SocialP
   if (isFarcasterComplete(state, slug)) {
     platforms.add('farcaster');
   }
-  if (linkedInTargets().every((target) => hasLinkedInReceipt(state.history, slug, target))) {
+  if (activeLinkedInTargets().every((target) => hasLinkedInReceipt(state.history, slug, target))) {
     platforms.add('linkedin');
   }
   return platforms;
@@ -1182,7 +1182,11 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     const currentJob = jobsToPost[round];
     const { company, title, slug } = currentJob;
     const shouldPostAll = platform === 'all' || platform === 'both';
-    if (++checkedCandidates > MAX_PREFLIGHT_CANDIDATES) throw new Error('Job preflight candidate limit reached; no unverified fallback permitted');
+    if (++checkedCandidates > MAX_PREFLIGHT_CANDIDATES) {
+      console.warn(`Job preflight stopped after ${MAX_PREFLIGHT_CANDIDATES} unverified candidates. Cursor saved; no unverified job was posted.`);
+      await save();
+      return;
+    }
     const preflight = () => assertPublishableJob(currentJob);
     const beforeSend = isDryRun ? preflight : posting.beforeSend(preflight);
     try {
@@ -1193,7 +1197,10 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
       console.warn(`Skipped ${slug}: ${(error as Error).message}`);
       rejectedPreviewSlugs.add(slug);
       const replacement = pickNextJob(company.toLowerCase(), slug, new Set([...rejectedPreviewSlugs, ...jobsToPost.map(job => job.slug)]));
-      if (!replacement) return;
+      if (!replacement) {
+        await save();
+        return;
+      }
       jobsToPost.splice(round--, 1, replacement);
       continue;
     }
@@ -1279,7 +1286,7 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
   console.log(farcasterPostText);
   console.log(`-----------------------------------------------`);
 
-  console.log(`\n--- Preview: LinkedIn (${linkedInTargets().map((target) => `${target.label} via ${target.transport === 'direct' ? 'LinkedIn API' : 'Buffer'}`).join(' + ')}) ---`);
+  console.log(`\n--- Preview: LinkedIn (${activeLinkedInTargets().map((target) => `${target.label} via ${target.transport === 'direct' ? 'LinkedIn API' : 'Buffer'}`).join(' + ')}) ---`);
   console.log(linkedinPostText);
   console.log(`--------------------------------------------------------`);
 
@@ -1455,7 +1462,10 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
       if (!preview) {
         console.error('✗ LinkedIn publish skipped by readiness gate (see above). Not marking as posted.');
       } else {
-        const targets = linkedInTargets();
+        const targets = activeLinkedInTargets();
+        if (linkedInTargets().length !== targets.length) {
+          console.warn('Personal LinkedIn token is expired or expiring; that destination is skipped until it is reauthorized.');
+        }
         for (const target of targets) {
           if (hasLinkedInReceipt(state.history, slug, target)) continue;
           try {

@@ -36,11 +36,14 @@ test('caps two videos per slot and six per UTC day even on manual retries', () =
   const malformed: Ledger = {...ledger, slots: {...ledger.slots, '2026-10-01:evening': [], '2026-10-01:old': ['e', 'f']}};
   assert.throws(() => assertCapacity(malformed, '2026-10-01:evening', 1), /daily limit/);
 });
-test('late automatic backups do not publish; explicit manual run still requires today', () => {
-  const now = new Date('2026-10-01T05:00:00Z');
-  assert.throws(() => assertPostingTime('2026-10-01', 'morning', false, now), /window/);
-  assert.doesNotThrow(() => assertPostingTime('2026-10-01', 'morning', true, now));
-  assert.throws(() => assertPostingTime('2026-09-30', 'morning', true, now), /today/);
+test('automatic videos use the open slot, including late cron and an evening run after midnight', () => {
+  const lateMorning = new Date('2026-10-01T05:00:00Z');
+  assert.doesNotThrow(() => assertPostingTime('2026-10-01', 'morning', false, lateMorning));
+  assert.throws(() => assertPostingTime('2026-10-01', 'morning', false, new Date('2026-10-01T11:30:00Z')), /window/);
+  assert.doesNotThrow(() => assertPostingTime('2026-10-01', 'evening', false, new Date('2026-10-02T00:15:00Z')));
+  assert.throws(() => assertPostingTime('2026-10-01', 'evening', false, new Date('2026-10-02T03:30:00Z')), /window/);
+  assert.doesNotThrow(() => assertPostingTime('2026-10-01', 'morning', true, lateMorning));
+  assert.throws(() => assertPostingTime('2026-09-30', 'morning', true, lateMorning), /today/);
 });
 test('closed jobs, changed pay or changed employers cannot reuse old videos', () => {
   assert.equal(matchesSnapshot(video, {...video.snapshot, active: true}), true);

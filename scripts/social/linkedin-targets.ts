@@ -31,6 +31,15 @@ export function linkedInTargets(env = process.env): LinkedInTarget[] {
   return targets;
 }
 
+/** Drop a personal destination whose token cannot succeed, so it cannot block the company pages. */
+export function activeLinkedInTargets(env = process.env, now = Date.now()): LinkedInTarget[] {
+  return linkedInTargets(env).filter(target => {
+    if (target.transport !== 'direct') return true;
+    const expiry = Date.parse(env.LINKEDIN_PERSONAL_TOKEN_EXPIRES_AT || '');
+    return Number.isFinite(expiry) && expiry > now + 60000;
+  });
+}
+
 export function hasLinkedInReceipt(history: LinkedInReceipt[], slug: string, target: LinkedInTarget): boolean {
   return history.some((entry) =>
     entry.slug === slug && entry.platform === 'linkedin' && (!entry.verification || entry.verification === 'verified') &&

@@ -514,9 +514,9 @@ async function main() {
       skippedKnown++;
       continue;
     }
-    if (!canImportEvent({ id, startDate: e.start_at, endDate: e.end_at }, eventTombstones)) continue;
     const prev = existingById.get(id);
     if (prev?.sourceVerification) {
+      if (!canImportEvent(prev, eventTombstones)) continue;
       nextEvents.push(prev);
       knownUrls.add(url);
       continue;
@@ -524,7 +524,7 @@ async function main() {
     const { city, country, location } = buildLocation(e);
     const slug = prev?.slug || proposeSlug(e.name, lumaSlugFromUrl(url), takenSlugs, e.start_at);
 
-    nextEvents.push({
+    const record = {
       ...prev,
       id,
       slug,
@@ -540,7 +540,9 @@ async function main() {
       coverImage: e.cover_url || e.social_image_url || null,
       source: 'luma-crypto',
       sideEventFor: inferSideEvents(e),
-    });
+    };
+    if (!canImportEvent(record, eventTombstones)) continue;
+    nextEvents.push(record);
     knownUrls.add(url);
   }
 

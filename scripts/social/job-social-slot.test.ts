@@ -371,3 +371,24 @@ test('the parent passes scheduled date/slot while standalone manual dispatch kee
   }
   assert.ok(child.jobs['post-opening'].steps.some((step: { run?: string }) => step.run?.includes('scripts/social/job-social-*.test.ts')));
 });
+
+test('a streak of unverified employers saves the rotation cursor instead of failing the slot', async t => {
+  const h = cliFixture(t, 'all');
+  process.argv = ['node', 'poster', '--platform', 'all'];
+  const jobs = Array.from({ length: 20 }, (_, index) => ({
+    ...job,
+    id: `employer-${index}`,
+    slug: `role${index}`,
+    title: `Role ${index}`,
+    link: `https://careers.example.com/roles/role${index}`,
+  }));
+  mockSite(t, async url => {
+    if (url.endsWith('/data/jobs-runtime.json')) return Response.json(jobs);
+    if (url.startsWith('https://careers.example.com/')) return new Response('gone', { status: 404 });
+  });
+  await main({ store: h.store });
+  const saved = h.saves.at(-1);
+  assert.ok(saved, 'cursor was saved');
+  assert.ok(saved.lastIndex > 0);
+  assert.equal(h.state.history.length, 0);
+});

@@ -8,6 +8,7 @@
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { learnRoutes } from '../src/lib/learn-routes';
 
@@ -78,8 +79,23 @@ for (const file of dynamicPages) {
   }
 }
 
-const nextConfig = fs.readFileSync(path.join(process.cwd(), 'next.config.mjs'), 'utf8');
-assert.match(nextConfig, /\/cbdcs\/:slug/, 'Legacy /cbdcs/:slug must redirect instead of prerendering');
+// Firebase App Hosting replaces next.config.mjs with a wrapper that imports
+// next.config.original.mjs before prebuild. Check both so the redirect guard
+// does not fail the deploy on the generated file.
+function nextConfigSource(root: string): string {
+  return ['next.config.mjs', 'next.config.original.mjs']
+    .map(name => {
+      const file = path.join(root, name);
+      return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+    })
+    .join('\n');
+}
+const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'fah-config-'));
+fs.writeFileSync(path.join(fixture, 'next.config.mjs'), "import originalConfig from './next.config.original.mjs';\nexport default originalConfig;\n");
+fs.writeFileSync(path.join(fixture, 'next.config.original.mjs'), "{ source: '/cbdcs/:slug', destination: '/:slug', permanent: true }\n");
+assert.match(nextConfigSource(fixture), /\/cbdcs\/:slug/, 'App Hosting wrapper must still see the redirect in next.config.original.mjs');
+fs.rmSync(fixture, { recursive: true });
+assert.match(nextConfigSource(process.cwd()), /\/cbdcs\/:slug/, 'Legacy /cbdcs/:slug must redirect instead of prerendering');
 
 const staticPages = pages.length - dynamicPages.length;
 const estimated = staticPages + learnRoutes.length + 10 + 4;

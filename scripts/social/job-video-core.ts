@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {isJobAgeEligible} from '../../src/lib/job-age-policy.mjs';
 import {assertPublishableJob} from '../lib/job-publish-guard.mjs';
+import {postingSlot} from './posting-slot.mjs';
 
 export type Platform = 'instagram' | 'youtube' | 'tiktok';
 export type LiveJob = {slug: string; id: string; company: string; title: string; link: string; location?: string; salary?: string; active?: boolean; date?: string};
@@ -71,11 +72,14 @@ export function assertCapacity(ledger: Ledger, slot: string, newCount: number): 
 }
 
 export function assertPostingTime(date: string, slot: string, manual: boolean, now = new Date()): void {
-  if (date !== now.toISOString().slice(0, 10)) throw new Error('Video publishing date is not today');
-  const minute = {morning: 210, afternoon: 690, evening: 1170}[slot];
-  if (minute === undefined) throw new Error('Unknown video slot');
-  const start = Date.parse(`${date}T00:00:00Z`) + minute * 60000;
-  if (!manual && (now.getTime() < start || now.getTime() >= start + 3600000)) throw new Error('Outside the video posting window');
+  const window = postingSlot(slot, date);
+  if (manual && date !== now.toISOString().slice(0, 10)) throw new Error('Video publishing date is not today');
+  // Public-repo cron often lands hours late. The open slot lasts until the next
+  // slot, including an evening run that crosses midnight. A one-hour window
+  // made every late scheduled video job exit 1.
+  if (!manual && (now.getTime() < window.start || now.getTime() >= window.end)) {
+    throw new Error('Outside the video posting window');
+  }
 }
 
 export function jobPostings(html: string): Record<string, unknown>[] {

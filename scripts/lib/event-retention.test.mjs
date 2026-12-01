@@ -95,3 +95,9 @@ test('cleanup removes records, aliases, descriptions, audit copies and unused as
   assert.equal(read('content/event-tombstones.json').old, undefined);
   assert.equal(removedEventStatus('/old', read('content/event-tombstones.json'), Date.parse('2027-10-12T00:00:00Z')), null);
 });
+
+test('scheduled hackathon sync uses the repo root, not a developer machine path', () => {
+  const source = fs.readFileSync(path.join(process.cwd(), 'scripts/sync-hackathons.py'), 'utf8');
+  assert.equal(source.includes('/Users/'), false);
+  assert.match(source, /dirname\(os\.path\.dirname\(os\.path\.abspath\(__file__\)\)\)/);
+});

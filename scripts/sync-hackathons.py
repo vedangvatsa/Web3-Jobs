@@ -4,7 +4,7 @@ import os
 import re
 from datetime import datetime, timezone
 
-REPO = "/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs"
+REPO = os.environ.get("GITHUB_WORKSPACE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(REPO, "content")
 OUT_FILE = os.path.join(CONTENT_DIR, "hackathons-runtime.json")
 EVENTS_FILE = os.path.join(CONTENT_DIR, "events-runtime.json")
