@@ -17,7 +17,11 @@ import {
   parseCbdcOverviewBlocks,
   stripCbdcOverviewMarkdown,
 } from '../src/lib/cbdc-overview-format';
-import { assertCleanCbdcProse, isCbdcScrapeGarbage } from '../src/lib/cbdc-prose-sanitize';
+import {
+  assertCleanCbdcProse,
+  isCbdcScrapeGarbage,
+  isCbdcStoredParagraphJunk,
+} from '../src/lib/cbdc-prose-sanitize';
 import { CBDC_META_LEAK_PATTERN } from '../src/lib/cbdc-reader-prose';
 
 const catalog = JSON.parse(
@@ -95,6 +99,16 @@ for (const row of catalog) {
 
   assertCleanCbdcProse(markdown, row.slug);
   assertCleanCbdcProse(row.goals || '', row.slug);
+
+  const storedBlocks = parseCbdcOverviewBlocks(row.goals || '');
+  const storedParas = [
+    ...storedBlocks.introParagraphs,
+    ...storedBlocks.sections.flatMap((s) => s.paragraphs),
+  ];
+  assert.ok(
+    storedParas.every((p) => !isCbdcStoredParagraphJunk(p)),
+    `${row.slug}: scrape or site-chrome paragraph still in stored goals`
+  );
 }
 
 assert.equal(genericNames, 0, `generic digitalCurrency rows: ${genericNames}`);

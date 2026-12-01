@@ -47,6 +47,7 @@
     "sync:cbdcs": "npx tsx scripts/sync-cbdc-catalog.ts",
     "enrich:cbdcs": "npx tsx scripts/enrich-cbdc-catalog.ts --apply --refresh",
     "expand:cbdcs": "tsx scripts/expand-cbdc-overviews.ts --apply",
+    "scrub:cbdcs": "tsx scripts/scrub-cbdc-junk-goals.ts --apply",
     "test:cbdcs": "tsx scripts/test-cbdc-catalog-quality.ts",
     "test:dashboard-copy": "tsx scripts/test-dashboard-copy.ts",
     "sync:dashboard-metrics": "python3 scripts/sync-onchain-dashboard.py",

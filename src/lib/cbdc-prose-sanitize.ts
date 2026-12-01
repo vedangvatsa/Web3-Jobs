@@ -2,7 +2,33 @@ import { assertNoCbdcMetaLeaks } from '@/lib/cbdc-reader-prose';
 
 /** Scrape failures and site chrome from Jina or central-bank pages — never show on CBDC profiles. */
 export const CBDC_SCRAPE_GARBAGE =
-  /tailor our content specifically|we use cookies to personalize|your consent allows us to offer|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot|think you were a bot|cached snapshot of the original page|explicitly specify a timeout|security service to protect against|renovamos nuestra plataforma web|debido a esta actualización|cookies esenciales para su funcionamiento|política de uso de datos|centro de atención|se abre en una pestaña nueva/i;
+  /tailor our content specifically|we use cookies to personalize|your consent allows us to offer|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot|think you were a bot|cached snapshot of the original page|explicitly specify a timeout|security service to protect against|renovamos nuestra plataforma web|debido a esta actualización|cookies esenciales para su funcionamiento|política de uso de datos|centro de atención|se abre en una pestaña nueva|skip to main content|videos you watch may be added|sign in to youtube on your computer|information about the organisation|information about the main functions of|information about the rupiah|publications include regulations, reports and papers|d i g i t a l a s s e t i n d e x|a k t u e l l e e n t w i c k l u n g e n|erprobung von interoperabilitätslösungen|meilensteine im dlt-pilot-regime|deutsche kryptoverwahrlizenz gilt nur noch|detaillierte informationen zur berechnung des index/i;
+
+/** Paragraphs that must never persist in catalog goals (intro or body). */
+const STORED_JUNK =
+  /^>\s|^views expressed in this work are those of the authors/i;
+
+const AUTHOR_PAGE_SOUP =
+  /central bank of brazil brasilia|31st august 2017|aldenio de vilaca burgos/i;
+
+export function isCbdcStoredParagraphJunk(paragraph: string): boolean {
+  const t = paragraph.trim();
+  if (!t) return true;
+  if (CBDC_SCRAPE_GARBAGE.test(t)) return true;
+  if (INTRO_JUNK.test(t)) return true;
+  if (/\[[^\]]+\]\(javascript[.:]/i.test(t)) return true;
+  if (/\[\!\[Image|\[Image \d:/i.test(t)) return true;
+  if (STORED_JUNK.test(t)) return true;
+  if (AUTHOR_PAGE_SOUP.test(t)) return true;
+  if (/^\d{2,4}(\s+\d{2,4}){5,}/.test(t)) return true;
+  if (/^(?:\d+\s+){2,}[A-Z]{2}\s+\d{4}/.test(t)) return true;
+  if (/^\[skip to main content\]/i.test(t)) return true;
+  if (/(?:[A-Z][a-z]+\s+){6,}/.test(t) && t.length < 220 && !/\b(?:paper|research|bank|settlement|ledger)\b/i.test(t)) {
+    return true;
+  }
+  if (t.length >= 40 && isCbdcIntroJunk(t)) return true;
+  return false;
+}
 
 const INTRO_JUNK =
   /^\[?\]?\(https?:|skip to:|welcome to |why cookies|request blocked|cloudfront|global finance:|paypers|are you an arabic|© |graphic design by|voto \d|prnewswire|black friday|wall street journal|mint at flat|necessary cookies|information guide for|hereinafter|valor had|photo:|under the previous strategy|annual transaction volumes grew at/i;
