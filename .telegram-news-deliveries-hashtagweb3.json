@@ -1486,5 +1486,36 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 156586,
     "sentAt": "2026-11-30T20:12:32.593Z"
+  },
+  "67177016-ab3d-459e-8fec-328c0686fff2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:18:25.974Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "B3 and six banks to launch real-backed stablecoin",
+        "summary": "The Brazilian stock exchange and several major banks plan to release the Open BRL stablecoin by early 2027.",
+        "link": "https://hashtagweb3.com/openbrl?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "B3 and six banks unite to build real-backed Open BRL stablecoin"
+      },
+      {
+        "index": -1,
+        "headline": "Spain Allows Financial Intelligence Unit to Freeze Crypto Accounts",
+        "summary": "Sepblac can now freeze digital and bank accounts for five days without needing prior judicial approval.",
+        "link": "https://hashtagweb3.com/spainsepblac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge"
+      },
+      {
+        "index": -1,
+        "headline": "Franklin Crypto Index ETF to Add HYPE Token",
+        "summary": "The fund will purchase HYPE on December 1 following its inclusion in the underlying index.",
+        "link": "https://hashtagweb3.com/franklinhype?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance"
+      }
+    ],
+    "slotKey": "2026-12-01:morning"
   }
 }
