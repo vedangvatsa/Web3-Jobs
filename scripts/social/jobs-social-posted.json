@@ -231803,8 +231803,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "546ca915-ec66-4100-8ba5-6766a6c5a74e",
-      "verification": "pending",
-      "postId": "6b0e140572c127ea560430d7"
+      "verification": "verified",
+      "postId": "6b0e140572c127ea560430d7",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533325505496920064"
     }
   ]
 }
