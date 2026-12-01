@@ -238240,7 +238240,35 @@
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 0,
       "expiresAt": "2026-12-03T20:38:01.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "articleSlug": "latticebreak",
+      "draftProgress": {
+        "id": "1aec65e67a3268f8c995",
+        "day": "2026-12-01",
+        "articleSlug": "latticebreak",
+        "note": "Read Decrypt, WIRED, CIRG statement, Crypto Briefing. Draft and image still pending. Candidate 8d6ac2213b421a824091 covers the same event.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cirg.org/statements/1/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/anthropic-reveals-cryptanalytic-breakthrough-challenging-lattice-based/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-01T00:57:25.849Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "89ed1a9ec1eb10b832df": {
       "source": "The Defiant",
