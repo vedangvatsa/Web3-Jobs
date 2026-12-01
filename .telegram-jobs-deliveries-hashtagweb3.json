@@ -5385,5 +5385,121 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 156585,
     "sentAt": "2026-11-30T20:03:32.933Z"
+  },
+  "563da6ac-3472-4d41-b879-b09755b0f0a3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:17:44.117Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5039100101",
+          "title": "Senior Software Engineer, Java",
+          "company": "Bitpanda",
+          "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5039100101",
+          "date": "2026-11-17T04:50:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bitpanda [bitpanda]",
+          "location": "Vienna, Austria",
+          "department": "Engineering & Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng806"
+        },
+        "key": "5039100101",
+        "slug": "eng806",
+        "url": "https://hashtagweb3.com/eng806?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitpanda",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8200484003",
+          "title": "Compliance Analyst, AML Investigations",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8200484003",
+          "date": "2026-11-10T11:06:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp161"
+        },
+        "key": "8200484003",
+        "slug": "cmp161",
+        "url": "https://hashtagweb3.com/cmp161?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Compliance Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "5025994101",
+          "title": "Senior Software Engineer (Backend): Onboarding",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5025994101",
+          "date": "2026-11-05T05:46:48-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Europe",
+          "department": "Technology",
+          "active": true,
+          "salary": "€85k – €95k/yr",
+          "dateVerified": true,
+          "slug": "be93"
+        },
+        "key": "5025994101",
+        "slug": "be93",
+        "url": "https://hashtagweb3.com/be93?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5483435008",
+          "title": "Senior Manager, GTM Strategy & Operations, Square",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5483435008?gh_jid=5483435008",
+          "date": "2026-11-16T13:19:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "20254 GTM Strat and Ops",
+          "active": true,
+          "salary": "$156.2k – $234.2k/yr",
+          "dateVerified": true,
+          "slug": "ops182"
+        },
+        "key": "5483435008",
+        "slug": "ops182",
+        "url": "https://hashtagweb3.com/ops182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5457342008",
+          "title": "Principal, Motion Designer",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5457342008",
+          "date": "2026-11-04T11:22:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Communications",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des18"
+        },
+        "key": "5457342008",
+        "slug": "des18",
+        "url": "https://hashtagweb3.com/des18?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Principal, Motion Designer"
+      }
+    ],
+    "message": "- Bitpanda is hiring <a href=\"https://hashtagweb3.com/eng806?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Java</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp161?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Analyst, AML Investigations</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/be93?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer : Onboarding</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ops182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, GTM Strategy &amp; Operations, Square</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/des18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal, Motion Designer</a>",
+    "slotKey": "2026-12-01:morning"
   }
 }
