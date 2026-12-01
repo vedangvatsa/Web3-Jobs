@@ -240265,9 +240265,9 @@
         "Unchained"
       ],
       "id": "1b75ad0180e4a5da82a7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T16:47:12.000Z",
       "lastSeenAt": "2026-12-01T00:16:18.956Z",
       "articleSlug": "stusds",
@@ -240293,7 +240293,25 @@
         "updatedAt": "2026-12-01T00:24:56.511Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the SFF press release and matched figures across Cointelegraph and Unchained; sale completed 20:05 UTC Nov 30. Draft passed quality, formatting, duplicates and image audits; all outbound links 200.",
+      "sourceChecks": [
+        {
+          "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/galaxy-digital-steps-in-to-buy-103-million-in-sky-tokens-to-pay-down-rune-christensens-debt/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T00:29:33.598Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "2cb0540dd4d2f19f1c18": {
       "source": "The Defiant",
@@ -470335,6 +470353,27 @@
           "retrySearches": [
             "Find independent reporting on CZ threatening legal action against Netflix over The Altruists, with confirmation from a second outlet or Binance statement"
           ]
+        },
+        "1b75ad0180e4a5da82a7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the SFF press release and matched figures across Cointelegraph and Unchained; sale completed 20:05 UTC Nov 30. Draft passed quality, formatting, duplicates and image audits; all outbound links 200.",
+          "sourceChecks": [
+            {
+              "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/galaxy-digital-steps-in-to-buy-103-million-in-sky-tokens-to-pay-down-rune-christensens-debt/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:29:33.598Z",
+          "articleSlug": "stusds"
         }
       },
       "baselineSlugs": [
