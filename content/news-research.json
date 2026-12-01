@@ -234640,11 +234640,25 @@
         "BeInCrypto"
       ],
       "id": "a5ef348c3fcd0a2d0b0b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-01T17:30:23.000Z",
-      "lastSeenAt": "2026-11-29T00:44:33.021Z"
+      "lastSeenAt": "2026-11-29T00:44:33.021Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the CryptoSlate piece: it is an explainer on whether an AI lab could announce a P=NP result this year and on Polymarket's year-end math market odds, not a concrete launch, vote, ruling, filing, hack, raise or upgrade. The BeInCrypto link is a separate Chamath quote item and returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ai-could-prove-p-np-and-still-fail-to-crack-a-single-bitcoin-key/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/chamath-bitcoin-million-to-zero-ai-warning/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.012Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "c05fdbce88e56fabc2dc": {
       "source": "CoinDesk",
@@ -235276,31 +235290,23 @@
       "id": "a1bc604b03c39b5886a8",
       "status": "deferred",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-01T19:37:37.000Z",
       "lastSeenAt": "2026-11-29T00:44:33.021Z",
       "reason": "source-blocked",
-      "note": "The three queued URLs are all Crypto Briefing pieces on the same Aschenbrenner fund story, so they are one outlet, not independent corroboration. Need a second site that opened and read.",
+      "note": "Opened and read the Crypto Briefing story this round; it reports fund losses from a widely shared post on X with no named filing. The other two queued URLs are also Crypto Briefing, one outlet. Still need an independent outlet that opened and read.",
       "sourceChecks": [
         {
           "url": "https://cryptobriefing.com/leopold-aschenbrenner-fund-loss-claude-spend/",
-          "outcome": "blocked"
-        },
-        {
-          "url": "https://cryptobriefing.com/situational-awareness-hedge-fund-claude-spending/",
-          "outcome": "blocked"
-        },
-        {
-          "url": "https://cryptobriefing.com/aschenbrenner-fund-robot-work-22-per-hour/",
-          "outcome": "blocked"
+          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-11-30T02:07:23.644Z",
+      "reviewedAt": "2026-12-01T01:24:05.012Z",
       "retrySearches": [
-        "Find independent coverage of Leopold Aschenbrenner's Situational Awareness fund quarterly losses and Claude spending in November 2026 from a second outlet"
+        "Find independent coverage of Situational Awareness LP's reported Q3 2026 losses and Claude spending from a second outlet that can be opened and read, e.g. financial press reporting on the fund"
       ],
-      "lastReviewedDay": "2026-11-30",
-      "nextReviewDate": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "2adc0dee207ed045f945": {
       "source": "Crypto Briefing",
@@ -235692,11 +235698,33 @@
       ],
       "alsoCoveredBy": [],
       "id": "553b44555a8b629db083",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-01T09:22:54.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Opened and read the CryptoSlate report on Dolomite's USD1 pool and the $105 million liquidity crisis. The Defiant URLs returned HTTP 403 on both GET attempts this round and last round.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.013Z",
+      "retrySearches": [
+        "Find a second independent outlet that can be opened and read covering Dolomite's USD1 liquidity withdrawals and the $105 million pool drain"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "7cca7e90160f415fda59": {
       "source": "The Defiant",
@@ -236408,11 +236436,29 @@
       ],
       "alsoCoveredBy": [],
       "id": "dd5e994b3d4afe396e43",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-02T17:17:02.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Opened and read the CryptoSlate report on Strategy's 1,195 BTC purchase, $227.1M STRC buyback and MSCI removal. BeInCrypto returned HTTP 403. A second outlet still needs to be opened and read.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/microstrategy-1-billion-sell-off-saylor-bitcoin-buy/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.013Z",
+      "retrySearches": [
+        "Find a second independent outlet that can be opened and read covering Strategy's Nov 30 2026 purchase of 1,195 bitcoin, its $227 million STRC buyback and its removal from MSCI indexes"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "fa8263f00a7e6d7a8e66": {
       "source": "Decrypt",
@@ -237680,11 +237726,29 @@
         "The Block"
       ],
       "id": "428699313fc3317a8eac",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T23:14:31.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Neither queued URL opened: CoinDesk returned HTTP 429 twice with the readiness User-Agent and The Block returned HTTP 403. No source text was read, so no facts were verified.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.013Z",
+      "retrySearches": [
+        "Find readable coverage of the Senate committee vote advancing CFTC nominees to a final floor vote on Nov. 30 2026, from CoinDesk, Reuters or another outlet that opens"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "ac1b7e1ae572a0ec0059": {
       "source": "Cointelegraph",
@@ -237708,11 +237772,29 @@
         "The Defiant"
       ],
       "id": "ac1b7e1ae572a0ec0059",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T22:37:43.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Opened and read the Cointelegraph report on Mercado Bitcoin resuming API trading and restoring 12 main assets after the $49M hack. The Defiant URL returned HTTP 403 this round (429 in the readiness pass), so only one outlet has been read.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-restores-order-book-trading-after-hack",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.013Z",
+      "retrySearches": [
+        "Find a second independent outlet that can be opened and read covering Mercado Bitcoin's Nov 30 2026 resumption of API and order-book trading after the November hack"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "be6fe2c9a681e1090359": {
       "source": "CryptoSlate",
@@ -238521,11 +238603,29 @@
         "Decrypt"
       ],
       "id": "510d2607a342047b7078",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T17:02:15.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Opened and read Decrypt's report on Localhost Research's NAEST quantum-resistant signature proposal on Delving Bitcoin. CoinDesk returned HTTP 429 twice, so no second outlet has been read.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:24:05.013Z",
+      "retrySearches": [
+        "Find a second independent outlet that can be opened and read covering Localhost Research's NAEST quantum-resistant signature proposal posted to Delving Bitcoin on Nov 30 2026"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "108db1e90d3b0c7e7bfa": {
       "source": "The Defiant",
@@ -470691,6 +470791,136 @@
           ],
           "reviewedAt": "2026-12-01T01:14:13.770Z",
           "articleSlug": "potsmoney"
+        },
+        "a5ef348c3fcd0a2d0b0b": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the CryptoSlate piece: it is an explainer on whether an AI lab could announce a P=NP result this year and on Polymarket's year-end math market odds, not a concrete launch, vote, ruling, filing, hack, raise or upgrade. The BeInCrypto link is a separate Chamath quote item and returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ai-could-prove-p-np-and-still-fail-to-crack-a-single-bitcoin-key/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/chamath-bitcoin-million-to-zero-ai-warning/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.012Z"
+        },
+        "a1bc604b03c39b5886a8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read the Crypto Briefing story this round; it reports fund losses from a widely shared post on X with no named filing. The other two queued URLs are also Crypto Briefing, one outlet. Still need an independent outlet that opened and read.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/leopold-aschenbrenner-fund-loss-claude-spend/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.012Z",
+          "retrySearches": [
+            "Find independent coverage of Situational Awareness LP's reported Q3 2026 losses and Claude spending from a second outlet that can be opened and read, e.g. financial press reporting on the fund"
+          ]
+        },
+        "553b44555a8b629db083": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read the CryptoSlate report on Dolomite's USD1 pool and the $105 million liquidity crisis. The Defiant URLs returned HTTP 403 on both GET attempts this round and last round.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.013Z",
+          "retrySearches": [
+            "Find a second independent outlet that can be opened and read covering Dolomite's USD1 liquidity withdrawals and the $105 million pool drain"
+          ]
+        },
+        "428699313fc3317a8eac": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Neither queued URL opened: CoinDesk returned HTTP 429 twice with the readiness User-Agent and The Block returned HTTP 403. No source text was read, so no facts were verified.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.013Z",
+          "retrySearches": [
+            "Find readable coverage of the Senate committee vote advancing CFTC nominees to a final floor vote on Nov. 30 2026, from CoinDesk, Reuters or another outlet that opens"
+          ]
+        },
+        "ac1b7e1ae572a0ec0059": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read the Cointelegraph report on Mercado Bitcoin resuming API trading and restoring 12 main assets after the $49M hack. The Defiant URL returned HTTP 403 this round (429 in the readiness pass), so only one outlet has been read.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-restores-order-book-trading-after-hack",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.013Z",
+          "retrySearches": [
+            "Find a second independent outlet that can be opened and read covering Mercado Bitcoin's Nov 30 2026 resumption of API and order-book trading after the November hack"
+          ]
+        },
+        "dd5e994b3d4afe396e43": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read the CryptoSlate report on Strategy's 1,195 BTC purchase, $227.1M STRC buyback and MSCI removal. BeInCrypto returned HTTP 403. A second outlet still needs to be opened and read.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/microstrategy-1-billion-sell-off-saylor-bitcoin-buy/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.013Z",
+          "retrySearches": [
+            "Find a second independent outlet that can be opened and read covering Strategy's Nov 30 2026 purchase of 1,195 bitcoin, its $227 million STRC buyback and its removal from MSCI indexes"
+          ]
+        },
+        "510d2607a342047b7078": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read Decrypt's report on Localhost Research's NAEST quantum-resistant signature proposal on Delving Bitcoin. CoinDesk returned HTTP 429 twice, so no second outlet has been read.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:24:05.013Z",
+          "retrySearches": [
+            "Find a second independent outlet that can be opened and read covering Localhost Research's NAEST quantum-resistant signature proposal posted to Delving Bitcoin on Nov 30 2026"
+          ]
         }
       },
       "baselineSlugs": [
