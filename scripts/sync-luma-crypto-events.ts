@@ -43,7 +43,6 @@ const SOURCE_FILES = [
   'content/events/sources/events-cache.json',
   'content/events/sources/luma-batch-events.json',
   'content/events/sources/luma-crypto-events.json',
-  'content/events/sources/token2049-discovered.json',
   'content/events/sources/verified-discovery.json',
   'content/events-runtime.json',
 ];

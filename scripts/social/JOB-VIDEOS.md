@@ -4,7 +4,7 @@ The existing Publish Jobs, Events & Social workflow calls the video publisher at
 
 Instagram uses the existing Meta Page connection. YouTube and TikTok use the separate `BUFFER_VIDEO_ACCESS_TOKEN` secret. The older Buffer secret remains in place for the other social publishers.
 
-Media lives outside the application at `https://storage.googleapis.com/hashtagweb3-job-videos/catalog/`. The library is publishing metadata only; it is not imported by the website. The production source and renderer remain in the local `hashtag-web3-job-drops` project.
+Media lives outside the application at `https://storage.googleapis.com/hashtagweb3-job-videos/catalog/`. The library is publishing metadata only; it is not imported by the website. The production source and renderer remain in the local `hashtag-web3-job-drops` project. Drop stale rows after jobs leave the catalog with `npx tsx scripts/social/prune-job-video-library.ts --write` (keeps only entries whose snapshot still matches `jobs-runtime.json`). GCS objects are not deleted by that command.
 
 ## Selection and captions
 

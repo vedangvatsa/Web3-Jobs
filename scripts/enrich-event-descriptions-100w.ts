@@ -39,7 +39,6 @@ const CACHE_DIR = path.join('.cache', 'event-desc-100w');
 const SOURCE_FILES = [
   'content/events/sources/curated-events.json',
   'content/events/sources/verified-discovery.json',
-  'content/events/sources/token2049-discovered.json',
   'content/events/sources/kbw-luma-events.json',
   'content/events/sources/ibw-side-events.json',
   'content/events/sources/india-luma-events.json',

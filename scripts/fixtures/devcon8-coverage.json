@@ -3,10 +3,9 @@
   "baselineHead": "635f31ff014aa4bc0c60f54a681d1a3a47864f17",
   "releaseSnapshot": {
     "mergedRemote": "ce24211a2",
-    "provenance": "Release reconciliation after merging remote automation: two Token2049 runtime additions, two source-only Luma additions, incoming cover/speaker updates, and the additional normal expiry of india-luma-cbnpunesep. All original audit expectations below remain recorded. Release digests use the regression test's canonical serialization and retain exact whole-record assertions.",
+    "provenance": "Release reconciliation after merging remote automation: two source-only Luma additions, incoming cover/speaker updates, and the additional normal expiry of india-luma-cbnpunesep. All original audit expectations below remain recorded. Release digests use the regression test's canonical serialization and retain exact whole-record assertions.",
     "runtime": { "count": 208, "sha256": "f212ea77588a98cec26ff3a368e75417ee8fda1f43c84f0556be0e194e31653a" },
     "sources": {
-      "token2049-discovered.json": { "count": 258, "sha256": "239b4b1f832c4361134b6fddd4b1197e1168224fa1528fc8b6b3c4da85784da7" },
       "india-luma-events.json": { "count": 26, "sha256": "e5919d5af697d8a125db8864f8226854b2097c38c08e7be7d58c61efa1e0d78e" },
       "events-cache.json": { "count": 973, "sha256": "76011e908726069801cdd6cd1edc65f73c227f4b446ccf5300335bf7700721e3" }
     }
@@ -19,7 +18,7 @@
   },
   "sources": [
     { "file": "curated-events.json", "count": 143, "preservedSha256": "62726e07d7219ead810896af508eb344bb7b92a3abcf4a3b354de78cf096e620", "enrichedIds": [], "removed": [] },
-    { "file": "token2049-discovered.json", "count": 256, "preservedSha256": "0640940fb4814d8f35224d9e641201b36d898797d6712ae5f6ed5b7dfa744e6d", "enrichedIds": [], "removed": [] },
+    { "file": "verified-discovery.json", "count": 67, "preservedSha256": "8d5b846f15fe462c61afe37f034373f8fb203c586fe65a050933302a5099140b", "enrichedIds": [], "removed": [] },
     { "file": "kbw-luma-events.json", "count": 92, "preservedSha256": "37557582fd0e6bbe5e02979228c5854c8d20cb7bb501d89f0f5dde22c492ddca", "enrichedIds": [], "removed": [] },
     { "file": "ibw-side-events.json", "count": 49, "preservedSha256": "927780ef1c30839121cc04edcaebb8f930e3c56f99d45dbbe166dfda25d126a6", "enrichedIds": [], "removed": [] },
     { "file": "india-luma-events.json", "count": 28, "preservedSha256": "fd2280fa052cebb536d86d02ab7ef36243ac076ddee21496d7872eb9d09c0c9e", "enrichedIds": [], "removed": [{ "id": "india-luma-qtv4687s", "startDate": "2026-09-16T05:30:00.000Z", "endDate": "2026-09-16T08:30:00.000Z", "timezone": "Asia/Kolkata" }] },

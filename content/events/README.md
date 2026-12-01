@@ -27,13 +27,9 @@ Each source record keeps its original `id`, URL, metadata, and `description` tog
 
 Event pages publish descriptions only when a successful source fetch is recorded in `sourceVerification` or `descriptionSource`. The browsing view applies the same publication cleanup and section formatter. Unverified historical copy remains in the source JSON for review within the retention window and is not published as an event description.
 
-Missing descriptions render an explicit unavailable state and an organizer link where one exists. The renderer never adds guessed agendas, travel advice, attendance numbers, ticket prices, or generic paragraphs to make a page longer. TOKEN2049 follows this same policy.
+Missing descriptions render an explicit unavailable state and an organizer link where one exists. The renderer never adds guessed agendas, travel advice, attendance numbers, ticket prices, or generic paragraphs to make a page longer.
 
 ## Updating content
-
-### TOKEN2049 (archive)
-
-Singapore 2025 side events were imported into `sources/token2049-discovered.json` through a dedicated verification pipeline (`scripts/sync-token2049-events.ts`). The scheduled morning job **no longer** calls that crawler; the conference is over and the public calendars often return empty pages or errors. Existing rows stay in the repo until ordinary retention deletes them. Re-run the sync script locally only if you are deliberately revising the frozen archive.
 
 ### Retention
 

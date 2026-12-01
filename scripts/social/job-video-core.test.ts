@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {assertCapacity, assertPostingTime, captions, diverseCompanies, jobPostings, matchesSnapshot} from './job-video-core.ts';
 import type {Video, Ledger} from './job-video-core.ts';
+import {pruneJobVideoLibrary, pruneVideoLedger} from './prune-job-video-library.ts';
 const video: Video = {slug: 'fe12', company: 'Tether', title: 'Frontend Software Engineer', facts: ['100% Remote'], mode: 'catalog-source', videoUrl: 'https://example.com/job.mp4', bytes: 100, descriptionHash: null, snapshot: {slug: 'fe12', id: '1', company: 'Tether', title: 'Frontend Software Engineer (100% Remote)', link: 'https://careers.tether.io/job', location: 'Lahore', date: new Date(Date.now() - 86400000).toISOString()}};
 test('approved captions use the bare domain, relevant tags and no colons', () => {
   const result = captions(video);
@@ -53,4 +54,15 @@ test('closed jobs, changed pay or changed employers cannot reuse old videos', ()
 test('reads nested JobPosting without treating generic pages as jobs', () => {
   assert.equal(jobPostings('<script type="application/ld+json">{"@graph":[{"@type":"JobPosting","title":"Engineer"}]}</script>')[0].title, 'Engineer');
   assert.deepEqual(jobPostings('<script type="application/ld+json">{"@type":"Event"}</script>'), []);
+});
+test('video library pruning drops deleted or changed listings', () => {
+  const live: Video['snapshot'] = {...video.snapshot, active: true};
+  const stale = {...video, slug: 'gone'};
+  const { kept, removed } = pruneJobVideoLibrary([video, stale], [live]);
+  assert.deepEqual(kept.map(v => v.slug), ['fe12']);
+  assert.equal(removed, 1);
+  const ledger: Ledger = {version: 1, slots: {'2026-10-01:morning': ['fe12', 'gone']}, jobs: {fe12: {} as never, gone: {} as never}};
+  const next = pruneVideoLedger(ledger, new Set(['fe12']));
+  assert.deepEqual(next.slots, {'2026-10-01:morning': ['fe12']});
+  assert.deepEqual(Object.keys(next.jobs), ['fe12']);
 });
