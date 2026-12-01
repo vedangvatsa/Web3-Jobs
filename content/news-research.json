@@ -239156,11 +239156,27 @@
         "Decrypt"
       ],
       "id": "8d6ac2213b421a824091",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T23:29:27.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "duplicate",
+      "note": "Same event as latticebreak: Anthropic's Nov. 30 lattice cryptography paper release and the CIRG assessment, covered once with Decrypt and WIRED as sources.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:02:19.020Z",
+      "duplicateOf": "latticebreak",
+      "mergedInto": "1aec65e67a3268f8c995",
+      "lastReviewedDay": "2026-12-01"
     },
     "20517eb596240924084e": {
       "source": "Crypto Briefing",
@@ -470626,6 +470642,24 @@
           ],
           "reviewedAt": "2026-12-01T01:02:03.829Z",
           "articleSlug": "latticebreak"
+        },
+        "8d6ac2213b421a824091": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same event as latticebreak: Anthropic's Nov. 30 lattice cryptography paper release and the CIRG assessment, covered once with Decrypt and WIRED as sources.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:02:19.020Z",
+          "duplicateOf": "latticebreak",
+          "mergedInto": "1aec65e67a3268f8c995"
         }
       },
       "baselineSlugs": [
