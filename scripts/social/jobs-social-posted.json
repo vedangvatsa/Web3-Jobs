@@ -231025,6 +231025,34 @@
       "attemptId": "6a7e899b-099b-41b5-88d4-0351f65b2db3",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "eng719",
+      "company": "DRW",
+      "title": "AI Enablement Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-01T00:17:47.571Z",
+      "expectedText": "DRW is hiring AI Enablement Engineer: https://hashtagweb3.com/eng719/fb?og=7",
+      "snapshot": {
+        "id": "8350492",
+        "title": "AI Enablement Engineer",
+        "company": "DRW",
+        "link": "https://job-boards.greenhouse.io/drweng/jobs/8350492",
+        "date": "2026-11-03T16:13:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: DRW [drweng]",
+        "location": "Montreal",
+        "department": "IO - Development & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng719"
+      },
+      "payload": {
+        "message": "DRW is hiring AI Enablement Engineer: https://hashtagweb3.com/eng719/fb?og=7",
+        "link": "https://hashtagweb3.com/eng719/fb?og=7"
+      },
+      "attemptId": "3ebe57cc-f7b6-4034-8c1b-a7ddb0cfe95b",
+      "verification": "creating"
     }
   ]
 }
