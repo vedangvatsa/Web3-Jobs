@@ -20,7 +20,7 @@ const MANIFEST_PATH = path.join(ROOT, 'public', 'og', 'manifest.json');
 const FONT_PATH = path.join(ROOT, 'scripts', 'social', 'fonts', 'Inter-Bold.ttf');
 const WIDTH = 1200;
 const HEIGHT = 630;
-const VERSION = 'og-page-v1';
+const VERSION = 'og-page-v3';
 const IF_MISSING = process.argv.includes('--if-missing');
 
 type Manifest = Record<string, string>;
@@ -64,16 +64,48 @@ function truncate(text: string, max: number): string {
   return `${t.slice(0, max - 3)}...`;
 }
 
-function headingFontSize(heading: string): number {
-  if (heading.length > 40) return 64;
-  if (heading.length > 28) return 76;
-  if (heading.length > 18) return 88;
+function headingFontSize(longestLine: string): number {
+  if (longestLine.length > 36) return 64;
+  if (longestLine.length > 26) return 76;
+  if (longestLine.length > 18) return 88;
   return 104;
 }
 
-function pageCardElement(heading: string) {
+/** Stable two-line titles so Satori flex centering stays visually balanced. */
+function headingLines(heading: string): string[] {
   const display = truncate(heading, 48);
-  const fontSize = headingFontSize(display);
+  const yearTail = display.match(/^(.+?)\s+(20\d{2})$/);
+  if (yearTail) return [yearTail[1].trim(), yearTail[2]];
+  if (display.length <= 28) return [display];
+  const mid = Math.floor(display.length / 2);
+  const splitAt = display.lastIndexOf(' ', mid);
+  if (splitAt > 12) {
+    return [display.slice(0, splitAt).trim(), display.slice(splitAt + 1).trim()];
+  }
+  return [display];
+}
+
+function pageCardElement(heading: string) {
+  const lines = headingLines(heading);
+  const fontSize = headingFontSize(lines.reduce((a, b) => (a.length >= b.length ? a : b), ''));
+  const lineChildren = lines.map((line) => ({
+    type: 'div',
+    props: {
+      style: {
+        display: 'flex',
+        justifyContent: 'center',
+        textAlign: 'center',
+        fontSize,
+        fontWeight: 900,
+        color: '#0f172a',
+        lineHeight: 1.12,
+        letterSpacing: -2,
+        width: '100%',
+      },
+      children: line,
+    },
+  }));
+
   return {
     type: 'div',
     props: {
@@ -96,11 +128,7 @@ function pageCardElement(heading: string) {
               width: 1120,
               height: 550,
               display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              textAlign: 'center',
-              padding: '48px 64px',
+              position: 'relative',
               borderRadius: 32,
               backgroundColor: '#ffffff',
               border: '1px solid #e2e8f0',
@@ -110,19 +138,19 @@ function pageCardElement(heading: string) {
                 type: 'div',
                 props: {
                   style: {
+                    position: 'absolute',
+                    top: 0,
+                    left: 64,
+                    right: 64,
+                    bottom: 0,
                     display: 'flex',
+                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
+                    gap: 12,
                     textAlign: 'center',
-                    fontSize,
-                    fontWeight: 900,
-                    color: '#0f172a',
-                    lineHeight: 1.14,
-                    letterSpacing: -2,
-                    maxWidth: 1020,
-                    padding: '0 20px',
                   },
-                  children: display,
+                  children: lineChildren,
                 },
               },
             ],
