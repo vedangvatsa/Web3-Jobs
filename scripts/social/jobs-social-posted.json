@@ -231257,7 +231257,8 @@
       },
       "account": "channel:web3",
       "attemptId": "36c30847-599a-4afb-8e6a-ebfd0fa52d9c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x99a73dabcda2dc902bd76bd90ee76177d6485997"
     }
   ]
 }
