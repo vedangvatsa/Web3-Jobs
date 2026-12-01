@@ -1662,5 +1662,42 @@
     "slotKey": "2026-11-30:afternoon",
     "messageId": 193613,
     "sentAt": "2026-11-30T14:22:11.990Z"
+  },
+  "34a2d1c4-86d3-4af2-9fe8-c68f864bf9d2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T00:17:00.073Z",
+    "stories": [
+      {
+        "index": 3,
+        "original_title": "A mystery cybersecurity paper is sowing panic in the AI world",
+        "headline": "Cryptographers form group to address AI-driven security threats",
+        "summary": "A coalition of researchers from major institutions is investigating potential theoretical vulnerabilities in encryption caused by advanced AI models.",
+        "event_rationale": "This covers the formation of a specialized task force responding to a specific, high-stakes theoretical breakthrough in AI-based cryptanalysis.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "source": "The Verge",
+        "originalTitle": "A mystery cybersecurity paper is sowing panic in the AI world"
+      },
+      {
+        "index": 22,
+        "original_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "headline": "Anthropic pauses model training to advocate for AI regulation",
+        "summary": "The company delayed its next frontier model by six weeks to prioritize safety testing and lobby for legislative oversight.",
+        "event_rationale": "This represents a distinct industry shift where a major lab is actively slowing development to influence government policy and safety standards.",
+        "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "source": "TechCrunch",
+        "originalTitle": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+      },
+      {
+        "index": 19,
+        "original_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "headline": "Google and Molecule.one use AI to discover chemical reactions",
+        "summary": "The collaboration successfully automated the discovery of a commercially viable chemical reaction, accelerating potential breakthroughs in drug and material science.",
+        "event_rationale": "This is a major research breakthrough in the application of AI to physical sciences, distinct from model releases or policy news.",
+        "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "source": "TechCrunch",
+        "originalTitle": "New AI-driven chemistry discovery points the way to ‘alien science’"
+      }
+    ],
+    "slotKey": "2026-11-30:evening"
   }
 }
