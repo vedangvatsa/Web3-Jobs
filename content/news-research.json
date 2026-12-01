@@ -238236,9 +238236,9 @@
         "BeInCrypto"
       ],
       "id": "1aec65e67a3268f8c995",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T20:38:01.000Z",
       "lastSeenAt": "2026-12-01T00:16:18.956Z",
       "articleSlug": "latticebreak",
@@ -238268,7 +238268,33 @@
         "updatedAt": "2026-12-01T00:57:25.849Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Anthropic's lattice cryptography paper release against the CIRG statement, WIRED's report quoting Anthropic's X post, Decrypt and Crypto Briefing. Drafted latticebreak with a Wikimedia press photo; audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cirg.org/statements/1/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/anthropic-reveals-cryptanalytic-breakthrough-challenging-lattice-based/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:02:03.829Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "89ed1a9ec1eb10b832df": {
       "source": "The Defiant",
@@ -470571,6 +470597,35 @@
           ],
           "reviewedAt": "2026-12-01T00:48:35.864Z",
           "articleSlug": "bhutan"
+        },
+        "1aec65e67a3268f8c995": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Anthropic's lattice cryptography paper release against the CIRG statement, WIRED's report quoting Anthropic's X post, Decrypt and Crypto Briefing. Drafted latticebreak with a Wikimedia press photo; audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cirg.org/statements/1/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/anthropic-reveals-cryptanalytic-breakthrough-challenging-lattice-based/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:02:03.829Z",
+          "articleSlug": "latticebreak"
         }
       },
       "baselineSlugs": [
