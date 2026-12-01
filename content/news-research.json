@@ -238754,9 +238754,9 @@
         "Unchained"
       ],
       "id": "3998bf5b21e46715a76d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T14:23:45.000Z",
       "lastSeenAt": "2026-12-01T00:16:18.956Z",
       "articleSlug": "strive48",
@@ -238778,7 +238778,21 @@
         "updatedAt": "2026-12-01T01:25:04.121Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Bitcoin Magazine and Unchained on the Nov 30 8-K: 48 BTC at ~$62,257 Nov 21-29, holdings 43,452, cash $461.8M, ATM sales and Sarkhani board exit all match across both outlets. Audits clean for this file; image self-hosted from Wikimedia.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/strive-adds-48-bitcoin-shrinks-its-board-as-marketing-chief-gives-up-his-seat/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:31:12.523Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "26c1465da9743a60a5ca": {
       "source": "The Block",
@@ -470941,6 +470955,23 @@
           "retrySearches": [
             "Find a second independent outlet that can be opened and read covering Localhost Research's NAEST quantum-resistant signature proposal posted to Delving Bitcoin on Nov 30 2026"
           ]
+        },
+        "3998bf5b21e46715a76d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine and Unchained on the Nov 30 8-K: 48 BTC at ~$62,257 Nov 21-29, holdings 43,452, cash $461.8M, ATM sales and Sarkhani board exit all match across both outlets. Audits clean for this file; image self-hosted from Wikimedia.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strive-adds-48-bitcoin-shrinks-its-board-as-marketing-chief-gives-up-his-seat/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:31:12.523Z",
+          "articleSlug": "strive48"
         }
       },
       "baselineSlugs": [
