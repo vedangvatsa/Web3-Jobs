@@ -238758,7 +238758,27 @@
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 0,
       "expiresAt": "2026-12-03T14:23:45.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "articleSlug": "strive48",
+      "draftProgress": {
+        "id": "3998bf5b21e46715a76d",
+        "day": "2026-12-01",
+        "articleSlug": "strive48",
+        "note": "Read Bitcoin Magazine and Unchained on the 48 BTC weekly purchase; drafting now.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/strive-adds-48-bitcoin-shrinks-its-board-as-marketing-chief-gives-up-his-seat/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-01T01:25:04.121Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "26c1465da9743a60a5ca": {
       "source": "The Block",
