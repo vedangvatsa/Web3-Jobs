@@ -238102,11 +238102,29 @@
         "Crypto Briefing"
       ],
       "id": "f7b6ccc1f4da38315288",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T22:02:28.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "source-blocked",
+      "note": "Read Crypto Briefing full text: TMEG repaid all 83.5M convertible notes Nov 30 with about 50M new Bitcoin-backed financing plus cash, per the company announcement; McGurn quote and undisclosed terms verified. The Block filing URL returned HTTP 403, so the required independent second site is still missing.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/trump-media-450-million-bitcoin-loan-repayment/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-01T00:37:19.706Z",
+      "retrySearches": [
+        "Find independent readable coverage of Trump Media's 83.5 million convertible note repayment and 50 million Bitcoin-backed financing, ideally from the company 8-K or a second outlet such as Reuters or CNBC"
+      ],
+      "lastReviewedDay": "2026-12-01",
+      "nextReviewDate": "2026-12-02"
     },
     "b2c4b09e86e3bc456b78": {
       "source": "Crypto Briefing",
@@ -470405,6 +470423,25 @@
           ],
           "reviewedAt": "2026-12-01T00:36:56.187Z",
           "articleSlug": "cirg"
+        },
+        "f7b6ccc1f4da38315288": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Crypto Briefing full text: TMEG repaid all 83.5M convertible notes Nov 30 with about 50M new Bitcoin-backed financing plus cash, per the company announcement; McGurn quote and undisclosed terms verified. The Block filing URL returned HTTP 403, so the required independent second site is still missing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/trump-media-450-million-bitcoin-loan-repayment/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:37:19.706Z",
+          "retrySearches": [
+            "Find independent readable coverage of Trump Media's 83.5 million convertible note repayment and 50 million Bitcoin-backed financing, ideally from the company 8-K or a second outlet such as Reuters or CNBC"
+          ]
         }
       },
       "baselineSlugs": [
