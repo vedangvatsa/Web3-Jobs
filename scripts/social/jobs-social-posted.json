@@ -231806,6 +231806,47 @@
       "verification": "verified",
       "postId": "6b0e140572c127ea560430d7",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533325505496920064"
+    },
+    {
+      "slug": "pm392",
+      "company": "Ripple",
+      "title": "Product Marketing Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-01T00:22:37.309Z",
+      "expectedText": "Ripple is hiring Product Marketing Manager: https://hashtagweb3.com/pm392/li?og=7",
+      "snapshot": {
+        "id": "8372949",
+        "title": "Product Marketing Manager",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8372949?gh_jid=8372949",
+        "date": "2026-11-11T20:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "New York, NY, United States",
+        "department": "Marketing",
+        "active": true,
+        "salary": "$148k – $180k/yr",
+        "dateVerified": true,
+        "slug": "pm392"
+      },
+      "payload": {
+        "text": "Ripple is hiring Product Marketing Manager: https://hashtagweb3.com/pm392/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/pm392/li?og=7",
+          "title": "Product Marketing Manager at Ripple | Hashtag Web3",
+          "description": "Join Ripple as Product Marketing Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm392.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "7726b3ac-21f0-4401-9f7a-9ad6e69367cd",
+      "verification": "creating"
     }
   ]
 }
