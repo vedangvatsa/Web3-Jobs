@@ -1783,10 +1783,12 @@
           "strive48",
           "stusds"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-01T09:01:32.043Z",
         "buildId": "daily-20261201-46612178695-1",
-        "rolloutId": "daily-20261201-46612178695-1"
+        "rolloutId": "daily-20261201-46612178695-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-01T09:21:33.995Z"
       }
     ]
   }
