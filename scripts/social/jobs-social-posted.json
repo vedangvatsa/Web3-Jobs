@@ -230980,7 +230980,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "ed9769b5-1a03-4bca-8d7e-aeb6aa0e8e84",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0e1311cc1c975dc36fdea9"
     }
   ]
 }
