@@ -236141,9 +236141,9 @@
         "The Defiant"
       ],
       "id": "addc53d1c78b865e9d3e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-02T10:38:00.000Z",
       "lastSeenAt": "2026-11-30T01:30:40.800Z",
       "articleSlug": "potsmoney",
@@ -236169,7 +236169,21 @@
         "updatedAt": "2026-11-30T02:03:43.758Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and OnchainBeat in full; two-tx mint-and-sell drain, fund movement, and project silence verified across both. Hero downloaded, compressed, audits clean for this file.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/11/pots-money-ibs-pool-drained-of-5-72m-by-its-own-mint-wallet/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T01:14:13.770Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "30ebc73b5eb707e326ae": {
       "source": "CryptoSlate",
@@ -470660,6 +470674,23 @@
           "reviewedAt": "2026-12-01T01:02:19.020Z",
           "duplicateOf": "latticebreak",
           "mergedInto": "1aec65e67a3268f8c995"
+        },
+        "addc53d1c78b865e9d3e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and OnchainBeat in full; two-tx mint-and-sell drain, fund movement, and project silence verified across both. Hero downloaded, compressed, audits clean for this file.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/11/pots-money-ibs-pool-drained-of-5-72m-by-its-own-mint-wallet/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T01:14:13.770Z",
+          "articleSlug": "potsmoney"
         }
       },
       "baselineSlugs": [
