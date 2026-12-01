@@ -240275,7 +240275,7 @@
         "id": "1b75ad0180e4a5da82a7",
         "day": "2026-12-01",
         "articleSlug": "stusds",
-        "note": "Read SFF press release, Cointelegraph (sale completed 20:05 UTC) and Unchained in full; CoinDesk 429, The Block 403, Defiant 403. Draft and image still needed.",
+        "note": "Read SFF press release, Cointelegraph and Unchained in full; CoinDesk 429, The Block 403, Defiant 403. Draft and image still needed.",
         "sourceChecks": [
           {
             "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital",
@@ -240290,7 +240290,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-01T00:24:11.061Z",
+        "updatedAt": "2026-12-01T00:24:56.511Z",
         "approved": false,
         "mustReview": true
       }
