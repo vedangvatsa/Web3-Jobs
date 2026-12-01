@@ -237266,7 +237266,7 @@
         "id": "8d5d7a743850aab23845",
         "day": "2026-12-01",
         "articleSlug": "cirg",
-        "note": "Read Unchained and Bankless in full; CoinDesk 429, Defiant 403. 21 cryptographers launched CIRG Nov 29. Draft and image still needed.",
+        "note": "Round 2: rechecked Unchained and Bankless extracts read in round 1; full text confirmed. Draft and image still needed.",
         "sourceChecks": [
           {
             "url": "https://unchainedcrypto.com/cryptography-review-group-surfaces-amid-unproven-ai-rsa-claims/",
@@ -237277,7 +237277,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-01T00:24:25.924Z",
+        "updatedAt": "2026-12-01T00:32:56.107Z",
         "approved": false,
         "mustReview": true
       }
