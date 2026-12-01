@@ -9575,7 +9575,7 @@
     "sentAt": "2026-12-01T05:17:31.338Z"
   },
   "4a3149f6-0cc7-4326-9cfb-cca854b7bc3a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-01T05:17:33.139Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -9687,6 +9687,8 @@
       }
     ],
     "message": "- Ava Labs is hiring <a href=\"https://hashtagweb3.com/eng799?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Engineering Manager, PEG</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls383?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Platforms Enterprise Japan</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rc5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Recruiting Coordinator</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/eng717?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Machine Learning Compiler Engineer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm350?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Financial Cloud Product</a>",
-    "slotKey": "2026-12-01:morning"
+    "slotKey": "2026-12-01:morning",
+    "messageId": 230,
+    "sentAt": "2026-12-01T05:17:35.534Z"
   }
 }
