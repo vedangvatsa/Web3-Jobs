@@ -1767,6 +1767,26 @@
         "rolloutId": "daily-20261201-46581681569-1",
         "buildState": "FAILED",
         "observedAt": "2026-12-01T05:35:58.959Z"
+      },
+      {
+        "date": "2026-12-01",
+        "id": "46612178695-1",
+        "sourceCommit": "851d48f537d04c9942909eacabb19b535fbba1ed",
+        "jobsCheckedAt": "2026-12-01T00:26:39.188Z",
+        "newsCompletedAt": "2026-12-01T01:32:17.845Z",
+        "articleSlugs": [
+          "bhutan",
+          "potsmoney",
+          "cirg",
+          "mscidelete2",
+          "latticebreak",
+          "strive48",
+          "stusds"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-01T09:01:32.043Z",
+        "buildId": "daily-20261201-46612178695-1",
+        "rolloutId": "daily-20261201-46612178695-1"
       }
     ]
   }
