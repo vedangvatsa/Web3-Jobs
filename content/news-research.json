@@ -237236,7 +237236,27 @@
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
       "attempts": 0,
       "expiresAt": "2026-12-02T18:27:05.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "articleSlug": "cirg",
+      "draftProgress": {
+        "id": "8d5d7a743850aab23845",
+        "day": "2026-12-01",
+        "articleSlug": "cirg",
+        "note": "Read Unchained and Bankless in full; CoinDesk 429, Defiant 403. 21 cryptographers launched CIRG Nov 29. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/cryptography-review-group-surfaces-amid-unproven-ai-rsa-claims/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.bankless.com/read/news/cryptographers-launch-group-amid-lattice-rumors",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-01T00:24:25.924Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "8aedcd564d874558ad82": {
       "source": "CryptoSlate",
@@ -240225,7 +240245,31 @@
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 0,
       "expiresAt": "2026-12-03T16:47:12.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "articleSlug": "stusds",
+      "draftProgress": {
+        "id": "1b75ad0180e4a5da82a7",
+        "day": "2026-12-01",
+        "articleSlug": "stusds",
+        "note": "Read SFF press release, Cointelegraph (sale completed 20:05 UTC) and Unchained in full; CoinDesk 429, The Block 403, Defiant 403. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/galaxy-digital-steps-in-to-buy-103-million-in-sky-tokens-to-pay-down-rune-christensens-debt/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-01T00:24:11.061Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2cb0540dd4d2f19f1c18": {
       "source": "The Defiant",
