@@ -231221,7 +231221,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "77f42074-ab2c-49a5-b3f5-b3e3cfe151a0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6011d7f2ee3ad8940a4a258baa67b6415ffbaac2"
     }
   ]
 }
