@@ -230864,6 +230864,40 @@
       "attemptId": "82df535c-60d7-48db-87ed-62530a56b1ad",
       "verification": "verified",
       "postId": "0xf8f6688e70e786f6dc2369539cd037b0eab92084"
+    },
+    {
+      "slug": "eng719",
+      "company": "DRW",
+      "title": "AI Enablement Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-01T00:17:47.571Z",
+      "expectedText": "DRW is hiring AI Enablement Engineer\n\nhttps://hashtagweb3.com/eng719/fc?og=7",
+      "snapshot": {
+        "id": "8350492",
+        "title": "AI Enablement Engineer",
+        "company": "DRW",
+        "link": "https://job-boards.greenhouse.io/drweng/jobs/8350492",
+        "date": "2026-11-03T16:13:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: DRW [drweng]",
+        "location": "Montreal",
+        "department": "IO - Development & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng719"
+      },
+      "payload": {
+        "text": "DRW is hiring AI Enablement Engineer\n\nhttps://hashtagweb3.com/eng719/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng719/fc?og=7"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "ac40bf64-de48-442a-8141-c35374a5b2b1",
+      "verification": "creating"
     }
   ]
 }
