@@ -235009,11 +235009,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a365e11c0803f626d373",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-01T23:50:30.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "price-chatter",
+      "note": "Read the Crypto Briefing piece: it is stock-price commentary on Nvidia's 26% November decline with prediction-market probabilities, no concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/nvidia-stock-drops-26-in-november-worst-month-since-april-2022/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T00:21:47.055Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "f6a6ed16b0d3a0cf5d8d": {
       "source": "The Defiant",
@@ -470182,6 +470192,18 @@
             "Find independent reporting confirming the event in: LayerZero developing hash-based prover to add second post-quantum path",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "a365e11c0803f626d373": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Crypto Briefing piece: it is stock-price commentary on Nvidia's 26% November decline with prediction-market probabilities, no concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/nvidia-stock-drops-26-in-november-worst-month-since-april-2022/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:21:47.055Z"
         }
       },
       "baselineSlugs": [
