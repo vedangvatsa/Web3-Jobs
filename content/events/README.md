@@ -31,6 +31,10 @@ Missing descriptions render an explicit unavailable state and an organizer link 
 
 ## Updating content
 
+### TOKEN2049 (archive)
+
+Singapore 2025 side events were imported into `sources/token2049-discovered.json` through a dedicated verification pipeline (`scripts/sync-token2049-events.ts`). The scheduled morning job **no longer** calls that crawler; the conference is over and the public calendars often return empty pages or errors. Existing rows stay in the repo until ordinary retention deletes them. Re-run the sync script locally only if you are deliberately revising the frozen archive.
+
 ### Retention
 
 - Ended events leave upcoming listings and the sitemap under the existing date filter.

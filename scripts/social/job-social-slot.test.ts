@@ -378,7 +378,7 @@ test('optional social jobs cannot fail the whole publish workflow', async () => 
     assert.equal(parent.jobs[job]['continue-on-error'], true, job);
   }
   const steps = parent.jobs['refresh-events'].steps.map((step: { name?: string }) => step.name);
-  assert.equal(steps.includes('Fail visibly when source discovery needs another attempt'), false);
+  assert.equal(steps.some((name: string) => /token2049/i.test(name)), false);
 });
 
 test('a streak of unverified employers saves the rotation cursor instead of failing the slot', async t => {

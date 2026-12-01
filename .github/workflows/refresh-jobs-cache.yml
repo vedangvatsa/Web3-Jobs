@@ -747,19 +747,10 @@ jobs:
       - name: Test event discovery helpers
         run: |
           node --test scripts/lib/luma-calendar.test.mjs scripts/lib/event-dates.test.mjs scripts/lib/event-image-utils.test.mjs scripts/lib/event-retention.test.mjs scripts/lib/event-messaging-policy.test.mjs
-          npx tsx --test scripts/test-token2049-import.ts scripts/test-token2049-catalog-regression.ts scripts/test-token2049-catalog-regressions.ts scripts/test-catalog-root-order.ts
+          npx tsx --test scripts/test-catalog-root-order.ts
 
       - name: Retire expired stored events before discovery
         run: node scripts/retain-events.mjs
-
-      - name: Import verified TOKEN2049 events before the broad calendar crawl
-        id: token2049
-        continue-on-error: true
-        run: npx tsx scripts/sync-token2049-events.ts --write
-
-      - name: Report retained verified catalog
-        if: ${{ steps.token2049.outcome == 'failure' }}
-        run: echo '::warning::TOKEN2049 discovery failed; retaining the previously verified event source. Telegram delivery is independent.'
 
       - name: Sync Luma Crypto events across global hubs
         run: npx tsx scripts/sync-luma-crypto-events.ts
@@ -789,7 +780,7 @@ jobs:
       - name: Validate event description formatting
         run: npx tsx scripts/test-event-formatting.ts
       - name: Precompute and verify event catalogs
-        run: npx tsx scripts/precompute-events-runtime.ts && npx tsx scripts/test-token2049-catalog.ts && npm run precompute:og-previews
+        run: npx tsx scripts/precompute-events-runtime.ts && npm run precompute:og-previews
       - name: Audit event catalog safety
         run: npx tsx scripts/audit-event-catalog-safety.ts
       - name: Record generated event catalogue hash
