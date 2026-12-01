@@ -389,6 +389,26 @@
       "slot": "evening",
       "date": "2026-11-30",
       "queuedAt": "2026-11-30T20:03:30.030Z"
+    },
+    {
+      "slug": "spainsepblac",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b0e11e42a8bcb25401a1c44",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-11-30",
+      "queuedAt": "2026-12-01T00:16:36.610Z"
+    },
+    {
+      "slug": "spainsepblac",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b0e11e556eae3eece5290eb",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-11-30",
+      "queuedAt": "2026-12-01T00:16:36.610Z"
     }
   ]
 }
