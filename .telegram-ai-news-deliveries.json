@@ -1703,7 +1703,7 @@
     "sentAt": "2026-12-01T00:17:03.057Z"
   },
   "edbad07c-04ab-4d25-81c2-7ea3918d7338": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-01T05:17:43.780Z",
     "stories": [
       {
@@ -1737,6 +1737,8 @@
         "originalTitle": "Apple strikes deals with news publishers to make Siri AI more useful"
       }
     ],
-    "slotKey": "2026-12-01:morning"
+    "slotKey": "2026-12-01:morning",
+    "messageId": 193617,
+    "sentAt": "2026-12-01T05:17:52.329Z"
   }
 }

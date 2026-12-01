@@ -134,6 +134,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
   "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
   "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+  "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -404,6 +407,12 @@
   "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
   "Google and Molecule.one use AI to discover chemical reactions",
   "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "xAI merges Cursor into Grok Build developer platform",
+  "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+  "Google reverses updated policy on AI data training",
+  "Google backtracks on controversial AI training policy",
+  "Apple signs licensing deals with publishers for Siri AI",
+  "Apple strikes deals with news publishers to make Siri AI more useful",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -538,5 +547,8 @@
   "fp:beam|benchmark|content|cyber|misus|monitor|nist|open|pitch|reflection",
   "fp:address|advanc|caus|coalition|cryptographer|cybersecurity|driven|encryption|form|group",
   "fp:advocat|amodei|anthropic|call|delay|frontier|law|legislativ|lobby|next",
-  "fp:accelerat|alien|automat|breakthrough|chemical|chemistry|collaboration|commercially|discover|discovery"
+  "fp:accelerat|alien|automat|breakthrough|chemical|chemistry|collaboration|commercially|discover|discovery",
+  "fp:60b|absorb|august|bought|brand|capacity|cod|comput|cursor|gigawatt",
+  "fp:alter|backtrack|collection|controversial|criticism|follow|googl|legal|policy|privacy",
+  "fp:access|agreement|appl|articl|devic|grant|legal|licens|publisher|siri"
 ]
