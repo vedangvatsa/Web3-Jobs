@@ -113,6 +113,9 @@
   "https://hashtagweb3.com/bojspeech?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/wlfirepay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/franklinhype?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dcmaccess?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/carf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -341,6 +344,12 @@
   "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low",
   "Franklin Crypto ETF to add HYPE token in December 2026",
   "Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance",
+  "Formation Securities plans Solana-based stock trading platform",
+  "Formation Securities files notice for Solana tokenized stock venue",
+  "CFTC orders futures exchanges to end domestic location restrictions",
+  "CFTC gives futures exchanges 30 days to drop domestic geographic restrictions",
+  "Hong Kong Lawmakers Approve Crypto Tax Reporting Bill",
+  "Hong Kong Lawmakers Pass Crypto Tax Reporting Bill for 2027 Collection",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -454,5 +463,8 @@
   "fp:account|agency|approval|authority|block|business|can|day|decre|financial",
   "fp:bank|call|decid|digital|executiv|imf|issu|japan|kamiyama|kazushig",
   "fp:20m|debt|dolomit|eth|fell|liberty|link|liquidation|loan|low",
-  "fp:add|asset|benchmark|buy|dec1|december2026|etf|ezpz|franklin|hyp"
+  "fp:add|asset|benchmark|buy|dec1|december2026|etf|ezpz|franklin|hyp",
+  "fp:bas|early2027|fil|firm|formation|intent|notic|notifi|offer|sec",
+  "fp:block|cftc|complianc|day|domestic|drop|end|exchang|exchanges30|futur",
+  "fp:approv|bill|collection|for2027|gather|hong|in2027|information|kong|lawmaker"
 ]
