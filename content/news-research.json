@@ -236225,11 +236225,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0ac382792e28b0fd7df7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-02T21:56:04.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing piece: reported SpaceX/Tesla all-stock merger talks with no definitive agreement; a non-Web3 corporate merger story with market-speculation framing, outside this site's coverage.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/spacex-and-tesla-near-historic-all-stock-merger-could-top-34t/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T00:21:56.902Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "e28aa1661127bdca1b15": {
       "source": "Crypto Briefing",
@@ -470204,6 +470214,18 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:21:47.055Z"
+        },
+        "0ac382792e28b0fd7df7": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing piece: reported SpaceX/Tesla all-stock merger talks with no definitive agreement; a non-Web3 corporate merger story with market-speculation framing, outside this site's coverage.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/spacex-and-tesla-near-historic-all-stock-merger-could-top-34t/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:21:56.902Z"
         }
       },
       "baselineSlugs": [
