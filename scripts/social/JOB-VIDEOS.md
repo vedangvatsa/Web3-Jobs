@@ -1,6 +1,6 @@
 # Job video publishing
 
-The existing Publish Jobs, Events & Social workflow calls the video publisher at 03:30, 11:30 and 19:30 UTC. Each slot selects two jobs and publishes the same two videos to Instagram, YouTube and TikTok. The daily cap is six distinct jobs, or six posts per platform.
+The existing Publish Jobs, Events & Social workflow calls the video publisher at 03:30, 11:30 and 19:30 UTC. Each slot selects two jobs and publishes the same two videos to Instagram, YouTube and TikTok. The daily cap is six distinct jobs, or six posts per platform. The parent workflow treats this job as best-effort (`continue-on-error`), and scheduled runs log a warning instead of failing the whole pipeline when a slot cannot publish.
 
 Instagram uses the existing Meta Page connection. YouTube and TikTok use the separate `BUFFER_VIDEO_ACCESS_TOKEN` secret. The older Buffer secret remains in place for the other social publishers.
 

@@ -372,6 +372,15 @@ test('the parent passes scheduled date/slot while standalone manual dispatch kee
   assert.ok(child.jobs['post-opening'].steps.some((step: { run?: string }) => step.run?.includes('scripts/social/job-social-*.test.ts')));
 });
 
+test('optional social jobs cannot fail the whole publish workflow', async () => {
+  const parent = parseDocument(await fs.readFile(new URL('../../.github/workflows/refresh-jobs-cache.yml', import.meta.url), 'utf8'), { uniqueKeys: true }).toJS();
+  for (const job of ['post-openings', 'post-videos', 'knowledge-threads', 'knowledge-carousels', 'post-news-social']) {
+    assert.equal(parent.jobs[job]['continue-on-error'], true, job);
+  }
+  const steps = parent.jobs['refresh-events'].steps.map((step: { name?: string }) => step.name);
+  assert.equal(steps.includes('Fail visibly when source discovery needs another attempt'), false);
+});
+
 test('a streak of unverified employers saves the rotation cursor instead of failing the slot', async t => {
   const h = cliFixture(t, 'all');
   process.argv = ['node', 'poster', '--platform', 'all'];

@@ -203,4 +203,17 @@ export async function main() {
   });
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(await fs.realpath(process.argv[1])).href) await main();
+function scheduledVideoRun(): boolean {
+  return process.env.GITHUB_ACTIONS === 'true' && process.env.VIDEO_MANUAL !== 'true' && !process.argv.includes('--dry-run');
+}
+
+if (process.argv[1]) {
+  void fs.realpath(process.argv[1]).then(async (resolved) => {
+    if (import.meta.url !== pathToFileURL(resolved).href) return;
+    await main().catch((error: unknown) => {
+      if (!scheduledVideoRun()) throw error;
+      const message = error instanceof Error ? error.message : String(error);
+      console.warn(`::warning::Job video slot skipped without blocking the publish workflow: ${message}`);
+    });
+  });
+}

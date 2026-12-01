@@ -6,6 +6,8 @@ name: Publish Jobs, Events & Social
 # slot stays open until the next one starts. Receipts still prevent a second
 # digest per destination. Social and Telegram start after the gate using
 # already-published catalogs, independently of ingestion, news, events, and deploy.
+# Video, text-social, knowledge and news-queue jobs use continue-on-error so one
+# provider failure does not block deploy, ingest, Telegram, or a green workflow.
 #
 # morning (03:30 UTC): ingest, news drafts, one Firebase rollout, then
 # Resend alerts. Social and Telegram run alongside this work. Auto-deploy stays off.
@@ -241,6 +243,7 @@ jobs:
   post-openings:
     needs: [gate]
     if: ${{ needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.social == 'true' }}
+    continue-on-error: true
     permissions:
       contents: write
       checks: read
@@ -253,6 +256,7 @@ jobs:
   post-videos:
     needs: [gate]
     if: ${{ needs.gate.outputs.videos == 'true' }}
+    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/post-job-videos-social.yml
@@ -264,6 +268,7 @@ jobs:
   knowledge-threads:
     needs: [gate]
     if: ${{ needs.gate.outputs.knowledge_due == 'true' }}
+    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/newknowledge-threads.yml
@@ -276,6 +281,7 @@ jobs:
   knowledge-carousels:
     needs: [gate]
     if: ${{ needs.gate.outputs.knowledge_due == 'true' }}
+    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/newknowledge-carousels.yml
@@ -290,6 +296,7 @@ jobs:
     name: Post News (X & LinkedIn Queue)
     needs: [gate]
     if: ${{ needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.social == 'true' && github.event.inputs.diagnose_telegram != 'true' }}
+    continue-on-error: true
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -804,10 +811,6 @@ jobs:
           include-hidden-files: true
           path: .cache/catalog-publication/events/
 
-      - name: Fail visibly when source discovery needs another attempt
-        if: ${{ steps.token2049.outcome == 'failure' }}
-        run: exit 1
-
   record-slot:
     needs: [gate, ingest, publish-news, refresh-news-snapshot, deploy, job-alerts, post-openings, post-videos, refresh-and-post, refresh-events, post-news-social]
     if: ${{ always() && needs.gate.outputs.skip != 'true' && needs.gate.result == 'success' }}
@@ -860,14 +863,17 @@ jobs:
             fail=1
           fi
           if [ "$SOCIAL" = "true" ]; then
-            for pair in "post-openings:$POSTS" "post-videos:$VIDEOS" "refresh-and-post:$TELEGRAM"; do
+            for pair in "post-openings:$POSTS" "refresh-and-post:$TELEGRAM"; do
               name="${pair%%:*}"
               result="${pair#*:}"
               if [ "$result" != "success" ]; then
-                echo "::warning::$name was $result — the publish slot must run, not skip."
+                echo "::warning::$name was $result — text social or Telegram did not finish; the slot stays open for retry."
                 fail=1
               fi
             done
+            if [ "$VIDEOS" != "success" ] && [ "$VIDEOS" != "skipped" ]; then
+              echo "::warning::post-videos was $VIDEOS — Reels are best-effort; other work is unaffected."
+            fi
           fi
           if [ "$fail" != "0" ]; then
             echo "::warning::One or more due jobs did not succeed; each job is independent and other work already completed. See per-job results above."
