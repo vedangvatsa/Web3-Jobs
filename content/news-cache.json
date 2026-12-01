@@ -1,8 +1,40 @@
 {
-  "generatedAt": "2026-12-01T00:16:23.360Z",
+  "generatedAt": "2026-12-01T05:17:24.516Z",
   "items": [
     {
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+      "pubDate": "Tue, 01 Dec 2026 05:08:21 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons.",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 01 Dec 2026 04:30:35 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exp...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+      "pubDate": "Tue, 01 Dec 2026 04:30:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe W...",
+      "source": "The Block"
+    },
+    {
+      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+      "pubDate": "Tue, 01 Dec 2026 04:24:06 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operati...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
       "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 23:54:05 +0000",
       "creator": "Felix Ng",
@@ -50,14 +82,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
-      "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
-      "pubDate": "Mon, 30 Nov 2026 22:02:28 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
-      "source": "The Block"
-    },
-    {
       "title": "Binance Partners With IWF to Combat Child Abuse Payments",
       "link": "https://blockchain.news/news/binance-partners-with-iwf-child-abuse-payments",
       "pubDate": "Mon, 30 Nov 2026 20:55:05 GMT",
@@ -72,14 +96,6 @@
       "creator": "Jamie Crawley",
       "contentSnippet": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten B...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-      "pubDate": "Mon, 30 Nov 2026 20:26:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to exte...",
-      "source": "Decrypt"
     },
     {
       "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
@@ -112,14 +128,6 @@
       "creator": "Staff",
       "contentSnippet": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-...",
       "source": "Decrypt"
-    },
-    {
-      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
-      "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-      "pubDate": "Mon, 30 Nov 2026 18:03:17 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
-      "source": "The Block"
     },
     {
       "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
@@ -170,14 +178,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-      "pubDate": "Mon, 30 Nov 2026 14:18:05 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
-      "source": "The Block"
-    },
-    {
       "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
       "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
       "pubDate": "Mon, 30 Nov 2026 13:37:59 +0000",
@@ -226,6 +226,14 @@
       "source": "The Block"
     },
     {
+      "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+      "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+      "pubDate": "Mon, 30 Nov 2026 12:42:26 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+      "source": "Decrypt"
+    },
+    {
       "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
       "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "pubDate": "Mon, 30 Nov 2026 12:10:44 +0000",
@@ -250,6 +258,22 @@
       "source": "Cointelegraph"
     },
     {
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "pubDate": "Mon, 30 Nov 2026 10:29:56 +0000",
+      "creator": "Agent",
+      "contentSnippet": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 10:19:57 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+      "source": "Cointelegraph"
+    },
+    {
       "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
       "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
       "pubDate": "Mon, 30 Nov 2026 09:59:46 +0000",
@@ -266,15 +290,7 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 30 Nov 2026 09:09:56 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
       "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
       "pubDate": "Mon, 30 Nov 2026 05:13:26 +0000",
       "creator": "Shaurya Malwa",
@@ -407,14 +423,6 @@
       "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
       "creator": "Francisco Rodrigues",
       "contentSnippet": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers ...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "pubDate": "Sat, 28 Nov 2026 13:02:18 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
       "source": "Coindesk"
     },
     {
