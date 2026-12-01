@@ -1285,5 +1285,36 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 65863,
     "sentAt": "2026-11-30T20:04:59.665Z"
+  },
+  "dc7729f1-7f1c-464a-a3c6-46aeb383cd33": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:21:42.887Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Formation Securities plans Solana-based stock trading platform",
+        "summary": "The firm notified the SEC of its intent to offer tokenized U.S. shares starting in early 2027.",
+        "link": "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Formation Securities files notice for Solana tokenized stock venue"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC orders futures exchanges to end domestic location restrictions",
+        "summary": "Exchanges must stop blocking US traders by state within 30 days or justify non-compliance to regulators.",
+        "link": "https://hashtagweb3.com/dcmaccess?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC gives futures exchanges 30 days to drop domestic geographic restrictions"
+      },
+      {
+        "index": -1,
+        "headline": "Hong Kong Lawmakers Approve Crypto Tax Reporting Bill",
+        "summary": "The legislation mandates that crypto service providers start gathering user information for tax purposes in 2027.",
+        "link": "https://hashtagweb3.com/carf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong Lawmakers Pass Crypto Tax Reporting Bill for 2027 Collection"
+      }
+    ],
+    "slotKey": "2026-12-01:morning"
   }
 }
