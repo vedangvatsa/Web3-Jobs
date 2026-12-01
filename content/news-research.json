@@ -234692,30 +234692,38 @@
       ],
       "alsoCoveredBy": [],
       "id": "f6cd119972d164c1e525",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-01T08:35:27.000Z",
       "lastSeenAt": "2026-12-01T00:16:18.956Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Binance Picks Bhutan’s Unfinished City Over Singapore and Hong Kong\": https://beincrypto.com/binance-asia-hub-bhutan-gelephu-central-bank/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "verified-event",
+      "note": "Re-read the Binance PRNewswire release, Cointelegraph report and a Reuters wire story in full. Verified the Gelephu Central Bank in-principle approval, the Asia-hub cooperation agreement signed at Blockchain Week, and that the IPA falls short of a full licence. Draft bhutan.md written; audits clean; hero self-hosted. BeInCrypto original remains 403 but is no longer needed.",
       "sourceChecks": [
         {
+          "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+          "outcome": "read"
+        },
+        {
+          "url": "https://kelo.com/2026/11/28/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan",
+          "outcome": "read"
+        },
+        {
           "url": "https://beincrypto.com/binance-asia-hub-bhutan-gelephu-central-bank/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-11-29T00:44:46.900Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-11-29T00:45:06.826Z",
+      "reviewedAt": "2026-12-01T00:48:35.864Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Binance Picks Bhutan’s Unfinished City Over Singapore and Hong Kong",
         "Find independent reporting confirming the event in: Binance Picks Bhutan’s Unfinished City Over Singapore and Hong Kong",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-11-29",
-      "nextReviewDate": "2026-11-30",
+      "lastReviewedDay": "2026-12-01",
       "articleSlug": "bhutan",
       "draftProgress": {
         "id": "f6cd119972d164c1e525",
@@ -470510,6 +470518,31 @@
           ],
           "reviewedAt": "2026-12-01T00:44:13.798Z",
           "articleSlug": "mscidelete2"
+        },
+        "f6cd119972d164c1e525": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read the Binance PRNewswire release, Cointelegraph report and a Reuters wire story in full. Verified the Gelephu Central Bank in-principle approval, the Asia-hub cooperation agreement signed at Blockchain Week, and that the IPA falls short of a full licence. Draft bhutan.md written; audits clean; hero self-hosted. BeInCrypto original remains 403 but is no longer needed.",
+          "sourceChecks": [
+            {
+              "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+              "outcome": "read"
+            },
+            {
+              "url": "https://kelo.com/2026/11/28/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/binance-asia-hub-bhutan-gelephu-central-bank/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:48:35.864Z",
+          "articleSlug": "bhutan"
         }
       },
       "baselineSlugs": [
