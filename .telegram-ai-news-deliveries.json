@@ -1701,5 +1701,42 @@
     "slotKey": "2026-11-30:evening",
     "messageId": 193616,
     "sentAt": "2026-12-01T00:17:03.057Z"
+  },
+  "edbad07c-04ab-4d25-81c2-7ea3918d7338": {
+    "status": "reserved",
+    "reservedAt": "2026-12-01T05:17:43.780Z",
+    "stories": [
+      {
+        "index": 13,
+        "original_title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+        "headline": "xAI merges Cursor into Grok Build developer platform",
+        "summary": "The company unified its coding tools under a single brand while expanding planned compute capacity to ten gigawatts.",
+        "event_rationale": "Covers xAI consolidating its software suite and infrastructure targets, distinct from past product releases and acquisitions.",
+        "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "source": "The Decoder",
+        "originalTitle": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August"
+      },
+      {
+        "index": 19,
+        "original_title": "Google backtracks on controversial AI training policy",
+        "headline": "Google reverses updated policy on AI data training",
+        "summary": "Google altered its data collection terms following legal scrutiny and public criticism over user privacy rights.",
+        "event_rationale": "Covers Google's corporate policy reversal regarding consumer data usage, distinct from third-party regulatory enforcement actions.",
+        "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "source": "TechCrunch",
+        "originalTitle": "Google backtracks on controversial AI training policy"
+      },
+      {
+        "index": 22,
+        "original_title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "headline": "Apple signs licensing deals with publishers for Siri AI",
+        "summary": "The agreement grants legal access to news articles to feed upcoming artificial intelligence features across Apple devices.",
+        "event_rationale": "Covers Apple establishing direct media licensing agreements for model training, distinct from copyright lawsuits faced by competitors.",
+        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "source": "TechCrunch",
+        "originalTitle": "Apple strikes deals with news publishers to make Siri AI more useful"
+      }
+    ],
+    "slotKey": "2026-12-01:morning"
   }
 }
