@@ -14,7 +14,11 @@ import {
   isThinCbdcOverview,
   synthesizeCatalogGoals,
 } from '../src/lib/cbdc-display';
-import { formatCbdcOverviewMarkdown } from '../src/lib/cbdc-overview-format';
+import {
+  formatCbdcOverviewMarkdown,
+  isCbdcTemplateBoilerplate,
+  stripTemplateSectionsFromGoals,
+} from '../src/lib/cbdc-overview-format';
 import {
   extractGrantPageMarkdown,
   grantFetchUserAgent,
@@ -134,6 +138,26 @@ function composeOverview(extracted: NonNullable<ReturnType<typeof extractGrantPa
   return chunks.join('\n\n').trim().slice(0, 2800);
 }
 
+function goalsContainTemplateBoilerplate(goals: string): boolean {
+  const intro = stripTemplateSectionsFromGoals(goals);
+  return intro
+    .split(/\n\n+/)
+    .some((p) => isCbdcTemplateBoilerplate(p));
+}
+
+function lacksResearchedIntro(cbdc: CbdcProfile): boolean {
+  if (cbdc.goalsEnrichedOn) return false;
+  const intro = stripTemplateSectionsFromGoals(cbdc.goals || '');
+  const words = intro
+    .split(/\n\n+/)
+    .map((p) => p.trim())
+    .filter((p) => p.length >= 40 && !isPollutedCbdcOverview(p) && !isCbdcTemplateBoilerplate(p))
+    .join(' ')
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return words < 80;
+}
+
 function needsEnrichment(cbdc: CbdcProfile): boolean {
   const goals = (cbdc.goals || '').trim();
   return (
@@ -141,7 +165,8 @@ function needsEnrichment(cbdc: CbdcProfile): boolean {
     !goals ||
     isPollutedCbdcOverview(goals) ||
     isThinCbdcOverview(goals) ||
-    isBelowMinimumCbdcOverview(goals)
+    isBelowMinimumCbdcOverview(goals) ||
+    goalsContainTemplateBoilerplate(goals)
   );
 }
 
@@ -165,7 +190,7 @@ async function enrichOne(cbdc: CbdcProfile): Promise<CbdcProfile> {
   if (!url || url === TRACKER_FALLBACK || !/^https?:/i.test(url)) {
     return cbdc;
   }
-  if (!needsEnrichment(cbdc)) {
+  if (!needsEnrichment(cbdc) && !lacksResearchedIntro(cbdc) && !isPollutedCbdcOverview(cbdc.goals || '')) {
     return cbdc;
   }
 
@@ -201,11 +226,13 @@ async function enrichOne(cbdc: CbdcProfile): Promise<CbdcProfile> {
   const replaceGoals =
     !cbdc.goals?.trim() ||
     isPollutedCbdcOverview(cbdc.goals) ||
-    isThinCbdcOverview(cbdc.goals);
+    isThinCbdcOverview(cbdc.goals) ||
+    lacksResearchedIntro(cbdc) ||
+    goalsContainTemplateBoilerplate(cbdc.goals || '');
 
   return {
     ...cbdc,
-    goals: replaceGoals ? overview : cbdc.goals,
+    goals: replaceGoals && overview ? overview : cbdc.goals,
     digitalCurrency: displayName || cbdc.digitalCurrency,
     goalsEnrichedOn: today,
   };
@@ -227,7 +254,12 @@ async function runPool<T, R>(items: T[], worker: (item: T) => Promise<R>): Promi
 async function main() {
   const catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf-8')) as CbdcProfile[];
 
-  let targets = catalog.filter((c) => needsEnrichment(c) || isPollutedCbdcOverview(c.goals || ''));
+  let targets = catalog.filter(
+    (c) =>
+      needsEnrichment(c) ||
+      isPollutedCbdcOverview(c.goals || '') ||
+      lacksResearchedIntro(c)
+  );
   if (onlySlug) {
     targets = catalog.filter((c) => c.slug === onlySlug);
   }
@@ -255,16 +287,20 @@ async function main() {
   if (apply) {
     const merged = catalog.map((c) => {
       const row = byId.get(c.id) || c;
-      if (needsEnrichment(row) || isPollutedCbdcOverview(row.goals || '') || isBelowMinimumCbdcOverview(row.goals)) {
-        const base = needsEnrichment(row) ? synthesizeCatalogGoals(row) : row.goals || '';
-        const synthesized = formatCbdcOverviewMarkdown({ ...row, goals: base });
-        return {
-          ...row,
-          goals: synthesized,
-          goalsEnrichedOn: isPollutedCbdcOverview(row.goals || '') ? undefined : row.goalsEnrichedOn,
-        };
-      }
-      return row;
+      const intro = stripTemplateSectionsFromGoals(row.goals || '');
+      const needsSynth =
+        needsEnrichment(row) ||
+        isPollutedCbdcOverview(row.goals || '') ||
+        isBelowMinimumCbdcOverview(row.goals) ||
+        goalsContainTemplateBoilerplate(row.goals || '') ||
+        lacksResearchedIntro(row);
+      const base = needsSynth && !intro ? synthesizeCatalogGoals(row) : intro;
+      const synthesized = formatCbdcOverviewMarkdown({ ...row, goals: base });
+      return {
+        ...row,
+        goals: synthesized,
+        goalsEnrichedOn: isPollutedCbdcOverview(row.goals || '') ? undefined : row.goalsEnrichedOn,
+      };
     });
     fs.writeFileSync(CATALOG_PATH, JSON.stringify(merged, null, 2));
     console.log(`Wrote catalog (${updated} URL-enriched rows) to ${CATALOG_PATH}`);

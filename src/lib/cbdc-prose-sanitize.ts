@@ -1,14 +1,20 @@
+import { assertNoCbdcMetaLeaks } from '@/lib/cbdc-reader-prose';
+
+/** Scrape failures and site chrome from Jina or central-bank pages — never show on CBDC profiles. */
+export const CBDC_SCRAPE_GARBAGE =
+  /tailor our content specifically|we use cookies to personalize|your consent allows us to offer|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot|think you were a bot|cached snapshot of the original page|explicitly specify a timeout|security service to protect against|renovamos nuestra plataforma web|debido a esta actualización|cookies esenciales para su funcionamiento|política de uso de datos|centro de atención|se abre en una pestaña nueva/i;
+
 const INTRO_JUNK =
   /^\[?\]?\(https?:|skip to:|welcome to |why cookies|request blocked|cloudfront|global finance:|paypers|are you an arabic|© |graphic design by|voto \d|prnewswire|black friday|wall street journal|mint at flat|necessary cookies|information guide for|hereinafter|valor had|photo:|under the previous strategy|annual transaction volumes grew at/i;
 
 const AI_PHRASES: [RegExp, string][] = [
   [/\bcross-checked\b/gi, 'checked'],
   [/\bis tracked as\b/gi, 'is listed as'],
-  [/\bcatalog data lists\b/gi, 'this tracker lists'],
-  [/\bprofile records\b/gi, 'the listing shows'],
-  [/\bprofile fields\b/gi, 'fields here'],
-  [/\bthis entry is flagged\b/gi, 'this listing notes'],
-  [/\bthe listing emphasises\b/gi, 'the listing focuses on'],
+  [/\bcatalog data lists\b/gi, 'the public tracker lists'],
+  [/\bprofile records\b/gi, 'the tracker describes'],
+  [/\bprofile fields\b/gi, 'overview fields'],
+  [/\bthis entry is flagged\b/gi, 'the tracker notes'],
+  [/\bthe listing emphasises\b/gi, 'official materials stress'],
   [/\btypically envision\b/gi, 'often aim for'],
   [/\bprioritize\b/gi, 'prioritise'],
   [/\bmay still inform\b/gi, 'can still shape'],
@@ -27,10 +33,16 @@ const AI_PHRASES: [RegExp, string][] = [
   [/\bit is anticipated that\b/gi, ''],
 ];
 
+export function isCbdcScrapeGarbage(text: string): boolean {
+  return CBDC_SCRAPE_GARBAGE.test(text);
+}
+
 export function isCbdcIntroJunk(paragraph: string): boolean {
   const t = paragraph.trim();
   if (t.length < 40) return true;
+  if (CBDC_SCRAPE_GARBAGE.test(t)) return true;
   if (INTRO_JUNK.test(t)) return true;
+  if (/\[[^\]]+\]\(https?:\/\//i.test(t)) return true;
   if (/\[\!\[Image|\[Image \d:/i.test(t)) return true;
   if ((t.match(/https?:\/\//g) || []).length > 2) return true;
   if (/^\*\*/.test(t) && t.length < 120) return true;
@@ -77,4 +89,5 @@ export function assertCleanCbdcProse(text: string, slug: string): void {
   if (/: /.test(withoutUrls) || /(?<=\w):\s/.test(withoutUrls)) {
     throw new Error(`${slug}: colon in overview prose`);
   }
+  assertNoCbdcMetaLeaks(text, slug);
 }
