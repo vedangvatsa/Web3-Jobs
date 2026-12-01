@@ -238515,11 +238515,21 @@
         "Unchained"
       ],
       "id": "26c1465da9743a60a5ca",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T14:18:05.000Z",
-      "lastSeenAt": "2026-12-01T00:16:18.956Z"
+      "lastSeenAt": "2026-12-01T00:16:18.956Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read Bitcoin Magazine's coverage: the story is Nadim Kobeissi's assessment of an unpublished Anthropic result he said should ship within 24 hours. No result has been published; the piece is commentary on an unconfirmed rumor, not a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-01T00:23:02.997Z",
+      "lastReviewedDay": "2026-12-01"
     },
     "a1ca40ef2aecce458a4b": {
       "source": "The Defiant",
@@ -470226,6 +470236,18 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:21:56.902Z"
+        },
+        "26c1465da9743a60a5ca": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read Bitcoin Magazine's coverage: the story is Nadim Kobeissi's assessment of an unpublished Anthropic result he said should ship within 24 hours. No result has been published; the piece is commentary on an unconfirmed rumor, not a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-01T00:23:02.997Z"
         }
       },
       "baselineSlugs": [
