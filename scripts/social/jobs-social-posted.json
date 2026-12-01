@@ -231259,6 +231259,41 @@
       "attemptId": "36c30847-599a-4afb-8e6a-ebfd0fa52d9c",
       "verification": "verified",
       "postId": "0x99a73dabcda2dc902bd76bd90ee76177d6485997"
+    },
+    {
+      "slug": "pm392",
+      "company": "Ripple",
+      "title": "Product Marketing Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-01T00:22:37.309Z",
+      "expectedText": "Ripple is hiring Product Marketing Manager\n\nhttps://hashtagweb3.com/pm392/fc?og=7",
+      "snapshot": {
+        "id": "8372949",
+        "title": "Product Marketing Manager",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8372949?gh_jid=8372949",
+        "date": "2026-11-11T20:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "New York, NY, United States",
+        "department": "Marketing",
+        "active": true,
+        "salary": "$148k – $180k/yr",
+        "dateVerified": true,
+        "slug": "pm392"
+      },
+      "payload": {
+        "text": "Ripple is hiring Product Marketing Manager\n\nhttps://hashtagweb3.com/pm392/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm392/fc?og=7"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "a5147894-2ed9-407c-a9a8-506836c66f1d",
+      "verification": "creating"
     }
   ]
 }
