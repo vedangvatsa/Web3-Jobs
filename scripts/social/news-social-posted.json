@@ -409,6 +409,26 @@
       "slot": "evening",
       "date": "2026-11-30",
       "queuedAt": "2026-12-01T00:16:36.610Z"
+    },
+    {
+      "slug": "binancewithdrawals",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b0e8d2ff9bc60f54284d517",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2026-12-01",
+      "queuedAt": "2026-12-01T09:02:39.120Z"
+    },
+    {
+      "slug": "binancewithdrawals",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b0e8d2ff9bc60f54284d594",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2026-12-01",
+      "queuedAt": "2026-12-01T09:02:39.120Z"
     }
   ]
 }
