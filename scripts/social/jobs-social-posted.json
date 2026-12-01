@@ -230617,7 +230617,8 @@
       },
       "account": "channel:founders",
       "attemptId": "8e0a7b60-9b2f-4dd8-94a4-45da71c70333",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdbfb125f669ed69da795a1ebee87bf28cad2a498"
     }
   ]
 }
