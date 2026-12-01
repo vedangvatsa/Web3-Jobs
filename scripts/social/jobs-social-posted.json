@@ -231892,6 +231892,35 @@
       "attemptId": "9d0dd6e6-8ec4-4a88-91d3-4ebd2ecdc7d8",
       "verification": "creating",
       "error": "Personal LinkedIn token is expired or expiring; reauthorize Easton"
+    },
+    {
+      "slug": "pm392",
+      "company": "Ripple",
+      "title": "Product Marketing Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-01T00:22:37.309Z",
+      "expectedText": "Ripple is hiring Product Marketing Manager: https://hashtagweb3.com/pm392/fb?og=7",
+      "snapshot": {
+        "id": "8372949",
+        "title": "Product Marketing Manager",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8372949?gh_jid=8372949",
+        "date": "2026-11-11T20:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "New York, NY, United States",
+        "department": "Marketing",
+        "active": true,
+        "salary": "$148k – $180k/yr",
+        "dateVerified": true,
+        "slug": "pm392"
+      },
+      "payload": {
+        "message": "Ripple is hiring Product Marketing Manager: https://hashtagweb3.com/pm392/fb?og=7",
+        "link": "https://hashtagweb3.com/pm392/fb?og=7"
+      },
+      "attemptId": "827c4ccb-d081-4a97-b004-a21122950177",
+      "verification": "creating"
     }
   ]
 }
