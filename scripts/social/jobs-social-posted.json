@@ -230983,6 +230983,47 @@
       "verification": "verified",
       "postId": "6b0e1311cc1c975dc36fdea9",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533324481268776960"
+    },
+    {
+      "slug": "eng719",
+      "company": "DRW",
+      "title": "AI Enablement Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-01T00:17:47.571Z",
+      "expectedText": "DRW is hiring AI Enablement Engineer: https://hashtagweb3.com/eng719/li?og=7",
+      "snapshot": {
+        "id": "8350492",
+        "title": "AI Enablement Engineer",
+        "company": "DRW",
+        "link": "https://job-boards.greenhouse.io/drweng/jobs/8350492",
+        "date": "2026-11-03T16:13:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: DRW [drweng]",
+        "location": "Montreal",
+        "department": "IO - Development & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng719"
+      },
+      "payload": {
+        "text": "DRW is hiring AI Enablement Engineer: https://hashtagweb3.com/eng719/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/eng719/li?og=7",
+          "title": "AI Enablement Engineer at DRW | Hashtag Web3",
+          "description": "Join DRW as AI Enablement Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng719.png?v=7"
+        },
+        "target": {
+          "channelId": "urn:li:person:tf1Ssn_dQv",
+          "name": "easton-augustine-7a45aa102",
+          "label": "Easton Augustine (personal)",
+          "transport": "direct"
+        }
+      },
+      "account": "urn:li:person:tf1Ssn_dQv",
+      "provider": "linkedin-direct",
+      "attemptId": "6a7e899b-099b-41b5-88d4-0351f65b2db3",
+      "verification": "creating"
     }
   ]
 }
