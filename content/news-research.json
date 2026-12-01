@@ -234706,7 +234706,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "f6cd119972d164c1e525",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-29T00:44:33.021Z",
       "attempts": 2,
       "expiresAt": "2026-12-01T08:35:27.000Z",
@@ -234761,7 +234761,8 @@
         "updatedAt": "2026-12-01T00:24:39.855Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "23d53b7ecc863ddf46f7": {
       "source": "Cointelegraph",
@@ -236169,7 +236170,7 @@
         "The Defiant"
       ],
       "id": "addc53d1c78b865e9d3e",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
       "attempts": 1,
       "expiresAt": "2026-12-02T10:38:00.000Z",
@@ -236211,7 +236212,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T01:14:13.770Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "30ebc73b5eb707e326ae": {
       "source": "CryptoSlate",
@@ -237342,7 +237344,7 @@
         "The Defiant"
       ],
       "id": "8d5d7a743850aab23845",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
       "attempts": 1,
       "expiresAt": "2026-12-02T18:27:05.000Z",
@@ -237380,7 +237382,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T00:36:56.187Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "8aedcd564d874558ad82": {
       "source": "CryptoSlate",
@@ -237546,7 +237549,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2a7ef4723dd07f60f3b2",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-11-30T01:30:40.800Z",
       "attempts": 1,
       "expiresAt": "2026-12-02T11:21:19.000Z",
@@ -237584,7 +237587,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T00:44:13.798Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "9297198e21c68af803b7": {
       "source": "Cointelegraph",
@@ -238332,7 +238336,7 @@
         "BeInCrypto"
       ],
       "id": "1aec65e67a3268f8c995",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 1,
       "expiresAt": "2026-12-03T20:38:01.000Z",
@@ -238390,7 +238394,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T01:02:03.829Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "89ed1a9ec1eb10b832df": {
       "source": "The Defiant",
@@ -238754,7 +238759,7 @@
         "Unchained"
       ],
       "id": "3998bf5b21e46715a76d",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 1,
       "expiresAt": "2026-12-03T14:23:45.000Z",
@@ -238792,7 +238797,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T01:31:12.523Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "26c1465da9743a60a5ca": {
       "source": "The Block",
@@ -240555,7 +240561,7 @@
         "Unchained"
       ],
       "id": "1b75ad0180e4a5da82a7",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 1,
       "expiresAt": "2026-12-03T16:47:12.000Z",
@@ -240601,7 +240607,8 @@
         }
       ],
       "reviewedAt": "2026-12-01T00:29:33.598Z",
-      "lastReviewedDay": "2026-12-01"
+      "lastReviewedDay": "2026-12-01",
+      "publishedAt": "2026-12-01T01:32:17.845Z"
     },
     "2cb0540dd4d2f19f1c18": {
       "source": "The Defiant",
@@ -468495,7 +468502,7 @@
     "2026-12-01": {
       "day": "2026-12-01",
       "startedAt": "2026-12-01T00:16:18.956Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "7f6a3deb0416982c5883",
         "dee7912d7b4ced93f994",
@@ -470645,7 +470652,7 @@
           ]
         },
         "1b75ad0180e4a5da82a7": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the SFF press release and matched figures across Cointelegraph and Unchained; sale completed 20:05 UTC Nov 30. Draft passed quality, formatting, duplicates and image audits; all outbound links 200.",
           "sourceChecks": [
@@ -470663,10 +470670,11 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:29:33.598Z",
-          "articleSlug": "stusds"
+          "articleSlug": "stusds",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "8d5d7a743850aab23845": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Rechecked Unchained and Bankless full text; verified 21-member CIRG launch Nov 29, Weis clarification, and rumor status. Draft passed quality, formatting, duplicates and image audits; Dan Boneh photo self-hosted at 179KB.",
           "sourceChecks": [
@@ -470680,7 +470688,8 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:36:56.187Z",
-          "articleSlug": "cirg"
+          "articleSlug": "cirg",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "f7b6ccc1f4da38315288": {
           "status": "deferred",
@@ -470721,7 +470730,7 @@
           ]
         },
         "2a7ef4723dd07f60f3b2": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Re-read Decrypt and Bitcoin Magazine in full. Verified Nov 30 close deletion from MSCI USA/World/ACWI, the Monday 8-K purchase of 1,195 BTC for 1.5M at avg 9,842, holdings of 852,500 BTC, and the 27.1M STRC buyback. Draft mscidelete2.md written and audits clean; hero self-hosted from Wikimedia.",
           "sourceChecks": [
@@ -470735,10 +470744,11 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:44:13.798Z",
-          "articleSlug": "mscidelete2"
+          "articleSlug": "mscidelete2",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "f6cd119972d164c1e525": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Re-read the Binance PRNewswire release, Cointelegraph report and a Reuters wire story in full. Verified the Gelephu Central Bank in-principle approval, the Asia-hub cooperation agreement signed at Blockchain Week, and that the IPA falls short of a full licence. Draft bhutan.md written; audits clean; hero self-hosted. BeInCrypto original remains 403 but is no longer needed.",
           "sourceChecks": [
@@ -470760,10 +470770,11 @@
             }
           ],
           "reviewedAt": "2026-12-01T00:48:35.864Z",
-          "articleSlug": "bhutan"
+          "articleSlug": "bhutan",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "1aec65e67a3268f8c995": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Anthropic's lattice cryptography paper release against the CIRG statement, WIRED's report quoting Anthropic's X post, Decrypt and Crypto Briefing. Drafted latticebreak with a Wikimedia press photo; audits clean.",
           "sourceChecks": [
@@ -470789,7 +470800,8 @@
             }
           ],
           "reviewedAt": "2026-12-01T01:02:03.829Z",
-          "articleSlug": "latticebreak"
+          "articleSlug": "latticebreak",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "8d6ac2213b421a824091": {
           "status": "rejected",
@@ -470810,7 +470822,7 @@
           "mergedInto": "1aec65e67a3268f8c995"
         },
         "addc53d1c78b865e9d3e": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and OnchainBeat in full; two-tx mint-and-sell drain, fund movement, and project silence verified across both. Hero downloaded, compressed, audits clean for this file.",
           "sourceChecks": [
@@ -470824,7 +470836,8 @@
             }
           ],
           "reviewedAt": "2026-12-01T01:14:13.770Z",
-          "articleSlug": "potsmoney"
+          "articleSlug": "potsmoney",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         },
         "a5ef348c3fcd0a2d0b0b": {
           "status": "rejected",
@@ -470957,7 +470970,7 @@
           ]
         },
         "3998bf5b21e46715a76d": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Bitcoin Magazine and Unchained on the Nov 30 8-K: 48 BTC at ~$62,257 Nov 21-29, holdings 43,452, cash $461.8M, ATM sales and Sarkhani board exit all match across both outlets. Audits clean for this file; image self-hosted from Wikimedia.",
           "sourceChecks": [
@@ -470971,7 +470984,8 @@
             }
           ],
           "reviewedAt": "2026-12-01T01:31:12.523Z",
-          "articleSlug": "strive48"
+          "articleSlug": "strive48",
+          "publishedAt": "2026-12-01T01:32:17.845Z"
         }
       },
       "baselineSlugs": [
@@ -471550,6 +471564,278 @@
         ],
         "total": 158,
         "checkedAt": "2026-12-01T00:16:18.956Z"
+      },
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-01T01:32:17.845Z",
+        "publishedIds": [
+          "f6cd119972d164c1e525",
+          "addc53d1c78b865e9d3e",
+          "8d5d7a743850aab23845",
+          "2a7ef4723dd07f60f3b2",
+          "1aec65e67a3268f8c995",
+          "3998bf5b21e46715a76d",
+          "1b75ad0180e4a5da82a7"
+        ],
+        "articleSlugs": [
+          "bhutan",
+          "potsmoney",
+          "cirg",
+          "mscidelete2",
+          "latticebreak",
+          "strive48",
+          "stusds"
+        ],
+        "pendingIds": [
+          "d2538f216e0bb482ec7d",
+          "452ddc20134a8a737e39",
+          "93eb22ed4309b4b7bbde",
+          "06af89786b9ad0dd259c",
+          "c33a5562181a3bf66e3e",
+          "063036138474f9d30cec",
+          "370d11681c59625fc57a",
+          "90c609a56db5cef7539d",
+          "4f7e44331d56df3fd597",
+          "1a12ab1556bba3fa71db",
+          "09fcfbe43990031c8042",
+          "328e5ff98520ffbf412e",
+          "4489ea880ca6f7134cbe",
+          "705e013e29ef295f555a",
+          "5c2c62da482956c40382",
+          "097044bffa67d333e5e6",
+          "b99d5e759a393675ae4e",
+          "478f5a0ed1a4b6e9b496",
+          "ae4d12b64f10a35e4b1c",
+          "90e3b695a7ad4dff2aeb",
+          "4d40956f24544766e4d8",
+          "9d0d71bf452e86e799ff",
+          "128d5b1b3d245db414bd",
+          "7b3361feae8ac2b4fc78",
+          "bcb67f366c59107fa33a",
+          "e7a95569dd047f2b23db",
+          "098a51e11d594c471138",
+          "41fca35ba133a83033cc",
+          "c05fdbce88e56fabc2dc",
+          "23d53b7ecc863ddf46f7",
+          "ac54e429ffcfe37c208d",
+          "92e8046b937ad99ee2d1",
+          "b055691d268c1ec1c1de",
+          "fbf426f0710fdb27f5dd",
+          "f6a6ed16b0d3a0cf5d8d",
+          "66892f43c7d9250c3220",
+          "e6a6a3ae5f0fecc1661a",
+          "4fb5185fda9b9019d547",
+          "500eab1789e78f9f1d5e",
+          "11ce4248fbe31754df4e",
+          "7d1a673f0b7b54667722",
+          "ce2584d1e312a6ce2764",
+          "a1bc604b03c39b5886a8",
+          "2adc0dee207ed045f945",
+          "74a6a5ab61977e77bd14",
+          "17ad86c5e4e220909850",
+          "b136fd2fe3e3cda0b7b7",
+          "a69243a3d8ab7c0cf7ca",
+          "172634ca039904a7a503",
+          "ed870586b37fa09f173c",
+          "6cf176b26316f831972c",
+          "468253c7ea9150bc7152",
+          "f96ef25a084b471b038b",
+          "1bc937cdd47bd393bb24",
+          "dc819ee85bb353d63945",
+          "553b44555a8b629db083",
+          "7cca7e90160f415fda59",
+          "dc0510a9bd9a9d025958",
+          "a021fc70b34a269f0764",
+          "221fd2e8585b2c27fbc2",
+          "7865da5cf61bf3e087ae",
+          "0f021b2810919fd20c84",
+          "4f87d4d750411dff0fa4",
+          "86e66d455129332a03ae",
+          "3f492afcfc9dd50355e2",
+          "ac6d8cafb12a33138b0a",
+          "c248bc75654b8831604e",
+          "e15845a2674402c17d0d",
+          "30ebc73b5eb707e326ae",
+          "4e648fd93eb5ff7ae705",
+          "e28aa1661127bdca1b15",
+          "adee6e8abb9c8f1a5874",
+          "df5836ea72e00baeff75",
+          "dd5e994b3d4afe396e43",
+          "fa8263f00a7e6d7a8e66",
+          "97b9666b42f10cb304d9",
+          "a42797500438009c863a",
+          "9999c4f26328cbda3ce1",
+          "c880d900d3e32f9e89ac",
+          "a27bc40c626fe30630d6",
+          "4b5db0c089fc9746623b",
+          "f5369b21c19798476d9d",
+          "c8e9e3ed2acd4f552318",
+          "db6f4f36e8d4a8131af8",
+          "53755d0ddbec667fc92d",
+          "d84891474b8f36450a98",
+          "5961a2b91ef5db6833b2",
+          "54fd42ff6cd6fcbe2e81",
+          "9acb180f39b8c65319ff",
+          "e8ee60132d2a1814d60f",
+          "94a38ad71355d5a4577a",
+          "974fd659181693a53ea0",
+          "03f62897d6023ae35180",
+          "30156d60b1ddc084784c",
+          "b19e3fab1e152e5aba3b",
+          "a44d882441075a163074",
+          "1e6bbdf3ff3b1aeff933",
+          "3088b58dbde7c5333ef8",
+          "1f03c8bb8b9262f06e8b",
+          "03f0c4e051ea16003a0e",
+          "919d791285978dde8521",
+          "261432f0532e849f0437",
+          "e7cacc1f9d0a239d1316",
+          "8efa87ec92b6587989ea",
+          "2d67f8eaf992f0f83b0e",
+          "f7886a644c925b86c0af",
+          "f463c6de8042459d2f32",
+          "8aedcd564d874558ad82",
+          "d532360ea17e2d391e15",
+          "a22d937144ece1e0c36e",
+          "50e644ef90647568cc2d",
+          "80588c0cf76a7f2c1ca3",
+          "9297198e21c68af803b7",
+          "f35cc6fa83703d85e148",
+          "a5858cdd930b5c2bbf05",
+          "428699313fc3317a8eac",
+          "ac1b7e1ae572a0ec0059",
+          "be6fe2c9a681e1090359",
+          "2626ffdd1c539a078ef0",
+          "63572a594daedba002f7",
+          "9ceb80d0b1f4259c49bb",
+          "0fadce9960c26291a7d4",
+          "3e2fb06b67e894e0efef",
+          "d98f4231d5ecbb7880a4",
+          "f4dc459462e11813c9c5",
+          "5637774306d5e1e613ec",
+          "b624736f7027f107d502",
+          "a1ab0a3e96509369ddf3",
+          "6b4b888967f66c59a4b8",
+          "6a364810ac0c444eb177",
+          "de33f46176b67222249f",
+          "49828c02b3f7bcc14f02",
+          "776de9e134576c470544",
+          "11a22fcd8b75bd762c71",
+          "f7b6ccc1f4da38315288",
+          "b2c4b09e86e3bc456b78",
+          "7012ab23b9d40708c55a",
+          "89ed1a9ec1eb10b832df",
+          "b8f009e4718876730e6e",
+          "eb38a56755cf3fb82c2a",
+          "2faab37a2654fc710f1a",
+          "b6b04e4e74f5ed3dcaf0",
+          "a8f4751b4ab28c86c45b",
+          "e2f58240bf50b38c68ff",
+          "f22565e896e682144016",
+          "7aa765978dd0568b9e9b",
+          "510d2607a342047b7078",
+          "108db1e90d3b0c7e7bfa",
+          "95e80782be3a8fd0746e",
+          "fafe985cdce51c4a9b38",
+          "4399f0f7a040c94a8fc8",
+          "90dbe8778679aeec1358",
+          "a1ca40ef2aecce458a4b",
+          "cbf3e96c30a663efd5f2",
+          "104afe2d3a8e0a180edc",
+          "ab17e36a8d2dfa28b545",
+          "7f52e31de6a381cdbe27",
+          "38d04c44fb0c960cc350",
+          "3406b5f48274d57d1e7c",
+          "9da958497c8b1364c0ed",
+          "cdb4fde59f7717f03514",
+          "482624ffd4060cbf0eb5",
+          "25a8d3dfdc0a47540908",
+          "6e84f21be1b3f47c1ecc",
+          "14470a451e1d41a669be",
+          "f00d95fe1940a0359f61",
+          "a046288e90f98b3aeb6e",
+          "dcbcb41cfaedd124c6c3",
+          "86c8fd413fe825acb63f",
+          "20517eb596240924084e",
+          "d6b74c37725d1aff79ca",
+          "e0443ca758ffd6ff93d4",
+          "4f72eb28e3046ed5aac6",
+          "5c8999b9bda0237de966",
+          "59ddd5ccb59648e7fdae",
+          "5643f91c4eb67907d02d",
+          "f7249217a530349efcbe",
+          "fbfa27c8fe7f4a35342b",
+          "5d094c4ce53f3b6c51fb",
+          "23b0b98e30df5604a5b1",
+          "bd74c437f5fefee80168",
+          "affc716435d280907dc0",
+          "1452061a9c11ea038fec",
+          "e8b1e60fd32da7a6c3dd",
+          "af874b0c6e4bae4e9507",
+          "ef0d32f68ec73c8e0526",
+          "d9f42707d86d0976098c",
+          "bf241cb33142511d2f11",
+          "d6f4cc1d7ad9c52b725b",
+          "0cbea2dbb43f95601574",
+          "08882ee4ab9c0559150c",
+          "bf84151a32eeee5bc5d8",
+          "5b623f01832f771c150d",
+          "f56574c675f320269ea2",
+          "b58ca17163d06a3c3a5d",
+          "917672239981a82d6ffc",
+          "edd4f26b990b69023b0f",
+          "158cd9239c1d5fb351c4",
+          "0772e2b469d1a84af0f7",
+          "f53f614cd61a4e7555d2",
+          "a5bbb415cc1f2fec65b8",
+          "92203ba8bee5fe5c468c",
+          "2b2ec56a53d94194544f",
+          "a8cd36cb664bf403f973",
+          "25bad4a2501b86147f7e",
+          "6bb0bda785c798e5976b",
+          "60f5dd7e6adeac6b7bb1",
+          "52bdd2d1ff5d981bb830",
+          "e7fefc883c70a10612ba",
+          "2f48b3bce5b5e1e73b4c",
+          "772308d6cf633cbf049f",
+          "7c877ba1dc2ccd17ae42",
+          "148a4924516513f31e7e",
+          "9d0bca67b8f7fb946ffd",
+          "ac21f407e66df4414cac",
+          "e6fecfd7198972d675fc",
+          "7ad54bdf914827623998",
+          "f3e2ca77a3f681bf8b24",
+          "5c26b2fc10b0a5985178",
+          "2cb0540dd4d2f19f1c18",
+          "d32261a14f210ca7f543",
+          "28960b3f8178cfce36eb",
+          "a9e427d8ad29d4a91f25",
+          "ff34aa531258a3863519",
+          "39dc86a8913b77b5d3be",
+          "f3439e2ac6392449774e",
+          "b22dd6a698cbedbca7ca",
+          "fe69614ca53ded6bead1",
+          "5d31c57fe4716ee5e483",
+          "d93ba32a551b6b7ef813",
+          "f02fe4b2283d6b07495f",
+          "7b914fb02f66cd1bbc98",
+          "9709cbd25f6e89e4bcb6",
+          "cf1e85f909ede3aef904",
+          "4f81d5b1884da64e799e",
+          "01284d6c8bf109aba3f3",
+          "fdba2cb34a344217e99a",
+          "abcb0aeb5c6094067139",
+          "1dc7ba52efeae3aa710a",
+          "72902110a88ce4472bdb",
+          "bb7634fd269a458f1a5e",
+          "466843389020c35584ed",
+          "e57548597a4bd72db389",
+          "28ef64e5ba1a53025e6d",
+          "b54f06eadcc4c1e5796c",
+          "223e42430bc3087b46dd",
+          "a2741d6b55a413e3c984"
+        ]
       }
     }
   }
