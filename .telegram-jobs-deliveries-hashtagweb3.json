@@ -5505,7 +5505,7 @@
     "sentAt": "2026-12-01T05:17:57.781Z"
   },
   "4d13ecb3-c7b9-4944-b8f8-16d1ac26239d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-02T08:01:00.193Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -5616,6 +5616,8 @@
       }
     ],
     "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Security Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls520?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/pm379?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Treasury</a>\n- Bridge is hiring <a href=\"https://hashtagweb3.com/tsbc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Specialist, Bridge Capital &amp; Liquidity Risk</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/ops189?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Exchange Operations Specialist</a>",
-    "slotKey": "2026-12-02:morning"
+    "slotKey": "2026-12-02:morning",
+    "messageId": 156603,
+    "sentAt": "2026-12-02T08:01:05.032Z"
   }
 }
