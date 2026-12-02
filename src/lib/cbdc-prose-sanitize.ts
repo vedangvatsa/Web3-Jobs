@@ -11,11 +11,17 @@ const STORED_JUNK =
 const AUTHOR_PAGE_SOUP =
   /central bank of brazil brasilia|31st august 2017|aldenio de vilaca burgos/i;
 
+function proseWithoutUrls(text: string): string {
+  return text
+    .replace(/\[[^\]]+\]\(https?:\/\/[^)]+\)/gi, ' ')
+    .replace(/https?:\/\/[^\s)\]]+/gi, ' ');
+}
+
 export function isCbdcStoredParagraphJunk(paragraph: string): boolean {
   const t = paragraph.trim();
   if (!t) return true;
   if (CBDC_SCRAPE_GARBAGE.test(t)) return true;
-  if (INTRO_JUNK.test(t)) return true;
+  if (INTRO_JUNK.test(proseWithoutUrls(t))) return true;
   if (/\[[^\]]+\]\(javascript[.:]/i.test(t)) return true;
   if (/\[\!\[Image|\[Image \d:/i.test(t)) return true;
   if (STORED_JUNK.test(t)) return true;
@@ -36,10 +42,10 @@ const INTRO_JUNK =
 const AI_PHRASES: [RegExp, string][] = [
   [/\bcross-checked\b/gi, 'checked'],
   [/\bis tracked as\b/gi, 'is listed as'],
-  [/\bcatalog data lists\b/gi, 'the public tracker lists'],
-  [/\bprofile records\b/gi, 'the tracker describes'],
+  [/\bcatalog data lists\b/gi, 'public materials list'],
+  [/\bprofile records\b/gi, 'public notes describe'],
   [/\bprofile fields\b/gi, 'overview fields'],
-  [/\bthis entry is flagged\b/gi, 'the tracker notes'],
+  [/\bthis entry is flagged\b/gi, 'public notes flag'],
   [/\bthe listing emphasises\b/gi, 'official materials stress'],
   [/\btypically envision\b/gi, 'often aim for'],
   [/\bprioritize\b/gi, 'prioritise'],
@@ -67,7 +73,7 @@ export function isCbdcIntroJunk(paragraph: string): boolean {
   const t = paragraph.trim();
   if (t.length < 40) return true;
   if (CBDC_SCRAPE_GARBAGE.test(t)) return true;
-  if (INTRO_JUNK.test(t)) return true;
+  if (INTRO_JUNK.test(proseWithoutUrls(t))) return true;
   if (/\[\!\[Image|\[Image \d:/i.test(t)) return true;
   // Reject scraped nav/menu link dumps while preserving analytical prose with inline citations.
   const linkCount = (t.match(/\[[^\]]+\]\(https?:\/\//gi) || []).length;

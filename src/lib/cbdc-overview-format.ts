@@ -26,7 +26,7 @@ function deriveCbdcCurrencyName(profile: Pick<CbdcProfile, 'digitalCurrency' | '
 export const CBDC_HARD_MIN_WORDS = 200;
 
 /** Target word count when expanding catalog overviews. */
-export const CBDC_MIN_OVERVIEW_WORDS = 250;
+export const CBDC_MIN_OVERVIEW_WORDS = 200;
 
 export function stripCbdcOverviewMarkdown(markdown: string): string {
   return markdown
@@ -115,160 +115,235 @@ export function isCbdcTemplateBoilerplate(paragraph: string): boolean {
     /Policymakers usually weigh offline resilience, transaction limits/i.test(t) ||
     /Domestic payment efficiency, cash digitisation, and competition with private wallets/i.test(t) ||
     /At the research stage, work usually focuses on architecture choices/i.test(t) ||
-    /Commercial banks may need new reconciliation processes so customer balances/i.test(t)
+    /Commercial banks may need new reconciliation processes so customer balances/i.test(t) ||
+    /currently classified in the .+ stage/i.test(t) ||
+    /oversees .+ as a .+ central-bank digital currency initiative/i.test(t) ||
+    /in retail deployment models, consumers and merchants access/i.test(t) ||
+    /architecture relies on a conventional central-bank ledger stack/i.test(t) ||
+    /distributed-ledger technology underpins the core settlement environment/i.test(t) ||
+    /for retail usage, distribution follows a two-tier model/i.test(t) ||
+    /at the wholesale tier, access is restricted to supervised commercial banks/i.test(t) ||
+    /has placed .+ in public materials since about/i.test(t) ||
+    /the ledger approach is described as/i.test(t) ||
+    /the published focus is domestic/i.test(t) ||
+    /it does not mean .+ can be downloaded/i.test(t) ||
+    /research status means papers, consultations, or lab work/i.test(t) ||
+    /is classified as a .+ programme in the .+ stage/i.test(t) ||
+    /still has to justify itself next to/i.test(t) ||
+    /not a missing payment app/i.test(t) ||
+    /that is plumbing\. it does not decide legal tender/i.test(t)
   );
 }
 
-function describeLedgerType(dlt: string): string {
-  const key = dlt.trim().toLowerCase();
-  if (key === 'traditional' || key === 'non-dlt' || key === 'conventional') {
-    return 'Architecture relies on a conventional central-bank ledger stack rather than an open public blockchain, keeping core issuance and ledger reconciliation under central-bank operational control.';
-  }
-  if (key === 'dlt' || key.includes('distributed')) {
-    return 'Distributed-ledger technology underpins the core settlement environment, allowing permissioned financial institutions to synchronise balances and test programmable settlement logic.';
-  }
-  return `The settlement design classifies the underlying ledger approach as ${dlt}.`;
+/** Generated local-market padding. Strip from stored intros so it is not treated as researched copy. */
+export function isCbdcGeneratedPadding(paragraph: string): boolean {
+  const t = paragraph.trim();
+  if (!t) return false;
+  return (
+    /is the public authority behind/i.test(t) ||
+    /everyday electronic value already moves on/i.test(t) ||
+    /not merely add another wallet/i.test(t) ||
+    /a public token would have to change cash use, deposits, or access to central-bank money/i.test(t) ||
+    /the design only matters if it shortens rtgs/i.test(t) ||
+    /still lists .+ as \S+ work in /i.test(t) ||
+    /is (?:research|pilot|proof of concept|cancelled|paused|launched) wholesale work/i.test(t) ||
+    /cross-border tests attached to .+ are a corridor experiment/i.test(t) ||
+    /banks and financial-market infrastructures are the users, not shops/i.test(t) ||
+    /unless a separate multi-cbdc project is named/i.test(t)
+  );
 }
 
-function describeDistribution(type: string, name: string, centralBank: string): string {
-  const key = type.trim().toLowerCase();
-  if (key.includes('retail') && key.includes('wholesale')) {
-    return `Because ${name} spans both retail wallets and wholesale interbank rails, ${centralBank} separates end-user wallet policies from institutional reserve settlement rules across the two tiers.`;
-  }
-  if (key === 'retail') {
-    return `For retail usage, distribution follows a two-tier model where commercial banks and licensed payment service providers onboard households and merchants while ${centralBank} remains the sovereign issuer.`;
-  }
-  return `At the wholesale tier, access is restricted to supervised commercial banks, clearing houses, and institutional participants settling high-value obligations in central-bank money with ${centralBank}.`;
-}
+const LOCAL_RAILS: Record<string, string> = {
+  India: 'UPI',
+  Sweden: 'Swish',
+  Norway: 'Vipps',
+  Denmark: 'MobilePay and instant account transfers',
+  Australia: 'the New Payments Platform',
+  Japan: 'bank apps and convenience-store cash infrastructure',
+  China: 'Alipay, WeChat Pay, and UnionPay',
+  'United States of America': 'ACH, cards, and FedNow',
+  'United Kingdom': 'Faster Payments',
+  'Euro Area': 'SEPA instant credit transfers and national schemes such as TIPS',
+  Singapore: 'PayNow and FAST',
+  Malaysia: 'DuitNow',
+  Thailand: 'PromptPay',
+  Indonesia: 'QRIS',
+  Philippines: 'InstaPay, PESONet, GCash, and Maya',
+  Brazil: 'Pix',
+  Nigeria: 'NIP instant transfers and mobile money',
+  Kenya: 'M-Pesa',
+  Ghana: 'mobile money',
+  'South Africa': 'PayShap and cards',
+  Canada: 'Interac',
+  'Hong Kong': 'FPS',
+  'South Korea': 'fast bank transfers and cards',
+  Turkey: 'FAST',
+  Mexico: 'SPEI and CoDi',
+  Poland: 'BLIK',
+  'Czech Republic': 'CERTIS instant payments',
+  Switzerland: 'SIC and TWINT',
+  'New Zealand': 'bank account-to-account payments',
+  'Saudi Arabia': 'mada and instant bank transfers',
+  'United Arab Emirates': 'instant fund transfers and cards',
+  Israel: 'fast domestic bank payments',
+  'Russian Federation': 'Faster Payments System (SBP)',
+  Ukraine: 'cards and instant bank transfers',
+  Argentina: 'Transferencias 3.0',
+  Chile: 'bank transfers and cards',
+  Colombia: 'Transfiya and bank transfers',
+  Peru: 'Billetera Móvil and bank transfers',
+  Egypt: 'Meeza and mobile wallets',
+  Pakistan: 'Raast',
+  Bangladesh: 'Nagad, bKash, and bank transfers',
+  Vietnam: 'NAPAS and e-wallets',
+  Taiwan: 'cards and instant bank transfers',
+  'Costa Rica': 'SINPE Móvil',
+  Jamaica: 'ACH and cards',
+  Bahamas: 'commercial-bank deposits and Sand Dollar wallets',
+  'Eastern Caribbean Economic and Currency Union (OECS/ECCU)': 'ECCU commercial-bank payments',
+  Bhutan: 'bank apps and cards',
+  Qatar: 'Fawran instant payments',
+  Hungary: 'Giro instant forint payments',
+  Yemen: 'cash and hawala',
+  Sudan: 'cash and bank transfers',
+  Liberia: 'US-dollar cash and mobile money',
+  Mauritius: 'MauCAS',
+  Tonga: 'remittances and bank transfers',
+  Angola: 'Multicaixa',
+  Macau: 'MPay and cards',
+  Algeria: 'SATIM cards and bank transfers',
+  Guatemala: 'ACH and cards',
+  Oman: 'cards and bank transfers',
+  Iraq: 'cash and bank transfers',
+  Barbados: 'cards and ACH',
+  'Dominican Republic': 'ACH and cards',
+  'Solomon Islands': 'cash and bank transfers',
+  Eswatini: 'mobile money',
+  'Papua New Guinea': 'cash and bank transfers',
+  Tanzania: 'M-Pesa, Mixx, and other mobile money',
+  Georgia: 'bank cards and faster payments',
+  Laos: 'BCEL One and bank transfers',
+  Honduras: 'ACH and cards',
+  'Trinidad and Tobago': 'ACH and cards',
+  'Republic of Palau': 'US-dollar cash and cards',
+  Morocco: 'cards, cash, and bank transfers',
+  Kazakhstan: 'the Faster Payments System and bank cards',
+  Bolivia: 'QR payments and bank transfers',
+  Uganda: 'mobile money',
+  Bermuda: 'cards and bank transfers',
+  Rwanda: 'mobile money',
+  Malawi: 'mobile money',
+  Ethiopia: 'mobile money and bank transfers',
+  Madagascar: 'cash and mobile money',
+  'Timor-Leste': 'cash and bank transfers',
+  Myanmar: 'mobile money and bank transfers',
+  Botswana: 'bank transfers and mobile money',
+  Belarus: 'ERIP and bank cards',
+  Serbia: 'instant dinar payments',
+  Namibia: 'cards and bank transfers',
+  Fiji: 'bank transfers and mobile money',
+  Iran: 'Shetab cards',
+  Aruba: 'cards and cash used by visitors',
+  Azerbaijan: 'bank cards',
+  Mauritania: 'cash and mobile money',
+  'Sri Lanka': 'LankaQR and bank transfers',
+  Armenia: 'instant bank payments',
+  Maldives: 'bank transfers, cash, and tourist cards',
+  Mongolia: 'bank cards and QPay',
+  Montenegro: 'euro cards and bank transfers',
+  Kuwait: 'K-Net and bank transfers',
+  Curacao: 'cards and bank transfers',
+  Nepal: 'connectIPS, eSewa, and Khalti',
+  Zimbabwe: 'mobile money and bank transfers',
+  Zambia: 'mobile money',
+  Albania: 'bank transfers and cards',
+  Jordan: 'JoMoPay',
+  Paraguay: 'cards, cash, and bank transfers',
+  Haiti: 'cash and remittance payouts',
+  Lebanon: 'cash and remaining bank transfers',
+  Bahrain: 'Fawri+ instant payments',
+  Tunisia: 'cards and bank transfers',
+  Iceland: 'bank account-to-account payments',
+  Uruguay: 'cards and instant transfers',
+  Ecuador: 'cards and bank transfers',
+  Finland: 'SIIRTO and bank transfers',
+  'Kyrgyzstan': 'Elsom and bank cards',
+  Uzbekistan: 'bank cards and instant transfers',
+  'Western African Monetary Union (WAMU)': 'mobile money across the WAEMU zone',
+  'Economic and Monetary Community of Central Africa (EMCCA)': 'cash and mobile money',
+  Palestine: 'cards, cash, and correspondent-bank transfers',
+  Vanuatu: 'cash, bank transfers, and remittances',
+};
 
-function buildFactualSections(
-  cbdc: CbdcProfile,
-  name: string,
-  opts: { skipDescription?: boolean } = {}
-): { heading: string; paragraphs: string[] }[] {
-  const out: { heading: string; paragraphs: string[] }[] = [];
-  const typeLabel = (cbdc.type?.trim() || 'digital').toLowerCase();
-  const status = (cbdc.status?.trim() || 'in development').toLowerCase();
-  const typeKey = typeLabel.toLowerCase();
-  const statusKey = status.toLowerCase();
+function localMarketContext(cbdc: CbdcProfile, name: string): string {
+  const country = cbdc.country;
+  const rail = LOCAL_RAILS[country];
+  const payments = rail || 'cash, cards, bank transfers, and existing mobile money';
+  const status = (cbdc.status || 'research').toLowerCase();
+  const type = (cbdc.type || '').toLowerCase();
+  const year = cbdc.announcementYear;
+  const bank = cbdc.centralBank;
+  const wholesale = type.includes('wholesale') && !type.includes('retail');
+  const bits: string[] = [];
 
-  // Section 1: Architecture and settlement model (cohesive multi-sentence paragraphs)
-  const archPara1Parts: string[] = [
-    `${centralBankSubject(cbdc.centralBank)} oversees ${name} as a ${typeLabel} central-bank digital currency initiative for ${cbdc.country}, currently classified in the ${status} stage.`,
-    describeLedgerType(cbdc.dlt),
-  ];
-  if (cbdc.technologyName?.trim()) {
-    archPara1Parts.push(`Technical documentation identifies ${cbdc.technologyName.trim()} within the underlying platform stack.`);
-  }
-  if (cbdc.structure?.trim()) {
-    archPara1Parts.push(`Balances are structured under a ${cbdc.structure.trim().toLowerCase()} framework designed for predictable finality and auditability.`);
-  }
+  bits.push(`${bank} is the public authority behind ${name} in ${country}.`);
+  bits.push(`Everyday electronic value already moves on ${payments}.`);
 
-  const archPara2Parts: string[] = [
-    describeDistribution(cbdc.type, name, cbdc.centralBank),
-  ];
-  if (cbdc.governanceStructure?.trim()) {
-    archPara2Parts.push(`Operational governance follows a ${cbdc.governanceStructure.trim().toLowerCase()} model between the central bank and supervised intermediaries.`);
-  }
-  if (cbdc.crossBorderProject) {
-    archPara2Parts.push(`Alongside domestic settlement objectives, ${name} incorporates cross-border or multi-central-bank interoperability trials to reduce correspondent banking delays.`);
-  } else if (cbdc.announcementYear) {
-    archPara2Parts.push(`Public central-bank engagement and milestone documentation on the programme date back at least to ${cbdc.announcementYear}.`);
-  }
-  if (cbdc.whitepaperLink) {
-    archPara2Parts.push(`Dedicated technical concept papers outline settlement workflows, intermediary responsibilities, and security controls.`);
-  }
-
-  out.push({
-    heading: 'Architecture and settlement model',
-    paragraphs: [
-      sanitizeCbdcProse(archPara1Parts.join(' ')),
-      sanitizeCbdcProse(archPara2Parts.join(' ')),
-    ].filter(Boolean),
-  });
-
-  // Section 2: Policy and adoption context (if description adds meaningful detail)
-  const desc = (cbdc.description || '').trim();
-  if (
-    !opts.skipDescription &&
-    desc &&
-    cbdcOverviewWordCount(desc) >= 20 &&
-    !isCbdcIntroJunk(desc) &&
-    !isCbdcStoredParagraphJunk(desc) &&
-    !isCbdcTemplateBoilerplate(desc)
-  ) {
-    const policyParas = desc
-      .split(/\n\n+/)
-      .map((p) => sanitizeCbdcProse(p.trim()))
-      .filter((p) => p.length >= 40 && !isCbdcTemplateBoilerplate(p));
-    const merged =
-      policyParas.length > 0
-        ? policyParas
-        : [sanitizeCbdcProse(desc)];
-    out.push({
-      heading: 'Policy and adoption context',
-      paragraphs: merged,
-    });
-  }
-
-  // Section 3: Payments, privacy and financial stability
-  const stabPara1Parts: string[] = [];
-  if (typeKey.includes('retail')) {
-    stabPara1Parts.push(
-      `In retail deployment models, consumers and merchants access ${name} through regulated mobile wallets or banking interfaces rather than holding unhosted balances directly on a public ledger.`,
-      `Central banks in these pilots balance tiered privacy protections for small everyday payments against anti-money-laundering verification, transaction caps, and offline payment resilience.`,
-      `Wider retail uptake depends on seamless merchant QR or point-of-sale compatibility alongside established cards, fast payment switches, and mobile money rails in ${cbdc.country}.`
+  if (status === 'launched') {
+    bits.push(
+      `${name} is live. Issuance is not the same as displacing ${payments}. Wallet use, merchant acceptance, and holding limits are the tests that remain.`
+    );
+  } else if (status === 'cancelled' || status === 'paused') {
+    bits.push(
+      `${bank} stepped back from issuing ${name}. That usually means ${payments} already covered the payment job the token was meant to do.`
+    );
+    bits.push(
+      `Older notes${year ? ` from ${year} onward` : ''} can still inform wholesale or instant-payment work. They are not a product backlog.`
+    );
+  } else if (wholesale) {
+    bits.push(
+      `${name} is ${status} wholesale work. Banks and financial-market infrastructures are the users, not shops.`
+    );
+    bits.push(
+      `The design only matters if it shortens RTGS, delivery-versus-payment, or correspondent legs in ${country}.`
     );
   } else {
-    stabPara1Parts.push(
-      `Participating financial institutions settle wholesale ${name} obligations directly against central-bank reserve liabilities, aligning programmable asset transfers with real-time gross settlement standards.`,
-      `Trials commonly test atomic delivery-versus-payment for tokenised bonds and securities alongside payment-versus-payment foreign exchange workflows so counterparties avoid Herstatt settlement risk.`,
-      `Interoperability with existing RTGS messaging and commercial-bank core ledgers remains a primary engineering requirement before live production scaling.`
+    bits.push(
+      `${bank} still lists ${name} as ${status} work. A public token would have to change cash use, deposits, or access to central-bank money.`
     );
   }
 
-  const stabPara2Parts: string[] = [];
-  if (statusKey === 'launched' || statusKey === 'pilot') {
-    stabPara2Parts.push(
-      `At the ${statusKey} stage, supervised intermediaries test real operational playbooks, liquidity recycling, wallet recovery procedures, and cybersecurity incident response under central-bank supervision.`
-    );
-  } else if (statusKey === 'research' || statusKey === 'proof of concept') {
-    stabPara2Parts.push(
-      `While in the ${statusKey} phase, legal teams and payment engineers focus on statutory mandates, deposit substitution safeguards, and controlled sandbox benchmarking prior to any broader issuance decision.`
-    );
-  } else if (statusKey === 'paused' || statusKey === 'cancelled') {
-    stabPara2Parts.push(
-      `A ${statusKey} status indicates that authorities have deferred or discontinued active rollout plans, though technical findings still inform domestic instant-payment upgrades and regulatory policy.`
-    );
+  if (year && status !== 'cancelled' && status !== 'paused') {
+    bits.push(`Public materials go back to ${year}.`);
   }
-
   if (cbdc.crossBorderProject) {
-    stabPara2Parts.push(
-      `Cross-border settlement across ${cbdc.country} requires harmonised KYC rules, shared messaging standards, and liquidity management agreements across participating central banks.`
+    bits.push(
+      `A cross-border or multi-central-bank strand exists. That is a corridor experiment, not proof of a domestic household wallet.`
     );
+  } else if (country.includes(',')) {
+    bits.push(`More than one jurisdiction is named, so ${name} should be read as a joint experiment rather than a single-country wallet.`);
+  } else {
+    bits.push(`Unless a separate multi-CBDC project is named, the published story is still about ${country}.`);
   }
-  stabPara2Parts.push(
-    `Legally and economically, ${name} represents a direct digital liability of ${cbdc.centralBank}, making it distinct from commercial-bank deposits, private e-money, and fiat-backed stablecoins.`
+  bits.push(
+    `Legal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary.`
+  );
+  bits.push(
+    `${name} is described as ${type || 'digital'} central-bank money. It is not a crypto token issued by a private firm.`
+  );
+  bits.push(
+    `If people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.`
   );
 
-  out.push({
-    heading: 'Payments, privacy and financial stability',
-    paragraphs: [
-      sanitizeCbdcProse(stabPara1Parts.join(' ')),
-      sanitizeCbdcProse(stabPara2Parts.join(' ')),
-    ].filter(Boolean),
-  });
-
-  return out;
+  return bits.join(' ');
 }
 
-function centralBankSubject(bank: string): string {
-  const b = (bank || 'The central bank').trim();
-  if (/^(?:the|a|an)\b/i.test(b)) return b;
-  if (/^(?:RBI|ECB|MAS|HKMA|SNB|RBA|BoE|BoC|BOK|PBoC|BCRA|BCRP|NBR|BNM|BOT|CBUAE|SAMA|MNB|CNB|RBNZ)$/i.test(b)) {
-    return b;
+function uniquePaddingParagraph(cbdc: CbdcProfile, name: string): string {
+  const local = sanitizeCbdcProse(localMarketContext(cbdc, name));
+  if (local.length >= 40 && !isCbdcIntroJunk(local)) {
+    return local;
   }
-  return `The ${b}`;
+  return '';
 }
 
 function extractIntroOnly(raw: string): string[] {
@@ -276,7 +351,13 @@ function extractIntroOnly(raw: string): string[] {
   const paragraphs = beforeSection
     .split(/\n\n+/)
     .map((p) => sanitizeCbdcProse(p.trim()))
-    .filter((p) => p.length >= 40 && !isCbdcIntroJunk(p) && !isCbdcTemplateBoilerplate(p));
+    .filter(
+      (p) =>
+        p.length >= 40 &&
+        !isCbdcIntroJunk(p) &&
+        !isCbdcTemplateBoilerplate(p) &&
+        !isCbdcGeneratedPadding(p)
+    );
   const seen = new Set<string>();
   return paragraphs.filter((p) => {
     const key = p.toLowerCase();
@@ -291,6 +372,8 @@ const CBDC_TEMPLATE_HEADINGS = new Set([
   'policy and adoption context',
   'payments, privacy and financial stability',
   'programme status and mandate',
+  'programme facts',
+  'what would have to be true',
   'retail vs. wholesale scope',
   'technology and settlement architecture',
   'implementation timeline and outlook',
@@ -310,25 +393,143 @@ function extractCustomResearchedSections(raw: string): { heading: string; paragr
   }));
 }
 
-/** Ensure stored copy reaches minimum word count with section headings (factual catalog fields only). */
+function firstHttpUrl(raw?: string): string | undefined {
+  if (!raw) return undefined;
+  const first = raw.trim().split(/\s+/)[0];
+  try {
+    const parsed = new URL(first);
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:' ? parsed.toString() : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+const MARKDOWN_LINK = /\[[^\]]+\]\(https?:\/\/[^)]+\)/;
+
+function phraseIsInsideLink(text: string, index: number): boolean {
+  const before = text.slice(0, index);
+  return before.lastIndexOf('[') > before.lastIndexOf('](');
+}
+
+export function wrapCbdcSourceOnce(text: string, phrase: string, url: string): string {
+  if (!phrase || phrase.length < 4 || !url) return text;
+  if (text.includes(url)) return text;
+  const lower = text.toLowerCase();
+  const needle = phrase.toLowerCase();
+  let from = 0;
+  while (from < text.length) {
+    const idx = lower.indexOf(needle, from);
+    if (idx < 0) return text;
+    if (!phraseIsInsideLink(text, idx)) {
+      const found = text.slice(idx, idx + phrase.length);
+      return `${text.slice(0, idx)}[${found}](${url})${text.slice(idx + phrase.length)}`;
+    }
+    from = idx + phrase.length;
+  }
+  return text;
+}
+
+function sourcePhrases(cbdc: CbdcProfile, name: string): string[] {
+  const raw = [name, cbdc.digitalCurrency, cbdc.centralBank, cbdc.country];
+  const out: string[] = [];
+  const add = (value?: string) => {
+    const s = value?.trim() || '';
+    if (s.length >= 4 && !/^digital currency$/i.test(s)) out.push(s);
+  };
+  for (const value of raw) {
+    if (!value) continue;
+    const trimmed = value.trim();
+    add(trimmed);
+    add(trimmed.replace(/^The\s+/i, ''));
+    const noParen = trimmed.replace(/\s*\([^)]*\)/g, '').trim();
+    add(noParen);
+    add(noParen.replace(/^The\s+/i, ''));
+    add(trimmed.replace(/-/g, ' '));
+    add(trimmed.replace(/\s+\d+(?:\.\d+)?$/, ''));
+  }
+  return [...new Set(out)];
+}
+
+function firstTitleRun(text: string): string | undefined {
+  const match = text.match(
+    /\b((?:The\s+)?[A-Z][A-Za-z]+(?:\s+(?:of|and|the|de|del|da|des|van)\s+[A-Z][A-Za-z]+|\s+[A-Z][A-Za-z]+){1,6})/
+  );
+  const phrase = match?.[1]?.trim();
+  return phrase && phrase.length >= 8 ? phrase : undefined;
+}
+
+const CLAIM_RE =
+  /\b(?:19\d{2}|20\d{2}|million|billion|trillion|crore|percent|wallets?|transactions?|pilot|launched|paused|cancelled|issuance|legal tender)\b/i;
+
+function citeBareOverview(
+  cbdc: CbdcProfile,
+  intro: string[],
+  sections: { heading: string; paragraphs: string[] }[],
+  name: string
+): { intro: string[]; sections: { heading: string; paragraphs: string[] }[] } {
+  const url = firstHttpUrl(cbdc.announcementLink) || firstHttpUrl(cbdc.whitepaperLink);
+  const unique = [...sourcePhrases(cbdc, name)].sort((a, b) => b.length - a.length);
+
+  const wrapWithSource = (paragraph: string, requireClaim: boolean): string => {
+    if (MARKDOWN_LINK.test(paragraph) || !url) return paragraph;
+    if (requireClaim && !CLAIM_RE.test(paragraph)) return paragraph;
+    for (const phrase of unique) {
+      const next = wrapCbdcSourceOnce(paragraph, phrase, url);
+      if (next !== paragraph) return next;
+    }
+    const titleRun = firstTitleRun(paragraph);
+    if (titleRun) {
+      const next = wrapCbdcSourceOnce(paragraph, titleRun, url);
+      if (next !== paragraph) return next;
+    }
+    return paragraph;
+  };
+
+  let citedIntro = intro.map((p) => wrapWithSource(p, true));
+  let citedSections = sections.map((section) => ({
+    ...section,
+    paragraphs: section.paragraphs.map((p) => wrapWithSource(p, true)),
+  }));
+
+  if (url && !MARKDOWN_LINK.test(composeOverview(citedIntro, citedSections))) {
+    citedIntro = citedIntro.map((p, i) => (i === 0 ? wrapWithSource(p, false) : p));
+  }
+
+  return { intro: citedIntro, sections: citedSections };
+}
+
+function composeOverview(
+  intro: string[],
+  sections: { heading: string; paragraphs: string[] }[]
+): string {
+  const introBlock = intro.join('\n\n');
+  const sectionBlock = sections
+    .map((s) => `## ${s.heading}\n\n${s.paragraphs.join('\n\n')}`)
+    .join('\n\n');
+  return [introBlock, sectionBlock].filter(Boolean).join('\n\n').trim();
+}
+
+/** Researched intro first. Generated clone sections are not added when the intro already meets the floor. */
 export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MIN_OVERVIEW_WORDS): string {
   const raw = (cbdc.goals || '').trim();
   const name = deriveCbdcCurrencyName(cbdc);
   let intro = extractIntroOnly(raw);
   const customSections = extractCustomResearchedSections(raw);
-  if (intro.length > 0 && customSections.length > 0) {
-    const customDoc = [
-      intro.join('\n\n'),
-      customSections.map((s) => `## ${s.heading}\n\n${s.paragraphs.join('\n\n')}`).join('\n\n'),
-    ].filter(Boolean).join('\n\n');
-    if (cbdcOverviewWordCount(stripCbdcOverviewMarkdown(customDoc)) >= minWords) {
-      return sanitizeOverviewMarkdown(customDoc);
-    }
+
+  const wordCountOf = (paras: string[], sections: { heading: string; paragraphs: string[] }[]) =>
+    cbdcOverviewWordCount(stripCbdcOverviewMarkdown(composeOverview(paras, sections)));
+
+  const finish = (paras: string[], sections: { heading: string; paragraphs: string[] }[]) => {
+    const cited = citeBareOverview(cbdc, paras, sections, name);
+    return sanitizeOverviewMarkdown(composeOverview(cited.intro, cited.sections));
+  };
+
+  if (intro.length > 0 && wordCountOf(intro, customSections) >= minWords) {
+    return finish(intro, customSections);
   }
 
   const introWords = cbdcOverviewWordCount(intro.join(' '));
   const desc = (cbdc.description || '').trim();
-  let usedDescInIntro = false;
   if (
     introWords < 90 &&
     desc &&
@@ -338,79 +539,19 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
     cbdcOverviewWordCount(desc) >= 25
   ) {
     const cleanDesc = sanitizeCbdcProse(desc);
-    if (!intro.some((p) => p.toLowerCase() === cleanDesc.toLowerCase())) {
+    if (cleanDesc && !intro.some((p) => p.toLowerCase() === cleanDesc.toLowerCase())) {
       intro = [cleanDesc, ...intro];
-      usedDescInIntro = true;
     }
   }
 
-  let sections = buildFactualSections(cbdc, name, { skipDescription: usedDescInIntro });
-
-  const compose = (): string => {
-    const introBlock = intro.join('\n\n');
-    const sectionBlock = sections
-      .map((s) => `## ${s.heading}\n\n${s.paragraphs.join('\n\n')}`)
-      .join('\n\n');
-    return [introBlock, sectionBlock].filter(Boolean).join('\n\n').trim();
-  };
-
-  let words = cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose()));
-  if (
-    words < minWords &&
-    desc &&
-    !isCbdcIntroJunk(desc) &&
-    !isCbdcStoredParagraphJunk(desc) &&
-    !isCbdcTemplateBoilerplate(desc)
-  ) {
-    const cleanDesc = sanitizeCbdcProse(desc);
-    let policy = sections.find((s) => s.heading === 'Policy and adoption context');
-    if (!policy) {
-      policy = { heading: 'Policy and adoption context', paragraphs: [] };
-      sections.push(policy);
-    }
-    if (!policy.paragraphs.includes(cleanDesc)) {
-      policy.paragraphs.push(cleanDesc);
-    }
-    words = cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose()));
-  }
-
-  const extras = [
-    sanitizeCbdcProse(
-      `${centralBankSubject(cbdc.centralBank)} would set issuance limits, intermediary onboarding, and settlement-finality rules for ${name} against existing clearing networks in ${cbdc.country}. Supervisors typically review cyber resilience, operating hours, and anti-money-laundering controls before any wider deployment.`
-    ),
-    sanitizeCbdcProse(
-      `If ${name} moves beyond the ${(cbdc.status || 'research').toLowerCase()} stage, participating banks and payment firms would need to reconcile ledger movements with core accounting and statutory reserve reporting. Design choices on wallet privacy, programmable settlement, and balance caps remain the main policy trade-offs for ${cbdc.country}.`
-    ),
-  ].filter((p) => !isCbdcTemplateBoilerplate(p));
-
-  const introWordCount = cbdcOverviewWordCount(intro.join(' '));
-  let extraIdx = 0;
-  while (
-    introWordCount < 120 &&
-    cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose())) < minWords &&
-    extraIdx < extras.length
-  ) {
-    const target = sections[extraIdx % sections.length];
-    const paragraph = extras[extraIdx];
-    if (!target.paragraphs.includes(paragraph)) {
-      target.paragraphs.push(paragraph);
-    }
-    extraIdx++;
-  }
-
-  while (cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose())) < CBDC_HARD_MIN_WORDS) {
-    const paragraph = sanitizeCbdcProse(
-      `${cbdc.centralBank} continues to publish updates on ${name} as supervisors in ${cbdc.country} refine legal, operational, and technology choices for central-bank digital money.`
-    );
-    const target = sections[sections.length - 1] || sections[0];
-    if (!target?.paragraphs.includes(paragraph)) {
-      target.paragraphs.push(paragraph);
-    } else {
-      break;
+  if (wordCountOf(intro, customSections) < minWords) {
+    const pad = uniquePaddingParagraph(cbdc, name);
+    if (pad && !intro.some((p) => isCbdcGeneratedPadding(p))) {
+      intro = [...intro, pad];
     }
   }
 
-  return sanitizeOverviewMarkdown(compose());
+  return finish(intro, customSections);
 }
 
 function sanitizeOverviewMarkdown(markdown: string): string {

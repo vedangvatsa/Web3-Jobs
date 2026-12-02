@@ -504,7 +504,6 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           `${cbdc.centralBank} cbdc`,
           `${cbdc.status.toLowerCase()} cbdc`,
           `${cbdc.type.toLowerCase()} cbdc`,
-          `${cbdc.dlt} central bank`,
           'central bank digital currency',
         ],
         alternates: {

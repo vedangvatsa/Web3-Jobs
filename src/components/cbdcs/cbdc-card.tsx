@@ -102,12 +102,6 @@ export function CbdcCard({ cbdc }: { cbdc: CbdcProfile }) {
                 </span>
                 <span className="text-muted-foreground/60 shrink-0">•</span>
                 <span className="truncate">{cbdc.type}</span>
-                {cbdc.dlt && (
-                  <>
-                    <span className="text-muted-foreground/60 shrink-0">•</span>
-                    <span className="truncate">{cbdc.dlt}</span>
-                  </>
-                )}
               </div>
             </div>
           </div>

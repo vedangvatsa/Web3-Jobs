@@ -5,12 +5,11 @@ import { JsonLd } from '@/components/json-ld';
 import { Button } from '@/components/ui/button';
 import { DetailPageHeader } from '@/components/detail-page-header';
 import { DetailPrimaryActionLink } from '@/components/primary-action-link';
-import { DirectoryDisclaimer } from '@/components/directory-disclaimer';
 import { getCbdcsSync } from '@/lib/cbdcs';
 import { resolveCbdcSource } from '@/lib/cbdc-source';
 import { buildCbdcOverview, getCbdcDisplayCurrency } from '@/lib/cbdc-display';
 import { CbdcOverviewBody } from '@/components/cbdcs/cbdc-overview-body';
-import { ExternalLink, ArrowRight, Cpu, Layers, Calendar } from 'lucide-react';
+import { ExternalLink, ArrowRight, Layers, Calendar } from 'lucide-react';
 
 const COUNTRY_ISO: Record<string, string> = {
   'united arab emirates': 'AE', 'singapore': 'SG', 'russian federation': 'RU', 'russia': 'RU',
@@ -98,13 +97,25 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
   const related = getRelatedCbdcs(cbdc, 3);
   const siteUrl = 'https://hashtagweb3.com';
   const canonicalUrl = `${siteUrl}/${cbdc.slug}`;
-  const typeLower = cbdc.type.toLowerCase();
-  const targetUsersLabel =
-    typeLower.includes('retail') && typeLower.includes('wholesale')
-      ? 'Households, Merchants & Financial Institutions'
-      : typeLower.includes('retail')
-        ? 'General Public & Commercial Merchants'
-        : 'Financial Institutions & Interbank Settlement';
+  const corridorSlugs = new Set([
+    'mbridge',
+    'ensembletx',
+    'e-hkd-crossborder',
+    'icebreaker',
+    'jura',
+    'aber',
+    'jasper-ubin',
+    'inthanon-lionrock',
+    'cedar-ubin',
+    'project-agora',
+    'prosperus',
+    'mariana',
+    'lionrock',
+    'swift-connector',
+    'morocco-crossborder',
+    'cross-border',
+  ]);
+  const showCorridor = corridorSlugs.has(cbdc.slug) || Boolean(cbdc.country.includes(','));
 
   const breadcrumbsSchema = {
     '@context': 'https://schema.org',
@@ -165,10 +176,6 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                     <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
                     <span>{cbdc.type}</span>
                   </div>
-                  <div className="flex min-w-0 items-center gap-1.5 text-muted-foreground">
-                    <Cpu className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    <span>{cbdc.dlt}</span>
-                  </div>
                   {cbdc.announcementYear && (
                     <div className="flex min-w-0 items-center gap-1.5 text-muted-foreground">
                       <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -215,35 +222,12 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                   <dt className="text-xs font-medium text-muted-foreground">Distribution Scope</dt>
                   <dd className="mt-1 font-medium text-foreground">{cbdc.type} CBDC</dd>
                 </div>
-                <div>
-                  <dt className="text-xs font-medium text-muted-foreground">Target Users</dt>
-                  <dd className="mt-1 font-medium text-foreground">{targetUsersLabel}</dd>
-                </div>
-                <div>
-                  <dt className="text-xs font-medium text-muted-foreground">Ledger Architecture</dt>
-                  <dd className="mt-1 font-medium text-foreground">{cbdc.dlt}</dd>
-                </div>
-                <div>
-                  <dt className="text-xs font-medium text-muted-foreground">Balance Model</dt>
-                  <dd className="mt-1 font-medium text-foreground">
-                    {cbdc.structure || 'Central Bank Ledger'}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs font-medium text-muted-foreground">Operating Model</dt>
-                  <dd className="mt-1 font-medium text-foreground">
-                    {cbdc.governanceStructure ||
-                      (typeLower.includes('retail')
-                        ? 'Two-Tier Supervised Intermediation'
-                        : 'Direct Wholesale Interbank Access')}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs font-medium text-muted-foreground">Interoperability</dt>
-                  <dd className="mt-1 font-medium text-foreground">
-                    {cbdc.crossBorderProject ? 'Cross-Border Multi-Central Bank' : 'Domestic Settlement Focus'}
-                  </dd>
-                </div>
+                {showCorridor && (
+                  <div>
+                    <dt className="text-xs font-medium text-muted-foreground">Settlement focus</dt>
+                    <dd className="mt-1 font-medium text-foreground">Cross-border or multi-central-bank work</dd>
+                  </div>
+                )}
                 {cbdc.announcementYear && (
                   <div>
                     <dt className="text-xs font-medium text-muted-foreground">First Announced</dt>
@@ -254,12 +238,6 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                   <div>
                     <dt className="text-xs font-medium text-muted-foreground">Last Verified</dt>
                     <dd className="mt-1 font-medium text-foreground">{cbdc.verifiedOn}</dd>
-                  </div>
-                )}
-                {cbdc.technologyName && (
-                  <div className="sm:col-span-2 lg:col-span-3">
-                    <dt className="text-xs font-medium text-muted-foreground">Reported Technology Stack</dt>
-                    <dd className="mt-1 font-medium text-foreground">{cbdc.technologyName}</dd>
                   </div>
                 )}
               </dl>
@@ -291,16 +269,6 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                 </div>
               )}
             </section>
-
-            {announcementHref ? (
-              <DirectoryDisclaimer
-                variant="grant"
-                entityName={`${cbdc.digitalCurrency} (${cbdc.country})`}
-                outboundUrl={announcementHref}
-              />
-            ) : (
-              <DirectoryDisclaimer variant="generic" />
-            )}
 
             {related.length > 0 && (
               <section className="mt-12 space-y-4 border-t pt-8">

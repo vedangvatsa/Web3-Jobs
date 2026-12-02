@@ -374,7 +374,7 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
     if (cbdc) {
       return {
         title: normalizePreviewTitle(`${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile`),
-        description: `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Architecture: ${cbdc.dlt}. Type: ${cbdc.type}.`,
+        description: `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Type: ${cbdc.type}.`,
         ogImageUrl: `${SITE_URL}/og/pages/grants.png`,
         canonicalUrl: `${SITE_URL}/cbdcs/${cbdc.slug}`,
       };

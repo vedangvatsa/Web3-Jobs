@@ -13,6 +13,7 @@ import {
 import {
   CBDC_HARD_MIN_WORDS,
   CBDC_MIN_OVERVIEW_WORDS as CBDC_TARGET_WORDS,
+  isCbdcGeneratedPadding,
   isCbdcTemplateBoilerplate,
   parseCbdcOverviewBlocks,
   stripCbdcOverviewMarkdown,
@@ -30,7 +31,6 @@ const catalog = JSON.parse(
 
 let thinGoals = 0;
 let genericNames = 0;
-let thinResearchIntro = 0;
 
 for (const row of catalog) {
   assert.ok(row.slug, `missing slug for id ${row.id}`);
@@ -45,29 +45,46 @@ for (const row of catalog) {
     words >= CBDC_HARD_MIN_WORDS,
     `${row.slug}: ${words} words (hard minimum ${CBDC_HARD_MIN_WORDS})`
   );
-  assert.ok(words >= CBDC_TARGET_WORDS, `${row.slug}: ${words} words (target ${CBDC_TARGET_WORDS})`);
+  assert.ok(words >= CBDC_TARGET_WORDS, `${row.slug}: ${words} words (need ${CBDC_TARGET_WORDS})`);
   assert.ok(plain.length >= 80, `${row.slug}: plain overview too short`);
   assert.ok(!isPollutedCbdcOverview(row.goals || ''), `${row.slug}: polluted stored goals`);
 
   const { introParagraphs, sections } = parseCbdcOverviewBlocks(markdown);
   const researchIntroWords = cbdcOverviewWordCount(
-    introParagraphs.filter((p) => !isCbdcTemplateBoilerplate(p)).join(' ')
+    introParagraphs
+      .filter((p) => !isCbdcTemplateBoilerplate(p) && !isCbdcGeneratedPadding(p))
+      .join(' ')
   );
-  const hasTrackerSummary =
-    Boolean(row.description?.trim()) && cbdcOverviewWordCount(row.description) >= 40;
-  if (researchIntroWords < 30 && !row.goalsEnrichedOn && !hasTrackerSummary) {
+  if (researchIntroWords < 80) {
     assert.fail(
-      `${row.slug}: intro has ${researchIntroWords} researched words (need 30+, URL enrichment, or tracker description).`
+      `${row.slug}: intro has ${researchIntroWords} researched words (need 80+ of non-template analysis).`
     );
   }
-  if (researchIntroWords < 80 && !row.goalsEnrichedOn && !hasTrackerSummary) {
-    thinResearchIntro++;
-  }
   assert.ok(
-    introParagraphs.length + sections.length >= 2,
-    `${row.slug}: expected formatted sections`
+    introParagraphs.length >= 2 || sections.length >= 1,
+    `${row.slug}: expected more than one block of researched copy`
   );
-  assert.ok(sections.length >= 1, `${row.slug}: missing ## section headings`);
+
+  const leftoverClone = [
+    [/is classified as a .+ programme in the .+ stage/i, 'classified-as-programme'],
+    [/still has to justify itself next to/i, 'justify-itself-clone'],
+    [/not a missing payment app/i, 'missing-payment-app-clone'],
+    [/## Programme facts\b/i, 'programme-facts-heading'],
+    [/## What would have to be true\b/i, 'what-would-have-to-be-true-heading'],
+    [/\bdo not cite\b/i, 'do-not-cite'],
+    [/\bdo not list\b/i, 'do-not-list'],
+    [/\bdo not file\b/i, 'do-not-file'],
+    [/\btracker row\b/i, 'tracker-row'],
+    [/\btracker slugs\b/i, 'tracker-slugs'],
+    [/\bsit in a tracker\b/i, 'sit-in-a-tracker'],
+    [/\bhas placed .+ in public materials since about/i, 'placed-in-public-materials'],
+    [/not merely add another wallet/i, 'missing-wallet-clone'],
+    [/\bannouncement link on this page\b/i, 'announcement-link-on-this-page'],
+  ] as const;
+  for (const [re, label] of leftoverClone) {
+    assert.ok(!re.test(markdown), `${row.slug}: leftover boilerplate (${label})`);
+    re.lastIndex = 0;
+  }
   assert.ok(
     introParagraphs.every((p) => !isCbdcTemplateBoilerplate(p)),
     `${row.slug}: template boilerplate in intro`
@@ -100,6 +117,18 @@ for (const row of catalog) {
   assertCleanCbdcProse(markdown, row.slug);
   assertCleanCbdcProse(row.goals || '', row.slug);
 
+  const unverifiedArchitecture = [
+    [/Public notes call the ledger/i, 'unverified-ledger-padding'],
+    [/Named components include/i, 'unverified-tech-padding'],
+    [/Architecture is classed as/i, 'unverified-architecture-class'],
+    [/It is not a bank deposit and not a crypto token/i, 'blanket-not-a-deposit'],
+    [/Two-Tier Supervised Intermediation/i, 'invented-operating-model'],
+  ] as const;
+  for (const [re, label] of unverifiedArchitecture) {
+    assert.ok(!re.test(markdown), `${row.slug}: unverified architecture copy (${label})`);
+    re.lastIndex = 0;
+  }
+
   const storedBlocks = parseCbdcOverviewBlocks(row.goals || '');
   const storedParas = [
     ...storedBlocks.introParagraphs,
@@ -109,15 +138,17 @@ for (const row of catalog) {
     storedParas.every((p) => !isCbdcStoredParagraphJunk(p)),
     `${row.slug}: scrape or site-chrome paragraph still in stored goals`
   );
+
+  const sourceUrl = (row.announcementLink || row.whitepaperLink || '').trim().split(/\s+/)[0] || '';
+  if (/^https?:\/\//i.test(sourceUrl)) {
+    assert.ok(
+      /\[[^\]]+\]\(https?:\/\/[^)]+\)/.test(markdown),
+      `${row.slug}: claims must include a source hyperlink`
+    );
+  }
 }
 
 assert.equal(genericNames, 0, `generic digitalCurrency rows: ${genericNames}`);
-
-if (thinResearchIntro > 0) {
-  console.warn(
-    `Warning: ${thinResearchIntro} profiles have <80 words of non-template intro (run enrich:cbdcs -- --apply --refresh)`
-  );
-}
 
 console.log(
   `CBDC catalog quality OK (${catalog.length} rows, floor ${CBDC_HARD_MIN_WORDS}, target ${CBDC_TARGET_WORDS} words, thin stored goals: ${thinGoals})`

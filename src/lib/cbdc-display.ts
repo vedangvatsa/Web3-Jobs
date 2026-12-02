@@ -58,7 +58,7 @@ export function isBelowMinimumCbdcOverview(goals: string | undefined): boolean {
 export { CBDC_MIN_OVERVIEW_WORDS };
 
 const POLLUTED_OVERVIEW =
-  /gov\.sg|trusted websites|how to identify|back to home|a singapore government agency|official website links end with|share sensitive information only on official|mas[''] approach to supervision|find out (?:about|how)|get information on ssb|read about mas|view data on singapore['']s financial sector|tailor our content specifically|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot/i;
+  /trusted websites|how to identify|back to home|a singapore government agency|official website links end with|share sensitive information only on official|mas[''] approach to supervision|find out (?:about|how)|get information on ssb|read about mas|view data on singapore['']s financial sector|tailor our content specifically|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot/i;
 
 /** Jina markdown from some central-bank pages pulls site chrome instead of article body. */
 export function isPollutedCbdcOverview(text: string): boolean {
@@ -69,12 +69,11 @@ function cbdcFallbackParagraph(cbdc: CbdcProfile): string {
   const name = deriveCbdcCurrencyName(cbdc);
   const type = cbdc.type?.trim() || 'digital';
   const status = cbdc.status?.trim() || 'in development';
-  const dlt = cbdc.dlt?.trim() || 'distributed ledger';
   const crossBorder = cbdc.crossBorderProject
     ? 'The programme includes cross-border or multi-central-bank settlement work.'
     : `Domestic clearing and payment rails in ${cbdc.country} are the primary focus.`;
 
-  return `${name} is a ${type.toLowerCase()} CBDC led by ${cbdc.centralBank} in ${cbdc.country}. Official disclosures describe the programme as ${status}. Architecture is classed as ${dlt.toLowerCase()}. ${crossBorder}`;
+  return `${name} is a ${type.toLowerCase()} CBDC led by ${cbdc.centralBank} in ${cbdc.country}. Official disclosures describe the programme as ${status}. ${crossBorder}`;
 }
 
 /** Formatted markdown for detail pages (≥250 words when expanded). */
