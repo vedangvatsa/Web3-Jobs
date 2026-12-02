@@ -233395,7 +233395,8 @@
       },
       "account": "channel:design",
       "attemptId": "0d381860-7823-4385-a4cb-8b1b07dd642a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x598aa7e6dd3f7fbab41fb4320b9817a3acb6e96c"
     }
   ]
 }
