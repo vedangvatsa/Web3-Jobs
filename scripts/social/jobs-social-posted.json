@@ -232650,8 +232650,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "e9199b28-82de-4f01-9c2a-914b8a94fd7e",
-      "verification": "pending",
-      "postId": "6b0fd120e9d5f2ddc408bee9"
+      "verification": "verified",
+      "postId": "6b0fd120e9d5f2ddc408bee9",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533803434915864576"
     }
   ]
 }
