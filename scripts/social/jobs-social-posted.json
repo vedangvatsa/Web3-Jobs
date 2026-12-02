@@ -232788,6 +232788,39 @@
       "attemptId": "03a2e602-0f52-4b95-bd24-49a432f6573d",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 02-Dec-26 00:07:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbHHZBuxGVpOq54jmZTz9bh\"}"
+    },
+    {
+      "slug": "pm425",
+      "company": "Kraken",
+      "title": "Sr Staff Product Designer - Krak",
+      "platform": "bluesky",
+      "postedAt": "2026-12-02T08:07:32.491Z",
+      "expectedText": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/bsky?og=7",
+      "snapshot": {
+        "id": "20c96151-c716-4498-88f5-7567d50ab97e",
+        "title": "Sr Staff Product Designer - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
+        "date": "2026-11-18T20:46:01.170+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm425"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/bsky?og=7",
+        "linkUrl": "https://hashtagweb3.com/pm425/bsky?og=7",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm425.png?v=7",
+        "company": "Kraken",
+        "title": "Sr Staff Product Designer - Krak",
+        "description": "Join Kraken as Sr Staff Product Designer - Krak. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "fd6015f0-9717-4d66-9dc3-af4369d8e164",
+      "verification": "creating"
     }
   ]
 }
