@@ -231952,7 +231952,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "cb53f5da-3c28-4579-bbc4-27d1fbbc57f7",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b0fd062841a104dfb2c239f"
     }
   ]
 }
