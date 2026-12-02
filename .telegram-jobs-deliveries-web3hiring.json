@@ -9809,5 +9809,122 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 16695,
     "sentAt": "2026-12-02T08:00:44.921Z"
+  },
+  "d9495772-7ac8-4ab9-bb1a-e93de0845482": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:00:46.811Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5047621101",
+          "title": "VIP Relationship Manager, Italy",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047621101",
+          "date": "2026-11-26T03:50:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Europe - Remote",
+          "department": "Europe",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr308"
+        },
+        "key": "5047621101",
+        "slug": "mgr308",
+        "url": "https://hashtagweb3.com/mgr308?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "VIP Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "17ada42e-db80-4691-80a0-9508e79c7d78",
+          "title": "Trust Operations Manager",
+          "company": "Catena",
+          "link": "https://jobs.ashbyhq.com/catena/17ada42e-db80-4691-80a0-9508e79c7d78",
+          "date": "2026-11-30T22:37:48.265+00:00",
+          "source": "Ashby: Catena [catena]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Legal & Compliance",
+          "active": true,
+          "slug": "rs32",
+          "dateVerified": true
+        },
+        "key": "17ada42e-db80-4691-80a0-9508e79c7d78",
+        "slug": "rs32",
+        "url": "https://hashtagweb3.com/rs32?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Catena",
+        "title": "Trust Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "d3549511-b90d-4a7c-9071-99220fd93897",
+          "title": "Software Engineer II - React Native - Consumer Growth",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/d3549511-b90d-4a7c-9071-99220fd93897",
+          "date": "2026-11-16T11:47:44.111+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United Kingdom)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt152"
+        },
+        "key": "d3549511-b90d-4a7c-9071-99220fd93897",
+        "slug": "mkt152",
+        "url": "https://hashtagweb3.com/mkt152?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Software Engineer II"
+      },
+      {
+        "snapshot": {
+          "id": "24507184-c9c0-44ba-859b-a3538669d450",
+          "title": "Regional Commercial Director (France, Paris)",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/24507184-c9c0-44ba-859b-a3538669d450",
+          "date": "2026-11-05T14:21:15.139Z",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Remote (Paris)",
+          "workplaceType": "remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "dateSource": "Lever.api.createdAt",
+          "slug": "rcdf"
+        },
+        "key": "24507184-c9c0-44ba-859b-a3538669d450",
+        "slug": "rcdf",
+        "url": "https://hashtagweb3.com/rcdf?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Regional Commercial Director"
+      },
+      {
+        "snapshot": {
+          "id": "00c6f6f6-1c20-4540-a405-5c9ecc22f552",
+          "title": "Assistant(e) Juridique",
+          "company": "SwissBorg",
+          "link": "https://jobs.lever.co/swissborg/00c6f6f6-1c20-4540-a405-5c9ecc22f552",
+          "date": "2026-11-06T17:15:43.335Z",
+          "source": "Lever: SwissBorg [swissborg]",
+          "location": "Hybrid (Lausanne)",
+          "workplaceType": "hybrid",
+          "department": "Corporate Governance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso82"
+        },
+        "key": "00c6f6f6-1c20-4540-a405-5c9ecc22f552",
+        "slug": "aso82",
+        "url": "https://hashtagweb3.com/aso82?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "SwissBorg",
+        "title": "Assistant(e) Juridique"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Italy</a>\n- Catena is hiring <a href=\"https://hashtagweb3.com/rs32?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trust Operations Manager</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/mkt152?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer II</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/rcdf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Commercial Director</a>\n- SwissBorg is hiring <a href=\"https://hashtagweb3.com/aso82?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Juridique</a>",
+    "slotKey": "2026-12-02:morning"
   }
 }
