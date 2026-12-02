@@ -1521,7 +1521,7 @@
     "sentAt": "2026-12-01T05:18:29.135Z"
   },
   "52869fe1-bca1-44a2-ae4d-e8f4796d5fb7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-02T08:07:19.675Z",
     "stories": [
       {
@@ -1549,6 +1549,8 @@
         "originalTitle": "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin"
       }
     ],
-    "slotKey": "2026-12-02:morning"
+    "slotKey": "2026-12-02:morning",
+    "messageId": 156604,
+    "sentAt": "2026-12-02T08:07:37.669Z"
   }
 }

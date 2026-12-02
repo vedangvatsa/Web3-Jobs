@@ -137,6 +137,9 @@
   "https://hashtagweb3.com/openbrl?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spainsepblac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/franklinhype?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/latticebreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/stusds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -413,6 +416,12 @@
   "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge",
   "Franklin Crypto Index ETF to Add HYPE Token",
   "Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance",
+  "Anthropic publishes research on lattice cryptography vulnerabilities",
+  "Anthropic releases lattice cryptography papers and rules out present-day risk",
+  "Galaxy group buys $103 million SKY to repay debt",
+  "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt",
+  "MSCI removes Strategy from global indexes after bitcoin purchase",
+  "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -550,5 +559,8 @@
   "fp:automatically|beat|bypass|censorship|circumvolv|country|creat|filter|find|identify",
   "fp:back|bank|brazilian|brl|early2027|exchang|major|open|real|several",
   "fp:account|allow|approval|bank|can|day|digital|financial|fiv|freez",
-  "fp:add|dec1|december1|etf|follow|franklin|hyp|inclusion|index|purchas"
+  "fp:add|dec1|december1|etf|follow|franklin|hyp|inclusion|index|purchas",
+  "fp:anthropic|attack|confirm|cryptographic|cryptography|day|doe|exist|expert|independent",
+  "fp:103m|buy|buyer|christensen|clear|complet|debt|firm|founder|galaxy",
+  "fp:195|2271m|bought1|buys1|deletion|global|index|leav|monday|msci"
 ]
