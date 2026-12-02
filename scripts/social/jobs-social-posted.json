@@ -233476,6 +233476,47 @@
       "verification": "verified",
       "postId": "6b0fd27e841a104dfb2d5ab7",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533804901429329920"
+    },
+    {
+      "slug": "pm425",
+      "company": "Kraken",
+      "title": "Sr Staff Product Designer - Krak",
+      "platform": "linkedin",
+      "postedAt": "2026-12-02T08:07:32.491Z",
+      "expectedText": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/li?og=7",
+      "snapshot": {
+        "id": "20c96151-c716-4498-88f5-7567d50ab97e",
+        "title": "Sr Staff Product Designer - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
+        "date": "2026-11-18T20:46:01.170+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm425"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/pm425/li?og=7",
+          "title": "Sr Staff Product Designer - Krak at Kraken | Hashtag Web3",
+          "description": "Join Kraken as Sr Staff Product Designer - Krak. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm425.png?v=7"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "2e47da7d-bd05-437d-a45e-d92f6e2b87b8",
+      "verification": "creating"
     }
   ]
 }
