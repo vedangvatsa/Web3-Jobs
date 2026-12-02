@@ -2197,5 +2197,47 @@
     "slotKey": "2026-12-01:morning",
     "messageId": 156590,
     "sentAt": "2026-12-01T05:17:38.268Z"
+  },
+  "1a255168-597a-498e-af04-ad8e85a5fb41": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:00:45.574Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-koncept-conference",
+        "slug": "koncept-conference-pa-tong",
+        "name": "Koncept Conference 2026",
+        "startDate": "2026-12-03T09:00:00.000Z",
+        "keys": [
+          "premier-koncept-conference",
+          "page:koncept-conference-pa-tong:2026-12-03",
+          "event:konceptconference2026:2026-12-03:pa tong"
+        ]
+      },
+      {
+        "id": "premier-blockchain-confluence",
+        "slug": "blockchain-confluence-alcobaca",
+        "name": "Blockchain Confluence 2026",
+        "startDate": "2026-12-03T09:00:00.000Z",
+        "keys": [
+          "premier-blockchain-confluence",
+          "page:blockchain-confluence-alcobaca:2026-12-03",
+          "event:blockchainconfluence2026:2026-12-03:alcobaca"
+        ]
+      },
+      {
+        "id": "premier-africa-fintech-meetup",
+        "slug": "africa-fintech-meetup-addis-ababa",
+        "name": "Africa Fintech Meetup 2026",
+        "startDate": "2026-12-03T09:00:00.000Z",
+        "keys": [
+          "premier-africa-fintech-meetup",
+          "page:africa-fintech-meetup-addis-ababa:2026-12-03",
+          "event:africafintechmeetup2026:2026-12-03:addis ababa"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-02:morning"
   }
 }
