@@ -233181,6 +233181,41 @@
       "attemptId": "b98d5331-8aa8-45ca-b79f-91890de8bf14",
       "verification": "verified",
       "postId": "0x7ae802945744703fc31ecafdb292b3c0685d37f2"
+    },
+    {
+      "slug": "pm425",
+      "company": "Kraken",
+      "title": "Sr Staff Product Designer - Krak",
+      "platform": "farcaster",
+      "postedAt": "2026-12-02T08:07:32.491Z",
+      "expectedText": "Kraken is hiring Sr Staff Product Designer\n\nhttps://hashtagweb3.com/pm425/fc?og=7",
+      "snapshot": {
+        "id": "20c96151-c716-4498-88f5-7567d50ab97e",
+        "title": "Sr Staff Product Designer - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
+        "date": "2026-11-18T20:46:01.170+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm425"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr Staff Product Designer\n\nhttps://hashtagweb3.com/pm425/fc?og=7",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm425/fc?og=7"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "69675b17-732f-4344-ade2-bc11bd689e94",
+      "verification": "creating"
     }
   ]
 }
