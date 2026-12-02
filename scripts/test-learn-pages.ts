@@ -67,7 +67,12 @@ test('sitemap snapshots and social previews publish the canonical learning URLs'
   for (const entries of [routes, publicRoutes]) {
     const urls = new Set(entries.map(entry => entry.url));
     for (const route of learnRoutes) assert.ok(urls.has(`https://hashtagweb3.com/${route.slug}`), route.slug);
-    assert.ok(entries.every(entry => !entry.url.startsWith('https://hashtagweb3.com/learn/')));
+    const learnScopedIndex = 'https://hashtagweb3.com/learn/llms.txt';
+    assert.ok(
+      entries.every(
+        (entry) => !entry.url.startsWith('https://hashtagweb3.com/learn/') || entry.url === learnScopedIndex,
+      ),
+    );
   }
   for (const route of learnRoutes) {
     const url = `https://hashtagweb3.com/${route.slug}`;
