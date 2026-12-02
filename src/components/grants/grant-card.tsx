@@ -20,6 +20,9 @@ const GENERIC_HOSTS = new Set([
   'x.com',
   'github.com',
   'substack.com',
+  'questbook.app',
+  'submittable.com',
+  'tally.so',
 ]);
 
 const KNOWN_ECOSYSTEM_DOMAINS: Record<string, string> = {
@@ -49,6 +52,12 @@ const KNOWN_ECOSYSTEM_DOMAINS: Record<string, string> = {
   biconomy: 'biconomy.io',
   akash: 'akash.network',
   balancer: 'balancer.fi',
+  'compound finance': 'compound.finance',
+  'protocol labs': 'protocol.ai',
+  '3327': '3327.io',
+  orangedao: 'orangedao.xyz',
+  cardano: 'cardano.org',
+  stellar: 'stellar.org',
 };
 
 function getGrantDomain(grant: GrantProgram): string {
@@ -122,13 +131,18 @@ export function GrantCard({ grant }: { grant: GrantProgram }) {
   const initial = (grant.provider || grant.name || 'G').trim().charAt(0).toUpperCase();
   const subtitle = getGrantSubtitle(grant);
 
-  const faviconUrls = domain
-    ? [
-        `https://icons.duckduckgo.com/ip3/${domain}.ico`,
-        `https://www.google.com/s2/favicons?domain=${domain}&sz=64`,
-      ]
-    : [];
+  const faviconUrls: string[] = [];
+  if (grant.logo) {
+    faviconUrls.push(grant.logo);
+  }
+  if (domain) {
+    const google128 = `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
+    if (!faviconUrls.includes(google128)) {
+      faviconUrls.push(google128);
+    }
+  }
   const currentFavicon = srcAttempt < faviconUrls.length ? faviconUrls[srcAttempt] : null;
+  const isLocalLogo = Boolean(currentFavicon && currentFavicon.startsWith('/'));
 
   const handleNextAttempt = () => {
     setSrcAttempt((prev) => prev + 1);
@@ -155,6 +169,7 @@ export function GrantCard({ grant }: { grant: GrantProgram }) {
                   loading="lazy"
                   onError={handleNextAttempt}
                   onLoad={(e) => {
+                    if (isLocalLogo) return;
                     const img = e.currentTarget;
                     // Google returns a 16x16 generic globe when favicon is missing.
                     // When detected, advance to next source or fall back to initial letter badge.
