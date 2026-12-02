@@ -1318,5 +1318,36 @@
     "slotKey": "2026-12-01:morning",
     "messageId": 65864,
     "sentAt": "2026-12-01T05:21:45.789Z"
+  },
+  "7146bb3d-d64b-49bc-94c8-d5161693a8d9": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:06:41.775Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Anthropic releases lattice cryptography research showing no immediate risk",
+        "summary": "Independent reviewers stated the theoretical attack fails to meet standards needed to compromise current encryption systems.",
+        "link": "https://hashtagweb3.com/latticebreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic releases lattice cryptography papers and rules out present-day risk"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Receives In-Principle Approval for Bhutan Hub",
+        "summary": "The agreement designates Gelephu Mindfulness City as Binance's Asian base, pending a full operating license from regulators.",
+        "link": "https://hashtagweb3.com/bhutan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance wins in-principle approval for Asia hub in Bhutan"
+      },
+      {
+        "index": -1,
+        "headline": "Galaxy-led group buys $103 million SKY to repay debt",
+        "summary": "The transaction covers most of the stUSDS debt held by a firm owned by Sky co-founder Rune Christensen.",
+        "link": "https://hashtagweb3.com/stusds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt"
+      }
+    ],
+    "slotKey": "2026-12-02:morning"
   }
 }
