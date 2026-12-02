@@ -232611,6 +232611,46 @@
       "attemptId": "48898f19-4cf7-4f2a-a313-d6c3b1c53519",
       "verification": "verified",
       "postId": "0x78583fe5522730eb6e55b4487ac6b3bd78236ed8"
+    },
+    {
+      "slug": "sls436",
+      "company": "Block",
+      "title": "Business Development Rep Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-02T08:01:33.683Z",
+      "expectedText": "Block is hiring Business Development Rep Manager: https://hashtagweb3.com/sls436/li?og=7",
+      "snapshot": {
+        "id": "5485686008",
+        "title": "Business Development Rep Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5485686008?gh_jid=5485686008",
+        "date": "2026-11-23T15:07:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Toronto, Ontario, Canada",
+        "department": "20213 S&M - Sales - Square Outside",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls436"
+      },
+      "payload": {
+        "text": "Block is hiring Business Development Rep Manager: https://hashtagweb3.com/sls436/li?og=7",
+        "link": {
+          "url": "https://hashtagweb3.com/sls436/li?og=7",
+          "title": "Business Development Rep Manager at Block | Hashtag Web3",
+          "description": "Join Block as Business Development Rep Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls436.png?v=7"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "e9199b28-82de-4f01-9c2a-914b8a94fd7e",
+      "verification": "creating"
     }
   ]
 }
