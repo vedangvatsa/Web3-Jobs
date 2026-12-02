@@ -233519,6 +233519,35 @@
       "verification": "verified",
       "postId": "6b0fd2a3e9d5f2ddc409b565",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533805055867674624"
+    },
+    {
+      "slug": "pm425",
+      "company": "Kraken",
+      "title": "Sr Staff Product Designer - Krak",
+      "platform": "facebook",
+      "postedAt": "2026-12-02T08:07:32.491Z",
+      "expectedText": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/fb?og=7",
+      "snapshot": {
+        "id": "20c96151-c716-4498-88f5-7567d50ab97e",
+        "title": "Sr Staff Product Designer - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
+        "date": "2026-11-18T20:46:01.170+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm425"
+      },
+      "payload": {
+        "message": "Kraken is hiring Sr Staff Product Designer: https://hashtagweb3.com/pm425/fb?og=7",
+        "link": "https://hashtagweb3.com/pm425/fb?og=7"
+      },
+      "attemptId": "39d8e311-baa3-406c-a4a0-502cf69ca66e",
+      "verification": "creating"
     }
   ]
 }
