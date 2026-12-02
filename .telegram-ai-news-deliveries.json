@@ -1742,7 +1742,7 @@
     "sentAt": "2026-12-01T05:17:52.329Z"
   },
   "f0276b8e-2b8c-4489-a1fd-35d377e3a4a2": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-02T08:04:05.480Z",
     "stories": [
       {
@@ -1776,6 +1776,8 @@
         "originalTitle": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size"
       }
     ],
-    "slotKey": "2026-12-02:morning"
+    "slotKey": "2026-12-02:morning",
+    "messageId": 193621,
+    "sentAt": "2026-12-02T08:04:17.509Z"
   }
 }

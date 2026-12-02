@@ -137,6 +137,9 @@
   "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
   "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
   "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+  "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+  "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -413,6 +416,12 @@
   "Google backtracks on controversial AI training policy",
   "Apple signs licensing deals with publishers for Siri AI",
   "Apple strikes deals with news publishers to make Siri AI more useful",
+  "Google DeepMind releases CellGemma for biological research",
+  "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+  "Amazon Web Services launches infrastructure for autonomous AI agents",
+  "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+  "Mistral releases open multimodal embedding model",
+  "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -550,5 +559,8 @@
   "fp:accelerat|alien|automat|breakthrough|chemical|chemistry|collaboration|commercially|discover|discovery",
   "fp:60b|absorb|august|bought|brand|capacity|cod|comput|cursor|gigawatt",
   "fp:alter|backtrack|collection|controversial|criticism|follow|googl|legal|policy|privacy",
-  "fp:access|agreement|appl|articl|devic|grant|legal|licens|publisher|siri"
+  "fp:access|agreement|appl|articl|devic|grant|legal|licens|publisher|siri",
+  "fp:accelerat|biological|cell|cellgemma|discovery|drug|edit|genetic|googl|google",
+  "fp:amazon|architectural|autonomous|center|cloud|customer|design|grow|infrastructur|introduc",
+  "fp:cross|embedd|imag|improv|map|mistral|modal|multimodal|open|performanc"
 ]
