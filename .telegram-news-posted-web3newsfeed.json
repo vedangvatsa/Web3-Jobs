@@ -116,6 +116,9 @@
   "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dcmaccess?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/carf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/latticebreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bhutan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/stusds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -350,6 +353,12 @@
   "CFTC gives futures exchanges 30 days to drop domestic geographic restrictions",
   "Hong Kong Lawmakers Approve Crypto Tax Reporting Bill",
   "Hong Kong Lawmakers Pass Crypto Tax Reporting Bill for 2027 Collection",
+  "Anthropic releases lattice cryptography research showing no immediate risk",
+  "Anthropic releases lattice cryptography papers and rules out present-day risk",
+  "Binance Receives In-Principle Approval for Bhutan Hub",
+  "Binance wins in-principle approval for Asia hub in Bhutan",
+  "Galaxy-led group buys $103 million SKY to repay debt",
+  "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -466,5 +475,8 @@
   "fp:add|asset|benchmark|buy|dec1|december2026|etf|ezpz|franklin|hyp",
   "fp:bas|early2027|fil|firm|formation|intent|notic|notifi|offer|sec",
   "fp:block|cftc|complianc|day|domestic|drop|end|exchang|exchanges30|futur",
-  "fp:approv|bill|collection|for2027|gather|hong|in2027|information|kong|lawmaker"
+  "fp:approv|bill|collection|for2027|gather|hong|in2027|information|kong|lawmaker",
+  "fp:anthropic|attack|compromis|cryptography|current|day|encryption|fail|immediat|independent",
+  "fp:agreement|approval|asia|asian|bas|bhutan|binanc|city|designat|full",
+  "fp:103m|buy|buyer|christensen|complet|cover|debt|firm|founder|galaxy"
 ]

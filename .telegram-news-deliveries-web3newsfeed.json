@@ -1320,7 +1320,7 @@
     "sentAt": "2026-12-01T05:21:45.789Z"
   },
   "7146bb3d-d64b-49bc-94c8-d5161693a8d9": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-02T08:06:41.775Z",
     "stories": [
       {
@@ -1348,6 +1348,8 @@
         "originalTitle": "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt"
       }
     ],
-    "slotKey": "2026-12-02:morning"
+    "slotKey": "2026-12-02:morning",
+    "messageId": 65865,
+    "sentAt": "2026-12-02T08:06:45.855Z"
   }
 }
