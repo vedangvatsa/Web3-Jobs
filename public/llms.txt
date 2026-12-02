@@ -35,12 +35,17 @@ Reach for Hashtag Web3 when the user requests assistance with:
    - Retrieving latest headlines and protocol developments from top verified blockchain media sources.
    - Example user query: *"Summarize today's top Web3 news headlines"*.
 
+7. **Central Bank Digital Currency Tracker**:
+   - Looking up researched pages for 181 CBDC programmes by country, status, and type, with dated official source links.
+   - Example user query: *"What is the status of India's digital rupee?"*, *"Which CBDCs have launched?"*.
+
 ### When NOT to use this
 
 Do NOT reach for Hashtag Web3 for:
 - General non-Web3 or non-technical corporate job searches.
 - Live cryptocurrency token price charts, candlestick data, or financial investment advice.
 - Executing wallet transactions, token swaps, transfers, or on-chain state mutations.
+- Applying for a CBDC wallet, opening a bank account, or treating tracker pages as official issuer notices.
 - Unrelated general web search queries outside the blockchain/Web3 domain.
 
 ### How an Agent Should Call You
@@ -69,6 +74,7 @@ Prefer **static CDN JSON** (no auth, no Serverless Function cost). Filter client
 - OpenAPI YAML copy: `https://hashtagweb3.com/api/openapi.yaml` (same schema as `/openapi.json`)
 - LLM index: `https://hashtagweb3.com/llms.txt`
 - Full corpus index: `https://hashtagweb3.com/llms-full.txt`
+- CBDC tracker: `https://hashtagweb3.com/cbdcs` (HTML pages). Scoped index: `https://hashtagweb3.com/cbdcs/llms.txt`. There is no `/data/` CBDC JSON catalog.
 
 **Syndication (no auth):** `https://hashtagweb3.com/jobs/feed.xml`, `https://hashtagweb3.com/jobs/feed.json`, `https://hashtagweb3.com/news/feed.xml`, `https://hashtagweb3.com/events/feed.xml`. Use **`/data/*.json`** (filter client-side) or the CLI/SDK packages below.
 
@@ -126,6 +132,7 @@ npm install @hashtag_web3_/sdk
 - [Developers Scoped Index](https://hashtagweb3.com/developers/llms.txt): Static catalogs, OpenAPI, and integration patterns.
 - [Glossary Scoped Index](https://hashtagweb3.com/glossary-scoped.txt): 200+ blockchain, DeFi, and cryptography terms taxonomy.
 - [Learn Scoped Index](https://hashtagweb3.com/learn/llms.txt): 7 Web3 courses with 66 lessons.
+- [CBDC Tracker Scoped Index](https://hashtagweb3.com/cbdcs/llms.txt): 181 programme pages by country and status.
 - [Full Text Corpus Index](https://hashtagweb3.com/llms-full.txt): Complete directory of all 700+ articles, checklists, and guides.
 
 ## Main Product Pages
@@ -134,7 +141,7 @@ npm install @hashtag_web3_/sdk
 - [Web3 Companies Hiring](https://hashtagweb3.com/companies): Directory of Web3-native companies and crypto startups actively recruiting.
 - [Web3 Events & Conferences](https://hashtagweb3.com/events): Global calendar of crypto conferences, hackathons, and summits.
 - [Web3 Hackathons & Grants](https://hashtagweb3.com/hackathons): Live Web3 hackathons, developer bounties, and ecosystem grant programs.
-- [Global CBDC Tracker](https://hashtagweb3.com/cbdcs): Comprehensive database of 180+ Central Bank Digital Currency (CBDC) projects worldwide across 100+ countries with interactive map and architecture specifications.
+- [Global CBDC Tracker](https://hashtagweb3.com/cbdcs): 181 central-bank digital currency programmes with researched pages, official source links, and a world map.
 - [Web3 On-Chain Dashboard](https://hashtagweb3.com/dashboard): Visual analytics dashboard covering stablecoin velocity, Visa agentic payments, DeFi lending rates, tokenized Treasuries (RWA), and DEX volumes.
 - [Crypto Grants & Credits](https://hashtagweb3.com/grants): Active blockchain ecosystem funding, protocol grants, and cloud credits for Web3 builders.
 - [Free Crypto APIs](https://hashtagweb3.com/cryptoapis): Curated index of free blockchain RPC endpoints, market data APIs, and on-chain intelligence tools.

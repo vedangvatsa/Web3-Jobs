@@ -142,15 +142,27 @@ export const PREBUILD_DATA_STEPS: PrebuildStep[] = [
       'content/image-redirects.json',
       'content/articles/legacy-slugs.json',
       'content/crypto-apis/listings.json',
+      'content/cbdc-catalog.json',
     ],
     outputs: ['content/slug-types.json'],
     command: 'npx tsx scripts/generate-slug-types.ts',
+  },
+  {
+    id: 'cbdc-llms',
+    inputs: [
+      'content/cbdc-catalog.json',
+      'scripts/generate-cbdc-llms.ts',
+      'src/lib/cbdcs.ts',
+      'src/lib/cbdc-display.ts',
+    ],
+    outputs: ['public/cbdcs/llms.txt', 'public/llms.txt', 'public/llms-full.txt'],
+    command: 'npx tsx scripts/generate-cbdc-llms.ts',
   },
 ];
 
 export const SITEMAP_STEP: PrebuildStep = {
   id: 'sitemap',
-  inputs: ['content/slug-types.json', 'content/articles-index.json', 'content/companies-runtime.json', 'src/lib/sitemap-build.ts', 'content/citizenship.json', 'src/lib/citizenship.ts', 'content/nomads/cities.json', 'content/nomads/sources.json', 'content/nomads/tool-paths.json', 'src/lib/nomads/types.ts', 'src/lib/nomads/routes.ts', 'src/lib/nomads/metadata.ts'],
-  outputs: ['content/sitemap-routes.json', 'public/sitemap.xml'],
+  inputs: ['content/slug-types.json', 'content/articles-index.json', 'content/companies-runtime.json', 'content/cbdc-catalog.json', 'src/lib/sitemap-build.ts', 'content/citizenship.json', 'src/lib/citizenship.ts', 'content/nomads/cities.json', 'content/nomads/sources.json', 'content/nomads/tool-paths.json', 'src/lib/nomads/types.ts', 'src/lib/nomads/routes.ts', 'src/lib/nomads/metadata.ts'],
+  outputs: ['content/sitemap-routes.json', 'public/sitemap.xml', 'public/.well-known/sitemap.json'],
   command: 'npx tsx scripts/generate-sitemap-json.ts',
 };

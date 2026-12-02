@@ -9,6 +9,8 @@ Integrators use **static JSON on the CDN** (same data as the website) and **publ
 - Events: `GET https://hashtagweb3.com/data/events-runtime.json`
 - Glossary: `GET https://hashtagweb3.com/data/glossary-runtime.json`
 - Agent overview: `GET https://hashtagweb3.com/agent-view.json`
+- CBDC tracker (HTML, not a JSON catalog): `GET https://hashtagweb3.com/cbdcs`
+- CBDC LLM index: `GET https://hashtagweb3.com/cbdcs/llms.txt`
 
 Schema: `GET https://hashtagweb3.com/openapi.json`
 

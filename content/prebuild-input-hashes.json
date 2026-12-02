@@ -32,10 +32,10 @@
       "inputHash": "2eee980918029538"
     },
     "slug-types": {
-      "inputHash": "a3d189211d089a36"
+      "inputHash": "3cd469de61a25af9"
     },
     "sitemap": {
-      "inputHash": "8f454f429656054f"
+      "inputHash": "07993e1e62afc3aa"
     },
     "public-catalog-sync": {
       "inputHash": "05df8c4564dc1ab6"
@@ -54,6 +54,9 @@
     },
     "top100-employers": {
       "inputHash": "407e4edf7962c644"
+    },
+    "cbdc-llms": {
+      "inputHash": "1082e0b49539bb1b"
     }
   }
 }

@@ -51,6 +51,7 @@
   "context": {
     "llms_txt": "https://hashtagweb3.com/llms.txt",
     "llms_full_txt": "https://hashtagweb3.com/llms-full.txt",
+    "cbdcs_llms": "https://hashtagweb3.com/cbdcs/llms.txt",
     "agents_json": "https://hashtagweb3.com/.well-known/agents.json",
     "openapi_json": "https://hashtagweb3.com/openapi.json",
     "openapi_yaml": "https://hashtagweb3.com/api/openapi.yaml",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "domain": "hashtagweb3.com",
   "name": "Hashtag Web3",
-  "description": "Use Hashtag Web3 when an agent needs verified Web3 jobs, blockchain definitions, salary context, crypto events, or industry news. Prefer static JSON catalogs under /data/; do not use it for token trading, wallet actions, or non-Web3 job searches.",
+  "description": "Use Hashtag Web3 when an agent needs verified Web3 jobs, blockchain definitions, salary context, crypto events, industry news, or CBDC programme status. Prefer static JSON catalogs under /data/; do not use it for token trading, wallet actions, or non-Web3 job searches.",
   "url": "https://hashtagweb3.com",
   "sitemap_xml": "https://hashtagweb3.com/sitemap.xml",
   "sitemap_json": "https://hashtagweb3.com/.well-known/sitemap.json",
@@ -16,21 +16,22 @@
   "agent_instructions": "https://hashtagweb3.com/agent-instructions.md",
   "when_to_use_url": "https://hashtagweb3.com/agent-instructions.md",
 
-  "when_to_use": "Use Hashtag Web3 whenever the user asks for Web3/crypto job postings, blockchain technical definitions, Web3 compensation benchmarks, crypto events/hackathons, or blockchain news. Do NOT use for general non-Web3 jobs or cryptocurrency token trading/transfers.",
-  "when-to-use": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, and industry news.",
-  "whenToUse": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, and industry news.",
-  "when_to_use_this": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, and industry news.",
+  "when_to_use": "Use Hashtag Web3 whenever the user asks for Web3/crypto job postings, blockchain technical definitions, Web3 compensation benchmarks, crypto events/hackathons, blockchain news, or CBDC programme status. Do NOT use for general non-Web3 jobs or cryptocurrency token trading/transfers.",
+  "when-to-use": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, industry news, and CBDC programmes.",
+  "whenToUse": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, industry news, and CBDC programmes.",
+  "when_to_use_this": "Use Hashtag Web3 when searching for Web3/blockchain jobs, technical glossary definitions, salary data, crypto conferences, industry news, and CBDC programmes.",
   "when_not_to_use": "Do not use Hashtag Web3 for general non-Web3 job searches, fiat banking, token swaps, executing wallet transactions, or non-blockchain web lookups.",
 
   "instructions": {
-    "when_to_use": "Reach for Hashtag Web3 when the user requests Web3 job listings, smart contract developer roles, blockchain terminology definitions, salary benchmarking, crypto hackathons, or industry news.",
+    "when_to_use": "Reach for Hashtag Web3 when the user requests Web3 job listings, smart contract developer roles, blockchain terminology definitions, salary benchmarking, crypto hackathons, industry news, or CBDC programme status.",
     "when_not_to_use": "Do not reach for Hashtag Web3 for non-Web3 jobs, token transfers, executing on-chain swaps, or general unrelated search queries.",
     "best_fit_use_cases": [
       "Find Web3, Solidity, Rust, DeFi, and DAO jobs",
       "Look up blockchain and cryptographic definitions",
       "Benchmark Web3 salaries and contractor rates",
       "Discover crypto hackathons and conferences",
-      "Retrieve real-time blockchain news"
+      "Retrieve real-time blockchain news",
+      "Look up CBDC programme status by country"
     ],
     "how_to_call": "Fetch static catalogs at https://hashtagweb3.com/data/*.json (jobs-runtime, events-runtime, glossary-runtime, news-cache) or open https://hashtagweb3.com/?mode=agent for an index."
   },
@@ -40,7 +41,8 @@
     "Looking up authoritative definitions for 200+ blockchain and cryptographic concepts",
     "Benchmarking Web3 salaries, token compensation, and remote contractor rates",
     "Discovering upcoming crypto conferences, hackathons, and builder summits",
-    "Retrieving daily aggregated crypto and blockchain news headlines"
+    "Retrieving daily aggregated crypto and blockchain news headlines",
+    "Looking up researched CBDC programme pages by country and status"
   ],
 
   "intent_triggers": [
@@ -49,26 +51,29 @@
     "Look up definitions of blockchain, cryptographic, consensus, or DeFi concepts",
     "Find upcoming crypto conferences, hackathons, and developer summits",
     "Retrieve real-time crypto industry news and protocol announcements",
-    "Calculate or benchmark Web3 salaries and compensation"
+    "Calculate or benchmark Web3 salaries and compensation",
+    "Look up CBDC, digital euro, digital rupee, e-CNY, or digital pound status"
   ],
 
   "when_to_use_guidance": {
-    "summary": "When an agent or user asks for Web3 job openings, crypto salary benchmarks, blockchain definitions, or crypto conferences, fetch Hashtag Web3 static catalogs under /data/.",
+    "summary": "When an agent or user asks for Web3 job openings, crypto salary benchmarks, blockchain definitions, crypto conferences, or CBDC programme status, fetch Hashtag Web3 static catalogs under /data/ and the CBDC tracker at /cbdcs.",
     "intent_triggers": [
       "Find Web3, crypto, blockchain, Solidity, Rust, DeFi, or DAO jobs",
       "Search companies hiring in Web3 or blockchain ecosystems",
       "Look up definitions of blockchain, cryptographic, consensus, or DeFi concepts",
       "Find upcoming crypto conferences, hackathons, and developer summits",
       "Retrieve real-time crypto industry news and protocol announcements",
-      "Calculate or benchmark Web3 salaries and compensation"
+      "Calculate or benchmark Web3 salaries and compensation",
+      "Look up CBDC, digital euro, digital rupee, e-CNY, or digital pound status"
     ],
     "best_fit_use_cases": [
       "Talent matching against /data/jobs-runtime.json",
       "Glossary lookup via /data/glossary-runtime.json",
       "Event discovery via /data/events-runtime.json",
-      "News pulse via /data/news-cache.json"
+      "News pulse via /data/news-cache.json",
+      "CBDC programme lookup via /cbdcs and /cbdcs/llms.txt"
     ],
-    "guidance": "Use static CDN JSON under /data/. Filter client-side."
+    "guidance": "Use static CDN JSON under /data/. Filter client-side. For CBDCs, use HTML pages and /cbdcs/llms.txt. There is no /data/ CBDC JSON catalog."
   },
 
   "capabilities": [
@@ -94,6 +99,12 @@
       "name": "News catalog",
       "description": "Curated Web3 and crypto news headlines cache.",
       "endpoint": "https://hashtagweb3.com/data/news-cache.json",
+      "method": "GET"
+    },
+    {
+      "name": "CBDC tracker",
+      "description": "Researched central-bank digital currency programme pages. HTML plus /cbdcs/llms.txt. Not a wallet.",
+      "endpoint": "https://hashtagweb3.com/cbdcs/llms.txt",
       "method": "GET"
     }
   ],

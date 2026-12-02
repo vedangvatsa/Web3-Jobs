@@ -4,11 +4,11 @@
 
 ## When to use this
 
-Use Hashtag Web3 for Web3 job listings, glossary definitions, events, and industry news.
+Use Hashtag Web3 for Web3 job listings, glossary definitions, events, industry news, and CBDC programme pages.
 
 ## When NOT to use this
 
-Do not use for non-Web3 jobs, token trading, or wallet transactions.
+Do not use for non-Web3 jobs, token trading, wallet transactions, or applying for a CBDC wallet.
 
 ## How to integrate
 
@@ -25,6 +25,13 @@ Fetch static catalogs and filter client-side, or poll syndication feeds:
 |------|-----|
 | Jobs RSS | `GET https://hashtagweb3.com/jobs/feed.xml` |
 | Jobs JSON Feed | `GET https://hashtagweb3.com/jobs/feed.json` |
+
+| Page | URL |
+|------|-----|
+| CBDC tracker | `GET https://hashtagweb3.com/cbdcs` |
+| CBDC LLM index | `GET https://hashtagweb3.com/cbdcs/llms.txt` |
+
+CBDC pages are HTML with researched copy. There is no `/data/` JSON catalog for programmes.
 
 No API key is required. See [`/auth.md`](https://hashtagweb3.com/auth.md) and [`/developers`](https://hashtagweb3.com/developers).
 

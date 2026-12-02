@@ -121,6 +121,36 @@ const staticRoutes: MetadataRoute.Sitemap = [
   priority: 0.7,
  },
  {
+  url: `${siteUrl}/cbdcs/llms.txt`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.6,
+ },
+ {
+  url: `${siteUrl}/jobs/llms.txt`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.6,
+ },
+ {
+  url: `${siteUrl}/learn/llms.txt`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.6,
+ },
+ {
+  url: `${siteUrl}/developers/llms.txt`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.6,
+ },
+ {
+  url: `${siteUrl}/api/llms.txt`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.5,
+ },
+ {
   url: `${siteUrl}/resources`,
   lastModified: new Date('2025-01-01'),
   changeFrequency: 'monthly',

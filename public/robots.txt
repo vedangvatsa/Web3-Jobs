@@ -8,6 +8,10 @@ Allow: /openapi.json
 Allow: /agents.txt
 Allow: /llms.txt
 Allow: /llms-full.txt
+Allow: /cbdcs/llms.txt
+Allow: /jobs/llms.txt
+Allow: /learn/llms.txt
+Allow: /developers/llms.txt
 Allow: /.well-known/
 Allow: /_next/static/
 Disallow: /_next/

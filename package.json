@@ -45,6 +45,7 @@
     "verify:grants-liveness": "tsx scripts/verify-grant-liveness.ts",
     "sync:free-crypto-apis": "npx tsx scripts/sync-free-crypto-apis.ts",
     "sync:cbdcs": "npx tsx scripts/sync-cbdc-catalog.ts",
+    "generate:cbdc-llms": "npx tsx scripts/generate-cbdc-llms.ts",
     "enrich:cbdcs": "npx tsx scripts/enrich-cbdc-catalog.ts --apply --refresh",
     "expand:cbdcs": "tsx scripts/expand-cbdc-overviews.ts --apply",
     "scrub:cbdcs": "tsx scripts/scrub-cbdc-junk-goals.ts --apply",

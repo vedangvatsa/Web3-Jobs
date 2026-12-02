@@ -31,6 +31,7 @@ Allowed-Uses: indexing, search, summarization, citation, inference
 # Context & Machine-Readable Files:
 # Summary & Context:  https://hashtagweb3.com/llms.txt
 # Full LLM Context:   https://hashtagweb3.com/llms-full.txt
+# CBDC Tracker:       https://hashtagweb3.com/cbdcs/llms.txt
 # Permissions:        https://hashtagweb3.com/ai.json
 # Agent Manifest:     https://hashtagweb3.com/.well-known/agents.json
 # OpenAPI 3.1 Spec:   https://hashtagweb3.com/openapi.json

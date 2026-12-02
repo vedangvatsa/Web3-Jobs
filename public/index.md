@@ -35,6 +35,11 @@ A comprehensive reference of 500+ Web3, blockchain, and crypto terms. From "AAVE
 
 Data: `GET https://hashtagweb3.com/data/glossary-runtime.json`
 
+### CBDC Tracker
+Researched pages for 181 central-bank digital currency programmes, with official source links and a world map. This is not a wallet.
+
+Pages: `https://hashtagweb3.com/cbdcs` and `https://hashtagweb3.com/cbdcs/llms.txt`
+
 ## For AI Agents
 
 - **OpenAPI Spec**: https://hashtagweb3.com/openapi.json
