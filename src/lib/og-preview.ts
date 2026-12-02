@@ -44,6 +44,8 @@ export function normalizePreviewTitle(title: string): string {
 const COMPANY_SLUGS = new Set([...slugTypes.companies, ...REMEDIATED_COMPANY_SLUGS]);
 
 import { getAllCbdcSlugs, getCbdcBySlug } from './cbdcs';
+import { getCbdcDisplayCurrency } from './cbdc-display';
+import { buildCbdcOgImageUrl } from './cbdc-og';
 
 export type OgPreviewMeta = {
   title: string;
@@ -123,6 +125,16 @@ async function resolveJobMetadata(slug: string): Promise<OgPreviewMeta | null> {
 async function resolveArticleMetadata(slug: string): Promise<OgPreviewMeta | null> {
   const article = (await getAllArticles()).find(article => article.slug === slug);
   return article ? buildArticlePageMeta(article) : null;
+}
+
+function resolveCbdcPreviewMeta(cbdc: NonNullable<ReturnType<typeof getCbdcBySlug>>): OgPreviewMeta {
+  const displayCurrency = getCbdcDisplayCurrency(cbdc);
+  return {
+    title: normalizePreviewTitle(`${displayCurrency} (${cbdc.country}) CBDC Profile`),
+    description: `Detailed overview of ${displayCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Type: ${cbdc.type}.`,
+    ogImageUrl: buildCbdcOgImageUrl(cbdc),
+    canonicalUrl: `${SITE_URL}/${cbdc.slug}`,
+  };
 }
 
 const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
@@ -371,15 +383,7 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
   const cbdcSlug = path.match(/^\/cbdcs\/([^/]+)$/)?.[1];
   if (cbdcSlug) {
     const cbdc = getCbdcBySlug(cbdcSlug);
-    if (cbdc) {
-      return {
-        title: normalizePreviewTitle(`${cbdc.digitalCurrency} (${cbdc.country}) CBDC Profile`),
-        description: `Detailed overview of ${cbdc.digitalCurrency} in ${cbdc.country}. Status: ${cbdc.status}. Central Bank: ${cbdc.centralBank}. Type: ${cbdc.type}.`,
-        ogImageUrl: `${SITE_URL}/og/pages/grants.png`,
-        canonicalUrl: `${SITE_URL}/cbdcs/${cbdc.slug}`,
-      };
-    }
-    return null;
+    return cbdc ? resolveCbdcPreviewMeta(cbdc) : null;
   }
 
   const hub = PAGE_META[path];
@@ -422,6 +426,9 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
       ogImageUrl: new URL(popup.coverImages?.[0] || '/og-image.png', SITE_URL).toString(),
       canonicalUrl: `${SITE_URL}${getPopupPath(popup.slug)}`,
     };
+
+    const cbdc = getCbdcBySlug(slug);
+    if (cbdc) return resolveCbdcPreviewMeta(cbdc);
 
     const jobMeta = await resolveJobMetadata(slug);
     if (jobMeta) return jobMeta;
@@ -529,7 +536,7 @@ export async function collectOgPreviewPaths(): Promise<string[]> {
     paths.add(`/${company.slug}`);
   }
   for (const category of categories) paths.add(`/glossary/${category}`);
-  for (const cbdcSlug of getAllCbdcSlugs()) paths.add(`/cbdcs/${cbdcSlug}`);
+  for (const cbdcSlug of getAllCbdcSlugs()) paths.add(`/${cbdcSlug}`);
 
   return Array.from(paths).filter(path => !isRemovedJobPath(path) && !isExpiredJobPath(path));
 }

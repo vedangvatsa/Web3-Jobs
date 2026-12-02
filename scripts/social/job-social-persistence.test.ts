@@ -262,7 +262,7 @@ test('the real CLI path stops the entire batch on receipt persistence failure', 
     if (address.endsWith('/data/jobs-runtime.json')) return Response.json([job]);
     if (address === job.link) return new Response('<html><h1>Engineer at Example</h1><a href="apply">Apply now</a></html>', {headers: {'content-type': 'text/html'}});
     if (address.includes('/og/jobs/')) return new Response(new Uint8Array(1500), {headers: {'content-type': 'image/png'}});
-    if (address.startsWith('https://hashtagweb3.com/engineer1/')) return new Response('<meta property="og:title" content="Engineer at Example"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/engineer1.png?v=7">');
+    if (address.startsWith('https://hashtagweb3.com/engineer1/')) return new Response('<meta property="og:title" content="Engineer at Example"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/engineer1.png?v=8">');
     if (address === 'https://api.buffer.com/graphql') {
       const body = JSON.parse(String(init?.body));
       if (body.query.includes('XChannel')) return Response.json({data: {channel: {id: '6ab62682ea19ca0bdee284bd', name: 'hashtag_web3', service: 'twitter'}}});

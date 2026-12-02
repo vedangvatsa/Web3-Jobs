@@ -3,6 +3,7 @@ import nomadCities from '../../content/nomads/cities.json';
 import passportCountries from '../../content/nomads/countries.json';
 import { NOMAD_STATIC_PATHS } from '../../src/lib/nomads/routes';
 import displayImagesJson from '../../content/nomad-display-images.json';
+import { getAllCbdcSlugs } from '../../src/lib/cbdcs';
 
 export type PrebuildStep = {
   id: string;
@@ -34,6 +35,20 @@ export const PREBUILD_DATA_STEPS: PrebuildStep[] = [
     inputs: ['content/nomads/cities.json', 'content/nomads/tool-paths.json', 'src/lib/nomads/metadata.ts', 'src/lib/nomads/routes.ts', 'scripts/precompute-page-og-images.ts', 'scripts/lib/og-png-compress.ts', 'scripts/social/fonts/Inter-Bold.ttf'],
     outputs: [...NOMAD_STATIC_PATHS, ...nomadCities.map(city => `/${city.slug}`)].map(href => `public/og/pages${href}.png`),
     command: 'npx tsx scripts/precompute-page-og-images.ts --if-missing',
+  },
+  {
+    id: 'cbdc-og',
+    inputs: [
+      'content/cbdc-catalog.json',
+      'src/lib/cbdcs.ts',
+      'src/lib/cbdc-display.ts',
+      'src/lib/cbdc-og.ts',
+      'scripts/precompute-cbdc-og-images.ts',
+      'scripts/lib/og-png-compress.ts',
+      'scripts/social/fonts/Inter-Bold.ttf',
+    ],
+    outputs: getAllCbdcSlugs().map((slug) => `public/og/cbdcs/${slug}.png`),
+    command: 'npx tsx scripts/precompute-cbdc-og-images.ts --if-missing',
   },
   {
     id: 'nomad-catalogs',

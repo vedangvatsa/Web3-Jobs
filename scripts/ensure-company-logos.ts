@@ -78,6 +78,7 @@ const DOMAIN_OVERRIDES: Record<string, string> = {
   'index-industries': 'index.industries',
   'pluralis-research': 'pluralis.ai',
   codex: 'codex.xyz',
+  'venice-ai': 'venice.ai',
   busha: 'busha.io',
   casa: 'casa.io',
   'presto-labs': 'prestolabs.io',

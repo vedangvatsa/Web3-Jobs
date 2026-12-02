@@ -363,6 +363,8 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'sonic': 'https://soniclabs.com',
  'bitvavo': 'https://bitvavo.com',
  'venice': 'https://venice.ai',
+ 'venice-ai': 'https://venice.ai',
+ 'veniceai': 'https://venice.ai',
  'parity-technologies': 'https://www.parity.io',
  'blockaid': 'https://blockaid.io',
  'zone': 'https://zone.network',

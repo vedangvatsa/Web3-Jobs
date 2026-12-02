@@ -60,7 +60,7 @@ test('uploads the existing PNG as a LinkedIn article thumbnail', async () => {
     json({ value: { image: 'urn:li:image:abc', uploadUrl: 'https://www.linkedin.com/dms-uploads/abc' } }),
     new Response(null, { status: 201 }), receipt(),
   ]);
-  await client.create('Job', { ...link, thumbnail: 'https://hashtagweb3.com/og/jobs/engineer.png?v=7' });
+  await client.create('Job', { ...link, thumbnail: 'https://hashtagweb3.com/og/jobs/engineer.png?v=8' });
   assert.equal(calls[3].init?.method, 'PUT');
   assert.equal(JSON.parse(String(calls[4].init?.body)).content.article.thumbnail, 'urn:li:image:abc');
   assert.ok(calls.every((call) => !call.url.includes('/rest/images/urn')));

@@ -57,6 +57,9 @@
     },
     "cbdc-llms": {
       "inputHash": "1082e0b49539bb1b"
+    },
+    "cbdc-og": {
+      "inputHash": "32fec6b2f71b571f"
     }
   }
 }

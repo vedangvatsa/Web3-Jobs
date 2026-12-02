@@ -10,6 +10,7 @@ import {
   getCbdcTypes,
   getCbdcTechOptions,
 } from '@/lib/cbdcs';
+import { getCbdcDisplayCurrency } from '@/lib/cbdc-display';
 import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 
 export const dynamic = 'force-static';
@@ -94,11 +95,11 @@ export default function CbdcsPage() {
         '@type': 'ItemList',
         name: 'Central Bank Digital Currencies',
         numberOfItems: total,
-        itemListElement: cbdcs.slice(0, 30).map((c, i) => ({
+        itemListElement: cbdcs.map((c, i) => ({
           '@type': 'ListItem',
           position: i + 1,
-          name: `${c.digitalCurrency} (${c.country})`,
-          url: `${siteUrl}/cbdcs/${c.slug}`,
+          name: `${getCbdcDisplayCurrency(c)} (${c.country})`,
+          url: `${siteUrl}/${c.slug}`,
           description: c.goals || `${c.status} CBDC project by ${c.centralBank}`,
         })),
       },

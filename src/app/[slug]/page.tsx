@@ -54,6 +54,7 @@ import { FreeCryptoApiDetailView } from '@/components/free-crypto-apis/free-cryp
 import { getCbdcBySlug } from '@/lib/cbdcs';
 import { CbdcDetailView } from '@/components/cbdcs/cbdc-detail-view';
 import { buildCbdcOverview, getCbdcDisplayCurrency } from '@/lib/cbdc-display';
+import { buildCbdcOgImageUrl, cbdcOgImageAlt } from '@/lib/cbdc-og';
 import { Button } from '@/components/ui/button';
 import { DetailPrimaryActionLink } from '@/components/primary-action-link';
 import { Calendar, MapPin, ExternalLink, ArrowRight } from 'lucide-react';
@@ -494,6 +495,8 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
         overview.length > 320
           ? `${overview.slice(0, 297).trim()}…`
           : overview;
+      const ogImageUrl = buildCbdcOgImageUrl(cbdc);
+      const ogAlt = cbdcOgImageAlt({ displayCurrency, country: cbdc.country });
 
       return {
         title: seoTitleSegment(titleSegment),
@@ -514,13 +517,13 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           title: socialTitle,
           description,
           url: canonicalUrl,
-          images: [{ url: 'https://hashtagweb3.com/og/pages/cbdcs.png', width: 1200, height: 630, alt: `${displayCurrency} (${cbdc.country}) CBDC Profile` }],
+          images: [{ url: ogImageUrl, width: 1200, height: 630, alt: ogAlt }],
         },
         twitter: {
           card: 'summary_large_image',
           title: socialTitle,
           description,
-          images: ['https://hashtagweb3.com/og/pages/cbdcs.png'],
+          images: [ogImageUrl],
         },
       };
     }

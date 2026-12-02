@@ -53,7 +53,7 @@ async function fixture(t: TestContext, args: string[] = ['--platform', 'all']) {
     if (url.startsWith('https://hashtagweb3.com/')) {
       const slug = new URL(url).pathname.split('/')[1], job = jobs.find(job => job.slug === slug)!;
       assert.ok(job);
-      return new Response(`<meta property="og:title" content="${job.title} at ${job.company}"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/${slug}.png?v=7">`);
+      return new Response(`<meta property="og:title" content="${job.title} at ${job.company}"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/${slug}.png?v=8">`);
     }
     if (url === 'https://api.buffer.com/graphql') {
       const body = JSON.parse(String(init?.body)), id = body.variables.id;
@@ -93,7 +93,7 @@ async function fixture(t: TestContext, args: string[] = ['--platform', 'all']) {
       }
       const slug = new URL((init!.body as URLSearchParams).get('id')!).pathname.split('/')[1];
       const job = jobs.find(job => job.slug === slug)!;
-      return Response.json({title: `${job.title} at ${job.company}`, image: [{url: `https://hashtagweb3.com/og/jobs/${slug}.png?v=7`}]});
+      return Response.json({title: `${job.title} at ${job.company}`, image: [{url: `https://hashtagweb3.com/og/jobs/${slug}.png?v=8`}]});
     }
     throw new Error(`Unexpected request ${url}`);
   });

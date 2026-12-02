@@ -127,26 +127,39 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
     ],
   };
 
-  const productSchema = {
+  const webPageSchema = {
     '@context': 'https://schema.org',
-    '@type': 'FinancialProduct',
-    name: `${displayCurrency} (${cbdc.country})`,
-    description: overview,
+    '@type': 'WebPage',
+    '@id': `${canonicalUrl}#webpage`,
     url: canonicalUrl,
-    provider: {
-      '@type': 'Organization',
-      name: cbdc.centralBank,
+    name: `${displayCurrency} (${cbdc.country}) CBDC`,
+    description: overview,
+    isPartOf: {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      url: siteUrl,
+      name: 'Hashtag Web3',
     },
-    areaServed: {
-      '@type': 'Country',
-      name: cbdc.country,
+    about: {
+      '@type': 'FinancialProduct',
+      name: `${displayCurrency} (${cbdc.country})`,
+      description: overview,
+      url: canonicalUrl,
+      provider: {
+        '@type': 'Organization',
+        name: cbdc.centralBank,
+      },
+      areaServed: {
+        '@type': 'Country',
+        name: cbdc.country,
+      },
     },
   };
 
   return (
     <>
       <JsonLd data={breadcrumbsSchema} />
-      <JsonLd data={productSchema} />
+      <JsonLd data={webPageSchema} />
 
       <div className="flex flex-col min-h-screen bg-background text-foreground">
         <main className="flex-1 pb-16" data-cbdc-page>

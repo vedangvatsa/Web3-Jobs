@@ -56,7 +56,7 @@ function mockSite(t: TestContext, extra: (url: string, init?: RequestInit) => Pr
     if (url.endsWith('/data/jobs-runtime.json')) return Response.json([job]);
     if (url === job.link) return new Response('<h1>Engineer at Example</h1><a href="apply">Apply now</a>', { headers: { 'content-type': 'text/html' } });
     if (url.includes('/og/jobs/')) return new Response(new Uint8Array(1500), { headers: { 'content-type': 'image/png' } });
-    if (url.startsWith('https://hashtagweb3.com/engineer1/')) return new Response('<meta property="og:title" content="Engineer at Example"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/engineer1.png?v=7">');
+    if (url.startsWith('https://hashtagweb3.com/engineer1/')) return new Response('<meta property="og:title" content="Engineer at Example"><meta property="og:image" content="https://hashtagweb3.com/og/jobs/engineer1.png?v=8">');
     throw new Error(`Unexpected request: ${init?.method || 'GET'} ${url}`);
   });
 }
@@ -251,7 +251,7 @@ test('an in-window X failure still allows an independent Facebook attempt and pr
     assert.ok(h.clock.now < slot.end);
     if (url.endsWith('/feed')) { creates.push('facebook-feed'); return Response.json({ id: 'facebook-accepted' }); }
     creates.push('facebook-scrape');
-    return Response.json({ title: 'Engineer at Example', image: [{ url: 'https://hashtagweb3.com/og/jobs/engineer1.png?v=7' }] });
+    return Response.json({ title: 'Engineer at Example', image: [{ url: 'https://hashtagweb3.com/og/jobs/engineer1.png?v=8' }] });
   });
   await assert.rejects(main({ store: h.store }), /Unverified social deliveries remain/);
   assert.deepEqual(creates, ['x', 'facebook-scrape', 'facebook-feed']);
@@ -330,7 +330,7 @@ for (const boundary of ['initialize', 'upload', 'post']) {
     const writes: string[] = [];
     let initialized = false;
     mockSite(t, async (url, init) => {
-      if (initialized && url === 'https://hashtagweb3.com/og/jobs/engineer1.png?v=7') {
+      if (initialized && url === 'https://hashtagweb3.com/og/jobs/engineer1.png?v=8') {
         if (boundary === 'initialize') h.clock.now = slot.end;
         return;
       }

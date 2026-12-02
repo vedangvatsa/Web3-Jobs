@@ -17,6 +17,8 @@ import { getCompanies, getCompanyBySlug } from '../src/lib/companies';
 import { REJECTED_ATS_BOARDS } from '../src/lib/job-source-policy';
 import { getCompanySlug } from '../src/lib/job-slugs';
 import { resolveCompanyLogo } from '../src/lib/company-logo';
+import legacyArchiveJson from '../content/legacy-slugs-archive.json';
+import type { Job } from '../src/types';
 
 const ROOT = process.cwd();
 const OUT_JOBS = path.join(ROOT, 'public', 'og', 'jobs');
@@ -25,7 +27,7 @@ const MANIFEST_PATH = path.join(ROOT, 'public', 'og', 'manifest.json');
 const FONT_PATH = path.join(ROOT, 'scripts', 'social', 'fonts', 'Inter-Bold.ttf');
 const WIDTH = 1200;
 const HEIGHT = 630;
-const VERSION = 'og-v7-ig-pad';
+const VERSION = 'og-v8-center';
 const CONCURRENCY = Math.max(
   1,
   Math.min(32, Number(process.env.OG_CONCURRENCY) || (process.env.CI ? 6 : 12)),
@@ -36,6 +38,9 @@ const VERIFIED_BRANDING = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/co
 const IF_MISSING = process.argv.includes('--if-missing');
 const SKIP_COMPANIES = process.argv.includes('--skip-companies');
 const COMPANIES_ONLY = process.argv.includes('--companies-only');
+const ONLY_MISALIGNED = process.argv.includes('--only-misaligned');
+
+const OG_BG = { r: 241, g: 245, b: 249 };
 
 type Manifest = Record<string, string>;
 
@@ -163,7 +168,6 @@ function jobCardElement(opts: {
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: 40,
         fontFamily: 'Inter',
         backgroundColor: '#f1f5f9',
       },
@@ -180,7 +184,6 @@ function jobCardElement(opts: {
               justifyContent: 'center',
               textAlign: 'center',
               gap: 32,
-              padding: '48px 64px',
               borderRadius: 32,
               backgroundColor: '#ffffff',
               border: '1px solid #e2e8f0',
@@ -300,6 +303,142 @@ async function mapPool<T>(
   await Promise.all(workers);
 }
 
+async function jobOgMargins(file: string): Promise<{ left: number; right: number; top: number; bottom: number }> {
+  const { data, info } = await sharp(file).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  const { width, height, channels } = info;
+  let minX = width;
+  let minY = height;
+  let maxX = -1;
+  let maxY = -1;
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const i = (y * width + x) * channels;
+      if (
+        Math.abs(data[i] - OG_BG.r) < 12 &&
+        Math.abs(data[i + 1] - OG_BG.g) < 12 &&
+        Math.abs(data[i + 2] - OG_BG.b) < 12
+      ) {
+        continue;
+      }
+      if (x < minX) minX = x;
+      if (y < minY) minY = y;
+      if (x > maxX) maxX = x;
+      if (y > maxY) maxY = y;
+    }
+  }
+  return {
+    left: minX,
+    right: width - 1 - maxX,
+    top: minY,
+    bottom: height - 1 - maxY,
+  };
+}
+
+function isMisalignedJobOg(m: { left: number; right: number; top: number; bottom: number }): boolean {
+  return (
+    Math.abs(m.left - m.right) > 2 ||
+    Math.abs(m.top - m.bottom) > 2 ||
+    m.left < 36 ||
+    m.left > 44
+  );
+}
+
+function resolveTitleCompanyForOg(slug: string, manifest: Manifest): { title: string; company: string } | null {
+  const runtime = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/jobs-runtime.json'), 'utf8')) as Job[];
+  const hit = runtime.find((j) => j.slug === slug);
+  if (hit) return { title: hit.title, company: hit.company };
+
+  const legacy = legacyArchiveJson as Record<string, { title?: string; company?: string; newSlug?: string }>;
+  if (legacy[slug]?.title) {
+    return { title: legacy[slug].title!, company: legacy[slug].company || 'Web3 Company' };
+  }
+  const ptr = Object.values(legacy).find((r) => r.newSlug === slug);
+  if (ptr?.title) return { title: ptr.title, company: ptr.company || 'Web3 Company' };
+
+  const fp = manifest[`job:${slug}`];
+  if (!fp) return null;
+  const candidates: Array<{ title: string; company?: string }> = [
+    ...runtime,
+    ...Object.values(legacy).filter((r) => r.title),
+  ];
+  for (const j of candidates) {
+    const company = j.company || 'Web3 Company';
+    if (
+      sha(`og-v7-ig-pad|${j.title}|${company}|`) === fp ||
+      sha(`${VERSION}|${j.title}|${company}|`) === fp
+    ) {
+      return { title: j.title, company };
+    }
+  }
+  return null;
+}
+
+async function writeJobOg(
+  slug: string,
+  job: Pick<Job, 'title' | 'company'>,
+  font: Buffer,
+  manifest: Manifest,
+): Promise<boolean> {
+  const key = `job:${slug}`;
+  const logoRel = WITH_LOGOS ? resolveCompanyLogo(getCompanySlug(job.company)) || '' : '';
+  const fingerprint = sha(`${VERSION}|${job.title}|${job.company}|${logoRel}`);
+  const outFile = path.join(OUT_JOBS, `${slug}.png`);
+  try {
+    const png = await renderPng(
+      jobCardElement({
+        title: job.title,
+        company: job.company,
+        logoDataUrl: WITH_LOGOS ? logoDataUrlForCompany(job.company) : null,
+      }),
+      font,
+    );
+    fs.writeFileSync(outFile, png);
+    manifest[key] = fingerprint;
+    return true;
+  } catch {
+    try {
+      const png = await renderPng(
+        jobCardElement({ title: job.title, company: job.company, logoDataUrl: null }),
+        font,
+      );
+      fs.writeFileSync(outFile, png);
+      manifest[key] = fingerprint;
+      return true;
+    } catch (err2) {
+      console.warn(`[precompute-og-images] skip misaligned job ${slug}:`, (err2 as Error).message);
+      return false;
+    }
+  }
+}
+
+async function fixMisalignedJobOgs(font: Buffer, manifest: Manifest): Promise<void> {
+  const slugs: string[] = [];
+  for (const name of fs.readdirSync(OUT_JOBS)) {
+    if (!name.endsWith('.png')) continue;
+    const file = path.join(OUT_JOBS, name);
+    const m = await jobOgMargins(file);
+    if (isMisalignedJobOg(m)) slugs.push(name.replace(/\.png$/, ''));
+  }
+  if (slugs.length === 0) return;
+
+  console.log(`[precompute-og-images] re-render ${slugs.length} misaligned job OG(s)`);
+  let fixed = 0;
+  for (const slug of slugs) {
+    const meta = resolveTitleCompanyForOg(slug, manifest);
+    if (!meta) {
+      console.warn(`[precompute-og-images] misaligned ${slug}: no title/company metadata`);
+      continue;
+    }
+    if (await writeJobOg(slug, meta, font, manifest)) {
+      const after = await jobOgMargins(path.join(OUT_JOBS, `${slug}.png`));
+      if (!isMisalignedJobOg(after)) fixed += 1;
+      else console.warn(`[precompute-og-images] still misaligned ${slug}`, after);
+    }
+  }
+  saveManifest(manifest);
+  console.log(`[precompute-og-images] misaligned fixed ${fixed}/${slugs.length}`);
+}
+
 async function main() {
   const limit = parseLimit();
   const offset = parseOffset();
@@ -307,6 +446,11 @@ async function main() {
   const manifest = loadManifest();
   fs.mkdirSync(OUT_JOBS, { recursive: true });
   fs.mkdirSync(OUT_COMPANIES, { recursive: true });
+
+  if (ONLY_MISALIGNED) {
+    await fixMisalignedJobOgs(font, manifest);
+    return;
+  }
 
   if (COMPANIES_ONLY) {
     await renderCompanies(font, manifest, limit, 0);
@@ -400,6 +544,10 @@ async function main() {
 
   clearInterval(heartbeat);
 
+  if (!COMPANIES_ONLY) {
+    await fixMisalignedJobOgs(font, manifest);
+  }
+
   if (SKIP_COMPANIES) {
     saveManifest(manifest);
     console.log(
@@ -485,7 +633,9 @@ async function renderCompanies(
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+main()
+  .then(() => process.exit(0))
+  .catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });

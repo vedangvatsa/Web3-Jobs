@@ -21,6 +21,7 @@ import { classifySlug } from '../src/lib/slug-classifier';
 import { canonicalSocialPagePath, isResourcePath, PUBLIC_PAGE_ALIASES, SOCIAL_PATH_SUFFIXES } from '../src/lib/social-share';
 import { isRemovedJobPath } from '../src/lib/removed-job-path';
 import { getAllCbdcSlugs } from '../src/lib/cbdcs';
+import { buildCbdcHubOgImageUrl, buildCbdcOgImageUrl, CBDC_OG_VERSION } from '../src/lib/cbdc-og';
 import { buildOgPreviewHtml, collectOgPreviewPaths, normalizePreviewTitle, previewAssetPath, resolveKnownOgPreviewMeta, resolveOgPreviewMeta } from '../src/lib/og-preview';
 import { assertStaticPagePreviewCoverage, discoverAppPageRoutes } from './lib/og-preview-discovery';
 import { precomputeOgPreviews } from './precompute-og-previews';
@@ -48,7 +49,7 @@ const publicRegistries = Promise.all([
   nomads: nomadRoutes().map(route => route.path),
   popups: getPopupSlugs().map(getPopupPath),
   learning: learnRoutes.map(route => `/${route.slug}`),
-  cbdcs: getAllCbdcSlugs().map(slug => `/cbdcs/${slug}`),
+  cbdcs: getAllCbdcSlugs().map(slug => `/${slug}`),
 }));
 
 test('every public Next page has preview coverage or an explicit dynamic owner', async t => {
@@ -88,6 +89,41 @@ test('canonical content registries are covered independently of the preview coll
     if (gaps.length) missing[registry] = gaps;
   }
   assert.deepEqual(missing, {}, 'Canonical content must be discoverable without relying on old preview files');
+});
+
+test('CBDC previews use canonical root URLs, not the legacy /cbdcs/:slug redirect', async () => {
+  const slug = getAllCbdcSlugs()[0];
+  assert.ok(slug);
+  const collected = await previewPaths;
+  assert.equal(collected.has(`/${slug}`), true);
+  assert.equal(collected.has(`/cbdcs/${slug}`), false);
+  const root = await resolveOgPreviewMeta(`/${slug}`);
+  const legacy = await resolveOgPreviewMeta(`/cbdcs/${slug}`);
+  assert.equal(root.canonicalUrl, `${origin}/${slug}`);
+  assert.equal(legacy.canonicalUrl, `${origin}/${slug}`);
+  assert.equal(root.title, legacy.title);
+});
+
+test('CBDC programme previews use a per-slug OG card, not grants.png or only the hub image', async () => {
+  const slugs = getAllCbdcSlugs();
+  const sample = slugs.includes('digital-rupee') ? 'digital-rupee' : slugs[0];
+  assert.ok(sample);
+  assert.equal(fs.existsSync(path.join(project, 'public', 'og', 'cbdcs', `${sample}.png`)), true, `${sample} OG PNG`);
+  const meta = await resolveOgPreviewMeta(`/${sample}`);
+  assert.equal(meta.canonicalUrl, `${origin}/${sample}`);
+  assert.equal(meta.ogImageUrl, `${origin}/og/cbdcs/${sample}.png?v=${CBDC_OG_VERSION}`);
+  assert.doesNotMatch(meta.ogImageUrl, /grants\.png/);
+  assert.doesNotMatch(meta.ogImageUrl, /\/og\/pages\/cbdcs\.png/);
+  assert.equal(meta.ogImageUrl, buildCbdcOgImageUrl({ slug: sample }));
+
+  const first = slugs[0];
+  const firstMeta = await resolveOgPreviewMeta(`/${first}`);
+  assert.equal(firstMeta.ogImageUrl, `${origin}/og/cbdcs/${first}.png?v=${CBDC_OG_VERSION}`);
+  assert.doesNotMatch(firstMeta.ogImageUrl, /grants\.png/);
+
+  const hub = await resolveOgPreviewMeta('/cbdcs');
+  assert.equal(hub.ogImageUrl, `${origin}/og/pages/cbdcs.png`);
+  assert.equal(buildCbdcOgImageUrl({ slug: 'missing-cbdc-og-fixture' }), buildCbdcHubOgImageUrl());
 });
 
 test('routable company profiles keep previews when they have no active jobs', async t => {

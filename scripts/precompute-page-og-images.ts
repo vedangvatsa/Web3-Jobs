@@ -20,7 +20,7 @@ const MANIFEST_PATH = path.join(ROOT, 'public', 'og', 'manifest.json');
 const FONT_PATH = path.join(ROOT, 'scripts', 'social', 'fonts', 'Inter-Bold.ttf');
 const WIDTH = 1200;
 const HEIGHT = 630;
-const VERSION = 'og-page-v3';
+const VERSION = 'og-page-v4';
 const IF_MISSING = process.argv.includes('--if-missing');
 
 type Manifest = Record<string, string>;
@@ -116,7 +116,6 @@ function pageCardElement(heading: string) {
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: 40,
         fontFamily: 'Inter',
         backgroundColor: '#f1f5f9',
       },
@@ -191,11 +190,13 @@ async function main() {
     written += 1;
     console.log(`[page-og] wrote ${slug}.png (${compressed.length} bytes)`);
   }
-  fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, 'utf8'));
+  fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
   console.log(`[page-og] done wrote=${written} skipped=${skipped}`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+main()
+  .then(() => process.exit(0))
+  .catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });

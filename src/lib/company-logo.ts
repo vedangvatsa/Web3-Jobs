@@ -162,6 +162,7 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
   'tailscale': 'tailscale.com',
   'typeform': 'typeform.com',
   'upstart': 'upstart.com',
+  'venice-ai': 'venice.ai',
   'vercel': 'vercel.com',
   'veriff': 'veriff.com',
   'waymo': 'waymo.com',
