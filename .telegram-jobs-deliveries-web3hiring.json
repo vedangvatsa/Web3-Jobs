@@ -9811,7 +9811,7 @@
     "sentAt": "2026-12-02T08:00:44.921Z"
   },
   "d9495772-7ac8-4ab9-bb1a-e93de0845482": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-02T08:00:46.811Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -9925,6 +9925,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Italy</a>\n- Catena is hiring <a href=\"https://hashtagweb3.com/rs32?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trust Operations Manager</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/mkt152?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer II</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/rcdf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Commercial Director</a>\n- SwissBorg is hiring <a href=\"https://hashtagweb3.com/aso82?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Juridique</a>",
-    "slotKey": "2026-12-02:morning"
+    "slotKey": "2026-12-02:morning",
+    "messageId": 232,
+    "sentAt": "2026-12-02T08:00:48.869Z"
   }
 }
