@@ -5503,5 +5503,119 @@
     "slotKey": "2026-12-01:morning",
     "messageId": 156591,
     "sentAt": "2026-12-01T05:17:57.781Z"
+  },
+  "4d13ecb3-c7b9-4944-b8f8-16d1ac26239d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:01:00.193Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6241653004",
+          "title": "IT Security Engineer",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6241653004",
+          "date": "2026-11-02T20:23:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote -  Americas",
+          "department": "Information Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec144"
+        },
+        "key": "6241653004",
+        "slug": "sec144",
+        "url": "https://hashtagweb3.com/sec144?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "IT Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8304345",
+          "title": "Account Executive",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+          "date": "2026-11-11T11:47:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls520"
+        },
+        "key": "8304345",
+        "slug": "sls520",
+        "url": "https://hashtagweb3.com/sls520?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5014686101",
+          "title": "Senior Product Manager, Treasury",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5014686101",
+          "date": "2026-11-09T06:15:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia",
+          "department": "STX - Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm379"
+        },
+        "key": "5014686101",
+        "slug": "pm379",
+        "url": "https://hashtagweb3.com/pm379?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8403659",
+          "title": "Senior Treasury Specialist, Bridge Capital & Liquidity Risk - Digital Assets",
+          "company": "Bridge",
+          "link": "https://stripe.com/jobs/search?gh_jid=8403659",
+          "date": "2026-11-19T16:02:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "NYC",
+          "department": "8504 Bridge - R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tsbc"
+        },
+        "key": "8403659",
+        "slug": "tsbc",
+        "url": "https://hashtagweb3.com/tsbc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bridge",
+        "title": "Senior Treasury Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+          "title": "Exchange Operations Specialist",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+          "date": "2026-11-17T07:41:11.033Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Bangalore)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops189"
+        },
+        "key": "bc1b32a0-8e0c-4ba5-aa80-13542f75cd04",
+        "slug": "ops189",
+        "url": "https://hashtagweb3.com/ops189?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Exchange Operations Specialist"
+      }
+    ],
+    "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Security Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls520?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/pm379?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Treasury</a>\n- Bridge is hiring <a href=\"https://hashtagweb3.com/tsbc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Specialist, Bridge Capital &amp; Liquidity Risk</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/ops189?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Exchange Operations Specialist</a>",
+    "slotKey": "2026-12-02:morning"
   }
 }
