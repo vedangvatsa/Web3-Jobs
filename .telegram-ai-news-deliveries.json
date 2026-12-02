@@ -1740,5 +1740,42 @@
     "slotKey": "2026-12-01:morning",
     "messageId": 193617,
     "sentAt": "2026-12-01T05:17:52.329Z"
+  },
+  "f0276b8e-2b8c-4489-a1fd-35d377e3a4a2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:04:05.480Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+        "headline": "Google DeepMind releases CellGemma for biological research",
+        "summary": "The open-source model predicts how human cells respond to drugs and genetic edits to accelerate pharmaceutical discovery.",
+        "event_rationale": "This covers a specific, distinct release of a specialized scientific AI model by a major research lab.",
+        "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+        "source": "MarkTechPost",
+        "originalTitle": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response"
+      },
+      {
+        "index": 8,
+        "original_title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+        "headline": "Amazon Web Services launches infrastructure for autonomous AI agents",
+        "summary": "The cloud provider introduced new architectural tools specifically designed to support the operational needs of autonomous AI agents.",
+        "event_rationale": "This represents a major infrastructure shift by a hyperscaler to accommodate the transition from chatbot-based AI to agentic workflows.",
+        "link": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers"
+      },
+      {
+        "index": 14,
+        "original_title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+        "headline": "Mistral releases open multimodal embedding model",
+        "summary": "The new model maps images, video, and text into a shared vector space to improve cross-modal AI performance.",
+        "event_rationale": "This is a significant open-source release of a foundational multimodal architecture, distinct from the other selected events.",
+        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+        "source": "The Decoder",
+        "originalTitle": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size"
+      }
+    ],
+    "slotKey": "2026-12-02:morning"
   }
 }
