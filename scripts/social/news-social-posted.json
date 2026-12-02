@@ -429,6 +429,26 @@
       "slot": "morning",
       "date": "2026-12-01",
       "queuedAt": "2026-12-01T09:02:39.120Z"
+    },
+    {
+      "slug": "franklinhype",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b0fd040137ce17cbbbe5185",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2026-12-02",
+      "queuedAt": "2026-12-02T08:01:03.751Z"
+    },
+    {
+      "slug": "franklinhype",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b0fd041841a104dfb2c0eb0",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2026-12-02",
+      "queuedAt": "2026-12-02T08:01:03.751Z"
     }
   ]
 }
