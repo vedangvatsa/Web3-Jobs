@@ -233143,7 +233143,8 @@
       },
       "account": "channel:founders",
       "attemptId": "66cb00fd-d5e2-45f6-b098-b39244a374f4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa80f0ad4e7e1ea2d8a30b96b84003b1be2498b67"
     }
   ]
 }
