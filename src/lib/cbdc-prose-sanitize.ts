@@ -2,7 +2,7 @@ import { assertNoCbdcMetaLeaks } from '@/lib/cbdc-reader-prose';
 
 /** Scrape failures and site chrome from Jina or central-bank pages — never show on CBDC profiles. */
 export const CBDC_SCRAPE_GARBAGE =
-  /tailor our content specifically|we use cookies to personalize|your consent allows us to offer|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot|think you were a bot|cached snapshot of the original page|explicitly specify a timeout|security service to protect against|renovamos nuestra plataforma web|debido a esta actualización|cookies esenciales para su funcionamiento|política de uso de datos|centro de atención|se abre en una pestaña nueva|skip to main content|videos you watch may be added|sign in to youtube on your computer|information about the organisation|information about the main functions of|information about the rupiah|publications include regulations, reports and papers|d i g i t a l a s s e t i n d e x|a k t u e l l e e n t w i c k l u n g e n|erprobung von interoperabilitätslösungen|meilensteine im dlt-pilot-regime|deutsche kryptoverwahrlizenz gilt nur noch|detaillierte informationen zur berechnung des index/i;
+  /tailor our content specifically|we use cookies to personalize|your consent allows us to offer|warning\. this page maybe|requiring captcha|malicious bots|verify you are not a bot|think you were a bot|cached snapshot of the original page|explicitly specify a timeout|security service to protect against|renovamos nuestra plataforma web|debido a esta actualización|cookies esenciales para su funcionamiento|política de uso de datos|centro de atención|se abre en una pestaña nueva|skip to main content|videos you watch may be added|sign in to youtube on your computer|information about the organisation|information about the main functions of|information about the rupiah|publications include regulations, reports and papers|this is a mint premium article|gifted to you|search when typing in this field|sorry, we couldn't find the page|public procurement gateway and contract award service|connecting decision makers to a dynamic network|our monetary policy strategy, the tools we use|presentaci[oó]n de la presidenta|cộng hòa xã hội chủ nghĩa việt nam|komentář _v\. bendy|governorkeynote|divulga[cç][aã]o\/banco central|d i g i t a l a s s e t i n d e x|a k t u e l l e e n t w i c k l u n g e n|erprobung von interoperabilitätslösungen|meilensteine im dlt-pilot-regime|deutsche kryptoverwahrlizenz gilt nur noch|detaillierte informationen zur berechnung des index/i;
 
 /** Paragraphs that must never persist in catalog goals (intro or body). */
 const STORED_JUNK =
@@ -68,9 +68,14 @@ export function isCbdcIntroJunk(paragraph: string): boolean {
   if (t.length < 40) return true;
   if (CBDC_SCRAPE_GARBAGE.test(t)) return true;
   if (INTRO_JUNK.test(t)) return true;
-  if (/\[[^\]]+\]\(https?:\/\//i.test(t)) return true;
   if (/\[\!\[Image|\[Image \d:/i.test(t)) return true;
-  if ((t.match(/https?:\/\//g) || []).length > 2) return true;
+  // Reject scraped nav/menu link dumps while preserving analytical prose with inline citations.
+  const linkCount = (t.match(/\[[^\]]+\]\(https?:\/\//gi) || []).length;
+  const stripped = t.replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/gi, '$1').trim();
+  if (linkCount > 0 && (linkCount > 5 || (linkCount > 2 && stripped.split(/\s+/).length < 25))) {
+    return true;
+  }
+  if ((t.match(/https?:\/\//g) || []).length > 6) return true;
   if (/^\*\*/.test(t) && t.length < 120) return true;
   return false;
 }

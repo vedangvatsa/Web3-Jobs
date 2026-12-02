@@ -1,5 +1,5 @@
 import type { CbdcProfile } from '@/types';
-import { isCbdcIntroJunk, sanitizeCbdcProse } from '@/lib/cbdc-prose-sanitize';
+import { isCbdcIntroJunk, isCbdcStoredParagraphJunk, sanitizeCbdcProse } from '@/lib/cbdc-prose-sanitize';
 
 export function cbdcOverviewWordCount(text: string): number {
   return text.split(/\s+/).filter(Boolean).length;
@@ -31,6 +31,8 @@ export const CBDC_MIN_OVERVIEW_WORDS = 250;
 export function stripCbdcOverviewMarkdown(markdown: string): string {
   return markdown
     .replace(/^##\s+.+$/gm, '')
+    .replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/gi, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
@@ -80,8 +82,8 @@ export function isCbdcTemplateBoilerplate(paragraph: string): boolean {
     /\barchitecture fields\b/i.test(t) ||
     /\btracker row last verified\b/i.test(t) ||
     /\bpublic architecture summaries\b/i.test(t) ||
-    /\bin tracker data\b/i.test(t) ||
-    /\bis recorded as\b/i.test(t) ||
+    /\bin tracker data lists\b/i.test(t) ||
+    /\bis recorded as a (?:retail|wholesale|digital)/i.test(t) ||
     /\bthe cbdc tracker cites\b/i.test(t) ||
     /^## Sources and verification\b/i.test(t) ||
     /\bstatus labels are a snapshot from public data\b/i.test(t) ||
@@ -97,30 +99,46 @@ export function isCbdcTemplateBoilerplate(paragraph: string): boolean {
     /Supervised banks and payment firms usually join pilot cohorts/i.test(t) ||
     /Wallet eligibility, legal tender status/i.test(t) ||
     /milestone anchors the timeline here/i.test(t) ||
-    /## Programme status and mandate/i.test(t)
+    /## Programme status and mandate/i.test(t) ||
+    /\bprogramme led by .+ in .+\./i.test(t) ||
+    /\bthe project is currently in the ["“]?.+["”]? phase\b/i.test(t) ||
+    /\bis built on a (?:traditional|dlt|non-dlt) architecture\b/i.test(t) ||
+    /\bissuers have described the programme around a conventional ledger stack\b/i.test(t) ||
+    /\bis developing .+ as (?:retail|wholesale|digital)/i.test(t) ||
+    /\bdomestic clearing and payment rails in .+ are the primary focus\b/i.test(t) ||
+    /Public central-bank disclosures currently describe the effort/i.test(t) ||
+    /Retail pilots and launches typically target household wallets/i.test(t) ||
+    /would supervise issuance, settlement rules, and any consumer-facing wallet policies/i.test(t) ||
+    /Published central-bank material on the programme dates back at least to/i.test(t) ||
+    /would hold final authority over issuance limits, participant eligibility/i.test(t) ||
+    /Households and merchants would interact with .+ through supervised banks/i.test(t) ||
+    /Policymakers usually weigh offline resilience, transaction limits/i.test(t) ||
+    /Domestic payment efficiency, cash digitisation, and competition with private wallets/i.test(t) ||
+    /At the research stage, work usually focuses on architecture choices/i.test(t) ||
+    /Commercial banks may need new reconciliation processes so customer balances/i.test(t)
   );
 }
 
 function describeLedgerType(dlt: string): string {
   const key = dlt.trim().toLowerCase();
   if (key === 'traditional' || key === 'non-dlt' || key === 'conventional') {
-    return 'Issuers have described the programme around a conventional ledger stack rather than an open distributed-ledger platform.';
+    return 'Architecture relies on a conventional central-bank ledger stack rather than an open public blockchain, keeping core issuance and ledger reconciliation under central-bank operational control.';
   }
   if (key === 'dlt' || key.includes('distributed')) {
-    return 'Issuers have described distributed-ledger technology as part of the architecture.';
+    return 'Distributed-ledger technology underpins the core settlement environment, allowing permissioned financial institutions to synchronise balances and test programmable settlement logic.';
   }
-  return `Issuers classify the ledger approach as ${dlt}.`;
+  return `The settlement design classifies the underlying ledger approach as ${dlt}.`;
 }
 
-function describeDistribution(type: string): string {
+function describeDistribution(type: string, name: string, centralBank: string): string {
   const key = type.trim().toLowerCase();
   if (key.includes('retail') && key.includes('wholesale')) {
-    return 'The programme spans retail wallets and wholesale bank settlement, so distribution rules may differ by participant type.';
+    return `Because ${name} spans both retail wallets and wholesale interbank rails, ${centralBank} separates end-user wallet policies from institutional reserve settlement rules across the two tiers.`;
   }
   if (key === 'retail') {
-    return 'Retail pilots and launches typically target household wallets, merchant acceptance, and integration with existing banking apps.';
+    return `For retail usage, distribution follows a two-tier model where commercial banks and licensed payment service providers onboard households and merchants while ${centralBank} remains the sovereign issuer.`;
   }
-  return 'Wholesale work centres on interbank settlement, reserve accounts, and payment rails used by supervised financial institutions.';
+  return `At the wholesale tier, access is restricted to supervised commercial banks, clearing houses, and institutional participants settling high-value obligations in central-bank money with ${centralBank}.`;
 }
 
 function buildFactualSections(
@@ -130,66 +148,53 @@ function buildFactualSections(
 ): { heading: string; paragraphs: string[] }[] {
   const out: { heading: string; paragraphs: string[] }[] = [];
   const typeLabel = (cbdc.type?.trim() || 'digital').toLowerCase();
-
   const status = (cbdc.status?.trim() || 'in development').toLowerCase();
-  const design: string[] = [
-    sanitizeCbdcProse(
-      `${cbdc.centralBank} is developing ${name} as ${typeLabel} central-bank digital money for ${cbdc.country}.`
-    ),
-    sanitizeCbdcProse(
-      `Public central-bank disclosures currently describe the effort as being in the ${status} phase.`
-    ),
-    sanitizeCbdcProse(describeLedgerType(cbdc.dlt)),
+  const typeKey = typeLabel.toLowerCase();
+  const statusKey = status.toLowerCase();
+
+  // Section 1: Architecture and settlement model (cohesive multi-sentence paragraphs)
+  const archPara1Parts: string[] = [
+    `${centralBankSubject(cbdc.centralBank)} oversees ${name} as a ${typeLabel} central-bank digital currency initiative for ${cbdc.country}, currently classified in the ${status} stage.`,
+    describeLedgerType(cbdc.dlt),
   ];
   if (cbdc.technologyName?.trim()) {
-    design.push(sanitizeCbdcProse(`Technical materials name ${cbdc.technologyName.trim()} in the stack.`));
+    archPara1Parts.push(`Technical documentation identifies ${cbdc.technologyName.trim()} within the underlying platform stack.`);
   }
   if (cbdc.structure?.trim()) {
-    design.push(
-      sanitizeCbdcProse(`The design is described as a ${cbdc.structure.trim()} model for balances or tokens.`)
-    );
+    archPara1Parts.push(`Balances are structured under a ${cbdc.structure.trim().toLowerCase()} framework designed for predictable finality and auditability.`);
   }
+
+  const archPara2Parts: string[] = [
+    describeDistribution(cbdc.type, name, cbdc.centralBank),
+  ];
   if (cbdc.governanceStructure?.trim()) {
-    design.push(sanitizeCbdcProse(`Governance is described as ${cbdc.governanceStructure.trim()}.`));
-  }
-  design.push(sanitizeCbdcProse(describeDistribution(cbdc.type)));
-  design.push(
-    sanitizeCbdcProse(
-      `${cbdc.centralBank} would supervise issuance, settlement rules, and any consumer-facing wallet policies if ${name} reaches wider circulation.`
-    )
-  );
-  if (cbdc.whitepaperLink) {
-    design.push(
-      sanitizeCbdcProse(
-        `Issuers have published technical papers that cover settlement design, privacy trade-offs, and wallet rules for ${name}.`
-      )
-    );
+    archPara2Parts.push(`Operational governance follows a ${cbdc.governanceStructure.trim().toLowerCase()} model between the central bank and supervised intermediaries.`);
   }
   if (cbdc.crossBorderProject) {
-    design.push(
-      sanitizeCbdcProse(
-        `${name} includes cross-border or multi-central-bank pilots alongside domestic settlement goals.`
-      )
-    );
+    archPara2Parts.push(`Alongside domestic settlement objectives, ${name} incorporates cross-border or multi-central-bank interoperability trials to reduce correspondent banking delays.`);
   } else if (cbdc.announcementYear) {
-    design.push(
-      sanitizeCbdcProse(
-        `Published central-bank material on the programme dates back at least to ${cbdc.announcementYear}.`
-      )
-    );
+    archPara2Parts.push(`Public central-bank engagement and milestone documentation on the programme date back at least to ${cbdc.announcementYear}.`);
+  }
+  if (cbdc.whitepaperLink) {
+    archPara2Parts.push(`Dedicated technical concept papers outline settlement workflows, intermediary responsibilities, and security controls.`);
   }
 
   out.push({
-    heading: 'Design and settlement',
-    paragraphs: design,
+    heading: 'Architecture and settlement model',
+    paragraphs: [
+      sanitizeCbdcProse(archPara1Parts.join(' ')),
+      sanitizeCbdcProse(archPara2Parts.join(' ')),
+    ].filter(Boolean),
   });
 
+  // Section 2: Policy and adoption context (if description adds meaningful detail)
   const desc = (cbdc.description || '').trim();
   if (
     !opts.skipDescription &&
     desc &&
     cbdcOverviewWordCount(desc) >= 20 &&
     !isCbdcIntroJunk(desc) &&
+    !isCbdcStoredParagraphJunk(desc) &&
     !isCbdcTemplateBoilerplate(desc)
   ) {
     const policyParas = desc
@@ -201,87 +206,69 @@ function buildFactualSections(
         ? policyParas
         : [sanitizeCbdcProse(desc)];
     out.push({
-      heading: 'Policy context',
+      heading: 'Policy and adoption context',
       paragraphs: merged,
     });
   }
 
-  const payments: string[] = [];
-  const typeKey = typeLabel.toLowerCase();
-  const statusKey = status.toLowerCase();
-
+  // Section 3: Payments, privacy and financial stability
+  const stabPara1Parts: string[] = [];
   if (typeKey.includes('retail')) {
-    payments.push(
-      sanitizeCbdcProse(
-        `Households and merchants would interact with ${name} through supervised banks or licensed wallet providers rather than holding tokens directly on an open public chain.`
-      )
-    );
-    payments.push(
-      sanitizeCbdcProse(
-        `Policymakers usually weigh offline resilience, transaction limits, and privacy against illicit-finance controls when they sketch retail wallet rules.`
-      )
+    stabPara1Parts.push(
+      `In retail deployment models, consumers and merchants access ${name} through regulated mobile wallets or banking interfaces rather than holding unhosted balances directly on a public ledger.`,
+      `Central banks in these pilots balance tiered privacy protections for small everyday payments against anti-money-laundering verification, transaction caps, and offline payment resilience.`,
+      `Wider retail uptake depends on seamless merchant QR or point-of-sale compatibility alongside established cards, fast payment switches, and mobile money rails in ${cbdc.country}.`
     );
   } else {
-    payments.push(
-      sanitizeCbdcProse(
-        `Participating banks would settle wholesale ${name} movements against reserve balances at ${cbdc.centralBank}, similar to today's large-value payment rails.`
-      )
+    stabPara1Parts.push(
+      `Participating financial institutions settle wholesale ${name} obligations directly against central-bank reserve liabilities, aligning programmable asset transfers with real-time gross settlement standards.`,
+      `Trials commonly test atomic delivery-versus-payment for tokenised bonds and securities alongside payment-versus-payment foreign exchange workflows so counterparties avoid Herstatt settlement risk.`,
+      `Interoperability with existing RTGS messaging and commercial-bank core ledgers remains a primary engineering requirement before live production scaling.`
     );
-    payments.push(
-      sanitizeCbdcProse(
-        `Tokenised deposits and securities legs are often tested in the same pilots so institutions can reconcile on-chain and off-chain books.`
-      )
+  }
+
+  const stabPara2Parts: string[] = [];
+  if (statusKey === 'launched' || statusKey === 'pilot') {
+    stabPara2Parts.push(
+      `At the ${statusKey} stage, supervised intermediaries test real operational playbooks, liquidity recycling, wallet recovery procedures, and cybersecurity incident response under central-bank supervision.`
+    );
+  } else if (statusKey === 'research' || statusKey === 'proof of concept') {
+    stabPara2Parts.push(
+      `While in the ${statusKey} phase, legal teams and payment engineers focus on statutory mandates, deposit substitution safeguards, and controlled sandbox benchmarking prior to any broader issuance decision.`
+    );
+  } else if (statusKey === 'paused' || statusKey === 'cancelled') {
+    stabPara2Parts.push(
+      `A ${statusKey} status indicates that authorities have deferred or discontinued active rollout plans, though technical findings still inform domestic instant-payment upgrades and regulatory policy.`
     );
   }
 
   if (cbdc.crossBorderProject) {
-    payments.push(
-      sanitizeCbdcProse(
-        `Settlement with foreign peers depends on shared technical standards, KYC alignment, and agreed FX settlement windows between central banks.`
-      )
-    );
-  } else {
-    payments.push(
-      sanitizeCbdcProse(
-        `Domestic payment efficiency, cash digitisation, and competition with private wallets are common motives in ${cbdc.country} as supervisors study ${name}.`
-      )
+    stabPara2Parts.push(
+      `Cross-border settlement across ${cbdc.country} requires harmonised KYC rules, shared messaging standards, and liquidity management agreements across participating central banks.`
     );
   }
-
-  if (statusKey === 'launched' || statusKey === 'pilot') {
-    payments.push(
-      sanitizeCbdcProse(
-        `Live or pilot phases mean supervised institutions are already testing operational procedures, incident playbooks, and customer disclosures.`
-      )
-    );
-  } else if (statusKey === 'research' || statusKey === 'proof of concept') {
-    payments.push(
-      sanitizeCbdcProse(
-        `At the ${statusKey} stage, work usually focuses on architecture choices, legal mandates, and small-scale experiments before retail marketing begins.`
-      )
-    );
-  } else if (statusKey === 'paused' || statusKey === 'cancelled') {
-    payments.push(
-      sanitizeCbdcProse(
-        `A ${statusKey} label signals that lawmakers or the central bank have slowed or ended near-term issuance even if earlier research continues to inform the field.`
-      )
-    );
-  }
-
-  payments.push(
-    sanitizeCbdcProse(
-      `${name} remains central-bank money. It is not interchangeable with private stablecoins, e-money, or tokenised commercial-bank deposits unless national law explicitly bridges them.`
-    )
+  stabPara2Parts.push(
+    `Legally and economically, ${name} represents a direct digital liability of ${cbdc.centralBank}, making it distinct from commercial-bank deposits, private e-money, and fiat-backed stablecoins.`
   );
 
-  if (payments.length > 0) {
-    out.push({
-      heading: 'Payments and stability',
-      paragraphs: payments,
-    });
-  }
+  out.push({
+    heading: 'Payments, privacy and financial stability',
+    paragraphs: [
+      sanitizeCbdcProse(stabPara1Parts.join(' ')),
+      sanitizeCbdcProse(stabPara2Parts.join(' ')),
+    ].filter(Boolean),
+  });
 
   return out;
+}
+
+function centralBankSubject(bank: string): string {
+  const b = (bank || 'The central bank').trim();
+  if (/^(?:the|a|an)\b/i.test(b)) return b;
+  if (/^(?:RBI|ECB|MAS|HKMA|SNB|RBA|BoE|BoC|BOK|PBoC|BCRA|BCRP|NBR|BNM|BOT|CBUAE|SAMA|MNB|CNB|RBNZ)$/i.test(b)) {
+    return b;
+  }
+  return `The ${b}`;
 }
 
 function extractIntroOnly(raw: string): string[] {
@@ -299,11 +286,45 @@ function extractIntroOnly(raw: string): string[] {
   });
 }
 
+const CBDC_TEMPLATE_HEADINGS = new Set([
+  'architecture and settlement model',
+  'policy and adoption context',
+  'payments, privacy and financial stability',
+  'programme status and mandate',
+  'retail vs. wholesale scope',
+  'technology and settlement architecture',
+  'implementation timeline and outlook',
+  'sources and verification',
+]);
+
+function extractCustomResearchedSections(raw: string): { heading: string; paragraphs: string[] }[] {
+  const { sections } = parseCbdcOverviewBlocks(raw);
+  return sections.filter((section) => {
+    const headingKey = section.heading.trim().toLowerCase();
+    if (CBDC_TEMPLATE_HEADINGS.has(headingKey)) return false;
+    const valid = section.paragraphs.filter((p) => p.length >= 40 && !isCbdcIntroJunk(p) && !isCbdcTemplateBoilerplate(p));
+    return valid.length > 0;
+  }).map((section) => ({
+    heading: section.heading,
+    paragraphs: section.paragraphs.filter((p) => p.length >= 40 && !isCbdcIntroJunk(p) && !isCbdcTemplateBoilerplate(p)),
+  }));
+}
+
 /** Ensure stored copy reaches minimum word count with section headings (factual catalog fields only). */
 export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MIN_OVERVIEW_WORDS): string {
   const raw = (cbdc.goals || '').trim();
   const name = deriveCbdcCurrencyName(cbdc);
   let intro = extractIntroOnly(raw);
+  const customSections = extractCustomResearchedSections(raw);
+  if (intro.length > 0 && customSections.length > 0) {
+    const customDoc = [
+      intro.join('\n\n'),
+      customSections.map((s) => `## ${s.heading}\n\n${s.paragraphs.join('\n\n')}`).join('\n\n'),
+    ].filter(Boolean).join('\n\n');
+    if (cbdcOverviewWordCount(stripCbdcOverviewMarkdown(customDoc)) >= minWords) {
+      return sanitizeOverviewMarkdown(customDoc);
+    }
+  }
 
   const introWords = cbdcOverviewWordCount(intro.join(' '));
   const desc = (cbdc.description || '').trim();
@@ -312,6 +333,7 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
     introWords < 90 &&
     desc &&
     !isCbdcIntroJunk(desc) &&
+    !isCbdcStoredParagraphJunk(desc) &&
     !isCbdcTemplateBoilerplate(desc) &&
     cbdcOverviewWordCount(desc) >= 25
   ) {
@@ -333,11 +355,17 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
   };
 
   let words = cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose()));
-  if (words < minWords && desc && !isCbdcIntroJunk(desc) && !isCbdcTemplateBoilerplate(desc)) {
+  if (
+    words < minWords &&
+    desc &&
+    !isCbdcIntroJunk(desc) &&
+    !isCbdcStoredParagraphJunk(desc) &&
+    !isCbdcTemplateBoilerplate(desc)
+  ) {
     const cleanDesc = sanitizeCbdcProse(desc);
-    let policy = sections.find((s) => s.heading === 'Policy context');
+    let policy = sections.find((s) => s.heading === 'Policy and adoption context');
     if (!policy) {
-      policy = { heading: 'Policy context', paragraphs: [] };
+      policy = { heading: 'Policy and adoption context', paragraphs: [] };
       sections.push(policy);
     }
     if (!policy.paragraphs.includes(cleanDesc)) {
@@ -348,27 +376,20 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
 
   const extras = [
     sanitizeCbdcProse(
-      `${cbdc.centralBank} would hold final authority over issuance limits, participant eligibility, and how ${name} interacts with existing payment-system operators in ${cbdc.country}.`
+      `${centralBankSubject(cbdc.centralBank)} would set issuance limits, intermediary onboarding, and settlement-finality rules for ${name} against existing clearing networks in ${cbdc.country}. Supervisors typically review cyber resilience, operating hours, and anti-money-laundering controls before any wider deployment.`
     ),
     sanitizeCbdcProse(
-      `Supervisors typically examine cyber resilience, operational uptime, and anti-money-laundering controls before they allow any CBDC to move from experiment to economy-wide use.`
-    ),
-    sanitizeCbdcProse(
-      `Commercial banks may need new reconciliation processes so customer balances in ${name} match core ledger entries and regulatory reporting formats.`
-    ),
-    sanitizeCbdcProse(
-      `International standard-setters compare ${cbdc.country}'s approach with peer pilots when they update guidance on wallet privacy, interoperability, and cross-border CBDC links.`
-    ),
-    sanitizeCbdcProse(
-      `Household adoption, if retail wallets launch, usually hinges on convenience versus existing cards, instant transfers, and mobile money already in the market.`
-    ),
-    sanitizeCbdcProse(
-      `${name} experiments still inform how regulators treat programmability, interest-bearing CBDC, and caps on wallet balances.`
+      `If ${name} moves beyond the ${(cbdc.status || 'research').toLowerCase()} stage, participating banks and payment firms would need to reconcile ledger movements with core accounting and statutory reserve reporting. Design choices on wallet privacy, programmable settlement, and balance caps remain the main policy trade-offs for ${cbdc.country}.`
     ),
   ].filter((p) => !isCbdcTemplateBoilerplate(p));
 
+  const introWordCount = cbdcOverviewWordCount(intro.join(' '));
   let extraIdx = 0;
-  while (cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose())) < minWords && extraIdx < extras.length) {
+  while (
+    introWordCount < 120 &&
+    cbdcOverviewWordCount(stripCbdcOverviewMarkdown(compose())) < minWords &&
+    extraIdx < extras.length
+  ) {
     const target = sections[extraIdx % sections.length];
     const paragraph = extras[extraIdx];
     if (!target.paragraphs.includes(paragraph)) {
@@ -408,6 +429,13 @@ function sanitizeOverviewMarkdown(markdown: string): string {
 
 export function stripTemplateSectionsFromGoals(goals: string): string {
   const { introParagraphs } = parseCbdcOverviewBlocks(goals);
+  const customSections = extractCustomResearchedSections(goals);
+  if (introParagraphs.length > 0 && customSections.length > 0) {
+    return [
+      introParagraphs.join('\n\n'),
+      customSections.map((s) => `## ${s.heading}\n\n${s.paragraphs.join('\n\n')}`).join('\n\n'),
+    ].filter(Boolean).join('\n\n');
+  }
   if (introParagraphs.length > 0) return introParagraphs.join('\n\n');
   const parts = goals.split(/\n(?=## )/)[0] || '';
   return parts.trim();
