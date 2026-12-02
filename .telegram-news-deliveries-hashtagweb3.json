@@ -1519,5 +1519,36 @@
     "slotKey": "2026-12-01:morning",
     "messageId": 156592,
     "sentAt": "2026-12-01T05:18:29.135Z"
+  },
+  "52869fe1-bca1-44a2-ae4d-e8f4796d5fb7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-02T08:07:19.675Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Anthropic publishes research on lattice cryptography vulnerabilities",
+        "summary": "Independent experts confirmed that the new theoretical attack method does not threaten existing cryptographic security standards.",
+        "link": "https://hashtagweb3.com/latticebreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic releases lattice cryptography papers and rules out present-day risk"
+      },
+      {
+        "index": -1,
+        "headline": "Galaxy group buys $103 million SKY to repay debt",
+        "summary": "The sale proceeds cleared most stUSDS debt for a firm owned by Sky co-founder Rune Christensen.",
+        "link": "https://hashtagweb3.com/stusds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt"
+      },
+      {
+        "index": -1,
+        "headline": "MSCI removes Strategy from global indexes after bitcoin purchase",
+        "summary": "The company bought 1,195 bitcoin and repurchased $227.1 million in preferred stock before the index deletion.",
+        "link": "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin"
+      }
+    ],
+    "slotKey": "2026-12-02:morning"
   }
 }
