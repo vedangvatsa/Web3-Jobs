@@ -231955,6 +231955,34 @@
       "verification": "pending",
       "postId": "6b0fd062841a104dfb2c239f",
       "error": "Buffer X publish failed for 6b0fd062841a104dfb2c239f: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "sls436",
+      "company": "Block",
+      "title": "Business Development Rep Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-02T08:01:33.683Z",
+      "expectedText": "Block is hiring Business Development Rep Manager: https://hashtagweb3.com/sls436/th?og=7",
+      "snapshot": {
+        "id": "5485686008",
+        "title": "Business Development Rep Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5485686008?gh_jid=5485686008",
+        "date": "2026-11-23T15:07:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Toronto, Ontario, Canada",
+        "department": "20213 S&M - Sales - Square Outside",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls436"
+      },
+      "payload": {
+        "text": "Block is hiring Business Development Rep Manager: https://hashtagweb3.com/sls436/th?og=7",
+        "link_attachment": "https://hashtagweb3.com/sls436/th?og=7"
+      },
+      "attemptId": "11b6bd29-df15-4906-b330-f16954674c46",
+      "verification": "creating"
     }
   ]
 }
