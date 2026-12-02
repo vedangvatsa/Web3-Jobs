@@ -372,10 +372,20 @@ test('the parent passes scheduled date/slot while standalone manual dispatch kee
   assert.ok(child.jobs['post-opening'].steps.some((step: { run?: string }) => step.run?.includes('scripts/social/job-social-*.test.ts')));
 });
 
-test('optional social jobs cannot fail the whole publish workflow', async () => {
+test('optional social jobs are isolated from deploy and reusable callers omit continue-on-error', async () => {
   const parent = parseDocument(await fs.readFile(new URL('../../.github/workflows/refresh-jobs-cache.yml', import.meta.url), 'utf8'), { uniqueKeys: true }).toJS();
-  for (const job of ['post-openings', 'post-videos', 'knowledge-threads', 'knowledge-carousels', 'post-news-social']) {
-    assert.equal(parent.jobs[job]['continue-on-error'], true, job);
+  // GitHub Actions rejects workflows that put continue-on-error on reusable workflow (`uses:`) jobs.
+  for (const [name, job] of Object.entries<Record<string, unknown>>(parent.jobs)) {
+    if (job.uses) {
+      assert.equal('continue-on-error' in job, false, `${name} calls a reusable workflow and must not set continue-on-error`);
+    }
+  }
+  assert.equal(parent.jobs['post-news-social']['continue-on-error'], true);
+  for (const coreJob of ['ingest', 'publish-news', 'deploy', 'job-alerts', 'refresh-events', 'refresh-and-post']) {
+    const needs = Array.isArray(parent.jobs[coreJob].needs) ? parent.jobs[coreJob].needs : [parent.jobs[coreJob].needs];
+    for (const optionalJob of ['post-openings', 'post-videos', 'knowledge-threads', 'knowledge-carousels', 'post-news-social']) {
+      assert.equal(needs.includes(optionalJob), false, `${coreJob} must not depend on ${optionalJob}`);
+    }
   }
   const steps = parent.jobs['refresh-events'].steps.map((step: { name?: string }) => step.name);
   assert.equal(steps.some((name: string) => /token2049/i.test(name)), false);

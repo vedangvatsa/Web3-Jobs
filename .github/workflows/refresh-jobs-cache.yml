@@ -6,8 +6,11 @@ name: Publish Jobs, Events & Social
 # slot stays open until the next one starts. Receipts still prevent a second
 # digest per destination. Social and Telegram start after the gate using
 # already-published catalogs, independently of ingestion, news, events, and deploy.
-# Video, text-social, knowledge and news-queue jobs use continue-on-error so one
-# provider failure does not block deploy, ingest, Telegram, or a green workflow.
+# Video, text-social, knowledge and news-queue jobs run after the gate independently
+# of deploy, ingest, news, events, and Telegram. Reusable workflow caller jobs
+# (`uses:`) cannot set `continue-on-error` in GitHub Actions syntax, so failures
+# stay isolated via `needs` and `always()` in `record-slot` (`post-news-social`
+# uses `continue-on-error` on its `runs-on` job).
 #
 # morning (03:30 UTC): ingest, news drafts, one Firebase rollout, then
 # Resend alerts. Social and Telegram run alongside this work. Auto-deploy stays off.
@@ -243,7 +246,6 @@ jobs:
   post-openings:
     needs: [gate]
     if: ${{ needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.social == 'true' }}
-    continue-on-error: true
     permissions:
       contents: write
       checks: read
@@ -256,7 +258,6 @@ jobs:
   post-videos:
     needs: [gate]
     if: ${{ needs.gate.outputs.videos == 'true' }}
-    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/post-job-videos-social.yml
@@ -268,7 +269,6 @@ jobs:
   knowledge-threads:
     needs: [gate]
     if: ${{ needs.gate.outputs.knowledge_due == 'true' }}
-    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/newknowledge-threads.yml
@@ -281,7 +281,6 @@ jobs:
   knowledge-carousels:
     needs: [gate]
     if: ${{ needs.gate.outputs.knowledge_due == 'true' }}
-    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/newknowledge-carousels.yml
