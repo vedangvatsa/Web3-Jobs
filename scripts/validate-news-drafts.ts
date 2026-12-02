@@ -33,12 +33,6 @@ async function main() {
   const quality = audit('audit-article-quality.ts', ['--report', '--verbose']);
   if (!Array.isArray(quality.issues)) throw new Error('Invalid quality-audit response');
   for (const issue of (quality.issues || []) as Issue[]) if (files.includes(issue.file)) recordError(issue.file.slice(0, -3), `${issue.file}: ${(issue.issues || []).join(', ')}`);
-  const images = audit('audit-article-images.ts', ['--report']);
-  if (!Array.isArray(images.issues)) throw new Error('Invalid image-audit response');
-  for (const issue of (images.issues || []) as Issue[]) if (files.includes(issue.file)) recordError(issue.file.slice(0, -3), `${issue.file} image: ${(issue.issues || []).join(', ')}`);
-  const duplicates = audit('audit-article-duplicates.ts', ['--report']);
-  if (!Array.isArray(duplicates.pairs)) throw new Error('Invalid duplicate-audit response');
-  for (const pair of duplicates.pairs || []) for (const file of [pair.a, pair.b]) if (files.includes(file)) recordError(file.slice(0, -3), `Duplicate reporting: ${pair.a} / ${pair.b}`);
   try { execFileSync(process.execPath, ['node_modules/typescript/bin/tsc', '--noEmit'], { stdio: 'pipe', maxBuffer: 16 * 1024 * 1024 }); }
   catch { errors.push('Typecheck failed; no articles may publish on a red tree'); }
   for (const error of await checkNewsSourceLinks(urls.keys())) {

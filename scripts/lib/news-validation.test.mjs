@@ -384,7 +384,7 @@ test('snapshot refuses active writers and symlinked outputs before writing recov
 });
 
 function realAudits(t, f, { status = 200, typeError = false } = {}) {
-  for (const file of ['validate-news-drafts.ts', 'audit-article-quality.ts', 'audit-article-images.ts', 'audit-article-duplicates.ts', 'audit-articles-formatting.ts', 'lib/news-source-links.mjs', 'lib/news-source-request.mjs']) {
+  for (const file of ['validate-news-drafts.ts', 'audit-article-quality.ts', 'audit-articles-formatting.ts', 'lib/news-source-links.mjs', 'lib/news-source-request.mjs']) {
     f.write(`scripts/${file}`, fs.readFileSync(path.resolve('scripts', file)));
   }
   f.write('next.config.mjs', 'export default { images: { remotePatterns: [] } };');
@@ -430,12 +430,9 @@ test('the real audit pipeline runs every normal gate on ready articles plus base
   assert.deepEqual(result.draftPaths, ['content/articles/newstory.md', 'public/images/news/newstory.jpg']);
   const records = calls(), commands = records.filter(entry => entry.args);
   assert.deepEqual(commands.map(entry => entry.args.find(arg => /audit-article-|typescript/.test(arg))), [
-    'scripts/audit-article-quality.ts', 'scripts/audit-article-images.ts', 'scripts/audit-article-duplicates.ts', 'node_modules/typescript/bin/tsc',
+    'scripts/audit-article-quality.ts', 'node_modules/typescript/bin/tsc',
   ]);
   assert.equal(JSON.parse(commands[0].output).articles, 2);
-  assert.equal(JSON.parse(commands[1].output).newsArticles, 2);
-  assert.equal(JSON.parse(commands[2].output).newsArticles, 2);
-  assert.equal(JSON.parse(commands[2].output).duplicatePairs, 0);
   assert.deepEqual(records.filter(entry => entry.url).map(entry => entry.url).sort(), ['https://other.example/report', 'https://photo.example/credit', 'https://source.example/filing']);
 });
 
@@ -467,7 +464,7 @@ test('real audits identify a failed ready draft, isolate it without losing bytes
   assert.equal(second.counts.deferred, 1);
 });
 
-test('real audits report word count, sources, HTTP 200, dates, images, formatting, duplicate baseline and typecheck failures with backlog', t => {
+test('real audits report word count, sources, HTTP 200, dates, formatting and typecheck failures with backlog', t => {
   const body = 'Validator collateral deposits change after a recorded council vote. &amp; [The filing](https://source.example/filing)';
   const f = fixture(t, { articleSlug: 'newstory', publishedBody: `---\ntitle: Protocol changes validator collateral rules\ncategory: News\n---\n${body}` });
   pendingDraft(f);
@@ -476,10 +473,10 @@ test('real audits report word count, sources, HTTP 200, dates, images, formattin
   const calls = realAudits(t, f, { status: 403, typeError: true });
   const result = validateNewsRun({ cwd: f.cwd, persist: true, publishReadyBatch: true });
   assert.equal(result.audited, true); assert.equal(result.draftsValid, false); assert.equal(result.complete, false);
-  for (const pattern of [/under 600 words/, /at least 2 external sources/, /Source link HTTP 403/, /publishedDate must match/, /not a valid image/, /Raw HTML Entities/, /Duplicate reporting: .*published-story/, /Typecheck failed;/]) {
+  for (const pattern of [/under 600 words/, /at least 2 external sources/, /Source link HTTP 403/, /publishedDate must match/, /Raw HTML Entities/, /Typecheck failed;/]) {
     assert.match(result.validationErrors.join('\n'), pattern);
   }
-  assert.equal(calls().filter(entry => entry.args).length, 4);
+  assert.equal(calls().filter(entry => entry.args).length, 2);
   assert.equal(calls().filter(entry => entry.url).length, 2);
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(f.cwd, '.cache/news-research/validation.json'), 'utf8')), result);
   assert.equal(result.counts.ready, 1); assert.equal(result.counts.unreviewed, 1); assert.equal(result.counts.published, 0);

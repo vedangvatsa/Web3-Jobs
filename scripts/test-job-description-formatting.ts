@@ -68,6 +68,23 @@ assert.deepEqual(cached('h3').map((_, el) => cached(el).text()).get(), [
 ]);
 assert.doesNotMatch(cached.html(), /compensation\.Application/);
 
+const trailingGuidelines = buildSynthesizedJobContent(fixture,
+  '<p>We hire across engineering and operations with a structured interview loop for every listed role.</p>' +
+  '<p><strong>Application Guidelines</strong></p>');
+const trailingPage = cheerio.load(trailingGuidelines);
+assert.ok(
+  trailingPage('h3').toArray().some((el) => trailingPage(el).text() === 'Application Guidelines'),
+  'Trailing Application Guidelines heading must remain an h3',
+);
+
+const cachedStrongHeading = cheerio.load(buildSynthesizedJobContent(fixture,
+  '<div class="space-y-6"><p>Zone A: $155,445.33 - $174,893.33</p>' +
+  '<p><strong>Application Guidelines</strong></p><p>Candidates may submit up to 9 active applications within a 60-day period.</p></div>'));
+assert.ok(
+  cachedStrongHeading('h3').toArray().some((el) => cachedStrongHeading(el).text() === 'Application Guidelines'),
+  'Cached Application Guidelines strong paragraph must become an h3',
+);
+
 const independent = [
   'Build and maintain production systems with a distributed engineering team',
   'collaborate with colleagues to deliver the product roadmap and support customers',

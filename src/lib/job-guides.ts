@@ -615,6 +615,16 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
     }
   }
   flushList();
+  // Real section headings (Application Guidelines, etc.) must still render
+  // when the ATS posting ends on that heading or the following copy is
+  // stripped as boilerplate. Trailing-label splits stay silent.
+  if (pendingIsTrailLabel) {
+    pendingHeading = null;
+    pendingIntro = null;
+    pendingIsTrailLabel = false;
+  } else {
+    emitPendingHeading();
+  }
   html += '</div>';
   // Fuse back-to-back lists (e.g. after a duplicate-heading merge) so one
   // section renders as one continuous bullet list, not two stacked ones.

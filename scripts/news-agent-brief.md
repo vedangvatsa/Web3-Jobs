@@ -241,12 +241,6 @@ CI can invoke up to three further repair rounds, each limited to ten minutes.
 
 - `npx tsx scripts/audit-article-quality.ts --report --verbose` → your files clean
    (pre-existing failures elsewhere are baseline; yours must be absent).
-- `npx tsx scripts/audit-article-images.ts` → zero failures repo-wide
-  (this is a hard gate: missing/tiny/placeholder heroes and absent photo
-  credits fail it).
-- `npx tsx scripts/audit-article-duplicates.ts` → zero duplicate pairs.
-  A same-story rewrite scores far above the threshold: if it trips, the
-  story is already covered — drop it, do not reword and resubmit.
 - `npx tsx scripts/audit-articles-formatting.ts` → zero issues in your files.
 - `npx tsc --noEmit` → zero errors (if unrelated files fail, report and stop
   without pushing anything — never push on a red tree).

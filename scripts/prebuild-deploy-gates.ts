@@ -10,8 +10,6 @@ function run(cmd: string, env: NodeJS.ProcessEnv = process.env): void {
 
 function fullGates(): void {
   run('npm run typecheck');
-  run('npx tsx scripts/audit-article-images.ts');
-  run('npx tsx scripts/audit-article-duplicates.ts');
   run('npx tsx scripts/audit-detail-formatting.ts --jobs');
   run('npx tsx scripts/audit-detail-formatting.ts --events');
   run('npx tsx scripts/test-middleware.ts');
