@@ -10168,5 +10168,120 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 233,
     "sentAt": "2026-12-03T09:29:32.961Z"
+  },
+  "a387ffcb-07fd-441c-b375-bf29cd883843": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T13:39:06.038Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8382718",
+          "title": "Compliance, International Investigations Associate",
+          "company": "Coinbase",
+          "link": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
+          "date": "2026-11-12T07:20:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Coinbase [coinbase]",
+          "location": "Remote - Ireland",
+          "department": "Compliance & AML Operations",
+          "active": true,
+          "salary": "€67k/yr",
+          "dateVerified": true,
+          "slug": "cmp165"
+        },
+        "key": "8382718",
+        "slug": "cmp165",
+        "url": "https://hashtagweb3.com/cmp165?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coinbase",
+        "title": "Compliance, International Investigations Associate"
+      },
+      {
+        "snapshot": {
+          "id": "8420599",
+          "title": "Account Executive, Enterprise, Irish Market",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8420599",
+          "date": "2026-11-30T07:09:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "1185 Account Executives (EMEA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls389"
+        },
+        "key": "8420599",
+        "slug": "sls389",
+        "url": "https://hashtagweb3.com/sls389?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5477312008",
+          "title": "Territory Account Executive, Indianapolis",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5477312008?gh_jid=5477312008",
+          "date": "2026-11-09T14:35:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Indianapolis, IN, United States of America",
+          "department": "20249 S&M - Sales - Square Field Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls448"
+        },
+        "key": "5477312008",
+        "slug": "sls448",
+        "url": "https://hashtagweb3.com/sls448?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Territory Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "6250915004",
+          "title": "Network & Controls Engineer",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250915004",
+          "date": "2026-11-05T16:08:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Dallas, TX",
+          "department": "Data Centers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng429"
+        },
+        "key": "6250915004",
+        "slug": "eng429",
+        "url": "https://hashtagweb3.com/eng429?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "Network & Controls Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5457342008",
+          "title": "Principal, Motion Designer",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5457342008",
+          "date": "2026-11-04T11:22:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Communications",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des18"
+        },
+        "key": "5457342008",
+        "slug": "des18",
+        "url": "https://hashtagweb3.com/des18?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Principal, Motion Designer"
+      }
+    ],
+    "message": "- Coinbase is hiring <a href=\"https://hashtagweb3.com/cmp165?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance, International Investigations Associate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls389?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Enterprise, Irish Market</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls448?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Territory Account Executive, Indianapolis</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng429?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Network &amp; Controls Engineer</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/des18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal, Motion Designer</a>",
+    "slotKey": "2026-12-03:afternoon"
   }
 }
