@@ -237532,6 +237532,47 @@
       "verification": "verified",
       "postId": "6b11e7a25606e4dc3b6c563a",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534377358196215808"
+    },
+    {
+      "slug": "sas3",
+      "company": "Kraken",
+      "title": "SEO/AEO Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-03T22:02:09.282Z",
+      "expectedText": "Kraken is hiring AEO Specialist: https://hashtagweb3.com/sas3/li",
+      "snapshot": {
+        "id": "aa7356bf-95da-4554-bcb1-346663b2e836",
+        "title": "SEO/AEO Specialist",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/aa7356bf-95da-4554-bcb1-346663b2e836",
+        "date": "2026-11-24T07:35:08.873+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sas3"
+      },
+      "payload": {
+        "text": "Kraken is hiring AEO Specialist: https://hashtagweb3.com/sas3/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sas3/li",
+          "title": "SEO/AEO Specialist at Kraken | Hashtag Web3",
+          "description": "Join Kraken as SEO/AEO Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sas3.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "1f514bb8-e128-4d11-853d-17b561ad252f",
+      "verification": "creating"
     }
   ]
 }
