@@ -1807,10 +1807,12 @@
           "alpacatok",
           "fbiwarn"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-03T11:03:09.889Z",
         "buildId": "daily-20261203-47076223180-1",
-        "rolloutId": "daily-20261203-47076223180-1"
+        "rolloutId": "daily-20261203-47076223180-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-03T11:30:12.290Z"
       }
     ]
   }
