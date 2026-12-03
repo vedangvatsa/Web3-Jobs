@@ -234413,6 +234413,38 @@
       "attemptId": "1cec0c41-a2af-4520-96b0-5da52257e406",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 03-Dec-26 09:12:48 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ANaQU2qJHFQ-NaKWf2YBa_G\"}"
+    },
+    {
+      "slug": "sls558",
+      "company": "Bybit",
+      "title": "Austria Payment BD Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-03T17:12:29.343Z",
+      "expectedText": "Bybit is hiring Austria Payment BD Manager: https://hashtagweb3.com/sls558/bsky",
+      "snapshot": {
+        "id": "5016234101",
+        "title": "Austria Payment BD Manager",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016234101",
+        "date": "2026-11-24T11:01:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Payment Business Unit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls558"
+      },
+      "payload": {
+        "text": "Bybit is hiring Austria Payment BD Manager: https://hashtagweb3.com/sls558/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls558/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls558.png?v=8",
+        "company": "Bybit",
+        "title": "Austria Payment BD Manager",
+        "description": "Join Bybit as Austria Payment BD Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "f96f3307-3b11-4c4e-aa52-f43b270621db",
+      "verification": "creating"
     }
   ]
 }
