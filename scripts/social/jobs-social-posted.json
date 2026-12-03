@@ -234277,8 +234277,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "e1f6479a-b667-4f79-83f4-cd657dde4f6e",
-      "verification": "pending",
-      "postId": "6b1172260486f6e453f527ee"
+      "verification": "verified",
+      "postId": "6b1172260486f6e453f527ee",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534251208228732928"
     }
   ]
 }
