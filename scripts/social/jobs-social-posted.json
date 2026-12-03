@@ -236560,7 +236560,8 @@
       },
       "account": "channel:ai",
       "attemptId": "3e292ce2-e3d5-4ce5-b082-a7205e87b1ee",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x224f4538ae8b0f5e101ed079e38384ea171e0b29"
     }
   ]
 }
