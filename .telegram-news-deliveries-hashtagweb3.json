@@ -1552,5 +1552,36 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 156604,
     "sentAt": "2026-12-02T08:07:37.669Z"
+  },
+  "446bce15-057c-427c-817e-264464f2e4db": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:36:47.260Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Nvidia board not considering Jensen Huang for CEO return",
+        "summary": "Shares fell 4.1% as directors prioritize a legal probe despite a petition with 187,000 signatures for his reinstatement.",
+        "link": "https://hashtagweb3.com/huangreturn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nvidia board not weighing Jensen Huang return as CEO"
+      },
+      {
+        "index": -1,
+        "headline": "North Korea Denies FBI Allegations Regarding $6.3 Billion Binance Hack",
+        "summary": "Kim Yo Jong rejected the attribution and suggested the United States was responsible without providing any evidence.",
+        "link": "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Kim Yo Jong Rejects FBI Blame in the Binance Hack"
+      },
+      {
+        "index": -1,
+        "headline": "New Jersey Withdraws Coinbase Staking Order and Penalty",
+        "summary": "State regulators canceled a 2023 enforcement action and $5 million fine against Coinbase regarding its staking services.",
+        "link": "https://hashtagweb3.com/njstaking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty"
+      }
+    ],
+    "slotKey": "2026-12-03:morning"
   }
 }
