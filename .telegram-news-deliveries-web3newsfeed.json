@@ -1419,7 +1419,7 @@
     "sentAt": "2026-12-03T13:40:23.805Z"
   },
   "a3095412-ed46-4e41-af66-1e2b0e6a1478": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T21:58:09.064Z",
     "stories": [
       {
@@ -1447,6 +1447,8 @@
         "originalTitle": "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC"
       }
     ],
-    "slotKey": "2026-12-03:evening"
+    "slotKey": "2026-12-03:evening",
+    "messageId": 65868,
+    "sentAt": "2026-12-03T21:58:19.882Z"
   }
 }

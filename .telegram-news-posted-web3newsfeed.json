@@ -125,6 +125,9 @@
   "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/strive48?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -377,6 +380,12 @@
   "FBI warns fake European VCs are draining crypto from US startups",
   "FINRA approves Alpaca Clearing to custody and clear tokenized stocks",
   "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares",
+  "Trump Media pays off debt using bitcoin-backed loans",
+  "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans",
+  "MSCI removes Strategy from global indexes after bitcoin purchase",
+  "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin",
+  "Strive buys 48 bitcoin, bringing total treasury to 43,452",
+  "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -502,5 +511,8 @@
   "fp:aztec|critical|delivery|fix|flaw|increas|messag|network|patch|privacy",
   "fp:adopt|against|amazon|appl|back|call|comput|eight|endors|faster",
   "fp:american|are|collateral|cryptocurrency|drain|european|fak|fbi|fraudster|investor",
-  "fp:alongsid|alpaca|api|approv|asset|can|clear|current|custody|digital"
+  "fp:alongsid|alpaca|api|approv|asset|can|clear|current|custody|digital",
+  "fp:8835m|back|blockchain|cash|coinbas|com|convertibl|debt|loan|media",
+  "fp:195|2271m|715m|buyback|buys1|exit|global|index|leav|monday",
+  "fp:257|452|4618m|bring|btc|buys48|cash|coin|each|fell"
 ]
