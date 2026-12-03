@@ -235948,6 +235948,35 @@
       "verification": "verified",
       "postId": "6b11a500a85095147ed71b57",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534305809573523456"
+    },
+    {
+      "slug": "mkt141",
+      "company": "Kalshi",
+      "title": "Software Engineer, Growth",
+      "platform": "facebook",
+      "postedAt": "2026-12-03T17:17:19.828Z",
+      "expectedText": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/fb",
+      "snapshot": {
+        "id": "37afb8e0-2db4-4342-b479-f526bb860e42",
+        "title": "Software Engineer, Growth",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/37afb8e0-2db4-4342-b479-f526bb860e42",
+        "date": "2026-11-04T16:02:10.809+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt141"
+      },
+      "payload": {
+        "message": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/fb",
+        "link": "https://hashtagweb3.com/mkt141/fb"
+      },
+      "attemptId": "53099a74-601d-452b-845d-f1b3869ee3b4",
+      "verification": "creating"
     }
   ]
 }
