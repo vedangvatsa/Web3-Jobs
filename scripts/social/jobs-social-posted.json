@@ -237529,8 +237529,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "126f7860-b054-4c91-b1ae-13cc340d38c5",
-      "verification": "pending",
-      "postId": "6b11e7a25606e4dc3b6c563a"
+      "verification": "verified",
+      "postId": "6b11e7a25606e4dc3b6c563a",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534377358196215808"
     }
   ]
 }
