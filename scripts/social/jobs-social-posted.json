@@ -235430,6 +235430,41 @@
       "attemptId": "1f4f7c7a-07f6-4277-9759-b2d9fb7e2b64",
       "verification": "verified",
       "postId": "0xdc647c0ed9d2e60be29e515ec851cc7730aa2646"
+    },
+    {
+      "slug": "mkt141",
+      "company": "Kalshi",
+      "title": "Software Engineer, Growth",
+      "platform": "farcaster",
+      "postedAt": "2026-12-03T17:17:19.828Z",
+      "expectedText": "Kalshi is hiring Software Engineer, Growth\n\nhttps://hashtagweb3.com/mkt141/fc",
+      "snapshot": {
+        "id": "37afb8e0-2db4-4342-b479-f526bb860e42",
+        "title": "Software Engineer, Growth",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/37afb8e0-2db4-4342-b479-f526bb860e42",
+        "date": "2026-11-04T16:02:10.809+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt141"
+      },
+      "payload": {
+        "text": "Kalshi is hiring Software Engineer, Growth\n\nhttps://hashtagweb3.com/mkt141/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt141/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "50e65d6f-d122-4cef-8264-1c78859b0a2d",
+      "verification": "creating"
     }
   ]
 }
