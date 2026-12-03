@@ -261,7 +261,6 @@ jobs:
   post-videos:
     needs: [gate]
     if: ${{ needs.gate.outputs.videos == 'true' }}
-    continue-on-error: true
     permissions:
       contents: write
     uses: ./.github/workflows/post-job-videos-social.yml
