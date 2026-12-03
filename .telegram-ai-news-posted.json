@@ -140,6 +140,9 @@
   "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
   "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
   "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+  "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+  "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+  "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -422,6 +425,12 @@
   "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
   "Mistral releases open multimodal embedding model",
   "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+  "Nvidia releases Kumo engine for graph neural network training",
+  "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+  "Discovery Loop raises $1.2 billion for scientific AI research",
+  "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+  "Ora raises $75 million to develop web infrastructure for agents",
+  "Ora launches with $75M to build the internet for AI agents",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -562,5 +571,8 @@
   "fp:access|agreement|appl|articl|devic|grant|legal|licens|publisher|siri",
   "fp:accelerat|biological|cell|cellgemma|discovery|drug|edit|genetic|googl|google",
   "fp:amazon|architectural|autonomous|center|cloud|customer|design|grow|infrastructur|introduc",
-  "fp:cross|embedd|imag|improv|map|mistral|modal|multimodal|open|performanc"
+  "fp:cross|embedd|imag|improv|map|mistral|modal|multimodal|open|performanc",
+  "fp:databas|directly|driv|enabl|engin|gnn|graph|kumo|larg|network",
+  "fp:12b|accelerat|apply|complex|dean|discovery|executiv|former|googl|jeff",
+  "fp:75m|aim|allow|autonomous|develop|exist|infrastructur|interact|internet|layer"
 ]
