@@ -236751,6 +236751,34 @@
       "verification": "verified",
       "postId": "6b11e6625606e4dc3b6b5cab",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534376021840707584"
+    },
+    {
+      "slug": "decm",
+      "company": "Alpaca",
+      "title": "Director, Equity Capital Markets",
+      "platform": "facebook",
+      "postedAt": "2026-12-03T21:55:52.303Z",
+      "expectedText": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/fb",
+      "snapshot": {
+        "id": "6264810004",
+        "title": "Director, Equity Capital Markets",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6264810004",
+        "date": "2026-11-20T16:02:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "decm"
+      },
+      "payload": {
+        "message": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/fb",
+        "link": "https://hashtagweb3.com/decm/fb"
+      },
+      "attemptId": "d20a0acf-8a9b-4c22-be94-b0cb9e3c09c6",
+      "verification": "creating"
     }
   ]
 }
