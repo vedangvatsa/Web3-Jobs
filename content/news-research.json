@@ -239949,7 +239949,27 @@
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
       "attempts": 0,
       "expiresAt": "2026-12-03T23:07:59.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "articleSlug": "techpqc",
+      "draftProgress": {
+        "id": "e0443ca758ffd6ff93d4",
+        "day": "2026-12-03",
+        "articleSlug": "techpqc",
+        "note": "Read Cointelegraph Dec 3 on eight tech companies backing the US post-quantum push and Crypto Briefing's Dec 2 piece. Need the primary company joint statement plus a third independent source before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-03T10:07:31.443Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "4f72eb28e3046ed5aac6": {
       "source": "Crypto Briefing",
