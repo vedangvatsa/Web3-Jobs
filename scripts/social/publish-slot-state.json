@@ -1790,6 +1790,28 @@
         "buildState": "FAILED",
         "observedAt": "2026-12-01T09:21:33.995Z"
       }
+    ],
+    "2026-12-03": [
+      {
+        "date": "2026-12-03",
+        "id": "47076223180-1",
+        "sourceCommit": "ad9c818e2c4c19ad361d5c78cab2d8c0971093fb",
+        "jobsCheckedAt": "2026-12-03T09:44:27.562Z",
+        "newsCompletedAt": "2026-12-03T11:02:12.877Z",
+        "articleSlugs": [
+          "trumpdebt",
+          "techpqc",
+          "koreatax",
+          "nsaquantum",
+          "usd1occ",
+          "alpacatok",
+          "fbiwarn"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-03T11:03:09.889Z",
+        "buildId": "daily-20261203-47076223180-1",
+        "rolloutId": "daily-20261203-47076223180-1"
+      }
     ]
   }
 }
