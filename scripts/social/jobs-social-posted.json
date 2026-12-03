@@ -236140,7 +236140,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "ecc82089-f908-4fd1-9024-e04da98dabb5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x32561d5c864c65c34a474295baec81dbcd10f657"
     }
   ]
 }
