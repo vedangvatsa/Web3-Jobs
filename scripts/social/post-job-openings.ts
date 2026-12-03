@@ -49,7 +49,7 @@ export { verifyLinkedInBuffer } from './job-linkedin-verification';
 import { PersonalLinkedInClient, personalLinkedInConfig } from './linkedin-personal';
 import { buildUniqueJobMetaDescription } from '../../src/lib/job-guides';
 import { sanitizeCompanyForSocial, shortenJobTitleForSocial } from '../../src/lib/social-share-constants.mjs';
-import { buildJobOgImageUrl, JOB_OG_VERSION, SITE_URL } from '../../src/lib/job-og';
+import { buildJobOgImageUrl, SITE_URL } from '../../src/lib/job-og';
 import { isJobAgeEligible } from '../../src/lib/job-age-policy.mjs';
 import { assertPublishableJob, loadPublishedJobs, MAX_PREFLIGHT_CANDIDATES } from '../lib/job-publish-guard.mjs';
 import { createSocialStateStore, deliverSocialPost, hasVerifiedPostReceipt, SocialStateError, type SocialState, type SocialHistoryEntry } from './job-social-state';
@@ -76,10 +76,7 @@ const SOCIAL_PLATFORMS = ['x', 'threads', 'bluesky', 'farcaster', 'linkedin', 'f
 type SocialPlatform = (typeof SOCIAL_PLATFORMS)[number];
 
 function buildSocialShareUrl(slug: string, suffix: string): string {
-  const url = new URL(`${SITE_URL}/${slug}/${suffix}`);
-  // Keep a unique cache key for each OG renderer version.
-  url.searchParams.set('og', JOB_OG_VERSION);
-  return url.toString();
+  return `${SITE_URL}/${slug}/${suffix}`;
 }
 
 async function loadJobs(): Promise<Job[]> {

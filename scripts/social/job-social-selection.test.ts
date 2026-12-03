@@ -1,7 +1,6 @@
 import test, {type TestContext} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {JOB_OG_VERSION} from '../../src/lib/job-og';
 import {main} from './post-job-openings';
 import {SocialStateError, type SocialState, type SocialHistoryEntry} from './job-social-state';
 
@@ -122,7 +121,7 @@ test('real platform-specific CLI skips manual-only jobs and publishes an unattem
   h.state.history.push({slug: partial.slug, company: partial.company, title: partial.title, platform: 'x', postedAt: '2026-10-16T00:00:00Z', postId: 'existing', verification: 'verified'});
   await h.run();
   assert.equal(h.mutations.length, 1);
-  assert.match(h.mutations[0].text, new RegExp(`/partial1/fb\\?og=${JOB_OG_VERSION}`));
+  assert.match(h.mutations[0].text, /\/partial1\/fb(?!\?)/);
   assert.ok(!h.state.history.some(entry => entry.slug === 'fresh1'));
   unchangedRecovered(h);
 });
