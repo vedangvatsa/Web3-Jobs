@@ -162644,5 +162644,820 @@
     "company": "HIFI",
     "title": "Security Software Engineer",
     "newSlug": "sec213"
+  },
+  "sls385": {
+    "id": "1012",
+    "link": "https://bitso.bamboohr.com/careers/1012",
+    "company": "Bitso",
+    "title": "Head of VIP Accounts",
+    "newSlug": "sls583"
+  },
+  "cmp163": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp230"
+  },
+  "sec210": {
+    "id": "8430351",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351",
+    "company": "Robinhood",
+    "title": "Physical Security Operations Lead"
+  },
+  "cd6": {
+    "id": "54c0869c-0a09-4e7f-9d7a-5b79b729e5f2",
+    "link": "https://jobs.ashbyhq.com/Solana%20Foundation/54c0869c-0a09-4e7f-9d7a-5b79b729e5f2",
+    "company": "Solana Foundation",
+    "title": "Creative and Design Lead"
+  },
+  "mgr312": {
+    "id": "1858dcaa5a28",
+    "link": "https://zero-hash.breezy.hr/p/1858dcaa5a28-senior-manager-corporate-finance",
+    "company": "Zero Hash",
+    "title": "Senior Manager, Corporate Finance"
+  },
+  "an181": {
+    "id": "gs-oracle-178651",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/178651",
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management, Design, Analyst - Chicago"
+  },
+  "job424": {
+    "id": "bamboo-yellowcard-424",
+    "link": "https://yellowcard.bamboohr.com/careers/424",
+    "company": "Yellow Card",
+    "title": "Director of Partnerships - Banking & Telcos"
+  },
+  "eng906": {
+    "id": "8421434",
+    "link": "https://stripe.com/jobs/search?gh_jid=8421434",
+    "company": "Stripe",
+    "title": "Software Engineer"
+  },
+  "fe38": {
+    "id": "9a798851-3fb0-42ff-9b0c-4c116bfb6e47",
+    "link": "https://jobs.ashbyhq.com/kraken.com/9a798851-3fb0-42ff-9b0c-4c116bfb6e47",
+    "company": "Kraken",
+    "title": "Engineering Manager - Frontend - Consumer"
+  },
+  "eng903": {
+    "id": "8401718",
+    "link": "https://job-boards.greenhouse.io/consensys/jobs/8401718",
+    "company": "Consensys",
+    "title": "NOC Engineer"
+  },
+  "fe36": {
+    "id": "4e50d0f3-f712-469a-8f2c-6fa1fedd0ccb",
+    "link": "https://jobs.ashbyhq.com/kraken.com/4e50d0f3-f712-469a-8f2c-6fa1fedd0ccb",
+    "company": "Kraken",
+    "title": "Senior Software Engineer - Frontend - Developer Platform"
+  },
+  "infra102": {
+    "id": "ef4b731a-ae75-4e60-a9df-96eaf5aa31eb",
+    "link": "https://jobs.ashbyhq.com/kraken.com/ef4b731a-ae75-4e60-a9df-96eaf5aa31eb",
+    "company": "Kraken",
+    "title": "Senior Software Engineer – AI Infrastructure"
+  },
+  "pm475": {
+    "id": "8217359003",
+    "link": "https://boards.greenhouse.io/drivewealth/jobs/8217359003?gh_jid=8217359003",
+    "company": "DriveWealth",
+    "title": "Senior Product Owner, Options"
+  },
+  "an182": {
+    "id": "8418037",
+    "link": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
+    "company": "Coinbase",
+    "title": "Risk & Monitoring Analyst III"
+  },
+  "associate00461": {
+    "id": "mercuryo-461",
+    "link": "https://mercuryo.bamboohr.com/careers/461",
+    "company": "Mercuryo",
+    "title": "Merchant Support Associate (Day Shift)"
+  },
+  "an168": {
+    "id": "8932134002",
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8932134002",
+    "company": "Figure",
+    "title": "Senior Analyst, Portfolio Management"
+  },
+  "rs31": {
+    "id": "30a026a0-ec65-401e-b6e9-86356a74d7fe",
+    "link": "https://jobs.ashbyhq.com/helius/30a026a0-ec65-401e-b6e9-86356a74d7fe",
+    "company": "Helius",
+    "title": "Senior Rust Engineer, Privacy"
+  },
+  "sls559": {
+    "id": "5493512008",
+    "link": "http://block.xyz/careers/jobs/5493512008?gh_jid=5493512008",
+    "company": "Block",
+    "title": "Strategic Account Manager, Toronto"
+  },
+  "sls556": {
+    "id": "7930343",
+    "link": "https://stripe.com/jobs/search?gh_jid=7930343",
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise - Hunter"
+  },
+  "der": {
+    "id": "4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+    "link": "https://jobs.ashbyhq.com/kraken.com/4ebdb89e-2c37-4a1c-be4b-739ec48ee8d8",
+    "company": "Kraken",
+    "title": "Sr. Director, Enterprise Risk"
+  },
+  "cmp196": {
+    "id": "4009833201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009833201",
+    "company": "dtcpay",
+    "title": "Senior Compliance Analyst – Banking, Partnership & Third-Party Due Diligence"
+  },
+  "cmp190": {
+    "id": "cda4a1a9-bdf7-4fdb-aab1-24660be66edd",
+    "link": "https://jobs.lever.co/crypto/cda4a1a9-bdf7-4fdb-aab1-24660be66edd",
+    "company": "Crypto.com",
+    "title": "VP, Global Compliance Strategy and Policies"
+  },
+  "qa107": {
+    "id": "5485941008",
+    "link": "http://block.xyz/careers/jobs/5485941008?gh_jid=5485941008",
+    "company": "Block",
+    "title": "Quality Engineering Manager, Hardware"
+  },
+  "sdi": {
+    "id": "2d6568d4-98bd-4852-9551-698851e1b608",
+    "link": "https://jobs.ashbyhq.com/kraken.com/2d6568d4-98bd-4852-9551-698851e1b608",
+    "company": "Kraken",
+    "title": "SOX Director - ITGC"
+  },
+  "pm411": {
+    "id": "8393939",
+    "link": "https://stripe.com/jobs/search?gh_jid=8393939",
+    "company": "Stripe",
+    "title": "Product Manager, Finance Operations"
+  },
+  "cmp195": {
+    "id": "8933709002",
+    "link": "https://job-boards.greenhouse.io/sfox/jobs/8933709002",
+    "company": "SFOX",
+    "title": "Compliance Analyst Financial Crime Operations"
+  },
+  "sec170": {
+    "id": "c64e0a79-c3a9-4c12-b378-68cd79d3d932",
+    "link": "https://jobs.ashbyhq.com/kraken.com/c64e0a79-c3a9-4c12-b378-68cd79d3d932",
+    "company": "Kraken",
+    "title": "Sr. Security Risk Management Analyst"
+  },
+  "sec169": {
+    "id": "026f97dc-e750-4dd8-9e40-f1a99614fae9",
+    "link": "https://jobs.ashbyhq.com/kraken.com/026f97dc-e750-4dd8-9e40-f1a99614fae9",
+    "company": "Kraken",
+    "title": "Sr. Security Risk Management Analyst"
+  },
+  "sec168": {
+    "id": "6a03ce0d-a47c-409b-bc97-d408fa6effb3",
+    "link": "https://jobs.ashbyhq.com/kraken.com/6a03ce0d-a47c-409b-bc97-d408fa6effb3",
+    "company": "Kraken",
+    "title": "Security GRC Analyst, Mergers & Acquisitions"
+  },
+  "ic4": {
+    "id": "7fb2facf-33c8-4bad-b351-cc2b20996934",
+    "link": "https://jobs.ashbyhq.com/kalshi/7fb2facf-33c8-4bad-b351-cc2b20996934",
+    "company": "Kalshi",
+    "title": "Institutional Communications"
+  },
+  "eng763": {
+    "id": "b441c2d2-cbea-4ac9-8e7d-fdf999c0f1d1",
+    "link": "https://jobs.ashbyhq.com/kraken.com/b441c2d2-cbea-4ac9-8e7d-fdf999c0f1d1",
+    "company": "Kraken",
+    "title": "Principal Database Engineer"
+  },
+  "eng762": {
+    "id": "8232858",
+    "link": "https://stripe.com/jobs/search?gh_jid=8232858",
+    "company": "Stripe",
+    "title": "Engineering Manager, Local Payment Methods"
+  },
+  "do25": {
+    "id": "6d3b6e08-97ec-4eda-b3ad-bbf5fd955840",
+    "link": "https://jobs.ashbyhq.com/kraken.com/6d3b6e08-97ec-4eda-b3ad-bbf5fd955840",
+    "company": "Kraken",
+    "title": "Software Engineer - DevOps - Bitnomial"
+  },
+  "eng751": {
+    "id": "decc0dbd-51f7-4fee-9635-130211623f07",
+    "link": "https://jobs.ashbyhq.com/kraken.com/decc0dbd-51f7-4fee-9635-130211623f07",
+    "company": "Kraken",
+    "title": "Software Engineer - Database - Bitnomial"
+  },
+  "sls466": {
+    "id": "8354752",
+    "link": "https://stripe.com/jobs/search?gh_jid=8354752",
+    "company": "Stripe",
+    "title": "Account Executive, Startups (Hunter)"
+  },
+  "tcs2": {
+    "id": "9F.47C",
+    "link": "https://www.comeet.com/jobs/hypernative/8A.00E/technical-customer-support---us/9F.47C",
+    "company": "Hypernative",
+    "title": "Technical Customer Support - US"
+  },
+  "infra75": {
+    "id": "5457214008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457214008",
+    "company": "Hut 8",
+    "title": "Principal, Infrastructure Finance & Strategy"
+  },
+  "epc": {
+    "id": "8357049",
+    "link": "https://stripe.com/jobs/search?gh_jid=8357049",
+    "company": "Stripe",
+    "title": "Education Partnerships Coordinator"
+  },
+  "sls441": {
+    "id": "5476097008",
+    "link": "http://block.xyz/careers/jobs/5476097008?gh_jid=5476097008",
+    "company": "Block",
+    "title": "SMB Account Manager, Food & Beverage"
+  },
+  "rs23": {
+    "id": "3bf06717-9ebc-4a19-b4d9-841588097c5c",
+    "link": "https://jobs.lever.co/crypto/3bf06717-9ebc-4a19-b4d9-841588097c5c",
+    "company": "Crypto.com",
+    "title": "Chief Trust & Treasury Officer — Digital Asset Custody"
+  },
+  "an122": {
+    "id": "0f8956d5-9da4-4db2-9d92-891e90654e01",
+    "link": "https://jobs.lever.co/newton/0f8956d5-9da4-4db2-9d92-891e90654e01",
+    "company": "Newton",
+    "title": "AML Analyst - Canada Wide - Remote"
+  },
+  "csrc": {
+    "id": "5642bdc3-3298-4ca0-a64b-50e5ea4ba71d",
+    "link": "https://jobs.lever.co/newton/5642bdc3-3298-4ca0-a64b-50e5ea4ba71d",
+    "company": "Newton",
+    "title": "Customer Success Representative - Canada Wide - Remote"
+  },
+  "pm373": {
+    "id": "10a27a51-bfd6-406a-b0ab-102f2a1d8573",
+    "link": "https://jobs.ashbyhq.com/kraken.com/10a27a51-bfd6-406a-b0ab-102f2a1d8573",
+    "company": "Kraken",
+    "title": "Sr. Counsel - Product (UK & EU)"
+  },
+  "rs21": {
+    "id": "5014940101",
+    "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5014940101",
+    "company": "Bitpanda",
+    "title": "Senior Resilience Specialist"
+  },
+  "be106": {
+    "id": "744000159593655",
+    "link": "https://jobs.smartrecruiters.com/Solflare/744000159593655-backend-developer",
+    "company": "Solflare",
+    "title": "Backend Developer"
+  },
+  "be105": {
+    "id": "744000159594954",
+    "link": "https://jobs.smartrecruiters.com/Solflare/744000159594954-backend-developer",
+    "company": "Solflare",
+    "title": "Backend Developer"
+  },
+  "be104": {
+    "id": "744000159594759",
+    "link": "https://jobs.smartrecruiters.com/Solflare/744000159594759-backend-developer",
+    "company": "Solflare",
+    "title": "Backend Developer"
+  },
+  "sss14": {
+    "id": "8335618",
+    "link": "https://www.coinbase.com/careers/positions/8335618?gh_jid=8335618",
+    "company": "Coinbase",
+    "title": "Social Support Specialist I"
+  },
+  "pm362": {
+    "id": "5f7c8bb0-810a-4ea4-ad6a-2d7c2e2dbdcb",
+    "link": "https://jobs.ashbyhq.com/kraken.com/5f7c8bb0-810a-4ea4-ad6a-2d7c2e2dbdcb",
+    "company": "Kraken",
+    "title": "Staff Product Designer - AI Products"
+  },
+  "pm361": {
+    "id": "c41dff23-f502-42a7-a17e-5c8f759e7905",
+    "link": "https://jobs.ashbyhq.com/kraken.com/c41dff23-f502-42a7-a17e-5c8f759e7905",
+    "company": "Kraken",
+    "title": "Staff Product Designer - AI Products"
+  },
+  "ops141": {
+    "id": "8174275003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8174275003",
+    "company": "OKX",
+    "title": "Finance Operations Senior Manager"
+  },
+  "ops140": {
+    "id": "c0e5ae29-dce4-4290-a621-8bc0e93bb5dc",
+    "link": "https://jobs.lever.co/coins/c0e5ae29-dce4-4290-a621-8bc0e93bb5dc",
+    "company": "Coins.ph",
+    "title": "Wallet Leader (Head of Wallet Operations)"
+  },
+  "infra61": {
+    "id": "8926499002",
+    "link": "https://job-boards.greenhouse.io/bitgo/jobs/8926499002",
+    "company": "BitGo",
+    "title": "Product Manager - Tokenisation & Stablecoin Infrastructure"
+  },
+  "aso103": {
+    "id": "14f7af97-540a-4457-9537-d001a645fd9b",
+    "link": "https://jobs.ashbyhq.com/story/14f7af97-540a-4457-9537-d001a645fd9b",
+    "company": "Story Protocol",
+    "title": "Creative Associate, Story + Wizard"
+  },
+  "sec145": {
+    "id": "6241656004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6241656004",
+    "company": "Alpaca",
+    "title": "AI Security Engineer"
+  },
+  "sec144": {
+    "id": "6241653004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6241653004",
+    "company": "Alpaca",
+    "title": "IT Security Engineer"
+  },
+  "sec143": {
+    "id": "6241652004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6241652004",
+    "company": "Alpaca",
+    "title": "Security Operations Engineer"
+  },
+  "eng848": {
+    "id": "5282303007",
+    "link": "https://boards.greenhouse.io/parallel/jobs/5282303007?gh_jid=5282303007",
+    "company": "Parallel",
+    "title": "Senior Controls Engineer"
+  },
+  "eng707": {
+    "id": "d8925f84-562f-470c-a5bd-4f6c20009361",
+    "link": "https://jobs.ashbyhq.com/ramp/d8925f84-562f-470c-a5bd-4f6c20009361",
+    "company": "Ramp",
+    "title": "Research Engineer, Benchmarks & Evaluation"
+  },
+  "pmm2": {
+    "id": "f9fb4ac9-57a1-42f0-804e-84d1db6b366d",
+    "link": "https://jobs.ashbyhq.com/story/f9fb4ac9-57a1-42f0-804e-84d1db6b366d",
+    "company": "Story Protocol",
+    "title": "Showrunner, Masters of Movies"
+  },
+  "product-s6cosc": {
+    "id": "agora-am9icG9zdDqmwaC39xjW3uJ0ozs6COsc",
+    "link": "https://jobs.gem.com/agora/am9icG9zdDqmwaC39xjW3uJ0ozs6COsc",
+    "company": "Agora",
+    "title": "Senior Product Manager"
+  },
+  "operations-xdcgzz": {
+    "id": "agora-am9icG9zdDoF1cMzss_cq-fdFqxDCgzz",
+    "link": "https://jobs.gem.com/agora/am9icG9zdDoF1cMzss_cq-fdFqxDCgzz",
+    "company": "Agora",
+    "title": "VP of Operations"
+  },
+  "mgr222": {
+    "id": "JR101199",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/Singapore---remote-first-in-Singapore/Principal-Program-Manager--Commercial_JR101199",
+    "company": "Circle",
+    "title": "Principal Program Manager, Commercial"
+  },
+  "bapa": {
+    "id": "B6C4743A0C",
+    "link": "https://apply.workable.com/j/B6C4743A0C",
+    "company": "GoMining",
+    "title": "BDM (Affiliates & Partnerships) Asia"
+  },
+  "bape": {
+    "id": "D841F3D1AD",
+    "link": "https://apply.workable.com/j/D841F3D1AD",
+    "company": "GoMining",
+    "title": "BDM (Affiliates & Partnerships) Europe"
+  },
+  "bapm": {
+    "id": "BED1743981",
+    "link": "https://apply.workable.com/j/BED1743981",
+    "company": "GoMining",
+    "title": "BDM (Affiliates & Partnerships) MENA/LatAm"
+  },
+  "mgr227": {
+    "id": "B422EEBEAA",
+    "link": "https://apply.workable.com/j/B422EEBEAA",
+    "company": "GoMining",
+    "title": "Finance Project Manager"
+  },
+  "infra60": {
+    "id": "D7E4B33B4D",
+    "link": "https://apply.workable.com/j/D7E4B33B4D",
+    "company": "GoMining",
+    "title": "General Manager - AI Compute & Infrastructure"
+  },
+  "mgr226": {
+    "id": "82D0418695",
+    "link": "https://apply.workable.com/j/82D0418695",
+    "company": "GoMining",
+    "title": "VIP Support Manager"
+  },
+  "dadc": {
+    "id": "ae5736e5a901",
+    "link": "https://bitdeer.breezy.hr/p/ae5736e5a901-director-ai-datacenter-construction",
+    "company": "Bitdeer",
+    "title": "Director, AI Datacenter Construction"
+  },
+  "pp4": {
+    "id": "8202183",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8202183?t=gh_src=&gh_jid=8202183",
+    "company": "Robinhood",
+    "title": "People Partner"
+  },
+  "dev42": {
+    "id": "8348035",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8348035?t=gh_src=&gh_jid=8348035",
+    "company": "Robinhood",
+    "title": "Applications Developer, Workday"
+  },
+  "eng705": {
+    "id": "8237633",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8237633",
+    "company": "DRW",
+    "title": "Staff Engineer, Data Platform"
+  },
+  "eng704": {
+    "id": "8348038",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8348038?t=gh_src=&gh_jid=8348038",
+    "company": "Robinhood",
+    "title": "Senior AI Operations Engineer, Enterprise Tech"
+  },
+  "ops138": {
+    "id": "8328881",
+    "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8328881&gh_jid=8328881",
+    "company": "Gemini",
+    "title": "Senior Associate, Fraud Operations"
+  },
+  "sls390": {
+    "id": "5470387008",
+    "link": "http://block.xyz/careers/jobs/5470387008?gh_jid=5470387008",
+    "company": "Block",
+    "title": "SMB Account Executive"
+  },
+  "eng841": {
+    "id": "jpm-oracle-210779937",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779937",
+    "company": "JPMorgan Chase",
+    "title": "Senior Lead Software Engineer - Java, Blockchain"
+  },
+  "sls388": {
+    "id": "8287920",
+    "link": "https://stripe.com/jobs/search?gh_jid=8287920",
+    "company": "Stripe",
+    "title": "Account Executive, Startups (Grower)"
+  },
+  "sls453": {
+    "id": "262d8af1-1019-45ad-9445-033239adf268",
+    "link": "https://jobs.eu.lever.co/coinspaid/262d8af1-1019-45ad-9445-033239adf268",
+    "company": "CoinsPaid",
+    "title": "Senior Accountant"
+  },
+  "vsa2": {
+    "id": "89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+    "link": "https://ats.rippling.com/riot-platforms-careers/jobs/89bd89c6-e5f8-43c7-9751-a2d83dfc358f",
+    "company": "Riot Platforms",
+    "title": "VP, Site Acquisition"
+  },
+  "eng702": {
+    "id": "da8bfeb0-8d43-4fa0-808b-28025ce70feb",
+    "link": "https://jobs.ashbyhq.com/spruceid/da8bfeb0-8d43-4fa0-808b-28025ce70feb",
+    "company": "Spruce",
+    "title": "Staff Forward Deployed Software Engineer"
+  },
+  "mgr129": {
+    "id": "8223889",
+    "link": "https://ripple.com/careers/all-jobs/job/8223889?gh_jid=8223889",
+    "company": "Ripple",
+    "title": "Staff GRC Program Manager"
+  },
+  "eng701": {
+    "id": "c06e4344-c7b0-4c1b-beb8-a9646594ff7c",
+    "link": "https://jobs.ashbyhq.com/spruceid/c06e4344-c7b0-4c1b-beb8-a9646594ff7c",
+    "company": "Spruce",
+    "title": "Senior/Staff Forward-Deployed Engineer (Mobile)"
+  },
+  "eng700": {
+    "id": "8328365",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8328365",
+    "company": "DRW",
+    "title": "Software Engineer - Trading Operations"
+  },
+  "infra59": {
+    "id": "8346417",
+    "link": "https://stripe.com/jobs/search?gh_jid=8346417",
+    "company": "Privy",
+    "title": "Engineering Manager, Infrastructure (Privy)"
+  },
+  "eng698": {
+    "id": "8302909",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8302909",
+    "company": "DRW",
+    "title": "Senior Software Engineer - Unified Platform - Pricing & Derived Data"
+  },
+  "qa72": {
+    "id": "5440719008",
+    "link": "http://block.xyz/careers/jobs/5440719008?gh_jid=5440719008",
+    "company": "Block",
+    "title": "Compliance QA Program Manager"
+  },
+  "hed": {
+    "id": "888d6fa4-7e63-4552-a174-1fffdb661de6",
+    "link": "https://jobs.ashbyhq.com/kalshi/888d6fa4-7e63-4552-a174-1fffdb661de6",
+    "company": "Kalshi",
+    "title": "Hedging"
+  },
+  "sls387": {
+    "id": "8319823",
+    "link": "https://stripe.com/jobs/search?gh_jid=8319823",
+    "company": "Stripe",
+    "title": "Account Executive, Startups - Grower (Italian Fluency)"
+  },
+  "sec142": {
+    "id": "5256ef0f-55d0-4a1f-9696-edd6fe56bf1e",
+    "link": "https://jobs.ashbyhq.com/helius/5256ef0f-55d0-4a1f-9696-edd6fe56bf1e",
+    "company": "Helius",
+    "title": "Head of Security"
+  },
+  "pm479": {
+    "id": "4aa530a1-97c9-44e9-9407-f5f92de472c3",
+    "link": "https://jobs.ashbyhq.com/chainalysis-careers/4aa530a1-97c9-44e9-9407-f5f92de472c3",
+    "company": "Chainalysis",
+    "title": "Senior Counsel, Product & Data"
+  },
+  "ops137": {
+    "id": "8346266",
+    "link": "https://www.coinbase.com/careers/positions/8346266?gh_jid=8346266",
+    "company": "Coinbase",
+    "title": "Senior Risk Analyst, Payments Risk Operations"
+  },
+  "arc32": {
+    "id": "8346319",
+    "link": "https://ripple.com/careers/all-jobs/job/8346319?gh_jid=8346319",
+    "company": "Ripple",
+    "title": "Senior Cloud Architect"
+  },
+  "arc31": {
+    "id": "8346318",
+    "link": "https://ripple.com/careers/all-jobs/job/8346318?gh_jid=8346318",
+    "company": "Ripple",
+    "title": "Senior Cloud Architect"
+  },
+  "eng697": {
+    "id": "8237635",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8237635",
+    "company": "DRW",
+    "title": "Senior Data Engineer, Unified Platform"
+  },
+  "eng689": {
+    "id": "6238474004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6238474004",
+    "company": "Alpaca",
+    "title": "Senior Software Engineer - Financial Crimes"
+  },
+  "sls386": {
+    "id": "8322584",
+    "link": "https://stripe.com/jobs/search?gh_jid=8322584",
+    "company": "Stripe",
+    "title": "Account Executive, SMB, Benelux (English speaking)"
+  },
+  "sec141": {
+    "id": "ffa65512-ae82-432f-a079-c17faf3ec636",
+    "link": "https://jobs.ashbyhq.com/allium/ffa65512-ae82-432f-a079-c17faf3ec636",
+    "company": "Allium",
+    "title": "Security Engineer"
+  },
+  "mkt161": {
+    "id": "af030479-f72e-489f-9a76-794cc1d35fac",
+    "link": "https://jobs.ashbyhq.com/batoncorporation/af030479-f72e-489f-9a76-794cc1d35fac",
+    "company": "pump.fun",
+    "title": "Staff Data Scientist, Marketing Science ($300k - $400k salary + bonus)"
+  },
+  "sls383": {
+    "id": "8324997",
+    "link": "https://stripe.com/jobs/search?gh_jid=8324997",
+    "company": "Stripe",
+    "title": "Account Executive, Platforms Enterprise ( Hunter ) Japan"
+  },
+  "sls382": {
+    "id": "8325019",
+    "link": "https://stripe.com/jobs/search?gh_jid=8325019",
+    "company": "Stripe",
+    "title": "Japan Sales Manager, Mid Market (Hunter)"
+  },
+  "eng696": {
+    "id": "8157974003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8157974003",
+    "company": "OKX",
+    "title": "Senior/Staff Engineer - Blockchain Parsing"
+  },
+  "rs17": {
+    "id": "8334344",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8334344?t=gh_src=&gh_jid=8334344",
+    "company": "Robinhood",
+    "title": "Risk Specialist"
+  },
+  "pm207": {
+    "id": "8331310",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8331310?t=gh_src=&gh_jid=8331310",
+    "company": "Robinhood",
+    "title": "Product Manager, Regulatory"
+  },
+  "sec154": {
+    "id": "3cdf09ef-364c-424e-a920-940f7749c285",
+    "link": "https://jobs.lever.co/BTSE/3cdf09ef-364c-424e-a920-940f7749c285",
+    "company": "BTSE",
+    "title": "Cyber Security Operations Center (CSOC) Analyst (English Speaker)"
+  },
+  "eng694": {
+    "id": "6240404004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6240404004",
+    "company": "Galaxy Digital",
+    "title": "Senior / Staff SDET (Software Development Engineer in Test)"
+  },
+  "job40": {
+    "id": "0000325",
+    "link": "https://hrmos.co/pages/bitbank/jobs/0000325",
+    "company": "bitbank",
+    "title": "データサイエンティスト"
+  },
+  "manager-03751": {
+    "id": "taurus-16903751",
+    "link": "https://join.com/companies/taurusgroup/jobs/16962790-senior-project-manager",
+    "company": "Taurus",
+    "title": "Senior Project Manager"
+  },
+  "be99": {
+    "id": "5E5FADBEA0",
+    "link": "https://apply.workable.com/j/5E5FADBEA0",
+    "company": "Ajaib Crypto",
+    "title": "Backend Engineer - Money"
+  },
+  "mgr126": {
+    "id": "65B230465C",
+    "link": "https://apply.workable.com/j/65B230465C",
+    "company": "Ajaib Crypto",
+    "title": "Manager/Senior Manager, Collection"
+  },
+  "be98": {
+    "id": "57DA69985E",
+    "link": "https://apply.workable.com/j/57DA69985E",
+    "company": "Ajaib Crypto",
+    "title": "Senior Backend Engineer I - Money"
+  },
+  "be97": {
+    "id": "23E677EEE1",
+    "link": "https://apply.workable.com/j/23E677EEE1",
+    "company": "Ajaib Crypto",
+    "title": "Senior Backend Engineer II - Money"
+  },
+  "be100": {
+    "id": "B4AD47F599",
+    "link": "https://apply.workable.com/j/B4AD47F599",
+    "company": "Ajaib Crypto",
+    "title": "Staff Engineer (Backend) - Money"
+  },
+  "adcc": {
+    "id": "dab20211c983",
+    "link": "https://bitdeer.breezy.hr/p/dab20211c983-ai-datacenter-construction-cost-lead",
+    "company": "Bitdeer",
+    "title": "AI Datacenter Construction Cost Lead"
+  },
+  "mgr224": {
+    "id": "68ff9c2948ca",
+    "link": "https://bitdeer.breezy.hr/p/68ff9c2948ca-ai-datacenter-electrical-high-voltage-construction-manager",
+    "company": "Bitdeer",
+    "title": "AI Datacenter Electrical / High Voltage Construction Manager"
+  },
+  "mgr225": {
+    "id": "966674063fc9",
+    "link": "https://bitdeer.breezy.hr/p/966674063fc9-ai-datacenter-construction-manager",
+    "company": "Bitdeer",
+    "title": "AI Datacenter Construction Manager"
+  },
+  "mgr302": {
+    "id": "ey-1453449633",
+    "link": "https://careers.ey.com/ey/job/McLean-FSO-FAAS-Digital-Assets-Manager-VA-22102/1453449633/",
+    "company": "EY",
+    "title": "FSO FAAS - Digital Assets - Manager"
+  },
+  "sec205": {
+    "id": "aws-10594714",
+    "link": "https://www.amazon.jobs/en/jobs/10594714",
+    "company": "AWS",
+    "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services"
+  },
+  "int71": {
+    "id": "aws-10594713",
+    "link": "https://www.amazon.jobs/en/jobs/10594713",
+    "company": "AWS",
+    "title": "Associate Engagement Manager Intern, AWS Professional Services"
+  },
+  "int70": {
+    "id": "aws-10593981",
+    "link": "https://www.amazon.jobs/en/jobs/10593981",
+    "company": "AWS",
+    "title": "Internal Risk Specialist, Special Projects & Investigations"
+  },
+  "mgr125": {
+    "id": "8100277003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8100277003",
+    "company": "OKX",
+    "title": "Controls and Governance Manager"
+  },
+  "ds20": {
+    "id": "8336062",
+    "link": "https://stripe.com/jobs/search?gh_jid=8336062",
+    "company": "Stripe",
+    "title": "Deal Strategist, APAC"
+  },
+  "fs42": {
+    "id": "2A.B5B",
+    "link": "https://www.comeet.com/jobs/hypernative/8A.00E/senior-full-stack-engineer/2A.B5B",
+    "company": "Hypernative",
+    "title": "Senior Full Stack Engineer"
+  },
+  "trcs": {
+    "id": "5024525101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5024525101",
+    "company": "Bybit",
+    "title": "Senior Trading Risk Control Specialist"
+  },
+  "pm490": {
+    "id": "c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "link": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "company": "HIFI",
+    "title": "Product Manager, Cards",
+    "newSlug": "pm505"
+  },
+  "aso127": {
+    "id": "gs-oracle-188114",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/188114",
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru",
+    "newSlug": "aso132"
+  },
+  "cmp217": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp232"
+  },
+  "sls580": {
+    "id": "bnbchain-99384686",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384686-payments-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Payments Business Development Lead",
+    "newSlug": "sls586"
+  },
+  "cmp219": {
+    "id": "6c4683cd-d6e6-4cf6-a021-5db9f3f7f82d",
+    "link": "https://jobs.ashbyhq.com/hifi/6c4683cd-d6e6-4cf6-a021-5db9f3f7f82d",
+    "company": "HIFI",
+    "title": "Compliance Officer",
+    "newSlug": "cmp231"
+  },
+  "eng912": {
+    "id": "202b2b8b-afe5-40b1-9c4b-2817d01419ca",
+    "link": "https://jobs.ashbyhq.com/hifi/202b2b8b-afe5-40b1-9c4b-2817d01419ca",
+    "company": "HIFI",
+    "title": "Software Engineer, Blockchain",
+    "newSlug": "eng915"
+  },
+  "mkt195": {
+    "id": "3d52bffc-749a-4130-b3c8-476c3215743e",
+    "link": "https://jobs.ashbyhq.com/hifi/3d52bffc-749a-4130-b3c8-476c3215743e",
+    "company": "HIFI",
+    "title": "Marketing Lead",
+    "newSlug": "mkt204"
+  },
+  "sls578": {
+    "id": "3e23cea8-0e01-47dc-b662-41745f76fff7",
+    "link": "https://jobs.ashbyhq.com/hifi/3e23cea8-0e01-47dc-b662-41745f76fff7",
+    "company": "HIFI",
+    "title": "Account Executive, Stablecoins",
+    "newSlug": "sls585"
+  },
+  "ro5": {
+    "id": "keka-dcx-132416",
+    "link": "https://dcx.keka.com/careers/jobdetails/132416",
+    "company": "BitOasis",
+    "title": "Risk Officer",
+    "newSlug": "ro7"
+  },
+  "sec139": {
+    "id": "AB.47C",
+    "link": "https://www.comeet.com/jobs/hypernative/8A.00E/senior-security-solutions-engineer---emea/AB.47C",
+    "company": "Hypernative",
+    "title": "Senior Security Solutions Engineer - EMEA"
   }
 }
