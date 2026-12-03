@@ -10048,5 +10048,123 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 16696,
     "sentAt": "2026-12-03T09:29:28.694Z"
+  },
+  "7d6fac20-6daf-44fc-842f-c0b48c305e79": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:29:30.602Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "03129366-1ec2-4a50-93eb-ee571dc88895",
+          "title": "Fraud Operations Lead",
+          "company": "Dakota",
+          "link": "https://jobs.ashbyhq.com/dakota/03129366-1ec2-4a50-93eb-ee571dc88895",
+          "date": "2026-11-11T19:38:36.758+00:00",
+          "source": "Ashby: Dakota [dakota]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops173"
+        },
+        "key": "03129366-1ec2-4a50-93eb-ee571dc88895",
+        "slug": "ops173",
+        "url": "https://hashtagweb3.com/ops173?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Dakota",
+        "title": "Fraud Operations Lead"
+      },
+      {
+        "snapshot": {
+          "id": "ef14e188-a626-42cd-a72a-6b11139a2bcd",
+          "title": "Senior Brand & Creative Designer",
+          "company": "ZODL",
+          "link": "https://jobs.ashbyhq.com/zodl/ef14e188-a626-42cd-a72a-6b11139a2bcd",
+          "date": "2026-11-18T18:40:08.892+00:00",
+          "source": "Ashby: ZODL [zodl]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des16"
+        },
+        "key": "ef14e188-a626-42cd-a72a-6b11139a2bcd",
+        "slug": "des16",
+        "url": "https://hashtagweb3.com/des16?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "ZODL",
+        "title": "Senior Brand & Creative Designer"
+      },
+      {
+        "snapshot": {
+          "id": "d0d36ec5-f64d-46e5-8c18-dc01bd828a2a",
+          "title": "Information Security Manager, EU",
+          "company": "Lightspark",
+          "link": "https://jobs.ashbyhq.com/lightspark/d0d36ec5-f64d-46e5-8c18-dc01bd828a2a",
+          "date": "2026-11-05T18:24:32.045+00:00",
+          "source": "Ashby: Lightspark [lightspark]",
+          "location": "Estonia",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec91"
+        },
+        "key": "d0d36ec5-f64d-46e5-8c18-dc01bd828a2a",
+        "slug": "sec91",
+        "url": "https://hashtagweb3.com/sec91?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Lightspark",
+        "title": "Information Security Manager"
+      },
+      {
+        "snapshot": {
+          "id": "f6e6cb95-a8ac-4924-9646-5759171788a7",
+          "title": "Global KOL Manager",
+          "company": "Trust Wallet",
+          "link": "https://jobs.ashbyhq.com/trust-wallet/f6e6cb95-a8ac-4924-9646-5759171788a7",
+          "date": "2026-11-23T08:50:18.549+00:00",
+          "source": "Ashby: Trust Wallet [trust-wallet]",
+          "location": "Remote - Global",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr288"
+        },
+        "key": "f6e6cb95-a8ac-4924-9646-5759171788a7",
+        "slug": "mgr288",
+        "url": "https://hashtagweb3.com/mgr288?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Trust Wallet",
+        "title": "Global KOL Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8165265",
+          "title": "Staff Product Manager, Infrastructure",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8165265",
+          "date": "2026-11-19T15:03:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Seattle, WA, Remote (US)",
+          "department": "8915 Core Tech Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra90"
+        },
+        "key": "8165265",
+        "slug": "infra90",
+        "url": "https://hashtagweb3.com/infra90?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Product Manager"
+      }
+    ],
+    "message": "- Dakota is hiring <a href=\"https://hashtagweb3.com/ops173?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Operations Lead</a>\n- ZODL is hiring <a href=\"https://hashtagweb3.com/des16?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Brand &amp; Creative Designer</a>\n- Lightspark is hiring <a href=\"https://hashtagweb3.com/sec91?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Information Security Manager</a>\n- Trust Wallet is hiring <a href=\"https://hashtagweb3.com/mgr288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global KOL Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/infra90?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Infrastructure</a>",
+    "slotKey": "2026-12-03:morning"
   }
 }
