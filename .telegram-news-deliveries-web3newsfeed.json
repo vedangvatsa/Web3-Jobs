@@ -1353,7 +1353,7 @@
     "sentAt": "2026-12-02T08:06:45.855Z"
   },
   "98f04ee9-5fc4-49d3-9bc3-1ee5c628c858": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T09:35:52.595Z",
     "stories": [
       {
@@ -1381,6 +1381,8 @@
         "originalTitle": "Aztec Launches Tierra Upgrade, Patching Critical Flaw in Privacy Network"
       }
     ],
-    "slotKey": "2026-12-03:morning"
+    "slotKey": "2026-12-03:morning",
+    "messageId": 65866,
+    "sentAt": "2026-12-03T09:35:55.284Z"
   }
 }
