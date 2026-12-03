@@ -246270,11 +246270,30 @@
         "Bitcoin Magazine"
       ],
       "id": "c5f279ea8cb80b558579",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-05T14:55:14.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "verified-event",
+      "note": "Verified the IC3 PSA I-120126-PSA primary text and matched the scheme details (10% collateral, Amsterdam/Barcelona meetings, Superintelligence-generated bios) across Decrypt and Bitcoin Magazine; adopted the existing fbiwarn draft after source recheck.",
+      "sourceChecks": [
+        {
+          "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-03T10:36:39.665Z",
+      "articleSlug": "fbiwarn",
+      "lastReviewedDay": "2026-12-03"
     },
     "7a7cb9decaefa5546fd9": {
       "source": "The Defiant",
@@ -479804,6 +479823,27 @@
           "note": "CoinDesk and The Defiant pieces report a bitcoin price drop under 7,000 with Fed hike speculation; no discrete protocol, filing, vote or product event, so this is excluded as price chatter.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-03T10:35:25.765Z"
+        },
+        "c5f279ea8cb80b558579": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the IC3 PSA I-120126-PSA primary text and matched the scheme details (10% collateral, Amsterdam/Barcelona meetings, Superintelligence-generated bios) across Decrypt and Bitcoin Magazine; adopted the existing fbiwarn draft after source recheck.",
+          "sourceChecks": [
+            {
+              "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-03T10:36:39.665Z",
+          "articleSlug": "fbiwarn"
         }
       },
       "baselineSlugs": [
