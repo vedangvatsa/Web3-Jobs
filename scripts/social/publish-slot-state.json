@@ -8,7 +8,7 @@
     "afternoon": "2026-10-30",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-11-30",
+  "deployed": "2026-12-03",
   "ingested": "2026-12-01",
   "dailyDeployments": {
     "2026-10-23": [
@@ -1807,12 +1807,14 @@
           "alpacatok",
           "fbiwarn"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-03T11:03:09.889Z",
         "buildId": "daily-20261203-47076223180-1",
         "rolloutId": "daily-20261203-47076223180-1",
         "buildState": "READY",
-        "observedAt": "2026-12-03T11:30:12.290Z"
+        "observedAt": "2026-12-03T11:30:45.866Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-03T11:30:45.866Z"
       }
     ]
   }
