@@ -235040,6 +235040,46 @@
       "attemptId": "267b5743-1c78-4f1e-92a2-fc73a9235a1f",
       "verification": "verified",
       "postId": "0x11566402cc8a1caf2a72a56266ec1d096393a027"
+    },
+    {
+      "slug": "sls558",
+      "company": "Bybit",
+      "title": "Austria Payment BD Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-03T17:12:29.343Z",
+      "expectedText": "Bybit is hiring Austria Payment BD Manager: https://hashtagweb3.com/sls558/li",
+      "snapshot": {
+        "id": "5016234101",
+        "title": "Austria Payment BD Manager",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016234101",
+        "date": "2026-11-24T11:01:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Payment Business Unit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls558"
+      },
+      "payload": {
+        "text": "Bybit is hiring Austria Payment BD Manager: https://hashtagweb3.com/sls558/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls558/li",
+          "title": "Austria Payment BD Manager at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Austria Payment BD Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls558.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "b16b51a7-c18b-43f0-8bde-c2c26f72e945",
+      "verification": "creating"
     }
   ]
 }
