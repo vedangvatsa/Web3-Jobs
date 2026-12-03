@@ -1779,5 +1779,42 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 193621,
     "sentAt": "2026-12-02T08:04:17.509Z"
+  },
+  "e0beb5e1-450d-4cbd-b641-cf8ed99c06d3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:32:11.570Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+        "headline": "Nvidia releases Kumo engine for graph neural network training",
+        "summary": "The open-source tool enables training models directly on large-scale relational databases by sampling data from storage drives.",
+        "event_rationale": "This covers a specific technical infrastructure release from Nvidia that enables new capabilities for training graph neural networks on enterprise data.",
+        "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+        "source": "MarkTechPost",
+        "originalTitle": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases"
+      },
+      {
+        "index": 4,
+        "original_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+        "headline": "Discovery Loop raises $1.2 billion for scientific AI research",
+        "summary": "Led by a former Google executive, the startup secured massive funding to apply artificial intelligence to complex scientific discovery.",
+        "event_rationale": "This is a major funding event for an AI-focused research startup, distinct from infrastructure or model release news.",
+        "link": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research"
+      },
+      {
+        "index": 27,
+        "original_title": "Ora launches with $75M to build the internet for AI agents",
+        "headline": "Ora raises $75 million to develop web infrastructure for agents",
+        "summary": "The company aims to build a specialized web layer that allows autonomous AI agents to interact with existing websites.",
+        "event_rationale": "This covers a significant funding round for a company building a new category of infrastructure specifically designed for autonomous AI agents.",
+        "link": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Ora launches with $75M to build the internet for AI agents"
+      }
+    ],
+    "slotKey": "2026-12-03:morning"
   }
 }
