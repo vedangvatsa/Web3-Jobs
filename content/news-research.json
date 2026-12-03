@@ -242502,9 +242502,9 @@
         "Bankless"
       ],
       "id": "e1fe6ca7f568aeb5d85f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T08:21:03.000Z",
       "lastSeenAt": "2026-12-03T09:45:54.285Z",
       "articleSlug": "nsaquantum",
@@ -242534,7 +242534,33 @@
         "updatedAt": "2026-12-03T10:02:17.341Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the CISA mirror of the Dec 2 ONCD/NSA/CISA joint statement (primary), Cointelegraph's NSA advisory and markets pieces, Decrypt's full report, and Bankless on Fireblocks PQB. Verified the joint statement wording, the 2027/2030 NSA timelines, the 5,768 low and 10M liquidations, and PQB cost/relay details. Draft nsaquantum.md passes quality and formatting audits (693 words); hero image self-hosted from Trevor Paglen's CC0 NSA headquarters photo.",
+      "sourceChecks": [
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/fireblocks-ships-quantum-resistant-bitcoin-as-nsa-urges-action",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-03T10:06:41.051Z",
+      "lastReviewedDay": "2026-12-03"
     },
     "08f5d6b24a89fe8859ed": {
       "source": "CryptoSlate",
@@ -479557,6 +479583,35 @@
             }
           ],
           "reviewedAt": "2026-12-03T09:57:25.321Z"
+        },
+        "e1fe6ca7f568aeb5d85f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the CISA mirror of the Dec 2 ONCD/NSA/CISA joint statement (primary), Cointelegraph's NSA advisory and markets pieces, Decrypt's full report, and Bankless on Fireblocks PQB. Verified the joint statement wording, the 2027/2030 NSA timelines, the 5,768 low and 10M liquidations, and PQB cost/relay details. Draft nsaquantum.md passes quality and formatting audits (693 words); hero image self-hosted from Trevor Paglen's CC0 NSA headquarters photo.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/news/fireblocks-ships-quantum-resistant-bitcoin-as-nsa-urges-action",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-03T10:06:41.051Z",
+          "articleSlug": "nsaquantum"
         }
       },
       "baselineSlugs": [
