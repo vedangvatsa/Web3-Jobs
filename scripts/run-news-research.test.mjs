@@ -173,6 +173,17 @@ test('new leads found during research are completed in the same batch without a 
   assert.equal(calls, 11);
 });
 
+test('afterRound stops research early when the audited ready batch can publish with backlog', async () => {
+  let calls = 0;
+  await runResearchRounds({
+    remaining: () => 199,
+    write: async () => { calls++; },
+    log: () => {},
+    afterRound: async () => calls >= 1,
+  });
+  assert.equal(calls, 1);
+});
+
 const feedback = (errors = [], extras = {}) => ({ complete: errors.length === 0, draftsValid: errors.length === 0, discoveryHealthy: true, counts: { unreviewed: 0 }, validationErrors: errors, fatalErrors: [], readySlugs: ['new-story'], ...extras });
 
 test('a fully reviewed queue is repaired against actual validator errors before it can finish', async () => {
@@ -522,7 +533,7 @@ test('the real runner reuses restored work, clips the last invocation, and reque
         return feedback([], { complete: false, counts: { ready: 1, unreviewed: 2 }, readySlugs: ['saved'] });
       },
     });
-    assert.equal(calls, 1); assert.equal(audits, 1);
+    assert.equal(calls, 1); assert.equal(audits, 2);
     assert.equal(result.complete, false);
     assert.equal(result.draftsValid, true);
     const ledger = loadResearch(root);
@@ -546,8 +557,8 @@ test('the real runner limits each repair to ten minutes and reaudits saved repai
       validate: () => { audits++; return feedback(audits === 4 ? [] : ['Source-backed repair required'], { complete: false, counts: { unreviewed: 2 } }); },
     });
     assert.equal(result.draftsValid, true);
-    assert.equal(writes, 4); assert.equal(audits, 4);
-    assert.equal(time, 105 * 60_000);
+    assert.equal(writes, 3); assert.equal(audits, 4);
+    assert.equal(time, 95 * 60_000);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
 

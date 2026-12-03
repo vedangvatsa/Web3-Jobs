@@ -554,6 +554,8 @@ jobs:
           path: |
             .cache/news-research/
             content/news-research.json
+            content/articles/
+            public/images/news/
 
       - name: Fail incomplete publication
         if: ${{ always() && (steps.research.outcome != 'success' || steps.publish.outcome != 'success' || steps.publish.outputs.complete != 'true') }}

@@ -17,7 +17,12 @@ export function newsResearchBudget({ env = process.env, now = Date.now } = {}) {
   return { researchMs: minutes * 60_000, deadline: now() + minutes * 60_000, writerTimeoutMs: 15 * 60_000, repairTimeoutMs: 10 * 60_000, maxRepairRounds: 3 };
 }
 
-export async function runResearchRounds({ remaining, reviewed = () => 0, write, log = console.log, idleLimit = 2, shouldContinue = () => true, deadline = Infinity, now = Date.now }) {
+function auditedReadyBatch(feedback) {
+  const hasReady = Array.isArray(feedback.readySlugs) && feedback.readySlugs.length > 0;
+  return feedback.draftsValid === true && hasReady && feedback.validationErrors.length === 0;
+}
+
+export async function runResearchRounds({ remaining, reviewed = () => 0, write, log = console.log, idleLimit = 2, shouldContinue = () => true, deadline = Infinity, now = Date.now, afterRound }) {
   let idle = 0;
   const canContinue = () => now() < deadline && shouldContinue();
   for (let round = 1; ; round++) {
@@ -29,6 +34,13 @@ export async function runResearchRounds({ remaining, reviewed = () => 0, write, 
     catch (error) {
       if (fatalWriterError(error)) throw error;
       log('Writer stopped; checking its persisted research progress.');
+    }
+    if (typeof afterRound === 'function') {
+      const stop = await afterRound(round);
+      if (stop) {
+        log('Audited ready batch is publishable; stopping research early with pending coverage intact.');
+        return;
+      }
     }
     const after = remaining();
     if (after === 0 || !canContinue()) return;
@@ -68,15 +80,17 @@ export function newsWriterRuntime({ cwd = process.cwd(), env = process.env, mode
 }
 
 export async function runValidatedResearch({ remaining, reviewed, write, validate, repair, log = console.log, maxRepairRounds = 3,
-  allowBacklogPublication = false, shouldContinue = () => true, deadline = Infinity, now = Date.now, publicationComplete = () => false, isolate,
+  allowBacklogPublication = false, shouldContinue = () => true, deadline = Infinity, now = Date.now, publicationComplete = () => false, isolate, afterRound,
 }) {
   if (!Number.isInteger(maxRepairRounds) || maxRepairRounds < 0 || maxRepairRounds > 3) throw new Error('Invalid validation-repair limit (maximum 3)');
   let repairs = 0, stalled = false, isolationAttempted = false;
   while (true) {
     if (publicationComplete()) return { publicationComplete: true };
     try {
-      await runResearchRounds({ remaining, reviewed, write, log, deadline, now,
+      await runResearchRounds({
+        remaining, reviewed, write, log, deadline, now,
         shouldContinue: () => !publicationComplete() && !stalled && shouldContinue(),
+        afterRound,
       });
     } catch (error) {
       if (!allowBacklogPublication || error.code !== 'NEWS_RESEARCH_STALLED') throw error;
@@ -88,10 +102,10 @@ export async function runValidatedResearch({ remaining, reviewed, write, validat
     if (feedback.fatalErrors.length) throw new Error(`News validation needs an operator: ${feedback.fatalErrors.join('; ')}`);
     if (!feedback.discoveryHealthy) throw new Error('News discovery failed; a writer cannot repair unavailable feeds');
     if (publicationComplete()) return { publicationComplete: true };
-    const hasReady = Array.isArray(feedback.readySlugs) && feedback.readySlugs.length > 0;
-    const auditedReady = feedback.draftsValid === true && hasReady && feedback.validationErrors.length === 0;
+    const auditedReady = auditedReadyBatch(feedback);
     if (auditedReady && (allowBacklogPublication || (feedback.complete && feedback.counts.unreviewed === 0))) return feedback;
     const errors = [...feedback.validationErrors];
+    const hasReady = Array.isArray(feedback.readySlugs) && feedback.readySlugs.length > 0;
     if (!hasReady) errors.push('At least one audited ready article is required for publication');
     else if (!feedback.draftsValid) errors.push('Ready drafts have not passed all actual audits');
     if (!allowBacklogPublication && feedback.counts.unreviewed) errors.push(`${feedback.counts.unreviewed} candidates remain unreviewed`);
@@ -156,8 +170,16 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
     }
   };
   log(`Research budget: ${budget.researchMs / 60_000} minutes; up to ${budget.maxRepairRounds} repairs of ${budget.repairTimeoutMs / 60_000} minutes. Unreviewed candidates stay pending.`);
+  const partialBatchPublishable = async () => {
+    const markerPath = path.join(cwd, RESEARCH_DIR, 'writer-state.json');
+    if (fs.existsSync(markerPath) && JSON.parse(fs.readFileSync(markerPath, 'utf8')).state === 'running') return false;
+    const roundFeedback = await validate({ cwd, persist: true, publishReadyBatch: true });
+    if (roundFeedback.fatalErrors.length || !roundFeedback.discoveryHealthy) return false;
+    return roundFeedback.partialPublicationEligible === true;
+  };
   return runValidatedResearch({
     allowBacklogPublication: true, publicationComplete, shouldContinue: () => !validationOnly, deadline: budget.deadline, now, log, maxRepairRounds: budget.maxRepairRounds,
+    afterRound: validationOnly ? undefined : partialBatchPublishable,
     remaining: () => writeReport(loadResearch(cwd), day, cwd).counts.unreviewed,
     reviewed: () => { const current = report(); return current.candidates - current.counts.unreviewed; },
     write: (round, { idle }) => {
