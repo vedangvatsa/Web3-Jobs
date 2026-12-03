@@ -239945,9 +239945,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e0443ca758ffd6ff93d4",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T23:07:59.000Z",
       "lastSeenAt": "2026-12-03T09:45:54.285Z",
       "articleSlug": "techpqc",
@@ -239969,7 +239969,33 @@
         "updatedAt": "2026-12-03T10:07:31.443Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Rechecked restored draft against Anthropic primary joint statement (Dec 2), Fortune Dec 3, Cointelegraph Dec 3, techAU Dec 3 and Crypto Briefing Dec 2; removed an unverified tweet timestamp; 657 words; audits clean; all five links HTTP 200; hero on disk.",
+      "sourceChecks": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://techau.com.au/current-cryptography-has-a-flaw-joint-statement-from-8-tech-ai-companies-follows-nsa-warning-to-move-to-post-quantum-now/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-03T10:15:56.087Z",
+      "lastReviewedDay": "2026-12-03"
     },
     "4f72eb28e3046ed5aac6": {
       "source": "Crypto Briefing",
@@ -479632,6 +479658,35 @@
           ],
           "reviewedAt": "2026-12-03T10:06:41.051Z",
           "articleSlug": "nsaquantum"
+        },
+        "e0443ca758ffd6ff93d4": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Rechecked restored draft against Anthropic primary joint statement (Dec 2), Fortune Dec 3, Cointelegraph Dec 3, techAU Dec 3 and Crypto Briefing Dec 2; removed an unverified tweet timestamp; 657 words; audits clean; all five links HTTP 200; hero on disk.",
+          "sourceChecks": [
+            {
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://techau.com.au/current-cryptography-has-a-flaw-joint-statement-from-8-tech-ai-companies-follows-nsa-warning-to-move-to-post-quantum-now/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-03T10:15:56.087Z",
+          "articleSlug": "techpqc"
         }
       },
       "baselineSlugs": [
