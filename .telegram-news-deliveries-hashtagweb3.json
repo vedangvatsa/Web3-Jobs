@@ -1618,5 +1618,36 @@
     "slotKey": "2026-12-03:afternoon",
     "messageId": 156619,
     "sentAt": "2026-12-03T13:43:57.789Z"
+  },
+  "fbd48c2a-b57a-4d16-9e62-95aa200422b5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T21:57:55.808Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Eight major tech firms support faster post-quantum migration",
+        "summary": "Amazon, Apple, and Google joined five others in backing NIST standards for quantum-resistant encryption on December 2.",
+        "link": "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Eight tech giants sign rare joint statement backing faster post-quantum migration"
+      },
+      {
+        "index": -1,
+        "headline": "OCC to investigate USD1 stablecoin price drop",
+        "summary": "Regulators are reviewing the asset's recent decline to 94 cents during the pending approval of its trust charter.",
+        "link": "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OCC will look into USD1's weekend depeg, comptroller tells Congress"
+      },
+      {
+        "index": -1,
+        "headline": "Binance receives preliminary approval for Bhutan regional hub",
+        "summary": "An agreement with the central bank designates Gelephu Mindfulness City as the company's primary operations center in Asia.",
+        "link": "https://hashtagweb3.com/bhutan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance wins in-principle approval for Asia hub in Bhutan"
+      }
+    ],
+    "slotKey": "2026-12-03:evening"
   }
 }
