@@ -1351,5 +1351,36 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 65865,
     "sentAt": "2026-12-02T08:06:45.855Z"
+  },
+  "98f04ee9-5fc4-49d3-9bc3-1ee5c628c858": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:35:52.595Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Canton Strategic Completes First Tokenized Stock Trades Under SEC Exemption",
+        "summary": "Five North, DRW Cumberland, and Flowdesk traded tokenized CNTN shares using a specific SEC regulatory exemption.",
+        "link": "https://hashtagweb3.com/cantonstock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Canton Strategic Completes First Issuer-Sponsored Tokenized Stock Trades Under SEC Exemption"
+      },
+      {
+        "index": -1,
+        "headline": "US Treasury Bans Banks From Processing MEXC Transactions",
+        "summary": "FinCEN blocked US financial institutions from working with MEXC due to allegations of $16 billion in illicit activity.",
+        "link": "https://hashtagweb3.com/mexcorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Treasury orders US banks to stop transfers to MEXC over $16 billion in illicit transactions"
+      },
+      {
+        "index": -1,
+        "headline": "Aztec Tierra Upgrade Fixes Security Flaw and Increases Speed",
+        "summary": "The update repairs a proving flaw and reduces Ethereum-to-Aztec message delivery times to twelve seconds.",
+        "link": "https://hashtagweb3.com/aztectierra?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aztec Launches Tierra Upgrade, Patching Critical Flaw in Privacy Network"
+      }
+    ],
+    "slotKey": "2026-12-03:morning"
   }
 }
