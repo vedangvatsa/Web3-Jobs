@@ -56,7 +56,7 @@ export function mergeCatalogMap(base, local, remote, key = '') {
   throw new Error(`Concurrent catalogue conflict at ${key || '/'}`);
 }
 
-export async function publishCatalog({ kind, cwd = process.cwd(), attempts = 8, wait = delay, beforePush }) {
+export async function publishCatalog({ kind, cwd = process.cwd(), attempts = 12, wait = delay, beforePush }) {
   if (process.env.GITHUB_ACTIONS !== 'true') throw new Error('Catalogue publication requires GitHub Actions');
   if (!Object.hasOwn(CATALOG_PATHS, kind)) throw new Error('Unknown catalogue kind');
   const git = (args, options = {}) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'], maxBuffer: 64 * 1024 * 1024, ...options }).trim();

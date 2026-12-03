@@ -6,4 +6,5 @@ const state = fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, '
 const timing = postingSlot(slot, date);
 const slugs = state.slots[timing.key] || [];
 const completed = slugs.length === 2 && slugs.every(slug => ['instagram', 'youtube', 'tiktok'].every(platform => state.jobs[slug]?.receipts[platform]?.status === 'sent'));
-console.log(`videos=${!completed && isPostingWindow(timing)}`);
+const socialDue = process.env.SOCIAL_DUE !== 'false';
+console.log(`videos=${socialDue && !completed && isPostingWindow(timing)}`);
