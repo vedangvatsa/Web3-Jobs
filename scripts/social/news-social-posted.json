@@ -449,6 +449,16 @@
       "slot": "morning",
       "date": "2026-12-02",
       "queuedAt": "2026-12-02T08:01:03.751Z"
+    },
+    {
+      "slug": "wlfirepay",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b113683aca4f99f4ed4d3f4",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2026-12-03",
+      "queuedAt": "2026-12-03T09:29:39.202Z"
     }
   ]
 }
