@@ -236011,6 +236011,34 @@
       "verification": "pending",
       "postId": "6b11e56e937dd5358c17bcd2",
       "error": "Buffer X publish failed for 6b11e56e937dd5358c17bcd2: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "decm",
+      "company": "Alpaca",
+      "title": "Director, Equity Capital Markets",
+      "platform": "threads",
+      "postedAt": "2026-12-03T21:55:52.303Z",
+      "expectedText": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/th",
+      "snapshot": {
+        "id": "6264810004",
+        "title": "Director, Equity Capital Markets",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6264810004",
+        "date": "2026-11-20T16:02:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "decm"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/th",
+        "link_attachment": "https://hashtagweb3.com/decm/th"
+      },
+      "attemptId": "d6cdefdd-1b22-43ba-a59c-c2deaef13fcd",
+      "verification": "creating"
     }
   ]
 }
