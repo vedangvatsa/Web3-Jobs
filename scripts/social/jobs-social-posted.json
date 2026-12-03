@@ -234277,7 +234277,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "e1f6479a-b667-4f79-83f4-cd657dde4f6e",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b1172260486f6e453f527ee"
     }
   ]
 }
