@@ -236630,7 +236630,8 @@
       },
       "account": "channel:design",
       "attemptId": "406dc9a2-f20d-4bff-9bd0-ca28b8e6785e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1c126414154cb2966db3dd94486887a3ed29ccea"
     }
   ]
 }
