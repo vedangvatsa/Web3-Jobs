@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-03T20:17:12.531Z",
+  "generatedAt": "2026-12-03T21:55:26.274Z",
   "items": [
+    {
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "pubDate": "Thu, 03 Dec 2026 21:42:27 +0000",
+      "creator": "Stephen Alpher",
+      "contentSnippet": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "pubDate": "Thu, 03 Dec 2026 21:16:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong s...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "pubDate": "Thu, 03 Dec 2026 20:46:17 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
+      "source": "The Block"
+    },
+    {
+      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+      "pubDate": "Thu, 03 Dec 2026 20:36:28 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged t...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "pubDate": "Thu, 03 Dec 2026 20:25:42 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
+      "source": "The Block"
+    },
     {
       "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
       "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
@@ -266,14 +306,6 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-      "pubDate": "Thu, 03 Dec 2026 12:10:56 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with near...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
       "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
       "pubDate": "Thu, 03 Dec 2026 11:48:26 +0000",
@@ -327,22 +359,6 @@
       "pubDate": "Thu, 03 Dec 2026 10:27:34 +0000",
       "creator": "Omkar Godbole",
       "contentSnippet": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-      "pubDate": "Thu, 03 Dec 2026 10:12:22 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
-      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "pubDate": "Thu, 03 Dec 2026 10:00:49 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets ratt...",
       "source": "Coindesk"
     },
     {
@@ -538,14 +554,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "creator": "Raj Kamal",
-      "contentSnippet": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why th...",
-      "source": "Coindesk"
-    },
-    {
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
       "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
@@ -594,22 +602,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 09:51:47 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 08:32:09 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
       "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
       "pubDate": "Tue, 01 Dec 2026 20:36:03 +0000",
@@ -631,14 +623,6 @@
       "pubDate": "Tue, 01 Dec 2026 13:21:13 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "pubDate": "Tue, 01 Dec 2026 11:50:50 +0000",
-      "creator": "Agent",
-      "contentSnippet": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
       "source": "Decrypt"
     },
     {
