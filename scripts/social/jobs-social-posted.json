@@ -235187,6 +235187,35 @@
       "verification": "pending",
       "postId": "6b11a423615a08b78b43c696",
       "error": "Buffer X publish failed for 6b11a423615a08b78b43c696: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "mkt141",
+      "company": "Kalshi",
+      "title": "Software Engineer, Growth",
+      "platform": "threads",
+      "postedAt": "2026-12-03T17:17:19.828Z",
+      "expectedText": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/th",
+      "snapshot": {
+        "id": "37afb8e0-2db4-4342-b479-f526bb860e42",
+        "title": "Software Engineer, Growth",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/37afb8e0-2db4-4342-b479-f526bb860e42",
+        "date": "2026-11-04T16:02:10.809+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt141"
+      },
+      "payload": {
+        "text": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/th",
+        "link_attachment": "https://hashtagweb3.com/mkt141/th"
+      },
+      "attemptId": "3d6ba7b2-2d6d-4a22-aa3b-0ba10d8ae0a3",
+      "verification": "creating"
     }
   ]
 }
