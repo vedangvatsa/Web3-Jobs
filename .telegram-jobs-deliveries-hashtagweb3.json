@@ -5737,5 +5737,121 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 156614,
     "sentAt": "2026-12-03T09:29:46.114Z"
+  },
+  "a93a4af7-7f39-4cb6-b6e1-7766ec008b8a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T13:39:19.762Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "37d3deb4-a475-4a2f-aea9-78aeeefd34e6",
+          "title": "Technical Recruiter",
+          "company": "Helius",
+          "link": "https://talent.superteam.fun/jobs/technical-recruiter-at-helius-37d3deb4-a475-4a2f-aea9-78aeeefd34e6",
+          "date": "2026-11-09T20:47:34.769262+00:00",
+          "source": "Superteam: Helius [superteam]",
+          "location": "Remote",
+          "department": "Full-Time",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec36"
+        },
+        "key": "37d3deb4-a475-4a2f-aea9-78aeeefd34e6",
+        "slug": "rec36",
+        "url": "https://hashtagweb3.com/rec36?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Technical Recruiter"
+      },
+      {
+        "snapshot": {
+          "id": "b15a2f20-a84c-4935-ada7-68e615319e33",
+          "title": "Growth Lead, New Product",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/b15a2f20-a84c-4935-ada7-68e615319e33",
+          "date": "2026-11-24T18:58:34.921+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm467"
+        },
+        "key": "b15a2f20-a84c-4935-ada7-68e615319e33",
+        "slug": "pm467",
+        "url": "https://hashtagweb3.com/pm467?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Growth Lead"
+      },
+      {
+        "snapshot": {
+          "id": "e6c69570-4900-473e-a2b5-13f925d22e1b",
+          "title": "Executive Assistant",
+          "company": "Chainlink Labs",
+          "link": "https://jobs.ashbyhq.com/chainlink-labs/e6c69570-4900-473e-a2b5-13f925d22e1b",
+          "date": "2026-11-13",
+          "dateVerified": true,
+          "source": "Ashby: Chainlink Labs [chainlink-labs]",
+          "location": "New York - NY",
+          "workplaceType": "OnSite",
+          "department": "Executive Office",
+          "active": true,
+          "slug": "aso96"
+        },
+        "key": "e6c69570-4900-473e-a2b5-13f925d22e1b",
+        "slug": "aso96",
+        "url": "https://hashtagweb3.com/aso96?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainlink Labs",
+        "title": "Executive Assistant"
+      },
+      {
+        "snapshot": {
+          "id": "4987105101",
+          "title": "Principal - AI Strategy Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4987105101",
+          "date": "2026-11-16T07:49:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+          "department": "Applied AI",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng776"
+        },
+        "key": "4987105101",
+        "slug": "eng776",
+        "url": "https://hashtagweb3.com/eng776?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "AI Strategy Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "23235c26-230f-42fe-a538-1a82dc18ca92",
+          "title": "Software Engineer, Node",
+          "company": "Matter Labs",
+          "link": "https://jobs.ashbyhq.com/matter-labs/23235c26-230f-42fe-a538-1a82dc18ca92",
+          "date": "2026-11-26T12:18:13.281+00:00",
+          "source": "Ashby: Matter Labs [matter-labs]",
+          "location": "Remote (United States)",
+          "department": "Engineering",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "applyUrl": "https://jobs.ashbyhq.com/matter-labs/23235c26-230f-42fe-a538-1a82dc18ca92/application",
+          "slug": "eng900",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "23235c26-230f-42fe-a538-1a82dc18ca92",
+        "slug": "eng900",
+        "url": "https://hashtagweb3.com/eng900?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Matter Labs",
+        "title": "Software Engineer"
+      }
+    ],
+    "message": "- Helius is hiring <a href=\"https://hashtagweb3.com/rec36?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Recruiter</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/pm467?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead</a>\n- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/aso96?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Executive Assistant</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng776?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Strategy Engineer</a>\n- Matter Labs is hiring <a href=\"https://hashtagweb3.com/eng900?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Node</a>",
+    "slotKey": "2026-12-03:afternoon"
   }
 }
