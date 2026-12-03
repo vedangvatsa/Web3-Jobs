@@ -236913,6 +236913,41 @@
       "attemptId": "6f5e5a72-247a-495d-9fc7-8ec8cfd12fa3",
       "verification": "verified",
       "postId": "0x2e0228ef0233eac2187d71b0a10be5f1f27b7380"
+    },
+    {
+      "slug": "sas3",
+      "company": "Kraken",
+      "title": "SEO/AEO Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-03T22:02:09.282Z",
+      "expectedText": "Kraken is hiring AEO Specialist\n\nhttps://hashtagweb3.com/sas3/fc",
+      "snapshot": {
+        "id": "aa7356bf-95da-4554-bcb1-346663b2e836",
+        "title": "SEO/AEO Specialist",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/aa7356bf-95da-4554-bcb1-346663b2e836",
+        "date": "2026-11-24T07:35:08.873+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sas3"
+      },
+      "payload": {
+        "text": "Kraken is hiring AEO Specialist\n\nhttps://hashtagweb3.com/sas3/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sas3/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "9dffd8ce-2149-4a82-baf5-de1df23c1a99",
+      "verification": "creating"
     }
   ]
 }
