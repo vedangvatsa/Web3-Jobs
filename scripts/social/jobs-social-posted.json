@@ -234723,7 +234723,8 @@
       },
       "account": "channel:build",
       "attemptId": "016f9c6e-be03-4209-8041-3f0e4e37f722",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x21ab47808a2dfd710dfc7638fc58dcfeb5175555"
     }
   ]
 }
