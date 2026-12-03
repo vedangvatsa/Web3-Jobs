@@ -1417,5 +1417,36 @@
     "slotKey": "2026-12-03:afternoon",
     "messageId": 65867,
     "sentAt": "2026-12-03T13:40:23.805Z"
+  },
+  "a3095412-ed46-4e41-af66-1e2b0e6a1478": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T21:58:09.064Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Trump Media pays off debt using bitcoin-backed loans",
+        "summary": "The company settled its convertible notes using cash and loans secured by bitcoin from Coinbase and Blockchain.com.",
+        "link": "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans"
+      },
+      {
+        "index": -1,
+        "headline": "MSCI removes Strategy from global indexes after bitcoin purchase",
+        "summary": "The company spent $71.5 million on bitcoin and $227.1 million on stock buybacks before its Monday exit.",
+        "link": "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin"
+      },
+      {
+        "index": -1,
+        "headline": "Strive buys 48 bitcoin, bringing total treasury to 43,452",
+        "summary": "Recent filings show the firm purchased 48 coins at $62,257 each, while cash reserves fell to $461.8 million.",
+        "link": "https://hashtagweb3.com/strive48?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC"
+      }
+    ],
+    "slotKey": "2026-12-03:evening"
   }
 }
