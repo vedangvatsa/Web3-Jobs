@@ -1384,5 +1384,36 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 65866,
     "sentAt": "2026-12-03T09:35:55.284Z"
+  },
+  "6c17cc16-5cb8-4e01-a2fa-016125d73998": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T13:40:20.461Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Eight Tech Companies Support Faster Post-Quantum Security Migration",
+        "summary": "Amazon, Apple, and others endorsed US government calls to adopt NIST standards for protecting data against quantum computing threats.",
+        "link": "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Eight tech giants sign rare joint statement backing faster post-quantum migration"
+      },
+      {
+        "index": -1,
+        "headline": "FBI warns of fake European VCs stealing startup crypto",
+        "summary": "Fraudsters pose as investors and steal cryptocurrency collateral required for fake funding deals with American companies.",
+        "link": "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "FBI warns fake European VCs are draining crypto from US startups"
+      },
+      {
+        "index": -1,
+        "headline": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks",
+        "summary": "More than 300 partners can manage digital and traditional equity assets through the company's current API system.",
+        "link": "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares"
+      }
+    ],
+    "slotKey": "2026-12-03:afternoon"
   }
 }
