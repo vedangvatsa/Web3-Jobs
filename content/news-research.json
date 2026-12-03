@@ -242258,11 +242258,16 @@
         "The Defiant"
       ],
       "id": "e2281934b42e88bfe0af",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T05:45:09.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "price-chatter",
+      "note": "CoinDesk and The Defiant pieces report a bitcoin price drop under 7,000 with Fed hike speculation; no discrete protocol, filing, vote or product event, so this is excluded as price chatter.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-03T10:35:25.765Z",
+      "lastReviewedDay": "2026-12-03"
     },
     "6f92ca362cbbf6e89e71": {
       "source": "Crypto Briefing",
@@ -479792,6 +479797,13 @@
           ],
           "reviewedAt": "2026-12-03T10:25:05.128Z",
           "articleSlug": "alpacatok"
+        },
+        "e2281934b42e88bfe0af": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CoinDesk and The Defiant pieces report a bitcoin price drop under 7,000 with Fed hike speculation; no discrete protocol, filing, vote or product event, so this is excluded as price chatter.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-03T10:35:25.765Z"
         }
       },
       "baselineSlugs": [
