@@ -80,6 +80,35 @@ for (const row of catalog) {
     [/\bhas placed .+ in public materials since about/i, 'placed-in-public-materials'],
     [/not merely add another wallet/i, 'missing-wallet-clone'],
     [/\bannouncement link on this page\b/i, 'announcement-link-on-this-page'],
+    [/\bshould be cited\b/i, 'should-be-cited'],
+    [/\bshould be read\b/i, 'should-be-read'],
+    [/\bthis page should\b/i, 'this-page-should'],
+    [/\bcopy-paste\b/i, 'copy-paste-meta'],
+    [/\bstudy club\b/i, 'study-club-meta'],
+    [/\bpilot club\b/i, 'pilot-club-meta'],
+    [/\bdesign notes need\b/i, 'design-notes-need'],
+    [/\bthis page\b/i, 'this-page-meta'],
+    [/\bthis row\b/i, 'this-row-meta'],
+    [/\btreat this row\b/i, 'treat-this-row'],
+    [/\bpair this (?:page|row)\b/i, 'pair-this'],
+    [/\bbelong on the\b/i, 'belong-on-the'],
+    [/\bstatus on this page\b/i, 'status-on-this-page'],
+    [/\bthis page stays\b/i, 'this-page-stays'],
+    [/\bkeep this row\b/i, 'keep-this-row'],
+    [/\bshould be sourced\b/i, 'should-be-sourced'],
+    [/\banyone listing\b/i, 'anyone-listing'],
+    [/\bshould not be read\b/i, 'should-not-be-read'],
+    [/\bstale secondary table\b/i, 'stale-secondary-table'],
+    [/\bwhen writing about\b/i, 'when-writing-about'],
+    [/\bbelongs on the\b/i, 'belongs-on-the-page'],
+    [/\bread it as a\b/i, 'read-it-as'],
+    [/\bin the catalog are the tell\b/i, 'catalog-are-the-tell'],
+    [/\bthis (?:retail|wholesale|umbrella) row\b/i, 'this-typed-row'],
+    [/\b(?:separate|research) row\b/i, 'separate-research-row'],
+    [/\bif you need ['\"]swiss cbdc['\"]\b/i, 'if-you-need-swiss'],
+    [/\bshould not be counted\b/i, 'should-not-be-counted'],
+    [/\bkeep the .+ row\b/i, 'keep-the-row'],
+    [/\bmixing the two\b/i, 'mixing-the-two'],
   ] as const;
   for (const [re, label] of leftoverClone) {
     assert.ok(!re.test(markdown), `${row.slug}: leftover boilerplate (${label})`);
@@ -97,6 +126,15 @@ for (const row of catalog) {
     !CBDC_META_LEAK_PATTERN.test(markdown),
     `${row.slug}: CMS or tracker-instruction phrasing in rendered overview`
   );
+  for (const sentence of stripCbdcOverviewMarkdown(markdown)
+    .split(/(?<=[.!?])\s+/)
+    .map((part) => part.trim())
+    .filter((part) => part.length >= 24)) {
+    assert.ok(
+      !CBDC_META_LEAK_PATTERN.test(sentence),
+      `${row.slug}: editorial guidance in sentence: ${sentence.slice(0, 120)}`
+    );
+  }
   for (const section of sections) {
     assert.ok(
       section.heading !== 'Sources and verification',

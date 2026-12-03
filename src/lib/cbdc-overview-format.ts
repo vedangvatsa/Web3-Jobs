@@ -23,10 +23,10 @@ function deriveCbdcCurrencyName(profile: Pick<CbdcProfile, 'digitalCurrency' | '
 }
 
 /** Hard floor — test and deploy must never ship below this. */
-export const CBDC_HARD_MIN_WORDS = 200;
+export const CBDC_HARD_MIN_WORDS = 300;
 
 /** Target word count when expanding catalog overviews. */
-export const CBDC_MIN_OVERVIEW_WORDS = 200;
+export const CBDC_MIN_OVERVIEW_WORDS = 300;
 
 export function stripCbdcOverviewMarkdown(markdown: string): string {
   return markdown
@@ -149,7 +149,17 @@ export function isCbdcGeneratedPadding(paragraph: string): boolean {
     /is (?:research|pilot|proof of concept|cancelled|paused|launched) wholesale work/i.test(t) ||
     /cross-border tests attached to .+ are a corridor experiment/i.test(t) ||
     /banks and financial-market infrastructures are the users, not shops/i.test(t) ||
-    /unless a separate multi-cbdc project is named/i.test(t)
+    /unless a separate multi-cbdc project is named/i.test(t) ||
+    /Public materials go back to \d{4}/i.test(t) ||
+    /Legal tender, holding limits, wallet recovery/i.test(t) ||
+    /If people ever use it day to day/i.test(t) ||
+    /Published summaries (?:list|name|cite)/i.test(t) ||
+    /The programme is in .+ status as a/i.test(t) ||
+    /Governance is described as/i.test(t) ||
+    /Settlement structure is described as/i.test(t) ||
+    /would supervise issuance if/i.test(t) ||
+    /Official releases from/i.test(t) ||
+    /sit beside those rails rather than replacing them/i.test(t)
   );
 }
 
@@ -275,7 +285,7 @@ const LOCAL_RAILS: Record<string, string> = {
   Vanuatu: 'cash, bank transfers, and remittances',
 };
 
-function localMarketContext(cbdc: CbdcProfile, name: string): string {
+function localMarketContextParagraphs(cbdc: CbdcProfile, name: string): string[] {
   const country = cbdc.country;
   const rail = LOCAL_RAILS[country];
   const payments = rail || 'cash, cards, bank transfers, and existing mobile money';
@@ -284,64 +294,135 @@ function localMarketContext(cbdc: CbdcProfile, name: string): string {
   const year = cbdc.announcementYear;
   const bank = cbdc.centralBank;
   const wholesale = type.includes('wholesale') && !type.includes('retail');
-  const bits: string[] = [];
+  const lead: string[] = [];
 
-  bits.push(`${bank} is the public authority behind ${name} in ${country}.`);
-  bits.push(`Everyday electronic value already moves on ${payments}.`);
+  lead.push(`${bank} is the public authority behind ${name} in ${country}.`);
+  lead.push(`Everyday electronic value already moves on ${payments}.`);
 
   if (status === 'launched') {
-    bits.push(
+    lead.push(
       `${name} is live. Issuance is not the same as displacing ${payments}. Wallet use, merchant acceptance, and holding limits are the tests that remain.`
     );
   } else if (status === 'cancelled' || status === 'paused') {
-    bits.push(
+    lead.push(
       `${bank} stepped back from issuing ${name}. That usually means ${payments} already covered the payment job the token was meant to do.`
     );
-    bits.push(
+    lead.push(
       `Older notes${year ? ` from ${year} onward` : ''} can still inform wholesale or instant-payment work. They are not a product backlog.`
     );
   } else if (wholesale) {
-    bits.push(
+    lead.push(
       `${name} is ${status} wholesale work. Banks and financial-market infrastructures are the users, not shops.`
     );
-    bits.push(
+    lead.push(
       `The design only matters if it shortens RTGS, delivery-versus-payment, or correspondent legs in ${country}.`
     );
   } else {
-    bits.push(
+    lead.push(
       `${bank} still lists ${name} as ${status} work. A public token would have to change cash use, deposits, or access to central-bank money.`
     );
   }
 
+  const scope: string[] = [];
   if (year && status !== 'cancelled' && status !== 'paused') {
-    bits.push(`Public materials go back to ${year}.`);
+    scope.push(`Public materials go back to ${year}.`);
   }
   if (cbdc.crossBorderProject) {
-    bits.push(
+    scope.push(
       `A cross-border or multi-central-bank strand exists. That is a corridor experiment, not proof of a domestic household wallet.`
     );
   } else if (country.includes(',')) {
-    bits.push(`More than one jurisdiction is named, so ${name} should be read as a joint experiment rather than a single-country wallet.`);
+    scope.push(
+      `More than one jurisdiction is named, so ${name} is a joint experiment rather than a single-country household wallet.`
+    );
   } else {
-    bits.push(`Unless a separate multi-CBDC project is named, the published story is still about ${country}.`);
+    scope.push(`Unless a separate multi-CBDC project is named, the published story is still about ${country}.`);
   }
-  bits.push(
-    `Legal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary.`
-  );
-  bits.push(
-    `${name} is described as ${type || 'digital'} central-bank money. It is not a crypto token issued by a private firm.`
-  );
-  bits.push(
-    `If people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.`
-  );
 
-  return bits.join(' ');
+  const policyA = [
+    `Legal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary.`,
+    `${name} is described as ${type || 'digital'} central-bank money. It is not a crypto token issued by a private firm.`,
+  ];
+  const policyB = [
+    `If people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.`,
+  ];
+
+  return [lead, scope, policyA, policyB]
+    .map((bits) => sanitizeCbdcProse(bits.join(' ')))
+    .filter((p) => p.length >= 40 && !isCbdcIntroJunk(p));
 }
 
-function uniquePaddingParagraph(cbdc: CbdcProfile, name: string): string {
-  const local = sanitizeCbdcProse(localMarketContext(cbdc, name));
-  if (local.length >= 40 && !isCbdcIntroJunk(local)) {
-    return local;
+function stakeholderRailParagraph(cbdc: CbdcProfile, name: string): string {
+  const bank = cbdc.centralBank;
+  const country = cbdc.country;
+  return sanitizeCbdcProse(
+    `${bank} would supervise issuance if ${name} advances beyond research. Commercial banks would still intermediate customer accounts unless the model uses direct central-bank wallets. Card networks and licensed payment firms already handle most household transfers in ${country}, so a CBDC would sit beside those rails rather than replacing them overnight.`
+  );
+}
+
+function officialUpdateParagraph(cbdc: CbdcProfile, name: string): string {
+  const bank = cbdc.centralBank.replace(/^The\s+/i, '');
+  const year = cbdc.announcementYear?.trim();
+  const status = (cbdc.status || 'research').toLowerCase();
+  const yearBit = year
+    ? `Announcements since ${year} frame the current ${status} status. `
+    : '';
+  return sanitizeCbdcProse(
+    `Official releases from ${bank} and any linked primary documents remain the best guide to timeline changes. ${yearBit}${name} details can shift after pilot phases, legislation drafts, or cross-border tests.`
+  );
+}
+
+function profileFactsParagraph(cbdc: CbdcProfile, name: string): string {
+  const status = (cbdc.status || 'research').trim();
+  const type = (cbdc.type || 'digital currency').trim();
+  const bits: string[] = [
+    `The programme is in ${status.toLowerCase()} status as a ${type.toLowerCase()} CBDC initiative.`,
+  ];
+  const tech = [cbdc.technologyName, cbdc.dlt]
+    .map((v) => v?.trim())
+    .find((v) => v && v.length > 2 && !/^n\/?a$/i.test(v) && !/^unknown$/i.test(v));
+  if (tech) {
+    bits.push(`Published summaries name ${tech} among the technical options under review for ${name}.`);
+  }
+  const structure = cbdc.structure?.trim();
+  if (structure && structure.length > 3 && !/^n\/?a$/i.test(structure)) {
+    bits.push(`Settlement structure is described as ${structure}.`);
+  }
+  const governance = cbdc.governanceStructure?.trim();
+  if (governance && governance.length > 3 && !/^n\/?a$/i.test(governance)) {
+    bits.push(`Governance is described as ${governance}.`);
+  }
+  if (cbdc.crossBorderProject) {
+    bits.push(`Cross-border testing is flagged in the public record for this programme.`);
+  }
+  const prose = sanitizeCbdcProse(bits.join(' '));
+  return prose.length >= 40 && !isCbdcIntroJunk(prose) ? prose : '';
+}
+
+const PADDING_BUILDERS: ((cbdc: CbdcProfile, name: string) => string[])[] = [
+  (cbdc, name) => localMarketContextParagraphs(cbdc, name),
+  (cbdc, name) => {
+    const facts = profileFactsParagraph(cbdc, name);
+    return facts ? [facts] : [];
+  },
+  (cbdc, name) => {
+    const p = stakeholderRailParagraph(cbdc, name);
+    return p.length >= 40 ? [p] : [];
+  },
+  (cbdc, name) => {
+    const p = officialUpdateParagraph(cbdc, name);
+    return p.length >= 40 ? [p] : [];
+  },
+];
+
+function paddingParagraphAt(cbdc: CbdcProfile, name: string, index: number): string {
+  let cursor = 0;
+  for (const build of PADDING_BUILDERS) {
+    const paras = build(cbdc, name);
+    for (const p of paras) {
+      if (cursor === index) return p;
+      cursor++;
+    }
   }
   return '';
 }
@@ -545,8 +626,17 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
   }
 
   if (wordCountOf(intro, customSections) < minWords) {
-    const pad = uniquePaddingParagraph(cbdc, name);
-    if (pad && !intro.some((p) => isCbdcGeneratedPadding(p))) {
+    const seenPads = new Set<string>();
+    let padIndex = 0;
+    let safety = 0;
+    while (wordCountOf(intro, customSections) < minWords && safety < 12) {
+      const pad = paddingParagraphAt(cbdc, name, padIndex);
+      padIndex++;
+      safety++;
+      if (!pad) break;
+      const key = pad.toLowerCase();
+      if (seenPads.has(key) || intro.some((p) => p.toLowerCase() === key)) continue;
+      seenPads.add(key);
       intro = [...intro, pad];
     }
   }

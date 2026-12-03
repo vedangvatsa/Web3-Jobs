@@ -161,8 +161,8 @@ export function resolveCbdcSource(
         headerActionText = 'Official Whitepaper';
         keyFactsActionText = 'Read Whitepaper (PDF)';
       } else {
-        headerActionText = 'Official Release';
-        keyFactsActionText = 'Read Official Release';
+        headerActionText = 'Details';
+        keyFactsActionText = 'View Details';
       }
     } else {
       if (isPdf) {

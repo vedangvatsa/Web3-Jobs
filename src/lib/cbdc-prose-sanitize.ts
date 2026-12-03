@@ -1,3 +1,4 @@
+import { findCbdcEditorialInstructions } from '@/lib/cbdc-editorial-instructions';
 import { assertNoCbdcMetaLeaks } from '@/lib/cbdc-reader-prose';
 
 /** Scrape failures and site chrome from Jina or central-bank pages — never show on CBDC profiles. */
@@ -127,4 +128,8 @@ export function assertCleanCbdcProse(text: string, slug: string): void {
     throw new Error(`${slug}: colon in overview prose`);
   }
   assertNoCbdcMetaLeaks(text, slug);
+  const instruction = findCbdcEditorialInstructions(text);
+  if (instruction) {
+    throw new Error(`${slug}: editorial instruction in overview ("${instruction}")`);
+  }
 }

@@ -76,7 +76,7 @@ function cbdcFallbackParagraph(cbdc: CbdcProfile): string {
   return `${name} is a ${type.toLowerCase()} CBDC led by ${cbdc.centralBank} in ${cbdc.country}. Official disclosures describe the programme as ${status}. ${crossBorder}`;
 }
 
-/** Formatted markdown for detail pages (≥250 words when expanded). */
+/** Formatted markdown for detail pages (≥300 words when expanded). */
 export function buildCbdcOverviewMarkdown(cbdc: CbdcProfile): string {
   return formatCbdcOverviewMarkdown(cbdc);
 }
