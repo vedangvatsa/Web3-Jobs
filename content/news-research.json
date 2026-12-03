@@ -245127,11 +245127,21 @@
         "The Defiant"
       ],
       "id": "caac01d3029ade2d6e70",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-05T23:50:20.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "out-of-scope",
+      "note": "Crypto Briefing and The Defiant items cover an OpenAI-SpaceX model licensing deal for the Grok Build AI coding tool; no blockchain, crypto or Web3 component makes this out of scope for hashtagweb3.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/grok-build-adds-openai-gpt-6-models/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-03T10:39:15.552Z",
+      "lastReviewedDay": "2026-12-03"
     },
     "0f13c3bb20333c2533cd": {
       "source": "Cointelegraph",
@@ -479876,6 +479886,18 @@
           ],
           "reviewedAt": "2026-12-03T10:36:46.424Z",
           "articleSlug": "koreatax"
+        },
+        "caac01d3029ade2d6e70": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Crypto Briefing and The Defiant items cover an OpenAI-SpaceX model licensing deal for the Grok Build AI coding tool; no blockchain, crypto or Web3 component makes this out of scope for hashtagweb3.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/grok-build-adds-openai-gpt-6-models/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-03T10:39:15.552Z"
         }
       },
       "baselineSlugs": [
