@@ -243451,11 +243451,25 @@
         "The Defiant"
       ],
       "id": "5748022060bf7c3fe44e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-05T14:42:53.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "price-chatter",
+      "note": "The candidate's framed event is a StoneX analyst price-target raise, which is analyst opinion rather than a concrete event. Read CryptoSlate's Dec 3 report, which confirms the separate 18-year .2 billion Hut 8 AI lease context and details American Bitcoin's Jan 11 removal deadline but does not report any price target; The Block's price-target article returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-03T09:57:25.321Z",
+      "lastReviewedDay": "2026-12-03"
     },
     "6c2bcaa1e88fd32f40fa": {
       "source": "CoinDesk",
@@ -479519,6 +479533,22 @@
           "retrySearches": [
             "Find independent readable coverage of the Lighter US app store listing and whether it confirms US trading access, from a second outlet besides The Defiant"
           ]
+        },
+        "5748022060bf7c3fe44e": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The candidate's framed event is a StoneX analyst price-target raise, which is analyst opinion rather than a concrete event. Read CryptoSlate's Dec 3 report, which confirms the separate 18-year .2 billion Hut 8 AI lease context and details American Bitcoin's Jan 11 removal deadline but does not report any price target; The Block's price-target article returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-03T09:57:25.321Z"
         }
       },
       "baselineSlugs": [
