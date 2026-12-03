@@ -42,45 +42,6 @@
   ],
   "descriptionRows": [
     {
-      "id": "luma-batch-evtxsQpQLAW6ikXL",
-      "slug": "privacy-technology-bitcoin",
-      "olderSlug": "privacy-technology-bitcoin",
-      "decision": "apply-unsuperseded-description",
-      "reason": "Japanese copy already contains a substantive agenda; add an English translation for directory readers while retaining the original. Whitespace words are not a valid measure of Japanese content.",
-      "baselineHash": "2ecd86eecf7fddfec52861c203e1ff3cffe3d3ac3045eff90f7fcf9ae367e5d9",
-      "currentHash": "2ecd86eecf7fddfec52861c203e1ff3cffe3d3ac3045eff90f7fcf9ae367e5d9",
-      "olderHash": "e1eaf645f6db7c93b8f1b24fe170d1f8ba9411a4727ff5a04dcb659cef81bc5a",
-      "proposedHash": "e1eaf645f6db7c93b8f1b24fe170d1f8ba9411a4727ff5a04dcb659cef81bc5a",
-      "currentSource": null,
-      "olderSource": {
-        "url": "https://luma.com/fd2jiski",
-        "fetchedAt": "2026-10-14T11:49:50.261Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Privacy,Technology,and Bitcoin",
-        "sha256": "e1eaf645f6db7c93b8f1b24fe170d1f8ba9411a4727ff5a04dcb659cef81bc5a",
-        "evidence": [
-          {
-            "url": "https://luma.com/fd2jiski",
-            "fetchedAt": "2026-10-14T11:49:50.261Z",
-            "sha256": "0004a8d48d1420081fa6f54acb753c5dd177a21277f8e4888a383efc2e807b3c"
-          }
-        ]
-      },
-      "proof": [
-        {
-          "url": "https://luma.com/fd2jiski",
-          "resolvedUrl": "https://luma.com/fd2jiski",
-          "checkedAt": "2026-10-14T11:49:50.261Z",
-          "status": 200,
-          "sha256": "0004a8d48d1420081fa6f54acb753c5dd177a21277f8e4888a383efc2e807b3c",
-          "title": "Privacy,Technology,and Bitcoin · Luma",
-          "descriptions": [
-            "どなたも参加歓迎！\n「東京ではなく京都で」をコンセプトにイベントを開催します。\n\nビットコインのホワイトペーパの公開日にちなみ2部構成にてビットコイン勉強会とサイファーパンクの歴史を議論するイベントです。\n1部：ビットコイン勉強会　　　 13:30~15:00\n\n2部：サイファーパンクトーク　16:00~17:30\n\n出入り自由！ゆったりとした雰囲気で交流しましょう\n\nNostr民は以下のサイトより参加登録可能\nhttps://npub1lg9whpm99hhaghtqf7qdku44ypdm0e7lvfcdmvzcz0ckzxpjx3lsp5htk4.nsite.run/"
-          ]
-        }
-      ]
-    },
-    {
       "id": "india-luma-li3sv90r",
       "slug": "shaktipith-women-residency",
       "olderSlug": "shaktipith-women-residency",
@@ -127,75 +88,6 @@
             "url": "https://shakti.web3events.in/",
             "fetchedAt": "2026-10-14T11:53:02.763Z",
             "sha256": "c298a5168ac5b773de4fe6a685869d56674138fa7f250427063eadf77e0dc39e"
-          }
-        ]
-      },
-      "proof": []
-    },
-    {
-      "id": "premier-ibt-mumbai-2026",
-      "slug": "india-blockchain-ai-tour-mumbai",
-      "olderSlug": "ibt-mumbai",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "e3b73bb132527302db17f972457f676bc0545c13c70d0c8ec55c4fb4f04261d4",
-      "currentHash": "60cbbb11bac89980ed8e8420ce1637691750cbe6cacb46b51a6d3a083f443c70",
-      "olderHash": "0b3862afede5431ccf6b1c94f9e384ffadf5cbbfef8ec76dbfc2463a54b10a40",
-      "proposedHash": "60cbbb11bac89980ed8e8420ce1637691750cbe6cacb46b51a6d3a083f443c70",
-      "currentSource": {
-        "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-        "fetchedAt": "2026-10-15T08:56:00.428Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "India Blockchain & AI Tour 2026 - Mumbai",
-        "sha256": "60cbbb11bac89980ed8e8420ce1637691750cbe6cacb46b51a6d3a083f443c70",
-        "evidence": [
-          {
-            "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-            "fetchedAt": "2026-10-15T08:48:21.945Z",
-            "sha256": "5393ff88d527e5b859b1ff70f8e9acbe0a3b850d41b9a57f2463c68741eaa16a",
-            "representation": "html"
-          },
-          {
-            "url": "https://indiablockchaintour.com/2026-nodes/mumbai",
-            "fetchedAt": "2026-10-15T08:56:00.428Z",
-            "sha256": "5d807588befe73405ca41ef06bca8647cf3bb69e58eac4dedef3c5206dc0ce7d",
-            "representation": "html"
-          },
-          {
-            "url": "https://indiablockchaintour.com/",
-            "fetchedAt": "2026-10-15T08:48:23.510Z",
-            "sha256": "bc353148af4e2c68ef1630811b9bdb0158b34dadb2c40147b788a95e5c4bb6e7",
-            "representation": "html"
-          },
-          {
-            "url": "https://indiablockchaintour.com/2026-nodes/mumbai/ticket",
-            "fetchedAt": "2026-10-15T08:48:22.555Z",
-            "sha256": "bd991a8ee5216c5b5b7c527793d005506efb0ce7fad8eb0d1eb6ceec2fe1c35f",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-        "fetchedAt": "2026-10-14T11:49:51.544Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "India Blockchain & AI Tour 2026 - Mumbai",
-        "sha256": "0b3862afede5431ccf6b1c94f9e384ffadf5cbbfef8ec76dbfc2463a54b10a40",
-        "evidence": [
-          {
-            "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-            "fetchedAt": "2026-10-14T11:49:51.544Z",
-            "sha256": "992681202151814caf40158252bf4b340ffccfdbc8aa9c7cb4ff8dafdb82d11d"
-          },
-          {
-            "url": "https://indiablockchaintour.com/2026-nodes/mumbai",
-            "fetchedAt": "2026-10-14T11:53:02.691Z",
-            "sha256": "af55bebcd6fcc622f0a137a9dd853acd3bcea5ef9abd597d9ccc3cf1e948b594"
-          },
-          {
-            "url": "https://indiablockchaintour.com/",
-            "fetchedAt": "2026-10-14T11:49:40.160Z",
-            "sha256": "93ac972b8925ea7b59a0ee13c1d7fc1d6a63bb192b125cc02d72f0b1841bd2c9"
           }
         ]
       },
@@ -890,43 +782,6 @@
         "fetchedAt": "2026-10-15T14:07:58.397Z",
         "sha256": "15608a1ecd231268a23ddd0c470b694f8732c88df6d976aac134a19e70449ae0"
       }
-    },
-    {
-      "id": "india-luma-arbiverse-mumbai",
-      "slug": "arbiverse-mumbai",
-      "decision": "add-primary-reverified-event",
-      "baselineHash": null,
-      "currentHash": null,
-      "olderHash": "0b841e68f30c67b7e48e8d0f4d3c8c98ccf383f927eed56f37abc922fadb0515",
-      "proposedHash": "5aafd534287a2df5502db72d0291b13936aae12aae98bca808deb6fdf3118665",
-      "proof": {
-        "url": "https://luma.com/arbiverse-mumbai",
-        "resolvedUrl": "https://luma.com/arbiverse-mumbai",
-        "status": 200,
-        "fetchedAt": "2026-10-15T14:02:54.200Z",
-        "sha256": "d5a317d202bd624708c9427771dc2a7b0a9ef7fd9ea673eb345e110b85b7c4e3",
-        "contentType": "text/html; charset=utf-8",
-        "title": "ArbiVerse Mumbai 🇮🇳 · Luma",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/7a9a65b1-2e7f-4f08-95e7-0855cd091247.png",
-        "text": "Skip to ContentFeatured in MumbaiPresented byArbitrumFollowHosted ByArbitrumAditi ChopraContact the HostReport EventCryptoFeatured in MumbaiArbiVerse Mumbai 🇮🇳ArbitrumRegister to See AddressMumbai, MaharashtraRegistrationApproval RequiredYour registration is subject to host approval.Welcome! To join the event, please register below. Request to JoinAbout Event​ArbiVerse Mumbai 🇮🇳​Join the Arbitrum community in Mumbai during Devcon week for a full day of ecosystem insights, keynote talks, builder conversations, and networking.​ArbiVerse Mumbai brings together developers, founders, and ecosystem partners to explore what’s next on Arbitrum, from scaling infrastructure and zero-knowledge technology to agentic payments and AI-driven development.​Hear from teams across Arbitrum and Offchain, connect with fellow builders, and learn about the tools, grants, technical support, and ecosystem programs available to help you bring your ideas onchain. Whether you’re already building on Arbitrum or exploring where to start, there’s something here for you.​What to expect​Ecosystem updates: Explore the latest developments in Arbitrum and the programmable economy.​Technical insights: Sessions covering ZK, agentic payments, priority gas auctions, fast feeds, and AI-driven development.​Builder conversations: Panels and fireside chats with people shipping on Arbitrum.​Support for your next step: Discover Open House and other pathways to grants, technical support, and ecosystem connections.​Community connections: Meet developers, founders, and partners for afternoon and evening networking.​Agenda (tentative)​(All times are in IST. Sessions and timings are subject to change)​10:30 AM onwards: Registration​11:00–11:30 AM: The Next Wave of Onchain Demand: Use Cases Worth Building For - Radek, Sr Partnerships Manager at Arbitrum Foundation​11:30 AM–12:00 PM: Priority-gas-auctions and fast feed - Shruti Gandhi, Product at Offchain​12:00–12:30 PM: Workshop: Live demo of PGA & FF - Daniel Ortega, Dev Rel at Arbitrum Foundation​12:30–1:00 PM: The Economics of Contentious Blockspace: What Actually Drives Chain Revenue - David Bolger, Head of Consumer at Offchain​1:00–1:30 PM: Keynote: Steven Goldfeder, Co-founder and CEO at Offchain​1:30–2:30 PM: Lunch and networking​2:30–3:00 PM: ZK on Arbitrum - Daniel Lumi, Product at Offchain​3:00–3:30 PM: Workshop: AI-driven development on Arbitrum - Daniel Ortega, Dev Rel at Arbitrum Foundation​3:30–4:00 PM: How Arbitrum supports Builders - Swagtimus, Dev Rel at Arbitrum Foundation​4:00 - 6:00 PM: Networking​6:00–6:30 PM: Closing remarks & program announcements​Before you join​No laptop is required for general attendance. Bring one if you’d like to participate in demos or builder activities.​Media Release​By attending, you are granting to the event organizer and its affiliates the right and permission to use and publish in any media or format, for any lawful business purposes, your image, likeness, name, voice and any other identifying characteristics as may be captured at the event without compensation or liability. Please refer to our privacy policy for more details.LocationPlease register to see the exact location of this event.Mumbai, MaharashtraPresented byArbitrumFollowHosted ByArbitrumAditi ChopraContact the HostReport EventCrypto",
-        "event": {
-          "id": "evt-xrda0Zu3y25TDES",
-          "name": "ArbiVerse Mumbai 🇮🇳",
-          "start": "2026-11-02T05:00:00.000Z",
-          "end": "2026-11-02T13:00:00.000Z",
-          "timezone": "Asia/Kolkata",
-          "cover": "https://images.lumacdn.com/uploads/56/10633d3d-7d41-4ea6-a5f2-36ec512bb00e.png",
-          "locationHidden": true
-        }
-      },
-      "sourceFile": "content/events/sources/india-luma-events.json",
-      "coverCheck": {
-        "url": "https://images.lumacdn.com/uploads/56/10633d3d-7d41-4ea6-a5f2-36ec512bb00e.png",
-        "status": 200,
-        "contentType": "image/png",
-        "fetchedAt": "2026-10-15T14:07:59.986Z",
-        "sha256": "119ac90243d8c107bac224faa7b705471ce7f694bc5b0b09ef3b8457947d7c12"
-      }
     }
   ],
   "protectedIds": [
@@ -986,44 +841,6 @@
     "india-luma-0ej7kbb0"
   ],
   "freshChecks": [
-    {
-      "url": "https://luma.com/arbitrum-summit-mumbai",
-      "resolvedUrl": "https://luma.com/arbiverse-mumbai",
-      "status": 200,
-      "fetchedAt": "2026-10-15T14:02:54.481Z",
-      "sha256": "ac4c3b0f3e381b618aedc4f10347f9c66f1b2666961ef525d2b42e2cda35c93b",
-      "contentType": "text/html; charset=utf-8",
-      "title": "ArbiVerse Mumbai 🇮🇳 · Luma",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/7a9a65b1-2e7f-4f08-95e7-0855cd091247.png",
-      "event": {
-        "id": "evt-xrda0Zu3y25TDES",
-        "name": "ArbiVerse Mumbai 🇮🇳",
-        "start": "2026-11-02T05:00:00.000Z",
-        "end": "2026-11-02T13:00:00.000Z",
-        "timezone": "Asia/Kolkata",
-        "cover": "https://images.lumacdn.com/uploads/56/10633d3d-7d41-4ea6-a5f2-36ec512bb00e.png",
-        "locationHidden": true
-      }
-    },
-    {
-      "url": "https://luma.com/arbiverse-mumbai",
-      "resolvedUrl": "https://luma.com/arbiverse-mumbai",
-      "status": 200,
-      "fetchedAt": "2026-10-15T14:02:54.200Z",
-      "sha256": "d5a317d202bd624708c9427771dc2a7b0a9ef7fd9ea673eb345e110b85b7c4e3",
-      "contentType": "text/html; charset=utf-8",
-      "title": "ArbiVerse Mumbai 🇮🇳 · Luma",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/7a9a65b1-2e7f-4f08-95e7-0855cd091247.png",
-      "event": {
-        "id": "evt-xrda0Zu3y25TDES",
-        "name": "ArbiVerse Mumbai 🇮🇳",
-        "start": "2026-11-02T05:00:00.000Z",
-        "end": "2026-11-02T13:00:00.000Z",
-        "timezone": "Asia/Kolkata",
-        "cover": "https://images.lumacdn.com/uploads/56/10633d3d-7d41-4ea6-a5f2-36ec512bb00e.png",
-        "locationHidden": true
-      }
-    },
     {
       "url": "https://luma.com/47rm8enp",
       "resolvedUrl": "https://luma.com/47rm8enp",

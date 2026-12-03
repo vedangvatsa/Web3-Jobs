@@ -19,158 +19,6 @@
       "descriptionSha256": "aacd84e5ce590ad14c0ee79506d5842f7bb8ef161c089f16ca2e8e5e8d4fd15d"
     },
     {
-      "id": "curated-edge-city-india-2026",
-      "slug": "edge-city-india-village",
-      "aliases": [],
-      "startDate": "2026-10-11",
-      "endDate": "2026-11-01",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "dc4015d778742534e783a60af35d9eeef6e5cb9083fcef08f2caefbf302aca92"
-    },
-    {
-      "id": "luma-host-evt-evt-T1nhxzU2JSJPAgq",
-      "slug": "light-dao-global-living-lab",
-      "aliases": [
-        "gll"
-      ],
-      "startDate": "2026-10-11T06:30:00.000Z",
-      "endDate": "2026-11-01T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "10b94fa79e34cb137232ccba0d4d7458e603245f0aba8073814c329af2a0e616"
-    },
-    {
-      "id": "curated-field-station-rajasthan-2026",
-      "slug": "field-station-rajasthan",
-      "aliases": [],
-      "startDate": "2026-10-23",
-      "endDate": "2026-10-31",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "d5dde384b806b60c7bc2a837d89331f417615a6e4aaca0eacf898e41866999ba"
-    },
-    {
-      "id": "w3v-hacker-house-goa-26-10-28",
-      "slug": "hacker-house-goa",
-      "aliases": [],
-      "startDate": "2026-10-28",
-      "endDate": "2026-10-31",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "10b7d0593a77d734d451d080c38af39e93de73bf988b67909b3b1887d781dec4"
-    },
-    {
-      "id": "luma-batch-evt9GgBM7ScK61zT",
-      "slug": "tbc26",
-      "aliases": [],
-      "startDate": "2026-10-28T23:00:00.000Z",
-      "endDate": "2026-10-31T22:30:00.000Z",
-      "timezone": "Europe/Berlin",
-      "descriptionSha256": "5fb0322975ba27dc9f868b709cae57558e5da0ecec96d9bab246f522d94e94c8"
-    },
-    {
-      "id": "premier-labitconf-2026",
-      "slug": "labitconf",
-      "aliases": [],
-      "startDate": "2026-10-30",
-      "endDate": "2026-10-31",
-      "descriptionSha256": "0e8c93a9395ec05664f701ce0dba854b97d53accc14887440d4393cb264a9b1b"
-    },
-    {
-      "id": "premier-bitmela-2026",
-      "slug": "bitmela",
-      "aliases": [],
-      "startDate": "2026-10-30",
-      "endDate": "2026-10-31",
-      "descriptionSha256": "67a1059e217759e39b6381a2faef1fcf30f8e0a38a7e50915871eac2ae0dbbd2"
-    },
-    {
-      "id": "ibw-official-mip-20-road-to-devcon-10-24",
-      "slug": "mip-20",
-      "aliases": [
-        "india-luma-ndrr1yqe",
-        "meetupmip-20",
-        "ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o",
-        "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi"
-      ],
-      "startDate": "2026-10-30T09:30:00.000Z",
-      "endDate": "2026-10-30T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "d7fff6ccfc38c3b00131bf347f6d36fc37bad6e135eacc6bd510cab3070bed0c"
-    },
-    {
-      "id": "luma-batch-k8AK0WzF9fIxpCI",
-      "slug": "london-oct-30",
-      "aliases": [],
-      "startDate": "2026-10-30T10:00:00.000Z",
-      "endDate": "2026-10-30T20:00:00.000Z",
-      "timezone": "Europe/London",
-      "descriptionSha256": "854c602e194ff2bfc0033e7af0982d322c323055cd7a30300f90693621d44fe1"
-    },
-    {
-      "id": "luma-batch-evt4MMdjvkDdqk5f",
-      "slug": "ai-startup-rodeo-austin",
-      "aliases": [
-        "mydv5rsq"
-      ],
-      "startDate": "2026-10-30T13:00:00.000Z",
-      "endDate": "2026-10-30T22:00:00.000Z",
-      "timezone": "America/Chicago",
-      "descriptionSha256": "405f043fd89af46f712b0ec0ef29a8ab811d5d541cb34b615f56175bca473ecd"
-    },
-    {
-      "id": "luma-batch-evtH1TbnZCL0kjl2",
-      "slug": "slc-xpr-community-activation",
-      "aliases": [
-        "ofpx3m1g"
-      ],
-      "startDate": "2026-10-30T16:00:00.000Z",
-      "endDate": "2026-10-30T20:00:00.000Z",
-      "timezone": "America/Denver",
-      "descriptionSha256": "be2618b1004d463432bb51dd16bbe4e554dc8414974e58560b343fb4423e5d3f"
-    },
-    {
-      "id": "luma-batch-evtxsQpQLAW6ikXL",
-      "slug": "privacy-technology-bitcoin",
-      "aliases": [
-        "fd2jiski"
-      ],
-      "startDate": "2026-10-31T04:00:00.000Z",
-      "endDate": "2026-10-31T09:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "descriptionSha256": "e1eaf645f6db7c93b8f1b24fe170d1f8ba9411a4727ff5a04dcb659cef81bc5a"
-    },
-    {
-      "id": "premier-ibt-mumbai-2026",
-      "slug": "india-blockchain-ai-tour-mumbai",
-      "aliases": [
-        "ibt-mumbai"
-      ],
-      "startDate": "2026-10-31T12:00:00+05:30",
-      "endDate": "2026-10-31T18:00:00+05:30",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "60cbbb11bac89980ed8e8420ce1637691750cbe6cacb46b51a6d3a083f443c70"
-    },
-    {
-      "id": "ibw-official-ibw2026-pre-conference-vip-night-10-31",
-      "slug": "ibw-pre-conference-vip-night",
-      "aliases": [
-        "ipcvn"
-      ],
-      "startDate": "2026-10-31T19:00:00+05:30",
-      "endDate": "2026-10-31T23:00:00+05:30",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "95f52cd58659f17d07413cdf9ccf553c543217354ae8e94d61e40ebcf59d48ec"
-    },
-    {
-      "id": "premier-indiabw-2026",
-      "slug": "ibw",
-      "aliases": [
-        "w3v-india-blockchain-week-2026"
-      ],
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-02",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "5ffabc87da2610e02a063e05d28e907394b2824868120a1f86dde03c0d05cb8f"
-    },
-    {
       "id": "curated-shanhaiwoo-mumbai-extension-2026",
       "slug": "shanhaiwoo-mumbai-extension",
       "aliases": [],
@@ -178,81 +26,6 @@
       "endDate": "2026-11-06",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "3e14418766ca1f1e63ff0c299d7b320420413c6f6467b6cc42223f68b6511a63"
-    },
-    {
-      "id": "ibw-official-ibw-institutional-forum-11-02",
-      "slug": "ibw-institutional-forum",
-      "aliases": [
-        "iif",
-        "w3v-ibw-institutional-forum-26-11-01"
-      ],
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-02",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "797f32545b3f3c7b975b7330ace5b4718c3c486ba3544f454be9062c339355cd"
-    },
-    {
-      "id": "ibw-official-future-asset-forum-2026",
-      "slug": "ibw-future-asset-forum",
-      "aliases": [
-        "ifaf"
-      ],
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-02",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "65fb9b57bb8045380159ce7e1a383f02bb0f14b0af2c7d56c573134bdfa30b2b"
-    },
-    {
-      "id": "india-luma-3doehm1b",
-      "slug": "run-and-rave",
-      "aliases": [
-        "3doehm1b"
-      ],
-      "startDate": "2026-11-01T00:30:00.000Z",
-      "endDate": "2026-11-01T02:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "62c63b3e643b7c20b16dd0cf32d77ddc51113ce40b821dbac9f1799857b7e813"
-    },
-    {
-      "id": "premier-ibt-pune-2026",
-      "slug": "ibt-pune",
-      "aliases": [],
-      "startDate": "2026-11-01T10:00:00+05:30",
-      "endDate": "2026-11-01T17:00:00+05:30",
-      "descriptionSha256": "90c7dc920d8b518d11eb231027fb84cc557dbf2db85b3f94623829df401f12b1"
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-1-11-01",
-      "slug": "defi-security-summit",
-      "aliases": [
-        "dssd1",
-        "ibw-official-defi-security-summit-day-2-11-02",
-        "dssd2"
-      ],
-      "startDate": "2026-11-01T04:30:00.000Z",
-      "endDate": "2026-11-02T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "5468227dbc9b12b280d649340a1e67dc094b0b3bb89a34ff783586031e8a146c"
-    },
-    {
-      "id": "india-luma-83ujl6ms",
-      "slug": "zcash-world-mumbai",
-      "aliases": [
-        "83ujl6ms"
-      ],
-      "startDate": "2026-11-01T05:30:00.000Z",
-      "endDate": "2026-11-01T13:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "e7485f37c65ce95e0635e0ab3c3a07d2584304cf2c11a72beb4c679e4c55ba64"
-    },
-    {
-      "id": "india-luma-bornlive-tpiy",
-      "slug": "born-up-ibw-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-01T06:00:00.000Z",
-      "endDate": "2026-11-01T06:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "db402cd67ce5a6b637a03f26def1e4ba50334d365b8fe08c2a8e514bfc52ef18"
     },
     {
       "id": "luma-crypto-8dntupEO60aiWT5",
@@ -264,17 +37,6 @@
       "endDate": "2026-11-12T20:00:00.000Z",
       "timezone": "Europe/London",
       "descriptionSha256": "cefb0c6b32cbd262eeff7c98f3dec4fc5dc1568ece3c44c54472aa4574933c98"
-    },
-    {
-      "id": "ibw-official-ravecon-b-ender-11-04",
-      "slug": "afterhours-mixer-mumbai",
-      "aliases": [
-        "rbe"
-      ],
-      "startDate": "2026-11-01T11:30:00.000Z",
-      "endDate": "2026-11-01T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "8025e6dbbe63c0633400a1d744d6d01d00020ae27ce7478ac883d2fb34094d1e"
     },
     {
       "id": "india-luma-li3sv90r",
@@ -313,102 +75,6 @@
       "startDate": "2026-11-02T00:00:00.000Z",
       "endDate": "2026-11-05T00:00:00.000Z",
       "descriptionSha256": "050ee2727e0d7de8cc150467f618d6086a677d13d076c89e5c2784b5bfd1658f"
-    },
-    {
-      "id": "india-luma-m8jxna31",
-      "slug": "off-chain-padel-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-02T01:30:00.000Z",
-      "endDate": "2026-11-02T04:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "60a7be0bd5acfbcdae6d2084284d83ec72982666ac6628a45dc494124bd726bb"
-    },
-    {
-      "id": "premier-cypherpunk",
-      "slug": "ethereum-cypherpunk-congress",
-      "aliases": [
-        "ethereum2",
-        "ecc3",
-        "ibw-official-ethereum-cypherpunk-congress-3-11-02",
-        "india-luma-spsnos9t",
-        "eccm",
-        "w3v-ethereum-cypherpunk-congress-mumbai",
-        "ecc3i2ont",
-        "ethorg-ethereum-cypherpunk-congress--3mumbai--indianov-2-"
-      ],
-      "startDate": "2026-11-02T04:30:00.000Z",
-      "endDate": "2026-11-02T13:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "26aae33af780e1de2e365acfdd4fa4d12731cfd89f934cc5ab7b191b93b609a0"
-    },
-    {
-      "id": "ibw-official-solana-summit-india-11-02",
-      "slug": "solana-summit-india",
-      "aliases": [
-        "ssi",
-        "india-luma-solana-summit-india",
-        "w3v-solana-summit-india",
-        "luma-host-evt-evt-hadjh0ytflq1cra"
-      ],
-      "startDate": "2026-11-02T04:30:00.000Z",
-      "endDate": "2026-11-02T13:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "e4156632f768a279a945a744cbc44e6495290a4f6b955555e3d5328e02bb42dc"
-    },
-    {
-      "id": "india-luma-arbiverse-mumbai",
-      "slug": "arbiverse-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-02T05:00:00.000Z",
-      "endDate": "2026-11-02T13:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "bc52bf04775c3d15932eba667aa991494c27b5537b6d64c5d730f11711b09e29"
-    },
-    {
-      "id": "ibw-official-onchain-dev-city-india-11-02",
-      "slug": "onchain-dev-city",
-      "aliases": [
-        "odci",
-        "odcd8i",
-        "india-luma-n0a39ago"
-      ],
-      "startDate": "2026-11-02T10:30:00.000Z",
-      "endDate": "2026-11-02T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "e1ffee3ef1a8e566a3451485dc560ca5143db5bf07c1b0fe6b8019ca58bff511"
-    },
-    {
-      "id": "india-luma-team1mumbai",
-      "slug": "team1-mumbai-networking-gala",
-      "aliases": [
-        "team1mumbai"
-      ],
-      "startDate": "2026-11-02T12:30:00.000Z",
-      "endDate": "2026-11-02T16:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "ba53ef5fa20711af5316fcdd6056acb839850af18a44100db73b902fcb5c6b18"
-    },
-    {
-      "id": "ibw-official-ibw-official-after-party-11-02",
-      "slug": "ibw-official-after-party",
-      "aliases": [
-        "ioap"
-      ],
-      "startDate": "2026-11-02T19:00:00+05:30",
-      "endDate": "2026-11-02T23:00:00+05:30",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "d5ccb4ced3b568312022e1fd59bb556e74b2e646e07bc11a45088d045b1effef"
-    },
-    {
-      "id": "ibw-official-the-institutional-table-private-dinner-on-tokenization-stablecoins-and-s-11-02",
-      "slug": "institutional-table-mumbai",
-      "aliases": [
-        "institutional-table2"
-      ],
-      "startDate": "2026-11-02T14:00:00.000Z",
-      "endDate": "2026-11-02T17:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "058ff988283549f682ccdc9273bc64c13bf861513ad496d446ab3ddd4ba7f73e"
     },
     {
       "id": "premier-devcon-2026",
@@ -464,15 +130,6 @@
       "descriptionSha256": "32ce645a77e70b5acfde54450520d39ada7ccbacc40f8277018cf24a745c68ed"
     },
     {
-      "id": "india-luma-4al1ai5x",
-      "slug": "born-up-devcon-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-03T06:00:00.000Z",
-      "endDate": "2026-11-03T06:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "6bcdedea3724c36c76aa711b1bb2fc88857f8ade235f7c982cc98ce91065e741"
-    },
-    {
       "id": "india-luma-h0x443s9",
       "slug": "money-house",
       "aliases": [
@@ -482,17 +139,6 @@
       "endDate": "2026-11-03T12:30:00.000Z",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "66144c0e023afe757c53c6d8b79588fa146d2ad446c0434734c6a9842d155b6a"
-    },
-    {
-      "id": "india-luma-08ogvz1i",
-      "slug": "ready-for-the-run-mumbai",
-      "aliases": [
-        "rrm"
-      ],
-      "startDate": "2026-11-03T06:30:00.000Z",
-      "endDate": "2026-11-03T09:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "2e66fa4808a8c4831537610339fc4f4edfd9c25b160d75813075320eeb95a7f3"
     },
     {
       "id": "ibw-official-media-accelerator-startup-cohort-11-03",
@@ -1484,51 +1130,6 @@
   ],
   "records": [
     {
-      "id": "curated-crafting-cryptoeconomy-conference-2026-10-29",
-      "name": "Crafting the Cryptoeconomy Conference 2026",
-      "startDate": "2026-10-29T08:30:00-04:00",
-      "endDate": "2026-10-30T17:30:00-04:00",
-      "timezone": "America/New_York",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://columbiaengineering.campusgroups.com/CDFT/rsvp_boot?id=376457",
-      "lane": "global",
-      "reason": "No known name, source ID or registration URL match. Public registration page has a hidden-location field; precise address is omitted even though it also appears in organizer prose.",
-      "evidence": [
-        {
-          "url": "https://columbiaengineering.campusgroups.com/CDFT/rsvp_boot?id=376457",
-          "fetchedAt": "2026-10-20T08:04:50.928Z",
-          "excerpt": "Crafting the Cryptoeconomy Conference by Center for Digital Finance & Technologies. Thu, Oct 29, 2026 8:30 AM – Fri, Oct 30, 2026 5:30 PM EDT (GMT-4). Private Location (sign in to display). Registration options: Day 1 - October 29; Day 2 - October 30. Agenda headings include Prediction Markets Research; Stablecoins in Practice; Quantum Computing; Ethereum Roadmap; Layer 2; Tokenization and Policy.",
-          "sha256": "a8310022bcd396612abbc0ebcb12da28d2f833215df8a5d2f68b73995ef06238",
-          "representation": "HTTP response HTML, public text and Event JSON-LD; hidden address omitted"
-        },
-        {
-          "url": "https://columbiaengineering.campusgroups.com/CDFT/rsvp_boot?id=376457",
-          "fetchedAt": "2026-10-20T08:11:04.394Z",
-          "excerpt": "Crafting the Cryptoeconomy Conference by Center for Digital Finance & Technologies. Thu, Oct 29, 2026 8:30 AM to Fri, Oct 30, 2026 5:30 PM EDT (GMT-4). Private Location (sign in to display). Day 1 and Day 2 registration options. New York, NY. Sessions: Prediction Markets Research; Stablecoins; Quantum Computing; Ethereum Roadmap; Layer 2; Tokenization and Policy. The program is subject to change.",
-          "sha256": "640f0d5878630d2862b213b8e56145120cb5612850a2ca73174e0bdc40619b52",
-          "representation": "html; visible page, with withheld location details excluded from excerpt"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:29:38.628Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://columbiaengineering.campusgroups.com/upload/columbiaengineering/2026/r3_image_upload_599694_2026_CBER_CONFERENCE_TITLE_SLIDE_2160_x_1080_px_0c03b968-86af-4011-9cf1-7f654ac04af2_91511238.png",
-        "fetchedAt": "2026-10-20T09:48:54.404Z",
-        "status": 200,
-        "local": "/events/curated-crafting-cryptoeconomy-conference-2026-10--d7e23ef6.webp",
-        "sourceSha256": "2ee8a05d2e90846e54b87159aea4c5bd015eda0ac307f605fe6048fe757f6ac6",
-        "sha256": "fdb9a056b197c76302e172ec37e41468ebf4d2a353f90d1d0603afe3d8c1f663",
-        "originalWidth": 1280,
-        "originalHeight": 640,
-        "width": 1280,
-        "height": 640,
-        "bytes": 64912
-      }
-    },
-    {
       "id": "curated-dubai-fintech-summit-2026-11-02",
       "name": "Dubai FinTech Summit 2026",
       "startDate": "2026-11-02",
@@ -2400,84 +2001,6 @@
       }
     },
     {
-      "id": "discovery-evt-4GbxA81G5iwo5UA",
-      "name": "Bitcoin en las Universidades en Universidad de Belgrano",
-      "startDate": "2026-10-27T14:00:00.000Z",
-      "endDate": "2026-11-02T16:00:00.000Z",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-4GbxA81G5iwo5UA",
-      "url": "https://luma.com/u0uhl239",
-      "lane": "americas",
-      "reason": "No inventory match. One registration covers two explicitly dated sessions; the date range must not be described as continuous programming.",
-      "evidence": [
-        {
-          "url": "https://luma.com/u0uhl239",
-          "fetchedAt": "2026-10-20T08:05:05.410Z",
-          "excerpt": "evt-4GbxA81G5iwo5UA; start 2026-10-27T14:00:00.000Z; end 2026-11-02T16:00:00.000Z; America/Argentina/Buenos_Aires; public, registration open, approval false. Fechas: 27 de octubre y 2 de noviembre de 11:00 a 13:00 hs. Dirección: Zabala 1837, 1er Subsuelo, Auditorio Roca. Bitcoin, Blockchain, Minería, Exchanges y Finanzas Descentralizadas; prevención de estafas; juegos y práctica en vivo; Q&A.",
-          "sha256": "96c2e226b99342606060f1fdde64075f5e708636df26280472468c29100738bc",
-          "representation": "html; __NEXT_DATA__ and Spanish description"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:08.904Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/rv/1149e1c7-9de2-435b-a535-2b20b09b384a.png",
-        "fetchedAt": "2026-10-20T09:49:19.243Z",
-        "status": 200,
-        "local": "/events/discovery-evt-4gbxa81g5iwo5ua-81ce7051.webp",
-        "sourceSha256": "09ce699ae9fe3fa091cc82422f6b3ffe21a52db5a4d8ee1fee94e62dc9b2fdfd",
-        "sha256": "32cdecec9d0c0b211c7a6a82f61ed6fb663b40912a63eed575dcb1b295090dc3",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 104120
-      }
-    },
-    {
-      "id": "discovery-evt-VGgpJ5y4iCEv7z0",
-      "name": "Hackathon EDU by LABITCONF",
-      "startDate": "2026-10-30T11:00:00.000Z",
-      "endDate": "2026-11-01T00:00:00.000Z",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-VGgpJ5y4iCEv7z0",
-      "url": "https://luma.com/cwhw1uls",
-      "lane": "americas",
-      "reason": "Distinct educational hackathon, not the LABITCONF main conference. Public application is open but restricted to EDU HUB members from accredited universities; eligibility is stated in the description.",
-      "evidence": [
-        {
-          "url": "https://luma.com/cwhw1uls",
-          "fetchedAt": "2026-10-20T08:07:34.282Z",
-          "excerpt": "evt-VGgpJ5y4iCEv7z0; 2026-10-30T11:00:00.000Z to 2026-11-01T00:00:00.000Z; America/Argentina/Buenos_Aires; Centro Costa Salguero; public, registration open, require_approval true. Exclusiva para miembros de EDU HUB. Si tu universidad está acreditada a LABITCONF 2026, este es tu evento. Equipos de 4 a 5; inscripción individual; solo participants assigned a team. Tracks: Impacto y Comunidad, Nueva Educación, Inclusión Financiera, Creator Economy. Universities not yet accredited can write to contacto@labitconf.com.",
-          "sha256": "bf172b994dc1a5235a0b03034dd16d6eb4aa01091b93e2fa0b974f259b8b5f43",
-          "representation": "html; __NEXT_DATA__ and Spanish description"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:09.020Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/r5/81dfab7f-f2ac-4adf-bac9-87d442481c12.jpg",
-        "fetchedAt": "2026-10-20T09:49:19.950Z",
-        "status": 200,
-        "local": "/events/discovery-evt-vggpj5y4icev7z0-6b8dd625.webp",
-        "sourceSha256": "61f6ba8b082bbd10dd99140a821c323f0b0d77afee885fbdec2056cd6addf7b4",
-        "sha256": "6989a4eeb7999b0c880bfc611d32af494c5d54f51dbabd9c7026afbb667a2bc1",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 71724
-      }
-    },
-    {
       "id": "discovery-evt-Ka8BADDI3GzanUg",
       "name": "ETH CALI, A FRONTIER CITY",
       "startDate": "2026-12-25T05:30:00.000Z",
@@ -2825,45 +2348,6 @@
       }
     },
     {
-      "id": "luma-evt-lzupoprFFkUQski",
-      "name": "AI & Web3 Music Meetup",
-      "startDate": "2026-10-30T23:00:00.000Z",
-      "endDate": "2026-10-31T01:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-lzupoprFFkUQski",
-      "url": "https://luma.com/eitsogbg",
-      "lane": "americas",
-      "reason": "Exact event is in events-cache.json as luma-evt-lzupoprFFkUQski, absent from runtime.",
-      "evidence": [
-        {
-          "url": "https://luma.com/eitsogbg",
-          "fetchedAt": "2026-10-20T08:10:00.490Z",
-          "excerpt": "evt-lzupoprFFkUQski; 2026-10-30T23:00:00.000Z to 2026-10-31T01:00:00.000Z; America/Los_Angeles; 4133 University Wy NE, Seattle, WA 98105; Big Time Brewery's back room. Public, open, approval false. Co-hosted by Shawn Porter and Lady RJ of Ignite Radio. AI-assisted music and on-chain platforms; short presentation and recorded music. Free to attend; purchase food or a drink requested.",
-          "sha256": "fb92adde25238e3b3064333617f6da7f43be1756524579e23989d760a32eff71",
-          "representation": "html; __NEXT_DATA__ and event description"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:14.856Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/16/d9d3b683-4645-498f-bec9-021dd5528d91.png",
-        "fetchedAt": "2026-10-20T09:49:27.933Z",
-        "status": 200,
-        "local": "/events/luma-evt-lzupoprffkuqski-f175fe2f.webp",
-        "sourceSha256": "7aecbf565104e4118c0f3a1c153f1fda4d252013768a70d275f5fae2a14cfea0",
-        "sha256": "9a837c92c22a386b692e552364e5b9fdf421f64f2e991dc4aef2a190ebb08818",
-        "originalWidth": 1600,
-        "originalHeight": 2400,
-        "width": 1067,
-        "height": 1600,
-        "bytes": 140366
-      }
-    },
-    {
       "id": "luma-host-evt-evt-vZ1HR9Rka8ch50U",
       "name": "Superteam Canada Community Call",
       "startDate": "2027-01-07T17:00:00.000Z",
@@ -2900,123 +2384,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 68140
-      }
-    },
-    {
-      "id": "discovery-evt-Hjvm4014VjuSoa4",
-      "name": "Toronto VibeStation",
-      "startDate": "2026-10-30T13:30:00.000Z",
-      "endDate": "2026-10-30T22:00:00.000Z",
-      "timezone": "America/Toronto",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-Hjvm4014VjuSoa4",
-      "url": "https://luma.com/mspwm8hn",
-      "lane": "americas",
-      "reason": "Explicit October 30 occurrence with its own event ID; not inferred from recurrence.",
-      "evidence": [
-        {
-          "url": "https://luma.com/mspwm8hn",
-          "fetchedAt": "2026-10-20T08:06:47.319Z",
-          "excerpt": "evt-Hjvm4014VjuSoa4; Toronto VibeStation; 2026-10-30T13:30:00.000Z to 22:00:00.000Z; America/Toronto; Toronto, Canada; public, open, approval true, guests-only address. Superteam Canada coworking, project work, team formation, drinks, snacks and lunch. Free, approval required.",
-          "sha256": "82f390fb0ea6b3e87901d43291e8c534d5cd42aaadaad55012be3e67bf162fb6",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:17.557Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/of/441cfe7d-c114-42ae-9e48-43654501c52d.png",
-        "fetchedAt": "2026-10-20T09:49:29.166Z",
-        "status": 200,
-        "local": "/events/discovery-evt-fcjhbklpkjjhs08-0f48898e.webp",
-        "sourceSha256": "e4b24966c3b613e5a629a03c426e77ecfec436f5f8a63f41cd2dd55cb4c1a874",
-        "sha256": "6b3848e6374e7dc5a55dfa540c2cb121d30a5884173d05fa663838852b61ff84",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 53744
-      }
-    },
-    {
-      "id": "discovery-evt-N8Y7ox5RWrVULyV",
-      "name": "Montreal VibeStation",
-      "startDate": "2026-10-30T13:30:00.000Z",
-      "endDate": "2026-10-30T22:00:00.000Z",
-      "timezone": "America/Toronto",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-N8Y7ox5RWrVULyV",
-      "url": "https://luma.com/auj78wwi",
-      "lane": "americas",
-      "reason": "Explicit October 30 occurrence with a distinct event ID and URL.",
-      "evidence": [
-        {
-          "url": "https://luma.com/auj78wwi",
-          "fetchedAt": "2026-10-20T08:06:48.235Z",
-          "excerpt": "evt-N8Y7ox5RWrVULyV; Montreal VibeStation; 2026-10-30T13:30:00.000Z to 22:00:00.000Z; America/Toronto; Montréal, Canada; public, open, approval true, guests-only address. Coworking, project work and finding team members. Drinks, snacks and lunch served; free with approval.",
-          "sha256": "5039451fcd52621b98abb4368661fe1a76bd5a24944830d46b90434b6ca48ee1",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:17.613Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/xe/f30bb02b-99fc-4f1b-af66-3694971ef23f.png",
-        "fetchedAt": "2026-10-20T09:49:29.024Z",
-        "status": 200,
-        "local": "/events/discovery-evt-ucvyelutcmrfegu-2b66225c.webp",
-        "sourceSha256": "9271a1c79f6c9147b175a71d6e216c27580b0f6935381478d87b258da9a41059",
-        "sha256": "3264774bce1b326514c85096721232c6bb827a1237f4e58e0702096e2650d374",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 61788
-      }
-    },
-    {
-      "id": "discovery-evt-N58HD6XQiQjOqyw",
-      "name": "Vancouver VibeStation",
-      "startDate": "2026-10-30T16:30:00.000Z",
-      "endDate": "2026-10-31T01:00:00.000Z",
-      "timezone": "America/Vancouver",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-N58HD6XQiQjOqyw",
-      "url": "https://luma.com/7kc2frg9",
-      "lane": "americas",
-      "reason": "Explicit October 30 occurrence; distinct ID and URL, no inventory match.",
-      "evidence": [
-        {
-          "url": "https://luma.com/7kc2frg9",
-          "fetchedAt": "2026-10-20T08:06:48.821Z",
-          "excerpt": "evt-N58HD6XQiQjOqyw; Vancouver VibeStation; 2026-10-30T16:30:00.000Z to 2026-10-31T01:00:00.000Z; America/Vancouver; Vancouver, Canada; public, open, approval true, guests-only address. Coworking, project work, finding team members; drinks, snacks and lunch; free with approval.",
-          "sha256": "ea6fbfdbc223f99369cb388abc1c4f69ed9bb8e06f0e673cd0c683c76f5d96a2",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:18.599Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/fu/a7de904a-1152-4af6-9239-5796a082b8ad.png",
-        "fetchedAt": "2026-10-20T09:49:29.967Z",
-        "status": 200,
-        "local": "/events/discovery-evt-61qmi4lir0kzsdr-151ce3d6.webp",
-        "sourceSha256": "dbdf8ad8adb8f52ddfbea5968972144cb4640af902d323c4a1c07e20bebcadad",
-        "sha256": "bca7914547d89b6219e9b1b92aa1fd979050de9a580d11795fcb72bad01a22b7",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 59252
       }
     },
     {
@@ -3134,45 +2501,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 59252
-      }
-    },
-    {
-      "id": "discovery-evt-aY6cwqLQyssLxaR",
-      "name": "Skyline Coworking",
-      "startDate": "2026-10-30T13:30:00.000Z",
-      "endDate": "2026-10-30T21:30:00.000Z",
-      "timezone": "America/New_York",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-aY6cwqLQyssLxaR",
-      "url": "https://luma.com/bpcyytyu",
-      "lane": "americas",
-      "reason": "Explicit October 30 occurrence; distinct event ID and URL.",
-      "evidence": [
-        {
-          "url": "https://luma.com/bpcyytyu",
-          "fetchedAt": "2026-10-20T08:07:33.163Z",
-          "excerpt": "evt-aY6cwqLQyssLxaR; Skyline Coworking; 2026-10-30T13:30:00.000Z to 21:30:00.000Z; America/New_York; New York, United States; public, open, approval true, guests-only address. Open Friday coworking for the Solana community; coffee and snacks.",
-          "sha256": "941bc5e31a6fd4771a58c5853435a334c31fa5373907f4695d08f0e9eb1a901e",
-          "representation": "html; __NEXT_DATA__; withheld location details excluded"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:22.825Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/88/2b240971-9b11-4499-8a41-ebf2fe560586.jpg",
-        "fetchedAt": "2026-10-20T09:49:30.788Z",
-        "status": 200,
-        "local": "/events/discovery-evt-ay6cwqlqysslxar-747bb260.webp",
-        "sourceSha256": "f17445d3adabb9b286c04035a19c89b0854e6c1ca464b64a9cfbd65ca7009d48",
-        "sha256": "860a4cdaefbdabd998f5acaddb5ccb14e9f65b78b92b1b0069745801cc648c90",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 101476
       }
     },
     {
@@ -3371,43 +2699,6 @@
       }
     },
     {
-      "id": "mu-316962667",
-      "name": "[DE] Bitcoin Beginner Workshops - Entdecke Bitcoin",
-      "startDate": "2026-11-02T19:00:00+01:00",
-      "endDate": "2026-11-02T21:00:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/bitcoin-lab-berlin/events/316962667/",
-      "lane": "europe",
-      "reason": "No matching source identity. The page explicitly assigns Bitcoin inheritance to November 2; no later recurrence generated.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/bitcoin-lab-berlin/events/316962667/",
-          "fetchedAt": "2026-10-20T08:04:17.744Z",
-          "excerpt": "startDate: 2026-11-02T19:00:00+01:00; endDate: 2026-11-02T21:00:00+01:00. Treffpunkt: w3.hub, Möckernstrasse 120, 10963 Berlin. Die folgenden Workshops sind immer kostenlos. 02.11.: Bitcoin vererben. Dieses Event wird nicht aufgezeichnet.",
-          "sha256": "8ebff098a4103e9e9ab176541816a6a23ebcbdb71eb974b3897e7a236d5e5f4f",
-          "representation": "Public HTML and Event JSON-LD field excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:27.374Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/2/e/2/4/600_519371812.jpeg",
-        "fetchedAt": "2026-10-20T09:49:34.258Z",
-        "status": 200,
-        "local": "/events/mu-316962667-20bc80fc.webp",
-        "sourceSha256": "4ed6d378fd3b92381ab0119c0ae0a672f84e3f90b172ebf8ca382c82bfc31134",
-        "sha256": "5812b7ad890e5f6755f993e4f4821a99809f4e1ee5a170c8fb2add906ec01059",
-        "originalWidth": 597,
-        "originalHeight": 336,
-        "width": 597,
-        "height": 336,
-        "bytes": 36036
-      }
-    },
-    {
       "id": "mu-316893847",
       "name": "Socratic seminar BitcoinAmsterdam, November 5, 2026",
       "startDate": "2026-11-05T17:30:00+01:00",
@@ -3442,43 +2733,6 @@
         "width": 600,
         "height": 338,
         "bytes": 54006
-      }
-    },
-    {
-      "id": "mu-316996838",
-      "name": "Bitcoin Turns 18",
-      "startDate": "2026-10-31T13:00:00Z",
-      "endDate": "2026-10-31T16:00:00Z",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/lisbon-bitcoin-maximalists/events/316996838/",
-      "lane": "europe",
-      "reason": "No matching identity. Used explicit ISO source timestamps, not the inconsistent WEST abbreviation displayed for a post-DST date.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/lisbon-bitcoin-maximalists/events/316996838/",
-          "fetchedAt": "2026-10-20T08:05:06.097Z",
-          "excerpt": "Bitcoin Turns 18. startDate: 2026-10-31T13:00:00Z; endDate: 2026-10-31T16:00:00Z. Nina - Brunch & Speciality Coffee, R. Cais das Naus 2 B, 1990-304 Lisboa, Portugal. So this time we’re doing lunch. Read the whitepaper beforehand.",
-          "sha256": "b212870eef299e4cd846c18b1146d753d24162ee2bf47d5274b22127d70328f1",
-          "representation": "Public HTML and Event JSON-LD field excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:30.746Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/a/5/1/2/600_536622258.jpeg",
-        "fetchedAt": "2026-10-20T09:49:36.540Z",
-        "status": 200,
-        "local": "/events/mu-316996838-27bc1ab3.webp",
-        "sourceSha256": "66fcf25bd81f946a49c00eab9940564a6871ce513ac09c69e73371a5cff434a4",
-        "sha256": "04dce8e1082f2f2536d2f72d33f0eb4c1715e0b245dfda52069013f279f60dc7",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 12742
       }
     },
     {
@@ -3600,43 +2854,6 @@
       }
     },
     {
-      "id": "mu-316958855",
-      "name": "Crypto Taxation in Greece (Φορολογία Κρυπτονομισμάτων στην Ελλάδα)",
-      "startDate": "2026-10-30T19:30:00+02:00",
-      "endDate": "2026-10-30T22:30:00+02:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/blockchaingreece-0/events/316958855/",
-      "lane": "europe",
-      "reason": "No source ID, URL or name/date match. Primary provides a named legal/tax panel and explicit upcoming dates.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/blockchaingreece-0/events/316958855/",
-          "fetchedAt": "2026-10-20T08:06:26.028Z",
-          "excerpt": "startDate: 2026-10-30T19:30:00+02:00; endDate: 2026-10-30T22:30:00+02:00. SuiHub Athens, Agiou Markou 22, Athina 105 60. Οι ομιλητές είναι: Ο Βαγγέλης Αηδόνης είναι δικηγόρος; Ο Κωνσταντίνος Νανόπουλος είναι φοροτεχνικός. This meetup is about tax and legal questions about cryptocurrencies in Greece. It will be held in Greek but you are welcome to join us in any case, you can ask questions in English.",
-          "sha256": "810601521b910ae493fe1bb9a3927661e974238a1380c16dffeb9f71cf653cce",
-          "representation": "Public HTML and Event JSON-LD excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:35.348Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/1/0/6/1/600_536584193.jpeg",
-        "fetchedAt": "2026-10-20T09:49:41.524Z",
-        "status": 200,
-        "local": "/events/mu-316958855-6d8f794e.webp",
-        "sourceSha256": "eece559e89b8e9ae575b7688c27ab35066fe0cb39b2440140abf0bf38edb600c",
-        "sha256": "de744bfbc08578419e4ad20ac191d983e457c8af9dbd273262bde296e23a2e77",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 46288
-      }
-    },
-    {
       "id": "mu-316959157",
       "name": "onchainaustria.at Weihnachtsfeier 2026: BUNKER MODE",
       "startDate": "2026-11-18T18:00:00+01:00",
@@ -3710,48 +2927,6 @@
       }
     },
     {
-      "id": "mu-317050872",
-      "name": "Whitepaper Day BBQ [acto asociado a Barcelona Bitcoin Only]",
-      "startDate": "2026-10-31T14:00:00+01:00",
-      "endDate": "2026-10-31T17:00:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/bitcoin-barcelona/events/317050872/",
-      "lane": "europe",
-      "reason": "No matching identity. Organizer's Meetup page supplies the ISO date and links required Satlantis booking; that booking page says location To be announced. Retained city only, despite venue disclosure on Meetup. One event across both platforms.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/bitcoin-barcelona/events/317050872/",
-          "fetchedAt": "2026-10-20T08:08:08.442Z",
-          "excerpt": "startDate: 2026-10-31T14:00:00+01:00; endDate: 2026-10-31T17:00:00+01:00. Desde la Barcelona Cypherpunk Conference (BCC) queremos reunir a la comunidad para celebrar el Whitepaper Day. El registro en la página del meetup no es suficiente. Reserva tu plaza en este enlace: https://www.satlantis.io/events/1002893/whitepaper-day-bbq",
-          "representation": "Public HTML and Event JSON-LD excerpts; venue omitted"
-        },
-        {
-          "url": "https://www.satlantis.io/events/1002893/whitepaper-day-bbq",
-          "fetchedAt": "2026-10-20T08:08:29.169Z",
-          "excerpt": "Whitepaper Day BBQ. To be announced. 31 Oct Saturday 2:00 PM - 5:00 PM CET. Hosted by BCC 8333. The Barcelona Cypherpunk Conference (BCC) is bringing the community together to celebrate Whitepaper Day.",
-          "representation": "Public HTML text excerpts; date/year comes from the linked organizer Meetup page"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:38.076Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/d/3/2/5/600_536694053.jpeg",
-        "fetchedAt": "2026-10-20T09:49:42.898Z",
-        "status": 200,
-        "local": "/events/mu-317050872-565afdab.webp",
-        "sourceSha256": "3403a3322b98f4ce77a9b09e4a17f66eb13a9786774996ae027617e177883ba9",
-        "sha256": "23d5348e846c8d4cfe2fb224d6432e7a63d6977861bbd3ea264c57cccaed6c27",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 25174
-      }
-    },
-    {
       "id": "mu-316925041",
       "name": "Crypto Coffee Hangout",
       "startDate": "2026-11-07T12:00:00Z",
@@ -3821,84 +2996,6 @@
         "width": 1280,
         "height": 720,
         "bytes": 42338
-      }
-    },
-    {
-      "id": "curated-bce-3-bitcoin-white-paper-day-2026-10-31",
-      "name": "BCE#3: Bitcoin White Paper Day",
-      "startDate": "2026-10-31",
-      "endDate": "2026-11-01",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://bce-bip21.fr/",
-      "lane": "europe",
-      "reason": "No matching BCE/BIP-21 name or URL identity. Organizer and edition-specific Pretix page agree on the 2026 dates. Date-only precision avoids conflicting closing hours and obsolete June footer copy; both actual daily venues retained.",
-      "evidence": [
-        {
-          "url": "https://bce-bip21.fr/",
-          "fetchedAt": "2026-10-20T08:09:45.251Z",
-          "excerpt": "Samedi 31 Octobre 2026. Espace Dubail 18 Passage Dubail, 75010 Paris. Dimanche 01 Novembre 2026. chez Ginette 101 rue Caulaincourt, 75018 Paris. Le protocole ARK; Portefeuilles Multisig et MPC; Comptabilité Bitcoin; Nœud de routage Lightning Network.",
-          "representation": "Public organizer HTML text excerpts; dates and programme verified, inconsistent clock times omitted"
-        },
-        {
-          "url": "https://pretix.eu/BCE.BIP-21/BCE3/",
-          "fetchedAt": "2026-10-20",
-          "excerpt": "BCE#3 White paper day 31 Octobre 2026 – jusqu’à 1 Novembre 2026. paris 18 passage Dubail. BCE#3 35,00 €.",
-          "representation": "Public edition-specific ticket page via webfetch; retrieval date recorded at day precision"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:38.990Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://bce-bip21.fr/wp-content/uploads/2026/09/btc-BCE3--1024x341.jpg",
-        "fetchedAt": "2026-10-20T09:49:43.987Z",
-        "status": 200,
-        "local": "/events/curated-bce-3-bitcoin-white-paper-day-2026-10-31-86c6ef5b.webp",
-        "sourceSha256": "4eccb1bb5b00e07e888372bcaa31782cad303cb7af0f4dd848a7c091fece67af",
-        "sha256": "df07ba4ff425e1d99ac86b752c47ef27f4e1617ab43af2eb6bded78d6e3e83b5",
-        "originalWidth": 1024,
-        "originalHeight": 341,
-        "width": 1024,
-        "height": 341,
-        "bytes": 35966
-      }
-    },
-    {
-      "id": "w3v-btc-balkans-2026",
-      "name": "BTC Balkans 2026",
-      "startDate": "2026-10-31",
-      "endDate": "2026-11-01",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "url": "https://btcbalkans.com/en",
-      "lane": "europe",
-      "reason": "Source cache already contains the same organizer URL and dated name; absent runtime. Primary gives dates but no verified full-event clock times in the opened page, so source-cache hours are not repeated.",
-      "evidence": [
-        {
-          "url": "https://btcbalkans.com/en",
-          "fetchedAt": "2026-10-20T08:05:58.346Z",
-          "excerpt": "Dates 31.10 - 01.11 • 2026. Location Sofia, Bulgaria • Inter Expo Center. Format Keynotes • Panels • Workshops. Meet local groups, contributors, and open-source projects from across the region. Hands-on sessions for developers, educators, and newcomers.",
-          "representation": "Public organizer HTML text excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:42.656Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://btcbalkans.com/social-share.jpg",
-        "fetchedAt": "2026-10-20T09:49:46.230Z",
-        "status": 200,
-        "local": "/events/w3v-btc-balkans-2026-ef3c567a.webp",
-        "sourceSha256": "233e21b898e73062f9cd51ae1e8834608ccb3fcce335a52872d00924d0f3ce07",
-        "sha256": "618002696007762506d3017eb6665968dba6d777457577719b77376eb91e2310",
-        "originalWidth": 1200,
-        "originalHeight": 630,
-        "width": 1200,
-        "height": 630,
-        "bytes": 37900
       }
     },
     {
@@ -4024,44 +3121,6 @@
       }
     },
     {
-      "id": "luma-evt-r8RE9W5oFCCIL0x",
-      "name": "The Future of Institutional Finance: AI & Digital Assets",
-      "startDate": "2026-11-03T10:00:00+08:00",
-      "endDate": "2026-11-03T12:00:00+08:00",
-      "timezone": "Asia/Hong_Kong",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-r8RE9W5oFCCIL0x",
-      "url": "https://luma.com/empjdzmc",
-      "lane": "asia-africa",
-      "reason": "Exact URL in source cache, with empty description; absent from runtime. Public approval-required panel, not an inferred flagship side event.",
-      "evidence": [
-        {
-          "url": "https://luma.com/empjdzmc",
-          "fetchedAt": "2026-10-20T08:05:28.977Z",
-          "excerpt": "Date: 3 November 2026; Time: 10:00 AM-12:00 PM HKT; Venue: 14th Floor, Three Exchange Square, 8 Connaught Place, Central, Hong Kong. Discussion themes: AI's role in institutional financial services; digital assets and tokenisation; blockchain infrastructure, security, and institutional adoption. Attendance is subject to registration approval and venue capacity. visibility=public; geo_address_visibility=public.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts, punctuation normalized"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:47.113Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/ja/7dac170a-bffa-4231-ba83-948d2630525a.png",
-        "fetchedAt": "2026-10-20T09:49:48.901Z",
-        "status": 200,
-        "local": "/events/luma-evt-r8re9w5ofccil0x-ec9c5aa2.webp",
-        "sourceSha256": "9594a219ddd3c68466412bd514992a489abba4ce23b4ee1afbbbbadb4f289321",
-        "sha256": "297aafd479e3ec84983cd3a4e0730151b81d2c7fb89bcac91232995de0b6ce04",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 244544
-      }
-    },
-    {
       "id": "luma-evt-47w3UgAAyV9kHHi",
       "name": "Merkle Science Meet Hong Kong: Asia's Digital Asset & Compliance Gateway",
       "startDate": "2026-11-04T13:30:00+08:00",
@@ -4179,158 +3238,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 158976
-      }
-    },
-    {
-      "id": "discovery-evt-C3uwilHHM2nQueB",
-      "name": "Base Builder Meetup",
-      "startDate": "2026-10-31T12:00:00+01:00",
-      "endDate": "2026-10-31T16:00:00+01:00",
-      "timezone": "Africa/Lagos",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-C3uwilHHM2nQueB",
-      "url": "https://luma.com/nv0py8nu",
-      "lane": "asia-africa",
-      "reason": "No inventory URL/event-ID/name-date match. Primary public listing verifies date, organizer, physical attendance and programme; host approval is explicit.",
-      "evidence": [
-        {
-          "url": "https://luma.com/nv0py8nu",
-          "fetchedAt": "2026-10-20T08:04:00.696Z",
-          "excerpt": "A gathering of builders, founders, and innovators building on Base. Join us at UNILAG, Lagos, for conversations, connections, and ideas around building, shipping, and getting real users for onchain products. 30 builders. Approval Required. Location: University of Lagos, University Road Lagos Mainland Akoka, Yaba, Lagos 101245. start_at=2026-10-31T11:00:00.000Z; end_at=2026-10-31T15:00:00.000Z; timezone=Africa/Lagos; visibility=public.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:49.398Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/4s/bc77282a-659e-4feb-a49f-0c40bf0509b4.jpg",
-        "fetchedAt": "2026-10-20T09:49:51.429Z",
-        "status": 200,
-        "local": "/events/discovery-evt-c3uwilhhm2nqueb-37553c5f.webp",
-        "sourceSha256": "92a68b726968367a0b466a4d991a4a9d00893ff659942d27876ada559e049d29",
-        "sha256": "d298ba55733a9ea5d265ae574fc52e07a0567b99452be26b2939ebfbce1a6fd4",
-        "originalWidth": 1600,
-        "originalHeight": 1566,
-        "width": 1600,
-        "height": 1566,
-        "bytes": 197556
-      }
-    },
-    {
-      "id": "discovery-evt-RHhcoJ4MoApAvw1",
-      "name": "SuiHub Lagos: The Linq Experience",
-      "startDate": "2026-10-31T12:00:00+01:00",
-      "endDate": "2026-10-31T16:00:00+01:00",
-      "timezone": "Africa/Lagos",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-RHhcoJ4MoApAvw1",
-      "url": "https://luma.com/n35ilz33",
-      "lane": "asia-africa",
-      "reason": "No inventory identity match. Public in-person community/product demonstration with a substantive technical programme; not a financial-return webinar.",
-      "evidence": [
-        {
-          "url": "https://luma.com/n35ilz33",
-          "fetchedAt": "2026-10-20T08:04:01.280Z",
-          "excerpt": "Daniel, Emmanuel and Favour, co-founders of Linq; Linq app; Linq Telegram bot; Linqswitch; integrate Linq's APIs; why Linq built on Sui; live demo, plus open Q&A. No technical background needed. Location: 371 Borno Way, Alagomeji-Yaba, Lagos 101245. start_at=2026-10-31T11:00:00.000Z; end_at=2026-10-31T15:00:00.000Z; timezone=Africa/Lagos; visibility=public; require_approval=false.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:50.844Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/sh/890de47e-e6e4-4b4f-ba54-b469d9a3b9b7.png",
-        "fetchedAt": "2026-10-20T09:49:52.067Z",
-        "status": 200,
-        "local": "/events/discovery-evt-rhhcoj4moapavw1-90a5fa0f.webp",
-        "sourceSha256": "5f582cabbff9dc4c83ecca376c788173afd126bca815f0bc6bfb4b7776c7260b",
-        "sha256": "df9a794808c236cac99d49956f31288d943a4999cf582dc257d1eaeee282f911",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 58926
-      }
-    },
-    {
-      "id": "discovery-evt-lney7efAlAR4ckm",
-      "name": "Bitcoin Indonesia Community Online Meetup",
-      "startDate": "2026-10-30T19:30:00+07:00",
-      "endDate": "2026-10-30T20:30:00+07:00",
-      "timezone": "Asia/Jakarta",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-lney7efAlAR4ckm",
-      "url": "https://luma.com/w6dkwyri",
-      "lane": "asia-africa",
-      "reason": "No inventory match. Explicitly dated organizer learning session with presentations/tutorials. Luma's location_type=offline is contradicted by its title, manual location and programme, all of which say online. Set attendanceMode=online, omit geographic address and do not emit Google Event markup.",
-      "evidence": [
-        {
-          "url": "https://luma.com/w6dkwyri",
-          "fetchedAt": "2026-10-20T08:06:40.612Z",
-          "excerpt": "Bitcoin Indonesia Community Online Meetup. start_at=2026-10-30T12:30:00.000Z; end_at=2026-10-30T13:30:00.000Z; timezone=Asia/Jakarta; visibility=public. Public manual address: Online Event. Link Live Stream: Bitcoin Indonesia's Telegram Group. Waktu: 7:30 PM WIB waktu Jakarta. Agenda: Presentasi, Tutorial, Berjejaring. Luma location_type is offline despite this explicit online programme.",
-          "representation": "Primary-page HTML: embedded event fields and public description_mirror; selected excerpts and attendance-mode conflict noted"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:56.023Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/3n/45a5a0d6-78e6-43b7-a61f-84d182df8953.jpg",
-        "fetchedAt": "2026-10-20T09:49:55.954Z",
-        "status": 200,
-        "local": "/events/discovery-evt-lney7efalar4ckm-eba9956a.webp",
-        "sourceSha256": "46d49d6e891704ee36d89fc43645e9fefd19ef6a1a7d580c30047cc944a6e0d7",
-        "sha256": "d199acbcba6753ad66d21b10f1aa7ef073d91011287ac860cc5dd9a9e5cac58e",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 67232
-      }
-    },
-    {
-      "id": "discovery-evt-dH0OIQgV4mlarUH",
-      "name": "Bitcoin Indonesia Community Meetup Jakarta Barat 01 November 2026",
-      "startDate": "2026-11-01T15:00:00+07:00",
-      "endDate": "2026-11-01T17:00:00+07:00",
-      "timezone": "Asia/Jakarta",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-dH0OIQgV4mlarUH",
-      "url": "https://luma.com/yo5uyb5d",
-      "lane": "asia-africa",
-      "reason": "Distinct West Jakarta occurrence with no inventory URL, ID or name/date match. Primary verifies the privacy topic and public venue.",
-      "evidence": [
-        {
-          "url": "https://luma.com/yo5uyb5d",
-          "fetchedAt": "2026-10-20T08:06:41.255Z",
-          "excerpt": "Bitcoin Indonesia Community Meetup Jakarta Barat 01 November 2026. start_at=2026-11-01T08:00:00.000Z; end_at=2026-11-01T10:00:00.000Z; timezone=Asia/Jakarta; visibility=public. Pentingnya Privasi dan Trik Menjaga Privasi di Bitcoin. Gratis (beli makan/minum sendiri). Public address: Aming Coffee Tanjung Duren, Jl. Tj. Duren Utara 4 No.463, RT.11/RW.3, Grogol petamburan, Kota Jakarta Barat 11470.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:57.004Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/ut/9c4245c8-0908-40a1-85ed-53cbb9bda769.png",
-        "fetchedAt": "2026-10-20T09:49:56.297Z",
-        "status": 200,
-        "local": "/events/discovery-evt-dh0oiqgv4mlaruh-d21378f4.webp",
-        "sourceSha256": "51232955d98294fb8a06cf640f16dcfac6b7309dd362d2e48530fda161ab11fa",
-        "sha256": "f0acccaaaa2349e01282b3ba062d6068e45d4c886588dee140cad357e6381e8f",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 99752
       }
     },
     {
@@ -4807,45 +3714,6 @@
         "width": 1600,
         "height": 1378,
         "bytes": 49852
-      }
-    },
-    {
-      "id": "luma-evt-szEAISbh7eCdngg",
-      "name": "ICONX New Delhi",
-      "startDate": "2026-11-01T09:30:00.000Z",
-      "endDate": "2026-11-01T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-szEAISbh7eCdngg",
-      "url": "https://luma.com/5dgtda35",
-      "lane": "india",
-      "reason": "Existing luma-evt-szEAISbh7eCdngg matches URL, ID and date. Public primary explicitly says automatic registration, no rank restriction and no organizer approval. No active, held or tombstoned identity.",
-      "evidence": [
-        {
-          "url": "https://luma.com/5dgtda35",
-          "fetchedAt": "2026-10-20T08:56:23.430Z",
-          "excerpt": "Sunday, 1 November 2026, 3:00 PM-8:00 PM IST. Aloft by Marriott New Delhi Aerocity, 5B, IGI T3 Road, New Delhi 110037. Free public event; registration confirmed automatically; organizer approval not required. Educational insights into Bitcoin mining and community development; Mining Race and Mining Grid updates. Dress code Business Casual. start_at 2026-11-01T09:30:00.000Z; end_at 2026-11-01T14:30:00.000Z; public; require_approval false.",
-          "sha256": "c76d9f2007e6916dcb5748948b31aa1d9f9a80a06e9d479d1f45e8e2fe093126",
-          "representation": "HTTP response HTML, bilingual organizer description and embedded event data"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:12.348Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/li/6787bc54-8178-4802-92ef-1e9712c166ad.png",
-        "fetchedAt": "2026-10-20T09:50:08.480Z",
-        "status": 200,
-        "local": "/events/luma-evt-szeaisbh7ecdngg-79525fe8.webp",
-        "sourceSha256": "b9ea398a51946559027495b7959f0e851d94b2e48bf690608db8310d64eff56f",
-        "sha256": "81bc9bcc4ac5dab4fb0f4273c21d7a3a9f1c5fdc2afb14512ecac95a8f4250d5",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 159188
       }
     },
     {
@@ -5705,19 +4573,6 @@
       ]
     },
     {
-      "url": "https://luma.com/uswtjrix",
-      "reason": "Organizer explicitly calls this an invitation-only executive lunch. Public page visibility alone is insufficient to treat the private gathering as eligible. No hidden venue used; not counted among verified missing recommendations.",
-      "lane": "asia-africa",
-      "evidence": [
-        {
-          "url": "https://luma.com/uswtjrix",
-          "fetchedAt": "2026-10-20T08:05:27.592Z",
-          "excerpt": "Ripple x Brinc Showcase: Executive Dealmaking Lunch. An exclusive, invitation-only Executive Dealmaking Lunch during Hong Kong FinTech Week. Attendance is strictly application-based. Date: Tuesday, 3 November 2026. Location: Private Venue (Shared upon registration approval). visibility=public; geo_address_visibility=guests-only.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/SEZDubaiApril2026",
       "id": "luma-batch-gu8tBdih1P3Z2rD",
       "reason": "Inventory records visibility=private, including the runtime alias. Primary still labels it Private Event. Preserve that source status; existing runtime inclusion does not authorize republishing it or disclosing the address.",
@@ -5802,20 +4657,6 @@
       ]
     },
     {
-      "url": "https://luma.com/ijy8hzbj",
-      "reason": "No inventory match, but substantive Web3 relevance is not established. Current public description is an AI and cross-disciplinary reading group; this edition's text selection is TBD. NEAR branding and IBW sheet membership alone are insufficient.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/ijy8hzbj",
-          "fetchedAt": "2026-10-20T08:51:05.442Z",
-          "excerpt": "NEAR Builder's Cafe reads original texts and asks what changes now that machines can read, reason and act. Examples are Turing, Shannon, Attention Is All You Need, Hayek and Ostrom. This edition: TBD. start_at 2026-10-31T12:30:00.000Z; public; guests-only address; approval required.",
-          "sha256": "3bc53dbc0a6ea4a0d71820b67fb243caf682125ef95443c9635e85b1b8120498",
-          "representation": "HTTP response HTML and public embedded event data"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/qzlsn6lt",
       "reason": "New identity with clear Ethereum privacy relevance, but the same primary page conflicts on closing time. Structured end is November 6 at 15:00 IST; body says November 3-6, 10:00-17:00 IST. No time selected or invented.",
       "lane": "india",
@@ -5840,22 +4681,6 @@
           "excerpt": "NEARVANA, ArQ Winter Residency. Logistics: Dates Late November (Exact dates shared upon acceptance); Location Coastal Kerala (Exact venue shared upon acceptance). Program includes martial arts, fishing, coastal walks and AI discussions. Structured start_at 2026-11-28T02:30:00.000Z; end_at 2026-11-29T17:00:00.000Z. Public application, approval required.",
           "sha256": "8e0d66c82540292d7c87858b5f18039e956aa3c2956c47b83e50cbe2e2990f0a",
           "representation": "HTTP response HTML and conflicting public event data"
-        }
-      ]
-    },
-    {
-      "url": "https://eventyay.com/fossasia/osh2026/",
-      "name": "Open Source Hub at Devcon 8 India",
-      "startDate": "2026-11-03T09:00:00+05:30",
-      "reason": "New, substantively verified Devcon hub with a dated FOSSASIA page. Held from the publication-ready set because its only event-specific OG cover returns HTTP 404. Forum pages expose only generic forum imagery; no placeholder substituted.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://eventyay.com/fossasia/osh2026/",
-          "fetchedAt": "2026-10-20T08:55:45.838Z",
-          "excerpt": "Open Source Hub. Tuesday, 3 November 2026 09:00 Asia/Kolkata to Friday, 6 November 2026 18:00. Dedicated space at Devcon 8 India for developers, maintainers, contributors and open source communities across the Ethereum ecosystem. Location Jio World Center, G Block, Bandra Kurla Complex, Mumbai. OG image points to /fossasia/osh2026/og-image, which returned 404 when checked.",
-          "sha256": "c5b3bded6acb93a1e3b55c1dedd31602cf346b16a18678116e194da4e16bbf33",
-          "representation": "Primary organizer HTTP response HTML"
         }
       ]
     },
@@ -5918,20 +4743,6 @@
       ]
     },
     {
-      "url": "https://luma.com/bittensor-hh",
-      "reason": "Existing held evt-M5g8PpCGqAuQZqE was previously flagged for October 27-31 description versus November 1 structured end. Current calendar still ends November 1. This pass did not establish a resolution or infer a checkout day.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/devcon8",
-          "fetchedAt": "2026-10-20T08:51:25.895Z",
-          "excerpt": "Bittensor Builders House, evt-M5g8PpCGqAuQZqE; start_at 2026-10-27T07:30:00.000Z; end_at 2026-11-01T04:30:00.000Z; Asia/Kolkata. Existing held identity retained.",
-          "sha256": "467065363fa7179988e10f578996b67f26fde6fa966c37dbf33459be2f0c5896",
-          "representation": "Official calendar HTML, public upcoming data"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/3xweds1f",
       "id": "luma-evt-CsOMOHKU1XlKEFj",
       "reason": "Exact existing accommodation-coordination hold, also present as an unpublished cache source. No evidence that it has become a scheduled Web3 program; not relabeled as a new event.",
@@ -5941,21 +4752,6 @@
           "url": "https://luma.com/devcon8",
           "fetchedAt": "2026-10-20T08:51:25.895Z",
           "excerpt": "Codecrax Stay | Affordable Accommodation for Devcon 8 & IBW Mumbai, evt-CsOMOHKU1XlKEFj. Same identity as the inventory's not-an-event hold.",
-          "sha256": "467065363fa7179988e10f578996b67f26fde6fa966c37dbf33459be2f0c5896",
-          "representation": "Official calendar HTML, public upcoming data"
-        }
-      ]
-    },
-    {
-      "url": "https://indiablockchainweek.com/",
-      "id": "ibw-official-ibw2026-pre-conference-vip-night-10-31",
-      "reason": "Existing VIP-night calendar hold preserved. Official calendar starts at 17:00 IST while the reviewed source and sheet use 19:00. Shared conference homepage is not sufficient to resolve this distinct evening's clock times. Already published identity is not new.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/devcon8",
-          "fetchedAt": "2026-10-20T08:51:25.895Z",
-          "excerpt": "IBW 2026 Pre-Conference VIP Night, calendar start_at 2026-10-31T11:30:00.000Z, Asia/Kolkata; URL indiablockchainweek.com. Existing held calendar row retained.",
           "sha256": "467065363fa7179988e10f578996b67f26fde6fa966c37dbf33459be2f0c5896",
           "representation": "Official calendar HTML, public upcoming data"
         }
@@ -6142,12 +4938,6 @@
       "lane": "americas"
     },
     {
-      "url": "https://conference.tum-blockchain.com/",
-      "id": "luma-batch-evt9GgBM7ScK61zT",
-      "reason": "Organizer's dated conference matches active tbc26 record and source-cache conference entries. Main conference, Digital Assets Day and hackathon are already represented by the active aggregate. Primary address is Friedenstraße 24, not the aggregator's 22C.",
-      "lane": "europe"
-    },
-    {
       "url": "https://luma.com/f4oc2a6w",
       "id": "luma-evt-8r1XuPjp1xyA9EO",
       "reason": "New Luma ID but the same HKGHH event as existing-unpublished nqz7gjqc: identical 3 November 19:00-21:00 schedule, Chef's Cuts venue, hosts and programme. Use as corroborating evidence for the existing occurrence, not a second listing.",
@@ -6157,18 +4947,6 @@
       "url": "https://devcon.org/en/",
       "id": "premier-devcon-2026",
       "reason": "Main Devcon is already published; distinct community programs are matched separately.",
-      "lane": "india"
-    },
-    {
-      "url": "https://www.indiablockchainweek.com/",
-      "id": "premier-indiabw-2026",
-      "reason": "Main IBW conference already published as premier-indiabw-2026. The alternate Luma registration in source cache is the same November 1-2 conference, not a new unpublished event.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/solana-summit-india",
-      "id": "ibw-official-solana-summit-india-11-02",
-      "reason": "Active exact event ID and URL. Existing audited description and hidden-location treatment preserved.",
       "lane": "india"
     },
     {
@@ -6199,24 +4977,6 @@
       "url": "https://luma.com/hr8w0hmd",
       "id": "india-luma-hr8w0hmd",
       "reason": "Exact active identity already published; both NEAR calendars point to the same occurrence.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/ndrr1yqe",
-      "id": "ibw-official-mip-20-road-to-devcon-10-24",
-      "reason": "Exact active identity already covers October 30. Old October 24 row in the IBW sheet is not a separate event.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/Team1Mumbai",
-      "id": "india-luma-team1mumbai",
-      "reason": "Active November 2 gala is distinct from the three newly verified university workshops; same gala event ID already published.",
-      "lane": "india"
-    },
-    {
-      "url": "https://indiablockchaintour.com/2026-nodes/mumbai/ticket",
-      "id": "premier-ibt-mumbai-2026",
-      "reason": "Devcon calendar's KonfHub Mumbai-node URL and the active organizer ticket URL refer to the same India Blockchain & AI Tour occurrence. Main tour and all seven remaining city nodes are already represented.",
       "lane": "india"
     },
     {
@@ -6531,12 +5291,6 @@
       "url": "https://www.cbcsummit.io/europe",
       "result": "verified",
       "note": "March 4, 2027, De Vere Grand Connaught, London; banking, compliance and stablecoins.",
-      "lane": "global"
-    },
-    {
-      "url": "https://columbiaengineering.campusgroups.com/CDFT/rsvp_boot?id=376457",
-      "result": "verified",
-      "note": "October 29-30, 2026; exact times and research program. Location field says private/sign-in required, so proposed listing retains only New York and does not reproduce the address in the description.",
       "lane": "global"
     },
     {
@@ -7752,21 +6506,9 @@
       "lane": "europe"
     },
     {
-      "url": "https://www.meetup.com/bitcoin-lab-berlin/events/316962667/",
-      "result": "verified-new",
-      "note": "November 2 workshop specifically covers Bitcoin inheritance.",
-      "lane": "europe"
-    },
-    {
       "url": "https://www.meetup.com/bitdevs-amsterdam/events/316893847/",
       "result": "verified-new",
       "note": "Independent Socratic seminar at SugarFactory. Organizer explicitly says no conference ticket is required.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://www.meetup.com/lisbon-bitcoin-maximalists/events/316996838/",
-      "result": "verified-new",
-      "note": "October 31 whitepaper-anniversary lunch. Used explicit ISO JSON-LD rather than the page's inconsistent WEST label.",
       "lane": "europe"
     },
     {
@@ -7806,12 +6548,6 @@
       "lane": "europe"
     },
     {
-      "url": "https://www.meetup.com/blockchaingreece-0/events/316958855/",
-      "result": "verified-new",
-      "note": "October 30 Greek crypto-tax panel. Legal proposals described as discussion topics, not enacted law.",
-      "lane": "europe"
-    },
-    {
       "url": "https://www.meetup.com/onchainaustria/events/316959157/",
       "result": "verified-new",
       "note": "November 18 community gathering covering Bitcoin, Ethereum, DeFi and self-custody.",
@@ -7827,12 +6563,6 @@
       "url": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
       "result": "verified-new",
       "note": "November 5 listener meetup in Haarlem, not the Bitcoin Amsterdam main conference.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://www.meetup.com/bitcoin-barcelona/events/317050872/",
-      "result": "verified-new-with-location-caveat",
-      "note": "October 31 BBQ; Meetup RSVP is insufficient. Linked booking page opened and its unannounced location respected.",
       "lane": "europe"
     },
     {
@@ -7854,21 +6584,9 @@
       "lane": "europe"
     },
     {
-      "url": "https://bce-bip21.fr/",
-      "result": "verified-new-with-date-only-times",
-      "note": "Explicit October 31-November 1, 2026 dates and two Paris venues. Some footer copy refers to June and hours conflict with ticketing, so only date precision retained.",
-      "lane": "europe"
-    },
-    {
       "url": "https://pretix.eu/BCE.BIP-21/BCE3/",
       "result": "verified-linked-ticketing",
       "note": "BCE#3 ticket page independently confirms October 31-November 1, 2026. No purchase or registration performed.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://btcbalkans.com/en",
-      "result": "existing-unpublished",
-      "note": "Primary confirms October 31-November 1, 2026 at Inter Expo Center. Date-only output avoids aggregator clock times.",
       "lane": "europe"
     },
     {
@@ -8130,12 +6848,6 @@
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/empjdzmc",
-      "result": "verified-existing-unpublished",
-      "note": "3 November institutional-finance panel. Public venue, registration approval required.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/f092bwll",
       "result": "verified-existing-unpublished",
       "note": "4 November Merkle Science programme; public venue, panels and demonstrations.",
@@ -8160,12 +6872,6 @@
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/uswtjrix",
-      "result": "held-invitation-only",
-      "note": "Public Luma page but organizer explicitly calls the executive lunch invitation-only. Kept out of publishable recommendations pending access clarification.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/bw8qwsyb",
       "result": "not-shortlisted-registration-closed",
       "note": "3 November reception, public page but registration closed. Exact venue withheld; not counted as a verified missing recommendation.",
@@ -8181,18 +6887,6 @@
       "url": "https://luma.com/SEZDubaiApril2026",
       "result": "held-preserve-private-status",
       "note": "Inventory and primary agree Private Event. Existing live presence is not grounds to promote or change visibility.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/nv0py8nu",
-      "result": "verified-new",
-      "note": "31 October Base builders meetup at University of Lagos; approval required.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/n35ilz33",
-      "result": "verified-new",
-      "note": "31 October SuiHub/Linq technical and merchant-payment demonstrations; public registration.",
       "lane": "asia-africa"
     },
     {
@@ -8217,18 +6911,6 @@
       "url": "https://luma.com/a7qk7kcl",
       "result": "held-stale-programme",
       "note": "October occurrence fields conflict with body advertising a 21 March speaker session. Eventbrite has only a generic recurring programme and a different duration.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/w6dkwyri",
-      "result": "verified-new-online",
-      "note": "30 October Telegram learning meetup. Body and organizer site explicitly online despite Luma location_type=offline. Recommend online, with no physical address or Google Event markup.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/yo5uyb5d",
-      "result": "verified-new",
-      "note": "1 November West Jakarta Bitcoin privacy discussion.",
       "lane": "asia-africa"
     },
     {
@@ -8337,12 +7019,6 @@
       "url": "https://api.lu.ma/calendar/get-items?calendar_api_id=cal-uho3uXcPGigtake&period=future&pagination_limit=50",
       "result": "not-requested-prior-rate-limit",
       "note": "The task handoff reported HTTP 429. No calendar API requests or pagination retries were made in this pass. No bypass attempted; coverage is partial.",
-      "lane": "india"
-    },
-    {
-      "url": "https://www.indiablockchainweek.com/",
-      "result": "checked",
-      "note": "Main conference remains November 1-2 at Fairmont Mumbai and already published. Followed the official side-event spreadsheet. The 54 audited IBW descriptions were preserved.",
       "lane": "india"
     },
     {
@@ -8802,18 +7478,6 @@
       "lane": "india"
     },
     {
-      "url": "https://indiablockchaintour.com/2026-nodes/mumbai/ticket",
-      "result": "duplicate",
-      "note": "Existing Mumbai node. Ticket page shell links the same KonfHub event identity seen in the Devcon calendar; no new identity created.",
-      "lane": "india"
-    },
-    {
-      "url": "https://indiablockchaintour.com/2026-nodes/pune/ticket",
-      "result": "duplicate-date-review",
-      "note": "Navigation says October 29; embedded purchase details not exposed. Existing November 1 runtime preserved; no silent date correction.",
-      "lane": "india"
-    },
-    {
       "url": "https://indiablockchaintour.com/2026-nodes/lucknow/ticket",
       "result": "duplicate-date-review",
       "note": "Navigation says November 12; existing runtime says November 21. No production edit.",
@@ -8841,12 +7505,6 @@
       "url": "https://www.bing.com/search?q=%22Superteam+India%22+%22luma%22+%22events%22",
       "result": "irrelevant-search",
       "note": "Returned unrelated consumer-complaint results; discarded.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/ijy8hzbj",
-      "result": "held-relevance",
-      "note": "Public October 31 cafe, but current description is an AI reading group and edition topic is TBD.",
       "lane": "india"
     },
     {
@@ -8886,12 +7544,6 @@
       "lane": "india"
     },
     {
-      "url": "https://luma.com/solana-summit-india",
-      "result": "duplicate",
-      "note": "Existing active identity; public approval-required event, hidden location. No new record.",
-      "lane": "india"
-    },
-    {
       "url": "https://luma.com/Blitz-Mumbai-Devcon-2026",
       "result": "duplicate-renamed-url",
       "note": "Same evt-sD01HYVKTNfEzrf as active india-luma-qk93a446. Slug change is not a new occurrence.",
@@ -8901,12 +7553,6 @@
       "url": "https://luma.com/04valfwl",
       "result": "held-date-and-relevance",
       "note": "NEARVANA structured dates are November 28-29, but body says exact dates only after acceptance. AI, culture and privacy residency lacks a substantive blockchain program.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/5dgtda35",
-      "result": "verified-existing-unpublished",
-      "note": "ICONX New Delhi. Public November 1 Bitcoin-mining education event; registration explicitly automatic, not approval-required.",
       "lane": "india"
     },
     {

@@ -1,26 +1,5 @@
 [
   {
-    "id": "luma-crypto-tAYni9NdRQ3FZEt",
-    "slug": "bitcoin-in",
-    "name": "Bitcoin India Tour- Goa Edition",
-    "description": "## Bitcoin India Tour. IIT Goa Edition\n\nBitcoin India Tour is a nationwide educational initiative bringing Bitcoin education to students across India. The tour explores the evolution of money, the problems with existing monetary systems, and the technology behind Bitcoin from first principles.\n\nThe IIT Goa Edition at the Indian Institute of Technology Goa brings an engaging learning experience for students interested in technology, computer science, economics, finance, and the future of money.\n\nStarting with the fundamentals of money and moving into the technology behind Bitcoin, this session is designed to help students understand why Bitcoin was created, how it works, and what makes it different from traditional monetary systems\n\nWhat You'll Learn\n\n- The evolution of money and how monetary systems have changed\n- Inflation, purchasing power, and the importance of sound money\n- Problems with the current monetary system\n- What Bitcoin is and why it was created\n- Bitcoin's fixed supply and monetary properties\n- How the Bitcoin network works\n- Bitcoin mining, nodes, blocks, and network security\n- Global Bitcoin adoption and real-world use cases\n- Opportunities to learn, build, research, and contribute to the Bitcoin ecosyste\n\nWho Should Attend?\n\n- Engineering and technology students\n- Developers and aspiring builders\n- Students interested in economics and finance\n- Entrepreneurs and innovators\n- Anyone curious about Bitcoin and the future of money\n\nNo prior knowledge of Bitcoin is required\n\nEvent Format\n\nEducational Bitcoin session Interactive presentation and demonstrations Bitcoin technology and fundamentals Open discussion Networking with fellow students and Bitcoin enthusiasts Q&A sessio\n\nAbout Bitcoin India Tour\n\nBitcoin India Tour is building a grassroots Bitcoin education movement across Indian campuses, creating opportunities for students to learn about money, understand Bitcoin, ask questions, and connect with like-minded individuals.\n\nJoin us at IIT Goa to learn Bitcoin from first principles and explore the ideas and technology shaping the future of money\n\nRegister now to reserve your spot!",
-    "startDate": "2026-11-01T09:30:00.000Z",
-    "endDate": "2026-11-01T11:30:00.000Z",
-    "city": "Farmagudi",
-    "country": "India",
-    "location": "Indian Institute of Technology Goa, Bhausaheb Bandodkar Technical Education Complex, CXFH+5GR Goa Engineering, College Campus, Farmagudi, Ponda, Goa 403401, India",
-    "url": "https://luma.com/a3rkoop3",
-    "registrationUrl": "https://luma.com/a3rkoop3",
-    "coverImage": "/events/luma-crypto-tayni9ndrq3fzet-bf1f8de2.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/a3rkoop3",
-      "fetchedAt": "2026-10-30T21:49:58.720Z",
-      "method": "luma-page",
-      "sha256": "e63238fe7aba142d334ee3d812c94a78855cccb6f2d4d1cc46ccd840fdd6da12"
-    }
-  },
-  {
     "id": "luma-crypto-8dntupEO60aiWT5",
     "slug": "shhlon",
     "name": "Solana Hacker House - London",
@@ -70,266 +49,6 @@
     ]
   },
   {
-    "id": "luma-crypto-VaPweR6JCw17XGa",
-    "slug": "team1-indi",
-    "name": "Team1 India Connect - IBW Mumbai",
-    "description": "## Welcome to Team1 India Connect. IBW Mumba\n\nIntroduction\n\nJoin us at Fairmont Mumbai on 1st November, from 3:30 PM to 4:30 PM, for Team1 India Connect during India Blockchain Week (IBW)!\n\nWhether you're a founder, builder, developer, or community enthusiast, this is your chance to discover more about the Avalanche blockchain network, Team1, and Team1 India.\n\nWe're bringing people together for an hour of learning, fun social activities, interactive experiments, and meaningful connections with fellow Web3 enthusiasts.\n\nCome curious, meet like-minded people, explore the Avalanche ecosystem, and discover how you can get involved in the growing builder community in India\n\nEvent Details\n\nDate: 1st November 2026 Time: 3:30 PM. 4:30 PM IST Venue: Fairmont Mumbai, IBW Ven\n\n:\n- - Discover Avalanche: Get introduced to the Avalanche blockchain network and its ecosystem.\n- Meet Team1 India: Learn about our community, initiatives, and opportunities to get involved.\n- Fun Social Activities: Participate in interactive activities and experiments designed to bring people together.\n- Connect & Network: Meet founders, builders, developers, and community members from across the Web3 ecosystem.\n\nWhether you're already building on Avalanche or simply curious about Web3, you're welcome to join us!\n\nOne hour. New connections. Fresh ideas. More reasons to build.\n\nAnd big thanks to the IBW team. See you at Team1 India Connect\n\nAbout Team1\n\nTeam1 is a global network of builders, developers, creatives, & community members who grow Avalanche.\n\nWith 600+ members operating across 40 countries, Team1 drives the democratization and global adoption of Avalanche by onboarding new users and projects through local meetups, targeted workshops, exclusive side events, engaging content creation and community-led initiatives...\n\nBy bridging online and offline communities, Team1 empowers grassroots innovation and expands the reach of Avalanche into new regions and cultures.",
-    "startDate": "2026-11-01T10:00:00.000Z",
-    "endDate": "2026-11-01T11:00:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Fairmont Mumbai, C06 At, Chhatrapati Shivaji Maharaj International Airport Mumbai, Terminal 2, C T S No 1405 (Part, Navpada, Maharaj, Vile Parle, Mumbai, Maharashtra 400099, India",
-    "url": "https://luma.com/rlu6yme0",
-    "registrationUrl": "https://luma.com/rlu6yme0",
-    "coverImage": "/events/luma-crypto-vapwer6jcw17xga-f9ef6ecf.webp",
-    "source": "luma-crypto",
-    "sideEventFor": [
-      "ibw"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/rlu6yme0",
-      "fetchedAt": "2026-10-30T21:49:59.774Z",
-      "method": "luma-page",
-      "sha256": "e5a51a5c2bec8129d8cb9f79daf474c1d22483c1ec8f3e4609f39188c4288633"
-    }
-  },
-  {
-    "id": "luma-crypto-gNTVHMUFj01ZOGH",
-    "slug": "rwa",
-    "name": "RWA新階段：實物資產如何真正上鏈",
-    "description": "RWA 新階段:實物資產如何真正上鏈 宏觀週期之下,RWA 的價值重估與落地路徑\n\n適逢 2026 香港金融科技週,國富量子聯合星路 Finloop,邀請來自金融機構、區塊鏈基礎設施與實物資產領域的嘉賓齊聚上環,用一個下午的時間,聊透 RWA 從「概念」走向「落地」的關鍵一步。\n\n隨著香港 RWA 與穩定幣監管框架逐步完善,越來越多實物資產開始嘗試上鏈。但一項資產究竟如何完成確權、結構設計、代幣化發行,並最終進入二級市場流通?本場活動將以亞洲首個加拿大油氣資產通證化項目為案例,從宏觀環境、交易結構、鏈上技術到底層資產,完整拆解實物資產上鏈的全流程。\n\n你將收穫\n\n- 全球宏觀變局下,RWA 賽道的機會與風險判斷\n- 一個真實能源資產 RWA 項目的完整結構拆解\n- 資產代幣化背後的技術與鏈上基礎設施\n- 與機構投資者、項目方及生態夥伴的深度交流\n\n議程安排\n\n- 嘉賓簽到\n- 主題分享 01|宏觀經濟:全球擾動頻發下的宏觀前瞻。主講:李總,中金香港資產管理部副總經理\n- 主題分享 02|RWA 案例:亞洲首個加拿大油氣資產通證化項目全解析。主講:Charles Zeng,國富量子 Global Head of Digital Assets\n- 主題分享 03|上鏈技術:資產代幣化技術與鏈上基礎設施。主講:Colin,星路科技執行董事\n- 主題分享 04|底層資產:油氣項目方解讀底層資產結構\n- 圓桌討論:從鏈下資產到鏈上金融:RWA 的價值重塑與落地實踐\n - Jacky Kong|Head of HK, Ava Labs\n - 王龍|主席,大灣區金融家協會\n - 阮健 Susie Ruan|董事總經理、金融產品負責人,EXIO Limited\n - Daisy|COO,鑰坤科技\n - David Wang |Partner, Jun He Law Offices\n- 自由交流",
-    "startDate": "2026-11-02T06:00:00.000Z",
-    "endDate": "2026-11-02T09:00:00.000Z",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Hong Kong, Hong Kong",
-    "url": "https://luma.com/vm8nxzx2",
-    "registrationUrl": "https://luma.com/vm8nxzx2",
-    "coverImage": "/events/luma-crypto-gntvhmufj01zogh-a4ca9353.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/vm8nxzx2",
-      "fetchedAt": "2026-10-30T21:50:02.214Z",
-      "method": "luma-page",
-      "sha256": "45164688471c64052f0bb1f948433ba01812357c39c6a6c0c8a925049cc5f470"
-    }
-  },
-  {
-    "id": "luma-crypto-XPHsbcLYGE55yny",
-    "slug": "0p20jvwy",
-    "name": "架构破局，风控筑底｜2026 香港 RWA 与稳定币支付机构闭门峰会",
-    "description": "RWA 与稳定币支付正从概念探索走向业务落地。随着资产发行、交易分销、支付结算和托管服务逐渐交织，机构在拓展业务的同时，也需要面对合规要求、风控体系、跨境协作与安全应急等现实挑战。\n\n为此，慢雾(SlowMist) 携手君合律师事务所，将于 11 月 2 日在香港举办「架构破局，风控筑底｜2026 香港 RWA 与稳定币支付机构闭门峰会」行业交流活动。\n\n本次闭门峰会将邀请相关领域的机构代表，围绕 RWA 与稳定币支付的商业实践和风险治理展开交流，探讨业务如何落地、机构如何协作，以及如何为快速发展的市场筑牢安全与合规基础\n\n📜 活动信息\n\n活动时间：2026 年 11 月 2 日（星期一）14:00–18:30\n\n活动地点：香港中环友邦金融中心\n\n活动主办：慢雾(SlowMist) 、君合律师事务\n\n​​🎤 活动议程\n\n即将发\n\n👉 主办方信息\n\n慢雾科技 SlowMist\n\n慢雾科技是一家专注区块链生态安全的威胁情报公司，成立于 2018 年 1 月，由一支拥有十多年一线网络安全攻防实战经验的团队创建，团队成员曾打造了拥有世界级影响力的安全工程。慢雾科技已是国际化的区块链安全头部公司，主要提供“由 AI 驱动、从威胁发现到威胁防御一体化、因地制宜”的安全解决方案，服务全球众多头部及知名的项目，已有商业客户上千家，客户分布在十几个主要国家与地区。\n\n慢雾科技积极参与区块链安全行标、国标及国际标准的推进工作，是国内首批进入工信部《2018 年中国区块链产业白皮书》的单位，成立不到两年就获得「国家高新技术企业」认定。慢雾科技在「网络安全精英嘉许计划(CSPA)2025 」中，荣获香港警务处网络安全及科技罪案调查科颁发的“网络安全卓越贡献奖”；旗下反洗钱追踪分析平台 MistTrack ，亦在 HKICT Awards 2025 评选中荣获 FinTech (RegTech: Regulatory and Risk Management) 金奖。慢雾科技在新型加密货币犯罪调查方面有很多积累，研究成果被多个国际组织和政府部门引用，包括但不限于：联合国安理会、联合国毒品与犯罪问题办公室。\n\n慢雾科技的安全解决方案包括：SlowMist AI、安全审计、威胁情报(BTI)、防御部署等服务并配套有加密货币反洗钱追踪分析平台(MistTrack)、面向大型机构的反洗钱合规引擎(SlowMist KYT)、假充值漏洞扫描、Web3 威胁情报与动态安全监测(MistEye)、被黑档案库(SlowMist Hacked) 等 SaaS 型安全产品。基于成熟有效的安全服务及安全产品，慢雾科技联动国际顶级的安全公司，如 Akamai、BitDefender、RC²、天际友盟、IPIP 等及海内外加密货币知名项目方、司法鉴定、执法机构等，从威胁发现到威胁防御上提供了一体化因地制宜的安全解决方案。慢雾科技在行业内曾独立发现并公布数多起通用高风险的区块链安全漏洞，得到业界的广泛关注与认可。给区块链生态带来安全感是慢雾科技努力的方向。\n\n官网：\n\nX: \n\n君合律师事务所\n\n君合律师事务所于 1989 年创立于北京，是中国最早的合伙制律师事务所之一。发展至今，君合已在海内外拥有十五个办公室和逾千人的专业团队，是国际公认的、卓越的中国大型综合律师事务所之一。\n\n官网：\n\nX:",
-    "startDate": "2026-11-02T06:00:00.000Z",
-    "endDate": "2026-11-02T10:30:00.000Z",
-    "city": "Hong Kong Island",
-    "country": "Hong Kong",
-    "location": "AIA Central, Central, Hong Kong Island, Hong Kong",
-    "url": "https://luma.com/0p20jvwy",
-    "registrationUrl": "https://luma.com/0p20jvwy",
-    "coverImage": "/events/luma-crypto-xphsbclyge55yny-e63127d7.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/0p20jvwy",
-      "fetchedAt": "2026-10-30T21:50:02.465Z",
-      "method": "luma-page",
-      "sha256": "2778f091e1269674aaaccbb3733be7dd4871065267cd1c0cf9ee9e59150cc01b"
-    }
-  },
-  {
-    "id": "luma-crypto-F8ZFNrYXCCBIuod",
-    "slug": "s17atgcz",
-    "name": "DIY Bitcoin Workshop",
-    "description": "DIY Bitcoin Workshop\n\nJoin Bitcoiner Malaysia and DIYbitcoin for a hands-on evening exploring open-source hardware and self-custody. Learn how to take full control of your Bitcoin with practical builds and real tools. no middlemen required. Participate to stand a chance to win DIT hardware wallet!\n\n2 November 2026 (Mon) 8:00 PM Blossom Space, Kuala Lumpur",
-    "startDate": "2026-11-02T12:00:00.000Z",
-    "endDate": "2026-11-02T14:00:00.000Z",
-    "city": "Subang Jaya",
-    "country": "Malaysia",
-    "location": "Blossom Space, 63A, Jalan USJ 21/11, Usj 21, 47630 Subang Jaya, Selangor, Malaysia",
-    "url": "https://luma.com/s17atgcz",
-    "registrationUrl": "https://luma.com/s17atgcz",
-    "coverImage": "/events/luma-crypto-f8zfnryxccbiuod-6bc42a71.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/s17atgcz",
-      "fetchedAt": "2026-10-30T21:50:02.465Z",
-      "method": "luma-page",
-      "sha256": "dbaed2566d844f50fa2f7bb32877b674a803fccb84c556362d110d447bbac653"
-    }
-  },
-  {
-    "id": "luma-crypto-TQDZinnxGDGJiHK",
-    "slug": "ethereum-c",
-    "name": "Ethereum Classic Mumbai",
-    "description": "Ethereum and Ethereum Classic were once the same chain, until the DAO hard fork in 2016 sent them down separate paths. Ethereum later moved to Proof of Stake, while Classic stayed with Proof of Work. Ten years on, ETC enters its second decade, and every chain now faces new threats from quantum computers and AI.\n\nWe're a 15-minute walk from Ethereum Cypherpunk Congress #3, and we invite you to this casual evening after it closes, the night before Devcon 8 opens, to pull up a chair and talk with Ethereum Classic developers and contributors.\n\nWho It's For\n\nBuilders on any EVM chain, node runners and miners, Congress and Devcon people, and anyone curious about Ethereum Classic.\n\nLet's Talk About\n\nWe think ETC, the EVM chain with the greatest hash rate, is going to make a comeback.\n\nQuantum computers threaten the elliptic-curve signatures every chain uses today, but ETC's consensus rests on hash-based Proof of Work, which shouldn't need to be migrated. Mining a block takes real hardware and energy, and there are no validator keys to steal or forge. Wallets are a different story, and we still need to figure out post-quantum signatures for ETC accounts, looking to Ethereum's research on this for inspiration.\n\nComing straight from the Cypherpunk Congress, we also thought it would be interesting to talk about the cypherpunk ideas ETC was built on, like censorship resistance and protocol neutrality, and about EVM symbiosis, since ETC and Ethereum share the EVM and the same contracts, tools and builders can work on both.\n\nWe think ETC is an underdog with a bright future, carried through ten years by people who stayed for principles that never die\n\n:\n- - 19:00 Doors open\n- 19:30 A short welcome from Classix\n- 19:45-22:00 Open discussions\n\nVenue\n\nLeopold Cafe is a Classic Colaba Causeway landmark since 1871, with food, a full bar and a 15-minute walk from the Congress. Find us upstairs from 7pm.\n\nSpace at Leopold Cafe is limited and registrations are high. If we fill up, people in the ETC Mumbai Matrix room get priority, so join #etc-mumbai:matrix.org before the night.\n\nHosted by classix.dev",
-    "startDate": "2026-11-02T13:30:00.000Z",
-    "endDate": "2026-11-02T16:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Leopold Cafe, Shahid Bhagat Singh Road, Police Station, Colaba Causeway, near Colaba, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
-    "url": "https://luma.com/flt0wvtq",
-    "registrationUrl": "https://luma.com/flt0wvtq",
-    "coverImage": "/events/luma-crypto-tqdzinnxgdgjihk-c9528124.webp",
-    "source": "luma-crypto",
-    "sideEventFor": [
-      "ibw"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/flt0wvtq",
-      "fetchedAt": "2026-10-30T21:50:03.152Z",
-      "method": "luma-page",
-      "sha256": "0c66acaebcbd642e55a9f9391e1ef42f0305ea4177aaa13bbe9b1812cfa662f9"
-    }
-  },
-  {
-    "id": "luma-crypto-kklvl7cMy5rxIoE",
-    "slug": "build-brea",
-    "name": "Build For Breakpoint: YC Application Reviews",
-    "description": "Office hours led by Oleg Giberstein, Co-founder, Coinrule.\n\nMost YC applications get rejected in the first 60 seconds. Not because the company is weak, because the application doesn't show it.\n\nBring your draft and Oleg will go through it line by line: what's vague, what's buried, what's missing, and what reviewers actually skim for. Expect direct feedback on your one-liner, traction story, and how you're framing the market, not generic polish tips.\n\nCome with a real draft, not a concept. You'll leave knowing exactly what to cut and what to sharpen before you hit submit.",
-    "startDate": "2026-11-02T15:00:00.000Z",
-    "endDate": "2026-11-02T16:00:00.000Z",
-    "location": "Somerset House, Strand, London WC2R 1LA, UK",
-    "url": "https://luma.com/build-for-breakpoint-yc-application-reviews-9569a1",
-    "registrationUrl": "https://luma.com/build-for-breakpoint-yc-application-reviews-9569a1",
-    "coverImage": "/events/luma-crypto-kklvl7cmy5rxioe-7be3c735.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/build-for-breakpoint-yc-application-reviews-9569a1",
-      "fetchedAt": "2026-10-30T21:50:03.980Z",
-      "method": "luma-page",
-      "sha256": "c004a91b7970df75dde8b221bdb053f188ba95de9d2689ca0847b6fc4bb1a57a"
-    },
-    "sideEventFor": [
-      "breakpoint",
-      "solana-breakpoint"
-    ]
-  },
-  {
-    "id": "luma-crypto-PM9nDu0lcrCpfon",
-    "slug": "j4fykt2k",
-    "name": "CryptoMondays MENA x Minds by Animoca Brands – AI Week Edition",
-    "description": "Join us for an insightful evening of high-impact discussions and top-tier networking at CryptoMondays MENA x Minds by Animoca Brands as part of AI Week!\n\nThis special edition brings together leaders, builders, Traders, Investors and innovators from the AI and Web3 spaces for an engaging panel discussion and fireside chat exploring the convergence of artificial intelligence, decentralized technology, and future tech infrastructure.\n\nSpeaker -\n\nEvin McMullen- Co-Founder AmanTrue\n\nEvent Details\n- Date: Monday, 2 November 2026 - Time: 7:30 PM Onwards\n- Venue: Jones Social, Business Bay, Duba\n\n:\nFireside Chat & Panel Discussion: Deep dive into the latest developments, opportunities, and future trends at the intersection of AI, Web3, and emerging tech with industry experts.\n- High-Value Networking: Connect with Web3 & AI founders, creators, developers, investors, and fellow community members in Dubai's premier tech circle.\nEvent Partners BitAngels, D2A2, Block Tides, DSRPTD, CryptoniteUAE, Aura8, Proof Of Collabs, Coin Edition, SINGAPORE BLOCKCHAIN WEEK (OFFICIAL), OffChain Global, ACCESS Blockchain Association Malaysia, Washington Elite, Liberland, CoinEasy, Venture Week, DATS AWARDS (Digital Assets & Tokenized Securities Awards), CoinNewsExtraTv, AsiaTokenFund Group, Cointelegram, CoinGabbar, Crypto Events. Venue Partner Jones Social (@jonessocial.dubai). Located inside Embassy Suites by Hilton, Business Bay, Jones Social is a vibrant cosmopolitan bar & eaterie serving up bold flavors, crafted drinks, and energetic vibes - the ultimate backdrop for our evening!\n\nRegistration is free, but space is limited! RSVP now to secure your spot and join us for an unforgettable Monday night!",
-    "startDate": "2026-11-02T15:30:00.000Z",
-    "endDate": "2026-11-02T18:30:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Jones Social - Best Restaurant & Bar Business Bay, Embassy Suites by Hilton Dubai - Marasi Dr - Business Bay - Dubai - United Arab Emirates",
-    "url": "https://luma.com/j4fykt2k",
-    "registrationUrl": "https://luma.com/j4fykt2k",
-    "coverImage": "/events/luma-crypto-pm9ndu0lcrcpfon-2bf04bb7.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/j4fykt2k",
-      "fetchedAt": "2026-10-30T21:50:04.230Z",
-      "method": "luma-page",
-      "sha256": "8eec331e0e9bb2de10713623590dee319d7670dde3763874c32edc101121b785"
-    }
-  },
-  {
-    "id": "luma-crypto-YDbBqAEHg0T7aEr",
-    "slug": "4rdnut9a",
-    "name": "CryptoMondays Dallas Kickoff",
-    "description": "CryptoMondays Dallas is here. Join us Monday, November 2 for an evening of crypto, AI and good conversation in Dallas.\n\nCryptoMondays is a global network of 70+ city chapters where people in crypto, digital assets and AI meet in real life, on Mondays. Our mission is simple: Learn, Earn, Connect. Now Dallas has its own chapter.\n\nMonday, November 2, 2026 6:00-9:00 PM Dallas, TX (venue shared with registered guests) Free registration\n\nFounders, investors, builders, finance professionals and the crypto-curious are all welcome. Bring someone who'd enjoy it.\n\nThe night\n\n6:00 PM: Doors open 7:00 PM: A brief thank you from our sponsors 9:00 PM: Close\n\nAbout our sponsors\n\nThis evening is made possible by Jake Claver of Beyond Broke Mastermind and Bisher Khudeira of Stormrake.\n\nBeyond Broke Mastermind is a membership community where members learn to build wealth through finance, crypto and digital assets with live Q&As, practical tools and in-person meetups.\n\nStormrake is a leading Australian digital asset brokerage, providing sophisticated investors with secure custody, deep liquidity, fixed-price execution and high-touch service across Bitcoin, crypto and digital assets.\n\nNo endless panels, no hype. Just good drinks and good conversations with the people building in Dallas.\n\nDrink tickets provided with support from our sponsors.",
-    "startDate": "2026-11-03T00:00:00.000Z",
-    "endDate": "2026-11-03T03:00:00.000Z",
-    "city": "Dallas",
-    "country": "United States",
-    "location": "Dallas, United States",
-    "url": "https://luma.com/4rdnut9a",
-    "registrationUrl": "https://luma.com/4rdnut9a",
-    "coverImage": "/events/luma-crypto-ydbbqaehg0t7aer-140318dc.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/4rdnut9a",
-      "fetchedAt": "2026-10-30T21:50:04.230Z",
-      "method": "luma-page",
-      "sha256": "602a7c98d646f18624040d15f0e8521bb5bd74d37c4d50a77750631ec722e6f1"
-    }
-  },
-  {
-    "id": "luma-crypto-SuEJPOgrsntzNUb",
-    "slug": "bdl5wygs",
-    "name": "Digital Assets Coffee Club - Brisbane",
-    "description": "This group was created for an informal gathering of people in and around the digital asset industry. Whether you're an industry veteran or just starting out, everyone is welcome!",
-    "startDate": "2026-11-03T00:00:00.000Z",
-    "endDate": "2026-11-03T01:00:00.000Z",
-    "city": "Brisbane City",
-    "country": "Australia",
-    "location": "Coffee Anthology, 155 Charlotte St, Brisbane City QLD 4000, Australia",
-    "url": "https://luma.com/bdl5wygs",
-    "registrationUrl": "https://luma.com/bdl5wygs",
-    "coverImage": "/events/luma-crypto-suejpogrsntznub-f5c4ab97.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/bdl5wygs",
-      "fetchedAt": "2026-10-30T21:50:04.861Z",
-      "method": "luma-page",
-      "sha256": "7f00dd692b9c159182d5da87397e3adfa32699b01842b24839bd41d2049b38ac"
-    }
-  },
-  {
-    "id": "luma-crypto-tQZ28utl5iQg7PW",
-    "slug": "ripple-bri",
-    "name": "Ripple × Brinc Showcase: Executive Dealmaking Lunch",
-    "description": "Join senior staff from Ripple, Brinc, and select institutional Web3 partners for an exclusive, invitation-only Executive Dealmaking Lunch during Hong Kong FinTech Week.\n\nThis showcase brings together leading institutional investors, liquidity providers, financial institutions, and enterprise partners for an intimate walkthrough of 10 high-growth fintech platforms scaling cross-border payments, tokenization, and digital asset infrastructure\n\n:\n- - Executive Curation: Attendance is strictly application-based to maintain a high-caliber network of institutional investors, ecosystem partners, and corporate leaders.\n- Cohort Spotlight: Direct access to 10 hand-selected companies building on the forefront of institutional Web3, enterprise treasury, and payment orchestration.\n- Curated Rotations: Structured table rounds designed for meaningful, high-value 1:1 discussions with founders, partners, and investors over lunch.\n\nParticipating Cohort Companies\n\n- A3A Paytech (TPCG): Card issuing and settlement mechanics bridging traditional payment networks with Web3 rails.\n- Aegis: Treasury security, key governance, and real-time compliance alerting for Web3 institutions.\n- AXC Labs: Execution engines and financial primitives improving liquidity management and settlement efficiency.\n- Altair AI: AI payment and liquidity infrastructure connecting token distribution with stablecoin settlement.\n- Anchored: The unified asset tokenization stack, building the digital operation layer for global capital market.\n- ARCO: Compliant on-chain cash-management and tokenized fund infrastructure for corporate treasuries.\n- ArrivalX: Automated cross-border trade finance and supply-chain settlement via stablecoin rails.\n- Elephants Inc.: Automated liquidation infrastructure and payout rails for instant cross-border payments.\n- Heron: Institutional digital asset infrastructure connecting capital markets to liquidity and compliance tools.\n- Stride: Payment orchestration and treasury optimization tools for automated multi-rail routing\n\n:\n- - 11:30 AM. 12:00 PM: Doors Open & Welcome Reception\n- 12:00 PM. 12:25 PM: Curated Networking R1\n- 12:25 PM. 01:15 PM: Executive Lunch\n- 01:15 PM. 01:40 PM: Curated Networking R2\n- 01:40 PM. 02:05 PM: Curated Networking R3\n- 02:15 PM. 03:00 PM: Open Networking\n\nEvent Details\n\n- Date: Tuesday, 3 November 2026\n- Time: 11:30 AM. 3:00 PM HKT\n- Location: Private Venue (Shared upon registration approval)\n- Dress code: Business Attire\n- Admission: Application required; spots are strictly limited.",
-    "startDate": "2026-11-03T03:30:00.000Z",
-    "endDate": "2026-11-03T07:00:00.000Z",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Hong Kong, Hong Kong",
-    "url": "https://luma.com/uswtjrix",
-    "registrationUrl": "https://luma.com/uswtjrix",
-    "coverImage": "/events/luma-crypto-tqz28utl5iqg7pw-f6a1c580.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/uswtjrix",
-      "fetchedAt": "2026-10-30T21:50:05.828Z",
-      "method": "luma-page",
-      "sha256": "26e3d27146f389c35cede0c5d8e6da94664218549766e04baec61a40c0462866"
-    }
-  },
-  {
-    "id": "luma-crypto-loPSIA36NxKgl2a",
-    "slug": "i4lfa6fj",
-    "name": "When RWA Meets AI: The Agentic Economy Goes Live",
-    "description": "## When RWA Meets AI: The Agentic Economy Goes Live\n\nAI that understands. AI that acts. AI that participates in the economy.\n\nJoin Pharos Network × Anvita Flow during Hong Kong FinTech Week for an afternoon exploring how AI agents connect with real-world assets, payments, and financial services.\n\nAs agents move beyond answering questions to discovering services, accessing data, and completing business workflows, what infrastructure will they need to participate in the economy?\n\nThrough a Pharos keynote and an Anvita Flow introduction, live workshop, and demo, we'll explore that question and connect the teams building what comes next.\n\n## WHAT TO EXPECT\n\nPharos Keynote\n\nExplore RealFi and the agent economy, from agent accounts and payments to authorization, compliance, and settlement.\n\nAnvita Flow Introduction & Live Demo\n\nDiscover the Agent Service Marketplace and see how agents can discover, compare, get approval for, pay for, and use external services.\n\n## Early Access Opportunities\n\nLearn how to apply to use services or provide your own data, APIs, and capabilities through Anvita Flow.\n\n## Networking & Partner Onboarding\n\nMeet fintech professionals, financial institutions, AI teams, and Web3 builders exploring practical opportunities together.\n\n## AGENDA | NOVEMBER 3, 2026\n\nAll times are Hong Kong time (GMT+8).\n- 1:30 to\n- 2:00 PM\nRegistration & Networking\n- 2:00 to\n- 2:05 PM\nWelcome & Event Introduction\n- 2:05 to\n- 2:20 PM\nPharos Keynote: RealFi & the Agent Economy\n- 2:20 to\n- 2:30 PM\nAnvita Flow: Agent Service Marketplace\n- 2:30 to\n- 3:00 PM\nLive Workshop & Demo\nEarly Access: Use Services / Provide Services\n- 3:00 to\n- 4:30 PM\nNetworking & Partner Onboarding\n\n## WHO SHOULD JOIN\n\nFintech and financial services professionals, AI founders and builders, Web3 developers, and teams working in trading, risk, compliance, data, APIs, and product development.\n\n## ABOUT PHAROS NETWORK\n\nPharos is the inclusive financial Layer 1 for RealFi, where real value and institutional-grade assets circulate onchain and become composable with decentralized assets.\n\nBy bringing together scalable blockchain infrastructure, tokenized assets, sustainable yield, and AI-powered financial experiences, Pharos is building a more open and accessible foundation for global finance.\n\n## ABOUT ANVITA FLOW\n\nAnvita is dedicated to building the infrastructure for the next generation of the digital economy by integrating Web3 and Artificial Intelligence (AI).\n\nOur mission is to empower individuals and institutions to transform their unique knowledge, assets, and capabilities into sustainable digital systems, enabling more secure and efficient collaboration and commercial activities on a global scale.\n\nWe believe the future economic system is moving towards a new era of the Autonomous Economy, driven by Autonomous Agents, Programmable Assets, and Trusted Collaboration Networks.\n\nBy combining the intelligence of AI with Web3 blockchain financial infrastructure, Anvita is building the foundation for this new digital economy. This enables individuals and institutions to create and exchange real value while truly owning, managing, and unleashing the value of their digital capabilities and assets.\n\nUnleashing the Value in TokenS.\n\nHosted by Pharos Network × Anvita Flow.\n\nRegistration is subject to host approval.",
-    "startDate": "2026-11-03T05:30:00.000Z",
-    "endDate": "2026-11-03T08:30:00.000Z",
-    "city": "Hong Kong Island",
-    "country": "Hong Kong",
-    "location": "AWS Hong Kong, Tower 535, 535 Jaffe Rd, Causeway Bay, Hong Kong Island, Hong Kong",
-    "url": "https://luma.com/i4lfa6fj",
-    "registrationUrl": "https://luma.com/i4lfa6fj",
-    "coverImage": "/events/luma-crypto-lopsia36nxkgl2a-368dab86.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/i4lfa6fj",
-      "fetchedAt": "2026-10-30T21:50:06.078Z",
-      "method": "luma-page",
-      "sha256": "76174336d47590634df1b979249eb0c1e3724d2b26c0aff9193adb308c0cef76"
-    }
-  },
-  {
-    "id": "luma-crypto-ieq8nSKhYS4nMCZ",
-    "slug": "onchain-ro",
-    "name": "「THE ONCHAIN ROOM 」@ Hong Kong Fintech Week",
-    "description": "## 「THE ONCHAIN ROOM 」@ Hong Kong Fintech Week Close Door Networking even\n\nIntroduction\n\nThe Onchain Room is an afternoon gathering bringing together leaders across banking, payments, digital assets, and financial infrastructure during Hong Kong FinTech Week.\n\nHosted by Avalanche and Team1, the event creates an intimate setting for meaningful conversations, new connections, and an open exchange of ideas around the future of onchain finance\n\nEvent Program\n\n2:00 PM. Doors Open & Afternoon Tea Guest arrival, afternoon tea, and casual networking.\n\n2:30 PM. Opening Remarks Justin Kim VP of International Business Development, Ava Labs\n\n2:45 PM. Special Guest Remarks Special Guest from a Major Strategic Partner [To be revealed soon]\n\n3:00 PM. Keynote Chen Zhao Fosun Hi-Po Partner, Fosun Wealth Partner CEO of FinChain Managing Director of Digital Asset Center\n\n3:15-5:00 PM. The Open Room Afternoon tea, open conversations, and networking with fellow leaders across banking, payments, digital assets, and financial infrastructure.\n\nNo panels. No pitches. Just meaningful conversations and the people moving finance forward\n\nAbout Avalanche\n\nAvalanche is a technology platform built for business.\n\nEnterprises, financial institutions, consumer applications, and governments run core infrastructure on Avalanche because it delivers the reliability, compliance, and speed that modern operations demand. Users include BlackRock,Franklin Templeton, Apollo, FIFA, and the state of Wyoming.\n\navalanche.com (\n\nAbout Team1\n\nTeam1 is a global network of builders, developers, creatives, & community members who grow Avalanche.\n\nWith 600+ members operating across 40 countries, Team1 drives the democratization and global adoption of Avalanche by onboarding new users and projects through local meetups, targeted workshops, exclusive side events, engaging content creation and community-led initiatives...\n\nBy bridging online and offline communities, Team1 empowers grassroots innovation and expands the reach of Avalanche into new regions and cultures.",
-    "startDate": "2026-11-03T06:00:00.000Z",
-    "endDate": "2026-11-03T10:00:00.000Z",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Hong Kong, Hong Kong",
-    "url": "https://luma.com/0qe0bz78",
-    "registrationUrl": "https://luma.com/0qe0bz78",
-    "coverImage": "/events/luma-crypto-ieq8nskhys4nmcz-c2bdffab.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/0qe0bz78",
-      "fetchedAt": "2026-10-30T21:50:06.746Z",
-      "method": "luma-page",
-      "sha256": "cab0c2abb5114800eb48075369004137ea1455f18ce559e642c286090115d6de"
-    }
-  },
-  {
     "id": "luma-crypto-n2dqFCLFNQxfBCl",
     "slug": "ai-rwa",
     "name": "AI × RWA 投資論壇 2026",
@@ -348,69 +67,6 @@
       "fetchedAt": "2026-10-30T21:50:07.387Z",
       "method": "luma-page",
       "sha256": "73e3c9156d51a3e9e598e0910bf112c20267195839a088608afb514d147bafd8"
-    }
-  },
-  {
-    "id": "luma-crypto-crXQbVzgHLjp5Lg",
-    "slug": "compliance",
-    "name": "Compliance Innovation Forum: AI & Digital Assets | Bridging Regulatory Expertise, AI-Powered Risk Intelligence & Blockchain Technology",
-    "description": "I. Introduction\n\nThe Compliance Innovation Forum: AI & Digital Assets is a focused half-day event bringing together leaders from traditional finance, banking, brokerages, payments, digital assets, and RegTech to explore how AI, blockchain technology, and regulatory innovation are shaping the future of Hong Kong's digital finance ecosystem.\n\nThrough keynote presentations and panel discussions, the summit will explore emerging opportunities in digital assets, stablecoins, and PayFi, while addressing evolving regulatory challenges, AML risks, and the role of AI-powered intelligence in strengthening institutional compliance and risk management.\n\nII. Event Details\n\n- Event Topic: Compliance Innovation Forum: AI & Digital Assets\n\n- Co-hosts: ACAMS, Beosin, MetaComp, EY\n- Date: November 3, 2026 (Tuesday)\n- Time:\n- 14:00-18:00 (HKT)\n- Location: Hong Kong (Exact venue to be confirmed)\n- Format: Keynote Presentations + Panel Discussions\n\nIII. Agenda\n- 14:00 - 14:30 Registration & Welcome\n- 14:30 - 14:45 Opening Remarks\nTracy Law, Partner of Financial Services Risk Consulting, EY\n- 14:45 - 14:55 Keynote 1: Global Regulatory Updates on Digital Assets\nAdam Zhang, Anti-Financial Crime Solution Consultant, ACAMS\n- 14:55 - 15:05 Keynote 2: From VA Guidelines to RegTech Adoption\nAlex Cheng, Chief Operating Officer, Beosin\n- 15:05 - 15:15 Keynote 3: From Risk Intelligence to Action: AI-Powered Network Analysis and Financial Crime Investigations\nSummer Yu, Chief Compliance Officer, MetaComp\n- 15:15 - 15:25 Break\n- 15:25 - 16:05 Panel Discussion 1: TradFi Meets Web3: Exploring the Institutionalization Journey of Digital Assets\n\nModerator: Prof. Emil Chan, Co-Chairman, Hong Kong Digital Finance Association/Adjunct Professor, City University of HK\n\nPanellists:\nJason Ho, Partner of Financial Services Technology Consulting, EY\nVeco Lin, Executive President, Hundsun Ayers\nLouie Lee, Managing Director, PGY\n- 16:05 - 16:45 Panel Discussion 2: Stablecoins & AI Agents: Opportunities, AML Risks and Regulatory Considerations\n\nModerator: Desmond Chia, Chief Investigation Officer, MetaComp\n\nPanellists:\nJean Chung, Managing Director, Standard Chartered Bank / Advisory Board Member, ACAMS\nCyrus Tong, Former Group Chief Compliance Officer, DCS Group\nChelsea Zhou, Head of Legal, Codex\nSamuel Lok, Chief Operating Officer HK, dtcpay\n- 16:45 - 17:25 Panel Discussion 3: Bridging Pilot to Scale: Regulatory Hurdles and Solutions for Digital Asset Market\n\nModerator: Henry Yu, Executive Committee Member, Association of Blockchain Compliance Professionals\n\nPanellists:\nDoris Keung, Group Head of Anti-Money Laundering, Hashkey\nMandy Kong, Compliance Director and Head of Anti-Money Laundering, AvenirX\nEugene Wong, Head of Risk and Compliance, Cobo\nCasey Golden, Chief Executive Officer, Zeroshadow\n- 17:25 - 17:30 Closing Remarks\n- 17:30 - 18:00 Networking & Tea Break",
-    "startDate": "2026-11-03T06:00:00.000Z",
-    "endDate": "2026-11-03T10:00:00.000Z",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Hong Kong, Hong Kong",
-    "url": "https://luma.com/8w5xo3ci",
-    "registrationUrl": "https://luma.com/8w5xo3ci",
-    "coverImage": "/events/luma-crypto-crxqbvzghljp5lg-a900bf20.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/8w5xo3ci",
-      "fetchedAt": "2026-10-30T21:50:08.198Z",
-      "method": "luma-page",
-      "sha256": "05f37d524543c66c04176e8003dace130a04e78f751c6648f6650dc6fed356d0"
-    }
-  },
-  {
-    "id": "luma-crypto-FLpxXn0aRE2igwO",
-    "slug": "tokenized-assets-open-markets-",
-    "name": "Can Regulated, Tokenized Assets Trade on Open Onchain Markets? Live Demo & Panel at Hong Kong Fintech Week",
-    "description": "Can Regulated, Tokenized Assets Trade on Open Onchain Markets? is a closed-door session co-hosted by OpenZeppelin and Ethereum Institutional during Hong Kong Fintech Week, limited to 30 senior participants from banks, market infrastructure, and regulated asset issuers.\n\nBringing regulated assets onto open onchain markets raises real questions for institutions, from who enforces eligibility rules to how investor data stays protected, and there are good reasons most activity still runs on permissioned platforms.\n\nThis session explores what is technically possible today and where the open questions remain. Through a live walkthrough of a tokenized money market fund trading on an open onchain market, we'll look at how identity checks can run at every trade without personal data onchain, how a transfer agent can freeze an investor and have the market respect it on the next trade, and how a jurisdiction can be switched off while everyone else keeps trading.\n\nA panel of industry experts then debates who should hold the keys when regulated assets meet open markets, and what it takes for institutions to go live. We close with a drinks reception.\n\nPrevious OpenZeppelin institutional events drew senior guests from firms including J.\n\nP. Morgan, Citi, UBS, Morgan Stanley, Bank of America, BNY, Fidelity, Mastercard, Deloitte, and more\n\n:\n- - Doors open and welcome coffee\n\n16:30\n- Live demo - Freeze, Block, Trade: A Regulated Fund on an Open Market (Bram Hoogenkamp, Product Manager, OpenZeppelin)\n\n17:00\n- Panel: Who Holds the Keys? Control, Compliance and Open Markets (Panelists to be announced)\n\n17:40\n- Drinks reception and networkin\n\nAbout us\n\nOpenZeppelin is the security standard for onchain finance. Since 2015, its industry-standard smart contracts library has powered $37 trillion in value transferred, alongside 900+ security engagements for leading institutions, blockchain networks, and protocols including DTCC, Fidelity Digital Assets, WisdomTree, Aave, the Canton Foundation and the Ethereum Foundation. Learn more at openzeppelin.com.\n\nEthereum Institutional is an independent non-profit accelerating institutional adoption of Ethereum, its L2s and the wider ecosystem. Founded in 2026 with anchor funding from BitMine, SharpLink, Joseph Lubin and Mihai Alisie, it helps institutions move from requirements to live onchain deployments. Learn more at ethereuminstitutional.org.\n\nEvent Photography\n\nWe'll be capturing photos and videos throughout the event. By attending, you agree that we may use event content (including your image) in our marketing materials, social media, and future promotions. If you prefer not to be photographed, please let us know at check-in.",
-    "startDate": "2026-11-03T08:00:00.000Z",
-    "endDate": "2026-11-03T11:00:00.000Z",
-    "city": "Hong Kong Island",
-    "country": "Hong Kong",
-    "location": "Hong Kong Island, Hong Kong",
-    "url": "https://luma.com/tokenized-assets-open-markets-hong-kong",
-    "registrationUrl": "https://luma.com/tokenized-assets-open-markets-hong-kong",
-    "coverImage": "/events/luma-crypto-flpxxn0are2igwo-29ff211e.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/tokenized-assets-open-markets-hong-kong",
-      "fetchedAt": "2026-10-30T21:50:08.449Z",
-      "method": "luma-page",
-      "sha256": "cc7c2224910ae5fd74dd5c4be69d0e152ed1eadd9f7744ce44f399801d71fc98"
-    }
-  },
-  {
-    "id": "luma-crypto-j5zx9SCRDt33PMF",
-    "slug": "wall-stree",
-    "name": "From Wall Street to Onchain Vaults: The Convergence of TradFi & Web3",
-    "description": "Spend your afternoon with Chetan Karkhanis, Senior Vice President, Digital Asset Client Engagement, Franklin Templeton, and Brian Chan, Chief Development Officer of Animoca Brands, where two voices from either side of the tokenization market share on how institutional-grade real-world assets are opening up to everyday traders and investors.\n\nTokenization has moved from pilot to product. As institutional-grade real-world assets come on-chain, the question for everyday investors is no longer whether these products belong in their portfolios, but how access actually changes. This session looks at what that shift means in practice for the traders and retail investors in the room\n\n:\n- - 16:30-17:00: Doors open & Registration\n- 17:00-17:45: Panel discussion: From Wall Street to Onchain Vaults: The Convergence of TradFi & Web3 (45 mins)\nPanelists:\nChetan Karkhanis, Senior Vice President, Digital Asset Client Engagement, Franklin Templeton\nSamuel Tse, Head of Investment, Corporate Finance, Animoca Brands\nChen Shanlong, Chief Partnerships Officer, XDC Network\nModerator:\nJingyi Sun, Sales Director of APAC, Talos\n- 17:45-18:30: Networking\n\nPlease note: This is a strictly invitation-only event. Invitations are personal and non-transferable.\n\nAnimoca Brands Animoca Brands is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It is recognized for building digital asset platforms such as the Moca Network, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing digital asset services to help Web3 companies launch and grow; and investing in frontier Web3 technology, with a portfolio of over 600 companies and digital assets.\n\nFranklin Templeton Franklin Templeton is a trusted investment partner, delivering tailored solutions that align with clients' strategic goals. With deep portfolio management expertise across public and private markets, we combine investment excellence with technology innovation. Since our founding in 1947, we have helped clients navigate change and capture opportunity through strategic partnership, forward-looking insights, and continuous innovation.\n\nFranklin Templeton is also an early pioneer in digital asset investing and blockchain innovation, bringing together tokenomics research, data science, and technical expertise to develop digital asset solutions for nearly a decade. With $1.8 trillion in assets under management as of July 31, 2026, Franklin Templeton serves clients globally across more than 35 countries.\n\nXDC Network XDC Network is an enterprise-grade Layer 1 blockchain designed to support trade finance, payments, and the tokenization of real-world assets. Its EVM-compatible infrastructure provides fast settlement, low transaction costs, and energy-efficient performance, enabling institutions, businesses, and developers to build scalable blockchain solutions. Learn more at xinfin.org.",
-    "startDate": "2026-11-03T08:30:00.000Z",
-    "endDate": "2026-11-03T10:30:00.000Z",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Animoca Brands, 28/F, Landmark South, 39 Yip Kan St, Wong Chuk Hang, Hong Kong Island, Hong Kong",
-    "url": "https://luma.com/a50t224y",
-    "registrationUrl": "https://luma.com/a50t224y",
-    "coverImage": "/events/luma-crypto-j5zx9scrdt33pmf-5d66cb72.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/a50t224y",
-      "fetchedAt": "2026-10-30T21:50:09.369Z",
-      "method": "luma-page",
-      "sha256": "6faba0ec038dc88694b548214cc8357aae736e8a96b18c894470a28a662ad1de"
     }
   },
   {
@@ -15207,6 +14863,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-AsQibb8qOPDiFs7",
+    "slug": "antipodes-",
+    "name": "Antipodes Founder Dinner",
+    "description": "Antipodes Founder Dinner. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-04T02:00:00.000Z",
+    "endDate": "2026-12-04T05:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://luma.com/pws578ac",
+    "registrationUrl": "https://luma.com/pws578ac",
+    "coverImage": "/events/luma-crypto-asqibb8qopdifs7-ab4716b0.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-T8HPlDFfbiFqvKN",
     "slug": "yc-demo-da",
     "name": "YC Demo Day Afterparty 🕺",
@@ -15408,6 +15079,21 @@
       "latitude": 25.220475,
       "longitude": 55.2853822
     }
+  },
+  {
+    "id": "luma-crypto-m5FEmaV5Qj5zhQ2",
+    "slug": "talent-hub7yd",
+    "name": "Talent Hub Fridays | Web3 Co-Working | Dogpatch Labs",
+    "description": "Talent Hub Fridays. Web3 community event in Dublin 1, Ireland.",
+    "startDate": "2026-12-04T09:30:00.000Z",
+    "endDate": "2026-12-04T17:00:00.000Z",
+    "city": "Dublin 1",
+    "country": "Ireland",
+    "location": "Dogpatch Labs, The Chq Building, Custom House Quay, North Wall, Dublin, Ireland",
+    "url": "https://luma.com/7ydhmzgj",
+    "registrationUrl": "https://luma.com/7ydhmzgj",
+    "coverImage": "/events/luma-crypto-m5femav5qj5zhq2-25a071e4.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-9xEzExHvHwIpOgP",
@@ -15702,6 +15388,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-r98Rx2I42HBf0vl",
+    "slug": "draki-pink",
+    "name": "Draki Pink Hackathon",
+    "description": "Draki Pink Hackathon. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-05T00:00:00.000Z",
+    "endDate": "2026-12-05T07:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "Wefunder, 1885 Mission St, San Francisco, CA 94103, USA",
+    "url": "https://luma.com/8itaqp8x",
+    "registrationUrl": "https://luma.com/8itaqp8x",
+    "coverImage": "/events/luma-crypto-r98rx2i42hbf0vl-50251b36.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-DW94szRwdP60SRd",
     "slug": "funded-fou",
     "name": "Funded Founders Dinner hosted by Founders Bay",
@@ -15744,6 +15445,21 @@
     "url": "https://luma.com/node-hackathon",
     "registrationUrl": "https://luma.com/node-hackathon",
     "coverImage": "/events/luma-crypto-qrvdutqgl1nxwyj-f2df16b8.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-ImqLLXwjKKKWpwC",
+    "slug": "build-with",
+    "name": "Build Without APIs – AI Hackathon",
+    "description": "Build Without APIs – AI Hackathon. Web3 community event in Noida, India.",
+    "startDate": "2026-12-05T04:30:00.000Z",
+    "endDate": "2026-12-05T12:30:00.000Z",
+    "city": "Noida",
+    "country": "India",
+    "location": "Paytm, One Skymark, Floor No.6 to 22, Tower-D, Plot no H-10 B, Sector 98, Noida, Uttar Pradesh 201304, India",
+    "url": "https://luma.com/r652u1d1",
+    "registrationUrl": "https://luma.com/r652u1d1",
+    "coverImage": "/events/luma-crypto-imqllxwjkkkwpwc-0ad15e75.webp",
     "source": "luma-crypto"
   },
   {
@@ -15935,6 +15651,21 @@
     "sideEventFor": [
       "adfw"
     ]
+  },
+  {
+    "id": "luma-crypto-fBF7y7LCBaCyf5D",
+    "slug": "build-city",
+    "name": "Build City x NEAR Legion: Builders Cafe",
+    "description": "Build City x NEAR Legion: Builders Cafe. Web3 community event in Queens, United States.",
+    "startDate": "2026-12-05T16:00:00.000Z",
+    "endDate": "2026-12-05T19:00:00.000Z",
+    "city": "Queens",
+    "country": "United States",
+    "location": "MOTW Coffee and Pastries, 259-19 Hillside Ave., Glen Oaks, NY 11004, USA",
+    "url": "https://luma.com/pjgbim5o",
+    "registrationUrl": "https://luma.com/pjgbim5o",
+    "coverImage": "/events/luma-crypto-fbf7y7lcbacyf5d-273a17d9.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-0zGu9ZSXHIuDwyl",
@@ -18329,6 +18060,21 @@
     }
   },
   {
+    "id": "luma-crypto-FSZFrr4GbHQOcwY",
+    "slug": "onchain-in",
+    "name": "Onchain Intelligence: After Hours By McDermott Will & Schulte, Arkham, and NAXO",
+    "description": "Onchain Intelligence: After Hours By McDermott Will & Schulte, Arkham, and NAXO. Web3 community event in New York, United States.",
+    "startDate": "2026-12-10T23:30:00.000Z",
+    "endDate": "2026-12-11T01:30:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "New York, United States",
+    "url": "https://luma.com/rfx0k115",
+    "registrationUrl": "https://luma.com/rfx0k115",
+    "coverImage": "/events/luma-crypto-fszfrr4gbhqocwy-d9ad94bf.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-maJq19vOdyALoPK",
     "slug": "jc-bitcoinlsm",
     "name": "JC Bitcoin Networking Social Meetup",
@@ -18386,6 +18132,36 @@
     "attendanceMode": "offline",
     "visibility": "public",
     "locationHidden": true
+  },
+  {
+    "id": "luma-crypto-83FwKVtT4u56nQT",
+    "slug": "supabase-b",
+    "name": "Supabase Builder Day × Codex Community: San Francisco",
+    "description": "Supabase Builder Day × Codex Community: San Francisco. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-11T01:30:00.000Z",
+    "endDate": "2026-12-11T05:30:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "90 Gold St, San Francisco, CA 94111, USA",
+    "url": "https://luma.com/supabase-builder-day-san-francisco",
+    "registrationUrl": "https://luma.com/supabase-builder-day-san-francisco",
+    "coverImage": "/events/luma-crypto-83fwkvtt4u56nqt-7b5454ec.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-JIrLEAmvAmEeGo8",
+    "slug": "robot-hack",
+    "name": "Robot Hackathon: Sim Jam",
+    "description": "Robot Hackathon: Sim Jam. Web3 community event in New York, United States.",
+    "startDate": "2026-12-11T13:30:00.000Z",
+    "endDate": "2026-12-11T23:00:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "Viam, 1900 Broadway, New York, NY 10023, USA",
+    "url": "https://luma.com/2harruur",
+    "registrationUrl": "https://luma.com/2harruur",
+    "coverImage": "/events/luma-crypto-jirleamvameego8-9c064164.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-yQFrRDxWUhfQztP",
@@ -18613,6 +18389,21 @@
     }
   },
   {
+    "id": "luma-crypto-7LTgGvccKXPKE7K",
+    "slug": "gurugram-q",
+    "name": "Gurugram QA Meetup- AI in Testing: Workshop + Hackathon",
+    "description": "Gurugram QA Meetup- AI in Testing: Workshop + Hackathon. Web3 community event in Gurugram, India.",
+    "startDate": "2026-12-12T04:30:00.000Z",
+    "endDate": "2026-12-12T08:30:00.000Z",
+    "city": "Gurugram",
+    "country": "India",
+    "location": "Epam systems India Private Limited, 1st (First) floor of Block 2, DLF Downtown, Commercial Site Block - V, DLF City, Ambience Island, Phase - I, Sector 25A, Gurugram, Haryana 122010, India",
+    "url": "https://luma.com/browse-dqqo",
+    "registrationUrl": "https://luma.com/browse-dqqo",
+    "coverImage": "/events/luma-crypto-7ltggvcckxpke7k-28436b6c.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-XghppCD1pWphpuN",
     "slug": "ai-tools-s",
     "name": "AI Tools Show & Tell | Claude, Gemini, Codex & OpenClaw",
@@ -18671,6 +18462,21 @@
       "latitude": -6.2108525,
       "longitude": 106.82002879999999
     }
+  },
+  {
+    "id": "luma-crypto-YvoTrvzvQnhUxRu",
+    "slug": "networking",
+    "name": "Networking event around web3 Padel Tournament in Dubai! 🎾",
+    "description": "Networking event around web3 Padel Tournament in Dubai! 🎾. Web3 community event in Dubai, United Arab Emirates.",
+    "startDate": "2026-12-12T13:00:00.000Z",
+    "endDate": "2026-12-12T16:00:00.000Z",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "location": "Dubai, United Arab Emirates",
+    "url": "https://luma.com/xqztuu8a",
+    "registrationUrl": "https://luma.com/xqztuu8a",
+    "coverImage": "/events/luma-crypto-yvotrvzvqnhuxru-d5f0768b.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-efGQLDQF9GZxxqA",
@@ -18790,6 +18596,36 @@
     }
   },
   {
+    "id": "luma-crypto-wJFBri3ocOkzBIi",
+    "slug": "anthropic-",
+    "name": "Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon",
+    "description": "Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-12T17:30:00.000Z",
+    "endDate": "2026-12-13T02:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://luma.com/frontierswarms",
+    "registrationUrl": "https://luma.com/frontierswarms",
+    "coverImage": "/events/luma-crypto-wjfbri3ocokzbii-9eab4c0b.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-pn0Dp1TpBK7aXey",
+    "slug": "bitcoin-ba",
+    "name": "Bitcoin Basics (101): A Bitcoiner’s Journey",
+    "description": "Bitcoin Basics (101): A Bitcoiner’s Journey. Web3 community event in Denver, United States.",
+    "startDate": "2026-12-12T19:30:00.000Z",
+    "endDate": "2026-12-12T21:30:00.000Z",
+    "city": "Denver",
+    "country": "United States",
+    "location": "3700 Franklin St, Denver, CO 80205, USA",
+    "url": "https://luma.com/leoqdsgm",
+    "registrationUrl": "https://luma.com/leoqdsgm",
+    "coverImage": "/events/luma-crypto-pn0dp1tpbk7axey-8f20285d.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-3FgjJKRzLrJdZjj",
     "slug": "bayareabtc",
     "name": "Bay Area Bitcoiner Holiday Party and BitDevs Socratic Seminar",
@@ -18897,6 +18733,21 @@
     "url": "https://luma.com/6bmg1eup",
     "registrationUrl": "https://luma.com/6bmg1eup",
     "coverImage": "/events/luma-crypto-picabdjybr9f9fp-92486389.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-EWxqxkinWfjzUiL",
+    "slug": "superbloom",
+    "name": "Superbloom x Antler: Launch Party & Hackathon",
+    "description": "Superbloom x Antler: Launch Party & Hackathon. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-13T18:00:00.000Z",
+    "endDate": "2026-12-14T03:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://luma.com/antlerus-uu9p",
+    "registrationUrl": "https://luma.com/antlerus-uu9p",
+    "coverImage": "/events/luma-crypto-ewxqxkinwfjzuil-667c00d8.webp",
     "source": "luma-crypto"
   },
   {
@@ -19088,6 +18939,21 @@
     "url": "https://luma.com/12545fxr",
     "registrationUrl": "https://luma.com/12545fxr",
     "coverImage": "/events/luma-crypto-bm7tsgr9f8bvv4v-fd348917.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-RHPVTJ1fTOAiTu7",
+    "slug": "global-fou",
+    "name": "Global Founder Index Gala - Top 26 for 2026 Edition",
+    "description": "Global Founder Index Gala - Top 26 for 2026 Edition. Web3 community event in New York, United States.",
+    "startDate": "2026-12-15T22:00:00.000Z",
+    "endDate": "2026-12-16T03:00:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "New York, United States",
+    "url": "https://luma.com/ybhn21pz",
+    "registrationUrl": "https://luma.com/ybhn21pz",
+    "coverImage": "/events/luma-crypto-rhpvtj1ftoaitu7-a6dc1a1e.webp",
     "source": "luma-crypto"
   },
   {
@@ -19480,6 +19346,19 @@
     }
   },
   {
+    "id": "luma-crypto-tLtKVys6LiYITQf",
+    "slug": "monad-blitbli",
+    "name": "Monad Blitz Kayseri v2",
+    "description": "Monad Blitz Kayseri v2. Web3 community event in TBA.",
+    "startDate": "2026-12-19T06:00:00.000Z",
+    "endDate": "2026-12-19T18:00:00.000Z",
+    "location": "Kayseri — Venue TBA",
+    "url": "https://luma.com/blitz-kayseri-dec-2026",
+    "registrationUrl": "https://luma.com/blitz-kayseri-dec-2026",
+    "coverImage": "/events/luma-crypto-tltkvys6liyitqf-88f39bbe.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-hsjfctgjF6vjEUz",
     "slug": "bitcoin-in1cb",
     "name": "Bitcoin Indonesia Community Meetup Surabaya 19 Desember 2026",
@@ -19775,6 +19654,19 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-S1a3G141Dsg60pk",
+    "slug": "solana-eco",
+    "name": "The Solana Ecosystem Call | December",
+    "description": "The Solana Ecosystem Call. Web3 community event in TBA.",
+    "startDate": "2026-12-29T14:00:00.000Z",
+    "endDate": "2026-12-29T15:00:00.000Z",
+    "location": "TBA",
+    "url": "https://luma.com/0j8gx7i1",
+    "registrationUrl": "https://luma.com/0j8gx7i1",
+    "coverImage": "/events/luma-crypto-s1a3g141dsg60pk-c64f42e6.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-L9g4Eg4Iqa5tQmO",
     "slug": "bitcoin-br",
     "name": "Bitcoin Brunch - The Boro",
@@ -19832,6 +19724,21 @@
     "url": "https://luma.com/qoderhack",
     "registrationUrl": "https://luma.com/qoderhack",
     "coverImage": "/events/luma-crypto-qt4nz8sfcb8ud48-1c9e48d9.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-cnvdbdUCI7qpFmA",
+    "slug": "robot-hackyak",
+    "name": "Robot Hackathon: Sim to Real (West)",
+    "description": "Robot Hackathon: Sim to Real (West). Web3 community event in San Francisco, United States.",
+    "startDate": "2027-01-14T17:00:00.000Z",
+    "endDate": "2027-01-16T02:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "Robotics Center of Silicon Valley, 90 Welsh St, San Francisco, CA 94107, USA",
+    "url": "https://luma.com/yak07534",
+    "registrationUrl": "https://luma.com/yak07534",
+    "coverImage": "/events/luma-crypto-cnvdbduci7qpfma-9550f19c.webp",
     "source": "luma-crypto"
   },
   {
@@ -20032,6 +19939,21 @@
     }
   },
   {
+    "id": "luma-crypto-TFek5NpdokEYwuV",
+    "slug": "agents-api",
+    "name": "Agents & APIs Hackathon - Postman x Anthropic",
+    "description": "Agents & APIs Hackathon - Postman x Anthropic. Web3 community event in San Francisco, United States.",
+    "startDate": "2027-01-29T17:30:00.000Z",
+    "endDate": "2027-01-30T03:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://luma.com/anthropic-postman-sf-hackathon",
+    "registrationUrl": "https://luma.com/anthropic-postman-sf-hackathon",
+    "coverImage": "/events/luma-crypto-tfek5npdokeywuv-67cd9a5c.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-WKS74g9x0VfUNtY",
     "slug": "keiochain",
     "name": "Keio ChainHack 2027 – Shaping the Future of AI & Web3",
@@ -20094,6 +20016,21 @@
     "url": "https://luma.com/qe1ea0fx",
     "registrationUrl": "https://luma.com/qe1ea0fx",
     "coverImage": "/events/luma-crypto-9olhadgl89m2h5y-2dd83a5a.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-I7aOcLcb6ISv6cn",
+    "slug": "exea-labs-",
+    "name": "Exea Labs - All In Hackathon",
+    "description": "Exea Labs - All In Hackathon. Web3 community event in Pleasanton, United States.",
+    "startDate": "2027-01-30T16:30:00.000Z",
+    "endDate": "2027-01-31T04:30:00.000Z",
+    "city": "Pleasanton",
+    "country": "United States",
+    "location": "Pleasanton, United States",
+    "url": "https://luma.com/7oxslbic",
+    "registrationUrl": "https://luma.com/7oxslbic",
+    "coverImage": "/events/luma-crypto-i7aoclcb6isv6cn-63052410.webp",
     "source": "luma-crypto"
   },
   {
@@ -20318,6 +20255,21 @@
     }
   },
   {
+    "id": "luma-crypto-hNAq1cFSQ2q4AQ8",
+    "slug": "solana-bui",
+    "name": "Solana Builder Epoch//01",
+    "description": "Solana Builder Epoch//01. Web3 community event in San Francisco, United States.",
+    "startDate": "2027-03-09T17:00:00.000Z",
+    "endDate": "2027-03-11T03:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "The Midway, 900 Marin St, San Francisco, CA 94124, USA",
+    "url": "https://luma.com/builder-epoch-01",
+    "registrationUrl": "https://luma.com/builder-epoch-01",
+    "coverImage": "/events/luma-crypto-hnaq1cfsq2q4aq8-023a30b0.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-aISLnfBStZ7CbDZ",
     "slug": "cryptograp",
     "name": "Cryptography at Work for Blockchain III",
@@ -20330,6 +20282,21 @@
     "url": "https://luma.com/cryptography-at-work-for-blockchain-2027",
     "registrationUrl": "https://luma.com/cryptography-at-work-for-blockchain-2027",
     "coverImage": "/events/luma-crypto-aislnfbstz7cbdz-a21b3c4a.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-xAviCZyO509MmV8",
+    "slug": "crypto-com",
+    "name": "Crypto Community Connections",
+    "description": "Crypto Community Connections. Web3 community event in Amsterdam, Netherlands.",
+    "startDate": "2027-03-11T17:00:00.000Z",
+    "endDate": "2027-03-11T19:00:00.000Z",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "location": "La Mesa Zuidas, George Gershwinlaan 30, 1082 MT Amsterdam, Netherlands",
+    "url": "https://luma.com/isakqfdg",
+    "registrationUrl": "https://luma.com/isakqfdg",
+    "coverImage": "/events/luma-crypto-xaviczyo509mmv8-5c963478.webp",
     "source": "luma-crypto"
   },
   {
@@ -20379,6 +20346,21 @@
       "latitude": -33.8625104,
       "longitude": 151.201103
     }
+  },
+  {
+    "id": "luma-crypto-Iuym41EvymMkdKP",
+    "slug": "web3-banki",
+    "name": "Web3 Banking Symposium 2027",
+    "description": "Web3 Banking Symposium 2027. Web3 community event in Zürich, Switzerland.",
+    "startDate": "2027-03-22T07:30:00.000Z",
+    "endDate": "2027-03-22T18:30:00.000Z",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "location": "Kunsthaus Zürich, Heimpl. 1/5, 8001 Zürich, Switzerland",
+    "url": "https://luma.com/web3bankingsymposium27",
+    "registrationUrl": "https://luma.com/web3bankingsymposium27",
+    "coverImage": "/events/luma-crypto-iuym41evymmkdkp-2b34bb63.webp",
+    "source": "luma-crypto"
   },
   {
     "name": "ZIG Summit 2027",

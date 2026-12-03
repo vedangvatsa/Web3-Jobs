@@ -35,33 +35,6 @@
       "preview": "The Bridge Between TradFi & Digital Assets. The Institutional Summit for Digital Assets. Paris, July 6-7, 2027."
     },
     {
-      "id": "premier-indiabw-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchainweek.com/",
-        "fetchedAt": "2026-09-20T00:20:08.299Z",
-        "method": "event-jsonld",
-        "pageTitle": "India Blockchain Week 2026 — Nov 1–2, Fairmont Mumbai",
-        "sha256": "7b95485e49c60ec01215f0fd86b99d5fec4d4c5caf00a79dbc95c776a236ba8e"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-02",
-        "venueName": "Fairmont Mumbai",
-        "streetAddress": "Fairmont Mumbai Airport, Andheri",
-        "addressLocality": "Mumbai",
-        "addressRegion": "MH",
-        "addressCountry": "IN",
-        "city": "Mumbai",
-        "country": "IN",
-        "location": "Fairmont Mumbai, Fairmont Mumbai Airport, Andheri, Mumbai, MH, IN"
-      },
-      "previousStartDate": "2026-11-01T09:00:00+05:30",
-      "characters": 162,
-      "preview": "India Blockchain Week 2026 — Accelerating India's Digital Renaissance. The two-day flagship conference anchoring India Blockchain Week, hosted by Hashed Emergent."
-    },
-    {
       "id": "premier-devcon-2026",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -100,39 +73,9 @@
         "pageTitle": "Cosmoverse | Institutional Digital Assets & Finance Summit — 2026 in Hong Kong",
         "sha256": "c7ae293f7106b6e765a0e3bee2280095a9b56166f64056dc25f6b81cdc184104"
       },
-      "eventFacts": {
-        "startDate": "2026-11-01T09:00:00+08:00",
-        "endDate": "2026-11-02T18:00:00+08:00",
-        "venueName": "Grand Hyatt Hong Kong",
-        "streetAddress": "1 Harbour Road, Wan Chai",
-        "addressLocality": "Hong Kong",
-        "addressCountry": "HK",
-        "city": "Hong Kong",
-        "country": "HK",
-        "location": "Grand Hyatt Hong Kong, 1 Harbour Road, Wan Chai, Hong Kong, HK"
-      },
       "previousStartDate": "2026-11-05T09:00:00+08:00",
       "characters": 118,
       "preview": "Premier summit connecting central banks, regulators, and financial institutions with blockchain infrastructure leaders"
-    },
-    {
-      "id": "premier-labitconf-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.labitconf.com/",
-        "fetchedAt": "2026-09-20T00:20:08.909Z",
-        "method": "official-section",
-        "pageTitle": "LABITCONF 26 — ¿Por qué hodleás?",
-        "sha256": "9a483a61dd257b6845f05636edbc0c4141870895aab9cf6d5d2dcebc8813eaf4"
-      },
-      "eventFacts": {
-        "startDate": "2026-10-30",
-        "endDate": "2026-10-31"
-      },
-      "previousStartDate": "2026-11-05T09:00:00.000Z",
-      "characters": 1595,
-      "preview": "## ¿Qué querés saber de LABITCONF?\n\nNo todo el mundo llega con la misma intención. Elegí por dónde empezar.\n\nDesde 2013, LABITCONF reúne en América Latina a quienes están construyendo el futuro de la tecnología y las finanzas. El viernes 30 y sábado 31 de octubre, Costa Salguero, Buenos Aires, será nuevamente el punto de encuentro de la comunidad.\n\nEsta edición pone a Bitcoin, Blockchain e Inteligencia Artificial en la misma conversación. Dos días de charlas, experiencias y encuentros con referentes de la industria y quienes están dando forma a lo que viene.\n\nHODL no es esperar: es tener la convicción de seguir construyendo. ¿Y vos, por qué hodleás?\n\n## Media Partners\n\n## Sponsor Deck\n\nConocé las propuestas para sponsors y sé parte del evento más relevante de Bitcoin y Blockchain en LATAM."
     },
     {
       "id": "premier-ethmumbai-2026",
@@ -213,22 +156,6 @@
       "previousStartDate": "2027-04-21T09:00:00.000Z",
       "characters": 190,
       "preview": "TOKEN2049 Dubai brings together the global Web3 industry, uniting entrepreneurs, investors, developers, industry insiders and global media, and creates unparalleled networking opportunities."
-    },
-    {
-      "id": "premier-cypherpunk",
-      "file": "curated-events.json",
-      "name": "Ethereum Cypherpunk Congress Mumbai 2026",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://web3privacy.info/",
-          "reason": "event-not-matched"
-        },
-        {
-          "url": "https://web3privacy.info",
-          "reason": "event-not-matched"
-        }
-      ]
     },
     {
       "id": "premier-unbanked",
@@ -651,36 +578,6 @@
       "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
     },
     {
-      "id": "premier-ibt-mumbai-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z",
-        "method": "official-section",
-        "pageTitle": "India Blockchain & AI Tour 2026",
-        "sha256": "ccce6e43a6fe12a78cd1fe368f620279ded4b71c318fb3d886b105abc05e2b77"
-      },
-      "previousStartDate": "2026-10-31T10:00:00+05:30",
-      "characters": 2664,
-      "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
-    },
-    {
-      "id": "premier-ibt-pune-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z",
-        "method": "official-section",
-        "pageTitle": "India Blockchain & AI Tour 2026",
-        "sha256": "ccce6e43a6fe12a78cd1fe368f620279ded4b71c318fb3d886b105abc05e2b77"
-      },
-      "previousStartDate": "2026-11-01T10:00:00+05:30",
-      "characters": 2664,
-      "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
-    },
-    {
       "id": "premier-ibt-goa-2026",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -754,129 +651,6 @@
       "previousStartDate": "2026-11-22T10:00:00+05:30",
       "characters": 2664,
       "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
-    },
-    {
-      "id": "premier-bitmela-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://thebitmela.com/",
-        "fetchedAt": "2026-09-20T00:20:53.427Z",
-        "method": "event-jsonld",
-        "pageTitle": "Bitmela · Most People Never Understand Money",
-        "sha256": "52208d9c4b46374ca51b45758b61bf6a25951e6a67a6f51f28445e3732445526"
-      },
-      "eventFacts": {
-        "startDate": "2026-10-30",
-        "endDate": "2026-10-31",
-        "venueName": "Intercontinental Jaipur",
-        "addressLocality": "Jaipur",
-        "addressRegion": "Rajasthan",
-        "addressCountry": "IN",
-        "city": "Jaipur",
-        "country": "IN",
-        "location": "Intercontinental Jaipur, Jaipur, Rajasthan, IN"
-      },
-      "previousStartDate": "2026-10-30T09:00:00+05:30",
-      "characters": 94,
-      "preview": "India's first festival for what comes next for money. Two days in Jaipur, October 30-31, 2026."
-    },
-    {
-      "id": "ibw-official-ibw2026-pre-conference-vip-night-10-31",
-      "file": "ibw-side-events.json",
-      "name": "IBW2026 Pre-Conference VIP Night",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://indiablockchainweek.com/",
-          "reason": "event-not-matched"
-        }
-      ]
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-1-11-01",
-      "file": "ibw-side-events.json",
-      "name": "DeFi Security Summit - Day 1",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2025",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2024",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2023",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/",
-          "reason": "different-event-edition"
-        }
-      ]
-    },
-    {
-      "id": "ibw-official-ibw-institutional-forum-11-02",
-      "file": "ibw-side-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchainweek.com/institutional-forum",
-        "fetchedAt": "2026-09-20T00:20:54.599Z",
-        "method": "event-jsonld",
-        "pageTitle": "IBW Institutional Forum 2026 · Fairmont Mumbai",
-        "sha256": "836a83348f6bbc9558e31db17f7a35131280f1e9a406daf05c6ba481119fb134"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-02",
-        "venueName": "Fairmont Mumbai",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "city": "Mumbai",
-        "country": "IN",
-        "location": "Fairmont Mumbai, Mumbai, IN"
-      },
-      "previousStartDate": "2026-11-02T10:00:00+05:30",
-      "characters": 99,
-      "preview": "India's invite-only, closed-door institutional blockchain forum, held under the Chatham House Rule."
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-2-11-02",
-      "file": "ibw-side-events.json",
-      "name": "DeFi Security Summit - Day 2",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2025",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2024",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/events/dss-2023",
-          "reason": "different-event-edition"
-        },
-        {
-          "url": "https://defisecuritysummit.org/",
-          "reason": "different-event-edition"
-        }
-      ]
-    },
-    {
-      "id": "ibw-official-ibw-official-after-party-11-02",
-      "file": "ibw-side-events.json",
-      "name": "⚡ IBW Official After-Party 🕺",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://indiablockchainweek.com/",
-          "reason": "event-not-matched"
-        }
-      ]
     },
     {
       "id": "ibw-official-pragma-mumbai-11-05",

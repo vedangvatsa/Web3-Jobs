@@ -7,8 +7,6 @@ The audit uses public source snapshots fetched on October 11, 2026 (UTC). Exact 
 | Source | Inspected | Published after reconciliation | Excluded |
 | --- | --- | --- | --- |
 | [Devcon calendar](https://luma.com/devcon) | 19 future entries, 1 page | 17 canonical events | 2 date conflicts |
-| [IBW calendar](https://luma.com/ibw) | 57 future entries, 2 pages; 46 Luma and 11 external entries | 52 canonical events | 3 date conflicts and 2 inaccessible short links |
-| [Team1 Mumbai](https://luma.com/team1mumbai) | 1 event, not a calendar | 1, also counted in IBW | 0 |
 | [IBW spreadsheet](https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/view) | All 43 populated event rows, including November 7 and 8 | 31 distinct events across the rows | Multichain Day, Crypto Mondays and CT G.A.Y Party |
 
 Both calendar requests exhausted `has_more` pagination through `fetchLumaCalendarEntries`. All 19 Devcon entries also occur in IBW. All 46 distinct Luma events were fetched from their individual primary pages. The sheet has 31 distinct raw linked URLs and four rows without usable links. Repeated days are mapped by event identity, not imported as separate events.
@@ -21,19 +19,7 @@ Past calendar entries are outside this future-event audit and were not enumerate
 
 The runtime catalog increased from 208 to 231 events: 27 verified additions, two duplicate day listings consolidated, and two previously published events held for review. Two further new source records, A36 and Crypto Mondays, are retained with `publicationStatus: needs-review` and are not published.
 
-All surviving baseline canonical IDs, slugs and runtime external URLs are unchanged. DeFi Security Summit retains `ibw-official-defi-security-summit-day-1-11-01` and `/dssd1`; `/dssd2` resolves to it. Unchained Summit retains `premier-unchained-summit-india-2026` and `/unchained-summit`; `/usd2` resolves to it. The retired identities remain in slug history with an explicit `canonicalId` relationship. Other retired slugs cannot be reassigned through this mechanism.
-
 New public routes:
-
-```text
-/ifaf          /3doehm1b      /83ujl6ms      /li3sv90r
-/jb4zsel1      /team1mumbai   /mc8pq06y      /h0x443s9
-/nyw6qigp      /2kj0jqf9      /uqmzpq5k      /sgrf4yq5
-/ib9j3xxe      /ethindia      /qk93a446      /6gnkjcqx
-/hr8w0hmd      /ai6owvhz      /xuofsg0p      /qzzu690f
-/islzi7v3      /kz3klqjq      /ub56pe38      /5u1evsou
-/tswdcctj      /v0fimew1      /0ej7kbb0
-```
 
 The machine-readable report supplies names, IDs, source URLs, before/after dates and provenance for each route.
 
@@ -41,9 +27,7 @@ The machine-readable report supplies names, IDs, source URLs, before/after dates
 
 | Event | Primary-source result |
 | --- | --- |
-| MIP-20 | October 30, 15:00-18:00 Asia/Kolkata; sheet says October 24. `/mip-20` retained. |
 | Onchain Legal Summit | November 4, 11:00-17:00 Asia/Kolkata; sheet has conflicting November 2 and 4 rows. Both refer to `/cw0h549b`. |
-| Afterhours Mixer | November 1, 17:00-21:00 Asia/Kolkata. Organizer explicitly renamed and rescheduled Ravecon; `/rbe` retained. |
 | Devcon | November 3-6, replacing the catalog's November 7 end date. Date-only because clock times were not verified. |
 | Pragma Mumbai | November 6 according to its primary page, replacing November 4 in the calendar/catalog and November 5 in the sheet. Date-only; `/pragma-mumbai` retained. |
 | ETHGlobal Mumbai | November 5-7; sheet says November 6-8. Sheet Day 1 links to MONEY MAKER, so all ETHGlobal rows map to `/ethglobal1` by identity instead. |
@@ -51,8 +35,6 @@ The machine-readable report supplies names, IDs, source URLs, before/after dates
 | DeFi Security Summit | November 1-2, 10:00-18:00 IST each day. One event; the separately registered November 3 Devcon program is not included. |
 | Unchained Summit | November 5-6 at Courtyard by Marriott Mumbai International Airport. Removed unsupported clock times and consolidated day rows. |
 | EIP Hub | November 3, 21:00 to November 6, 18:00 Asia/Kolkata, following primary structured dates. The span is not a daily session timetable. |
-| Ready for the Run | November 3, 12:00-15:00 Asia/Kolkata; sheet says November 7. Existing `/rrm` already had the correct dates. |
-| IBW Institutional Forum | November 1-2 at Fairmont Mumbai; one event despite the sheet's November 2 row. |
 | Mumbai Node | October 31, 12:00-18:00 +05:30 on the primary KonfHub ticket page, replacing 10:00-17:00. Venue remains TBD. Existing ID and URLs retained. |
 | Builders Brunch | Matched the sheet's linkless row to `5u1evsou` in IBW's calendar and verified its primary page. |
 

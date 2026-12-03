@@ -2,50 +2,6 @@
   "applied": true,
   "records": [
     {
-      "id": "ibw-official-ibw2026-pre-conference-vip-night-10-31",
-      "words": 120,
-      "source": {
-        "url": "https://indiablockchainweek.com/",
-        "fetchedAt": "2026-09-21T05:12:52.986Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "India Blockchain Week 2026",
-        "sha256": "a826198b7027060310625aaca7faa124986d200cdd220ecced2dca280f4cd843"
-      }
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-1-11-01",
-      "words": 90,
-      "source": {
-        "url": "https://defisecuritysummit.org/",
-        "fetchedAt": "2026-09-21T05:12:52.987Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "DeFi Security Summit",
-        "sha256": "45a504e0188ee877ecf31d23b12c87f0452c0232bea5f2ac22b1b94e9dea67ea"
-      }
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-2-11-02",
-      "words": 87,
-      "source": {
-        "url": "https://defisecuritysummit.org/",
-        "fetchedAt": "2026-09-21T05:12:52.987Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "DeFi Security Summit",
-        "sha256": "74e43f56f29b67d146bf58de20bce1bd565c5d3faf9c7e8b23613081731a5972"
-      }
-    },
-    {
-      "id": "ibw-official-ibw-official-after-party-11-02",
-      "words": 103,
-      "source": {
-        "url": "https://indiablockchainweek.com/ibw_2026/side-events",
-        "fetchedAt": "2026-09-21T05:12:52.987Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Side Events | India Blockchain Week 2026",
-        "sha256": "56e6e873a0db774da2d914bc8099e5f88e27cd9548f4edf49cbe29d48fa09067"
-      }
-    },
-    {
       "id": "ibw-official-pragma-mumbai-11-05",
       "words": 193,
       "source": {
@@ -109,17 +65,6 @@
         "method": "reviewed-primary-sources",
         "pageTitle": "Devcon 8 India",
         "sha256": "34dfa6ca4ad1e1decc33508d9952ec24082a971202152512891c5bad6d213364"
-      }
-    },
-    {
-      "id": "premier-indiabw-2026",
-      "words": 207,
-      "source": {
-        "url": "https://indiablockchainweek.com/",
-        "fetchedAt": "2026-09-21T05:12:53.001Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "India Blockchain Week 2026",
-        "sha256": "ea2dc311c2e2e54ff31955b3e245cf258eb55c2a5edff50f8468ba12355a4823"
       }
     }
   ]

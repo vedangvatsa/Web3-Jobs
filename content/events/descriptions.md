@@ -55,129 +55,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-53bf92ec5c54fb9d"></a>
-
-## Edge City India 2026
-
-- Record: `curated-edge-city-india-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-11
-- Description: Source-backed
-- Original page: <https://www.edgecity.live/india26>
-
-### About the event
-
-Edge City India is a three-week popup village in Mandrem, North Goa, from October 11 to November 1, 2026. Founders, researchers, engineers and creators live and work around The Circle's beach-facing coworking hub. The program includes coworking, talks, workshops, salons and demo days.
-
-The first week, October 11 to 17, focuses on new urbanism, energy, food systems and education. October 18 to 24 covers longevity and consciousness. The final week, October 25 to November 1, focuses on deep tech, AI, decentralized technologies, governance, policy and hackathons.
-
-The announced Web3-related programs include Cross Margin Labs' Aqua0 DeFi residency, Hacker House Goa with 2:47PM Studio from October 28 to 31, and an October 30 Project Odin workshop with the Ethereum Foundation Funding Coordination team on sustainable funding for open-source software and digital infrastructure. Light DAO and SingularityNET also host a residency. These programs sit within the wider village rather than replacing its full date range.
-
-Applications are reviewed on a rolling basis. Accepted applicants receive a ticket-purchase link, and payment confirms their place. Tickets include village programming, coworking and community activities, but not accommodation or most meals. Joining a residency is optional. Tickets are non-refundable; the organizer allows date changes or transfers to another attendee. Daily clock times are not confirmed for the village as a whole.
-
-<a id="event-40dfb5d62972a21c"></a>
-
-## Field Station Rajasthan 2026
-
-- Record: `curated-field-station-rajasthan-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-23
-- Description: Source-backed
-- Original page: <https://logos.co/field-station>
-
-### About the event
-
-Logos and Zu-Grama run Field Station at Dhun, a 500-acre regenerative site in Rajasthan, from October 23 to 31, 2026. The residency brings scientists, engineers, cryptographers, developers and community organizers together to build prototypes. The organizer's page specifies the October dates; the Devcon 8 calendar supplies the 2026 year. No daily start or finish time has been confirmed.
-
-The program selects 30 residents. Scholarships cover eight nights of accommodation, food and drinks, on-site activities and the closing summit on October 30. Applicants can request domestic travel assistance. Rooms are shared, with five to seven people in single-sex rooms. The published application window was September 11 to 26.
-
-Participants choose among the Logos Civic Prize, Logos Sovereignty and Privacy, Zu-Grama d/acc, and a non-builder track for activists, community organizers and artists. Technical work includes privacy-preserving blockchain, decentralized governance, censorship-resistant storage and secure payments. Creatives, designers and testers can also apply.
-
-The schedule includes stand-ups, mentoring, dedicated build time, workshops and demos. Residents present prototypes at the closing summit. The strongest Logos-track prototypes are eligible for milestone-based grant funding. Applicants are asked to install Logos Basecamp, add its blockchain module and note the block height; an existing demo or prototype is helpful but not required.
-
-<a id="event-627764b56dcce59e"></a>
-
-## Bitmela 2026
-
-- Record: `premier-bitmela-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-30
-- Description: Source-backed
-- Original page: <https://thebitmela.com/>
-
-### About the event
-
-Bitmela's first edition takes place at InterContinental Jaipur on October 30 and 31, 2026, using the main ballroom and outdoor mela grounds. The festival discusses Bitcoin, money, AI and entrepreneurship through daytime talks and gatherings, with a gala and mela in the evenings.
-
-Announced speakers include Prasanna Sankar, Vik Sharma, Nishith Desai, Harish BV and Kashif Raza. Entry Passes cover talks on both days and mela-ground access from the second afternoon, but not lunch. Mela Passes add lunch and merchandise; Gala Passes include the opening dinner with speakers and VIPs.
-
-Tickets are non-refundable and transferable until October 20. Check the official pass comparison for current prices and accommodation options.
-
-<a id="event-1c5ab0a32434070b"></a>
-
-## LABITCONF 2026
-
-- Record: `premier-labitconf-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-30
-- Description: Source-backed
-- Original page: <https://labitconf.com>
-
-### About the event
-
-LABITCONF 2026 se celebra el viernes 30 y sábado 31 de octubre en Centro Costa Salguero, Buenos Aires. La edición reúne a la comunidad de Bitcoin, blockchain e inteligencia artificial durante dos días de charlas, experiencias y encuentros.
-
-La organización recibe propuestas de charlas y solicitudes de acreditación para prensa y medios. Consulta la página oficial para las entradas, la agenda y los participantes confirmados de esta edición.
-
-<a id="event-4a8811658c73c4b8"></a>
-
-## India Blockchain & AI Tour 2026 - Mumbai
-
-- Record: `premier-ibt-mumbai-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-31T12:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchaintour.com/2026-nodes/mumbai>
-- Original page: <https://indiablockchaintour.com/2026-nodes/mumbai/ticket>
-- Original page: <https://indiablockchaintour.com/>
-
-### About the event
-
-Octaloop hosts the Mumbai edition of the India Blockchain & AI Tour 2026 on Friday, October 31, from 10:00 to 17:00 IST. The day-long conference explores the intersection of decentralized technology, machine learning, and digital public infrastructure in India
-
-### What to expect
-
-The summit features keynote presentations, panel sessions, and technical product showcases:
-
-- High-level panels examining the convergence of decentralized computing, decentralized physical infrastructure (DePIN), and sovereign AI.
-- Architecture sessions covering AI agent coordination on EVM chains, zero-knowledge inference, and cryptographic verification for autonomous models.
-- Institutional discussions on regulatory policy, digital asset compliance, and Web3 enterprise integration in Bharat.
-- Networking breaks, sponsor exhibitions, and executive roundtables connecting founders with venture capital funds
-
-### Who should attend
-
-The event is designed for software engineers, blockchain architects, AI researchers, Web3 founders, enterprise technology executives, and angel investors active in the Indian tech ecosystem
-
-Venue and schedule
-
-The conference takes place at a premier hospitality auditorium in Mumbai on Friday, October 31, 2026, running from 10:00 to 17:00 IST
-
-Registration and admission
-
-Tickets and registration passes are available through the official India Blockchain Tour portal. Early registration is recommended to guarantee admission and access to conference recordings.
-
-<a id="event-aa91470fe5046d1f"></a>
-
-## IBW2026 Pre-Conference VIP Night
-
-- Record: `side-ibw2026-pre-vip-night`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-10-31T19:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://indiablockchainweek.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-d2f31883102959e2"></a>
 
 ## ShanHaiWoo Mumbai Devcon Extension
@@ -212,119 +89,6 @@ Registration and admission
 
 Registration is open via ShanHaiWoo's Global Builder Village program. Space is allocated on an application-review basis to maintain an intimate, collaborative working environment.
 
-<a id="event-98762cc73455f7a9"></a>
-
-## India Blockchain Week 2026
-
-- Record: `premier-indiabw-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-01
-- Description: Source-backed
-- Original page: <https://www.indiablockchainweek.com/>
-
-### About the event
-
-Hashed Emergent hosts the fourth India Blockchain Week Conference at Fairmont Mumbai on November 1 and 2, 2026. The official week schedule lists 10:00 to 19:00 IST on both days. The conference brings together blockchain developers, founders, protocol teams, investors and institutional and policy participants. Independently organized side events run elsewhere in Mumbai during the week.
-
-### Announced speakers
-
-The organizer's 2026 speaker lineup includes:
-
-- Eli Ben-Sasson, co-founder and CEO of StarkWare.
-- Keone Hon, GM and co-founder of the Monad Foundation.
-- Dr. Dipesh Shah, executive director of IFSCA.
-- SB Seker, head of APAC at Binance.
-- Aishwary Gupta, global head of payments and RWA at Polygon Labs.
-- Ashish Singhal, co-founder of CoinSwitch.
-- Sumit Gupta, co-founder of CoinDCX.
-- Marcin Kazmierczak, co-founder and COO of RedStone Oracles.
-- Doug Hsu, investor at CMT Digital.
-- Abdulfatai Suleiman, co-founder and CEO of Blockradar.
-- Prabal Banerjee, co-founder of Avail.
-- Tobias Bauer, general partner and co-founder of TBV (TB Ventures).
-- Chibuotu Amadi, CEO and co-founder of Paycrest.
-- Harshit Tiwari, VP of growth at the NEAR Foundation.
-- Ronak Jethava, UAE head at Startale Group.
-
-The organizer is still finalizing the session agenda.
-
-### Passes and admission
-
-- General includes both conference days, tea, coffee and snacks. Lunch is excluded.
-- Priority adds the Fairmont lunch buffet on both days and eligibility to apply for the Institutional Forum.
-- Priority + Tangem adds a three-card Tangem hardware wallet pack, with the two-day lunch buffet and eligibility to apply for the Institutional Forum.
-- VIP includes Priority benefits and access to the Grand Terminus VIP Lounge. VIP Night access remains subject to confirmation.
-- Executive VIP adds one night at Fairmont and dedicated airport transfers to the VIP benefits.
-- Student includes General benefits, priority workshop access and hackathon eligibility.
-
-The prices displayed on October 15 are ₹1,749 for General, ₹3,999 for Priority, ₹3,749 for Priority + Tangem, ₹29,999 for VIP, ₹59,999 for Executive VIP and ₹999 for Student, before applicable taxes. The site also flags an October 15 price increase; the organizer's checkout supplies the price payable when booking.
-
-Every IBW2026 pass, including one already purchased, qualifies its holder to purchase a separate Devcon ticket for US$99 through October 25, 2026. The organizer sends the redemption code by email. Devcon admission requires that additional purchase.
-
-Institutional Forum seats require a separate application and selection. Its application page asks Priority, VIP and Executive VIP holders to secure their conference pass before applying; the programming team reviews applications and emails its decision.
-
-<a id="event-5454f78c212801cd"></a>
-
-## DeFi Security Summit 2026
-
-- Record: `side-ibw2026-defi-security-summit-day1`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://defisecuritysummit.org>
-- Original page: <https://luma.com/9qtxqqxx>
-
-### About the event
-
-DeFi Security Summit brings security researchers, auditors and protocol builders to Courtyard by Marriott Mumbai International Airport on November 1 and 2. Sessions run from 10:00 to 18:00 IST each day. The separate November 3 program at Devcon is not included in this
-
-<a id="event-86cc5261bc19f62a"></a>
-
-## DeFi Security Summit 2026
-
-- Record: `side-ibw2026-defi-security-summit-day2`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://defisecuritysummit.org>
-- Original page: <https://luma.com/9qtxqqxx>
-
-### About the event
-
-DeFi Security Summit brings security researchers, auditors and protocol builders to Courtyard by Marriott Mumbai International Airport on November 1 and 2. Sessions run from 10:00 to 18:00 IST each day. The separate November 3 program at Devcon is not included in this
-
-<a id="event-576df5110197ca1c"></a>
-
-## IBW Institutional Forum
-
-- Record: `side-ibw2026-institutional-forum`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-01T10:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://indiablockchainweek.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-762566b591301016"></a>
-
-## India Blockchain & AI Tour 2026 — Pune
-
-- Record: `premier-ibt-pune-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-01T10:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchaintour.com/2026-nodes/pune>
-- Original page: <https://indiablockchaintour.com/2026-nodes/pune/ticket>
-- Original page: <https://indiablockchaintour.com/>
-
-### About the event
-
-Pune is included in Octaloop's India Blockchain & AI Tour 2026, which connects local developer and founder communities with blockchain protocols, investors and enterprise teams.
-
-The city ticket link currently leads to the general tour page. A Pune-specific agenda and venue have not been verified from that page; use the organizer's current
-
-registration information before attending.
-
 <a id="event-f269d022687d8cf8"></a>
 
 ## Hong Kong FinTech Week x StartmeupHK Festival 2026
@@ -342,148 +106,6 @@ Hong Kong FinTech Week and StartmeupHK run from November 2 to 6, 2026, at the Ho
 The program is organized around AI+, Finance+ and Go Global, covering AI, fintech, Web3 and related technology sectors. The Global Fast Track program offers startup investor matchmaking and meetings with corporate partners.
 
 Use the current agenda to check each session's venue and registration requirements. Conference tickets and startup-program participation have separate application or access conditions.
-
-<a id="event-bf253049734d9657"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `premier-cypherpunk`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/spsnos9t>
-- Original page: <https://congress.web3privacy.info/>
-
-### About the event
-
-Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 at Yashwantrao Chavan Centre in Nariman Point, Mumbai, on November 2, 2026, from 10:00 to 19:00 IST. Registration is free through Luma. The event brings together digital-rights advocates, free and open-source software contributors, cryptographers, developers, researchers, artists and legal practitioners. Its 2026 theme, The Ancestral Fork, examines inherited technological and social assumptions about privacy and digital autonomy, with participation from the Global South
-
-Topics and participation formats
-
-The 2026 program themes cover open-source AI and shared AI resources; responses to internet censorship using tools such as mesh networks and cross-border digital currencies; community-led interactive experiences; and privacy and data-protection questions around Aadhaar, UPI and DigiLocker. Other themes address accessible privacy for inexpensive phones and nontechnical users, and sustainable funding for privacy technology and free software.
-
-The speaker announcement also identifies confidential computation, encrypted mempools, secure messaging, privacy-preserving identity, self-hosted nodes, stealth-address wallets, Kohaku wallet privacy and alternatives to centralized collaboration software as areas of work represented at the event. These are subject areas, not a timed session schedule.
-
-The registration page describes a track where privacy-hackathon developers discuss their experience and an activation track proposing demonstrations of Fileverse, Rotki, Fluidkey, Radicle and GnosisVPN
-
-Published 2026 speakers
-
-- Kurt Opsahl, cybersecurity and civil-liberties policy counsel at Filecoin Foundation.
-- Isabela Fernandes, executive director of the Tor Project.
-- Ahmed Ghappour, general counsel at Flashbots.
-- Vitalik Buterin, Ethereum Foundation.
-- Amir Taaki, founder of DarkFi.
-- Danny O'Brien, senior fellow associated with Filecoin Foundation and EFF.
-- Osama Manzar, founder and director of Digital Empowerment Foundation.
-- Anita Gurumurthy, executive director of IT For Change.
-- Denis Jaromil Rojo, founder of Dyne.org.
-- Faiz Naeem, chief of staff at Access Now.
-- Justin Drake, protocol researcher at Ethereum Foundation.
-- Jordi Baylina, co-founder of Zisk.
-- Kyle Den Hartog, staff cryptographic security engineer at Brave.
-- Harry Halpin, CEO of Nym.
-- Ying Tong Lai, applied cryptographer at Ideal.
-- ml_sudo, lead at Sovright.
-- Auryn McMillan, co-founder of Enclave.
-- Uma Subramanian, co-founder and director of RATI Foundation.
-- Prasanth Sugathan, legal director of Software Freedom Law Center.
-- Juan Benet, Protocol Labs.
-- Sebastian Bürgel, HOPR.
-- Riddhima Sharma, knowledge specialist at Point Of View.
-- Vinay Narayan, associate director of AAPTI Institute.
-- Vijay Krishnavanshi and Miroyato, co-founders of Fileverse.
-- Chris McCabe, co-founder of Session.
-- Nico Consigny, Ethereum Foundation.
-- Peter Van Valkenburgh, executive director of Coin Center.
-- Fatemeh Fannizadeh, legal practitioner working on decentralized computing and digital rights.
-- Kunāl Majumder, Asia-Pacific program coordinator at the Committee to Protect Journalists.
-- Mario Havel, protocol support at Ethereum Foundation and BORDEL.
-- Oskarth, Ethereum Foundation and IPTF.
-- Pol Lanski, Dappnode.
-- Bob Summerwill, head of ecosystem at Strato.
-- Sushimita, independent journalist and researcher.
-- Sam De Silva, independent digital-rights consultant.
-- Will Scott, adoption at Filecoin Foundation.
-- Loring Harkness, Shutter Network.
-- Viktor Trón, founder of Swarm.
-- Devansh Mehta, public-goods specialist formerly at Ethereum Foundation.
-- Mashbean, Ethereum Silviculture Society and Harvard Allen Lab fellow.
-- @manusheel, libp2p maintainer.
-- Sasha Shilina, researcher at Paradigm.
-- Andy Guzman, head of Privacy Stewards of Ethereum.
-- Antonio Seveso, co-founder of Fluidkey.
-- Thomas Thiery, researcher at Ethereum Foundation.
-- alpeh_v, independent engineer.
-- Kieran Mesquita, Railgun contributor.
-- Alexander Urbelis, executive director and chief legal officer at ENS.
-- Chandresh, ETHMumbai core contributor.
-- Daniel Knobelsdorf, digital-rights and decentralized-technology contributor.
-- Daniel Norman, developer at Radicle.
-- Harsh Bajpai, independent Zcash developer.
-- Rahul Rumalla, CEO of Safe Foundation.
-- Hudson Jameson, head of ecosystem at CertiK.
-- Meinhard Benn, co-founder of Freedom Browser.
-- Shady El Damaty, CEO of Human Tech.
-- Shayan Eskandari, founder of Mother Of All VPNs.
-- Polymutex, Walletbeat.
-- Cheeky Gorilla, Protocol Guild.
-- Kate Stapleton, independent contributor.
-
-The Luma announcement additionally names @kassandraETH of Ethereum Foundation
-
-Attend or contribute
-
-The free registration covers talks and panels. The organizer welcomes newcomers as well as experienced privacy contributors. Applications are available to propose a talk, volunteer or partner. The organizer offers priority placement to the first 20 approved volunteers.
-
-The venue is on General Jagannath Bhosle Road, Nariman Point, Mumbai 400021. The Congress site carries the current roster and community resources, and the organizer links a Telegram community for updates.
-
-<a id="event-ac077a5f8ce5ec56"></a>
-
-## Multichain Day \| Devcon Mumbai 2026
-
-- Record: `side-ibw2026-multichain-day`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02T10:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://indiablockchainweek.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-6b474b565b8c2821"></a>
-
-## Onchain Dev City India
-
-- Record: `side-ibw2026-onchain-dev-city`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02T16:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://indiablockchainweek.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-158eb938d7faecd5"></a>
-
-## IBW Official After-Party
-
-- Record: `side-ibw2026-official-after-party`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02T19:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://indiablockchainweek.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-217416fa6c8ab9e1"></a>
-
-## The Institutional Table: Private Dinner
-
-- Record: `side-ibw2026-institutional-table`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02T19:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://quillaudits.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-5ad60e8cb3f19fd2"></a>
 
@@ -6288,224 +5910,6 @@ Discover the latest fintech innovations and new financial technology trends Find
 
 Participants practice sending Bitcoin on testnet, using test funds rather than real money. The organizer asks attendees to install the Blockstream wallet on an Android phone or iPhone before the workshop.
 
-<a id="event-fe7c2be5f99c52a5"></a>
-
-## Bitcoin en las Universidades en Universidad de Belgrano
-
-- Record: `discovery-evt-4GbxA81G5iwo5UA`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-27T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/u0uhl239>
-
-### About the event
-
-ONG Bitcoin Argentina offers introductory sessions on Bitcoin, blockchain, mining, exchanges and decentralized finance at Universidad de Belgrano. The sessions take place on October 27 and November 2, each from 11 AM to 1 PM. The program also includes scam prevention, practical activities and questions with the instructors.
-
-<a id="event-d1c5514ab883d569"></a>
-
-## Crafting the Cryptoeconomy Conference 2026
-
-- Record: `curated-crafting-cryptoeconomy-conference-2026-10-29`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-29T08:30:00-04:00
-- Description: Source-backed
-- Original page: <https://columbiaengineering.campusgroups.com/CDFT/rsvp_boot?id=376457>
-
-### About the event
-
-Columbia's Center for Digital Finance & Technologies hosts two days of research talks and discussions on prediction markets, stablecoins, quantum threats to blockchains, Ethereum, rollup economics and tokenized assets.
-
-Registration is offered separately for each day.
-
-<a id="event-fa9a3de2e77bbcb8"></a>
-
-## Hackathon EDU by LABITCONF
-
-- Record: `discovery-evt-VGgpJ5y4iCEv7z0`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/cwhw1uls>
-
-### About the event
-
-A two-day hackathon for EDU HUB members whose universities are accredited for LABITCONF 2026. Teams of four or five choose a track in community impact, education, financial inclusion or the creator economy, then build and pitch a project. Every participant must register individually; solo applicants can be assigned to a team.
-
-Registration requires approval. Universities seeking accreditation can contact the organizer.
-
-<a id="event-cb729d7fe21e606c"></a>
-
-## Skyline Coworking
-
-- Record: `discovery-evt-aY6cwqLQyssLxaR`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/bpcyytyu>
-
-### About the event
-
-Skyline offers Friday coworking for the Solana community in New York. Coffee and snacks are provided.
-
-Registration requires approval, and the address is shared with guests.
-
-<a id="event-0eb4951dde13db7f"></a>
-
-## Toronto VibeStation
-
-- Record: `discovery-evt-Hjvm4014VjuSoa4`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/mspwm8hn>
-
-### About the event
-
-Superteam Canada hosts a Toronto coworking day for project work and meeting collaborators. Lunch, snacks and drinks are provided. Attendance is free with approval; the address is shared with guests.
-
-<a id="event-4f5ccbf1c47d9134"></a>
-
-## Montreal VibeStation
-
-- Record: `discovery-evt-N8Y7ox5RWrVULyV`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/auj78wwi>
-
-### About the event
-
-Superteam Canada's Montréal coworking session offers workspace for projects and opportunities to find teammates. Lunch, snacks and drinks are provided. Attendance is free with approval; the address is shared with guests.
-
-<a id="event-8b9be8e7bec9b095"></a>
-
-## Vancouver VibeStation
-
-- Record: `discovery-evt-N58HD6XQiQjOqyw`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T16:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/7kc2frg9>
-
-### About the event
-
-Superteam Canada hosts a Vancouver coworking day for working on projects and meeting potential teammates. Lunch, snacks and drinks are provided. Attendance is free with approval; the address is shared with guests.
-
-<a id="event-74d5c96af5e4db9e"></a>
-
-## Crypto Taxation in Greece (Φορολογία Κρυπτονομισμάτων στην Ελλάδα)
-
-- Record: `mu-316958855`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T19:30:00+02:00
-- Description: Source-backed
-- Original page: <https://www.meetup.com/blockchaingreece-0/events/316958855/>
-
-### About the event
-
-Bitcoin & Blockchain Tech Meetup Athens hosts lawyer Vangelis Aidonis and tax adviser Konstantinos Nanopoulos for questions about cryptocurrency taxation in Greece. Topics include the proposed tax framework, DAC8/CARF reporting, transaction records, mining, staking and inheritance. The free session is in Greek; attendees may ask questions in English.
-
-<a id="event-2c829712d8c367b6"></a>
-
-## Bitcoin Indonesia Community Online Meetup
-
-- Record: `discovery-evt-lney7efAlAR4ckm`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-30T19:30:00+07:00
-- Description: Source-backed
-- Original page: <https://luma.com/w6dkwyri>
-
-### About the event
-
-Bitcoin Indonesia holds an online community session through its Telegram group. The announced format includes presentations, tutorials and discussion about how Bitcoin works and how to use the technology. Beginners and experienced participants are welcome to ask questions and share knowledge.
-
-<a id="event-824149ae87fe2689"></a>
-
-## BCE#3: Bitcoin White Paper Day
-
-- Record: `curated-bce-3-bitcoin-white-paper-day-2026-10-31`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-31
-- Description: Source-backed
-- Original page: <https://bce-bip21.fr/>
-
-### About the event
-
-BIP-21 organizes two days of Bitcoin talks in Paris. Saturday covers the whitepaper, Bitcoin's purpose and the Ark protocol; Sunday's programme includes multisig and MPC wallets, Bitcoin accounting and Lightning routing. Wallet-setup and security assistance is available. Saturday takes place at Espace Dubail and Sunday at Chez Ginette.
-
-<a id="event-f1dd64032e70af75"></a>
-
-## Base Builder Meetup
-
-- Record: `discovery-evt-C3uwilHHM2nQueB`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-31T12:00:00+01:00
-- Description: Source-backed
-- Original page: <https://luma.com/nv0py8nu>
-
-### About the event
-
-Michael Eric and Fuad ALIPHATIC host a meetup for people building on Base at the University of Lagos. The discussion focuses on developing onchain products, shipping them and finding users. The organizer plans a group of 30 builders.
-
-Registration requires host approval.
-
-<a id="event-616a342e3cadadee"></a>
-
-## SuiHub Lagos: The Linq Experience
-
-- Record: `discovery-evt-RHhcoJ4MoApAvw1`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-31T12:00:00+01:00
-- Description: Source-backed
-- Original page: <https://luma.com/n35ilz33>
-
-### About the event
-
-SuiHub Lagos hosts Linq co-founders Daniel, Emmanuel and Favour for demonstrations and discussion of crypto payments in Nigeria. The programme covers stablecoin spending, naira settlement, Linq's Telegram bot, merchant QR payments, API integration and the team's Sui architecture. Builders, merchants and users can try the products and ask questions. No technical background is required.
-
-<a id="event-20bb0dbabc2800ca"></a>
-
-## Bitcoin Turns 18
-
-- Record: `mu-316996838`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-31T13:00:00Z
-- Description: Source-backed
-- Original page: <https://www.meetup.com/lisbon-bitcoin-maximalists/events/316996838/>
-
-### About the event
-
-Lisbon Bitcoin Maximalists marks the Bitcoin whitepaper's eighteenth anniversary with lunch at Nina in Parque das Nações. Attendees can order food and drinks and discuss the whitepaper; the organizer suggests reading it before coming.
-
-<a id="event-8326c36c535638ce"></a>
-
-## Whitepaper Day BBQ acto asociado a Barcelona Bitcoin Only
-
-- Record: `mu-317050872`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-10-31T14:00:00+01:00
-- Description: Source-backed
-- Original page: <https://www.meetup.com/bitcoin-barcelona/events/317050872/>
-
-### About the event
-
-Barcelona Cypherpunk Conference organizes a Whitepaper Day barbecue for the local Bitcoin community and plans to share updates about its next edition. A Meetup RSVP alone does not reserve a place; the organizers require booking through the linked Satlantis event.
-
-<a id="event-b542e7863cd92d73"></a>
-
-## Bitcoin Indonesia Community Meetup Jakarta Barat 01 November 2026
-
-- Record: `discovery-evt-dH0OIQgV4mlarUH`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-01T15:00:00+07:00
-- Description: Source-backed
-- Original page: <https://luma.com/yo5uyb5d>
-
-### About the event
-
-Bitcoin Indonesia's West Jakarta community discusses financial privacy when using Bitcoin. Topics include the visibility of blockchain transactions and practical steps to protect personal information. Admission is free, and attendees pay for their own food and drinks.
-
 <a id="event-6e1d4b636d993402"></a>
 
 ## Dubai FinTech Summit 2026
@@ -6519,20 +5923,6 @@ Bitcoin Indonesia's West Jakarta community discusses financial privacy when usin
 ### About the event
 
 DIFC's summit includes sessions on digital assets and tokenization, custody and blockchain infrastructure, and crypto-asset policy and regulation. The wider program covers banking, payments, investment and financial technology.
-
-<a id="event-0f6e4ba1435fa60b"></a>
-
-## DE Bitcoin Beginner Workshops - Entdecke Bitcoin
-
-- Record: `mu-316962667`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-02T19:00:00+01:00
-- Description: Source-backed
-- Original page: <https://www.meetup.com/bitcoin-lab-berlin/events/316962667/>
-
-### About the event
-
-The November 2 session in Bitcoin Lab Berlin's free German-language beginner series covers Bitcoin inheritance. New participants can join the series at any point. The organizers prohibit recordings that identify attendees.
 
 <a id="event-4fcff1c73acbebe9"></a>
 
@@ -7764,879 +7154,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-42eb50f6d9fcc278"></a>
-
-## Get Down For Real
-
-- Record: `token2049-evt-C1gxjRKWyH9xmZe`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-05T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/jn1ajcsy>
-
-### About the event
-
-Get Down For Real is scheduled for 5 November 2026 at 22:30 (Asia/Singapore) in Singapore.
-
-### Hosted by 2049 Events
-
-Soundtracked by seamless Open Format sets, expect everything from chart-topping hits and nostalgic throwbacks to hip-hop and crowd-moving anthems designed to keep the room alive from start to finish.
-
-Registration requires host approval.
-
-Registration is listed as free.
-
-<a id="event-09ea2c532317cb3a"></a>
-
-## Get Down For Real
-
-- Record: `token2049-evt-WfCQCLKJaYQzDW4`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-12T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/wacw4gtv>
-
-### Great opportunities often begin with one good conversation
-
-Join us for an evening of meaningful networking - bringing together founders, investors, business leaders, innovators and professionals from across the ecosystem. This is a relaxed space to: Build genuine connections Exchange ideas and industry insights Explore collaborations and partnerships Meet people who are building what comes next No long presentations. No hard selling. Just quality conversations with the right people over drinks. Get Down For Real This networking meetup is ideal for:
-
-Startup founders and entrepreneurs
-
-Angel investors, venture capitalists and family offices
-
-- AI, Web3, fintech and digital-asset professionals
-- Corporate leaders exploring innovation and partnerships
-- Business development and partnership professionals
-- Community builders, event organisers and ecosystem leaders
-- Technology developers, product leaders and solution providers
-
-Professionals looking for new collaborations, clients or investment opportunities
-
-- Speakers, creators and industry thought leaders The event is best suited to people interested in genuine connections and long-term collaboration over drinks after hours. Every Thursday, Avenue transforms into G.D.F.R. (Get Down For Real), a late-night escape where the music hits hard, the pours flow longer, and the energy never stays still. Soundtracked by seamless Open Format sets, expect everything from chart-topping hits and nostalgic throwbacks to hip-hop and crowd-moving anthems designed to keep the room alive from start to finish.
-
-Kickstart your night early with complimentary free-flow house pours from 10pm to 1am for all, setting the perfect tone for the night.  Let the intimate lounge atmosphere of Avenue Singapore transport you, and
-
-be part of a community that knows exactly how to turn a Thursday into a celebration.
-
-<a id="event-3bf7bf876b17e371"></a>
-
-## Bubble House+ Spa & Relax Lounge Social
-
-- Record: `token2049-evt-gEewTU706GougGe`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-15T03:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/lzzjqbqm>
-
-### About the event
-
-Bubble House+ Spa & Relax Lounge Social is scheduled for 15 November 2026 at 11:00 (Asia/Singapore).
-
-Hosted by clara, Asia Web3 Ai Association (AWAA).
-
-Swap your conference shoes for a change of clothes, sink into the heated soaking pool, unwind in the sauna, or keep the conversation going in the lounge.
-
-Fresh fruit, signature drinks and Häagen-Dazs ice cream keep the treats coming, while toiletries, towels and a change of clothes mean you can pack light.
-
-<a id="event-fb685b2ca1828100"></a>
-
-## Fintech Networking Mixer @ Singapore FinTech Week
-
-- Record: `token2049-evt-9mFNax2EGCZcHcG`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-19T13:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/7e05bd9p>
-
-### About the event
-
-Fintech Networking Mixer @ Singapore FinTech Week is scheduled for 19 November 2026 at 21:00 (Asia/Singapore) in Singapore.
-
-Hosted by Asia Web3 Ai Association (AWAA), Insight Genesis.
-
-As this is an invite-only event, please be aware that registering does not guarantee access due to limited availability.
-
-entry will be granted only to ticketed guests, and tickets are not transferable.
-
-Registration requires host approval. The organizer shares the exact location with approved guests.
-
-Registration is listed as free.
-
-<a id="event-9cee970f58cb560a"></a>
-
-## Get Down For Real
-
-- Record: `token2049-evt-w1Dt8n6KOOiWo6K`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-19T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/e3w6b50m>
-
-### Great opportunities often begin with one good conversation
-
-Join us for an evening of meaningful networking - bringing together founders, investors, business leaders, innovators and professionals from across the ecosystem. This is a relaxed space to: Build genuine connections Exchange ideas and industry insights Explore collaborations and partnerships Meet people who are building what comes next No long presentations. No hard selling. Just quality conversations with the right people over drinks. Get Down For Real This networking meetup is ideal for:
-
-Startup founders and entrepreneurs
-
-Angel investors, venture capitalists and family offices
-
-- AI, Web3, fintech and digital-asset professionals
-- Corporate leaders exploring innovation and partnerships
-- Business development and partnership professionals
-- Community builders, event organisers and ecosystem leaders
-- Technology developers, product leaders and solution providers
-
-Professionals looking for new collaborations, clients or investment opportunities
-
-- Speakers, creators and industry thought leaders The event is best suited to people interested in genuine connections and long-term collaboration over drinks after hours. Every Thursday, Avenue transforms into G.D.F.R. (Get Down For Real), a late-night escape where the music hits hard, the pours flow longer, and the energy never stays still. Soundtracked by seamless Open Format sets, expect everything from chart-topping hits and nostalgic throwbacks to hip-hop and crowd-moving anthems designed to keep the room alive from start to finish.
-
-Kickstart your night early with complimentary free-flow house pours from 10pm to 1am for all, setting the perfect tone for the night.  Let the intimate lounge atmosphere of Avenue Singapore transport you, and
-
-be part of a community that knows exactly how to turn a Thursday into a celebration.
-
-<a id="event-a6affe1366e302e4"></a>
-
-## SFF Founder Networking: What Founders Overlook When Scaling
-
-- Record: `token2049-evt-gtIzreCiLVQG3Zo`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-20T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/fpiex9vx>
-
-### About the event
-
-SFF Founder Networking: What Founders Overlook When Scaling is scheduled for 20 November 2026 at 19:00 (Asia/Singapore) in Singapore. Hosted by Mae. StayPunctual.com, Thomas Budin, Asia Web3 Ai Association (AWAA).
-
-Founder reality check: A short, practical sharing session on common financial and operational blind spots.
-
-Take-home toolkit: Walk away with a practical checklist to help keep your business financially organised and growth-ready.
-
-Drinks & conversations: Exchange experiences, ideas and perhaps a few business confessions along the way.
-
-Canapé's and drinks included
-
-Registration requires host approval. Registration is listed as free.
-
-<a id="event-af11accefd12bd41"></a>
-
-## Get Down For Real
-
-- Record: `token2049-evt-Jaa6PcGwwk21efW`
-- Source: [token2049-discovered.json](sources/token2049-discovered.json)
-- Starts: 2026-11-26T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/rfmu8am6>
-
-### Great opportunities often begin with one good conversation
-
-Join us for an evening of meaningful networking - bringing together founders, investors, business leaders, innovators and professionals from across the ecosystem. This is a relaxed space to: Build genuine connections Exchange ideas and industry insights Explore collaborations and partnerships Meet people who are building what comes next No long presentations. No hard selling. Just quality conversations with the right people over drinks. Get Down For Real This networking meetup is ideal for:
-
-Startup founders and entrepreneurs
-
-Angel investors, venture capitalists and family offices
-
-- AI, Web3, fintech and digital-asset professionals
-- Corporate leaders exploring innovation and partnerships
-- Business development and partnership professionals
-- Community builders, event organisers and ecosystem leaders
-- Technology developers, product leaders and solution providers
-
-Professionals looking for new collaborations, clients or investment opportunities
-
-- Speakers, creators and industry thought leaders The event is best suited to people interested in genuine connections and long-term collaboration over drinks after hours. Every Thursday, Avenue transforms into G.D.F.R. (Get Down For Real), a late-night escape where the music hits hard, the pours flow longer, and the energy never stays still. Soundtracked by seamless Open Format sets, expect everything from chart-topping hits and nostalgic throwbacks to hip-hop and crowd-moving anthems designed to keep the room alive from start to finish.
-
-Kickstart your night early with complimentary free-flow house pours from 10pm to 1am for all, setting the perfect tone for the night.  Let the intimate lounge atmosphere of Avenue Singapore transport you, and
-
-be part of a community that knows exactly how to turn a Thursday into a celebration.
-
-<a id="event-b07c1e570a0f016d"></a>
-
-## A36 Global Residency: Mumbai
-
-- Record: `india-luma-g3oz48ck`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-18T03:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/g3oz48ck>
-
-### About the event
-
-A36 is a builder residency in Mumbai for people working on AI, Web3 and related technology, ending with a demo day. The
-
-registration page has October 18 to November 2 in its structured schedule, but the description still says the date is to be announced.
-
-<a id="event-b419073f2c9c4e97"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `ibw-official-mip-20-road-to-devcon-10-24`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins
-
-Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)
-
-Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-95940115693bd16d"></a>
-
-## Money in Motion: The Future of Cross-Border Payments
-
-- Record: `ibw-luma-evt-YVm4KRLRsBEK4un`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-30T11:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/z10bdk0l>
-
-### About the event
-
-The infrastructure powering global payments is undergoing a fundamental shift.
-
-Digital assets, emerging financial technologies, and evolving regulatory frameworks are creating new possibilities for how money moves across borders. As traditional financial systems converge with digital asset infrastructure, new opportunities and challenges are emerging for businesses, financial institutions, and investors.
-
-Beyond the promise of faster and more efficient transactions, important questions remain. How can innovation operate within existing regulatory frameworks? What does it take to build reliable, scalable cross-border payment infrastructure? And where do the most compelling opportunities lie for founders and investors?
-
-LedgerPe Labs and Chambers of Rachana Rautray invite you to Money in Motion, an exclusive industry gathering exploring the intersection of regulation, financial infrastructure, digital assets, and venture capital.
-
-The evening will feature a focused industry discussion followed by an opportunity to connect with fellow founders, investors, and professionals shaping the future of global finance.
-
-### The Conversation
-
-One Panel. Multiple Perspectives.
-
-The discussion will explore four interconnected themes:
-
-Regulation & Compliance
-
-Understanding the evolving regulatory landscape for cross-border payments, with a focus on India-UAE corridors, digital asset frameworks, and the responsibilities of financial intermediaries.
-
-Infrastructure & Execution
-
-Examining the practical challenges of building reliable cross-border payment systems, including liquidity, settlement, banking partnerships, interoperability, and operational resilience.
-
-Investment & Opportunities
-
-Exploring emerging business models, opportunities for innovation, and what makes financial infrastructure companies commercially sustainable, scalable, and attractive to investors.
-
-The Road Ahead
-
-Discussing the future of institutional adoption, the convergence of digital assets and traditional finance, and the next generation of global payment infrastructure.
-
-### Evening Agenda
-
-5:00 PM. 6:00 PM | Panel Discussion & Audience Q&A
-
-A moderated conversation exploring the regulatory, technological, and commercial realities of cross-border payments.
-
-6:00 PM. 7:00 PM | Networking & Refreshments
-
-Continue the conversation over refreshments and connect with founders, investors, fintech executives, and professionals working across financial services and digital assets.
-
-### Event Details
-
-Date: Friday, 30 October 2026 Time: 5:00 PM. 7:00 PM IST Venue: Spotlight Strategic Partners, Andheri East, Mumbai Format: Industry Panel & Networking
-
-Community Partner: Spotlight Strategic Partners
-
-An evening bringing together the people building, enabling, and investing in the future of cross-border finance.
-
-Limited seats. Registration is subject to approval.
-
-<a id="event-16e4c5b765b731b5"></a>
-
-## Achija Pav Bhaji Meetup
-
-- Record: `ibw-luma-evt-f0mKBjCgH0j1jSp`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-30T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/pav-bhaji>
-
-### About the event
-
-Reject cafe modernity; embrace good old pav bhaji tradition.
-
-If you come to Mumbai and do not have a plate of buttery Pav Bhaji at Achija's, some would say you never really came to Mumbai.
-
-We cannot let that happen.
-
-Join us for a trek to the lands of Ghatkopar for some good, hearty food before we kick off Summit Week.
-
-Brought to you by our friends at Umbra.
-
-Umbra is a privacy layer for Solana that enables shielded transfers and encrypted swaps. Users can selectively disclose their activity when compliance requires it.
-
-<a id="event-0c0712a3ff65e0d9"></a>
-
-## NEAR Builder’s Cafe #2
-
-- Record: `ibw-sheet-evt-ZwfO8bu83v1Qqe8`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-31T07:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ijy8hzbj>
-
-### About the event
-
-The NEAR Foundation community hosts NEAR Builder's Cafe #2 in Mumbai on Monday, November 2, 2026, from 15:00 to 18:00 IST. The technical salon combines specialty coffee with architectural explorations of Chain Abstraction and decentralized AI.
-
-### What to expect
-
-The afternoon program is structured around interactive workshops and reading circles:
-
-- Deep dive into Chain Abstraction: examining account aggregation, cross-chain signatures, and seamless multi-chain user experiences powered by NEAR.
-- User-owned AI: exploring decentralized compute, verifiable model inference, and onchain agentic workflows.
-- Code walkthroughs of multichain smart contracts and fast finality bridges.
-- Hands-on mentoring with core protocol contributors and grant evaluators over artisanal espresso and treats.
-
-### Who should attend
-
-The session is designed for full-stack developers, smart contract engineers, AI researchers, and product architects interested in building cross-chain applications without bridging friction.
-
-### Venue and schedule
-
-The meetup takes place at a specialty cafe in Bandra, Mumbai, on Monday, November 2, from 15:00 to 18:00 IST.
-
-### Registration and admission
-
-Attendance is free with limited cafe capacity. Approval is required on Luma; guests are advised to bring a laptop to participate in code demonstrations.
-
-<a id="event-bf609c799e9b64ba"></a>
-
-## Indie Builders Dinner w/ Harkirat Singh
-
-- Record: `ibw-luma-evt-5vtPTw3cBLlbd4R`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-31T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/indie-builders-dinner-2026>
-
-### About the event
-
-Superteam India and educator Harkirat Singh host the Indie Builders Dinner in Mumbai on Saturday, October 31, 2026, from 19:00 to 21:00 IST. The dinner brings together independent software developers and technical entrepreneurs building on Solana.
-
-### What to expect
-
-The dinner format is candid and conversational, with no pitch decks, sponsor speeches, or staged panels. Attendees share war stories from the trenches of shipping production applications:
-
-- Finding early product distribution and acquiring the first 1,000 active onchain users.
-- Solo and small-team development workflows using Anchor, TypeScript, and modern Solana RPC infrastructure.
-- Balancing open-source public goods with sustainable revenue models and grant funding.
-- Practical architecture lessons from high-throughput token launches and mobile dApp development.
-
-The conversation takes place over a generous dinner spread with drinks and desserts.
-
-### Who should attend
-
-The gathering is specifically curated for indie hackers, solo software engineers, technical co-founders, and active Superteam India contributors building decentralized applications on Solana.
-
-### Venue and schedule
-
-The dinner takes place at a private dining venue in Mumbai on Saturday evening, October 31, running from 19:00 to 21:00 IST (13:30-15:30 UTC).
-
-### Registration and admission
-
-Registration is free and subject to manual host review to preserve an intimate peer dynamic. Approved participants receive confirmation and full venue address via email.
-
-<a id="event-06e588b1577083a5"></a>
-
-## IBW2026 Pre-Conference VIP Night
-
-- Record: `ibw-official-ibw2026-pre-conference-vip-night-10-31`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-10-31T19:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchainweek.com/>
-- Original page: <https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0>
-
-### About the event
-
-Hashed Emergent and India Blockchain Week present the IBW2026 Pre-Conference VIP Night in Mumbai on Saturday, October 31, 2026, from 19:00 to 23:00 IST. The invitation-only evening gathers global protocol leaders, institutional investors, and conference speakers ahead of the main week
-
-### What to expect
-
-The evening offers a private, upscale networking environment with curated hospitality:
-
-- Welcome addresses by Hashed Emergent partners and India Blockchain Week chairs, outlining key initiatives and ecosystem milestones for the upcoming conference.
-- Informal executive discussions on cross-border venture capital allocation, protocol governance, and sovereign Web3 infrastructure.
-- Premium dinner service, hand-crafted cocktails, and lounge music designed to facilitate meaningful conversations without stage interruptions
-
-### Who should attend
-
-Attendance is reserved for IBW VIP Pass holders, Executive VIP ticket holders, venture fund general partners, protocol executives, and keynote speakers visiting Mumbai for India Blockchain Week
-
-Venue and schedule
-
-The VIP reception takes place at an exclusive rooftop lounge in Mumbai on Saturday, October 31, from 19:00 to 23:00 IST
-
-Registration and admission
-
-Admission requires an active IBW VIP or Executive VIP conference registration pass. Confirmed guests receive individual venue directions and door clearance instructions via email.
-
-<a id="event-bf106e0119a6a169"></a>
-
-## IBW Future Asset Forum 2026
-
-- Record: `ibw-official-future-asset-forum-2026`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01
-- Description: Source-backed
-- Original page: <https://indiablockchainweek.com/future-asset-forum>
-
-### About the event
-
-Hashed Emergent and Mugafi convene Future Asset Forum at Fairmont Mumbai on November 1 and 2, 2026, within India Blockchain Week. The invitation-only forum examines ownership and financing in sports, entertainment and media as AI changes production, localization and distribution. The page lists a 09:00 IST start and describes cross-registration with the Institutional Forum
-
-Working program
-
-The organizers plan 18 sessions and have published twelve working titles across four parts:
-
-- Asset value: the financial limits of buying only successful titles; the different underwriting problems of franchises, catalogues and production slates; and the legal and commercial treatment of voice and likeness rights.
-- Ownership and financing: debt-based participation, institutional investment in US leagues and Indian franchises, and financial instruments that could support these assets in India.
-- Connecting the assets: a live look at disconnected fan datasets, the wider economics of a stadium event, and Indian law concerning provenance.
-- Production and demand: AI's effect on production budgets, the business of physical venues and live attendance, and prospective buyers of these assets in 2031.
-
-The proposed discussion format asks each panelist to commit in writing to sharing one previously unpublished figure in the room, off the record. Speaker names are published after the organizers receive written confirmation
-
-Participation
-
-Seats are allocated by participant category rather than sold as public tickets. The intended allocation is 40% rights holders and media operators, 20% AI and technology companies, 20% capital providers and family offices, 10% distribution and platforms, and 10% policy, legal and press participants. These are the organizers' allocation targets.
-
-The planned participants include studio principals, franchise and league heads, catalogue owners, personality-rights lawyers, streaming and exhibition operators, venue and live-event businesses, ticketing and payments teams, fan-data platforms, AI companies, structured-finance specialists, insurers and institutional capital providers.
-
-The forum page links applications for partners, sponsors and speakers. The stated process is an application followed by a 30-minute conversation about objectives and category fit, then a tailored proposal within a week. Partnership formats include keynote participation, panels or masterclasses, roundtables or workshops, and demonstrations on the partner floor; availability and pricing are by inquiry.
-
-<a id="event-5ae275253034b22c"></a>
-
-## IBW Institutional Forum
-
-- Record: `ibw-official-ibw-institutional-forum-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01
-- Description: Source-backed
-- Original page: <https://www.indiablockchainweek.com/institutional-forum>
-- Original page: <https://indiablockchainweek.com/institutional-forum/apply>
-
-### About the event
-
-Hashed Emergent convenes the IBW Institutional Forum at Fairmont Mumbai on November 1 and 2, 2026. This invitation-only, closed-door forum is a dedicated room within India Blockchain Week Conference, planned for 100 to 120 senior leaders. The format combines keynotes, expert panels and fireside conversations about institutional blockchain adoption.
-
-The intended participants include Indian banks, NBFCs, payments and capital-markets firms, global financial institutions, enterprise technology and tokenization teams, regulators and policy advisers. The organizer seeks C-suite and director-level participants, including heads of digital assets or blockchain, technology and digital officers, payments and settlement leaders, and treasury and capital-markets product heads
-
-Discussion areas
-
-- CBDCs and programmable money: conditional disbursements, offline payments and moving the programmable rupee beyond pilots.
-- Tokenization and real-world assets: fractional equities, tokenized funds, custody, infrastructure and applicable rules.
-- Trade finance and settlement: letters of credit, e-way bills and cross-border settlement on shared systems.
-- Capital-markets infrastructure: DLT-based covenant monitoring and regulatory sandbox pilots.
-- Institutional DLT: production systems used by enterprise technology providers across Indian institutions.
-- AI and blockchain: autonomous agents and verifiable onchain infrastructure.
-
-Discussions follow the Chatham House Rule. Participants may use information from the room without identifying the speaker or their organization.
-
-Attendance requires selection by the programming team. The delegate application reserves seats for IBW2026 Priority, VIP and Executive VIP pass holders and asks applicants to buy their pass first. The team reviews each application and confirms participation by email. A qualifying pass does not itself secure a forum seat.
-
-The organizer also accepts proposals to speak, partner or sponsor through the forum page. The names displayed as speakers from previous IBW editions are historical examples, not the forum's confirmed 2026 lineup.
-
-<a id="event-08a5a7c342397bd8"></a>
-
-## Run & Rave
-
-- Record: `india-luma-3doehm1b`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T00:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/3doehm1b>
-
-### About the event
-
-Orviq Labs presents Run & Rave in Mumbai on Sunday, November 1, 2026, from 06:00 to 08:00 IST. The morning wellness activation blends distance running, electronic music, and community networking ahead of India Blockchain Week and Devcon 8
-
-### What to expect
-
-Run & Rave kickstarts the week with a sunrise run through the coastal streets of Bandra. A mobile DJ rig guides the group with upbeat house beats, creating an energetic and uplifting rhythm. The route is paved and scenic, offering views of the Arabian Sea. Following the run, participants gather for freshly brewed artisanal coffee, electrolyte drinks, healthy breakfast bites, and relaxed networking with founders, builders, and creators
-
-### Who should attend
-
-All runners, joggers, and walkers of any pace are welcome, from seasoned marathoners to casual morning runners. It is perfect for crypto founders, developers, and creators who want to prioritize health and movement before a hectic week of conferences
-
-Venue and schedule
-
-The run starts and finishes in Bandra, Mumbai, on Sunday, November 1, beginning at 06:00 IST and concluding by 08:00 IST
-
-Registration and admission
-
-Registration is free via Luma. Running shoes and comfortable sports clothing are required. Hydration points are stationed along the route, with baggage storage available at the start point.
-
-<a id="event-dc13197923b7a9f6"></a>
-
-## Touch Grass, Not Contracts 🌿 \| Security Researchers' Walk
-
-- Record: `ibw-luma-evt-ZAxjtXnbNBG3bus`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T01:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/3xehz0zi>
-
-### About the event
-
-You can spend four days collecting conference contacts - or 45 minutes actually getting to know a few security people.
-
-A free 45-minute waterfront walk. No stage, no microphone, no forced networking. Come on your own - it's normal here.
-
-### Who is this for?
-
-Auditors, bug hunters, smart-contract security researchers, protocol engineers, and security-curious Devcon ticket holders. Everyone is welcome regardless of gender or experience.
-
-### Why come?
-
-Find fellow researchers, compare real lessons from hacks and audits, and start conversations that aren't another panel Q&A.
-
-Conversation starter (optional): What's one security red flag you wish every DeFi user understood?
-
-### Meet-up details
-
-- Date: Sunday, 1 November 2026
-- Walk: 7:00-7:45 AM IST. Arrive by 6:50 AM so you can find the group before we start.
-- Mapped meeting landmark: Chhatrapati Shivaji Maharaj Monument, 1 Juhu Tara Road, Juhu, Mumbai 400049. Use the map pin on this event page, not the conference venue.
-- Exact entrance and route: The host will confirm the precise side of the landmark and safe public pedestrian path in a Luma update before the event. This is a proposed meeting area, not an inspected route yet.
-- Pace: Easy walking for 45 minutes; a gentle jog is optional. No fitness requirements.
-- Bring: Drinking water, comfortable shoes, a charged phone and curiosity.
-
-### Tickets and joining
-
-This walk is FREE and registration is open without a fixed attendance cap. A valid Devcon 8 ticket is required to participate. The RSVP does not provide a Devcon ticket. Confirm that you hold one in the sign-up form; never upload your QR code or wallet secrets.
-
-Please be considerate: Respect pedestrians, other attendees and different paces; no unsolicited pitches. We'll stay in public pedestrian areas and avoid traffic lanes and unsafe shoreline sections. If weather, access or route checks require a change, registered guests will receive updated joining details in Luma.
-
-Hosted independently by Veerendra Vamshi (Proof of Audits). Not an official Devcon or Ethereum Foundation event.
-
-<a id="event-55fb575edd905739"></a>
-
-## sunday morning padel & pickleball club™
-
-- Record: `ibw-luma-evt-vgIvAuAafDBzhhG`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T02:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/padel-pickle-club>
-
-### About the event
-
-Superteam India hosts the Sunday Morning Padel & Pickleball Club in Mumbai on November 1, 2026, from 07:00 to 09:00 IST. The casual sports gathering brings together Solana builders, founders, designers and operators in Mumbai for India Blockchain Week and Devcon for a morning of friendly court competition.
-
-### What to expect
-
-The session features casual games across dedicated padel and pickleball courts. Equipment including paddles and balls is provided on site. Whether you are an experienced player or picking up a paddle for the first time, players of all skill levels are paired for informal doubles matches. Fresh juices, coconut water and morning breakfast refreshments will be served court-side.
-
-### Who should attend
-
-This meetup is designed for Superteam India members, Solana ecosystem contributors, Web3 founders and friends looking to connect through sports before the week of technical conferences and hackathons begins.
-
-### Venue and schedule
-
-The event takes place in the Mount Mary neighborhood of Bandra West, Mumbai, on Sunday, November 1, running from 07:00 to 09:00 IST. Comfortable athletic footwear and sportswear are recommended.
-
-### Registration and admission
-
-Registration is completely free and requires organizer approval. Court capacity is strictly limited to ensure adequate play time for all confirmed attendees. Approved guests will receive the exact court address and arrival details upon confirmation.
-
-<a id="event-fa9a110e7eaea130"></a>
-
-## DeFi Security Summit 2026
-
-- Record: `ibw-official-defi-security-summit-day-1-11-01`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://defisecuritysummit.org/>
-- Original page: <https://luma.com/9qtxqqxx>
-
-### About the event
-
-The fifth DeFi Security Summit takes place at Courtyard by Marriott Mumbai International Airport on November 1 and 2, 2026, from 10:00 to 18:00 IST each day. It is intended for security researchers, auditors, protocol builders and the wider DeFi community. The venue address is CTS 215, Andheri-Kurla Road, opposite Carnival Cinemas, Andheri East, Mumbai, Maharashtra 400093.
-
-The organizer has published a 2026 talk directory, although its Luma description still says speakers and program details are forthcoming. The directory identifies the following talks with the November 1 and 2 Marriott summit. Individual session times and rooms remain to be assigned.
-
-### Published talks
-
-- Hudson Jameson, head of Web3 at CertiK, revisits the 2017 Parity multisig hacks.
-- Steffen Kux, co-founder and co-CEO of corpus.core, discusses trustless transaction analysis before Ethereum wallet signatures.
-- Dmytro Matviiv, CEO of HackenProof, examines changes in crowdsourced security, including Code4rena and Hats Finance.
-- Natalia Klaus, verification engineer at Runtime Verification, covers a pipeline from production Rust to Lean 4 proofs using AI provers.
-- 0xa5df, senior security researcher at Certora, approaches auditing as system risk management.
-- Kirk Baird, executive director of Sigma Prime, examines single points of failure in blockchain security.
-- Shebin John, senior research engineer at Safe Research, presents a deny-by-default policy engine for Safe.
-- Rahul Saxena, founder of Bluethroat Labs, addresses attestation gaps in private AI and TEE-backed DeFi.
-- Paul Clemson, audit engineer at Quantstamp, examines collateral flows when auditing Polymarket V2.
-- Kalp Shah, smart contract auditor at QuillAudits, discusses circuit-level exploits in DeFi.
-- Jacob Czepluch covers Core Solidity.
-- Michael Lewellen, head of solutions engineering at Turnkey, examines recovery mechanisms as an attack surface.
-- Don Josey, founder of Glossifi, asks how financial incentives affect security judgment.
-- Ofir Eliasi, CTO of Lava Foundation, covers security during live Cosmos-to-EVM migrations and the risks of unaudited RPC infrastructure.
-- Lokesh Joshi, blockchain and AI engineer, discusses autonomous defense for DeFi.
-- Mohamad Mansouri, Web3 security researcher at Dedaub, evaluates AI auditing against real smart-contract audits.
-- Victor Okafor, security researcher at QuillAudits, considers quantum threats beyond post-quantum signatures.
-- George Loukovitis, senior engineer at Dedaub, combines deterministic analysis and language models to detect unsafe ERC-20 behavior.
-- Akand Sitra of Hypernative covers real-time Web3 security monitoring.
-- Gerard Persoon, security researcher at Cantina, examines conversion between EVM bytecode and Solidity.
-- Anu Adeleke of QuillAudits presents a session on vulnerable Daml code.
-- Nemveer, senior security researcher at Certora, discusses ecosystem-specific security lessons from auditing NEAR.
-- Raj Kumar, security researcher at Certora, and senior threat researcher Sabanaku77 examine monitoring internals, chain data and incident response.
-- Henri Binsztok, co-founder and CEO of OKcontract Labs, examines how a multisig can approve an unintended transaction.
-- Uri Kirstein, product manager for Fordefi's blockchain team, discusses information missing from Safe transaction decoders.
-- Igor Gulamov, co-founder of SavantChat, applies AI auditing to consensus, mempools and peer-to-peer systems.
-- Viraz Malhotra, senior blockchain engineer and security researcher, introduces a methodology for AI-assisted auditing.
-- Nicolas Garcia, security researcher at OpenZeppelin, discusses when to deploy an AI auditor and disclose its findings.
-- Jochen Hoenicke, formal verification researcher at Certora, examines a self-liquidation issue in Morpho Midnight involving a callback window.
-- Josselin Feist, security researcher at Aave Labs, addresses security leadership.
-- Jeff Fei, security researcher at Ant International, presents SOAC and zero-trust smart-contract permission governance.
-- Jork Leonhardt, co-founder of Corpus Core GmbH, covers RPC trust failures affecting builders and monitoring tools.
-- Daniel Monzón, offensive security engineer at Halborn, discusses Web3 red-teaming methods.
-- Robert Reith, CEO and co-founder of Accretion and hackhack, examines bugs missed by AI tools.
-- Abhimanyu Nag, engineering manager at Muchlearning/Canvas, models cryptoeconomic attacks and adversaries in DeFi.
-- Andy M. Lee, founder and CEO of Mamori, examines what fuzzing establishes about smart-contract security.
-- Magnus Woodgate, lead security engineer at Asymmetric Research, has two listed talks on post-quantum signatures, stateful risks and Ethereum account security.
-- Joaquin Pereyra, lead security engineer at Coinspect, examines the discovery of and response to the Ill Bloom wallet-generation flaw.
-- Sumanjeet, maintainer of py-libp2p and unified-testing, shares security and operational lessons from py-libp2p and Py-IPFS-lite.
-- Julia Hardy, co-founder and head of investigations at zeroShadow, discusses using money-laundering intelligence to contain active exploits.
-- Christopher von Hessert, head of security at Polygon Labs, presents "Never Send a Human to Do a Machine's Job."
-- Clément Moller, smart contract engineer at Origin Protocol, covers DeFi liveness testing with stateful invariants and replacing a staking oracle with beacon-chain proofs.
-- Davit Kobakhidze of Consensys Diligence discusses AI security challenges looking ahead to 2027.
-- Christian Vari, head of audit operations at Oak Security, presents an adversarial methodology for AI audits and a four-year study comparing audit findings with exploits.
-- Bernardo Codesido, head of security at RootstockLabs, discusses building a lasting crypto security team.
-- Nikita Belenkov, security engineer at Anza, examines running an audit competition.
-- Doris Benda, blockchain security engineer and auditor at ChainSecurity, covers dirty bits in Solidity.
-- Hrishikesh Bhat of Cantina examines the development of crowdsourced security beyond bounties.
-- Sofia Bobadilla, PhD student at KTH Royal Institute of Technology, discusses smart-contract invariants as a defense against attacks.
-- Zakaryae Boudi, founder of Tokenfrastructure Group, examines vulnerabilities created by the interaction of otherwise correct contracts.
-- Petar Calic, protocol lead at Spectra, covers the opportunities and pitfalls of formal verification with AI.
-- Lilian Cariou, security and formal-verification researcher at Certora, examines Aave V4's hub-and-spoke architecture.
-- Ivan Djordjevic, head of security and data protection at Degensoft, discusses the SOC 2 Type 2 observation period in a DeFi organization.
-- Matthias Egli, founding and managing partner of ChainSecurity, reviews hacks since Devcon 7.
-- John Ennis of Safe R&D examines onchain security markets in the context of offensive AI.
-- Elliot Friedman of Solidity Labs covers multisig backdoor detection and laptop security in governance-proposal workflows.
-- Josef Gattermayer, co-founder of ack3, compares frontier models for EVM auditing and examines practical fuzzing with coding agents.
-- Jelle (0xFlint) Goethals, founder of Flint Security, covers x402 integration requirements and indirect dependencies in DeFi trust relationships.
-- Neville Grech, co-founder of Dedaub, discusses symbolic execution for math-heavy code alongside AI tools.
-- Manu Sheel Gupta, technical lead and maintainer for libp2p, IPLD and Multiformats, examines a Gossipsub crash and its implications for AI security and DeFi infrastructure.
-- Peter Kacherginsky, security researcher and author of BlockThreat, surveys DeFi security in 2026.
-- George Kobakhidze of Consensys Diligence presents Certiflai and certification workflows.
-- Dima Kogan, CTO and co-founder of Fordefi, and Yaron Salman, its cryptography specialist, discuss MPC wallets and post-quantum readiness.
-- Kevin Lotz covers formal verification of stake pools and a practical application.
-- Yash Saraswat, smart contract engineer at ether.fi, presents a runtime security framework for liquid staking tokens.
-- Dhairya Sethi of Aave Labs' core smart-contract team and security researcher Tomer Ganor examine rounding and accounting risks in lending protocols.
-- Suryansh Singh, lead blockchain security researcher at OpenZeppelin, discusses security standards and weaknesses in evaluating Web3 AI security tools.
-- Anish Agrawal of Olympix draws lessons about real exploits from mutation testing.
-- Prabal Banerjee, co-founder of Avail, discusses responses to onchain surveillance infrastructure.
-- Yannis Smaragdakis, co-founder of Dedaub, covers reconstructing unverified contracts from bytecode and modeling fund flows using large linear-algebra systems.
-- Aarnav Bos, security engineer at Asymmetric Research, examines exploration and testing of consensus-protocol state spaces.
-- Sergey Khomutinin, senior Solidity engineer at Lido, discusses continuous auditing with language models.
-- nisedo, security engineer at Trail of Bits, presents lessons from AI bug hunting and a short session on evidence, questions and coverage in AI-assisted audits.
-- Rudra Singh of CertiK addresses frontend security audits.
-- Yuri Tkachenko, head of DeFi engineering at Lido, examines audit work after publication.
-- Jason W, security researcher, discusses real-time DeFi threat detection with stream engines.
-- Benjamin Flores, co-founder of Verity, covers formal verification in the context of AI.
-- Griff Green discusses collective approaches to DeFi security and costs.
-- Jan Kalivoda, co-founder of ack3.ai, addresses laptop security and components that audits leave outside their scope.
-- Jonathan Mevs, senior audit engineer at Quantstamp, examines agent-assisted formal verification.
-- Thomas Marques compares a simple LLM pipeline with more complex agent-based approaches.
-- Eugene Mamin, chief technical master at Lido Labs, presents the Lido and Nethermind Evergreen approach to continuous AI-assisted security.
-
-### Tickets and the Devcon continuation
-
-Standard admission costs US$50 for both Marriott summit days. Students can use DSSSTUDENT at checkout for US$10 admission. Registration is through the summit's Luma page.
-
-DSS continues on November 3 as a community-led session at Devcon. Devcon admission is separate from the November 1 and 2 summit ticket. The organizer's agenda allows attendees to save a shortlist of talks; saving a talk does not reserve a seat.
-
-<a id="event-12db9c5d30250ac2"></a>
-
-## DeFi Security Summit 2026
-
-- Record: `ibw-official-defi-security-summit-day-2-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://defisecuritysummit.org/>
-
-### About the event
-
-DeFi Security Summit brings security researchers, auditors and protocol builders to Courtyard by Marriott Mumbai International Airport on November 1 and 2. Sessions run from 10:00 to 18:00 IST each day. The separate November 3 program at Devcon is not included in this
-
-<a id="event-299fefa7cf248f4a"></a>
-
-## Zcash World - Mumbai
-
-- Record: `india-luma-83ujl6ms`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T05:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/83ujl6ms>
-
-### About the event
-
-Zcash India, Jatin Sahijwani and Anirudh Singh Chouhan host Zcash World in Mumbai on November 1, 2026, from 11:00 to 18:30 IST. The one-day mini-conference is intended for developers exploring zero-knowledge proofs and private payments, students, first-time Zcash users, founders and project teams arriving for Devcon. No previous Zcash experience is required.
-
-The program combines talks and panels on privacy, zero-knowledge proofs and Zcash with project booths and hands-on activities. After checking in, attendees set up a shielded wallet and receive a ZEC allocation to use at the event. The organizer advertises ZEC for every attendee and a US$500 activity prize pool. These are announced event provisions; no individual allocation amount is specified.
-
-Attendees should bring a charged phone for wallet setup and transactions and plan to stay for the day.
-
-Registration is free, capacity is limited and host approval is required. The exact Mumbai address is available through
-
-registration. The organizer will add speaker names and the detailed agenda to the event page.
-
-<a id="event-811aa7008781e396"></a>
-
-## Frontier Traders Mixer @ Solana Summit India
-
-- Record: `ibw-luma-evt-cFa8fILMOq8zmBQ`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/frontier-traders-india>
-
-### About the event
-
-Frontier Traders and the Solana ecosystem present the Frontier Traders Mixer: India on Sunday, November 1, 2026, from 16:30 to 20:30 IST in Mumbai. The session unites algorithmic traders, quantitative analysts, and onchain market makers during Solana Summit India.
-
-### What to expect
-
-The mixer brings traditional quantitative finance expertise together with high-speed decentralized trading infrastructure:
-
-- Architectural deep dives into Solana's high-throughput order book DEXs, low-latency RPC gateways, and priority fee dynamics.
-- Quantitative discussions on algorithmic risk management, statistical market making, and cross-venue latency arbitrage.
-- Exploration of Indian and international capital market trends, structured derivatives, and onchain credit lines.
-- Open networking over drinks, appetizers, and music with leading quantitative trading desks and developers.
-
-### Who should attend
-
-This gathering is tailored for quantitative traders, high-frequency algorithms engineers, market making desk operators, DeFi risk architects, and capital market specialists.
-
-### Venue and schedule
-
-The mixer is hosted at a premier lounge in G Block, Bandra Kurla Complex (BKC), Mumbai, on Sunday, November 1, running from 16:30 to 20:30 IST.
-
-### Registration and admission
-
-Registration is free and subject to host approval. Please indicate your trading desk or engineering affiliation when registering. Venue coordinates are sent directly to approved participants.
-
-<a id="event-8b173ef63f0ff526"></a>
-
-## HyperCup by Hyperliquid India
-
-- Record: `ibw-hypercup-hyperliquid-air2o40t`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T11:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/air2o40t>
-
-### About the event
-
-HyperCup by Hyperliquid India brings community members, DeFi traders, and blockchain builders together in Mumbai for a friendly football tournament ahead of India Blockchain Week and Devcon 8.
-
-Hosted by Hyperliquid India, participants form teams on-site, connect with fellow ecosystem members, and enjoy post-match networking and refreshments in Saki Naka, Mumbai.
-
-<a id="event-341efe25b6b59410"></a>
-
-## Afterhours Mixer: Mumbai
-
-- Record: `ibw-official-ravecon-b-ender-11-04`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T11:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/1cnairat>
-
-### About the event
-
-Web3 Events presents the Afterhours Mixer: Mumbai on Tuesday, November 3, 2026, from 22:00 IST until 02:00 on Wednesday, November 4. The late-night lounge gathering provides a relaxed environment for international delegates arriving in Mumbai for Devcon 8
-
-### What to expect
-
-The mixer offers a welcoming landing pad for the global crypto community:
-
-- Deep-house and downtempo DJ sets creating a sophisticated, conversation-friendly soundscape.
-- Open bar serving craft cocktails, fine wines, and non-alcoholic beverages alongside late-night finger foods.
-- Dedicated lounge seating clusters for private conversations and deal-making.
-- A chance to reconnect with global peers and meet local Indian founders before the main conference days commence
-
-### Who should attend
-
-The mixer is open to international conference delegates, founders, venture capitalists, protocol engineers, and Web3 executives seeking a sophisticated late-night networking space in Mumbai
-
-Venue and schedule
-
-The mixer is hosted at a premier lounge in central Mumbai on Tuesday night, November 3, running from 22:00 IST through 02:00 IST on November 4
-
-Registration and admission
-
-Tickets are free via Luma and subject to host approval. Capacity is strictly monitored to prevent overcrowding. Arrive with your confirmation QR code and government ID.
-
-<a id="event-f18fee60970d8083"></a>
-
-## 404: Conference Room Not Found 🐛 \| Security Night Walk
-
-- Record: `ibw-luma-evt-XkYzPSXLI1Hh0m9`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/9vf77z15>
-
-### About the event
-
-404: Slides Not Found. Security nerds, fresh air, and conversations you can actually hear.
-
-A free 45-minute waterfront walk. No stage, no microphone, no forced networking. Come on your own - it's normal here.
-
-### Who is this for?
-
-Solidity developers, security reviewers, bug bounty hunters, founders who care about safer code, and curious first-timers. Everyone is welcome regardless of gender or experience.
-
-### Why come?
-
-Talk through security lessons, meet future collaborators, and unwind after a packed conference day.
-
-Conversation starter (optional): What's a tiny bug that caused a surprisingly big problem?
-
-### Meet-up details
-
-- Date: Sunday, 1 November 2026
-- Walk: 7:30-8:15 PM IST. Arrive by 7:20 PM so you can find the group before we start.
-- Mapped meeting landmark: Chhatrapati Shivaji Maharaj Monument, 1 Juhu Tara Road, Juhu, Mumbai 400049. Use the map pin on this event page, not the conference venue.
-- Exact entrance and route: The host will confirm the precise side of the landmark and safe public pedestrian path in a Luma update before the event. This is a proposed meeting area, not an inspected route yet.
-- Pace: Easy walking for 45 minutes; a gentle jog is optional. No fitness requirements.
-- Bring: Drinking water, comfortable shoes, a charged phone and curiosity.
-
-### Tickets and joining
-
-This walk is FREE and registration is open without a fixed attendance cap. A valid Devcon 8 ticket is required to participate. The RSVP does not provide a Devcon ticket. Confirm that you hold one in the sign-up form; never upload your QR code or wallet secrets.
-
-Please be considerate: Respect pedestrians, other attendees and different paces; no unsolicited pitches. We'll stay in public pedestrian areas and avoid traffic lanes and unsafe shoreline sections. If weather, access or route checks require a change, registered guests will receive updated joining details in Luma.
-
-Hosted independently by Veerendra Vamshi (Proof of Audits). Not an official Devcon or Ethereum Foundation event.
-
 <a id="event-e48170ea79f49a06"></a>
 
 ## Shaktipith - Women only residency
@@ -8707,466 +7224,6 @@ The residency operates 24 hours a day from November 3 through November 7 at a pr
 Registration and admission
 
 Applications are evaluated based on project traction, team background, and stage of development. Approved founders receive check-in credentials, residency passes, and room details.
-
-<a id="event-07cf1c782b7b8ecb"></a>
-
-## Bug Hunters Anonymous 🐞 \| Auditors' Morning Walk
-
-- Record: `ibw-luma-evt-wvg88v6eCeGG9T5`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T01:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/3m6mrikv>
-
-### About the event
-
-A bug bounty leaderboard won't introduce you to the person behind the finding. This walk might.
-
-A free 45-minute waterfront walk. No stage, no microphone, no forced networking. Come on your own - it's normal here.
-
-### Who is this for?
-
-Independent auditors, security contest participants, bounty hunters, reviewers and newcomers learning vulnerability research. Everyone is welcome regardless of gender or experience.
-
-### Why come?
-
-Meet people who share your obsession with edge cases and trade practical learning stories.
-
-Conversation starter (optional): What's the funniest false positive you've chased?
-
-### Meet-up details
-
-- Date: Monday, 2 November 2026
-- Walk: 7:00-7:45 AM IST. Arrive by 6:50 AM so you can find the group before we start.
-- Mapped meeting landmark: Chhatrapati Shivaji Maharaj Monument, 1 Juhu Tara Road, Juhu, Mumbai 400049. Use the map pin on this event page, not the conference venue.
-- Exact entrance and route: The host will confirm the precise side of the landmark and safe public pedestrian path in a Luma update before the event. This is a proposed meeting area, not an inspected route yet.
-- Pace: Easy walking for 45 minutes; a gentle jog is optional. No fitness requirements.
-- Bring: Drinking water, comfortable shoes, a charged phone and curiosity.
-
-### Tickets and joining
-
-This walk is FREE and registration is open without a fixed attendance cap. A valid Devcon 8 ticket is required to participate. The RSVP does not provide a Devcon ticket. Confirm that you hold one in the sign-up form; never upload your QR code or wallet secrets.
-
-Please be considerate: Respect pedestrians, other attendees and different paces; no unsolicited pitches. We'll stay in public pedestrian areas and avoid traffic lanes and unsafe shoreline sections. If weather, access or route checks require a change, registered guests will receive updated joining details in Luma.
-
-Hosted independently by Veerendra Vamshi (Proof of Audits). Not an official Devcon or Ethereum Foundation event.
-
-<a id="event-ef93fb29327fe9c5"></a>
-
-## ZECsy at ETH Cypherpunk Congress #3
-
-- Record: `ibw-luma-evt-DUqmVKaajhfQ1xU`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ze1j2zv0>
-
-### About the event
-
-The ZECsy team will be wandering inside of Web3Privacy Now's Ethereum Cypherpunk Congress #3.
-
-Looking for a zcash rep? We'll be roaming in Zcash shirts, stop us and say hello. We'll be there doing hands-on Zcash onboarding. Bring your phone and we'll get you set up with a shielded wallet in a few minutes, no prior crypto experience needed. We're also happy to go deep on the parts nobody explains well: how to get in and out of ZEC, what on-ramps and off-ramps actually look like in practice, where the friction is, and what shielded transactions do and don't hide.
-
-See all our events at: ZECsy.com
-
-Note: We will be inside a main event. Register here:
-
-See Web3Privacy Now's main site:
-
-<a id="event-c3424eadb6bdbbe9"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `ibw-official-ethereum-cypherpunk-congress-3-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/spsnos9t>
-
-### About the event
-
-Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 in Mumbai. The program addresses digital rights, open-source software, decentralization, cryptography and practical privacy tools.
-
-<a id="event-ad3588af36df4ed8"></a>
-
-## Multichain Day \| Devcon Mumbai 2026
-
-- Record: `ibw-official-multichain-day-devcon-mumbai-2026wrapped-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/multichaindaydevconmumbai>
-
-### About the event
-
-Join us at Devcon Mumbai for Multichain Day. Built by Wrapped.
-
-Bringing together founders, builders, institutions, enterprises, and capital allocators in one room. Designed for real conversation, not noise.
-
-Each edition dives into key narratives like AI, DeFi, Infra, Interop, Payments, Stablecoins and Tokenization, connecting companies across ecosystems for a more integrated blockchain future. Multichain Day features talks, networking, and co-working.
-
-Title Partner:
-
-- Algorand
-
-Presenting Partners:
-
-- Flare
-- 0G Labs | ChainPatrol
-
-### Media Partner
-
-- Real Motion
-
-Additional partners and speakers to be announced.
-
-Interested in sponsoring Multichain Day or other Wrapped events? Reach out to us on TG @mrmarcrose
-
-Upcoming Wrapped Events:
-
-Previous Wrapped Events:
-
-<a id="event-dffd2b7df5e0d4cb"></a>
-
-## Solana Summit India
-
-- Record: `ibw-official-solana-summit-india-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/solana-summit-india>
-
-### About the event
-
-Superteam India hosts Solana Summit India in Mumbai on November 2, 2026, from 10:00 to 19:00 IST. The one-day program is for founders, developers and creators interested in applications and development on Solana.
-
-The program covers India's Solana ecosystem, real-world asset tokenization, policy and regulation, developer topics and applications being built on the network. Planned formats include talks, panels, presentations and interactive workshops with ecosystem teams. The organizer specifically invites technical perspectives from CTOs, founding engineers and developers working on Solana's engineering problems.
-
-Participants can test and build ideas and receive feedback on product-market fit. The venue will provide Wi-Fi, power and workstations, as well as food and lounge areas. An informal mixer closes the day.
-
-Registration is free, but advance
-
-registration and host approval are required. The exact address is disclosed through
-
-registration. Onsite
-
-registration is open from 10:00 to 17:00 IST, within the longer event day. Guests who cannot attend are asked to update their RSVP so a waitlisted applicant can take their place.
-
-Prospective speakers can use the organizer's speaker application.
-
-<a id="event-6ec5e4e7d89bb6a4"></a>
-
-## Kashif Raza - Fan Meetup
-
-- Record: `ibw-i0vz9q6c`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T05:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/i0vz9q6c>
-
-### About the event
-
-An Exclusive Fan Meetup with Kashif Raza at India Blockchain Week 2026Meet the mind behind The Quest for Better Money: Barter to Bitcoin and Beyond.
-
-Ever wondered how money evolved from the barter system to Bitcoin, and what the future of money might look like?
-
-Join us for an exclusive fan meetup with Kashif Raza, where conversations go beyond cryptocurrency to explore the fascinating journey of money, its evolution, and the ideas shaping the future of finance.
-
-Get a sneak peek into his upcoming book, The Quest for Better Money: Barter to Bitcoin and Beyond, and discover the inspiration behind it.
-
-What's in store for you? Get exclusive insights into his upcoming book and the story behind it. Meet and interact with Kashif Raza in an exclusive fan meetup. Engage in meaningful conversations about Bitcoin, blockchain, and the future of money. Get an opportunity to register your interest in the upcoming book.
-
-Event Details Date: 2 November 2026 Time: 10:30 AM to 11:30 AMPlease Note: Access is limited to audience attending IBW 2026.
-
-Whether you're a crypto enthusiast, a curious reader, or someone fascinated by the evolution of money, this is your chance to connect, exchange ideas, and
-
-be part of an exciting conversation.
-
-Reserve your spot and join us for an hour of books, Bitcoin, and conversations that matter
-
-<a id="event-bdef4e3b9ee43908"></a>
-
-## Onchain Dev City - Devcon 8 INDIA 🇮🇳
-
-- Record: `ibw-official-onchain-dev-city-india-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/n0a39ago>
-
-### About the event
-
-BackersStage Capital and Capvise Global host Onchain Dev City in Mumbai on November 2, 2026, from 16:00 to 21:00 IST. The organizer plans a venue divided into activity areas for builders, founders, creators and Web3 communities during Devcon week
-
-Planned activities
-
-- Onchain Street provides the entry and check-in area, with an installation and soundscape.
-- Quest District offers onchain challenges and mini-games tied to NFT badges and leaderboard points.
-- The main stage hosts founder micro-pitches, lightning talks and interactive polls.
-- The community lounge includes DAO and guild meetups and builder coffee sessions.
-- Creator spaces and a press hub support live streams, recaps and interviews.
-- The nightlife area combines music, mocktails and evening conversation.
-
-The proposed quest sequence starts with minting a City Passport NFT at entry. Participants complete challenges, earn points and badges, and follow a live leaderboard. The organizer advertises partner-funded rewards such as merchandise, hardware wallets, grants, tokens and collectible NFTs. These are planned reward categories, not a published guaranteed payout or fixed prize amount. NFT drops and proof-of-participation features are also listed.
-
-Luma registration is free and requires host approval. The public location currently identifies Mumbai without a specific venue address.
-
-The organizer welcomes ecosystem partners from L1 and L2 networks, infrastructure and developer tools, funds, ecosystem programs and DeFi protocols. Proposed contributions include hosting a quest, supporting an activity area or the stage, or building the event's digital features. Partnership inquiries go to @theatharvshrivastava on Telegram or atharv@backersstage.com; the BackersStage Telegram channel carries event updates.
-
-<a id="event-3ffd4bd085e44e88"></a>
-
-## MEV - Maximal Evening Vibes
-
-- Record: `ibw-luma-evt-PcFq3OesDO3CXGW`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T12:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/yhs0jlfx>
-
-### Join us for an evening with the MEV community
-
-Food and drinks are on us.
-
-Building blocks is our day job. For one evening, we're making room for what happens outside them: the people, conversations, and connections that make this community worth being part of.
-
-Join us for Maximal Evening Vibes, a private evening bringing together searchers, builders, validators, researchers, and friends from across the MEV ecosystem. Different perspectives, familiar faces, and a few introductions you've been meaning to make, all over food and drinks.
-
-Meet the people behind the addresses, put a face to a name you've only seen in a group chat, and pick up a conversation that deserves more than a reply in a thread.
-
-Whether we've worked together, crossed paths online, or haven't met yet, we'd love to share a drink and some good conversation.
-
-Monday, November 2 | 6:00 PM - 10:30 PM Exact address will be shared with approved guests.
-
-### The vibes are maximal. The blockspace isn't
-
-Space is limited. Request to join.
-
-<a id="event-4c5d8069af298b39"></a>
-
-## Team1 India: Networking Gala Mumbai
-
-- Record: `india-luma-team1mumbai`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T12:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/Team1Mumbai>
-
-### About the event
-
-Team1 India's Mumbai Networking Gala takes place on November 2, 2026, from 18:00 to 22:00 IST. The evening introduces Avalanche, Team1 and projects being built on Avalanche in India, with food, mocktails and time to meet other participants. It is aimed at onchain builders, people exploring the ecosystem, and attendees looking for collaborators, co-founders or investors.
-
-Team1 describes itself as a network of developers, builders, creators and community members supporting Avalanche through local events, workshops and community projects. The gala includes speed networking alongside its short stage program
-
-Program in IST
-
-- : doors open and attendees arrive.
-- : opening remarks by Shriyash Pandey.
-- : introduction to Avalanche, Team1 and the local ecosystem.
-- : first lightning-talk slot.
-- : second lightning-talk slot.
-- : open networking with food and drinks.
-- : merchandise distribution and giveaway.
-- : interviews and photographs.
-- : closing.
-
-Registration is free and subject to host approval. The organizer shares the exact Mumbai address through registration. The listed hosts are Shriyash Pandey, Team1, Amit Sharma and Akash Bhakat. The two lightning-talk speakers are not named in the published program.
-
-<a id="event-aa7cf996d84811bc"></a>
-
-## The Payments Night Mumbai Mixer
-
-- Record: `ibw-luma-evt-qPONpLv4GlXAofz`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/qe2dcey1>
-
-### Hosted by DashX Payments
-
-Privacy Partner: Starknet Foundation
-
-Fintech Partners: Stablecorp, DopePay and Swish
-
-Join us on 2 November, from 7 PM to 11 PM, in BKC, Mumbai, during India Blockchain Week and Devcon, for an evening about how money moves across borders. We will share the exact venue with approved guests before the event.
-
-### What to expect
-
-A 30 minute session on global payments, privacy and compliance, followed by an evening of networking with founders, builders, creators and finance teams.
-
-Enjoy an open bar and free flowing food all night, with beers, cocktails and mocktails created with our partners. You can also take a Polaroid at our photo corner and play games and quizzes for a chance to win DashX merch boxes.
-
-### Who should come
-
-Founders and teams who send or receive money across borders, freelancers, lawyers, CA's, exporters, creators, and anyone building in payments, fintech or stablecoins.
-
-### How to join
-
-Entry is free and based on approval, because space is limited. Pick the pass that fits you: Standard for everyone, VIP for DashX users, or Creator for creators.
-
-We review every request and email you within a few days. Approved guests receive the exact venue details and a QR ticket by email.
-
-<a id="event-a2dc0c7c9a0b5829"></a>
-
-## Post-DSS: No More Slides 😅 \| Security Community Walk
-
-- Record: `ibw-luma-evt-98I7yeD0tlpcCbM`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/vxs2cvjg>
-
-### About the event
-
-Still thinking about that DSS talk? Bring the question you didn't get to ask.
-
-A free 45-minute waterfront walk. No stage, no microphone, no forced networking. Come on your own - it's normal here.
-
-### Who is this for?
-
-DSS attendees, smart-contract auditors, DeFi security teams and builders who care about safer on-chain apps. Everyone is welcome regardless of gender or experience.
-
-### Why come?
-
-Keep conference ideas alive, meet other security thinkers, and talk without waiting for a microphone.
-
-Conversation starter (optional): Which DSS idea would you actually use on a real protocol?
-
-### Meet-up details
-
-- Date: Monday, 2 November 2026
-- Walk: 7:30-8:15 PM IST. Arrive by 7:20 PM so you can find the group before we start.
-- Mapped meeting landmark: Chhatrapati Shivaji Maharaj Monument, 1 Juhu Tara Road, Juhu, Mumbai 400049. Use the map pin on this event page, not the conference venue.
-- Exact entrance and route: The host will confirm the precise side of the landmark and safe public pedestrian path in a Luma update before the event. This is a proposed meeting area, not an inspected route yet.
-- Pace: Easy walking for 45 minutes; a gentle jog is optional. No fitness requirements.
-- Bring: Drinking water, comfortable shoes, a charged phone and curiosity.
-
-### Tickets and joining
-
-This walk is FREE and registration is open without a fixed attendance cap. A valid Devcon 8 ticket is required to participate. The RSVP does not provide a Devcon ticket. Confirm that you hold one in the sign-up form; never upload your QR code or wallet secrets.
-
-Please be considerate: Respect pedestrians, other attendees and different paces; no unsolicited pitches. We'll stay in public pedestrian areas and avoid traffic lanes and unsafe shoreline sections. If weather, access or route checks require a change, registered guests will receive updated joining details in Luma.
-
-Hosted independently by Veerendra Vamshi (Proof of Audits). Not an official Devcon or Ethereum Foundation event.
-
-<a id="event-c9d3673a34c9a78a"></a>
-
-## The Institutional Table: Private Dinner on Tokenization, Stablecoins and Security \| Mumbai
-
-- Record: `ibw-official-the-institutional-table-private-dinner-on-tokenization-stablecoins-and-s-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/quilla-vmnc>
-
-### About the event
-
-QuillAudits hosts The Institutional Table in Mumbai on November 2, 2026, from 19:30 to 22:30 IST, after the IBW conference and before Devcon opens. The invitation-only dinner is planned for 41 guests, with a short QuillAudits introduction followed by moderated discussion.
-
-The intended participants include heads of digital assets, treasury and product at banks and asset managers; founders and senior executives of tokenization platforms and stablecoin issuers; exchanges; and fund partners with real-world-asset or stablecoin exposure. Regulators and policy leads participate by invitation
-
-Discussion topics
-
-- Moving funds, bonds and real-estate structures onchain, including ERC-3643, ERC-4626 vaults, NAV oracles, transfer restrictions and compliance controls.
-- Stablecoins as payment infrastructure, including reserve attestations, mint and burn controls, blacklisting, freezing and issuer exploits.
-- Security evidence that boards, regulators and counterparties can request before deploying capital: audits, formal verification, monitoring, key management and incident response.
-- A closed-door review of institutional security incidents in 2026 and the warning signs or controls that could have identified problems earlier.
-
-The dinner follows the Chatham House Rule and excludes recording, press and slide presentations. Participants may use information from the discussion without identifying its source.
-
-Luma lists free registration, but registering is only a request for a seat. QuillAudits confirms guests personally and sends the exact BKC venue to those confirmed. The event is a seated, moderated dinner rather than a public panel or pitch session.
-
-<a id="event-f9f713a3022d0c8d"></a>
-
-## Crypto Mondays Devcon India Edition
-
-- Record: `india-luma-9bhu9f28`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/9bhu9f28>
-
-### About the event
-
-CryptoMondays India plans a welcome session, a fireside discussion and lightning talks before open networking. The page's structured schedule uses Asia/Dubai, while the Mumbai agenda says 18:00 to 21:30 without clarifying the timezone.
-
-<a id="event-9db508f3e41ba6ab"></a>
-
-## IBW Official After-Party
-
-- Record: `ibw-official-ibw-official-after-party-11-02`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-02T19:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchainweek.com/>
-- Original page: <https://indiablockchainweek.com/ibw_2026/side-events>
-- Original page: <https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0>
-
-### About the event
-
-Hashed Emergent and India Blockchain Week present the IBW Official After-Party in Mumbai on Monday, November 2, 2026, from 19:00 to 23:00 IST. The evening marks the official celebration concluding the core conference days of India Blockchain Week.
-
-### What to expect
-
-The after-party brings together conference attendees, speakers, and ecosystem partners for a vibrant evening:
-
-- Live musical performances and DJ sets from acclaimed Indian and international electronic artists.
-- Curated bar service featuring signature cocktails, craft beers, non-alcoholic beverages, and gourmet food counters.
-- Relaxed lounge seating and open outdoor terrace areas for conversation, networking, and celebrating conference milestones.
-
-### Who should attend
-
-The party is open to India Blockchain Week delegates, hackathon participants, founders, developers, investors, and community members attending Web3 week in Mumbai.
-
-### Venue and schedule
-
-The celebration takes place at a premier nightlife and hospitality venue in Mumbai on Monday, November 2, running from 19:00 to 23:00 IST.
-
-### Registration and admission
-
-Registration is managed via the official India Blockchain Week side-event portal. Admission is subject to venue capacity limits, and guests are encouraged to arrive early with their confirmation pass.
-
-<a id="event-7ec790b06d89399a"></a>
-
-## Pitch Decks Not Allowed 👟 \| Protocol Founders' Walk
-
-- Record: `ibw-luma-evt-uR7BoNCWfzzMst8`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-03T01:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/7l76qryo>
-
-### About the event
-
-No TAM. No fundraising pitch. Just founders talking like normal humans for once.
-
-A free 45-minute waterfront walk. No stage, no microphone, no forced networking. Come on your own - it's normal here.
-
-### Who is this for?
-
-Protocol founders, indie hackers, early-stage builders, engineers and anyone serious about shipping on Ethereum. Everyone is welcome regardless of gender or experience.
-
-### Why come?
-
-Meet people building through similar problems and have a conversation that could outlast your next pitch deck.
-
-Conversation starter (optional): What's one thing about building you've learned the hard way?
-
-### Meet-up details
-
-- Date: Tuesday, 3 November 2026
-- Walk: 7:00-7:45 AM IST. Arrive by 6:50 AM so you can find the group before we start.
-- Mapped meeting landmark: Carter Road Amphitheatre, 3 Sherly Rajan Road, Bandra West, Mumbai 400050. Use the map pin on this event page, not the conference venue.
-- Exact entrance and route: The host will confirm the precise side of the landmark and safe public pedestrian path in a Luma update before the event. This is a proposed meeting area, not an inspected route yet.
-- Pace: Easy walking for 45 minutes; a gentle jog is optional. No fitness requirements.
-- Bring: Drinking water, comfortable shoes, a charged phone and curiosity.
-
-### Tickets and joining
-
-This walk is FREE and registration is open without a fixed attendance cap. A valid Devcon 8 ticket is required to participate. The RSVP does not provide a Devcon ticket. Confirm that you hold one in the sign-up form; never upload your QR code or wallet secrets.
-
-Please be considerate: Respect pedestrians, other attendees and different paces; no unsolicited pitches. We'll stay in public pedestrian areas and avoid traffic lanes and unsafe shoreline sections. If weather, access or route checks require a change, registered guests will receive updated joining details in Luma.
-
-Hosted independently by Veerendra Vamshi (Proof of Audits). Not an official Devcon or Ethereum Foundation event.
 
 <a id="event-d065493eee2cd724"></a>
 
@@ -9391,32 +7448,6 @@ We'll be wandering and doing hands-on Zcash onboarding. We can help you get you 
 Ticket required. We will be inside the main event, Devcon 8. Tickets here:
 
 Privacy is ZECsy.
-
-<a id="event-945e600a384960da"></a>
-
-## Base Workshop: B20 Token Standard
-
-- Record: `ibw-vm795qzx`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/vm795qzx>
-
-### About the event
-
-Join Youssef from Base DevRel for a practical walkthrough of B20, Base's native token standard built for real-world utility.
-
-Go beyond basic ERC-20 transfers. Learn how to leverage built-in compliance controls, granular role management, transaction memos, and enforceable supply caps - plus a step-by-step demo on how to launch your own B20 token.
-
-What to expect:Launch a token or stablecoin in one call, with no contract to write or auditCompliance built in: allowlists, freeze, pause, and memosLive demo: make your stablecoin pay its own gas (Note: bringing a laptop is recommended for demos but not required) Date & Time: Tuesday, Nov 3 | 11:30 AM. 12:30 PM Location: Devcon Mumbai @ Jio World Centre (conference ticket needed to attend) | Base Meeting Room (Room 202, Level 2)How to Find Us:Route A (West Escalators - Closest): Take the escalators down to Level 2 at the west end of the building (next to the main lobby/staircase). Walk along the concourse past Lightning Stage 204A/B - Room 202 is the next room.
-
-Route B (Central Escalators): Take the central escalators down to Level 2 (next to the washrooms). Walk west along the concourse past Workshop 205A/B and the second set of washrooms. Room 202 is immediately after.
-
-Event Photo Release: By attending this event, you agree to be included in photographs and/or footage that may be taken and used by Coinbase for marketing and publicity purposes, on its website, blog and in social media or in any third party publication. Presentations will be recorded.
-
-By registering for this event, you acknowledge that Coinbase and its vendors will collect and use your personal information to manage your
-
-registration and attendance, as described in the Coinbase Privacy Policy. Any dietary or accessibility requirements you choose to share will be used only to facilitate your attendance.
 
 <a id="event-5547a1c4cd68ea02"></a>
 
@@ -11967,190 +9998,6 @@ Registration and admission
 
 Tickets are free via Luma and subject to venue capacity limits. Registration is free and requires host approval. Guests receive the full venue coordinates and dress code details upon confirmation.
 
-<a id="event-700fa274daa646c5"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `india-luma-ndrr1yqe`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions.
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking.
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins.
-
-### Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC).
-
-### Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-62499dd821c68170"></a>
-
-## BORN UP - India Blockchain Week Mumbai Community Networking Meetup
-
-- Record: `india-luma-bornlive-tpiy`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-01T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/bornlive-tpiy>
-
-### About the event
-
-The BORN UP community hosts the India Blockchain Week Mumbai Community Networking Meetup on Sunday, November 1, 2026, from 17:00 to 20:00 IST. The gathering serves as an energetic community kickoff welcoming domestic and international builders to India Blockchain Week.
-
-### What to expect
-
-The meetup highlights the momentum of India's developer ecosystem:
-
-- Keynote panel featuring Indian Web3 founders sharing lessons on building global products from India.
-- Showcase of community hackathon winners and rising student builders.
-- Open mic and networking sessions connecting local software engineers with international protocol teams hiring in India.
-- Traditional Mumbai tea, coffee, and refreshments with casual community networking.
-
-### Who should attend
-
-The gathering is open to Indian blockchain developers, student builders, startup founders, global protocol teams looking to hire in India, and international delegates arriving for India Blockchain Week.
-
-### Venue and schedule
-
-The event takes place at a centrally located tech community space in Mumbai on Sunday, November 1, running from 17:00 to 20:00 IST.
-
-### Registration and admission
-
-Registration is free via Luma and requires approval to manage room capacity. Laptops are welcome for developers wishing to demo their projects.
-
-<a id="event-48925f37c39237dd"></a>
-
-## Off-Chain Padel
-
-- Record: `india-luma-m8jxna31`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-02T01:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/m8jxna31>
-
-### About the event
-
-Orviq hosts Off-Chain Padel in Mumbai on Monday, November 2, 2026, from 07:00 to 09:30 IST. The morning sports meetup offers a fun, high-energy environment for the Web3 community to connect on the padel courts.
-
-### What to expect
-
-The session features casual tournament play and social doubles matches across professional padel courts:
-
-- Professional coaching tips and rules breakdown for newcomers to the sport.
-- Rotating doubles brackets so attendees can play with and meet multiple industry peers.
-- Refreshment bar with fresh juices, fruit platters, and coffee served throughout the morning.
-- Post-match cool-down and open networking with Web3 operators and venture partners.
-
-### Who should attend
-
-The event is open to crypto founders, investors, developers, and Web3 enthusiasts of all athletic abilities. No prior padel experience is necessary.
-
-### Venue and schedule
-
-The meetup takes place at a premium indoor/outdoor sports facility in Bandra, Mumbai, on Monday, November 2, from 07:00 to 09:30 IST.
-
-### Registration and admission
-
-Participation is free of charge with all rackets and balls supplied by the host. Due to court space constraints, registration is strictly approval-based. Approved attendees will receive the venue address and arrival guidelines.
-
-<a id="event-89c8a0266a009666"></a>
-
-## Solana Summit India
-
-- Record: `india-luma-solana-summit-india`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/solana-summit-india>
-
-### About the event
-
-Solana Summit India is a one-day program of talks, panels and workshops about the Solana ecosystem, real-world asset tokenization, regulation and development. Advance
-
-registration and host approval are required.
-
-<a id="event-9147bb71919f074d"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `india-luma-spsnos9t`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/spsnos9t>
-
-### About the event
-
-Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 in Mumbai. The program addresses digital rights, open-source software, decentralization, cryptography and practical privacy tools.
-
-<a id="event-f1836482d782d78d"></a>
-
-## ArbiVerse Mumbai
-
-- Record: `india-luma-arbiverse-mumbai`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-02T05:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/arbiverse-mumbai>
-
-### About the event
-
-Arbitrum Foundation and Aditi Chopra host ArbiVerse Mumbai on Monday, November 2, 2026, from 10:30 to 18:30 IST. The full-day developer conference explores Layer 2 scaling, Arbitrum Orbit chains, and next-generation decentralized applications.
-
-### What to expect
-
-The summit program combines high-impact technical keynotes, workshops, and ecosystem announcements:
-
-- Opening keynote by Offchain Labs CEO Steven Goldfeder on the technical roadmap for Arbitrum, priority gas auctions, and fast transaction feeds.
-- In-depth workshops on building customizable Layer 3 chains using Arbitrum Orbit and Arbitrum Stylus for multi-language smart contracts in Rust and C++.
-- Developer panels examining zero-knowledge integrations, DeFi liquidity strategies, and AI agent coordination on Arbitrum One.
-- Catered networking lunch and evening social reception for attendees and ecosystem teams.
-
-### Who should attend
-
-The conference is tailored for Solidity and Rust developers, DeFi protocol engineers, infrastructure architects, and Web3 founders looking to deploy scalable applications on Arbitrum.
-
-### Venue and schedule
-
-The event takes place at a premium venue in Mumbai on Monday, November 2, from 10:30 to 18:30 IST. Laptops are recommended for developers participating in hands-on workshops.
-
-### Registration and admission
-
-Admission is free and requires registration approval via Luma. Approved attendees receive confirmed ticket passes and exact venue coordinates.
-
-<a id="event-f409b4f5059fe299"></a>
-
-## Onchain Dev City - Devcon 8 INDIA 🇮🇳
-
-- Record: `india-luma-n0a39ago`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-02T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/n0a39ago>
-
-### About the event
-
-BackersStage hosts Onchain Dev City during Devcon week. The announced program includes onchain quests, project pitches, talks and community activities.
-
 <a id="event-9de0a70fba17a294"></a>
 
 ## AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit - Official AI Side Event of India Blockchain Week 2026 & Devcon 8
@@ -12164,63 +10011,6 @@ BackersStage hosts Onchain Dev City during Devcon week. The announced program in
 ### About the event
 
 Omniscient AI's Mumbai forum covers AI infrastructure, models, agents, AI and Web3, investment, enterprise applications and policy. The announced program includes keynotes, panels, product demonstrations and founder sessions.
-
-<a id="event-8b85cca78749a472"></a>
-
-## BORN UP - Devcon Mumbai Community Networking Meetup
-
-- Record: `india-luma-4al1ai5x`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4al1ai5x>
-
-### About the event
-
-The BORN UP community hosts the Devcon Mumbai Community Networking Meetup on Wednesday, November 4, 2026, from 17:00 to 20:00 IST. The meetup empowers grass-roots builders, student developers, and emerging Web3 talent visiting Devcon 8.
-
-### What to expect
-
-The three-hour program is designed to foster community growth and collaboration:
-
-- Lightning talks highlighting grass-roots Web3 projects, open-source developer tooling, and community initiatives in India.
-- Mentorship speed-dating connecting experienced blockchain founders with early-stage developers and student hackathon teams.
-- Portfolio reviews, smart contract security tips, and career advice for engineers transitioning into decentralized technology.
-- Open networking with snacks, tea, and refreshments in an inclusive, welcoming setting.
-
-### Who should attend
-
-The meetup is tailored for early-career developers, university blockchain club members, hackathon participants, open-source contributors, and community leaders.
-
-### Venue and schedule
-
-The event takes place at a community coworking hub in Mumbai on Wednesday, November 4, running from 17:00 to 20:00 IST.
-
-### Registration and admission
-
-Admission is free of charge via Luma. RSVP approval is required to manage venue capacity. Approved guests receive the full address and transit directions.
-
-<a id="event-631560fc520fba19"></a>
-
-## Ready for the Run @ Mumbai
-
-- Record: `india-luma-08ogvz1i`
-- Source: [india-luma-events.json](sources/india-luma-events.json)
-- Starts: 2026-11-03T06:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/08ogvz1i>
-
-### About the event
-
-Infini3's Ready for the Run meetup in Mumbai takes place on November 3, 2026, from 12:00 to 15:00 IST. The Mumbai stop has a Capital theme, bringing AI and Web3 builders into conversation with investors and other people funding their work. Founders, traders, researchers and people new to AI or Web3 are also welcome.
-
-The format combines discussion, live polling and informal conversation about the next market cycle. Participants can share how they are preparing, positioning their projects or investments, and assessing the direction of AI and Web3. The organizer intends to collect views and sentiment across a planned nine-city meetup circuit.
-
-Raajeev Anand of TechHybr co-leads the circuit. Infini3 is the events and media arm of 28° North, which advises early-stage Web3 and AI startups.
-
-Registration is free and requires approval. The form offers Degens, Founder, Builder, Investor, KOL / Creator, Trader and Student ticket categories so applicants can select their role. The exact Mumbai venue is shown through
-
-registration and is not published on the public event page.
 
 <a id="event-d7f4a732383fdaca"></a>
 
@@ -12320,58 +10110,6 @@ The dinner takes place at a private dining room in central Mumbai on Thursday ev
 
 Registration is strictly approval-based with a hard ceiling on attendance. Inquiries and RSVPs are verified privately to maintain confidentiality. Approved guests receive private venue details.
 
-<a id="event-118c240636b435c8"></a>
-
-## Bitcoin India Tour- Goa Edition
-
-- Record: `luma-crypto-tAYni9NdRQ3FZEt`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-01T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/a3rkoop3>
-
-### Bitcoin India Tour. IIT Goa Edition
-
-Bitcoin India Tour is a nationwide educational initiative bringing Bitcoin education to students across India. The tour explores the evolution of money, the problems with existing monetary systems, and the technology behind Bitcoin from first principles.
-
-The IIT Goa Edition at the Indian Institute of Technology Goa brings an engaging learning experience for students interested in technology, computer science, economics, finance, and the future of money.
-
-Starting with the fundamentals of money and moving into the technology behind Bitcoin, this session is designed to help students understand why Bitcoin was created, how it works, and what makes it different from traditional monetary systems
-
-What You'll Learn
-
-- The evolution of money and how monetary systems have changed
-- Inflation, purchasing power, and the importance of sound money
-- Problems with the current monetary system
-- What Bitcoin is and why it was created
-- Bitcoin's fixed supply and monetary properties
-- How the Bitcoin network works
-- Bitcoin mining, nodes, blocks, and network security
-- Global Bitcoin adoption and real-world use cases
-- Opportunities to learn, build, research, and contribute to the Bitcoin ecosyste
-
-### Who Should Attend?
-
-- Engineering and technology students
-- Developers and aspiring builders
-- Students interested in economics and finance
-- Entrepreneurs and innovators
-- Anyone curious about Bitcoin and the future of money
-
-No prior knowledge of Bitcoin is required
-
-### Event Format
-
-Educational Bitcoin session Interactive presentation and demonstrations Bitcoin technology and fundamentals Open discussion Networking with fellow students and Bitcoin enthusiasts Q&A sessio
-
-### About Bitcoin India Tour
-
-Bitcoin India Tour is building a grassroots Bitcoin education movement across Indian campuses, creating opportunities for students to learn about money, understand Bitcoin, ask questions, and connect with like-minded individuals.
-
-Join us at IIT Goa to learn Bitcoin from first principles and explore the ideas and technology shaping the future of money
-
-Register now to reserve your spot!
-
 <a id="event-1ace7c3f36f85819"></a>
 
 ## Solana Hacker House - London
@@ -12418,583 +10156,6 @@ This isn't just a lead-in to Breakpoint. It's where the ecosystem shows up early
 Interested in sponsoring? Please reach out to events@solana.org
 
 See you in London!
-
-<a id="event-48c341aa688f4423"></a>
-
-## Team1 India Connect - IBW Mumbai
-
-- Record: `luma-crypto-VaPweR6JCw17XGa`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-01T10:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/rlu6yme0>
-
-### Welcome to Team1 India Connect. IBW Mumba
-
-Introduction
-
-Join us at Fairmont Mumbai on 1st November, from 3:30 PM to 4:30 PM, for Team1 India Connect during India Blockchain Week (IBW)!
-
-Whether you're a founder, builder, developer, or community enthusiast, this is your chance to discover more about the Avalanche blockchain network, Team1, and Team1 India.
-
-We're bringing people together for an hour of learning, fun social activities, interactive experiments, and meaningful connections with fellow Web3 enthusiasts.
-
-Come curious, meet like-minded people, explore the Avalanche ecosystem, and discover how you can get involved in the growing builder community in India
-
-### Event Details
-
-Date: 1st November 2026 Time: 3:30 PM. 4:30 PM IST Venue: Fairmont Mumbai, IBW Ven
-
-- - Discover Avalanche: Get introduced to the Avalanche blockchain network and its ecosystem.
-- Meet Team1 India: Learn about our community, initiatives, and opportunities to get involved.
-- Fun Social Activities: Participate in interactive activities and experiments designed to bring people together.
-- Connect & Network: Meet founders, builders, developers, and community members from across the Web3 ecosystem.
-
-Whether you're already building on Avalanche or simply curious about Web3, you're welcome to join us!
-
-One hour. New connections. Fresh ideas. More reasons to build.
-
-And big thanks to the IBW team. See you at Team1 India Connect
-
-### About Team1
-
-Team1 is a global network of builders, developers, creatives, & community members who grow Avalanche.
-
-With 600+ members operating across 40 countries, Team1 drives the democratization and global adoption of Avalanche by onboarding new users and projects through local meetups, targeted workshops, exclusive side events, engaging content creation and community-led initiatives.
-
-By bridging online and offline communities, Team1 empowers grassroots innovation and expands the reach of Avalanche into new regions and cultures.
-
-<a id="event-4636d63e846665df"></a>
-
-## RWA新階段：實物資產如何真正上鏈
-
-- Record: `luma-crypto-gNTVHMUFj01ZOGH`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/vm8nxzx2>
-
-### About the event
-
-RWA 新階段:實物資產如何真正上鏈 宏觀週期之下,RWA 的價值重估與落地路徑
-
-適逢 2026 香港金融科技週,國富量子聯合星路 Finloop,邀請來自金融機構、區塊鏈基礎設施與實物資產領域的嘉賓齊聚上環,用一個下午的時間,聊透 RWA 從「概念」走向「落地」的關鍵一步。
-
-隨著香港 RWA 與穩定幣監管框架逐步完善,越來越多實物資產開始嘗試上鏈。但一項資產究竟如何完成確權、結構設計、代幣化發行,並最終進入二級市場流通?本場活動將以亞洲首個加拿大油氣資產通證化項目為案例,從宏觀環境、交易結構、鏈上技術到底層資產,完整拆解實物資產上鏈的全流程。
-
-你將收穫
-
-- 全球宏觀變局下,RWA 賽道的機會與風險判斷
-- 一個真實能源資產 RWA 項目的完整結構拆解
-- 資產代幣化背後的技術與鏈上基礎設施
-- 與機構投資者、項目方及生態夥伴的深度交流
-
-議程安排
-
-- 嘉賓簽到
-- 主題分享 01|宏觀經濟:全球擾動頻發下的宏觀前瞻。主講:李總,中金香港資產管理部副總經理
-- 主題分享 02|RWA 案例:亞洲首個加拿大油氣資產通證化項目全解析。主講:Charles Zeng,國富量子 Global Head of Digital Assets
-- 主題分享 03|上鏈技術:資產代幣化技術與鏈上基礎設施。主講:Colin,星路科技執行董事
-- 主題分享 04|底層資產:油氣項目方解讀底層資產結構
-- 圓桌討論:從鏈下資產到鏈上金融:RWA 的價值重塑與落地實踐
-- Jacky Kong|Head of HK, Ava Labs
-- 王龍|主席,大灣區金融家協會
-- 阮健 Susie Ruan|董事總經理、金融產品負責人,EXIO Limited
-- Daisy|COO,鑰坤科技
-- David Wang |Partner, Jun He Law Offices
-- 自由交流
-
-<a id="event-c89f3aac15bf4140"></a>
-
-## 架构破局，风控筑底｜2026 香港 RWA 与稳定币支付机构闭门峰会
-
-- Record: `luma-crypto-XPHsbcLYGE55yny`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/0p20jvwy>
-
-### About the event
-
-RWA 与稳定币支付正从概念探索走向业务落地。随着资产发行、交易分销、支付结算和托管服务逐渐交织，机构在拓展业务的同时，也需要面对合规要求、风控体系、跨境协作与安全应急等现实挑战。
-
-为此，慢雾(SlowMist) 携手君合律师事务所，将于 11 月 2 日在香港举办「架构破局，风控筑底｜2026 香港 RWA 与稳定币支付机构闭门峰会」行业交流活动。
-
-本次闭门峰会将邀请相关领域的机构代表，围绕 RWA 与稳定币支付的商业实践和风险治理展开交流，探讨业务如何落地、机构如何协作，以及如何为快速发展的市场筑牢安全与合规基础
-
-活动信息
-
-活动时间：2026 年 11 月 2 日（星期一）14:00-18:30
-
-活动地点：香港中环友邦金融中心
-
-活动主办：慢雾(SlowMist) 、君合律师事务
-
-活动议程
-
-即将发
-
-主办方信息
-
-慢雾科技 SlowMist
-
-慢雾科技是一家专注区块链生态安全的威胁情报公司，成立于 2018 年 1 月，由一支拥有十多年一线网络安全攻防实战经验的团队创建，团队成员曾打造了拥有世界级影响力的安全工程。慢雾科技已是国际化的区块链安全头部公司，主要提供"由 AI 驱动、从威胁发现到威胁防御一体化、因地制宜"的安全解决方案，服务全球众多头部及知名的项目，已有商业客户上千家，客户分布在十几个主要国家与地区。
-
-慢雾科技积极参与区块链安全行标、国标及国际标准的推进工作，是国内首批进入工信部《2018 年中国区块链产业白皮书》的单位，成立不到两年就获得「国家高新技术企业」认定。慢雾科技在「网络安全精英嘉许计划(CSPA)2025 」中，荣获香港警务处网络安全及科技罪案调查科颁发的"网络安全卓越贡献奖"；旗下反洗钱追踪分析平台 MistTrack ，亦在 HKICT Awards 2025 评选中荣获 FinTech (RegTech: Regulatory and Risk Management) 金奖。慢雾科技在新型加密货币犯罪调查方面有很多积累，研究成果被多个国际组织和政府部门引用，包括但不限于：联合国安理会、联合国毒品与犯罪问题办公室。
-
-慢雾科技的安全解决方案包括：SlowMist AI、安全审计、威胁情报(BTI)、防御部署等服务并配套有加密货币反洗钱追踪分析平台(MistTrack)、面向大型机构的反洗钱合规引擎(SlowMist KYT)、假充值漏洞扫描、Web3 威胁情报与动态安全监测(MistEye)、被黑档案库(SlowMist Hacked) 等 SaaS 型安全产品。基于成熟有效的安全服务及安全产品，慢雾科技联动国际顶级的安全公司，如 Akamai、BitDefender、RC²、天际友盟、IPIP 等及海内外加密货币知名项目方、司法鉴定、执法机构等，从威胁发现到威胁防御上提供了一体化因地制宜的安全解决方案。慢雾科技在行业内曾独立发现并公布数多起通用高风险的区块链安全漏洞，得到业界的广泛关注与认可。给区块链生态带来安全感是慢雾科技努力的方向。
-
-官网：
-
-X:
-
-君合律师事务所
-
-君合律师事务所于 1989 年创立于北京，是中国最早的合伙制律师事务所之一。发展至今，君合已在海内外拥有十五个办公室和逾千人的专业团队，是国际公认的、卓越的中国大型综合律师事务所之一。
-
-官网：
-
-X:
-
-<a id="event-3621ed0509377b24"></a>
-
-## DIY Bitcoin Workshop
-
-- Record: `luma-crypto-F8ZFNrYXCCBIuod`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T12:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/s17atgcz>
-
-### About the event
-
-DIY Bitcoin Workshop
-
-Join Bitcoiner Malaysia and DIYbitcoin for a hands-on evening exploring open-source hardware and self-custody. Learn how to take full control of your Bitcoin with practical builds and real tools. no middlemen required. Participate to stand a chance to win DIT hardware wallet!
-
-2 November 2026 (Mon) 8:00 PM Blossom Space, Kuala Lumpur
-
-<a id="event-4209aa4a82946d23"></a>
-
-## Ethereum Classic Mumbai
-
-- Record: `luma-crypto-TQDZinnxGDGJiHK`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T13:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/flt0wvtq>
-
-### About the event
-
-Ethereum and Ethereum Classic were once the same chain, until the DAO hard fork in 2016 sent them down separate paths. Ethereum later moved to Proof of Stake, while Classic stayed with Proof of Work. Ten years on, ETC enters its second decade, and every chain now faces new threats from quantum computers and AI.
-
-We're a 15-minute walk from Ethereum Cypherpunk Congress #3, and we invite you to this casual evening after it closes, the night before Devcon 8 opens, to pull up a chair and talk with Ethereum Classic developers and contributors.
-
-### Who It's For
-
-Builders on any EVM chain, node runners and miners, Congress and Devcon people, and anyone curious about Ethereum Classic.
-
-Let's Talk About
-
-We think ETC, the EVM chain with the greatest hash rate, is going to make a comeback.
-
-Quantum computers threaten the elliptic-curve signatures every chain uses today, but ETC's consensus rests on hash-based Proof of Work, which shouldn't need to be migrated. Mining a block takes real hardware and energy, and there are no validator keys to steal or forge. Wallets are a different story, and we still need to figure out post-quantum signatures for ETC accounts, looking to Ethereum's research on this for inspiration.
-
-Coming straight from the Cypherpunk Congress, we also thought it would be interesting to talk about the cypherpunk ideas ETC was built on, like censorship resistance and protocol neutrality, and about EVM symbiosis, since ETC and Ethereum share the EVM and the same contracts, tools and builders can work on both.
-
-We think ETC is an underdog with a bright future, carried through ten years by people who stayed for principles that never die
-
-- - 19:00 Doors open
-- 19:30 A short welcome from Classix
-- 19:45-22:00 Open discussions
-
-### Venue
-
-Leopold Cafe is a Classic Colaba Causeway landmark since 1871, with food, a full bar and a 15-minute walk from the Congress. Find us upstairs from 7pm.
-
-Space at Leopold Cafe is limited and registrations are high. If we fill up, people in the ETC Mumbai Matrix room get priority, so join #etc-mumbai:matrix.org before the night.
-
-<a id="event-c9fb2b11a9f873ee"></a>
-
-## Build For Breakpoint: YC Application Reviews
-
-- Record: `luma-crypto-kklvl7cMy5rxIoE`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T15:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/build-for-breakpoint-yc-application-reviews-9569a1>
-
-### About the event
-
-Office hours led by Oleg Giberstein, Co-founder, Coinrule.
-
-Most YC applications get rejected in the first 60 seconds. Not because the company is weak, because the application doesn't show it.
-
-Bring your draft and Oleg will go through it line by line: what's vague, what's buried, what's missing, and what reviewers actually skim for. Expect direct feedback on your one-liner, traction story, and how you're framing the market, not generic polish tips.
-
-Come with a real draft, not a concept. You'll leave knowing exactly what to cut and what to sharpen before you hit submit.
-
-<a id="event-dfb79284891acea4"></a>
-
-## CryptoMondays MENA x Minds by Animoca Brands – AI Week Edition
-
-- Record: `luma-crypto-PM9nDu0lcrCpfon`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-02T15:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/j4fykt2k>
-
-### About the event
-
-Join us for an insightful evening of high-impact discussions and top-tier networking at CryptoMondays MENA x Minds by Animoca Brands as part of AI Week!
-
-This special edition brings together leaders, builders, Traders, Investors and innovators from the AI and Web3 spaces for an engaging panel discussion and fireside chat exploring the convergence of artificial intelligence, decentralized technology, and future tech infrastructure.
-
-Speaker -
-
-Evin McMullen- Co-Founder AmanTrue
-
-### Event Details
-
-- Date: Monday, 2 November 2026 - Time: 7:30 PM Onwards
-- Venue: Jones Social, Business Bay, Duba
-
-Fireside Chat & Panel Discussion: Deep dive into the latest developments, opportunities, and future trends at the intersection of AI, Web3, and emerging tech with industry experts.
-
-- High-Value Networking: Connect with Web3 & AI founders, creators, developers, investors, and fellow community members in Dubai's premier tech circle.
-
-Event Partners BitAngels, D2A2, Block Tides, DSRPTD, CryptoniteUAE, Aura8, Proof Of Collabs, Coin Edition, SINGAPORE BLOCKCHAIN WEEK (OFFICIAL), OffChain Global, ACCESS Blockchain Association Malaysia, Washington Elite, Liberland, CoinEasy, Venture Week, DATS AWARDS (Digital Assets & Tokenized Securities Awards), CoinNewsExtraTv, AsiaTokenFund Group, Cointelegram, CoinGabbar, Crypto Events. Venue Partner Jones Social (@jonessocial.dubai). Located inside Embassy Suites by Hilton, Business Bay, Jones Social is a vibrant cosmopolitan bar & eaterie serving up bold flavors, crafted drinks, and energetic vibes - the ultimate backdrop for our evening!
-
-Registration is free, but space is limited! RSVP now to secure your spot and join us for an unforgettable Monday night!
-
-<a id="event-d2bde42fe5b16314"></a>
-
-## Digital Assets Coffee Club - Brisbane
-
-- Record: `luma-crypto-SuEJPOgrsntzNUb`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T00:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/bdl5wygs>
-
-### About the event
-
-This group was created for an informal gathering of people in and around the digital asset industry. Whether you're an industry veteran or just starting out, everyone is welcome!
-
-<a id="event-7705d05f91194a9e"></a>
-
-## CryptoMondays Dallas Kickoff
-
-- Record: `luma-crypto-YDbBqAEHg0T7aEr`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T00:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4rdnut9a>
-
-### About the event
-
-CryptoMondays Dallas is here. Join us Monday, November 2 for an evening of crypto, AI and good conversation in Dallas.
-
-CryptoMondays is a global network of 70+ city chapters where people in crypto, digital assets and AI meet in real life, on Mondays. Our mission is simple: Learn, Earn, Connect. Now Dallas has its own chapter.
-
-Monday, November 2, 2026 6:00-9:00 PM Dallas, TX (venue shared with registered guests) Free registration
-
-Founders, investors, builders, finance professionals and the crypto-curious are all welcome. Bring someone who'd enjoy it.
-
-The night
-
-6:00 PM: Doors open 7:00 PM: A brief thank you from our sponsors 9:00 PM: Close
-
-### About our sponsors
-
-This evening is made possible by Jake Claver of Beyond Broke Mastermind and Bisher Khudeira of Stormrake.
-
-Beyond Broke Mastermind is a membership community where members learn to build wealth through finance, crypto and digital assets with live Q&As, practical tools and in-person meetups.
-
-Stormrake is a leading Australian digital asset brokerage, providing sophisticated investors with secure custody, deep liquidity, fixed-price execution and high-touch service across Bitcoin, crypto and digital assets.
-
-No endless panels, no hype. Just good drinks and good conversations with the people building in Dallas.
-
-Drink tickets provided with support from our sponsors.
-
-<a id="event-8fa9d26b0c763256"></a>
-
-## Ripple × Brinc Showcase: Executive Dealmaking Lunch
-
-- Record: `luma-crypto-tQZ28utl5iQg7PW`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T03:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/uswtjrix>
-
-### About the event
-
-Join senior staff from Ripple, Brinc, and select institutional Web3 partners for an exclusive, invitation-only Executive Dealmaking Lunch during Hong Kong FinTech Week.
-
-This showcase brings together leading institutional investors, liquidity providers, financial institutions, and enterprise partners for an intimate walkthrough of 10 high-growth fintech platforms scaling cross-border payments, tokenization, and digital asset infrastructure
-
-- - Executive Curation: Attendance is strictly application-based to maintain a high-caliber network of institutional investors, ecosystem partners, and corporate leaders.
-- Cohort Spotlight: Direct access to 10 hand-selected companies building on the forefront of institutional Web3, enterprise treasury, and payment orchestration.
-- Curated Rotations: Structured table rounds designed for meaningful, high-value 1:1 discussions with founders, partners, and investors over lunch.
-
-Participating Cohort Companies
-
-- A3A Paytech (TPCG): Card issuing and settlement mechanics bridging traditional payment networks with Web3 rails.
-- Aegis: Treasury security, key governance, and real-time compliance alerting for Web3 institutions.
-- AXC Labs: Execution engines and financial primitives improving liquidity management and settlement efficiency.
-- Altair AI: AI payment and liquidity infrastructure connecting token distribution with stablecoin settlement.
-- Anchored: The unified asset tokenization stack, building the digital operation layer for global capital market.
-- ARCO: Compliant on-chain cash-management and tokenized fund infrastructure for corporate treasuries.
-- ArrivalX: Automated cross-border trade finance and supply-chain settlement via stablecoin rails.
-- Elephants Inc.: Automated liquidation infrastructure and payout rails for instant cross-border payments.
-- Heron: Institutional digital asset infrastructure connecting capital markets to liquidity and compliance tools.
-- Stride: Payment orchestration and treasury optimization tools for automated multi-rail routing
-- - 11:30 AM. 12:00 PM: Doors Open & Welcome Reception
-- 12:00 PM. 12:25 PM: Curated Networking R1
-- 12:25 PM. 01:15 PM: Executive Lunch
-- 01:15 PM. 01:40 PM: Curated Networking R2
-- 01:40 PM. 02:05 PM: Curated Networking R3
-- 02:15 PM. 03:00 PM: Open Networking
-
-### Event Details
-
-- Date: Tuesday, 3 November 2026
-- Time: 11:30 AM. 3:00 PM HKT
-- Location: Private Venue (Shared upon registration approval)
-- Dress code: Business Attire
-- Admission: Application required; spots are strictly limited.
-
-<a id="event-aec77f67bc3e33dc"></a>
-
-## When RWA Meets AI: The Agentic Economy Goes Live
-
-- Record: `luma-crypto-loPSIA36NxKgl2a`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T05:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/i4lfa6fj>
-
-### When RWA Meets AI: The Agentic Economy Goes Live
-
-AI that understands. AI that acts. AI that participates in the economy.
-
-Join Pharos Network × Anvita Flow during Hong Kong FinTech Week for an afternoon exploring how AI agents connect with real-world assets, payments, and financial services.
-
-As agents move beyond answering questions to discovering services, accessing data, and completing business workflows, what infrastructure will they need to participate in the economy?
-
-Through a Pharos keynote and an Anvita Flow introduction, live workshop, and demo, we'll explore that question and connect the teams building what comes next.
-
-### WHAT TO EXPECT
-
-Pharos Keynote
-
-Explore RealFi and the agent economy, from agent accounts and payments to authorization, compliance, and settlement.
-
-Anvita Flow Introduction & Live Demo
-
-Discover the Agent Service Marketplace and see how agents can discover, compare, get approval for, pay for, and use external services.
-
-### Early Access Opportunities
-
-Learn how to apply to use services or provide your own data, APIs, and capabilities through Anvita Flow.
-
-### Networking & Partner Onboarding
-
-Meet fintech professionals, financial institutions, AI teams, and Web3 builders exploring practical opportunities together.
-
-### AGENDA | NOVEMBER 3, 2026
-
-All times are Hong Kong time (GMT+8).
-
-- 1:30 to
-- 2:00 PM
-
-Registration & Networking
-
-- 2:00 to
-- 2:05 PM
-
-Welcome & Event Introduction
-
-- 2:05 to
-- 2:20 PM
-
-Pharos Keynote: RealFi & the Agent Economy
-
-- 2:20 to
-- 2:30 PM
-
-Anvita Flow: Agent Service Marketplace
-
-- 2:30 to
-- 3:00 PM
-
-Live Workshop & Demo
-
-Early Access: Use Services / Provide Services
-
-- 3:00 to
-- 4:30 PM
-
-Networking & Partner Onboarding
-
-### WHO SHOULD JOIN
-
-Fintech and financial services professionals, AI founders and builders, Web3 developers, and teams working in trading, risk, compliance, data, APIs, and product development.
-
-### ABOUT PHAROS NETWORK
-
-Pharos is the inclusive financial Layer 1 for RealFi, where real value and institutional-grade assets circulate onchain and become composable with decentralized assets.
-
-By bringing together scalable blockchain infrastructure, tokenized assets, sustainable yield, and AI-powered financial experiences, Pharos is building a more open and accessible foundation for global finance.
-
-### ABOUT ANVITA FLOW
-
-Anvita is dedicated to building the infrastructure for the next generation of the digital economy by integrating Web3 and Artificial Intelligence (AI).
-
-Our mission is to empower individuals and institutions to transform their unique knowledge, assets, and capabilities into sustainable digital systems, enabling more secure and efficient collaboration and commercial activities on a global scale.
-
-We believe the future economic system is moving towards a new era of the Autonomous Economy, driven by Autonomous Agents, Programmable Assets, and Trusted Collaboration Networks.
-
-By combining the intelligence of AI with Web3 blockchain financial infrastructure, Anvita is building the foundation for this new digital economy. This enables individuals and institutions to create and exchange real value while truly owning, managing, and unleashing the value of their digital capabilities and assets.
-
-Unleashing the Value in TokenS.
-
-Hosted by Pharos Network × Anvita Flow.
-
-Registration is subject to host approval.
-
-<a id="event-752310be7b2f4aaf"></a>
-
-## Compliance Innovation Forum: AI & Digital Assets \| Bridging Regulatory Expertise, AI-Powered Risk Intelligence & Blockchain Technology
-
-- Record: `luma-crypto-crXQbVzgHLjp5Lg`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/8w5xo3ci>
-
-### About the event
-
-I. Introduction
-
-The Compliance Innovation Forum: AI & Digital Assets is a focused half-day event bringing together leaders from traditional finance, banking, brokerages, payments, digital assets, and RegTech to explore how AI, blockchain technology, and regulatory innovation are shaping the future of Hong Kong's digital finance ecosystem.
-
-Through keynote presentations and panel discussions, the summit will explore emerging opportunities in digital assets, stablecoins, and PayFi, while addressing evolving regulatory challenges, AML risks, and the role of AI-powered intelligence in strengthening institutional compliance and risk management.
-
-II. Event Details
-
-- Event Topic: Compliance Innovation Forum: AI & Digital Assets
-- Co-hosts: ACAMS, Beosin, MetaComp, EY
-- Date: November 3, 2026 (Tuesday)
-- Time:
-- 14:00-18:00 (HKT)
-- Location: Hong Kong (Exact venue to be confirmed)
-- Format: Keynote Presentations + Panel Discussions
-
-III. Agenda
-
-- 14:00 - 14:30 Registration & Welcome
-- 14:30 - 14:45 Opening Remarks
-
-Tracy Law, Partner of Financial Services Risk Consulting, EY
-
-- 14:45 - 14:55 Keynote 1: Global Regulatory Updates on Digital Assets
-
-Adam Zhang, Anti-Financial Crime Solution Consultant, ACAMS
-
-- 14:55 - 15:05 Keynote 2: From VA Guidelines to RegTech Adoption
-
-Alex Cheng, Chief Operating Officer, Beosin
-
-- 15:05 - 15:15 Keynote 3: From Risk Intelligence to Action: AI-Powered Network Analysis and Financial Crime Investigations
-
-Summer Yu, Chief Compliance Officer, MetaComp
-
-- 15:15 - 15:25 Break
-- 15:25 - 16:05 Panel Discussion 1: TradFi Meets Web3: Exploring the Institutionalization Journey of Digital Assets
-
-Moderator: Prof. Emil Chan, Co-Chairman, Hong Kong Digital Finance Association/Adjunct Professor, City University of HK
-
-- Panellists:
-- Jason Ho, Partner of Financial Services Technology Consulting, EY
-- Veco Lin, Executive President, Hundsun Ayers
-- Louie Lee, Managing Director, PGY
-- 16:05 - 16:45 Panel Discussion 2: Stablecoins & AI Agents: Opportunities, AML Risks and Regulatory Considerations
-
-Moderator: Desmond Chia, Chief Investigation Officer, MetaComp
-
-Panellists:
-
-Jean Chung, Managing Director, Standard Chartered Bank / Advisory Board Member, ACAMS
-
-- Cyrus Tong, Former Group Chief Compliance Officer, DCS Group
-- Chelsea Zhou, Head of Legal, Codex
-- Samuel Lok, Chief Operating Officer HK, dtcpay
-- 16:45 - 17:25 Panel Discussion 3: Bridging Pilot to Scale: Regulatory Hurdles and Solutions for Digital Asset Market
-
-Moderator: Henry Yu, Executive Committee Member, Association of Blockchain Compliance Professionals
-
-Panellists:
-
-Doris Keung, Group Head of Anti-Money Laundering, Hashkey
-
-Mandy Kong, Compliance Director and Head of Anti-Money Laundering, AvenirX
-
-Eugene Wong, Head of Risk and Compliance, Cobo
-
-Casey Golden, Chief Executive Officer, Zeroshadow
-
-- 17:25 - 17:30 Closing Remarks
-- 17:30 - 18:00 Networking & Tea Break
-
-<a id="event-496857b9b1108c5a"></a>
-
-## 「THE ONCHAIN ROOM 」@ Hong Kong Fintech Week
-
-- Record: `luma-crypto-ieq8nSKhYS4nMCZ`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/0qe0bz78>
-
-### 「THE ONCHAIN ROOM 」@ Hong Kong Fintech Week Close Door Networking even
-
-Introduction
-
-The Onchain Room is an afternoon gathering bringing together leaders across banking, payments, digital assets, and financial infrastructure during Hong Kong FinTech Week.
-
-Hosted by Avalanche and Team1, the event creates an intimate setting for meaningful conversations, new connections, and an open exchange of ideas around the future of onchain finance
-
-Event Program
-
-2:00 PM. Doors Open & Afternoon Tea Guest arrival, afternoon tea, and casual networking.
-
-2:30 PM. Opening Remarks Justin Kim VP of International Business Development, Ava Labs
-
-2:45 PM. Special Guest Remarks Special Guest from a Major Strategic Partner [To be revealed soon]
-
-3:00 PM. Keynote Chen Zhao Fosun Hi-Po Partner, Fosun Wealth Partner CEO of FinChain Managing Director of Digital Asset Center
-
-3:15-5:00 PM. The Open Room Afternoon tea, open conversations, and networking with fellow leaders across banking, payments, digital assets, and financial infrastructure.
-
-No panels. No pitches. Just meaningful conversations and the people moving finance forward
-
-### About Avalanche
-
-Avalanche is a technology platform built for business.
-
-Enterprises, financial institutions, consumer applications, and governments run core infrastructure on Avalanche because it delivers the reliability, compliance, and speed that modern operations demand. Users include BlackRock, Franklin Templeton, Apollo, FIFA, and the state of Wyoming.
-
-avalanche.com (
-
-### About Team1
-
-Team1 is a global network of builders, developers, creatives, & community members who grow Avalanche.
-
-With 600+ members operating across 40 countries, Team1 drives the democratization and global adoption of Avalanche by onboarding new users and projects through local meetups, targeted workshops, exclusive side events, engaging content creation and community-led initiatives.
-
-By bridging online and offline communities, Team1 empowers grassroots innovation and expands the reach of Avalanche into new regions and cultures.
 
 <a id="event-7f71d6e377ca4327"></a>
 
@@ -13095,93 +10256,6 @@ AI × RWA Investment Forum 2026
 歡迎掃描下方二維碼加入「Ai × Rwa 香港」微信群,接收活動資訊並與參加者交流。
 
 請於 2026 年 10 月 31 日前掃碼入群;二維碼到期後請留意主辦方更新。
-
-<a id="event-3a4c2668264927c0"></a>
-
-## Can Regulated, Tokenized Assets Trade on Open Onchain Markets? Live Demo & Panel at Hong Kong Fintech Week
-
-- Record: `luma-crypto-FLpxXn0aRE2igwO`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T08:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/tokenized-assets-open-markets-hong-kong>
-
-### About the event
-
-Can Regulated, Tokenized Assets Trade on Open Onchain Markets? is a closed-door session co-hosted by OpenZeppelin and Ethereum Institutional during Hong Kong Fintech Week, limited to 30 senior participants from banks, market infrastructure, and regulated asset issuers.
-
-Bringing regulated assets onto open onchain markets raises real questions for institutions, from who enforces eligibility rules to how investor data stays protected, and there are good reasons most activity still runs on permissioned platforms.
-
-This session explores what is technically possible today and where the open questions remain. Through a live walkthrough of a tokenized money market fund trading on an open onchain market, we'll look at how identity checks can run at every trade without personal data onchain, how a transfer agent can freeze an investor and have the market respect it on the next trade, and how a jurisdiction can be switched off while everyone else keeps trading.
-
-A panel of industry experts then debates who should hold the keys when regulated assets meet open markets, and what it takes for institutions to go live. We close with a drinks reception.
-
-Previous OpenZeppelin institutional events drew senior guests from firms including J.
-
-P. Morgan, Citi, UBS, Morgan Stanley, Bank of America, BNY, Fidelity, Mastercard, Deloitte, and more
-
-- - Doors open and welcome coffee
-
-16:30
-
-- Live demo - Freeze, Block, Trade: A Regulated Fund on an Open Market (Bram Hoogenkamp, Product Manager, OpenZeppelin)
-
-17:00
-
-- Panel: Who Holds the Keys? Control, Compliance and Open Markets (Panelists to be announced)
-
-17:40
-
-- Drinks reception and networkin
-
-### About us
-
-OpenZeppelin is the security standard for onchain finance. Since 2015, its industry-standard smart contracts library has powered $37 trillion in value transferred, alongside 900+ security engagements for leading institutions, blockchain networks, and protocols including DTCC, Fidelity Digital Assets, WisdomTree, Aave, the Canton Foundation and the Ethereum Foundation. Learn more at openzeppelin.com.
-
-Ethereum Institutional is an independent non-profit accelerating institutional adoption of Ethereum, its L2s and the wider ecosystem. Founded in 2026 with anchor funding from BitMine, SharpLink, Joseph Lubin and Mihai Alisie, it helps institutions move from requirements to live onchain deployments. Learn more at ethereuminstitutional.org.
-
-Event Photography
-
-We'll be capturing photos and videos throughout the event. By attending, you agree that we may use event content (including your image) in our marketing materials, social media, and future promotions. If you prefer not to be photographed, please let us know at check-in.
-
-<a id="event-3c9c77dd72119095"></a>
-
-## From Wall Street to Onchain Vaults: The Convergence of TradFi & Web3
-
-- Record: `luma-crypto-j5zx9SCRDt33PMF`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-03T08:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/a50t224y>
-
-### About the event
-
-Spend your afternoon with Chetan Karkhanis, Senior Vice President, Digital Asset Client Engagement, Franklin Templeton, and Brian Chan, Chief Development Officer of Animoca Brands, where two voices from either side of the tokenization market share on how institutional-grade real-world assets are opening up to everyday traders and investors.
-
-Tokenization has moved from pilot to product. As institutional-grade real-world assets come on-chain, the question for everyday investors is no longer whether these products belong in their portfolios, but how access actually changes. This session looks at what that shift means in practice for the traders and retail investors in the room
-
-- - 16:30-17:00: Doors open & Registration
-- 17:00-17:45: Panel discussion: From Wall Street to Onchain Vaults: The Convergence of TradFi & Web3 (45 mins)
-
-Panelists:
-
-Chetan Karkhanis, Senior Vice President, Digital Asset Client Engagement, Franklin Templeton
-
-- Samuel Tse, Head of Investment, Corporate Finance, Animoca Brands
-- Chen Shanlong, Chief Partnerships Officer, XDC Network
-- Moderator:
-- Jingyi Sun, Sales Director of APAC, Talos
-- 17:45-18:30: Networking
-
-Please note: This is a strictly invitation-only event. Invitations are personal and non-transferable.
-
-Animoca Brands Animoca Brands is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It is recognized for building digital asset platforms such as the Moca Network, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing digital asset services to help Web3 companies launch and grow; and investing in frontier Web3 technology, with a portfolio of over 600 companies and digital assets.
-
-Franklin Templeton Franklin Templeton is a trusted investment partner, delivering tailored solutions that align with clients' strategic goals. With deep portfolio management expertise across public and private markets, we combine investment excellence with technology innovation. Since our founding in 1947, we have helped clients navigate change and capture opportunity through strategic partnership, forward-looking insights, and continuous innovation.
-
-Franklin Templeton is also an early pioneer in digital asset investing and blockchain innovation, bringing together tokenomics research, data science, and technical expertise to develop digital asset solutions for nearly a decade. With $1.8 trillion in assets under management as of July 31, 2026, Franklin Templeton serves clients globally across more than 35 countries.
-
-XDC Network XDC Network is an enterprise-grade Layer 1 blockchain designed to support trade finance, payments, and the tokenization of real-world assets. Its EVM-compatible infrastructure provides fast settlement, low transaction costs, and energy-efficient performance, enabling institutions, businesses, and developers to build scalable blockchain solutions. Learn more at xinfin.org.
 
 <a id="event-a7171652d9098f99"></a>
 
@@ -24892,6 +21966,18 @@ COM
 
 aureobitcoin.com Compra Bitcoin con Direct to Wallet (Lightning o on-chain), vende Bitcoin por pesos en segundos, accede a la mesa OTC para compras grandes de Bitcoin y atención personalizada para operaciones de hasta 20 millones de pesos por transacción.
 
+<a id="event-2f250633b4d55a8d"></a>
+
+## Antipodes Founder Dinner
+
+- Record: `luma-crypto-AsQibb8qOPDiFs7`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-04T02:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/pws578ac>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1863beab633265ed"></a>
 
 ## YC Demo Day Afterparty 🕺
@@ -25262,6 +22348,18 @@ Date & Time: Friday, December 4th, 18:30. 20:30Location: Tokyo Bitcoin Base, 2nd
 
 Pro tip: We highly recommend grabbing what you need at the convenience store or supermarket inside COMORE Yotsuya, just a 1-minute walk from TBB. First-timers are warmly welcomed! If you're thinking, "I don't know much about the technical stuff, but I'm curious," or "I don't have anyone to talk to about Bitcoin," this event is exactly for you! This is a great chance to experience the real-world culture of Bitcoin that you just can't get from staring at charts and screens. Come down and feel the warmth of the growing Bitcoin community right here in Yotsuya.
 
+<a id="event-aaf7e86cd03bf794"></a>
+
+## Talent Hub Fridays \| Web3 Co-Working \| Dogpatch Labs
+
+- Record: `luma-crypto-m5FEmaV5Qj5zhQ2`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-04T09:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/7ydhmzgj>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-af0b1432e7c2b5bd"></a>
 
 ## F1 Abu Dhabi Grand Prix · Mega Yacht
@@ -25431,6 +22529,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-673f447bcaeb5f18"></a>
+
+## Draki Pink Hackathon
+
+- Record: `luma-crypto-r98Rx2I42HBf0vl`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-05T00:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/8itaqp8x>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-921241b378c5f2d0"></a>
 
 ## Funded Founders Dinner hosted by Founders Bay
@@ -25464,6 +22574,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-05T02:00:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/node-hackathon>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0044af3495048e45"></a>
+
+## Build Without APIs – AI Hackathon
+
+- Record: `luma-crypto-ImqLLXwjKKKWpwC`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-05T04:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/r652u1d1>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -25626,6 +22748,18 @@ XMAS CAPITAL GATHERING, December 2025
 CAPITAL GATHERING @ F1, December 2025 ______________________________________
 
 A very limited number of sponsorship opportunities are available. Contact Kristina TG @kristina_code or Daria to get involved.
+
+<a id="event-38ed53ff2fc41947"></a>
+
+## Build City x NEAR Legion: Builders Cafe
+
+- Record: `luma-crypto-fBF7y7LCBaCyf5D`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-05T16:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/pjgbim5o>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-1cfbb69de148bb77"></a>
 
@@ -28017,6 +25151,18 @@ An intimate evening for senior decision-makers from exchanges, payment providers
 
 Please note This is an invite-only event. All registrations require approval by the host. Venue details will be shared with confirmed guests only.
 
+<a id="event-954cb08b8b00ceac"></a>
+
+## Onchain Intelligence: After Hours By McDermott Will & Schulte, Arkham, and NAXO
+
+- Record: `luma-crypto-FSZFrr4GbHQOcwY`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-10T23:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/rfx0k115>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-dcb5e219b86aeab3"></a>
 
 ## Bitcoin Book Club: Resistance Money
@@ -28112,6 +25258,30 @@ No stages. No formal agendas. Just meaningful conversations, fresh perspectives,
 - An exclusive setting to connect, celebrate, and explore new opportunities for collaboration.
 
 Private, invitation-only event. Location details will be shared with confirmed guests.
+
+<a id="event-7fdac0e8f9d1527b"></a>
+
+## Supabase Builder Day × Codex Community: San Francisco
+
+- Record: `luma-crypto-83FwKVtT4u56nQT`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-11T01:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/supabase-builder-day-san-francisco>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-93bac877e5ff8b7a"></a>
+
+## Robot Hackathon: Sim Jam
+
+- Record: `luma-crypto-JIrLEAmvAmEeGo8`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-11T13:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/2harruur>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-17c1473ab5d33ce5"></a>
 
@@ -28259,6 +25429,18 @@ Hosts Pūpūkahi Tech Foundation. Pupukahi Tech Foundation helps Hawaiʻi locals
 
 About the organiser: Community calendar
 
+<a id="event-2015b464fee5c1df"></a>
+
+## Gurugram QA Meetup- AI in Testing: Workshop + Hackathon
+
+- Record: `luma-crypto-7LTgGvccKXPKE7K`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-12T04:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/browse-dqqo>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-11635fd08ef4c135"></a>
 
 ## AI Tools Show & Tell \| Claude, Gemini, Codex & OpenClaw
@@ -28324,6 +25506,18 @@ O evento celebra a consolidação da Casa NUA como museu permanente de arte em r
 - **Painéis e Debates:** Propriedade intelectual digital, conservação de arte algorítmica e novos modelos de patronato.
 - **Workshops e Encontros:** Criação de carteiras digitais, introdução à cunhagem e integração comunitária.
 
+<a id="event-2e35a5ea1e067c40"></a>
+
+## Networking event around web3 Padel Tournament in Dubai! 🎾
+
+- Record: `luma-crypto-YvoTrvzvQnhUxRu`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-12T13:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/xqztuu8a>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1213480b6cf897d9"></a>
 
 ## Communtiy Christmas Event
@@ -28378,6 +25572,30 @@ Parking at the surface or underground lots at the Boro. Parking in the undergrou
 Our events are Bitcoin focused and we generally avoid discussing other coins & tokens. Nothing discussed during this meetup is financial advice. Always do your own research.
 
 About the organiser: Your source for all things Bitcoin in the greater DC area! We host events to help spread Bitcoin adoption and education, with the hopes of building a more self-sovereign future.
+
+<a id="event-419080017e09b2e7"></a>
+
+## Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon
+
+- Record: `luma-crypto-wJFBri3ocOkzBIi`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-12T17:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/frontierswarms>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8bc696245b0efe00"></a>
+
+## Bitcoin Basics (101): A Bitcoiner’s Journey
+
+- Record: `luma-crypto-pn0Dp1TpBK7aXey`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-12T19:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/leoqdsgm>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-9c952948f9f73435"></a>
 
@@ -28448,6 +25666,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-13T09:00:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/6bmg1eup>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-344b2a411b9c04b2"></a>
+
+## Superbloom x Antler: Launch Party & Hackathon
+
+- Record: `luma-crypto-EWxqxkinWfjzUiL`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-13T18:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/antlerus-uu9p>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28623,6 +25853,18 @@ On the night Founders, operators and investors from across Abu Dhabi and the wid
 - Starts: 2026-12-15T17:30:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/12545fxr>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-439ba88d8382ba1b"></a>
+
+## Global Founder Index Gala - Top 26 for 2026 Edition
+
+- Record: `luma-crypto-RHPVTJ1fTOAiTu7`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-15T22:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/ybhn21pz>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28911,6 +26153,18 @@ We'll be in the attic and will have presentations from 5-7:30 PM, then join us a
 - Sean O'Brien demo'ing PrivacySafe
 - James Babb of Enemies of the State
 - Joel Valenzuela with a special announcement
+
+<a id="event-5232dfb801fe7252"></a>
+
+## Monad Blitz Kayseri v2
+
+- Record: `luma-crypto-tLtKVys6LiYITQf`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-19T06:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/blitz-kayseri-dec-2026>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-2e8ab46c05a5a57c"></a>
 
@@ -29203,6 +26457,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4ec50413d9b1b1cb"></a>
+
+## The Solana Ecosystem Call \| December
+
+- Record: `luma-crypto-S1a3G141Dsg60pk`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-29T14:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/0j8gx7i1>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-bd7204b7c2aa9a19"></a>
 
 ## Bitcoin Brunch - The Boro
@@ -29248,6 +26514,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-12T06:00:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/qoderhack>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-990376c045b19b6c"></a>
+
+## Robot Hackathon: Sim to Real (West)
+
+- Record: `luma-crypto-cnvdbdUCI7qpFmA`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-14T17:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/yak07534>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29397,6 +26675,18 @@ Book your ticket now. Spaces are limited. The event will be held in English.
 
 In the event of cancellation by the organizer, registered attendees will be notified and refunded accordingly.
 
+<a id="event-6337a85c66bbde32"></a>
+
+## Agents & APIs Hackathon - Postman x Anthropic
+
+- Record: `luma-crypto-TFek5NpdokEYwuV`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-29T17:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/anthropic-postman-sf-hackathon>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9dffd36c8be6d4ac"></a>
 
 ## Keio ChainHack 2027 – Shaping the Future of AI & Web3
@@ -29477,6 +26767,18 @@ Join us at Keio ChainHack 2027 and connect with the next generation of AI & Web3
 - Starts: 2027-01-30T15:30:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/qe1ea0fx>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-660cf4e53cc4e7b7"></a>
+
+## Exea Labs - All In Hackathon
+
+- Record: `luma-crypto-I7aOcLcb6ISv6cn`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-30T16:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/7oxslbic>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29649,6 +26951,18 @@ Thursday, March 4, 2027 at Otemachi Sankei Plaza, Tokyo. Speakers and program wi
 - Admission: Free (pre-registration and approval required)
 - Organizer: Pacific Meta Group ■ Registration This event requires pre-registration and approval. Please register with your business email address.
 
+<a id="event-90809e8d2212b9ff"></a>
+
+## Solana Builder Epoch//01
+
+- Record: `luma-crypto-hNAq1cFSQ2q4AQ8`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-09T17:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/builder-epoch-01>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b348d5732d2f72c8"></a>
 
 ## Cryptography at Work for Blockchain III
@@ -29658,6 +26972,18 @@ Thursday, March 4, 2027 at Otemachi Sankei Plaza, Tokyo. Speakers and program wi
 - Starts: 2027-03-10T08:00:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/cryptography-at-work-for-blockchain-2027>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-2fb81ae03e66279e"></a>
+
+## Crypto Community Connections
+
+- Record: `luma-crypto-xAviCZyO509MmV8`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-11T17:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/isakqfdg>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29725,6 +27051,18 @@ VIP
 ACCOMMODATION Crown Towers Sydney sits in the same building as the venue, so the commute is a lift ride. Barangaroo's bars and restaurants are on the doorstep, with Wynyard and Barangaroo ferry wharf a short walk away. Book early. March is a busy month in Sydney and harbour rooms go fast. Bookings here (
 
 VENUE Crown Sydney 1 Barangaroo Ave, Barangaroo NSW 2000 On the harbour at Barangaroo, in the heart of Sydney's financial precinct. Presented by Wave of Innovation, the team behind XRP Gold Coast, XRP London and the ecosystem's flagship regional events. See you in Sydney.
+
+<a id="event-aea4122e9e0d9ea0"></a>
+
+## Web3 Banking Symposium 2027
+
+- Record: `luma-crypto-Iuym41EvymMkdKP`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-22T07:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/web3bankingsymposium27>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-f3dc2ef1b3386f5c"></a>
 
@@ -29949,286 +27287,6 @@ Global community for investors and investees
 Here to help businesses get more capital and expertise as they need to scale up, and grow internationally with the support if required from our trusted network of investors
 
 Our message to international businesses and entrepreneurs is simple: attend our international events and get in touch well before. We want to help as many entrepreneurs as possible to get the investment and international opportunities via our trusted network. When your business and your community prospers, everyone prospers.
-
-<a id="event-bf29ddcef83362a1"></a>
-
-## TUM Blockchain Conference 26 / Digital Assets Day + Hackathon
-
-- Record: `luma-batch-evt9GgBM7ScK61zT`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-10-28T23:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/tbc26>
-
-### About the event
-
-register for the hackathon:
-
-The blockchain ecosystem deserves a home. A place where the people actually get together to build the future of this industry. The researchers, the founders, the engineers, the policymakers can all be in the same room, have the conversations that matter and leave with something they didn't have when they arrived.
-
-That belief built TBC. And every year it gets a little closer to what we always imagined it could be.
-
-Day 1, First Conference Day: the talks, panels and people shaping Web3, across many tracks.
-
-Day 2, Digital Assets Day by Bundesblock: where traditional finance meets the onchain economy.
-
-Day 2 and 3, the Hackathon: 30 hours to build, ship and compete across many partner tracks.
-
-We are TUM Blockchain Club, a student organization that has punched well above its weight since the beginning. Our ambition has always been to host the events that actually matter. The one where a researcher from a leading university sits next to a protocol founder and they realize they've been working on the same problem from different ends. The one where a student attends a talk that changes the direction of their career. The one where something gets built that ends up mattering.
-
-That is what we are creating. Not a conference. A moment the whole ecosystem looks forward to all year.
-
-Come for the talks. Stay for the builders. Leave with something you didn't expect.
-
-<a id="event-2b05fcde7e4d40db"></a>
-
-## Co-Working Fridays : London Chapter
-
-- Record: `luma-batch-k8AK0WzF9fIxpCI`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-10-30T10:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/london-oct-30>
-
-### About the event
-
-Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!
-
-Attendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.
-
-Come and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.
-
-On arrival you will receive your event wristband, which must be worn at all times on site!
-
-Please keep the space as you found it out of respect for the other members and venue staff.
-
-For more info, reach out to us on the Solana UK Telegram.
-
-### About Superteam UK
-
-Superteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.
-
-Learn more and apply for membership at superteamuk.org
-
-* This is a strictly invite-only event.
-
-Each ticket allows admission for one participant only.
-
-Do note that you will have to show the confirmation QR code/email of registration for approval for entry.
-
-** Limited spaces available, even after confirmation.
-
-Please arrive early to avoid disappointment.
-
-By signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.
-
-<a id="event-e72c080ef876715a"></a>
-
-## 💻 AI Startup Rodeo @ Austin Tech Week '26 October 30th
-
-- Record: `luma-batch-evt4MMdjvkDdqk5f`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-10-30T13:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/mydv5rsq>
-
-### About the event
-
-AI Startup Rodeo Edition 02 - Austin
-
-October 30th, 2026 - 8AM-5PM
-
-Q Branch - 200 E 6th Street, Suite 300 - Austin, TX
-
-Less Keynote. More Demo.
-
-AI is changing how software is built. Bitcoin is changing how software moves value. AI Startup Rodeo brings the people building both into one room.
-
-This is not a passive, theory-first conference built around generic predictions. It is a builder-focused gathering centered on what is useful right now: what teams are creating, what is working in production, where systems break, and how ambitious ideas become functioning products.
-
-Why This Event Exists
-
-The Intersection That Matters:
-
-AI is creating new ways to build, automate, reason, and interact with software
-
-Bitcoin and Lightning are creating open infrastructure for programmable, internet-native value
-
-As agents become more capable and software becomes more autonomous, questions around identity, incentives, payments, security, infrastructure, and trust become increasingly connected
-
-AI Startup Rodeo brings these communities together to examine what is being built now and what becomes possible next
-
-What You'll Experience
-
-Technical Deep Dives Across the Stack:
-
-AI agents and tool-using systems
-
-Vibe coding and AI-accelerated software development
-
-MCP security and agent guardrails
-
-Production architecture and infrastructure
-
-LLM performance and cost optimization
-
-Full-stack AI product development
-
-Bitcoin and Lightning-enabled payments
-
-Developer tools and emerging technical workflows
-
-Live product demonstrations from builders doing the work
-
-The Program Is Shaped Around:
-
-Practical knowledge
-
-Real implementation decisions
-
-Honest lessons from people actively building and operating technology
-
-### Who Should Attend
-
-Full-stack developers and AI engineers
-
-Bitcoin and Lightning developers
-
-Startup founders and indie hackers
-
-Product builders and technical operators
-
-Infrastructure, platform, and security engineers
-
-Investors looking to meet technically credible founders and builders
-
-Ecosystem partners supporting AI and Bitcoin innovation
-
-Anyone actively building or evaluating AI, agents, payments, or developer infrastructure
-
-Your Ticket Includes
-
-Everything you need for a full day of building and connecting:
-
-Full-day access to AI Startup Rodeo
-
-Breakfast, coffee & beverages all day
-
-Lunch by Chef Johnny Ochoa
-
-Talks, panels & live demos
-
-AI × Bitcoin builder sessions
-
-Networking with founders, developers, operators & investors
-
-Happy Hour Afterparty with free drinks for ticket holders
-
-Wristband provided for free drink access
-
-A full day at Q Branch in downtown Austin
-
-What You'll Get From the Day
-
-See what other builders are actually shipping
-
-Learn from real technical and product decisions
-
-Understand the tradeoffs behind AI and Bitcoin products
-
-Discover emerging tools, architectures, and workflows
-
-Move beyond surface-level conversations and trend commentary
-
-Meet developers, founders, operators, investors, and potential collaborators
-
-Pressure-test your ideas through substantive conversations
-
-Leave with greater clarity, stronger connections, and practical momentum
-
-Location & Logistics
-
-Venue: Q Branch in Suite 300
-
-Address: 200 E 6th Street, Suite 300, Austin, TX
-
-Directions: Once you enter the building, take the elevator to the 3rd floor and follow the signs for the event.
-
-Transportation:
-
-Parking is available downtown
-
-Uber and robotaxis are recommended for getting to and from the event
-
-Pay With Bitcoin
-
-Looking to purchase your ticket via Bitcoin? We've made it seamless:
-
-Scan to Pay via Lightning Network:
-
-Quick, secure, and built by Zaprite, a local Bitcoin startup.
-
-Built for Builders Who Ship
-
-Come see what builders are creating, sharpen your understanding of the AI and Bitcoin landscape, challenge your assumptions, and meet people who can help move ambitious ideas forward.
-
-Reserve your place and join the room.
-
-Register (Card):
-
-Pay with Bitcoin (Lightning):
-
-Come ready to build, learn, connect, and ship what's next.
-
-<a id="event-de2f8f33d20c7187"></a>
-
-## SLC XPR Community Activation
-
-- Record: `luma-batch-evtH1TbnZCL0kjl2`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-10-30T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ofpx3m1g>
-
-### About the event
-
-This is the first scheduled XPR Network SLC community activation, hosted by my block producer. (Community Activation & Trust Service)
-
-XPR Network is ranked ahead of top chains such as XRP in terms of DeFi TVL
-
-I plan to give away $5 of XPR to create an account using the WebAuth Wallet, and another $20 in XMD stablecoin to deposit into the Loan Protocol lending pool once you are able to verify your account.
-
-I'll be answering any questions about XPR Network and the Metallicus product ecosystem.
-
-### Event details
-
-Organized by Personal. Venue: Publik Coffee Roasters, Publik Coffee Roasters, 975 S W Temple St, Salt Lake City, UT 84101, USA. Tickets: Free.
-
-<a id="event-d2bf37dc839d78d3"></a>
-
-## Privacy,Technology,and Bitcoin
-
-- Record: `luma-batch-evtxsQpQLAW6ikXL`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-10-31T04:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/fd2jiski>
-
-### About the event
-
-This Kyoto gathering marks the anniversary of the Bitcoin white paper with two sessions: a Bitcoin study group from 13:30 to 15:00, followed by a discussion of cypherpunk history from 16:00 to 17:30. Everyone is welcome, and attendees may come and go between sessions. Nostr users can also register through the organizer's linked Nostr site.
-
-日本語の開催案内:
-
-どなたも参加歓迎! 「東京ではなく京都で」をコンセプトにイベントを開催します。
-
-ビットコインのホワイトペーパの公開日にちなみ2部構成にてビットコイン勉強会とサイファーパンクの歴史を議論するイベントです。 1部:ビットコイン勉強会 13:30~15:00
-
-2部:サイファーパンクトーク 16:00~17:30
-
-出入り自由!ゆったりとした雰囲気で交流しましょう
-
-Nostr民は以下のサイトより参加登録可能
 
 <a id="event-8529e817fed9ad63"></a>
 
@@ -31099,175 +28157,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-a808cc50f520c91c"></a>
-
-## A Global Living Lab: Light DAO's Next International Gathering
-
-- Record: `luma-host-evt-evt-T1nhxzU2JSJPAgq`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-11T06:30:00.000Z
-- Description: Source-backed
-- Original page: <https://lu.ma/LightDAOEdgeCity>
-- Original page: <https://luma.com/LightDAOEdgeCity>
-
-### About the event
-
-Members of Light DAO's leadership recently participated in Edge Esmeralda and came away feeling it was one of the most impressive, inspiring and transformative business gatherings we had ever experienced - because it was not a conference, retreat or summit.
-
-It was a Society Incubator - an extraordinary integration of worlds that are rarely found in one place.
-
-In a single day, you might:
-
-Begin the morning with a tea ceremony, breathwork or yoga
-
-Move into a talk with brilliant researchers, founders and investors on frontier science and emerging technology
-
-Spend a few hours building software, testing experimental health wearables, collaborating in a maker space, or creating in a media lab
-
-Head into nature, join a wellness session, or get absorbed in a discussion on the latest in AI agents, fintech or longevity
-
-Continue the conversations over dinner late into the evening - or end the night with music, ecstatic dance or a calming sound bath
-
-For families, dedicated programs for kids and teens, starting at age 4, offer opportunities to play, learn, create and build within their own community
-
-Alongside all of this are deep conversations about consciousness, philosophy, society and human flourishing
-
-It felt like stepping into a living laboratory for the future - a temporary village designed to explore and experiment with how we might live, work, learn, build and thrive differently.
-
-It offered a glimpse of what the world could look like when innovation, human flourishing and community are developed together.
-
-### This is Edge City
-
-Edge Cities are 3-4-week Living Labs and Society Incubators - international popup villages where frontier technology, science, entrepreneurship, consciousness, culture, art, well-being and community are not separate tracks, but part of one shared environment.
-
-Edge Cities have already taken place in Patagonia, Chiang Mai, Cape Town and Esmeralda, two hours north of San Francisco.
-
-Edge Esmeralda - June 2026
-
-- 850 residents from 60+ countries
-- Nearly 300 stayed for the full month
-- 800+ sessions and experiments
-- Families came with 48 kids
-
-What made it so extraordinary was being surrounded by brilliant, conscious innovators genuinely committed to advancing humanity - with enough time together for real relationships, collaborations and radical ideas to develop.
-
-That experience convinced us that Edge City offers something unusually valuable for the Light DAO community.
-
-So this October, we're taking our community to the next Edge City.
-
-### The Next Edge City: Goa, India
-
-October 11 - November 1, 2026
-
-We're taking our community to Edge India in Goa - a three-week Living Lab and Society Incubator with hundreds of participants, approximately 65% coming from outside India.
-
-Light DAO will have our own RESIDENCY within the larger Edge India community, so our members can take part in the full Edge experience while also connecting more intimately with our own community.
-
-### A Living Lab Created by Its Community
-
-One of the things that make Edge Cities especially unique and powerful is their unconference-style format. Much of the experience is created by the participants themselves - through the talks, demos, experiments and working groups they lead around the ideas and projects they care most about.
-
-Light DAO will also host more intimate gatherings within our own Residency, led by our guests.
-
-Once registered, Light DAO Owner Members are welcome to contact us with ideas you might like to lead or contribute to. We can't guarantee a place in either the Light DAO or Edge programming, but we'd love to hear what you are most excited to share.
-
-That participatory spirit is part of what makes Edge a true Living Lab: the community does not simply attend the experience - it helps create it.
-
-### A Special Light DAO + SingularityNET Residency
-
-We're delighted to be partnering with SingularityNET for a 3-week Light DAO + SingularityNET Residency at Edge India. This is the first collaboration of its kind we've run with the SingularityNET team.
-
-Everyone racing toward AGI is making the same bet: that a bigger model gets there. SingularityNET is not.
-
-Led by Dr. Ben Goertzel, who launched the term and concept of Artificial General Intelligence, the team scales Beneficial General Intelligence on Hyperon, a cognitive architecture with two decades of research behind it. It holds knowledge, goals and decisions in a form you can inspect, shows its reasoning, and runs under explicit permissions - which is what makes it deployable inside real institutions.
-
-The residency puts you in the room with the people building it. Talks, working sessions and open build time for developers, founders, researchers, investors, and anyone serious about AGI, ASI and beneficial technology.
-
-Bring what you are already building. Leave with something concrete: a technical integration, a partnership, an investment conversation, or a prototype you put together on-site at Edge India.
-
-### Why Join the Light DAO + SingularityNET Residency?
-
-In addition to the full Edge India experience, our Residency gives you a more intimate community to connect, collaborate and build with throughout your stay, including:
-
-Light DAO + SingularityNET talks, working sessions and open build time
-
-More intimate conversations and collaborations within our residency group, particularly with SingularityNET's leadership and tech team.
-
-Light DAO-organized meals, including opportunities for participants to lead topic conversations
-
-Optional group outings and shared experiences
-
-Opportunities for Light DAO Owner Members to propose topics they may want to lead or contribute to
-
-A shared home base at our beachfront resort
-
-Think of our residency as your home community within the larger Edge India Living Lab.
-
-### What Makes Edge Cities a Unique Living Lab + Society Incubator
-
-Hear Edge Cities co-founder Timour Kosters talk about the multidisciplinary, multigenerational and global vision behind Edge Cities - including its unconference format and experiments.
-
-He shares how the experience stretches people's sense of what is possible, helps them embody that expansion, and activates new collaborations and directions. In 1-3 weeks, many participants accelerate results that might otherwise have taken months or longer.
-
-The Edge experience is designed around focused work, collaboration, wellness, community and time to enjoy Goa.
-
-Your Edge Pass includes the full Edge India experience - programming, coworking, wellness, community gatherings and more.
-
-### Pricing
-
-Edge India Pass
-
-Prices increase weekly
-
-- 2-3 weeks (same price): $1,500-$2,000
-- 1 week: $750-$1,000
-- Day pass: $150-$200
-- Indian citizens: 50% discount
-
-Our Beachfront 4-Star Resort
-
-Our Light DAO + SingularityNET Residency will be based at Edge India's central hotel.
-
-- Private room + breakfast: $100 per room/night
-- Lunch + dinner: approximately $30 - 50/day
-
-Your choice - at the resort or anywhere in Goa
-
-Yes - you get your own private room. At $100/night including breakfast, this is an exceptional value for a beachfront 4-star resort.
-
-If you're coming as a couple, it is the same $100/night including breakfast for 2!
-
-Roommates also the same $100/night!
-
-Lunches, dinners and excursions are paid for individually, giving you the flexibility to join our residency plans, other Edge activities, or your own plans in Goa.
-
-### Joining the Light DAO + SingularityNET Residency
-
-Edge Cities are curated communities with an application and approval process.
-
-Light DAO Owner Members and friends we already know:
-
-Please RSVP here on Luma. You will automatically be approved for Edge India through our Residency.
-
-If you are new to us:
-
-Please RSVP here on Luma and complete the registration questions thoughtfully. Thank you.
-
-Once approved through the Light DAO + SingularityNET Residency, you will not need to complete a separate Edge City application.
-
-Ready to Join?
-
-Choose one of the two ticket options above.
-
-Once approved, we'll send you:
-
-- the direct link to purchase your Edge ticket at the current lowest price
-- the resort reservation link
-
-Come experience our collaboration between Edge Cities, SingularityNET and Light DAO - where frontier ideas, deep community and real opportunities to build and collaborate come together in one Living Lab.
-
-You may leave with a partnership, a prototype, a new collaborator, or an entirely new direction you had not imagined before joining this unique Society Incubator.
-
 <a id="event-f5625b36ca8106c7"></a>
 
 ## Solana Developer Hackathon 2026
@@ -31304,332 +28193,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-f38178bb41de6304"></a>
-
-## AI OMEGA DEVELOPER BUILDATHON - LISBON
-
-- Record: `luma-evt-9IVH4kDQBDOK2XF`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-23T09:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/1s715pz4>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-2009785e9361d4be"></a>
-
-## Bittensor Builders House
-
-- Record: `w3v-bittensor-builders-house-26-10-27`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-27T07:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/bittensor-hh>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-9c60b2c746426e83"></a>
-
-## Hacker House Goa 2026
-
-- Record: `w3v-hacker-house-goa-26-10-28`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-28
-- Description: Source-backed
-- Original page: <https://hacker-house-goa-2026.devfolio.co/>
-
-### About the event
-
-Builders and founders gather in Goa ahead of Devcon India for a multi-day residency focused on product development, smart contracts and community collaboration. The house brings together developers, designers and protocol contributors to prototype decentralized applications, conduct technical peer reviews and prepare for the upcoming Ethereum hackathons in Mumbai
-
-### What to expect
-
-Participants take part in daily co-working sprints, technical workshops and evening demo circles. The program covers smart contract security, account abstraction, layer-2 infrastructure and decentralized finance integrations. Seasoned mentors provide feedback on architecture and project roadmaps. High-speed connectivity, ergonomic workstations, and communal meals are provided throughout the residency
-
-### Who should attend
-
-The residency welcomes Web3 developers, Solidity engineers, UX designers and founders actively building open-source projects or preparing submissions for Devcon and India Blockchain Week hackathons
-
-Venue and schedule
-
-The hacker house runs in Goa from October 31 to November 4, 2026. The exact residential villa address is shared directly with accepted participants upon application approval
-
-Registration and admission
-
-Participation is free with application review required. Applications are evaluated based on project proposals, GitHub contributions, and community impact. Confirmed guests receive onboarding packages and arrival instructions.
-
-<a id="event-be6272ab5c1dc34a"></a>
-
-## Blockchain & Cryptocurrency Conference 2026
-
-- Record: `w3v-blockchain-cryptocurrency-conference-b2c-26-10-28`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-28T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://b2c-conference.com/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-82394fa03855b49c"></a>
-
-## TUM Blockchain Conference 26
-
-- Record: `w3v-tum-blockchain-conference-26-26-10-29`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-29T08:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://conference26.tum-blockchain.com/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-c0459ea153090819"></a>
-
-## TUM Blockchain & AI Hackathon
-
-- Record: `w3v-tum-blockchain--ai-hackathon`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T08:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://tum.devfolio.co/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-eab8f1f1f722fd29"></a>
-
-## Superteam NL Co-Working Friday @ AI AM Amsterdam
-
-- Record: `luma-evt-R4drHV8IiLAqDS6`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T09:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/h2y769io>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-104981ee6090a56c"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins
-
-Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)
-
-Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-82b2b43d9c497755"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins
-
-Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)
-
-Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-582957a89cc4067d"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `luma-evt-3ViKtGhH3Kfrsy3`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://lu.ma/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins
-
-Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)
-
-Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-bfa931ad357927ae"></a>
-
-## MIP-20: Road to Devcon
-
-- Record: `w3v-mip-20-road-devcon-26-10-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ndrr1yqe>
-
-### About the event
-
-ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions
-
-### What to expect
-
-The session features technical presentations and community discussions:
-
-- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.
-- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.
-- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.
-- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking
-
-### Who should attend
-
-The meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins
-
-Venue and schedule
-
-The meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)
-
-Registration and admission
-
-Registration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.
-
-<a id="event-e8622c2d291da210"></a>
-
-## The CS Talent Shift: What Our AI Survey Reveals About Titles, Hiring, and Skills
-
-- Record: `mu-316576727`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T12:00:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/colorado-customer-success-meetup/events/316576727/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-65d435f1cb08417e"></a>
-
-## LABITCONF 26
-
-- Record: `w3v-labitconf-26-26-10-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T12:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://www.labitconf.com/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3b3065fdd648ac5b"></a>
-
-## On Continual Learning without forgetting via on-policy self-distillation for Semiconductor Circuit design
-
-- Record: `luma-evt-P1kZUCg2onrrzaz`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T13:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/anwdy1mx>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-27555c684dac3081"></a>
-
-## AWS AI Launchpad for Builders
-
-- Record: `luma-evt-9CFbAGi9OaV4inK`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T14:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/9w5brl23>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-bead192ad4c1af59"></a>
-
-## Crecer en Estados Unidos
-
-- Record: `luma-evt-9Td57wWTKIEXHmC`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T14:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/2xyuqr16>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-166939ef5e13edf5"></a>
-
-## Softstack TUM Blockchain Dinner
-
-- Record: `w3v-softstack-tum-blockchain-dinner-9-1792786088843`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T16:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/rgk5ab91>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-704b7d374733da6f"></a>
-
-## GUEST KITCHEN DIA DE MUERTOS TABLE WITH CHIQUITO EL SUPPER CLUB FROM MEXICO CITY
-
-- Record: `luma-evt-4fisniJjxMzaKmn`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T18:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/b5lccqa9>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-ed4ac431feccb888"></a>
 
 ## Codecrax Stay \| Affordable Accommodation for Devcon 8 & IBW Mumbai
@@ -31642,378 +28205,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-433c4ae2b9d0b73e"></a>
-
-## City of LA Vision Lab Showcase: Vision Forward
-
-- Record: `luma-evt-lToZaWW8elmlCtY`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T19:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/4qta62ao>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-e1e86560f8e01cd9"></a>
-
-## AI & Web3 Music Meetup
-
-- Record: `luma-evt-lzupoprFFkUQski`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T23:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/eitsogbg>
-
-### About the event
-
-Shawn Porter and Lady RJ of Ignite Radio host a Seattle AI Week gathering about AI-assisted music and onchain music-sharing platforms. The program includes conversation, a short presentation and recorded-music playback. Attendance is free; the brewery asks guests to buy food or a drink.
-
-<a id="event-de75aa050bb6a902"></a>
-
-## Dinner & Dialogue with Confido Health
-
-- Record: `luma-evt-xkVemq58zKdXG7y`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-30T23:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/clsw8t57>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-89468fab5b1d353e"></a>
-
-## India Blockchain Tour 2026 - Mumbai Node
-
-- Record: `w3v-india-blockchain-tour-mumbai-node-26-10-31`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T06:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://konfhub.com/india-blockchain-tour-2026-mumbai-node>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-9fea1f23fc4d4449"></a>
-
-## BTC Balkans 2026
-
-- Record: `w3v-btc-balkans-2026`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T07:00:00.000Z
-- Description: Source-backed
-- Original page: <https://btcbalkans.com/en>
-
-### About the event
-
-BTC Balkans brings regional Bitcoin communities and open-source contributors together in Sofia. The announced formats are keynotes, panels and hands-on workshops for developers, educators and newcomers, covering Bitcoin technology, money and practical adoption.
-
-<a id="event-78f3f5a0e000e060"></a>
-
-## HackTheGap Hackathon by WINZ and the Analytics Club at ETH
-
-- Record: `luma-evt-mEHaJ8Nh0grIZFv`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T07:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/6xyy1mul>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-bd1b3391a39b7245"></a>
-
-## **DATE CHANGE** Well-Trained Wife: My Escape from Christian Patriarchy
-
-- Record: `mu-316231918`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T10:00:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/lifelong-learners-chicago-chicagoland/events/316231918/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-9c9b7335d70ca88b"></a>
-
-## De automático a creativo: saca todo el potencial de tu cámara
-
-- Record: `luma-evt-73ltP7aqQdCxApK`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T10:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/9qb82mjw>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-2c382c98595af54d"></a>
-
-## Indie Builders Dinner w/ Harkirat Singh
-
-- Record: `w3v-indie-builders-dinner-w-harkirat-singh-26-10-31`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T13:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/indie-builders-dinner-2026>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-00da39abc3633e61"></a>
-
-## BRING IT TO LIFE: A HALLOWEEN BUILDATHON, GAME LAB & PARTY 🎃
-
-- Record: `luma-evt-aD9RLcLVN4JkhvN`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T14:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/55hewd0g>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7666c6523fad4361"></a>
-
-## Día De Muertos-México FC
-
-- Record: `luma-evt-vKvPdE23hzpC7zT`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T14:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/m7h7gyfg>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a558e063e9e5f636"></a>
-
-## South Side Spanish (Bridgeport)
-
-- Record: `mu-312804220`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T15:00:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/chicago-spanish-language/events/312804220/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-e776b76f50472d37"></a>
-
-## Silicon Valley Turks in AI Summit
-
-- Record: `luma-evt-qzQgTsGecWnCmOD`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/iao7fppf>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-e18f039573962889"></a>
-
-## Boston - Silicon Valley AI Film Festival Screening Showcase
-
-- Record: `luma-evt-aQiimIN6V6gLF9o`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T18:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/yfucpvp0>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-f81a6339143d7fbb"></a>
-
-## Solo Unicorn Roundtable · Series 05 \| AI at Work
-
-- Record: `luma-evt-TVbGhSnyrVcmrpC`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T18:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/b596n8vw>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-447fcb521cac9148"></a>
-
-## Halloween: A CINEMATIC COSTUME PARTY
-
-- Record: `luma-evt-Sgo3VUamwWFedQR`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-31T23:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/os8lsbx7>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-93f03c2a22a3721f"></a>
-
-## India Blockchain Week 2026
-
-- Record: `w3v-india-blockchain-week-2026`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01
-- Description: Source-backed
-- Original page: <https://indiablockchainweek.com>
-
-### About the event
-
-India Blockchain Week Conference takes place at Fairmont Mumbai on November 1 and 2, 2026. Hashed Emergent organizes the conference, with talks and discussions about blockchain and the Indian Web3 ecosystem.
-
-<a id="event-e3eb9a3602877469"></a>
-
-## The Haunted Fairway
-
-- Record: `luma-evt-qCiObjKvEDsyVeF`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T00:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/7i2ego9w>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4a9792531ac74390"></a>
-
-## Run & Rave
-
-- Record: `w3v-run-rave-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T00:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/3doehm1b>
-
-### About the event
-
-Orviq Labs presents Run & Rave in Mumbai on Sunday, November 1, 2026, from 06:00 to 08:00 IST. The morning wellness activation blends distance running, electronic music, and community networking ahead of India Blockchain Week and Devcon 8
-
-### What to expect
-
-Run & Rave kickstarts the week with a sunrise run through the coastal streets of Bandra. A mobile DJ rig guides the group with upbeat house beats, creating an energetic and uplifting rhythm. The route is paved and scenic, offering views of the Arabian Sea. Following the run, participants gather for freshly brewed artisanal coffee, electrolyte drinks, healthy breakfast bites, and relaxed networking with founders, builders, and creators
-
-### Who should attend
-
-All runners, joggers, and walkers of any pace are welcome, from seasoned marathoners to casual morning runners. It is perfect for crypto founders, developers, and creators who want to prioritize health and movement before a hectic week of conferences
-
-Venue and schedule
-
-The run starts and finishes in Bandra, Mumbai, on Sunday, November 1, beginning at 06:00 IST and concluding by 08:00 IST
-
-Registration and admission
-
-Registration is free via Luma. Running shoes and comfortable sports clothing are required. Hydration points are stationed along the route, with baggage storage available at the start point.
-
-<a id="event-5d93a8fab3a8619e"></a>
-
-## IBW Institutional Forum 2026
-
-- Record: `w3v-ibw-institutional-forum-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T03:30:00.000Z
-- Description: Source-backed
-- Original page: <https://indiablockchainweek.com/institutional-forum>
-
-### About the event
-
-Hashed Emergent hosts a two-day, invitation-only forum within India Blockchain Week at Fairmont Mumbai. The program covers institutional blockchain adoption, tokenization, settlement and programmable money. Discussions follow the Chatham House Rule.
-
-<a id="event-92d0428d443f5fbe"></a>
-
-## DeFi Security Summit 2026
-
-- Record: `w3v-defi-security-summit-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/9qtxqqxx>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-5491923c99aac24c"></a>
-
-## India Blockchain Week Conference (IBW) 2026
-
-- Record: `w3v-india-blockchain-week-conference-ibw-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T04:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/n5pzchya>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3b4d64ec6cc37c2c"></a>
-
-## Zcash World - Mumbai
-
-- Record: `w3v-zcash-world---mumbai`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T05:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/83ujl6ms>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b47d62c9af78011c"></a>
-
-## BORN UP — India Blockchain Week Mumbai Community Networking Meetup
-
-- Record: `luma-evt-8AUYRaqULL9TGpM`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://lu.ma/bornlive-tpiy>
-
-### About the event
-
-The BORN UP community hosts the India Blockchain Week Mumbai Community Networking Meetup on Sunday, November 1, 2026, from 17:00 to 20:00 IST. The gathering serves as an energetic community kickoff welcoming domestic and international builders to India Blockchain Week
-
-### What to expect
-
-The meetup highlights the momentum of India's developer ecosystem:
-
-- Keynote panel featuring Indian Web3 founders sharing lessons on building global products from India.
-- Showcase of community hackathon winners and rising student builders.
-- Open mic and networking sessions connecting local software engineers with international protocol teams hiring in India.
-- Traditional Mumbai tea, coffee, and refreshments with casual community networking
-
-### Who should attend
-
-The gathering is open to Indian blockchain developers, student builders, startup founders, global protocol teams looking to hire in India, and international delegates arriving for India Blockchain Week
-
-Venue and schedule
-
-The event takes place at a centrally located tech community space in Mumbai on Sunday, November 1, running from 17:00 to 20:00 IST
-
-Registration and admission
-
-Registration is free via Luma and requires approval to manage room capacity. Laptops are welcome for developers wishing to demo their projects.
-
-<a id="event-ed1d90a7270d4a7e"></a>
-
-## BORN UP – India Blockchain Week Mumbai Community Networking Meetup
-
-- Record: `w3v-born-up-india-blockchain-week-mumbai-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/bornlive-tpiy>
-
-### About the event
-
-The BORN UP community hosts the India Blockchain Week Mumbai Community Networking Meetup on Sunday, November 1, 2026, from 17:00 to 20:00 IST. The gathering serves as an energetic community kickoff welcoming domestic and international builders to India Blockchain Week
-
-### What to expect
-
-The meetup highlights the momentum of India's developer ecosystem:
-
-- Keynote panel featuring Indian Web3 founders sharing lessons on building global products from India.
-- Showcase of community hackathon winners and rising student builders.
-- Open mic and networking sessions connecting local software engineers with international protocol teams hiring in India.
-- Traditional Mumbai tea, coffee, and refreshments with casual community networking
-
-### Who should attend
-
-The gathering is open to Indian blockchain developers, student builders, startup founders, global protocol teams looking to hire in India, and international delegates arriving for India Blockchain Week
-
-Venue and schedule
-
-The event takes place at a centrally located tech community space in Mumbai on Sunday, November 1, running from 17:00 to 20:00 IST
-
-Registration and admission
-
-Registration is free via Luma and requires approval to manage room capacity. Laptops are welcome for developers wishing to demo their projects.
-
 <a id="event-bfecf4882155a498"></a>
 
 ## NEAR Hackathon
@@ -32025,22 +28216,6 @@ Registration is free via Luma and requires approval to manage room capacity. Lap
 - Original page: <https://nearhackathon.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-36937a2792fd4949"></a>
-
-## ICONX New Delhi
-
-- Record: `luma-evt-szEAISbh7eCdngg`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/5dgtda35>
-
-### About the event
-
-ICONX presents updates on Mining Race and Mining Grid, Bitcoin-mining education and community-development discussions.
-
-Registration is open to the public and confirmed automatically, subject to capacity. The organizer requests business-casual attire.
 
 <a id="event-874e42e41eb5f8e1"></a>
 
@@ -32075,78 +28250,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-01T10:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/london-hh-26>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-6adcd83f937d1fef"></a>
-
-## Jardím botânico Web Summit Meetup 🌼
-
-- Record: `luma-evt-vR5UHL9mEa8laQz`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T11:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/eg4wifpt>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-98243a4f6ba031cb"></a>
-
-## The CMO Summit: Top 0.01% Club
-
-- Record: `w3v-cmo-summit-top-0-01-club-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T11:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/ccxd0wz0>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7e4d34d5b96b187a"></a>
-
-## Pause AI! \| Für eine menschliche Zukunft ~ For a human future \| Protest
-
-- Record: `luma-evt-K5mpQKsNcBa8gWI`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T13:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/ncr5ylrh>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-9df4947ab0dadebc"></a>
-
-## Distancia de rescate, de Samanta Schweblin
-
-- Record: `mu-316644745`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T14:00:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/como-agua-para-lectores-de-chicago-book-club/events/316644745/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-30569d935a9c4a00"></a>
-
-## Films for Foodies - Spotlight on Mexico 🇲🇽 Día de los Muertos Edition - Sneak Screening + Community Dinner
-
-- Record: `luma-evt-ECRfRJxALka4sYB`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T14:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/jz7rj3hz>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-ea280dc8a4ff00c4"></a>
-
-## Little Spoon x Move With Justine Strong As A Mother
-
-- Record: `luma-evt-z557BOgQbABOa7U`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T16:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/8k041f0o>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -32185,67 +28288,6 @@ Registration and admission
 
 Applications are evaluated based on project traction, team background, and stage of development. Approved founders receive check-in credentials, residency passes, and room details.
 
-<a id="event-3f42ebe40cba5dd8"></a>
-
-## Chicago Polymarket Profit Strategy
-
-- Record: `mu-317234011`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T17:30:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/beat-makers-and-sound-engineers-unite/events/317234011/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7eefcb0436105598"></a>
-
-## Formula 1 Mexico City Watch Speakeasy
-
-- Record: `luma-evt-n4oeAU3jGTgSj8t`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T18:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/carclub-1fwz>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3993930194118112"></a>
-
-## Stronger Together- Explore & Play for a Cause
-
-- Record: `luma-evt-6TI62zNUP6i7ibm`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T20:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/f6edaa8d>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-02b72e2ce65fedbc"></a>
-
-## Los Angeles - Silicon Valley AI Film Festival 2026
-
-- Record: `luma-evt-w1tquTnMve1wrxQ`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T23:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/o1o4pr82>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-eea84f8e4fea0fcb"></a>
-
-## International Conference on Financial Cryptography and Data Security (ICFCDS)
-
-- Record: `ci-https---conferenceindex-org-event-international-conference-on-financial-cryptography-and-data-securi`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T00:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://conferenceindex.org/event/international-conference-on-financial-cryptography-and-data-security-icfcds-2026-november-new-york-us>
-- Original page: <https://waset.org/financial-cryptography-and-data-security-conference-in-november-2026-in-new-york?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-43210a2f5f09efcb"></a>
 
 ## AIBC World
@@ -32262,222 +28304,6 @@ AIBC World's European event focuses on AI, blockchain and other emerging technol
 
 The stored organizer listing places the European edition in Rome alongside SiGMA. The primary page could not be refreshed during this audit, so confirm the current program, venue and admission details directly with AIBC before making plans.
 
-<a id="event-8b8f0cc172d0395d"></a>
-
-## Off-Chain Padel
-
-- Record: `w3v-off-chain-padel-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T01:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/m8jxna31>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-58b5849f751ad9f0"></a>
-
-## Ethereum Cypherpunk Congress #3 – Mumbai
-
-- Record: `w3v-congress-mumbai-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T03:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://web3privacy.info/events/c26mum>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-8488f1dadef1ae43"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `ethorg-ethereum-cypherpunk-congress--3mumbai--indianov-2-`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/spsnos9t>
-
-### About the event
-
-Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 in Mumbai. The program addresses digital rights, open-source software, decentralization, cryptography and practical privacy tools.
-
-<a id="event-75f659f7269754d9"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `luma-evt-CyZRiDdLECiCPRS`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/spsnos9t>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-c91e0e716e845108"></a>
-
-## Solana Summit India
-
-- Record: `luma-evt-hadJH0ytfLq1cra`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/solana-summit-india>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-06f2cfc776f4e495"></a>
-
-## Solana Summit India
-
-- Record: `luma-host-evt-evt-hadJH0ytfLq1cra`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/solana-summit-india>
-
-### About the event
-
-Solana Summit India is a one-day program of talks, panels and workshops about the Solana ecosystem, real-world asset tokenization, regulation and development. Advance
-
-registration and host approval are required.
-
-<a id="event-9c005b033cc84c96"></a>
-
-## Ethereum Cypherpunk Congress #3
-
-- Record: `w3v-ethereum-cypherpunk-congress-mumbai`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/spsnos9t>
-
-### About the event
-
-Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 in Mumbai. The program addresses digital rights, open-source software, decentralization, cryptography and practical privacy tools.
-
-<a id="event-6d630becee151776"></a>
-
-## Solana Summit India
-
-- Record: `w3v-solana-summit-india`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T04:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/solana-summit-india>
-
-### About the event
-
-Solana Summit India is a one-day program of talks, panels and workshops about the Solana ecosystem, real-world asset tokenization, regulation and development. Advance
-
-registration and host approval are required.
-
-<a id="event-0eb6c3dcd5a46b0f"></a>
-
-## ArbiVerse Mumbai
-
-- Record: `w3v-arbiverse-mumbai-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T05:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/arbiverse-mumbai>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-95dd25e1a0ab3a0f"></a>
-
-## Superteam CM Co-Working
-
-- Record: `luma-host-evt-evt-eQ6fBJPJbEo97Cj`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T06:00:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/qt77l67h>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4cdf9a4a439a8b23"></a>
-
-## Ripple & HashKey Group: Institutional Networking Night
-
-- Record: `luma-evt-P0NrSrodGZpB4VN`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T10:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/3r6a3xn1>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-fe7981dc6db5abfb"></a>
-
-## Onchain Dev City - Devcon 8 INDIA 🇮🇳
-
-- Record: `w3v-onchain-dev-city-devcon-8-india-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T10:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/n0a39ago>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4f3fbaa5bd8b901b"></a>
-
-## Human Natures: Aristoi in Modernity Week 22
-
-- Record: `mu-317147004`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T12:00:00-07:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/comics-etcetera/events/317147004/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-48d479691e4a9a6d"></a>
-
-## Crypto Mondays Devcon India Edition
-
-- Record: `w3v-crypto-mondays-devcon-india-edition-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T12:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/9bhu9f28>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-f65f58f2e99c62c8"></a>
-
-## Team1 India: Networking Gala Mumbai
-
-- Record: `w3v-team1-india-networking-gala-mumbai-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T12:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/Team1Mumbai>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-cf91ca88d498d360"></a>
-
-## The Institutional Table: Private Dinner on Tokenization, Stablecoins and Security \| Mumbai
-
-- Record: `w3v-institutional-table-private-dinner-tokenization-stablecoins-26-11-02`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T14:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/quilla-vmnc>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-424c03fae29bf77d"></a>
-
-## Maker Basics: Soldering & Electronics
-
-- Record: `luma-evt-7XgEI9aRe5AG5Up`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T15:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/gbipnh0h>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-c29af8859c56d199"></a>
 
 ## AI DevCon NYC
@@ -32490,18 +28316,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-cca854395589030e"></a>
-
-## Fireworks: Deploy Buildathon with Microsoft & NVIDIA
-
-- Record: `luma-evt-TGmkyfmPYbZ5OyE`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/fireworks-8kmc>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-5c6624ef2a72cd10"></a>
 
 ## CDT Maker Club - Electronics & Repair Fundamentals
@@ -32511,126 +28325,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-02T18:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/h0gc5v6p>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-ef6ceed90351ba8b"></a>
-
-## Investing Essentials: How to Build a Strong Investment Thesis
-
-- Record: `luma-evt-TjT2Gplu3W9ah47`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T18:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://lu.ma/polsky-11-02-2026-event-2026>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-2a036387e264aaca"></a>
-
-## Online Bitcoin Hangout
-
-- Record: `mu-316966313`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T18:30:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/bitcoincharlotte/events/316966313/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-91c8c45076aca893"></a>
-
-## Web3 and AI networking at The Rose & Crown
-
-- Record: `mu-316970507`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T18:30:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/palo-alto-cryptomondays-meetup/events/316970507/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a321bf09e5ceb0a8"></a>
-
-## Maryland Blockchain Association & CryptoMondays Virtual Meetup
-
-- Record: `mu-315962979`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T19:00:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/www-marylandblockchainassociation-org/events/315962979/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b39bc84b97286f62"></a>
-
-## The Future of 24/7 Capital Markets: A Fireside Chat with Alex Davidoff
-
-- Record: `luma-evt-lkhDHFVGWu5I6IY`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T19:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/yx149453>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-8b16d35935551290"></a>
-
-## Nov 2nd CRYPTOMONDAYS Wall St + World Markets at Clarke & Moore in Chelsea 201 8th Ave (@ 20th St) 5:30 - 7:30
-
-- Record: `luma-evt-Tn2cySjdjlT1AhV`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-02T22:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/CryptoMondaysWallStreetNov2>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4c6b55520491402e"></a>
-
-## MIDGUARD SYSTEMS GOES SILICON VALLEY!
-
-- Record: `luma-evt-ifm5CeYHB3RGpIE`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/si2bnikk>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-aff7633339e03d2e"></a>
-
-## Plug and Play Taiwan x Silicon Valley Founders & Investors Happy Hour
-
-- Record: `luma-evt-ldKiXSyteaQecmq`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/kjjnwjny>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-f746bb11efe5b0b8"></a>
-
-## Let’s Build: Blockchain × Codex
-
-- Record: `luma-evt-AtQmLlggn8InjN2`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T02:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/32111cac>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-af44d5cebe03a935"></a>
-
-## From Silicon Valley to Canada: Rethinking Corporate Venture
-
-- Record: `luma-evt-zHPWBSq2AlDl8px`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T03:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/n7rhminc>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -32730,88 +28424,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-d00d187dde4996bc"></a>
-
-## BORN UP — Devcon Mumbai Community Networking Meetup
-
-- Record: `luma-evt-VMyghZX4k8su1uQ`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://lu.ma/4al1ai5x>
-
-### About the event
-
-The BORN UP community hosts the Devcon Mumbai Community Networking Meetup on Wednesday, November 4, 2026, from 17:00 to 20:00 IST. The meetup empowers grass-roots builders, student developers, and emerging Web3 talent visiting Devcon 8
-
-### What to expect
-
-The three-hour program is designed to foster community growth and collaboration:
-
-- Lightning talks highlighting grass-roots Web3 projects, open-source developer tooling, and community initiatives in India.
-- Mentorship speed-dating connecting experienced blockchain founders with early-stage developers and student hackathon teams.
-- Portfolio reviews, smart contract security tips, and career advice for engineers transitioning into decentralized technology.
-- Open networking with snacks, tea, and refreshments in an inclusive, welcoming setting
-
-### Who should attend
-
-The meetup is tailored for early-career developers, university blockchain club members, hackathon participants, open-source contributors, and community leaders
-
-Venue and schedule
-
-The event takes place at a community coworking hub in Mumbai on Wednesday, November 4, running from 17:00 to 20:00 IST
-
-Registration and admission
-
-Admission is free of charge via Luma. RSVP approval is required to manage venue capacity. Approved guests receive the full address and transit directions.
-
-<a id="event-ec81f021b5c9a08c"></a>
-
-## Superteam Co-Working BKK with Node # at Yellow Lane
-
-- Record: `luma-host-evt-evt-exnIDqGPyino5BQ`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/xc52bt6u>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-90f29cb5bf4d66b4"></a>
-
-## BORN UP – Devcon Mumbai Community Networking Meetup
-
-- Record: `w3v-born-up-devcon-mumbai-community-networking-26-11-03`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4al1ai5x>
-
-### About the event
-
-The BORN UP community hosts the Devcon Mumbai Community Networking Meetup on Wednesday, November 4, 2026, from 17:00 to 20:00 IST. The meetup empowers grass-roots builders, student developers, and emerging Web3 talent visiting Devcon 8
-
-### What to expect
-
-The three-hour program is designed to foster community growth and collaboration:
-
-- Lightning talks highlighting grass-roots Web3 projects, open-source developer tooling, and community initiatives in India.
-- Mentorship speed-dating connecting experienced blockchain founders with early-stage developers and student hackathon teams.
-- Portfolio reviews, smart contract security tips, and career advice for engineers transitioning into decentralized technology.
-- Open networking with snacks, tea, and refreshments in an inclusive, welcoming setting
-
-### Who should attend
-
-The meetup is tailored for early-career developers, university blockchain club members, hackathon participants, open-source contributors, and community leaders
-
-Venue and schedule
-
-The event takes place at a community coworking hub in Mumbai on Wednesday, November 4, running from 17:00 to 20:00 IST
-
-Registration and admission
-
-Admission is free of charge via Luma. RSVP approval is required to manage venue capacity. Approved guests receive the full address and transit directions.
-
 <a id="event-64a0c42bff648ace"></a>
 
 ## The Money House
@@ -32821,18 +28433,6 @@ Admission is free of charge via Luma. RSVP approval is required to manage venue 
 - Starts: 2026-11-03T06:30:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/h0x443s9>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-79fe1b7c87c88548"></a>
-
-## Ready for the Run @ Mumbai
-
-- Record: `w3v-ready-run-mumbai-26-11-03`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T06:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/08ogvz1i>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -32859,22 +28459,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://lu.ma/fmkoomdz>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7dec3d7f2fd7cbc8"></a>
-
-## The Future of Institutional Finance: AI & Digital Assets
-
-- Record: `luma-evt-r8RE9W5oFCCIL0x`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T10:00:00+08:00
-- Description: Source-backed
-- Original page: <https://luma.com/empjdzmc>
-
-### About the event
-
-HashKey Cloud and XDC Network, with BTCLOAN, host a Hong Kong FinTech Week discussion on AI in financial services, asset tokenization and blockchain infrastructure. The panel runs from 10:15 to 11:00, followed by refreshments and discussion.
-
-Registration requires approval and is subject to venue capacity.
 
 <a id="event-eff6599f43797031"></a>
 
@@ -41263,18 +36847,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-4df914a1c108f32d"></a>
-
-## The Infinite $auce Expo \| AI • NFTs • Web3 • Entrepreneurship
-
-- Record: `eb-2003779378060`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/the-infinite-auce-expo-ai-nfts-web3-entrepreneurship-tickets-2003779378060>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-7841d638539a6b38"></a>
 
 ## The Digital Assets Collective — Banking, Fintech & Crypto
@@ -43584,18 +39156,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-f5d01a236ebc05e2"></a>
-
-## Seminar: Getting  Started with Blockchain and Cryptocurrencies
-
-- Record: `eb-1989760530309`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-28
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/seminar-getting-started-with-blockchain-and-cryptocurrencies-tickets-1989760530309>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-ff8faceb987ea58e"></a>
 
 ## Blockchain & Cryptocurrency Training Series for Beginners
@@ -44390,18 +39950,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-73aa41f179cdb6e2"></a>
-
-## Bitcoin/Altcoins & Cryptocurrency Enthusiast Night - Crypto Gathering
-
-- Record: `eb-1981206450827`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/bitcoinaltcoins-cryptocurrency-enthusiast-night-crypto-gathering-tickets-1981206450827>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-ec468f9f3f7c6a75"></a>
 
 ## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
@@ -44858,6 +40406,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-380e6a48603219a7"></a>
+
+## Long Tail: a Coingecko API Hackathon on Solana
+
+- Record: `w3v-long-tail-a-coingecko-api-hackathon-on-solana`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-01T12:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://superteam.fun/earn/hackathon/long-tail>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a1a4da6fc11a1639"></a>
 
 ## DWF Labs Haus: UAE Edition
@@ -45170,6 +40730,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7777d7852d96397c"></a>
+
+## Judo - December
+
+- Record: `eb-2003181567994`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-02
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/judo-december-tickets-2003181567994>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4df914a1c108f32d"></a>
+
+## The Infinite $auce Expo \| AI • NFTs • Web3 • Entrepreneurship
+
+- Record: `eb-2003779378060`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-02
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/the-infinite-auce-expo-ai-nfts-web3-entrepreneurship-tickets-2003779378060>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e01ce3b208139cbb"></a>
 
 ## From Web1 to Web3 - The Evolution of the Web and the Benefits of Blockchain
@@ -45458,6 +41042,42 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-cd426935cdc1c923"></a>
+
+## FREE Crypto Charting Session
+
+- Record: `eb-1137861978809`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/free-crypto-charting-session-tickets-1137861978809>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-1c087acf11eeea63"></a>
+
+## Decrypting DeSci (Decentralized Science) \| Live Online Training
+
+- Record: `eb-1626425114299`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/decrypting-desci-decentralized-science-live-online-training-registration-1626425114299>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4e01896a6a0a817c"></a>
+
+## Decrypting DeSci (Decentralized Science) \| Toronto
+
+- Record: `eb-1647864319539`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/decrypting-desci-decentralized-science-toronto-tickets-1647864319539>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0bbd126eb196e095"></a>
 
 ## Decrypting DeSci (Decentralized Science) \| London
@@ -45494,6 +41114,54 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-c2484434b866c30e"></a>
+
+## Metaverse 101 \| Washington DC
+
+- Record: `eb-1956765250539`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/metaverse-101-washington-dc-tickets-1956765250539>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a81cf322443f30b5"></a>
+
+## Tokenization of Real World Assets using Blockchain \| Chicago
+
+- Record: `eb-1964579781010`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/tokenization-of-real-world-assets-using-blockchain-chicago-tickets-1964579781010>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cbe5bdb2915811fb"></a>
+
+## How does the Crypto Investing Really Work
+
+- Record: `eb-1976752515988`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/how-does-the-crypto-investing-really-work-registration-1976752515988>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-5909f7a0cbb22baf"></a>
+
+## How does the Bitcoin Investing Really Work
+
+- Record: `eb-1977630569269`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/how-does-the-bitcoin-investing-really-work-tickets-1977630569269>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1cfe52a75557eb75"></a>
 
 ## Bitcoin de 0 a 100 - 2026
@@ -45503,6 +41171,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-03
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.ar/e/bitcoin-de-0-a-100-2026-tickets-1980402884338>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-810ed87b1081f25d"></a>
+
+## Ethereum Vancouver Meetup
+
+- Record: `eb-1983928373170`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ethereum-vancouver-meetup-tickets-1983928373170>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -45530,6 +41210,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-af23c2ecc10a55ff"></a>
+
+## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
+
+- Record: `eb-1994254822859`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/the-future-of-real-estate-is-here-discover-e-estate-tokenized-investing-tickets-1994254822859>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cf6124404f2c876f"></a>
+
+## Fuck-up Thursday - icons editie
+
+- Record: `eb-2003874086335`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.nl/e/tickets-fuck-up-thursday-icons-editie-2003874086335>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-2d42ca092bd05c72"></a>
 
 ## RED LIVE CINEMATIC EXPERIENCE - Le Cinema au cœur du Live
@@ -45551,6 +41255,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-03
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/afterwork-web3-02-paris-onchain-tickets-2004980313089>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-83733a31aee92e71"></a>
+
+## Afterwork Web3 #02 — Paris Onchain
+
+- Record: `eb-2005534317130`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/afterwork-web3-02-paris-onchain-tickets-2005534317130>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -45595,18 +41311,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-03T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://proofoftalk.io/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4da5bc520cd83d57"></a>
-
-## Deep Tech Panel: Physical AI, Forward-Deployed AI & AI Infrastructure
-
-- Record: `luma-evt-HjA6H7Mhro8lnp8`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-03T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/houseof-6ggu>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -45696,11 +41400,11 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-153f2a55a12f2d23"></a>
 
-## Tether - Tether Gold Private Roundtable \| Proof Of Talk
+## Tether Gold Private Roundtable \| Proof Of Talk
 
 - Record: `w3v-tether---tether-gold-private-roundtable--proof-of-talk`
 - Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-03T10:30:00.000Z
+- Starts: 2026-12-03T10:20:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/q678c0d1>
 
@@ -45790,6 +41494,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f19010ea93b0fd25"></a>
+
+## Start Strong: Your Social Media Game Plan for January with Steven Rivera of KW Points North
+
+- Record: `luma-evt-9VmovvNNgvVw5im`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03T17:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/iitims1f>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5f69c416ca7cb6d1"></a>
 
 ## NewCrits – Artnet Airwaves Podcast Festival
@@ -45823,6 +41539,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-03T17:30:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/jbd6w9ol>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-43361a4345a04ed1"></a>
+
+## Bitcoin and Commercial Real Estate: A Private Lunch
+
+- Record: `luma-evt-1eNUEIqU3AGJYlA`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/2d9ny3wv>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -45876,7 +41604,7 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-b1faab914e4409ef"></a>
 
-## Beaverton Casual Bitcoin Meetup (4th Thursdays)
+## Beaverton Casual Bitcoin Meetup - Holiday Special
 
 - Record: `mu-317249034`
 - Source: [events-cache.json](sources/events-cache.json)
@@ -45934,6 +41662,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9af6a3ee6835488e"></a>
+
+## The Studio Investor Fireside Chat: Gilgamesh Ventures \| Andrew Endicott
+
+- Record: `luma-evt-82XjmP9gzmJIFN4`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03T22:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/2ruxrg7h>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a46bb1c2fb71be7b"></a>
 
 ## Fermenting Forward: From Koji Traditions to Next-Generation Food Innovation
@@ -45955,6 +41695,42 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-03T23:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/z6m4qolh>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-685ecde5fad2269d"></a>
+
+## NYC AI Demos #13: Unicorns
+
+- Record: `luma-evt-upKcxrRVNZXSiny`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-03T23:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/nyc13>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-828db5ad72e7c721"></a>
+
+## AI, Founders, Crypto,  NFT, Web3,Sustainability, FinTech Networking
+
+- Record: `eb-1979667973199`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/ai-founders-crypto-nft-web3sustainability-fintech-networking-tickets-1979667973199>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d5b874fad3010058"></a>
+
+## EXPERIÊNCIA CASA FERREIRA WINE
+
+- Record: `eb-1991517198551`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.br/e/experiencia-casa-ferreira-wine-tickets-1991517198551>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -45982,6 +41758,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-22f2cbaf27489971"></a>
+
+## Learn How to Trade & Invest in the Stock, Forex, Crypto Market for income
+
+- Record: `eb-1996342916403`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/learn-how-to-trade-invest-in-the-stock-forex-crypto-market-for-income-tickets-1996342916403>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1055cacaaab85ad5"></a>
 
 ## KI? Kann ich! – Wie du als Frau* die KI-Zukunft mitgestaltest
@@ -46006,6 +41794,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-1f87fc5425787434"></a>
+
+## Dubai WEB3 Community  Friday at the Porsche cafe DRVN
+
+- Record: `eb-2002938040597`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/dubai-web3-community-friday-at-the-porsche-cafe-drvn-tickets-2002938040597>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-01950a766c2f569f"></a>
 
 ## ALT EFF Environmental Film Festival Singapore
@@ -46015,6 +41815,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-04
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.sg/e/alt-eff-environmental-film-festival-singapore-tickets-2004158699621>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e0e46294135a23e7"></a>
+
+## TEATRO EXPRÉS 2026 - 4 de diciembre - Público adulto
+
+- Record: `eb-2004653836589`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/entradas-teatro-expres-2026-4-de-diciembre-publico-adulto-2004653836589>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-58b0dc9f312f2789"></a>
+
+## CINE CLUB \| UNA NAVIDAD DE PELÍCULA
+
+- Record: `eb-2005048291414`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/cine-club-una-navidad-de-pelicula-tickets-2005048291414>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46030,6 +41854,42 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-ca2ddb5d37c390be"></a>
+
+## Lattice Layer Podcast: Mining in 2012 to AI Agent Payments
+
+- Record: `eb-2005777367099`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/lattice-layer-podcast-mining-in-2012-to-ai-agent-payments-tickets-2005777367099>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d3bd547bd2cfa049"></a>
+
+## Lattice Layer Podcast
+
+- Record: `eb-2005800424063`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/lattice-layer-podcast-tickets-2005800424063>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8475fc70aa9083e5"></a>
+
+## OpenWater Day: Silicon Valley+ SF East Bay - 12/3 Coffee Chat
+
+- Record: `luma-evt-ht1BJH6hVqrzEZx`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04T00:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/5klzycre>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-ecef949bd17fd959"></a>
 
 ## Launchpad II: The DOW Playbook (In-Person)
@@ -46039,6 +41899,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-04T00:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/ewioczze>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ab7dfd8e61d15a27"></a>
+
+## Looking Back to Look Forward: New York
+
+- Record: `luma-evt-tG57lQQe4AwjI7A`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04T00:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/listen-q4ci>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-62cee8198e1b1808"></a>
+
+## Coffee & Connections during Proof of Talk Abu Dhabi
+
+- Record: `w3v-coffee--connections-during-proof-of-talk-abu-dhabi`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04T06:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://community.arc.io/public/clubs/uae/events/abu-dhabi-or-coffee-and-connections-during-proof-of-talk-abu-dhabi-27we6y2t2x>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46075,6 +41959,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-04T08:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/y6q1t4cx>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a10fbe60d4df9888"></a>
+
+## Superteam NL Co-Working Friday & Skating
+
+- Record: `luma-evt-h00xD8Mv1zB6of6`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04T09:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/eg1uy6jl>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46138,6 +42034,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4bc19a3b46702154"></a>
+
+## And... It's Gone \| Art Basel Crypto Happy Hour Catch-up
+
+- Record: `luma-evt-XxLrMAwkd5NsGQM`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-04T22:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/pcms7hxr>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-2335dd10ab2c6ace"></a>
 
 ## NFT Energy Bash \| Art Basel Miami 2026
@@ -46150,6 +42058,54 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a70731cca67dbb29"></a>
+
+## Let's Discuss an Article! Topic: A.I. Pros, Cons, and Profit?
+
+- Record: `eb-1979221580025`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/lets-discuss-an-article-topic-ai-pros-cons-and-profit-tickets-1979221580025>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-fb21f33cabe308f7"></a>
+
+## Crypto Clarity Workshop
+
+- Record: `eb-1983404026836`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/crypto-clarity-workshop-tickets-1983404026836>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-485b74bf3c5888f2"></a>
+
+## ATELIERS CREATIFS : Bricolage, création - thème spécial Japon. dés 3 ans
+
+- Record: `eb-1995649334882`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.fr/e/ateliers-creatifs-bricolage-creation-theme-special-japon-des-3-ans-tickets-1995649334882>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7da255b617d0594e"></a>
+
+## Blockchain & Cryptocurrency Training Series for Beginners
+
+- Record: `eb-1996491728504`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-cryptocurrency-training-series-for-beginners-tickets-1996491728504>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-19a2f5011e2de095"></a>
 
 ## Build the Future of HealthTech: Workshops, AI Tools, & Hackathon Showcase
@@ -46159,6 +42115,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-05
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/build-the-future-of-healthtech-workshops-ai-tools-hackathon-showcase-tickets-1996801455907>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-dd1a54bf3b84127f"></a>
+
+## City of London’s History of Money & Power - Babylon to Bitcoin
+
+- Record: `eb-2002551006969`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/city-of-londons-history-of-money-power-babylon-to-bitcoin-tickets-2002551006969>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46195,6 +42163,42 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-05
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.hk/e/love-tenderly-tony-tran-norway-vietnam-tickets-2004216844534>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c180bf9bbdc0c1c8"></a>
+
+## Founders & Investors Xplore by CEDAT
+
+- Record: `eb-2004278686505`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/founders-investors-xplore-by-cedat-tickets-2004278686505>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0e09d2020e75e158"></a>
+
+## DeFi for Canadians: Liquidity Pools, Fees, and Risk Basics
+
+- Record: `eb-2004411324228`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/defi-for-canadians-liquidity-pools-fees-and-risk-basics-tickets-2004411324228>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4da5bc520cd83d57"></a>
+
+## Physical AI × FDE \| Silicon Valley Holiday Party
+
+- Record: `luma-evt-HjA6H7Mhro8lnp8`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05T01:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/houseof-6ggu>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46378,6 +42382,66 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f035a25f4113f9b9"></a>
+
+## Social Innovation Launchpad: Pre-Accelerator Workshop
+
+- Record: `luma-evt-RB9qeZdsteGPjJE`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/olwtmrih>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f3f36c66b39c1462"></a>
+
+## Mathematical Sociodynamics reading group (Psychohistory but real)
+
+- Record: `luma-evt-UQ3hAu06C8t0ypX`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05T23:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/pcbf4rr6>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7274ca61b4010080"></a>
+
+## Making it Big in Crypto
+
+- Record: `eb-1978714129226`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/making-it-big-in-crypto-tickets-1978714129226>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f5b4d815659f8062"></a>
+
+## Free $100 for 1st $100 investment in Crypto
+
+- Record: `eb-1983153512541`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/free-100-for-1st-100-investment-in-crypto-tickets-1983153512541>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-bc1188a561573561"></a>
+
+## LAGOS BLOCKCHAIN SUMMIT
+
+- Record: `eb-1989756591528`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/lagos-blockchain-summit-tickets-1989756591528>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e2cdb7f3dc80a52c"></a>
 
 ## PERIODICO DE AYER ¡La Pachanga Decembrina!
@@ -46390,6 +42454,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d0bfdf21a9b9629f"></a>
+
+## Gala de Ginástica 2026 - 2ª Sessão
+
+- Record: `eb-2005500820942`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.pt/e/bilhetes-gala-de-ginastica-2026-2a-sessao-2005500820942>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-26819586a3cb5b53"></a>
 
 ## Bitcoin Rails Unconference Day 2: From Digital Capital to Digital Credit
@@ -46399,6 +42475,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-06T05:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/hf7sjxdt>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-dc08820e7171b255"></a>
+
+## THE MILLION-DOLLAR FREQUENCY Closing 2026 Strong & Opening 2027 in the Frequency of Abundance.
+
+- Record: `luma-evt-c7Z1DfQXe05T5lz`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-06T22:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/dqx234mb>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46438,6 +42526,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d9f56d174bb9489e"></a>
+
+## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
+
+- Record: `eb-1994249889102`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-07
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/the-future-of-real-estate-is-here-discover-e-estate-tokenized-investing-tickets-1994249889102>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-275255a9f7380a40"></a>
+
+## Decoding Bitcoin study cohort
+
+- Record: `eb-2003273753724`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-07
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/decoding-bitcoin-study-cohort-tickets-2003273753724>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9ed5ed61c54f838b"></a>
 
 ## CryptoMondays Vegas • Digital Identity, Keys & AI Agents
@@ -46459,6 +42571,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-07
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/crypto-networking-december-drinks-at-the-gherkin-tickets-2005037013682>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6ca03b25bd2baa8c"></a>
+
+## Comment négocier avec un preneur d'otages ?
+
+- Record: `eb-2005222373097`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-07
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.fr/e/comment-negocier-avec-un-preneur-dotages-tickets-2005222373097>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8a8686c609918950"></a>
+
+## Lattice Layer Podcast: From JP Morgan and Bloomberg to Onchain Indexes
+
+- Record: `eb-2005770003073`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-07
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/lattice-layer-podcast-from-jp-morgan-and-bloomberg-to-onchain-indexes-tickets-2005770003073>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -46783,6 +42919,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-38e8785b4b6619ed"></a>
+
+## Dubai Entrepreneurs Meet
+
+- Record: `eb-2002717832950`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/dubai-entrepreneurs-meet-tickets-2002717832950>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-29adc62daee95591"></a>
 
 ## Bitcoin Surrey Xmas Dinner / Dec 2026 meet-up with Berkshire Bitcoiners
@@ -46792,6 +42940,42 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-08
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/bitcoin-surrey-xmas-dinner-dec-2026-meet-up-with-berkshire-bitcoiners-tickets-2003351499263>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7a0146d53817cb3d"></a>
+
+## Denver AI & Tech Industry Professionals Networking Event
+
+- Record: `eb-2004164718624`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/denver-ai-tech-industry-professionals-networking-event-tickets-2004164718624>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0632c88a48fa721b"></a>
+
+## Chicago AI & Tech Industry Professionals Networking Event
+
+- Record: `eb-2004164955332`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/chicago-ai-tech-industry-professionals-networking-event-tickets-2004164955332>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a9264a6e22c81c69"></a>
+
+## AI & Tech Networking Event in Toronto by Ascent Valley
+
+- Record: `eb-2004504442748`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ai-tech-networking-event-in-toronto-by-ascent-valley-tickets-2004504442748>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -47223,6 +43407,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4ddab1df8cf43e8b"></a>
+
+## Portland Underwater Hockey
+
+- Record: `mu-317364980`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08T19:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/portland-underwater-hockey/events/317364980/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-dcd70daa1a902c1d"></a>
 
 ## Unravelling NFTs (Non Fungible Tokens)\| Boston
@@ -47343,18 +43539,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-12cef5fcba489d20"></a>
-
-## Blockchain and Business Networking\|Elevating Your Potential- Virginia Beach
-
-- Record: `eb-1995470415730`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-09
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-virginia-beach-tickets-1995470415730>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-abb2b29916e0d499"></a>
 
 ## Blockchain and Business Networking \|Elevating Your Potential  - Québec City
@@ -47415,18 +43599,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-12e9a3be135f091c"></a>
-
-## Blockchain and Business Networking - Trinity-Bellwoods
-
-- Record: `eb-2003630087528`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-09
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-trinity-bellwoods-tickets-2003630087528>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-3357a9daf9151097"></a>
 
 ## AI & Web3 in Healthcare - Global Virtual Forum
@@ -47448,6 +43620,54 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/the-art-of-being-merry-a-djc-holiday-celebration-tickets-2004936768847>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6eeee045ec16814f"></a>
+
+## Corona per 3ds Max \| Corso Visualizzazione Architettonica e Design – Online, Dic 2026
+
+- Record: `eb-2005442448348`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.it/e/corona-per-3ds-max-corso-visualizzazione-architettonica-e-design-online-dic-2026-tickets-2005442448348>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-1e2f5794c9aa4ea9"></a>
+
+## Investment Outlook for 2027: The State of Crypto
+
+- Record: `eb-2005534461562`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/investment-outlook-for-2027-the-state-of-crypto-tickets-2005534461562>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a746758adab781cc"></a>
+
+## Concurso Artístico - Lote 3
+
+- Record: `eb-2005538521706`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/concurso-artistico-lote-3-tickets-2005538521706>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0c54dd85b4f317a5"></a>
+
+## Blockchain Crimes With Nobody to Charge? Conspiracy Beyond the Money Trail
+
+- Record: `eb-2005552070230`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/blockchain-crimes-with-nobody-to-charge-conspiracy-beyond-the-money-trail-tickets-2005552070230>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -47670,6 +43890,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d6fd925d79f51e0d"></a>
+
+## Meetup plebe du web3
+
+- Record: `eb-1416451848609`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-10
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.fr/e/billets-meetup-plebe-du-web3-1416451848609>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-09465a41a1730b44"></a>
 
 ## Unravelling NFTs (Non Fungible Tokens)\| Zurich
@@ -47703,6 +43935,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-10
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/integrating-blockchain-and-ai-artificial-intelligence-lisbon-tickets-1922548717969>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f668a658ec2e758c"></a>
+
+## KI-Com Summit 2026 - Future of E-Commerce
+
+- Record: `eb-1985398189430`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-10
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ki-com-summit-2026-future-of-e-commerce-tickets-1985398189430>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -47801,6 +44045,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Description: Unverified stored copy
 - Original page: <https://conferenceindex.org/event/international-conference-on-blockchain-icb-2026-december-kuala-lumpur-my>
 - Original page: <https://waset.org/blockchain-conference-in-december-2026-in-kuala-lumpur?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-452c97808988e165"></a>
+
+## Move Your Creative Project Forward (Austin)
+
+- Record: `luma-evt-PlHbAXu9Szc31s4`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-10T01:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/q5kjr1ud>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48322,6 +44578,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d899fd0d83f913ab"></a>
+
+## Anaplan XL Administrator in Wiesbaden
+
+- Record: `eb-2002932932318`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-11
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.de/e/anaplan-xl-administrator-in-wiesbaden-tickets-2002932932318>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d2f6833d1fee35f6"></a>
 
 ## Startup Tech & AI Networking in Sydney
@@ -48343,6 +44611,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-11
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-ascent-valley-tickets-2004670033033>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e5cf568f46b18910"></a>
+
+## Startup Tech & AI Networking in Melbourne
+
+- Record: `eb-2004684645740`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-11
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-melbourne-tickets-2004684645740>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48370,6 +44650,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-afb713f2b6f031c2"></a>
+
+## Segunda Palestra- Lote 3
+
+- Record: `eb-2005538253905`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-11
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/segunda-palestra-lote-3-tickets-2005538253905>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-34ecbc5049ca4bf9"></a>
 
 ## International Conference on Blockchain Technology and Applications (ICBTA)
@@ -48392,6 +44684,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-11T04:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/SEZGym>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-15a6bb2ef713e6ea"></a>
+
+## Arc UAE Community Conference Dubai
+
+- Record: `w3v-arc-uae-community-conference-dubai`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-11T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://community.arc.io/public/clubs/uae/events/dubai-or-arc-uae-community-conference-2a0dlj05rd>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48491,6 +44795,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-226f3ccaee32fa88"></a>
+
+## FabLabKids: FLITZI – Dein Rennroboter mit Fernsteuerung: 3D-Design & Löten
+
+- Record: `eb-2004880066248`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-12
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.de/e/fablabkids-flitzi-dein-rennroboter-mit-fernsteuerung-3d-design-loten-tickets-2004880066248>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ebd6c0bcf427380f"></a>
+
+## Caminata Social Alcalá Los Molinos
+
+- Record: `eb-2005297778637`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-12
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/entradas-caminata-social-alcala-los-molinos-2005297778637>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-3785810c9ccce54b"></a>
 
 ## Crypto Bullrun 2027 Strategy (Offline Meetup)
@@ -48587,6 +44915,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a6fc46efe83bf613"></a>
+
+## MonkeDAO Toronto Christmas Party
+
+- Record: `luma-evt-CCdhjSyJDWWH8qR`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-12T23:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/tgd09ajt>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-99517be2aa3686c5"></a>
 
 ## Traders & Investors Meet Up (Futures, Forex, Stocks, Options, Crypto)
@@ -48608,6 +44948,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-13
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.it/e/esplorando-bitcoin-e-crypto-asset-tickets-2003466936539>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-2daab897f530f94b"></a>
+
+## Coffee & Crypto \| Money Basics, Financial Literacy & the Digital Economy
+
+- Record: `eb-2005755745428`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-13
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/coffee-crypto-money-basics-financial-literacy-the-digital-economy-tickets-2005755745428>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48644,6 +44996,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-13T12:00:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/SolanaDunesSuperweek>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ceaaa553d6cc3aed"></a>
+
+## Dance with Selva - Location:Etobicoke (Launch Session)
+
+- Record: `luma-evt-TiLKfQooIOYDWnE`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-13T18:45:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/1y4icduk>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e8e216b7f082eb05"></a>
+
+## Bitcoin Beginner Workshops - Entdecke Bitcoin
+
+- Record: `eb-2004309025249`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-14
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.de/e/bitcoin-beginner-workshops-entdecke-bitcoin-tickets-2004309025249>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48780,6 +45156,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-ced203c8828fb664"></a>
+
+## Frontier Traders Summit: Istanbul
+
+- Record: `w3v-frontier-traders-summit-istanbul`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-15T12:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/frontier-traders-summit-tr>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-89f667a425b7283d"></a>
 
 ## Privacy on Solana with Helius
@@ -48813,6 +45201,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-15T18:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/nhonnwh4>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3f40a5c41e23670a"></a>
+
+## Vancouver Bitcoin Meetup (3rd Tuesdays)
+
+- Record: `mu-317588805`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-15T18:30:00-08:00
+- Description: Missing
+- Original page: <https://www.meetup.com/portland-bitcoin-group/events/317588805/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48924,6 +45324,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f5d01a236ebc05e2"></a>
+
+## Seminar: Getting  Started with Blockchain and Cryptocurrencies
+
+- Record: `eb-1989760530309`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-16
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/seminar-getting-started-with-blockchain-and-cryptocurrencies-tickets-1989760530309>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-bc0f8af675644f93"></a>
 
 ## Blockchain and Business Networking \| Elevating Your Potential - Lisbon
@@ -48945,6 +45357,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-16
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-birmingham-uk-tickets-1992261719433>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-af672aa782aa37a5"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Frankfurt
+
+- Record: `eb-2001001923619`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-16
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-frankfurt-tickets-2001001923619>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-1f47145afecf1948"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Old Toronto
+
+- Record: `eb-2001007540419`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-16
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-old-toronto-tickets-2001007540419>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -48972,15 +45408,27 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-371b6c735f319d0d"></a>
+
+## Startup Tech & AI Networking in San Francisco
+
+- Record: `eb-2004493501021`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-16
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-san-francisco-tickets-2004493501021>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-7a403dd952565644"></a>
 
-## HackerX - Chennai (AI) - Employer Ticket - 12/17
+## HackerX - Lisbon (AI) - Employer Ticket - 12/17
 
 - Record: `eb-1217`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2026-12-17
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/hackerx-chennai-ai-employer-ticket-1217-tickets-1980428996440>
+- Original page: <https://www.eventbrite.com/e/hackerx-lisbon-ai-employer-ticket-1217-tickets-1980427676492>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49068,6 +45516,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-715113a51ad92f5f"></a>
+
+## End of year social / collaboration with Portland Design Thinkers
+
+- Record: `mu-317402238`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-17T18:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/chifoo-computer-human-interaction-forum-of-oregon/events/317402238/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-023c932b5a0bf9ea"></a>
 
 ## Bitcoin Self Custody Workshop
@@ -49089,6 +45549,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-18
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/exclusive-visit-to-the-french-national-assembly-tickets-2004613055612>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-57b0cef29425763e"></a>
+
+## International Conference on Strategic Healthcare Informatics (ICSHI)
+
+- Record: `eb-2004636291110`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-18
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/international-conference-on-strategic-healthcare-informatics-icshi-tickets-2004636291110>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49116,6 +45588,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-09cc08bf6094bc5d"></a>
+
+## Bitcoin Bay Sauga
+
+- Record: `luma-evt-N3qxvZSgeQAfB4v`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-18T00:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/qn5s0um6>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f97fe1bad1a2862e"></a>
 
 ## Launch of the Institute for Digital Assets and Economic Innovation AND Industry Dialogue
@@ -49125,6 +45609,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-18T06:00:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/bmnsh0b0>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-5258e8107e64c909"></a>
+
+## Friday Coffee Chat - Another Type of Networking \| What We Are Carrying Forward
+
+- Record: `luma-evt-n1j6vNFXSq5piaY`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-18T12:45:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/s7hco8hd>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49236,6 +45732,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-ed5485b1f866f590"></a>
+
+## Startup Tech & AI Networking in Boston
+
+- Record: `eb-2004470896410`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-22
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-boston-tickets-2004470896410>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8cc4f71c5f77a40f"></a>
+
+## AI & Tech Networking Event in Boston by Ascent Valley
+
+- Record: `eb-2004470898416`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-22
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ai-tech-networking-event-in-boston-by-ascent-valley-tickets-2004470898416>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-247c50ac8937d452"></a>
 
 ## AI & Tech Networking Event in Dubai by Ascent Valley
@@ -49284,6 +45804,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d15c3dd2b7cc4ad9"></a>
+
+## BitDevs: Portland Bitcoin Developers (4th Tuesdays)
+
+- Record: `mu-317682277`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-22T18:30:00-08:00
+- Description: Missing
+- Original page: <https://www.meetup.com/portland-bitcoin-group/events/317682277/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-25b9e123fc12d78f"></a>
 
 ## Bitcoin Reading Club
@@ -49305,6 +45837,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-23
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/certified-crypto-associate-san-francisco-tickets-1968879924856>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c852a522d06ef5a4"></a>
+
+## Certified Blockchain Associate \| Seattle
+
+- Record: `eb-1968898227600`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-23
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/certified-blockchain-associate-seattle-tickets-1968898227600>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e5155e59c8f270c6"></a>
+
+## Certified Blockchain Associate \| Washington DC
+
+- Record: `eb-1968901146330`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-23
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/certified-blockchain-associate-washington-dc-tickets-1968901146330>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49356,6 +45912,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-88ad771942cd4561"></a>
+
+## Blockchain & Business Networking \| Elevating Your Potential - Philadelphia
+
+- Record: `eb-2001900993762`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-23
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-business-networking-elevating-your-potential-philadelphia-tickets-2001900993762>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-ff2cf365cc92ece7"></a>
 
 ## Blockchain and Business Networking \| Elevating Your Potential - Liverpool
@@ -49377,6 +45945,54 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-24
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/hackerx-marseille-ai-employer-ticket-1224-tickets-1980431837939>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a3d5b473a1978112"></a>
+
+## Certified Crypto Associate \| Zurich
+
+- Record: `eb-1921655506349`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-24
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/certified-crypto-associate-zurich-tickets-1921655506349>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-bbc83c7572c9d155"></a>
+
+## Certified Blockchain Associate \| Zurich
+
+- Record: `eb-1921681293479`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-24
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/certified-blockchain-associate-zurich-tickets-1921681293479>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c3d408e62f42f8fd"></a>
+
+## Bitcoin Meetup Las Palmas
+
+- Record: `eb-1992054481579`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-24
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoin-meetup-las-palmas-tickets-1992054481579>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0060480b49c38b0f"></a>
+
+## 友邦嘉年華 (高峰時段) \| AIA Carnival (Peak)
+
+- Record: `eb-2004273576220`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-24
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/aia-carnival-peak-tickets-2004273576220>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49416,6 +46032,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6bdfcbf39d31fa54"></a>
+
+## 友邦嘉年華 (普通時段) \| AIA Carnival (Standard)
+
+- Record: `eb-2004273634394`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-28
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/aia-carnival-standard-tickets-2004273634394>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a4395ddbd0de9a4d"></a>
 
 ## The Digital Assets Collective — Banking, Fintech & Crypto
@@ -49425,6 +46053,54 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-28
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/the-digital-assets-collective-banking-fintech-crypto-tickets-2005154439907>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-71a99892d2badc04"></a>
+
+## Bitcoin & Crypto: What It Is, How It Works & What Can Go Wrong
+
+- Record: `eb-2005052460885`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-29
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoin-crypto-what-it-is-how-it-works-what-can-go-wrong-tickets-2005052460885>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6191102c2259d7a6"></a>
+
+## Bitcoin Indonesia Community Online Meetup
+
+- Record: `eb-863542818817`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-29
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoin-indonesia-community-online-meetup-tickets-863542818817>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e52d9cea19bce9ba"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Valencia
+
+- Record: `eb-1986084296595`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-valencia-tickets-1986084296595>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b4834aeb01a3b3b0"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Louisville
+
+- Record: `eb-1993069969932`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-louisville-tickets-1993069969932>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49500,6 +46176,66 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-ad8df7470e4f736e"></a>
+
+## Decrypting DeSci (Decentralized Science) \| Hong Kong
+
+- Record: `eb-1929602967419`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/decrypting-desci-decentralized-science-hong-kong-tickets-1929602967419>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-1681dd9c41dc9a78"></a>
+
+## Silicon Valley Funding Summit 2027 for Tech and AI Global Startups
+
+- Record: `eb-2001510719441`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/silicon-valley-funding-summit-2027-for-tech-and-ai-global-startups-tickets-2001510719441>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c226c23f6da2b385"></a>
+
+## Annecy Bitcoin Workshop
+
+- Record: `eb-1625282907929`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.fr/e/billets-annecy-bitcoin-workshop-1625282907929>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ad8090b7721ae475"></a>
+
+## Decrypting DeSci (Decentralized Science) \| Seattle
+
+- Record: `eb-1647867228239`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/decrypting-desci-decentralized-science-seattle-tickets-1647867228239>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8505d6ee719e400e"></a>
+
+## Real-World Asset Tokenization \| 2-Hour Online Workshop
+
+- Record: `eb-1962741464556`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/real-world-asset-tokenization-2-hour-online-workshop-tickets-1962741464556>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5bbc436a0a227c27"></a>
 
 ## London Crypto + HNWI Industry January Mayfair Networking Lunch
@@ -49509,6 +46245,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-06
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/london-crypto-hnwi-industry-january-mayfair-networking-lunch-tickets-1999485591228>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-5ece5120953fcc20"></a>
+
+## Blockchain and Business Networking\|Elevating Your Potential-Ventura County
+
+- Record: `eb-2004907266605`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-06
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-ventura-county-tickets-2004907266605>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49545,6 +46293,18 @@ Can't wait to see you there!
 - Starts: 2027-01-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.de/e/der-unternehmer-2035-bestprime-holt-zukunftsforscher-sven-gabor-janszky-tickets-1992195838381>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c353c866e23d4dd3"></a>
+
+## Aligned & Strong
+
+- Record: `luma-evt-R7fUFDBK7hVGMEm`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09T19:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/koog3h3c>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49617,6 +46377,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-13
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-long-island-city-tickets-1999281696373>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d5a54203ff587095"></a>
+
+## AI & Tech Networking Event in Zurich by Ascent Valley
+
+- Record: `eb-2004504149872`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ai-tech-networking-event-in-zurich-by-ascent-valley-tickets-2004504149872>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49752,6 +46524,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-12cef5fcba489d20"></a>
+
+## Blockchain and Business Networking\|Elevating Your Potential- Virginia Beach
+
+- Record: `eb-1995470415730`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-virginia-beach-tickets-1995470415730>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-fe6ae8b0050c213f"></a>
 
 ## EBA Academy: short course on the tokenisation of money and digital assets
@@ -49761,6 +46545,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/eba-academy-short-course-on-the-tokenisation-of-money-and-digital-assets-tickets-2002061380483>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-12e9a3be135f091c"></a>
+
+## Blockchain and Business Networking - Trinity-Bellwoods
+
+- Record: `eb-2003630087528`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-trinity-bellwoods-tickets-2003630087528>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49845,6 +46641,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-22
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/frostbyte-meme-coin-launch-the-community-powered-crypto-revolution-tickets-2005480199262>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ba10c17aef7f9aeb"></a>
+
+## Crypto, Web3, Blockchain Startups, Investors & Builders Networking Event
+
+- Record: `eb-2005782329943`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/crypto-web3-blockchain-startups-investors-builders-networking-event-tickets-2005782329943>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -49974,6 +46782,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b1ac43b90c94417b"></a>
+
+## XRP Community Night Berlin
+
+- Record: `w3v-xrp-community-night-berlin`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-28T17:30:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/xrp-community-night-berlin>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-637b58e12564453e"></a>
 
 ## Women in Bitcoin Quarterly Meetup
@@ -49983,6 +46803,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-29T01:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/c8j9csoz>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-03bb490c2d607af2"></a>
+
+## Institutional Intelligence Summit, Hong Kong (during Consensus week)
+
+- Record: `eb-2005660948889`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/institutional-intelligence-summit-hong-kong-during-consensus-week-tickets-2005660948889>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -50232,6 +47064,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-03-10T06:30:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/xumr6pca>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-73aa41f179cdb6e2"></a>
+
+## Bitcoin/Altcoins & Cryptocurrency Enthusiast Night - Crypto Gathering
+
+- Record: `eb-1981206450827`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-15
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoinaltcoins-cryptocurrency-enthusiast-night-crypto-gathering-tickets-1981206450827>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -50649,6 +47493,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-2eb2e54bc83239bb"></a>
+
+## Future Fintech Awards & Conference Las Vegas 2027
+
+- Record: `eb-2004646409374`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/future-fintech-awards-conference-las-vegas-2027-tickets-2004646409374>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f6d0047e4da01266"></a>
 
 ## International Experts Summit on Gynecology & Obstetrics
@@ -50943,6 +47799,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-05-11
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.ca/e/future-fintech-awards-conference-france-2027-tickets-2004647797526>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c2c2dcfce140cf31"></a>
+
+## ETHCluj 2027 "Ethereum for Everyone" Conference
+
+- Record: `w3v-ethcluj-2027-ethereum-for-everyone-conference`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-12T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.ethcluj.org/conference>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -51385,6 +48253,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-08-14T00:00:00.000+00:00
 - Description: Unverified stored copy
 - Original page: <https://dev.events/conferences/bitcoin-beyond-66-nkmrvqyl>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d1d5c1ef846cf6da"></a>
+
+## HackerX - Zurich (AI) - Employer Ticket - 8/19
+
+- Record: `eb-819`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-08-19
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/hackerx-zurich-ai-employer-ticket-819-tickets-2004537419382>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

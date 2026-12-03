@@ -38,37 +38,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
     ],
   },
 
-  labitconf: {
-    summaryLead:
-      "LABITCONF, organized by La Bitconf and running since 2013, brings Latin America's longest-running Bitcoin and crypto conference to Mexico City on November 5 and 6. It remains the region's reference event, anchored less by sponsor budgets than by the fact that Latin American crypto usage is driven by necessity: inflation, remittance costs, and banking exclusion that public chains address directly.",
-    sections: [
-      {
-        heading: "LATAM's Bitcoin hub",
-        content: [
-          "Latin American crypto needs skew practical. Dollar access under volatile local currencies, remittance corridors where fees eat single-digit percentages, merchant payments where card penetration is thin, and savings products that survive currency crises are the region's actual product requirements, and LABITCONF's programming reflects them: Lightning payment deployments, stablecoin off-ramp infrastructure, Bitcoin custody for ordinary households, and regulatory comparisons across Argentine, Mexican, Brazilian, and Central American regimes.",
-          "El Salvador's legal-tender experiment and its aftermath receive sustained attention given the country's regional significance, typically with participants close to the policy process.",
-        ],
-      },
-      {
-        heading: "Language and logistics",
-        content: [
-          "Spanish dominates proceedings with English interpretation available on principal stages, and the networking floor is founder-dense relative to investor count, mirroring the region's bootstrap culture. Deals happen in Spanish over tacos; arriving with Portuguese or Spanish capability, or a trusted local partner, changes results materially.",
-          "Mexico City sits at 2,240 meters altitude, and November offers its driest, mildest weather. Polanco and Roma Norte provide the safest accommodation bases with the richest restaurant scene, and Uber operates reliably. Verify visa requirements by nationality; Mexico maintains liberal transit policies but rules shift.",
-        ],
-      },
-      {
-        heading: "Regional regulatory environment",
-        content: [
-          "Latin American crypto regulation diverges sharply by country: Brazil's centralized framework under its central bank contrasts with Argentina's liberal-but-unstable environment, Mexico's conservative banking posture, and El Salvador's Bitcoin-law experiment. LABITCONF panels feature regulators and advisors from multiple jurisdictions explaining trajectories, making it efficient regulatory intelligence for any team operating regionally.",
-          "Spanish-language content dominates with interpretation available on principal stages, and the founder-heavy crowd keeps exhibition halls functional rather than decorative. Mexico City's CDMX airport connects the Americas comprehensively, Polanco hotels place attendees near evening venues, and street-food standards between meetings are legitimately world-class.",
-                  "La Bitconf's longevity provides perspective younger conferences lack. Founded when Latin American Bitcoin adoption meant Argentina's early communities and Mexican payment experiments, it has documented the region's complete cycle: exchange builds, banking crackdowns, El Salvador's legal-tender gamble, stablecoin dollarization displacing weak local currencies, and institutional re-entry as global crypto politics shifted. Founders gain longitudinal understanding unavailable through news coverage: which remittance products survived corridor economics, which custody approaches survived exchange failures, which regulatory relationships endured political transitions. Buenos Aires and Mexico City communities alternate strong representation, reflecting Spanish-speaking LATAM's twin poles, with Brazilian participation growing steadily despite language differences.",
-                  "Bilingual badges indicate Spanish or English delivery on each session, and interpretation quality has improved notably across recent editions. Mexico City's CDMX airport handles North and South American connections comprehensively, and rideshare apps operate reliably between Polanco, Roma, and venue districts.",
-                  "Bitcoin's cultural primacy in Latin America shapes LABITCONF's character distinctly from multisig-chain events, with mining economics, self-custody workshops, and Lightning merchant deployments receiving sustained technical attention across editions.",
-        ],
-      },
-    ],
-  },
-
   ethmumbai: {
     summaryLead:
       "ETHGlobal Mumbai runs November 6 to 8, immediately following India Blockchain Week in the same city, applying the classic ETHGlobal hackathon format to one of the largest developer populations on Earth: team formation Friday night, weekend-long building with protocol mentors on the floor, and judged demos Sunday.",
@@ -585,34 +554,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
         content: [
           "The site projects more than 15,000 attendees from over 100 countries for 2027 and cites $87 trillion in assets managed by finance firms at the 2026 edition. Quoted past participants include Ripple CEO Brad Garlinghouse, Fortune editor Jeff Roberts, and Kevin O'Leary, who is quoted calling the show 18 months ahead of the market.",
           "Top attending companies are shown as logo boards on the page. The overall pitch is deal flow rather than spectacle, with networking pages and experiences listed alongside the stage program. Institutional buyers should weigh the app-driven meeting setup against their own calendars.",
-        ],
-      },
-    ],
-  },
-  ibw: {
-    summaryLead:
-      "India Blockchain Week runs November 1 to 2, 2026 at the Fairmont Mumbai for its fourth edition after three years in Bangalore. Hosted by Hashed Emergent, the two-day conference anchors a wider week of hackathons, workshops and side events across the city. The site lists tiered passes from general to executive VIP, with Binance named as title sponsor. Confirmed 2026 speakers include Eli Ben-Sasson of StarkWare, Prabal Banerjee of Avail, and Marcin Kazmierczak of RedStone Oracles, with more names on the official speakers page. The move to Mumbai places the event near financial firms and investors in India's financial capital.",
-    ticketPricing: "General INR 1,199, Priority INR 2,799, VIP INR 29,999, Executive VIP INR 59,999, Student INR 999, plus taxes",
-    sections: [
-      {
-        heading: "A move to Mumbai",
-        content: [
-          "The official site says the 2026 conference takes place November 1 to 2 at the Fairmont Mumbai. It is the fourth edition, after three editions in Bangalore. The organizers frame the move as a step closer to capital and institutions in India's financial capital.",
-          "Hashed Emergent is named as host. The conference is described as the two-day flagship inside a wider India Blockchain Week of side events, workshops and networking sessions. The site mentions more than 90 independent side events during the week.",
-        ],
-      },
-      {
-        heading: "Passes and pricing",
-        content: [
-          "The site lists a General pass at INR 1,199, a Priority pass at INR 2,799, a VIP pass at INR 29,999, an Executive VIP pass at INR 59,999 and a Student pass at INR 999. It notes prices exclude taxes and that a code named GANESHA gave 20 percent off General and Priority passes until September 18.",
-          "General covers two-day access plus the event app and expo areas. Priority adds lunch and forum eligibility. VIP and Executive VIP add lounge access, dinner and hotel and transfer options. Buy only through links on the official site.",
-        ],
-      },
-      {
-        heading: "Who goes and what is set",
-        content: [
-          "The site breaks past attendance into builders and developers at 30 percent, founders at 22 percent, protocol teams at 18 percent, investors at 15 percent and policy and media making up the rest. The confirmed 2026 speakers are Eli Ben-Sasson (StarkWare), Prabal Banerjee (Avail), Tobias Bauer (TBV), Doug Hsu (CMT Digital), Marcin Kazmierczak (RedStone Oracles), Harshit Tiwari (NEAR Foundation), Chibuotu Amadi (Paycrest), Ronak Jethava (Startale Group), and Abdulfatai Suleiman (Blockradar). The official speakers page also lists people who spoke in earlier editions.",
-          "Binance is named as title sponsor for 2026. Speaker and sponsor applications run through forms linked on the site. A travel and visa guide for Mumbai is also linked for visitors from abroad.",
         ],
       },
     ],

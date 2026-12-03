@@ -623,36 +623,6 @@
     }
   },
   {
-    "id": "luma-batch-k8AK0WzF9fIxpCI",
-    "slug": "london-oct-30",
-    "name": "Co-Working Fridays : London Chapter",
-    "description": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband, which must be worn at all times on site! Please keep the space as you found it out of respect for the other members and venue staff.\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.",
-    "startDate": "2026-10-30T10:00:00.000Z",
-    "endDate": "2026-10-30T20:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "Somerset House, London, United Kingdom",
-    "url": "https://luma.com/london-oct-30",
-    "registrationUrl": "https://luma.com/london-oct-30",
-    "coverImage": "/events/luma-batch-k8AK0WzF9fIxpCI-609a935f.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Superteam UK"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "timezone": "Europe/London",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "sourceVerification": {
-      "url": "https://luma.com/london-oct-30",
-      "eventId": "calev-k8AK0WzF9fIxpCI",
-      "fetchedAt": "2026-09-22T11:31:03.000Z",
-      "method": "luma-page",
-      "apifyRunId": "WHcLsVUsFvlHmcVYz"
-    }
-  },
-  {
     "id": "luma-batch-Qzy0En8R3B1O2Rp",
     "slug": "london-nov-06",
     "name": "Co-Working Fridays : London Chapter",
@@ -901,94 +871,6 @@
     }
   },
   {
-    "id": "luma-batch-evt9GgBM7ScK61zT",
-    "slug": "tbc26",
-    "name": "TUM Blockchain Conference 26 + Hackathon",
-    "description": "register for the hackathon: \n\nThe blockchain ecosystem deserves a home. A place where the people actually get together to build the future of this industry. The researchers, the founders, the engineers, the policymakers can all be in the same room, have the conversations that matter and leave with something they didn't have when they arrived.\n\nThat belief built TBC. And every year it gets a little closer to what we always imagined it could be.\n\nDay 1, First Conference Day: the talks, panels and people shaping Web3, across many tracks.\n\nDay 2, Digital Assets Day by Bundesblock: where traditional finance meets the onchain economy.\n\nDay 2 and 3, the Hackathon: 30 hours to build, ship and compete across many partner tracks.\n\nWe are TUM Blockchain Club, a student organization that has punched well above its weight since the beginning. Our ambition has always been to host the events that actually matter. The one where a researcher from a leading university sits next to a protocol founder and they realize they've been working on the same problem from different ends. The one where a student attends a talk that changes the direction of their career. The one where something gets built that ends up mattering.\n\nThat is what we are creating. Not a conference. A moment the whole ecosystem looks forward to all year.\n\nCome for the talks. Stay for the builders. Leave with something you didn't expect.",
-    "startDate": "2026-10-28T23:00:00.000Z",
-    "endDate": "2026-10-31T22:30:00.000Z",
-    "city": "München",
-    "country": "Germany",
-    "location": "House of Communication, House of Communication, Friedenstraße 24, 81671 München, Germany",
-    "url": "https://luma.com/tbc26",
-    "registrationUrl": "https://luma.com/tbc26",
-    "coverImage": "/events/luma-batch-evt9GgBM7ScK61zT-a67da960.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "TUM Blockchain Conference 26 + Hackathon"
-    ],
-    "timezone": "Europe/Berlin",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "hackathon",
-    "sourceVerification": {
-      "url": "https://luma.com/tbc26",
-      "eventId": "evt-9GgBM7ScK61zTbb",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evt4MMdjvkDdqk5f",
-    "slug": "mydv5rsq",
-    "name": "💻 AI Startup Rodeo @ Austin Tech Week '26 October 30th",
-    "description": "AI Startup Rodeo Edition 02 - Austin\n\nOctober 30th, 2026 - 8AM-5PM\nQ Branch - 200 E 6th Street, Suite 300 - Austin, TX\n\nLess Keynote. More Demo.\n\nAI is changing how software is built. Bitcoin is changing how software moves value. AI Startup Rodeo brings the people building both into one room.\n\nThis is not a passive, theory-first conference built around generic predictions. It is a builder-focused gathering centered on what is useful right now: what teams are creating, what is working in production, where systems break, and how ambitious ideas become functioning products.\n\nWhy This Event Exists\n\nThe Intersection That Matters:\n\nAI is creating new ways to build, automate, reason, and interact with software\n\nBitcoin and Lightning are creating open infrastructure for programmable, internet-native value\n\nAs agents become more capable and software becomes more autonomous, questions around identity, incentives, payments, security, infrastructure, and trust become increasingly connected\n\nAI Startup Rodeo brings these communities together to examine what is being built now and what becomes possible next\n\nWhat You'll Experience\n\nTechnical Deep Dives Across the Stack:\n\nAI agents and tool-using systems\n\nVibe coding and AI-accelerated software development\n\nMCP security and agent guardrails\n\nProduction architecture and infrastructure\n\nLLM performance and cost optimization\n\nFull-stack AI product development\n\nBitcoin and Lightning-enabled payments\n\nDeveloper tools and emerging technical workflows\n\nLive product demonstrations from builders doing the work\n\nThe Program Is Shaped Around:\n\nPractical knowledge\n\nReal implementation decisions\n\nHonest lessons from people actively building and operating technology\n\nWho Should Attend\n\nFull-stack developers and AI engineers\n\nBitcoin and Lightning developers\n\nStartup founders and indie hackers\n\nProduct builders and technical operators\n\nInfrastructure, platform, and security engineers\n\nInvestors looking to meet technically credible founders and builders\n\nEcosystem partners supporting AI and Bitcoin innovation\n\nAnyone actively building or evaluating AI, agents, payments, or developer infrastructure\n\nYour Ticket Includes\n\nEverything you need for a full day of building and connecting:\n\n Full-day access to AI Startup Rodeo\n\n Breakfast, coffee & beverages all day\n\n Lunch by Chef Johnny Ochoa\n\n Talks, panels & live demos\n\n AI × Bitcoin builder sessions\n\n Networking with founders, developers, operators & investors\n\n Happy Hour Afterparty with free drinks for ticket holders\n\n Wristband provided for free drink access\n\n A full day at Q Branch in downtown Austin\n\nWhat You'll Get From the Day\n\nSee what other builders are actually shipping\n\nLearn from real technical and product decisions\n\nUnderstand the tradeoffs behind AI and Bitcoin products\n\nDiscover emerging tools, architectures, and workflows\n\nMove beyond surface-level conversations and trend commentary\n\nMeet developers, founders, operators, investors, and potential collaborators\n\nPressure-test your ideas through substantive conversations\n\nLeave with greater clarity, stronger connections, and practical momentum\n\nLocation & Logistics\n\nVenue: Q Branch in Suite 300\nAddress: 200 E 6th Street, Suite 300, Austin, TX\nDirections: Once you enter the building, take the elevator to the 3rd floor and follow the signs for the event.\n\nTransportation:\n\nParking is available downtown\n\nUber and robotaxis are recommended for getting to and from the event\n\nPay With Bitcoin\n\nLooking to purchase your ticket via Bitcoin? We've made it seamless:\n\n Scan to Pay via Lightning Network: \n\nQuick, secure, and built by Zaprite, a local Bitcoin startup.\n\nBuilt for Builders Who Ship\n\nCome see what builders are creating, sharpen your understanding of the AI and Bitcoin landscape, challenge your assumptions, and meet people who can help move ambitious ideas forward.\n\nReserve your place and join the room.\n\n Register (Card): \n Pay with Bitcoin (Lightning): \n Learn More: \n\nCome ready to build, learn, connect, and ship what's next.",
-    "startDate": "2026-10-30T13:00:00.000Z",
-    "endDate": "2026-10-30T22:00:00.000Z",
-    "city": "Austin",
-    "country": "United States",
-    "location": "Q-Branch - Global Accelerator, Q-Branch - Global Accelerator, 200 E 6th St #310, Austin, TX 78701, USA",
-    "url": "https://luma.com/mydv5rsq",
-    "registrationUrl": "https://luma.com/mydv5rsq",
-    "coverImage": "/events/luma-batch-evt4MMdjvkDdqk5f-173851db.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "AI Startup Rodeo"
-    ],
-    "timezone": "America/Chicago",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "conference",
-    "sourceVerification": {
-      "url": "https://luma.com/mydv5rsq",
-      "eventId": "evt-4MMdjvkDdqk5fEF",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evtH1TbnZCL0kjl2",
-    "slug": "ofpx3m1g",
-    "name": "SLC XPR Community Activation",
-    "description": "This is the first scheduled XPR Network SLC community activation, hosted by my block producer. (Community Activation & Trust Service)\n\nXPR Network is ranked ahead of top chains such as XRP in terms of DeFi TVL \n\nI plan to give away $5 of XPR to create an account using the WebAuth Wallet, and another $20 in XMD stablecoin to deposit into the Loan Protocol lending pool once you are able to verify your account. \n\nI'll be answering any questions about XPR Network and the Metallicus product ecosystem.\n\n## Event details\n\nOrganized by Personal. Venue: Publik Coffee Roasters, Publik Coffee Roasters, 975 S W Temple St, Salt Lake City, UT 84101, USA. Tickets: Free.",
-    "startDate": "2026-10-30T16:00:00.000Z",
-    "endDate": "2026-10-30T20:00:00.000Z",
-    "city": "Salt Lake City",
-    "country": "United States",
-    "location": "Publik Coffee Roasters, Publik Coffee Roasters, 975 S W Temple St, Salt Lake City, UT 84101, USA",
-    "url": "https://luma.com/ofpx3m1g",
-    "registrationUrl": "https://luma.com/ofpx3m1g",
-    "coverImage": "/events/luma-batch-evtH1TbnZCL0kjl2-885f8627.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Personal"
-    ],
-    "price": "Free",
-    "timezone": "America/Denver",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "other",
-    "sourceVerification": {
-      "url": "https://luma.com/ofpx3m1g",
-      "eventId": "evt-H1TbnZCL0kjl2am",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
     "id": "luma-batch-evtCc88L6Ro1CT4H",
     "slug": "runblr",
     "name": "Ready for the Run @ Bengaluru",
@@ -1093,36 +975,6 @@
     "aliases": [
       "tbe-devcon26"
     ]
-  },
-  {
-    "id": "luma-batch-evtxsQpQLAW6ikXL",
-    "slug": "fd2jiski",
-    "name": "Privacy,Technology,and Bitcoin",
-    "description": "どなたも参加歓迎！\n「東京ではなく京都で」をコンセプトにイベントを開催します。\n\nビットコインのホワイトペーパの公開日にちなみ2部構成にてビットコイン勉強会とサイファーパンクの歴史を議論するイベントです。\n1部：ビットコイン勉強会　　　 13:30~15:00\n\n2部：サイファーパンクトーク　16:00~17:30\n\n出入り自由！ゆったりとした雰囲気で交流しましょう\n\nNostr民は以下のサイトより参加登録可能",
-    "startDate": "2026-10-31T04:00:00.000Z",
-    "endDate": "2026-10-31T09:00:00.000Z",
-    "city": "Kyoto",
-    "country": "Japan",
-    "location": "BoCS, BoCS, 19 Yoshidaushinomiyachō, Sakyo Ward, Kyoto, 606-8302, Japan",
-    "url": "https://luma.com/fd2jiski",
-    "registrationUrl": "https://luma.com/fd2jiski",
-    "coverImage": "/events/luma-batch-evtxsQpQLAW6ikXL-3561b6b8.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Personal"
-    ],
-    "price": "Free",
-    "timezone": "Asia/Tokyo",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "other",
-    "sourceVerification": {
-      "url": "https://luma.com/fd2jiski",
-      "eventId": "evt-xsQpQLAW6ikXLwx",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
   },
   {
     "id": "luma-batch-evtt671wDnUAzkDr",

@@ -1,110 +1,6 @@
 {
   "repairs": [
     {
-      "id": "ibw-official-ibw2026-pre-conference-vip-night-10-31",
-      "kind": "reviewed",
-      "sourceUrl": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-      "contains": [
-        "India Blockchain Week (IBW) 2026 Events",
-        "Oct-31 (Sat)19:00:0023:00:00IBW2026 Pre-Conference VIP NightHashed EmergentPartyTBD"
-      ],
-      "evidence": [
-        {
-          "url": "https://indiablockchainweek.com/",
-          "contains": [
-            "VIP Dinner Night (pre-conference)",
-            "VIP Pass",
-            "Nov 1 & 2, 2026"
-          ]
-        }
-      ],
-      "description": "Hashed Emergent's IBW2026 Pre-Conference VIP Night takes place on Saturday, 31 October, from 7:00 PM to 11:00 PM, ahead of the two-day India Blockchain Week conference in Mumbai.\n\n## Access\n\nThe organizer includes the pre-conference VIP Dinner Night in its VIP Pass benefits. The official event calendar currently lists the separate registration link as TBD, so VIP access should be arranged through the organizer's ticket page.\n\n## Organizer\n\nHashed Emergent hosts the VIP night and the IBW2026 Conference, which runs on 1–2 November at Fairmont Mumbai. The calendar does not separately confirm the VIP-night venue.",
-      "patch": {
-        "approvalRequired": true,
-        "registrationUrl": "https://indiablockchainweek.com/",
-        "timezone": "Asia/Kolkata"
-      },
-      "reason": "Combined the exact organizer calendar row with the official VIP-pass benefit; did not infer the dinner venue from the main conference venue."
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-1-11-01",
-      "kind": "reviewed",
-      "sourceUrl": "https://defisecuritysummit.org/",
-      "variant": "reader",
-      "contains": [
-        "1-2 November 2026 / Mumbai, India",
-        "DSS returns during Devcon week in Mumbai for two days of talks, workshops, and community work on practical DeFi security"
-      ],
-      "description": "DSS returns during Devcon week in Mumbai for two days of talks, workshops, and community work on practical DeFi security.\n\n## Day 1: 1 November 2026\n\nThe first day of DeFi Security Summit is included in the official India Blockchain Week calendar from 10:00 AM to 7:00 PM. The summit continues on 2 November.\n\nThe organizer's site also contains the 2025 Buenos Aires recap and timetable. Those historical sessions are not the 2026 Mumbai program.",
-      "evidence": [
-        {
-          "url": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-          "contains": [
-            "Nov-1 (Sun)10:00:0019:00:00DeFi Security Summit - Day 1"
-          ]
-        }
-      ],
-      "patch": {
-        "timezone": "Asia/Kolkata"
-      },
-      "reason": "Recovered the organizer's 2026 announcement from its rendered page and separated it from the much longer 2025 recap."
-    },
-    {
-      "id": "ibw-official-defi-security-summit-day-2-11-02",
-      "kind": "reviewed",
-      "sourceUrl": "https://defisecuritysummit.org/",
-      "variant": "reader",
-      "contains": [
-        "1-2 November 2026 / Mumbai, India",
-        "DSS returns during Devcon week in Mumbai for two days of talks, workshops, and community work on practical DeFi security"
-      ],
-      "description": "DSS returns during Devcon week in Mumbai for two days of talks, workshops, and community work on practical DeFi security.\n\n## Day 2: 2 November 2026\n\nThe second day of DeFi Security Summit is included in the official India Blockchain Week calendar from 10:00 AM to 7:00 PM. It concludes the organizer's 1–2 November summit in Mumbai.\n\nThe detailed 2025 Buenos Aires sessions displayed elsewhere on the organizer's site belong to the previous edition, not this Mumbai event.",
-      "evidence": [
-        {
-          "url": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-          "contains": [
-            "Nov-2 (Mon)10:00:0019:00:00DeFi Security Summit - Day 2"
-          ]
-        }
-      ],
-      "patch": {
-        "timezone": "Asia/Kolkata"
-      },
-      "reason": "Verified the second-day calendar entry and used only the organizer's current Mumbai announcement."
-    },
-    {
-      "id": "premier-cypherpunk",
-      "kind": "luma",
-      "sourceUrl": "https://luma.com/spsnos9t",
-      "contains": [
-        "Ethereum Cypherpunk Congress #3",
-        "Cypherpunk Congress is coming to India"
-      ],
-      "eventId": "evt-CyZRiDdLECiCPRS",
-      "reason": "Located the exact Congress #3 registration page instead of the parent Web3Privacy organization website."
-    },
-    {
-      "id": "ibw-official-ibw-official-after-party-11-02",
-      "kind": "reviewed",
-      "sourceUrl": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-      "contains": [
-        "India Blockchain Week (IBW) 2026 Events",
-        "Nov-2 (Mon)19:00:0023:00:00⚡ IBW Official After-Party 🕺Hashed EmergentPartyTBD"
-      ],
-      "description": "The official India Blockchain Week after-party is hosted by Hashed Emergent on Monday, 2 November 2026, from 7:00 PM to 11:00 PM. It follows the second day of the IBW2026 Conference in Mumbai.\n\n## Organizer and schedule\n\nThe organizer's IBW2026 event calendar identifies this as a party hosted by Hashed Emergent. The same calendar lists the main conference on 1–2 November.\n\n## Registration\n\nThe separate after-party registration link is marked TBD in the official calendar. The calendar does not provide a confirmed party venue or ticket price; the organizer's source should be checked for those details before attending.",
-      "patch": {
-        "registrationUrl": "https://indiablockchainweek.com/ibw_2026/side-events",
-        "timezone": "Asia/Kolkata"
-      },
-      "clearFields": [
-        "price",
-        "venueName",
-        "streetAddress",
-        "ticketOffers"
-      ],
-      "reason": "Verified the actual closing-party row and organizer without inventing entertainment, admission terms, venue or price."
-    },
-    {
       "id": "ibw-official-pragma-mumbai-11-05",
       "kind": "reviewed",
       "sourceUrl": "https://ethglobal.com/events/pragma-mumbai",
@@ -237,17 +133,5 @@
       "reason": "The 2026 event has officially been moved to 2027 without precise replacement dates. Publish the actual postponement announcement instead of a fabricated description or new date."
     }
   ],
-  "relatedRepairs": [
-    {
-      "id": "w3v-ethereum-cypherpunk-congress-mumbai",
-      "kind": "luma",
-      "sourceUrl": "https://luma.com/spsnos9t",
-      "contains": [
-        "Ethereum Cypherpunk Congress #3",
-        "Cypherpunk Congress is coming to India"
-      ],
-      "eventId": "evt-CyZRiDdLECiCPRS",
-      "reason": "Align the duplicate feed entry with the same verified Congress #3 record so both legacy URLs resolve to sourced content."
-    }
-  ]
+  "relatedRepairs": []
 }

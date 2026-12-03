@@ -69,31 +69,6 @@
     }
   },
   {
-    "name": "India Blockchain Week 2026",
-    "url": "https://www.indiablockchainweek.com",
-    "emails": [
-      "press@indiablockchainweek.com",
-      "sponsor@indiablockchainweek.com",
-      "hello@indiablockchainweek.com"
-    ],
-    "event": {
-      "id": "premier-indiabw-2026",
-      "slug": "india",
-      "name": "India Blockchain Week 2026",
-      "description": "India's flagship blockchain week in Mumbai covering DeFi, CBDCs, tokenization and the country's fast-growing Web3 developer base.",
-      "startDate": "2026-11-01T09:00:00.000Z",
-      "endDate": "2026-11-02T18:00:00.000Z",
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "url": "https://www.indiablockchainweek.com",
-      "website": "https://www.indiablockchainweek.com",
-      "coverImage": "https://indiablockchainweek.com/assets/images/2026/og-image.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
     "name": "Devcon 2026",
     "url": "https://devcon.org",
     "emails": [
@@ -137,29 +112,6 @@
       "url": "https://cosmoverse.org",
       "website": "https://cosmoverse.org",
       "coverImage": "https://framerusercontent.com/images/Ol6JZHzkoOMo3CwJIvZEouHJO18.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
-    "name": "LABITCONF 2026",
-    "url": "https://labitconf.com",
-    "emails": [
-      "contacto@labitconf.com"
-    ],
-    "event": {
-      "id": "premier-labitconf-2026",
-      "slug": "labitconf",
-      "name": "LABITCONF 2026",
-      "description": "Latin America's longest-running Bitcoin and crypto conference, anchoring the regional ecosystem with strong fintech and remittance representation.",
-      "startDate": "2026-11-05T09:00:00.000Z",
-      "endDate": "2026-11-06T18:00:00.000Z",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "location": "Mexico City, Mexico",
-      "url": "https://labitconf.com",
-      "website": "https://labitconf.com",
-      "coverImage": "/events/labitconf-logo.png",
       "twitter": null,
       "source": "curated-premier"
     }
@@ -280,29 +232,6 @@
       "url": "https://dubai.token2049.com",
       "website": "https://dubai.token2049.com",
       "coverImage": "https://cdn.prod.website-files.com/6756df8f05088bc3e51c64c0/69493428bf04691d4ae74fd1_397c8dba84f2513a877cf7036d9e9855_T2049%20Dubai%20-%20OpenGraph%20%282026%29.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
-    "name": "Ethereum Cypherpunk Congress Mumbai 2026",
-    "url": "https://web3privacy.info",
-    "emails": [
-      "web3privacynow@protonmail.com"
-    ],
-    "event": {
-      "id": "premier-cypherpunk",
-      "slug": "ethereum2",
-      "name": "Ethereum Cypherpunk Congress Mumbai 2026",
-      "description": "A congress on privacy, censorship resistance, and cypherpunk values on Ethereum, hosted in Mumbai around India Blockchain Week.",
-      "startDate": "2026-11-02T09:00:00.000Z",
-      "endDate": "2026-11-02T18:00:00.000Z",
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "url": "https://web3privacy.info",
-      "website": "https://web3privacy.info",
-      "coverImage": "/events/ethereum2.png",
       "twitter": null,
       "source": "curated-premier"
     }
@@ -490,28 +419,6 @@
     "emails": [
       "support@superteam.fun"
     ]
-  },
-  {
-    "name": "The Institutional Table: Private Dinner",
-    "url": "https://quillaudits.com",
-    "emails": [
-      "hello@quillaudits.com"
-    ],
-    "event": {
-      "id": "side-ibw2026-institutional-table",
-      "name": "The Institutional Table: Private Dinner",
-      "description": "Private executive dinner on Tokenization, Stablecoins, and Smart Contract Security hosted by QuillAudits.",
-      "startDate": "2026-11-02T19:30:00.000Z",
-      "endDate": "2026-11-02T22:30:00.000Z",
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "url": "https://quillaudits.com",
-      "website": "https://quillaudits.com",
-      "source": "curated-premier",
-      "slug": "the-institutional-table-private-dinner-mumbai",
-      "coverImage": "/events/ibw.png"
-    }
   },
   {
     "name": "Quantstamp x Common Defense Mumbai Lounge",

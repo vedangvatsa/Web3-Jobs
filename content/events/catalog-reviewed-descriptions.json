@@ -1,38 +1,4 @@
 {
-  "luma-batch-evt9GgBM7ScK61zT": {
-    "description": "https://conference26.tum-blockchain.com/\nregister for the hackathon: https://hackathon.tum-blockchain.com/\n\nThe blockchain ecosystem deserves a home. A place where the people actually get together to build the future of this industry. The researchers, the founders, the engineers, the policymakers can all be in the same room, have the conversations that matter and leave with something they didn't have when they arrived.\n\nThat belief built TBC. And every year it gets a little closer to what we always imagined it could be.\n\nDay 1, First Conference Day: the talks, panels and people shaping Web3, across many tracks.\n\nDay 2, Digital Assets Day by Bundesblock: where traditional finance meets the onchain economy.\n\nDay 2 and 3, the Hackathon: 30 hours to build, ship and compete across many partner tracks.\n\nWe are TUM Blockchain Club, a student organization that has punched well above its weight since the beginning. Our ambition has always been to host the events that actually matter. The one where a researcher from a leading university sits next to a protocol founder and they realize they've been working on the same problem from different ends. The one where a student attends a talk that changes the direction of their career. The one where something gets built that ends up mattering.\n\nThat is what we are creating. Not a conference. A moment the whole ecosystem looks forward to all year.\n\nCome for the talks. Stay for the builders. Leave with something you didn't expect.",
-    "descriptionSource": {
-      "url": "https://luma.com/tbc26",
-      "fetchedAt": "2026-10-12T11:25:16.100Z",
-      "method": "official-section",
-      "pageTitle": "TUM Blockchain Conference 26 / Digital Assets Day + Hackathon",
-      "sha256": "36732086d04b9bccf65d7b32b3c0f531b3daee3ea3859146842e8cd6b49beeaf",
-      "evidence": [
-        {
-          "url": "https://luma.com/tbc26",
-          "fetchedAt": "2026-10-12T11:25:16.100Z",
-          "sha256": "98bd7e22b53d52d12cac93256fdfd00de17e469353ed3fa3a5fa3bd43c59deec"
-        }
-      ]
-    }
-  },
-  "luma-batch-k8AK0WzF9fIxpCI": {
-    "description": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband, which must be worn at all times on site! Please keep the space as you found it out of respect for the other members and venue staff.\n\nFor more info, reach out to us on the Solana UK Telegram (https://t.me/+LsyQs0RHOX1iYTY0).\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org (https://superteamuk.org)\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.",
-    "descriptionSource": {
-      "url": "https://luma.com/london-oct-30",
-      "fetchedAt": "2026-10-12T11:41:25.873Z",
-      "method": "official-section",
-      "pageTitle": "Co-Working Fridays : London Chapter",
-      "sha256": "10ccdec70e63993e2885139459958d2d22761ba98078d75cb5b9241b2974eee1",
-      "evidence": [
-        {
-          "url": "https://luma.com/london-oct-30",
-          "fetchedAt": "2026-10-12T11:41:25.873Z",
-          "sha256": "d91a4bbf939c5424eab013225a01a2755f3b55419f890f46b2a85ad1c78ea6eb"
-        }
-      ]
-    }
-  },
   "luma-batch-Qzy0En8R3B1O2Rp": {
     "description": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband, which must be worn at all times on site! Please keep the space as you found it out of respect for the other members and venue staff.\n\nFor more info, reach out to us on the Solana UK Telegram (https://t.me/+LsyQs0RHOX1iYTY0).\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org (https://superteamuk.org)\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.",
     "descriptionSource": {
@@ -254,24 +220,6 @@
       "sha256": "a0556f20719e433c5cca865d8f8dd8bdfc3027523429aa98ba23be38adbdef6d"
     }
   },
-  "premier-bitmela-2026": {
-    "description": "Bitmela's first edition takes place at InterContinental Jaipur on October 30 and 31, 2026, using the main ballroom and outdoor mela grounds. The festival discusses Bitcoin, money, AI and entrepreneurship through daytime talks and gatherings, with a gala and mela in the evenings.\n\nAnnounced speakers include Prasanna Sankar, Vik Sharma, Nishith Desai, Harish BV and Kashif Raza. Entry Passes cover talks on both days and mela-ground access from the second afternoon, but not lunch. Mela Passes add lunch and merchandise; Gala Passes include the opening dinner with speakers and VIPs.\n\nTickets are non-refundable and transferable until October 20. Check the official pass comparison for current prices and accommodation options.",
-    "descriptionSource": {
-      "url": "https://thebitmela.com/",
-      "fetchedAt": "2026-10-12T11:25:16.739Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Bitmela 2026",
-      "sha256": "67a1059e217759e39b6381a2faef1fcf30f8e0a38a7e50915871eac2ae0dbbd2",
-      "evidence": [
-        {
-          "url": "https://thebitmela.com/",
-          "fetchedAt": "2026-10-12T11:25:16.739Z",
-          "sha256": "aad05570db74eb284413d95a62f78884cacac387f7987c3c644e5bc987bb3eec",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "premier-hk-fintech-week-2026": {
     "description": "Hong Kong FinTech Week and StartmeupHK run from November 2 to 6, 2026, at the Hong Kong Convention and Exhibition Centre and other venues around the city. The combined event brings together finance, technology and entrepreneurship communities.\n\nThe program is organized around AI+, Finance+ and Go Global, covering AI, fintech, Web3 and related technology sectors. The Global Fast Track program offers startup investor matchmaking and meetings with corporate partners.\n\nUse the current agenda to check each session's venue and registration requirements. Conference tickets and startup-program participation have separate application or access conditions.",
     "descriptionSource": {
@@ -348,24 +296,6 @@
       "method": "official-section",
       "pageTitle": "☕Coffee Chat Hangout by Web3 Digest — New Date Coming Soon · Luma",
       "sha256": "9dd5c6d8a4ec65943911932fb3a44c9daed567b1f8dffee39bcef57c929fcddf"
-    }
-  },
-  "premier-labitconf-2026": {
-    "description": "LABITCONF 2026 se celebra el viernes 30 y sábado 31 de octubre en Centro Costa Salguero, Buenos Aires. La edición reúne a la comunidad de Bitcoin, blockchain e inteligencia artificial durante dos días de charlas, experiencias y encuentros.\n\nLa organización recibe propuestas de charlas y solicitudes de acreditación para prensa y medios. Consulta la página oficial para las entradas, la agenda y los participantes confirmados de esta edición.",
-    "descriptionSource": {
-      "url": "https://www.labitconf.com/",
-      "fetchedAt": "2026-10-12T11:25:16.616Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "LABITCONF 2026",
-      "sha256": "0e8c93a9395ec05664f701ce0dba854b97d53accc14887440d4393cb264a9b1b",
-      "evidence": [
-        {
-          "url": "https://www.labitconf.com/",
-          "fetchedAt": "2026-10-12T11:25:16.616Z",
-          "sha256": "6f0aac82e8357646102ec701d3c88ba7226f2fa7e4c10aab5da4bd9febb3393e",
-          "representation": "html"
-        }
-      ]
     }
   },
   "premier-blockchain-summit-latam-2026": {
@@ -465,24 +395,6 @@
       "method": "official-section",
       "pageTitle": "Crypto Fest 2026 | 20 Nov 2026 | 8th Edition | Get Your Tickets",
       "sha256": "ce150729d2f2c1f4120911b7ce8ec012fe9edc70cb1b4bb0dc14d5afcaaa0642"
-    }
-  },
-  "premier-ibt-pune-2026": {
-    "description": "Pune is included in Octaloop's India Blockchain & AI Tour 2026, which connects local developer and founder communities with blockchain protocols, investors and enterprise teams.\n\nThe city ticket link currently leads to the general tour page. A Pune-specific agenda and venue have not been verified from that page; use the organizer's current\n\nregistration information before attending.",
-    "descriptionSource": {
-      "url": "https://indiablockchaintour.com/",
-      "fetchedAt": "2026-10-12T11:25:18.491Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "India Blockchain & AI Tour 2026 - Pune",
-      "sha256": "8b89f4d0a1af489fd86313c66e4bfe1c7c06f341ce13b8a74184ec25de1aa7f3",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/",
-          "fetchedAt": "2026-10-12T11:25:18.491Z",
-          "sha256": "93ac972b8925ea7b59a0ee13c1d7fc1d6a63bb192b125cc02d72f0b1841bd2c9",
-          "representation": "html"
-        }
-      ]
     }
   },
   "premier-ibt-goa-2026": {
@@ -588,84 +500,6 @@
       "sha256": "e2bd3d7dd2c5d290b4366a7e56fa7101c901957ef727193f5a015cde769baa01"
     }
   },
-  "premier-indiabw-2026": {
-    "description": "Hashed Emergent hosts the fourth India Blockchain Week Conference at Fairmont Mumbai on November 1 and 2, 2026. The official week schedule lists 10:00 to 19:00 IST on both days. The conference brings together blockchain developers, founders, protocol teams, investors and institutional and policy participants. Independently organized side events run elsewhere in Mumbai during the week.\n\n### Announced speakers\n\nThe organizer's 2026 speaker lineup includes:\n\n- Eli Ben-Sasson, co-founder and CEO of StarkWare.\n- Keone Hon, GM and co-founder of the Monad Foundation.\n- Dr. Dipesh Shah, executive director of IFSCA.\n- SB Seker, head of APAC at Binance.\n- Aishwary Gupta, global head of payments and RWA at Polygon Labs.\n- Ashish Singhal, co-founder of CoinSwitch.\n- Sumit Gupta, co-founder of CoinDCX.\n- Marcin Kazmierczak, co-founder and COO of RedStone Oracles.\n- Doug Hsu, investor at CMT Digital.\n- Abdulfatai Suleiman, co-founder and CEO of Blockradar.\n- Prabal Banerjee, co-founder of Avail.\n- Tobias Bauer, general partner and co-founder of TBV (TB Ventures).\n- Chibuotu Amadi, CEO and co-founder of Paycrest.\n- Harshit Tiwari, VP of growth at the NEAR Foundation.\n- Ronak Jethava, UAE head at Startale Group.\n\nThe organizer is still finalizing the session agenda.\n\n### Passes and admission\n\n- General includes both conference days, tea, coffee and snacks. Lunch is excluded.\n- Priority adds the Fairmont lunch buffet on both days and eligibility to apply for the Institutional Forum.\n- Priority + Tangem adds a three-card Tangem hardware wallet pack, with the two-day lunch buffet and eligibility to apply for the Institutional Forum.\n- VIP includes Priority benefits and access to the Grand Terminus VIP Lounge. VIP Night access remains subject to confirmation.\n- Executive VIP adds one night at Fairmont and dedicated airport transfers to the VIP benefits.\n- Student includes General benefits, priority workshop access and hackathon eligibility.\n\nThe prices displayed on October 15 are ₹1,749 for General, ₹3,999 for Priority, ₹3,749 for Priority + Tangem, ₹29,999 for VIP, ₹59,999 for Executive VIP and ₹999 for Student, before applicable taxes. The site also flags an October 15 price increase; the organizer's checkout supplies the price payable when booking.\n\nEvery IBW2026 pass, including one already purchased, qualifies its holder to purchase a separate Devcon ticket for US$99 through October 25, 2026. The organizer sends the redemption code by email. Devcon admission requires that additional purchase.\n\nInstitutional Forum seats require a separate application and selection. Its application page asks Priority, VIP and Executive VIP holders to secure their conference pass before applying; the programming team reviews applications and emails its decision.",
-    "descriptionSource": {
-      "url": "https://indiablockchainweek.com/",
-      "fetchedAt": "2026-10-15T08:56:02.106Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "India Blockchain Week 2026",
-      "sha256": "214515a489fbe472a9d2a86d9cd5927ce4ad37f08dad8a2a3803927a9774a8d0",
-      "evidence": [
-        {
-          "url": "https://indiablockchainweek.com/",
-          "fetchedAt": "2026-10-15T08:48:21.812Z",
-          "sha256": "38d5d36875706ef828a2261d44f6cacb3f70bedec2e8bc4a7316dcf8fca2bf47",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchainweek.com/ibw_2026/speakers",
-          "fetchedAt": "2026-10-15T08:56:01.413Z",
-          "sha256": "97f4b8c327dc9deece32fe3e3bcb10ca5dad21ffa0361fca6fdc6b29bb16bcde",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchainweek.com/institutional-forum/apply",
-          "fetchedAt": "2026-10-15T08:56:02.106Z",
-          "sha256": "753388fce4d256fa1afcfa5147d3dea1fa4df214c76458db3f56d8602f809fe5",
-          "representation": "html"
-        },
-        {
-          "url": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-          "fetchedAt": "2026-10-15T08:48:21.232Z",
-          "sha256": "3f186f4cac2fbc7b20b005a2fc5d5287e7837109cf778106dc63a6c3c83b49c1",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-ibw-institutional-forum-11-02": {
-    "description": "Hashed Emergent convenes the IBW Institutional Forum at Fairmont Mumbai on November 1 and 2, 2026. This invitation-only, closed-door forum is a dedicated room within India Blockchain Week Conference, planned for 100 to 120 senior leaders. The format combines keynotes, expert panels and fireside conversations about institutional blockchain adoption.\n\nThe intended participants include Indian banks, NBFCs, payments and capital-markets firms, global financial institutions, enterprise technology and tokenization teams, regulators and policy advisers. The organizer seeks C-suite and director-level participants, including heads of digital assets or blockchain, technology and digital officers, payments and settlement leaders, and treasury and capital-markets product heads\n\nDiscussion areas\n\n- CBDCs and programmable money: conditional disbursements, offline payments and moving the programmable rupee beyond pilots.\n- Tokenization and real-world assets: fractional equities, tokenized funds, custody, infrastructure and applicable rules.\n- Trade finance and settlement: letters of credit, e-way bills and cross-border settlement on shared systems.\n- Capital-markets infrastructure: DLT-based covenant monitoring and regulatory sandbox pilots.\n- Institutional DLT: production systems used by enterprise technology providers across Indian institutions.\n- AI and blockchain: autonomous agents and verifiable onchain infrastructure.\n\nDiscussions follow the Chatham House Rule. Participants may use information from the room without identifying the speaker or their organization.\n\nAttendance requires selection by the programming team. The [delegate application](https://indiablockchainweek.com/institutional-forum/apply) reserves seats for IBW2026 Priority, VIP and Executive VIP pass holders and asks applicants to buy their pass first. The team reviews each application and confirms participation by email. A qualifying pass does not itself secure a forum seat.\n\nThe organizer also accepts proposals to speak, partner or sponsor through the forum page. The names displayed as speakers from previous IBW editions are historical examples, not the forum's confirmed 2026 lineup.",
-    "descriptionSource": {
-      "url": "https://www.indiablockchainweek.com/institutional-forum",
-      "fetchedAt": "2026-10-15T08:56:02.106Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "IBW Institutional Forum",
-      "sha256": "cdbc72b0fe67bb27955206874fefb3d3ca225942f5fcc4201eb9d1edeed67791",
-      "evidence": [
-        {
-          "url": "https://www.indiablockchainweek.com/institutional-forum",
-          "fetchedAt": "2026-10-15T08:48:22.617Z",
-          "sha256": "e8890e79ce9a354d65f69f81b78484148cf5a68bb4ed813e82bd168c381598db",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchainweek.com/institutional-forum/apply",
-          "fetchedAt": "2026-10-15T08:56:02.106Z",
-          "sha256": "753388fce4d256fa1afcfa5147d3dea1fa4df214c76458db3f56d8602f809fe5",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-future-asset-forum-2026": {
-    "description": "Hashed Emergent and Mugafi convene Future Asset Forum at Fairmont Mumbai on November 1 and 2, 2026, within India Blockchain Week. The invitation-only forum examines ownership and financing in sports, entertainment and media as AI changes production, localization and distribution. The page lists a 09:00 IST start and describes cross-registration with the Institutional Forum\n\nWorking program\n\nThe organizers plan 18 sessions and have published twelve working titles across four parts:\n\n- Asset value: the financial limits of buying only successful titles; the different underwriting problems of franchises, catalogues and production slates; and the legal and commercial treatment of voice and likeness rights.\n- Ownership and financing: debt-based participation, institutional investment in US leagues and Indian franchises, and financial instruments that could support these assets in India.\n- Connecting the assets: a live look at disconnected fan datasets, the wider economics of a stadium event, and Indian law concerning provenance.\n- Production and demand: AI's effect on production budgets, the business of physical venues and live attendance, and prospective buyers of these assets in 2031.\n\nThe proposed discussion format asks each panelist to commit in writing to sharing one previously unpublished figure in the room, off the record. Speaker names are published after the organizers receive written confirmation\n\nParticipation\n\nSeats are allocated by participant category rather than sold as public tickets. The intended allocation is 40% rights holders and media operators, 20% AI and technology companies, 20% capital providers and family offices, 10% distribution and platforms, and 10% policy, legal and press participants. These are the organizers' allocation targets.\n\nThe planned participants include studio principals, franchise and league heads, catalogue owners, personality-rights lawyers, streaming and exhibition operators, venue and live-event businesses, ticketing and payments teams, fan-data platforms, AI companies, structured-finance specialists, insurers and institutional capital providers.\n\nThe [forum page](https://indiablockchainweek.com/future-asset-forum#apply) links applications for partners, sponsors and speakers. The stated process is an application followed by a 30-minute conversation about objectives and category fit, then a tailored proposal within a week. Partnership formats include keynote participation, panels or masterclasses, roundtables or workshops, and demonstrations on the partner floor; availability and pricing are by inquiry.",
-    "descriptionSource": {
-      "url": "https://indiablockchainweek.com/future-asset-forum",
-      "fetchedAt": "2026-10-15T08:48:22.974Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "IBW Future Asset Forum 2026",
-      "sha256": "9a657d69673a5f6ced9381171b18b790e03b88671a26484a82618b65cdb79db0",
-      "evidence": [
-        {
-          "url": "https://indiablockchainweek.com/future-asset-forum",
-          "fetchedAt": "2026-10-15T08:48:22.974Z",
-          "sha256": "9a255bb14766709a9cb707eb4ef7116b03cf14601cbcfc5dcb23a8c1f247fa89",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "premier-devcon-2026": {
     "description": "The Ethereum Foundation hosts Devcon 8 at Jio World Centre in Mumbai's Bandra Kurla Complex from November 3 to 6, 2026. The four-day conference is for developers, researchers, open-source contributors, designers, artists and community organizers working on Ethereum and decentralized systems. Curious beginners are welcome as well as experienced contributors\n\nThe 2026 program\n\nDevcon has nine tracks:\n\n- Core Protocol covers Ethereum research, its roadmap, consensus and staking, including the protocol's longer-term development.\n- Privacy & Consent examines digital identity, self-sovereign identity and consent, alongside the effects of these systems on the communities using them.\n- Security focuses on threat modeling, formal verification and operational security.\n- Futures Worth Building considers coordination, public goods and open source, and how builders, communities and artists can influence technological choices.\n- Users, Builders & Agents addresses wallets, account abstraction and user experience, with attention to security and privacy for people and agents using Ethereum.\n- Rights, Freedoms & Governance uses case studies to examine human rights, DAOs and digital self-governance, including where these tools have failed.\n- Applied Cryptography looks at practical uses of zero-knowledge proofs, multiparty computation and fully homomorphic encryption.\n- Permissionless Networks covers peer-to-peer infrastructure, censorship resistance and connectivity under hostile network conditions.\n- Open & Verifiable Stack examines open hardware, firmware and software, and how to verify the systems beneath an application.\n\nPublished session formats include five-minute lightning talks with two minutes for questions, 20-minute talks with five minutes for questions, 25-minute AMAs, fireside chats or roundtables, and hour-long hands-on workshops. Community hubs provide topic-focused educational spaces alongside coworking, art, music and interactive experiences. Announced speakers include Vitalik Buterin, Audrey Tang, Justin Drake, Roger Dingledine, Sandeep Nailwal, Hart Montgomery, Zachary Williamson and Fatemeh Fannizadeh. These tracks and formats describe the program; they are not a day-by-day session timetable\n\nTickets and attendance\n\nGeneral-admission tickets are sold in limited-quantity waves with purchase windows. The homepage currently lists US$499 when paying in ETH and US$999 in fiat, including 18% GST. Standard inclusions are four-day access, catering, hot drinks and event merchandise, with exceptions for some ticket types. Current availability and inclusions should be checked in the official ticket shop.\n\nCommunity discounts require eligibility verification and a self-claimed discount code. They cover qualifying Indian residents and Ethereum or open-source contributors and participants. Review-based applications include student and Sanctuary Tech Builder tickets; approved applicants receive a voucher to purchase a ticket. The student route requires enrollment in an accredited degree program and relevant academic or community involvement. Short courses, bootcamps and online-only programs do not qualify. The FAQ lists October 23 as the final student application deadline, with responses by October 30.\n\nGeneral-admission tickets are transferable, can be purchased for someone else and allow entry with a QR code. Orders are limited to two tickets. Discounted tickets are non-transferable, must be claimed by the attendee and require ID at registration. Attendees under 16 must come with a parent or guardian who also holds a Devcon ticket.\n\nThe venue is accessible to attendees with disabilities. Sessions will be recorded and streamed on the organizer's YouTube channel. Devcon overlaps with Diwali travel, and the official travel guide includes accommodation and transport information.",
     "descriptionSource": {
@@ -709,216 +543,6 @@
           "url": "https://luma.com/0ej7kbb0",
           "fetchedAt": "2026-10-15T08:48:44.821Z",
           "sha256": "4cea79d385124e7c9e79c5a7aa43260833321c0701a834d77d304b766f1d59e2",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-mip-20-road-to-devcon-10-24": {
-    "description": "ETHMumbai hosts MIP-20: Road to Devcon on Friday, October 30, 2026, from 15:00 to 18:00 IST. The pre-conference developer meetup introduces the Mumbai Improvement Proposal 20 and highlights local Ethereum contributions\n\nWhat to expect\n\nThe session features technical presentations and community discussions:\n- An introduction to the MIP-20 specification and its role in developer tooling, node operations, and ecosystem standards for Mumbai's developer community.\n- Workshops on building decentralized applications with modern Ethereum stacks, account abstraction (ERC-4337), and zero-knowledge toolkits.\n- Hackathon readiness briefings, offering advice on forming teams, identifying bounties, and preparing for ETHIndia and Devcon hackathons.\n- Q&A with experienced hackathon winners and local community mentors, followed by high-chai refreshments and networking\n\nWho should attend\n\nThe meetup is tailored for software engineers, blockchain developers, university students, and hackathon participants looking to level up their technical skills before Devcon 8 begins\n\nVenue and schedule\n\nThe meetup takes place in Mumbai on Friday, October 30, running from 15:00 to 18:00 IST (09:30-12:30 UTC)\n\nRegistration and admission\n\nRegistration is completely free and requires approval on Luma. Laptops are encouraged for developers wishing to participate in interactive code walkthroughs.",
-    "descriptionSource": {
-      "url": "https://luma.com/ndrr1yqe",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "MIP-20: Road to Devcon",
-      "sha256": "b88c8f8add5fbed26f135dea9ac683331fcc2d1b6ab0d1c52589bb99036136dd",
-      "evidence": [
-        {
-          "url": "https://luma.com/ndrr1yqe",
-          "fetchedAt": "2026-10-12T11:41:23.531Z",
-          "sha256": "72579075d09f67f50507679dc60c6722d5bd993d9ed66823f8891863e7ca3c91",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-3doehm1b": {
-    "description": "Orviq Labs presents Run & Rave in Mumbai on Sunday, November 1, 2026, from 06:00 to 08:00 IST. The morning wellness activation blends distance running, electronic music, and community networking ahead of India Blockchain Week and Devcon 8\n\nWhat to expect\n\nRun & Rave kickstarts the week with a sunrise run through the coastal streets of Bandra. A mobile DJ rig guides the group with upbeat house beats, creating an energetic and uplifting rhythm. The route is paved and scenic, offering views of the Arabian Sea. Following the run, participants gather for freshly brewed artisanal coffee, electrolyte drinks, healthy breakfast bites, and relaxed networking with founders, builders, and creators\n\nWho should attend\n\nAll runners, joggers, and walkers of any pace are welcome, from seasoned marathoners to casual morning runners. It is perfect for crypto founders, developers, and creators who want to prioritize health and movement before a hectic week of conferences\n\nVenue and schedule\n\nThe run starts and finishes in Bandra, Mumbai, on Sunday, November 1, beginning at 06:00 IST and concluding by 08:00 IST\n\nRegistration and admission\n\nRegistration is free via Luma. Running shoes and comfortable sports clothing are required. Hydration points are stationed along the route, with baggage storage available at the start point.",
-    "descriptionSource": {
-      "url": "https://luma.com/3doehm1b",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Run & Rave",
-      "sha256": "d4ee5f0687c7a06bf1588bc5c47a6b4ed70f2c31822f62e8f1abcc7510d764e5",
-      "evidence": [
-        {
-          "url": "https://luma.com/3doehm1b",
-          "fetchedAt": "2026-10-12T11:41:37.069Z",
-          "sha256": "1d7b57c5c314dee9afa84573bd5fcf47a84c4f94595dd68ed566b6bf47defd7c",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-defi-security-summit-day-1-11-01": {
-    "description": "The fifth DeFi Security Summit takes place at Courtyard by Marriott Mumbai International Airport on November 1 and 2, 2026, from 10:00 to 18:00 IST each day. It is intended for security researchers, auditors, protocol builders and the wider DeFi community. The venue address is CTS 215, Andheri-Kurla Road, opposite Carnival Cinemas, Andheri East, Mumbai, Maharashtra 400093.\n\nThe organizer has published a [2026 talk directory](https://defisecuritysummit.org/2026/agenda), although its Luma description still says speakers and program details are forthcoming. The directory identifies the following talks with the November 1 and 2 Marriott summit. Individual session times and rooms remain to be assigned.\n\n### Published talks\n\n- Hudson Jameson, head of Web3 at CertiK, revisits the 2017 Parity multisig hacks.\n- Steffen Kux, co-founder and co-CEO of corpus.core, discusses trustless transaction analysis before Ethereum wallet signatures.\n- Dmytro Matviiv, CEO of HackenProof, examines changes in crowdsourced security, including Code4rena and Hats Finance.\n- Natalia Klaus, verification engineer at Runtime Verification, covers a pipeline from production Rust to Lean 4 proofs using AI provers.\n- 0xa5df, senior security researcher at Certora, approaches auditing as system risk management.\n- Kirk Baird, executive director of Sigma Prime, examines single points of failure in blockchain security.\n- Shebin John, senior research engineer at Safe Research, presents a deny-by-default policy engine for Safe.\n- Rahul Saxena, founder of Bluethroat Labs, addresses attestation gaps in private AI and TEE-backed DeFi.\n- Paul Clemson, audit engineer at Quantstamp, examines collateral flows when auditing Polymarket V2.\n- Kalp Shah, smart contract auditor at QuillAudits, discusses circuit-level exploits in DeFi.\n- Jacob Czepluch covers Core Solidity.\n- Michael Lewellen, head of solutions engineering at Turnkey, examines recovery mechanisms as an attack surface.\n- Don Josey, founder of Glossifi, asks how financial incentives affect security judgment.\n- Ofir Eliasi, CTO of Lava Foundation, covers security during live Cosmos-to-EVM migrations and the risks of unaudited RPC infrastructure.\n- Lokesh Joshi, blockchain and AI engineer, discusses autonomous defense for DeFi.\n- Mohamad Mansouri, Web3 security researcher at Dedaub, evaluates AI auditing against real smart-contract audits.\n- Victor Okafor, security researcher at QuillAudits, considers quantum threats beyond post-quantum signatures.\n- George Loukovitis, senior engineer at Dedaub, combines deterministic analysis and language models to detect unsafe ERC-20 behavior.\n- Akand Sitra of Hypernative covers real-time Web3 security monitoring.\n- Gerard Persoon, security researcher at Cantina, examines conversion between EVM bytecode and Solidity.\n- Anu Adeleke of QuillAudits presents a session on vulnerable Daml code.\n- Nemveer, senior security researcher at Certora, discusses ecosystem-specific security lessons from auditing NEAR.\n- Raj Kumar, security researcher at Certora, and senior threat researcher Sabanaku77 examine monitoring internals, chain data and incident response.\n- Henri Binsztok, co-founder and CEO of OKcontract Labs, examines how a multisig can approve an unintended transaction.\n- Uri Kirstein, product manager for Fordefi's blockchain team, discusses information missing from Safe transaction decoders.\n- Igor Gulamov, co-founder of SavantChat, applies AI auditing to consensus, mempools and peer-to-peer systems.\n- Viraz Malhotra, senior blockchain engineer and security researcher, introduces a methodology for AI-assisted auditing.\n- Nicolas Garcia, security researcher at OpenZeppelin, discusses when to deploy an AI auditor and disclose its findings.\n- Jochen Hoenicke, formal verification researcher at Certora, examines a self-liquidation issue in Morpho Midnight involving a callback window.\n- Josselin Feist, security researcher at Aave Labs, addresses security leadership.\n- Jeff Fei, security researcher at Ant International, presents SOAC and zero-trust smart-contract permission governance.\n- Jork Leonhardt, co-founder of Corpus Core GmbH, covers RPC trust failures affecting builders and monitoring tools.\n- Daniel Monzón, offensive security engineer at Halborn, discusses Web3 red-teaming methods.\n- Robert Reith, CEO and co-founder of Accretion and hackhack, examines bugs missed by AI tools.\n- Abhimanyu Nag, engineering manager at Muchlearning/Canvas, models cryptoeconomic attacks and adversaries in DeFi.\n- Andy M. Lee, founder and CEO of Mamori, examines what fuzzing establishes about smart-contract security.\n- Magnus Woodgate, lead security engineer at Asymmetric Research, has two listed talks on post-quantum signatures, stateful risks and Ethereum account security.\n- Joaquin Pereyra, lead security engineer at Coinspect, examines the discovery of and response to the Ill Bloom wallet-generation flaw.\n- Sumanjeet, maintainer of py-libp2p and unified-testing, shares security and operational lessons from py-libp2p and Py-IPFS-lite.\n- Julia Hardy, co-founder and head of investigations at zeroShadow, discusses using money-laundering intelligence to contain active exploits.\n- Christopher von Hessert, head of security at Polygon Labs, presents \"Never Send a Human to Do a Machine's Job.\"\n- Clément Moller, smart contract engineer at Origin Protocol, covers DeFi liveness testing with stateful invariants and replacing a staking oracle with beacon-chain proofs.\n- Davit Kobakhidze of Consensys Diligence discusses AI security challenges looking ahead to 2027.\n- Christian Vari, head of audit operations at Oak Security, presents an adversarial methodology for AI audits and a four-year study comparing audit findings with exploits.\n- Bernardo Codesido, head of security at RootstockLabs, discusses building a lasting crypto security team.\n- Nikita Belenkov, security engineer at Anza, examines running an audit competition.\n- Doris Benda, blockchain security engineer and auditor at ChainSecurity, covers dirty bits in Solidity.\n- Hrishikesh Bhat of Cantina examines the development of crowdsourced security beyond bounties.\n- Sofia Bobadilla, PhD student at KTH Royal Institute of Technology, discusses smart-contract invariants as a defense against attacks.\n- Zakaryae Boudi, founder of Tokenfrastructure Group, examines vulnerabilities created by the interaction of otherwise correct contracts.\n- Petar Calic, protocol lead at Spectra, covers the opportunities and pitfalls of formal verification with AI.\n- Lilian Cariou, security and formal-verification researcher at Certora, examines Aave V4's hub-and-spoke architecture.\n- Ivan Djordjevic, head of security and data protection at Degensoft, discusses the SOC 2 Type 2 observation period in a DeFi organization.\n- Matthias Egli, founding and managing partner of ChainSecurity, reviews hacks since Devcon 7.\n- John Ennis of Safe R&D examines onchain security markets in the context of offensive AI.\n- Elliot Friedman of Solidity Labs covers multisig backdoor detection and laptop security in governance-proposal workflows.\n- Josef Gattermayer, co-founder of ack3, compares frontier models for EVM auditing and examines practical fuzzing with coding agents.\n- Jelle (0xFlint) Goethals, founder of Flint Security, covers x402 integration requirements and indirect dependencies in DeFi trust relationships.\n- Neville Grech, co-founder of Dedaub, discusses symbolic execution for math-heavy code alongside AI tools.\n- Manu Sheel Gupta, technical lead and maintainer for libp2p, IPLD and Multiformats, examines a Gossipsub crash and its implications for AI security and DeFi infrastructure.\n- Peter Kacherginsky, security researcher and author of BlockThreat, surveys DeFi security in 2026.\n- George Kobakhidze of Consensys Diligence presents Certiflai and certification workflows.\n- Dima Kogan, CTO and co-founder of Fordefi, and Yaron Salman, its cryptography specialist, discuss MPC wallets and post-quantum readiness.\n- Kevin Lotz covers formal verification of stake pools and a practical application.\n- Yash Saraswat, smart contract engineer at ether.fi, presents a runtime security framework for liquid staking tokens.\n- Dhairya Sethi of Aave Labs' core smart-contract team and security researcher Tomer Ganor examine rounding and accounting risks in lending protocols.\n- Suryansh Singh, lead blockchain security researcher at OpenZeppelin, discusses security standards and weaknesses in evaluating Web3 AI security tools.\n- Anish Agrawal of Olympix draws lessons about real exploits from mutation testing.\n- Prabal Banerjee, co-founder of Avail, discusses responses to onchain surveillance infrastructure.\n- Yannis Smaragdakis, co-founder of Dedaub, covers reconstructing unverified contracts from bytecode and modeling fund flows using large linear-algebra systems.\n- Aarnav Bos, security engineer at Asymmetric Research, examines exploration and testing of consensus-protocol state spaces.\n- Sergey Khomutinin, senior Solidity engineer at Lido, discusses continuous auditing with language models.\n- nisedo, security engineer at Trail of Bits, presents lessons from AI bug hunting and a short session on evidence, questions and coverage in AI-assisted audits.\n- Rudra Singh of CertiK addresses frontend security audits.\n- Yuri Tkachenko, head of DeFi engineering at Lido, examines audit work after publication.\n- Jason W, security researcher, discusses real-time DeFi threat detection with stream engines.\n- Benjamin Flores, co-founder of Verity, covers formal verification in the context of AI.\n- Griff Green discusses collective approaches to DeFi security and costs.\n- Jan Kalivoda, co-founder of ack3.ai, addresses laptop security and components that audits leave outside their scope.\n- Jonathan Mevs, senior audit engineer at Quantstamp, examines agent-assisted formal verification.\n- Thomas Marques compares a simple LLM pipeline with more complex agent-based approaches.\n- Eugene Mamin, chief technical master at Lido Labs, presents the Lido and Nethermind Evergreen approach to continuous AI-assisted security.\n\n### Tickets and the Devcon continuation\n\nStandard admission costs US$50 for both Marriott summit days. Students can use DSSSTUDENT at checkout for US$10 admission. Registration is through the summit's [Luma page](https://luma.com/9qtxqqxx).\n\nDSS continues on November 3 as a community-led session at Devcon. Devcon admission is separate from the November 1 and 2 summit ticket. The organizer's agenda allows attendees to save a shortlist of talks; saving a talk does not reserve a seat.",
-    "descriptionSource": {
-      "url": "https://luma.com/9qtxqqxx",
-      "fetchedAt": "2026-10-15T09:01:04.016Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "DeFi Security Summit 2026",
-      "sha256": "50b437aecfd743fa16dd56127c765b64c48cd01842dc119ee78b866e5ff30723",
-      "evidence": [
-        {
-          "url": "https://luma.com/9qtxqqxx",
-          "fetchedAt": "2026-10-15T08:48:23.405Z",
-          "sha256": "116bc0739a4fa0adbda17fb56cc09818c954eb46aee4e23b585a44876144b3dd",
-          "representation": "html"
-        },
-        {
-          "url": "https://defisecuritysummit.org/",
-          "fetchedAt": "2026-10-15T08:48:24.013Z",
-          "sha256": "858e896659c3aa7efee6648a074ac1aef77f2bc45d9767e1a80797cea7a14a22",
-          "representation": "html"
-        },
-        {
-          "url": "https://defisecuritysummit.org/2026/agenda",
-          "fetchedAt": "2026-10-15T09:01:04.016Z",
-          "sha256": "858e896659c3aa7efee6648a074ac1aef77f2bc45d9767e1a80797cea7a14a22",
-          "representation": "html"
-        },
-        {
-          "url": "https://defisecuritysummit.org/assets/index-BKtMD3m0.js",
-          "fetchedAt": "2026-10-15T08:59:54.246Z",
-          "sha256": "0962080ef0d689fcd32c48301d45ce721420920bdd5ef572cd2eb4ab61eb7221",
-          "representation": "javascript"
-        }
-      ]
-    }
-  },
-  "india-luma-83ujl6ms": {
-    "description": "Zcash India, Jatin Sahijwani and Anirudh Singh Chouhan host Zcash World in Mumbai on November 1, 2026, from 11:00 to 18:30 IST. The one-day mini-conference is intended for developers exploring zero-knowledge proofs and private payments, students, first-time Zcash users, founders and project teams arriving for Devcon. No previous Zcash experience is required.\n\nThe program combines talks and panels on privacy, zero-knowledge proofs and Zcash with project booths and hands-on activities. After checking in, attendees set up a shielded wallet and receive a ZEC allocation to use at the event. The organizer advertises ZEC for every attendee and a US$500 activity prize pool. These are announced event provisions; no individual allocation amount is specified.\n\nAttendees should bring a charged phone for wallet setup and transactions and plan to stay for the day.\n\nRegistration is free, capacity is limited and host approval is required. The exact Mumbai address is available through\n\nregistration. The organizer will add speaker names and the detailed agenda to the event page.",
-    "descriptionSource": {
-      "url": "https://luma.com/83ujl6ms",
-      "fetchedAt": "2026-10-15T08:48:24.431Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Zcash World - Mumbai",
-      "sha256": "3c8afe6a1d813960709dc592a34346840628739dcb1a434a30ae12075347fbab",
-      "evidence": [
-        {
-          "url": "https://luma.com/83ujl6ms",
-          "fetchedAt": "2026-10-15T08:48:24.431Z",
-          "sha256": "f4386ec1df22cbd9747d299cc6e2a1de2e6d4c4dc3555c0f46cc3c0239de8dc5",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-ravecon-b-ender-11-04": {
-    "description": "Web3 Events presents the Afterhours Mixer: Mumbai on Tuesday, November 3, 2026, from 22:00 IST until 02:00 on Wednesday, November 4. The late-night lounge gathering provides a relaxed environment for international delegates arriving in Mumbai for Devcon 8\n\nWhat to expect\n\nThe mixer offers a welcoming landing pad for the global crypto community:\n- Deep-house and downtempo DJ sets creating a sophisticated, conversation-friendly soundscape.\n- Open bar serving craft cocktails, fine wines, and non-alcoholic beverages alongside late-night finger foods.\n- Dedicated lounge seating clusters for private conversations and deal-making.\n- A chance to reconnect with global peers and meet local Indian founders before the main conference days commence\n\nWho should attend\n\nThe mixer is open to international conference delegates, founders, venture capitalists, protocol engineers, and Web3 executives seeking a sophisticated late-night networking space in Mumbai\n\nVenue and schedule\n\nThe mixer is hosted at a premier lounge in central Mumbai on Tuesday night, November 3, running from 22:00 IST through 02:00 IST on November 4\n\nRegistration and admission\n\nTickets are free via Luma and subject to host approval. Capacity is strictly monitored to prevent overcrowding. Arrive with your confirmation QR code and government ID.",
-    "descriptionSource": {
-      "url": "https://luma.com/1cnairat",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Afterhours Mixer: Mumbai",
-      "sha256": "870e775cac62066d5da7c04e3bcc145594706b7d00829e51b02b7d303743bceb",
-      "evidence": [
-        {
-          "url": "https://luma.com/1cnairat",
-          "fetchedAt": "2026-10-15T08:48:24.446Z",
-          "sha256": "9854e3044980494b65364c9474a3282665d820d9df917cabd39bac4dba7f19e5",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-solana-summit-india-11-02": {
-    "description": "Superteam India hosts Solana Summit India in Mumbai on November 2, 2026, from 10:00 to 19:00 IST. The one-day program is for founders, developers and creators interested in applications and development on Solana.\n\nThe program covers India's Solana ecosystem, real-world asset tokenization, policy and regulation, developer topics and applications being built on the network. Planned formats include talks, panels, presentations and interactive workshops with ecosystem teams. The organizer specifically invites technical perspectives from CTOs, founding engineers and developers working on Solana's engineering problems.\n\nParticipants can test and build ideas and receive feedback on product-market fit. The venue will provide Wi-Fi, power and workstations, as well as food and lounge areas. An informal mixer closes the day.\n\nRegistration is free, but advance\n\nregistration and host approval are required. The exact address is disclosed through\n\nregistration. Onsite\n\nregistration is open from 10:00 to 17:00 IST, within the longer event day. Guests who cannot attend are asked to update their RSVP so a waitlisted applicant can take their place.\n\nProspective speakers can use the organizer's [speaker application](https://airtable.com/appdfQFBoIXdYtre1/shrdAx4411rgtsMIC).",
-    "descriptionSource": {
-      "url": "https://luma.com/solana-summit-india",
-      "fetchedAt": "2026-10-15T08:48:26.066Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Solana Summit India",
-      "sha256": "131929fee4ea7b475bd983d9e37708d814eb155365d2933ab86543f051698cea",
-      "evidence": [
-        {
-          "url": "https://luma.com/solana-summit-india",
-          "fetchedAt": "2026-10-15T08:48:26.066Z",
-          "sha256": "5cf0f620154d73d4a6224ef92945a8869be6b57ecbda958dd5db5a08da96eeb8",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "premier-cypherpunk": {
-    "description": "Web3Privacy Now hosts Ethereum Cypherpunk Congress #3 at Yashwantrao Chavan Centre in Nariman Point, Mumbai, on November 2, 2026, from 10:00 to 19:00 IST. Registration is free through Luma. The event brings together digital-rights advocates, free and open-source software contributors, cryptographers, developers, researchers, artists and legal practitioners. Its 2026 theme, The Ancestral Fork, examines inherited technological and social assumptions about privacy and digital autonomy, with participation from the Global South\n\nTopics and participation formats\n\nThe 2026 program themes cover open-source AI and shared AI resources; responses to internet censorship using tools such as mesh networks and cross-border digital currencies; community-led interactive experiences; and privacy and data-protection questions around Aadhaar, UPI and DigiLocker. Other themes address accessible privacy for inexpensive phones and nontechnical users, and sustainable funding for privacy technology and free software.\n\nThe speaker announcement also identifies confidential computation, encrypted mempools, secure messaging, privacy-preserving identity, self-hosted nodes, stealth-address wallets, Kohaku wallet privacy and alternatives to centralized collaboration software as areas of work represented at the event. These are subject areas, not a timed session schedule.\n\nThe registration page describes a track where privacy-hackathon developers discuss their experience and an activation track proposing demonstrations of Fileverse, Rotki, Fluidkey, Radicle and GnosisVPN\n\nPublished 2026 speakers\n\n- Kurt Opsahl, cybersecurity and civil-liberties policy counsel at Filecoin Foundation.\n- Isabela Fernandes, executive director of the Tor Project.\n- Ahmed Ghappour, general counsel at Flashbots.\n- Vitalik Buterin, Ethereum Foundation.\n- Amir Taaki, founder of DarkFi.\n- Danny O'Brien, senior fellow associated with Filecoin Foundation and EFF.\n- Osama Manzar, founder and director of Digital Empowerment Foundation.\n- Anita Gurumurthy, executive director of IT For Change.\n- Denis Jaromil Rojo, founder of Dyne.org.\n- Faiz Naeem, chief of staff at Access Now.\n- Justin Drake, protocol researcher at Ethereum Foundation.\n- Jordi Baylina, co-founder of Zisk.\n- Kyle Den Hartog, staff cryptographic security engineer at Brave.\n- Harry Halpin, CEO of Nym.\n- Ying Tong Lai, applied cryptographer at Ideal.\n- ml_sudo, lead at Sovright.\n- Auryn McMillan, co-founder of Enclave.\n- Uma Subramanian, co-founder and director of RATI Foundation.\n- Prasanth Sugathan, legal director of Software Freedom Law Center.\n- Juan Benet, Protocol Labs.\n- Sebastian Bürgel, HOPR.\n- Riddhima Sharma, knowledge specialist at Point Of View.\n- Vinay Narayan, associate director of AAPTI Institute.\n- Vijay Krishnavanshi and Miroyato, co-founders of Fileverse.\n- Chris McCabe, co-founder of Session.\n- Nico Consigny, Ethereum Foundation.\n- Peter Van Valkenburgh, executive director of Coin Center.\n- Fatemeh Fannizadeh, legal practitioner working on decentralized computing and digital rights.\n- Kunāl Majumder, Asia-Pacific program coordinator at the Committee to Protect Journalists.\n- Mario Havel, protocol support at Ethereum Foundation and BORDEL.\n- Oskarth, Ethereum Foundation and IPTF.\n- Pol Lanski, Dappnode.\n- Bob Summerwill, head of ecosystem at Strato.\n- Sushimita, independent journalist and researcher.\n- Sam De Silva, independent digital-rights consultant.\n- Will Scott, adoption at Filecoin Foundation.\n- Loring Harkness, Shutter Network.\n- Viktor Trón, founder of Swarm.\n- Devansh Mehta, public-goods specialist formerly at Ethereum Foundation.\n- Mashbean, Ethereum Silviculture Society and Harvard Allen Lab fellow.\n- @manusheel, libp2p maintainer.\n- Sasha Shilina, researcher at Paradigm.\n- Andy Guzman, head of Privacy Stewards of Ethereum.\n- Antonio Seveso, co-founder of Fluidkey.\n- Thomas Thiery, researcher at Ethereum Foundation.\n- alpeh_v, independent engineer.\n- Kieran Mesquita, Railgun contributor.\n- Alexander Urbelis, executive director and chief legal officer at ENS.\n- Chandresh, ETHMumbai core contributor.\n- Daniel Knobelsdorf, digital-rights and decentralized-technology contributor.\n- Daniel Norman, developer at Radicle.\n- Harsh Bajpai, independent Zcash developer.\n- Rahul Rumalla, CEO of Safe Foundation.\n- Hudson Jameson, head of ecosystem at CertiK.\n- Meinhard Benn, co-founder of Freedom Browser.\n- Shady El Damaty, CEO of Human Tech.\n- Shayan Eskandari, founder of Mother Of All VPNs.\n- Polymutex, Walletbeat.\n- Cheeky Gorilla, Protocol Guild.\n- Kate Stapleton, independent contributor.\n\nThe Luma announcement additionally names @kassandraETH of Ethereum Foundation\n\nAttend or contribute\n\nThe free registration covers talks and panels. The organizer welcomes newcomers as well as experienced privacy contributors. Applications are available to [propose a talk](https://tally.so/r/nrOzXl), [volunteer](https://tally.so/r/3lLqKo) or [partner](https://tally.so/r/mVxvgN). The organizer offers priority placement to the first 20 approved volunteers.\n\nThe venue is on General Jagannath Bhosle Road, Nariman Point, Mumbai 400021. The [Congress site](https://congress.web3privacy.info/) carries the current roster and community resources, and the organizer links a Telegram community for updates.",
-    "descriptionSource": {
-      "url": "https://luma.com/spsnos9t",
-      "fetchedAt": "2026-10-15T08:58:39.474Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Ethereum Cypherpunk Congress #3",
-      "sha256": "3ab96db719c42efffc9bb9c9a6bd0ac79d022f8d0bfd732ffb4dc48444251902",
-      "evidence": [
-        {
-          "url": "https://luma.com/spsnos9t",
-          "fetchedAt": "2026-10-15T08:48:25.748Z",
-          "sha256": "3d54f7667e1b639775524435f71751e0fee5a05d771eff1d918e29f62962ea04",
-          "representation": "html"
-        },
-        {
-          "url": "https://congress.web3privacy.info/",
-          "fetchedAt": "2026-10-15T08:57:22.639Z",
-          "sha256": "bc3369a668db73f3da9ffa82bb4d0e6f181b6e8c8a927ba762a5f1b9330bb693",
-          "representation": "html"
-        },
-        {
-          "url": "https://congress.web3privacy.info/data/people.json",
-          "fetchedAt": "2026-10-15T08:58:39.474Z",
-          "sha256": "58a731bd491c3e84b8b0ed4ad62e157cc82d1be832bc5ae736aa46a94bdd6d5d",
-          "representation": "json"
-        }
-      ]
-    }
-  },
-  "ibw-official-onchain-dev-city-india-11-02": {
-    "description": "BackersStage Capital and Capvise Global host Onchain Dev City in Mumbai on November 2, 2026, from 16:00 to 21:00 IST. The organizer plans a venue divided into activity areas for builders, founders, creators and Web3 communities during Devcon week\n\nPlanned activities\n\n- Onchain Street provides the entry and check-in area, with an installation and soundscape.\n- Quest District offers onchain challenges and mini-games tied to NFT badges and leaderboard points.\n- The main stage hosts founder micro-pitches, lightning talks and interactive polls.\n- The community lounge includes DAO and guild meetups and builder coffee sessions.\n- Creator spaces and a press hub support live streams, recaps and interviews.\n- The nightlife area combines music, mocktails and evening conversation.\n\nThe proposed quest sequence starts with minting a City Passport NFT at entry. Participants complete challenges, earn points and badges, and follow a live leaderboard. The organizer advertises partner-funded rewards such as merchandise, hardware wallets, grants, tokens and collectible NFTs. These are planned reward categories, not a published guaranteed payout or fixed prize amount. NFT drops and proof-of-participation features are also listed.\n\nLuma registration is free and requires host approval. The public location currently identifies Mumbai without a specific venue address.\n\nThe organizer welcomes ecosystem partners from L1 and L2 networks, infrastructure and developer tools, funds, ecosystem programs and DeFi protocols. Proposed contributions include hosting a quest, supporting an activity area or the stage, or building the event's digital features. Partnership inquiries go to @theatharvshrivastava on Telegram or atharv@backersstage.com; the BackersStage Telegram channel carries event updates.",
-    "descriptionSource": {
-      "url": "https://luma.com/n0a39ago",
-      "fetchedAt": "2026-10-15T08:48:26.613Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Onchain Dev City - Devcon [8] INDIA 🇮🇳",
-      "sha256": "7d1fdac71cee89442e0971b5847de35401b757c102b775866debe57af3b71b80",
-      "evidence": [
-        {
-          "url": "https://luma.com/n0a39ago",
-          "fetchedAt": "2026-10-15T08:48:26.613Z",
-          "sha256": "85d70c3554ca72330b9d5ab20715f688f1a7448d1d1301438b6aba01ea065c01",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-team1mumbai": {
-    "description": "Team1 India's Mumbai Networking Gala takes place on November 2, 2026, from 18:00 to 22:00 IST. The evening introduces Avalanche, Team1 and projects being built on Avalanche in India, with food, mocktails and time to meet other participants. It is aimed at onchain builders, people exploring the ecosystem, and attendees looking for collaborators, co-founders or investors.\n\nTeam1 describes itself as a network of developers, builders, creators and community members supporting Avalanche through local events, workshops and community projects. The gala includes speed networking alongside its short stage program\n\nProgram in IST\n- : doors open and attendees arrive.\n- : opening remarks by Shriyash Pandey.\n- : introduction to Avalanche, Team1 and the local ecosystem.\n- : first lightning-talk slot.\n- : second lightning-talk slot.\n- : open networking with food and drinks.\n- : merchandise distribution and giveaway.\n- : interviews and photographs.\n- : closing.\n\nRegistration is free and subject to host approval. The organizer shares the exact Mumbai address through registration. The listed hosts are Shriyash Pandey, Team1, Amit Sharma and Akash Bhakat. The two lightning-talk speakers are not named in the published program.",
-    "descriptionSource": {
-      "url": "https://luma.com/Team1Mumbai",
-      "fetchedAt": "2026-10-15T08:48:28.958Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Team1 India: Networking Gala Mumbai",
-      "sha256": "bde33a545dac568fcd5f919bf52724f96f12641703b9c5ccaa3a4e26a23e6e85",
-      "evidence": [
-        {
-          "url": "https://luma.com/Team1Mumbai",
-          "fetchedAt": "2026-10-15T08:48:28.958Z",
-          "sha256": "55408b16e4c52d531fc96fe7e7daaa87b0649bd1225813dd1d0672a432a447ae",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-the-institutional-table-private-dinner-on-tokenization-stablecoins-and-s-11-02": {
-    "description": "QuillAudits hosts The Institutional Table in Mumbai on November 2, 2026, from 19:30 to 22:30 IST, after the IBW conference and before Devcon opens. The invitation-only dinner is planned for 41 guests, with a short QuillAudits introduction followed by moderated discussion.\n\nThe intended participants include heads of digital assets, treasury and product at banks and asset managers; founders and senior executives of tokenization platforms and stablecoin issuers; exchanges; and fund partners with real-world-asset or stablecoin exposure. Regulators and policy leads participate by invitation\n\nDiscussion topics\n\n- Moving funds, bonds and real-estate structures onchain, including ERC-3643, ERC-4626 vaults, NAV oracles, transfer restrictions and compliance controls.\n- Stablecoins as payment infrastructure, including reserve attestations, mint and burn controls, blacklisting, freezing and issuer exploits.\n- Security evidence that boards, regulators and counterparties can request before deploying capital: audits, formal verification, monitoring, key management and incident response.\n- A closed-door review of institutional security incidents in 2026 and the warning signs or controls that could have identified problems earlier.\n\nThe dinner follows the Chatham House Rule and excludes recording, press and slide presentations. Participants may use information from the discussion without identifying its source.\n\nLuma lists free registration, but registering is only a request for a seat. QuillAudits confirms guests personally and sends the exact BKC venue to those confirmed. The event is a seated, moderated dinner rather than a public panel or pitch session.",
-    "descriptionSource": {
-      "url": "https://luma.com/quilla-vmnc",
-      "fetchedAt": "2026-10-15T08:48:28.966Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "The Institutional Table: Private Dinner on Tokenization, Stablecoins and Security | Mumbai",
-      "sha256": "57e197ef9418230f3379f5c799091973e75d623e1dd485dc9416efcfc68963b6",
-      "evidence": [
-        {
-          "url": "https://luma.com/quilla-vmnc",
-          "fetchedAt": "2026-10-15T08:48:28.966Z",
-          "sha256": "e34c3fa9f759503bd9af26bea2ad296be932e97c0e537bc2dae713f906c22be4",
           "representation": "html"
         }
       ]
@@ -973,24 +597,6 @@
           "url": "https://luma.com/h0x443s9",
           "fetchedAt": "2026-10-15T08:48:31.262Z",
           "sha256": "ccbb99b19bae436c3ddded595f40b2a028fd54b5f58885d90c294b5a90e82758",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-08ogvz1i": {
-    "description": "Infini3's Ready for the Run meetup in Mumbai takes place on November 3, 2026, from 12:00 to 15:00 IST. The Mumbai stop has a Capital theme, bringing AI and Web3 builders into conversation with investors and other people funding their work. Founders, traders, researchers and people new to AI or Web3 are also welcome.\n\nThe format combines discussion, live polling and informal conversation about the next market cycle. Participants can share how they are preparing, positioning their projects or investments, and assessing the direction of AI and Web3. The organizer intends to collect views and sentiment across a planned nine-city meetup circuit.\n\nRaajeev Anand of TechHybr co-leads the circuit. Infini3 is the events and media arm of 28° North, which advises early-stage Web3 and AI startups.\n\nRegistration is free and requires approval. The form offers Degens, Founder, Builder, Investor, KOL / Creator, Trader and Student ticket categories so applicants can select their role. The exact Mumbai venue is shown through\n\nregistration and is not published on the public event page.",
-    "descriptionSource": {
-      "url": "https://luma.com/08ogvz1i",
-      "fetchedAt": "2026-10-15T08:48:32.354Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Ready for the Run @ Mumbai",
-      "sha256": "c885bda0a4f19f1f92f1c7ada2a25c473028d0dc93f2eee887c00cd59951606f",
-      "evidence": [
-        {
-          "url": "https://luma.com/08ogvz1i",
-          "fetchedAt": "2026-10-15T08:48:32.354Z",
-          "sha256": "81251be7734bacd1acd64d36050f7fb1476401acf095b850809026e63294891f",
           "representation": "html"
         }
       ]
@@ -1500,66 +1106,6 @@
       ]
     }
   },
-  "premier-ibt-mumbai-2026": {
-    "description": "Octaloop hosts the Mumbai edition of the India Blockchain & AI Tour 2026 on Friday, October 31, from 10:00 to 17:00 IST. The day-long conference explores the intersection of decentralized technology, machine learning, and digital public infrastructure in India\n\nWhat to expect\n\nThe summit features keynote presentations, panel sessions, and technical product showcases:\n- High-level panels examining the convergence of decentralized computing, decentralized physical infrastructure (DePIN), and sovereign AI.\n- Architecture sessions covering AI agent coordination on EVM chains, zero-knowledge inference, and cryptographic verification for autonomous models.\n- Institutional discussions on regulatory policy, digital asset compliance, and Web3 enterprise integration in Bharat.\n- Networking breaks, sponsor exhibitions, and executive roundtables connecting founders with venture capital funds\n\nWho should attend\n\nThe event is designed for software engineers, blockchain architects, AI researchers, Web3 founders, enterprise technology executives, and angel investors active in the Indian tech ecosystem\n\nVenue and schedule\n\nThe conference takes place at a premier hospitality auditorium in Mumbai on Friday, October 31, 2026, running from 10:00 to 17:00 IST\n\nRegistration and admission\n\nTickets and registration passes are available through the official India Blockchain Tour portal. Early registration is recommended to guarantee admission and access to conference recordings.",
-    "descriptionSource": {
-      "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "India Blockchain & AI Tour 2026 - Mumbai",
-      "sha256": "502e6aad49134bc81041aba639afd8be533d004afc8eec851824eaa590db07e6",
-      "evidence": [
-        {
-          "url": "https://konfhub.com/india-blockchain-tour-2026-mumbai-node",
-          "fetchedAt": "2026-10-15T08:48:21.945Z",
-          "sha256": "5393ff88d527e5b859b1ff70f8e9acbe0a3b850d41b9a57f2463c68741eaa16a",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/mumbai",
-          "fetchedAt": "2026-10-15T08:56:00.428Z",
-          "sha256": "5d807588befe73405ca41ef06bca8647cf3bb69e58eac4dedef3c5206dc0ce7d",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchaintour.com/",
-          "fetchedAt": "2026-10-15T08:48:23.510Z",
-          "sha256": "bc353148af4e2c68ef1630811b9bdb0158b34dadb2c40147b788a95e5c4bb6e7",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/mumbai/ticket",
-          "fetchedAt": "2026-10-15T08:48:22.555Z",
-          "sha256": "bd991a8ee5216c5b5b7c527793d005506efb0ce7fad8eb0d1eb6ceec2fe1c35f",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-ibw2026-pre-conference-vip-night-10-31": {
-    "description": "Hashed Emergent and India Blockchain Week present the IBW2026 Pre-Conference VIP Night in Mumbai on Saturday, October 31, 2026, from 19:00 to 23:00 IST. The invitation-only evening gathers global protocol leaders, institutional investors, and conference speakers ahead of the main week\n\nWhat to expect\n\nThe evening offers a private, upscale networking environment with curated hospitality:\n- Welcome addresses by Hashed Emergent partners and India Blockchain Week chairs, outlining key initiatives and ecosystem milestones for the upcoming conference.\n- Informal executive discussions on cross-border venture capital allocation, protocol governance, and sovereign Web3 infrastructure.\n- Premium dinner service, hand-crafted cocktails, and lounge music designed to facilitate meaningful conversations without stage interruptions\n\nWho should attend\n\nAttendance is reserved for IBW VIP Pass holders, Executive VIP ticket holders, venture fund general partners, protocol executives, and keynote speakers visiting Mumbai for India Blockchain Week\n\nVenue and schedule\n\nThe VIP reception takes place at an exclusive rooftop lounge in Mumbai on Saturday, October 31, from 19:00 to 23:00 IST\n\nRegistration and admission\n\nAdmission requires an active IBW VIP or Executive VIP conference registration pass. Confirmed guests receive individual venue directions and door clearance instructions via email.",
-    "descriptionSource": {
-      "url": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "IBW2026 Pre-Conference VIP Night",
-      "sha256": "64497887a062b058d6185533da800a477458df027bbca0ce558332e6e335c386",
-      "evidence": [
-        {
-          "url": "https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/htmlview/sheet?headers=true&gid=0",
-          "fetchedAt": "2026-10-15T08:48:21.232Z",
-          "sha256": "3f186f4cac2fbc7b20b005a2fc5d5287e7837109cf778106dc63a6c3c83b49c1",
-          "representation": "html"
-        },
-        {
-          "url": "https://indiablockchainweek.com/",
-          "fetchedAt": "2026-10-15T08:48:21.812Z",
-          "sha256": "38d5d36875706ef828a2261d44f6cacb3f70bedec2e8bc4a7316dcf8fca2bf47",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "premier-ethmumbai-2026": {
     "description": "ETHGlobal Mumbai is an in-person hackathon from November 5 to 7, 2026, at Jio World Convention Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai.\nThe program combines project building with technical mentorship, workshops and feedback sessions\nParticipation and project tracks\nApplications are assessed individually.\nHackers may work solo or in teams of up to five, but every member must be accepted and confirm their own place.\nThe organizer's public registration data lists November 3 at 23:59 IST as the application deadline.\nAccepted hackers confirm attendance with an ETH commitment stake.\nFor an in-person event, its return requires official check-in, physical attendance and a project submission before the deadline; incomplete projects can still qualify for the stake return.\nETHGlobal says returns normally take up to four weeks after the event.\nApplicants unable to stake because of financial constraints can contact the organizer about alternatives.\nThere are three ways to build:\n- Classic / From Scratch: Project-specific code, designs and assets must begin during the hackathon.\nPublic libraries and starter kits are allowed.\n- Extend Open Source: Teams add substantive new work to an existing open-source codebase and identify what predates the event.\n- Ship a Feature: Teams add new functionality to an existing product, including a private or commercial product.\nNew parts submitted through the continuity tracks must remain open source, and partner-prize eligibility depends on the relevant track rules.\nTeams must disclose pre-existing work in writing to ETHGlobal, document it in their submission and maintain a meaningful version-control history.\nAI tools are allowed with attribution: submissions should identify AI-assisted code or assets, retain meaningful human contributions and include the specifications, prompts and planning files used in spec-driven workflows.\nEvent Discord channels support announcements, team formation and mentorship.\nDuring the hackathon, mentors help with technical problems and project feedback.\nParticipants under 18 need a separately submitted parent or guardian agreement.\nIn-person attendees must check in and wear their event wristband throughout the event\nSubmission and judging\nProjects are due through the Hacker Dashboard by November 7, 2026, at 09:00 IST; late submissions are not accepted.\nThe submission includes a title, description and repository or equivalent project files, with new work distinguished from reused material.\nAn optional demo video must be two to four minutes long and at least 720p.\nThe organizer's video rules prohibit sped-up recordings, mobile-phone recordings, AI voiceovers and music-and-text-only explanations.\nTeams can choose finalist judging plus partner prizes, or partner prizes only.\nThey may select up to three partner prize programs; multiple tracks from one partner count as one program.\nFinalist judging requires a live presentation with four minutes for the demo and three minutes for questions.\nJudges consider technical difficulty, originality, practical completeness, usability and the project's distinctive qualities.\nThe detailed judging guide says partners assess submitted materials and that booth presentations are optional for feedback.\nPartner winners are announced during the closing ceremony\nAnnounced partner awards\nThe prize page lists World at US$12,500; ENS at US$10,000; 1inch at US$7,000; Definitive and Chainlink at US$5,000 each; and 0G, Uniswap Foundation, Arc, Hedera, Arkiv, Whitechain and Ethereum Foundation at US$15,000 each.\nThese are announced partner prize allocations, with awards subject to each partner's requirements.\nMost partners have not yet published their detailed criteria.\n1inch has published an Aqua application challenge for a DeFi position demonstrated through test scripts or a user interface.\nIts main US$5,000 pool is split into US$2,500, US$1,500 and US$1,000 awards.\nA separate continuity-track pool offers US$1,500 and US$500.\nEntries must use official Aqua/SwapVM contracts, demonstrate onchain token transfers in the final demo and provide a proper Git history; local forks and modified SwapVM redeployments are allowed.\nProjects using SwapVM receive additional judging consideration.\nDefinitive offers US$2,500 for a social trading application using Flash advanced orders and a separate US$2,500 continuity-track award for a creative Flash integration.\nExamples include copy trading, shared signals, agent-operated products, multi-agent workflows and voice or chat trading interfaces.\nBoth challenges require a working trading flow through Flash API or Flash MCP advanced orders and onchain execution in the final demo.\nEntrants must also share a short product video on Discord and X, tagging @DefinitiveFi on X.\nThe continuity award considers originality, technical creativity and the quality of the demonstration.\nThe [Mumbai submission guide](https://ethglobal.com/events/mumbai/info/details), [partner prize requirements](https://ethglobal.com/events/mumbai/prizes) and [ETHGlobal rules](https://ethglobal.com/rules) give the participation and award conditions.",
     "descriptionSource": {
@@ -1664,23 +1210,6 @@
           "fetchedAt": "2026-10-15T08:57:55.392Z",
           "sha256": "679ed6c9d0429ff70e40268f049e7a8ee10b85ac19618a25ffa37d3001f320a1",
           "representation": "html"
-        }
-      ]
-    }
-  },
-  "luma-batch-evtxsQpQLAW6ikXL": {
-    "description": "This Kyoto gathering marks the anniversary of the Bitcoin white paper with two sessions: a Bitcoin study group from 13:30 to 15:00, followed by a discussion of cypherpunk history from 16:00 to 17:30. Everyone is welcome, and attendees may come and go between sessions. Nostr users can also register through the organizer's linked Nostr site.\n\n日本語の開催案内:\n\nどなたも参加歓迎! 「東京ではなく京都で」をコンセプトにイベントを開催します。\n\nビットコインのホワイトペーパの公開日にちなみ2部構成にてビットコイン勉強会とサイファーパンクの歴史を議論するイベントです。 1部:ビットコイン勉強会 13:30~15:00\n\n2部:サイファーパンクトーク 16:00~17:30\n\n出入り自由!ゆったりとした雰囲気で交流しましょう\n\nNostr民は以下のサイトより参加登録可能 https://npub1lg9whpm99hhaghtqf7qdku44ypdm0e7lvfcdmvzcz0ckzxpjx3lsp5htk4.nsite.run/",
-    "descriptionSource": {
-      "url": "https://luma.com/fd2jiski",
-      "fetchedAt": "2026-10-14T11:49:50.261Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Privacy,Technology,and Bitcoin",
-      "sha256": "cd28b6cefe2a49a0bb523d54d2e6d41b86998fbb178df3cc7c41c545bd95b97f",
-      "evidence": [
-        {
-          "url": "https://luma.com/fd2jiski",
-          "fetchedAt": "2026-10-14T11:49:50.261Z",
-          "sha256": "0004a8d48d1420081fa6f54acb753c5dd177a21277f8e4888a383efc2e807b3c"
         }
       ]
     }
@@ -1880,16 +1409,6 @@
       "sha256": "48d32dcd1246b012e5d7558662b2dbfcc914bc67236053e4851f464d9d0e4837"
     }
   },
-  "luma-batch-evt4MMdjvkDdqk5f": {
-    "description": "AI Startup Rodeo Edition 02 - Austin\n\nOctober 30th, 2026 - 8AM-5PM\nQ Branch - 200 E 6th Street, Suite 300 - Austin, TX\n\nLess Keynote. More Demo.\n\nAI is changing how software is built. Bitcoin is changing how software moves value. AI Startup Rodeo brings the people building both into one room.\n\nThis is not a passive, theory-first conference built around generic predictions. It is a builder-focused gathering centered on what is useful right now: what teams are creating, what is working in production, where systems break, and how ambitious ideas become functioning products.\n\nWhy This Event Exists\n\nThe Intersection That Matters:\n\nAI is creating new ways to build, automate, reason, and interact with software\n\nBitcoin and Lightning are creating open infrastructure for programmable, internet-native value\n\nAs agents become more capable and software becomes more autonomous, questions around identity, incentives, payments, security, infrastructure, and trust become increasingly connected\n\nAI Startup Rodeo brings these communities together to examine what is being built now and what becomes possible next\n\nWhat You'll Experience\n\nTechnical Deep Dives Across the Stack:\n\nAI agents and tool-using systems\n\nVibe coding and AI-accelerated software development\n\nMCP security and agent guardrails\n\nProduction architecture and infrastructure\n\nLLM performance and cost optimization\n\nFull-stack AI product development\n\nBitcoin and Lightning-enabled payments\n\nDeveloper tools and emerging technical workflows\n\nLive product demonstrations from builders doing the work\n\nThe Program Is Shaped Around:\n\nPractical knowledge\n\nReal implementation decisions\n\nHonest lessons from people actively building and operating technology\n\nWho Should Attend\n\nFull-stack developers and AI engineers\n\nBitcoin and Lightning developers\n\nStartup founders and indie hackers\n\nProduct builders and technical operators\n\nInfrastructure, platform, and security engineers\n\nInvestors looking to meet technically credible founders and builders\n\nEcosystem partners supporting AI and Bitcoin innovation\n\nAnyone actively building or evaluating AI, agents, payments, or developer infrastructure\n\nYour Ticket Includes\n\nEverything you need for a full day of building and connecting:\n\n Full-day access to AI Startup Rodeo\n\n Breakfast, coffee & beverages all day\n\n Lunch by Chef Johnny Ochoa\n\n Talks, panels & live demos\n\n AI × Bitcoin builder sessions\n\n Networking with founders, developers, operators & investors\n\n Happy Hour Afterparty with free drinks for ticket holders\n\n Wristband provided for free drink access\n\n A full day at Q Branch in downtown Austin\n\nWhat You'll Get From the Day\n\nSee what other builders are actually shipping\n\nLearn from real technical and product decisions\n\nUnderstand the tradeoffs behind AI and Bitcoin products\n\nDiscover emerging tools, architectures, and workflows\n\nMove beyond surface-level conversations and trend commentary\n\nMeet developers, founders, operators, investors, and potential collaborators\n\nPressure-test your ideas through substantive conversations\n\nLeave with greater clarity, stronger connections, and practical momentum\n\nLocation & Logistics\n\nVenue: Q Branch in Suite 300\nAddress: 200 E 6th Street, Suite 300, Austin, TX\nDirections: Once you enter the building, take the elevator to the 3rd floor and follow the signs for the event.\n\nTransportation:\n\nParking is available downtown\n\nUber and robotaxis are recommended for getting to and from the event\n\nPay With Bitcoin\n\nLooking to purchase your ticket via Bitcoin? We've made it seamless:\n\n Scan to Pay via Lightning Network: https://pay.zaprite.com/pl_k5Gb441gak\n\nQuick, secure, and built by Zaprite, a local Bitcoin startup.\n\nBuilt for Builders Who Ship\n\nCome see what builders are creating, sharpen your understanding of the AI and Bitcoin landscape, challenge your assumptions, and meet people who can help move ambitious ideas forward.\n\nReserve your place and join the room.\n\n Register (Card): https://luma.com/mydv5rsq\n Pay with Bitcoin (Lightning): https://pay.zaprite.com/pl_k5Gb441gak\n Learn More: https://aistartuprodeo.com\n\nCome ready to build, learn, connect, and ship what's next.",
-    "descriptionSource": {
-      "url": "https://luma.com/mydv5rsq",
-      "fetchedAt": "2026-10-12T11:41:27.923Z",
-      "method": "reviewed-stored-organizer-copy",
-      "pageTitle": "AI Startup Rodeo @ Austin Tech Week '26 October 30th",
-      "sha256": "d0b7d5bc4cdb75e7281be9c40ba183887630663a06d50547164b9298e7a06353"
-    }
-  },
   "premier-bigwhale": {
     "description": "In November 2026, the inaugural edition of the Geneva Summit takes place in Geneva. Join a cohort of 300 hand-picked decision-makers from leading banks and asset management firms to define the standards of tomorrow's finance industry together.\n\n## Program\n\nTwo days of panels, workshops and closed-door sessions cover custody and institutional infrastructure, stablecoins and cross-border settlement, real-asset tokenization, regulated AI agents and capital strategy. All discussions are held under the Chatham House Rule, with no recordings or press access. Three sponsorship levels are available, and a dedicated room block is reserved at Hotel President Wilson for participants. The published program spans custody and institutional infrastructure, stablecoins and cross-border settlement, real-asset tokenization, regulated AI agents and capital strategy, with institutions such as JP Morgan, BlackRock, Franklin Templeton, BNP Paribas, Societe Generale and KPMG represented in the room.\n\n## Attendance\n\nThe Summit is invitation-only and reserved for senior decision-makers from financial institutions, asset managers, regulators and enterprise firms. Corporate members of The Big Whale receive priority access. No participation fee applies; attendance conditions are communicated after application approval.\n\n## Venue\n\nHotel President Wilson, 47 Quai Wilson, 1211 Geneva, Switzerland. The summit runs on 12-13 November 2026 with plenary, breakout, dining and networking spaces.",
     "descriptionSource": {
@@ -1927,34 +1446,6 @@
       "method": "reviewed-stored-organizer-copy",
       "pageTitle": "Digital Asset Summit London 2026",
       "sha256": "cde413a2242ca22b9e742a6f5f81097303af7339591cb398c77481c367659bf7"
-    }
-  },
-  "curated-edge-city-india-2026": {
-    "description": "Edge City India is a three-week popup village in Mandrem, North Goa, from October 11 to November 1, 2026. Founders, researchers, engineers and creators live and work around The Circle's beach-facing coworking hub. The program includes coworking, talks, workshops, salons and demo days.\n\nThe first week, October 11 to 17, focuses on new urbanism, energy, food systems and education. October 18 to 24 covers longevity and consciousness. The final week, October 25 to November 1, focuses on deep tech, AI, decentralized technologies, governance, policy and hackathons.\n\nThe announced Web3-related programs include Cross Margin Labs' Aqua0 DeFi residency, Hacker House Goa with 2:47PM Studio from October 28 to 31, and an October 30 Project Odin workshop with the Ethereum Foundation Funding Coordination team on sustainable funding for open-source software and digital infrastructure. Light DAO and SingularityNET also host a residency. These programs sit within the wider village rather than replacing its full date range.\n\nApplications are reviewed on a rolling basis. Accepted applicants receive a ticket-purchase link, and payment confirms their place. Tickets include village programming, coworking and community activities, but not accommodation or most meals. Joining a residency is optional. Tickets are non-refundable; the organizer allows date changes or transfers to another attendee. Daily clock times are not confirmed for the village as a whole.",
-    "descriptionSource": {
-      "url": "https://www.edgecity.live/india26",
-      "fetchedAt": "2026-10-16T08:54:17.307Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Edge City India 2026Edge City India 2026",
-      "sha256": "f0b9b7033a82afb00f72096784d142d3b9e0c981a40c484eabd92293ea187d0a",
-      "evidence": [
-        {
-          "url": "https://www.edgecity.live/india26",
-          "fetchedAt": "2026-10-16T08:54:17.307Z",
-          "sha256": "32b4e98f78730e95357c78c1815674c60210a996a7a0c1fb8f213a34a3d5281b",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "luma-host-evt-evt-T1nhxzU2JSJPAgq": {
-    "description": "Members of Light DAO's leadership recently participated in Edge Esmeralda and came away feeling it was one of the most impressive, inspiring and transformative business gatherings we had ever experienced - because it was not a conference, retreat or summit.\n\nIt was a Society Incubator - an extraordinary integration of worlds that are rarely found in one place.\n\nIn a single day, you might:\n\n Begin the morning with a tea ceremony, breathwork or yoga\n\n Move into a talk with brilliant researchers, founders and investors on frontier science and emerging technology\n\n Spend a few hours building software, testing experimental health wearables, collaborating in a maker space, or creating in a media lab\n\n Head into nature, join a wellness session, or get absorbed in a discussion on the latest in AI agents, fintech or longevity\n\n Continue the conversations over dinner late into the evening - or end the night with music, ecstatic dance or a calming sound bath\n\n For families, dedicated programs for kids and teens, starting at age 4, offer opportunities to play, learn, create and build within their own community\n\n Alongside all of this are deep conversations about consciousness, philosophy, society and human flourishing\n\nIt felt like stepping into a living laboratory for the future - a temporary village designed to explore and experiment with how we might live, work, learn, build and thrive differently.\n\nIt offered a glimpse of what the world could look like when innovation, human flourishing and community are developed together.\n\n## This is Edge City.\n\nEdge Cities are 3-4-week Living Labs and Society Incubators - international popup villages where frontier technology, science, entrepreneurship, consciousness, culture, art, well-being and community are not separate tracks, but part of one shared environment.\n\nEdge Cities have already taken place in Patagonia, Chiang Mai, Cape Town and Esmeralda, two hours north of San Francisco.\n\nEdge Esmeralda - June 2026\n\n- 850 residents from 60+ countries\n- Nearly 300 stayed for the full month\n- 800+ sessions and experiments\n- Families came with 48 kids\n\nWhat made it so extraordinary was being surrounded by brilliant, conscious innovators genuinely committed to advancing humanity - with enough time together for real relationships, collaborations and radical ideas to develop.\n\n[www.EdgeEsmeralda.com](https://www.EdgeEsmeralda.com)\n\nThat experience convinced us that Edge City offers something unusually valuable for the Light DAO community.\n\nSo this October, we're taking our community to the next Edge City.\n\n## The Next Edge City: Goa, India\n\nOctober 11 - November 1, 2026\n\nWe're taking our community to Edge India in Goa - a three-week Living Lab and Society Incubator with hundreds of participants, approximately 65% coming from outside India.\n\nLight DAO will have our own RESIDENCY within the larger Edge India community, so our members can take part in the full Edge experience while also connecting more intimately with our own community.\n\n## A Living Lab Created by Its Community\n\nOne of the things that make Edge Cities especially unique and powerful is their unconference-style format. Much of the experience is created by the participants themselves - through the talks, demos, experiments and working groups they lead around the ideas and projects they care most about.\n\nLight DAO will also host more intimate gatherings within our own Residency, led by our guests.\n\nOnce registered, Light DAO Owner Members are welcome to contact us with ideas you might like to lead or contribute to. We can't guarantee a place in either the Light DAO or Edge programming, but we'd love to hear what you are most excited to share.\n\nThat participatory spirit is part of what makes Edge a true Living Lab: the community does not simply attend the experience - it helps create it.\n\n## A Special Light DAO + SingularityNET Residency\n\nWe're delighted to be partnering with SingularityNET for a 3-week Light DAO + SingularityNET Residency at Edge India. This is the first collaboration of its kind we've run with the SingularityNET team.\n\nEveryone racing toward AGI is making the same bet: that a bigger model gets there. SingularityNET is not.\n\nLed by Dr. Ben Goertzel, who launched the term and concept of Artificial General Intelligence, the team scales Beneficial General Intelligence on Hyperon, a cognitive architecture with two decades of research behind it. It holds knowledge, goals and decisions in a form you can inspect, shows its reasoning, and runs under explicit permissions - which is what makes it deployable inside real institutions.\n\nThe residency puts you in the room with the people building it. Talks, working sessions and open build time for developers, founders, researchers, investors, and anyone serious about AGI, ASI and beneficial technology.\n\nBring what you are already building. Leave with something concrete: a technical integration, a partnership, an investment conversation, or a prototype you put together on-site at Edge India.\n\n## Why Join the Light DAO + SingularityNET Residency?\n\nIn addition to the full Edge India experience, our Residency gives you a more intimate community to connect, collaborate and build with throughout your stay, including:\n\n Light DAO + SingularityNET talks, working sessions and open build time\n\n More intimate conversations and collaborations within our residency group, particularly with SingularityNET's leadership and tech team.\n\n Light DAO-organized meals, including opportunities for participants to lead topic conversations\n\n Optional group outings and shared experiences\n\n Opportunities for Light DAO Owner Members to propose topics they may want to lead or contribute to\n\n A shared home base at our beachfront resort\n\nThink of our residency as your home community within the larger Edge India Living Lab.\n\n## What Makes Edge Cities a Unique Living Lab + Society Incubator\n\nHear Edge Cities co-founder Timour Kosters talk about the multidisciplinary, multigenerational and global vision behind Edge Cities - including its unconference format and experiments.\n\nHe shares how the experience stretches people's sense of what is possible, helps them embody that expansion, and activates new collaborations and directions. In 1-3 weeks, many participants accelerate results that might otherwise have taken months or longer.\n\nThe Edge experience is designed around focused work, collaboration, wellness, community and time to enjoy Goa.\n\nYour Edge Pass includes the full Edge India experience - programming, coworking, wellness, community gatherings and more.\n\n## Pricing\n\nEdge India Pass\n\nPrices increase weekly\n\n- 2-3 weeks (same price): $1,500-$2,000\n- 1 week: $750-$1,000\n- Day pass: $150-$200\n- Indian citizens: 50% discount\n\n Our Beachfront 4-Star Resort\n\n[www.RivaResorts.com](https://www.RivaResorts.com)\n\nOur Light DAO + SingularityNET Residency will be based at Edge India's central hotel.\n\n- Private room + breakfast: $100 per room/night\n- Lunch + dinner: approximately $30 - 50/day\n  Your choice - at the resort or anywhere in Goa\n\nYes - you get your own private room. At $100/night including breakfast, this is an exceptional value for a beachfront 4-star resort.\n\nIf you're coming as a couple, it is the same $100/night including breakfast for 2!\n\nRoommates also the same $100/night!\n\nLunches, dinners and excursions are paid for individually, giving you the flexibility to join our residency plans, other Edge activities, or your own plans in Goa.\n\n## Joining the Light DAO + SingularityNET Residency\n\nEdge Cities are curated communities with an application and approval process.\n\nLight DAO Owner Members and friends we already know:\nPlease RSVP here on Luma. You will automatically be approved for Edge India through our Residency.\n\nIf you are new to us:\nPlease RSVP here on Luma and complete the registration questions thoughtfully. Thank you.\n\nOnce approved through the Light DAO + SingularityNET Residency, you will not need to complete a separate Edge City application.\n\nReady to Join?\nChoose one of the two ticket options above.\nOnce approved, we'll send you:\n\n- the direct link to purchase your Edge ticket at the current lowest price\n- the resort reservation link\n\nCome experience our collaboration between Edge Cities, SingularityNET and Light DAO - where frontier ideas, deep community and real opportunities to build and collaborate come together in one Living Lab.\n\nYou may leave with a partnership, a prototype, a new collaborator, or an entirely new direction you had not imagined before joining this unique Society Incubator.",
-    "descriptionSource": {
-      "url": "https://luma.com/LightDAOEdgeCity",
-      "fetchedAt": "2026-10-12T11:25:01.301Z",
-      "method": "reviewed-stored-organizer-copy",
-      "pageTitle": "A Global Living Lab: Light DAO's Next International Gathering",
-      "sha256": "80307a656487707be7c4ebbf4ba61ba1a3e6b88ff82c8546a751e811723d5682"
     }
   },
   "curated-digital-assets-forum-new-york-2026-11-13": {

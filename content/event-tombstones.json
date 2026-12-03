@@ -949,8 +949,7 @@
   "luma-crypto-ojo8Xh2wktYW9od": {
     "until": "2027-10-20T03:31:30.822Z",
     "slugs": [
-      "luma-crypto-ojo8xh2wktyw9od",
-      "robot-hack"
+      "luma-crypto-ojo8xh2wktyw9od"
     ]
   },
   "luma-crypto-gNAU0bATPxVTH63": {
@@ -11029,6 +11028,864 @@
     "slugs": [
       "future-value-ai-tokenised-assets",
       "discovery-evt-1dcdrdojah9dbml"
+    ]
+  },
+  "premier-indiabw-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibw",
+      "w3v-india-blockchain-week-2026",
+      "premier-indiabw-2026",
+      "indiabw-2026"
+    ]
+  },
+  "premier-labitconf-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "labitconf",
+      "premier-labitconf-2026",
+      "labitconf-2026"
+    ]
+  },
+  "premier-cypherpunk": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ethereum2",
+      "ethereum-cypherpunk-congress",
+      "ecc3",
+      "ibw-official-ethereum-cypherpunk-congress-3-11-02",
+      "india-luma-spsnos9t",
+      "eccm",
+      "w3v-ethereum-cypherpunk-congress-mumbai",
+      "ecc3i2ont",
+      "ethorg-ethereum-cypherpunk-congress--3mumbai--indianov-2-",
+      "cypherpunkmumbai",
+      "premier-cypherpunk",
+      "cypherpunk"
+    ]
+  },
+  "side-ibw2026-pre-vip-night": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-pre-vip-night",
+      "ibw2026-pre-vip-night",
+      "ibw2026-pre-conference-vip-night"
+    ]
+  },
+  "side-ibw2026-defi-security-summit-day1": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-defi-security-summit-day1",
+      "ibw2026-defi-security-summit-day1",
+      "defi-security-summit-day-1-mumbai-2026"
+    ]
+  },
+  "side-ibw2026-multichain-day": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-multichain-day",
+      "ibw2026-multichain-day",
+      "multichain-day-devcon-mumbai-2026"
+    ]
+  },
+  "side-ibw2026-institutional-forum": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-institutional-forum",
+      "ibw2026-institutional-forum",
+      "ibw-institutional-forum-2026"
+    ]
+  },
+  "side-ibw2026-defi-security-summit-day2": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-defi-security-summit-day2",
+      "ibw2026-defi-security-summit-day2",
+      "defi-security-summit-day-2-mumbai-2026"
+    ]
+  },
+  "side-ibw2026-onchain-dev-city": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-onchain-dev-city",
+      "ibw2026-onchain-dev-city",
+      "onchain-dev-city-india-2026"
+    ]
+  },
+  "side-ibw2026-official-after-party": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-official-after-party",
+      "ibw2026-official-after-party",
+      "ibw-official-after-party-2026"
+    ]
+  },
+  "side-ibw2026-institutional-table": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "side-ibw2026-institutional-table",
+      "ibw2026-institutional-table",
+      "the-institutional-table-private-dinner-mumbai"
+    ]
+  },
+  "premier-ibt-mumbai-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibtmumbai",
+      "india-blockchain-ai-tour-mumbai",
+      "ibt-mumbai",
+      "premier-ibt-mumbai-2026",
+      "ibt-mumbai-2026"
+    ]
+  },
+  "premier-ibt-pune-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibt-pune",
+      "premier-ibt-pune-2026",
+      "ibt-pune-2026"
+    ]
+  },
+  "premier-bitmela-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitmela",
+      "premier-bitmela-2026",
+      "bitmela-2026"
+    ]
+  },
+  "curated-field-station-rajasthan-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "field-station-rajasthan",
+      "curated-field-station-rajasthan-2026"
+    ]
+  },
+  "curated-edge-city-india-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "edge-city-india-village",
+      "curated-edge-city-india-2026"
+    ]
+  },
+  "luma-host-evt-evt-T1nhxzU2JSJPAgq": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "gll",
+      "light-dao-global-living-lab",
+      "luma-host-evt-evt-t1nhxzu2jsjpagq"
+    ]
+  },
+  "w3v-india-blockchain-week-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "w3v-india-blockchain-week-2026",
+      "ibw"
+    ]
+  },
+  "w3v-ethereum-cypherpunk-congress-mumbai": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "w3v-ethereum-cypherpunk-congress-mumbai",
+      "eccm"
+    ]
+  },
+  "w3v-solana-summit-india": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "w3v-solana-summit-india",
+      "ssi"
+    ]
+  },
+  "ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o",
+      "meetupmip-20"
+    ]
+  },
+  "w3v-hacker-house-goa-26-10-28": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "hacker-house-goa",
+      "w3v-hacker-house-goa-26-10-28"
+    ]
+  },
+  "luma-host-evt-evt-hadJH0ytfLq1cra": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "luma-host-evt-evt-hadjh0ytflq1cra",
+      "ssi"
+    ]
+  },
+  "ethorg-ethereum-cypherpunk-congress--3mumbai--indianov-2-": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ethorg-ethereum-cypherpunk-congress--3mumbai--indianov-2-",
+      "ecc3i2ont"
+    ]
+  },
+  "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi",
+      "meetupmip-20"
+    ]
+  },
+  "w3v-btc-balkans-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "btc-balkans",
+      "w3v-btc-balkans-2026"
+    ]
+  },
+  "luma-evt-lzupoprFFkUQski": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ai-web3-music-meetup",
+      "luma-evt-lzupoprffkuqski"
+    ]
+  },
+  "luma-evt-szEAISbh7eCdngg": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "iconx-new-delhi",
+      "luma-evt-szeaisbh7ecdngg"
+    ]
+  },
+  "luma-evt-r8RE9W5oFCCIL0x": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "future-institutional-finance-ai-digital-assets",
+      "luma-evt-r8re9w5ofccil0x"
+    ]
+  },
+  "ibw-official-mip-20-road-to-devcon-10-24": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "mip20",
+      "mip-20",
+      "india-luma-ndrr1yqe",
+      "meetupmip-20",
+      "ethorg-meetupmip-20--road-to-devconoct-24mumbai--india--o",
+      "ethorg-meetupmip-20--road-to-devconoctober-30mumbai--indi",
+      "mip-20-road-devcon",
+      "w3v-mip-20-road-devcon-26-10-30",
+      "luma-evt-3viktghh3kfrsy3",
+      "ibw-official-mip-20-road-to-devcon-10-24"
+    ]
+  },
+  "ibw-official-ibw2026-pre-conference-vip-night-10-31": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibwvip",
+      "ibw-pre-conference-vip-night",
+      "ipcvn",
+      "ibw-official-ibw2026-pre-conference-vip-night-10-31"
+    ]
+  },
+  "ibw-official-defi-security-summit-day-1-11-01": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "dssd1",
+      "defi-security-summit",
+      "ibw-official-defi-security-summit-day-2-11-02",
+      "defisecmumbai",
+      "ibw-official-defi-security-summit-day-1-11-01"
+    ]
+  },
+  "ibw-official-multichain-day-devcon-mumbai-2026wrapped-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "multichain-day2",
+      "ibw-official-multichain-day-devcon-mumbai-2026wrapped-11-02"
+    ]
+  },
+  "ibw-official-ethereum-cypherpunk-congress-3-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibw-official-ethereum-cypherpunk-congress-3-11-02",
+      "ecc3"
+    ]
+  },
+  "ibw-official-ibw-institutional-forum-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibwforum",
+      "ibw-institutional-forum",
+      "iif",
+      "w3v-ibw-institutional-forum-26-11-01",
+      "ibw-official-ibw-institutional-forum-11-02"
+    ]
+  },
+  "ibw-official-solana-summit-india-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "solanamumbai",
+      "solana-summit-india",
+      "ssi",
+      "india-luma-solana-summit-india",
+      "w3v-solana-summit-india",
+      "luma-host-evt-evt-hadjh0ytflq1cra",
+      "ibw-official-solana-summit-india-11-02"
+    ]
+  },
+  "ibw-official-defi-security-summit-day-2-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibw-official-defi-security-summit-day-2-11-02"
+    ]
+  },
+  "ibw-official-onchain-dev-city-india-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "odci",
+      "onchain-dev-city",
+      "odcd8i",
+      "india-luma-n0a39ago",
+      "devcitymumbai",
+      "ibw-official-onchain-dev-city-india-11-02"
+    ]
+  },
+  "ibw-official-ibw-official-after-party-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ioap",
+      "ibw-official-after-party",
+      "ibwafterparty",
+      "ibw-official-ibw-official-after-party-11-02"
+    ]
+  },
+  "ibw-official-the-institutional-table-private-dinner-on-tokenization-stablecoins-and-s-11-02": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "tablemumbai",
+      "institutional-table-mumbai",
+      "institutional-table2",
+      "ibw-official-the-institutional-table-private-dinner-on-tokenization-stablecoins-and-s-11-02"
+    ]
+  },
+  "ibw-official-ravecon-b-ender-11-04": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "mixermumbai",
+      "afterhours-mixer-mumbai",
+      "rbe",
+      "ibw-official-ravecon-b-ender-11-04"
+    ]
+  },
+  "india-luma-g3oz48ck": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-g3oz48ck",
+      "g3oz48ck"
+    ]
+  },
+  "india-luma-9bhu9f28": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-9bhu9f28",
+      "9bhu9f28"
+    ]
+  },
+  "india-luma-3doehm1b": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "runrave",
+      "run-and-rave",
+      "3doehm1b",
+      "run-rave",
+      "w3v-run-rave-26-11-01",
+      "india-luma-3doehm1b"
+    ]
+  },
+  "india-luma-83ujl6ms": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "zcashmumbai",
+      "zcash-world-mumbai",
+      "83ujl6ms",
+      "india-luma-83ujl6ms"
+    ]
+  },
+  "india-luma-team1mumbai": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "team1mumbai",
+      "team1-mumbai-networking-gala",
+      "india-luma-team1mumbai"
+    ]
+  },
+  "ibw-official-future-asset-forum-2026": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ifaf",
+      "ibw-future-asset-forum",
+      "ibw-official-future-asset-forum-2026"
+    ]
+  },
+  "ibw-sheet-evt-ZwfO8bu83v1Qqe8": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "nearcafe",
+      "near-builders-cafe-2",
+      "ibw-sheet-evt-zwfo8bu83v1qqe8"
+    ]
+  },
+  "ibw-luma-evt-5vtPTw3cBLlbd4R": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "harkirat",
+      "ibw-luma-evt-5vtptw3cbllbd4r"
+    ]
+  },
+  "ibw-luma-evt-ZAxjtXnbNBG3bus": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "touchgrass",
+      "ibw-luma-evt-zaxjtxnbnbg3bus"
+    ]
+  },
+  "ibw-luma-evt-vgIvAuAafDBzhhG": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "pickleball",
+      "ibw-luma-evt-vgivauaafdbzhhg"
+    ]
+  },
+  "ibw-luma-evt-XkYzPSXLI1Hh0m9": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "walk404",
+      "ibw-luma-evt-xkyzpsxli1hh0m9"
+    ]
+  },
+  "ibw-luma-evt-wvg88v6eCeGG9T5": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bughunters",
+      "ibw-luma-evt-wvg88v6ecegg9t5"
+    ]
+  },
+  "ibw-luma-evt-PcFq3OesDO3CXGW": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "mevibes",
+      "ibw-luma-evt-pcfq3oesdo3cxgw"
+    ]
+  },
+  "ibw-luma-evt-98I7yeD0tlpcCbM": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "noslides",
+      "post-dss-no-more-slides-security-community-walk",
+      "ibw-luma-evt-98i7yed0tlpccbm"
+    ]
+  },
+  "ibw-luma-evt-uR7BoNCWfzzMst8": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "nopitches",
+      "ibw-luma-evt-ur7boncwfzzmst8"
+    ]
+  },
+  "ibw-luma-evt-cFa8fILMOq8zmBQ": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "frontiertraders",
+      "ibw-luma-evt-cfa8filmoq8zmbq"
+    ]
+  },
+  "ibw-luma-evt-YVm4KRLRsBEK4un": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "moneyinmotion",
+      "ibw-luma-evt-yvm4krlrsbek4un"
+    ]
+  },
+  "ibw-luma-evt-f0mKBjCgH0j1jSp": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "pavbhaji",
+      "achija-pav-bhaji-meetup",
+      "ibw-luma-evt-f0mkbjcgh0j1jsp"
+    ]
+  },
+  "ibw-luma-evt-qPONpLv4GlXAofz": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ibw-luma-evt-qponplv4glxaofz"
+    ]
+  },
+  "ibw-luma-evt-DUqmVKaajhfQ1xU": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "zecsycypherpunk",
+      "ibw-luma-evt-duqmvkaajhfq1xu"
+    ]
+  },
+  "ibw-hypercup-hyperliquid-air2o40t": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "hypercup",
+      "ibw-hypercup-hyperliquid-air2o40t"
+    ]
+  },
+  "ibw-i0vz9q6c": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "kashif",
+      "ibw-i0vz9q6c"
+    ]
+  },
+  "ibw-vm795qzx": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "baseb20",
+      "ibw-vm795qzx"
+    ]
+  },
+  "india-luma-ndrr1yqe": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-ndrr1yqe",
+      "mip-20"
+    ]
+  },
+  "india-luma-spsnos9t": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-spsnos9t",
+      "ecc3"
+    ]
+  },
+  "india-luma-solana-summit-india": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-solana-summit-india",
+      "ssi"
+    ]
+  },
+  "india-luma-n0a39ago": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "india-luma-n0a39ago",
+      "odcd8i"
+    ]
+  },
+  "india-luma-08ogvz1i": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "rrmumbai",
+      "ready-for-the-run-mumbai",
+      "rrm",
+      "india-luma-08ogvz1i"
+    ]
+  },
+  "india-luma-arbiverse-mumbai": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "arbiverse",
+      "arbiverse-mumbai",
+      "india-luma-arbiverse-mumbai"
+    ]
+  },
+  "india-luma-bornlive-tpiy": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bornupmumbai",
+      "born-up-ibw-mumbai",
+      "born-up-india-blockchain-week-mumbai-community-networking-meetup",
+      "luma-evt-8auyraqull9tgpm",
+      "w3v-born-up-india-blockchain-week-mumbai-26-11-01",
+      "india-luma-bornlive-tpiy"
+    ]
+  },
+  "india-luma-m8jxna31": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "off-chain-padel-mumbai",
+      "india-luma-m8jxna31"
+    ]
+  },
+  "india-luma-4al1ai5x": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "devconbornup",
+      "born-up-devcon-mumbai",
+      "born-up-devcon-mumbai-community-networking-meetup",
+      "luma-evt-vmyghzx4k8su1uq",
+      "w3v-born-up-devcon-mumbai-community-networking-26-11-03",
+      "india-luma-4al1ai5x"
+    ]
+  },
+  "luma-batch-k8AK0WzF9fIxpCI": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "london-oct-30",
+      "luma-batch-k8ak0wzf9fixpci"
+    ]
+  },
+  "luma-batch-evt9GgBM7ScK61zT": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "tbc26",
+      "luma-batch-evt9ggbm7sck61zt"
+    ]
+  },
+  "luma-batch-evt4MMdjvkDdqk5f": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "mydv5rsq",
+      "ai-startup-rodeo-austin",
+      "luma-batch-evt4mmdjvkddqk5f"
+    ]
+  },
+  "luma-batch-evtH1TbnZCL0kjl2": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ofpx3m1g",
+      "slc-xpr-community-activation",
+      "luma-batch-evth1tbnzcl0kjl2"
+    ]
+  },
+  "luma-batch-evtxsQpQLAW6ikXL": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "fd2jiski",
+      "privacy-technology-bitcoin",
+      "luma-batch-evtxsqpqlaw6ikxl"
+    ]
+  },
+  "luma-crypto-tAYni9NdRQ3FZEt": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitcoin-in",
+      "luma-crypto-tayni9ndrq3fzet"
+    ]
+  },
+  "luma-crypto-VaPweR6JCw17XGa": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "team1-indi",
+      "luma-crypto-vapwer6jcw17xga"
+    ]
+  },
+  "luma-crypto-gNTVHMUFj01ZOGH": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "0p20jvwy",
+      "luma-crypto-xphsbclyge55yny",
+      "rwa",
+      "rwa-hong-kong",
+      "luma-crypto-gntvhmufj01zogh"
+    ]
+  },
+  "luma-crypto-XPHsbcLYGE55yny": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "luma-crypto-xphsbclyge55yny",
+      "0p20jvwy"
+    ]
+  },
+  "luma-crypto-F8ZFNrYXCCBIuod": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "s17atgcz",
+      "diy-bitcoin-workshop",
+      "luma-crypto-f8zfnryxccbiuod"
+    ]
+  },
+  "luma-crypto-TQDZinnxGDGJiHK": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ethereum-c",
+      "luma-crypto-tqdzinnxgdgjihk"
+    ]
+  },
+  "luma-crypto-kklvl7cMy5rxIoE": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "build-brea",
+      "luma-crypto-kklvl7cmy5rxioe"
+    ]
+  },
+  "luma-crypto-PM9nDu0lcrCpfon": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "j4fykt2k",
+      "cryptomondays-mena-x-minds-animoca-brands-ai-week-edition",
+      "luma-crypto-pm9ndu0lcrcpfon"
+    ]
+  },
+  "luma-crypto-YDbBqAEHg0T7aEr": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "4rdnut9a",
+      "cryptomondays-dallas-kickoff",
+      "luma-crypto-ydbbqaehg0t7aer"
+    ]
+  },
+  "luma-crypto-SuEJPOgrsntzNUb": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bdl5wygs",
+      "digital-assets-coffee-club-brisbane",
+      "luma-crypto-suejpogrsntznub"
+    ]
+  },
+  "luma-crypto-tQZ28utl5iQg7PW": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "ripple-bri",
+      "luma-crypto-tqz28utl5iqg7pw"
+    ]
+  },
+  "luma-crypto-loPSIA36NxKgl2a": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "i4lfa6fj",
+      "when-rwa-meets-ai-agentic-economy-goes-live",
+      "luma-crypto-lopsia36nxkgl2a"
+    ]
+  },
+  "luma-crypto-ieq8nSKhYS4nMCZ": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "onchain-ro",
+      "luma-crypto-ieq8nskhys4nmcz"
+    ]
+  },
+  "luma-crypto-crXQbVzgHLjp5Lg": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "luma-crypto-crxqbvzghljp5lg"
+    ]
+  },
+  "luma-crypto-FLpxXn0aRE2igwO": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "tokenized-assets-open-markets-",
+      "luma-crypto-flpxxn0are2igwo"
+    ]
+  },
+  "luma-crypto-j5zx9SCRDt33PMF": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "wall-stree",
+      "luma-crypto-j5zx9scrdt33pmf"
+    ]
+  },
+  "curated-crafting-cryptoeconomy-conference-2026-10-29": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "crafting-cryptoeconomy-conference",
+      "curated-crafting-cryptoeconomy-conference-2026-10-29"
+    ]
+  },
+  "discovery-evt-4GbxA81G5iwo5UA": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitcoin-en-las-universidades-en-universidad-de-belgrano",
+      "discovery-evt-4gbxa81g5iwo5ua"
+    ]
+  },
+  "discovery-evt-VGgpJ5y4iCEv7z0": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "hackathon-edu-labitconf",
+      "discovery-evt-vggpj5y4icev7z0"
+    ]
+  },
+  "discovery-evt-Hjvm4014VjuSoa4": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "toronto-vibestation-2026-10-30",
+      "discovery-evt-hjvm4014vjusoa4"
+    ]
+  },
+  "discovery-evt-N8Y7ox5RWrVULyV": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "montreal-vibestation-2026-10-30",
+      "discovery-evt-n8y7ox5rwrvulyv"
+    ]
+  },
+  "discovery-evt-N58HD6XQiQjOqyw": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "vancouver-vibestation-2026-10-30",
+      "discovery-evt-n58hd6xqiqjoqyw"
+    ]
+  },
+  "discovery-evt-aY6cwqLQyssLxaR": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "skyline-coworking-2026-10-30",
+      "discovery-evt-ay6cwqlqysslxar"
+    ]
+  },
+  "mu-316962667": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "de-bitcoin-beginner-workshops-entdecke-bitcoin",
+      "mu-316962667"
+    ]
+  },
+  "mu-316996838": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitcoin-turns-18",
+      "mu-316996838"
+    ]
+  },
+  "mu-316958855": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "crypto-taxation-greece",
+      "mu-316958855"
+    ]
+  },
+  "mu-317050872": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "whitepaper-day-bbq-acto-asociado-barcelona-bitcoin-only",
+      "mu-317050872"
+    ]
+  },
+  "curated-bce-3-bitcoin-white-paper-day-2026-10-31": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bce-3-bitcoin-white-paper-day",
+      "curated-bce-3-bitcoin-white-paper-day-2026-10-31"
+    ]
+  },
+  "discovery-evt-C3uwilHHM2nQueB": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "base-builder-meetup",
+      "discovery-evt-c3uwilhhm2nqueb"
+    ]
+  },
+  "discovery-evt-RHhcoJ4MoApAvw1": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "suihub-lagos-linq-experience",
+      "discovery-evt-rhhcoj4moapavw1"
+    ]
+  },
+  "discovery-evt-lney7efAlAR4ckm": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitcoin-indonesia-community-online-meetup",
+      "discovery-evt-lney7efalar4ckm"
+    ]
+  },
+  "discovery-evt-dH0OIQgV4mlarUH": {
+    "until": "2027-12-03T11:03:22.394Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-jakarta-barat-01-november",
+      "discovery-evt-dh0oiqgv4mlaruh"
     ]
   }
 }
