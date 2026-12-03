@@ -146,6 +146,9 @@
   "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bhutan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -440,6 +443,12 @@
   "South Korea's National Assembly delays crypto income tax to 2029",
   "Trump Media repays debt using bitcoin-backed loans",
   "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans",
+  "Eight major tech firms support faster post-quantum migration",
+  "Eight tech giants sign rare joint statement backing faster post-quantum migration",
+  "OCC to investigate USD1 stablecoin price drop",
+  "OCC will look into USD1's weekend depeg, comptroller tells Congress",
+  "Binance receives preliminary approval for Bhutan regional hub",
+  "Binance wins in-principle approval for Asia hub in Bhutan",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -586,5 +595,8 @@
   "fp:2023|action|against|cancel|coinbas|drop|enforcement|fin|jersey|order",
   "fp:are|capitalist|collateral|cryptocurrency|drain|european|fak|fbi|fraudster|investor",
   "fp:add|approv|assembly|carryforward|delay|delays22|extension|implementation|incom|korea",
-  "fp:8835m|back|blockchain|cash|coinbas|com|combin|convertibl|debt|loan"
+  "fp:8835m|back|blockchain|cash|coinbas|com|combin|convertibl|debt|loan",
+  "fp:amazon|appl|back|december2|eight|encryption|faster|firm|fiv|giant",
+  "fp:approval|are|asset|cent|charter|comptroller|congress|declin|depeg|drop",
+  "fp:agreement|approval|asia|bank|bhutan|binanc|center|central|city|designat"
 ]

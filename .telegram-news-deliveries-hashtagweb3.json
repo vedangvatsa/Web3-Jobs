@@ -1620,7 +1620,7 @@
     "sentAt": "2026-12-03T13:43:57.789Z"
   },
   "fbd48c2a-b57a-4d16-9e62-95aa200422b5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T21:57:55.808Z",
     "stories": [
       {
@@ -1648,6 +1648,8 @@
         "originalTitle": "Binance wins in-principle approval for Asia hub in Bhutan"
       }
     ],
-    "slotKey": "2026-12-03:evening"
+    "slotKey": "2026-12-03:evening",
+    "messageId": 156623,
+    "sentAt": "2026-12-03T21:58:06.210Z"
   }
 }
