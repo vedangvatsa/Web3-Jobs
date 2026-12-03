@@ -235902,7 +235902,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "a570e160-0586-4963-8a0d-4434c298e45b",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b11a4dda6960b5611677338"
     }
   ]
 }
