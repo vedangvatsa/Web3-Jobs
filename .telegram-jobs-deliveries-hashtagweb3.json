@@ -5855,5 +5855,122 @@
     "slotKey": "2026-12-03:afternoon",
     "messageId": 156618,
     "sentAt": "2026-12-03T13:39:22.447Z"
+  },
+  "62b10a18-e1fc-47d9-9bad-4bf451552d64": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T20:17:19.205Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6d516a93-04f6-4ed5-9ef5-eb5cca66f151",
+          "title": "Director, Strategic Accounts",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/6d516a93-04f6-4ed5-9ef5-eb5cca66f151",
+          "date": "2026-11-10T22:43:20.463+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "New York - Hybrid",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Growth",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls471"
+        },
+        "key": "6d516a93-04f6-4ed5-9ef5-eb5cca66f151",
+        "slug": "sls471",
+        "url": "https://hashtagweb3.com/sls471?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Director, Strategic Accounts"
+      },
+      {
+        "snapshot": {
+          "id": "5493825008",
+          "title": "Square Content Marketing Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5493825008?gh_jid=5493825008",
+          "date": "2026-11-24T14:31:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Sydney, Australia",
+          "department": "20210 S&M - Marketing - Square Integrated Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt188"
+        },
+        "key": "5493825008",
+        "slug": "mkt188",
+        "url": "https://hashtagweb3.com/mkt188?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Square Content Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "fed3b986-bdb4-4c91-af88-472de83ca384",
+          "title": "Financial Crimes Analyst (Global), Bulgaria",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/fed3b986-bdb4-4c91-af88-472de83ca384",
+          "date": "2026-12-02T08:42:14.761Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Sofia)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "active": true,
+          "slug": "an187",
+          "dateVerified": true
+        },
+        "key": "fed3b986-bdb4-4c91-af88-472de83ca384",
+        "slug": "an187",
+        "url": "https://hashtagweb3.com/an187?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Financial Crimes Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "56b7608e-c2e4-40d3-93ed-05dc27749626",
+          "title": "KYB (Senior) Onboarding Analyst",
+          "company": "Plasma",
+          "link": "https://jobs.ashbyhq.com/plasma/56b7608e-c2e4-40d3-93ed-05dc27749626",
+          "date": "2026-11-25T17:00:16.602+00:00",
+          "source": "Ashby: Plasma [plasma]",
+          "location": "London, United Kingdom",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Customer Experience",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp204"
+        },
+        "key": "56b7608e-c2e4-40d3-93ed-05dc27749626",
+        "slug": "cmp204",
+        "url": "https://hashtagweb3.com/cmp204?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Plasma",
+        "title": "KYB (Senior) Onboarding Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "fbe6a0fa-e4b1-4d3f-857c-01be00738d5f",
+          "title": "People Ops Generalist",
+          "company": "Helius",
+          "link": "https://jobs.ashbyhq.com/helius/fbe6a0fa-e4b1-4d3f-857c-01be00738d5f",
+          "date": "2026-12-01T15:44:29.965+00:00",
+          "source": "Ashby: Helius [Helius]",
+          "location": "Remote (North America)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "G&A",
+          "active": true,
+          "slug": "ops217",
+          "dateVerified": true
+        },
+        "key": "fbe6a0fa-e4b1-4d3f-857c-01be00738d5f",
+        "slug": "ops217",
+        "url": "https://hashtagweb3.com/ops217?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "People Ops Generalist"
+      }
+    ],
+    "message": "- Paxos is hiring <a href=\"https://hashtagweb3.com/sls471?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Strategic Accounts</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/mkt188?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Square Content Marketing Manager</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/an187?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Crimes Analyst , Bulgaria</a>\n- Plasma is hiring <a href=\"https://hashtagweb3.com/cmp204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Onboarding Analyst</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/ops217?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Ops Generalist</a>",
+    "slotKey": "2026-12-03:evening"
   }
 }
