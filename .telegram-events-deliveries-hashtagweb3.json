@@ -2287,5 +2287,48 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 156613,
     "sentAt": "2026-12-03T09:29:22.703Z"
+  },
+  "0a2a1560-87fa-43c0-8d0b-b3a458fad432": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T13:39:01.490Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-us-banktech-summit",
+        "slug": "us-banktech-summit-oak-brook",
+        "name": "US BankTech Summit 2026",
+        "startDate": "2026-12-07T09:00:00.000Z",
+        "keys": [
+          "premier-us-banktech-summit",
+          "page:us-banktech-summit-oak-brook:2026-12-07",
+          "event:usbanktechsummit2026:2026-12-07:oak brook"
+        ]
+      },
+      {
+        "id": "premier-solana-economic-zone-dubai",
+        "slug": "solana-economic-zone-dubai-2026",
+        "name": "Solana Economic Zone Dubai 2026",
+        "startDate": "2026-12-07T14:03:00.000Z",
+        "keys": [
+          "premier-solana-economic-zone-dubai",
+          "page:solana-economic-zone-dubai-2026:2026-12-07",
+          "event:solanaeconomiczonedubai2026:2026-12-07:dubai"
+        ]
+      },
+      {
+        "id": "premier-ftt-fintech-festival",
+        "slug": "ftt-fintech-festival-clarksville",
+        "name": "FTT Fintech Festival 2026",
+        "startDate": "2026-12-08T09:00:00.000Z",
+        "keys": [
+          "premier-ftt-fintech-festival",
+          "page:ftt-fintech-festival-clarksville:2026-12-08",
+          "url:fintechtalents.com/events/north-america/ftt-fintech-festival:2026-12-08",
+          "event:fttfintechfestival2026:2026-12-08:clarksville"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-03:afternoon"
   }
 }
