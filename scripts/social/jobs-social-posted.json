@@ -235860,7 +235860,8 @@
       },
       "account": "channel:growth",
       "attemptId": "73e6021b-50a2-4cc0-9bf0-ae03c5ae683b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xda4c659fb7a1d1818846b72e85427405f73b0b12"
     }
   ]
 }
