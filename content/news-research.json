@@ -240908,11 +240908,29 @@
       ],
       "alsoCoveredBy": [],
       "id": "52bdd2d1ff5d981bb830",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T18:57:57.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "source-blocked",
+      "note": "The candidate's three source URLs are all thedefiant.io; WebFetch and direct curl both returned HTTP 403 on the main article and the OKX ICE follow-up. No independent second outlet is listed yet.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/okxice-still-lists-six-stock-tokens-after-us-app-debut",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-03T09:57:18.792Z",
+      "retrySearches": [
+        "Find independent readable coverage of the Lighter US app store listing and whether it confirms US trading access, from a second outlet besides The Defiant"
+      ],
+      "lastReviewedDay": "2026-12-03",
+      "nextReviewDate": "2026-12-04"
     },
     "e7fefc883c70a10612ba": {
       "source": "BeInCrypto",
@@ -242488,7 +242506,27 @@
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T08:21:03.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "articleSlug": "nsaquantum",
+      "draftProgress": {
+        "id": "e1fe6ca7f568aeb5d85f",
+        "day": "2026-12-03",
+        "articleSlug": "nsaquantum",
+        "note": "Read Cointelegraph and Decrypt full text of the Dec 2 NSA/ONCD/CISA quantum advisory; draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-03T09:55:58.583Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "08f5d6b24a89fe8859ed": {
       "source": "CryptoSlate",
@@ -479462,6 +479500,25 @@
           ],
           "reviewedAt": "2026-12-03T09:55:55.631Z",
           "articleSlug": "usd1occ"
+        },
+        "52bdd2d1ff5d981bb830": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The candidate's three source URLs are all thedefiant.io; WebFetch and direct curl both returned HTTP 403 on the main article and the OKX ICE follow-up. No independent second outlet is listed yet.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/okxice-still-lists-six-stock-tokens-after-us-app-debut",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-03T09:57:18.792Z",
+          "retrySearches": [
+            "Find independent readable coverage of the Lighter US app store listing and whether it confirms US trading access, from a second outlet besides The Defiant"
+          ]
         }
       },
       "baselineSlugs": [
