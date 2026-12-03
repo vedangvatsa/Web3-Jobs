@@ -235500,7 +235500,8 @@
       },
       "account": "channel:developers",
       "attemptId": "bb95af1b-c396-4413-bd6c-22519570cfa2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xed1031671ebe71010d4e34f125bcddd3ea0b5ed9"
     }
   ]
 }
