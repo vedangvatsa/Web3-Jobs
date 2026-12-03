@@ -233582,6 +233582,34 @@
       "verification": "pending",
       "postId": "6b117166a4f6933b6cbe4597",
       "error": "Buffer X publish failed for 6b117166a4f6933b6cbe4597: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "sec184",
+      "company": "Alpaca",
+      "title": "Digital Assets Security Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-03T13:40:51.053Z",
+      "expectedText": "Alpaca is hiring Digital Assets Security Engineer: https://hashtagweb3.com/sec184/th",
+      "snapshot": {
+        "id": "6267351004",
+        "title": "Digital Assets Security Engineer",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6267351004",
+        "date": "2026-11-23T03:45:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Information Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec184"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Digital Assets Security Engineer: https://hashtagweb3.com/sec184/th",
+        "link_attachment": "https://hashtagweb3.com/sec184/th"
+      },
+      "attemptId": "676662a2-cf36-4174-8f1a-3ce228fbae0b",
+      "verification": "creating"
     }
   ]
 }
