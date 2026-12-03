@@ -234381,7 +234381,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "d4eae0f0-f8f2-4655-9863-009b85f92fa9",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b11a3020d0c71d80678e11b"
     }
   ]
 }
