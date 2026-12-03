@@ -140,6 +140,9 @@
   "https://hashtagweb3.com/latticebreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/stusds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/huangreturn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/njstaking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -422,6 +425,12 @@
   "Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt",
   "MSCI removes Strategy from global indexes after bitcoin purchase",
   "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin",
+  "Nvidia board not considering Jensen Huang for CEO return",
+  "Nvidia board not weighing Jensen Huang return as CEO",
+  "North Korea Denies FBI Allegations Regarding $6.3 Billion Binance Hack",
+  "Kim Yo Jong Rejects FBI Blame in the Binance Hack",
+  "New Jersey Withdraws Coinbase Staking Order and Penalty",
+  "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -562,5 +571,8 @@
   "fp:add|dec1|december1|etf|follow|franklin|hyp|inclusion|index|purchas",
   "fp:anthropic|attack|confirm|cryptographic|cryptography|day|doe|exist|expert|independent",
   "fp:103m|buy|buyer|christensen|clear|complet|debt|firm|founder|galaxy",
-  "fp:195|2271m|bought1|buys1|deletion|global|index|leav|monday|msci"
+  "fp:195|2271m|bought1|buys1|deletion|global|index|leav|monday|msci",
+  "fp:000|board|ceo|consider|despit|director|fell41|his|huang|jensen",
+  "fp:63b|allegation|any|attribution|binanc|blam|deny|evidenc|fbi|hack",
+  "fp:2023|action|against|cancel|coinbas|drop|enforcement|fin|jersey|order"
 ]

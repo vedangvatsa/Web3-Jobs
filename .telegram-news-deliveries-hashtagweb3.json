@@ -1554,7 +1554,7 @@
     "sentAt": "2026-12-02T08:07:37.669Z"
   },
   "446bce15-057c-427c-817e-264464f2e4db": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T09:36:47.260Z",
     "stories": [
       {
@@ -1582,6 +1582,8 @@
         "originalTitle": "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty"
       }
     ],
-    "slotKey": "2026-12-03:morning"
+    "slotKey": "2026-12-03:morning",
+    "messageId": 156615,
+    "sentAt": "2026-12-03T09:36:51.005Z"
   }
 }
