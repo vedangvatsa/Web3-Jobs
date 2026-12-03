@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-03T17:10:58.231Z",
+  "generatedAt": "2026-12-03T20:17:12.531Z",
   "items": [
+    {
+      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+      "pubDate": "Thu, 03 Dec 2026 20:12:56 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
+      "source": "The Block"
+    },
+    {
+      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "pubDate": "Thu, 03 Dec 2026 19:38:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 18:49:01 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "pubDate": "Thu, 03 Dec 2026 18:27:37 +0000",
+      "creator": "Jesse Hamilton",
+      "contentSnippet": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial ex...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 18:06:57 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral un...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "pubDate": "Thu, 03 Dec 2026 18:04:54 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do w...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading",
+      "link": "https://blockchain.news/news/binance-expands-stocks-etfs-multi-asset-trading",
+      "pubDate": "Thu, 03 Dec 2026 17:58:35 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs alongside crypto, settling trades in stablecoins and expanding global market access. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "pubDate": "Thu, 03 Dec 2026 17:56:30 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
+      "source": "The Block"
+    },
+    {
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "pubDate": "Thu, 03 Dec 2026 17:50:49 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
+      "source": "The Block"
+    },
+    {
+      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain",
+      "link": "https://blockchain.news/news/circle-launches-eurc-cctp-bridge-kit-ink",
+      "pubDate": "Thu, 03 Dec 2026 17:42:08 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Circle introduces EURC, expanded CCTP, and Bridge Kit on Ink, enhancing euro-denominated DeFi and crosschain transfers. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 17:21:49 +0000",
+      "creator": "Adrian Zmudzinski",
+      "contentSnippet": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
       "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
@@ -234,14 +322,6 @@
       "source": "The Block"
     },
     {
-      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-      "pubDate": "Thu, 03 Dec 2026 10:45:13 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
-      "source": "The Block"
-    },
-    {
       "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
       "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
       "pubDate": "Thu, 03 Dec 2026 10:27:34 +0000",
@@ -282,12 +362,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "NSA Pushes Urgent Post-Quantum Crypto Upgrade After AI Discoveries",
-      "link": "https://dailyhodl.com/2026/12/03/nsa-pushes-urgent-post-quantum-crypto-upgrade-after-ai-discoveries/",
-      "pubDate": "Thu, 03 Dec 2026 09:10:33 +0000",
-      "creator": "Agent",
-      "contentSnippet": "U.S. security officials are urging immediate acceleration of the shift to post-quantum cryptography for National Security Systems following disclosure...",
-      "source": "Daily Hodl"
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 08:21:03 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Horus Upgrade Enhances Etherlink with Recoverable EVM Aliases and Gas Refunds",
@@ -304,14 +384,6 @@
       "creator": "Shaurya Malwa",
       "contentSnippet": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgra...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-      "pubDate": "Thu, 03 Dec 2026 06:54:20 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
-      "source": "The Block"
     },
     {
       "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
@@ -410,14 +482,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-      "pubDate": "Wed, 02 Dec 2026 19:10:50 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.",
-      "source": "The Block"
-    },
-    {
       "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
       "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
       "pubDate": "Wed, 02 Dec 2026 18:36:03 +0000",
@@ -479,14 +543,6 @@
       "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
       "creator": "Raj Kamal",
       "contentSnippet": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why th...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "pubDate": "Wed, 02 Dec 2026 15:52:58 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
       "source": "Coindesk"
     },
     {
@@ -586,28 +642,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-      "pubDate": "Tue, 01 Dec 2026 10:28:51 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
-      "source": "Decrypt"
-    },
-    {
       "title": "Trump Media Completes Bitcoin-Secured Repurchase of All Outstanding Notes",
       "link": "https://dailyhodl.com/2026/12/01/trump-media-completes-bitcoin-secured-repurchase-of-all-outstanding-notes/",
       "pubDate": "Tue, 01 Dec 2026 08:22:52 +0000",
       "creator": "Agent",
       "contentSnippet": "Trump Media & Technology Group has fully repaid its $883.5 million in convertible notes using new bitcoin-backed financing and cash reserves, leaving ...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "pubDate": "Mon, 30 Nov 2026 23:26:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of s...",
-      "source": "Decrypt"
     }
   ]
 }
