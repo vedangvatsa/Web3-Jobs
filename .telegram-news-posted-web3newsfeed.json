@@ -122,6 +122,9 @@
   "https://hashtagweb3.com/cantonstock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mexcorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aztectierra?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -368,6 +371,12 @@
   "Treasury orders US banks to stop transfers to MEXC over $16 billion in illicit transactions",
   "Aztec Tierra Upgrade Fixes Security Flaw and Increases Speed",
   "Aztec Launches Tierra Upgrade, Patching Critical Flaw in Privacy Network",
+  "Eight Tech Companies Support Faster Post-Quantum Security Migration",
+  "Eight tech giants sign rare joint statement backing faster post-quantum migration",
+  "FBI warns of fake European VCs stealing startup crypto",
+  "FBI warns fake European VCs are draining crypto from US startups",
+  "FINRA approves Alpaca Clearing to custody and clear tokenized stocks",
+  "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -490,5 +499,8 @@
   "fp:103m|buy|buyer|christensen|complet|cover|debt|firm|founder|galaxy",
   "fp:canton|cntn|complet|cumberland|drw|exemption|fiv|flowdesk|issuer|north",
   "fp:16b|activity|allegation|ban|bank|block|due|financial|fincen|illicit",
-  "fp:aztec|critical|delivery|fix|flaw|increas|messag|network|patch|privacy"
+  "fp:aztec|critical|delivery|fix|flaw|increas|messag|network|patch|privacy",
+  "fp:adopt|against|amazon|appl|back|call|comput|eight|endors|faster",
+  "fp:american|are|collateral|cryptocurrency|drain|european|fak|fbi|fraudster|investor",
+  "fp:alongsid|alpaca|api|approv|asset|can|clear|current|custody|digital"
 ]

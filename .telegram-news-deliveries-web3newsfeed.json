@@ -1386,7 +1386,7 @@
     "sentAt": "2026-12-03T09:35:55.284Z"
   },
   "6c17cc16-5cb8-4e01-a2fa-016125d73998": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T13:40:20.461Z",
     "stories": [
       {
@@ -1414,6 +1414,8 @@
         "originalTitle": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares"
       }
     ],
-    "slotKey": "2026-12-03:afternoon"
+    "slotKey": "2026-12-03:afternoon",
+    "messageId": 65867,
+    "sentAt": "2026-12-03T13:40:23.805Z"
   }
 }
