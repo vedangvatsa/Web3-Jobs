@@ -234513,7 +234513,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "a0dc417f-01d6-45c2-8c06-aea8879d1060",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa364823cfe916edf9bdc7edb1006702025908e0c"
     }
   ]
 }
