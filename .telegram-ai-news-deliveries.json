@@ -1818,5 +1818,42 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 193625,
     "sentAt": "2026-12-03T09:32:14.147Z"
+  },
+  "615e09c6-e684-4cd3-8e3b-7fb657442052": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T20:17:58.030Z",
+    "stories": [
+      {
+        "index": 25,
+        "original_title": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+        "headline": "Mistral releases Crashtral physics model for automotive engineering",
+        "summary": "The model uses simulation data to predict vehicle crash outcomes, providing a specialized tool for industrial physics applications.",
+        "event_rationale": "This covers the release of a specialized physics-based AI model, distinct from general-purpose LLMs or multimodal models.",
+        "link": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering"
+      },
+      {
+        "index": 8,
+        "original_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+        "headline": "Salesforce releases open-weight speech-to-action AI model",
+        "summary": "The SOV-Omni-1-Mini model enables developers to build voice-powered agents that execute tasks directly from spoken instructions.",
+        "event_rationale": "This is a new open-weight model release focused on the intersection of speech recognition and agentic tool use.",
+        "link": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Salesforce releases open-weight AI model that turns spoken requests into actions"
+      },
+      {
+        "index": 4,
+        "original_title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "headline": "Google releases MedGemma 2 for offline healthcare AI",
+        "summary": "The open-weight model family includes a version designed to run locally on mobile devices for medical reasoning tasks.",
+        "event_rationale": "This covers a specialized healthcare model release with a focus on edge computing and offline privacy.",
+        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "source": "The Decoder",
+        "originalTitle": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers"
+      }
+    ],
+    "slotKey": "2026-12-03:evening"
   }
 }
