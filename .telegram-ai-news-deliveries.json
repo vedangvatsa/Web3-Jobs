@@ -1820,7 +1820,7 @@
     "sentAt": "2026-12-03T09:32:14.147Z"
   },
   "615e09c6-e684-4cd3-8e3b-7fb657442052": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T20:17:58.030Z",
     "stories": [
       {
@@ -1854,6 +1854,8 @@
         "originalTitle": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers"
       }
     ],
-    "slotKey": "2026-12-03:evening"
+    "slotKey": "2026-12-03:evening",
+    "messageId": 193629,
+    "sentAt": "2026-12-03T20:18:00.354Z"
   }
 }

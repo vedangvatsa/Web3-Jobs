@@ -143,6 +143,9 @@
   "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
   "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
   "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+  "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+  "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+  "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -431,6 +434,12 @@
   "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
   "Ora raises $75 million to develop web infrastructure for agents",
   "Ora launches with $75M to build the internet for AI agents",
+  "Mistral releases Crashtral physics model for automotive engineering",
+  "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+  "Salesforce releases open-weight speech-to-action AI model",
+  "Salesforce releases open-weight AI model that turns spoken requests into actions",
+  "Google releases MedGemma 2 for offline healthcare AI",
+  "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -574,5 +583,8 @@
   "fp:cross|embedd|imag|improv|map|mistral|modal|multimodal|open|performanc",
   "fp:databas|directly|driv|enabl|engin|gnn|graph|kumo|larg|network",
   "fp:12b|accelerat|apply|complex|dean|discovery|executiv|former|googl|jeff",
-  "fp:75m|aim|allow|autonomous|develop|exist|infrastructur|interact|internet|layer"
+  "fp:75m|aim|allow|autonomous|develop|exist|infrastructur|interact|internet|layer",
+  "fp:application|automotiv|crash|crashtral|engineer|industrial|introduc|mistral|outcom|physic",
+  "fp:action|directly|enabl|execut|instruction|mini|omni1|open|power|request",
+  "fp:computer|design|devic|googl|healthcar|includ|local|locally|medgemma2|medical"
 ]
