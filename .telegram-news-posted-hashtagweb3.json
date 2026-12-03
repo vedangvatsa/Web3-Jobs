@@ -143,6 +143,9 @@
   "https://hashtagweb3.com/huangreturn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/njstaking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -431,6 +434,12 @@
   "Kim Yo Jong Rejects FBI Blame in the Binance Hack",
   "New Jersey Withdraws Coinbase Staking Order and Penalty",
   "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty",
+  "FBI warns startups about fake venture capitalists stealing crypto",
+  "FBI warns fake European VCs are draining crypto from US startups",
+  "South Korea delays 22% crypto income tax until 2029",
+  "South Korea's National Assembly delays crypto income tax to 2029",
+  "Trump Media repays debt using bitcoin-backed loans",
+  "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -574,5 +583,8 @@
   "fp:195|2271m|bought1|buys1|deletion|global|index|leav|monday|msci",
   "fp:000|board|ceo|consider|despit|director|fell41|his|huang|jensen",
   "fp:63b|allegation|any|attribution|binanc|blam|deny|evidenc|fbi|hack",
-  "fp:2023|action|against|cancel|coinbas|drop|enforcement|fin|jersey|order"
+  "fp:2023|action|against|cancel|coinbas|drop|enforcement|fin|jersey|order",
+  "fp:are|capitalist|collateral|cryptocurrency|drain|european|fak|fbi|fraudster|investor",
+  "fp:add|approv|assembly|carryforward|delay|delays22|extension|implementation|incom|korea",
+  "fp:8835m|back|blockchain|cash|coinbas|com|combin|convertibl|debt|loan"
 ]

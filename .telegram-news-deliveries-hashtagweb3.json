@@ -1587,7 +1587,7 @@
     "sentAt": "2026-12-03T09:36:51.005Z"
   },
   "8e0458cc-936c-4ba2-8831-37e9c0d4661e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T13:43:43.897Z",
     "stories": [
       {
@@ -1615,6 +1615,8 @@
         "originalTitle": "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans"
       }
     ],
-    "slotKey": "2026-12-03:afternoon"
+    "slotKey": "2026-12-03:afternoon",
+    "messageId": 156619,
+    "sentAt": "2026-12-03T13:43:57.789Z"
   }
 }
