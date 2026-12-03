@@ -5619,5 +5619,121 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 156603,
     "sentAt": "2026-12-02T08:01:05.032Z"
+  },
+  "49c9e221-9e6c-4be9-bca8-b4c9f487eaa7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:29:40.587Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8368645",
+          "title": "Technical Account Manager, German Speaking",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8368645",
+          "date": "2026-11-16T11:05:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Berlin, Germany",
+          "department": "4147 Technical Account Management, Support & Services - EMEA",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls508"
+        },
+        "key": "8368645",
+        "slug": "sls508",
+        "url": "https://hashtagweb3.com/sls508?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Technical Account Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8334663",
+          "title": "Senior Product Manager, Paid Marketing",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8334663?t=gh_src=&gh_jid=8334663",
+          "date": "2026-11-09T09:57:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+          "department": "Growth Acquisitions",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "pm381"
+        },
+        "key": "8334663",
+        "slug": "pm381",
+        "url": "https://hashtagweb3.com/pm381?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5034314101",
+          "title": "Principal Backend Development Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034314101",
+          "date": "2026-11-16T04:25:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE",
+          "department": "Derivatives Business Unit (DBU)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be125"
+        },
+        "key": "5034314101",
+        "slug": "be125",
+        "url": "https://hashtagweb3.com/be125?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Principal Backend Development Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8368472",
+          "title": "Staff Software Engineer, TRUST Network",
+          "company": "Coinbase",
+          "link": "https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472",
+          "date": "2026-11-13T12:16:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Coinbase [coinbase]",
+          "location": "Remote - USA",
+          "department": "Engineering - Backend",
+          "active": true,
+          "salary": "$218.0k – $256k/yr",
+          "dateVerified": true,
+          "slug": "rs27"
+        },
+        "key": "8368472",
+        "slug": "rs27",
+        "url": "https://hashtagweb3.com/rs27?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coinbase",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5481027008",
+          "title": "Business Development Representative",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5481027008?gh_jid=5481027008",
+          "date": "2026-11-12T20:14:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "20213 S&M - Sales - Square Outside",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls483"
+        },
+        "key": "5481027008",
+        "slug": "sls483",
+        "url": "https://hashtagweb3.com/sls483?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Business Development Representative"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/sls508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Account Manager, German Speaking</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm381?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Paid Marketing</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/be125?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Backend Development Engineer</a>\n- Coinbase is hiring <a href=\"https://hashtagweb3.com/rs27?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, TRUST Network</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls483?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Representative</a>",
+    "slotKey": "2026-12-03:morning"
   }
 }
