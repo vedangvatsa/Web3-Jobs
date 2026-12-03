@@ -234236,7 +234236,8 @@
       },
       "account": "channel:growth",
       "attemptId": "f05c882b-4efd-455d-951a-e78819953ae8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3bddbbc034f2f0a9ed67604568aa9ae4b6a2c852"
     }
   ]
 }
