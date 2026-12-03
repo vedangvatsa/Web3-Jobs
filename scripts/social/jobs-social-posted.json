@@ -234725,6 +234725,40 @@
       "attemptId": "016f9c6e-be03-4209-8041-3f0e4e37f722",
       "verification": "verified",
       "postId": "0x21ab47808a2dfd710dfc7638fc58dcfeb5175555"
+    },
+    {
+      "slug": "sls558",
+      "company": "Bybit",
+      "title": "Austria Payment BD Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-03T17:12:29.343Z",
+      "expectedText": "Bybit is hiring Austria Payment BD Manager\n\nhttps://hashtagweb3.com/sls558/fc",
+      "snapshot": {
+        "id": "5016234101",
+        "title": "Austria Payment BD Manager",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016234101",
+        "date": "2026-11-24T11:01:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Payment Business Unit",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls558"
+      },
+      "payload": {
+        "text": "Bybit is hiring Austria Payment BD Manager\n\nhttps://hashtagweb3.com/sls558/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls558/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "18d9affc-19dd-4f7d-a2e2-0edce2a41027",
+      "verification": "creating"
     }
   ]
 }
