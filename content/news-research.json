@@ -241901,11 +241901,26 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb7634fd269a458f1a5e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-01T00:16:18.956Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-03T10:44:24.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "verified-event",
+      "note": "Verified the Dec 2 National Assembly passage of the Income Tax Act amendment delaying crypto tax to Jan 1 2029 with three-year loss carryforward across Cointelegraph and Korea's Financial News; adopted the existing koreatax draft after source recheck.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+          "outcome": "read"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202612022307529318",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-03T10:36:46.424Z",
+      "articleSlug": "koreatax",
+      "lastReviewedDay": "2026-12-03"
     },
     "466843389020c35584ed": {
       "source": "The Block",
@@ -479844,6 +479859,23 @@
           ],
           "reviewedAt": "2026-12-03T10:36:39.665Z",
           "articleSlug": "fbiwarn"
+        },
+        "bb7634fd269a458f1a5e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 2 National Assembly passage of the Income Tax Act amendment delaying crypto tax to Jan 1 2029 with three-year loss carryforward across Cointelegraph and Korea's Financial News; adopted the existing koreatax draft after source recheck.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+              "outcome": "read"
+            },
+            {
+              "url": "https://en.fnnews.com/news/202612022307529318",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-03T10:36:46.424Z",
+          "articleSlug": "koreatax"
         }
       },
       "baselineSlugs": [
