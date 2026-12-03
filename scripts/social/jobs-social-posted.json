@@ -236040,6 +236040,38 @@
       "attemptId": "d6cdefdd-1b22-43ba-a59c-c2deaef13fcd",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 03-Dec-26 13:56:12 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ATy_oeQgD1pTyaMyWdtVe7_\"}"
+    },
+    {
+      "slug": "decm",
+      "company": "Alpaca",
+      "title": "Director, Equity Capital Markets",
+      "platform": "bluesky",
+      "postedAt": "2026-12-03T21:55:52.303Z",
+      "expectedText": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/bsky",
+      "snapshot": {
+        "id": "6264810004",
+        "title": "Director, Equity Capital Markets",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6264810004",
+        "date": "2026-11-20T16:02:43-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "decm"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Director, Equity Capital Markets: https://hashtagweb3.com/decm/bsky",
+        "linkUrl": "https://hashtagweb3.com/decm/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/decm.png?v=8",
+        "company": "Alpaca",
+        "title": "Director, Equity Capital Markets",
+        "description": "Join Alpaca as Director, Equity Capital Markets. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "089a716e-4901-49ed-b079-04a32d9856f5",
+      "verification": "creating"
     }
   ]
 }
