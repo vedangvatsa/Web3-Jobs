@@ -234933,7 +234933,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a3730ab6-0335-425d-8d9d-95f9e229d207",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6d6589748267c7959ae7101ea2f75378cb0c4e56"
     }
   ]
 }
