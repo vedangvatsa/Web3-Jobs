@@ -5739,7 +5739,7 @@
     "sentAt": "2026-12-03T09:29:46.114Z"
   },
   "a93a4af7-7f39-4cb6-b6e1-7766ec008b8a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T13:39:19.762Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -5852,6 +5852,8 @@
       }
     ],
     "message": "- Helius is hiring <a href=\"https://hashtagweb3.com/rec36?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Recruiter</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/pm467?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead</a>\n- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/aso96?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Executive Assistant</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng776?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Strategy Engineer</a>\n- Matter Labs is hiring <a href=\"https://hashtagweb3.com/eng900?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Node</a>",
-    "slotKey": "2026-12-03:afternoon"
+    "slotKey": "2026-12-03:afternoon",
+    "messageId": 156618,
+    "sentAt": "2026-12-03T13:39:22.447Z"
   }
 }
