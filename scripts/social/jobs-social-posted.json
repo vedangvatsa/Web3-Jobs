@@ -235862,6 +235862,47 @@
       "attemptId": "73e6021b-50a2-4cc0-9bf0-ae03c5ae683b",
       "verification": "verified",
       "postId": "0xda4c659fb7a1d1818846b72e85427405f73b0b12"
+    },
+    {
+      "slug": "mkt141",
+      "company": "Kalshi",
+      "title": "Software Engineer, Growth",
+      "platform": "linkedin",
+      "postedAt": "2026-12-03T17:17:19.828Z",
+      "expectedText": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/li",
+      "snapshot": {
+        "id": "37afb8e0-2db4-4342-b479-f526bb860e42",
+        "title": "Software Engineer, Growth",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/37afb8e0-2db4-4342-b479-f526bb860e42",
+        "date": "2026-11-04T16:02:10.809+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt141"
+      },
+      "payload": {
+        "text": "Kalshi is hiring Software Engineer, Growth: https://hashtagweb3.com/mkt141/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt141/li",
+          "title": "Software Engineer, Growth at Kalshi | Hashtag Web3",
+          "description": "Join Kalshi as Software Engineer, Growth. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt141.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "a570e160-0586-4963-8a0d-4434c298e45b",
+      "verification": "creating"
     }
   ]
 }
