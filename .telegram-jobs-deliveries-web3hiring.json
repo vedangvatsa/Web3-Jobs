@@ -10050,7 +10050,7 @@
     "sentAt": "2026-12-03T09:29:28.694Z"
   },
   "7d6fac20-6daf-44fc-842f-c0b48c305e79": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T09:29:30.602Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -10165,6 +10165,8 @@
       }
     ],
     "message": "- Dakota is hiring <a href=\"https://hashtagweb3.com/ops173?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Operations Lead</a>\n- ZODL is hiring <a href=\"https://hashtagweb3.com/des16?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Brand &amp; Creative Designer</a>\n- Lightspark is hiring <a href=\"https://hashtagweb3.com/sec91?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Information Security Manager</a>\n- Trust Wallet is hiring <a href=\"https://hashtagweb3.com/mgr288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global KOL Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/infra90?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Infrastructure</a>",
-    "slotKey": "2026-12-03:morning"
+    "slotKey": "2026-12-03:morning",
+    "messageId": 233,
+    "sentAt": "2026-12-03T09:29:32.961Z"
   }
 }
