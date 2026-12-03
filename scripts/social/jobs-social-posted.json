@@ -237415,7 +237415,8 @@
       },
       "account": "channel:product",
       "attemptId": "01fb8b1a-6e03-4eb1-852f-6adb477b897c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8bcd0524f84be8a35ccb8019fe34fd20fbe79c09"
     }
   ]
 }
