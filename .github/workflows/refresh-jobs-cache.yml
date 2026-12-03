@@ -413,7 +413,7 @@ jobs:
   # After ingest when morning work is due so jobs and news catalog pushes do not race.
   publish-news:
     needs: [gate, ingest]
-    if: ${{ needs.gate.outputs.skip != 'true' && needs.gate.outputs.news == 'true' && (needs.gate.outputs.morning != 'true' || needs.ingest.result == 'success' || needs.ingest.result == 'skipped') }}
+    if: ${{ always() && !cancelled() && needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.news == 'true' && needs.ingest.result != 'cancelled' }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
@@ -732,7 +732,7 @@ jobs:
       group: event-catalogue
       cancel-in-progress: false
     needs: [gate, ingest, publish-news]
-    if: ${{ needs.gate.outputs.skip != 'true' && needs.gate.outputs.slot != 'recovery' && (needs.gate.outputs.morning == 'true' || github.event_name == 'workflow_dispatch') && github.event.inputs.diagnose_telegram != 'true' && (needs.gate.outputs.morning != 'true' || needs.ingest.result == 'success' || needs.ingest.result == 'skipped') && (needs.gate.outputs.news != 'true' || needs.publish-news.result == 'success' || needs.publish-news.result == 'skipped') }}
+    if: ${{ always() && !cancelled() && needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.slot != 'recovery' && (needs.gate.outputs.morning == 'true' || github.event_name == 'workflow_dispatch') && github.event.inputs.diagnose_telegram != 'true' && needs.ingest.result != 'cancelled' && needs.publish-news.result != 'cancelled' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:

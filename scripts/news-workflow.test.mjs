@@ -168,7 +168,11 @@ test('website recovery refreshes content without social, email or an overlapping
   assert.match(recovery, /morning=true/); assert.match(recovery, /news=true/);
   for (const flag of ['social', 'videos', 'deploy']) assert.match(recovery, new RegExp(`${flag}=false`));
   assert.match(workflow.jobs['job-alerts'].if, /website_recovery != 'true'/);
-  assert.deepEqual(workflow.jobs['refresh-events'].needs, ['gate']);
+  assert.deepEqual(workflow.jobs['refresh-events'].needs, ['gate', 'ingest', 'publish-news']);
+  assert.match(workflow.jobs['publish-news'].if, /always\(\)/);
+  assert.doesNotMatch(workflow.jobs['publish-news'].if, /needs\.ingest\.result == 'success'/);
+  assert.match(workflow.jobs['refresh-events'].if, /always\(\)/);
+  assert.doesNotMatch(workflow.jobs['refresh-events'].if, /needs\.ingest\.result == 'success'/);
 });
 
 test('saved news recovery restores after a fresh queue and uses the state-aware daily policy', () => {
