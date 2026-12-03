@@ -2332,5 +2332,50 @@
     "slotKey": "2026-12-03:afternoon",
     "messageId": 156617,
     "sentAt": "2026-12-03T13:39:05.027Z"
+  },
+  "c764bba9-fda3-4453-9206-06a2fbd2989d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T20:17:22.559Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-international-conference-regtech-compliance-financial-technology",
+        "slug": "international-conference-regtech-compliance-financial-technology-las-vegas",
+        "name": "International Conference on RegTech and Compliance in Financial Technology",
+        "startDate": "2026-12-08T13:03:00.000Z",
+        "keys": [
+          "premier-international-conference-regtech-compliance-financial-technology",
+          "page:international-conference-regtech-compliance-financial-technology-las-vegas:2026-12-08",
+          "url:aspher.net/conf/index.php?id=100909168:2026-12-08",
+          "event:internationalconferenceonregtechandcomplianceinfinancialtechnology:2026-12-08:las vegas"
+        ]
+      },
+      {
+        "id": "premier-gitex-global-dubai",
+        "slug": "gitex-global-dubai-2026",
+        "name": "Gitex Global 2026 Dubai",
+        "startDate": "2026-12-08T15:28:00.000Z",
+        "keys": [
+          "premier-gitex-global-dubai",
+          "page:gitex-global-dubai-2026:2026-12-08",
+          "url:gitex.com/gitex-global-2026:2026-12-08",
+          "event:gitexglobal2026dubai:2026-12-08:dubai"
+        ]
+      },
+      {
+        "id": "premier-seg3-los-angeles",
+        "slug": "seg3-los-angeles-2026",
+        "name": "SEG3 Los Angeles 2026",
+        "startDate": "2026-12-08T18:21:00.000Z",
+        "keys": [
+          "premier-seg3-los-angeles",
+          "page:seg3-los-angeles-2026:2026-12-08",
+          "url:seg3.com/seg3-la:2026-12-08",
+          "event:seg3losangeles2026:2026-12-08:los angeles"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-03:evening"
   }
 }
