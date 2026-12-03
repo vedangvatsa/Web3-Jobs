@@ -1585,5 +1585,36 @@
     "slotKey": "2026-12-03:morning",
     "messageId": 156615,
     "sentAt": "2026-12-03T09:36:51.005Z"
+  },
+  "8e0458cc-936c-4ba2-8831-37e9c0d4661e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T13:43:43.897Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "FBI warns startups about fake venture capitalists stealing crypto",
+        "summary": "Fraudsters posing as European investors steal cryptocurrency collateral from US startups after months of fake funding negotiations.",
+        "link": "https://hashtagweb3.com/fbiwarn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "FBI warns fake European VCs are draining crypto from US startups"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea delays 22% crypto income tax until 2029",
+        "summary": "Lawmakers approved a two-year extension for the tax implementation and added a three-year loss carryforward provision.",
+        "link": "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's National Assembly delays crypto income tax to 2029"
+      },
+      {
+        "index": -1,
+        "headline": "Trump Media repays debt using bitcoin-backed loans",
+        "summary": "The company settled its convertible notes by combining cash with loans secured by bitcoin from Coinbase and Blockchain.com.",
+        "link": "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans"
+      }
+    ],
+    "slotKey": "2026-12-03:afternoon"
   }
 }
