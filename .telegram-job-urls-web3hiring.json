@@ -7,6 +7,14 @@
     "lastUrl": "https://hashtagweb3.com/pm334",
     "updatedAt": "2026-11-22T11:54:59.806Z"
   },
+  "8165265": {
+    "slugs": [
+      "infra90"
+    ],
+    "lastSlug": "infra90",
+    "lastUrl": "https://hashtagweb3.com/infra90",
+    "updatedAt": "2026-12-03T09:29:28.694Z"
+  },
   "8187574": {
     "slugs": [
       "eng746"
@@ -1638,5 +1646,37 @@
     "lastSlug": "aso82",
     "lastUrl": "https://hashtagweb3.com/aso82",
     "updatedAt": "2026-12-02T08:00:48.869Z"
+  },
+  "03129366-1ec2-4a50-93eb-ee571dc88895": {
+    "slugs": [
+      "ops173"
+    ],
+    "lastSlug": "ops173",
+    "lastUrl": "https://hashtagweb3.com/ops173",
+    "updatedAt": "2026-12-03T09:29:28.694Z"
+  },
+  "ef14e188-a626-42cd-a72a-6b11139a2bcd": {
+    "slugs": [
+      "des16"
+    ],
+    "lastSlug": "des16",
+    "lastUrl": "https://hashtagweb3.com/des16",
+    "updatedAt": "2026-12-03T09:29:28.694Z"
+  },
+  "d0d36ec5-f64d-46e5-8c18-dc01bd828a2a": {
+    "slugs": [
+      "sec91"
+    ],
+    "lastSlug": "sec91",
+    "lastUrl": "https://hashtagweb3.com/sec91",
+    "updatedAt": "2026-12-03T09:29:28.694Z"
+  },
+  "f6e6cb95-a8ac-4924-9646-5759171788a7": {
+    "slugs": [
+      "mgr288"
+    ],
+    "lastSlug": "mgr288",
+    "lastUrl": "https://hashtagweb3.com/mgr288",
+    "updatedAt": "2026-12-03T09:29:28.694Z"
   }
 }
