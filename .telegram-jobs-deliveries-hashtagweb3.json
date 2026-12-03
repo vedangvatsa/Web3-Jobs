@@ -5857,7 +5857,7 @@
     "sentAt": "2026-12-03T13:39:22.447Z"
   },
   "62b10a18-e1fc-47d9-9bad-4bf451552d64": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-03T20:17:19.205Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -5971,6 +5971,8 @@
       }
     ],
     "message": "- Paxos is hiring <a href=\"https://hashtagweb3.com/sls471?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Strategic Accounts</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/mkt188?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Square Content Marketing Manager</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/an187?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Crimes Analyst , Bulgaria</a>\n- Plasma is hiring <a href=\"https://hashtagweb3.com/cmp204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Onboarding Analyst</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/ops217?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Ops Generalist</a>",
-    "slotKey": "2026-12-03:evening"
+    "slotKey": "2026-12-03:evening",
+    "messageId": 156620,
+    "sentAt": "2026-12-03T20:17:22.097Z"
   }
 }
