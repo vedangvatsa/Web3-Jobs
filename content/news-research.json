@@ -242512,7 +242512,7 @@
         "id": "e1fe6ca7f568aeb5d85f",
         "day": "2026-12-03",
         "articleSlug": "nsaquantum",
-        "note": "Read Cointelegraph and Decrypt full text of the Dec 2 NSA/ONCD/CISA quantum advisory; draft and image still needed.",
+        "note": "Rechecked Cointelegraph and Decrypt full text; read CISA mirror of the Dec 2 ONCD/NSA/CISA joint statement (primary) and Bankless on Fireblocks PQB. Draft and image still needed.",
         "sourceChecks": [
           {
             "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
@@ -242521,9 +242521,17 @@
           {
             "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
             "outcome": "read"
+          },
+          {
+            "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.bankless.com/read/news/fireblocks-ships-quantum-resistant-bitcoin-as-nsa-urges-action",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-03T09:55:58.583Z",
+        "updatedAt": "2026-12-03T10:02:17.341Z",
         "approved": false,
         "mustReview": true
       }
