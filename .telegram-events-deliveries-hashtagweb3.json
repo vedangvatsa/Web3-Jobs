@@ -2241,5 +2241,49 @@
     "slotKey": "2026-12-02:morning",
     "messageId": 156602,
     "sentAt": "2026-12-02T08:00:56.239Z"
+  },
+  "41975f84-81c6-461d-b6e1-b7cb47bfaa18": {
+    "status": "reserved",
+    "reservedAt": "2026-12-03T09:29:19.913Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-lottery-cx-summit",
+        "slug": "lottery-cx-summit-vienna",
+        "name": "Lottery CX Summit 2026",
+        "startDate": "2026-12-03T19:43:00.000Z",
+        "keys": [
+          "premier-lottery-cx-summit",
+          "page:lottery-cx-summit-vienna:2026-12-03",
+          "url:eventus-international.com/lottery-cx:2026-12-03",
+          "event:lotterycxsummit2026:2026-12-03:vienna"
+        ]
+      },
+      {
+        "id": "premier-crypto-conference-miami",
+        "slug": "crypto-conference-miami-2026",
+        "name": "Crypto Conference Miami 2026",
+        "startDate": "2026-12-04T09:00:00.000Z",
+        "keys": [
+          "premier-crypto-conference-miami",
+          "page:crypto-conference-miami-2026:2026-12-04",
+          "url:futurewealthmia.com/crypto-conference-miami:2026-12-04",
+          "event:cryptoconferencemiami2026:2026-12-04:miami"
+        ]
+      },
+      {
+        "id": "premier-global-tech-weekend-launch-event",
+        "slug": "global-tech-weekend-launch-event-tbilisi",
+        "name": "Global Tech Weekend 2027 Launch Event",
+        "startDate": "2026-12-05T16:00:00.000Z",
+        "keys": [
+          "premier-global-tech-weekend-launch-event",
+          "page:global-tech-weekend-launch-event-tbilisi:2026-12-05",
+          "event:globaltechweekend2027launchevent:2026-12-05:t'bilisi"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-03:morning"
   }
 }
