@@ -236280,7 +236280,8 @@
       },
       "account": "channel:dev",
       "attemptId": "e7b83a40-505c-43aa-97c7-b6e28d65dc66",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x69f1b2952c4c31999dc3ec67010d17f849abec68"
     }
   ]
 }
