@@ -233713,6 +233713,40 @@
       "attemptId": "6a8f9712-d5a0-41bb-ae2e-e4f39fef9055",
       "verification": "verified",
       "postId": "0xb8f88a75f751f29da9bb84eccd47023661c73826"
+    },
+    {
+      "slug": "sec184",
+      "company": "Alpaca",
+      "title": "Digital Assets Security Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-03T13:40:51.053Z",
+      "expectedText": "Alpaca is hiring Digital Assets Security Engineer\n\nhttps://hashtagweb3.com/sec184/fc",
+      "snapshot": {
+        "id": "6267351004",
+        "title": "Digital Assets Security Engineer",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6267351004",
+        "date": "2026-11-23T03:45:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Information Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec184"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Digital Assets Security Engineer\n\nhttps://hashtagweb3.com/sec184/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec184/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "d5c91cc3-6a47-4621-9092-0cd30eb03251",
+      "verification": "creating"
     }
   ]
 }
