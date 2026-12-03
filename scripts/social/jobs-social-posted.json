@@ -234280,6 +234280,46 @@
       "verification": "verified",
       "postId": "6b1172260486f6e453f527ee",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534251208228732928"
+    },
+    {
+      "slug": "sec184",
+      "company": "Alpaca",
+      "title": "Digital Assets Security Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-03T13:40:51.053Z",
+      "expectedText": "Alpaca is hiring Digital Assets Security Engineer: https://hashtagweb3.com/sec184/li",
+      "snapshot": {
+        "id": "6267351004",
+        "title": "Digital Assets Security Engineer",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6267351004",
+        "date": "2026-11-23T03:45:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Information Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec184"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Digital Assets Security Engineer: https://hashtagweb3.com/sec184/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec184/li",
+          "title": "Digital Assets Security Engineer at Alpaca | Hashtag Web3",
+          "description": "Join Alpaca as Digital Assets Security Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec184.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "9cc3b424-ea95-4c2e-a076-f2cbc361b1b9",
+      "verification": "creating"
     }
   ]
 }
