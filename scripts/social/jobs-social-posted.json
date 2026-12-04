@@ -242991,7 +242991,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "4b84ada8-c141-4629-bba7-85237379b3d2",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b131a58eeb274c85c0321a0"
     }
   ]
 }
