@@ -240990,7 +240990,8 @@
       },
       "account": "profile",
       "attemptId": "7d5cb749-0112-40cd-801b-18b23d80c219",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x78b8d2e2d3a1b033dcc575b354682425867706d7"
     }
   ]
 }
