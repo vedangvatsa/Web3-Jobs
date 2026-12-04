@@ -1896,5 +1896,42 @@
     "slotKey": "2026-12-04:morning",
     "messageId": 193631,
     "sentAt": "2026-12-04T04:45:44.247Z"
+  },
+  "2ce6bb68-92b5-445e-b4d7-48cf2886174f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T15:46:41.960Z",
+    "stories": [
+      {
+        "index": 10,
+        "original_title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+        "headline": "Meta blocks unlabeled AI content from Instagram recommendations",
+        "summary": "The company will remove photorealistic synthetic images without labels from user recommendation feeds.",
+        "event_rationale": "Meta established a mandatory policy blocking unlabeled synthetic media from Instagram recommendations, distinct from recent Meta regulatory disputes.",
+        "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "source": "The Decoder",
+        "originalTitle": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform"
+      },
+      {
+        "index": 14,
+        "original_title": "Anthropic to set up applied frontier AI lab in India",
+        "headline": "Anthropic establishes applied frontier AI laboratory in India",
+        "summary": "The facility expands the developer's physical presence and operational research into the world's most populous market.",
+        "event_rationale": "Anthropic announced an international research lab expansion in India, separate from recent model training pauses and parliamentary safety disputes.",
+        "link": "https://techxplore.com/news/2026-12-anthropic-frontier-ai-lab-india.html",
+        "source": "TechXplore",
+        "originalTitle": "Anthropic to set up applied frontier AI lab in India"
+      },
+      {
+        "index": 17,
+        "original_title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+        "headline": "Google launches Pillowfort AI canvas for game development",
+        "summary": "The experimental browser-based tool generates 2D and 3D assets to assist developers with routine software creation tasks.",
+        "event_rationale": "Google released a specialized AI application for game creation, which is distinct from its recent healthcare and biology model releases.",
+        "link": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
+      }
+    ],
+    "slotKey": "2026-12-04:afternoon"
   }
 }
