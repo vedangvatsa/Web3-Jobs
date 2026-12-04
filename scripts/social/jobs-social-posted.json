@@ -238469,6 +238469,38 @@
       "attemptId": "3e1716e5-4f23-46c9-86d5-8bd970c15775",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 03-Dec-26 20:51:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"APUs20jh9QcWr8W9lj9xuds\"}"
+    },
+    {
+      "slug": "arc52",
+      "company": "Bybit",
+      "title": "AI Agent Architect",
+      "platform": "bluesky",
+      "postedAt": "2026-12-04T04:50:54.160Z",
+      "expectedText": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/bsky",
+      "snapshot": {
+        "id": "5047220101",
+        "title": "AI Agent Architect",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047220101",
+        "date": "2026-11-24T05:11:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc52"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/bsky",
+        "linkUrl": "https://hashtagweb3.com/arc52/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/arc52.png?v=8",
+        "company": "Bybit",
+        "title": "AI Agent Architect",
+        "description": "Join Bybit as AI Agent Architect. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "8aa413a9-7ffa-4fe7-b244-c17850e4aca6",
+      "verification": "creating"
     }
   ]
 }
