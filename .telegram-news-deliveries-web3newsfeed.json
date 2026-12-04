@@ -1450,5 +1450,36 @@
     "slotKey": "2026-12-03:evening",
     "messageId": 65868,
     "sentAt": "2026-12-03T21:58:19.882Z"
+  },
+  "b95a3bf0-86e6-44d3-81ee-93c1abf4cceb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T04:46:51.599Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "South Korea Delays Cryptocurrency Income Tax Until 2029",
+        "summary": "Lawmakers postponed the 22% tax on digital asset profits by two years and introduced a loss carryforward provision.",
+        "link": "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's National Assembly delays crypto income tax to 2029"
+      },
+      {
+        "index": -1,
+        "headline": "Pots Money loses $5.71 million in IBS token exploit",
+        "summary": "A privileged governance account minted one billion tokens and swapped them for USDT on PancakeSwap.",
+        "link": "https://hashtagweb3.com/potsmoney?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
+      },
+      {
+        "index": -1,
+        "headline": "Cryptographers form group to review encryption disclosure policies",
+        "summary": "Twenty-one experts established a committee to provide guidance on how security vulnerabilities in encryption are publicly reported.",
+        "link": "https://hashtagweb3.com/cirg?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Twenty-one cryptographers launch review group as AI encryption rumors circulate"
+      }
+    ],
+    "slotKey": "2026-12-04:morning"
   }
 }
