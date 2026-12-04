@@ -239180,6 +239180,34 @@
       "verification": "verified",
       "postId": "6b12477b50a418a646330b15",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534480272591867905"
+    },
+    {
+      "slug": "arc52",
+      "company": "Bybit",
+      "title": "AI Agent Architect",
+      "platform": "facebook",
+      "postedAt": "2026-12-04T04:50:54.160Z",
+      "expectedText": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/fb",
+      "snapshot": {
+        "id": "5047220101",
+        "title": "AI Agent Architect",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047220101",
+        "date": "2026-11-24T05:11:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc52"
+      },
+      "payload": {
+        "message": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/fb",
+        "link": "https://hashtagweb3.com/arc52/fb"
+      },
+      "attemptId": "9b6d65e2-1c44-412f-85f1-10a112833254",
+      "verification": "creating"
     }
   ]
 }
