@@ -239340,7 +239340,8 @@
       },
       "account": "profile",
       "attemptId": "d1320190-8c0d-49f3-acd1-2cebe1f7bb85",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x104596d4c43d6e1c9265ddbf6158f030b582188d"
     }
   ]
 }
