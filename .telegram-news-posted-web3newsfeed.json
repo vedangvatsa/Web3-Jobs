@@ -131,6 +131,9 @@
   "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/potsmoney?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cirg?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasequantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nsaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancewithdrawals?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -395,6 +398,12 @@
   "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
   "Cryptographers form group to review encryption disclosure policies",
   "Twenty-one cryptographers launch review group as AI encryption rumors circulate",
+  "Coinbase Makes Quantum Security Its Top Priority",
+  "Coinbase declares Code Red to speed up post-quantum protections",
+  "US Security Agencies Urge Upgrades to Post-Quantum Cryptography",
+  "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K",
+  "Binance Reopens Crypto Withdrawals Four Weeks After Hack",
+  "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -526,5 +535,8 @@
   "fp:257|452|4618m|bring|btc|buys48|cash|coin|each|fell",
   "fp:assembly|asset|carryforward|cryptocurrency|delay|digital|incom|introduc|korea|lawmaker",
   "fp:571m|account|bnb|chain|drain|exploit|governanc|los|mint|money",
-  "fp:are|circulat|committe|cryptographer|disclosur|encryption|establish|expert|form|group"
+  "fp:are|circulat|committe|cryptographer|disclosur|encryption|establish|expert|form|group",
+  "fp:armstrong|brian|ceo|cod|coinbas|comput|dec3|declar|immediat|pos",
+  "fp:56k|affect|agency|below|breakthrough|cisa|cit|cryptography|fall|immediat",
+  "fp:285b|action|again|are|binanc|but|four|frozen|fully|hack"
 ]

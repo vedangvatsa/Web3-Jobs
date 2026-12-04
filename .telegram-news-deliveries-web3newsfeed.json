@@ -1485,7 +1485,7 @@
     "sentAt": "2026-12-04T04:46:55.779Z"
   },
   "0380306a-af4b-4e78-a44d-b7513618457d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T15:47:05.205Z",
     "stories": [
       {
@@ -1513,6 +1513,8 @@
         "originalTitle": "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack"
       }
     ],
-    "slotKey": "2026-12-04:afternoon"
+    "slotKey": "2026-12-04:afternoon",
+    "messageId": 65871,
+    "sentAt": "2026-12-04T15:47:07.556Z"
   }
 }
