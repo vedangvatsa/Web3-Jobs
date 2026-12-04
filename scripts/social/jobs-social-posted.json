@@ -241847,7 +241847,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "2b34c4bb-ad4e-405c-9c30-6036ddd3bd64",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x81efb8be42bd3e14f280c2c00698d522b9eb3f23"
     }
   ]
 }
