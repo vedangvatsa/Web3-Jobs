@@ -6090,5 +6090,120 @@
     "slotKey": "2026-12-04:morning",
     "messageId": 156632,
     "sentAt": "2026-12-04T04:45:16.808Z"
+  },
+  "a95f2ed7-80ce-456f-a21c-d84a0876c3fc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T15:46:33.586Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5034980101",
+          "title": "Director of Solutions Engineering - EMEA",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5034980101",
+          "date": "2026-11-12T08:58:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "London / Spain / Bulgaria / Poland",
+          "department": "Commercial",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng693"
+        },
+        "key": "5034980101",
+        "slug": "eng693",
+        "url": "https://hashtagweb3.com/eng693?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Director of Solutions Engineering"
+      },
+      {
+        "snapshot": {
+          "id": "4ff326cd-3371-4e4b-8a01-e26fb65e4a8b",
+          "title": "Senior Manager, Finance Systems & Automation",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/4ff326cd-3371-4e4b-8a01-e26fb65e4a8b",
+          "date": "2026-11-25T04:26:27.182Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr300"
+        },
+        "key": "4ff326cd-3371-4e4b-8a01-e26fb65e4a8b",
+        "slug": "mgr300",
+        "url": "https://hashtagweb3.com/mgr300?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6172699004",
+          "title": "Staff Software Engineer - New Markets Singapore/SEA",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6172699004",
+          "date": "2026-11-09T23:34:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Singapore, Remote - APAC",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng742"
+        },
+        "key": "6172699004",
+        "slug": "eng742",
+        "url": "https://hashtagweb3.com/eng742?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8345667",
+          "title": "Quantitative DeFi Specialist",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8345667?gh_jid=8345667",
+          "date": "2026-11-06T08:50:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Ripple Trading and Markets",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr235"
+        },
+        "key": "8345667",
+        "slug": "mgr235",
+        "url": "https://hashtagweb3.com/mgr235?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Quantitative DeFi Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "e1f304ba-4883-4732-b5f3-bce2ef96394b",
+          "title": "Sr. Compliance Associate Lead",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/e1f304ba-4883-4732-b5f3-bce2ef96394b",
+          "date": "2026-12-01T00:26:40.385+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (Ireland)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp195"
+        },
+        "key": "e1f304ba-4883-4732-b5f3-bce2ef96394b",
+        "slug": "cmp195",
+        "url": "https://hashtagweb3.com/cmp195?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Sr. Compliance Associate Lead"
+      }
+    ],
+    "message": "- BVNK is hiring <a href=\"https://hashtagweb3.com/eng693?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Solutions Engineering</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr300?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Finance Systems &amp; Automation</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng742?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer - New Markets Singapore</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mgr235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative DeFi Specialist</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/cmp195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Compliance Associate Lead</a>",
+    "slotKey": "2026-12-04:afternoon"
   }
 }
