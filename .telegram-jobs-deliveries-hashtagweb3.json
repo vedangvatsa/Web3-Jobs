@@ -6092,7 +6092,7 @@
     "sentAt": "2026-12-04T04:45:16.808Z"
   },
   "a95f2ed7-80ce-456f-a21c-d84a0876c3fc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T15:46:33.586Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -6204,6 +6204,8 @@
       }
     ],
     "message": "- BVNK is hiring <a href=\"https://hashtagweb3.com/eng693?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Solutions Engineering</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr300?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Finance Systems &amp; Automation</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng742?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer - New Markets Singapore</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mgr235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative DeFi Specialist</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/cmp195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Compliance Associate Lead</a>",
-    "slotKey": "2026-12-04:afternoon"
+    "slotKey": "2026-12-04:afternoon",
+    "messageId": 156646,
+    "sentAt": "2026-12-04T15:46:36.443Z"
   }
 }
