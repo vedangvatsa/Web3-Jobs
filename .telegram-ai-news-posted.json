@@ -152,6 +152,9 @@
   "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
   "https://techxplore.com/news/2026-12-anthropic-frontier-ai-lab-india.html",
   "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+  "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+  "https://techxplore.com/news/2026-12-prosecutors-safeguards-ai-chatbots-gun.html",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -458,6 +461,12 @@
   "Anthropic to set up applied frontier AI lab in India",
   "Google launches Pillowfort AI canvas for game development",
   "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+  "Alibaba Qwen open-source model gains top ranking on Hugging Face",
+  "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+  "European Union launches industrial AI and chip development initiative",
+  "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+  "US prosecutors demand stricter AI safety safeguards against violence",
+  "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -610,5 +619,8 @@
   "fp:alleg|caus|center|climat|complaint|consumption|emission|energy|environmental|fac",
   "fp:block|content|flood|imag|influencer|instagram|label|meta|photorealistic|recommendation",
   "fp:anthropic|appli|establish|facility|frontier|india|lab|laboratory|most|operational",
-  "fp:asset|assist|bas|browser|canva|creation|experimental|gam|generat|googl"
+  "fp:asset|assist|bas|browser|canva|creation|experimental|gam|generat|googl",
+  "fp:27b|alibaba|becom|chines|fac|gain|high|hugg|lik|most",
+  "fp:are|by2028|catch|china|chip|corporation|develop|eight|european|industrial",
+  "fp:against|assist|chatbot|coalition|demand|encourag|follow|guardrail|gun|implement"
 ]
