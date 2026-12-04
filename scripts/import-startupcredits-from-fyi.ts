@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { GrantProgram } from '../src/types';
-import { compressSlug } from './shorten-grant-canonical-slugs';
+import { oneWordGrantSlug } from './shorten-grant-canonical-slugs';
 import { grantFetchUserAgent } from './lib/grant-page-extract';
 import { loadReservedRootSlugsSync } from '../src/lib/reserved-root-slugs';
 
@@ -49,9 +49,8 @@ function domainFromUrl(url: string): string | undefined {
 }
 
 function uniqueGrantId(base: string, taken: Set<string>): string {
-  const normalized = base.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 24);
-  let id = normalized.length <= 12 ? normalized : compressSlug(normalized);
-  if (id.length > 12) id = compressSlug(id);
+  const normalized = base.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 48);
+  let id = oneWordGrantSlug(normalized);
   if (!taken.has(id)) return id;
   for (let n = 2; n < 50; n++) {
     const suffix = String(n);

@@ -1,6 +1,6 @@
 [
   {
-    "id": "01-grants",
+    "id": "01exchgx",
     "name": "01 Exchange Grants",
     "provider": "01 Exchange",
     "category": "Web3 Ecosystem",
@@ -69,7 +69,7 @@
     }
   },
   {
-    "id": "0g-growth",
+    "id": "0gecogrx",
     "name": "0G Foundation Ecosystem Growth Program",
     "provider": "0G Foundation Ecosystem Growth Program",
     "category": "Web3 Ecosystem",
@@ -315,7 +315,7 @@
     }
   },
   {
-    "id": "1pass-stu",
+    "id": "1password",
     "name": "1Password for Startups",
     "provider": "1Password for Startups",
     "category": "Developer Infra & Tooling",
@@ -383,7 +383,7 @@
     }
   },
   {
-    "id": "3327-grants",
+    "id": "3327x",
     "name": "3327 Grants",
     "provider": "3327",
     "category": "Web3 Ecosystem",
@@ -507,7 +507,7 @@
     }
   },
   {
-    "id": "aave-grants",
+    "id": "aavexx",
     "name": "Aave Grants",
     "provider": "Aave",
     "category": "Web3 Ecosystem",
@@ -631,7 +631,7 @@
     }
   },
   {
-    "id": "abey-grants",
+    "id": "abeyfndx",
     "name": "Abey Foundation",
     "provider": "Abey Foundation",
     "category": "Web3 Ecosystem",
@@ -701,7 +701,7 @@
     }
   },
   {
-    "id": "acal-net-g",
+    "id": "acalnetgx",
     "name": "Acala Network Grants",
     "provider": "Acala Network",
     "category": "Web3 Ecosystem",
@@ -769,7 +769,7 @@
     }
   },
   {
-    "id": "adob-stu",
+    "id": "adobe",
     "name": "Adobe for Startups",
     "provider": "Adobe",
     "category": "Cloud & AI Credits",
@@ -883,7 +883,7 @@
     }
   },
   {
-    "id": "aeth-poly",
+    "id": "aethpolyx",
     "name": "Aethir x Polyhedra Grant Program",
     "provider": "Aethir",
     "category": "Web3 Ecosystem",
@@ -958,7 +958,7 @@
     }
   },
   {
-    "id": "aethir-fund",
+    "id": "aethecofux",
     "name": "Aethir Ecosystem Fund",
     "provider": "Aethir Ecosystem Fund",
     "category": "Web3 Ecosystem",
@@ -1085,7 +1085,7 @@
     }
   },
   {
-    "id": "agent-g",
+    "id": "agentengg",
     "name": "Superteam Agentic AI Builder Grants",
     "provider": "Superteam",
     "category": "Web3 Ecosystem",
@@ -1168,7 +1168,7 @@
     }
   },
   {
-    "id": "agor-stu",
+    "id": "agorax",
     "name": "Agora Innovate Startup Program and VC Conversational AI Jumpstart",
     "provider": "Agora",
     "category": "Cloud & AI Credits",
@@ -1336,7 +1336,7 @@
     }
   },
   {
-    "id": "airc-stu",
+    "id": "aircall",
     "name": "Aircall for Startups",
     "provider": "Aircall",
     "category": "Cloud & AI Credits",
@@ -1397,7 +1397,7 @@
     }
   },
   {
-    "id": "airt-stu",
+    "id": "airtable",
     "name": "Airtable for Startups",
     "provider": "Airtable for Startups",
     "category": "Developer Infra & Tooling",
@@ -1464,7 +1464,7 @@
     }
   },
   {
-    "id": "airw-stu",
+    "id": "airwallex",
     "name": "Airwallex for Startups",
     "provider": "Airwallex for Startups",
     "category": "Developer Infra & Tooling",
@@ -1531,7 +1531,7 @@
     }
   },
   {
-    "id": "aive-stu",
+    "id": "aiven",
     "name": "Aiven for Startups",
     "provider": "Aiven",
     "category": "Cloud & AI Credits",
@@ -1658,7 +1658,7 @@
     }
   },
   {
-    "id": "akash-grants",
+    "id": "akashxx",
     "name": "Akash Grants",
     "provider": "Akash",
     "category": "Web3 Ecosystem",
@@ -1727,7 +1727,7 @@
     }
   },
   {
-    "id": "alch-arb-g",
+    "id": "alcharbgx",
     "name": "Alchemy-Arbitrum Grant Program",
     "provider": "Alchemy-Arbitrum Grant Program",
     "category": "Web3 Ecosystem",
@@ -1796,7 +1796,7 @@
     }
   },
   {
-    "id": "alch-g",
+    "id": "alchemyx",
     "name": "Alchemy Grants",
     "provider": "Alchemy",
     "category": "Web3 Ecosystem",
@@ -1864,7 +1864,7 @@
     }
   },
   {
-    "id": "aleo-grants",
+    "id": "aleoecogx",
     "name": "Aleo Ecosystem Grants",
     "provider": "Aleo Network Foundation",
     "category": "Web3 Ecosystem",
@@ -2010,7 +2010,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=alephzero.org&sz=128"
   },
   {
-    "id": "algo-stu",
+    "id": "algolia",
     "name": "Algolia for Startups",
     "provider": "Algolia for Startups",
     "category": "Developer Infra & Tooling",
@@ -2148,7 +2148,7 @@
     }
   },
   {
-    "id": "ampl-stu",
+    "id": "amplstuscho",
     "name": "Amplitude for Startups (Scholarship)",
     "provider": "Amplitude for Startups (Scholarship)",
     "category": "Cloud & AI Credits",
@@ -2334,7 +2334,7 @@
     }
   },
   {
-    "id": "anth-stu",
+    "id": "anthclaustu",
     "name": "Claude for Startups",
     "provider": "Anthropic",
     "category": "Cloud & AI Credits",
@@ -2466,7 +2466,7 @@
     }
   },
   {
-    "id": "apif-stu",
+    "id": "apify",
     "name": "Apify for Startups",
     "provider": "Apify",
     "category": "Cloud & AI Credits",
@@ -2526,7 +2526,7 @@
     }
   },
   {
-    "id": "apol-stu",
+    "id": "apollo",
     "name": "Apollo for Startups",
     "provider": "Apollo",
     "category": "Cloud & AI Credits",
@@ -2588,7 +2588,7 @@
     }
   },
   {
-    "id": "appl-g",
+    "id": "applayer",
     "name": "AppLayer Grants Program",
     "provider": "AppLayer Grants Program",
     "category": "Web3 Ecosystem",
@@ -2649,7 +2649,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=applayer.com&sz=128"
   },
   {
-    "id": "apto-eco",
+    "id": "aptoecox",
     "name": "Aptos Foundation - Ecosystem Grants",
     "provider": "Aptos Foundation - Ecosystem Grants",
     "category": "Web3 Ecosystem",
@@ -2722,7 +2722,7 @@
     }
   },
   {
-    "id": "apto-paym-g",
+    "id": "aptopaymgx",
     "name": "Aptos Payments Grants",
     "provider": "Aptos Payments Grants",
     "category": "Web3 Ecosystem",
@@ -2791,7 +2791,7 @@
     }
   },
   {
-    "id": "aptos-audit",
+    "id": "aptoseaucr",
     "name": "Aptos Foundation - Security Audit Credits",
     "provider": "Aptos Foundation - Security Audit Credits",
     "category": "Web3 Ecosystem",
@@ -2862,7 +2862,7 @@
     }
   },
   {
-    "id": "aptos-grants",
+    "id": "aptofndgpx",
     "name": "Aptos Foundation Grants Program",
     "provider": "Aptos Foundation",
     "category": "Web3 Ecosystem",
@@ -2934,7 +2934,7 @@
     }
   },
   {
-    "id": "arb-d-a",
+    "id": "arbidogprg",
     "name": "Arbitrum DAO Grants",
     "provider": "Arbitrum DAO",
     "category": "Web3 Ecosystem",
@@ -3009,7 +3009,7 @@
     "logo": "/logo/companies/arbitrum.png"
   },
   {
-    "id": "arb-grants",
+    "id": "arbifndgprg",
     "name": "Arbitrum Foundation Grants Program",
     "provider": "Arbitrum Foundation",
     "category": "Web3 Ecosystem",
@@ -3080,7 +3080,7 @@
     }
   },
   {
-    "id": "arb-op-hous",
+    "id": "arbopenhouse",
     "name": "Arbitrum Open House London",
     "provider": "Arbitrum Open House London",
     "category": "Web3 Ecosystem",
@@ -3154,7 +3154,7 @@
     }
   },
   {
-    "id": "arb-robi",
+    "id": "arbrobinhood",
     "name": "Arbitrum Mentorship Program (Cohort 2) – in collaboration with Robinhood Chain",
     "provider": "Arbitrum Mentorship Program (Cohort 2) – in collaboration with Robinhood Chain",
     "category": "Web3 Ecosystem",
@@ -3231,7 +3231,7 @@
     "logo": "/logo/companies/arbitrum.png"
   },
   {
-    "id": "arb-security",
+    "id": "arbisecprg",
     "name": "Arbitrum Security Program",
     "provider": "Arbitrum Security Program",
     "category": "Web3 Ecosystem",
@@ -3317,7 +3317,7 @@
     }
   },
   {
-    "id": "arb-stab-gr",
+    "id": "arbstabgrx",
     "name": "Arbitrum Stablecoin Growth Program",
     "provider": "Arbitrum Stablecoin Growth Program",
     "category": "Web3 Ecosystem",
@@ -3390,7 +3390,7 @@
     }
   },
   {
-    "id": "ariz-stu",
+    "id": "arize",
     "name": "Arize for Startups",
     "provider": "Arize",
     "category": "AI & Open Source",
@@ -3519,7 +3519,7 @@
     "domain": "decentralized.pictures"
   },
   {
-    "id": "asan-stu",
+    "id": "asana",
     "name": "Asana for Startups",
     "provider": "Asana for Startups",
     "category": "Developer Infra & Tooling",
@@ -3586,7 +3586,7 @@
     }
   },
   {
-    "id": "asi-accel",
+    "id": "asiaccelprg",
     "name": "ASI:Accelerator Programme",
     "provider": "ASI",
     "category": "Web3 Ecosystem",
@@ -3661,7 +3661,7 @@
     }
   },
   {
-    "id": "asse-stu",
+    "id": "assemblyai",
     "name": "AssemblyAI Startup Program",
     "provider": "AssemblyAI Startup Program",
     "category": "Cloud & AI Credits",
@@ -3728,7 +3728,7 @@
     }
   },
   {
-    "id": "atla-stu",
+    "id": "atlassian",
     "name": "Atlassian for Startups",
     "provider": "Atlassian for Startups",
     "category": "Developer Infra & Tooling",
@@ -3795,7 +3795,7 @@
     }
   },
   {
-    "id": "atti-stu",
+    "id": "attio",
     "name": "Attio for Startups",
     "provider": "Attio for Startups",
     "category": "Developer Infra & Tooling",
@@ -3862,7 +3862,7 @@
     }
   },
   {
-    "id": "auro-g",
+    "id": "aurorax",
     "name": "Aurora Grants",
     "provider": "Aurora",
     "category": "Web3 Ecosystem",
@@ -3930,7 +3930,7 @@
     }
   },
   {
-    "id": "auth-stu",
+    "id": "auth0",
     "name": "Auth0 for Startups",
     "provider": "Auth0 for Startups",
     "category": "Developer Infra & Tooling",
@@ -4058,7 +4058,7 @@
     }
   },
   {
-    "id": "avax-bliz",
+    "id": "avalblizfx",
     "name": "Avalanche Blizzard Ecosystem Fund",
     "provider": "Avalanche Foundation",
     "category": "Web3 Ecosystem",
@@ -4129,7 +4129,7 @@
     }
   },
   {
-    "id": "avax-mult",
+    "id": "avalmultbx",
     "name": "Avalanche Multiverse and Blizzard",
     "provider": "Avalanche Multiverse and Blizzard",
     "category": "Web3 Ecosystem",
@@ -4201,7 +4201,7 @@
     }
   },
   {
-    "id": "avax-r",
+    "id": "avalrgx",
     "name": "Avalanche Foundation Research Grants",
     "provider": "Avalanche Foundation Research Grants",
     "category": "Web3 Ecosystem",
@@ -4273,7 +4273,7 @@
     "domain": "avax.network"
   },
   {
-    "id": "aws-activate",
+    "id": "awsactivax",
     "name": "AWS Activate",
     "provider": "Amazon Web Services",
     "category": "Cloud & AI Credits",
@@ -4345,7 +4345,7 @@
     }
   },
   {
-    "id": "axio-stu",
+    "id": "axiomx",
     "name": "Axiom for Startups",
     "provider": "Axiom",
     "category": "Cloud & AI Credits",
@@ -4398,7 +4398,7 @@
     }
   },
   {
-    "id": "back-flam",
+    "id": "backflamx",
     "name": "Backblaze Flamethrower",
     "provider": "Backblaze Flamethrower",
     "category": "Cloud & AI Credits",
@@ -4465,7 +4465,7 @@
     }
   },
   {
-    "id": "base-batches",
+    "id": "basebatchx",
     "name": "Base Batches",
     "provider": "Base",
     "category": "Web3 Ecosystem",
@@ -4537,7 +4537,7 @@
     }
   },
   {
-    "id": "base-fund",
+    "id": "baseecofux",
     "name": "Base Ecosystem Fund",
     "provider": "Base & Coinbase Ventures",
     "category": "Web3 Ecosystem",
@@ -4679,7 +4679,7 @@
     }
   },
   {
-    "id": "beldex-grant",
+    "id": "beldgprg",
     "name": "Beldex Grant Program",
     "provider": "Beldex Grant Program",
     "category": "Web3 Ecosystem",
@@ -4752,7 +4752,7 @@
     }
   },
   {
-    "id": "benc-stu",
+    "id": "benchling",
     "name": "Benchling for Startups",
     "provider": "Benchling",
     "category": "Global Tech & Open Source",
@@ -4812,7 +4812,7 @@
     }
   },
   {
-    "id": "bitd-g",
+    "id": "bitdao",
     "name": "BitDAO Grants",
     "provider": "BitDAO",
     "category": "Web3 Ecosystem",
@@ -4880,7 +4880,7 @@
     }
   },
   {
-    "id": "brai-stu",
+    "id": "braintrust",
     "name": "Braintrust for startups",
     "provider": "Braintrust",
     "category": "AI & Open Source",
@@ -4940,7 +4940,7 @@
     }
   },
   {
-    "id": "braz-stu",
+    "id": "braze",
     "name": "Braze for Startups: common questions",
     "provider": "Braze",
     "category": "Cloud & AI Credits",
@@ -5116,7 +5116,7 @@
     }
   },
   {
-    "id": "brex-grants",
+    "id": "brexx",
     "name": "Brex",
     "provider": "Brex",
     "category": "Developer Infra & Tooling",
@@ -5421,7 +5421,7 @@
     }
   },
   {
-    "id": "canv-stu",
+    "id": "canva",
     "name": "Canva for Startups",
     "provider": "Canva for Startups",
     "category": "Developer Infra & Tooling",
@@ -5488,7 +5488,7 @@
     }
   },
   {
-    "id": "cart-stu-g",
+    "id": "cartstugx",
     "name": "Cartesia Startups Grant",
     "provider": "Cartesia",
     "category": "AI & Open Source",
@@ -5554,7 +5554,7 @@
     }
   },
   {
-    "id": "carta-launch",
+    "id": "cartalaunx",
     "name": "Carta Launch",
     "provider": "Carta Launch",
     "category": "Developer Infra & Tooling",
@@ -5691,7 +5691,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=projectcatalyst.io&sz=128"
   },
   {
-    "id": "celo-agents",
+    "id": "celoagrewo",
     "name": "Celo Agents for the Real World",
     "provider": "Celo Agents for the Real World",
     "category": "Web3 Ecosystem",
@@ -5770,7 +5770,7 @@
     }
   },
   {
-    "id": "celo-prez",
+    "id": "celofndgpx",
     "name": "Prezenti",
     "provider": "Prezenti",
     "category": "Web3 Ecosystem",
@@ -5913,7 +5913,7 @@
     "domain": "celo.org"
   },
   {
-    "id": "cert-yzi",
+    "id": "certikandyzi",
     "name": "CertiK and YZi Labs audit grants",
     "provider": "CertiK and YZi Labs audit grants",
     "category": "Web3 Ecosystem",
@@ -5985,7 +5985,7 @@
     }
   },
   {
-    "id": "chai-secr",
+    "id": "chaisecrx",
     "name": "ChainGPT x Secret Network Grant Program",
     "provider": "ChainGPT x Secret Network Grant Program",
     "category": "Web3 Ecosystem",
@@ -6184,7 +6184,7 @@
     }
   },
   {
-    "id": "circ-dev-g",
+    "id": "circdevgx",
     "name": "Circle Developer Grants",
     "provider": "Circle Developer Grants",
     "category": "Web3 Ecosystem",
@@ -6258,7 +6258,7 @@
     }
   },
   {
-    "id": "circ-stu",
+    "id": "circleci",
     "name": "CircleCI Startup Program",
     "provider": "CircleCI Startup Program",
     "category": "Developer Infra & Tooling",
@@ -6325,7 +6325,7 @@
     }
   },
   {
-    "id": "cler-stu",
+    "id": "clerk",
     "name": "Clerk for Startups",
     "provider": "Clerk for Startups",
     "category": "Developer Infra & Tooling",
@@ -6392,7 +6392,7 @@
     }
   },
   {
-    "id": "clerky-perks",
+    "id": "clerkyperx",
     "name": "Clerky Perks: common questions",
     "provider": "Clerky",
     "category": "Cloud & AI Credits",
@@ -6462,7 +6462,7 @@
     }
   },
   {
-    "id": "clev-leap",
+    "id": "clevleapx",
     "name": "CleverTap Leap",
     "provider": "CleverTap",
     "category": "Cloud & AI Credits",
@@ -6512,7 +6512,7 @@
     }
   },
   {
-    "id": "clic-stu",
+    "id": "clickhouse",
     "name": "ClickHouse Startup Program",
     "provider": "ClickHouse Startup Program",
     "category": "Cloud & AI Credits",
@@ -6579,7 +6579,7 @@
     }
   },
   {
-    "id": "clic-stu2",
+    "id": "clickup",
     "name": "ClickUp for Startups",
     "provider": "ClickUp",
     "category": "Global Tech & Open Source",
@@ -6636,7 +6636,7 @@
     }
   },
   {
-    "id": "clou-stu",
+    "id": "cloudflare",
     "name": "Cloudflare for Startups",
     "provider": "Cloudflare",
     "category": "Cloud & AI Credits",
@@ -6707,7 +6707,7 @@
     }
   },
   {
-    "id": "clou-stu2",
+    "id": "cloudinary",
     "name": "Cloudinary for Startups",
     "provider": "Cloudinary",
     "category": "Cloud & AI Credits",
@@ -6837,7 +6837,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=clr.fund&sz=128"
   },
   {
-    "id": "cohe-stu",
+    "id": "cohere",
     "name": "Cohere for Startups",
     "provider": "Cohere for Startups",
     "category": "Cloud & AI Credits",
@@ -6904,7 +6904,7 @@
     }
   },
   {
-    "id": "comp-comp",
+    "id": "compcompx",
     "name": "ComplyLaunch",
     "provider": "ComplyLaunch",
     "category": "Cloud & AI Credits",
@@ -6964,7 +6964,7 @@
     }
   },
   {
-    "id": "comp-fin-g",
+    "id": "compfingx",
     "name": "Compound Finance Grants",
     "provider": "Compound Finance",
     "category": "Web3 Ecosystem",
@@ -7101,7 +7101,7 @@
     }
   },
   {
-    "id": "conf-stu",
+    "id": "confluent",
     "name": "Confluent for Startups",
     "provider": "Confluent for Startups",
     "category": "Cloud & AI Credits",
@@ -7302,7 +7302,7 @@
     }
   },
   {
-    "id": "coti-bld",
+    "id": "cotibuilders",
     "name": "COTI Builders Program",
     "provider": "COTI Builders Program",
     "category": "Web3 Ecosystem",
@@ -7390,7 +7390,7 @@
     }
   },
   {
-    "id": "coti-web4-g",
+    "id": "cotiweb4gx",
     "name": "COTI Web4 grant program",
     "provider": "COTI Web4 grant program",
     "category": "Web3 Ecosystem",
@@ -7613,7 +7613,7 @@
     }
   },
   {
-    "id": "crib-stu",
+    "id": "cribl",
     "name": "Cribl for Startups",
     "provider": "Cribl",
     "category": "Cloud & AI Credits",
@@ -7663,7 +7663,7 @@
     }
   },
   {
-    "id": "cron-g",
+    "id": "cronecog",
     "name": "Cronos Ecosystem Grants",
     "provider": "Cronos Ecosystem Grants",
     "category": "Web3 Ecosystem",
@@ -7789,7 +7789,7 @@
     }
   },
   {
-    "id": "crust-grants",
+    "id": "crusgprg",
     "name": "Crust Grants program",
     "provider": "Crust Grants program",
     "category": "Web3 Ecosystem",
@@ -7859,7 +7859,7 @@
     }
   },
   {
-    "id": "cust-io-stu",
+    "id": "custiostux",
     "name": "Customer.io for Startups",
     "provider": "Customer.io for Startups",
     "category": "Developer Infra & Tooling",
@@ -7926,7 +7926,7 @@
     }
   },
   {
-    "id": "data-stu",
+    "id": "databricks",
     "name": "Databricks Startup Program",
     "provider": "Databricks Startup Program",
     "category": "Cloud & AI Credits",
@@ -7993,7 +7993,7 @@
     }
   },
   {
-    "id": "data-stu2",
+    "id": "datadog",
     "name": "Datadog for Startups",
     "provider": "Datadog",
     "category": "Cloud & AI Credits",
@@ -8064,7 +8064,7 @@
     }
   },
   {
-    "id": "dayt-stu",
+    "id": "daytona",
     "name": "Daytona for Startups",
     "provider": "Daytona",
     "category": "AI & Open Source",
@@ -8117,7 +8117,7 @@
     }
   },
   {
-    "id": "dclo-g",
+    "id": "dcloud",
     "name": "Decentralized Cloud Foundation Grants",
     "provider": "Decentralized Cloud Foundation",
     "category": "Web3 Ecosystem",
@@ -8185,7 +8185,7 @@
     }
   },
   {
-    "id": "deel-stu",
+    "id": "deelx",
     "name": "Deel for Startups",
     "provider": "Deel for Startups",
     "category": "Developer Infra & Tooling",
@@ -8252,7 +8252,7 @@
     }
   },
   {
-    "id": "deep-deep",
+    "id": "deepdeepx",
     "name": "DeepStart",
     "provider": "DeepInfra",
     "category": "AI & Open Source",
@@ -8310,7 +8310,7 @@
     }
   },
   {
-    "id": "deep-stu",
+    "id": "deepgram",
     "name": "Deepgram for Startups",
     "provider": "Deepgram",
     "category": "AI & Open Source",
@@ -8370,7 +8370,7 @@
     }
   },
   {
-    "id": "denv-ai-asce",
+    "id": "denvaiascx",
     "name": "Denvr AI Ascend",
     "provider": "Denvr",
     "category": "Cloud & AI Credits",
@@ -8478,7 +8478,7 @@
     }
   },
   {
-    "id": "dequ-g",
+    "id": "dequgx",
     "name": "The DeQUIP Grant Program",
     "provider": "The DeQUIP Grant Program",
     "category": "Web3 Ecosystem",
@@ -8670,7 +8670,7 @@
     }
   },
   {
-    "id": "devi-stu",
+    "id": "devin",
     "name": "Devin for Startups",
     "provider": "Devin",
     "category": "Cloud & AI Credits",
@@ -8731,7 +8731,7 @@
     }
   },
   {
-    "id": "dial-stu",
+    "id": "dialpad",
     "name": "Dialpad for Startups",
     "provider": "Dialpad",
     "category": "Global Tech & Open Source",
@@ -8790,7 +8790,7 @@
     }
   },
   {
-    "id": "digi-hatc",
+    "id": "digihatcx",
     "name": "DigitalOcean Hatch Program",
     "provider": "DigitalOcean",
     "category": "Cloud & AI Credits",
@@ -8931,7 +8931,7 @@
     }
   },
   {
-    "id": "docu-stu",
+    "id": "docusign",
     "name": "Docusign for Startups",
     "provider": "Docusign",
     "category": "Global Tech & Open Source",
@@ -9001,7 +9001,7 @@
     }
   },
   {
-    "id": "dool-mark",
+    "id": "doolmarkx",
     "name": "doola Marketplace (Partner Perks)",
     "provider": "doola",
     "category": "Cloud & AI Credits",
@@ -9061,7 +9061,7 @@
     }
   },
   {
-    "id": "doub-g",
+    "id": "doublezerx",
     "name": "DoubleZero Grants Program",
     "provider": "DoubleZero Grants Program",
     "category": "Web3 Ecosystem",
@@ -9130,7 +9130,7 @@
     }
   },
   {
-    "id": "drat-stu",
+    "id": "drata",
     "name": "Drata for Startups",
     "provider": "Drata for Startups",
     "category": "Developer Infra & Tooling",
@@ -9258,7 +9258,7 @@
     }
   },
   {
-    "id": "dream-somnia",
+    "id": "dreacatsox",
     "name": "Dream Catalyst Accelerator by Uprising Labs and Somnia",
     "provider": "Dream Catalyst Accelerator by Uprising Labs and Somnia",
     "category": "Web3 Ecosystem",
@@ -9327,7 +9327,7 @@
     }
   },
   {
-    "id": "dub-stu",
+    "id": "dubx",
     "name": "Dub Startup Program",
     "provider": "Dub",
     "category": "Cloud & AI Credits",
@@ -9387,7 +9387,7 @@
     }
   },
   {
-    "id": "dydx-fnd",
+    "id": "dydxfndx",
     "name": "dYdX Foundation Grants",
     "provider": "dYdX Foundation Grants",
     "category": "Web3 Ecosystem",
@@ -9460,7 +9460,7 @@
     "domain": "dydx.foundation"
   },
   {
-    "id": "dydx-grants",
+    "id": "dydxxx",
     "name": "dYdX Grants",
     "provider": "dydx Grants",
     "category": "Web3 Ecosystem",
@@ -9529,7 +9529,7 @@
     }
   },
   {
-    "id": "e2b-stu",
+    "id": "e2bx",
     "name": "E2B for Startups",
     "provider": "E2B",
     "category": "AI & Open Source",
@@ -9597,7 +9597,7 @@
     }
   },
   {
-    "id": "edg-dev-g",
+    "id": "edgdevgx",
     "name": "EDG Developers Grants",
     "provider": "EDG Developers",
     "category": "Web3 Ecosystem",
@@ -9667,7 +9667,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=edgeware.io&sz=128"
   },
   {
-    "id": "eic-accel",
+    "id": "eicaccelx",
     "name": "EIC Accelerator (European Innovation Council)",
     "provider": "European Commission",
     "category": "Global Tech & Open Source",
@@ -9737,7 +9737,7 @@
     }
   },
   {
-    "id": "eige-comm-g",
+    "id": "eigecommgx",
     "name": "Eigen Foundation Community Grants",
     "provider": "Eigen Foundation Community Grants",
     "category": "Web3 Ecosystem",
@@ -9871,7 +9871,7 @@
     }
   },
   {
-    "id": "estu-stu",
+    "id": "estuary",
     "name": "Estuary for Startups",
     "provider": "Estuary",
     "category": "Cloud & AI Credits",
@@ -9931,7 +9931,7 @@
     }
   },
   {
-    "id": "eth-aud-subs",
+    "id": "ethaudsubx",
     "name": "Ethereum Audit Subsidy Program",
     "provider": "Ethereum Audit Subsidy Program",
     "category": "Web3 Ecosystem",
@@ -10004,7 +10004,7 @@
     }
   },
   {
-    "id": "eth-esp",
+    "id": "ethefndesp",
     "name": "Ethereum Foundation Ecosystem Support Program (ESP)",
     "provider": "Ethereum Foundation",
     "category": "Web3 Ecosystem",
@@ -10076,7 +10076,7 @@
     }
   },
   {
-    "id": "eth-grants",
+    "id": "ethefnd",
     "name": "Ethereum Foundation",
     "provider": "Ethereum Foundation",
     "category": "Web3 Ecosystem",
@@ -10234,7 +10234,7 @@
     }
   },
   {
-    "id": "eths-init",
+    "id": "ethsinitx",
     "name": "ETHSecurity Initiatives",
     "provider": "ETHSecurity Initiatives",
     "category": "Web3 Ecosystem",
@@ -10375,7 +10375,7 @@
     }
   },
   {
-    "id": "expo-stu",
+    "id": "expox",
     "name": "Expo for Startups",
     "provider": "Expo",
     "category": "Cloud & AI Credits",
@@ -10485,7 +10485,7 @@
     }
   },
   {
-    "id": "fil-retr-3",
+    "id": "filretropgf3",
     "name": "FIL-RetroPGF-3",
     "provider": "FIL-RetroPGF-3",
     "category": "Web3 Ecosystem",
@@ -10563,7 +10563,7 @@
     }
   },
   {
-    "id": "file-g",
+    "id": "filefndg",
     "name": "Filecoin Foundation Grants",
     "provider": "Filecoin Foundation",
     "category": "Web3 Ecosystem",
@@ -10634,7 +10634,7 @@
     }
   },
   {
-    "id": "filecoin-r-d",
+    "id": "filerdprg",
     "name": "Filecoin R&D Program",
     "provider": "Filecoin R&D Program",
     "category": "Web3 Ecosystem",
@@ -10770,7 +10770,7 @@
     }
   },
   {
-    "id": "fire-g",
+    "id": "fireblockx",
     "name": "Fireblocks Grant Programs: Fueling Innovation in Digital Assets",
     "provider": "Fireblocks Grant Programs",
     "category": "Web3 Ecosystem",
@@ -10856,7 +10856,7 @@
     }
   },
   {
-    "id": "fire-stu",
+    "id": "fireworks",
     "name": "Fireworks for Startups",
     "provider": "Fireworks for Startups",
     "category": "Cloud & AI Credits",
@@ -10923,7 +10923,7 @@
     }
   },
   {
-    "id": "fire-stu2",
+    "id": "firecrawl",
     "name": "Firecrawl for Startups",
     "provider": "Firecrawl",
     "category": "AI & Open Source",
@@ -10977,7 +10977,7 @@
     }
   },
   {
-    "id": "fire-stu3",
+    "id": "fireflies",
     "name": "Fireflies for Startups",
     "provider": "Fireflies",
     "category": "Global Tech & Open Source",
@@ -11040,7 +11040,7 @@
     }
   },
   {
-    "id": "firs-rewa",
+    "id": "firsrewax",
     "name": "Firstbase Start & Rewards",
     "provider": "Firstbase",
     "category": "Cloud & AI Credits",
@@ -11108,7 +11108,7 @@
     }
   },
   {
-    "id": "flow-dev-g",
+    "id": "flowdevgx",
     "name": "Flow Developer Grants",
     "provider": "Flow Developer Grants",
     "category": "Web3 Ecosystem",
@@ -11178,7 +11178,7 @@
     }
   },
   {
-    "id": "flow-grants",
+    "id": "flowx",
     "name": "Flow Grants",
     "provider": "Flow",
     "category": "Web3 Ecosystem",
@@ -11246,7 +11246,7 @@
     }
   },
   {
-    "id": "fly-io-stu",
+    "id": "flyiostux",
     "name": "Fly.io for Startups",
     "provider": "Fly.io",
     "category": "Cloud & AI Credits",
@@ -11305,7 +11305,7 @@
     }
   },
   {
-    "id": "fram-stu",
+    "id": "framer",
     "name": "Framer for Startups",
     "provider": "Framer for Startups",
     "category": "Developer Infra & Tooling",
@@ -11372,7 +11372,7 @@
     }
   },
   {
-    "id": "fres-stu",
+    "id": "freshworks",
     "name": "Freshworks for Startups",
     "provider": "Freshworks for Startups",
     "category": "Developer Infra & Tooling",
@@ -11439,7 +11439,7 @@
     }
   },
   {
-    "id": "fuel-grants",
+    "id": "fuelgprg",
     "name": "Fuel Grants Program",
     "provider": "Fuel Grants Program",
     "category": "Web3 Ecosystem",
@@ -11498,7 +11498,7 @@
     }
   },
   {
-    "id": "gala-quan",
+    "id": "galabitcquan",
     "name": "Galaxy Bitcoin Quantum Readiness Initiative",
     "provider": "Galaxy Bitcoin Quantum Readiness Initiative",
     "category": "Web3 Ecosystem",
@@ -11568,7 +11568,7 @@
     }
   },
   {
-    "id": "gcor-stu",
+    "id": "gcore",
     "name": "Gcore for Startups",
     "provider": "Gcore",
     "category": "Cloud & AI Credits",
@@ -11701,7 +11701,7 @@
     }
   },
   {
-    "id": "gitcoin-qf",
+    "id": "gitcgqffux",
     "name": "Gitcoin Grants & Quadratic Funding",
     "provider": "Gitcoin",
     "category": "Web3 Ecosystem",
@@ -11763,7 +11763,7 @@
     }
   },
   {
-    "id": "gith-stu",
+    "id": "github",
     "name": "GitHub for Startups",
     "provider": "GitHub",
     "category": "Cloud & AI Credits",
@@ -11835,7 +11835,7 @@
     "domain": "github.com"
   },
   {
-    "id": "gitl-stu",
+    "id": "gitlab",
     "name": "GitLab for Startups",
     "provider": "GitLab",
     "category": "Cloud & AI Credits",
@@ -11901,7 +11901,7 @@
     }
   },
   {
-    "id": "goat-ai-bld",
+    "id": "goataibldx",
     "name": "GOAT AI Builder Grants Program",
     "provider": "GOAT AI Builder Grants Program",
     "category": "Web3 Ecosystem",
@@ -11974,7 +11974,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=goat.network&sz=128"
   },
   {
-    "id": "good-seas-5",
+    "id": "goodseas5x",
     "name": "GoodBuilders Season 5",
     "provider": "GoodBuilders Season 5",
     "category": "Web3 Ecosystem",
@@ -12048,7 +12048,7 @@
     }
   },
   {
-    "id": "goog-stu",
+    "id": "googclstpr",
     "name": "Google Cloud for Startups Program",
     "provider": "Google Cloud",
     "category": "Cloud & AI Credits",
@@ -12120,7 +12120,7 @@
     "domain": "google.com"
   },
   {
-    "id": "google-web3",
+    "id": "googclwesx",
     "name": "Google Cloud Web3 Startup Program",
     "provider": "Google Cloud",
     "category": "Cloud & AI Credits",
@@ -12192,7 +12192,7 @@
     "domain": "google.com"
   },
   {
-    "id": "grac-stu",
+    "id": "grackerai",
     "name": "GrackerAI for Startups",
     "provider": "GrackerAI for Startups",
     "category": "Developer Infra & Tooling",
@@ -12260,7 +12260,7 @@
     }
   },
   {
-    "id": "graf-lab-stu",
+    "id": "graflabstx",
     "name": "Grafana Labs Startup Program",
     "provider": "Grafana Labs Startup Program",
     "category": "Developer Infra & Tooling",
@@ -12329,7 +12329,7 @@
     "logo": "/logo/grants/graf-lab-stu.jpg"
   },
   {
-    "id": "gran-stu",
+    "id": "granola",
     "name": "Granola for Startups",
     "provider": "Granola",
     "category": "Global Tech & Open Source",
@@ -12389,7 +12389,7 @@
     }
   },
   {
-    "id": "grap-g",
+    "id": "grapgx",
     "name": "The Graph Grants",
     "provider": "The Graph Grants",
     "category": "Web3 Ecosystem",
@@ -12460,7 +12460,7 @@
     }
   },
   {
-    "id": "grav-g",
+    "id": "gravitygrant",
     "name": "Gravity Grant Program",
     "provider": "Gravity Grant Program",
     "category": "Web3 Ecosystem",
@@ -12531,7 +12531,7 @@
     }
   },
   {
-    "id": "gree-acad-g",
+    "id": "greeacadgx",
     "name": "GREED Academy Grant Program",
     "provider": "GREED Academy Grant Program",
     "category": "Web3 Ecosystem",
@@ -12603,7 +12603,7 @@
     }
   },
   {
-    "id": "gust-launch",
+    "id": "gustlauncx",
     "name": "Gust Launch",
     "provider": "Gust",
     "category": "Cloud & AI Credits",
@@ -12796,7 +12796,7 @@
     }
   },
   {
-    "id": "hone-bld",
+    "id": "honebldx",
     "name": "Honeycomb for Builders",
     "provider": "Honeycomb",
     "category": "Cloud & AI Credits",
@@ -12852,7 +12852,7 @@
     }
   },
   {
-    "id": "hubs-stu",
+    "id": "hubspot",
     "name": "HubSpot for Startups",
     "provider": "HubSpot for Startups",
     "category": "Developer Infra & Tooling",
@@ -12988,7 +12988,7 @@
     }
   },
   {
-    "id": "icon-bc-g",
+    "id": "iconbcgx",
     "name": "ICON Blockchain Grants",
     "provider": "ICON Blockchain",
     "category": "Web3 Ecosystem",
@@ -13056,7 +13056,7 @@
     }
   },
   {
-    "id": "idle-fin-g",
+    "id": "idlefingx",
     "name": "Idle Finance Grants",
     "provider": "Idle Finance",
     "category": "Web3 Ecosystem",
@@ -13124,7 +13124,7 @@
     }
   },
   {
-    "id": "iexec-grants",
+    "id": "iexecx",
     "name": "iExec Grants",
     "provider": "iExec Grants",
     "category": "Web3 Ecosystem",
@@ -13195,7 +13195,7 @@
     }
   },
   {
-    "id": "immu-fund",
+    "id": "immufundx",
     "name": "Immutable Fund",
     "provider": "Immutable Fund",
     "category": "Web3 Ecosystem",
@@ -13266,7 +13266,7 @@
     "logo": "/logo/companies/immutable.png"
   },
   {
-    "id": "inci-io-stu",
+    "id": "inciiostux",
     "name": "incident.io for Startups",
     "provider": "incident.io for Startups",
     "category": "Developer Infra & Tooling",
@@ -13463,7 +13463,7 @@
     }
   },
   {
-    "id": "inje-x-micr",
+    "id": "injexmicrx",
     "name": "Injective X Microsoft Nova program",
     "provider": "Injective X Microsoft Nova program",
     "category": "Web3 Ecosystem",
@@ -13536,7 +13536,7 @@
     }
   },
   {
-    "id": "inte-dfs",
+    "id": "intedfsx",
     "name": "Interledger Foundation: Digital Financial Services Grant",
     "provider": "Interledger Foundation",
     "category": "Web3 Ecosystem",
@@ -13604,7 +13604,7 @@
     }
   },
   {
-    "id": "inte-fell",
+    "id": "intefellx",
     "name": "Interledger Fellowship Program",
     "provider": "Interledger Fellowship Program",
     "category": "Web3 Ecosystem",
@@ -13677,7 +13677,7 @@
     }
   },
   {
-    "id": "inte-g",
+    "id": "intefndg",
     "name": "InterLink Foundation Grants",
     "provider": "InterLink Foundation Grants",
     "category": "Web3 Ecosystem",
@@ -13750,7 +13750,7 @@
     }
   },
   {
-    "id": "inte-pay",
+    "id": "inteoppaym",
     "name": "Interledger Open Payments SDK grant program",
     "provider": "Interledger Open Payments SDK grant program",
     "category": "Web3 Ecosystem",
@@ -13946,7 +13946,7 @@
     }
   },
   {
-    "id": "iosg-kick",
+    "id": "iosgkickx",
     "name": "IOSG Kickstarter Program",
     "provider": "IOSG Kickstarter Program",
     "category": "Web3 Ecosystem",
@@ -14015,7 +14015,7 @@
     }
   },
   {
-    "id": "iota-grants",
+    "id": "iotax",
     "name": "IOTA Grants",
     "provider": "IOTA Grants",
     "category": "Web3 Ecosystem",
@@ -14086,7 +14086,7 @@
     }
   },
   {
-    "id": "jetb-stu",
+    "id": "jetbrains",
     "name": "JetBrains for Startups",
     "provider": "JetBrains for Startups",
     "category": "Developer Infra & Tooling",
@@ -14291,7 +14291,7 @@
     }
   },
   {
-    "id": "kals-bld",
+    "id": "kalsbldx",
     "name": "Kalshi Builders Program",
     "provider": "Kalshi Builders Program",
     "category": "Web3 Ecosystem",
@@ -14369,7 +14369,7 @@
     }
   },
   {
-    "id": "kong-stu",
+    "id": "kongx",
     "name": "Kong for Startups",
     "provider": "Kong",
     "category": "Cloud & AI Credits",
@@ -14480,7 +14480,7 @@
     }
   },
   {
-    "id": "lang-stu",
+    "id": "langsmith",
     "name": "LangSmith for Startups",
     "provider": "LangSmith for Startups",
     "category": "Cloud & AI Credits",
@@ -14614,7 +14614,7 @@
     }
   },
   {
-    "id": "leap-stu",
+    "id": "leapsome",
     "name": "Leapsome for Startups",
     "provider": "Leapsome",
     "category": "Cloud & AI Credits",
@@ -14675,7 +14675,7 @@
     }
   },
   {
-    "id": "ledgy-launch",
+    "id": "ledgylaunx",
     "name": "Ledgy Launch",
     "provider": "Ledgy",
     "category": "Cloud & AI Credits",
@@ -14735,7 +14735,7 @@
     }
   },
   {
-    "id": "lido-grants",
+    "id": "lidoxx",
     "name": "Lido Grants",
     "provider": "Lido",
     "category": "Web3 Ecosystem",
@@ -14803,7 +14803,7 @@
     }
   },
   {
-    "id": "ligh-stu",
+    "id": "lightdash",
     "name": "Lightdash for Startups",
     "provider": "Lightdash",
     "category": "Developer Infra & Tooling",
@@ -14869,7 +14869,7 @@
     }
   },
   {
-    "id": "line-stu",
+    "id": "linear",
     "name": "Linear for Startups",
     "provider": "Linear for Startups",
     "category": "Developer Infra & Tooling",
@@ -14937,7 +14937,7 @@
     }
   },
   {
-    "id": "live-g",
+    "id": "livepeer",
     "name": "Livepeer Grants",
     "provider": "Livepeer",
     "category": "Web3 Ecosystem",
@@ -15006,7 +15006,7 @@
     }
   },
   {
-    "id": "live-node",
+    "id": "livenodeg",
     "name": "Livepeer Community Node Grant Program",
     "provider": "Livepeer Community Node Grant Program",
     "category": "Web3 Ecosystem",
@@ -15076,7 +15076,7 @@
     }
   },
   {
-    "id": "llam-stu",
+    "id": "llamaindex",
     "name": "LlamaIndex for Startups",
     "provider": "LlamaIndex",
     "category": "AI & Open Source",
@@ -15197,7 +15197,7 @@
     }
   },
   {
-    "id": "math-stu",
+    "id": "mathworks",
     "name": "MATLAB and Simulink for Startups tiers",
     "provider": "MATLAB",
     "category": "Cloud & AI Credits",
@@ -15268,7 +15268,7 @@
     }
   },
   {
-    "id": "merc-perk",
+    "id": "mercuryperks",
     "name": "Mercury Perks",
     "provider": "Mercury Perks",
     "category": "Developer Infra & Tooling",
@@ -15336,7 +15336,7 @@
     }
   },
   {
-    "id": "meta-g",
+    "id": "metagx",
     "name": "MetaGammaDelta Grants",
     "provider": "MetaGammaDelta",
     "category": "Web3 Ecosystem",
@@ -15405,7 +15405,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=lovetheamsterdam.com&sz=128"
   },
   {
-    "id": "micr-stu-i",
+    "id": "micrstinnebe",
     "name": "Microsoft for Startups – Investor Network technical benefits (non-Azure)",
     "provider": "Microsoft",
     "category": "Cloud & AI Credits",
@@ -15462,7 +15462,7 @@
     }
   },
   {
-    "id": "mina-prot-g",
+    "id": "minaprotgx",
     "name": "Mina Protocol Grants",
     "provider": "Mina Foundation",
     "category": "Web3 Ecosystem",
@@ -15532,7 +15532,7 @@
     }
   },
   {
-    "id": "mint-stu",
+    "id": "mintlify",
     "name": "Mintlify Startups",
     "provider": "Mintlify Startups",
     "category": "Developer Infra & Tooling",
@@ -15599,7 +15599,7 @@
     }
   },
   {
-    "id": "miro-stu",
+    "id": "mirox",
     "name": "Miro for Startups",
     "provider": "Miro for Startups",
     "category": "Developer Infra & Tooling",
@@ -15792,7 +15792,7 @@
     }
   },
   {
-    "id": "moda-stu",
+    "id": "modal",
     "name": "Modal Startup Program",
     "provider": "Modal Startup Program",
     "category": "Cloud & AI Credits",
@@ -16213,7 +16213,7 @@
     }
   },
   {
-    "id": "move-g",
+    "id": "movegx",
     "name": "Movemaker Grant Program",
     "provider": "Movemaker Grant Program",
     "category": "Web3 Ecosystem",
@@ -16288,7 +16288,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=movemaker.xyz&sz=128"
   },
   {
-    "id": "mozi-fell",
+    "id": "mozifellx",
     "name": "Mozilla Foundation Awards & Fellowships",
     "provider": "Mozilla Foundation",
     "category": "Global Tech & Open Source",
@@ -16358,7 +16358,7 @@
     }
   },
   {
-    "id": "msft-foun",
+    "id": "micrstfohx",
     "name": "Microsoft for Startups Founders Hub",
     "provider": "Microsoft Azure",
     "category": "Cloud & AI Credits",
@@ -16429,7 +16429,7 @@
     }
   },
   {
-    "id": "mux-startups",
+    "id": "muxx",
     "name": "Mux for Startups",
     "provider": "Mux",
     "category": "Cloud & AI Credits",
@@ -16489,7 +16489,7 @@
     }
   },
   {
-    "id": "n8n-stu-plan",
+    "id": "n8nstuplax",
     "name": "n8n Startup plan",
     "provider": "n8n",
     "category": "Cloud & AI Credits",
@@ -16556,7 +16556,7 @@
     }
   },
   {
-    "id": "navecldgree",
+    "id": "navergh",
     "name": "NAVER Cloud Greenhouse: common questions",
     "provider": "Naver",
     "category": "Cloud & AI Credits",
@@ -16613,7 +16613,7 @@
     }
   },
   {
-    "id": "nebi-stu",
+    "id": "nebius",
     "name": "Nebius for Startups – Startup Credits",
     "provider": "Nebius",
     "category": "AI & Open Source",
@@ -16806,7 +16806,7 @@
     }
   },
   {
-    "id": "netl-stu",
+    "id": "netlify",
     "name": "Netlify for Startups",
     "provider": "Netlify",
     "category": "Cloud & AI Credits",
@@ -16921,7 +16921,7 @@
     }
   },
   {
-    "id": "nimb-stu",
+    "id": "nimble",
     "name": "Nimble for Startups",
     "provider": "Nimble",
     "category": "Cloud & AI Credits",
@@ -17058,7 +17058,7 @@
     }
   },
   {
-    "id": "nlnet-ngi",
+    "id": "nlnetngizero",
     "name": "NLnet NGI Zero (Next Generation Internet)",
     "provider": "NLnet Foundation",
     "category": "Global Tech & Open Source",
@@ -17128,7 +17128,7 @@
     }
   },
   {
-    "id": "node-g",
+    "id": "nodeopsgrant",
     "name": "NodeOps Grant Program",
     "provider": "NodeOps Grant Program",
     "category": "Web3 Ecosystem",
@@ -17202,7 +17202,7 @@
     }
   },
   {
-    "id": "noti-stu",
+    "id": "notionx",
     "name": "Notion for Startups",
     "provider": "Notion for Startups",
     "category": "Developer Infra & Tooling",
@@ -17269,7 +17269,7 @@
     }
   },
   {
-    "id": "nvid-ince",
+    "id": "nvidincex",
     "name": "NVIDIA Inception",
     "provider": "NVIDIA Inception",
     "category": "Cloud & AI Credits",
@@ -17337,7 +17337,7 @@
     }
   },
   {
-    "id": "o-cei-2nd",
+    "id": "oce2nopca",
     "name": "O-CEI 2nd Open Call",
     "provider": "O-CEI 2nd Open Call",
     "category": "Web3 Ecosystem",
@@ -17409,7 +17409,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=o-cei.eu&sz=128"
   },
   {
-    "id": "ocea-prot-g",
+    "id": "oceaprotgx",
     "name": "Ocean Protocol Grants",
     "provider": "Ocean Protocol",
     "category": "Web3 Ecosystem",
@@ -17477,7 +17477,7 @@
     }
   },
   {
-    "id": "octa-crea-g",
+    "id": "octacreagx",
     "name": "Octant Creator Grants",
     "provider": "Octant Creator Grants",
     "category": "Web3 Ecosystem",
@@ -17548,7 +17548,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=octant.app&sz=128"
   },
   {
-    "id": "okta-stu",
+    "id": "oktaxx",
     "name": "Okta for Startups",
     "provider": "Okta",
     "category": "Cloud & AI Credits",
@@ -17604,7 +17604,7 @@
     }
   },
   {
-    "id": "op-season-9",
+    "id": "optiseas9g",
     "name": "Optimism Season 9 Grants",
     "provider": "Optimism Season 9 Grants",
     "category": "Web3 Ecosystem",
@@ -17691,7 +17691,7 @@
     }
   },
   {
-    "id": "open-stu",
+    "id": "openrouter",
     "name": "OpenRouter for Startups",
     "provider": "OpenRouter",
     "category": "AI & Open Source",
@@ -17763,7 +17763,7 @@
     }
   },
   {
-    "id": "open-stu2",
+    "id": "openai",
     "name": "OpenAI for Startups: common questions",
     "provider": "OpenAI",
     "category": "AI & Open Source",
@@ -18007,7 +18007,7 @@
     }
   },
   {
-    "id": "oran-g",
+    "id": "orangedao",
     "name": "OrangeDAO Grants",
     "provider": "OrangeDAO",
     "category": "Web3 Ecosystem",
@@ -18076,7 +18076,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=orangedao.xyz&sz=128"
   },
   {
-    "id": "otf-freedom",
+    "id": "otfinfrfu",
     "name": "Open Technology Fund (OTF) – Internet Freedom Fund",
     "provider": "Open Technology Fund",
     "category": "Global Tech & Open Source",
@@ -18203,7 +18203,7 @@
     }
   },
   {
-    "id": "page-stu",
+    "id": "pagerduty",
     "name": "PagerDuty for Startups",
     "provider": "PagerDuty for Startups",
     "category": "Developer Infra & Tooling",
@@ -18270,7 +18270,7 @@
     }
   },
   {
-    "id": "para-stu",
+    "id": "parallelx",
     "name": "Parallel for Startups",
     "provider": "Parallel",
     "category": "AI & Open Source",
@@ -18323,7 +18323,7 @@
     }
   },
   {
-    "id": "part-stu",
+    "id": "partnerstack",
     "name": "PartnerStack for Startups",
     "provider": "PartnerStack",
     "category": "Cloud & AI Credits",
@@ -18436,7 +18436,7 @@
     }
   },
   {
-    "id": "payu-stu",
+    "id": "payux",
     "name": "PayU for Startups",
     "provider": "PayU",
     "category": "Cloud & AI Credits",
@@ -18486,7 +18486,7 @@
     }
   },
   {
-    "id": "pend-stu",
+    "id": "pendo",
     "name": "Pendo for Startups (Pendo Free)",
     "provider": "Pendo",
     "category": "Developer Infra & Tooling",
@@ -18595,7 +18595,7 @@
     }
   },
   {
-    "id": "pers-g",
+    "id": "persecog",
     "name": "Persistence Ecosystem Grant",
     "provider": "Persistence Ecosystem Grant",
     "category": "Web3 Ecosystem",
@@ -18666,7 +18666,7 @@
     }
   },
   {
-    "id": "pharos-accel",
+    "id": "pharinc",
     "name": "Pharos Incubator",
     "provider": "Pharos Incubator",
     "category": "Web3 Ecosystem",
@@ -18846,7 +18846,7 @@
     }
   },
   {
-    "id": "pine-stu",
+    "id": "pinecone",
     "name": "Pinecone Startup Program",
     "provider": "Pinecone Startup Program",
     "category": "Cloud & AI Credits",
@@ -18913,7 +18913,7 @@
     }
   },
   {
-    "id": "pipe-stu",
+    "id": "pipedrive",
     "name": "Pipedrive for Startups",
     "provider": "Pipedrive for Startups",
     "category": "Developer Infra & Tooling",
@@ -18980,7 +18980,7 @@
     }
   },
   {
-    "id": "plai-stu",
+    "id": "plain",
     "name": "Plain for Startups",
     "provider": "Plain",
     "category": "Cloud & AI Credits",
@@ -19155,7 +19155,7 @@
     }
   },
   {
-    "id": "polk-open",
+    "id": "polkopenx",
     "name": "Polkadot OpenGov Onchain Treasury",
     "provider": "Polkadot OpenGov",
     "category": "Web3 Ecosystem",
@@ -19226,7 +19226,7 @@
     }
   },
   {
-    "id": "poll-g",
+    "id": "pollen",
     "name": "Pollen Grants",
     "provider": "Pollen",
     "category": "Web3 Ecosystem",
@@ -19294,7 +19294,7 @@
     }
   },
   {
-    "id": "poly-net-g",
+    "id": "polynetgx",
     "name": "Polygon Network Grants",
     "provider": "Polygon Network",
     "category": "Web3 Ecosystem",
@@ -19362,7 +19362,7 @@
     }
   },
   {
-    "id": "poly-net-g2",
+    "id": "polynetgx2",
     "name": "Polymesh Network Grants",
     "provider": "Polymesh Network",
     "category": "Web3 Ecosystem",
@@ -19431,7 +19431,7 @@
     }
   },
   {
-    "id": "pool-g",
+    "id": "pooltogether",
     "name": "PoolTogether Grants",
     "provider": "PoolTogether",
     "category": "Web3 Ecosystem",
@@ -19499,7 +19499,7 @@
     }
   },
   {
-    "id": "post-stu",
+    "id": "posthog",
     "name": "PostHog for Startups",
     "provider": "PostHog",
     "category": "Cloud & AI Credits",
@@ -19672,7 +19672,7 @@
     }
   },
   {
-    "id": "prot-fund",
+    "id": "protfundx",
     "name": "Prototype Fund",
     "provider": "Open Knowledge Foundation Germany",
     "category": "Global Tech & Open Source",
@@ -19742,7 +19742,7 @@
     }
   },
   {
-    "id": "prot-lab-g",
+    "id": "protlabgx",
     "name": "Protocol Labs Grants",
     "provider": "Protocol Labs",
     "category": "Web3 Ecosystem",
@@ -19883,7 +19883,7 @@
     }
   },
   {
-    "id": "pulu-stu",
+    "id": "pulumi",
     "name": "Pulumi for Startups",
     "provider": "Pulumi",
     "category": "Cloud & AI Credits",
@@ -19937,7 +19937,7 @@
     }
   },
   {
-    "id": "push-prot-g",
+    "id": "pushprotgx",
     "name": "Push Protocol Grants",
     "provider": "Push Protocol",
     "category": "Web3 Ecosystem",
@@ -20006,7 +20006,7 @@
     }
   },
   {
-    "id": "pyai-stu",
+    "id": "pyaix",
     "name": "PyAI for Startups",
     "provider": "PyAI",
     "category": "AI & Open Source",
@@ -20059,7 +20059,7 @@
     }
   },
   {
-    "id": "q402-grant",
+    "id": "q402gprg",
     "name": "Q402 Grant Program",
     "provider": "Q402 Grant Program",
     "category": "Web3 Ecosystem",
@@ -20130,7 +20130,7 @@
     }
   },
   {
-    "id": "qdra-stu",
+    "id": "qdrant",
     "name": "Qdrant for Startups",
     "provider": "Qdrant",
     "category": "AI & Open Source",
@@ -20248,7 +20248,7 @@
     }
   },
   {
-    "id": "qubi-inc",
+    "id": "qubiincx",
     "name": "Qubic Incubation Program",
     "provider": "Qubic Incubation Program",
     "category": "Web3 Ecosystem",
@@ -20318,7 +20318,7 @@
     }
   },
   {
-    "id": "ramp-grants",
+    "id": "rampxx",
     "name": "Ramp",
     "provider": "Ramp",
     "category": "Developer Infra & Tooling",
@@ -20385,7 +20385,7 @@
     }
   },
   {
-    "id": "rayl-dev-g",
+    "id": "rayldevgx",
     "name": "Rayls Developer Grant Program",
     "provider": "Rayls Developer Grant Program",
     "category": "Web3 Ecosystem",
@@ -20468,7 +20468,7 @@
     }
   },
   {
-    "id": "razo-rize",
+    "id": "razorpayrize",
     "name": "Razorpay Rize",
     "provider": "Razorpay Rize",
     "category": "Developer Infra & Tooling",
@@ -20596,7 +20596,7 @@
     }
   },
   {
-    "id": "remo-stu",
+    "id": "remote",
     "name": "Remote for Startups",
     "provider": "Remote",
     "category": "Cloud & AI Credits",
@@ -20710,7 +20710,7 @@
     }
   },
   {
-    "id": "repl-stu",
+    "id": "replit",
     "name": "Replit for Startups",
     "provider": "Replit",
     "category": "Cloud & AI Credits",
@@ -20770,7 +20770,7 @@
     }
   },
   {
-    "id": "rese-stu",
+    "id": "resend",
     "name": "Resend for Startups",
     "provider": "Resend for Startups",
     "category": "Developer Infra & Tooling",
@@ -20897,7 +20897,7 @@
     }
   },
   {
-    "id": "reto-stu",
+    "id": "retool",
     "name": "Retool for Startups",
     "provider": "Retool",
     "category": "Cloud & AI Credits",
@@ -21029,7 +21029,7 @@
     }
   },
   {
-    "id": "rgb-grants",
+    "id": "rgbgprg",
     "name": "RGB Grants Program",
     "provider": "RGB Grants Program",
     "category": "Web3 Ecosystem",
@@ -21166,7 +21166,7 @@
     }
   },
   {
-    "id": "ripp-stu",
+    "id": "rippling",
     "name": "Rippling for Startups",
     "provider": "Rippling for Startups",
     "category": "Developer Infra & Tooling",
@@ -21291,7 +21291,7 @@
     }
   },
   {
-    "id": "robo-stu",
+    "id": "roboflow",
     "name": "Roboflow for Startups",
     "provider": "Roboflow",
     "category": "AI & Open Source",
@@ -21424,7 +21424,7 @@
     }
   },
   {
-    "id": "root-g",
+    "id": "rootstock",
     "name": "Rootstock Grants Program",
     "provider": "Rootstock (IOV Labs)",
     "category": "Web3 Ecosystem",
@@ -21495,7 +21495,7 @@
     }
   },
   {
-    "id": "runp-stu-prg",
+    "id": "runpod",
     "name": "Runpod Startup Program",
     "provider": "Runpod",
     "category": "AI & Open Source",
@@ -21606,7 +21606,7 @@
     }
   },
   {
-    "id": "safe-x-sola",
+    "id": "safexsolax",
     "name": "SafePal x Solana Builder Grant",
     "provider": "SafePal x Solana Builder Grant",
     "category": "Web3 Ecosystem",
@@ -21687,7 +21687,7 @@
     }
   },
   {
-    "id": "sale-laun",
+    "id": "salelaunx",
     "name": "Salesforce Launchpad",
     "provider": "Salesforce",
     "category": "Cloud & AI Credits",
@@ -21748,7 +21748,7 @@
     }
   },
   {
-    "id": "sale-stu",
+    "id": "salesforce",
     "name": "Salesforce for Startups",
     "provider": "Salesforce for Startups",
     "category": "Developer Infra & Tooling",
@@ -21815,7 +21815,7 @@
     }
   },
   {
-    "id": "sani-stu",
+    "id": "sanity",
     "name": "Sanity for Startups",
     "provider": "Sanity for Startups",
     "category": "Developer Infra & Tooling",
@@ -21969,7 +21969,7 @@
     }
   },
   {
-    "id": "scyl-stu",
+    "id": "scylladb",
     "name": "ScyllaDB for Startups Program",
     "provider": "ScyllaDB",
     "category": "Cloud & AI Credits",
@@ -22030,7 +22030,7 @@
     }
   },
   {
-    "id": "secr-net-g",
+    "id": "secrnetgx",
     "name": "Secret Network Grants",
     "provider": "Secret Network Grants",
     "category": "Web3 Ecosystem",
@@ -22105,7 +22105,7 @@
     "domain": "scrt.network"
   },
   {
-    "id": "segm-stu",
+    "id": "segment",
     "name": "Segment for Startups",
     "provider": "Segment for Startups",
     "category": "Cloud & AI Credits",
@@ -22173,7 +22173,7 @@
     }
   },
   {
-    "id": "sei-ai-acce",
+    "id": "seiaiaccex",
     "name": "Sei ai/accelathon",
     "provider": "Sei ai/accelathon",
     "category": "Web3 Ecosystem",
@@ -22380,7 +22380,7 @@
     }
   },
   {
-    "id": "sentient-agi",
+    "id": "sentopagig",
     "name": "Sentient Foundation Open Source AGI Grant Program",
     "provider": "Sentient Foundation Open Source AGI Grant Program",
     "category": "Web3 Ecosystem",
@@ -22507,7 +22507,7 @@
     }
   },
   {
-    "id": "serum-grants",
+    "id": "serumx",
     "name": "Serum Grants",
     "provider": "Serum",
     "category": "Web3 Ecosystem",
@@ -22575,7 +22575,7 @@
     }
   },
   {
-    "id": "shift-grants",
+    "id": "shifgprg",
     "name": "SHIFT Grants Program",
     "provider": "SHIFT Grants Program",
     "category": "Web3 Ecosystem",
@@ -22661,7 +22661,7 @@
     }
   },
   {
-    "id": "shor-stu",
+    "id": "shortcut",
     "name": "Shortcut for Startups",
     "provider": "Shortcut for Startups",
     "category": "Developer Infra & Tooling",
@@ -22728,7 +22728,7 @@
     }
   },
   {
-    "id": "shut-cham",
+    "id": "shutchamx",
     "name": "Shutter Champions",
     "provider": "Shutter Champions",
     "category": "Web3 Ecosystem",
@@ -22945,7 +22945,7 @@
     }
   },
   {
-    "id": "sign-stu",
+    "id": "signeasy",
     "name": "Signeasy for Startups",
     "provider": "Signeasy",
     "category": "Cloud & AI Credits",
@@ -23005,7 +23005,7 @@
     }
   },
   {
-    "id": "skale-games",
+    "id": "skalgaacx",
     "name": "SKALE Indie Game Accelerator Program",
     "provider": "SKALE Indie Game Accelerator Program",
     "category": "Web3 Ecosystem",
@@ -23075,7 +23075,7 @@
     "logo": "https://www.google.com/s2/favicons?domain=skale.space&sz=128"
   },
   {
-    "id": "snow-stu",
+    "id": "snowflake",
     "name": "Snowflake Startup Program",
     "provider": "Snowflake Startup Program",
     "category": "Cloud & AI Credits",
@@ -23142,7 +23142,7 @@
     }
   },
   {
-    "id": "sola-g",
+    "id": "solafndgfund",
     "name": "Solana Foundation Grants & Funding",
     "provider": "Solana Foundation",
     "category": "Web3 Ecosystem",
@@ -23213,7 +23213,7 @@
     }
   },
   {
-    "id": "sola-scho",
+    "id": "solaschox",
     "name": "Solana Scholars",
     "provider": "Solana Scholars",
     "category": "Web3 Ecosystem",
@@ -23355,7 +23355,7 @@
     }
   },
   {
-    "id": "soli-stu",
+    "id": "solidworks",
     "name": "SOLIDWORKS for Startups Program",
     "provider": "SOLIDWORKS",
     "category": "Cloud & AI Credits",
@@ -23410,7 +23410,7 @@
     }
   },
   {
-    "id": "sove-tech",
+    "id": "sovetechx",
     "name": "Sovereign Tech Fund (STF)",
     "provider": "German Federal Ministry for Economic Affairs",
     "category": "Global Tech & Open Source",
@@ -23480,7 +23480,7 @@
     }
   },
   {
-    "id": "spir-g",
+    "id": "spiral",
     "name": "Spiral Grants",
     "provider": "Spiral",
     "category": "Web3 Ecosystem",
@@ -23548,7 +23548,7 @@
     }
   },
   {
-    "id": "ssoj-stu",
+    "id": "ssojet",
     "name": "SSOJet Startup Program",
     "provider": "SSOJet Startup Program",
     "category": "Developer Infra & Tooling",
@@ -23615,7 +23615,7 @@
     }
   },
   {
-    "id": "stac-endo",
+    "id": "stacendox",
     "name": "Stacks grants program",
     "provider": "Stacks grants program",
     "category": "Web3 Ecosystem",
@@ -23690,7 +23690,7 @@
     }
   },
   {
-    "id": "stac-fnd",
+    "id": "stacfndx",
     "name": "Stacks Foundation Grants",
     "provider": "Stacks Foundation",
     "category": "Web3 Ecosystem",
@@ -23758,7 +23758,7 @@
     }
   },
   {
-    "id": "stan-bc-acce",
+    "id": "stanbcaccx",
     "name": "Stanford Blockchain Accelerator",
     "provider": "Stanford Blockchain Accelerator",
     "category": "Web3 Ecosystem",
@@ -23837,7 +23837,7 @@
     "domain": "stanford.edu"
   },
   {
-    "id": "star-g",
+    "id": "starfndg",
     "name": "Starknet Foundation Grants",
     "provider": "Starknet Foundation",
     "category": "Web3 Ecosystem",
@@ -23908,7 +23908,7 @@
     }
   },
   {
-    "id": "star-g2",
+    "id": "starkwarex",
     "name": "StarkWare",
     "provider": "StarkWare",
     "category": "Web3 Ecosystem",
@@ -23979,7 +23979,7 @@
     }
   },
   {
-    "id": "stat-stu",
+    "id": "statsig",
     "name": "Statsig Startup Program",
     "provider": "Statsig Startup Program",
     "category": "Cloud & AI Credits",
@@ -24046,7 +24046,7 @@
     }
   },
   {
-    "id": "stel-acad",
+    "id": "stelacadx",
     "name": "Stellar Foundation - Academic Research Grant",
     "provider": "Stellar Foundation - Academic Research Grant",
     "category": "Web3 Ecosystem",
@@ -24119,7 +24119,7 @@
     }
   },
   {
-    "id": "stel-boun",
+    "id": "stelbounx",
     "name": "Stellar Foundation - Bug Bounty Program",
     "provider": "Stellar Foundation - Bug Bounty Program",
     "category": "Web3 Ecosystem",
@@ -24191,7 +24191,7 @@
     "domain": "stellar.org"
   },
   {
-    "id": "stel-g-fund",
+    "id": "stelgfundx",
     "name": "Stellar Grants & Funding",
     "provider": "Stellar Grants & Funding",
     "category": "Web3 Ecosystem",
@@ -24263,7 +24263,7 @@
     "domain": "stellar.org"
   },
   {
-    "id": "stel-mkt-g",
+    "id": "stelfndmktg",
     "name": "Stellar Foundation - Marketing Grants",
     "provider": "Stellar Foundation - Marketing Grants",
     "category": "Web3 Ecosystem",
@@ -24550,7 +24550,7 @@
     "domain": "stellar.org"
   },
   {
-    "id": "ston-fi-dex",
+    "id": "stonfidegpr",
     "name": "STON.fi DEX grant program",
     "provider": "STON.fi DEX grant program",
     "category": "Web3 Ecosystem",
@@ -24617,7 +24617,7 @@
     }
   },
   {
-    "id": "story-events",
+    "id": "storcoevgx",
     "name": "Story Ecosystem Community Event Grants Program",
     "provider": "Story Ecosystem Community Event Grants Program",
     "category": "Web3 Ecosystem",
@@ -24734,7 +24734,7 @@
     }
   },
   {
-    "id": "stri-stu",
+    "id": "stripex",
     "name": "Stripe Startups",
     "provider": "Stripe Startups",
     "category": "Developer Infra & Tooling",
@@ -24869,7 +24869,7 @@
     }
   },
   {
-    "id": "stripe-atlas",
+    "id": "stripeatlx",
     "name": "Stripe Atlas",
     "provider": "Stripe Atlas",
     "category": "Developer Infra & Tooling",
@@ -24936,7 +24936,7 @@
     }
   },
   {
-    "id": "stu-acce-g",
+    "id": "stuaccegx",
     "name": "Startup Accelerator Grant",
     "provider": "Startup Accelerator Grant",
     "category": "Web3 Ecosystem",
@@ -25006,7 +25006,7 @@
     }
   },
   {
-    "id": "subq-net-g",
+    "id": "subqnetgx",
     "name": "SubQuery Network Grants",
     "provider": "SubQuery Network",
     "category": "Web3 Ecosystem",
@@ -25074,7 +25074,7 @@
     }
   },
   {
-    "id": "subs-g",
+    "id": "subsfndgprg",
     "name": "Subspace Foundation Grants Program",
     "provider": "Subspace Foundation Grants Program",
     "category": "Web3 Ecosystem",
@@ -25148,7 +25148,7 @@
     }
   },
   {
-    "id": "sui-grants",
+    "id": "suidevgx",
     "name": "Sui Foundation Developer Funding & Grants",
     "provider": "Sui Foundation",
     "category": "Web3 Ecosystem",
@@ -25461,7 +25461,7 @@
     }
   },
   {
-    "id": "svb-offers",
+    "id": "svboffersx",
     "name": "Silicon Valley Bank Offers: common questions",
     "provider": "Silicon",
     "category": "Cloud & AI Credits",
@@ -25532,7 +25532,7 @@
     }
   },
   {
-    "id": "svix-stu",
+    "id": "svixx",
     "name": "Svix for Startups",
     "provider": "Svix",
     "category": "Cloud & AI Credits",
@@ -25584,7 +25584,7 @@
     }
   },
   {
-    "id": "taiko-grant",
+    "id": "taikgprg",
     "name": "Taiko Grant Program",
     "provider": "Taiko Grant Program",
     "category": "Web3 Ecosystem",
@@ -25658,7 +25658,7 @@
     "domain": "taiko.xyz"
   },
   {
-    "id": "tail-stu",
+    "id": "tailscale",
     "name": "Tailscale for Startups Program",
     "provider": "Tailscale",
     "category": "Cloud & AI Credits",
@@ -25715,7 +25715,7 @@
     }
   },
   {
-    "id": "tall-stu",
+    "id": "tally",
     "name": "Tally for Startups",
     "provider": "Tally for Startups",
     "category": "Developer Infra & Tooling",
@@ -25782,7 +25782,7 @@
     }
   },
   {
-    "id": "tavi-stu",
+    "id": "tavily",
     "name": "Tavily for Startups",
     "provider": "Tavily",
     "category": "AI & Open Source",
@@ -25839,7 +25839,7 @@
     }
   },
   {
-    "id": "team-stu",
+    "id": "teamwork",
     "name": "Teamwork for Startups",
     "provider": "Teamwork",
     "category": "Global Tech & Open Source",
@@ -25907,7 +25907,7 @@
     }
   },
   {
-    "id": "teln-stu-prg",
+    "id": "telnstuprx",
     "name": "Telnyx Startups Program",
     "provider": "Telnyx",
     "category": "AI & Open Source",
@@ -26106,7 +26106,7 @@
     }
   },
   {
-    "id": "teth-dev-g",
+    "id": "tethdevgx",
     "name": "Tether Developer Grants Program",
     "provider": "Tether Developer Grants Program",
     "category": "Web3 Ecosystem",
@@ -26181,7 +26181,7 @@
     "logo": "/logo/companies/tether.png"
   },
   {
-    "id": "tezo-foun-g",
+    "id": "tezofoungx",
     "name": "Tezos Foundations Grant Program",
     "provider": "Tezos Foundations Grant Program",
     "category": "Web3 Ecosystem",
@@ -26250,7 +26250,7 @@
     }
   },
   {
-    "id": "tezos-grants",
+    "id": "tezofndgx",
     "name": "Tezos Foundation Grants",
     "provider": "Tezos Foundation",
     "category": "Web3 Ecosystem",
@@ -26321,7 +26321,7 @@
     }
   },
   {
-    "id": "thie-fell",
+    "id": "thielfellows",
     "name": "Thiel Fellowship",
     "provider": "Thiel Foundation",
     "category": "Global Tech & Open Source",
@@ -26514,7 +26514,7 @@
     }
   },
   {
-    "id": "ton-cham",
+    "id": "tonchampions",
     "name": "TON Foundation Champions Grant Program",
     "provider": "TON Foundation Champions Grant Program",
     "category": "Web3 Ecosystem",
@@ -26587,7 +26587,7 @@
     }
   },
   {
-    "id": "ton-grants",
+    "id": "tonfndgx",
     "name": "TON Foundation Grants Program",
     "provider": "TON Foundation",
     "category": "Web3 Ecosystem",
@@ -26658,7 +26658,7 @@
     }
   },
   {
-    "id": "touc-gras",
+    "id": "supetoucgx",
     "name": "Superteam Touching Grass Event Grants",
     "provider": "Superteam",
     "category": "Web3 Ecosystem",
@@ -26783,7 +26783,7 @@
     }
   },
   {
-    "id": "turb-stu",
+    "id": "turbopuffer",
     "name": "turbopuffer for startups tiers",
     "provider": "turbopuffer",
     "category": "AI & Open Source",
@@ -26896,7 +26896,7 @@
     }
   },
   {
-    "id": "twin-stu",
+    "id": "twingate",
     "name": "Twingate for Startups: common questions",
     "provider": "Twingate",
     "category": "Cloud & AI Credits",
@@ -26955,7 +26955,7 @@
     }
   },
   {
-    "id": "type-stu",
+    "id": "typeform",
     "name": "Typeform for Startups",
     "provider": "Typeform",
     "category": "Global Tech & Open Source",
@@ -27015,7 +27015,7 @@
     }
   },
   {
-    "id": "ultr-dev-g",
+    "id": "ultrdevgx",
     "name": "Ultra Developer Grants program",
     "provider": "Ultra Developer Grants program",
     "category": "Web3 Ecosystem",
@@ -27087,7 +27087,7 @@
     }
   },
   {
-    "id": "ultr-stu",
+    "id": "ultralytics",
     "name": "Ultralytics for Startups",
     "provider": "Ultralytics",
     "category": "AI & Open Source",
@@ -27156,7 +27156,7 @@
     }
   },
   {
-    "id": "unis-g",
+    "id": "unisfndg",
     "name": "Uniswap Foundation Grants",
     "provider": "Uniswap Foundation",
     "category": "Web3 Ecosystem",
@@ -27228,7 +27228,7 @@
     }
   },
   {
-    "id": "uomi-grants",
+    "id": "uomigprg",
     "name": "UOMI Grants Program",
     "provider": "UOMI Grants Program",
     "category": "Web3 Ecosystem",
@@ -27353,7 +27353,7 @@
     }
   },
   {
-    "id": "vapi-stu",
+    "id": "vapix",
     "name": "Vapi for Startups",
     "provider": "Vapi",
     "category": "AI & Open Source",
@@ -27413,7 +27413,7 @@
     }
   },
   {
-    "id": "vebe-g",
+    "id": "vebetter",
     "name": "VeBetter Grants Program",
     "provider": "VeBetter Grants Program",
     "category": "Web3 Ecosystem",
@@ -27484,7 +27484,7 @@
     }
   },
   {
-    "id": "velas-grants",
+    "id": "velasx",
     "name": "Velas Grants",
     "provider": "Velas",
     "category": "Web3 Ecosystem",
@@ -27558,7 +27558,7 @@
     }
   },
   {
-    "id": "veno-veno",
+    "id": "venofnvela",
     "name": "Venom Foundation's Venom Labs",
     "provider": "Venom Foundation's Venom Labs",
     "category": "Web3 Ecosystem",
@@ -27709,7 +27709,7 @@
     }
   },
   {
-    "id": "vona-stu",
+    "id": "vonage",
     "name": "Vonage for Startups",
     "provider": "Vonage",
     "category": "Cloud & AI Credits",
@@ -27776,7 +27776,7 @@
     }
   },
   {
-    "id": "vouc-insu",
+    "id": "voucinsux",
     "name": "Vouch Insurance",
     "provider": "Vouch Insurance",
     "category": "Developer Infra & Tooling",
@@ -27900,7 +27900,7 @@
     }
   },
   {
-    "id": "vw-hardware",
+    "id": "virtworlhx",
     "name": "Advanced and Innovative hardware components for Virtual Worlds",
     "provider": "Advanced and Innovative hardware components for Virtual Worlds",
     "category": "Web3 Ecosystem",
@@ -27978,7 +27978,7 @@
     }
   },
   {
-    "id": "wagsi-grants",
+    "id": "wagsgprg",
     "name": "WAGSI Grants Programme",
     "provider": "WAGSI Grants Programme",
     "category": "Web3 Ecosystem",
@@ -28048,7 +28048,7 @@
     }
   },
   {
-    "id": "wand-stu",
+    "id": "wandb",
     "name": "Weights & Biases startup offers",
     "provider": "Weights",
     "category": "AI & Open Source",
@@ -28163,7 +28163,7 @@
     }
   },
   {
-    "id": "whim-stu",
+    "id": "whimsical",
     "name": "Whimsical for Startups",
     "provider": "Whimsical",
     "category": "Global Tech & Open Source",
@@ -28234,7 +28234,7 @@
     }
   },
   {
-    "id": "whit-bld",
+    "id": "whitbldx",
     "name": "WhiteChain Builders Program",
     "provider": "WhiteChain Builders Program",
     "category": "Web3 Ecosystem",
@@ -28321,7 +28321,7 @@
     }
   },
   {
-    "id": "work-stu",
+    "id": "workos",
     "name": "WorkOS for Startups",
     "provider": "WorkOS for Startups",
     "category": "Developer Infra & Tooling",
@@ -28389,7 +28389,7 @@
     }
   },
   {
-    "id": "x1-ecoc-g",
+    "id": "x1ecocgx",
     "name": "X1 EcoChain Grant Program",
     "provider": "X1 EcoChain Grant Program",
     "category": "Web3 Ecosystem",
@@ -28459,7 +28459,7 @@
     }
   },
   {
-    "id": "xai-grok-stu",
+    "id": "xaigrokstx",
     "name": "Grok for Startups",
     "provider": "Grok",
     "category": "AI & Open Source",
@@ -28528,7 +28528,7 @@
     }
   },
   {
-    "id": "xero-stu",
+    "id": "xerox",
     "name": "Xero for Startups",
     "provider": "Xero for Startups",
     "category": "Developer Infra & Tooling",
@@ -28595,7 +28595,7 @@
     }
   },
   {
-    "id": "xrpl-comm-g",
+    "id": "xrplcommgx",
     "name": "XRPL Commons Grants Program",
     "provider": "XRPL Commons Grants Program",
     "category": "Web3 Ecosystem",
@@ -28754,7 +28754,7 @@
     }
   },
   {
-    "id": "zcash-zcg",
+    "id": "zcascommgx",
     "name": "Zcash Community Grants (ZCG)",
     "provider": "Zcash Community Grants",
     "category": "Web3 Ecosystem",
@@ -28824,7 +28824,7 @@
     }
   },
   {
-    "id": "zeal-aud-g",
+    "id": "zealaudgx",
     "name": "Zealynx Audit Grants",
     "provider": "Zealynx Audit Grants",
     "category": "Web3 Ecosystem",
@@ -28895,7 +28895,7 @@
     }
   },
   {
-    "id": "zenc-stu",
+    "id": "zencoder",
     "name": "Zencoder for Startups",
     "provider": "Zencoder",
     "category": "Cloud & AI Credits",
@@ -28954,7 +28954,7 @@
     }
   },
   {
-    "id": "zend-stu",
+    "id": "zendesk",
     "name": "Zendesk for Startups",
     "provider": "Zendesk for Startups",
     "category": "Developer Infra & Tooling",
@@ -29021,7 +29021,7 @@
     }
   },
   {
-    "id": "zeta-g",
+    "id": "zetaecog",
     "name": "ZetaChain Ecosystem Grants",
     "provider": "ZetaChain Ecosystem Grants",
     "category": "Web3 Ecosystem",
@@ -29096,7 +29096,7 @@
     }
   },
   {
-    "id": "zoho-stu",
+    "id": "zohox",
     "name": "Zoho for Startups",
     "provider": "Zoho for Startups",
     "category": "Developer Infra & Tooling",
@@ -29164,7 +29164,7 @@
     }
   },
   {
-    "id": "zoom-stu",
+    "id": "zoomx",
     "name": "Zoom for Startups",
     "provider": "Zoom for Startups",
     "category": "Developer Infra & Tooling",
@@ -29231,7 +29231,7 @@
     }
   },
   {
-    "id": "zoom-stu2",
+    "id": "zoominfo",
     "name": "ZoomInfo for Startups: common questions",
     "provider": "ZoomInfo",
     "category": "Cloud & AI Credits",

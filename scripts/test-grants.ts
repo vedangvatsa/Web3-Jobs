@@ -77,6 +77,12 @@ function runTests() {
     }
     seenIds.add(g.id);
 
+    if (!/^[a-z0-9]{2,12}$/.test(g.id)) {
+      throw new Error(
+        `Grant ${g.id} id must be a single short slug (lowercase letters/numbers only, 2–12 chars, no hyphens). Run: npx tsx scripts/shorten-grant-canonical-slugs.ts --apply`,
+      );
+    }
+
     if (!g.name || typeof g.name !== 'string') {
       throw new Error(`Grant ${g.id} missing name`);
     }

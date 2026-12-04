@@ -14,13 +14,7 @@ const GRANTS_PATH = path.join(process.cwd(), 'content', 'grants/grants.json');
 const FYI_CACHE = path.join(process.cwd(), '.cache', 'fyi-deals');
 const apply = process.argv.includes('--apply');
 
-const EXTRA_TARGET_IDS = [
-  'pulu-stu',
-  'runp-stu-prg',
-  'adob-stu',
-  'navecldgree',
-  'soli-stu',
-];
+const EXTRA_TARGET_IDS = ['pulumi', 'runpod', 'adobe', 'navergh', 'solidworks'];
 
 function fyiSlugForGrantId(id: string): string | undefined {
   for (const [slug, target] of Object.entries(legacySlugs as Record<string, string>)) {

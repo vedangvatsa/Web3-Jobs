@@ -15,6 +15,7 @@ const REMOVED_PATH = path.join(process.cwd(), 'content', 'grants', 'removed-gran
 const ALIAS_TO_LIVE: Record<string, string> = {
   'mixpanel-for-startups': 'mixpstu',
   'mixpanel-startups': 'mixpstu',
+  // canonical ids are one-word; legacy FYI slugs keep mapping via legacy-slugs.json after shorten pass
   'chargebee-for-startups': 'chgbstu',
   'chargebee-startups': 'chgbstu',
   'elevenlabs-startup-grants': 'elevenstu',
