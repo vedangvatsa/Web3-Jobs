@@ -242197,7 +242197,8 @@
       },
       "account": "channel:solana",
       "attemptId": "c9ccbe6f-1817-4850-884c-3c92c42bb536",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6e8086b5e0663f168cc2b25ecf15d03398c6889c"
     }
   ]
 }
