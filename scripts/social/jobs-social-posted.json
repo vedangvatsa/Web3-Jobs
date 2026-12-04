@@ -238333,8 +238333,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "af992f04-d0e5-4c17-9eb4-cdebe673b5e6",
-      "verification": "pending",
-      "postId": "6b12465987adb08dd0c5f8c2"
+      "verification": "verified",
+      "postId": "6b12465987adb08dd0c5f8c2",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534479057489494017"
     }
   ]
 }
