@@ -168,61 +168,6 @@
     }
   },
   {
-    "row": 41,
-    "url": "https://luma.com/teffnotz",
-    "finalUrl": "https://luma.com/teffnotz",
-    "status": 200,
-    "fetchedAt": "2026-10-23T06:19:42.889Z",
-    "htmlSha256": "afd6f7d5bd779af2c64666050d4a80d71987ce0a94498d31dce14d82a4244668",
-    "pageTitle": "ClickOptions × NextWave: Live Crypto Trading Competition · Luma",
-    "eventId": "evt-zlSNS0eZPLZsGcM",
-    "published": [],
-    "patch": {
-      "name": "ClickOptions × NextWave: Live Crypto Trading Competition",
-      "startDate": "2026-11-03T10:30:00.000Z",
-      "endDate": "2026-11-03T13:30:00.000Z",
-      "description": "## Crypto Trading Without Liquidation Risk\n\nA Live Trading Competition by NextWave Network × ClickOptions\n\nTrade. Compete. Win.\n\nReady to put your trading skills to the test?\n\nJoin NextWave Network × ClickOptions for a hands-on crypto trading experience featuring a live platform introduction, a two-hour trading competition, a leaderboard, and cash prizes worth up to $200 USD.\n\nDiscover how ClickOptions approaches futures-style trading through an options-backed risk structure, where your maximum loss is defined upfront and positions are designed to avoid liquidation.\n\nThis isn’t a traditional speaker event. It’s an opportunity to explore the platform, test your trading strategies, compete with fellow traders, and connect with Mumbai’s growing crypto and fintech community.\n\n\n## 🚀 What to Expect\n\n🔹 Discover ClickOptions\n\nThe ClickOptions team will kick things off with a 20-minute introduction to the platform. Learn about its options-backed futures approach, defined-risk positions, Click AI, and Predictions, followed by a live platform demonstration.\n\n🔹 Get Ready to Trade\n\nSign up or log in to ClickOptions and follow the team’s instructions to prepare for the competition. Onboarding support will be available to help participants get started. The competition mode and account setup will be explained before trading begins.\n\n🔹 Two-Hour Live Trading Competition\n\nPut your market insights and trading strategies to the test in a live, in-session competition on ClickOptions. Track the leaderboard, compete against other participants, and see how you perform.\n\n🔹 Compete for Up to $200 USD\n\nTop performers will compete for cash prizes from a pool of up to $200 USD, shared among winners. The final scoring criteria and prize distribution will be announced before the competition.\n\n🔹 Winners, Refreshments & Networking\n\nCelebrate the winners, collect any announced prizes, enjoy refreshments, and connect with fellow traders, students, builders, and fintech enthusiasts.\n\n\n## 🗓️ Event Schedule\n\n4:00 PM – 4:20 PM\nWelcome & Introduction to ClickOptions\n\n4:20 PM – 4:30 PM\nParticipant Onboarding & Competition Setup\n\n4:30 PM – 6:30 PM\nLive Crypto Trading Competition\n\n6:30 PM – 7:00 PM\nWinner Announcements, Refreshments & Networking\n\n\n## 👥 Who Should Join?\n\n\n• Active and aspiring crypto traders\n• Futures and options enthusiasts\n• Students interested in digital assets and FinTech\n• Traders curious about defined-risk trading approaches\n• Anyone looking to connect with Mumbai’s crypto community\n\nWhether you’re experienced in trading or exploring ClickOptions for the first time, join us for an interactive session focused on platform discovery, strategy, and competition.\n\nPlease bring a laptop if possible for a smoother experience.\n\n\n## 🌐 Explore ClickOptions\n\nDiscover the platform before the event:\n\nhttps://clickoptions.ai/\n\nVisit the website to learn more about ClickOptions and familiarise yourself with its features before joining the competition.\n\n\n## 🏆 Ready to Take the Challenge?\n\nExplore the platform, test your trading skills, and compete for prizes worth up to $200 USD.\n\nRegister on Luma and join the challenge!\n\nOrganised by NextWave Network\nPowered by ClickOptions\n\nThe prize pool is up to $200 USD across winners. Final scoring criteria, prize distribution, competition mode, and account setup will be communicated by the organisers before trading begins. Trading involves risk; defined maximum loss does not eliminate the possibility of losing the amount committed to a position.",
-      "timezone": "Asia/Kolkata",
-      "registrationUrl": "https://luma.com/teffnotz",
-      "coverImage": "https://images.lumacdn.com/uploads/mc/664f3b0b-514a-42ea-b1d9-76efdc0ee0e8.png",
-      "attendanceMode": "offline",
-      "visibility": "public",
-      "locationHidden": false,
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, Maharashtra, India",
-      "venueName": "Mumbai",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "addressCountry": "IN",
-      "coordinates": {
-        "latitude": 18.9582347,
-        "longitude": 72.8319514
-      },
-      "hosts": [
-        "NextWave Network",
-        "Yash Umaria"
-      ],
-      "price": "Free",
-      "approvalRequired": true,
-      "ticketOffers": [
-        {
-          "name": "Standard",
-          "url": "https://luma.com/teffnotz",
-          "price": 0,
-          "availability": "InStock"
-        }
-      ],
-      "registrationAvailability": "open",
-      "sourceVerification": {
-        "url": "https://luma.com/teffnotz",
-        "eventId": "evt-zlSNS0eZPLZsGcM",
-        "fetchedAt": "2026-10-23T06:19:42.889Z",
-        "method": "luma-page"
-      }
-    }
-  },
-  {
     "row": 45,
     "url": "https://luma.com/Blitz-Mumbai-Devcon-2026",
     "finalUrl": "https://luma.com/Blitz-Mumbai-Devcon-2026",

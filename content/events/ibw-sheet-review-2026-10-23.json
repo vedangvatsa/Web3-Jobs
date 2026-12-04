@@ -28,13 +28,6 @@
     },
     "note": "Use the organizer's explicit final-day 15:00 closing time rather than the generic 17:00 end timestamp. Free pickup is not free admission to Devcon."
   },
-  "41": {
-    "decision": "add",
-    "slug": "clickoptions-nextwave-trading",
-    "title": "ClickOptions × NextWave: Live Crypto Trading Competition",
-    "description": "NextWave Network and ClickOptions host a platform introduction and live crypto trading competition in Mumbai on November 3, 16:00–19:00 IST. The published schedule includes onboarding, a two-hour competition and winner announcements. The organizer advertises up to USD 200 shared among winners; competition mode, scoring and prize allocation will be explained before trading.\n\nBring a laptop if possible. Registration is free and requires approval. Only Mumbai is currently specified as the location. Trading involves risk; a defined maximum loss does not eliminate the possibility of losing the amount committed.",
-    "note": "Avoid treating the organizer's no-liquidation marketing as a guarantee. Preserve the lack of a specific venue."
-  },
   "45": {
     "decision": "existing",
     "note": "The vanity registration URL resolves to Luma event evt-sD01HYVKTNfEzrf, already published at /monad-blitz-mumbai. Do not create a duplicate."

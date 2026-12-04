@@ -142,32 +142,6 @@
       ]
     },
     {
-      "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-      "slug": "aefatis",
-      "name": "AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit - Official AI Side Event of India Blockchain Week 2026 & Devcon 8",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/a0e6b8at",
-        "fetchedAt": "2026-10-11T18:38:38.713Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-h0x443s9",
-      "slug": "h0x443s9",
-      "name": "The Money House",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/h0x443s9",
-        "fetchedAt": "2026-10-11T18:38:54.712Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "ibw-official-media-accelerator-startup-cohort-11-03",
       "slug": "masc",
       "name": "Media Accelerator & Startup Cohort",
@@ -207,19 +181,6 @@
       ]
     },
     {
-      "id": "india-luma-uqmzpq5k",
-      "slug": "uqmzpq5k",
-      "name": "Fluid at Mumbai | Smart Liquidity",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/uqmzpq5k",
-        "fetchedAt": "2026-10-11T18:38:40.735Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "ibw-official-eip-hub-3-7-nov-11-03",
       "slug": "eh37n",
       "name": "EIP Hub @ Devcon 8 India - Where Ethereum Standards Come Together",
@@ -227,19 +188,6 @@
       "source": {
         "url": "https://luma.com/czi58jpe",
         "fetchedAt": "2026-10-11T18:38:41.354Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-sgrf4yq5",
-      "slug": "sgrf4yq5",
-      "name": "Liquidity Pool @Devcon 8 | Mumbai 🇮🇳",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/sgrf4yq5",
-        "fetchedAt": "2026-10-11T18:38:57.221Z"
       },
       "sections": [
         "About the event"

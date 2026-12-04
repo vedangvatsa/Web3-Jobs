@@ -227,71 +227,6 @@
       ]
     },
     {
-      "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-      "slug": "ai-economic-forum-mumbai",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 81,
-      "afterWords": 182,
-      "beforeSha256": "a897a7aa430c3cdd72fc2edb9c147ffd0adef2066679398754f3817f974a6cf1",
-      "draftSha256": "32ce645a77e70b5acfde54450520d39ada7ccbacc40f8277018cf24a745c68ed",
-      "afterSha256": "32ce645a77e70b5acfde54450520d39ada7ccbacc40f8277018cf24a745c68ed",
-      "reason": "The current summary groups the program into broad labels and leaves out the attendance window, approval requirement, startup showcases and planned enterprise/government engagement. The primary page publishes nine discussion areas and several distinct formats.",
-      "factsAdded": [
-        "November 3, 09:30 to 20:00 IST, free registration and host approval.",
-        "Full scope of the announced discussion areas, including decentralized intelligence, journalism, regulation and startup showcases.",
-        "Enterprise/government engagement and investor-founder networking as planned formats.",
-        "Named host team and the current city-only location."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/a0e6b8at",
-          "fetchedAt": "2026-10-15T08:48:31.167Z",
-          "sha256": "702b2d671d19f6315b89b098110d918f1253cf74274103b123a5b608f1d2eb93",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The Tokyo edition is historical series context and was not presented as Mumbai programming.",
-        "No named speaker, investor attendance, funding outcome or confirmed session order is implied. Canonical slug and all local aliases are retained."
-      ]
-    },
-    {
-      "id": "india-luma-h0x443s9",
-      "slug": "money-house",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 92,
-      "afterWords": 158,
-      "beforeSha256": "b9f589dbd8ac27817ae194bb58fc7e7b5b66e7fa7a42c3bbc4d9d3d0295d53ef",
-      "draftSha256": "66144c0e023afe757c53c6d8b79588fa146d2ad446c0434734c6a9842d155b6a",
-      "afterSha256": "66144c0e023afe757c53c6d8b79588fa146d2ad446c0434734c6a9842d155b6a",
-      "reason": "The source supports adding the named Money Table and Money After Hours segments, the intended professional audience and the hidden-address registration condition while retaining the existing capacity and approval qualifications.",
-      "factsAdded": [
-        "The Money Table and Money After Hours are named program components.",
-        "The full intended professional audience and the free, approval-controlled registration route.",
-        "The exact address is withheld on the public page."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/h0x443s9",
-          "fetchedAt": "2026-10-15T08:48:31.262Z",
-          "sha256": "ccbb99b19bae436c3ddded595f40b2a028fd54b5f58885d90c294b5a90e82758",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "No times or activities were invented for the two named segments, and Money After Hours was not interpreted as an extension beyond the published 18:00 end.",
-        "The guest count is an organizer plan, not confirmed attendance. Hidden coordinates were not used to identify the venue."
-      ]
-    },
-    {
       "id": "ibw-official-media-accelerator-startup-cohort-11-03",
       "slug": "media-accelerator-startup-cohort",
       "decision": "expanded",
@@ -429,39 +364,6 @@
       "wordsAfter": 188
     },
     {
-      "id": "india-luma-uqmzpq5k",
-      "slug": "fluid-mumbai-smart-liquidity",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 74,
-      "afterWords": 137,
-      "beforeSha256": "73fe31c9ede2d121ba331789d3788c7c6d4ab7f7b912300e41e0f1a20cc01395",
-      "draftSha256": "6bf7da5db2df526ae7563bbba8aeb5993c1561237c1690b5214f8e4aa13db772",
-      "afterSha256": "409afdead0b2ea68f53d2e2530e63fd4c20e05e480dbe490bcacc932fe59f217",
-      "reason": "The source adds useful technical context about Smart Collateral, Smart Debt, fixed-rate vaults and liquidity services. These are described as the team's protocol work, not invented workshop sessions or promised financial returns.",
-      "factsAdded": [
-        "Fluid's Devcon supporter role.",
-        "Smart Collateral and Smart Debt reuse capital across lending and exchange liquidity.",
-        "Fixed-rate vaults and liquidity services for asset issuers and real-world assets as protocol context."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/uqmzpq5k",
-          "fetchedAt": "2026-10-15T08:48:34.050Z",
-          "sha256": "6555cfc1cb6ae52b5f949c97b679c540570b0260ed46207e5497a5b226170263",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "Advertised APR, LTV, liquidation-penalty and volume figures were excluded because they are product promotional claims rather than attendance or program information.",
-        "No named speaker, formal session or hidden venue was inferred."
-      ],
-      "wordsAfter": 213
-    },
-    {
       "id": "ibw-official-eip-hub-3-7-nov-11-03",
       "slug": "eip-hub-devcon",
       "decision": "expanded",
@@ -507,35 +409,6 @@
         "The website also mentions a student-support initiative without defining a benefit or award. No free Devcon ticket or support allocation was promised.",
         "All canonical identifiers and local aliases, including the older id containing 3-7-nov, remain unchanged."
       ]
-    },
-    {
-      "id": "india-luma-sgrf4yq5",
-      "slug": "liquidity-pool-devcon",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 46,
-      "afterWords": 46,
-      "beforeSha256": "e5ce857d177f59518209e8d7b1815bbc5df02628e941d49bd23586278e1eedaf",
-      "draftSha256": "e5ce857d177f59518209e8d7b1815bbc5df02628e941d49bd23586278e1eedaf",
-      "afterSha256": "c49e3d01261ae818cd368120cd43a48633b9137c16027b0e45cd147fa28390f1",
-      "reason": "The live primary page has no organizer description or agenda. Its hosts, overnight timing, free admission, approval requirement and hidden venue are already represented accurately. Keep the exact current description rather than inventing a pool party, technical program or speaker list.",
-      "factsAdded": [],
-      "evidence": [
-        {
-          "url": "https://luma.com/sgrf4yq5",
-          "fetchedAt": "2026-10-15T08:48:35.053Z",
-          "sha256": "189cd4db950b1490673dfcfef7ce0e6a8c84ee8458f590627f6ebdab7c1f2539",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "Current structured start/end times and visible registration conditions agree with localEvent and pendingEvent. The title alone does not establish an event format.",
-        "The public page requires registration to see the address. Coordinates were not used to identify or reveal it."
-      ],
-      "wordsAfter": 188
     },
     {
       "id": "india-luma-ib9j3xxe",

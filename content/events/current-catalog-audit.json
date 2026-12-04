@@ -205,42 +205,6 @@
       }
     },
     {
-      "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-      "oldSlug": "aefatis",
-      "slug": "ai-economic-forum-mumbai",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 225,
-      "characters": 631,
-      "factChanges": {
-        "name": "AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit — Official AI Side Event of India Blockchain Week 2026 & Devcon 8"
-      },
-      "source": {
-        "url": "https://luma.com/a0e6b8at",
-        "fetchedAt": "2026-10-12T11:42:10.423Z",
-        "status": 200,
-        "sha256": "c18f3bfa9639f467e01ee48a5b64f3625bcdab0f1ee687276681d702636efab4"
-      }
-    },
-    {
-      "id": "india-luma-h0x443s9",
-      "oldSlug": "h0x443s9",
-      "slug": "money-house",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 277,
-      "characters": 648,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/h0x443s9",
-        "fetchedAt": "2026-10-12T11:42:12.894Z",
-        "status": 200,
-        "sha256": "3e6266fea686d227d3607febe181740d169b6dee1711cf660fa678fd611f756e"
-      }
-    },
-    {
       "id": "ibw-official-media-accelerator-startup-cohort-11-03",
       "oldSlug": "masc",
       "slug": "media-accelerator-startup-cohort",
@@ -292,23 +256,6 @@
       }
     },
     {
-      "id": "india-luma-uqmzpq5k",
-      "oldSlug": "uqmzpq5k",
-      "slug": "fluid-mumbai-smart-liquidity",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 139,
-      "characters": 476,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/uqmzpq5k",
-        "fetchedAt": "2026-10-12T11:42:24.475Z",
-        "status": 200,
-        "sha256": "3c1fbbfdeefac4bfc037f59f8bb58ac88e8f6010a1cd8f03f678347d70dafbb1"
-      }
-    },
-    {
       "id": "ibw-official-eip-hub-3-7-nov-11-03",
       "oldSlug": "eh37n",
       "slug": "eip-hub-devcon",
@@ -323,23 +270,6 @@
         "fetchedAt": "2026-10-12T11:42:26.804Z",
         "status": 200,
         "sha256": "bb251626ba54d5e152b8598be821009f6e8c1d9265872ecaf68026ee8032850d"
-      }
-    },
-    {
-      "id": "india-luma-sgrf4yq5",
-      "oldSlug": "sgrf4yq5",
-      "slug": "liquidity-pool-devcon",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 199,
-      "characters": 278,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/sgrf4yq5",
-        "fetchedAt": "2026-10-12T11:42:29.118Z",
-        "status": 200,
-        "sha256": "8b1fbd92e730a080fd85d3df8899adfc13e7830d9c0a28d4ef1e9aeefea70fdc"
       }
     },
     {

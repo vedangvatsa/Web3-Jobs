@@ -244,82 +244,6 @@
       "method": "luma-page"
     }
   },
-  "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03": {
-    "name": "AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit — Official AI Side Event of India Blockchain Week 2026 & Devcon 8",
-    "startDate": "2026-11-03T04:00:00.000Z",
-    "endDate": "2026-11-03T14:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/a0e6b8at",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "venueName": "Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "coordinates": {
-      "latitude": 18.9582347,
-      "longitude": 72.8319514
-    },
-    "hosts": [
-      "Tanmaya (Tan) Sharma",
-      "Omniscient AI • MSJ News • Tokenised News",
-      "Akanksha Sharma"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/a0e6b8at",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/a0e6b8at",
-      "eventId": "evt-I0cnxui32UlL2eK",
-      "fetchedAt": "2026-10-12T11:42:10.423Z",
-      "method": "luma-page"
-    }
-  },
-  "india-luma-h0x443s9": {
-    "name": "The Money House",
-    "startDate": "2026-11-03T06:30:00.000Z",
-    "endDate": "2026-11-03T12:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/h0x443s9",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Monetary Culture"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/h0x443s9",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/h0x443s9",
-      "eventId": "evt-Tbl4iBvKvI7vTmt",
-      "fetchedAt": "2026-10-12T11:42:12.894Z",
-      "method": "luma-page"
-    }
-  },
   "ibw-official-media-accelerator-startup-cohort-11-03": {
     "name": "Media Accelerator & Startup Cohort",
     "startDate": "2026-11-03T09:30:00.000Z",
@@ -460,39 +384,6 @@
       "method": "luma-page"
     }
   },
-  "india-luma-uqmzpq5k": {
-    "name": "Fluid at Mumbai | Smart Liquidity",
-    "startDate": "2026-11-03T13:30:00.000Z",
-    "endDate": "2026-11-03T17:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/uqmzpq5k",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Fluid"
-    ],
-    "price": "Free",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/uqmzpq5k",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/uqmzpq5k",
-      "eventId": "evt-6E0WAoIaw5VGhWK",
-      "fetchedAt": "2026-10-12T11:42:24.475Z",
-      "method": "luma-page"
-    }
-  },
   "ibw-official-eip-hub-3-7-nov-11-03": {
     "name": "EIP Hub @ Devcon 8 India - Where Ethereum Standards Come Together",
     "startDate": "2026-11-03T15:30:00.000Z",
@@ -539,41 +430,6 @@
       "url": "https://luma.com/czi58jpe",
       "eventId": "evt-WA1k9H6TjNoF3wg",
       "fetchedAt": "2026-10-12T11:42:26.804Z",
-      "method": "luma-page"
-    }
-  },
-  "india-luma-sgrf4yq5": {
-    "name": "Liquidity Pool @Devcon 8 | Mumbai 🇮🇳",
-    "startDate": "2026-11-03T16:00:00.000Z",
-    "endDate": "2026-11-03T19:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/sgrf4yq5",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Harsh Gupta",
-      "Web3 Mumbai",
-      "Fardeeen Samir D"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/sgrf4yq5",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/sgrf4yq5",
-      "eventId": "evt-99bRGTi2yt67DEn",
-      "fetchedAt": "2026-10-12T11:42:29.118Z",
       "method": "luma-page"
     }
   },

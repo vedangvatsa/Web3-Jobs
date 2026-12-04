@@ -86,15 +86,6 @@
       "sidequest-chai-at-dawn"
     ]
   },
-  "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03": {
-    "slug": "aiefmumbai",
-    "aliases": [
-      "ai-economic-forum-mumbai",
-      "aefatis",
-      "aefamtisoaseibwd8",
-      "india-luma-a0e6b8at"
-    ]
-  },
   "ibw-official-media-accelerator-startup-cohort-11-03": {
     "slug": "masc",
     "aliases": [
@@ -587,13 +578,6 @@
       "mc8pq06y"
     ]
   },
-  "india-luma-h0x443s9": {
-    "slug": "moneyhouse",
-    "aliases": [
-      "money-house",
-      "h0x443s9"
-    ]
-  },
   "india-luma-nyw6qigp": {
     "slug": "nyw6qigp",
     "aliases": [
@@ -606,20 +590,6 @@
       "sidequest-happy-hour",
       "w3v-sidequest-happy-hour",
       "sidequesthappyhour"
-    ]
-  },
-  "india-luma-uqmzpq5k": {
-    "slug": "fluidmumbai",
-    "aliases": [
-      "fluid-mumbai-smart-liquidity",
-      "uqmzpq5k"
-    ]
-  },
-  "india-luma-sgrf4yq5": {
-    "slug": "sgrf4yq5",
-    "aliases": [
-      "liquidity-pool-devcon",
-      "liquiditymumbai"
     ]
   },
   "india-luma-ib9j3xxe": {
@@ -774,40 +744,8 @@
     "slug": "bitcoin-beginners-2026-10-25",
     "aliases": []
   },
-  "curated-dubai-fintech-summit-2026-11-02": {
-    "slug": "dubai-fintech-summit",
-    "aliases": []
-  },
   "discovery-evt-jHFnev6fVW7VZNJ": {
     "slug": "p2p-networking-hub-devcon-8",
-    "aliases": []
-  },
-  "discovery-evt-cVDcqDjlhhn9LvU": {
-    "slug": "tokenised-hong-kong-vip-event-hong-kong-fintech-week",
-    "aliases": []
-  },
-  "luma-evt-G5BtB9gzQtmxuzo": {
-    "slug": "why-financial-crime-investigations-fail-digital-asset-angle",
-    "aliases": []
-  },
-  "luma-evt-8r1XuPjp1xyA9EO": {
-    "slug": "hkghh-networking-night-hong-kong-fintech-week-side-event",
-    "aliases": []
-  },
-  "curated-6th-annual-canadian-bitcoin-summit-2026-11-03": {
-    "slug": "6th-annual-canadian-bitcoin-summit",
-    "aliases": []
-  },
-  "luma-evt-Mr3xwAWeAXMdGam": {
-    "slug": "zyhperpunks-dinner-devcon",
-    "aliases": []
-  },
-  "discovery-evt-mBETGg2pLhndBTP": {
-    "slug": "mev-sangam-mumbai",
-    "aliases": []
-  },
-  "discovery-evt-n7ByAuH2ZtA86Jf": {
-    "slug": "logos-circle-mumbai-run-club",
     "aliases": []
   },
   "luma-evt-nRvFLfwAHjMqMTo": {
@@ -1243,12 +1181,6 @@
       "crossbar-iris-demo-devcon8"
     ]
   },
-  "ibw-sheet-evt-zlSNS0eZPLZsGcM": {
-    "slug": "clickoptionstrading",
-    "aliases": [
-      "clickoptions-nextwave-trading"
-    ]
-  },
   "ibw-sheet-evt-mD9IikmzLZVweco": {
     "slug": "stablemumbai",
     "aliases": [
@@ -1281,36 +1213,12 @@
     "slug": "sechub",
     "aliases": []
   },
-  "ibw-luma-evt-OFEismQuGjAUfLX": {
-    "slug": "starkday1",
-    "aliases": []
-  },
   "ibw-luma-evt-KCJhfbrKPukDWTG": {
     "slug": "privacyhub",
     "aliases": []
   },
-  "ibw-luma-evt-HVcn0c3qr2JoL1L": {
-    "slug": "buildernights",
-    "aliases": []
-  },
   "ibw-luma-evt-lEdV5rOtFA9Zysr": {
     "slug": "claudecode",
-    "aliases": []
-  },
-  "ibw-luma-evt-yRqDres5j6ELDNi": {
-    "slug": "starkafterdark",
-    "aliases": []
-  },
-  "ibw-luma-evt-f7G6H4VGNrSXYIR": {
-    "slug": "armada",
-    "aliases": []
-  },
-  "ibw-luma-evt-XsVZI9S06blxMwr": {
-    "slug": "noslippage",
-    "aliases": []
-  },
-  "ibw-luma-evt-lDxWVZcnDDnyXAC": {
-    "slug": "lowgas",
     "aliases": []
   },
   "ibw-luma-evt-rkYNBXqNYl6ZLBm": {
@@ -1441,10 +1349,6 @@
     "slug": "familyoffices",
     "aliases": []
   },
-  "ibw-luma-evt-4BPahiHsZbnPfhz": {
-    "slug": "houseofhype",
-    "aliases": []
-  },
   "ibw-luma-evt-3xF3F3ZaJP4REwg": {
     "slug": "pizzaprotocols",
     "aliases": []
@@ -1467,38 +1371,6 @@
   },
   "luma-crypto-03aY9MF3WBtvMUc": {
     "slug": "ready-run-",
-    "aliases": []
-  },
-  "luma-crypto-n2dqFCLFNQxfBCl": {
-    "slug": "ai-rwa",
-    "aliases": []
-  },
-  "luma-crypto-kcq3Tf5L8ED7kFF": {
-    "slug": "ckwik05b",
-    "aliases": [
-      "payments-reimagined-stablecoins"
-    ]
-  },
-  "luma-crypto-bBkAawD0d920iKZ": {
-    "slug": "institutio",
-    "aliases": [
-      "institutional-rwa-night-golden-rails"
-    ]
-  },
-  "luma-crypto-oQcOIMrOq4peYHS": {
-    "slug": "crypto-fus",
-    "aliases": []
-  },
-  "luma-crypto-w8GpnXSrqkM3hCX": {
-    "slug": "hkghh-even",
-    "aliases": []
-  },
-  "luma-crypto-GzYKMUT6x1P1iIp": {
-    "slug": "solana-vir",
-    "aliases": []
-  },
-  "luma-crypto-DqOeGl4izFiC1WT": {
-    "slug": "yield-bear",
     "aliases": []
   },
   "luma-crypto-PYvWS6O3OTkzfLy": {

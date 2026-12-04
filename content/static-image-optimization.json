@@ -21,10 +21,6 @@
       "sha256": "71860ced16a96912c42a328b4cb6eecc2c14057fd052b834f8c549207c5de9c7",
       "status": "optimized"
     },
-    "/events/armada-a857405d.webp": {
-      "sha256": "ae69175f976adb2f54fcd9a4305802ae899584ebabb65deb399eb46ee6b113b6",
-      "status": "optimized"
-    },
     "/events/assassin-b12e1a86.webp": {
       "sha256": "b070785001910cc3060ef1de4fe8171a90300dcec42a6a56de04c408733ca011",
       "status": "optimized"
@@ -40,10 +36,6 @@
     "/events/buildathon.webp": {
       "sha256": "8cf1dff3c52a132afe5f4ee6e7f547194e82541f8a271bdca6c0d25f4408327d",
       "status": "retained"
-    },
-    "/events/buildernights-d6cb544c.webp": {
-      "sha256": "262814a5bbd7d49cc468d7a23768c8e08e63fb1d95ea7b24c2a8cc3cd6c7e467",
-      "status": "optimized"
     },
     "/events/ci-https-conferenceindex-org-event-global-blockcha-eb2bd193.webp": {
       "sha256": "2e89f8e7d14d1e002e80707551c0360ae9bbee8c9924a6b92d0d59852e4cc4d5",
@@ -65,10 +57,6 @@
       "sha256": "979b26579bc4e6808cdff9c03e43be115e79f25066cf0526f24187da8f4a9b92",
       "status": "optimized"
     },
-    "/events/clickoptions-nextwave-trading-d5d0c5b3.webp": {
-      "sha256": "2ab3fc064df3797de4b0a71bc411ba7f94eb72477d348775b7053c638f568b21",
-      "status": "optimized"
-    },
     "/events/coffeex-52cfdd47.webp": {
       "sha256": "e319d80abe220f0aa81431922d1cc6b827565afad3d4e8386bc04940427be613",
       "status": "optimized"
@@ -87,10 +75,6 @@
     },
     "/events/ctparty-4dc03ef8.webp": {
       "sha256": "9a1d88c34e9c604b4ed13504e2577c6ac4ecc5e72ad5237f7c41a69b91253f1e",
-      "status": "optimized"
-    },
-    "/events/curated-6th-annual-canadian-bitcoin-summit-2026-11-0d46fdc5.webp": {
-      "sha256": "9ccf8ea51c0b7c24b7b9a214a2d1588455f2623323c93e69f1e0c0d4e74cca9b",
       "status": "optimized"
     },
     "/events/curated-alchemy-devcon-meetings-2026-b0653256.webp": {
@@ -301,10 +285,6 @@
       "sha256": "6ecbd8cd0a0660caeba7b3cd9e7aaead58d20a8ea0ca0af1782ff51ae0f49cf7",
       "status": "optimized"
     },
-    "/events/discovery-evt-cvdcqdjlhhn9lvu-b7b8bb82.webp": {
-      "sha256": "3275c84f7d752c4a19bd2ddf0e26054dc0ed56c9848ef452b31fd0493c4f7744",
-      "status": "optimized"
-    },
     "/events/discovery-evt-d20bjeuukzo2qyo-0f4df502.webp": {
       "sha256": "d636f7036ef5b26d291fb90cb7dc2be8587662c068c2a50f92afa9b8f68f4ab9",
       "status": "optimized"
@@ -333,20 +313,12 @@
       "sha256": "f0f64793eb7daa92c75cf5299778f418a21aaa848c1d9351e3916c4fecb4bcb2",
       "status": "optimized"
     },
-    "/events/discovery-evt-mbetgg2plhndbtp-bd0cad7d.webp": {
-      "sha256": "8fd25edf91e6f49464584421e75cf54153b7eef7e340d9d992a09e45327187fb",
-      "status": "optimized"
-    },
     "/events/discovery-evt-mc0qvi7lt4zh1da-74e4f9b4.webp": {
       "sha256": "2f0b934c86f4b68a265b188a17f40882136986e5515ed95d003231c5868a2f37",
       "status": "optimized"
     },
     "/events/discovery-evt-mrafeaifhogrtmv-df4c5daf.webp": {
       "sha256": "f89242393522dbb2164170cddf2f8cb16f0474318c77902bfddd19054592f678",
-      "status": "optimized"
-    },
-    "/events/discovery-evt-n7byauh2zta86jf-f3edfd0c.webp": {
-      "sha256": "7421dba5d794ba1f257e3c165d41ebbfdb6db29eb19eaf71feb841da1f3768be",
       "status": "optimized"
     },
     "/events/discovery-evt-no4dpwhkptamnu0-d6a4712e.webp": {
@@ -2065,10 +2037,6 @@
       "sha256": "40687a85c2abd3751187011cb4464b3b5fd10f7e28850177ec4b8f458cbecab7",
       "status": "retained"
     },
-    "/events/houseofhype-94f83589.webp": {
-      "sha256": "35f2e4dc81bbddef754c9f4aa7929c5cb8a576fbc7de63ba0f004eb63d04d374",
-      "status": "optimized"
-    },
     "/events/ibw-0qwpaxre.webp": {
       "sha256": "7834d220cf0251bb4539f66bbee5064745286cc2253e1f50e02d1fdf5fa86725",
       "status": "optimized"
@@ -2108,10 +2076,6 @@
     "/events/ibw-mgxg6ko8.webp": {
       "sha256": "1406af8f32b33e1b2f54036f293f41d56ed88e9c8283bd3f04475a7e8e91840e",
       "status": "retained"
-    },
-    "/events/ibw-official-ai-economic-forum-aief-truth-intellig-d414f990.webp": {
-      "sha256": "41bc1d7e1fda06c605b82ce817ad89e8717a1fb68a07f53576761bab9a03acfc",
-      "status": "optimized"
     },
     "/events/ibw-official-eip-hub-3-7-nov-11-03-7decbfc5.webp": {
       "sha256": "d438a27fcc6004a87da9bcadca85fdd5029c1c7c78723e872f6b4c282b7d0d95",
@@ -2185,10 +2149,6 @@
       "sha256": "c411a573d56497b7f28071bdbf5efee9da868e854dfcbdd3b1c5f92fa65fc40b",
       "status": "optimized"
     },
-    "/events/india-luma-h0x443s9-874d93fe.webp": {
-      "sha256": "0467e8b285da1cfff8fd19669b66f41da33a4595d94bc35cce1e1448efc0b143",
-      "status": "optimized"
-    },
     "/events/india-luma-hr8w0hmd-cebd0c03.webp": {
       "sha256": "21c8619dad5ee55d11692145dbb7a4c30b52e700723c65198f991df574598050",
       "status": "optimized"
@@ -2233,20 +2193,12 @@
       "sha256": "b3a7a14b3cc6e860df70bf3539b651d1d9aaf9da3aa3c820eda12475eecec4fa",
       "status": "optimized"
     },
-    "/events/india-luma-sgrf4yq5-e3089fc0.webp": {
-      "sha256": "380ffd35a9bcdda5be4d628c536fd6da00f46caaa8361d9339d82686815db963",
-      "status": "optimized"
-    },
     "/events/india-luma-tswdcctj-c612e9a8.webp": {
       "sha256": "1b4acd6f6d00f4b4b747e74196191a126942eeb488eb324ada02a81ad43be9c4",
       "status": "optimized"
     },
     "/events/india-luma-ub56pe38-30ad7c2b.webp": {
       "sha256": "0768a85f6ab2fd01b3bcdaa12f5c032d694de07df7c7329ae62c4c95f39de2bf",
-      "status": "optimized"
-    },
-    "/events/india-luma-uqmzpq5k-ee721f59.webp": {
-      "sha256": "0d926ab73e19c63be4a9be3ba85b41170391c413ee6510c36ac882da64e4ba3f",
       "status": "optimized"
     },
     "/events/india-luma-v0fimew1-674a222e.webp": {
@@ -2283,10 +2235,6 @@
     },
     "/events/l2beat-62fd8259.webp": {
       "sha256": "a7abfd6979fd8c083f4ce952366614e2dee7d3dc206a68d85d3a21b00d16f511",
-      "status": "optimized"
-    },
-    "/events/lowgas-651abcf4.webp": {
-      "sha256": "5fe8b1f79690c8c362ad6385fd500dda7369aa0532f7ca216d1aae274f93d172",
       "status": "optimized"
     },
     "/events/luma-0ig29n0b-08aa0dba.webp": {
@@ -2869,10 +2817,6 @@
       "sha256": "df0c6942ee31b52f8867838e5f4fe6844033eec088e9110bb479b5b2331a5750",
       "status": "optimized"
     },
-    "/events/luma-crypto-bbkaawd0d920ikz-bc5da973.webp": {
-      "sha256": "7d28f95efb56d777118c7e876a3e29d7017db56948215781bc8d781bc9bd16de",
-      "status": "retained"
-    },
     "/events/luma-crypto-bbn3u6u8lmve9yr-249aba03.webp": {
       "sha256": "6c27def401bccd3466806bd5e399a144cdde7c26923ca43cb44e8e89caf7dd04",
       "status": "optimized"
@@ -3059,10 +3003,6 @@
     },
     "/events/luma-crypto-dmlmlknoli5pfxo-48ff53bf.webp": {
       "sha256": "d2fc27b5e4324ea75499c3b1ae3dcfc141385eabdb8826b63f8d67bff0c48ef1",
-      "status": "optimized"
-    },
-    "/events/luma-crypto-dqoegl4izfic1wt-7b2a00ff.webp": {
-      "sha256": "f511b23535b7060be4df0e845fd61df43856a79b40e06a6fd954f3b3e171ae16",
       "status": "optimized"
     },
     "/events/luma-crypto-dw94szrwdp60srd-d2a7eb98.webp": {
@@ -3276,10 +3216,6 @@
     "/events/luma-crypto-gzrjtjyw9mu5mdi-75fc1271.webp": {
       "sha256": "18bb455686e455212ea07a7d2a24a89db161f0f742b8c57e9d468ba47c0e2d54",
       "status": "optimized"
-    },
-    "/events/luma-crypto-gzykmut6x1p1iip-3ae64233.webp": {
-      "sha256": "798330ef174ded916953c4bfc9289ed1f39b5be90fb53f941508458fc8e0ea26",
-      "status": "retained"
     },
     "/events/luma-crypto-h4lrowzjwr7h3bb-7117c0ab.webp": {
       "sha256": "a2973b0bf049a2776485a03749d64f8012e4cc41d4a2d5e903630352a30ad9b5",
@@ -3505,10 +3441,6 @@
       "sha256": "a089ee94ded708c9268ca309fd05f4feb3ce6da5521ffe556e30ba859664a6e5",
       "status": "optimized"
     },
-    "/events/luma-crypto-kcq3tf5l8ed7kff-c84827ca.webp": {
-      "sha256": "74df106fbc09316a4421aa3f038902b0ba5db774271fa42fa04740b5119dc596",
-      "status": "retained"
-    },
     "/events/luma-crypto-ke8xn0fgq6ywhja-1eb3ce3f.webp": {
       "sha256": "0252d43b1c75760a973cab9147f53f1350d343eb0ebe4111eada70cc5950aa31",
       "status": "optimized"
@@ -3677,10 +3609,6 @@
       "sha256": "a47fb00a531355b02ec0d76b4b0e33c5e6d6bcbeb296eda77b28376d7f68d3de",
       "status": "optimized"
     },
-    "/events/luma-crypto-n2dqfclfnqxfbcl-b06fe527.webp": {
-      "sha256": "746879e5474498544555966422b175bb19c9fcbb37f65081adb8d150f50b2a17",
-      "status": "optimized"
-    },
     "/events/luma-crypto-n3glph8lercq913-22eecfd5.webp": {
       "sha256": "67292b053057fe723de4eea57fdf4f6b30bc329fa320d8676c9d6fdbe2f8c6f3",
       "status": "optimized"
@@ -3779,10 +3707,6 @@
     },
     "/events/luma-crypto-omfx3gmhwvknfst-aef8e645.webp": {
       "sha256": "f7387b38a7929b88887e44c40b5ae1e77ebb2fb861e8add08ed4719b3c68ed5c",
-      "status": "optimized"
-    },
-    "/events/luma-crypto-oqcoimroq4peyhs-7f5d83a2.webp": {
-      "sha256": "ecbbd14f471306d8b1427cae5db25334e7aeb1e97a863a41f17b423a90daf0af",
       "status": "optimized"
     },
     "/events/luma-crypto-ospm36mthhexyzl-89091d83.webp": {
@@ -4217,10 +4141,6 @@
       "sha256": "9a13c40ad5011e9e417c10974bf49ba862b8ac61e33f1a2e7a474e4f813fca96",
       "status": "optimized"
     },
-    "/events/luma-crypto-w8gpnxsrqkm3hcx-3b6df44d.webp": {
-      "sha256": "9314dd438e5991bcfd2603286c0a664a57a2cb60fd21324856d77a3d07e80e4d",
-      "status": "retained"
-    },
     "/events/luma-crypto-wks74g9x0vfunty-e28d9de0.webp": {
       "sha256": "80a0b4559cbdb1c0b767f8c30b05f8744a0f092ebd0894051ea3bb85c7828617",
       "status": "optimized"
@@ -4553,10 +4473,6 @@
       "sha256": "9d41bb38d9f1f6b3594d737fe99ba94d2360bf7fc1809181b9256fd26f7e625c",
       "status": "optimized"
     },
-    "/events/luma-evt-57dppju8l0bt0hd-679acc69.webp": {
-      "sha256": "63c4bab371217406aaff2ae3f4152b80f04208734fce584f96b70eaa8921bc48",
-      "status": "optimized"
-    },
     "/events/luma-evt-5e09d9mjwnjeecn-b185a7dc.webp": {
       "sha256": "8052457129fd07836d5a9feeb858cce32fb044967bb5673faf3b1e4147003f67",
       "status": "retained"
@@ -4672,10 +4588,6 @@
     "/events/luma-evt-8k68kl1g0y64sg2-bf48b7fb.webp": {
       "sha256": "59daaa8e193709b34dab2c9f84ca86c78e5d1302db2b3687c4e3f631501ca2ce",
       "status": "retained"
-    },
-    "/events/luma-evt-8r1xupjp1xya9eo-fc50b0a1.webp": {
-      "sha256": "36bb84e4bdc90a89e45af432ffaa14ee6a32cb127c790bc9685fb47e6ad326de",
-      "status": "optimized"
     },
     "/events/luma-evt-8walcopi8qxrg1n-8b1d69a6.webp": {
       "sha256": "41f79427242a0b35df599f9fa9188e8c7984ef8ba367c2ec2a54e968b283ab45",
@@ -4941,10 +4853,6 @@
       "sha256": "6d6c0c9354cce00bc17b7db44b32c44712f17975bb55457bab85773b582257e2",
       "status": "optimized"
     },
-    "/events/luma-evt-ctgfhlpsyexklus-fea7c260.webp": {
-      "sha256": "e81c91a2ae59eb68efda990e969a85def98922af2016f0bdc313c46eb5085846",
-      "status": "optimized"
-    },
     "/events/luma-evt-cuwzf5dzj7qqrue-15366236.webp": {
       "sha256": "20e61d1a6ea681c716e0f3abffeae7e61f0828816b7903bff9d4af8c9f7e1dc7",
       "status": "optimized"
@@ -5035,10 +4943,6 @@
     },
     "/events/luma-evt-e5jx9d0isf3kqy5-00c91543.webp": {
       "sha256": "70b8488a0c546270d31697999bb9543a5d60e34d68a9407e5982d1608e2d3508",
-      "status": "optimized"
-    },
-    "/events/luma-evt-e6a7u9t8vvehbe2-a73d3993.webp": {
-      "sha256": "b633b78c1b408dc9fa99ad4661bf4b07cb50547179f1bb4b891a9cb7a5e05d25",
       "status": "optimized"
     },
     "/events/luma-evt-e7tsp4aq44pryet-f91d4568.webp": {
@@ -5167,10 +5071,6 @@
     },
     "/events/luma-evt-g2ixifphdgyc3ov-69837e58.webp": {
       "sha256": "e6dfe7df8915733e02ab238ca22b0c46f137c411aa7233cbbc6bb56bf66b54f7",
-      "status": "optimized"
-    },
-    "/events/luma-evt-g5btb9gzqtmxuzo-2e6068eb.webp": {
-      "sha256": "b5d151443d8749bbec1252f200d81ce566d9ba04d0046f190fc6187ecf263138",
       "status": "optimized"
     },
     "/events/luma-evt-g5uixsj79mmasov-e4df8d4b.webp": {
@@ -5303,10 +5203,6 @@
     },
     "/events/luma-evt-hxyboko5ockim9i-e05e2bae.webp": {
       "sha256": "a8305f905d882ec15f288587a14abef0db096ea07a93c8ce4825cc32272e0103",
-      "status": "optimized"
-    },
-    "/events/luma-evt-i0cnxui32ull2ek-8d93ab28.webp": {
-      "sha256": "c102e9332b0f6d751fcff057d72ae8c198cd84bdb4924df04018ed578b5d060e",
       "status": "optimized"
     },
     "/events/luma-evt-i2qawmfwcoamdmj-6e06d5eb.webp": {
@@ -5563,10 +5459,6 @@
     },
     "/events/luma-evt-mpl2a5tq0exdfwb-887bddf7.webp": {
       "sha256": "2784fd0b805650188f79c1bf8da44b07949d24aab6fbb34751d438764dff1f78",
-      "status": "optimized"
-    },
-    "/events/luma-evt-mr3xwaweaxmdgam-c64dc448.webp": {
-      "sha256": "5f5ae1da9e5064090e03a618b902fc157b62348f0226f8fe7d29471d1442e777",
       "status": "optimized"
     },
     "/events/luma-evt-mx8t6wym0zyctrc-50ac28ae.webp": {
@@ -5905,10 +5797,6 @@
       "sha256": "756602ba1a66d8a60a592b5ae586170645a3092d195896250e683e01d88c36e9",
       "status": "optimized"
     },
-    "/events/luma-evt-u8ry58hgrchpkgi-5bc7d133.webp": {
-      "sha256": "e80b0d21291a0d05c3e56c749a9f388b9f2b2a2010665befe5dc2340f40ee28b",
-      "status": "optimized"
-    },
     "/events/luma-evt-ufzzzfpbkbwmsc7-fa9b037f.webp": {
       "sha256": "3aa4e38a20dde3df81d9a9e70c7d7de9b96ef4d2af839b0a72f8d47b6f1f6aec",
       "status": "optimized"
@@ -5939,10 +5827,6 @@
     },
     "/events/luma-evt-utasa27jgenspor-ff9a0280.webp": {
       "sha256": "5085fd10b786bae950265d7ace06eda7b8b2c6ecc9a79bfd7fb3c9d6d57d8e82",
-      "status": "optimized"
-    },
-    "/events/luma-evt-utplenwm3nbf7gc-d7975af4.webp": {
-      "sha256": "e200c575256122e83b239c959a97966410a6c50cdba717f446ae7b9237bbe90c",
       "status": "optimized"
     },
     "/events/luma-evt-uumpnbkhckaha2n-fc475608.webp": {
@@ -6829,10 +6713,6 @@
       "sha256": "36a9d71432edf89a56a1b0a9888b44d616e134aec337562cee0ef4a297e11d6f",
       "status": "retained"
     },
-    "/events/mu-314396581-ebda72e4.webp": {
-      "sha256": "3ff16a72bbaeea2dda6170398a5610ef8b82be7890e81032cc03bb0724c8a9fd",
-      "status": "optimized"
-    },
     "/events/mu-315044573-11ede32e.webp": {
       "sha256": "e7acf041791866b9589d0bcf19f5ce4073d989d19043e01713243ef39dd36415",
       "status": "retained"
@@ -7041,10 +6921,6 @@
       "sha256": "498c53fbf2f4c69164525329dd5f47ca86271221209a2663cf59cb5abd6ee820",
       "status": "retained"
     },
-    "/events/mu-317272060-9ca789f9.webp": {
-      "sha256": "498c53fbf2f4c69164525329dd5f47ca86271221209a2663cf59cb5abd6ee820",
-      "status": "retained"
-    },
     "/events/mu-317272098-2d668f5b.webp": {
       "sha256": "498c53fbf2f4c69164525329dd5f47ca86271221209a2663cf59cb5abd6ee820",
       "status": "retained"
@@ -7105,10 +6981,6 @@
       "sha256": "40c2fb591cb37373d85bb5751c7cd96a03bf1fb4d23cc4510f007a94b25c698b",
       "status": "optimized"
     },
-    "/events/mu-317272394-1a4e4637.webp": {
-      "sha256": "40c2fb591cb37373d85bb5751c7cd96a03bf1fb4d23cc4510f007a94b25c698b",
-      "status": "optimized"
-    },
     "/events/mu-317272396-1d8c6be8.webp": {
       "sha256": "40c2fb591cb37373d85bb5751c7cd96a03bf1fb4d23cc4510f007a94b25c698b",
       "status": "optimized"
@@ -7145,10 +7017,6 @@
       "sha256": "1aee48ed85d8c4290ca34cb530c118d2e461a094a6cd8b83fc0f01daad7fe09c",
       "status": "optimized"
     },
-    "/events/mu-317454509-84a3b13a.webp": {
-      "sha256": "1aee48ed85d8c4290ca34cb530c118d2e461a094a6cd8b83fc0f01daad7fe09c",
-      "status": "optimized"
-    },
     "/events/mu-317454511-26027c7b.webp": {
       "sha256": "1aee48ed85d8c4290ca34cb530c118d2e461a094a6cd8b83fc0f01daad7fe09c",
       "status": "optimized"
@@ -7168,10 +7036,6 @@
     "/events/mu-317454524-c021428a.webp": {
       "sha256": "1aee48ed85d8c4290ca34cb530c118d2e461a094a6cd8b83fc0f01daad7fe09c",
       "status": "retained"
-    },
-    "/events/mu-317462316-6164d7df.webp": {
-      "sha256": "6a83722ad0c4bb65d4a5d05d9336f974e8d424ff00562de8b190ec42bb75aa46",
-      "status": "optimized"
     },
     "/events/mu-317470202-9b9d4e07.webp": {
       "sha256": "2179f645561307abd6c4f11cc0a60b00bb6023aa0a9e0a891412fcf69b8ea251",
@@ -7211,10 +7075,6 @@
     },
     "/events/north.webp": {
       "sha256": "e4dab08aeec64d7ba72414b0b10bc42e11c9fe00945556409ab9e83e645280f0",
-      "status": "optimized"
-    },
-    "/events/noslippage-0ec6cc95.webp": {
-      "sha256": "691423886abc6f70f3ec3bdae631eb03aa3584510ff436f0942e97f604b9b62d",
       "status": "optimized"
     },
     "/events/onelastgm-ce13f6b2.webp": {
@@ -7765,14 +7625,6 @@
       "sha256": "96e9b86638b5b926742ac580f1df3698edb367bd57492033598d9eb3f1e09c3b",
       "status": "optimized"
     },
-    "/events/starkafterdark-d4d84963.webp": {
-      "sha256": "aed07d817aa16d7c380cb733cf14af0b5cf80590c3d90730efb1ebe7f6a5a9ea",
-      "status": "optimized"
-    },
-    "/events/starkday1-32d12f0d.webp": {
-      "sha256": "6361e0f42148fdd1358111a03ed49c8cd3ae04d80a900590a6b2f5277632c789",
-      "status": "optimized"
-    },
     "/events/starkday2-32d12f0d.webp": {
       "sha256": "6361e0f42148fdd1358111a03ed49c8cd3ae04d80a900590a6b2f5277632c789",
       "status": "optimized"
@@ -7940,10 +7792,6 @@
     "/events/w3v-btc-prague-27-05-06-ea15c78d.webp": {
       "sha256": "65dfe879a6a9ff6ba0a8fd37d05906cff8c0e9d8e6095a083e7794a26fc0cd6e",
       "status": "optimized"
-    },
-    "/events/w3v-builder-nights-mumbai-agentic-edition-hosted-2-343db555.webp": {
-      "sha256": "217a9fdf548c81baa7baebbb00600b124e7a7bfc4a4c0118bf7dd000c7df039a",
-      "status": "retained"
     },
     "/events/w3v-bullish-seafood-dinner-s-vperp-26-11-27-c1a95bed.webp": {
       "sha256": "d36e004dfb2c589ede83a4e3e81cb7ab7b178dc01e058760ec653a52b88bd0c7",
@@ -8209,10 +8057,6 @@
       "sha256": "f29d663524fbf1160d427b4a231e2500421ebb47502e9ac14e215113b01af195",
       "status": "optimized"
     },
-    "/events/w3v-money-house-26-11-03-ef0b79e0.webp": {
-      "sha256": "4cd9cfb2859590ff31a937fec8a12af88a01e01f7d532740a5d90fd6c51a19a0",
-      "status": "retained"
-    },
     "/events/w3v-money-layer-devcon-week-26-11-04-c2380545.webp": {
       "sha256": "ecf64d73e85c3d00ef29e5e409abfb36f8ff3e472a6cf824c4499951446aad1f",
       "status": "optimized"
@@ -8235,10 +8079,6 @@
     },
     "/events/w3v-nfc-summit-27-05-27-29a82ab2.webp": {
       "sha256": "29317575e4dfd49ecf4b8bb76e5c5aa58294ebd908c63d37c44cc124bf3d0ce8",
-      "status": "optimized"
-    },
-    "/events/w3v-no-slippage-just-steps-defi-night-26-11-03-f22fd7ce.webp": {
-      "sha256": "d39a887f859fe735bd6cc70b044065ad32996edf88b72692a7b269169091dd20",
       "status": "optimized"
     },
     "/events/w3v-nouns-house-in-bangkok-77ec9e78.webp": {
@@ -8436,14 +8276,6 @@
     "/events/w3v-spin-dine-team1-thailand-tangem-26-11-26-bc0bf6be.webp": {
       "sha256": "46ddf6bf3ad725dd788661e8509ec10578d74ee112ce9f6fe2901c8a7a528921",
       "status": "retained"
-    },
-    "/events/w3v-stark-dark-starknet-party-26-11-03-9b183734.webp": {
-      "sha256": "7376e073c0b2d2b10733c7c0b22901a6aa079274af7985d924c3e8ba1cd1fa7f",
-      "status": "optimized"
-    },
-    "/events/w3v-stark-space-mumbai-day-1-26-11-03-e3c0dd59.webp": {
-      "sha256": "a8c14e678a4f5657916bab06f91f5b013ff1f22fda6f55d2b8a5588e7220eafc",
-      "status": "optimized"
     },
     "/events/w3v-stark-space-mumbai-day-2-26-11-04-5c280746.webp": {
       "sha256": "a8c14e678a4f5657916bab06f91f5b013ff1f22fda6f55d2b8a5588e7220eafc",

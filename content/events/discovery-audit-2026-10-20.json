@@ -117,30 +117,6 @@
       "descriptionSha256": "181eea6ff13adef8bda0bcdae605ec9cf82f4a46c5b73427360a88c88a8f5b97"
     },
     {
-      "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-      "slug": "ai-economic-forum-mumbai",
-      "aliases": [
-        "aefatis",
-        "aefamtisoaseibwd8",
-        "india-luma-a0e6b8at"
-      ],
-      "startDate": "2026-11-03T04:00:00.000Z",
-      "endDate": "2026-11-03T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "32ce645a77e70b5acfde54450520d39ada7ccbacc40f8277018cf24a745c68ed"
-    },
-    {
-      "id": "india-luma-h0x443s9",
-      "slug": "money-house",
-      "aliases": [
-        "h0x443s9"
-      ],
-      "startDate": "2026-11-03T06:30:00.000Z",
-      "endDate": "2026-11-03T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "66144c0e023afe757c53c6d8b79588fa146d2ad446c0434734c6a9842d155b6a"
-    },
-    {
       "id": "ibw-official-media-accelerator-startup-cohort-11-03",
       "slug": "media-accelerator-startup-cohort",
       "aliases": [
@@ -164,17 +140,6 @@
       "descriptionSha256": "9084df6fa9c072c0dc69f02ce63e06ccafa25f73b4e75474240e5cacc17c3952"
     },
     {
-      "id": "india-luma-uqmzpq5k",
-      "slug": "fluid-mumbai-smart-liquidity",
-      "aliases": [
-        "uqmzpq5k"
-      ],
-      "startDate": "2026-11-03T13:30:00.000Z",
-      "endDate": "2026-11-03T17:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "6bf7da5db2df526ae7563bbba8aeb5993c1561237c1690b5214f8e4aa13db772"
-    },
-    {
       "id": "ibw-official-eip-hub-3-7-nov-11-03",
       "slug": "eip-hub-devcon",
       "aliases": [
@@ -186,17 +151,6 @@
       "endDate": "2026-11-06T12:30:00.000Z",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "f404404561bc168b891ae2ccc57f28d6bbac7ea28bee825b37dda5ed25ca7743"
-    },
-    {
-      "id": "india-luma-sgrf4yq5",
-      "slug": "liquidity-pool-devcon",
-      "aliases": [
-        "sgrf4yq5"
-      ],
-      "startDate": "2026-11-03T16:00:00.000Z",
-      "endDate": "2026-11-03T19:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "e5ce857d177f59518209e8d7b1815bbc5df02628e941d49bd23586278e1eedaf"
     },
     {
       "id": "india-luma-ib9j3xxe",
@@ -1130,42 +1084,6 @@
   ],
   "records": [
     {
-      "id": "curated-dubai-fintech-summit-2026-11-02",
-      "name": "Dubai FinTech Summit 2026",
-      "startDate": "2026-11-02",
-      "endDate": "2026-11-03",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://dubaifintechsummit.com/",
-      "lane": "global",
-      "reason": "No known identity match. Broader fintech summit has an explicit digital-assets, tokenization and crypto-regulation program establishing Web3 relevance.",
-      "evidence": [
-        {
-          "url": "https://dubaifintechsummit.com/",
-          "fetchedAt": "2026-10-20T08:09:51.067Z",
-          "excerpt": "2-3 November 2026 Madinat Jumeirah, Dubai, UAE. Organised by DIFC. Digital assets and tokenisation: building trust at scale. Mastering custody, blockchain infrastructure, and tokenised solutions in a fast-moving landscape. Crypto-assets: policy, regulation and legal frameworks.",
-          "sha256": "9720b137be7df9f5b897590f559e39203bd3ab8beaa3d297d7db1177c793adb5",
-          "representation": "HTTP response HTML"
-        },
-        {
-          "url": "https://dubaifintechsummit.com/",
-          "fetchedAt": "2026-10-20T08:25:44.916Z",
-          "excerpt": "Source image alt: dfs logo hero banner. Source image src: https://dubaifintechsummit.com/wp-content/uploads/2026/01/dfs-logo-hero-banner.svg. Organizer-supplied hero logo, not a generated cover.",
-          "sha256": "59de3c2abdd16cc3626663e84f3c76420714244a83f1db1fb9a33a90a9c77501",
-          "representation": "HTTP response HTML, image attributes"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:29:38.976Z",
-        "error": "Error: HTTP 403"
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://dubaifintechsummit.com/wp-content/uploads/2026/01/dfs-logo-hero-banner.svg",
-        "fetchedAt": "2026-10-20T09:48:54.601Z",
-        "error": "Error: HTTP 403"
-      }
-    },
-    {
       "id": "curated-w3node-conference-hackathon-2026-11-12",
       "name": "W3Node Conference & Hackathon 2026",
       "startDate": "2026-11-12",
@@ -2043,43 +1961,6 @@
         "width": 1600,
         "height": 1066,
         "bytes": 253422
-      }
-    },
-    {
-      "id": "curated-6th-annual-canadian-bitcoin-summit-2026-11-03",
-      "name": "6th Annual Canadian Bitcoin Summit",
-      "startDate": "2026-11-03T08:00:00-05:00",
-      "endDate": "2026-11-03T18:00:00-05:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.eventbrite.ca/e/6th-annual-canadian-bitcoin-summit-tickets-1999307226735",
-      "lane": "americas",
-      "reason": "No matching identity; distinct from the inventory's Canadian Bitcoin Conference 2026.",
-      "evidence": [
-        {
-          "url": "https://www.eventbrite.ca/e/6th-annual-canadian-bitcoin-summit-tickets-1999307226735",
-          "fetchedAt": "2026-10-20T08:08:26.586Z",
-          "excerpt": "2026-11-03T08:00:00-05:00 to 18:00:00-05:00; Osler, Hoskin & Harcourt LLP, 100 King Street West, #6200, Toronto, ON M5H 1H1. Organizer Canadian Bitcoin Consortium. Agenda topics: prediction markets and gaming, Bitcoin ATMs, Bitcoin access through TFSAs, banks and private stablecoin issuers, payments infrastructure. Panel 1: Tokenized Deposits.",
-          "sha256": "2b5a94f1fb3980ba70c8dc97d77ec1ac0be202b0e40d63fc9b02509ceb98db2c",
-          "representation": "html; JSON-LD and visible agenda"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:10.334Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193079222%2F302553080517%2F1%2Foriginal.20260909-173513?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4f5f003b9df11ab9f833fe6756d8241e",
-        "fetchedAt": "2026-10-20T09:49:21.092Z",
-        "status": 200,
-        "local": "/events/curated-6th-annual-canadian-bitcoin-summit-2026-11-0d46fdc5.webp",
-        "sourceSha256": "245c32dc4f7f59d193e20b88716e2fe0e3160df4100b08bfe26435c54676d9d5",
-        "sha256": "4d941aec96ab1dafc4aaf18c7f5b89a36c21b6d67fd700bc8654ad691fef4812",
-        "originalWidth": 940,
-        "originalHeight": 940,
-        "width": 940,
-        "height": 940,
-        "bytes": 229460
       }
     },
     {
@@ -3083,44 +2964,6 @@
       }
     },
     {
-      "id": "luma-evt-G5BtB9gzQtmxuzo",
-      "name": "Why Financial Crime Investigations Fail: The Digital Asset Angle",
-      "startDate": "2026-11-03T17:00:00+08:00",
-      "endDate": "2026-11-03T20:00:00+08:00",
-      "timezone": "Asia/Hong_Kong",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-G5BtB9gzQtmxuzo",
-      "url": "https://luma.com/z7yudih6",
-      "lane": "asia-africa",
-      "reason": "Exact event in events-cache.json has an empty description and is absent from runtime. The public page accepts approval requests. Preserve restricted address even though the description names a venue.",
-      "evidence": [
-        {
-          "url": "https://luma.com/z7yudih6",
-          "fetchedAt": "2026-10-20T08:04:02.866Z",
-          "excerpt": "Event Date: Tuesday 3rd of November. Event Time: 17:00 - 20:00. Short keynotes and a practitioner-led panel; unclear fund ownership, fragmented intelligence, and slow cross-border escalation. Panel: Anna Gates, Ying Yi Liew, Brent Sellors, Jonathan Gropper; Devon J. Euring (moderator). start_at=2026-11-03T09:00:00.000Z; visibility=public; geo_address_visibility=guests-only; require_approval=true.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:46.116Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/qb/198726a2-b4af-435d-b630-759fdac1a667.jpg",
-        "fetchedAt": "2026-10-20T09:49:48.307Z",
-        "status": 200,
-        "local": "/events/luma-evt-g5btb9gzqtmxuzo-2e6068eb.webp",
-        "sourceSha256": "1d6038816f3647a141b456e16b0bc5da11217e64a6be1b53ebad2373822b8aa1",
-        "sha256": "9e09c92a0b5cda05d0e0671117f385aa0870faacd7e0dd9790b0d3db814a4988",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 169116
-      }
-    },
-    {
       "id": "luma-evt-47w3UgAAyV9kHHi",
       "name": "Merkle Science Meet Hong Kong: Asia's Digital Asset & Compliance Gateway",
       "startDate": "2026-11-04T13:30:00+08:00",
@@ -3156,88 +2999,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 141346
-      }
-    },
-    {
-      "id": "discovery-evt-cVDcqDjlhhn9LvU",
-      "name": "TOKENISED HONG KONG - VIP EVENT (HONG KONG FINTECH WEEK)",
-      "startDate": "2026-11-03T16:00:00+08:00",
-      "endDate": "2026-11-03T20:00:00+08:00",
-      "timezone": "Asia/Hong_Kong",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-cVDcqDjlhhn9LvU",
-      "url": "https://luma.com/tokenised0311",
-      "lane": "asia-africa",
-      "reason": "No inventory match. Public approval-required physical event focused on specific tokenization use cases. No venue derived from the map or hidden address metadata.",
-      "evidence": [
-        {
-          "url": "https://luma.com/tokenised0311",
-          "fetchedAt": "2026-10-20T08:05:30.668Z",
-          "excerpt": "This event is focused on metals trading and tokenization technology, including gold and silver trading and tokenization. CO-HOSTS: UVECON.VC; Chambre. Approval Required. Hong Kong Island, Hong Kong. start_at=2026-11-03T08:00:00.000Z; end_at=2026-11-03T12:00:00.000Z; timezone=Asia/Hong_Kong; visibility=public; geo_address_visibility=guests-only.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:48.386Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/ha/d86347cd-98ad-4246-97b5-d004b2d03e7a.jpg",
-        "fetchedAt": "2026-10-20T09:49:50.060Z",
-        "status": 200,
-        "local": "/events/discovery-evt-cvdcqdjlhhn9lvu-b7b8bb82.webp",
-        "sourceSha256": "d8e93aa9591440696d03f355b67464ace9f099b3d759ebf1d3a47527c7d03406",
-        "sha256": "4609b8ee0e265ca6f64013fda91efdf4ecbca2fe3b72d568e36f15d107f258f7",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 188252
-      }
-    },
-    {
-      "id": "luma-evt-8r1XuPjp1xyA9EO",
-      "name": "HKGHH Networking Night: Hong Kong FinTech Week Side Event",
-      "startDate": "2026-11-03T19:00:00+08:00",
-      "endDate": "2026-11-03T21:00:00+08:00",
-      "timezone": "Asia/Hong_Kong",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-8r1XuPjp1xyA9EO",
-      "url": "https://luma.com/nqz7gjqc",
-      "lane": "asia-africa",
-      "reason": "events-cache.json has luma-evt-8r1XuPjp1xyA9EO with an empty description and November dates. Alias luma-crypto-8r1XuPjp1xyA9EO still has September dates. Both are absent from runtime. Primary now confirms 3 November; reconcile these aliases and f4oc2a6w as one occurrence. Use current FinTech Week wording, not the stale Web3 Festival title.",
-      "evidence": [
-        {
-          "url": "https://luma.com/nqz7gjqc",
-          "fetchedAt": "2026-10-20T08:05:33.043Z",
-          "excerpt": "Date: Tuesday, 3 November 2026. Time: 19:00 (Doors open at 18:45). Venue: Chef's Cuts, Shops G01-G03, G/F, Central Market, 93 Queen's Road Central, Central, HK. One Drink Minimum; Bring Business Cards; Smart Casual Dress Code. start_at=2026-11-03T11:00:00.000Z; end_at=2026-11-03T13:00:00.000Z; visibility=public.",
-          "representation": "Public primary-page copy and embedded event fields; selected excerpts, punctuation normalized"
-        },
-        {
-          "url": "https://luma.com/f4oc2a6w",
-          "fetchedAt": "2026-10-20T08:04:03.382Z",
-          "excerpt": "Title identifies HONG KONG FINTECH WEEK side event. Same date, venue, 19:00 start and identical programme as nqz7gjqc. event.api_id=evt-w8GpnXSrqkM3hCX; start_at=2026-11-03T11:00:00.000Z; end_at=2026-11-03T13:00:00.000Z.",
-          "representation": "Primary-page comparison and embedded event fields"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:48.653Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/mc/f213aa91-6fbb-45d1-a736-8c390519c2f5.png",
-        "fetchedAt": "2026-10-20T09:49:50.767Z",
-        "status": 200,
-        "local": "/events/luma-evt-8r1xupjp1xya9eo-fc50b0a1.webp",
-        "sourceSha256": "62ea3db4a254d269f858d41cac9e67233a3e1db549038d2d5a5b740554cffb49",
-        "sha256": "00b6e122f8689f71a27413c5fbd9378ad1308c62f4a45ae4279a6dc2e76dd75b",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 158976
       }
     },
     {
@@ -3508,91 +3269,6 @@
       }
     },
     {
-      "id": "discovery-evt-mBETGg2pLhndBTP",
-      "name": "MeV Sangam: Mumbai",
-      "startDate": "2026-11-03T14:00:00.000Z",
-      "endDate": "2026-11-03T16:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-mBETGg2pLhndBTP",
-      "url": "https://luma.com/tzvdnkkj",
-      "lane": "india",
-      "reason": "No inventory or tombstone match. Public application-based gathering with substantive Ethereum/Solana execution and MEV topics. Off-the-record discussion is disclosed; the page is not marked private or unlisted.",
-      "evidence": [
-        {
-          "url": "https://luma.com/tzvdnkkj",
-          "fetchedAt": "2026-10-20T08:53:17.445Z",
-          "excerpt": "Solana Summit India and Devcon back to back. Astralane builds neutral infrastructure across the whole market. Searchers, validators, builders, market makers, researchers: one bar, off the record. No panels. No pitches. Discussion references Ethereum ePBS, FOCIL, block engines and orderflow. start_at 2026-11-03T14:00:00.000Z; end_at 2026-11-03T16:30:00.000Z; Asia/Kolkata; visibility public; guests-only address; require_approval true.",
-          "sha256": "d7509f87ee806c5755d870ba32035bf681952e78276f5ef0c8eed89145dd7f37",
-          "representation": "HTTP response HTML and public embedded event data; hidden venue omitted"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:06.017Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/yu/cb1ffeef-3e15-43d1-9e3e-7139a174c4f9.jpg",
-        "fetchedAt": "2026-10-20T09:50:04.118Z",
-        "status": 200,
-        "local": "/events/discovery-evt-mbetgg2plhndbtp-bd0cad7d.webp",
-        "sourceSha256": "098574042d0fa637d7e2e04d99f0bbc5a1c35cfa362f2947bf9144c5f361423c",
-        "sha256": "ce6ee1ea6ae24abcc0803811170adf8fbc4b958945c82f01ee3217d45c1de1b5",
-        "originalWidth": 1600,
-        "originalHeight": 2000,
-        "width": 1280,
-        "height": 1600,
-        "bytes": 652514
-      }
-    },
-    {
-      "id": "discovery-evt-n7ByAuH2ZtA86Jf",
-      "name": "Logos Circle Mumbai: Run Club",
-      "startDate": "2026-11-04T01:00:00.000Z",
-      "endDate": "2026-11-04T03:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-n7ByAuH2ZtA86Jf",
-      "url": "https://luma.com/iumnt6zf",
-      "lane": "india",
-      "reason": "No known event ID, URL or matching occurrence. Public Logos protocol-community activity; organizer's primary website establishes its blockchain and private-payment work. No technical workshop or formal Devcon affiliation inferred.",
-      "evidence": [
-        {
-          "url": "https://luma.com/iumnt6zf",
-          "fetchedAt": "2026-10-20T08:51:10.126Z",
-          "excerpt": "The run: 3kms along the Marine Drive. All paces welcome. Optional contribution to donation drive for Logos Circles' education and cleaning work in India. Logos provides decentralised, private-by-default tools to speak, transact and coordinate. 4th Nov 6:30AM. start_at 2026-11-04T01:00:00.000Z; end_at 2026-11-04T03:30:00.000Z; Asia/Kolkata; public Marine Drive Jogging Track, Dorabaji Tata Rd, Nariman Point, Mumbai 400021; require_approval true.",
-          "sha256": "448c49d29c62d525f279f2814e291fe7d7c942b1e38f3663b4bd99072ca4935b",
-          "representation": "HTTP response HTML and public event data"
-        },
-        {
-          "url": "https://logos.co/",
-          "fetchedAt": "2026-10-20T08:53:20.966Z",
-          "excerpt": "Logos technology stack includes Blockchain: privacy-preserving, decentralised computing and consensus; developers can run AMMs, transfer tokens and build financial primitives with built-in privacy. Circles are local chapters of the movement.",
-          "sha256": "602ca532d73f47e723f1cb344d56e0ca5e207a0e36c45a0a389d98bfd8bc8471",
-          "representation": "Primary organizer HTTP response HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:06.581Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/m6/4de91c6c-3b4b-4698-85dd-23564f401f59.png",
-        "fetchedAt": "2026-10-20T09:50:04.185Z",
-        "status": 200,
-        "local": "/events/discovery-evt-n7byauh2zta86jf-f3edfd0c.webp",
-        "sourceSha256": "010b4c5be1c7cc7531e531cd32092945508902ee42c385a1e7677aacc003e35d",
-        "sha256": "9a56661b91e221f73020f126834957be00c451b370ee662cac0c594103cb5c11",
-        "originalWidth": 1600,
-        "originalHeight": 1602,
-        "width": 1598,
-        "height": 1600,
-        "bytes": 134036
-      }
-    },
-    {
       "id": "discovery-evt-CrfUNgdw4aVQtjy",
       "name": "UNFOLLOW_002 Mumbai: Afterparty with Zcash & Bitrefill",
       "startDate": "2026-11-04T13:30:00.000Z",
@@ -3714,45 +3390,6 @@
         "width": 1600,
         "height": 1378,
         "bytes": 49852
-      }
-    },
-    {
-      "id": "luma-evt-Mr3xwAWeAXMdGam",
-      "name": "Zyhperpunks Dinner @Devcon",
-      "startDate": "2026-11-03T13:30:00.000Z",
-      "endDate": "2026-11-03T17:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "sourceEventId": "evt-Mr3xwAWeAXMdGam",
-      "url": "https://luma.com/jlisaxzz",
-      "lane": "india",
-      "reason": "Earlier potential lead already exists as luma-evt-Mr3xwAWeAXMdGam in events-cache.json. URL alias lu.ma/jlisaxzz matches luma.com/jlisaxzz. No runtime, hold or tombstone match. Retains the primary page's Zyhperpunks spelling.",
-      "evidence": [
-        {
-          "url": "https://luma.com/jlisaxzz",
-          "fetchedAt": "2026-10-20T08:51:08.468Z",
-          "excerpt": "Bringing Zcash to Devcon Mumbai. A 30 minute session on Zcash; dinner and conversations around digital privacy; onboarding to the network and how to contribute. Capped at 50. start_at 2026-11-03T13:30:00.000Z; end_at 2026-11-03T17:30:00.000Z; Asia/Kolkata; visibility public; geo_address_visibility guests-only; require_approval true; host Harsh Bajpai.",
-          "sha256": "0c1005b9cac5a2802d784e8a795eb965bb3b40ba052f95d94ea5ecd7e8876fb6",
-          "representation": "HTTP response HTML and public embedded event data"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:13.172Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/0i/cabfbaa9-2f7a-4568-8874-24530ad9203b.jpg",
-        "fetchedAt": "2026-10-20T09:50:09.257Z",
-        "status": 200,
-        "local": "/events/luma-evt-mr3xwaweaxmdgam-c64dc448.webp",
-        "sourceSha256": "fd0c2c5d1e254b215763ad613075b31414d0b5353a4c2621f7a14ce0ea233c4d",
-        "sha256": "5f26ae07cddb097c145a723b421e77d65206102f47aae77ffe6323c074af28a4",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 86438
       }
     },
     {
@@ -4938,12 +4575,6 @@
       "lane": "americas"
     },
     {
-      "url": "https://luma.com/f4oc2a6w",
-      "id": "luma-evt-8r1XuPjp1xyA9EO",
-      "reason": "New Luma ID but the same HKGHH event as existing-unpublished nqz7gjqc: identical 3 November 19:00-21:00 schedule, Chef's Cuts venue, hosts and programme. Use as corroborating evidence for the existing occurrence, not a second listing.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://devcon.org/en/",
       "id": "premier-devcon-2026",
       "reason": "Main Devcon is already published; distinct community programs are matched separately.",
@@ -5591,12 +5222,6 @@
       "url": "https://aibc.world/",
       "result": "unavailable",
       "note": "HTTP 403 challenge. Not bypassed; existing AIBC listing not treated as a fresh addition.",
-      "lane": "global"
-    },
-    {
-      "url": "https://dubaifintechsummit.com/",
-      "result": "verified",
-      "note": "November 2-3, 2026, Madinat Jumeirah. Specific tokenization, custody, blockchain infrastructure and crypto regulation topics establish relevance.",
       "lane": "global"
     },
     {
@@ -6842,33 +6467,15 @@
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/z7yudih6",
-      "result": "verified-existing-unpublished",
-      "note": "3 November financial-crime panel. Public approval-required listing; structured location limited to Hong Kong.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/f092bwll",
       "result": "verified-existing-unpublished",
       "note": "4 November Merkle Science programme; public venue, panels and demonstrations.",
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/tokenised0311",
-      "result": "verified-new",
-      "note": "3 November physical metals-tokenization discussion. Public approval-required page; address restricted.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/nqz7gjqc",
       "result": "verified-existing-unpublished",
       "note": "Source cache has November dates; older curated alias still has September dates. Primary now says 3 November at Chef's Cuts. Same event as f4oc2a6w.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/f4oc2a6w",
-      "result": "duplicate",
-      "note": "Same HKGHH organizers, 3 November 19:00-21:00, venue and identical programme as nqz7gjqc. Do not create a second event.",
       "lane": "asia-africa"
     },
     {
@@ -7514,18 +7121,6 @@
       "lane": "india"
     },
     {
-      "url": "https://luma.com/jlisaxzz",
-      "result": "verified-existing-unpublished",
-      "note": "Zyhperpunks Dinner is already in events-cache.json. Public approval-required registration; hidden address retained at city level.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/iumnt6zf",
-      "result": "verified-new",
-      "note": "Logos Circle Mumbai: Run Club. New identity; protocol-community connection checked against logos.co. No Devcon affiliation tag inferred from date alone.",
-      "lane": "india"
-    },
-    {
       "url": "https://luma.com/qzlsn6lt",
       "result": "held-conflicting-hours",
       "note": "Privacy Hub: November 6 structured end is 15:00 IST, but body says 10:00-17:00 across November 3-6. No closing-time guess.",
@@ -7535,12 +7130,6 @@
       "url": "https://luma.com/3qtj8ogp",
       "result": "held-updated-evidence",
       "note": "Previously held for Coming Soon copy. Now provides an Ethereum community program and matching October 24, 16:00-19:00 IST times. Existing hold retained for explicit review.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/tzvdnkkj",
-      "result": "verified-new",
-      "note": "MeV Sangam: Ethereum and Solana execution-infrastructure gathering. Public application; off-the-record format disclosed.",
       "lane": "india"
     },
     {

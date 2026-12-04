@@ -56,44 +56,6 @@
       ]
     },
     {
-      "url": "https://luma.com/a0e6b8at",
-      "eventId": "evt-I0cnxui32UlL2eK",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-        "india-luma-a0e6b8at"
-      ],
-      "before": [
-        {
-          "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-          "slug": "aefatis",
-          "startDate": "2026-11-03T04:00:00.000Z",
-          "endDate": "2026-11-03T14:30:00.000Z",
-          "name": "AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit — Official AI Side Event of India Blockchain Week 2026 & Devcon 8"
-        },
-        {
-          "id": "india-luma-a0e6b8at",
-          "slug": "aefamtisoaseibwd8",
-          "startDate": "2026-11-03T04:00:00.000Z",
-          "endDate": "2026-11-03T14:30:00.000Z",
-          "name": "AI ECONOMIC FORUM (AIEF), MUMBAI 2026 ⟡ Truth Intelligence Summit — Official AI Side Event of India Blockchain Week 2026 & Devcon 8"
-        }
-      ],
-      "startDate": "2026-11-03T04:00:00.000Z",
-      "endDate": "2026-11-03T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:38.713Z",
-      "published": [
-        {
-          "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-          "slug": "aefatis"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/nyw6qigp",
       "eventId": "evt-gDuyYYoE2hJYziR",
       "status": "added",
@@ -134,28 +96,6 @@
         {
           "id": "india-luma-2kj0jqf9",
           "slug": "2kj0jqf9"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/uqmzpq5k",
-      "eventId": "evt-6E0WAoIaw5VGhWK",
-      "status": "added",
-      "ids": [
-        "india-luma-uqmzpq5k"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T13:30:00.000Z",
-      "endDate": "2026-11-03T17:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:40.735Z",
-      "published": [
-        {
-          "id": "india-luma-uqmzpq5k",
-          "slug": "uqmzpq5k"
         }
       ]
     },
@@ -465,28 +405,6 @@
       ]
     },
     {
-      "url": "https://luma.com/h0x443s9",
-      "eventId": "evt-Tbl4iBvKvI7vTmt",
-      "status": "added",
-      "ids": [
-        "india-luma-h0x443s9"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T06:30:00.000Z",
-      "endDate": "2026-11-03T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:54.712Z",
-      "published": [
-        {
-          "id": "india-luma-h0x443s9",
-          "slug": "h0x443s9"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/mh0xmqg0",
       "eventId": "evt-A50Gu0jztJ9sS1j",
       "status": "verified-updated",
@@ -521,28 +439,6 @@
         {
           "id": "ibw-official-media-accelerator-startup-cohort-11-03",
           "slug": "masc"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/sgrf4yq5",
-      "eventId": "evt-99bRGTi2yt67DEn",
-      "status": "added",
-      "ids": [
-        "india-luma-sgrf4yq5"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T16:00:00.000Z",
-      "endDate": "2026-11-03T19:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:57.221Z",
-      "published": [
-        {
-          "id": "india-luma-sgrf4yq5",
-          "slug": "sgrf4yq5"
         }
       ]
     },
@@ -1046,24 +942,12 @@
         "slug": "mc8pq06y"
       },
       {
-        "id": "india-luma-h0x443s9",
-        "slug": "h0x443s9"
-      },
-      {
         "id": "india-luma-nyw6qigp",
         "slug": "nyw6qigp"
       },
       {
         "id": "india-luma-2kj0jqf9",
         "slug": "2kj0jqf9"
-      },
-      {
-        "id": "india-luma-uqmzpq5k",
-        "slug": "uqmzpq5k"
-      },
-      {
-        "id": "india-luma-sgrf4yq5",
-        "slug": "sgrf4yq5"
       },
       {
         "id": "india-luma-ib9j3xxe",
@@ -1162,19 +1046,6 @@
           "existedBefore": true
         },
         {
-          "entryId": "calev-xVDPGB3AmMebTrX",
-          "url": "https://luma.com/a0e6b8at",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-              "slug": "aefatis"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
           "entryId": "calev-jBSmYo9A1WcYiJd",
           "url": "https://luma.com/nyw6qigp",
           "platform": "luma",
@@ -1196,19 +1067,6 @@
             {
               "id": "india-luma-2kj0jqf9",
               "slug": "2kj0jqf9"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-wsOJARSLyMgC2rL",
-          "url": "https://luma.com/uqmzpq5k",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-uqmzpq5k",
-              "slug": "uqmzpq5k"
             }
           ],
           "existedBefore": false
@@ -1432,19 +1290,6 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-xX0zezeRDqOWzeY",
-          "url": "https://luma.com/a0e6b8at",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-ai-economic-forum-aief-truth-intelligence-summit-11-03",
-              "slug": "aefatis"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
           "entryId": "calev-1jNXMvvfubLU0Gx",
           "url": "https://devcon.org/en/?utm_source=web3meetups",
           "platform": "external",
@@ -1456,19 +1301,6 @@
             }
           ],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-8rubzL6zdtMfvK9",
-          "url": "https://luma.com/h0x443s9",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-h0x443s9",
-              "slug": "h0x443s9"
-            }
-          ],
-          "existedBefore": false
         },
         {
           "entryId": "calev-G2ZUyN8RndWCOMJ",
@@ -1510,19 +1342,6 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-ODBcjC8uAXWal4H",
-          "url": "https://luma.com/uqmzpq5k",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-uqmzpq5k",
-              "slug": "uqmzpq5k"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-Kpj5DTadDgTbTfy",
           "url": "https://luma.com/czi58jpe",
           "platform": "luma",
@@ -1540,12 +1359,7 @@
           "url": "https://luma.com/sgrf4yq5",
           "platform": "luma",
           "status": "added",
-          "published": [
-            {
-              "id": "india-luma-sgrf4yq5",
-              "slug": "sgrf4yq5"
-            }
-          ],
+          "published": [],
           "existedBefore": false
         },
         {
