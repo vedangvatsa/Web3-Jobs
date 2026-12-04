@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-03T21:55:26.274Z",
+  "generatedAt": "2026-12-04T04:44:59.596Z",
   "items": [
+    {
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "pubDate": "Fri, 04 Dec 2026 04:16:22 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has als...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 00:37:19 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 22:27:13 +0000",
+      "creator": "Andrew Fenton",
+      "contentSnippet": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smu...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "pubDate": "Thu, 03 Dec 2026 22:13:44 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+      "source": "The Block"
+    },
+    {
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
       "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
@@ -160,14 +200,6 @@
       "creator": "Eli Ben-Sasson",
       "contentSnippet": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
       "source": "Decrypt"
-    },
-    {
-      "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-      "pubDate": "Thu, 03 Dec 2026 16:30:00 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
-      "source": "The Block"
     },
     {
       "title": "Tether's USD₮ Launches on Zero Blockchain with Integrated Cross-Chain Tech",
@@ -450,14 +482,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
-      "pubDate": "Wed, 02 Dec 2026 21:42:20 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
-      "source": "The Block"
-    },
-    {
       "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
       "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 21:33:40 +0000",
@@ -546,14 +570,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "pubDate": "Wed, 02 Dec 2026 16:54:36 +0000",
-      "creator": "Olivier Acuna",
-      "contentSnippet": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-      "source": "Coindesk"
-    },
-    {
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
       "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
@@ -570,36 +586,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-      "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 12:38:26 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Dutch cop jailed for stealing crypto using police records",
-      "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 12:13:07 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
       "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
       "pubDate": "Wed, 02 Dec 2026 11:56:48 +0000",
       "creator": "Agent",
       "contentSnippet": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-      "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 11:05:55 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
@@ -615,14 +607,6 @@
       "pubDate": "Tue, 01 Dec 2026 20:16:02 +0000",
       "creator": "Ryan Gladwin",
       "contentSnippet": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
-      "pubDate": "Tue, 01 Dec 2026 13:21:13 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
       "source": "Decrypt"
     },
     {
