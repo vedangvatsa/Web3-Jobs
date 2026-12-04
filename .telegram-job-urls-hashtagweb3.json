@@ -31,6 +31,14 @@
     "lastUrl": "https://hashtagweb3.com/eng194",
     "updatedAt": "2026-11-13T19:32:40.534Z"
   },
+  "8274927": {
+    "slugs": [
+      "mkt168"
+    ],
+    "lastSlug": "mkt168",
+    "lastUrl": "https://hashtagweb3.com/mkt168",
+    "updatedAt": "2026-12-04T19:49:16.294Z"
+  },
   "8284968": {
     "slugs": [
       "sls337"
@@ -2078,5 +2086,37 @@
     "lastSlug": "cmp195",
     "lastUrl": "https://hashtagweb3.com/cmp195",
     "updatedAt": "2026-12-04T15:46:36.443Z"
+  },
+  "e83ab9f4-3baa-4c0e-a0db-b7ff8192c672": {
+    "slugs": [
+      "mkt161"
+    ],
+    "lastSlug": "mkt161",
+    "lastUrl": "https://hashtagweb3.com/mkt161",
+    "updatedAt": "2026-12-04T19:49:16.294Z"
+  },
+  "4521614009": {
+    "slugs": [
+      "eng889"
+    ],
+    "lastSlug": "eng889",
+    "lastUrl": "https://hashtagweb3.com/eng889",
+    "updatedAt": "2026-12-04T19:49:16.294Z"
+  },
+  "8101bdeb-69ff-4797-838b-7344842b85a4": {
+    "slugs": [
+      "be121"
+    ],
+    "lastSlug": "be121",
+    "lastUrl": "https://hashtagweb3.com/be121",
+    "updatedAt": "2026-12-04T19:49:16.294Z"
+  },
+  "4948669101": {
+    "slugs": [
+      "eng788"
+    ],
+    "lastSlug": "eng788",
+    "lastUrl": "https://hashtagweb3.com/eng788",
+    "updatedAt": "2026-12-04T19:49:16.294Z"
   }
 }
