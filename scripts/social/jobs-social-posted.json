@@ -240893,6 +240893,35 @@
       "verification": "pending",
       "postId": "6b12a2ae7c1731ef549be931",
       "error": "Buffer X publish failed for 6b12a2ae7c1731ef549be931: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "cf4",
+      "company": "Kraken",
+      "title": "Capital Formation lead",
+      "platform": "threads",
+      "postedAt": "2026-12-04T11:23:21.402Z",
+      "expectedText": "Kraken is hiring Capital Formation lead: https://hashtagweb3.com/cf4/th",
+      "snapshot": {
+        "id": "29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "title": "Capital Formation lead",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "date": "2026-11-24T13:20:40.977+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cf4"
+      },
+      "payload": {
+        "text": "Kraken is hiring Capital Formation lead: https://hashtagweb3.com/cf4/th",
+        "link_attachment": "https://hashtagweb3.com/cf4/th"
+      },
+      "attemptId": "70bc1783-dc33-4414-81d6-f44948be5915",
+      "verification": "creating"
     }
   ]
 }
