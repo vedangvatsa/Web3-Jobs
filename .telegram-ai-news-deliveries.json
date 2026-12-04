@@ -1935,5 +1935,42 @@
     "slotKey": "2026-12-04:afternoon",
     "messageId": 193632,
     "sentAt": "2026-12-04T15:46:47.185Z"
+  },
+  "8b7b9dbd-71b5-4212-90f3-96812be9fe95": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T19:52:01.352Z",
+    "stories": [
+      {
+        "index": 6,
+        "original_title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+        "headline": "Alibaba Qwen open-source model gains top ranking on Hugging Face",
+        "summary": "The model now holds the most-liked status on the platform, reflecting a shift toward high-performance open-source Chinese AI.",
+        "event_rationale": "This covers a significant shift in the open-source AI ecosystem where a non-US model has achieved the highest community engagement on the industry's primary model repository.",
+        "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+        "source": "The Decoder",
+        "originalTitle": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model"
+      },
+      {
+        "index": 7,
+        "original_title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+        "headline": "European Union launches industrial AI and chip development initiative",
+        "summary": "Eight major corporations are partnering with the EU to develop sovereign semiconductor and AI infrastructure by 2028.",
+        "event_rationale": "This represents a major geopolitical and industrial policy move to establish independent AI infrastructure, distinct from individual company product releases.",
+        "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+        "source": "The Decoder",
+        "originalTitle": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China"
+      },
+      {
+        "index": 21,
+        "original_title": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+        "headline": "US prosecutors demand stricter AI safety safeguards against violence",
+        "summary": "A coalition of officials is pressuring AI labs to implement stronger guardrails following incidents involving chatbot-assisted violence.",
+        "event_rationale": "This is a distinct regulatory and legal pressure event focused on AI safety and liability, separate from technical benchmarks or voluntary industry standards.",
+        "link": "https://techxplore.com/news/2026-12-prosecutors-safeguards-ai-chatbots-gun.html",
+        "source": "TechXplore",
+        "originalTitle": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence"
+      }
+    ],
+    "slotKey": "2026-12-04:evening"
   }
 }
