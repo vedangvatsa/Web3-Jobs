@@ -240098,6 +240098,39 @@
       "attemptId": "ca8b1c23-b102-4847-8fe7-3dbdda8c9d89",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 03-Dec-26 22:54:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWEbIyy8O6aXVMg1vxm6BQG\"}"
+    },
+    {
+      "slug": "cs19",
+      "company": "Block",
+      "title": "Compensation Strategy & Program Lead",
+      "platform": "bluesky",
+      "postedAt": "2026-12-04T06:54:19.966Z",
+      "expectedText": "Block is hiring Compensation Strategy & Program Lead: https://hashtagweb3.com/cs19/bsky",
+      "snapshot": {
+        "id": "5495678008",
+        "title": "Compensation Strategy & Program Lead",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5495678008?gh_jid=5495678008",
+        "date": "2026-11-29T15:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "30706 Foundational - People - Total Rewards",
+        "active": true,
+        "salary": "$163.6k – $245.4k/yr",
+        "dateVerified": true,
+        "slug": "cs19"
+      },
+      "payload": {
+        "text": "Block is hiring Compensation Strategy & Program Lead: https://hashtagweb3.com/cs19/bsky",
+        "linkUrl": "https://hashtagweb3.com/cs19/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cs19.png?v=8",
+        "company": "Block",
+        "title": "Compensation Strategy & Program Lead",
+        "description": "Join Block as Compensation Strategy & Program Lead. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "592c9f40-deac-4436-b755-178dae5731e8",
+      "verification": "creating"
     }
   ]
 }
