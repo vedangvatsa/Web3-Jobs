@@ -240239,6 +240239,41 @@
       "attemptId": "12772ef4-ffd4-4dd5-b32c-f8b09cc1f845",
       "verification": "verified",
       "postId": "0xb8a89f4c41644ae1d564beb80917eac4f3a7ead6"
+    },
+    {
+      "slug": "cs19",
+      "company": "Block",
+      "title": "Compensation Strategy & Program Lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T06:54:19.966Z",
+      "expectedText": "Block is hiring Compensation Strategy & Program Lead\n\nhttps://hashtagweb3.com/cs19/fc",
+      "snapshot": {
+        "id": "5495678008",
+        "title": "Compensation Strategy & Program Lead",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5495678008?gh_jid=5495678008",
+        "date": "2026-11-29T15:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "30706 Foundational - People - Total Rewards",
+        "active": true,
+        "salary": "$163.6k – $245.4k/yr",
+        "dateVerified": true,
+        "slug": "cs19"
+      },
+      "payload": {
+        "text": "Block is hiring Compensation Strategy & Program Lead\n\nhttps://hashtagweb3.com/cs19/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cs19/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "32ead050-35da-4642-ba42-3615a7c2c514",
+      "verification": "creating"
     }
   ]
 }
