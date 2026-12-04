@@ -239138,6 +239138,46 @@
       "verification": "verified",
       "postId": "6b12475a50a418a6463306b4",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534480134498721793"
+    },
+    {
+      "slug": "arc52",
+      "company": "Bybit",
+      "title": "AI Agent Architect",
+      "platform": "linkedin",
+      "postedAt": "2026-12-04T04:50:54.160Z",
+      "expectedText": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/li",
+      "snapshot": {
+        "id": "5047220101",
+        "title": "AI Agent Architect",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047220101",
+        "date": "2026-11-24T05:11:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc52"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Agent Architect: https://hashtagweb3.com/arc52/li",
+        "link": {
+          "url": "https://hashtagweb3.com/arc52/li",
+          "title": "AI Agent Architect at Bybit | Hashtag Web3",
+          "description": "Join Bybit as AI Agent Architect. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/arc52.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "e11e6f66-c824-42be-904c-ce354e6038c2",
+      "verification": "creating"
     }
   ]
 }
