@@ -238814,7 +238814,8 @@
       },
       "account": "channel:founders",
       "attemptId": "a77de2eb-fa81-4ba0-bc27-e62cffd94886",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb69c408be61ffcd72502ae761fd291b8a4d927a9"
     }
   ]
 }
