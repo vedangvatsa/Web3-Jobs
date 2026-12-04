@@ -241884,6 +241884,40 @@
       "attemptId": "ac6ce460-ce4e-403c-a4c4-5c06efb3a19d",
       "verification": "verified",
       "postId": "0xc603eb5d6787dac758122247a8383f9b3423d90d"
+    },
+    {
+      "slug": "mkt193",
+      "company": "OKX",
+      "title": "Global VIP Growth Associate (VIP增长专员)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T15:47:17.859Z",
+      "expectedText": "OKX is hiring Global VIP Growth Associate\n\nhttps://hashtagweb3.com/mkt193/fc",
+      "snapshot": {
+        "id": "8218195003",
+        "title": "Global VIP Growth Associate (VIP增长专员)",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8218195003",
+        "date": "2026-11-27T01:43:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt193"
+      },
+      "payload": {
+        "text": "OKX is hiring Global VIP Growth Associate\n\nhttps://hashtagweb3.com/mkt193/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt193/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "df83f726-db1d-40fd-b13a-c062c3e329b9",
+      "verification": "creating"
     }
   ]
 }
