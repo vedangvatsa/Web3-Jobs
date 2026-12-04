@@ -238604,7 +238604,8 @@
       },
       "account": "channel:web3",
       "attemptId": "1938ab5d-1821-4f06-9c9c-eb1ce4137a57",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2ac5f1d0894a2f1b6e705dd5e5d62d0d772c10c0"
     }
   ]
 }
