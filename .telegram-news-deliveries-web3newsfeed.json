@@ -1516,5 +1516,36 @@
     "slotKey": "2026-12-04:afternoon",
     "messageId": 65871,
     "sentAt": "2026-12-04T15:47:07.556Z"
+  },
+  "aff32dfa-ff9c-48b5-9fc4-b9673a76725b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T19:52:25.661Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "OCC to Review USD1 Stablecoin Depeg Event",
+        "summary": "Jonathan Gould told Congress the agency will investigate the stablecoin's drop to 94 cents amid charter reviews.",
+        "link": "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OCC will look into USD1's weekend depeg, comptroller tells Congress"
+      },
+      {
+        "index": -1,
+        "headline": "B3 and Six Major Banks to Launch Brazilian Stablecoin",
+        "summary": "The real-backed Open BRL platform is scheduled to begin operating in the first quarter of 2027.",
+        "link": "https://hashtagweb3.com/openbrl?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "B3 and six banks unite to build real-backed Open BRL stablecoin"
+      },
+      {
+        "index": -1,
+        "headline": "MAS issues S$100M tokenized bills settled with wholesale CBDC",
+        "summary": "The Singapore authority issued four-week bills on November 6, renaming the underlying test network SG Digital Ledger.",
+        "link": "https://hashtagweb3.com/masbills?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "MAS settles S$100 million tokenised bill sale with wholesale CBDC"
+      }
+    ],
+    "slotKey": "2026-12-04:evening"
   }
 }
