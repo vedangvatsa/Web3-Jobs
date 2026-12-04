@@ -149,6 +149,9 @@
   "https://hashtagweb3.com/techpqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bhutan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/strive48?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cirg?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -449,6 +452,12 @@
   "OCC will look into USD1's weekend depeg, comptroller tells Congress",
   "Binance receives preliminary approval for Bhutan regional hub",
   "Binance wins in-principle approval for Asia hub in Bhutan",
+  "Strive adds 48 Bitcoin to corporate treasury",
+  "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC",
+  "Cryptographers form group to review encryption disclosure policies",
+  "Twenty-one cryptographers launch review group as AI encryption rumors circulate",
+  "Securities and Exchange Commission Chair Atkins signals tokenized securities rulemaking",
+  "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -598,5 +607,8 @@
   "fp:8835m|back|blockchain|cash|coinbas|com|combin|convertibl|debt|loan",
   "fp:amazon|appl|back|december2|eight|encryption|faster|firm|fiv|giant",
   "fp:approval|are|asset|cent|charter|comptroller|congress|declin|depeg|drop",
-  "fp:agreement|approval|asia|bank|bhutan|binanc|center|central|city|designat"
+  "fp:agreement|approval|asia|bank|bhutan|binanc|center|central|city|designat",
+  "fp:452|adds48|bring|btc|buys48|corporat|purchased48|reach43|striv|to43",
+  "fp:are|circulat|committe|cryptographer|disclos|disclosur|encryption|establish|expert|form",
+  "fp:advanc|atkin|broader|chair|com|commission|exchang|framework|month|prepar"
 ]

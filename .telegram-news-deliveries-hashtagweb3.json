@@ -1653,7 +1653,7 @@
     "sentAt": "2026-12-03T21:58:06.210Z"
   },
   "77f27005-c1f3-480d-87f1-8c01d61c4b2d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T04:49:27.437Z",
     "stories": [
       {
@@ -1682,6 +1682,8 @@
         "originalTitle": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months"
       }
     ],
-    "slotKey": "2026-12-04:morning"
+    "slotKey": "2026-12-04:morning",
+    "messageId": 156634,
+    "sentAt": "2026-12-04T04:49:33.494Z"
   }
 }
