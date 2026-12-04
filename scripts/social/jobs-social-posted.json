@@ -238502,6 +238502,39 @@
       "attemptId": "8aa413a9-7ffa-4fe7-b244-c17850e4aca6",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3sykeebrv2s"
+    },
+    {
+      "slug": "arc52",
+      "company": "Bybit",
+      "title": "AI Agent Architect",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T04:50:54.160Z",
+      "expectedText": "Bybit is hiring AI Agent Architect\n\nhttps://hashtagweb3.com/arc52/fc",
+      "snapshot": {
+        "id": "5047220101",
+        "title": "AI Agent Architect",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047220101",
+        "date": "2026-11-24T05:11:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc52"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Agent Architect\n\nhttps://hashtagweb3.com/arc52/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/arc52/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "68d4a3a1-c7a9-4c39-bf5c-bb2efb830b3f",
+      "verification": "creating"
     }
   ]
 }
