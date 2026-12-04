@@ -240829,6 +240829,35 @@
       "verification": "verified",
       "postId": "6b12647ed629580522945b9e",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534511421267656704"
+    },
+    {
+      "slug": "cs19",
+      "company": "Block",
+      "title": "Compensation Strategy & Program Lead",
+      "platform": "facebook",
+      "postedAt": "2026-12-04T06:54:19.966Z",
+      "expectedText": "Block is hiring Compensation Strategy & Program Lead: https://hashtagweb3.com/cs19/fb",
+      "snapshot": {
+        "id": "5495678008",
+        "title": "Compensation Strategy & Program Lead",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5495678008?gh_jid=5495678008",
+        "date": "2026-11-29T15:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "30706 Foundational - People - Total Rewards",
+        "active": true,
+        "salary": "$163.6k – $245.4k/yr",
+        "dateVerified": true,
+        "slug": "cs19"
+      },
+      "payload": {
+        "message": "Block is hiring Compensation Strategy & Program Lead: https://hashtagweb3.com/cs19/fb",
+        "link": "https://hashtagweb3.com/cs19/fb"
+      },
+      "attemptId": "56b7a71a-0241-4b2b-a2d5-bfbcb90e84e7",
+      "verification": "creating"
     }
   ]
 }
