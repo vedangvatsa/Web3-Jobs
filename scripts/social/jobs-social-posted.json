@@ -237638,6 +237638,34 @@
       "verification": "pending",
       "postId": "6b1245a65d26d3b54c059014",
       "error": "Buffer X publish failed for 6b1245a65d26d3b54c059014: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "ops178",
+      "company": "Bitpanda",
+      "title": "Business Operations Specialist",
+      "platform": "threads",
+      "postedAt": "2026-12-04T04:46:24.486Z",
+      "expectedText": "Bitpanda is hiring Business Operations Specialist: https://hashtagweb3.com/ops178/th",
+      "snapshot": {
+        "id": "5035788101",
+        "title": "Business Operations Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5035788101",
+        "date": "2026-11-13T12:17:03-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Strategy & Corporate Development",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops178"
+      },
+      "payload": {
+        "text": "Bitpanda is hiring Business Operations Specialist: https://hashtagweb3.com/ops178/th",
+        "link_attachment": "https://hashtagweb3.com/ops178/th"
+      },
+      "attemptId": "6261bb9c-f54e-4d6b-aa6b-49f54b5a3f81",
+      "verification": "creating"
     }
   ]
 }
