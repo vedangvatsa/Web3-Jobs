@@ -2379,5 +2379,50 @@
     "slotKey": "2026-12-03:evening",
     "messageId": 156621,
     "sentAt": "2026-12-03T20:17:28.892Z"
+  },
+  "4b652e66-3c81-4cf3-a9db-b52e5c329857": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T04:45:15.801Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-ai-business-fintech-summit-dubai",
+        "slug": "ai-business-fintech-summit-dubai-2026",
+        "name": "AI Business and FinTech Summit Dubai",
+        "startDate": "2026-12-09T09:00:00.000Z",
+        "keys": [
+          "premier-ai-business-fintech-summit-dubai",
+          "page:ai-business-fintech-summit-dubai-2026:2026-12-09",
+          "url:business.clsconf.com/dubai:2026-12-09",
+          "event:aibusinessandfintechsummitdubai:2026-12-09:dubai"
+        ]
+      },
+      {
+        "id": "premier-webrazzi-fintech",
+        "slug": "webrazzi-fintech-2026",
+        "name": "Webrazzi Fintech 2026",
+        "startDate": "2026-12-09T13:53:00.000Z",
+        "keys": [
+          "premier-webrazzi-fintech",
+          "page:webrazzi-fintech-2026:2026-12-09",
+          "url:webrazzi.com/en/etkinlik/2026/fintech:2026-12-09",
+          "event:webrazzifintech2026:2026-12-09:"
+        ]
+      },
+      {
+        "id": "premier-ai-web3-healthcare-forum",
+        "slug": "ai-web3-healthcare-forum-tbilisi",
+        "name": "AI and Web3 in Healthcare Forum",
+        "startDate": "2026-12-09T15:00:00.000Z",
+        "keys": [
+          "premier-ai-web3-healthcare-forum",
+          "page:ai-web3-healthcare-forum-tbilisi:2026-12-09",
+          "url:blockchaininhealthcare.net/virtual:2026-12-09",
+          "event:aiandweb3inhealthcareforum:2026-12-09:tbilisi"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-04:morning"
   }
 }
