@@ -242951,6 +242951,47 @@
       "verification": "verified",
       "postId": "6b131a36e6d8f4e4b9a4106e",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534706542428803072"
+    },
+    {
+      "slug": "ops164",
+      "company": "Figure",
+      "title": "Operations Training Specialist I",
+      "platform": "linkedin",
+      "postedAt": "2026-12-04T19:49:53.518Z",
+      "expectedText": "Figure is hiring Operations Training Specialist I: https://hashtagweb3.com/ops164/li",
+      "snapshot": {
+        "id": "8932884002",
+        "title": "Operations Training Specialist I",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8932884002",
+        "date": "2026-11-09T19:12:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Reno, NV; Charlotte, NC",
+        "department": "Training",
+        "active": true,
+        "salary": "$26 – $32/hr",
+        "dateVerified": true,
+        "slug": "ops164"
+      },
+      "payload": {
+        "text": "Figure is hiring Operations Training Specialist I: https://hashtagweb3.com/ops164/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ops164/li",
+          "title": "Operations Training Specialist I at Figure | Hashtag Web3",
+          "description": "Join Figure as Operations Training Specialist I. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops164.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "4b84ada8-c141-4629-bba7-85237379b3d2",
+      "verification": "creating"
     }
   ]
 }
