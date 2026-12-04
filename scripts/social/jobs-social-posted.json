@@ -242656,6 +242656,41 @@
       "attemptId": "a29d2e92-f74a-4563-8dee-804d9755287b",
       "verification": "verified",
       "postId": "0xe96a6eab0516d4c91257a93abb277dc99687b35a"
+    },
+    {
+      "slug": "ops164",
+      "company": "Figure",
+      "title": "Operations Training Specialist I",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T19:49:53.518Z",
+      "expectedText": "Figure is hiring Operations Training Specialist I\n\nhttps://hashtagweb3.com/ops164/fc",
+      "snapshot": {
+        "id": "8932884002",
+        "title": "Operations Training Specialist I",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8932884002",
+        "date": "2026-11-09T19:12:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Reno, NV; Charlotte, NC",
+        "department": "Training",
+        "active": true,
+        "salary": "$26 – $32/hr",
+        "dateVerified": true,
+        "slug": "ops164"
+      },
+      "payload": {
+        "text": "Figure is hiring Operations Training Specialist I\n\nhttps://hashtagweb3.com/ops164/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops164/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "d6358a91-8238-448e-b666-a115f920781f",
+      "verification": "creating"
     }
   ]
 }
