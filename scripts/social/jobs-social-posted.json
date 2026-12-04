@@ -243888,6 +243888,38 @@
       "attemptId": "b2bcf961-ab23-47e3-97fc-9327c72ae29e",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 04-Dec-26 14:29:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ao4RtlkuX9HkEKbWSrtdRXc\"}"
+    },
+    {
+      "slug": "fe35",
+      "company": "Bybit",
+      "title": "Principal Frontend Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-04T22:28:59.491Z",
+      "expectedText": "Bybit is hiring Principal Frontend Engineer: https://hashtagweb3.com/fe35/bsky",
+      "snapshot": {
+        "id": "5044371101",
+        "title": "Principal Frontend Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044371101",
+        "date": "2026-11-23T11:30:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Unified Frontend",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe35"
+      },
+      "payload": {
+        "text": "Bybit is hiring Principal Frontend Engineer: https://hashtagweb3.com/fe35/bsky",
+        "linkUrl": "https://hashtagweb3.com/fe35/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/fe35.png?v=8",
+        "company": "Bybit",
+        "title": "Principal Frontend Engineer",
+        "description": "Join Bybit as Principal Frontend Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "69f0b89f-c6e8-40a3-976d-c003b4585eef",
+      "verification": "creating"
     }
   ]
 }
