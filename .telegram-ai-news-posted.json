@@ -149,6 +149,9 @@
   "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
   "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
   "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+  "https://techxplore.com/news/2026-12-anthropic-frontier-ai-lab-india.html",
+  "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -449,6 +452,12 @@
   "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
   "OpenAI faces United Nations human rights complaint over emissions",
   "OpenAI slapped with a human rights complaint over its climate pollution",
+  "Meta blocks unlabeled AI content from Instagram recommendations",
+  "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+  "Anthropic establishes applied frontier AI laboratory in India",
+  "Anthropic to set up applied frontier AI lab in India",
+  "Google launches Pillowfort AI canvas for game development",
+  "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -598,5 +607,8 @@
   "fp:computer|design|devic|googl|healthcar|includ|local|locally|medgemma2|medical",
   "fp:78b|achiev|capital|cod|cognition|devin|firm|follow|major|massiv",
   "fp:adjust|answer|are|better|bypass|evaluat|evaluator|gett|increasingly|learn",
-  "fp:alleg|caus|center|climat|complaint|consumption|emission|energy|environmental|fac"
+  "fp:alleg|caus|center|climat|complaint|consumption|emission|energy|environmental|fac",
+  "fp:block|content|flood|imag|influencer|instagram|label|meta|photorealistic|recommendation",
+  "fp:anthropic|appli|establish|facility|frontier|india|lab|laboratory|most|operational",
+  "fp:asset|assist|bas|browser|canva|creation|experimental|gam|generat|googl"
 ]

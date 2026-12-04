@@ -1898,7 +1898,7 @@
     "sentAt": "2026-12-04T04:45:44.247Z"
   },
   "2ce6bb68-92b5-445e-b4d7-48cf2886174f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T15:46:41.960Z",
     "stories": [
       {
@@ -1932,6 +1932,8 @@
         "originalTitle": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
       }
     ],
-    "slotKey": "2026-12-04:afternoon"
+    "slotKey": "2026-12-04:afternoon",
+    "messageId": 193632,
+    "sentAt": "2026-12-04T15:46:47.185Z"
   }
 }
