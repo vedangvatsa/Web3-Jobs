@@ -241530,7 +241530,8 @@
       },
       "account": "channel:design",
       "attemptId": "fe8205d0-02e6-4d23-a778-1338cccf8b25",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xaae01c0c838bbe245ed9c4ad51be403b105b3b87"
     }
   ]
 }
