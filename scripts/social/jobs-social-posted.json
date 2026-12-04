@@ -240705,7 +240705,8 @@
       },
       "account": "channel:design",
       "attemptId": "071e9a35-11f3-45e6-99f2-8f4d4a4f32bd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7617d9e04868bd2c64ab1ea60b3457b3442a8877"
     }
   ]
 }
