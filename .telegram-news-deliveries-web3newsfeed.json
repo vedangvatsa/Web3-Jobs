@@ -1452,7 +1452,7 @@
     "sentAt": "2026-12-03T21:58:19.882Z"
   },
   "b95a3bf0-86e6-44d3-81ee-93c1abf4cceb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T04:46:51.599Z",
     "stories": [
       {
@@ -1480,6 +1480,8 @@
         "originalTitle": "Twenty-one cryptographers launch review group as AI encryption rumors circulate"
       }
     ],
-    "slotKey": "2026-12-04:morning"
+    "slotKey": "2026-12-04:morning",
+    "messageId": 65869,
+    "sentAt": "2026-12-04T04:46:55.779Z"
   }
 }

@@ -128,6 +128,9 @@
   "https://hashtagweb3.com/trumpdebt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mscidelete2?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/strive48?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/koreatax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/potsmoney?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cirg?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -386,6 +389,12 @@
   "Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin",
   "Strive buys 48 bitcoin, bringing total treasury to 43,452",
   "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC",
+  "South Korea Delays Cryptocurrency Income Tax Until 2029",
+  "South Korea's National Assembly delays crypto income tax to 2029",
+  "Pots Money loses $5.71 million in IBS token exploit",
+  "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+  "Cryptographers form group to review encryption disclosure policies",
+  "Twenty-one cryptographers launch review group as AI encryption rumors circulate",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -514,5 +523,8 @@
   "fp:alongsid|alpaca|api|approv|asset|can|clear|current|custody|digital",
   "fp:8835m|back|blockchain|cash|coinbas|com|convertibl|debt|loan|media",
   "fp:195|2271m|715m|buyback|buys1|exit|global|index|leav|monday",
-  "fp:257|452|4618m|bring|btc|buys48|cash|coin|each|fell"
+  "fp:257|452|4618m|bring|btc|buys48|cash|coin|each|fell",
+  "fp:assembly|asset|carryforward|cryptocurrency|delay|digital|incom|introduc|korea|lawmaker",
+  "fp:571m|account|bnb|chain|drain|exploit|governanc|los|mint|money",
+  "fp:are|circulat|committe|cryptographer|disclosur|encryption|establish|expert|form|group"
 ]
