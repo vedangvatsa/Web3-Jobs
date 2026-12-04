@@ -238437,7 +238437,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "9dba63ad-aae6-4be7-b42a-29c95bc230c8",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b1246b3bc85def9b1ac136f"
     }
   ]
 }
