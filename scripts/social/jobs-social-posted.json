@@ -237732,7 +237732,8 @@
       },
       "account": "profile",
       "attemptId": "4ff0ed70-7b99-4327-924b-7483421112c9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x59b45260b4bead3e2020f611013133c5b09c7a26"
     }
   ]
 }
