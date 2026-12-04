@@ -242127,7 +242127,8 @@
       },
       "account": "channel:base",
       "attemptId": "ade358de-7799-485a-88c0-b1ba45ce69aa",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x480984cad0f7ba8aa0a5468a604288861bae4248"
     }
   ]
 }
