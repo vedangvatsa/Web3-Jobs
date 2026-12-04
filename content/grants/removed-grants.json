@@ -5207,5 +5207,342 @@
         "error": "HTTP 404"
       }
     }
+  },
+  "endleducfund": {
+    "removedAt": "2026-12-04T12:18:42.740Z",
+    "reason": "url-unreachable",
+    "url": "https://endless.link",
+    "name": "Endless Education Fund",
+    "grant": {
+      "id": "endleducfund",
+      "name": "Endless Education Fund",
+      "provider": "Endless Education Fund",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "To further the long-term development of the Endless ecosystem and strengthen community members’ grasp of the Endless white paper, core products, and development stack, we are officially launching the Endless Education Fund. The program invites developers, researchers, educators, and content creators worldwide to contribute to Endless’s knowledge base by producing systematic, professional, and high-quality educational resources for the entire ecosystem.",
+      "url": "https://endless.link",
+      "ecosystem": "Other",
+      "tags": [
+        "Education",
+        "PublicGoods",
+        "Social & Community",
+        "Events"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "endless.link",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Endless Education Fund is an ecosystem grant initiative powered by Endless Education, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Endless Education ecosystem. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
+            "Grant capital is focused on high-priority infrastructure and use cases spanning Education, PublicGoods, Social & Community, Events, helping teams move rapidly from prototype to production with direct technical and distribution support from Endless Education.",
+            "Beyond capital, Endless Education Fund connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          ]
+        },
+        {
+          "heading": "Key focus areas & strategic priorities",
+          "paragraphs": [
+            "The technical steering committee for Endless Education Fund seeks proposals that deliver tangible utility and measurable onchain traction to Endless Education ecosystem. Priority categories include:"
+          ],
+          "bullets": [
+            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Endless Education ecosystem.",
+            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
+            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
+            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
+          ]
+        },
+        {
+          "heading": "Eligibility, evaluation & review criteria",
+          "paragraphs": [
+            "Proposals for Endless Education Fund are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
+          ],
+          "bullets": [
+            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
+            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Endless Education ecosystem.",
+            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
+            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          ]
+        },
+        {
+          "heading": "How to apply & milestone delivery",
+          "paragraphs": [
+            "Founders and engineering teams can initiate their proposal via the official Endless Education Fund portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
+            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Endless Education's engineering committee to refine project milestones and security specifications.",
+            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3FoQzfPpKE3X6x9MpbJoLDP86zvY5lUoRtqa2ojVnBnmLEA/viewform",
+        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
+        "wordCount": 206,
+        "method": "curated-official-summary",
+        "pageTitle": "Endless Education Fund"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:18:02.358Z",
+        "ok": false,
+        "status": 522,
+        "finalUrl": "https://endless.link/",
+        "error": "HTTP 522"
+      },
+      "logo": "https://www.google.com/s2/favicons?domain=endless.link&sz=128"
+    }
+  },
+  "adob-stu": {
+    "removedAt": "2026-12-04T12:24:36.652Z",
+    "reason": "url-unreachable",
+    "url": "https://business.adobe.com/solutions/startups.html",
+    "name": "Adobe for Startups",
+    "grant": {
+      "id": "adob-stu",
+      "name": "Adobe for Startups",
+      "provider": "Adobe",
+      "category": "Cloud & AI Credits",
+      "type": "Credit / Perk",
+      "amount": "Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader Partner Network)Needs an investo",
+      "description": "![Image 1: Adobe](https://startupcredits.fyi/logos/adobe-for-startups.png)Adobe",
+      "url": "https://business.adobe.com/solutions/startups.html",
+      "ecosystem": "Global",
+      "tags": [
+        "Startups",
+        "Credits"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "domain": "business.adobe.com",
+      "logo": "https://www.google.com/s2/favicons?domain=business.adobe.com&sz=128",
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:23:39.354Z",
+        "ok": false,
+        "error": "The operation was aborted due to timeout"
+      }
+    }
+  },
+  "nosa-ai-g": {
+    "removedAt": "2026-12-04T12:24:36.652Z",
+    "reason": "url-unreachable",
+    "url": "https://grants.nosana.com/",
+    "name": "Nosana AI Grants",
+    "grant": {
+      "id": "nosa-ai-g",
+      "name": "Nosana AI Grants",
+      "provider": "Nosana AI Grants",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "$5,000 - $50,000",
+      "description": "Nosana AI Grants award $5,000 to $50,000 in cash and decentralized GPU compute credits to developers building open-source AI inference pipelines and agents on Solana.",
+      "url": "https://grants.nosana.com/",
+      "ecosystem": "Solana",
+      "tags": [
+        "AI",
+        "AIAgents",
+        "Data & Oracles",
+        "DePIN",
+        "DevTooling",
+        "Education",
+        "Infra"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Nosana AI Grants is an ecosystem grant initiative powered by Nosana AI, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Solana. The program provides capital awards structured up to $5,000 - $50,000 to empower talented engineering teams building scalable onchain solutions.",
+            "Grant capital is focused on high-priority infrastructure and use cases spanning AI, AIAgents, Data & Oracles, DePIN, helping teams move rapidly from prototype to production with direct technical and distribution support from Nosana AI.",
+            "Beyond capital, Nosana AI Grants connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          ]
+        },
+        {
+          "heading": "Key focus areas & strategic priorities",
+          "paragraphs": [
+            "The technical steering committee for Nosana AI Grants seeks proposals that deliver tangible utility and measurable onchain traction to Solana. Priority categories include:"
+          ],
+          "bullets": [
+            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Solana.",
+            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
+            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
+            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
+          ]
+        },
+        {
+          "heading": "Eligibility, evaluation & review criteria",
+          "paragraphs": [
+            "Proposals for Nosana AI Grants are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
+          ],
+          "bullets": [
+            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
+            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Solana.",
+            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
+            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          ]
+        },
+        {
+          "heading": "How to apply & milestone delivery",
+          "paragraphs": [
+            "Founders and engineering teams can initiate their proposal via the official Nosana AI Grants portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
+            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Nosana AI's engineering committee to refine project milestones and security specifications.",
+            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://grants.nosana.com/",
+        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
+        "wordCount": 187,
+        "method": "curated-official-summary",
+        "pageTitle": "Nosana AI Grants"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:24:08.843Z",
+        "ok": false,
+        "status": 525,
+        "finalUrl": "https://grants.nosana.com/",
+        "error": "HTTP 525"
+      },
+      "logo": "https://www.google.com/s2/favicons?domain=grants.nosana.com&sz=128",
+      "domain": "nosana.com"
+    }
+  },
+  "navecldgree": {
+    "removedAt": "2026-12-04T12:29:10.881Z",
+    "reason": "url-unreachable",
+    "url": "https://www.ncloud.com/support/faq/all/2865",
+    "name": "NAVER Cloud Greenhouse: common questions",
+    "grant": {
+      "id": "navecldgree",
+      "name": "NAVER Cloud Greenhouse: common questions",
+      "provider": "NAVER",
+      "category": "Cloud & AI Credits",
+      "type": "Credit / Perk",
+      "amount": "Up to $350,000 in Cloudflare credits for one year Needs an investor$350K](https://startupcredits",
+      "description": "![Image 1: Naver Cloud](https://startupcredits.fyi/logos/naver-cloud-greenhouse.png)Naver Cloud",
+      "url": "https://www.ncloud.com/support/faq/all/2865",
+      "ecosystem": "Global",
+      "tags": [
+        "Startups",
+        "Credits"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "domain": "ncloud.com",
+      "logo": "https://www.google.com/s2/favicons?domain=ncloud.com&sz=128",
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:28:35.742Z",
+        "ok": false,
+        "error": "fetch failed"
+      }
+    }
+  },
+  "soli-stu": {
+    "removedAt": "2026-12-04T12:29:10.881Z",
+    "reason": "url-unreachable",
+    "url": "https://www.solidworks.com/solution/organization-type/entrepreneurs-startups",
+    "name": "SOLIDWORKS for Startups Program",
+    "grant": {
+      "id": "soli-stu",
+      "name": "SOLIDWORKS for Startups Program",
+      "provider": "SOLIDWORKS",
+      "category": "Cloud & AI Credits",
+      "type": "Credit / Perk",
+      "amount": "Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader Partner Network)Needs an investo",
+      "description": "![Image 1: SOLIDWORKS (Dassault Systèmes)](https://startupcredits.fyi/logos/solidworks-for-startups.png)SOLIDWORKS (Dassault Systèmes)",
+      "url": "https://www.solidworks.com/solution/organization-type/entrepreneurs-startups",
+      "ecosystem": "Global",
+      "tags": [
+        "Startups",
+        "Credits"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "domain": "solidworks.com",
+      "logo": "https://www.google.com/s2/favicons?domain=solidworks.com&sz=128",
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:28:45.182Z",
+        "ok": false,
+        "error": "The operation was aborted due to timeout"
+      }
+    }
+  },
+  "arweavegrants": {
+    "removedAt": "2026-12-04T12:31:08.190Z",
+    "reason": "url-unreachable",
+    "url": "https://arweave.org/funding",
+    "name": "Arweave",
+    "grant": {
+      "id": "arweavegrants",
+      "name": "Arweave",
+      "provider": "Arweave",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Arweave Open Web Grants provide non-dilutive funding, storage endowments, and technical guidance for developers building decentralized applications, permanent data archives, and AO compute agents.",
+      "url": "https://arweave.org/funding",
+      "ecosystem": "Arweave",
+      "tags": [
+        "Development"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "arweave.org",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Arweave is an ecosystem grant initiative powered by Arweave, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Arweave. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
+            "Grant capital is focused on high-priority infrastructure and use cases spanning Development, helping teams move rapidly from prototype to production with direct technical and distribution support from Arweave.",
+            "Beyond capital, Arweave connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          ]
+        },
+        {
+          "heading": "Key focus areas & strategic priorities",
+          "paragraphs": [
+            "The technical steering committee for Arweave seeks proposals that deliver tangible utility and measurable onchain traction to Arweave. Priority categories include:"
+          ],
+          "bullets": [
+            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Arweave.",
+            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
+            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
+            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
+          ]
+        },
+        {
+          "heading": "Eligibility, evaluation & review criteria",
+          "paragraphs": [
+            "Proposals for Arweave are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
+          ],
+          "bullets": [
+            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
+            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Arweave.",
+            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
+            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          ]
+        },
+        {
+          "heading": "How to apply & milestone delivery",
+          "paragraphs": [
+            "Founders and engineering teams can initiate their proposal via the official Arweave portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
+            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Arweave's engineering committee to refine project milestones and security specifications.",
+            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://forms.gle/Q6UwKvCkvqxdngrQ8",
+        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
+        "wordCount": 189,
+        "method": "curated-official-summary",
+        "pageTitle": "Arweave"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:30:29.231Z",
+        "ok": false,
+        "error": "The operation was aborted due to timeout"
+      },
+      "logo": "https://www.google.com/s2/favicons?domain=arweave.org&sz=128"
+    }
   }
 }

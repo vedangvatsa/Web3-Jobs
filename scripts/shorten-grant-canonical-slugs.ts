@@ -81,7 +81,7 @@ function abbrevPart(part: string): string {
   return lower.slice(0, 4);
 }
 
-function compressSlug(slug: string): string {
+export function compressSlug(slug: string): string {
   const parts = slug
     .toLowerCase()
     .split('-')
@@ -272,4 +272,5 @@ function main() {
   );
 }
 
-main();
+const isDirectRun = process.argv[1]?.replace(/\\/g, '/').endsWith('shorten-grant-canonical-slugs.ts');
+if (isDirectRun) main();
