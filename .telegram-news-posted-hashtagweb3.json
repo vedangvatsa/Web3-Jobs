@@ -154,6 +154,9 @@
   "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
   "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasequantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/potsmoney?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -464,6 +467,12 @@
   "Bithumb says October breach ran 15 days and exposed passports and wallet addresses",
   "MoonPay Files for US National Trust Bank Charter",
   "MoonPay applies for OCC national trust bank charter for custody, stablecoins",
+  "Coinbase makes post-quantum security its top priority",
+  "Coinbase declares Code Red to speed up post-quantum protections",
+  "Pots Money Exploited for $5.71 Million on BNB Chain",
+  "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+  "Bitcoin Core developers set January deadline for quantum upgrade proposals",
+  "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -618,5 +627,8 @@
   "fp:are|circulat|committe|cryptographer|disclos|disclosur|encryption|establish|expert|form",
   "fp:advanc|atkin|broader|chair|com|commission|exchang|framework|month|prepar",
   "fp:access|address|bithumb|breach|category|day|expos|groupwar|includ|internal",
-  "fp:apply|bank|bas|charter|custody|depository|federally|fil|institution|issuanc"
+  "fp:apply|bank|bas|charter|custody|depository|federally|fil|institution|issuanc",
+  "fp:armstrong|brian|ceo|cod|coinbas|comput|dec3|declar|immediat|pos",
+  "fp:571m|account|bnb|chain|drain|exploit|governanc|mint|money|november29",
+  "fp:comput|concern|cor|cryptography|deadlin|end|follow|formal|january|minut"
 ]
