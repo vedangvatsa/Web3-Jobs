@@ -242510,7 +242510,8 @@
       },
       "account": "channel:dev",
       "attemptId": "5cfa3c74-bcaf-46de-b77f-cce67815aa9b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa22c8f758c1b321d40203a093faff8cf34d1a1e7"
     }
   ]
 }
