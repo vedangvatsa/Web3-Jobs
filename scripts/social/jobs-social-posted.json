@@ -241244,6 +241244,41 @@
       "attemptId": "14455a59-3c4a-4cf1-9197-f528cfbd41cd",
       "verification": "verified",
       "postId": "0x60cfefc90d7fa7433a6d7e3a623791d6e602b39d"
+    },
+    {
+      "slug": "cf4",
+      "company": "Kraken",
+      "title": "Capital Formation lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T11:23:21.402Z",
+      "expectedText": "Kraken is hiring Capital Formation lead\n\nhttps://hashtagweb3.com/cf4/fc",
+      "snapshot": {
+        "id": "29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "title": "Capital Formation lead",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "date": "2026-11-24T13:20:40.977+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cf4"
+      },
+      "payload": {
+        "text": "Kraken is hiring Capital Formation lead\n\nhttps://hashtagweb3.com/cf4/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cf4/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "c549e6e5-697d-4296-9c61-40e304650d91",
+      "verification": "creating"
     }
   ]
 }
