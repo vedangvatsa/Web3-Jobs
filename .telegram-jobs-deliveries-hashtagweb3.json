@@ -5974,5 +5974,119 @@
     "slotKey": "2026-12-03:evening",
     "messageId": 156620,
     "sentAt": "2026-12-03T20:17:22.097Z"
+  },
+  "60caa84e-0c7b-4ea0-9d13-1e4fb85eb1e3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T04:45:13.431Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "81a13891-b019-4369-89e1-52ec801a1dcc",
+          "title": "Solution Consulting Manager",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/81a13891-b019-4369-89e1-52ec801a1dcc",
+          "date": "2026-11-18T14:26:34.436+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (New York, NY)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Solutions Consulting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr275"
+        },
+        "key": "81a13891-b019-4369-89e1-52ec801a1dcc",
+        "slug": "mgr275",
+        "url": "https://hashtagweb3.com/mgr275?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Solution Consulting Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8951007002",
+          "title": "Team Manager",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8951007002",
+          "date": "2026-11-29T20:49:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Charlotte, NC",
+          "department": "Customer Operations",
+          "active": true,
+          "salary": "$77.4k – $86k/yr",
+          "dateVerified": true,
+          "slug": "mgr315"
+        },
+        "key": "8951007002",
+        "slug": "mgr315",
+        "url": "https://hashtagweb3.com/mgr315?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Team Manager"
+      },
+      {
+        "snapshot": {
+          "id": "170538",
+          "title": "Analista GRC-Resiliencia Operativa Digital (DORA)",
+          "company": "Bit2Me",
+          "link": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+          "date": "2026-11-27T12:50:14+01:00",
+          "dateVerified": true,
+          "source": "Bizneo: Bit2Me [empleo.bit2me.com]",
+          "dateSource": "Bizneo.JobPosting.datePosted",
+          "location": "Castelló de la Plana, ES",
+          "slug": "agro"
+        },
+        "key": "170538",
+        "slug": "agro",
+        "url": "https://hashtagweb3.com/agro?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bit2Me",
+        "title": "Analista GRC-Resiliencia Operativa Digital"
+      },
+      {
+        "snapshot": {
+          "id": "163275e2-02f8-44f5-898c-b38ad9f22b36",
+          "title": "Administrative Assistant",
+          "company": "Riot Platforms",
+          "link": "https://ats.rippling.com/riot-platforms-careers/jobs/163275e2-02f8-44f5-898c-b38ad9f22b36",
+          "date": "2026-11-12T13:26:31.254000-08:00",
+          "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+          "location": "Corsicana, TX",
+          "department": "Administration",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso94"
+        },
+        "key": "163275e2-02f8-44f5-898c-b38ad9f22b36",
+        "slug": "aso94",
+        "url": "https://hashtagweb3.com/aso94?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Riot Platforms",
+        "title": "Administrative Assistant"
+      },
+      {
+        "snapshot": {
+          "id": "5288059007",
+          "title": "Senior Supplier Quality Engineer",
+          "company": "Parallel",
+          "link": "https://boards.greenhouse.io/parallel/jobs/5288059007?gh_jid=5288059007",
+          "date": "2026-11-06T20:20:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Parallel [parallel]",
+          "location": "Los Angeles, CA",
+          "department": "Manufacturing & Supply Chain",
+          "active": true,
+          "salary": "$140k – $185k/yr",
+          "dateVerified": true,
+          "slug": "qa110"
+        },
+        "key": "5288059007",
+        "slug": "qa110",
+        "url": "https://hashtagweb3.com/qa110?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Parallel",
+        "title": "Senior Supplier Quality Engineer"
+      }
+    ],
+    "message": "- Elliptic is hiring <a href=\"https://hashtagweb3.com/mgr275?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solution Consulting Manager</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/mgr315?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Team Manager</a>\n- Bit2Me is hiring <a href=\"https://hashtagweb3.com/agro?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analista GRC-Resiliencia Operativa Digital</a>\n- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/aso94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Administrative Assistant</a>\n- Parallel is hiring <a href=\"https://hashtagweb3.com/qa110?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Supplier Quality Engineer</a>",
+    "slotKey": "2026-12-04:morning"
   }
 }
