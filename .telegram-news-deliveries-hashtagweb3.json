@@ -1687,7 +1687,7 @@
     "sentAt": "2026-12-04T04:49:33.494Z"
   },
   "0469ef98-61f7-4ff4-95a5-887c31fe4e0c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T15:48:23.791Z",
     "stories": [
       {
@@ -1707,6 +1707,8 @@
         "originalTitle": "MoonPay applies for OCC national trust bank charter for custody, stablecoins"
       }
     ],
-    "slotKey": "2026-12-04:afternoon"
+    "slotKey": "2026-12-04:afternoon",
+    "messageId": 156648,
+    "sentAt": "2026-12-04T15:48:31.093Z"
   }
 }

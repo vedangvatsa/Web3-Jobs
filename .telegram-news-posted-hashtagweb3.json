@@ -152,6 +152,8 @@
   "https://hashtagweb3.com/strive48?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cirg?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+  "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -458,6 +460,10 @@
   "Twenty-one cryptographers launch review group as AI encryption rumors circulate",
   "Securities and Exchange Commission Chair Atkins signals tokenized securities rulemaking",
   "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+  "Bithumb Reveals October Data Breach Lasted 15 Days",
+  "Bithumb says October breach ran 15 days and exposed passports and wallet addresses",
+  "MoonPay Files for US National Trust Bank Charter",
+  "MoonPay applies for OCC national trust bank charter for custody, stablecoins",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -610,5 +616,7 @@
   "fp:agreement|approval|asia|bank|bhutan|binanc|center|central|city|designat",
   "fp:452|adds48|bring|btc|buys48|corporat|purchased48|reach43|striv|to43",
   "fp:are|circulat|committe|cryptographer|disclos|disclosur|encryption|establish|expert|form",
-  "fp:advanc|atkin|broader|chair|com|commission|exchang|framework|month|prepar"
+  "fp:advanc|atkin|broader|chair|com|commission|exchang|framework|month|prepar",
+  "fp:access|address|bithumb|breach|category|day|expos|groupwar|includ|internal",
+  "fp:apply|bank|bas|charter|custody|depository|federally|fil|institution|issuanc"
 ]
