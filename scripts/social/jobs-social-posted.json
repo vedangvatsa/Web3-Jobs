@@ -241651,7 +241651,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "e13e3460-0e87-4f63-8526-87348c2ffdf8",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b12a3abc7c1bb0fce553be9"
     }
   ]
 }
