@@ -2426,5 +2426,49 @@
     "slotKey": "2026-12-04:morning",
     "messageId": 156633,
     "sentAt": "2026-12-04T04:45:18.417Z"
+  },
+  "e1b8fcb1-6df5-415d-bf6b-7e391a376199": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T15:46:45.673Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-affiliate-world-asia",
+        "slug": "affiliate-world-asia-dubai",
+        "name": "Affiliate World Asia 2026",
+        "startDate": "2026-12-09T19:38:00.000Z",
+        "keys": [
+          "premier-affiliate-world-asia",
+          "page:affiliate-world-asia-dubai:2026-12-09",
+          "url:affiliateworldconferences.com/asia:2026-12-09",
+          "event:affiliateworldasia2026:2026-12-09:dubai"
+        ]
+      },
+      {
+        "id": "premier-private-wealth-funds-forum",
+        "slug": "private-wealth-funds-forum-abu-dhabi",
+        "name": "Private Wealth and Funds Forum 2026",
+        "startDate": "2026-12-10T08:30:00.000Z",
+        "keys": [
+          "premier-private-wealth-funds-forum",
+          "page:private-wealth-funds-forum-abu-dhabi:2026-12-10",
+          "url:qubevents.com/privatewealthandfunds:2026-12-10",
+          "event:privatewealthandfundsforum2026:2026-12-10:abu dhabi"
+        ]
+      },
+      {
+        "id": "premier-tech-x-summit-global",
+        "slug": "tech-x-summit-global-singapore",
+        "name": "Tech X Summit Global 2026",
+        "startDate": "2026-12-10T09:00:00.000Z",
+        "keys": [
+          "premier-tech-x-summit-global",
+          "page:tech-x-summit-global-singapore:2026-12-10",
+          "event:techxsummitglobal2026:2026-12-10:singapore"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-04:afternoon"
   }
 }
