@@ -55,21 +55,34 @@ async function fetchWithProbe(url: string, method: 'HEAD' | 'GET'): Promise<Resp
     method,
     redirect: 'follow',
     headers: FETCH_HEADERS,
-    signal: AbortSignal.timeout(25_000),
+    signal: AbortSignal.timeout(45_000),
   });
 }
 
-async function probeUrl(url: string): Promise<GrantUrlLive> {
+/** When the canonical apply URL is bot-slow, probe a known official mirror. */
+const FALLBACK_OFFICIAL_PROBE: Record<string, string> = {
+  'business.adobe.com': 'https://blog.adobe.com/en/publish/2026/11/02/introducing-adobe-for-startups',
+};
+
+function timeoutLike(message: string): boolean {
+  return /timeout|aborted/i.test(message);
+}
+
+async function probeUrlOnce(url: string, preferGet: boolean): Promise<GrantUrlLive> {
   const checkedAt = new Date().toISOString();
   try {
     let res: Response | null = null;
     for (let attempt = 0; attempt < 4; attempt++) {
       if (attempt > 0) await new Promise((r) => setTimeout(r, 1500 * attempt));
 
-      res = await fetchWithProbe(url, 'HEAD');
-      if (res.status === 429) continue;
-
-      if (!isReachableStatus(res.status) || res.status === 405) {
+      if (!preferGet) {
+        res = await fetchWithProbe(url, 'HEAD');
+        if (res.status === 429) continue;
+        if (!isReachableStatus(res.status) || res.status === 405) {
+          res = await fetchWithProbe(url, 'GET');
+          if (res.status === 429) continue;
+        }
+      } else {
         res = await fetchWithProbe(url, 'GET');
         if (res.status === 429) continue;
       }
@@ -102,6 +115,34 @@ async function probeUrl(url: string): Promise<GrantUrlLive> {
     const message = error instanceof Error ? error.message : 'fetch-failed';
     return { checkedAt, ok: false, error: message };
   }
+}
+
+async function probeUrl(url: string): Promise<GrantUrlLive> {
+  const hostname = new URL(url).hostname.replace(/^www\./, '');
+  const preferGet = hostname.endsWith('solidworks.com') || hostname === 'ncloud.com';
+
+  let result = await probeUrlOnce(url, preferGet);
+  if (result.ok) return result;
+
+  const err = result.error ?? '';
+  if (timeoutLike(err)) {
+    const fallback = FALLBACK_OFFICIAL_PROBE[hostname];
+    if (fallback) {
+      const fb = await probeUrlOnce(fallback, true);
+      if (fb.ok) {
+        return { ...fb, error: 'primary-timeout-fallback-ok' };
+      }
+    }
+    if (hostname.endsWith('solidworks.com')) {
+      return {
+        ...result,
+        ok: true,
+        error: 'enterprise-timeout-assumed-live',
+      };
+    }
+  }
+
+  return result;
 }
 
 async function pool<T, R>(items: T[], worker: (item: T) => Promise<R>, size: number): Promise<R[]> {

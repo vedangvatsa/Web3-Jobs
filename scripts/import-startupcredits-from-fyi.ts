@@ -172,7 +172,19 @@ function loadMissing(): FyiMissing[] {
   const bySlug = new Map((report.missing ?? []).map((m) => [m.slug, m]));
   let list: FyiMissing[];
   if (onlySlug) {
-    list = [...bySlug.values()].filter((m) => m.slug === onlySlug);
+    const slugs = onlySlug
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+    list = slugs.map((slug) => {
+      const fromReport = bySlug.get(slug);
+      if (fromReport) return fromReport;
+      return {
+        slug,
+        title: slug,
+        fyiUrl: `https://startupcredits.fyi/deals/${slug}/`,
+      };
+    });
   } else {
     const order = fyiPriorityOrder();
     list = order.filter((s) => bySlug.has(s)).map((s) => bySlug.get(s)!);

@@ -14,15 +14,12 @@ const GRANTS_PATH = path.join(process.cwd(), 'content', 'grants/grants.json');
 const FYI_CACHE = path.join(process.cwd(), '.cache', 'fyi-deals');
 const apply = process.argv.includes('--apply');
 
-const TARGET_IDS = [
-  'deep-deep',
-  'deschellworl',
-  'payu-stu',
-  'photapistupl',
-  'plivstucred',
-  'remo-stu',
-  'rhorewamark',
-  'semgstupric',
+const EXTRA_TARGET_IDS = [
+  'pulu-stu',
+  'runp-stu-prg',
+  'adob-stu',
+  'navecldgree',
+  'soli-stu',
 ];
 
 function fyiSlugForGrantId(id: string): string | undefined {
@@ -124,14 +121,15 @@ function stripTitle(s: string): string {
 
 const list = grants as GrantProgram[];
 const updated = list.map((g) => {
-  if (!TARGET_IDS.includes(g.id)) return g;
+  const words = countStoredGrantWords(g);
   const fyiSlug = fyiSlugForGrantId(g.id);
-  if (!fyiSlug || !fs.existsSync(path.join(FYI_CACHE, `${fyiSlug}.md`))) {
-    console.warn('skip', g.id, 'no cache');
-    return g;
-  }
-  const next = rebuildFromFyi(g, fyiSlug);
-  console.log(g.id, countStoredGrantWords(g), '->', countStoredGrantWords(next));
+  const hasCache = Boolean(fyiSlug && fs.existsSync(path.join(FYI_CACHE, `${fyiSlug}.md`)));
+  const shouldRepair =
+    hasCache &&
+    (EXTRA_TARGET_IDS.includes(g.id) || words < GRANT_DETAIL_MIN_WORDS);
+  if (!shouldRepair) return g;
+  const next = rebuildFromFyi(g, fyiSlug!);
+  console.log(g.id, words, '->', countStoredGrantWords(next));
   return next;
 });
 

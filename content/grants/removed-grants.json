@@ -1035,55 +1035,6 @@
       }
     }
   },
-  "chargebee-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.chargebee.com/startups/",
-    "name": "Chargebee for Startups",
-    "grant": {
-      "id": "chargebee-startups",
-      "name": "Chargebee for Startups",
-      "provider": "Chargebee for Startups",
-      "category": "Developer Infra & Tooling",
-      "type": "Credit / Perk",
-      "amount": "Free up to ~2 years (below revenue cap)",
-      "description": "Subscription billing and revenue operations with a startup program that can be free for up to two years (below a revenue threshold), handling plans, proration, and dunning.",
-      "url": "https://www.chargebee.com/startups/",
-      "ecosystem": "Global",
-      "tags": [
-        "Fintech & Banking"
-      ],
-      "deadline": "24 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Qualifying startups get Chargebee Billing free until their first $1 million in cumulative revenue. Usage-based pricing, prepaid credits, 40+ payment gateways, CPQ, RevRec, and 24/7 support — zero dollars, no fine print."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Chargebee Billing completely free until the first $1 million in cumulative revenue. Includes usage-based pricing, prepaid credits, 40+ payment gateways, flexible modular revenue stack, free data migration, and 24/7 email support. Designed for early-stage startups in VC or accelerator networks that have raised under $5 million."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.chargebee.com/startups/",
-        "fetchedAt": "2026-11-23T20:18:45.146Z",
-        "wordCount": 105,
-        "method": "jsonld",
-        "pageTitle": "Chargebee for Startups | Get Started for Free"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:54.381Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.chargebee.com/startups/"
-      }
-    }
-  },
   "compound-grant": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -1485,64 +1436,6 @@
         "fetchedAt": "2026-11-23T20:09:54.084Z",
         "wordCount": 26,
         "method": "listing-description-live-url"
-      }
-    }
-  },
-  "elevenlabs-grants": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://elevenlabs.io/startup-grants",
-    "name": "ElevenLabs Grants for Startups & Creators",
-    "grant": {
-      "id": "elevenlabs-grants",
-      "name": "ElevenLabs Grants for Startups & Creators",
-      "provider": "ElevenLabs",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "33 Million Free Characters (~$4,000 Value)",
-      "description": "Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator.",
-      "url": "https://elevenlabs.io/startup-grants",
-      "ecosystem": "Global",
-      "tags": [
-        "Voice AI",
-        "Audio",
-        "Conversational AI",
-        "Text-to-Speech"
-      ],
-      "deadline": "Rolling Applications",
-      "featured": true,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "ElevenCreative is ElevenLabs's AI content creation platform, providing Text to Speech, Speech to Text, Voice Cloning, Voice Design, Dubbing, Sound Effects, and Music generation in 70+ languages."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "ElevenAgents is ElevenLabs's voice agent platform for customer experience, sales, and operations. Build, deploy, and manage AI voice agents that handle inbound and outbound calls, with sub-500ms latency and 70+ languages."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://elevenlabs.io/startup-grants",
-        "fetchedAt": "2026-11-23T20:18:47.258Z",
-        "wordCount": 102,
-        "method": "jsonld",
-        "pageTitle": "Build AI voices into your product with our Grants program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:59.126Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://elevenlabs.io/startup-grants"
       }
     }
   },
@@ -2464,55 +2357,6 @@
       }
     }
   },
-  "mixpanel-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://mixpanel.com/startups",
-    "name": "Mixpanel for Startups",
-    "grant": {
-      "id": "mixpanel-startups",
-      "name": "Mixpanel for Startups",
-      "provider": "Mixpanel for Startups",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "1 year free Startup plan ($145,000 value)",
-      "description": "Mixpanel is a unified behavioral analytics and experimentation platform combining product analytics, session replay, experiments, feature flags, and AI-powered insights.",
-      "url": "https://mixpanel.com/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "Analytics & Data"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Mixpanel is a unified behavioral analytics and experimentation platform combining product analytics, session replay, experiments, feature flags, and AI-powered insights."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Behavioral analytics platform for understanding how users engage with web and mobile products, with funnels, retention, session replay, experiments, feature flags, and AI-powered analysis."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://mixpanel.com/startups",
-        "fetchedAt": "2026-11-23T20:18:53.263Z",
-        "wordCount": 64,
-        "method": "jsonld",
-        "pageTitle": "Mixpanel for Startups | Free Analytics"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:10.964Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://mixpanel.com/startups"
-      }
-    }
-  },
   "mojoauth-startup": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -2559,52 +2403,6 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://mojoauth.com/startup/"
-      }
-    }
-  },
-  "mongodb-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.mongodb.com/solutions/startups",
-    "name": "MongoDB for Startups",
-    "grant": {
-      "id": "mongodb-startups",
-      "name": "MongoDB for Startups",
-      "provider": "MongoDB",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $5,000 in Atlas Credits",
-      "description": "MongoDB for Startups offers free MongoDB Atlas credits, Voyage AI tokens, one-on-one technical advice, co-marketing opportunities, and access to our partner network.",
-      "url": "https://www.mongodb.com/solutions/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "NoSQL Database",
-        "Atlas",
-        "Vector Search",
-        "Document Store"
-      ],
-      "deadline": "Rolling Applications",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "MongoDB for Startups offers free MongoDB Atlas credits, Voyage AI tokens, one-on-one technical advice, co-marketing opportunities, and access to our partner network."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.mongodb.com/solutions/startups",
-        "fetchedAt": "2026-11-23T20:19:09.134Z",
-        "wordCount": 44,
-        "method": "meta",
-        "pageTitle": "MongoDB For Startups"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:11.489Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.mongodb.com/solutions/startups"
       }
     }
   },
@@ -2955,49 +2753,6 @@
       }
     }
   },
-  "oyster-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.oysterhr.com/startups",
-    "name": "Oyster for Startups",
-    "grant": {
-      "id": "oyster-startups",
-      "name": "Oyster for Startups",
-      "provider": "Oyster for Startups",
-      "category": "Developer Infra & Tooling",
-      "type": "Credit / Perk",
-      "amount": "Up to $1,200/member/year savings",
-      "description": "Oyster is a global employment platform that helps companies hire, pay, and provide benefits to global talent. Oyster's mission is to unlock global job opportunities that can improve the health of people, communities, local economies, and the environment.",
-      "url": "https://www.oysterhr.com/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "HR & Payroll"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Oyster is a global employment platform that helps companies hire, pay, and provide benefits to global talent. Oyster's mission is to unlock global job opportunities that can improve the health of people, communities, local economies, and the environment."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.oysterhr.com/startups",
-        "fetchedAt": "2026-11-23T20:18:55.544Z",
-        "wordCount": 76,
-        "method": "jsonld",
-        "pageTitle": "Global Hiring for Startups | Save $1,200 Per Team Member with Oyster"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:16.789Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.oysterhr.com/startups"
-      }
-    }
-  },
   "parallel-grants": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -3186,55 +2941,6 @@
       }
     }
   },
-  "pulumi-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.pulumi.com/pulumi-for-startups/",
-    "name": "Pulumi for Startups",
-    "grant": {
-      "id": "pulumi-startups",
-      "name": "Pulumi for Startups",
-      "provider": "Pulumi for Startups",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $10,000 in credits (12 months)",
-      "description": "Pulumi for Startups gives early-stage teams up to $10,000 in credits, office hours, and 12 months of runway to build cloud infrastructure as code.",
-      "url": "https://www.pulumi.com/pulumi-for-startups/",
-      "ecosystem": "Global",
-      "tags": [
-        "Cloud Infrastructure"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Pulumi for Startups gives early-stage teams up to $10,000 in credits, office hours, and 12 months of runway to build cloud infrastructure as code."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Pulumi enables cloud infrastructure teams to define, deploy, and manage cloud resources using familiar programming languages."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.pulumi.com/pulumi-for-startups/",
-        "fetchedAt": "2026-11-23T20:18:57.588Z",
-        "wordCount": 64,
-        "method": "jsonld",
-        "pageTitle": "Pulumi for Startups | Pulumi"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:18.308Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.pulumi.com/pulumi-for-startups/"
-      }
-    }
-  },
   "rain-s-grant": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -3280,49 +2986,6 @@
         "wordCount": 57,
         "method": "meta",
         "pageTitle": "Rain | Decentralized Predictions Market Protocol"
-      }
-    }
-  },
-  "render-startup": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://render.com/startups",
-    "name": "Render Startup Program",
-    "grant": {
-      "id": "render-startup",
-      "name": "Render Startup Program",
-      "provider": "Render Startup Program",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $100,000 (AI tier)",
-      "description": "Build and scale your startup's apps and agents on infrastructure developers love, and get up to $100,000 in credits through Render for Startups.",
-      "url": "https://render.com/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "Cloud Infrastructure"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Build and scale your startup's apps and agents on infrastructure developers love, and get up to $100,000 in credits through Render for Startups."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://render.com/startups",
-        "fetchedAt": "2026-11-23T20:18:57.062Z",
-        "wordCount": 46,
-        "method": "meta",
-        "pageTitle": "Startup Program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:19.103Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://render.com/startups"
       }
     }
   },
@@ -3385,110 +3048,6 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://roninchain.notion.site/ronin-ecosystem-grants"
-      }
-    }
-  },
-  "runpod-startup": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.runpod.io/startup-program",
-    "name": "RunPod Startup Program",
-    "grant": {
-      "id": "runpod-startup",
-      "name": "RunPod Startup Program",
-      "provider": "RunPod Startup Program",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "$25,000 bonus on a $50,000 load, or $1,000 starter",
-      "description": "Runpod is the AI Developer Cloud. It gives developers, researchers, and AI companies on-demand GPUs to deploy and scale workloads, from serverless inference to multi-node Clusters.",
-      "url": "https://www.runpod.io/startup-program",
-      "ecosystem": "Global",
-      "tags": [
-        "AI Platforms"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Runpod is the AI Developer Cloud. It gives developers, researchers, and AI companies on-demand GPUs to deploy and scale workloads, from serverless inference to multi-node Clusters."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Deploy, train, and scale AI workloads on high-performance GPU infrastructure with Runpod's Pods, Serverless Endpoints, Public Endpoints, and Clusters."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.runpod.io/startup-program",
-        "fetchedAt": "2026-11-23T20:18:57.729Z",
-        "wordCount": 71,
-        "method": "jsonld",
-        "pageTitle": "Runpod Startup Program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:20.252Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.runpod.io/startup-program"
-      }
-    }
-  },
-  "sentry-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://sentry.io/for/startups/apply/",
-    "name": "Sentry for Startups",
-    "grant": {
-      "id": "sentry-startups",
-      "name": "Sentry for Startups",
-      "provider": "Sentry",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "6 Months Free Business Tier (~$1,000 Value)",
-      "description": "Real-time application performance monitoring, exception tracking, session replay, and code profiling for early teams.",
-      "url": "https://sentry.io/for/startups/apply/",
-      "ecosystem": "Global",
-      "tags": [
-        "Error Monitoring",
-        "Profiling",
-        "Debugging",
-        "Telemetry"
-      ],
-      "deadline": "Rolling Applications",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Apply to Sentry for Startups",
-          "paragraphs": [
-            "Get up to $5,000 in credits (expiring after 12 months) and priority support"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Eligibility Requirements",
-          "paragraphs": [
-            "Make sure you have a free Sentry account set up. We'll ask you for the organization slug below.",
-            "If you're a founder in YC or a16z speedrun, check Bookface or the deals portal; there's a separate deal for you to consider, but they don't stack."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://sentry.io/for/startups/apply/",
-        "fetchedAt": "2026-11-23T20:18:59.209Z",
-        "wordCount": 72,
-        "method": "sections",
-        "pageTitle": "Apply to Sentry for Startups"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:21.669Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://sentry.io/for/startups/apply/"
       }
     }
   },
@@ -3971,55 +3530,6 @@
       }
     }
   },
-  "vanta-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.vanta.com/solutions/startup",
-    "name": "Vanta for Startups",
-    "grant": {
-      "id": "vanta-startups",
-      "name": "Vanta for Startups",
-      "provider": "Vanta for Startups",
-      "category": "Developer Infra & Tooling",
-      "type": "Credit / Perk",
-      "amount": "$1,000 off",
-      "description": "Build trust from day one with agentic compliance for startups. Get audit-ready faster, clear security reviews sooner, and close bigger deals with Vanta.",
-      "url": "https://www.vanta.com/solutions/startup",
-      "ecosystem": "Global",
-      "tags": [
-        "Security & Compliance"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Build trust from day one with agentic compliance for startups. Get audit-ready faster, clear security reviews sooner, and close bigger deals with Vanta."
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Learn how Vanta helps startups achieve SOC 2 compliance fast—without pulling engineers off the roadmap. In this demo, see how the Vanta Agent guides you step-by-step through SOC 2: building context on your business, drafting core SOC 2 artifacts like policies and vendor reviews, and building a public Trust Center for live, continuous proof of security."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.vanta.com/solutions/startup",
-        "fetchedAt": "2026-11-23T20:19:03.633Z",
-        "wordCount": 102,
-        "method": "jsonld",
-        "pageTitle": "Vanta’s agentic compliance for startups"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:33.628Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.vanta.com/solutions/startup"
-      }
-    }
-  },
   "venom-grants": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -4077,53 +3587,6 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://blockchainreporter.net/venom-foundation-unveils-up-to-100k-grants-to-accelerate-web3-ecosystem-growth/"
-      }
-    }
-  },
-  "vercel-startups": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://vercel.com/startups",
-    "name": "Vercel for Startups",
-    "grant": {
-      "id": "vercel-startups",
-      "name": "Vercel for Startups",
-      "provider": "Vercel",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $5,000 in Credits",
-      "description": "Join thousands of tomorrow's IPO founders building on Vercel. Deploy faster, scale globally, and ship world-class AI products.Join thousands of tomorrow's IPO founders building on Vercel. Deploy faster, scale globally, and ship world-class AI products.",
-      "url": "https://vercel.com/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "Next.js",
-        "Frontend Cloud",
-        "Edge Functions",
-        "Web Hosting"
-      ],
-      "deadline": "Rolling Applications",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Join thousands of tomorrow's IPO founders building on Vercel. Deploy faster, scale globally, and ship world-class AI products.Join thousands of tomorrow's IPO founders building on Vercel. Deploy faster, scale globally, and ship world-class AI products.",
-            "Vercel for Startups gives eligible teams up to $30,000 in Flexible Commitment Amount, Enterprise-tier access, and startup-focused support to build and scale on Vercel."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://vercel.com/startups",
-        "fetchedAt": "2026-11-23T20:19:04.012Z",
-        "wordCount": 94,
-        "method": "paragraphs",
-        "pageTitle": "Vercel for Startups"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:33.846Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://vercel.com/startups"
       }
     }
   },
@@ -5291,36 +4754,6 @@
       "logo": "https://www.google.com/s2/favicons?domain=endless.link&sz=128"
     }
   },
-  "adob-stu": {
-    "removedAt": "2026-12-04T12:24:36.652Z",
-    "reason": "url-unreachable",
-    "url": "https://business.adobe.com/solutions/startups.html",
-    "name": "Adobe for Startups",
-    "grant": {
-      "id": "adob-stu",
-      "name": "Adobe for Startups",
-      "provider": "Adobe",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader Partner Network)Needs an investo",
-      "description": "![Image 1: Adobe](https://startupcredits.fyi/logos/adobe-for-startups.png)Adobe",
-      "url": "https://business.adobe.com/solutions/startups.html",
-      "ecosystem": "Global",
-      "tags": [
-        "Startups",
-        "Credits"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "domain": "business.adobe.com",
-      "logo": "https://www.google.com/s2/favicons?domain=business.adobe.com&sz=128",
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:23:39.354Z",
-        "ok": false,
-        "error": "The operation was aborted due to timeout"
-      }
-    }
-  },
   "nosa-ai-g": {
     "removedAt": "2026-12-04T12:24:36.652Z",
     "reason": "url-unreachable",
@@ -5405,66 +4838,6 @@
       },
       "logo": "https://www.google.com/s2/favicons?domain=grants.nosana.com&sz=128",
       "domain": "nosana.com"
-    }
-  },
-  "navecldgree": {
-    "removedAt": "2026-12-04T12:29:10.881Z",
-    "reason": "url-unreachable",
-    "url": "https://www.ncloud.com/support/faq/all/2865",
-    "name": "NAVER Cloud Greenhouse: common questions",
-    "grant": {
-      "id": "navecldgree",
-      "name": "NAVER Cloud Greenhouse: common questions",
-      "provider": "NAVER",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $350,000 in Cloudflare credits for one year Needs an investor$350K](https://startupcredits",
-      "description": "![Image 1: Naver Cloud](https://startupcredits.fyi/logos/naver-cloud-greenhouse.png)Naver Cloud",
-      "url": "https://www.ncloud.com/support/faq/all/2865",
-      "ecosystem": "Global",
-      "tags": [
-        "Startups",
-        "Credits"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "domain": "ncloud.com",
-      "logo": "https://www.google.com/s2/favicons?domain=ncloud.com&sz=128",
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:28:35.742Z",
-        "ok": false,
-        "error": "fetch failed"
-      }
-    }
-  },
-  "soli-stu": {
-    "removedAt": "2026-12-04T12:29:10.881Z",
-    "reason": "url-unreachable",
-    "url": "https://www.solidworks.com/solution/organization-type/entrepreneurs-startups",
-    "name": "SOLIDWORKS for Startups Program",
-    "grant": {
-      "id": "soli-stu",
-      "name": "SOLIDWORKS for Startups Program",
-      "provider": "SOLIDWORKS",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader Partner Network)Needs an investo",
-      "description": "![Image 1: SOLIDWORKS (Dassault Systèmes)](https://startupcredits.fyi/logos/solidworks-for-startups.png)SOLIDWORKS (Dassault Systèmes)",
-      "url": "https://www.solidworks.com/solution/organization-type/entrepreneurs-startups",
-      "ecosystem": "Global",
-      "tags": [
-        "Startups",
-        "Credits"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "domain": "solidworks.com",
-      "logo": "https://www.google.com/s2/favicons?domain=solidworks.com&sz=128",
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:28:45.182Z",
-        "ok": false,
-        "error": "The operation was aborted due to timeout"
-      }
     }
   },
   "arweavegrants": {
