@@ -239961,6 +239961,47 @@
       "verification": "verified",
       "postId": "6b126300d62958052293c769",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534509819970584576"
+    },
+    {
+      "slug": "eng818",
+      "company": "Ripple",
+      "title": "Senior Staff Software Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-04T06:47:56.566Z",
+      "expectedText": "Ripple is hiring Senior Staff Software Engineer: https://hashtagweb3.com/eng818/li",
+      "snapshot": {
+        "id": "8397720",
+        "title": "Senior Staff Software Engineer",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8397720?gh_jid=8397720",
+        "date": "2026-11-17T19:05:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "San Francisco, CA, United States",
+        "department": "Engineering",
+        "active": true,
+        "salary": "$240k – $300k/yr",
+        "dateVerified": true,
+        "slug": "eng818"
+      },
+      "payload": {
+        "text": "Ripple is hiring Senior Staff Software Engineer: https://hashtagweb3.com/eng818/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng818/li",
+          "title": "Senior Staff Software Engineer at Ripple | Hashtag Web3",
+          "description": "Join Ripple as Senior Staff Software Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng818.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "c80e633c-722f-4bea-b014-6f1a22a5cea3",
+      "verification": "creating"
     }
   ]
 }
