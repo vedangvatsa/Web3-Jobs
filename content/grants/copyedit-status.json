@@ -1,2202 +1,2202 @@
 {
-  "0gapollo": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 190
-  },
-  "1inchbounty": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 198
-  },
-  "1inchgrants": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 202
-  },
-  "aaifgooseg": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 181
-  },
-  "aavebounty": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 227
-  },
-  "aerocldstar": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 163
-  },
-  "aethirwxm": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
-    "method": "human-editorial-polish-v2",
-    "words": 179
-  },
-  "aharostpa": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 154
-  },
-  "airbycstpr": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 164
-  },
-  "akamcldrise": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 153
-  },
-  "alepzerofund": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 381
-  },
-  "amerseedfund": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 315
-  },
-  "angelstu": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 171
-  },
-  "angerollfree": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 163
-  },
-  "anthrstu": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 168
-  },
-  "artsstuawar": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
-    "method": "human-editorial-polish-v2",
-    "words": 400
-  },
-  "autofusistu": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 189
-  },
-  "basebugboun": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 335
-  },
-  "brevostu": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 210
-  },
-  "brevstvcpr": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 178
-  },
-  "brexrewaperk": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 153
-  },
-  "brigdaaistp": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 150
-  },
-  "bubbpartcred": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 152
-  },
-  "byteaistuacc": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
-    "method": "human-editorial-polish-v2",
-    "words": 189
-  },
-  "catalyst": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 338
-  },
-  "celocommfund": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 351
-  },
-  "chaingpt": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 344
-  },
-  "chgbstu": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 210
-  },
-  "clrfundclea": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 346
-  },
-  "compvantdrat": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 381
-  },
-  "confspotstar": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 154
-  },
-  "convexstu": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
-    "method": "human-editorial-polish-v2",
-    "words": 249
-  },
-  "cratd2c": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
-    "method": "human-editorial-polish-v2",
-    "words": 381
-  },
-  "creatachain": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
-    "method": "human-editorial-polish-v2",
-    "words": 345
-  },
-  "crusintefoun": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
-    "method": "human-editorial-polish-v2",
-    "words": 161
-  },
-  "depostpacr": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 218
-  },
-  "deschellworl": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 152
-  },
-  "deutteletech": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 175
-  },
-  "dockpesmbu": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 259
-  },
-  "dratvcacpa": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 166
-  },
-  "elevenstu": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
-    "method": "human-editorial-polish-v2",
-    "words": 214
-  },
-  "ethprojodin": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
-    "method": "human-editorial-polish-v2",
-    "words": 406
-  },
-  "exastu": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
-    "method": "human-editorial-polish-v2",
-    "words": 213
-  },
-  "fathqualport": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
-    "method": "human-editorial-polish-v2",
-    "words": 160
-  },
-  "filliquid": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
-    "method": "human-editorial-polish-v2",
-    "words": 154
-  },
-  "getbsolacred": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
-    "method": "human-editorial-polish-v2",
-    "words": 356
-  },
-  "helpscoustu": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
-    "method": "human-editorial-polish-v2",
-    "words": 213
-  },
-  "hexclstpr": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
-    "method": "human-editorial-polish-v2",
-    "words": 182
-  },
-  "hytocreafund": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
-    "method": "human-editorial-polish-v2",
-    "words": 360
-  },
-  "incidstu": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 206
-  },
-  "infostutrib": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 195
-  },
-  "interchain": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 368
-  },
-  "interstu": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 217
-  },
-  "jpmostuoffe": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 298
-  },
-  "justpartoffe": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 194
-  },
-  "lambclcrnv": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 160
-  },
-  "langstudisc": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
-    "method": "human-editorial-polish-v2",
-    "words": 338
-  },
-  "mailazystu": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 210
-  },
-  "mistralamb": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 228
-  },
-  "mixpstu": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 213
-  },
-  "modetrycpr": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 158
-  },
-  "mojostu": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 211
-  },
-  "mondcostpr": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 150
-  },
-  "monddestpr": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 166
-  },
-  "mongostu": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
-    "method": "human-editorial-polish-v2",
-    "words": 212
-  },
-  "morppaymacce": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 352
-  },
-  "neo4jstu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 219
-  },
-  "neonstu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 341
-  },
-  "nhnclstpr": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 177
-  },
-  "nirvstu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 208
-  },
-  "openaistu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 214
-  },
-  "openstuexce": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 168
-  },
-  "oracstugren": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 214
-  },
-  "oysterstu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 213
-  },
-  "paypstfewa": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 171
-  },
-  "perpstu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 227
-  },
-  "photapistupl": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 156
-  },
-  "pilostuboos": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 157
-  },
-  "planstumigr": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 191
-  },
-  "plivstucred": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 155
-  },
-  "postainast": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 158
-  },
-  "pscalestu": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 194
-  },
-  "qualscalstu": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 207
-  },
-  "razostuperk": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 151
-  },
-  "renderstu": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 213
-  },
-  "reseaibldgra": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 195
-  },
-  "revobusirewa": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 153
-  },
-  "rhorewamark": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 155
-  },
-  "rippstustac": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 173
-  },
-  "roniforginno": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 360
-  },
-  "runwgrant": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 170
-  },
-  "scaleurofund": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 392
-  },
-  "seijapafund": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 357
-  },
-  "semgstupric": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 162
-  },
-  "sentrystu": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 210
-  },
-  "shutdao0x36": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 398
-  },
-  "siemsoedst": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 205
-  },
-  "solamobibld": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
-    "method": "human-editorial-polish-v2",
-    "words": 350
-  },
-  "stelcommfund": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 359
-  },
-  "stelcommlaun": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 384
-  },
-  "stelmafu": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 410
-  },
-  "stremakeacco": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 200
-  },
-  "striatlaperk": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 201
-  },
-  "supaawsacti": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 153
-  },
-  "supastu": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 172
-  },
-  "supemailstar": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 189
-  },
-  "surrstuprog": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
-    "method": "human-editorial-polish-v2",
-    "words": 157
-  },
-  "tempcldstar": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 155
-  },
-  "tempstu": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 202
-  },
-  "thincestpr": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 308
-  },
-  "togetstu": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 179
-  },
-  "tuplstuplan": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 157
-  },
-  "tursostu": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 211
-  },
-  "vantastu": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 214
-  },
-  "vercelstu": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 264
-  },
-  "vultdistpr": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
-    "method": "human-editorial-polish-v2",
-    "words": 157
-  },
-  "weavstudeal": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
-    "method": "human-editorial-polish-v2",
-    "words": 155
-  },
-  "zapistupartp": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
-    "method": "human-editorial-polish-v2",
-    "words": 250
-  },
   "01exchgx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 358
   },
   "0gecogrx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 366
   },
+  "0gapollo": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 190
+  },
+  "1inchbounty": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 198
+  },
+  "1inchgrants": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 177
+  },
   "1password": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 324
   },
   "3327x": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 327
   },
-  "aavexx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+  "aaifgooseg": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
-    "words": 150
+    "words": 181
+  },
+  "aavexx": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 171
+  },
+  "aavebounty": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 227
   },
   "abeyfndx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 345
   },
   "acalnetgx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "adobe": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
-    "words": 166
+    "words": 215
+  },
+  "aerocldstar": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 161
   },
   "aethpolyx": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 355
   },
   "aethecofux": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
+  "aethirwxm": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 179
+  },
   "agentengg": {
-    "reviewedAt": "2026-12-04T12:46:11.950Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 266
   },
   "agorax": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
+  },
+  "aharostpa": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
+  },
+  "airbycstpr": {
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
     "words": 162
   },
   "aircall": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.634Z",
     "method": "human-editorial-polish-v2",
-    "words": 158
+    "words": 160
   },
   "airtable": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 309
   },
   "airwallex": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 308
   },
   "aiven": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 203
   },
+  "akamcldrise": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
+  },
   "akashxx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "alcharbgx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "alchemyx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 335
   },
   "aleoecogx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
+  "alepzerofund": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 381
+  },
   "algolia": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 297
   },
+  "amerseedfund": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 315
+  },
   "amplstuscho": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 317
   },
+  "angelstu": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 171
+  },
+  "angerollfree": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 163
+  },
   "anthclaustu": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 359
   },
+  "anthrstu": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 168
+  },
   "apify": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 184
   },
   "apollo": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 165
   },
   "applayer": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
-    "words": 191
+    "words": 156
   },
   "aptoecox": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 356
   },
   "aptopaymgx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "aptoseaucr": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 360
   },
   "aptofndgpx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 346
   },
   "arbidogprg": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 353
   },
   "arbifndgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 384
   },
   "arbopenhouse": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 362
   },
   "arbrobinhood": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
   "arbisecprg": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "arbstabgrx": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 356
   },
   "arize": {
-    "reviewedAt": "2026-12-04T12:46:11.951Z",
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
     "method": "human-editorial-polish-v2",
     "words": 160
   },
+  "artsstuawar": {
+    "reviewedAt": "2026-12-04T13:19:13.635Z",
+    "method": "human-editorial-polish-v2",
+    "words": 400
+  },
   "asana": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 315
   },
   "asiaccelprg": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 341
   },
   "assemblyai": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 322
   },
   "atlassian": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 313
   },
   "attio": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 315
   },
   "aurorax": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 337
   },
   "auth0": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 315
   },
+  "autofusistu": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 172
+  },
   "avalblizfx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 357
   },
   "avalmultbx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 419
   },
   "avalrgx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 362
   },
   "awsactivax": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
   "axiomx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
-    "words": 158
+    "words": 163
   },
   "backflamx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 324
   },
   "basebatchx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 201
   },
   "baseecofux": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 273
   },
+  "basebugboun": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 335
+  },
   "beldgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "benchling": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 160
   },
   "bitdao": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 332
   },
   "braintrust": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 195
   },
   "braze": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 225
   },
+  "brevostu": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 210
+  },
+  "brevstvcpr": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 161
+  },
   "brexx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 306
   },
+  "brexrewaperk": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 165
+  },
+  "brigdaaistp": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
+  },
+  "bubbpartcred": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 151
+  },
+  "byteaistuacc": {
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
+    "method": "human-editorial-polish-v2",
+    "words": 189
+  },
   "canva": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.636Z",
     "method": "human-editorial-polish-v2",
     "words": 312
   },
   "cartstugx": {
-    "reviewedAt": "2026-12-04T12:46:11.952Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 152
   },
   "cartalaunx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 345
   },
+  "catalyst": {
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
+    "method": "human-editorial-polish-v2",
+    "words": 338
+  },
   "celoagrewo": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 401
   },
   "celofndgpx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
+  "celocommfund": {
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
+    "method": "human-editorial-polish-v2",
+    "words": 351
+  },
   "certikandyzi": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 400
   },
   "chaisecrx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 367
   },
+  "chaingpt": {
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
+    "method": "human-editorial-polish-v2",
+    "words": 344
+  },
+  "chgbstu": {
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
+    "method": "human-editorial-polish-v2",
+    "words": 210
+  },
   "circdevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 348
   },
   "circleci": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 321
   },
   "clerk": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 309
   },
   "clerkyperx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 323
   },
   "clevleapx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
-    "words": 162
+    "words": 151
   },
   "clickhouse": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 335
   },
   "clickup": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 162
   },
   "cloudflare": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 341
   },
   "cloudinary": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 165
+  },
+  "clrfundclea": {
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
+    "method": "human-editorial-polish-v2",
+    "words": 346
   },
   "cohere": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
     "words": 308
   },
   "compcompx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.637Z",
     "method": "human-editorial-polish-v2",
-    "words": 182
+    "words": 165
   },
   "compfingx": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 350
   },
+  "compvantdrat": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 381
+  },
   "confluent": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 308
   },
+  "confspotstar": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 154
+  },
+  "convexstu": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 249
+  },
   "cotibuilders": {
-    "reviewedAt": "2026-12-04T12:46:11.953Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 348
   },
   "cotiweb4gx": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 363
   },
-  "cribl": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+  "cratd2c": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
-    "words": 152
+    "words": 381
+  },
+  "creatachain": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 345
+  },
+  "cribl": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 164
   },
   "cronecog": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 346
   },
+  "crusintefoun": {
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
+    "method": "human-editorial-polish-v2",
+    "words": 165
+  },
   "crusgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.638Z",
     "method": "human-editorial-polish-v2",
     "words": 353
   },
   "custiostux": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 325
   },
   "databricks": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 320
   },
   "datadog": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 330
   },
   "daytona": {
-    "reviewedAt": "2026-12-04T12:46:11.954Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 164
+    "words": 150
   },
   "dcloud": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 413
   },
   "deelx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 318
   },
   "deepdeepx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 152
+    "words": 158
   },
   "deepgram": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 216
+    "words": 182
   },
   "denvaiascx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 181
+    "words": 164
+  },
+  "depostpacr": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
+    "method": "human-editorial-polish-v2",
+    "words": 159
   },
   "dequgx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 353
   },
-  "devin": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+  "deschellworl": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 193
+  },
+  "deutteletech": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
+    "method": "human-editorial-polish-v2",
+    "words": 175
+  },
+  "devin": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
+    "method": "human-editorial-polish-v2",
+    "words": 157
   },
   "dialpad": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 165
   },
   "digihatcx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 336
   },
+  "dockpesmbu": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
+    "method": "human-editorial-polish-v2",
+    "words": 259
+  },
   "docusign": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 337
   },
   "doolmarkx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 163
   },
   "doublezerx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 369
   },
   "drata": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 330
   },
+  "dratvcacpa": {
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
+    "method": "human-editorial-polish-v2",
+    "words": 166
+  },
   "dreacatsox": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 388
   },
   "dubx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
-    "words": 178
+    "words": 161
   },
   "dydxfndx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
   "dydxxx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 363
   },
   "e2bx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 185
   },
   "edgdevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.639Z",
     "method": "human-editorial-polish-v2",
     "words": 371
   },
   "eicaccelx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 289
   },
   "eigecommgx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 380
   },
+  "elevenstu": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
+    "method": "human-editorial-polish-v2",
+    "words": 214
+  },
   "estuary": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 189
   },
   "ethaudsubx": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 368
   },
   "ethefndesp": {
-    "reviewedAt": "2026-12-04T12:46:11.955Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 360
   },
   "ethefnd": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
+  "ethprojodin": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
+    "method": "human-editorial-polish-v2",
+    "words": 406
+  },
   "ethsinitx": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 347
   },
-  "expox": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+  "exastu": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
-    "words": 164
+    "words": 213
+  },
+  "expox": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
+    "method": "human-editorial-polish-v2",
+    "words": 155
+  },
+  "fathqualport": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
+    "method": "human-editorial-polish-v2",
+    "words": 157
   },
   "filretropgf3": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
   "filefndg": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 332
   },
   "filerdprg": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 389
   },
+  "filliquid": {
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
+    "method": "human-editorial-polish-v2",
+    "words": 158
+  },
   "fireblockx": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 426
   },
   "fireworks": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 307
   },
   "firecrawl": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
-    "words": 163
+    "words": 160
   },
   "fireflies": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
-    "words": 164
+    "words": 151
   },
   "firsrewax": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 719
   },
   "flowdevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "flowx": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
     "words": 338
   },
   "flyiostux": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.640Z",
     "method": "human-editorial-polish-v2",
-    "words": 151
+    "words": 156
   },
   "framer": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 313
   },
   "freshworks": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 313
   },
   "fuelgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
-    "words": 174
+    "words": 181
   },
   "galabitcquan": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 385
   },
   "gcore": {
-    "reviewedAt": "2026-12-04T12:46:11.956Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 166
+  },
+  "getbsolacred": {
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
+    "method": "human-editorial-polish-v2",
+    "words": 356
   },
   "gitcgqffux": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
-    "words": 155
+    "words": 190
   },
   "github": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 342
   },
   "gitlab": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 218
   },
   "goataibldx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 379
   },
   "goodseas5x": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 389
   },
   "googclstpr": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 371
   },
   "googclwesx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 392
   },
   "grackerai": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 334
   },
   "graflabstx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
   "granola": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 150
   },
   "grapgx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 363
   },
   "gravitygrant": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "greeacadgx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "gustlauncx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 153
+  },
+  "helpscoustu": {
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
+    "method": "human-editorial-polish-v2",
+    "words": 213
+  },
+  "hexclstpr": {
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
+    "method": "human-editorial-polish-v2",
+    "words": 182
   },
   "honebldx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 164
   },
   "hubspot": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 306
   },
+  "hytocreafund": {
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
+    "method": "human-editorial-polish-v2",
+    "words": 360
+  },
   "iconbcgx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.641Z",
     "method": "human-editorial-polish-v2",
     "words": 347
   },
   "idlefingx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 363
   },
   "iexecx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "immufundx": {
-    "reviewedAt": "2026-12-04T12:46:11.957Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 341
   },
   "inciiostux": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 303
   },
+  "incidstu": {
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
+    "method": "human-editorial-polish-v2",
+    "words": 206
+  },
+  "infostutrib": {
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
+    "method": "human-editorial-polish-v2",
+    "words": 195
+  },
   "injexmicrx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 379
   },
   "intedfsx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 359
   },
   "intefellx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 396
   },
   "intefndg": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.642Z",
     "method": "human-editorial-polish-v2",
     "words": 340
   },
   "inteoppaym": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 421
   },
+  "interchain": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 368
+  },
+  "interstu": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 217
+  },
   "iosgkickx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 355
   },
   "iotax": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 344
   },
   "jetbrains": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 331
   },
+  "jpmostuoffe": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 298
+  },
+  "justpartoffe": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 194
+  },
   "kalsbldx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "kongx": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
-    "words": 162
+    "words": 150
+  },
+  "lambclcrnv": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 160
   },
   "langsmith": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 309
   },
-  "leapsome": {
-    "reviewedAt": "2026-12-04T12:46:11.958Z",
+  "langstudisc": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
-    "words": 162
+    "words": 338
+  },
+  "leapsome": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 153
   },
   "ledgylaunx": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
-    "words": 211
+    "words": 164
   },
   "lidoxx": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 338
   },
   "lightdash": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 219
   },
   "linear": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 335
   },
   "livepeer": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 330
   },
   "livenodeg": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 404
   },
   "llamaindex": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 164
   },
+  "mailazystu": {
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
+    "method": "human-editorial-polish-v2",
+    "words": 210
+  },
   "mathworks": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 169
   },
   "mercuryperks": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 342
   },
   "metagx": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 334
   },
   "micrstinnebe": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 162
   },
   "minaprotgx": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 328
   },
   "mintlify": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 319
   },
   "mirox": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.643Z",
     "method": "human-editorial-polish-v2",
     "words": 311
   },
+  "mistralamb": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 228
+  },
+  "mixpstu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 213
+  },
   "modal": {
-    "reviewedAt": "2026-12-04T12:46:11.959Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 322
   },
+  "modetrycpr": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 153
+  },
+  "mojostu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 211
+  },
+  "mondcostpr": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
+  },
+  "monddestpr": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 155
+  },
+  "mongostu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 212
+  },
+  "morppaymacce": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 352
+  },
   "movegx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "mozifellx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 289
   },
   "micrstfohx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 357
   },
   "muxx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
-    "words": 249
+    "words": 156
   },
   "n8nstuplax": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 205
   },
+  "navergh": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 181
+  },
   "nebius": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 163
   },
-  "netlify": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+  "neo4jstu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
-    "words": 152
+    "words": 219
+  },
+  "neonstu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 341
+  },
+  "netlify": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 159
+  },
+  "nhnclstpr": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 177
   },
   "nimble": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 154
   },
+  "nirvstu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 208
+  },
   "nlnetngizero": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 283
   },
   "nodeopsgrant": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "notionx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 311
   },
   "nvidincex": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 336
   },
   "oce2nopca": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 383
   },
   "oceaprotgx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 365
   },
   "octacreagx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 347
   },
   "oktaxx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 165
   },
   "optiseas9g": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "openrouter": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
     "words": 165
   },
   "openai": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
     "method": "human-editorial-polish-v2",
-    "words": 165
+    "words": 157
+  },
+  "openaistu": {
+    "reviewedAt": "2026-12-04T13:19:13.644Z",
+    "method": "human-editorial-polish-v2",
+    "words": 214
+  },
+  "openstuexce": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 168
+  },
+  "oracstugren": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 214
   },
   "orangedao": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 341
   },
   "otfinfrfu": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 300
   },
+  "oysterstu": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 213
+  },
   "pagerduty": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 314
   },
   "parallelx": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
-    "words": 157
+    "words": 163
   },
   "partnerstack": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 168
   },
+  "paypstfewa": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 171
+  },
   "payux": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 165
   },
   "pendo": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
-    "words": 157
+    "words": 163
+  },
+  "perpstu": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 227
   },
   "persecog": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "pharinc": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
+  "photapistupl": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 156
+  },
+  "pilostuboos": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 159
+  },
   "pinecone": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 323
   },
   "pipedrive": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 311
   },
   "plain": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 157
+  },
+  "planstumigr": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 191
+  },
+  "plivstucred": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 150
   },
   "polkopenx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 350
   },
   "pollen": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
   "polynetgx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 351
   },
   "polynetgx2": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 344
   },
   "pooltogether": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 346
   },
   "posthog": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 339
   },
+  "postainast": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 156
+  },
   "protfundx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 294
   },
   "protlabgx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 351
   },
-  "pulumi": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+  "pscalestu": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
-    "words": 163
+    "words": 194
+  },
+  "pulumi": {
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
+    "method": "human-editorial-polish-v2",
+    "words": 153
   },
   "pushprotgx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.645Z",
     "method": "human-editorial-polish-v2",
     "words": 347
   },
   "pyaix": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
-    "words": 161
+    "words": 165
   },
   "q402gprg": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 352
   },
   "qdrant": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 161
   },
+  "qualscalstu": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 207
+  },
   "qubiincx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 359
   },
   "rampxx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 312
   },
   "rayldevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 371
   },
   "razorpayrize": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
-  "remote": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+  "razostuperk": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
-    "words": 159
+    "words": 151
+  },
+  "remote": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 158
+  },
+  "renderstu": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 213
   },
   "replit": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
-    "words": 195
+    "words": 161
   },
   "resend": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 312
   },
+  "reseaibldgra": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 152
+  },
   "retool": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 346
   },
+  "revobusirewa": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 165
+  },
   "rgbgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 353
   },
-  "rippling": {
-    "reviewedAt": "2026-12-04T12:46:11.961Z",
-    "method": "human-editorial-polish-v2",
-    "words": 334
-  },
-  "roboflow": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+  "rhorewamark": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 159
   },
+  "rippling": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 334
+  },
+  "rippstustac": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 173
+  },
+  "roboflow": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 151
+  },
+  "roniforginno": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 360
+  },
   "rootstock": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 359
   },
   "runpod": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 161
   },
+  "runwgrant": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 170
+  },
   "safexsolax": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 372
   },
   "salelaunx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 184
   },
   "salesforce": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 312
   },
   "sanity": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 321
   },
+  "scaleurofund": {
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
+    "method": "human-editorial-polish-v2",
+    "words": 392
+  },
   "scylladb": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.646Z",
     "method": "human-editorial-polish-v2",
     "words": 159
   },
   "secrnetgx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 348
   },
   "segment": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 342
   },
   "seiaiaccex": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 371
   },
+  "seijapafund": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 357
+  },
+  "semgstupric": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 184
+  },
   "sentopagig": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 390
   },
+  "sentrystu": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 210
+  },
   "serumx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 340
   },
   "shifgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 323
   },
   "shortcut": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 307
   },
   "shutchamx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 343
   },
-  "signeasy": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+  "shutdao0x36": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
-    "words": 170
+    "words": 398
+  },
+  "siemsoedst": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 205
+  },
+  "signeasy": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 153
   },
   "skalgaacx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 369
   },
   "snowflake": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 323
   },
   "solafndgfund": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 365
   },
   "solaschox": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 341
   },
+  "solamobibld": {
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
+    "method": "human-editorial-polish-v2",
+    "words": 350
+  },
   "solidworks": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.647Z",
     "method": "human-editorial-polish-v2",
     "words": 161
   },
   "sovetechx": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 303
   },
   "spiral": {
-    "reviewedAt": "2026-12-04T12:46:11.962Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 345
   },
   "ssojet": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 324
   },
   "stacendox": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 349
   },
   "stacfndx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 343
   },
   "stanbcaccx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 356
   },
   "starfndg": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 351
   },
   "starkwarex": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 364
   },
   "statsig": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 318
   },
   "stelacadx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 393
   },
   "stelbounx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 402
   },
   "stelgfundx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 384
   },
   "stelfndmktg": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 399
   },
+  "stelcommfund": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 359
+  },
+  "stelcommlaun": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 384
+  },
+  "stelmafu": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 410
+  },
   "stonfidegpr": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 328
   },
   "storcoevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
-    "words": 165
+    "words": 180
+  },
+  "stremakeacco": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 177
   },
   "stripex": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 321
   },
+  "striatlaperk": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 201
+  },
   "stripeatlx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 327
   },
   "stuaccegx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 302
   },
   "subqnetgx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 345
   },
   "subsfndgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
   "suidevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.963Z",
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
     "method": "human-editorial-polish-v2",
     "words": 365
   },
+  "supaawsacti": {
+    "reviewedAt": "2026-12-04T13:19:13.648Z",
+    "method": "human-editorial-polish-v2",
+    "words": 153
+  },
+  "supastu": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 172
+  },
+  "supemailstar": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 189
+  },
+  "surrstuprog": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 163
+  },
   "svboffersx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 225
   },
   "svixx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
-    "words": 158
+    "words": 154
   },
   "taikgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 345
   },
   "tailscale": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 220
   },
   "tally": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 317
   },
   "tavily": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 157
   },
   "teamwork": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 255
   },
   "telnstuprx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 256
   },
+  "tempcldstar": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 155
+  },
+  "tempstu": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 202
+  },
   "tethdevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 369
   },
   "tezofoungx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 350
   },
   "tezofndgx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 388
   },
   "thielfellows": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 304
   },
+  "thincestpr": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 308
+  },
+  "togetstu": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 179
+  },
   "tonchampions": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 357
   },
   "tonfndgx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 348
   },
   "supetoucgx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 252
   },
-  "turbopuffer": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+  "tuplstuplan": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
-    "words": 167
+    "words": 151
+  },
+  "turbopuffer": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 152
+  },
+  "tursostu": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 211
   },
   "twingate": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
-    "words": 155
+    "words": 157
   },
   "typeform": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 164
   },
   "ultrdevgx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 391
   },
   "ultralytics": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 289
   },
   "unisfndg": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 348
   },
   "uomigprg": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 347
   },
+  "vantastu": {
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
+    "method": "human-editorial-polish-v2",
+    "words": 214
+  },
   "vapix": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.649Z",
     "method": "human-editorial-polish-v2",
     "words": 186
   },
   "vebetter": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 340
   },
   "velasx": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
-    "words": 258
+    "words": 195
   },
   "venofnvela": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 390
   },
+  "vercelstu": {
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
+    "method": "human-editorial-polish-v2",
+    "words": 264
+  },
   "vonage": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 210
   },
   "voucinsux": {
-    "reviewedAt": "2026-12-04T12:46:11.964Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 322
   },
+  "vultdistpr": {
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
+    "method": "human-editorial-polish-v2",
+    "words": 157
+  },
   "virtworlhx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 353
   },
   "wagsgprg": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 355
   },
   "wandb": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
-    "words": 150
+    "words": 172
+  },
+  "weavstudeal": {
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
+    "method": "human-editorial-polish-v2",
+    "words": 163
   },
   "whimsical": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 230
   },
   "whitbldx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 357
   },
   "workos": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 338
   },
   "x1ecocgx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 373
   },
   "xaigrokstx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 247
   },
   "xerox": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 311
   },
   "xrplcommgx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
+  "zapistupartp": {
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
+    "method": "human-editorial-polish-v2",
+    "words": 250
+  },
   "zcascommgx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 332
   },
   "zealaudgx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 354
   },
   "zencoder": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
-    "words": 151
+    "words": 162
   },
   "zendesk": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 313
   },
   "zetaecog": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 350
   },
   "zohox": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 340
   },
   "zoomx": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 305
   },
   "zoominfo": {
-    "reviewedAt": "2026-12-04T12:46:11.965Z",
+    "reviewedAt": "2026-12-04T13:19:13.650Z",
     "method": "human-editorial-polish-v2",
     "words": 271
-  },
-  "navergh": {
-    "reviewedAt": "2026-12-04T12:46:11.960Z",
-    "method": "human-editorial-polish-v2",
-    "words": 157
   }
 }

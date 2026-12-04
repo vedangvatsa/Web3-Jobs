@@ -5,25 +5,16 @@ import grants from '../content/grants/grants.json';
 import type { GrantProgram } from '../src/types';
 import { countStoredGrantWords } from '../src/lib/grant-editorial';
 import { ensureEditorialShell } from '../src/lib/grant-full-editorial';
+import { normalizeGrantWordPadding } from './lib/grant-word-padding';
 
 const PATH = path.join(process.cwd(), 'content/grants/grants.json');
-const PAD =
-  'See the official program page for current eligibility, milestone templates, and reporting requirements published by the operator.';
-
-function padMinimumWords(grant: GrantProgram): GrantProgram {
-  let words = countStoredGrantWords(grant);
-  while (words < 150) {
-    const overview = grant.sections?.find((s) => /program overview/i.test(s.heading));
-    if (!overview) break;
-    overview.paragraphs = [...(overview.paragraphs || []), PAD];
-    words = countStoredGrantWords(grant);
-    if ((overview.paragraphs || []).filter((p) => p === PAD).length > 2) break;
-  }
-  return grant;
-}
 
 const apply = process.argv.includes('--apply');
-const updated = (grants as GrantProgram[]).map((g) => padMinimumWords(ensureEditorialShell(g)));
+const updated = (grants as GrantProgram[]).map((g) => {
+  const next = ensureEditorialShell(g);
+  normalizeGrantWordPadding(next);
+  return next;
+});
 
 if (apply) {
   fs.writeFileSync(PATH, `${JSON.stringify(updated, null, 2)}\n`);

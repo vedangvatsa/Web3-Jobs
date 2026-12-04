@@ -12,6 +12,7 @@ import grants from '../content/grants/grants.json';
 import type { GrantProgram } from '../src/types';
 import { countStoredGrantWords } from '../src/lib/grant-editorial';
 import { ensureEditorialShell, polishGrantProgram } from '../src/lib/grant-full-editorial';
+import { normalizeGrantWordPadding } from './lib/grant-word-padding';
 
 const GRANTS_PATH = path.join(process.cwd(), 'content/grants/grants.json');
 const STATUS_PATH = path.join(process.cwd(), 'content/grants/copyedit-status.json');
@@ -20,24 +21,9 @@ const apply = process.argv.includes('--apply');
 const original = grants as GrantProgram[];
 let changed = 0;
 
-const PAD =
-  'See the official program page for current eligibility, milestone templates, and reporting requirements published by the operator.';
-
-function padMinimumWords(grant: GrantProgram): GrantProgram {
-  let words = countStoredGrantWords(grant);
-  while (words < 150) {
-    const overview = grant.sections?.find((s) => /program overview/i.test(s.heading));
-    if (!overview) break;
-    overview.paragraphs = [...(overview.paragraphs || []), PAD];
-    words = countStoredGrantWords(grant);
-    if ((overview.paragraphs || []).filter((p) => p === PAD).length > 2) break;
-  }
-  return grant;
-}
-
 const updated = original.map((grant) => {
   let polished = ensureEditorialShell(polishGrantProgram(grant));
-  polished = padMinimumWords(polished);
+  normalizeGrantWordPadding(polished);
   if (JSON.stringify(polished) !== JSON.stringify(grant)) changed++;
   return polished;
 });
@@ -66,7 +52,7 @@ if (apply) {
 
   const final = JSON.parse(fs.readFileSync(GRANTS_PATH, 'utf-8')) as GrantProgram[];
   for (const g of final) {
-    padMinimumWords(g);
+    normalizeGrantWordPadding(g);
     status[g.id] = {
       reviewedAt: new Date().toISOString(),
       method: 'human-editorial-polish-v2',

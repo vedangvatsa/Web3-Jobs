@@ -30,6 +30,8 @@ const apply = args.includes('--apply');
 const refresh = args.includes('--refresh');
 const retryOnly = args.includes('--retry-failed');
 const thinOnly = args.includes('--thin-only');
+const boilerplateFlagged = args.includes('--boilerplate-flagged');
+const BOILERPLATE_AUDIT = path.join('.cache', 'grant-boilerplate-audit.json');
 const forceReplace = args.includes('--force-replace');
 const refetchFabricated = args.includes('--refetch-fabricated');
 const pendingRefetch = args.includes('--pending-refetch');
@@ -45,7 +47,13 @@ const thinMinWords = minWordsArg
 const limitArg = args.find((a) => a.startsWith('--limit='));
 const limit = limitArg ? Number(limitArg.split('=')[1]) : undefined;
 const idArg = args.find((a) => a.startsWith('--id='));
-const onlyId = idArg ? idArg.split('=')[1] : undefined;
+const onlyIdRaw = idArg ? idArg.split('=').slice(1).join('=') : undefined;
+const onlyIds = onlyIdRaw
+  ? onlyIdRaw
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean)
+  : undefined;
 const concurrencyArg = args.find((a) => a.startsWith('--concurrency='));
 const concurrency = concurrencyArg ? Math.min(12, Math.max(1, Number(concurrencyArg.split('=')[1]))) : 6;
 
@@ -222,9 +230,20 @@ async function main() {
     );
   };
   let slice = typeof limit === 'number' ? grants.slice(0, limit) : grants;
-  if (onlyId) {
-    slice = grants.filter((g) => g.id === onlyId);
-    if (!slice.length) throw new Error(`Grant id not found: ${onlyId}`);
+  if (onlyIds?.length) {
+    const idSet = new Set(onlyIds);
+    slice = grants.filter((g) => idSet.has(g.id));
+    if (!slice.length) throw new Error(`Grant id not found: ${onlyIds.join(', ')}`);
+  } else if (boilerplateFlagged) {
+    if (!fs.existsSync(BOILERPLATE_AUDIT)) {
+      throw new Error('Missing .cache/grant-boilerplate-audit.json — run audit-grant-boilerplate.ts');
+    }
+    const audit = JSON.parse(fs.readFileSync(BOILERPLATE_AUDIT, 'utf-8')) as {
+      flagged: Array<{ id: string }>;
+    };
+    const ids = new Set(audit.flagged.map((r) => r.id));
+    slice = grants.filter((g) => ids.has(g.id));
+    console.log(`Enriching ${slice.length} boilerplate-flagged grants from audit`);
   } else if (retryOnly) {
     slice = grants.filter(needsRetry);
     console.log(`Retrying ${slice.length} grants missing adequate source copy`);
