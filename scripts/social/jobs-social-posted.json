@@ -241170,7 +241170,8 @@
       },
       "account": "channel:dev",
       "attemptId": "22ddf612-2f97-4015-acd9-c6e050f9a516",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa19d62bc397355244c9b898e036ab1ecca16889d"
     }
   ]
 }
