@@ -242022,7 +242022,8 @@
       },
       "account": "channel:developers",
       "attemptId": "443fca7d-be35-46e9-8189-cee9e922182c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7348208901378b9a8c2b273afda5402cf91a5c65"
     }
   ]
 }
