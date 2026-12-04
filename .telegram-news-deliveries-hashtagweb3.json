@@ -1710,5 +1710,37 @@
     "slotKey": "2026-12-04:afternoon",
     "messageId": 156648,
     "sentAt": "2026-12-04T15:48:31.093Z"
+  },
+  "5922824b-76df-495a-a917-b83b0e96a3b2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T19:57:13.388Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase makes post-quantum security its top priority",
+        "summary": "CEO Brian Armstrong told staff on Dec. 3 that quantum computing poses no immediate threat to the platform.",
+        "link": "https://hashtagweb3.com/coinbasequantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase declares Code Red to speed up post-quantum protections"
+      },
+      {
+        "index": -1,
+        "headline": "Pots Money Exploited for $5.71 Million on BNB Chain",
+        "summary": "A governance account minted one billion IBS tokens and swapped them for USDT on PancakeSwap on November 29.",
+        "link": "https://hashtagweb3.com/potsmoney?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
+      },
+      {
+        "index": 14,
+        "headline": "Bitcoin Core developers set January deadline for quantum upgrade proposals",
+        "summary": "Developers will present formal plans to upgrade the network's cryptography following market concerns over quantum computing threats.",
+        "event_rationale": "This covers the official protocol-level response to cryptographic security concerns that triggered a significant market downturn.",
+        "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+        "source": "Decrypt",
+        "originalTitle": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January"
+      }
+    ],
+    "slotKey": "2026-12-04:evening"
   }
 }
