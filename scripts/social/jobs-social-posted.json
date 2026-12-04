@@ -238333,7 +238333,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "af992f04-d0e5-4c17-9eb4-cdebe673b5e6",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b12465987adb08dd0c5f8c2"
     }
   ]
 }
