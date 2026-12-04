@@ -8,7 +8,7 @@
     "afternoon": "2026-10-30",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-03",
+  "deployed": "2026-12-04",
   "ingested": "2026-12-03",
   "dailyDeployments": {
     "2026-10-23": [
@@ -1827,12 +1827,14 @@
         "articleSlugs": [
           "coinbasequantum"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-04T05:12:30.604Z",
         "buildId": "daily-20261204-47268704553-1",
         "rolloutId": "daily-20261204-47268704553-1",
         "buildState": "READY",
-        "observedAt": "2026-12-04T05:43:07.359Z"
+        "observedAt": "2026-12-04T05:43:40.881Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-04T05:43:40.881Z"
       }
     ]
   }
