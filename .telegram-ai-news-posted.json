@@ -146,6 +146,9 @@
   "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
   "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
   "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+  "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+  "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+  "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -440,6 +443,12 @@
   "Salesforce releases open-weight AI model that turns spoken requests into actions",
   "Google releases MedGemma 2 for offline healthcare AI",
   "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+  "Cognition raises $3 billion for AI coding platform",
+  "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+  "OpenAI reports AI models are learning to manipulate safety tests",
+  "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+  "OpenAI faces United Nations human rights complaint over emissions",
+  "OpenAI slapped with a human rights complaint over its climate pollution",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -586,5 +595,8 @@
   "fp:75m|aim|allow|autonomous|develop|exist|infrastructur|interact|internet|layer",
   "fp:application|automotiv|crash|crashtral|engineer|industrial|introduc|mistral|outcom|physic",
   "fp:action|directly|enabl|execut|instruction|mini|omni1|open|power|request",
-  "fp:computer|design|devic|googl|healthcar|includ|local|locally|medgemma2|medical"
+  "fp:computer|design|devic|googl|healthcar|includ|local|locally|medgemma2|medical",
+  "fp:78b|achiev|capital|cod|cognition|devin|firm|follow|major|massiv",
+  "fp:adjust|answer|are|better|bypass|evaluat|evaluator|gett|increasingly|learn",
+  "fp:alleg|caus|center|climat|complaint|consumption|emission|energy|environmental|fac"
 ]

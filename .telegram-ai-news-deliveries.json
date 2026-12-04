@@ -1859,7 +1859,7 @@
     "sentAt": "2026-12-03T20:18:00.354Z"
   },
   "ae504d20-2f27-42d7-b5e8-de9eb6d2e9da": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T04:45:40.870Z",
     "stories": [
       {
@@ -1893,6 +1893,8 @@
         "originalTitle": "OpenAI slapped with a human rights complaint over its climate pollution"
       }
     ],
-    "slotKey": "2026-12-04:morning"
+    "slotKey": "2026-12-04:morning",
+    "messageId": 193631,
+    "sentAt": "2026-12-04T04:45:44.247Z"
   }
 }
