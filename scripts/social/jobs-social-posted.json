@@ -241608,7 +241608,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "259cf5d4-b455-47a4-bbfa-77f13aad5078",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b12a387c9d39a7dab2fc886"
     }
   ]
 }
