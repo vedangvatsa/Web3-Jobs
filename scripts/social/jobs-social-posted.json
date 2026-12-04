@@ -241952,7 +241952,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "bc08d8e4-b5a5-49b5-adce-4389a87f1420",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x379dc9dbb5a81bd0ab2eb979697e6151fe901fe7"
     }
   ]
 }
