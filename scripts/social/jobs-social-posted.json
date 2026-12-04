@@ -240001,7 +240001,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "c80e633c-722f-4bea-b014-6f1a22a5cea3",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b1263228bc82fb2c60f5a4f"
     }
   ]
 }
