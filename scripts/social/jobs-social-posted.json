@@ -237977,7 +237977,8 @@
       },
       "account": "channel:build",
       "attemptId": "ead69c03-b901-4168-94f4-1d93fd36c79c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd578c8befe0ba1110bd7b73c7cebdd1f9aed6522"
     }
   ]
 }
