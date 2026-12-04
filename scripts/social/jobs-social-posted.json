@@ -238257,7 +238257,8 @@
       },
       "account": "channel:design",
       "attemptId": "8bce0f47-9b22-465f-b21f-52c1875929f0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6243dfa5c44d26fb69e27bcece26296be08755fc"
     }
   ]
 }
