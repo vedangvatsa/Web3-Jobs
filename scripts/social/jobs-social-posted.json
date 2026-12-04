@@ -243606,7 +243606,8 @@
       },
       "account": "channel:ai",
       "attemptId": "cfcfea7c-6655-4541-a176-a7ac7a8d7074",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x00be71be16220b7945522b845d170ba5f0159ef1"
     }
   ]
 }
