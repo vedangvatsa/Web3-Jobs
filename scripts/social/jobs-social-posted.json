@@ -243054,7 +243054,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "af3de610-77d1-4f49-9ccc-3e77377666fb",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b131ad9e6d8f4e4b9a45bbf"
     }
   ]
 }
