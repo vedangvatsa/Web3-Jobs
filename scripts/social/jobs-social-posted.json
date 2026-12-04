@@ -239240,7 +239240,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "a7e034bd-ac2e-4548-808a-cf5ab8352eb3",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b126223d629580522937851"
     }
   ]
 }
