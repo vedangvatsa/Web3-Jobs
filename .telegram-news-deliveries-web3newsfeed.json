@@ -1483,5 +1483,36 @@
     "slotKey": "2026-12-04:morning",
     "messageId": 65869,
     "sentAt": "2026-12-04T04:46:55.779Z"
+  },
+  "0380306a-af4b-4e78-a44d-b7513618457d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T15:47:05.205Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase Makes Quantum Security Its Top Priority",
+        "summary": "CEO Brian Armstrong told staff on Dec. 3 that quantum computing poses no immediate threat.",
+        "link": "https://hashtagweb3.com/coinbasequantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase declares Code Red to speed up post-quantum protections"
+      },
+      {
+        "index": -1,
+        "headline": "US Security Agencies Urge Upgrades to Post-Quantum Cryptography",
+        "summary": "Officials said AI mathematical breakthroughs affect cryptography and urged system updates without citing an immediate threat.",
+        "link": "https://hashtagweb3.com/nsaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Reopens Crypto Withdrawals Four Weeks After Hack",
+        "summary": "Most networks are open again, but $2.85 billion in stolen funds remains frozen under US legal action.",
+        "link": "https://hashtagweb3.com/binancewithdrawals?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack"
+      }
+    ],
+    "slotKey": "2026-12-04:afternoon"
   }
 }
