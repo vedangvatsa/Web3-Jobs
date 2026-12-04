@@ -243797,6 +243797,34 @@
       "verification": "verified",
       "postId": "6b131bbb8375ebce2d7b2c62",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534708174335922176"
+    },
+    {
+      "slug": "sf2",
+      "company": "Hut 8",
+      "title": "Principal, Strategic Finance",
+      "platform": "facebook",
+      "postedAt": "2026-12-04T19:56:04.612Z",
+      "expectedText": "Hut 8 is hiring Principal, Strategic Finance: https://hashtagweb3.com/sf2/fb",
+      "snapshot": {
+        "id": "5457229008",
+        "title": "Principal, Strategic Finance",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457229008",
+        "date": "2026-11-09T20:28:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sf2"
+      },
+      "payload": {
+        "message": "Hut 8 is hiring Principal, Strategic Finance: https://hashtagweb3.com/sf2/fb",
+        "link": "https://hashtagweb3.com/sf2/fb"
+      },
+      "attemptId": "f38eb441-0461-413c-9bfd-ac82e65d6042",
+      "verification": "creating"
     }
   ]
 }
