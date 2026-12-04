@@ -243676,7 +243676,8 @@
       },
       "account": "channel:design",
       "attemptId": "7fbb62f8-9d90-4eec-bdca-6e67507fa84c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa8e7401adbdff6311d546e8cbcb3e27214e0cd45"
     }
   ]
 }
