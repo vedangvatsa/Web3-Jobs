@@ -248319,11 +248319,53 @@
         "The Defiant"
       ],
       "id": "ec7ab7e080a1706cce3b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T21:09:19.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "articleSlug": "coinbasequantum",
+      "draftProgress": {
+        "id": "ec7ab7e080a1706cce3b",
+        "day": "2026-12-04",
+        "articleSlug": "coinbasequantum",
+        "note": "Read Cointelegraph, Decrypt and Bitcoin Magazine on Armstrong's Code Red; draft and image still to do.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-04T05:04:46.004Z",
+        "approved": false,
+        "mustReview": true
+      },
+      "reason": "verified-event",
+      "note": "Verified Armstrong's Dec. 3 Code Red note across Cointelegraph, Decrypt and Bitcoin Magazine: quotes, custody figures, PQ-CoreKMS timeline and the NSA statement trigger all match; quality and formatting audits clean for this file.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-04T05:10:19.139Z",
+      "lastReviewedDay": "2026-12-04"
     },
     "3a04f22703b1baa9dec1": {
       "source": "The Block",
@@ -487305,6 +487347,27 @@
           ],
           "reviewedAt": "2026-12-04T05:04:41.772Z",
           "duplicateOf": "nsaquantum"
+        },
+        "ec7ab7e080a1706cce3b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Armstrong's Dec. 3 Code Red note across Cointelegraph, Decrypt and Bitcoin Magazine: quotes, custody figures, PQ-CoreKMS timeline and the NSA statement trigger all match; quality and formatting audits clean for this file.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-04T05:10:19.139Z",
+          "articleSlug": "coinbasequantum"
         }
       },
       "baselineSlugs": [
