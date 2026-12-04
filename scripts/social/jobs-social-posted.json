@@ -240563,6 +240563,41 @@
       "attemptId": "63d4c847-2a87-427f-b008-9c8e6f25a228",
       "verification": "verified",
       "postId": "0x9a4456f97f50dd19eac5d0cfae0b117fc2cc23ac"
+    },
+    {
+      "slug": "cs19",
+      "company": "Block",
+      "title": "Compensation Strategy & Program Lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-04T06:54:19.966Z",
+      "expectedText": "Block is hiring Compensation Strategy & Program Lead\n\nhttps://hashtagweb3.com/cs19/fc",
+      "snapshot": {
+        "id": "5495678008",
+        "title": "Compensation Strategy & Program Lead",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5495678008?gh_jid=5495678008",
+        "date": "2026-11-29T15:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "30706 Foundational - People - Total Rewards",
+        "active": true,
+        "salary": "$163.6k – $245.4k/yr",
+        "dateVerified": true,
+        "slug": "cs19"
+      },
+      "payload": {
+        "text": "Block is hiring Compensation Strategy & Program Lead\n\nhttps://hashtagweb3.com/cs19/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cs19/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "df8ba2a3-6ef7-47d2-be4f-978c9d81ad0b",
+      "verification": "creating"
     }
   ]
 }
