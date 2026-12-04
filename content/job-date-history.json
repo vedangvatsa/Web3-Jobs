@@ -56616,5 +56616,475 @@
     "date": "2026-12-02T06:20:34+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
+  },
+  "ashby:c0d11177-002f-42f8-8d8f-e836a675837a": {
+    "date": "2026-12-03T11:26:11.000Z",
+    "dateVerified": true
+  },
+  "ashby:345a7035-fc23-4f10-80a0-32a168d69163": {
+    "date": "2026-12-03T11:14:24.000Z",
+    "dateVerified": true
+  },
+  "ashby:a0e769eb-48d9-4a34-95e2-c15d69a821a1": {
+    "date": "2026-12-03T11:49:48.000Z",
+    "dateVerified": true
+  },
+  "ashby:4fcd7c86-1396-42b1-abe6-2d8f60cd1fec": {
+    "date": "2026-12-03T11:49:48.000Z",
+    "dateVerified": true
+  },
+  "https://eg.linkedin.com/jobs/view/senior-sdet-software-development-engineer-in-test-at-axis-4494520658": {
+    "date": "2026-12-03T15:05:21.000Z",
+    "dateVerified": true
+  },
+  "https://eg.linkedin.com/jobs/view/senior-ux-writer-at-axis-4496974334": {
+    "date": "2026-12-03T15:05:21.000Z",
+    "dateVerified": true
+  },
+  "ashby:12532de7-3fdf-4a73-b9fa-4802eccb1a2d": {
+    "date": "2026-12-03T09:47:12.077+00:00",
+    "dateVerified": true
+  },
+  "greenhouse:6279387004": {
+    "date": "2026-12-03T06:27:20-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "ashby:19fba987-25ba-46be-a831-e94f2ad11598": {
+    "date": "2026-12-03T11:24:58.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.dcg.co/companies/regfyl/jobs/101782242-sales-associate": {
+    "date": "2026-12-02T17:50:25.000Z",
+    "dateVerified": true
+  },
+  "https://sg.linkedin.com/jobs/view/b2b-sales-manager-at-cinch-4496718163": {
+    "date": "2026-12-02T14:54:37.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/founding-marketing-at-augustus-4497859071": {
+    "date": "2026-12-03T14:15:12.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/process-controls-engineer-sensing-daq-at-hadrian-4494821250": {
+    "date": "2026-12-03T14:11:55.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/test-automation-engineer-hardware-in-the-loop-at-hadrian-4494818353": {
+    "date": "2026-12-03T14:11:55.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/pay-transparency-at-hadrian-4495432569": {
+    "date": "2026-12-03T14:11:55.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-hadrian-4495103592": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/factory-simulation-engineer-at-hadrian-4494815447": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/director-mechanical-engineering-at-hadrian-4494804965": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/software-engineer-machine-interfaces-at-hadrian-4494822121": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/software-engineer-cell-orchestration-at-hadrian-4494819266": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/machine-build-technician-at-hadrian-4494834562": {
+    "date": "2026-12-03T14:11:54.000Z",
+    "dateVerified": true
+  },
+  "ashby:110f2a5c-cfed-4cbf-846f-5bb5201f4c18": {
+    "date": "2026-12-03T13:31:16.000Z",
+    "dateVerified": true
+  },
+  "ashby:3a8c6941-7e0d-4953-8967-a59a10a73cc1": {
+    "date": "2026-12-03T13:31:16.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:8221636003": {
+    "date": "2026-12-03T12:21:10-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8435332": {
+    "date": "2026-12-03T10:51:23-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8442867": {
+    "date": "2026-12-03T15:05:37-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8404118": {
+    "date": "2026-12-03T15:24:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8430966": {
+    "date": "2026-12-03T05:48:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8407184": {
+    "date": "2026-12-03T16:10:50-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439452": {
+    "date": "2026-12-03T22:55:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439450": {
+    "date": "2026-12-03T22:52:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439428": {
+    "date": "2026-12-03T22:48:36-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439396": {
+    "date": "2026-12-03T22:43:01-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439388": {
+    "date": "2026-12-03T15:18:07-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8338184": {
+    "date": "2026-12-03T16:01:52-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8431792": {
+    "date": "2026-12-03T13:24:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439583": {
+    "date": "2026-12-03T13:44:32-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8431811": {
+    "date": "2026-12-03T12:17:30-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8443661": {
+    "date": "2026-12-03T18:21:46-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8396890": {
+    "date": "2026-12-03T14:13:31-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8439357": {
+    "date": "2026-12-03T11:02:03-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7786549": {
+    "date": "2026-04-07T15:07:37-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8232331": {
+    "date": "2026-12-03T12:41:10-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8435003": {
+    "date": "2026-12-03T11:28:04-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4531882009": {
+    "date": "2026-12-03T07:47:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5493173008": {
+    "date": "2026-12-03T13:39:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5386633008": {
+    "date": "2026-12-03T16:31:20-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5491246008": {
+    "date": "2026-12-03T11:32:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5496168008": {
+    "date": "2026-12-03T13:30:15-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5044403101": {
+    "date": "2026-12-03T09:39:50-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8223069003": {
+    "date": "2026-12-03T05:37:30-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8223119003": {
+    "date": "2026-12-03T13:42:52-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8224042003": {
+    "date": "2026-12-03T19:25:49-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8223105003": {
+    "date": "2026-12-03T13:42:39-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5058664101": {
+    "date": "2026-12-03T21:45:14-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6280466004": {
+    "date": "2026-12-03T20:06:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8959817002": {
+    "date": "2026-12-03T04:44:35-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8346469": {
+    "date": "2026-12-03T10:16:37-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "lever:332d0ba2-cb25-4c3a-9df4-b964979151e3": {
+    "date": "2026-12-03T15:00:13.379Z",
+    "dateVerified": true
+  },
+  "ashby:690ad816-df67-4d87-9267-894d85d15285": {
+    "date": "2026-12-03T22:43:42.845+00:00",
+    "dateVerified": true
+  },
+  "ashby:178290e1-ee61-43e1-8781-b82d00f77218": {
+    "date": "2026-12-03T22:36:39.096+00:00",
+    "dateVerified": true
+  },
+  "ashby:8e8ec12a-33b4-4d31-875f-cfee3c5a55d8": {
+    "date": "2026-12-03T22:39:08.684+00:00",
+    "dateVerified": true
+  },
+  "ashby:e7db32ca-8c42-4919-9217-8795e13d7ffc": {
+    "date": "2026-12-03T22:41:03.960+00:00",
+    "dateVerified": true
+  },
+  "ashby:443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6": {
+    "date": "2026-12-03T22:45:52.455+00:00",
+    "dateVerified": true
+  },
+  "ashby:741dde51-4691-4a65-9dd5-44d01a887779": {
+    "date": "2026-12-03T22:48:40.030+00:00",
+    "dateVerified": true
+  },
+  "ashby:9d8d56f5-eed0-4845-a470-c8fead95ee92": {
+    "date": "2026-12-03T20:35:36.752+00:00",
+    "dateVerified": true
+  },
+  "ashby:dc9f0b66-0443-440d-8e21-0989025088b5": {
+    "date": "2026-12-03T16:50:39.167+00:00",
+    "dateVerified": true
+  },
+  "ashby:103e5ac1-3400-4988-8a29-faf329e9dccb": {
+    "date": "2026-12-03T18:44:09.155+00:00",
+    "dateVerified": true
+  },
+  "ashby:9eea230f-bba2-4bda-b03a-a15c3fb567a6": {
+    "date": "2026-12-03T23:44:39.548+00:00",
+    "dateVerified": true
+  },
+  "ashby:48015a25-f266-44ae-93e1-446ab80d1e93": {
+    "date": "2026-12-03T23:43:25.606+00:00",
+    "dateVerified": true
+  },
+  "ashby:7d323d8a-c53e-449c-ad0d-b727854e84ac": {
+    "date": "2026-12-03T14:55:01.522+00:00",
+    "dateVerified": true
+  },
+  "ashby:eb119161-9cfe-4db0-ad70-d76c834efca6": {
+    "date": "2026-12-03T22:25:54.080+00:00",
+    "dateVerified": true
+  },
+  "ashby:2e442808-c9b6-416b-901a-2578873fe45f": {
+    "date": "2026-12-03T20:49:22.629+00:00",
+    "dateVerified": true
+  },
+  "ashby:33870ebd-423c-4e9b-8830-2ed16bf7f062": {
+    "date": "2026-12-03T20:07:47.923+00:00",
+    "dateVerified": true
+  },
+  "ashby:356ee00e-82a8-4b54-9a13-12f5adf25aca": {
+    "date": "2026-12-04T00:20:28.634+00:00",
+    "dateVerified": true
+  },
+  "ashby:904d72f0-abf2-4c83-9819-8deb52f9c8a8": {
+    "date": "2026-12-04T00:13:27.270+00:00",
+    "dateVerified": true
+  },
+  "ashby:182e0687-8f00-4930-8650-fe17b0b4f075": {
+    "date": "2026-12-04T00:14:31.369+00:00",
+    "dateVerified": true
+  },
+  "ashby:a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d": {
+    "date": "2026-12-04T00:32:31.620+00:00",
+    "dateVerified": true
+  },
+  "ashby:4cf6c1f5-c714-4b9f-b4d0-2ebe57a620b8": {
+    "date": "2026-12-04T00:39:42.069+00:00",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Senior-Software-Engineer--Banking-Payments-_JR2001319": {
+    "date": "2026-12-04T04:47:40.550Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Senior-Full-Stack-Engineer--Issuer---Shareholder-Services_JR2001306": {
+    "date": "2026-12-04T04:47:40.551Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Full-Stack-Engineer--Issuer---Shareholder-Services_JR2001311": {
+    "date": "2026-12-04T04:47:40.551Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/New-York/Manager--Exchange-Sales_JR2001345-1": {
+    "date": "2026-12-04T04:47:40.549Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Principal-Engineer--Issuer---Shareholder-Services_JR2001315": {
+    "date": "2026-12-04T04:47:40.550Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Lead-Engineer--Platform-Engineering--SRE-_JR2001302": {
+    "date": "2026-12-04T04:47:40.552Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/London/Senior-Accountant_JR2001265-1": {
+    "date": "2026-12-04T04:47:41.090Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Lead-Engineer--Platform-Engineering_JR2001300": {
+    "date": "2026-12-04T04:47:41.088Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/New-York/Head-of-Newsletters---Audience-Development--CoinDesk_JR2001335-1": {
+    "date": "2026-12-04T04:47:41.090Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Director--Platform-Engineering_JR2001298": {
+    "date": "2026-12-04T04:47:41.089Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/London/Security-Architect_JR2001333-1": {
+    "date": "2026-12-04T04:47:41.091Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Hong-Kong/Product-Manager---Trading_JR2001168-1": {
+    "date": "2026-12-04T04:47:41.091Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/London/Senior-Offensive-Security-Specialist_JR2001332": {
+    "date": "2026-12-04T04:47:41.607Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Engineer--Custody-Engineering--Java--Backend-_JR2001177": {
+    "date": "2026-12-04T04:47:41.607Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Senior-Software-Engineer--Banking-Payments-_JR2001318": {
+    "date": "2026-12-04T04:47:41.608Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Mobile-Software-Engineer_JR2001330": {
+    "date": "2026-12-04T04:47:41.609Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Senior-Software-Engineer--BTH-Engineering_JR2001233-1": {
+    "date": "2026-12-04T04:47:41.608Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Mobile-Software-Engineer_JR2001329": {
+    "date": "2026-12-04T04:47:41.609Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Front-End-Software-Engineer_JR2001328": {
+    "date": "2026-12-04T04:47:42.139Z",
+    "dateVerified": true
+  },
+  "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Almada/Front-End-Software-Engineer_JR2001327": {
+    "date": "2026-12-04T04:47:42.140Z",
+    "dateVerified": true
+  },
+  "https://talent.superteam.fun/jobs/forward-deployed-engineer-at-meteora-040739e6-f3a2-4af3-9122-866be595f840": {
+    "date": "2026-09-22T07:29:31.887474+00:00",
+    "dateVerified": true
+  },
+  "comeet:utila:c1.67a": {
+    "date": "2026-12-03",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "https://mercuryo.bamboohr.com/careers/465": {
+    "date": "2026-12-04",
+    "dateVerified": true
+  },
+  "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil": {
+    "date": "2026-12-02T19:21:31.000Z",
+    "dateVerified": true,
+    "dateSource": "Teamtailor.jobs.rss"
+  },
+  "https://empleo.bit2me.com/jobs/tecnico-a-de-soporte-cau-junior-beca": {
+    "date": "2026-12-03T14:15:15+01:00",
+    "dateVerified": true,
+    "dateSource": "Bizneo.JobPosting.datePosted"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/169661": {
+    "date": "2026-12-03T14:03:49+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190453": {
+    "date": "2026-12-03T14:02:29+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190434": {
+    "date": "2026-12-03T16:04:40+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
   }
 }
