@@ -242870,7 +242870,8 @@
       },
       "account": "channel:design",
       "attemptId": "56287ff3-eba1-45db-8df4-3a0c95f4ad3d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbf38190bf5bba41cb4372e4e63ffa4712340aa23"
     }
   ]
 }
