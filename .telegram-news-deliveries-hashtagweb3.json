@@ -1685,5 +1685,28 @@
     "slotKey": "2026-12-04:morning",
     "messageId": 156634,
     "sentAt": "2026-12-04T04:49:33.494Z"
+  },
+  "0469ef98-61f7-4ff4-95a5-887c31fe4e0c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T15:48:23.791Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bithumb Reveals October Data Breach Lasted 15 Days",
+        "summary": "Intruders accessed internal groupware for two weeks, exposing up to 19 personal data categories including passports.",
+        "link": "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bithumb says October breach ran 15 days and exposed passports and wallet addresses"
+      },
+      {
+        "index": -1,
+        "headline": "MoonPay Files for US National Trust Bank Charter",
+        "summary": "The proposed Miami-based non-depository institution would offer federally supervised crypto custody and stablecoin issuance.",
+        "link": "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "MoonPay applies for OCC national trust bank charter for custody, stablecoins"
+      }
+    ],
+    "slotKey": "2026-12-04:afternoon"
   }
 }
