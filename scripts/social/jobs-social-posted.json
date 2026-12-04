@@ -240923,6 +240923,39 @@
       "attemptId": "70bc1783-dc33-4414-81d6-f44948be5915",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 04-Dec-26 03:23:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AoljIkxaJUC8JNwGSS1ZCZ8\"}"
+    },
+    {
+      "slug": "cf4",
+      "company": "Kraken",
+      "title": "Capital Formation lead",
+      "platform": "bluesky",
+      "postedAt": "2026-12-04T11:23:21.402Z",
+      "expectedText": "Kraken is hiring Capital Formation lead: https://hashtagweb3.com/cf4/bsky",
+      "snapshot": {
+        "id": "29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "title": "Capital Formation lead",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/29690857-a858-4b1d-9bf6-07b2022b48ee",
+        "date": "2026-11-24T13:20:40.977+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cf4"
+      },
+      "payload": {
+        "text": "Kraken is hiring Capital Formation lead: https://hashtagweb3.com/cf4/bsky",
+        "linkUrl": "https://hashtagweb3.com/cf4/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cf4.png?v=8",
+        "company": "Kraken",
+        "title": "Capital Formation lead",
+        "description": "Join Kraken as Capital Formation lead. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "610820eb-fd5d-4bd5-b0b2-8dfbfcb01b7b",
+      "verification": "creating"
     }
   ]
 }
