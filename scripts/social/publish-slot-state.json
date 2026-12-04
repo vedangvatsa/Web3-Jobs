@@ -1827,10 +1827,12 @@
         "articleSlugs": [
           "coinbasequantum"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-04T05:12:30.604Z",
         "buildId": "daily-20261204-47268704553-1",
-        "rolloutId": "daily-20261204-47268704553-1"
+        "rolloutId": "daily-20261204-47268704553-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-04T05:43:07.359Z"
       }
     ]
   }
