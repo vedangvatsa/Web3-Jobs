@@ -243827,6 +243827,36 @@
       "attemptId": "f38eb441-0461-413c-9bfd-ac82e65d6042",
       "verification": "verified",
       "postId": "691827047618629_1166645092609391"
+    },
+    {
+      "slug": "fe35",
+      "company": "Bybit",
+      "title": "Principal Frontend Engineer",
+      "platform": "x",
+      "postedAt": "2026-12-04T22:28:59.491Z",
+      "expectedText": "Bybit is hiring Principal Frontend Engineer\n\nhttps://hashtagweb3.com/fe35/x",
+      "snapshot": {
+        "id": "5044371101",
+        "title": "Principal Frontend Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044371101",
+        "date": "2026-11-23T11:30:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Unified Frontend",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe35"
+      },
+      "payload": {
+        "text": "Bybit is hiring Principal Frontend Engineer\n\nhttps://hashtagweb3.com/fe35/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "eea36e3b-9047-48b5-9ac0-b5c52eb62bf7",
+      "verification": "creating"
     }
   ]
 }
