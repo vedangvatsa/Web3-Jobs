@@ -239520,7 +239520,8 @@
       },
       "account": "channel:dev",
       "attemptId": "331c66b9-509d-447e-8af7-59d680aead6d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcc1147cf65e08e2a74db242bc9386561e8f846ee"
     }
   ]
 }
