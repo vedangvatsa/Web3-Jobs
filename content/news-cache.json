@@ -1,13 +1,117 @@
 {
-  "generatedAt": "2026-12-04T15:46:32.626Z",
+  "generatedAt": "2026-12-04T19:49:01.053Z",
   "items": [
     {
-      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-      "pubDate": "Fri, 04 Dec 2026 15:45:42 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
+      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "pubDate": "Fri, 04 Dec 2026 19:40:40 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "pubDate": "Fri, 04 Dec 2026 19:15:59 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "pubDate": "Fri, 04 Dec 2026 18:44:59 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen...",
       "source": "Decrypt"
+    },
+    {
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "pubDate": "Fri, 04 Dec 2026 18:22:11 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
+      "source": "The Block"
+    },
+    {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "pubDate": "Fri, 04 Dec 2026 18:15:47 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 17:48:49 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+      "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "pubDate": "Fri, 04 Dec 2026 17:36:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 17:02:57 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "pubDate": "Fri, 04 Dec 2026 16:57:10 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curv...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+      "pubDate": "Fri, 04 Dec 2026 16:28:51 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
+      "source": "The Block"
+    },
+    {
+      "title": "x402 Protocol Introduced for HTTP Payments in AI and API Services",
+      "link": "https://blockchain.news/news/x402-http-payment-protocol",
+      "pubDate": "Fri, 04 Dec 2026 16:22:22 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "x402, an open payment protocol by Coinbase, enables programmatic payments for APIs and AI services using the HTTP 402 status code. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+      "pubDate": "Fri, 04 Dec 2026 16:16:47 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
+      "source": "The Block"
+    },
+    {
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "creator": "Yohan Yun",
+      "contentSnippet": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week.",
+      "source": "The Block"
     },
     {
       "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
@@ -34,14 +138,6 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-      "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 04 Dec 2026 13:49:00 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging t...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
       "link": "https://blockchain.news/news/sec-charges-freedom-holding-timur-turlov-fraud",
       "pubDate": "Fri, 04 Dec 2026 13:43:03 GMT",
@@ -50,28 +146,12 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "pubDate": "Fri, 04 Dec 2026 13:17:47 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
-      "source": "Decrypt"
-    },
-    {
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
       "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 04 Dec 2026 13:01:00 +0000",
       "creator": "Zoltan Vardai",
       "contentSnippet": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessari...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-      "pubDate": "Fri, 04 Dec 2026 12:39:57 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-      "source": "The Block"
     },
     {
       "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
@@ -88,14 +168,6 @@
       "creator": "Agent",
       "contentSnippet": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-      "pubDate": "Fri, 04 Dec 2026 11:55:07 +0000",
-      "creator": "Oliver Knight",
-      "contentSnippet": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the press...",
-      "source": "Coindesk"
     },
     {
       "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
@@ -122,11 +194,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "pubDate": "Fri, 04 Dec 2026 11:00:12 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
+      "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+      "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+      "pubDate": "Fri, 04 Dec 2026 09:41:21 +0000",
+      "creator": "Ian Allison",
+      "contentSnippet": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
       "source": "Coindesk"
     },
     {
@@ -234,14 +306,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-      "pubDate": "Thu, 03 Dec 2026 20:25:42 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
-      "source": "The Block"
-    },
-    {
       "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
       "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
       "pubDate": "Thu, 03 Dec 2026 20:12:56 +0000",
@@ -314,14 +378,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-      "pubDate": "Thu, 03 Dec 2026 16:58:47 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate ...",
-      "source": "Decrypt"
-    },
-    {
       "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
       "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 16:54:43 +0000",
@@ -338,44 +394,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-      "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000",
-      "creator": "Ian Devendorf",
-      "contentSnippet": "OKXICE Opens for Trading OKXICE, the JV between OKX and Intercontinental Exchange, opened round-the-clock trading of tokenized U.S. stocks to eligible...",
-      "source": "The Block"
-    },
-    {
-      "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
-      "link": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
-      "pubDate": "Thu, 03 Dec 2026 15:43:24 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "William Blair initiated Figure at Outperform, citing its Provenance blockchain, Connect channel growth and a 40% discount to fintech peers.",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
       "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
       "pubDate": "Thu, 03 Dec 2026 15:26:36 +0000",
       "creator": "Olivier Acuna",
       "contentSnippet": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
       "source": "Coindesk"
-    },
-    {
-      "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
-      "pubDate": "Thu, 03 Dec 2026 15:17:46 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "BlackRock's new blockchain paper said token investors need to account for fees and supply, alongside adoption.",
-      "source": "The Block"
-    },
-    {
-      "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
-      "link": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-      "pubDate": "Thu, 03 Dec 2026 14:49:09 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "Crypto equities fell sharply as bitcoin touched its realized price for the first time since March 2023 amid cryptography concerns.",
-      "source": "The Block"
     },
     {
       "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -418,6 +442,14 @@
       "source": "Decrypt"
     },
     {
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "pubDate": "Thu, 03 Dec 2026 13:19:41 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
+      "source": "Decrypt"
+    },
+    {
       "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
       "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
       "pubDate": "Thu, 03 Dec 2026 12:38:49 +0000",
@@ -426,12 +458,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "pubDate": "Thu, 03 Dec 2026 11:48:26 +0000",
-      "creator": "Oliver Knight",
-      "contentSnippet": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securi...",
-      "source": "Coindesk"
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 12:02:13 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
@@ -458,6 +490,14 @@
       "source": "Decrypt"
     },
     {
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "pubDate": "Thu, 03 Dec 2026 10:12:22 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+      "source": "Decrypt"
+    },
+    {
       "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
       "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
       "pubDate": "Thu, 03 Dec 2026 09:20:35 +0000",
@@ -466,35 +506,11 @@
       "source": "Decrypt"
     },
     {
-      "title": "NSA Pushes Urgent Post-Quantum Crypto Upgrade After AI Discoveries",
-      "link": "https://dailyhodl.com/2026/12/03/nsa-pushes-urgent-post-quantum-crypto-upgrade-after-ai-discoveries/",
-      "pubDate": "Thu, 03 Dec 2026 09:10:33 +0000",
-      "creator": "Agent",
-      "contentSnippet": "U.S. security officials are urging immediate acceleration of the shift to post-quantum cryptography for National Security Systems following disclosure...",
-      "source": "Daily Hodl"
-    },
-    {
       "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
       "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 05:46:06 +0000",
       "creator": "Felix Ng",
       "contentSnippet": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 01:41:54 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against t...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 02 Dec 2026 22:04:48 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
       "source": "Cointelegraph"
     },
     {
@@ -546,12 +562,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-      "pubDate": "Tue, 01 Dec 2026 20:36:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance ke...",
-      "source": "Decrypt"
+      "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
+      "link": "https://dailyhodl.com/2026/12/02/coinshares-forecasts-bitcoin-stuck-in-60000-to-90000-range-until-inflation-eases/",
+      "pubDate": "Wed, 02 Dec 2026 09:28:43 +0000",
+      "creator": "Agent",
+      "contentSnippet": "CoinShares projects Bitcoin will trade between $60,000 and $90,000 in 2027 unless inflation clearly falls or whales ramp up buying.\nThe post CoinShare...",
+      "source": "Daily Hodl"
     },
     {
       "title": "Trump Media Completes Bitcoin-Secured Repurchase of All Outstanding Notes",
