@@ -242402,7 +242402,8 @@
       },
       "account": "channel:web3",
       "attemptId": "c14becf4-afb7-4ebb-b470-7e68f3da7f91",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1b242ce714f71f8a53d046f0c5f6518e36960eff"
     }
   ]
 }
