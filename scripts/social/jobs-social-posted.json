@@ -241747,6 +241747,38 @@
       "attemptId": "b5059a0b-1518-44b1-8e37-d63fca8c8021",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 04-Dec-26 07:47:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AcHMa302Ex5Get2rxnpk8Qm\"}"
+    },
+    {
+      "slug": "mkt193",
+      "company": "OKX",
+      "title": "Global VIP Growth Associate (VIP增长专员)",
+      "platform": "bluesky",
+      "postedAt": "2026-12-04T15:47:17.859Z",
+      "expectedText": "OKX is hiring Global VIP Growth Associate: https://hashtagweb3.com/mkt193/bsky",
+      "snapshot": {
+        "id": "8218195003",
+        "title": "Global VIP Growth Associate (VIP增长专员)",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8218195003",
+        "date": "2026-11-27T01:43:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt193"
+      },
+      "payload": {
+        "text": "OKX is hiring Global VIP Growth Associate: https://hashtagweb3.com/mkt193/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt193/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt193.png?v=8",
+        "company": "OKX",
+        "title": "Global VIP Growth Associate (VIP增长专员)",
+        "description": "Join OKX as Global VIP Growth Associate. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "ba134b6a-877e-4bf2-ad20-c7c4a1cc7480",
+      "verification": "creating"
     }
   ]
 }
