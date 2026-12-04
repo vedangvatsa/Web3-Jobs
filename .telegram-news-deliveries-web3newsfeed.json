@@ -1518,7 +1518,7 @@
     "sentAt": "2026-12-04T15:47:07.556Z"
   },
   "aff32dfa-ff9c-48b5-9fc4-b9673a76725b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T19:52:25.661Z",
     "stories": [
       {
@@ -1546,6 +1546,8 @@
         "originalTitle": "MAS settles S$100 million tokenised bill sale with wholesale CBDC"
       }
     ],
-    "slotKey": "2026-12-04:evening"
+    "slotKey": "2026-12-04:evening",
+    "messageId": 65872,
+    "sentAt": "2026-12-04T19:52:33.190Z"
   }
 }

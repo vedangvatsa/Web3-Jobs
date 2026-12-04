@@ -134,6 +134,9 @@
   "https://hashtagweb3.com/coinbasequantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nsaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/binancewithdrawals?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/openbrl?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/masbills?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -404,6 +407,12 @@
   "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K",
   "Binance Reopens Crypto Withdrawals Four Weeks After Hack",
   "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack",
+  "OCC to Review USD1 Stablecoin Depeg Event",
+  "OCC will look into USD1's weekend depeg, comptroller tells Congress",
+  "B3 and Six Major Banks to Launch Brazilian Stablecoin",
+  "B3 and six banks unite to build real-backed Open BRL stablecoin",
+  "MAS issues S$100M tokenized bills settled with wholesale CBDC",
+  "MAS settles S$100 million tokenised bill sale with wholesale CBDC",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -538,5 +547,8 @@
   "fp:are|circulat|committe|cryptographer|disclosur|encryption|establish|expert|form|group",
   "fp:armstrong|brian|ceo|cod|coinbas|comput|dec3|declar|immediat|pos",
   "fp:56k|affect|agency|below|breakthrough|cisa|cit|cryptography|fall|immediat",
-  "fp:285b|action|again|are|binanc|but|four|frozen|fully|hack"
+  "fp:285b|action|again|are|binanc|but|four|frozen|fully|hack",
+  "fp:agency|cent|charter|comptroller|congress|depeg|drop|event|gould|investigat",
+  "fp:back|bank|begin|brazilian|brl|major|of2027|open|operat|quarter",
+  "fp:100m|authority|bill|cbdc|digital|four|issu|ledger|network|november6"
 ]
