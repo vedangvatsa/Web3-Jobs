@@ -6207,5 +6207,120 @@
     "slotKey": "2026-12-04:afternoon",
     "messageId": 156646,
     "sentAt": "2026-12-04T15:46:36.443Z"
+  },
+  "cde7b961-6b5c-498b-a596-1a21f6a3c569": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T19:49:13.280Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "e83ab9f4-3baa-4c0e-a0db-b7ff8192c672",
+          "title": "Senior Manager, Events Marketing",
+          "company": "Chainlink Labs",
+          "link": "https://jobs.ashbyhq.com/chainlink-labs/e83ab9f4-3baa-4c0e-a0db-b7ff8192c672",
+          "date": "2026-11-16",
+          "dateVerified": true,
+          "source": "Ashby: Chainlink Labs [chainlink-labs]",
+          "location": "Remote (New York - NY)",
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "slug": "mkt161"
+        },
+        "key": "e83ab9f4-3baa-4c0e-a0db-b7ff8192c672",
+        "slug": "mkt161",
+        "url": "https://hashtagweb3.com/mkt161?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainlink Labs",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8274927",
+          "title": "Account Executive, Amer Platform (Growth Velocity)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8274927",
+          "date": "2026-11-19T13:15:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Chicago, San Francisco, New York",
+          "department": "1652 Platforms - Account Executives (NA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt168"
+        },
+        "key": "8274927",
+        "slug": "mkt168",
+        "url": "https://hashtagweb3.com/mkt168?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "4521614009",
+          "title": "Blockchain Engineer",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4521614009",
+          "date": "2026-11-25T13:45:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "Remote (US)",
+          "department": "Software Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng889"
+        },
+        "key": "4521614009",
+        "slug": "eng889",
+        "url": "https://hashtagweb3.com/eng889?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Blockchain Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8101bdeb-69ff-4797-838b-7344842b85a4",
+          "title": "Senior Engineer, Backend, Procurement",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/8101bdeb-69ff-4797-838b-7344842b85a4",
+          "date": "2026-11-10T21:13:22.545+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be121"
+        },
+        "key": "8101bdeb-69ff-4797-838b-7344842b85a4",
+        "slug": "be121",
+        "url": "https://hashtagweb3.com/be121?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Senior Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4948669101",
+          "title": "Principal SRE Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948669101",
+          "date": "2026-11-16T07:58:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng788"
+        },
+        "key": "4948669101",
+        "slug": "eng788",
+        "url": "https://hashtagweb3.com/eng788?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Principal SRE Engineer"
+      }
+    ],
+    "message": "- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/mkt161?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Events Marketing</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mkt168?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Amer Platform</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/eng889?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Blockchain Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/be121?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Engineer, Backend, Procurement</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng788?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal SRE Engineer</a>",
+    "slotKey": "2026-12-04:evening"
   }
 }
