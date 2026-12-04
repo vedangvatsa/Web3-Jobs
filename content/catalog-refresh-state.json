@@ -2,8 +2,8 @@
   "version": 1,
   "catalogs": {
     "news": {
-      "checkedAt": "2026-12-04T19:49:01.957Z",
-      "sourceCommit": "b11b3d15638efd209838258fd3fbadef959bad76",
+      "checkedAt": "2026-12-04T22:28:02.205Z",
+      "sourceCommit": "7f93d6c43c26bb5713252394f73ab26d3f559df6",
       "changedFiles": 1
     },
     "events": {
