@@ -5976,7 +5976,7 @@
     "sentAt": "2026-12-03T20:17:22.097Z"
   },
   "60caa84e-0c7b-4ea0-9d13-1e4fb85eb1e3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-04T04:45:13.431Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -6087,6 +6087,8 @@
       }
     ],
     "message": "- Elliptic is hiring <a href=\"https://hashtagweb3.com/mgr275?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solution Consulting Manager</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/mgr315?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Team Manager</a>\n- Bit2Me is hiring <a href=\"https://hashtagweb3.com/agro?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analista GRC-Resiliencia Operativa Digital</a>\n- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/aso94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Administrative Assistant</a>\n- Parallel is hiring <a href=\"https://hashtagweb3.com/qa110?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Supplier Quality Engineer</a>",
-    "slotKey": "2026-12-04:morning"
+    "slotKey": "2026-12-04:morning",
+    "messageId": 156632,
+    "sentAt": "2026-12-04T04:45:16.808Z"
   }
 }
