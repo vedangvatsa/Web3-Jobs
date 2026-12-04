@@ -238378,6 +238378,34 @@
       "verification": "verified",
       "postId": "6b12467b714919c4a86c0a1d",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534479197998759936"
+    },
+    {
+      "slug": "ops178",
+      "company": "Bitpanda",
+      "title": "Business Operations Specialist",
+      "platform": "facebook",
+      "postedAt": "2026-12-04T04:46:24.486Z",
+      "expectedText": "Bitpanda is hiring Business Operations Specialist: https://hashtagweb3.com/ops178/fb",
+      "snapshot": {
+        "id": "5035788101",
+        "title": "Business Operations Specialist",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5035788101",
+        "date": "2026-11-13T12:17:03-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Strategy & Corporate Development",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops178"
+      },
+      "payload": {
+        "message": "Bitpanda is hiring Business Operations Specialist: https://hashtagweb3.com/ops178/fb",
+        "link": "https://hashtagweb3.com/ops178/fb"
+      },
+      "attemptId": "21d20854-386e-4298-a9cd-426c904b5935",
+      "verification": "creating"
     }
   ]
 }
