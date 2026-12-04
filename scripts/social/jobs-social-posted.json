@@ -238047,7 +238047,8 @@
       },
       "account": "channel:base",
       "attemptId": "571de038-afb3-4cc0-8165-16e210ee518e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf10d88e393ec54e595e4ad3a65f6992fc13ae748"
     }
   ]
 }
