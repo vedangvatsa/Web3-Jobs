@@ -241718,6 +241718,34 @@
       "verification": "pending",
       "postId": "6b12e08b955a075d98a68ea2",
       "error": "Buffer X publish failed for 6b12e08b955a075d98a68ea2: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "mkt193",
+      "company": "OKX",
+      "title": "Global VIP Growth Associate (VIP增长专员)",
+      "platform": "threads",
+      "postedAt": "2026-12-04T15:47:17.859Z",
+      "expectedText": "OKX is hiring Global VIP Growth Associate: https://hashtagweb3.com/mkt193/th",
+      "snapshot": {
+        "id": "8218195003",
+        "title": "Global VIP Growth Associate (VIP增长专员)",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8218195003",
+        "date": "2026-11-27T01:43:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt193"
+      },
+      "payload": {
+        "text": "OKX is hiring Global VIP Growth Associate: https://hashtagweb3.com/mkt193/th",
+        "link_attachment": "https://hashtagweb3.com/mkt193/th"
+      },
+      "attemptId": "b5059a0b-1518-44b1-8e37-d63fca8c8021",
+      "verification": "creating"
     }
   ]
 }
