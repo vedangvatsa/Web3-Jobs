@@ -242230,7 +242230,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "7529401d-6247-4d59-83c1-32f6d7e3903f",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b1319661925655da3bc50ed"
     }
   ]
 }
