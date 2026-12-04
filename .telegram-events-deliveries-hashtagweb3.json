@@ -2472,5 +2472,47 @@
     "slotKey": "2026-12-04:afternoon",
     "messageId": 156647,
     "sentAt": "2026-12-04T15:46:55.956Z"
+  },
+  "18e7bd61-dfd8-4f61-b031-b72aba8a7b2d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-04T19:49:14.419Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-crypto-mining-guild",
+        "slug": "crypto-mining-guild-abu-dhabi",
+        "name": "Crypto Mining Guild 2026",
+        "startDate": "2026-12-10T09:00:00.000Z",
+        "keys": [
+          "premier-crypto-mining-guild",
+          "page:crypto-mining-guild-abu-dhabi:2026-12-10",
+          "event:cryptominingguild2026:2026-12-10:abu dhabi"
+        ]
+      },
+      {
+        "id": "premier-colombia-blockchain-week",
+        "slug": "colombia-blockchain-week-cali",
+        "name": "COLOMBIA BLOCKCHAIN WEEK 2026",
+        "startDate": "2026-12-11T09:00:00.000Z",
+        "keys": [
+          "premier-colombia-blockchain-week",
+          "page:colombia-blockchain-week-cali:2026-12-11",
+          "event:colombiablockchainweek2026:2026-12-11:cali"
+        ]
+      },
+      {
+        "id": "premier-crypto-polo-cup",
+        "slug": "crypto-polo-cup-dubai",
+        "name": "Crypto Polo Cup 2026",
+        "startDate": "2026-12-11T09:00:00.000Z",
+        "keys": [
+          "premier-crypto-polo-cup",
+          "page:crypto-polo-cup-dubai:2026-12-11",
+          "event:cryptopolocup2026:2026-12-11:dubai"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-04:evening"
   }
 }
