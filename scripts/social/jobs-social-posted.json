@@ -239880,7 +239880,8 @@
       },
       "account": "channel:design",
       "attemptId": "b3847d7a-624f-4a15-abcf-29150b9fe4ec",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb3c6dc3c6393c262cef823043b7a72655592bcc3"
     }
   ]
 }
