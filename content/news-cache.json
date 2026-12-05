@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-05T16:13:05.781Z",
+  "generatedAt": "2026-12-05T19:26:43.752Z",
   "items": [
+    {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "pubDate": "Sat, 05 Dec 2026 19:26:21 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not ne...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "pubDate": "Sat, 05 Dec 2026 17:01:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "pubDate": "Sat, 05 Dec 2026 16:46:36 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+      "source": "The Block"
+    },
     {
       "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
@@ -103,14 +135,6 @@
       "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000",
-      "creator": "Will Canny",
-      "contentSnippet": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
       "source": "Coindesk"
     },
     {
@@ -423,22 +447,6 @@
       "pubDate": "Fri, 04 Dec 2026 06:05:43 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough ...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-      "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
-      "source": "The Block"
-    },
-    {
-      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-      "pubDate": "Fri, 04 Dec 2026 04:53:55 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect...",
       "source": "Coindesk"
     },
     {
