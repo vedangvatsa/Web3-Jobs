@@ -1,4 +1,4 @@
-import { parseCbdcOverviewBlocks, stripCbdcOverviewMarkdown } from '@/lib/cbdc-overview-format';
+import { isCbdcGeneratedPadding, parseCbdcOverviewBlocks, stripCbdcOverviewMarkdown } from '@/lib/cbdc-overview-format';
 import { isCbdcStoredParagraphJunk, sanitizeCbdcProse } from '@/lib/cbdc-prose-sanitize';
 
 /** Drop scrape and site-chrome paragraphs from stored catalog goals; rebuild markdown. */
@@ -9,13 +9,13 @@ export function scrubCbdcGoalsMarkdown(goals: string): string {
   const { introParagraphs, sections } = parseCbdcOverviewBlocks(raw);
   const intro = introParagraphs
     .map((p) => sanitizeCbdcProse(p))
-    .filter((p) => p && !isCbdcStoredParagraphJunk(p));
+    .filter((p) => p && !isCbdcStoredParagraphJunk(p) && !isCbdcGeneratedPadding(p));
 
   const cleanSections = sections.map((section) => ({
     heading: section.heading,
     paragraphs: section.paragraphs
       .map((p) => sanitizeCbdcProse(p))
-      .filter((p) => p && !isCbdcStoredParagraphJunk(p)),
+      .filter((p) => p && !isCbdcStoredParagraphJunk(p) && !isCbdcGeneratedPadding(p)),
   }));
 
   const introBlock = intro.join('\n\n');

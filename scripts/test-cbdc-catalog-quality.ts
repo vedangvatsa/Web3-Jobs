@@ -167,6 +167,15 @@ for (const row of catalog) {
     re.lastIndex = 0;
   }
 
+  for (const [re, label] of [
+    [/ledger branding is secondary/i, 'ledger-branding-instruction'],
+    [/unless a separate multi-cbdc project is named/i, 'multi-cbdc-writer-note'],
+    [/public materials go back to \d{4}/i, 'public-materials-writer-note'],
+  ] as const) {
+    assert.ok(!re.test(markdown), `${row.slug}: instruction-style padding (${label})`);
+    re.lastIndex = 0;
+  }
+
   const storedBlocks = parseCbdcOverviewBlocks(row.goals || '');
   const storedParas = [
     ...storedBlocks.introParagraphs,

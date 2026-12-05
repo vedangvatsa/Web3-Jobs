@@ -32,6 +32,9 @@ export const CBDC_EDITORIAL_INSTRUCTION_PATTERNS: RegExp[] = [
   /\bnot merely exist\b/i,
   /\bhas to beat that\b/i,
   /\bcitable artefact\b/i,
+  /\bledger branding is secondary\b/i,
+  /\bpublic materials go back to\b/i,
+  /\bunless a separate multi-cbdc project is named\b/i,
 ];
 
 export function findCbdcEditorialInstructions(text: string): string | null {

@@ -135,6 +135,19 @@ export function isCbdcTemplateBoilerplate(paragraph: string): boolean {
   );
 }
 
+/** Legacy word-count filler that read like CMS or writer instructions — never render. */
+export function isCbdcInstructionLeakParagraph(paragraph: string): boolean {
+  const t = paragraph.trim();
+  if (!t) return false;
+  return (
+    /unless a separate multi-cbdc project is named/i.test(t) ||
+    /public materials go back to \d{4}/i.test(t) ||
+    /ledger branding is secondary/i.test(t) ||
+    /if people ever use it day to day, that will come from merchant acceptance/i.test(t) ||
+    (/legal tender, holding limits, wallet recovery/i.test(t) && /ledger branding is secondary/i.test(t))
+  );
+}
+
 /** Generated local-market padding. Strip from stored intros so it is not treated as researched copy. */
 export function isCbdcGeneratedPadding(paragraph: string): boolean {
   const t = paragraph.trim();
@@ -149,10 +162,7 @@ export function isCbdcGeneratedPadding(paragraph: string): boolean {
     /is (?:research|pilot|proof of concept|cancelled|paused|launched) wholesale work/i.test(t) ||
     /cross-border tests attached to .+ are a corridor experiment/i.test(t) ||
     /banks and financial-market infrastructures are the users, not shops/i.test(t) ||
-    /unless a separate multi-cbdc project is named/i.test(t) ||
-    /Public materials go back to \d{4}/i.test(t) ||
-    /Legal tender, holding limits, wallet recovery/i.test(t) ||
-    /If people ever use it day to day/i.test(t) ||
+    isCbdcInstructionLeakParagraph(t) ||
     /Published summaries (?:list|name|cite)/i.test(t) ||
     /The programme is in .+ status as a/i.test(t) ||
     /Governance is described as/i.test(t) ||
@@ -323,32 +333,30 @@ function localMarketContextParagraphs(cbdc: CbdcProfile, name: string): string[]
     );
   }
 
-  const scope: string[] = [];
   if (year && status !== 'cancelled' && status !== 'paused') {
-    scope.push(`Public materials go back to ${year}.`);
+    lead.push(`Official disclosures since ${year} remain the baseline for how ${name} is described.`);
   }
   if (cbdc.crossBorderProject) {
-    scope.push(
-      `A cross-border or multi-central-bank strand exists. That is a corridor experiment, not proof of a domestic household wallet.`
+    lead.push(
+      `Cross-border trials sit alongside domestic work. They test corridor settlement; they do not by themselves mean a household wallet is live.`
     );
   } else if (country.includes(',')) {
-    scope.push(
-      `More than one jurisdiction is named, so ${name} is a joint experiment rather than a single-country household wallet.`
+    lead.push(
+      `Several jurisdictions are named in the public record, so ${name} is tracked as a joint programme rather than a single-country retail launch.`
     );
-  } else {
-    scope.push(`Unless a separate multi-CBDC project is named, the published story is still about ${country}.`);
   }
 
-  const policyA = [
-    `Legal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary.`,
-    `${name} is described as ${type || 'digital'} central-bank money. It is not a crypto token issued by a private firm.`,
-  ];
-  const policyB = [
-    `If people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.`,
-  ];
+  lead.push(
+    `${name} would be ${type || 'digital'} central-bank money if issued, not a private crypto token. Parliament, the ${bank}, and supervised banks still decide legal tender status, holding limits, wallet access, and how intermediaries participate.`
+  );
+  if (!wholesale && status !== 'cancelled' && status !== 'paused') {
+    lead.push(
+      `Day-to-day use would depend on merchant acceptance, bank distribution rules, and any caps on holdings, not on a single announcement.`
+    );
+  }
 
-  return [lead, scope, policyA, policyB]
-    .map((bits) => sanitizeCbdcProse(bits.join(' ')))
+  return lead
+    .map((p) => sanitizeCbdcProse(p))
     .filter((p) => p.length >= 40 && !isCbdcIntroJunk(p));
 }
 
@@ -601,8 +609,10 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
     cbdcOverviewWordCount(stripCbdcOverviewMarkdown(composeOverview(paras, sections)));
 
   const finish = (paras: string[], sections: { heading: string; paragraphs: string[] }[]) => {
-    const cited = citeBareOverview(cbdc, paras, sections, name);
-    return sanitizeOverviewMarkdown(composeOverview(cited.intro, cited.sections));
+    const readerIntro = paras.filter((p) => !isCbdcInstructionLeakParagraph(p));
+    const cited = citeBareOverview(cbdc, readerIntro, sections, name);
+    const cleanIntro = cited.intro.filter((p) => !isCbdcInstructionLeakParagraph(p));
+    return sanitizeOverviewMarkdown(composeOverview(cleanIntro, cited.sections));
   };
 
   if (intro.length > 0 && wordCountOf(intro, customSections) >= minWords) {
