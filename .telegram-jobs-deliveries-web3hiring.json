@@ -10764,5 +10764,122 @@
     "slotKey": "2026-12-05:afternoon",
     "messageId": 16703,
     "sentAt": "2026-12-05T12:31:23.396Z"
+  },
+  "03aa6cbc-e080-44f1-92c3-ab8e5168550c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T12:31:31.900Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "ed7bce35-46bb-448a-a4e3-25df7bddc8d5",
+          "title": "Project & Account Manager (PR)",
+          "company": "Trilitech",
+          "link": "https://jobs.ashbyhq.com/trilitech/ed7bce35-46bb-448a-a4e3-25df7bddc8d5",
+          "date": "2026-11-17T13:01:45.843+00:00",
+          "source": "Ashby: Trilitech [trilitech]",
+          "location": "London",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls351"
+        },
+        "key": "ed7bce35-46bb-448a-a4e3-25df7bddc8d5",
+        "slug": "sls351",
+        "url": "https://hashtagweb3.com/sls351?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Trilitech",
+        "title": "Project & Account Manager"
+      },
+      {
+        "snapshot": {
+          "id": "3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+          "title": "Security Operations Manager",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+          "date": "2026-12-01T10:59:26.327Z",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec144"
+        },
+        "key": "3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+        "slug": "sec144",
+        "url": "https://hashtagweb3.com/sec144?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Security Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8383411",
+          "title": "Corporate Systems Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+          "date": "2026-12-01T03:00:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA",
+          "department": "Enterprise Technology Division",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "int71"
+        },
+        "key": "8383411",
+        "slug": "int71",
+        "url": "https://hashtagweb3.com/int71?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Corporate Systems Intern"
+      },
+      {
+        "snapshot": {
+          "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+          "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+          "company": "Ripio",
+          "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+          "date": "2026-12-02T19:21:31.000Z",
+          "dateVerified": true,
+          "dateSource": "Teamtailor.jobs.rss",
+          "source": "Teamtailor: Ripio [ripio]",
+          "location": "São Paulo, Brazil (Remote)",
+          "department": "Compliance",
+          "active": true,
+          "slug": "cmp236"
+        },
+        "key": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+        "slug": "cmp236",
+        "url": "https://hashtagweb3.com/cmp236?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripio",
+        "title": "🇧🇷 Compliance Analyst Senior"
+      },
+      {
+        "snapshot": {
+          "id": "8051fd72-451d-4f29-8aa5-3953031ecab0",
+          "title": "Product Engineer",
+          "company": "Augustus",
+          "link": "https://jobs.ashbyhq.com/Augustus/8051fd72-451d-4f29-8aa5-3953031ecab0",
+          "date": "2026-11-16T14:44:48.779+00:00",
+          "source": "Ashby: Augustus [Augustus]",
+          "location": "Berlin",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm408"
+        },
+        "key": "8051fd72-451d-4f29-8aa5-3953031ecab0",
+        "slug": "pm408",
+        "url": "https://hashtagweb3.com/pm408?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Augustus",
+        "title": "Product Engineer"
+      }
+    ],
+    "message": "- Trilitech is hiring <a href=\"https://hashtagweb3.com/sls351?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project &amp; Account Manager</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Operations Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int71?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Corporate Systems Intern</a>\n- Ripio is hiring <a href=\"https://hashtagweb3.com/cmp236?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">🇧🇷 Compliance Analyst Senior</a>\n- Augustus is hiring <a href=\"https://hashtagweb3.com/pm408?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineer</a>",
+    "slotKey": "2026-12-05:afternoon"
   }
 }
