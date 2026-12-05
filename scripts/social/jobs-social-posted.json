@@ -244716,6 +244716,35 @@
       "verification": "verified",
       "postId": "6b137127553e4aa09cdc2072",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534799894092468226"
+    },
+    {
+      "slug": "mgr184",
+      "company": "Chainalysis",
+      "title": "Category Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-05T02:01:01.944Z",
+      "expectedText": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/fb",
+      "snapshot": {
+        "id": "c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "title": "Category Manager",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "date": "2026-11-12T17:20:25.698+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote - USA",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Corporate Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr184"
+      },
+      "payload": {
+        "message": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/fb",
+        "link": "https://hashtagweb3.com/mgr184/fb"
+      },
+      "attemptId": "8b573222-33bd-4586-a3fd-426ff8dd0dd9",
+      "verification": "creating"
     }
   ]
 }
