@@ -244556,7 +244556,8 @@
       },
       "account": "channel:product",
       "attemptId": "25e6fd8e-649d-4bc1-829c-c6a8f3b33d0b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1bc12734346a9b0a7875d8ff502bd84d5d133f6f"
     }
   ]
 }
