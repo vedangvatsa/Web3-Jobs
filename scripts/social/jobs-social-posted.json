@@ -246260,6 +246260,46 @@
       "attemptId": "df1ac2f4-3417-4e22-b68d-dcbd206bf25e",
       "verification": "verified",
       "postId": "0x1cd5cc076b5c3f82665c8b09113866aa6b283d85"
+    },
+    {
+      "slug": "sls344",
+      "company": "Block",
+      "title": "Business Development Representative",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T03:58:32.850Z",
+      "expectedText": "Block is hiring Business Development Representative: https://hashtagweb3.com/sls344/li",
+      "snapshot": {
+        "id": "5479862008",
+        "title": "Business Development Representative",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5479862008?gh_jid=5479862008",
+        "date": "2026-11-25T13:28:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "London, United Kingdom",
+        "department": "20213 S&M - Sales - Square Outside",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls344"
+      },
+      "payload": {
+        "text": "Block is hiring Business Development Representative: https://hashtagweb3.com/sls344/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls344/li",
+          "title": "Business Development Representative at Block | Hashtag Web3",
+          "description": "Join Block as Business Development Representative. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls344.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "3015f562-41bf-4405-81e1-97be7327a30e",
+      "verification": "creating"
     }
   ]
 }
