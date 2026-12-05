@@ -250925,6 +250925,40 @@
       "attemptId": "7cedb825-95d9-46b6-be17-a825459ff30b",
       "verification": "verified",
       "postId": "0x9c3fe712d86bd870b1167bc57a09e10395fffa65"
+    },
+    {
+      "slug": "eng784",
+      "company": "StraitsX",
+      "title": "Engineering Manager, Unified API",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T16:13:35.269Z",
+      "expectedText": "StraitsX is hiring Engineering Manager, Unified API\n\nhttps://hashtagweb3.com/eng784/fc",
+      "snapshot": {
+        "id": "5035560101",
+        "title": "Engineering Manager, Unified API",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5035560101",
+        "date": "2026-11-13T02:51:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Jakarta, Indonesia",
+        "department": "STX - Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng784"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Engineering Manager, Unified API\n\nhttps://hashtagweb3.com/eng784/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng784/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "00ebd707-eb01-47e2-b644-b21fe803029e",
+      "verification": "creating"
     }
   ]
 }
