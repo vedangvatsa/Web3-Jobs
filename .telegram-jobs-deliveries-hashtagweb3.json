@@ -6326,7 +6326,7 @@
     "sentAt": "2026-12-04T19:49:16.294Z"
   },
   "515e4761-5559-44ed-ac5e-eb34fddb58e7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T03:56:57.586Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -6440,6 +6440,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/sls327?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SEA P2P Business Development Specialist</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng783?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Site Reliability Engineer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/as3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Scientist</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int77?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Investor Relations Intern</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/ob15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Onboarding Analyst</a>",
-    "slotKey": "2026-12-05:morning"
+    "slotKey": "2026-12-05:morning",
+    "messageId": 156654,
+    "sentAt": "2026-12-05T03:57:05.739Z"
   }
 }
