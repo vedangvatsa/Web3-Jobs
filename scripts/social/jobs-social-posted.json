@@ -252622,7 +252622,8 @@
         "description": "Join Hut 8 as Principal, Electrical SME. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "e95e0b43-1f4a-4fe9-8db9-264a0ea91e2b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3xdipbkuu2d"
     }
   ]
 }
