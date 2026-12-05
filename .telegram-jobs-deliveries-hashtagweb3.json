@@ -6324,5 +6324,122 @@
     "slotKey": "2026-12-04:evening",
     "messageId": 156649,
     "sentAt": "2026-12-04T19:49:16.294Z"
+  },
+  "515e4761-5559-44ed-ac5e-eb34fddb58e7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T03:56:57.586Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5030329101",
+          "title": "SEA P2P Business Development Specialist",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5030329101",
+          "date": "2026-11-19T22:24:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "APAC - Remote",
+          "department": "Fiat Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls327"
+        },
+        "key": "5030329101",
+        "slug": "sls327",
+        "url": "https://hashtagweb3.com/sls327?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "SEA P2P Business Development Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5026840101",
+          "title": "Site Reliability Engineer",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5026840101",
+          "date": "2026-11-13T01:25:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia",
+          "department": "STX - Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng783"
+        },
+        "key": "5026840101",
+        "slug": "eng783",
+        "url": "https://hashtagweb3.com/eng783?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Site Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "db8831de-af2d-4c74-a6d7-2652984e176f",
+          "title": "AI Scientist",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/db8831de-af2d-4c74-a6d7-2652984e176f",
+          "date": "2026-11-11T20:11:07.444+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "as3"
+        },
+        "key": "db8831de-af2d-4c74-a6d7-2652984e176f",
+        "slug": "as3",
+        "url": "https://hashtagweb3.com/as3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "AI Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "8421891",
+          "title": "Investor Relations Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
+          "date": "2026-12-01T03:00:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "Investor Relations and Financial Planning",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "int77"
+        },
+        "key": "8421891",
+        "slug": "int77",
+        "url": "https://hashtagweb3.com/int77?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Investor Relations Intern"
+      },
+      {
+        "snapshot": {
+          "id": "5028392101",
+          "title": "Onboarding Analyst - US",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5028392101",
+          "date": "2026-11-05T05:21:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "USA",
+          "department": "Compliance",
+          "active": true,
+          "salary": "$60k – $80k/yr",
+          "dateVerified": true,
+          "slug": "ob15"
+        },
+        "key": "5028392101",
+        "slug": "ob15",
+        "url": "https://hashtagweb3.com/ob15?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Onboarding Analyst"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/sls327?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SEA P2P Business Development Specialist</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng783?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Site Reliability Engineer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/as3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Scientist</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int77?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Investor Relations Intern</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/ob15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Onboarding Analyst</a>",
+    "slotKey": "2026-12-05:morning"
   }
 }
