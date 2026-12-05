@@ -248201,6 +248201,41 @@
       "attemptId": "0b36ad41-d4fb-4db8-99a8-9e3279ffdd74",
       "verification": "verified",
       "postId": "0x997979314dae658dcd91aabe86af594c817e545a"
+    },
+    {
+      "slug": "aso114",
+      "company": "Ramp",
+      "title": "Associate, GTM Finance",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T09:24:55.368Z",
+      "expectedText": "Ramp is hiring Associate, GTM Finance\n\nhttps://hashtagweb3.com/aso114/fc",
+      "snapshot": {
+        "id": "b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "title": "Associate, GTM Finance",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "date": "2026-11-23T18:02:43.597+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso114"
+      },
+      "payload": {
+        "text": "Ramp is hiring Associate, GTM Finance\n\nhttps://hashtagweb3.com/aso114/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/aso114/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "49b07dad-4d47-469e-b720-c46f46ebe33d",
+      "verification": "creating"
     }
   ]
 }
