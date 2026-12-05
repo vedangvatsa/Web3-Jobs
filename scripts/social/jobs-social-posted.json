@@ -252562,6 +252562,34 @@
       "verification": "pending",
       "postId": "6b148d771835e1e9e9efcf0f",
       "error": "Buffer X publish failed for 6b148d771835e1e9e9efcf0f: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "es3",
+      "company": "Hut 8",
+      "title": "Principal, Electrical SME",
+      "platform": "threads",
+      "postedAt": "2026-12-05T22:17:23.032Z",
+      "expectedText": "Hut 8 is hiring Principal, Electrical SME: https://hashtagweb3.com/es3/th",
+      "snapshot": {
+        "id": "5457199008",
+        "title": "Principal, Electrical SME",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457199008",
+        "date": "2026-11-09T16:59:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Nueces County, TX",
+        "department": "Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "es3"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Electrical SME: https://hashtagweb3.com/es3/th",
+        "link_attachment": "https://hashtagweb3.com/es3/th"
+      },
+      "attemptId": "c5f98361-cb6c-4ec9-a7ce-4365d0084309",
+      "verification": "creating"
     }
   ]
 }
