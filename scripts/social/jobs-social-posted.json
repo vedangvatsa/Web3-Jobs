@@ -247101,7 +247101,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "c240dc3b-09d0-461e-8af6-501f5ecaad4b",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b138df4553e4aa09ce7dc09"
     }
   ]
 }
