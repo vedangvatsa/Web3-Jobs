@@ -245943,7 +245943,8 @@
       },
       "account": "channel:build",
       "attemptId": "30f80731-a0f0-46e8-a28e-b44bd631dcca",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6c7a55665fb84e0c3adb9e1e3dc66439dcba87db"
     }
   ]
 }
