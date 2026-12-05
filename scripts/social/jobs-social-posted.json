@@ -250818,7 +250818,8 @@
       },
       "account": "channel:build",
       "attemptId": "6ef8efde-c4fd-43a2-8c6d-1a3e3bcc6fa1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd07fc41e8fe6bd876eecd63b8efed0abe6e83855"
     }
   ]
 }
