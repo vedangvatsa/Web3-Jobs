@@ -1811,5 +1811,36 @@
     "slotKey": "2026-12-05:afternoon",
     "messageId": 156658,
     "sentAt": "2026-12-05T12:32:21.963Z"
+  },
+  "3a87862d-bc5b-4567-8fd3-32f1b901f243": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T22:22:35.784Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Tether reports $1.5 billion Q3 profit and $7.95 billion reserves",
+        "summary": "US Treasury bills and reverse repurchase agreements provided most of the company's quarterly income.",
+        "link": "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion"
+      },
+      {
+        "index": -1,
+        "headline": "Y Combinator Seeks Startups for Crypto and AI Projects",
+        "summary": "The accelerator is looking for blockchain tools focused on AI funding, stablecoins, and software agent infrastructure.",
+        "link": "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Y Combinator's October crypto request puts AI fundraising and agent tools at the center"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC discusses legal liability for autonomous trading software",
+        "summary": "Regulators and experts debated who is responsible when AI agents violate market rules during trading.",
+        "link": "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Frontier Forum presses who is liable when AI agents trade"
+      }
+    ],
+    "slotKey": "2026-12-05:evening"
   }
 }
