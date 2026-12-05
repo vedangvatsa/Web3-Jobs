@@ -247208,6 +247208,35 @@
       "attemptId": "f252015d-dd17-4b47-a1b5-0916ee01f2d4",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "usfc",
+      "company": "Crypto.com",
+      "title": "U.S. Financial Controller",
+      "platform": "threads",
+      "postedAt": "2026-12-05T09:20:39.833Z",
+      "expectedText": "Crypto​.com is hiring U.S. Financial Controller: https://hashtagweb3.com/usfc/th",
+      "snapshot": {
+        "id": "6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+        "title": "U.S. Financial Controller",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+        "date": "2026-11-23T19:09:53.312Z",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Chicago,IL)",
+        "workplaceType": "hybrid",
+        "department": "Corporate",
+        "salary": "USD 150,000 - USD 200,000 per year",
+        "active": true,
+        "dateVerified": true,
+        "slug": "usfc"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring U.S. Financial Controller: https://hashtagweb3.com/usfc/th",
+        "link_attachment": "https://hashtagweb3.com/usfc/th"
+      },
+      "attemptId": "669845db-05f1-432d-a80c-b60629189087",
+      "verification": "creating"
     }
   ]
 }
