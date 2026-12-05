@@ -247143,7 +247143,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "8d498583-6048-4781-a856-a420dfc02386",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b138e14a9e9f3efc0fd36a2"
     }
   ]
 }
