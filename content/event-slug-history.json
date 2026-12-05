@@ -562,24 +562,11 @@
       "sidequest-explore-mumbai"
     ]
   },
-  "india-luma-xuofsg0p": {
-    "slug": "xuofsg0p",
-    "aliases": [
-      "near-quantus-happy-hour"
-    ]
-  },
   "india-luma-ub56pe38": {
     "slug": "foihackathon",
     "aliases": [
       "frontier-of-intelligence-hackathon",
       "ub56pe38"
-    ]
-  },
-  "india-luma-5u1evsou": {
-    "slug": "brunchmumbai",
-    "aliases": [
-      "builders-brunch-mumbai",
-      "5u1evsou"
     ]
   },
   "india-luma-tswdcctj": {
@@ -612,13 +599,6 @@
     "aliases": [],
     "canonicalId": "premier-gbshow"
   },
-  "luma-evt-b6kmwqzyuuetkip": {
-    "slug": "freesociety",
-    "aliases": [
-      "free-society-hackathon",
-      "freesocietyhackathon"
-    ]
-  },
   "curated-shanhaiwoo-mumbai-extension-2026": {
     "slug": "shanhaiwoo-mumbai-extension",
     "aliases": []
@@ -626,12 +606,6 @@
   "curated-alchemy-devcon-meetings-2026": {
     "slug": "alchemy-devcon-meetings",
     "aliases": []
-  },
-  "india-luma-kfh8wkql": {
-    "slug": "stealthdinner",
-    "aliases": [
-      "notneils-stealth-founder-dinner"
-    ]
   },
   "curated-dev3pack-career-fair-2026": {
     "slug": "dev3pack-devcon-career-fair",
@@ -653,18 +627,6 @@
   },
   "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
     "slug": "bitcoin-seoul-privacy-edition",
-    "aliases": []
-  },
-  "discovery-evt-mC0qvi7LT4zh1da": {
-    "slug": "devcon-builders-evening-canton-x-ledger-x-openzeppelin",
-    "aliases": []
-  },
-  "discovery-evt-7zy6MxoDBJx7klg": {
-    "slug": "mastering-bitcoin-mb-cohort-season-8-orientation-session",
-    "aliases": []
-  },
-  "mu-316893847": {
-    "slug": "socratic-seminar-bitcoinamsterdam-november-5",
     "aliases": []
   },
   "mu-312669067": {
@@ -1107,30 +1069,12 @@
     "slug": "cafecompute",
     "aliases": []
   },
-  "ibw-luma-evt-KAttU3Qk9jmQdfG": {
-    "slug": "coffeex",
-    "aliases": []
-  },
-  "ibw-luma-evt-kGC3kShrdk8B6Ip": {
-    "slug": "womenweb3",
-    "aliases": [
-      "womens-networking"
-    ]
-  },
   "ibw-luma-evt-VLyTum0FswtPeAH": {
     "slug": "foundervc",
     "aliases": []
   },
-  "ibw-luma-evt-W3bxtS9mKSeIwVK": {
-    "slug": "deepflow",
-    "aliases": []
-  },
   "ibw-luma-evt-hIZnQMK5SVTWgj8": {
     "slug": "ctparty",
-    "aliases": []
-  },
-  "ibw-luma-evt-EjZWupM0D19CQZ8": {
-    "slug": "zkfriends",
     "aliases": []
   },
   "ibw-luma-evt-d7PXEaGekwoGpzw": {
@@ -1177,14 +1121,6 @@
     "slug": "pizzaprotocols",
     "aliases": []
   },
-  "ibw-luma-evt-H9Bv5SoWd40O8eC": {
-    "slug": "practicalprivacy",
-    "aliases": []
-  },
-  "ibw-luma-evt-kGt7AWmF9nKwHHT": {
-    "slug": "zcashforum",
-    "aliases": []
-  },
   "ibw-luma-evt-KFAiFGbSf0EbFnU": {
     "slug": "indiahouse",
     "aliases": []
@@ -1203,14 +1139,6 @@
   },
   "luma-crypto-3Mznc44ZsOJ4MS5": {
     "slug": "build-breabui",
-    "aliases": []
-  },
-  "luma-crypto-T2tQkKnZEqXWxYO": {
-    "slug": "superteam-sti",
-    "aliases": []
-  },
-  "luma-crypto-vU811G7xGdKFIos": {
-    "slug": "build-brea3",
     "aliases": []
   },
   "luma-crypto-3v83XedpM49zqTy": {
@@ -1498,32 +1426,6 @@
   },
   "ibw-cu2jm5bn": {
     "slug": "smokingsummit",
-    "aliases": []
-  },
-  "ibw-t3u5q76p": {
-    "slug": "tachibtc",
-    "aliases": [
-      "tachi-btc-hacker-shop-devcon-edition"
-    ]
-  },
-  "ibw-bunkerautoresearch": {
-    "slug": "bunkerauto",
-    "aliases": []
-  },
-  "ibw-545iup8w": {
-    "slug": "tangemhouse",
-    "aliases": []
-  },
-  "ibw-pwpukays": {
-    "slug": "risex",
-    "aliases": []
-  },
-  "ibw-4jt54kqx": {
-    "slug": "devcongirlies",
-    "aliases": []
-  },
-  "ibw-4hcsc1r3": {
-    "slug": "arkadian",
     "aliases": []
   },
   "ibw-mgxg6ko8": {
@@ -4511,12 +4413,16 @@
     "aliases": []
   },
   "premier-ai-web3-healthcare-forum": {
-    "slug": "ai-web3-healthcare-forum-tbilisi",
-    "aliases": []
+    "slug": "ai-web3-healthcare-forum-2026",
+    "aliases": [
+      "ai-web3-healthcare-forum-tbilisi"
+    ]
   },
   "premier-affiliate-world-asia": {
-    "slug": "affiliate-world-asia-dubai",
-    "aliases": []
+    "slug": "affiliate-world-asia-2026",
+    "aliases": [
+      "affiliate-world-asia-dubai"
+    ]
   },
   "premier-private-wealth-funds-forum": {
     "slug": "private-wealth-funds-forum-abu-dhabi",
@@ -4667,8 +4573,10 @@
     "aliases": []
   },
   "premier-digital-assets-week-hong-kong": {
-    "slug": "digital-assets-week-hong-kong-dubai",
-    "aliases": []
+    "slug": "digital-assets-week-hong-kong-2027",
+    "aliases": [
+      "digital-assets-week-hong-kong-dubai"
+    ]
   },
   "premier-28th-nextgen-payments-regtech-forum": {
     "slug": "28th-nextgen-payments-regtech-forum-zurich",
@@ -4695,8 +4603,10 @@
     "aliases": []
   },
   "premier-ftt-lending-london": {
-    "slug": "ftt-lending-london-austin",
-    "aliases": []
+    "slug": "ftt-lending-london-2027",
+    "aliases": [
+      "ftt-lending-london-austin"
+    ]
   },
   "premier-t3-technology-conference": {
     "slug": "t3-technology-conference-las-vegas",
@@ -4783,8 +4693,10 @@
     "aliases": []
   },
   "premier-6th-fintech-week-expo": {
-    "slug": "6th-fintech-week-expo-tille",
-    "aliases": []
+    "slug": "fintech-week-expo-paris-2027",
+    "aliases": [
+      "6th-fintech-week-expo-tille"
+    ]
   },
   "premier-cyprus-fintech-week": {
     "slug": "cyprus-fintech-week-geroskipou",
@@ -4807,16 +4719,22 @@
     "aliases": []
   },
   "premier-wfis-vietnam": {
-    "slug": "wfis-vietnam-nairobi",
-    "aliases": []
+    "slug": "wfis-vietnam-2027",
+    "aliases": [
+      "wfis-vietnam-nairobi"
+    ]
   },
   "premier-bitcoin-treasuries-conference-uk": {
-    "slug": "bitcoin-treasuries-conference-uk-new-york",
-    "aliases": []
+    "slug": "bitcoin-treasuries-conference-uk-2027",
+    "aliases": [
+      "bitcoin-treasuries-conference-uk-new-york"
+    ]
   },
   "premier-money-expo-hong-kong": {
-    "slug": "money-expo-hong-kong-mexico-city",
-    "aliases": []
+    "slug": "money-expo-hong-kong-2027",
+    "aliases": [
+      "money-expo-hong-kong-mexico-city"
+    ]
   },
   "premier-financial-grc-summit": {
     "slug": "financial-grc-summit-oak-brook",
@@ -4827,16 +4745,20 @@
     "aliases": []
   },
   "premier-credit-collections-summit-asia": {
-    "slug": "credit-collections-summit-asia-amsterdam",
-    "aliases": []
+    "slug": "credit-collections-summit-asia-2027",
+    "aliases": [
+      "credit-collections-summit-asia-amsterdam"
+    ]
   },
   "premier-cyberx-bahrain": {
     "slug": "cyberx-bahrain-manama",
     "aliases": []
   },
   "premier-usa-fintech-conference": {
-    "slug": "usa-fintech-conference-milan",
-    "aliases": []
+    "slug": "usa-fintech-conference-2027",
+    "aliases": [
+      "usa-fintech-conference-milan"
+    ]
   },
   "premier-cfc-stmoritz-2027": {
     "slug": "cfc-st-moritz-2027",
