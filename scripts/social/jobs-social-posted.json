@@ -250261,7 +250261,8 @@
       },
       "account": "channel:product",
       "attemptId": "9d483386-850f-44c5-bae3-94d9d6705a4d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe118066708d66dab786f07ad51d07b6e4e06d1a9"
     }
   ]
 }
