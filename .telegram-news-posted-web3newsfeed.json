@@ -143,6 +143,9 @@
   "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nbubill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -431,6 +434,12 @@
   "South Korea's president orders a review of a government-wide cybersecurity czar",
   "Binance Withdraws 7,499 Bitcoin From SAFU Emergency Reserve",
   "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack",
+  "Ukraine's Central Bank Objects to Proposed Crypto Law",
+  "Ukraine Central Bank Opposes Crypto Bill Cleared for Second Reading",
+  "BitGo launches institutional Bitcoin staking through Stacks",
+  "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients",
+  "Mercado Bitcoin resumes account access after $46 million hack",
+  "Mercado Bitcoin to restore account access Monday after $46M hack",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -574,5 +583,8 @@
   "fp:center|clear|dec1|december1|ether|exchang|moscow|national|offer|through",
   "fp:act|approv|approve16|cap|council|effect|from25|governanc|holder|issuanc",
   "fp:agency|breach|central|cit|creation|cybersecurity|czar|domestic|government|hack",
-  "fp:499|63b|asset|binanc|btc|cover|emergency|hack|loss|moves7"
+  "fp:499|63b|asset|binanc|btc|cover|emergency|hack|loss|moves7",
+  "fp:access|approv|bank|bill|central|cit|clear|committe|concern|draft",
+  "fp:bitgo|bond|client|earn|institution|institutional|month|pair|requirement|reward",
+  "fp:46m|access|account|balanc|can|dat|enabl|exchang|hack|later"
 ]
