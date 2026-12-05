@@ -245495,7 +245495,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "bfef1691-aae8-4045-baf2-11d2448c787d",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b13720ea9e9f3efc0f21427"
     }
   ]
 }
