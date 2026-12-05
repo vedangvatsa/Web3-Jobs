@@ -26,7 +26,7 @@ function fullGates(): void {
   run('npx tsx scripts/test-site-catalog-integrity.ts');
   run('npx tsx scripts/check-slug-collisions.ts');
   run('npx tsx scripts/check-sitemap-slugs.ts');
-  run('npx tsx scripts/check-event-map-cities.ts');
+  run('npm run test:maps');
 }
 
 function fastGates(): void {

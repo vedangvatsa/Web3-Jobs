@@ -126,7 +126,7 @@ function MapContents({ places, cities, selectedCity, focused, focusRequest, view
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       map.invalidateSize({ pan: false, animate: false });
-      map.attributionControl.setPrefix(false);
+      map.attributionControl?.setPrefix(false);
       const animate = initialized.current;
       initialized.current = true;
       if (focused) focusPlace(focused, animate);
