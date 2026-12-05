@@ -2013,5 +2013,42 @@
     "slotKey": "2026-12-05:morning",
     "messageId": 193636,
     "sentAt": "2026-12-05T03:57:44.862Z"
+  },
+  "d6639f6d-d320-4b7d-b0c5-1a79e4c929bb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T12:31:55.333Z",
+    "stories": [
+      {
+        "index": 4,
+        "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "headline": "OpenAI reaches $50 billion in annualized revenue",
+        "summary": "Quarterly sales stagnated partly due to billing issues with two new frontier models.",
+        "event_rationale": "This covers OpenAI's financial performance metrics, distinct from general funding rounds or product releases.",
+        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch",
+        "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B"
+      },
+      {
+        "index": 6,
+        "original_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "headline": "TSMC commits additional $100 billion to Arizona chip plants",
+        "summary": "The expanded investment responds to surging global demand for advanced semiconductor manufacturing capacity.",
+        "event_rationale": "This covers physical semiconductor manufacturing expansion, distinct from software development or regulatory actions.",
+        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "source": "TechCrunch",
+        "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+      },
+      {
+        "index": 27,
+        "original_title": "Creative industries tell UK government to force AI firms to reveal training data",
+        "headline": "UK creative sector demands mandatory AI training data disclosure",
+        "summary": "A new report shows creators rarely give consent or receive compensation when their work trains generative AI.",
+        "event_rationale": "This covers UK regulatory policy demands regarding copyright and training transparency, distinct from US security standards.",
+        "link": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
+        "source": "TechXplore",
+        "originalTitle": "Creative industries tell UK government to force AI firms to reveal training data"
+      }
+    ],
+    "slotKey": "2026-12-05:afternoon"
   }
 }
