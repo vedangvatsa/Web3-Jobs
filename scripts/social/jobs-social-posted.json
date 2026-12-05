@@ -247144,7 +247144,8 @@
       "provider": "buffer",
       "attemptId": "8d498583-6048-4781-a856-a420dfc02386",
       "verification": "pending",
-      "postId": "6b138e14a9e9f3efc0fd36a2"
+      "postId": "6b138e14a9e9f3efc0fd36a2",
+      "error": "LinkedIn CVin.Bio receipt 6b138e14a9e9f3efc0fd36a2 remains pending: Buffer LinkedIn readback failed: HTTP 429; read-only reconciliation required"
     }
   ]
 }
