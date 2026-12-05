@@ -244713,7 +244713,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "10311e73-7ddf-4176-9d6a-93c3b87d87c3",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b137127553e4aa09cdc2072"
     }
   ]
 }
