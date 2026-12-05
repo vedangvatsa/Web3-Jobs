@@ -10529,7 +10529,7 @@
     "sentAt": "2026-12-05T09:19:09.319Z"
   },
   "53b07c6d-eae0-4604-a994-121244a4f664": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T09:19:10.997Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -10642,6 +10642,8 @@
       }
     ],
     "message": "- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng795?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">2027 Environmental Health &amp; Safety Engineer Intern-Afton Texas</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Argentina</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/sls579?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Business Development Lead</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/sec182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Application Security Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/arc25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Payments</a>",
-    "slotKey": "2026-12-05:morning"
+    "slotKey": "2026-12-05:morning",
+    "messageId": 234,
+    "sentAt": "2026-12-05T09:19:13.060Z"
   }
 }
