@@ -247060,7 +247060,8 @@
       },
       "account": "channel:growth",
       "attemptId": "0f1eb3e1-0050-4529-8185-00ba82ef2fc3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe179738bdb81a6cc93b3b2ab586144a8ea6a4a9f"
     }
   ]
 }
