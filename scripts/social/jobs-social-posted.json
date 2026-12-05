@@ -248163,7 +248163,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "317fd70a-20c0-47d8-8b25-c0322f0a35c0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3c8501ab367219f4b6d89c5c71a646c45ad45128"
     }
   ]
 }
