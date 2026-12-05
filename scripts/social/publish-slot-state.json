@@ -1847,10 +1847,12 @@
         "articleSlugs": [
           "cftcframework"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-05T02:38:05.607Z",
         "buildId": "daily-20261205-47464673926-1",
-        "rolloutId": "daily-20261205-47464673926-1"
+        "rolloutId": "daily-20261205-47464673926-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-05T03:05:44.974Z"
       }
     ]
   }
