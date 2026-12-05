@@ -250226,7 +250226,8 @@
       },
       "account": "channel:ai",
       "attemptId": "fd09a561-6bc9-437d-8ed1-c9a03ade3e8b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5b6d55dcff031c0d65b54302cddeb2d66ba34397"
     }
   ]
 }
