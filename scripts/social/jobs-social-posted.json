@@ -250713,7 +250713,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "971b1f2a-eff7-4e81-92b7-e6e47aa78dec",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x330def04b1194962f6c2768616330a2c2d104680"
     }
   ]
 }
