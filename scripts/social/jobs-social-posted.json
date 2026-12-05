@@ -247631,6 +247631,41 @@
       "attemptId": "1736b4de-cced-4861-ba54-abdc280fdeb6",
       "verification": "verified",
       "postId": "0xd301994813efaa9519c695723638d1f0eeb4a4e3"
+    },
+    {
+      "slug": "usfc",
+      "company": "Crypto.com",
+      "title": "U.S. Financial Controller",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T09:20:39.833Z",
+      "expectedText": "Crypto​.com is hiring U.S. Financial Controller\n\nhttps://hashtagweb3.com/usfc/fc",
+      "snapshot": {
+        "id": "6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+        "title": "U.S. Financial Controller",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+        "date": "2026-11-23T19:09:53.312Z",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Chicago,IL)",
+        "workplaceType": "hybrid",
+        "department": "Corporate",
+        "salary": "USD 150,000 - USD 200,000 per year",
+        "active": true,
+        "dateVerified": true,
+        "slug": "usfc"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring U.S. Financial Controller\n\nhttps://hashtagweb3.com/usfc/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/usfc/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "b5aa3f7d-6c3e-48cc-b954-90ea1c1c97c9",
+      "verification": "creating"
     }
   ]
 }
