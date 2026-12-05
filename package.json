@@ -43,6 +43,7 @@
     "test:job-age:http": "node scripts/test-job-age-http.mjs && node --import tsx scripts/test-job-age-cache-http.mjs",
     "test:catalog-recovery": "tsx scripts/test-catalog-recovery.ts && tsx scripts/test-news-cache.ts && tsx scripts/test-job-by-slug-fallback.ts",
     "test:site-catalog-integrity": "tsx scripts/test-site-catalog-integrity.ts",
+    "fetch:startupcredits-deals": "tsx scripts/fetch-startupcredits-deals-cache.ts",
     "audit:startupcredits": "tsx scripts/audit-startupcredits-coverage.ts",
     "import:startupcredits": "tsx scripts/import-startupcredits-from-fyi.ts",
     "verify:grants-liveness": "tsx scripts/verify-grant-liveness.ts",

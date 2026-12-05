@@ -1,6 +1,6 @@
 # Hashtag Web3 — startup credits application pack
 
-Playbook: [startupcredits.fyi/apply.md](https://startupcredits.fyi/apply.md). Machine-readable catalog: `.cache/startupcredits-deals.json` (refreshed 2026-12-05). This track is **application intake and form drafts**, not the `grants.json` FYI import.
+Playbook: [startupcredits.fyi/apply.md](https://startupcredits.fyi/apply.md). Machine-readable catalog: `.cache/startupcredits-deals.json` (refresh: `npm run fetch:startupcredits-deals`). Paste-ready Microsoft / Mixpanel / BytePlus blocks: [`startup-credits-program-drafts.md`](./startup-credits-program-drafts.md). This track is **application intake and form drafts**, not the `grants.json` FYI import (`/grants` URLs may differ; use each program’s official apply link in the drafts).
 
 ## Do not submit until founder approves
 
