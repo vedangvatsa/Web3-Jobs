@@ -245309,7 +245309,8 @@
       },
       "account": "channel:defi",
       "attemptId": "2005fa22-6957-4699-b42e-28d816802622",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3c5607ba5fec0e2ee0b3f93bb199faed057f23a9"
     }
   ]
 }
