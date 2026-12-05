@@ -246435,6 +246435,38 @@
       "attemptId": "2cc23a82-d570-4000-a6a9-1ea47e6ceda9",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 04-Dec-26 20:04:45 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A8WfXq2c8hBOq6CEu2FuKCO\"}"
+    },
+    {
+      "slug": "dsr",
+      "company": "Alpaca",
+      "title": "Senior Data Scientist, Research",
+      "platform": "bluesky",
+      "postedAt": "2026-12-05T04:04:28.404Z",
+      "expectedText": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/bsky",
+      "snapshot": {
+        "id": "6265262004",
+        "title": "Senior Data Scientist, Research",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6265262004",
+        "date": "2026-11-19T14:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Data Science & Analytics",
+        "active": true,
+        "dateVerified": true,
+        "slug": "dsr"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/bsky",
+        "linkUrl": "https://hashtagweb3.com/dsr/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/dsr.png?v=8",
+        "company": "Alpaca",
+        "title": "Senior Data Scientist, Research",
+        "description": "Join Alpaca as Senior Data Scientist, Research. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "e35ac4f6-6297-4c96-9cd1-ffc3aa1ec0a8",
+      "verification": "creating"
     }
   ]
 }
