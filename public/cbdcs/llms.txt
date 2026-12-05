@@ -63,7 +63,7 @@
 - [Digital Tenge](https://hashtagweb3.com/digital-tenge): Kazakhstan. Launched. Retail. Kazakhstan's Digital Tenge is in full-scale circulation on the National Payment Corporation platform, with 2026 NBK rules on issuance and.
 - [Digital Tenge](https://hashtagweb3.com/tenge): Kazakhstan. Proof of concept. Wholesale. Digital Tenge is proof of concept wholesale CBDC work in Kazakhstan.
 - [Digital Won](https://hashtagweb3.com/digital-won): South Korea. Cancelled. Retail. The Bank of Korea completed the second phase of its retail central bank digital currency (CBDC) simulations in late June and today shared.
-- [Digital Yen](https://hashtagweb3.com/digital-yen): Japan. Pilot. Retail. BOJ retail digital yen pilot continues. June 2026 report found no fatal technical barrier. No issuance plan.
+- [Digital Yen](https://hashtagweb3.com/digital-yen): Japan. Research. Retail. BOJ runs a technical pilot since 2023 but has no retail issuance plan. June 2026 tests; design work toward spring 2027.
 - [Digital zloty](https://hashtagweb3.com/digital-zloty): Poland. Research. Retail. In May 2021 the NBP published a special CBDC report
 - [Dinero electronico](https://hashtagweb3.com/dinero-electronico): Ecuador. Cancelled. Retail. Ecuador was the first country to issue a digital currency (the so-called dinero electronico, or DE) in 2014. Widely mistrusted by citizens.
 - [Dominican Republic CBDC](https://hashtagweb3.com/dominican-republic): Dominican Republic. Research. Retail. Dominican Republic CBDC is research retail CBDC work in Dominican Republic.

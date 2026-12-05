@@ -226,6 +226,18 @@ for (const row of catalog) {
       `${row.slug}: research status but overview describes a nationwide launch date`
     );
   }
+  if (/\bno plan to issue\b|\bno current issuance plan\b/i.test(prose)) {
+    assert.notEqual(
+      row.status,
+      'Launched',
+      `${row.slug}: launched status but overview says no issuance plan`
+    );
+    assert.notEqual(
+      row.status,
+      'Pilot',
+      `${row.slug}: pilot status conflicts with official no-issuance language in overview`
+    );
+  }
 }
 
 assert.equal(genericNames, 0, `generic digitalCurrency rows: ${genericNames}`);
