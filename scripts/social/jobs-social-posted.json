@@ -248883,6 +248883,39 @@
       "attemptId": "b64dfb2f-5066-48bc-852a-c5f33a764cb8",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 04:32:06 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AiJvG9oKNM44E1StRb8pNJS\"}"
+    },
+    {
+      "slug": "pm331",
+      "company": "TRM Labs",
+      "title": "Senior Product Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-05T12:31:29.641Z",
+      "expectedText": "TRM Labs is hiring Senior Product Manager: https://hashtagweb3.com/pm331/bsky",
+      "snapshot": {
+        "id": "d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "title": "Senior Product Manager",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "date": "2026-11-25T17:14:57.983+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm331"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Senior Product Manager: https://hashtagweb3.com/pm331/bsky",
+        "linkUrl": "https://hashtagweb3.com/pm331/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm331.png?v=8",
+        "company": "TRM Labs",
+        "title": "Senior Product Manager",
+        "description": "Join TRM Labs as Senior Product Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "ce1e9e7c-51aa-41c5-8fd2-6051ec345b23",
+      "verification": "creating"
     }
   ]
 }
