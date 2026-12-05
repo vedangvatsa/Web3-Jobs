@@ -246223,7 +246223,8 @@
       },
       "account": "channel:design",
       "attemptId": "12a2998c-932b-4287-a847-6427ce6758ec",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5247a1df9d5a5b3fe554d582cdf319a3fc514629"
     }
   ]
 }
