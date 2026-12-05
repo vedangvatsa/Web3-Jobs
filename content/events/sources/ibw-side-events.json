@@ -1265,75 +1265,6 @@
     }
   },
   {
-    "name": "L2BEAT - The Next Chapter",
-    "startDate": "2026-11-05T03:30:00.000Z",
-    "endDate": "2026-11-05T05:00:00.000Z",
-    "description": "The L2BEAT research team hosts L2BEAT: The Next Chapter in Mumbai on Thursday, November 5, 2026, from 14:00 to 17:00 IST during Devcon week. The community research session explores Layer 2 risk assessments, rollup decentralization milestones, and transparency tooling.\n\n## What to expect\n\nThe session features in-depth presentations by L2BEAT analysts and guest rollup researchers:\n- A detailed breakdown of Stage 2 rollup requirements, evaluating fault proofs, multi-prover frameworks, and security council escape hatches.\n- Shared sequencing architectures, based rollups, and inter-L2 atomic execution models.\n- Governance risk evaluations and upgrade timelock analysis for major Layer 2 networks.\n- Community feedback session reviewing proposed updates to the L2BEAT risk matrix and public dashboards.\n- Open Q&A followed by networking over coffee, tea, and light refreshments.\n\n## Who should attend\n\nThis event is essential for Layer 2 protocol researchers, smart contract engineers, rollup governance delegates, decentralized infrastructure builders, and ecosystem analysts.\n\n## Venue and schedule\n\nThe session takes place at a conference venue in Mumbai on Thursday, November 5, running from 14:00 to 17:00 IST.\n\n## Registration and admission\n\nRegistration is free and subject to approval on Luma. Seating is assigned on a first-come, first-served basis for approved attendees.",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/il76d51q",
-    "coverImage": "/events/l2beat-62fd8259.webp",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Earth Cafe @ BKC, 4, Ins Tower, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-    "venueName": "Earth Cafe @ BKC",
-    "streetAddress": "Ins Tower, 4, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "neighborhood": "G Block BKC",
-    "coordinates": {
-      "latitude": 19.0674375,
-      "longitude": 72.8661501
-    },
-    "hosts": [
-      "Krzysztof Urbański"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/il76d51q",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/il76d51q",
-      "eventId": "evt-E1BEaj56Aeln5ih",
-      "fetchedAt": "2026-10-25T18:36:23.762Z",
-      "method": "luma-page"
-    },
-    "id": "ibw-luma-evt-E1BEaj56Aeln5ih",
-    "slug": "l2beat",
-    "url": "https://luma.com/il76d51q",
-    "source": "curated-reviewed",
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/il76d51q",
-      "fetchedAt": "2026-10-25T20:42:17.944Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "L2BEAT - The Next Chapter · Luma",
-      "sha256": "bc3409f37acd894f21937416f4509923ef8569c87cad0e73dc41d83276e661b4",
-      "evidence": [
-        {
-          "url": "https://luma.com/il76d51q",
-          "fetchedAt": "2026-10-25T18:36:23.762Z",
-          "sha256": "45e3d7e85df6e793a912ed4e04480c4295ddaafb4916096ac05c9be75b12458d",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  {
     "name": "Devcon Coffee Exchange",
     "startDate": "2026-11-05T07:30:00.000Z",
     "endDate": "2026-11-05T10:30:00.000Z",
@@ -2611,60 +2542,6 @@
       "method": "reviewed-primary-sources",
       "pageTitle": "Names & Coffee ☕| 1:1 Coffee with the Endless Domains Team · Luma",
       "sha256": "4a39b8a4a5be45e58b98df2bda1d6caf0f2d92828465d08c7c9773df35d7a112"
-    }
-  },
-  {
-    "id": "ibw-43x56ltz",
-    "name": "Web3India Coffee Meetup @ Devcon 8",
-    "slug": "web3indiacoffee",
-    "description": "Join the Web3India team for a casual coffee meetup during Devcon 8 in Mumbai!\n\nConnect with Web3 founders, developers, builders, and ecosystem enthusiasts over coffee. Share ideas, explore collaborations, discuss the latest trends in Web3, blockchain, DeFi, and AI, and build meaningful connections with the community.\n\nWhether you're building in Web3, exploring new opportunities, or simply looking to meet like-minded people, come grab a coffee and\n\nbe part of the conversation. Date: November 5, 2026\n\nTime: 10:00 AM. 12:00 PM\n\nLocation: Mumbai, Maharashtra\n\nHosted by: Web3IndiaGood coffee. Great conversations. Stronger connections.",
-    "startDate": "2026-11-05T03:30:00.000Z",
-    "endDate": "2026-11-05T05:00:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "category": "Side Event",
-    "sideEventFor": [
-      "ibw"
-    ],
-    "url": "https://luma.com/43x56ltz",
-    "coverImage": "/events/ibw-43x56ltz.webp",
-    "source": "ibw-official",
-    "hosts": [
-      "Harsh Gupta"
-    ],
-    "price": "Free",
-    "approvalRequired": false,
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/43x56ltz",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "organizer": {
-      "type": "Organization",
-      "name": "Harsh Gupta"
-    },
-    "ticketOffers": [
-      {
-        "name": "General Admission",
-        "url": "https://luma.com/43x56ltz",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/43x56ltz",
-      "eventId": "evt-05EvCvAV4VhIugi",
-      "fetchedAt": "2026-10-31T10:45:34.831Z",
-      "method": "luma-page"
-    },
-    "descriptionSource": {
-      "url": "https://luma.com/43x56ltz",
-      "fetchedAt": "2026-10-31T10:45:34.831Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Web3India Coffee Meetup @ Devcon 8 · Luma",
-      "sha256": "6c881812f9c7051b5196c4545635071b9587705ebde12f975b34c35fbc5a6750"
     }
   },
   {

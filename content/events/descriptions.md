@@ -7440,68 +7440,6 @@ Unchained Summit India takes place at Courtyard by Marriott Mumbai International
 
 Unchained Summit India takes place at Courtyard by Marriott Mumbai International Airport on November 5 and 6. Day one focuses on markets, finance and digital assets; day two covers Web3 infrastructure and emerging technology. Daily clock times have not been verified.
 
-<a id="event-178caf4e05edbfbe"></a>
-
-## Web3India Coffee Meetup @ Devcon 8
-
-- Record: `ibw-43x56ltz`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-05T03:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/43x56ltz>
-
-### About the event
-
-Join the Web3India team for a casual coffee meetup during Devcon 8 in Mumbai!
-
-Connect with Web3 founders, developers, builders, and ecosystem enthusiasts over coffee. Share ideas, explore collaborations, discuss the latest trends in Web3, blockchain, DeFi, and AI, and build meaningful connections with the community.
-
-Whether you're building in Web3, exploring new opportunities, or simply looking to meet like-minded people, come grab a coffee and
-
-be part of the conversation. Date: November 5, 2026
-
-Time: 10:00 AM. 12:00 PM
-
-Location: Mumbai, Maharashtra
-
-Hosted by: Web3IndiaGood coffee. Great conversations. Stronger connections.
-
-<a id="event-f8968b31f21ee7ae"></a>
-
-## L2BEAT - The Next Chapter
-
-- Record: `ibw-luma-evt-E1BEaj56Aeln5ih`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-05T03:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/il76d51q>
-
-### About the event
-
-The L2BEAT research team hosts L2BEAT: The Next Chapter in Mumbai on Thursday, November 5, 2026, from 14:00 to 17:00 IST during Devcon week. The community research session explores Layer 2 risk assessments, rollup decentralization milestones, and transparency tooling.
-
-### What to expect
-
-The session features in-depth presentations by L2BEAT analysts and guest rollup researchers:
-
-- A detailed breakdown of Stage 2 rollup requirements, evaluating fault proofs, multi-prover frameworks, and security council escape hatches.
-- Shared sequencing architectures, based rollups, and inter-L2 atomic execution models.
-- Governance risk evaluations and upgrade timelock analysis for major Layer 2 networks.
-- Community feedback session reviewing proposed updates to the L2BEAT risk matrix and public dashboards.
-- Open Q&A followed by networking over coffee, tea, and light refreshments.
-
-### Who should attend
-
-This event is essential for Layer 2 protocol researchers, smart contract engineers, rollup governance delegates, decentralized infrastructure builders, and ecosystem analysts.
-
-### Venue and schedule
-
-The session takes place at a conference venue in Mumbai on Thursday, November 5, running from 14:00 to 17:00 IST.
-
-### Registration and admission
-
-Registration is free and subject to approval on Luma. Seating is assigned on a first-come, first-served basis for approved attendees.
-
 <a id="event-97126393146ded1a"></a>
 
 ## Frontier Of Intelligence Hackathon
@@ -8716,60 +8654,6 @@ A closed-door day reserved for confirmed speakers and partners, with private, fo
 Get in touch
 
 The decision-makers driving digital asset adoption across Asia Pacific will be in the room. Secure your place.
-
-<a id="event-3b18551b3c9ae7c6"></a>
-
-## Africa Builders Day \| Open Call @ ZuZone Community Hub \| Devcon Mumbai
-
-- Record: `luma-crypto-b2pn6DAYk3q6mrG`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-05T04:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/zuzalu-gh7a>
-
-### About the event
-
-We're inviting African builders, founders, developers, and communities working on Web3 and open-source projects to join us for Africa Builders Day at the ZuZone Community Hub during Devcon Mumbai!
-
-Together we're creating a space to showcase African talent, share exciting projects, exchange ideas, and build new connections.
-
-Africa is home to so many talented builders doing amazing things, and we want to create space for more of them to be seen, heard, and connected.
-
-Whether you're building something new, contributing to an open-source project, or growing a community, we'd love to hear from you!
-
-This is an open call! You don't need to know anyone in our network to apply.
-
-November 5 | 9:30 AM. 2:00 PM
-
-ZuZone Community Hub, Devcon Mumbai
-
-Come share what you're building!
-
-Let's bring more African builders and voices together at Devcon!
-
-<a id="event-723293b8a911e976"></a>
-
-## Crypto Morning Meetup, Women in Crypto Arabia
-
-- Record: `luma-crypto-Fw1yTjUhXsgHN7y`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-05T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/tproeorh>
-
-### About the event
-
-Casual conversations over coffee, no fees, just good vibes and crypto talk!
-
-### Thursday, November 5
-
-Dubai Hills Mall (Exact Place to be shared after registration) 10:00 AM. 12:00 PM
-
-Join us for another Crypto Coffee Meetup in a relaxed and welcoming space where women connect, learn, and exchange insights about crypto over coffee.
-
-While the event is free, we kindly ask you to cover the cost of your own orders.
-
-Register now to receive the location details!
 
 <a id="event-8f051ea7b95ce7cb"></a>
 
@@ -26951,18 +26835,6 @@ A Bitcoin developer conference focused on transaction privacy, with talks and wo
 
 Unchained Summit India takes place at Courtyard by Marriott Mumbai International Airport on November 5 and 6. Day one focuses on markets, finance and digital assets; day two covers Web3 infrastructure and emerging technology. Daily clock times have not been verified.
 
-<a id="event-6d35678af3c56ea0"></a>
-
-## Dinner & Dialogue with Confido Health
-
-- Record: `luma-evt-ISiFhLh4RjteVhD`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/7k3oyqan>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-fcaabf5ff8529f81"></a>
 
 ## Hong Kong Digital Asset Summit by Cosmoverse
@@ -26972,18 +26844,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-05T01:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/CosmoverseHongKong>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a2b3c64d6ad2cb11"></a>
-
-## The Pragmatic Engineer Unplugged, presented by WorkOS
-
-- Record: `luma-evt-uwr8kFYfwz2pyVq`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T01:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/pragmatic-engineer-unplugged>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26999,18 +26859,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-262ddae89a76b1ae"></a>
-
-## L2BEAT - The Next Chapter
-
-- Record: `w3v-l2beat-next-chapter-26-11-05`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T03:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/il76d51q>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-72ec620b5c91b91c"></a>
 
 ## OpenTechSummit India 2026
@@ -27023,30 +26871,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-9032386af240beb0"></a>
-
-## Africa Builders Day \| Open Call @ ZuZone Community Hub \| Devcon Mumbai
-
-- Record: `w3v-africa-builders-day-open-call-zuzone-26-11-05`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T04:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/zuzalu-gh7a>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-487326abe19a73e7"></a>
-
-## Liquidity Pool @Devcon 8
-
-- Record: `w3v-liquidity-pool-devcon-8-mumbai-powered-26-11-05`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T04:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/sgrf4yq5>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-88a04bdb2eb14a66"></a>
 
 ## ZK Summit Mumbai
@@ -27056,18 +26880,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-05T05:30:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://zkmonk.org/devconnect-summit-mumbai>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-60a1a3a6db0a5773"></a>
-
-## Mind the Gap: How do we work together and avoid silos for a stronger scaleup landscape?
-
-- Record: `luma-evt-CBOdD3QTuTJbDut`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05T07:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/2dh22qtl>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -39841,6 +39653,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-cf670dcef3c81598"></a>
+
+## Make a Name for Yourself \| Failing Forward #7
+
+- Record: `luma-evt-mJJ2Ejiw5vpyfpT`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-05T10:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/10uwkmiw>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-02049f78ac4d0939"></a>
 
 ## The Basics of Options: From Definitions to Your First Trade
@@ -40816,6 +40640,18 @@ About the organiser: Digital Asset Summit ME hosts private, invitation-only even
 
 We bring investors together with the companies building stablecoins, tokenisation and digital asset infrastructure
 
+<a id="event-5bd9046798f6554d"></a>
+
+## AI Circle Friends - PowerWalk
+
+- Record: `luma-evt-uiuVYe1ZUQEwvJS`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08T13:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/ubfh08pu>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1fb6b1c42dc5d7ce"></a>
 
 ## Bridging the Rails: A 360° View on Cross-Border Fiat and Stablecoin Payments
@@ -41223,6 +41059,54 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/blockchain-crimes-with-nobody-to-charge-conspiracy-beyond-the-money-trail-tickets-2005552070230>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e94839d13fb9adf0"></a>
+
+## Silicon Valley - Women in Recruiting Holiday Gathering
+
+- Record: `luma-evt-enTcZnh67msjqEr`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09T01:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/m7rfwgbj>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-631117f28d3f3815"></a>
+
+## Kyrgyz Night in Silicon Valley @Olive Startup House
+
+- Record: `luma-evt-NrXHjdiWz0yKsdt`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09T01:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/3vg0lrrz>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4d6b4846484e8ad8"></a>
+
+## Graduation / Startup Showcase for Alchemist - Silkroad x Silicon Valley Residency (SVR) 2026 🚀
+
+- Record: `luma-evt-TziBc8jm3zq2g9X`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09T01:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/alchemistsilkroadshowcase>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-61455d874605349c"></a>
+
+## ISC2 Silicon Valley - December 2026 Chapter Meeting & End-of-Year Celebration
+
+- Record: `luma-evt-5oA2SpN3fBPSDUt`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-09T02:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/l16fadrr>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42792,6 +42676,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-15T12:30:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/zzlgvahg>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c45e10343fe45e5f"></a>
+
+## Azure Functions en el mundo agentico
+
+- Record: `mu-317287615`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-15T14:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/microsoft-reactor-redmond/events/317287615/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

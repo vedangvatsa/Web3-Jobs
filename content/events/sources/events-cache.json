@@ -3245,20 +3245,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-CBOdD3QTuTJbDut",
-    "name": "Mind the Gap: How do we work together and avoid silos for a stronger scaleup landscape?",
-    "description": "",
-    "startDate": "2026-11-05T07:00:00.000Z",
-    "endDate": "2026-11-05T08:45:00.000Z",
-    "city": "Stockholm",
-    "country": "Sweden",
-    "location": "Stockholm, Sweden",
-    "url": "https://lu.ma/2dh22qtl",
-    "coverImage": "/events/luma-evt-cbodd3qtutjbdut-f60779f7.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-3tLVccNhgP7BBlr",
     "name": "Dean's Distinguished Speaker Series - Twenty Years of Crypto: From Experiment to Institutional Finance",
     "description": "",
@@ -4484,32 +4470,6 @@
     ]
   },
   {
-    "id": "w3v-l2beat-next-chapter-26-11-05",
-    "name": "L2BEAT - The Next Chapter",
-    "description": "L2BEAT - The Next Chapter: A morning meetup in Mumbai on November 5, 2026, on L2BEAT's next direction and trust in Ethereum layer-2 systems.",
-    "startDate": "2026-11-05T03:30:00.000Z",
-    "endDate": "2026-11-05T05:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/il76d51q",
-    "coverImage": "/events/w3v-l2beat-next-chapter-26-11-05-abb9db57.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-liquidity-pool-devcon-8-mumbai-powered-26-11-05",
-    "name": "Liquidity Pool @Devcon 8",
-    "description": "Liquidity Pool @Devcon 8 | Mumbai 🇮🇳 - Powered by Nightshift: A free morning side event in Mumbai for informal conversations and new contacts.",
-    "startDate": "2026-11-05T04:00:00.000Z",
-    "endDate": "2026-11-05T07:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/sgrf4yq5",
-    "coverImage": "/events/w3v-liquidity-pool-devcon-8-mumbai-powered-26-11-0-d1d6ba69.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-zk-summit-mumbai-26-11-05",
     "name": "ZK Summit Mumbai",
     "description": "ZK Summit Mumbai: A single-track zero-knowledge conference organized by zkMonk on November 5, 2026 at Escobar Rooftop in Bandra West.",
@@ -4863,20 +4823,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-ISiFhLh4RjteVhD",
-    "name": "Dinner & Dialogue with Confido Health",
-    "description": "",
-    "startDate": "2026-11-05T01:00:00.000Z",
-    "endDate": "2026-11-05T03:00:00.000Z",
-    "city": "Chicago",
-    "country": "United States",
-    "location": "Chicago, United States",
-    "url": "https://lu.ma/7k3oyqan",
-    "coverImage": "/events/luma-evt-isifhlh4rjtevhd-8d92e0cf.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-9a2F5FdMUs5Ll7h",
     "name": "Helicon Fireside Chat",
     "description": "",
@@ -5011,20 +4957,6 @@
       "pageTitle": "Crypto, Web3, Blockchain Startups, Investors & Builders Networking Event",
       "sha256": "ae2578dba75716ae1466792e838330be9e73e01b11f0c6ee07fab9d9088c918f"
     }
-  },
-  {
-    "id": "luma-evt-uwr8kFYfwz2pyVq",
-    "name": "The Pragmatic Engineer Unplugged, presented by WorkOS",
-    "description": "",
-    "startDate": "2026-11-05T01:30:00.000Z",
-    "endDate": "2026-11-05T04:00:00.000Z",
-    "city": "San Francisco",
-    "country": "United States",
-    "location": "San Francisco, United States",
-    "url": "https://lu.ma/pragmatic-engineer-unplugged",
-    "coverImage": "/events/luma-evt-uwr8kfyfwz2pyvq-b816e9d4.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-host-evt-evt-0IYTXT7gbeBn9DA",
@@ -5292,19 +5224,6 @@
     "location": "Mumbai, IN",
     "url": "https://luma.com/qzlsn6lt",
     "coverImage": "/events/w3v-privacy-hub-devcon-8-26-11-03-ceb23968.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-africa-builders-day-open-call-zuzone-26-11-05",
-    "name": "Africa Builders Day | Open Call @ ZuZone Community Hub | Devcon Mumbai",
-    "description": "Africa Builders Day | Open Call @ ZuZone Community Hub | Devcon Mumbai: African Web3 and open-source builders meet in Mumbai, November 5, 2026.",
-    "startDate": "2026-11-05T04:00:00.000Z",
-    "endDate": "2026-11-05T08:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/zuzalu-gh7a",
-    "coverImage": "/events/w3v-africa-builders-day-open-call-zuzone-26-11-05-fdf53da1.webp",
     "month": "November 2026"
   },
   {
@@ -14310,7 +14229,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/seattle-options-trading-group/events/317454504/",
-    "coverImage": "/events/mu-317454504-69972b3b.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -14324,7 +14243,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317272362/",
-    "coverImage": "/events/mu-317272362-5a87bc05.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -15442,7 +15361,10 @@
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317272174/",
     "coverImage": "/events/mu-317272174-638b4a68.webp",
     "source": "meetup",
-    "month": "December 2026"
+    "month": "December 2026",
+    "speakers": [
+      "Daniel Szego"
+    ]
   },
   {
     "id": "luma-evt-Yb4F1Nl4DJrQJlC",
@@ -18427,7 +18349,10 @@
     "url": "https://www.meetup.com/lfdt-delhi-ncr/events/317272111/",
     "coverImage": "/events/mu-317272111-6735a012.webp",
     "source": "meetup",
-    "month": "December 2026"
+    "month": "December 2026",
+    "speakers": [
+      "Daniel Szego"
+    ]
   },
   {
     "id": "mu-317272041",
@@ -18441,7 +18366,10 @@
     "url": "https://www.meetup.com/lfdt-madhya-pradesh/events/317272041/",
     "coverImage": "/events/mu-317272041-30e19737.webp",
     "source": "meetup",
-    "month": "December 2026"
+    "month": "December 2026",
+    "speakers": [
+      "Daniel Szego"
+    ]
   },
   {
     "id": "dev-events-blockdown-festival-dubai-2027",
@@ -21470,7 +21398,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-north-carolina/events/317272060/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317272060-9ca789f9.webp",
     "source": "meetup",
     "month": "December 2026"
   },
@@ -23450,5 +23378,103 @@
     "url": "https://luma.com/blocks-nwze",
     "coverImage": "/events/w3v-blockstories-horizon-paris-summit-27-11-25-ce0d915b.webp",
     "month": "November 2027"
+  },
+  {
+    "id": "luma-evt-mJJ2Ejiw5vpyfpT",
+    "name": "Make a Name for Yourself | Failing Forward #7",
+    "description": "",
+    "startDate": "2026-12-05T10:00:00.000Z",
+    "endDate": "2026-12-05T12:30:00.000Z",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "location": "Lisboa, Portugal",
+    "url": "https://lu.ma/10uwkmiw",
+    "coverImage": "/events/luma-evt-mjj2ejiw5vpyfpt-6ee03624.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-uiuVYe1ZUQEwvJS",
+    "name": "AI Circle Friends - PowerWalk",
+    "description": "",
+    "startDate": "2026-12-08T13:30:00.000Z",
+    "endDate": "2026-12-08T14:15:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "New York, United States",
+    "url": "https://lu.ma/ubfh08pu",
+    "coverImage": "/events/luma-evt-uiuvye1zuqewvjs-169cbf02.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-NrXHjdiWz0yKsdt",
+    "name": "Kyrgyz Night in Silicon Valley @Olive Startup House",
+    "description": "",
+    "startDate": "2026-12-09T01:00:00.000Z",
+    "endDate": "2026-12-09T05:00:00.000Z",
+    "city": "Palo Alto",
+    "country": "United States",
+    "location": "Palo Alto, United States",
+    "url": "https://lu.ma/3vg0lrrz",
+    "coverImage": "/events/luma-evt-nrxhjdiwz0yksdt-17de8ba9.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-enTcZnh67msjqEr",
+    "name": "Silicon Valley - Women in Recruiting Holiday Gathering",
+    "description": "",
+    "startDate": "2026-12-09T01:00:00.000Z",
+    "endDate": "2026-12-09T04:00:00.000Z",
+    "city": "San Jose",
+    "country": "United States",
+    "location": "San Jose, United States",
+    "url": "https://lu.ma/m7rfwgbj",
+    "coverImage": "/events/luma-evt-entcznh67msjqer-9fe5f68e.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-TziBc8jm3zq2g9X",
+    "name": "Graduation / Startup Showcase for Alchemist - Silkroad x Silicon Valley Residency (SVR) 2026 🚀",
+    "description": "",
+    "startDate": "2026-12-09T01:30:00.000Z",
+    "endDate": "2026-12-09T05:30:00.000Z",
+    "city": "Menlo Park",
+    "country": "United States",
+    "location": "Menlo Park, United States",
+    "url": "https://lu.ma/alchemistsilkroadshowcase",
+    "coverImage": "/events/luma-evt-tzibc8jm3zq2g9x-293cd622.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-5oA2SpN3fBPSDUt",
+    "name": "ISC2 Silicon Valley - December 2026 Chapter Meeting & End-of-Year Celebration",
+    "description": "",
+    "startDate": "2026-12-09T02:00:00.000Z",
+    "endDate": "2026-12-09T04:00:00.000Z",
+    "city": "San Jose",
+    "country": "United States",
+    "location": "San Jose, United States",
+    "url": "https://lu.ma/l16fadrr",
+    "coverImage": "/events/luma-evt-5oa2spn3fbpsdut-c77536ce.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317287615",
+    "name": "Azure Functions en el mundo agentico",
+    "description": "Los agentes de IA han llegado para quedarse, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel?\n\nDescubre cómo crear y desplegar capacidades que tus agentes pueden usar bajo dem",
+    "startDate": "2026-12-15T14:00:00-08:00",
+    "endDate": "2026-12-15T14:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/microsoft-reactor-redmond/events/317287615/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
   }
 ]

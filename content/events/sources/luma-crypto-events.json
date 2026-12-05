@@ -119,52 +119,6 @@
     }
   },
   {
-    "id": "luma-crypto-b2pn6DAYk3q6mrG",
-    "slug": "africa-bui",
-    "name": "Africa Builders Day | Open Call @ ZuZone Community Hub | Devcon Mumbai",
-    "description": "We're inviting African builders, founders, developers, and communities working on Web3 and open-source projects to join us for Africa Builders Day at the ZuZone Community Hub during Devcon Mumbai!\n\nTogether we're creating a space to showcase African talent, share exciting projects, exchange ideas, and build new connections.\n\nAfrica is home to so many talented builders doing amazing things, and we want to create space for more of them to be seen, heard, and connected.\n\nWhether you're building something new, contributing to an open-source project, or growing a community, we'd love to hear from you!\n\nThis is an open call! You don't need to know anyone in our network to apply.\n\nNovember 5 | 9:30 AM. 2:00 PM\n\nZuZone Community Hub, Devcon Mumbai\n\nCome share what you're building!\n\nLet's bring more African builders and voices together at Devcon!",
-    "startDate": "2026-11-05T04:00:00.000Z",
-    "endDate": "2026-11-05T08:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-    "url": "https://luma.com/zuzalu-gh7a",
-    "registrationUrl": "https://luma.com/zuzalu-gh7a",
-    "coverImage": "/events/luma-crypto-b2pn6dayk3q6mrg-0a3af193.webp",
-    "source": "luma-crypto",
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/zuzalu-gh7a",
-      "fetchedAt": "2026-10-30T21:50:19.713Z",
-      "method": "luma-page",
-      "sha256": "99a5148d306a844121961676ae15b2421283c073b6341f851aa66655cf3f2189"
-    }
-  },
-  {
-    "id": "luma-crypto-Fw1yTjUhXsgHN7y",
-    "slug": "tproeorh",
-    "name": "Crypto Morning Meetup, Women in Crypto Arabia",
-    "description": "Casual conversations over coffee, no fees, just good vibes and crypto talk!\n\nThursday, November 5\n\nDubai Hills Mall (Exact Place to be shared after registration) 10:00 AM. 12:00 PM\n\nJoin us for another Crypto Coffee Meetup in a relaxed and welcoming space where women connect, learn, and exchange insights about crypto over coffee.\n\nWhile the event is free, we kindly ask you to cover the cost of your own orders.\n\nRegister now to receive the location details!",
-    "startDate": "2026-11-05T06:00:00.000Z",
-    "endDate": "2026-11-05T08:00:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai Hills Mall, Al Khail Rd - Hadaeq Sheikh Mohammed Bin Rashid - Dubai - United Arab Emirates",
-    "url": "https://luma.com/tproeorh",
-    "registrationUrl": "https://luma.com/tproeorh",
-    "coverImage": "/events/luma-crypto-fw1ytjuhxsghn7y-d5531dc3.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/tproeorh",
-      "fetchedAt": "2026-10-30T21:50:19.964Z",
-      "method": "luma-page",
-      "sha256": "2f990a2e0c739adef75579e17f5e42f5a277fea5dbf9210746fe8d0155648b90"
-    }
-  },
-  {
     "id": "luma-crypto-3Mznc44ZsOJ4MS5",
     "slug": "build-breabui",
     "name": "Build For Breakpoint: The Last Mile",
