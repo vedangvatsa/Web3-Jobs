@@ -245664,7 +245664,8 @@
         "description": "Join Block as Business Development Representative. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "31d37af5-ac5b-4e3e-9864-16b9a1110e6c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3vg3ndf6q2n"
     }
   ]
 }
