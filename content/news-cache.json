@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-05T03:56:39.426Z",
+  "generatedAt": "2026-12-05T09:19:14.952Z",
   "items": [
+    {
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
+      "creator": "Ian Allison",
+      "contentSnippet": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 05 Dec 2026 07:46:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin cal...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+      "pubDate": "Sat, 05 Dec 2026 04:31:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+      "source": "The Block"
+    },
     {
       "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
       "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
@@ -8,14 +32,6 @@
       "creator": "Oliver Knight",
       "contentSnippet": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-      "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-      "pubDate": "Sat, 05 Dec 2026 01:48:30 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-      "source": "The Block"
     },
     {
       "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -72,14 +88,6 @@
       "creator": "Jason Shubnell",
       "contentSnippet": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
       "source": "The Block"
-    },
-    {
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-      "source": "Decrypt"
     },
     {
       "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
@@ -418,14 +426,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
-      "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
-      "pubDate": "Thu, 03 Dec 2026 22:13:44 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
-      "source": "The Block"
-    },
-    {
       "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
       "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000",
@@ -490,14 +490,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "pubDate": "Thu, 03 Dec 2026 17:03:38 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
       "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 16:54:43 +0000",
@@ -512,14 +504,6 @@
       "creator": "Eli Ben-Sasson",
       "contentSnippet": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 14:19:39 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
@@ -615,14 +599,6 @@
       "pubDate": "Wed, 02 Dec 2026 11:56:48 +0000",
       "creator": "Agent",
       "contentSnippet": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-      "pubDate": "Wed, 02 Dec 2026 10:53:15 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
       "source": "Decrypt"
     },
     {
