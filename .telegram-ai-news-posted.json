@@ -158,6 +158,9 @@
   "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
   "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -476,6 +479,12 @@
   "Tech companies back US call to upgrade digital security systems as AI fears mount",
   "DoorDash reports data breach involving automated AI tools",
   "DoorDash systems were hacked using ‘automated AI tools’",
+  "OpenAI reaches $50 billion in annualized revenue",
+  "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "TSMC commits additional $100 billion to Arizona chip plants",
+  "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "UK creative sector demands mandatory AI training data disclosure",
+  "Creative industries tell UK government to force AI firms to reveal training data",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -634,5 +643,8 @@
   "fp:against|assist|chatbot|coalition|demand|encourag|follow|guardrail|gun|implement",
   "fp:015|black|cent|cost|edit|edits1|flux31|forest|generat|generation",
   "fp:adopt|advanc|anthropic|back|call|counter|digital|driven|encryption|fear",
-  "fp:access|automat|breach|bypass|contact|cyberattack|doordash|hack|hacker|information"
+  "fp:access|automat|breach|bypass|contact|cyberattack|doordash|hack|hacker|information",
+  "fp:50b|annualiz|bill|due|frontier|hover|issu|openai|partly|quarterly",
+  "fp:100b|add|additional|advanc|arizona|becaus|capacity|chip|commit|demand",
+  "fp:compensation|consent|creativ|creator|demand|disclosur|firm|forc|generativ|giv"
 ]

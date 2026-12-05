@@ -2015,7 +2015,7 @@
     "sentAt": "2026-12-05T03:57:44.862Z"
   },
   "d6639f6d-d320-4b7d-b0c5-1a79e4c929bb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T12:31:55.333Z",
     "stories": [
       {
@@ -2049,6 +2049,8 @@
         "originalTitle": "Creative industries tell UK government to force AI firms to reveal training data"
       }
     ],
-    "slotKey": "2026-12-05:afternoon"
+    "slotKey": "2026-12-05:afternoon",
+    "messageId": 193638,
+    "sentAt": "2026-12-05T12:32:01.773Z"
   }
 }
