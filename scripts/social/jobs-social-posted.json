@@ -244777,7 +244777,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "006f8bab-064a-4896-918e-b620da4235d3",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b13715f7dfe7571aa1cc60e"
     }
   ]
 }
