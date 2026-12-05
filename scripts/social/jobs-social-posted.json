@@ -252018,7 +252018,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "7e3376c5-3e08-4d30-b731-f4699cfd3c72",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b143a316eec0b01ffb50964"
     }
   ]
 }
