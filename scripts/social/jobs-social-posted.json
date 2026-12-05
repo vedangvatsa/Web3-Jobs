@@ -245453,7 +245453,8 @@
       },
       "account": "channel:growth",
       "attemptId": "d3887f1f-887c-46cd-b3af-41442b250cf7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf5104e5160269b1824d2409c9259a37959535348"
     }
   ]
 }
