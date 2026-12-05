@@ -246640,7 +246640,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "fcd0724c-62ce-4be0-a7b7-cf6ff0970008",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1ddc0074018d40cbfb9b6b44dc5fe46e17b0a817"
     }
   ]
 }
