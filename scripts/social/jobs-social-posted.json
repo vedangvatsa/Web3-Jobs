@@ -249202,7 +249202,8 @@
       },
       "account": "channel:build",
       "attemptId": "65131c31-19d0-4071-99b4-f1840530cf7b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0dd6b0c0d7180f1e5c6b3a6c4064321f5ae69485"
     }
   ]
 }
