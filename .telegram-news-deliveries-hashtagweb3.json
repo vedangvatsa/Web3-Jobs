@@ -1744,5 +1744,37 @@
     "slotKey": "2026-12-04:evening",
     "messageId": 156651,
     "sentAt": "2026-12-04T19:57:42.973Z"
+  },
+  "1dc014eb-36bf-43c1-897b-d896d2618323": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T04:01:13.496Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "US files to seize $1.1 billion USDC from Binance theft",
+        "summary": "Prosecutors filed a civil action for the funds, while Circle agreed to issue replacements upon a court order.",
+        "link": "https://hashtagweb3.com/usdcforfeit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Justice Department files to forfeit $1.1B in USDC from Binance hack"
+      },
+      {
+        "index": -1,
+        "headline": "Ukraine Central Bank Opposes Proposed Cryptocurrency Legislation",
+        "summary": "The bank objects to current licensing terms and foreign token access ahead of the final parliamentary vote.",
+        "link": "https://hashtagweb3.com/nbubill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ukraine Central Bank Opposes Crypto Bill Cleared for Second Reading"
+      },
+      {
+        "index": 16,
+        "headline": "Ethereum developers prioritize quantum security over planned upgrade features",
+        "summary": "Ethereum developers removed a major anti-censorship feature from the upcoming Hegotá upgrade to accelerate the implementation of quantum-resistant signatures.",
+        "event_rationale": "This covers a specific protocol development decision by Ethereum core developers to shift their roadmap focus toward quantum-resistant cryptography.",
+        "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+        "source": "CoinDesk",
+        "originalTitle": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade"
+      }
+    ],
+    "slotKey": "2026-12-05:morning"
   }
 }
