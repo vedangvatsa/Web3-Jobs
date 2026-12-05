@@ -1976,7 +1976,7 @@
     "sentAt": "2026-12-04T19:52:05.708Z"
   },
   "5e12f8ed-87ef-4343-89d9-de57e6421439": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T03:57:42.163Z",
     "stories": [
       {
@@ -2010,6 +2010,8 @@
         "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’"
       }
     ],
-    "slotKey": "2026-12-05:morning"
+    "slotKey": "2026-12-05:morning",
+    "messageId": 193636,
+    "sentAt": "2026-12-05T03:57:44.862Z"
   }
 }

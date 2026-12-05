@@ -155,6 +155,9 @@
   "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
   "https://techxplore.com/news/2026-12-prosecutors-safeguards-ai-chatbots-gun.html",
+  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+  "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
+  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -467,6 +470,12 @@
   "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
   "US prosecutors demand stricter AI safety safeguards against violence",
   "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+  "Black Forest Labs releases FLUX 3.1 image generation model",
+  "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+  "Major AI firms support new US digital security standards",
+  "Tech companies back US call to upgrade digital security systems as AI fears mount",
+  "DoorDash reports data breach involving automated AI tools",
+  "DoorDash systems were hacked using ‘automated AI tools’",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -622,5 +631,8 @@
   "fp:asset|assist|bas|browser|canva|creation|experimental|gam|generat|googl",
   "fp:27b|alibaba|becom|chines|fac|gain|high|hugg|lik|most",
   "fp:are|by2028|catch|china|chip|corporation|develop|eight|european|industrial",
-  "fp:against|assist|chatbot|coalition|demand|encourag|follow|guardrail|gun|implement"
+  "fp:against|assist|chatbot|coalition|demand|encourag|follow|guardrail|gun|implement",
+  "fp:015|black|cent|cost|edit|edits1|flux31|forest|generat|generation",
+  "fp:adopt|advanc|anthropic|back|call|counter|digital|driven|encryption|fear",
+  "fp:access|automat|breach|bypass|contact|cyberattack|doordash|hack|hacker|information"
 ]
