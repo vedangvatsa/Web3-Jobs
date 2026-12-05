@@ -250573,7 +250573,8 @@
       },
       "account": "profile",
       "attemptId": "f4a7000f-5475-4907-b1eb-1830f59adcf1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4da98cebf0f18ff79b36addfc81eddb2da195500"
     }
   ]
 }
