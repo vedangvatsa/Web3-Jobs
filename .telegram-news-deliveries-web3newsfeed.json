@@ -1549,5 +1549,36 @@
     "slotKey": "2026-12-04:evening",
     "messageId": 65872,
     "sentAt": "2026-12-04T19:52:33.190Z"
+  },
+  "35cd0d02-ea0c-4d37-ac5d-1b997bd98dc9": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T03:59:55.197Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "LDK Update Prevents Tracking of Private Lightning Channels",
+        "summary": "A new software patch stops attackers from linking private payment channels to their original on-chain funding transactions.",
+        "link": "https://hashtagweb3.com/ldkprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "LDK Patch Blocks Probe Linking Private Channels to Their Funding Output"
+      },
+      {
+        "index": -1,
+        "headline": "Liquid Network restores full bitcoin backing after exploit",
+        "summary": "The network replaced 600 missing bitcoin, though direct withdrawals remain limited following the September security breach.",
+        "link": "https://hashtagweb3.com/liquidbacking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Liquid Network restores full bitcoin backing two months after exploit"
+      },
+      {
+        "index": -1,
+        "headline": "Moscow Exchange to Launch Crypto Trading on December 1",
+        "summary": "The exchange will offer bitcoin, ether, and USDT trading cleared through the National Clearing Center.",
+        "link": "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading"
+      }
+    ],
+    "slotKey": "2026-12-05:morning"
   }
 }
