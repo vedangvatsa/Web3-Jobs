@@ -245873,7 +245873,8 @@
       },
       "account": "channel:dev",
       "attemptId": "ede7c151-4290-41fc-9431-90ba54fabb4f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5c2328dfc23f86eddd178a4242242857b4620150"
     }
   ]
 }
