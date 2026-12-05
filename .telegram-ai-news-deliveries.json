@@ -1974,5 +1974,42 @@
     "slotKey": "2026-12-04:evening",
     "messageId": 193634,
     "sentAt": "2026-12-04T19:52:05.708Z"
+  },
+  "5e12f8ed-87ef-4343-89d9-de57e6421439": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T03:57:42.163Z",
+    "stories": [
+      {
+        "index": 14,
+        "original_title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+        "headline": "Black Forest Labs releases FLUX 3.1 image generation model",
+        "summary": "The new model generates or edits 1-megapixel images in three seconds at a cost of 1.5 cents per image.",
+        "event_rationale": "This covers the release of a new, high-performance open-weights image generation model, distinct from previous infrastructure or regulatory stories.",
+        "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "source": "The Decoder",
+        "originalTitle": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015"
+      },
+      {
+        "index": 25,
+        "original_title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+        "headline": "Major AI firms support new US digital security standards",
+        "summary": "OpenAI, Anthropic, and Google joined a government initiative to adopt advanced encryption standards to counter AI-driven security threats.",
+        "event_rationale": "This represents a coordinated industry-wide regulatory and security response to AI-related risks, distinct from individual company product launches.",
+        "link": "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
+        "source": "TechXplore",
+        "originalTitle": "Tech companies back US call to upgrade digital security systems as AI fears mount"
+      },
+      {
+        "index": 19,
+        "original_title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "headline": "DoorDash reports data breach involving automated AI tools",
+        "summary": "Hackers utilized automated AI systems to bypass security and access user contact information in a recent cyberattack.",
+        "event_rationale": "This is a notable deployment of AI in a malicious context, specifically highlighting the use of automation in large-scale data breaches.",
+        "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "source": "The Verge",
+        "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’"
+      }
+    ],
+    "slotKey": "2026-12-05:morning"
   }
 }
