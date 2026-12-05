@@ -248705,6 +248705,47 @@
       "attemptId": "d66f9a51-40fa-4134-80a8-3f0d2b328710",
       "verification": "verified",
       "postId": "0xb47e2b3a3e4d30bbcdabcdb9e3ecc63e01fa1112"
+    },
+    {
+      "slug": "aso114",
+      "company": "Ramp",
+      "title": "Associate, GTM Finance",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T09:24:55.368Z",
+      "expectedText": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/li",
+      "snapshot": {
+        "id": "b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "title": "Associate, GTM Finance",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "date": "2026-11-23T18:02:43.597+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso114"
+      },
+      "payload": {
+        "text": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/li",
+        "link": {
+          "url": "https://hashtagweb3.com/aso114/li",
+          "title": "Associate, GTM Finance at Ramp | Hashtag Web3",
+          "description": "Join Ramp as Associate, GTM Finance. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/aso114.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "d10b8fe4-e77e-432a-8c3a-0bdbe3d510cc",
+      "verification": "creating"
     }
   ]
 }
