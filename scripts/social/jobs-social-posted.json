@@ -246120,6 +246120,40 @@
       "attemptId": "9f7bb12b-d91e-42ed-af12-00b9e2002a8e",
       "verification": "verified",
       "postId": "0x22b980c5d68a60a084da5f366884f874efea7103"
+    },
+    {
+      "slug": "sls344",
+      "company": "Block",
+      "title": "Business Development Representative",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T03:58:32.850Z",
+      "expectedText": "Block is hiring Business Development Representative\n\nhttps://hashtagweb3.com/sls344/fc",
+      "snapshot": {
+        "id": "5479862008",
+        "title": "Business Development Representative",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5479862008?gh_jid=5479862008",
+        "date": "2026-11-25T13:28:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "London, United Kingdom",
+        "department": "20213 S&M - Sales - Square Outside",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls344"
+      },
+      "payload": {
+        "text": "Block is hiring Business Development Representative\n\nhttps://hashtagweb3.com/sls344/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls344/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "c8e3a578-a784-4cd4-8f87-8f0791a28898",
+      "verification": "creating"
     }
   ]
 }
