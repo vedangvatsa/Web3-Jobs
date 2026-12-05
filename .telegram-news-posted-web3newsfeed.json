@@ -140,6 +140,9 @@
   "https://hashtagweb3.com/ldkprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/liquidbacking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -422,6 +425,12 @@
   "Liquid Network restores full bitcoin backing two months after exploit",
   "Moscow Exchange to Launch Crypto Trading on December 1",
   "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading",
+  "NEAR Governance Approves Lowering Token Issuance Cap to 1.6%",
+  "NEAR holders approve 1.6% issuance cap, with validators still to act",
+  "South Korea Weighs Creation of Central Cybersecurity Agency",
+  "South Korea's president orders a review of a government-wide cybersecurity czar",
+  "Binance Withdraws 7,499 Bitcoin From SAFU Emergency Reserve",
+  "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -562,5 +571,8 @@
   "fp:100m|authority|bill|cbdc|digital|four|issu|ledger|network|november6",
   "fp:attacker|block|chain|channel|ldk|lightn|link|original|output|patch",
   "fp:back|breach|direct|exploit|follow|full|limit|liquid|miss|month",
-  "fp:center|clear|dec1|december1|ether|exchang|moscow|national|offer|through"
+  "fp:center|clear|dec1|december1|ether|exchang|moscow|national|offer|through",
+  "fp:act|approv|approve16|cap|council|effect|from25|governanc|holder|issuanc",
+  "fp:agency|breach|central|cit|creation|cybersecurity|czar|domestic|government|hack",
+  "fp:499|63b|asset|binanc|btc|cover|emergency|hack|loss|moves7"
 ]

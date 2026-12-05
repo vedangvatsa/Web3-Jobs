@@ -1584,7 +1584,7 @@
     "sentAt": "2026-12-05T03:59:58.799Z"
   },
   "75bed5f7-8263-4162-bc03-3d750e0e6118": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T12:32:43.184Z",
     "stories": [
       {
@@ -1612,6 +1612,8 @@
         "originalTitle": "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack"
       }
     ],
-    "slotKey": "2026-12-05:afternoon"
+    "slotKey": "2026-12-05:afternoon",
+    "messageId": 65874,
+    "sentAt": "2026-12-05T12:32:58.191Z"
   }
 }
