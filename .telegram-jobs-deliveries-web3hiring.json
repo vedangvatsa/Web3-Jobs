@@ -10883,5 +10883,127 @@
     "slotKey": "2026-12-05:afternoon",
     "messageId": 235,
     "sentAt": "2026-12-05T12:31:34.968Z"
+  },
+  "f12f56ad-375e-476b-af24-451c4002c0bf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T22:16:21.277Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "fa09e0ee-adee-44f8-b11f-12b7a2ff3e0c",
+          "title": "Director, Communications",
+          "company": "Riot Platforms",
+          "link": "https://ats.rippling.com/riot-platforms-careers/jobs/fa09e0ee-adee-44f8-b11f-12b7a2ff3e0c",
+          "date": "2026-11-09T10:17:50.935000-08:00",
+          "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+          "location": "Denver, CO - Hybrid",
+          "department": "Marketing & Program Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dc2"
+        },
+        "key": "fa09e0ee-adee-44f8-b11f-12b7a2ff3e0c",
+        "slug": "dc2",
+        "url": "https://hashtagweb3.com/dc2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Riot Platforms",
+        "title": "Director, Communications"
+      },
+      {
+        "snapshot": {
+          "id": "12d7331bbcdc",
+          "title": "Product Manager",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Singapore, SG",
+          "isRemote": false,
+          "department": "Product Management",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
+            "checkedAt": "2026-12-03T09:32:05.348Z",
+            "bodySha256": "c52e0c5d9412dbe3889659c6e48157eb84c4203682497aa05bf1e78552e98bab",
+            "provider": "breezy",
+            "datePosted": "2026-12-02"
+          },
+          "slug": "pm493"
+        },
+        "key": "12d7331bbcdc",
+        "slug": "pm493",
+        "url": "https://hashtagweb3.com/pm493?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8396890",
+          "title": "IT Support Specialist",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8396890?gh_jid=8396890",
+          "date": "2026-12-03T14:13:31-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "São Paulo, Brazil",
+          "department": "Information Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "iss2"
+        },
+        "key": "8396890",
+        "slug": "iss2",
+        "url": "https://hashtagweb3.com/iss2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "IT Support Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5040734101",
+          "title": "Senior Site Reliability Engineer",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5040734101",
+          "date": "2026-11-17T18:27:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Bangkok, Thailand",
+          "department": "STX - Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng816"
+        },
+        "key": "5040734101",
+        "slug": "eng816",
+        "url": "https://hashtagweb3.com/eng816?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Senior Site Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "fa2bfa0d-b887-4a6f-bb51-8b4997748ae1",
+          "title": "Product Engineer, Nino",
+          "company": "CoinTracker",
+          "link": "https://jobs.ashbyhq.com/cointracker/fa2bfa0d-b887-4a6f-bb51-8b4997748ae1",
+          "date": "2026-11-10T21:49:33.938+00:00",
+          "source": "Ashby: CoinTracker [cointracker]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Nino",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm355"
+        },
+        "key": "fa2bfa0d-b887-4a6f-bb51-8b4997748ae1",
+        "slug": "pm355",
+        "url": "https://hashtagweb3.com/pm355?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinTracker",
+        "title": "Product Engineer"
+      }
+    ],
+    "message": "- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/dc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Communications</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/pm493?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/iss2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Support Specialist</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng816?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- CoinTracker is hiring <a href=\"https://hashtagweb3.com/pm355?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineer, Nino</a>",
+    "slotKey": "2026-12-05:evening"
   }
 }
