@@ -250375,6 +250375,46 @@
       "verification": "verified",
       "postId": "6b1405ff7e8037647707d737",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534959714963542017"
+    },
+    {
+      "slug": "rs23",
+      "company": "Stripe",
+      "title": "Renewals Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T12:36:16.621Z",
+      "expectedText": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/li",
+      "snapshot": {
+        "id": "8432344",
+        "title": "Renewals Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8432344",
+        "date": "2026-12-01T20:45:18-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Singapore",
+        "department": "1341 Renewals",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs23"
+      },
+      "payload": {
+        "text": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/li",
+        "link": {
+          "url": "https://hashtagweb3.com/rs23/li",
+          "title": "Renewals Specialist at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Renewals Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/rs23.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "fa6e4d69-776f-403d-8da2-81401f1f912d",
+      "verification": "creating"
     }
   ]
 }
