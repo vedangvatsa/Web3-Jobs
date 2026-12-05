@@ -244052,7 +244052,8 @@
       },
       "account": "profile",
       "attemptId": "821ce403-8fc5-402c-b1ad-cdf1f4937698",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfd6c80fa0dd037df27c25e40e9aabb3f108bc8a5"
     }
   ]
 }
