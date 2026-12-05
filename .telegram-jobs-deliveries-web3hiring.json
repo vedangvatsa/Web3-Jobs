@@ -10885,7 +10885,7 @@
     "sentAt": "2026-12-05T12:31:34.968Z"
   },
   "f12f56ad-375e-476b-af24-451c4002c0bf": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T22:16:21.277Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -11004,6 +11004,8 @@
       }
     ],
     "message": "- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/dc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Communications</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/pm493?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/iss2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Support Specialist</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng816?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- CoinTracker is hiring <a href=\"https://hashtagweb3.com/pm355?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineer, Nino</a>",
-    "slotKey": "2026-12-05:evening"
+    "slotKey": "2026-12-05:evening",
+    "messageId": 16705,
+    "sentAt": "2026-12-05T22:16:23.471Z"
   }
 }
