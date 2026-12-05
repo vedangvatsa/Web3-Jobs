@@ -246710,7 +246710,8 @@
       },
       "account": "channel:developers",
       "attemptId": "b19f5382-afb7-4a47-8596-7cbf247836db",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1a60786b39a3a2579cc8a014df2a9e6fccde467b"
     }
   ]
 }
