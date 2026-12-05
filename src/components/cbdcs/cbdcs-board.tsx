@@ -51,7 +51,7 @@ export function CbdcsBoard({
       const countryMatch = c.country.toLowerCase().includes(searchQuery);
       const nameMatch = c.digitalCurrency.toLowerCase().includes(searchQuery);
       const bankMatch = c.centralBank.toLowerCase().includes(searchQuery);
-      const goalsMatch = c.goals.toLowerCase().includes(searchQuery);
+      const goalsMatch = (c.goals ?? '').toLowerCase().includes(searchQuery);
       return countryMatch || nameMatch || bankMatch || goalsMatch;
     });
   }, [initialCbdcs, searchQuery, selectedStatus]);

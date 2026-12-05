@@ -19,7 +19,7 @@ export function VectorBasemap() {
       if (vector && map.hasLayer(vector)) {
         try { map.removeLayer(vector); } catch { vector.getContainer()?.remove(); }
       }
-      map.attributionControl.removeAttribution(credit);
+      map.attributionControl?.removeAttribution(credit);
     }
     function enableFallback() {
       if (!active || fallback) return;
@@ -35,7 +35,7 @@ export function VectorBasemap() {
       const options: Parameters<typeof maplibreGL>[0] & { updateInterval: number } = { style: 'https://basemaps.cartocdn.com/gl/positron-gl-style/style.json', attributionControl: false, renderWorldCopies: false, updateInterval: 16 };
       vector = maplibreGL(options);
       vector.addTo(map);
-      map.attributionControl.addAttribution(credit);
+      map.attributionControl?.addAttribution(credit);
       container.dataset.basemap = 'carto-vector';
       const renderer = vector.getMaplibreMap();
       renderer.on('dataloading', () => { if (active && !fallback) container.dataset.basemapReady = 'false'; });
