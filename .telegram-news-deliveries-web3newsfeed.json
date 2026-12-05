@@ -1582,5 +1582,36 @@
     "slotKey": "2026-12-05:morning",
     "messageId": 65873,
     "sentAt": "2026-12-05T03:59:58.799Z"
+  },
+  "75bed5f7-8263-4162-bc03-3d750e0e6118": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T12:32:43.184Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "NEAR Governance Approves Lowering Token Issuance Cap to 1.6%",
+        "summary": "The 24-month reduction from 2.5% requires a Security Council review and validator upgrades before taking effect.",
+        "link": "https://hashtagweb3.com/nearvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NEAR holders approve 1.6% issuance cap, with validators still to act"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea Weighs Creation of Central Cybersecurity Agency",
+        "summary": "President Lee Jae Myung cited domestic breaches and crypto hacks when proposing unified government security oversight.",
+        "link": "https://hashtagweb3.com/cyberczar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's president orders a review of a government-wide cybersecurity czar"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Withdraws 7,499 Bitcoin From SAFU Emergency Reserve",
+        "summary": "The assets will cover losses from a $6.3 billion hack, with no stated timeline for replenishment.",
+        "link": "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack"
+      }
+    ],
+    "slotKey": "2026-12-05:afternoon"
   }
 }
