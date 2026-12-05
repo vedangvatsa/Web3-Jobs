@@ -161,6 +161,9 @@
   "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
   "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -485,6 +488,12 @@
   "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
   "UK creative sector demands mandatory AI training data disclosure",
   "Creative industries tell UK government to force AI firms to reveal training data",
+  "YouTube eliminates subscription payouts for fully AI-generated music",
+  "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "Sakana AI releases HilbNets deep learning framework",
+  "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+  "OpenAI and Anthropic Address Cryptography Flaws",
+  "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -646,5 +655,8 @@
   "fp:access|automat|breach|bypass|contact|cyberattack|doordash|hack|hacker|information",
   "fp:50b|annualiz|bill|due|frontier|hover|issu|openai|partly|quarterly",
   "fp:100b|add|additional|advanc|arizona|becaus|capacity|chip|commit|demand",
-  "fp:compensation|consent|creativ|creator|demand|disclosur|firm|forc|generativ|giv"
+  "fp:compensation|consent|creativ|creator|demand|disclosur|firm|forc|generativ|giv",
+  "fp:creat|creator|cutt|eliminat|entirely|fully|generat|music|off|pay",
+  "fp:allow|complet|deep|framework|function|geometric|hilbnet|introduc|learn|mathematical",
+  "fp:address|agency|anthropic|aren|cryptography|danger|federal|flaw|immediat|issu"
 ]

@@ -2054,7 +2054,7 @@
     "sentAt": "2026-12-05T12:32:01.773Z"
   },
   "5a0ecfc5-2ed3-438e-8c2f-10da338d8036": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T22:16:46.850Z",
     "stories": [
       {
@@ -2086,6 +2086,8 @@
         "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
       }
     ],
-    "slotKey": "2026-12-05:evening"
+    "slotKey": "2026-12-05:evening",
+    "messageId": 193639,
+    "sentAt": "2026-12-05T22:16:49.200Z"
   }
 }
