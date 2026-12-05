@@ -251900,7 +251900,8 @@
       },
       "account": "channel:design",
       "attemptId": "d8e8b682-f3f9-412d-81a6-7a40a30dd1da",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3fbc9d4b9ff34afead81f73a701bc8d657e386d2"
     }
   ]
 }
