@@ -251133,7 +251133,8 @@
       },
       "account": "channel:growth",
       "attemptId": "71c486fb-c24f-437f-b371-5ce9da68dcbc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeaddc5b238cbf5884032ada0a4769df480969084"
     }
   ]
 }
