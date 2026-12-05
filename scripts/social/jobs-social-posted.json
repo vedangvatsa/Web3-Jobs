@@ -245093,7 +245093,8 @@
       },
       "account": "channel:developers",
       "attemptId": "5b060fae-de5e-4949-9c50-22240b1272f7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x70a640e947965bffe895f9be935b213e764b547f"
     }
   ]
 }
