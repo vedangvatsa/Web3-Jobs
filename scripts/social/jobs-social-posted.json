@@ -246957,6 +246957,40 @@
       "attemptId": "6d010700-552c-49b4-9a16-5837052b2833",
       "verification": "verified",
       "postId": "0x7d492a54f1d570c3f3d6eda7cf18b801f6c7a766"
+    },
+    {
+      "slug": "dsr",
+      "company": "Alpaca",
+      "title": "Senior Data Scientist, Research",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T04:04:28.404Z",
+      "expectedText": "Alpaca is hiring Senior Data Scientist\n\nhttps://hashtagweb3.com/dsr/fc",
+      "snapshot": {
+        "id": "6265262004",
+        "title": "Senior Data Scientist, Research",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6265262004",
+        "date": "2026-11-19T14:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Data Science & Analytics",
+        "active": true,
+        "dateVerified": true,
+        "slug": "dsr"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Senior Data Scientist\n\nhttps://hashtagweb3.com/dsr/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/dsr/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "347b0cdd-2630-4661-afa5-56744e918be1",
+      "verification": "creating"
     }
   ]
 }
