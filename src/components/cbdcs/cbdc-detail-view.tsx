@@ -204,7 +204,7 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
                     target="_blank"
                     rel="noopener noreferrer nofollow"
                   >
-                    {sourceMeta.headerActionText}
+                    Details
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
                   </DetailPrimaryActionLink>
                 ) : undefined
