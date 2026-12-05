@@ -246570,7 +246570,8 @@
       },
       "account": "channel:web3",
       "attemptId": "433f3099-f2f9-436c-a015-de87f7ce68d6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6eea616760ceca6ba9f1b5a370b5407e4be21a66"
     }
   ]
 }
