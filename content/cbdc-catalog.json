@@ -1449,7 +1449,11 @@
     "announcementYear": "2022",
     "goals": "The Eurosystem's 2024 wholesale digital-euro trials tested three ways to settle DLT trades in central-bank money. France offered full DLT cash accounts (DL3S). Germany offered a TARGET trigger. Italy offered TIPS Hash-Link. Sixty-four firms and central banks ran more than 50 trials and experiments, including some real-money settlements.\n\nThose tests ended. On [21 September 2026 Pontes](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html) became the live short-term service. Appia remains the longer-term design track, with a blueprint aimed at 2028. The 2024 exploratory programme is not a launched wholesale digital euro for every TARGET participant, and it is not the retail digital euro.\n\nEuropean Central Bank is the public authority behind Wholesale Digital Euro in Euro Area. Everyday electronic value already moves on SEPA instant credit transfers and national schemes such as TIPS. Wholesale Digital Euro is proof of concept wholesale work. Banks and financial-market infrastructures are the users, not shops. The design only matters if it shortens RTGS, delivery-versus-payment, or correspondent legs in Euro Area.\n\nPublic materials go back to 2022. Unless a separate multi-CBDC project is named, the published story is still about Euro Area.\n\nLegal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary. Wholesale Digital Euro is described as wholesale central-bank money. It is not a crypto token issued by a private firm.\n\nIf people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.\n\nThe programme is in proof of concept status as a wholesale CBDC initiative. Published summaries name DLT among the technical options under review for Wholesale Digital Euro. Settlement structure is described as Token.\n\nEuropean Central Bank would supervise issuance if Wholesale Digital Euro advances beyond research. Commercial banks would still intermediate customer accounts unless the model uses direct central-bank wallets. Card networks and licensed payment firms already handle most household transfers in Euro Area, so a CBDC would sit beside those rails rather than replacing them overnight.",
     "structure": "Token",
+<<<<<<< HEAD
     "announcementLink": "https://www.ecb.europa.eu/paym/dlt/html/index.en.html",
+=======
+    "announcementLink": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html",
+>>>>>>> 15c4114b73 (Harden CBDC catalog with https source gates and audit tooling.)
     "crossBorderProject": false,
     "verifiedOn": "2026-12-02",
     "description": "Finished 2024 Eurosystem wholesale DLT exploratory programme. Pontes launched as the short-term offering in September 2026.",
@@ -1708,8 +1712,8 @@
     "description": "Jamaica's JAM-DEX is live. About 310,000 wallets could transact by March 2026. Transaction value rose in 2026 but point-of-sale coverage is still being built for 2027.",
     "technologyName": "DSC",
     "structure": "Account",
-    "whitepaperLink": "https://jis.gov.jm/boj-closer-to-rollout-of-digital-currency/",
-    "announcementLink": "https://radiojamaicanewsonline.com/business/ncb-says-use-of-jam-dex-low",
+    "announcementLink": "https://jis.gov.jm/boj-closer-to-rollout-of-digital-currency/",
+    "whitepaperLink": "https://radiojamaicanewsonline.com/business/ncb-says-use-of-jam-dex-low",
     "crossBorderProject": false,
     "verifiedOn": "2026-12-02",
     "goalsEnrichedOn": "2026-12-02"
@@ -1813,9 +1817,9 @@
     "description": "The Bahamas Sand Dollar is live but still under 1 percent of retail transactions as of the Central Bank's 2026 Q3 briefing, with about 120,000 to 130,000 wallets.",
     "technologyName": "NZIA Cortex DLT",
     "structure": "Token",
-    "announcementLink": "https://www.reuters.com/technology/bahamas-regulate-banks-offer-cbank-digital-currency-2024-07-01/",
+    "announcementLink": "https://www.centralbankbahamas.com/news/project-sand-dollar-the-central-bank-identifies-preferred-technology-solutions-provider-for-bahamas-digital-currency",
     "crossBorderProject": false,
-    "verifiedOn": "2026-12-02",
+    "verifiedOn": "2026-12-05",
     "goalsEnrichedOn": "2026-12-02"
   },
   {
@@ -2042,8 +2046,13 @@
     "type": "Retail",
     "dlt": "Traditional",
     "announcementYear": "2023",
+<<<<<<< HEAD
     "goals": "The [Central Bank of Armenia](http://www.armbanks.am/en/2023/12/18/152318/) is studying CBDC concepts as part of broader financial-sector digitalisation and retail payment-efficiency initiatives. Exploratory work reviews international two-tier CBDC architectures, offline wallet trade-offs, and cross-border remittance dynamics.\n\nNo live issuance timeline has been set while authorities benchmark domestic instant-payment growth against potential central-bank ledger requirements.\n\nThe [Central Bank of Armenia](http://www.armbanks.am/en/2023/12/18/152318/) is reviewing two-tier CBDC designs, offline wallets, and remittance effects as part of digitalisation work. Instant payments are growing, which weakens any claim that Armenia lacks electronic rails. No issuance date is attached. Benchmarking is the programme.\n\nInstant payments are growing. CBDC work is benchmarking, not a dram wallet.\n\nCentral Bank of Armenia is the public authority behind Armenia CBDC in Armenia. Everyday electronic value already moves on instant bank payments. Central Bank of Armenia still lists Armenia CBDC as research work. A public token would have to change cash use, deposits, or access to central-bank money.\n\nPublic materials go back to 2023. Unless a separate multi-CBDC project is named, the published story is still about [Armenia](http://www.armbanks.am/en/2023/12/18/152318/).\n\nLegal tender, holding limits, wallet recovery, and the role of commercial banks remain the policy choices. Ledger branding is secondary. [Armenia CBDC](http://www.armbanks.am/en/2023/12/18/152318/) is described as retail central-bank money. It is not a crypto token issued by a private firm.\n\nIf people ever use it day to day, that will come from merchant acceptance, intermediary rules, and holding caps, not from a press release.\n\nThe programme is in research status as a retail CBDC initiative. Published summaries name Traditional among the technical options under review for Armenia CBDC.\n\n[Central Bank of Armenia](http://www.armbanks.am/en/2023/12/18/152318/) would supervise issuance if Armenia CBDC advances beyond research. Commercial banks would still intermediate customer accounts unless the model uses direct central-bank wallets. Card networks and licensed payment firms already handle most household transfers in Armenia, so a CBDC would sit beside those rails rather than replacing them overnight.",
     "announcementLink": "http://www.armbanks.am/en/2023/12/18/152318/",
+=======
+    "goals": "The [Central Bank of Armenia](https://www.armbanks.am/en/2023/12/18/152318/) is studying CBDC concepts as part of broader financial-sector digitalisation and retail payment-efficiency initiatives. Exploratory work reviews international two-tier CBDC architectures, offline wallet trade-offs, and cross-border remittance dynamics.\n\nNo live issuance timeline has been set while authorities benchmark domestic instant-payment growth against potential central-bank ledger requirements.\n\nThe [Central Bank of Armenia](https://www.armbanks.am/en/2023/12/18/152318/) is reviewing two-tier CBDC designs, offline wallets, and remittance effects as part of digitalisation work. Instant payments are growing, which weakens any claim that Armenia lacks electronic rails. No issuance date is attached. Benchmarking is the programme.\n\nInstant payments are growing. CBDC work is benchmarking, not a dram wallet.\n\nOfficial disclosures since 2023 remain the baseline for how [Armenia CBDC](https://www.armbanks.am/en/2023/12/18/152318/) is described.\n\nArmenia CBDC would be retail central-bank money if issued, not a private crypto token. Parliament, the [Central Bank of Armenia](https://www.armbanks.am/en/2023/12/18/152318/), and supervised banks still decide legal tender status, holding limits, wallet access, and how intermediaries participate.\n\nDay-to-day use would depend on merchant acceptance, bank distribution rules, and any caps on holdings, not on a single announcement.",
+    "announcementLink": "https://www.armbanks.am/en/2023/12/18/152318/",
+>>>>>>> 15c4114b73 (Harden CBDC catalog with https source gates and audit tooling.)
     "crossBorderProject": false,
     "verifiedOn": "2026-12-02",
     "goalsEnrichedOn": "2026-11-30"

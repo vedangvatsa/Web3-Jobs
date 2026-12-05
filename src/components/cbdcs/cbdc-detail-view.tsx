@@ -215,6 +215,10 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
               <h2 className="text-xl font-bold tracking-tight text-foreground">
                 Project Overview &amp; Research Analysis
               </h2>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                This overview is compiled from public central-bank and official sources; confirm the current
+                programme status using the primary source link below before you cite it.
+              </p>
               <CbdcOverviewBody cbdc={cbdc} />
             </section>
 

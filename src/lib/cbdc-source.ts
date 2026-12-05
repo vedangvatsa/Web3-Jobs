@@ -86,6 +86,28 @@ const KNOWN_CENTRAL_BANK_DOMAINS: Record<string, string> = {
   'jri.co.jp': 'Japan Research Institute',
 };
 
+/** First parseable https URL from catalog link fields (may contain notes or multiple URLs). */
+export function firstCbdcHttpsUrl(...candidates: (string | undefined)[]): string | undefined {
+  for (const raw of candidates) {
+    if (!raw) continue;
+    for (const token of raw.split(/\s+/)) {
+      const trimmed = token.trim();
+      if (!trimmed) continue;
+      try {
+        const parsed = new URL(trimmed);
+        if (parsed.protocol === 'https:') return parsed.toString();
+      } catch {
+        continue;
+      }
+    }
+  }
+  return undefined;
+}
+
+export function hasCbdcHttpsSource(announcementLink?: string, whitepaperLink?: string): boolean {
+  return Boolean(firstCbdcHttpsUrl(announcementLink, whitepaperLink));
+}
+
 export type CbdcSourceMeta = {
   host: string;
   sourceName: string;

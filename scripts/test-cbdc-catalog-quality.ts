@@ -24,6 +24,7 @@ import {
   isCbdcStoredParagraphJunk,
 } from '../src/lib/cbdc-prose-sanitize';
 import { CBDC_META_LEAK_PATTERN } from '../src/lib/cbdc-reader-prose';
+import { firstCbdcHttpsUrl, hasCbdcHttpsSource } from '../src/lib/cbdc-source';
 
 const catalog = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), 'content/cbdc-catalog.json'), 'utf-8')
@@ -36,6 +37,10 @@ for (const row of catalog) {
   assert.ok(row.slug, `missing slug for id ${row.id}`);
   assert.ok(row.country, `missing country for ${row.slug}`);
   assert.ok(row.centralBank, `missing central bank for ${row.slug}`);
+  assert.ok(
+    hasCbdcHttpsSource(row.announcementLink, row.whitepaperLink),
+    `${row.slug}: missing https announcementLink or whitepaperLink`
+  );
 
   const markdown = buildCbdcOverviewMarkdown(row);
   const plain = buildCbdcOverview(row);
@@ -186,11 +191,39 @@ for (const row of catalog) {
     `${row.slug}: scrape or site-chrome paragraph still in stored goals`
   );
 
-  const sourceUrl = (row.announcementLink || row.whitepaperLink || '').trim().split(/\s+/)[0] || '';
-  if (/^https?:\/\//i.test(sourceUrl)) {
+  const sourceUrl = firstCbdcHttpsUrl(row.announcementLink, row.whitepaperLink) || '';
+  if (sourceUrl) {
     assert.ok(
       /\[[^\]]+\]\(https?:\/\/[^)]+\)/.test(markdown),
       `${row.slug}: claims must include a source hyperlink`
+    );
+  }
+
+  const auditAsOf = process.env.CBDC_AUDIT_AS_OF?.trim() || new Date().toISOString().slice(0, 10);
+  const auditDate = new Date(`${auditAsOf}T12:00:00Z`);
+  const linkBlob = [row.announcementLink, row.whitepaperLink, row.goals].filter(Boolean).join(' ');
+  for (const match of linkBlob.matchAll(/web\.archive\.org\/web\/(\d{14})/g)) {
+    const ts = match[1];
+    const snap = new Date(
+      Date.UTC(+ts.slice(0, 4), +ts.slice(4, 6) - 1, +ts.slice(6, 8))
+    );
+    assert.ok(
+      snap.getTime() <= auditDate.getTime(),
+      `${row.slug}: wayback snapshot ${ts} is after audit date ${auditAsOf}`
+    );
+  }
+
+  const prose = stripCbdcOverviewMarkdown(markdown).toLowerCase();
+  if (row.status === 'Cancelled') {
+    assert.ok(
+      !/\b(nationwide launch|is now live for (?:all|household|retail))\b/.test(prose),
+      `${row.slug}: cancelled status but overview claims a live national launch`
+    );
+  }
+  if (row.status === 'Research') {
+    assert.ok(
+      !/\bnationwide stage (?:opened|began|started) on\b/.test(prose),
+      `${row.slug}: research status but overview describes a nationwide launch date`
     );
   }
 }
