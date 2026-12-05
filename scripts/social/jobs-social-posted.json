@@ -244670,7 +244670,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "e5b5be9f-c4b6-4ca6-8e22-5a27a7f34b21",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b137107eaa13026b62df46c"
     }
   ]
 }
