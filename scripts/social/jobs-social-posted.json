@@ -250643,7 +250643,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ff3eb408-dc45-4177-93bb-72a4bc1138b7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3f9f605ae07c61443d8d81be46ab90c6146ffb49"
     }
   ]
 }
