@@ -249568,7 +249568,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "b0f51c5b-8630-458d-a8bc-28013f782536",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b1404e57e80376477075d07"
     }
   ]
 }
