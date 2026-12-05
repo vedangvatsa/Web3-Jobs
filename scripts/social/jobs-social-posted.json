@@ -244810,6 +244810,39 @@
       "attemptId": "315266ef-27e4-40e4-9ab3-e15984870805",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 04-Dec-26 18:05:31 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaiUusO3D5HIdlJbZCpIoHt\"}"
+    },
+    {
+      "slug": "sas2",
+      "company": "Kraken",
+      "title": "SEO/AEO Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-12-05T02:05:13.905Z",
+      "expectedText": "Kraken is hiring AEO Specialist: https://hashtagweb3.com/sas2/bsky",
+      "snapshot": {
+        "id": "fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
+        "title": "SEO/AEO Specialist",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
+        "date": "2026-11-24T07:35:03.058+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sas2"
+      },
+      "payload": {
+        "text": "Kraken is hiring AEO Specialist: https://hashtagweb3.com/sas2/bsky",
+        "linkUrl": "https://hashtagweb3.com/sas2/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sas2.png?v=8",
+        "company": "Kraken",
+        "title": "SEO/AEO Specialist",
+        "description": "Join Kraken as SEO/AEO Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "55305639-9da5-47c1-b2d9-adda4f55cf83",
+      "verification": "creating"
     }
   ]
 }
