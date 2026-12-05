@@ -2618,5 +2618,48 @@
     "slotKey": "2026-12-05:afternoon",
     "messageId": 156656,
     "sentAt": "2026-12-05T12:31:18.075Z"
+  },
+  "718f3eac-1412-4566-850b-2c67203c4d89": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T22:16:38.795Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-peer-summit",
+        "slug": "peer-summit-sundance",
+        "name": "PEER Summit 2027",
+        "startDate": "2027-01-08T09:00:00.000Z",
+        "keys": [
+          "premier-peer-summit",
+          "page:peer-summit-sundance:2027-01-08",
+          "event:peersummit2027:2027-01-08:sundance"
+        ]
+      },
+      {
+        "id": "premier-cfc-stmoritz-2027",
+        "slug": "cfc-st-moritz-2027",
+        "name": "CfC St. Moritz 2027",
+        "startDate": "2027-01-13T09:00:00.000Z",
+        "keys": [
+          "premier-cfc-stmoritz-2027",
+          "page:cfc-st-moritz-2027:2027-01-13",
+          "url:cfc-stmoritz.com/apply:2027-01-13",
+          "event:cfcstmoritz2027:2027-01-13:st. moritz"
+        ]
+      },
+      {
+        "id": "premier-bitcoinday-naples",
+        "slug": "bitcoinday-naples-2027",
+        "name": "BitcoinDay Naples 2027",
+        "startDate": "2027-01-16T08:00:00.000Z",
+        "keys": [
+          "premier-bitcoinday-naples",
+          "page:bitcoinday-naples-2027:2027-01-16",
+          "event:bitcoindaynaples2027:2027-01-16:naples"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-05:evening"
   }
 }
