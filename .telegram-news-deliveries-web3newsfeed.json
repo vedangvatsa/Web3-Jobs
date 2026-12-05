@@ -1615,5 +1615,36 @@
     "slotKey": "2026-12-05:afternoon",
     "messageId": 65874,
     "sentAt": "2026-12-05T12:32:58.191Z"
+  },
+  "79524434-85a0-497f-86f9-7d80a3e349f6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T22:18:57.415Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Ukraine's Central Bank Objects to Proposed Crypto Law",
+        "summary": "The bank cited concerns over foreign token access and licensing rules after a parliamentary committee approved the draft legislation.",
+        "link": "https://hashtagweb3.com/nbubill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ukraine Central Bank Opposes Crypto Bill Cleared for Second Reading"
+      },
+      {
+        "index": -1,
+        "headline": "BitGo launches institutional Bitcoin staking through Stacks",
+        "summary": "Whitelisted institutions earn rewards on timelocked bitcoin using six-month bonds and a 5% STX pairing requirement.",
+        "link": "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients"
+      },
+      {
+        "index": -1,
+        "headline": "Mercado Bitcoin resumes account access after $46 million hack",
+        "summary": "Users can view balances Monday, while the exchange plans to enable withdrawals and trading at a later date.",
+        "link": "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Mercado Bitcoin to restore account access Monday after $46M hack"
+      }
+    ],
+    "slotKey": "2026-12-05:evening"
   }
 }
