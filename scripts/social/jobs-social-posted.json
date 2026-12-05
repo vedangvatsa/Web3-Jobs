@@ -246013,7 +246013,8 @@
       },
       "account": "channel:base",
       "attemptId": "a0fabd8e-2b7b-4fcc-a628-e8633aaad3dc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf600afba23e2415d11c257e9fc5fc3ed3c982f20"
     }
   ]
 }
