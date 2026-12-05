@@ -249771,7 +249771,8 @@
       },
       "account": "profile",
       "attemptId": "96577357-ab83-4762-9990-3ca60e5d99a2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc0a8258d9f9e44522ebdea98844735c563d13d11"
     }
   ]
 }
