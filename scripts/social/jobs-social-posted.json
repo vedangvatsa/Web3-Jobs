@@ -247101,8 +247101,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "c240dc3b-09d0-461e-8af6-501f5ecaad4b",
-      "verification": "pending",
-      "postId": "6b138df4553e4aa09ce7dc09"
+      "verification": "verified",
+      "postId": "6b138df4553e4aa09ce7dc09",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534830820335816705"
     }
   ]
 }
