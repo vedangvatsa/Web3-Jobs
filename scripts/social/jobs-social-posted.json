@@ -249571,6 +249571,47 @@
       "verification": "verified",
       "postId": "6b1404e57e80376477075d07",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534958530815082496"
+    },
+    {
+      "slug": "pm331",
+      "company": "TRM Labs",
+      "title": "Senior Product Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T12:31:29.641Z",
+      "expectedText": "TRM Labs is hiring Senior Product Manager: https://hashtagweb3.com/pm331/li",
+      "snapshot": {
+        "id": "d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "title": "Senior Product Manager",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "date": "2026-11-25T17:14:57.983+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm331"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Senior Product Manager: https://hashtagweb3.com/pm331/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm331/li",
+          "title": "Senior Product Manager at TRM Labs | Hashtag Web3",
+          "description": "Join TRM Labs as Senior Product Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm331.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "a7dfe69f-eeb9-480e-aead-6284d3a416cb",
+      "verification": "creating"
     }
   ]
 }
