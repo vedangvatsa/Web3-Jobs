@@ -249130,7 +249130,8 @@
       },
       "account": "channel:dev",
       "attemptId": "aeae13f7-d2d8-4ed2-b918-f7c6eb4ee815",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0511649bbde4991d8cb16297543b97123d9a351f"
     }
   ]
 }
