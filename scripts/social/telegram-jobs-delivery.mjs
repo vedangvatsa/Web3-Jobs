@@ -105,8 +105,20 @@ export async function deliverJobsOnce({ jobs, message, chatIds, postedFile, last
     try {
       persist({ cwd, validateRemote: remote => assertAvailable(remote.get(path.basename(ledgerFile)) || {}, chatId, slot) });
     } catch (error) {
-      delete ledger[id];
-      writeJobsState(ledgerFile, ledger);
+      // Reservation may already be on main; never leave a durable `reserved` receipt blocking every later send.
+      const confirmed = readJobsState(ledgerFile, {});
+      confirmed[id] = {
+        ...receipt,
+        status: 'rejected',
+        rejectedAt: new Date().toISOString(),
+        rejectedReason: `reservation persist failed before Telegram was called: ${error.message}`,
+      };
+      writeJobsState(ledgerFile, confirmed);
+      try {
+        persist({ cwd });
+      } catch {
+        /* local rejected retained for recovery */
+      }
       throw error;
     }
     try {

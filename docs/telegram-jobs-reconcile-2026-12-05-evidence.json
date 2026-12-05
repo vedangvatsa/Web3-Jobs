@@ -1,0 +1,7 @@
+{
+  "runId": "47117688197",
+  "jobId": "144293334341",
+  "logUrl": "https://github.com/vedangvatsa/Web3-Jobs/actions/runs/47117688197/job/144293334341",
+  "logLine": "Telegram accepted 5 jobs for @web3hiring; message ID 16698; slot 2026-12-03:afternoon. Then: fetch failed (no Telegram accepted line for @jobsweb3).",
+  "summary": "2026-12-03 afternoon slot: @web3hiring digest sent (message 16698); @jobsweb3 reservation persisted but process exited with fetch failed before sendMessage was called"
+}

@@ -48,7 +48,10 @@ test('partial channel failure retries only the missing destination with the same
 test('failed reservation persistence and ambiguous Telegram responses never cause automatic resends', async t => {
   const f = fixture(t);
   await assert.rejects(deliverJobsOnce({ ...f, persist: () => { throw new Error('push failed'); }, send: async () => assert.fail() }), /push failed/);
-  assert.deepEqual(readJobsState(f.ledgerFile, {}), {});
+  const persistFailures = Object.values(readJobsState(f.ledgerFile, {}));
+  assert.equal(persistFailures.length, 1);
+  assert.equal(persistFailures[0].status, 'rejected');
+  assert.match(persistFailures[0].rejectedReason, /reservation persist failed before Telegram was called/);
   await assert.rejects(deliverJobsOnce({ ...f, send: async () => { throw new Error('connection lost'); } }), /connection lost/);
   await assert.rejects(deliverJobsOnce({ ...f, send: async () => assert.fail('Unconfirmed delivery') }), /Unconfirmed/);
 });
