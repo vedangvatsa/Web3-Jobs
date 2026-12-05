@@ -160,6 +160,9 @@
   "https://hashtagweb3.com/usdcforfeit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nbubill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+  "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binanceint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -482,6 +485,12 @@
   "Ukraine Central Bank Opposes Crypto Bill Cleared for Second Reading",
   "Ethereum developers prioritize quantum security over planned upgrade features",
   "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+  "FINRA Approves Alpaca to Custody Tokenized Stocks",
+  "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares",
+  "Binance attributes $6.34 billion theft to fake job interview",
+  "Binance Says $6.34 Billion Hack Began With Fake Job Interview",
+  "Hacker Drains $1.47 Million From b14g Staking Platform",
+  "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -642,5 +651,8 @@
   "fp:comput|concern|cor|cryptography|deadlin|end|follow|formal|january|minut",
   "fp:11b|action|agr|binanc|circl|civil|court|department|fil|forfeit",
   "fp:access|ahead|bank|bill|central|clear|cryptocurrency|current|final|foreign",
-  "fp:accelerat|anti|censorship|centerpiec|hegot|implementation|its2027|major|prioritiz|put"
+  "fp:accelerat|anti|censorship|centerpiec|hegot|implementation|its2027|major|prioritiz|put",
+  "fp:access|alongsid|alpaca|apis|approv|broker|can|clear|custody|exist",
+  "fp:634b|access|attacker|attribut|began|binanc|campaign|cyber|download|dur",
+  "fp:147m|97m|b14g|caus|cod|cor|drain|flaw|hacker|incorrectly"
 ]

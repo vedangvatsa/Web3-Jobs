@@ -1780,7 +1780,7 @@
     "sentAt": "2026-12-05T04:01:25.599Z"
   },
   "4d48e200-c87e-49db-894d-9a144cb18e5a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T12:32:16.457Z",
     "stories": [
       {
@@ -1808,6 +1808,8 @@
         "originalTitle": "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g"
       }
     ],
-    "slotKey": "2026-12-05:afternoon"
+    "slotKey": "2026-12-05:afternoon",
+    "messageId": 156658,
+    "sentAt": "2026-12-05T12:32:21.963Z"
   }
 }
