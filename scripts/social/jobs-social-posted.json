@@ -252527,7 +252527,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "54390d45-409f-4d74-8ab4-b8d1001ce937",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Outside posting window for 2026-12-05:afternoon; late or early runs must not send"
     }
   ]
 }
