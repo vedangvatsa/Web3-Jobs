@@ -247236,7 +247236,8 @@
         "link_attachment": "https://hashtagweb3.com/usfc/th"
       },
       "attemptId": "669845db-05f1-432d-a80c-b60629189087",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 01:20:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AL-vKP1AOs0AnU4lVbNs5cx\"}"
     }
   ]
 }
