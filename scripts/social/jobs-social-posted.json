@@ -248952,6 +248952,41 @@
       "attemptId": "914db452-ea07-407d-8010-8ba215ad4773",
       "verification": "verified",
       "postId": "0x5ac910e04307f876752031a8b0cb3a03490ba54c"
+    },
+    {
+      "slug": "pm331",
+      "company": "TRM Labs",
+      "title": "Senior Product Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T12:31:29.641Z",
+      "expectedText": "TRM Labs is hiring Senior Product Manager\n\nhttps://hashtagweb3.com/pm331/fc",
+      "snapshot": {
+        "id": "d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "title": "Senior Product Manager",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/d71563ad-4bd8-4a8d-a4ff-e8bc08cf6fed",
+        "date": "2026-11-25T17:14:57.983+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm331"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Senior Product Manager\n\nhttps://hashtagweb3.com/pm331/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm331/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "19843f6a-2c2e-4399-b282-c33d1f2da719",
+      "verification": "creating"
     }
   ]
 }
