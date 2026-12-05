@@ -249454,7 +249454,8 @@
       },
       "account": "channel:product",
       "attemptId": "e99992cd-883e-4b9d-b112-b12ba5c9e42b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdf1bbe7d313fc68223f26523d15537b3f05f484b"
     }
   ]
 }
