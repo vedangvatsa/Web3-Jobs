@@ -249490,7 +249490,8 @@
       },
       "account": "channel:design",
       "attemptId": "7cc73033-1864-479d-b042-6d0f4deee719",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x625e9a890b25f90f97354644c29943e93a5a94c1"
     }
   ]
 }
