@@ -54,7 +54,7 @@
     "expand:cbdcs": "tsx scripts/expand-cbdc-overviews.ts --apply",
     "scrub:cbdcs": "tsx scripts/scrub-cbdc-junk-goals.ts --apply",
     "test:cbdcs": "tsx scripts/audit-cbdc-editorial.ts && tsx scripts/audit-cbdc-instructions-deep.ts && tsx scripts/audit-cbdc-status-prose.ts && tsx scripts/test-cbdc-primary-sources.ts && tsx scripts/test-cbdc-catalog-quality.ts",
-    "test:maps": "tsx scripts/audit-map-surfaces.ts",
+    "test:maps": "tsx scripts/audit-map-surfaces.ts && tsx scripts/check-event-map-cities.ts",
     "audit:cbdc-sources": "tsx scripts/audit-cbdc-source-urls.ts",
     "audit:cbdc-facts": "tsx scripts/audit-cbdc-fact-check-sample.ts",
     "test:dashboard-copy": "tsx scripts/test-dashboard-copy.ts",
