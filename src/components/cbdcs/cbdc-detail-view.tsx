@@ -287,7 +287,7 @@ export function CbdcDetailView({ cbdc }: { cbdc: CbdcProfile }) {
               <section className="mt-12 space-y-4 border-t pt-8">
                 <div className="flex items-center justify-between">
                   <h2 className="text-xl font-bold text-foreground">
-                    Related Central Bank Digital Currencies
+                    Other Central Bank Digital Currencies
                   </h2>
                   <Button asChild variant="ghost" size="sm" className="text-xs text-muted-foreground hover:text-foreground">
                     <Link href="/cbdcs" prefetch={false} className="flex items-center gap-1">
