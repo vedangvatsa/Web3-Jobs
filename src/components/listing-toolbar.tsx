@@ -50,7 +50,8 @@ export function ListingToolbar({
   searchWrapperProps,
   inputProps,
 }: ListingToolbarProps) {
-  const hasSideControls = selects.length > 0 || Boolean(trailing);
+  const hasTrailing = Boolean(trailing);
+  const hasSideControls = selects.length > 0 || hasTrailing;
   const hasManySelects = selects.length > 2;
 
   return (
@@ -80,13 +81,22 @@ export function ListingToolbar({
         </div>
 
         {hasSideControls ? (
-          <div className={cn('flex w-full min-w-0 flex-wrap items-center gap-2', hasManySelects ? 'lg:w-auto lg:shrink-0' : 'md:w-auto md:shrink-0')}>
+          <div
+            className={cn(
+              'flex w-full min-w-0 items-center gap-2',
+              hasTrailing ? 'flex-nowrap' : 'flex-wrap',
+              hasManySelects ? 'lg:w-auto lg:shrink-0' : 'md:w-auto md:shrink-0',
+            )}
+          >
             {selects.map((select) => (
               <ListingSelect
                 key={select.label}
                 value={select.value}
                 onChange={(e) => select.onChange(e.target.value)}
-                className={cn('basis-[calc(50%-0.25rem)] md:basis-auto', select.className)}
+                className={cn(
+                  hasTrailing ? 'min-w-0 flex-1 md:flex-none' : 'basis-[calc(50%-0.25rem)] md:basis-auto',
+                  select.className,
+                )}
                 aria-label={select.label}
               >
                 <option value="">{select.placeholder}</option>
