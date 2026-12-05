@@ -245417,7 +245417,8 @@
       },
       "account": "channel:design",
       "attemptId": "ab345385-f147-444b-a7ce-de6871937e12",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x11b43e6f570302dbdbab719758c212384d4c9588"
     }
   ]
 }
