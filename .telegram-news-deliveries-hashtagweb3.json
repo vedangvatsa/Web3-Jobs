@@ -1778,5 +1778,36 @@
     "slotKey": "2026-12-05:morning",
     "messageId": 156655,
     "sentAt": "2026-12-05T04:01:25.599Z"
+  },
+  "4d48e200-c87e-49db-894d-9a144cb18e5a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T12:32:16.457Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "FINRA Approves Alpaca to Custody Tokenized Stocks",
+        "summary": "Over 300 broker partners can now access tokenized and traditional shares through Alpaca's existing APIs.",
+        "link": "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares"
+      },
+      {
+        "index": -1,
+        "headline": "Binance attributes $6.34 billion theft to fake job interview",
+        "summary": "Attackers accessed wallet engineers' systems through malicious software downloads during a five-month cyber campaign.",
+        "link": "https://hashtagweb3.com/binanceint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Says $6.34 Billion Hack Began With Fake Job Interview"
+      },
+      {
+        "index": -1,
+        "headline": "Hacker Drains $1.47 Million From b14g Staking Platform",
+        "summary": "On Oct. 31, a code flaw caused zero-value withdrawal requests to incorrectly transfer 97 million CORE tokens.",
+        "link": "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g"
+      }
+    ],
+    "slotKey": "2026-12-05:afternoon"
   }
 }
