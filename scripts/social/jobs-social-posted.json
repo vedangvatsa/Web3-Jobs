@@ -247270,7 +247270,8 @@
         "description": "Join Crypto.com as U.S. Financial Controller. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "bf36629d-75df-486d-85a7-c8da10958ab4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3vy3kh74b2d"
     }
   ]
 }
