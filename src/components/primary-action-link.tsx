@@ -9,7 +9,7 @@ const primaryActionBase =
 export const primaryActionClassName = cn(primaryActionBase, 'w-36 shrink-0');
 
 /** Full width on small screens — job Apply, event/popup Details in page headers. */
-export const detailPagePrimaryActionClassName = cn(primaryActionBase, 'w-full shrink-0 lg:w-36');
+export const detailPagePrimaryActionClassName = cn(primaryActionBase, 'w-full shrink-0 lg:w-auto lg:min-w-36 lg:px-4');
 
 export function PrimaryActionLink({
   className,
