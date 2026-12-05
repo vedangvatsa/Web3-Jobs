@@ -244913,7 +244913,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "d77a53b8-4e4b-4a4c-968a-09be3d1b3e04",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3a5d959f12353b58c52e22568084ab115556b9cf"
     }
   ]
 }
