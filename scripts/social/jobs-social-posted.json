@@ -246500,7 +246500,8 @@
       },
       "account": "profile",
       "attemptId": "68ffb7fa-f4e3-459a-9db2-3552b884a89f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc52a01846b948bc6b9fca2f194a3dccaf1d23809"
     }
   ]
 }
