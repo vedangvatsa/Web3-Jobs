@@ -252112,6 +252112,38 @@
       "attemptId": "c8bce45b-81e1-4317-910a-6ce89ca805ee",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 11:27:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A0cnDNYKiJQtBwKPefsYVNN\"}"
+    },
+    {
+      "slug": "pm492",
+      "company": "Stripe",
+      "title": "Product Operations Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-05T19:27:28.202Z",
+      "expectedText": "Stripe is hiring Product Operations Manager: https://hashtagweb3.com/pm492/bsky",
+      "snapshot": {
+        "id": "8435342",
+        "title": "Product Operations Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8435342",
+        "date": "2026-12-01T18:19:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "NYC, SF, Seattle, US",
+        "department": "1522 GTM Product StratOps",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm492"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Operations Manager: https://hashtagweb3.com/pm492/bsky",
+        "linkUrl": "https://hashtagweb3.com/pm492/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm492.png?v=8",
+        "company": "Stripe",
+        "title": "Product Operations Manager",
+        "description": "Join Stripe as Product Operations Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "a35a4772-c7b4-4720-afa2-6c81af146935",
+      "verification": "creating"
     }
   ]
 }
