@@ -248060,6 +248060,39 @@
       "attemptId": "efff20bc-e032-4ad6-8557-1c1204a1fac0",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 01:25:06 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgreAz5JZm_6uqqe0wVT0Pf\"}"
+    },
+    {
+      "slug": "aso114",
+      "company": "Ramp",
+      "title": "Associate, GTM Finance",
+      "platform": "bluesky",
+      "postedAt": "2026-12-05T09:24:55.368Z",
+      "expectedText": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/bsky",
+      "snapshot": {
+        "id": "b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "title": "Associate, GTM Finance",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "date": "2026-11-23T18:02:43.597+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso114"
+      },
+      "payload": {
+        "text": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/bsky",
+        "linkUrl": "https://hashtagweb3.com/aso114/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/aso114.png?v=8",
+        "company": "Ramp",
+        "title": "Associate, GTM Finance",
+        "description": "Join Ramp as Associate, GTM Finance. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "2db595ef-d075-43ca-8654-4acadbffdfe3",
+      "verification": "creating"
     }
   ]
 }
