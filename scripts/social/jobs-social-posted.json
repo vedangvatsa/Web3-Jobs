@@ -246153,7 +246153,8 @@
       },
       "account": "channel:ai",
       "attemptId": "c8e3a578-a784-4cd4-8f87-8f0791a28898",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfca5fde9561847a79de192fb3f158be68f9182c8"
     }
   ]
 }
