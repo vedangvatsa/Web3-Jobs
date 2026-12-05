@@ -250923,7 +250923,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "7cedb825-95d9-46b6-be17-a825459ff30b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9c3fe712d86bd870b1167bc57a09e10395fffa65"
     }
   ]
 }
