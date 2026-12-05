@@ -247305,7 +247305,8 @@
       },
       "account": "profile",
       "attemptId": "d6292239-0953-4f05-a0b8-53ab0bbcb2b9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1594943d7f455ef2b50b869471d0eefc6476a81f"
     }
   ]
 }
