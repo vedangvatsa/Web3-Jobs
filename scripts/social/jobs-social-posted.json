@@ -252457,7 +252457,8 @@
       },
       "account": "channel:founders",
       "attemptId": "dd054860-18d7-4a8f-a8cd-0e7b03dcb715",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x206e08e0d9fc5a1edada37f4931e951bba15bb14"
     }
   ]
 }
