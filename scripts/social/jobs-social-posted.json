@@ -249739,6 +249739,39 @@
       "attemptId": "5d6832cf-e207-4869-a8a8-e343aa58bd9c",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3wczjtzqx2r"
+    },
+    {
+      "slug": "rs23",
+      "company": "Stripe",
+      "title": "Renewals Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T12:36:16.621Z",
+      "expectedText": "Stripe is hiring Renewals Specialist\n\nhttps://hashtagweb3.com/rs23/fc",
+      "snapshot": {
+        "id": "8432344",
+        "title": "Renewals Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8432344",
+        "date": "2026-12-01T20:45:18-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Singapore",
+        "department": "1341 Renewals",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs23"
+      },
+      "payload": {
+        "text": "Stripe is hiring Renewals Specialist\n\nhttps://hashtagweb3.com/rs23/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rs23/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "96577357-ab83-4762-9990-3ca60e5d99a2",
+      "verification": "creating"
     }
   ]
 }
