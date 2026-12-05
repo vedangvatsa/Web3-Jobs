@@ -249677,6 +249677,34 @@
       "verification": "pending",
       "postId": "6b140545c85efce53b094c1c",
       "error": "Buffer X publish failed for 6b140545c85efce53b094c1c: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "rs23",
+      "company": "Stripe",
+      "title": "Renewals Specialist",
+      "platform": "threads",
+      "postedAt": "2026-12-05T12:36:16.621Z",
+      "expectedText": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/th",
+      "snapshot": {
+        "id": "8432344",
+        "title": "Renewals Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8432344",
+        "date": "2026-12-01T20:45:18-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Singapore",
+        "department": "1341 Renewals",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs23"
+      },
+      "payload": {
+        "text": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/th",
+        "link_attachment": "https://hashtagweb3.com/rs23/th"
+      },
+      "attemptId": "c70a64b1-44f9-4bb3-9a60-68d50f61c552",
+      "verification": "creating"
     }
   ]
 }
