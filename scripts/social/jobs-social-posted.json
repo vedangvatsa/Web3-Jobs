@@ -247377,7 +247377,8 @@
       },
       "account": "channel:web3",
       "attemptId": "5d95db59-0473-430d-b365-06f92242f6b2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x13ff91daec5676070dcdb0f1a086d79901cdff9f"
     }
   ]
 }
