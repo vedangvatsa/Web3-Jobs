@@ -10647,7 +10647,7 @@
     "sentAt": "2026-12-05T09:19:13.060Z"
   },
   "dcac8a7b-3cca-4993-ad9b-2011397fa32a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T12:31:15.598Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -10761,6 +10761,8 @@
       }
     ],
     "message": "- Trilitech is hiring <a href=\"https://hashtagweb3.com/sls351?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project &amp; Account Manager</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Operations Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int71?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Corporate Systems Intern</a>\n- Ripio is hiring <a href=\"https://hashtagweb3.com/cmp236?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">🇧🇷 Compliance Analyst Senior</a>\n- Augustus is hiring <a href=\"https://hashtagweb3.com/pm408?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineer</a>",
-    "slotKey": "2026-12-05:afternoon"
+    "slotKey": "2026-12-05:afternoon",
+    "messageId": 16703,
+    "sentAt": "2026-12-05T12:31:23.396Z"
   }
 }
