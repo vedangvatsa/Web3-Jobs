@@ -1836,6 +1836,22 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-04T05:43:40.881Z"
       }
+    ],
+    "2026-12-05": [
+      {
+        "date": "2026-12-05",
+        "id": "47464673926-1",
+        "sourceCommit": "a0a8303851bd3dad673abdbedc79e2fdccb9f9d5",
+        "jobsCheckedAt": "2026-12-05T02:09:33.577Z",
+        "newsCompletedAt": "2026-12-05T02:36:58.291Z",
+        "articleSlugs": [
+          "cftcframework"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-05T02:38:05.607Z",
+        "buildId": "daily-20261205-47464673926-1",
+        "rolloutId": "daily-20261205-47464673926-1"
+      }
     ]
   }
 }
