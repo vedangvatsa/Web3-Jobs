@@ -247836,9 +247836,9 @@
         "The Block"
       ],
       "id": "6b4196ed3b01b48fb523",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:27:37.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "cftcframework",
@@ -247864,7 +247864,29 @@
         "updatedAt": "2026-12-05T02:22:21.740Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Rechecked the restored draft against the CFTC Dec. 4 press release, the Oct. 9 swap-proposal release, Cointelegraph and Decrypt coverage; verified the rule text, Selig quotes, sports-contract treatment, Senate 51-36 vote and Oct. 9 proposal date, and repaired attribution and sourcing.",
+      "sourceChecks": [
+        {
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9310-26",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-05T02:36:11.661Z",
+      "lastReviewedDay": "2026-12-05"
     },
     "ccca600bba5d740d85cc": {
       "source": "The Block",
@@ -492949,6 +492971,31 @@
             "Find independent reporting confirming the event in: Bank of America Says Stocks Haven't Seen the Selling of 2018, 2020, 2022 Lows",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "6b4196ed3b01b48fb523": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Rechecked the restored draft against the CFTC Dec. 4 press release, the Oct. 9 swap-proposal release, Cointelegraph and Decrypt coverage; verified the rule text, Selig quotes, sports-contract treatment, Senate 51-36 vote and Oct. 9 proposal date, and repaired attribution and sourcing.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cftc.gov/PressRoom/PressReleases/9310-26",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-05T02:36:11.661Z",
+          "articleSlug": "cftcframework"
         }
       },
       "baselineSlugs": [
@@ -493542,7 +493589,8 @@
         ],
         "total": 147,
         "checkedAt": "2026-12-05T02:10:51.808Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
