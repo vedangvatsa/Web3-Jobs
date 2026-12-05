@@ -250331,7 +250331,8 @@
       },
       "account": "channel:growth",
       "attemptId": "d8be8fc4-a535-4ee0-9754-1f69201d53c5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf77d6decc4984f78fa82c4dd1bfe651b75eb17cf"
     }
   ]
 }
