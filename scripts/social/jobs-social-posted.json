@@ -251216,7 +251216,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "b919a923-75f5-4de1-ba3a-91bbb106a1db",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b14391ba0f36ef161f3a7d9"
     }
   ]
 }
