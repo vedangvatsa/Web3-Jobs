@@ -245733,7 +245733,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "cb527c6e-700a-4801-8832-b872d109a13b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa973bbf988f107476344b275595efb3f250e1a18"
     }
   ]
 }
