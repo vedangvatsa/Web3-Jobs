@@ -247146,6 +247146,34 @@
       "verification": "pending",
       "postId": "6b138e14a9e9f3efc0fd36a2",
       "error": "LinkedIn CVin.Bio receipt 6b138e14a9e9f3efc0fd36a2 remains pending: Buffer LinkedIn readback failed: HTTP 429; read-only reconciliation required"
+    },
+    {
+      "slug": "dsr",
+      "company": "Alpaca",
+      "title": "Senior Data Scientist, Research",
+      "platform": "facebook",
+      "postedAt": "2026-12-05T04:04:28.404Z",
+      "expectedText": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/fb",
+      "snapshot": {
+        "id": "6265262004",
+        "title": "Senior Data Scientist, Research",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6265262004",
+        "date": "2026-11-19T14:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Data Science & Analytics",
+        "active": true,
+        "dateVerified": true,
+        "slug": "dsr"
+      },
+      "payload": {
+        "message": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/fb",
+        "link": "https://hashtagweb3.com/dsr/fb"
+      },
+      "attemptId": "72517a35-657e-404f-a12f-9e82c125fb2f",
+      "verification": "creating"
     }
   ]
 }
