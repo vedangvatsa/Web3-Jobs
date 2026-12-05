@@ -244198,6 +244198,41 @@
       "attemptId": "6bfe3825-17b3-479c-a9be-9217dd16e84a",
       "verification": "verified",
       "postId": "0x5113d19d8470059feec5c063713a8d0d6fc3d610"
+    },
+    {
+      "slug": "mgr184",
+      "company": "Chainalysis",
+      "title": "Category Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T02:01:01.944Z",
+      "expectedText": "Chainalysis is hiring Category Manager\n\nhttps://hashtagweb3.com/mgr184/fc",
+      "snapshot": {
+        "id": "c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "title": "Category Manager",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "date": "2026-11-12T17:20:25.698+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote - USA",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Corporate Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr184"
+      },
+      "payload": {
+        "text": "Chainalysis is hiring Category Manager\n\nhttps://hashtagweb3.com/mgr184/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr184/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "d834a3fa-cea2-46fa-a9a5-c6e4913f21a6",
+      "verification": "creating"
     }
   ]
 }
