@@ -252177,7 +252177,8 @@
       },
       "account": "profile",
       "attemptId": "f9f89479-f672-4e97-8902-c794326f7cf8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xaeadb79b5bb7af8f60062729fa53040c01dab0da"
     }
   ]
 }
