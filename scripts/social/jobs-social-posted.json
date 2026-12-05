@@ -251902,6 +251902,40 @@
       "attemptId": "d8e8b682-f3f9-412d-81a6-7a40a30dd1da",
       "verification": "verified",
       "postId": "0x3fbc9d4b9ff34afead81f73a701bc8d657e386d2"
+    },
+    {
+      "slug": "cf5",
+      "company": "Hut 8",
+      "title": "Principal, Corporate FP&A",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T16:18:30.624Z",
+      "expectedText": "Hut 8 is hiring Principal, Corporate FP&A\n\nhttps://hashtagweb3.com/cf5/fc",
+      "snapshot": {
+        "id": "5457220008",
+        "title": "Principal, Corporate FP&A",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457220008",
+        "date": "2026-11-09T19:32:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cf5"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Corporate FP&A\n\nhttps://hashtagweb3.com/cf5/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cf5/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "ac011266-eb5b-4b9b-b3d9-61a493a1e933",
+      "verification": "creating"
     }
   ]
 }
