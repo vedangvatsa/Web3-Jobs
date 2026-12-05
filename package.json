@@ -53,7 +53,7 @@
     "enrich:cbdcs": "npx tsx scripts/enrich-cbdc-catalog.ts --apply --refresh",
     "expand:cbdcs": "tsx scripts/expand-cbdc-overviews.ts --apply",
     "scrub:cbdcs": "tsx scripts/scrub-cbdc-junk-goals.ts --apply",
-    "test:cbdcs": "tsx scripts/audit-cbdc-editorial.ts && tsx scripts/audit-cbdc-instructions-deep.ts && tsx scripts/test-cbdc-primary-sources.ts && tsx scripts/test-cbdc-catalog-quality.ts",
+    "test:cbdcs": "tsx scripts/audit-cbdc-editorial.ts && tsx scripts/audit-cbdc-instructions-deep.ts && tsx scripts/audit-cbdc-status-prose.ts && tsx scripts/test-cbdc-primary-sources.ts && tsx scripts/test-cbdc-catalog-quality.ts",
     "audit:cbdc-sources": "tsx scripts/audit-cbdc-source-urls.ts",
     "audit:cbdc-facts": "tsx scripts/audit-cbdc-fact-check-sample.ts",
     "test:dashboard-copy": "tsx scripts/test-dashboard-copy.ts",
