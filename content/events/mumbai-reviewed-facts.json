@@ -59,10 +59,6 @@
       "title": "Sidequest: Kulfi",
       "description": "Sidequest offers free kulfi near the conference venue on afternoons during Devcon week. Attendees can stop for ice cream and informal conversation."
     },
-    "2kj0jqf9": {
-      "title": "Sidequest: Happy Hour",
-      "description": "Sidequest runs an evening happy hour during Devcon week with free entry. The host for each evening provides the first round."
-    },
     "czi58jpe": {
       "title": "EIP Hub",
       "description": "EIP Hub is a four-day space for Ethereum Improvement Proposals, ERC standards and protocol upgrades. The planned program covers the EIP process, core protocol development, application standards and enterprise adoption through talks, workshops and office hours. A valid Devcon ticket is required to enter."
@@ -72,50 +68,13 @@
       "description": "Sidequest offers free guided walks through different parts of Mumbai during Devcon week. Attendees should check the organizer's calendar for each day's meeting point.",
       "note": "Structured span is November 4 at 04:30 to November 7 at 08:30 IST; copy refers generally to Devcon week and afternoon walks. Preserve the source span without inventing daily sessions."
     },
-    "qk93a446": {
-      "title": "Monad Blitz Mumbai",
-      "description": "Monad Blitz Mumbai is a one-day hackathon during Devcon week, with workshops and mentorship. Teams of two or three build and demonstrate projects on Monad; the organizer lists a US$5,000 prize pool."
-    },
-    "7729jnr3": {
-      "title": "The Yield Layer",
-      "description": "Launchnodes and GSR Foundation host a program about using staking and stablecoin yield to fund social impact. The agenda includes fireside conversations, a keynote and panels with donors, foundations and builders."
-    },
-    "cw0h549b": {
-      "title": "Onchain Legal Summit",
-      "description": "Entity's Onchain Legal Summit examines the legal status of onchain entities, AI agents and DAOs. Announced topics include governance, liability, arbitration and cross-jurisdictional compliance. The detailed agenda is still to be announced."
-    },
-    "6gnkjcqx": {
-      "title": "Digital Asset Regulation",
-      "description": "Trilegal and Fractional host a roundtable on India's digital-asset regulation and tax framework, with comparisons to the United States, European Union and Singapore. Registration starts at 16:00 IST, the discussion runs from 16:30 to 17:45, and a mixer follows until 18:30."
-    },
-    "hr8w0hmd": {
-      "title": "Diyas",
-      "description": "ArQ's NEAR event uses a team game to demonstrate cross-chain intents. Attendees form groups, assemble an intent and watch an operator execute a small onchain transaction, with a testnet fallback."
-    },
-    "ai6owvhz": {
-      "title": "EVA Symposium III",
-      "description": "The Ethereum Validators Association hosts an invitation-only symposium for validators, staking operators, researchers and infrastructure providers. The evening includes an EVA update and dinner. Registration requires approval; the full program and speakers are still to be announced."
-    },
     "xuofsg0p": {
       "title": "NEAR x Quantus",
       "description": "NEAR and Quantus host a happy hour during Devcon Mumbai, focused on quantum-resistant infrastructure and confidential cross-chain transactions."
     },
-    "qzzu690f": {
-      "title": "Collateral Call",
-      "description": "Alpend hosts an approval-based evening about institutional credit on Canton Network. The program starts with cocktails at 18:30 IST, followed by a fireside conversation at 19:30 and dinner at 20:00. Confirmed guests receive the exact venue.",
-      "hideLocation": true
-    },
-    "islzi7v3": {
-      "title": "Money Layer",
-      "description": "Capvise Global hosts Money Layer during Devcon week in Mumbai. The gathering is for founders, developers, wallet and stablecoin teams, fintech companies and investors."
-    },
     "80bnxbwi": {
       "title": "Quantstamp x Common Defense",
       "description": "Quantstamp and Common Defense host an evening for people working in Web3, AI and security during Devcon. Food and drinks are provided. Entry requires an approved registration QR code."
-    },
-    "kz3klqjq": {
-      "title": "Capital connect",
-      "description": "Capital connect is an invitation-only event for limited partners, venture capital investors and other participants in the Web3 ecosystem."
     },
     "ub56pe38": {
       "title": "Frontier Of Intelligence",

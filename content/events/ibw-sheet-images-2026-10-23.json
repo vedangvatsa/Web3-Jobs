@@ -7,23 +7,5 @@
     "path": "/events/crossbar-iris-demo-devcon8-68417739.webp",
     "sha256": "684177392485be5a158f5b8aca77ef0853cc6d9433e9c3cb9abe7eb8485fabc9",
     "bytes": 116010
-  },
-  {
-    "id": "ibw-sheet-evt-mD9IikmzLZVweco",
-    "sourceUrl": "https://images.lumacdn.com/uploads/c8/b98c0df8-33e4-468b-94c8-f04426e3ede8.jpg",
-    "fetchedAt": "2026-10-23T06:27:11.674Z",
-    "sourceSha256": "eba1bb2de463c66c736f2d1ad05b87e011e293d787992b5583d39c5b2a1e8d5d",
-    "path": "/events/stable-payments-stablecoins-mumbai-335ddba8.webp",
-    "sha256": "335ddba8e1c10b2930018bbda1ea0ccb02c8d6f2d5af9f16dd3f1b81e28bdc61",
-    "bytes": 59332
-  },
-  {
-    "id": "ibw-sheet-evt-3HoI2mTbd1euCxd",
-    "sourceUrl": "https://images.lumacdn.com/uploads/vg/ff404cdf-3fc9-447c-aebe-36bf518c5679.png",
-    "fetchedAt": "2026-10-23T06:27:11.786Z",
-    "sourceSha256": "21b8f5eb2454066bc088587126762904fedc5a67b37144602b63e096d93067f3",
-    "path": "/events/sovrency-c8-launch-7c55bb47.webp",
-    "sha256": "7c55bb4716564779248a7258f668e29d33f7e0f98a2d3fe34ad8b9c23142e359",
-    "bytes": 57254
   }
 ]

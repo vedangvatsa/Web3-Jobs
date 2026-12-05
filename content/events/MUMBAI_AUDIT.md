@@ -27,7 +27,6 @@ The machine-readable report supplies names, IDs, source URLs, before/after dates
 
 | Event | Primary-source result |
 | --- | --- |
-| Onchain Legal Summit | November 4, 11:00-17:00 Asia/Kolkata; sheet has conflicting November 2 and 4 rows. Both refer to `/cw0h549b`. |
 | Devcon | November 3-6, replacing the catalog's November 7 end date. Date-only because clock times were not verified. |
 | Pragma Mumbai | November 6 according to its primary page, replacing November 4 in the calendar/catalog and November 5 in the sheet. Date-only; `/pragma-mumbai` retained. |
 | ETHGlobal Mumbai | November 5-7; sheet says November 6-8. Sheet Day 1 links to MONEY MAKER, so all ETHGlobal rows map to `/ethglobal1` by identity instead. |
@@ -47,7 +46,6 @@ ETHGlobal's direct pages returned HTTP 500, but readable renderings of those sam
 - **CT G.A.Y Party (`ena53peq`)**: structured dates say November 5 at 19:30 to November 6 at 01:00 IST; description says December 6, 16:00-19:00. Existing source identity retained, excluded from the dated catalog.
 - **Multichain Day**: primary page returns HTTP 404. Existing source identity retained for review; not labeled canceled.
 - **Pending candidates `u1m2yuic` and `188n1ye7`**: both return HTTP 404 and are absent from the fetched calendars. Not added.
-- **Arbitrum Summit (`t.ly/sEaNC`) and Ethereum Forward Defence Summit (`t.ly/gIAzG`)**: HTTP 403 security challenges prevent resolving primary destinations. Reader attempts also returned the challenges. Calendar-only times are insufficient for integration; both are explicitly excluded.
 - **Sidequest: Explore Mumbai**: primary structured span is November 4 at 04:30 through November 7 at 08:30 IST, while prose refers generally to walks during Devcon week and afternoons. The source span is retained and this discrepancy is recorded; no daily sessions are invented.
 - **IBW Pre-Conference VIP Night and Official After-Party**: organizer spreadsheet confirms dates and times, but registration links remain TBD. Existing records remain, with spreadsheet provenance and concise descriptions stating that limitation. No venue or precise address is inferred.
 - **Location privacy**: hidden-address events have no venue, street address, postal code, neighborhood or coordinates in the updated records. Alpend's prose promises the exact venue only to confirmed guests, so its record is hidden even though the API's visibility field says public.

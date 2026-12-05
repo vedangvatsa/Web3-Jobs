@@ -103,39 +103,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
     ],
   },
 
-  ethindia: {
-    summaryLead:
-      "ETHIndia, South Asia's largest Ethereum hackathon, runs December 4 to 6 in Bengaluru, closing the year's Indian conference season with thousands of builders competing across ecosystem tracks under the Devfolio and ETHGlobal banner.",
-    expectedAttendance: "2,000+ developers",
-    sections: [
-      {
-        heading: "The pipeline event",
-        content: [
-          "ETHIndia sits atop the Devfolio-run hackathon pyramid that funnels Indian students and early-career engineers into protocol ecosystems. Sponsor bounties double as recruitment pipelines, judges arrive from core protocol teams, and a meaningful share of India's Web3 founding teams trace their origins to a past edition's team formation. For protocols building India strategy, the event is the annual touchpoint where the community's newest cohort appears.",
-          "Competition intensity is the defining feature: winning teams clear a bar comparable to global ETHGlobal events, and mentor-to-participant ratios ensure reviewed code rather than aspirational demos.",
-        ],
-      },
-      {
-        heading: "Bengaluru in December",
-        content: [
-          "Bengaluru, India's tech capital, supplies the deepest engineering talent pool in the country, and December delivers its mildest weather, making the hackathon's overnight stretches humane. The venue ecosystem includes side events, workshops, and career fairs extending beyond the hacking floor, and the surrounding week typically accumulates community meetups across Koramangala and Indiranagar.",
-          "Registration is free with capacity managed through the official ethindia.co page, and applications historically exceed seats substantially, so apply when windows open. International visitors connecting onward from Devcon Mumbai will find frequent short flights between the two cities.",
-        ],
-      },
-      {
-        heading: "From hackathon to career",
-        content: [
-          "ETHIndia alumni occupy positions across the industry's leading companies and protocols, and the event functions as annual evidence that India's builder pipeline compounds yearly. Sponsor booths operate as recruitment floors with structured interview corners, and Devfolio's fellowship programs recruit from participant pools directly.",
-          "Bengaluru's Kempegowda airport connects internationally, Namma Metro construction continues improving venue access, and December's mild climate makes outdoor queueing tolerable. Applications exceed capacity substantially every cycle, so submit when windows open, prepare a GitHub profile worth reviewing, and treat unfinished side projects as portfolio liabilities rather than assets.",
-                  "Devfolio's stewardship gives ETHIndia distinctive continuity. Beyond the annual flagship, Devfolio operates fellowship programs, seasonal hackathon circuits, and grant infrastructure sustaining Indian builder engagement year-round, meaning participants enter structured pipelines rather than one-off events. Sponsor participation reflects strategic patience: foundations and protocols measure multi-year returns from Indian ecosystem investment, accepting longer horizons than conventional marketing metrics capture. Bengaluru's collegiate ecosystem supplies volunteer energy larger conferences cannot hire, and alumni frequently return as mentors, creating mentorship density unusual for events of this scale. First-time sponsors consistently underestimate application volume; capacity lessons from prior editions inform current caps.",
-                  "ETHIndia applications typically open in autumn with rolling review, and acceptance notifications arrive with sponsor-track details. Bengaluru's December evenings turn pleasantly cool, unusual for India, making outdoor side events genuinely comfortable rather than merely tolerable between hacking sessions.",
-                  "Devfolio publishes acceptance statistics and sponsor catalogs after each edition, transparency that helps applicants calibrate expectations, and Bengaluru's airport connects directly to every major Indian city for multi-stop trips.",
-                  "Bengaluru's tech-community calendars fill with ETHIndia-adjacent meetups across Indiranagar and Koramangala during event week, extending networking well beyond official hours for visitors staying through weekends.",
-        ],
-      },
-    ],
-  },
-
   mainnet: {
     summaryLead:
       "Messari Mainnet returns to Miami on December 10 to 12, the most research-driven event on the calendar, built around the analysts whose sector theses and year-in-review reports shape institutional crypto narratives heading into the next year.",

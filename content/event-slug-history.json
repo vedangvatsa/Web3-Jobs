@@ -65,17 +65,6 @@
     "slug": "hong-kong-fintech-week-2026",
     "aliases": []
   },
-  "ma-aibc-world": {
-    "slug": "aibc-world",
-    "aliases": []
-  },
-  "luma-batch-kBSIe7BSMtDFldg": {
-    "slug": "legalsummit",
-    "aliases": [
-      "onchain-legal-summit",
-      "cw0h549b"
-    ]
-  },
   "premier-devcon-2026": {
     "slug": "devcon",
     "aliases": []
@@ -109,26 +98,9 @@
       "pragma-mumbai"
     ]
   },
-  "luma-batch-G3fjJAlPZ0oK9GC": {
-    "slug": "yieldimpact",
-    "aliases": [
-      "yield-layer-social-impact",
-      "7729jnr3"
-    ]
-  },
-  "luma-batch-evt2wOUBYvOivoW1": {
-    "slug": "bfc-ams-26",
-    "aliases": []
-  },
   "premier-blockchain-summit-latam-2026": {
     "slug": "blockchain-summit-latam",
     "aliases": []
-  },
-  "ibw-official-quantstamp-mumbai-lounge-11-04": {
-    "slug": "quantstampmumbai",
-    "aliases": [
-      "quantstamp-mumbai-lounge"
-    ]
   },
   "premier-ethmumbai-2026": {
     "slug": "ethglobal1",
@@ -584,81 +556,16 @@
       "sidequest-kulfi-ice-cream-hour"
     ]
   },
-  "india-luma-2kj0jqf9": {
-    "slug": "2kj0jqf9",
-    "aliases": [
-      "sidequest-happy-hour",
-      "w3v-sidequest-happy-hour",
-      "sidequesthappyhour"
-    ]
-  },
   "india-luma-ib9j3xxe": {
     "slug": "ib9j3xxe",
     "aliases": [
       "sidequest-explore-mumbai"
     ]
   },
-  "premier-ethindia-2026": {
-    "slug": "ethindia",
-    "aliases": []
-  },
-  "india-luma-qk93a446": {
-    "slug": "monadmumbai",
-    "aliases": [
-      "monad-blitz-mumbai",
-      "qk93a446"
-    ]
-  },
-  "india-luma-6gnkjcqx": {
-    "slug": "6gnkjcqx",
-    "aliases": [
-      "digital-asset-regulation-roundtable",
-      "roundtablemumbai"
-    ]
-  },
-  "india-luma-hr8w0hmd": {
-    "slug": "diyasnear",
-    "aliases": [
-      "diyas-near-devcon",
-      "hr8w0hmd"
-    ]
-  },
-  "india-luma-ai6owvhz": {
-    "slug": "evasymposium",
-    "aliases": [
-      "eva-symposium-iii",
-      "ai6owvhz",
-      "w3v-eva-symposium-iii-26-11-04"
-    ]
-  },
   "india-luma-xuofsg0p": {
     "slug": "xuofsg0p",
     "aliases": [
       "near-quantus-happy-hour"
-    ]
-  },
-  "india-luma-qzzu690f": {
-    "slug": "alpendmumbai",
-    "aliases": [
-      "alpend-collateral-call",
-      "qzzu690f"
-    ]
-  },
-  "india-luma-islzi7v3": {
-    "slug": "moneylayer",
-    "aliases": [
-      "money-layer-devcon",
-      "islzi7v3",
-      "money-layer-devcon-week",
-      "w3v-money-layer-devcon-week-26-11-04"
-    ]
-  },
-  "india-luma-kz3klqjq": {
-    "slug": "kz3klqjq",
-    "aliases": [
-      "capital-connect",
-      "w3v-capital-connect-26-11-04",
-      "capitalconnect"
     ]
   },
   "india-luma-ub56pe38": {
@@ -720,10 +627,6 @@
     "slug": "alchemy-devcon-meetings",
     "aliases": []
   },
-  "india-luma-86nrj6he": {
-    "slug": "midweek-block-party-mumbai",
-    "aliases": []
-  },
   "india-luma-kfh8wkql": {
     "slug": "stealthdinner",
     "aliases": [
@@ -746,33 +649,6 @@
   },
   "discovery-evt-jHFnev6fVW7VZNJ": {
     "slug": "p2p-networking-hub-devcon-8",
-    "aliases": []
-  },
-  "luma-evt-nRvFLfwAHjMqMTo": {
-    "slug": "bitcoin-dev-day-traditional-korea",
-    "aliases": []
-  },
-  "luma-evt-47w3UgAAyV9kHHi": {
-    "slug": "merkle-science-meet-hong-kong-asias-digital-asset-compliance-gateway",
-    "aliases": []
-  },
-  "discovery-evt-CrfUNgdw4aVQtjy": {
-    "slug": "unfollowmumbai",
-    "aliases": [
-      "unfollow-002-mumbai-afterparty-zcash-bitrefill",
-      "w3v-unfollow-002-mumbai-afterparty-with-zcash-bitrefill-7-1792432810004"
-    ]
-  },
-  "discovery-evt-jMB76t6BDXdYFbP": {
-    "slug": "community-roundtable-2026-11-04",
-    "aliases": []
-  },
-  "mu-316542881": {
-    "slug": "crypto-wednesday-unconference-meetup-dao-gathering",
-    "aliases": []
-  },
-  "curated-bba-digital-assets-series-digital-assets-crossroads-2026-11-04": {
-    "slug": "bba-digital-assets-series-digital-assets-crossroads",
     "aliases": []
   },
   "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
@@ -1181,18 +1057,6 @@
       "crossbar-iris-demo-devcon8"
     ]
   },
-  "ibw-sheet-evt-mD9IikmzLZVweco": {
-    "slug": "stablemumbai",
-    "aliases": [
-      "stable-payments-stablecoins-mumbai"
-    ]
-  },
-  "ibw-sheet-evt-3HoI2mTbd1euCxd": {
-    "slug": "sovrencymumbai",
-    "aliases": [
-      "sovrency-c8-launch"
-    ]
-  },
   "token2049-evt-JZv1H985Ggdevr9": {
     "slug": "tech-summit",
     "aliases": []
@@ -1225,10 +1089,6 @@
     "slug": "hashkey",
     "aliases": []
   },
-  "ibw-luma-evt-3XbijAWU2D4ZDpt": {
-    "slug": "starkday2",
-    "aliases": []
-  },
   "ibw-luma-evt-fa4YPMi1DWA09q9": {
     "slug": "openhouse",
     "aliases": []
@@ -1239,39 +1099,13 @@
       "0g-builders-brunch"
     ]
   },
-  "ibw-luma-evt-NDGCExZGe7BfYks": {
-    "slug": "defilunch",
-    "aliases": []
-  },
   "ibw-luma-evt-CTqpCOXclC0Tmfb": {
     "slug": "clickoptions",
-    "aliases": []
-  },
-  "ibw-luma-evt-iTFBTwT5IzcPZcF": {
-    "slug": "undisclosed",
     "aliases": []
   },
   "ibw-luma-evt-Xs3C0Owpa4JQHSQ": {
     "slug": "cafecompute",
     "aliases": []
-  },
-  "ibw-luma-evt-cIn46v6nJNmtSYu": {
-    "slug": "allowlist",
-    "aliases": []
-  },
-  "ibw-luma-evt-rUOnUMPkGfGF1CH": {
-    "slug": "seedphrases",
-    "aliases": []
-  },
-  "ibw-luma-evt-HUylEhXPcRpb1Uv": {
-    "slug": "opendoors",
-    "aliases": []
-  },
-  "ibw-luma-evt-BabRKkjuW29SOdD": {
-    "slug": "freshair",
-    "aliases": [
-      "nodes-need-fresh-air-too-ethereum-infra-walk"
-    ]
   },
   "ibw-luma-evt-E1BEaj56Aeln5ih": {
     "slug": "l2beat",
@@ -1327,12 +1161,6 @@
     "slug": "dontghost",
     "aliases": []
   },
-  "w3v-x-quantus-happy-hour-devcon-mumbai-26-11-04": {
-    "slug": "quantusmumbai",
-    "aliases": [
-      "near-x-quantus-happy-hour-devcon-mumbai"
-    ]
-  },
   "ibw-official-kast-gold-party-mumbai-11-05": {
     "slug": "kast-gold",
     "aliases": []
@@ -1373,49 +1201,9 @@
     "slug": "ready-run-",
     "aliases": []
   },
-  "luma-crypto-PYvWS6O3OTkzfLy": {
-    "slug": "rwa-2-0",
-    "aliases": []
-  },
-  "luma-crypto-BKrFtZZIVFX60QH": {
-    "slug": "web3-caree",
-    "aliases": []
-  },
   "luma-crypto-tcFoFxwDZkn1fdl": {
     "slug": "bitcoin-me",
     "aliases": []
-  },
-  "luma-crypto-j1ZvQzyjxZWRLtd": {
-    "slug": "35hjl1y5",
-    "aliases": [
-      "web3-week-asia-trader-trencher-night"
-    ]
-  },
-  "luma-crypto-oVtTG5eEsb9lrDq": {
-    "slug": "pgltt6rs",
-    "aliases": [
-      "mandate-production-how-banks-are-building-digital-asset-capabilities"
-    ]
-  },
-  "luma-crypto-P3AsIwMZQQM7rbV": {
-    "slug": "devcon-irl",
-    "aliases": []
-  },
-  "luma-crypto-oGq7JRJkO9n7UNV": {
-    "slug": "superteam-",
-    "aliases": []
-  },
-  "luma-crypto-mBAHL16fOTQj9ai": {
-    "slug": "uqs749ko",
-    "aliases": [
-      "slice-bitcoin-culture"
-    ]
-  },
-  "luma-crypto-7q5sJj37ZWkeNAc": {
-    "slug": "v27ik7m7",
-    "aliases": [
-      "buzoku-ai-crypto-meetup"
-    ]
   },
   "luma-crypto-b2pn6DAYk3q6mrG": {
     "slug": "africa-bui",
@@ -1722,28 +1510,8 @@
     "slug": "endlesscoffee",
     "aliases": []
   },
-  "ibw-wprc-kol-261104-zcash-tachyon-what-is-it-lessons-l": {
-    "slug": "zcashtachyon",
-    "aliases": []
-  },
-  "ibw-wprc-kol-261104-at-monad-blitz-devcon": {
-    "slug": "propamms",
-    "aliases": []
-  },
   "ibw-cu2jm5bn": {
     "slug": "smokingsummit",
-    "aliases": []
-  },
-  "ibw-9qzvhhxs": {
-    "slug": "fhenixarcade",
-    "aliases": []
-  },
-  "ibw-kf553io8": {
-    "slug": "privacyszn",
-    "aliases": []
-  },
-  "ibw-0qwpaxre": {
-    "slug": "xdcai",
     "aliases": []
   },
   "ibw-43x56ltz": {

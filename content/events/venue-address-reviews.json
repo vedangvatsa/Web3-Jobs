@@ -1,30 +1,4 @@
 {
-  "premier-ethindia-2026": {
-    "expectedStartDate": "2026-11-04",
-    "checkedAt": "2026-10-19T19:56:56.010Z",
-    "patch": {
-      "venueName": "Jio World Centre",
-      "streetAddress": "G Block, Bandra Kurla Complex",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400098",
-      "addressCountry": "IN",
-      "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:56:56.010Z",
-        "urls": [
-          "https://ethindia.co/",
-          "https://devcon.org/en/",
-          "https://www.jioworldcentre.com/contact-us/"
-        ],
-        "venueName": "Jio World Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India"
-      }
-    }
-  },
   "premier-unchained-summit-india-2026": {
     "expectedStartDate": "2026-11-05",
     "checkedAt": "2026-10-19T19:54:58.431Z",
@@ -762,30 +736,6 @@
       }
     }
   },
-  "luma-batch-evt2wOUBYvOivoW1": {
-    "expectedStartDate": "2026-11-04T11:00:00.000Z",
-    "checkedAt": "2026-10-19T20:14:51.026Z",
-    "expectedSourceEventId": "evt-2wOUBYvOivoW1Cn",
-    "patch": {
-      "venueName": "Pakhuis de Zwijger",
-      "streetAddress": "Piet Heinkade 179, Amsterdam",
-      "addressLocality": "Amsterdam",
-      "addressRegion": "Noord-Holland",
-      "addressCountry": "NL",
-      "location": "Pakhuis de Zwijger, Piet Heinkade 179, 1019 HC Amsterdam, Netherlands",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T20:14:51.026Z",
-        "urls": [
-          "https://luma.com/bfc-ams-26"
-        ],
-        "venueName": "Pakhuis de Zwijger",
-        "streetAddress": "Piet Heinkade 179, Amsterdam",
-        "addressLocality": "Amsterdam",
-        "addressCountry": "NL",
-        "location": "Pakhuis de Zwijger, Piet Heinkade 179, 1019 HC Amsterdam, Netherlands"
-      }
-    }
-  },
   "w3v-blockzero-26-11-15": {
     "expectedStartDate": "2026-11-15T08:30:00.000Z",
     "checkedAt": "2026-10-19T20:15:09.248Z",
@@ -959,34 +909,6 @@
         "addressLocality": "Mumbai",
         "addressCountry": "IN",
         "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India"
-      }
-    }
-  },
-  "ma-aibc-world": {
-    "expectedStartDate": "2026-11-02T00:00:00.000Z",
-    "checkedAt": "2026-10-19T21:00:19.940Z",
-    "patch": {
-      "venueName": "Fiera Roma",
-      "streetAddress": "Via Portuense 1645-1647",
-      "addressLocality": "Roma",
-      "postalCode": "00148",
-      "addressCountry": "IT",
-      "location": "Fiera Roma, Via Portuense 1645-1647, 00148 Roma, Italy",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T21:00:19.940Z",
-        "urls": [
-          "https://sigma.world/summits/world/",
-          "https://sigma.world/summits/world/agenda/",
-          "https://sigma.world/news/giancarlo-fisichella-sigma-world-rome-2026/",
-          "https://www.fieraroma.it/en/contacts/how-to-get-to-fiera-roma/",
-          "https://tickets.sigma.world/sigma-world-2026/",
-          "https://aibc.world/europe/"
-        ],
-        "venueName": "Fiera Roma",
-        "streetAddress": "Via Portuense 1645-1647",
-        "addressLocality": "Roma",
-        "addressCountry": "IT",
-        "location": "Fiera Roma, Via Portuense 1645-1647, 00148 Roma, Italy"
       }
     }
   }

@@ -232,72 +232,6 @@
     }
   },
   {
-    "id": "luma-batch-kBSIe7BSMtDFldg",
-    "slug": "legalsummit",
-    "name": "Onchain Legal Summit :: Devcon India 2026",
-    "description": "Entity's Onchain Legal Summit examines the legal status of onchain entities, AI agents and DAOs. Announced topics include governance, liability, arbitration and cross-jurisdictional compliance. The detailed agenda is still to be announced.",
-    "startDate": "2026-11-04T05:30:00.000Z",
-    "endDate": "2026-11-04T11:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "url": "https://luma.com/cw0h549b",
-    "registrationUrl": "https://luma.com/cw0h549b",
-    "coverImage": "https://images.lumacdn.com/uploads/hd/ce6ed4b8-bd25-40a7-aa3c-1a2a69b85de7.png",
-    "source": "luma-batch",
-    "hosts": [
-      "Sam",
-      "RegistryChain"
-    ],
-    "price": "Free",
-    "approvalRequired": false,
-    "timezone": "Asia/Kolkata",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "organizer": {
-      "type": "Organization",
-      "name": "Entity",
-      "url": "https://entity.id/"
-    },
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/cw0h549b",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/cw0h549b",
-      "eventId": "evt-kBSIe7BSMtDFldg",
-      "fetchedAt": "2026-10-11T18:38:43.567Z",
-      "method": "luma-page"
-    },
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/cw0h549b",
-      "fetchedAt": "2026-10-11T18:38:43.567Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Onchain Legal Summit :: Devcon India 2026",
-      "sha256": "2ccf37f851a36d5446e8d7c264fa5a58abc00b54bb698198adde4c1bb371b238",
-      "evidence": [
-        {
-          "url": "https://luma.com/cw0h549b",
-          "fetchedAt": "2026-10-11T18:38:43.567Z",
-          "sha256": "384f17391ccce0639dfda1d5c5b03353da425de08ccf5467d9c5810a07ac3ed3"
-        }
-      ]
-    },
-    "aliases": [
-      "cw0h549b"
-    ]
-  },
-  {
     "id": "luma-batch-HWyWCSbQQ3n6tLU",
     "slug": "rsm1xrxt",
     "name": "Sidequest: Chai at Dawn",
@@ -365,76 +299,6 @@
     "sideEventFor": [
       "ibw",
       "devcon"
-    ]
-  },
-  {
-    "id": "luma-batch-G3fjJAlPZ0oK9GC",
-    "slug": "yieldimpact",
-    "name": "The Yield Layer of Social Impact",
-    "description": "Launchnodes and GSR Foundation host a program about using staking and stablecoin yield to fund social impact. The agenda includes fireside conversations, a keynote and panels with donors, foundations and builders.",
-    "startDate": "2026-11-04T04:30:00.000Z",
-    "endDate": "2026-11-04T10:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "IFBE, 10-12, Calicut Rd, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
-    "url": "https://luma.com/7729jnr3",
-    "registrationUrl": "https://luma.com/7729jnr3",
-    "coverImage": "https://images.lumacdn.com/uploads/k8/0801e3ad-20f9-4e92-b849-2f1ea2e6e370.png",
-    "source": "luma-batch",
-    "hosts": [
-      "Launchnodes"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "timezone": "Asia/Kolkata",
-    "neighborhood": "Ballard Estate",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "venueName": "IFBE",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/7729jnr3",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/7729jnr3",
-      "eventId": "evt-G3fjJAlPZ0oK9GC",
-      "fetchedAt": "2026-10-11T18:38:42.849Z",
-      "method": "luma-page"
-    },
-    "streetAddress": "10-12, Calicut Rd, Ballard Estate, Fort, Mumbai",
-    "coordinates": {
-      "latitude": 18.9351924,
-      "longitude": 72.83818400000001
-    },
-    "descriptionSource": {
-      "url": "https://luma.com/7729jnr3",
-      "fetchedAt": "2026-10-11T18:38:42.849Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "The Yield Layer of Social Impact",
-      "sha256": "c1097be98fd557f5ef06517bd6bb833f893239ba9ae01bde67deba883e78df79",
-      "evidence": [
-        {
-          "url": "https://luma.com/7729jnr3",
-          "fetchedAt": "2026-10-11T18:38:42.849Z",
-          "sha256": "84a7ce4819195358507522994443fc4687e5b93191ba6e76c2cded25e082cafd"
-        }
-      ]
-    },
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "aliases": [
-      "7729jnr3"
     ]
   },
   {
@@ -745,36 +609,6 @@
     "sourceVerification": {
       "url": "https://luma.com/lukka-mugi",
       "eventId": "evt-IbEJtZTwhozeczq",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
-    "id": "luma-batch-evt2wOUBYvOivoW1",
-    "slug": "bfc-ams-26",
-    "name": "BFC Symposium Amsterdam",
-    "description": "Join us for a full-day symposium for corporate executives, capital allocators, and institutional service providers advancing institutional Bitcoin adoption.\n\nLocation: Pakhuis de Zwijger\nAddress: Piet Heinkade 179, 1019 HC Amsterdam, Netherlands\n\nA converted warehouse on the IJ waterfront in Amsterdam's Eastern Docklands - the city's home for the conversations that shape what comes next.\n\nThe Symposium takes the Grote Zaal: a full-production main stage with wall-to-wall screens, with the café and waterfront terrace below for networking, breaks, and the closing happy hour!\n\n## Event details\n\nOrganized by Bitcoin for Corporations. Venue: Pakhuis de Zwijger, Pakhuis de Zwijger, Piet Heinkade 179, 1019 HC Amsterdam, Netherlands. Tickets: Free.",
-    "startDate": "2026-11-04T11:00:00.000Z",
-    "endDate": "2026-11-04T17:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Pakhuis de Zwijger, Pakhuis de Zwijger, Piet Heinkade 179, 1019 HC Amsterdam, Netherlands",
-    "url": "https://luma.com/bfc-ams-26",
-    "registrationUrl": "https://luma.com/bfc-ams-26",
-    "coverImage": "/events/luma-batch-evt2wOUBYvOivoW1-7ca9361f.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Bitcoin for Corporations"
-    ],
-    "price": "Free",
-    "timezone": "Europe/Amsterdam",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "party",
-    "sourceVerification": {
-      "url": "https://luma.com/bfc-ams-26",
-      "eventId": "evt-2wOUBYvOivoW1Cn",
       "fetchedAt": "2026-09-23T10:57:48.000Z",
       "method": "luma-page",
       "apifyRunId": "sbhxusCJ6JIsbZQtg"

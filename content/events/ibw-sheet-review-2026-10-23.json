@@ -36,23 +36,6 @@
     "decision": "hold",
     "note": "Ethereum Forward Defence Summit's primary source marks the event private. Do not publish its venue or create a public listing from this source."
   },
-  "54": {
-    "decision": "add",
-    "slug": "stable-payments-stablecoins-mumbai",
-    "title": "The Best Event: Stable — Payments & Stablecoins",
-    "description": "The Best Event hosts a payments and stablecoins gathering during Devcon week on November 4, 16:00–20:00 IST in Mumbai. The announced discussion topics include cross-border payments, regulation and adoption, with founders, payments teams, fintech operators and investors as the intended audience. Registration is free and subject to approval. The organizer withholds the venue until registration.",
-    "note": "Preserve hidden location and approval requirement."
-  },
-  "59": {
-    "decision": "add",
-    "slug": "sovrency-c8-launch",
-    "title": "Sovrency C8 Launch",
-    "description": "CrossBar presents the Sovrency C8 hardware MPC wallet at Sofitel Mumbai BKC on November 4, 19:30–20:30 IST. The one-hour program includes a product reveal, live demonstration, launch offer and hands-on time. The organizer also offers a YouTube livestream, with the link sent by email.\n\nRegistration is free and requires approval; a Devcon ticket is not required. A buffet dinner is listed for in-person attendees. The advertised USD 999 presale is the product price, not an event admission fee.",
-    "overrides": {
-      "attendanceMode": "mixed"
-    },
-    "note": "Do not repeat the unverified market-first claim. Separate product pricing from free event registration."
-  },
   "71": {
     "decision": "hold",
     "note": "The CT party's structured schedule and the sheet show November 5, but the organizer's description says December 6, 16:00–19:00. Preserve the existing conflict hold pending clarification."

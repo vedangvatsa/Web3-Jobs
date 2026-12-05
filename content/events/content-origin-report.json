@@ -88,21 +88,6 @@
       ]
     },
     {
-      "id": "ma-aibc-world",
-      "slug": "aibc-world",
-      "name": "AIBC World",
-      "status": "source-backed",
-      "source": {
-        "url": "https://aibc.world/europe/",
-        "fetchedAt": "2026-09-22T12:01:12.000Z"
-      },
-      "sections": [
-        "About the event",
-        "AIBC Europe: Rome",
-        "Program"
-      ]
-    },
-    {
       "id": "premier-devcon-2026",
       "slug": "devcon",
       "name": "Devcon 2026",
@@ -168,19 +153,6 @@
       ]
     },
     {
-      "id": "india-luma-2kj0jqf9",
-      "slug": "2kj0jqf9",
-      "name": "Sidequest: Happy Hour",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/2kj0jqf9",
-        "fetchedAt": "2026-10-11T18:38:40.084Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "ibw-official-eip-hub-3-7-nov-11-03",
       "slug": "eh37n",
       "name": "EIP Hub @ Devcon 8 India - Where Ethereum Standards Come Together",
@@ -201,111 +173,6 @@
       "source": {
         "url": "https://luma.com/ib9j3xxe",
         "fetchedAt": "2026-10-11T18:38:42.222Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "premier-ethindia-2026",
-      "slug": "ethindia",
-      "name": "ETHIndia 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://ethindia.co/",
-        "fetchedAt": "2026-10-11T18:39:07.586Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-qk93a446",
-      "slug": "qk93a446",
-      "name": "Monad Blitz Mumbai: Devcon Edition",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/qk93a446",
-        "fetchedAt": "2026-10-11T18:38:57.857Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-G3fjJAlPZ0oK9GC",
-      "slug": "7729jnr3",
-      "name": "The Yield Layer of Social Impact",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/7729jnr3",
-        "fetchedAt": "2026-10-11T18:38:42.849Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-kBSIe7BSMtDFldg",
-      "slug": "cw0h549b",
-      "name": "Onchain Legal Summit :: Devcon India 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/cw0h549b",
-        "fetchedAt": "2026-10-11T18:38:43.567Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-6gnkjcqx",
-      "slug": "6gnkjcqx",
-      "name": "Digital Asset Regulation, Policy and Global Compliance Roundtable",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/6gnkjcqx",
-        "fetchedAt": "2026-10-11T18:38:44.460Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-hr8w0hmd",
-      "slug": "hr8w0hmd",
-      "name": "Diyas : Near @Devcon",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/hr8w0hmd",
-        "fetchedAt": "2026-10-11T18:38:58.446Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-evt2wOUBYvOivoW1",
-      "slug": "bfc-ams-26",
-      "name": "BFC Symposium Amsterdam",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/bfc-ams-26",
-        "fetchedAt": "2026-09-23T10:57:48.000Z"
-      },
-      "sections": [
-        "About the event",
-        "Event details"
-      ]
-    },
-    {
-      "id": "india-luma-ai6owvhz",
-      "slug": "ai6owvhz",
-      "name": "EVA Symposium III",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/ai6owvhz",
-        "fetchedAt": "2026-10-11T18:38:59.039Z"
       },
       "sections": [
         "About the event"
@@ -350,58 +217,6 @@
         "Ubicación Estratégica",
         "Infraestructura de primer nivel",
         "Entorno institucional"
-      ]
-    },
-    {
-      "id": "india-luma-qzzu690f",
-      "slug": "qzzu690f",
-      "name": "Collateral Call: Institutional Credit Night by Alpend",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/qzzu690f",
-        "fetchedAt": "2026-10-11T18:38:45.128Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-islzi7v3",
-      "slug": "islzi7v3",
-      "name": "Money Layer @Devcon🇮🇳 Week",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/islzi7v3",
-        "fetchedAt": "2026-10-11T18:38:45.798Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "ibw-official-quantstamp-mumbai-lounge-11-04",
-      "slug": "quantstamp-mumbai-lounge",
-      "name": "Quantstamp x Common Defense | Mumbai Lounge | Devcon 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/80bnxbwi",
-        "fetchedAt": "2026-10-11T18:39:00.318Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-kz3klqjq",
-      "slug": "kz3klqjq",
-      "name": "Capital connect",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/kz3klqjq",
-        "fetchedAt": "2026-10-11T18:39:00.816Z"
-      },
-      "sections": [
-        "About the event"
       ]
     },
     {

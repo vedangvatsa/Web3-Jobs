@@ -1,20 +1,5 @@
 [
   {
-    "url": "https://luma.com/86nrj6he",
-    "file": "india-luma-events.json",
-    "id": "india-luma-86nrj6he",
-    "slug": "midweek-block-party-mumbai",
-    "description": "Orviq hosts Midweek Block Party in Mumbai on November 4, 2026. The public event schedule lists 20:00 to 23:30 IST.\n\nThis Devcon-week social event is aimed at builders, founders, creators and the wider Web3 community. The announced format is a DJ night and dance floor, with no panels or pitches.",
-    "contains": [
-      "4 Nov 2026",
-      "8 pm onwards",
-      "Hosted by Orviq"
-    ],
-    "sideEventFor": [
-      "devcon"
-    ]
-  },
-  {
     "url": "https://luma.com/kfh8wkql",
     "file": "india-luma-events.json",
     "id": "india-luma-kfh8wkql",

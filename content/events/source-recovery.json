@@ -11,15 +11,6 @@
         "Grand Hyatt Mumbai"
       ],
       "description": "Pragma is designed to be a different kind of event. We bring together a small group of founders and builders to discuss the future of web3 and reflect on the past.\n\n## Mumbai summit\n\nJoin ETHGlobal on 4 November 2026 in Mumbai for a summit showcasing the best of Web3. The venue is Grand Hyatt Mumbai.\n\n## What makes Pragma special\n\n• No parallel sessions\n• Invite only\n• Top founders\n• Curated content\n• Beginner friendly\n• Intimate discussions\n\n## Tickets\n\nThe organizer lists early-bird Network, Hacker and General passes. Full access covers talks, interviews and panels, with opportunities to connect with speakers and attendees. See the organizer's checkout for the current pass conditions.",
-      "patch": {
-        "startDate": "2026-11-04",
-        "endDate": "2026-11-04",
-        "timezone": "Asia/Kolkata",
-        "venueName": "Grand Hyatt Mumbai",
-        "location": "Grand Hyatt Mumbai, Bandra Kurla Complex, Siddharath Nagar, Vakola, Mumbai, Maharashtra 400055, India",
-        "postalCode": "400055",
-        "approvalRequired": true
-      },
       "reason": "The organizer's event page confirms 4 November, correcting the older 5 November side-calendar entry."
     },
     {

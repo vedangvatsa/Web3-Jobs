@@ -94,53 +94,6 @@
       "proof": []
     },
     {
-      "id": "india-luma-2kj0jqf9",
-      "slug": "sidequest-happy-hour",
-      "olderSlug": "sidequest-happy-hour",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "ae61188a30764d81cf2718028f814692f84808ba3f6456b024ad0d02f6fc4a21",
-      "currentHash": "cf898be77ac781e979ad2cb2e2bba296ab246c1bbc1a56be97db8af248b88550",
-      "olderHash": "b7eafbe8728eaa27d5890366ad83a081308b6937727521ecce505896b6030a5e",
-      "proposedHash": "cf898be77ac781e979ad2cb2e2bba296ab246c1bbc1a56be97db8af248b88550",
-      "currentSource": {
-        "url": "https://luma.com/2kj0jqf9",
-        "fetchedAt": "2026-10-15T08:57:08.027Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Sidequest: Happy Hour",
-        "sha256": "cf898be77ac781e979ad2cb2e2bba296ab246c1bbc1a56be97db8af248b88550",
-        "evidence": [
-          {
-            "url": "https://luma.com/2kj0jqf9",
-            "fetchedAt": "2026-10-15T08:48:33.889Z",
-            "sha256": "85c899eb832dc951dc2b0febd273b6462eef992f22ef6acea9784ff05f4250e2",
-            "representation": "html"
-          },
-          {
-            "url": "https://luma.com/SidequestMumbai?k=c",
-            "fetchedAt": "2026-10-15T08:57:08.027Z",
-            "sha256": "2b9c1a6e29ebc690ec46b94ff13976bf9598bb7b868a68aa9063d85906a1e2b1",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://luma.com/2kj0jqf9",
-        "fetchedAt": "2026-10-14T11:50:02.217Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Sidequest: Happy Hour",
-        "sha256": "b7eafbe8728eaa27d5890366ad83a081308b6937727521ecce505896b6030a5e",
-        "evidence": [
-          {
-            "url": "https://luma.com/2kj0jqf9",
-            "fetchedAt": "2026-10-14T11:50:02.217Z",
-            "sha256": "4694b546d8c0bab6ac50fc35dc3ff0171fdb9307b8988bde46da11b11abacaad"
-          }
-        ]
-      },
-      "proof": []
-    },
-    {
       "id": "premier-bitcoin-amsterdam-2026",
       "slug": "bitcoin-amsterdam",
       "olderSlug": "bitcoin-amsterdam",
@@ -381,47 +334,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "india-luma-qzzu690f",
-      "slug": "alpend-collateral-call",
-      "olderSlug": "alpend-collateral-call",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "6415af540b9b84a2dd819f5c8c39c02053adcb2fb7d53157518352b1f44175e9",
-      "currentHash": "d857a6940cbdeaf7db3748cb5a5ee88726bddf8addc37a26cb1cdc6a96996cb0",
-      "olderHash": "088fa70fff69a09477ef73690f0c59e6f1f1e330a3ccdf316d1d39e47b154186",
-      "proposedHash": "d857a6940cbdeaf7db3748cb5a5ee88726bddf8addc37a26cb1cdc6a96996cb0",
-      "currentSource": {
-        "url": "https://luma.com/qzzu690f",
-        "fetchedAt": "2026-10-15T08:48:38.569Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Collateral Call: Institutional Credit Night by Alpend",
-        "sha256": "d857a6940cbdeaf7db3748cb5a5ee88726bddf8addc37a26cb1cdc6a96996cb0",
-        "evidence": [
-          {
-            "url": "https://luma.com/qzzu690f",
-            "fetchedAt": "2026-10-15T08:48:38.569Z",
-            "sha256": "8b495140085250359ffe5d84dac532f492328264fe700548cad119d78b53e75c",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://luma.com/qzzu690f",
-        "fetchedAt": "2026-10-14T11:50:05.404Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Collateral Call: Institutional Credit Night by Alpend",
-        "sha256": "088fa70fff69a09477ef73690f0c59e6f1f1e330a3ccdf316d1d39e47b154186",
-        "evidence": [
-          {
-            "url": "https://luma.com/qzzu690f",
-            "fetchedAt": "2026-10-14T11:50:05.404Z",
-            "sha256": "41192dd31ab5c4b0097ea65e7fd213b8bb0dd74aa39a5c4faf74de845074449c"
-          }
-        ]
-      },
-      "proof": []
     },
     {
       "id": "luma-batch-evtaPGKR2FFDEuck",

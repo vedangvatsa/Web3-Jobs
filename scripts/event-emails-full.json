@@ -144,29 +144,6 @@
     }
   },
   {
-    "name": "ETHIndia 2026",
-    "url": "https://ethindia.co",
-    "emails": [
-      "ethindia@devfolio.co"
-    ],
-    "event": {
-      "id": "premier-ethindia-2026",
-      "slug": "ethindia",
-      "name": "ETHIndia 2026",
-      "description": "The world's largest Ethereum hackathon empowering 2,000+ developers, designers, and researchers in India's silicon capital.",
-      "startDate": "2026-12-04T09:00:00.000Z",
-      "endDate": "2026-12-06T18:00:00.000Z",
-      "city": "Bengaluru",
-      "country": "India",
-      "location": "Bengaluru, India",
-      "url": "https://ethindia.co",
-      "website": "https://ethindia.co",
-      "coverImage": "https://assets.devfolio.co/hackathons/efff72dc6d0f45ee8ae27e5831e4cbe3/assets/cover/288.jpeg",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
     "name": "Messari Mainnet 2026",
     "url": "https://mainnet.events",
     "emails": [
@@ -425,22 +402,7 @@
     "url": "https://quantstamp.com",
     "emails": [
       "press@quantstamp.com"
-    ],
-    "event": {
-      "id": "side-ibw2026-quantstamp-lounge",
-      "name": "Quantstamp x Common Defense Mumbai Lounge",
-      "description": "Exclusive security networking lounge for smart contract auditors and protocol founders during Devcon.",
-      "startDate": "2026-11-04T19:00:00.000Z",
-      "endDate": "2026-11-04T22:00:00.000Z",
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "url": "https://quantstamp.com",
-      "website": "https://quantstamp.com",
-      "source": "curated-premier",
-      "slug": "quantstamp-common-defense-mumbai-lounge",
-      "coverImage": "/events/ibw.png"
-    }
+    ]
   },
   {
     "name": "BlockCon Punta Cana 2026",

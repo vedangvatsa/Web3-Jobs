@@ -78,28 +78,6 @@
       ]
     },
     {
-      "url": "https://luma.com/2kj0jqf9",
-      "eventId": "evt-wzzJVTgvUeLjCX0",
-      "status": "added",
-      "ids": [
-        "india-luma-2kj0jqf9"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T12:30:00.000Z",
-      "endDate": "2026-11-06T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:40.084Z",
-      "published": [
-        {
-          "id": "india-luma-2kj0jqf9",
-          "slug": "2kj0jqf9"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/czi58jpe",
       "eventId": "evt-WA1k9H6TjNoF3wg",
       "status": "verified-updated",
@@ -157,124 +135,6 @@
         {
           "id": "india-luma-ib9j3xxe",
           "slug": "ib9j3xxe"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/7729jnr3",
-      "eventId": "evt-G3fjJAlPZ0oK9GC",
-      "status": "verified-updated",
-      "ids": [
-        "luma-batch-G3fjJAlPZ0oK9GC"
-      ],
-      "before": [
-        {
-          "id": "luma-batch-G3fjJAlPZ0oK9GC",
-          "slug": "7729jnr3",
-          "startDate": "2026-11-04T04:30:00.000Z",
-          "endDate": "2026-11-04T10:30:00.000Z",
-          "name": "The Yield Layer of Social Impact"
-        }
-      ],
-      "startDate": "2026-11-04T04:30:00.000Z",
-      "endDate": "2026-11-04T10:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:42.849Z",
-      "published": [
-        {
-          "id": "luma-batch-G3fjJAlPZ0oK9GC",
-          "slug": "7729jnr3"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/cw0h549b",
-      "eventId": "evt-kBSIe7BSMtDFldg",
-      "status": "verified-updated",
-      "ids": [
-        "luma-batch-kBSIe7BSMtDFldg"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T05:30:00.000Z",
-      "endDate": "2026-11-04T11:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:43.567Z",
-      "published": [
-        {
-          "id": "luma-batch-kBSIe7BSMtDFldg",
-          "slug": "cw0h549b"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/6gnkjcqx",
-      "eventId": "evt-p8GBiNmZfRmAhS9",
-      "status": "added",
-      "ids": [
-        "india-luma-6gnkjcqx"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T10:30:00.000Z",
-      "endDate": "2026-11-04T13:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:44.460Z",
-      "published": [
-        {
-          "id": "india-luma-6gnkjcqx",
-          "slug": "6gnkjcqx"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/qzzu690f",
-      "eventId": "evt-EouxJJDx6JCrg1s",
-      "status": "added",
-      "ids": [
-        "india-luma-qzzu690f"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T13:00:00.000Z",
-      "endDate": "2026-11-04T17:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:45.128Z",
-      "published": [
-        {
-          "id": "india-luma-qzzu690f",
-          "slug": "qzzu690f"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/islzi7v3",
-      "eventId": "evt-TmFakvU6MH9ynFX",
-      "status": "added",
-      "ids": [
-        "india-luma-islzi7v3"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T13:00:00.000Z",
-      "endDate": "2026-11-04T16:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:45.798Z",
-      "published": [
-        {
-          "id": "india-luma-islzi7v3",
-          "slug": "islzi7v3"
         }
       ]
     },
@@ -439,146 +299,6 @@
         {
           "id": "ibw-official-media-accelerator-startup-cohort-11-03",
           "slug": "masc"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/qk93a446",
-      "eventId": "evt-sD01HYVKTNfEzrf",
-      "status": "added",
-      "ids": [
-        "india-luma-qk93a446"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T03:30:00.000Z",
-      "endDate": "2026-11-04T18:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:57.857Z",
-      "published": [
-        {
-          "id": "india-luma-qk93a446",
-          "slug": "qk93a446"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/hr8w0hmd",
-      "eventId": "evt-HdBv5chLWvbN4Ry",
-      "status": "added",
-      "ids": [
-        "india-luma-hr8w0hmd"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T10:30:00.000Z",
-      "endDate": "2026-11-04T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:58.446Z",
-      "published": [
-        {
-          "id": "india-luma-hr8w0hmd",
-          "slug": "hr8w0hmd"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/ai6owvhz",
-      "eventId": "evt-EUB6btQvXctsCQq",
-      "status": "added",
-      "ids": [
-        "india-luma-ai6owvhz"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T11:30:00.000Z",
-      "endDate": "2026-11-04T17:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:59.039Z",
-      "published": [
-        {
-          "id": "india-luma-ai6owvhz",
-          "slug": "ai6owvhz"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/xuofsg0p",
-      "eventId": "evt-MAFgva0mxz3MYuB",
-      "status": "added",
-      "ids": [
-        "india-luma-xuofsg0p"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T12:30:00.000Z",
-      "endDate": "2026-11-04T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:59.640Z",
-      "published": [
-        {
-          "id": "india-luma-xuofsg0p",
-          "slug": "xuofsg0p"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/80bnxbwi",
-      "eventId": "evt-9xIXcOsANrplnhy",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-quantstamp-mumbai-lounge-11-04"
-      ],
-      "before": [
-        {
-          "id": "ibw-official-quantstamp-mumbai-lounge-11-04",
-          "slug": "quantstamp-mumbai-lounge",
-          "startDate": "2026-11-04T13:30:00.000Z",
-          "endDate": "2026-11-04T16:30:00.000Z",
-          "name": "Quantstamp x Common Defense | Mumbai Lounge | Devcon 2026"
-        }
-      ],
-      "startDate": "2026-11-04T13:30:00.000Z",
-      "endDate": "2026-11-04T16:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:00.318Z",
-      "published": [
-        {
-          "id": "ibw-official-quantstamp-mumbai-lounge-11-04",
-          "slug": "quantstamp-mumbai-lounge"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/kz3klqjq",
-      "eventId": "evt-E2KSzHBkARdArOG",
-      "status": "added",
-      "ids": [
-        "india-luma-kz3klqjq"
-      ],
-      "before": [],
-      "startDate": "2026-11-04T14:30:00.000Z",
-      "endDate": "2026-11-04T17:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:00.816Z",
-      "published": [
-        {
-          "id": "india-luma-kz3klqjq",
-          "slug": "kz3klqjq"
         }
       ]
     },
@@ -775,38 +495,12 @@
       ]
     },
     {
-      "url": "https://ethindia.co/",
-      "status": "added",
-      "ids": [
-        "premier-ethindia-2026"
-      ],
-      "before": [],
-      "startDate": "2026-11-04",
-      "endDate": "2026-11-04",
-      "timezone": "Asia/Kolkata",
-      "clockTimesVerified": false,
-      "fetchedAt": "2026-10-11T18:39:07.586Z",
-      "published": [
-        {
-          "id": "premier-ethindia-2026",
-          "slug": "ethindia"
-        }
-      ]
-    },
-    {
       "url": "https://ethglobal.com/events/pragma-mumbai",
       "status": "verified-updated",
       "ids": [
         "ibw-official-pragma-mumbai-11-05"
       ],
-      "before": [
-        {
-          "id": "ibw-official-pragma-mumbai-11-05",
-          "slug": "pragma-mumbai",
-          "startDate": "2026-11-04",
-          "endDate": "2026-11-04"
-        }
-      ],
+      "before": [],
       "startDate": "2026-11-06",
       "endDate": "2026-11-06",
       "timezone": "Asia/Kolkata",
@@ -946,48 +640,12 @@
         "slug": "nyw6qigp"
       },
       {
-        "id": "india-luma-2kj0jqf9",
-        "slug": "2kj0jqf9"
-      },
-      {
         "id": "india-luma-ib9j3xxe",
         "slug": "ib9j3xxe"
       },
       {
-        "id": "premier-ethindia-2026",
-        "slug": "ethindia"
-      },
-      {
-        "id": "india-luma-qk93a446",
-        "slug": "qk93a446"
-      },
-      {
-        "id": "india-luma-6gnkjcqx",
-        "slug": "6gnkjcqx"
-      },
-      {
-        "id": "india-luma-hr8w0hmd",
-        "slug": "hr8w0hmd"
-      },
-      {
-        "id": "india-luma-ai6owvhz",
-        "slug": "ai6owvhz"
-      },
-      {
         "id": "india-luma-xuofsg0p",
         "slug": "xuofsg0p"
-      },
-      {
-        "id": "india-luma-qzzu690f",
-        "slug": "qzzu690f"
-      },
-      {
-        "id": "india-luma-islzi7v3",
-        "slug": "islzi7v3"
-      },
-      {
-        "id": "india-luma-kz3klqjq",
-        "slug": "kz3klqjq"
       },
       {
         "id": "india-luma-ub56pe38",
@@ -1059,19 +717,6 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-DRO1DtvOQ8OqElW",
-          "url": "https://luma.com/2kj0jqf9",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-2kj0jqf9",
-              "slug": "2kj0jqf9"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-zRkW1LTU2YMhmWA",
           "url": "https://luma.com/czi58jpe",
           "platform": "luma",
@@ -1093,71 +738,6 @@
             {
               "id": "india-luma-ib9j3xxe",
               "slug": "ib9j3xxe"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-UUEsBwJMeD5kdA9",
-          "url": "https://luma.com/7729jnr3",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-G3fjJAlPZ0oK9GC",
-              "slug": "7729jnr3"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-9xkAy4CyqGzQQLr",
-          "url": "https://luma.com/cw0h549b",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-kBSIe7BSMtDFldg",
-              "slug": "cw0h549b"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-8SA9WIoFmX6Bbiq",
-          "url": "https://luma.com/6gnkjcqx",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-6gnkjcqx",
-              "slug": "6gnkjcqx"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-Dw8Eg1GgelGY1Dv",
-          "url": "https://luma.com/qzzu690f",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-qzzu690f",
-              "slug": "qzzu690f"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-GgguvhRCb3z8WgT",
-          "url": "https://luma.com/islzi7v3",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-islzi7v3",
-              "slug": "islzi7v3"
             }
           ],
           "existedBefore": false
@@ -1329,19 +909,6 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-P2TDcoFHe4aAnO8",
-          "url": "https://luma.com/2kj0jqf9",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-2kj0jqf9",
-              "slug": "2kj0jqf9"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-Kpj5DTadDgTbTfy",
           "url": "https://luma.com/czi58jpe",
           "platform": "luma",
@@ -1376,29 +943,11 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-fbBDuGl4A9GhZFj",
-          "url": "https://luma.com/qk93a446",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-qk93a446",
-              "slug": "qk93a446"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-ziX5JIfo1RtzZpP",
           "url": "https://ethindia.co/?utm_source=web3meetups",
           "platform": "external",
           "status": "added",
-          "published": [
-            {
-              "id": "premier-ethindia-2026",
-              "slug": "ethindia"
-            }
-          ],
+          "published": [],
           "existedBefore": false
         },
         {
@@ -1408,19 +957,6 @@
           "status": "unverified-excluded",
           "published": [],
           "existedBefore": false
-        },
-        {
-          "entryId": "calev-ODbrwFplgCd1aQd",
-          "url": "https://luma.com/7729jnr3",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-G3fjJAlPZ0oK9GC",
-              "slug": "7729jnr3"
-            }
-          ],
-          "existedBefore": true
         },
         {
           "entryId": "calev-yLR6EOPYtOA5Au8",
@@ -1436,58 +972,6 @@
           "existedBefore": true
         },
         {
-          "entryId": "calev-kf2B5VTEWYFBBmq",
-          "url": "https://luma.com/cw0h549b",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-kBSIe7BSMtDFldg",
-              "slug": "cw0h549b"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-a3YbCZCnXzcsRqg",
-          "url": "https://luma.com/6gnkjcqx",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-6gnkjcqx",
-              "slug": "6gnkjcqx"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-QbcMawookQwV7kQ",
-          "url": "https://luma.com/hr8w0hmd",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-hr8w0hmd",
-              "slug": "hr8w0hmd"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-8rXAwFFshBEdX71",
-          "url": "https://luma.com/ai6owvhz",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-ai6owvhz",
-              "slug": "ai6owvhz"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-SHg19MzhAs0SCgI",
           "url": "https://luma.com/xuofsg0p",
           "platform": "luma",
@@ -1496,58 +980,6 @@
             {
               "id": "india-luma-xuofsg0p",
               "slug": "xuofsg0p"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-1Ydg8RAsS66yZfO",
-          "url": "https://luma.com/qzzu690f",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-qzzu690f",
-              "slug": "qzzu690f"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-RAEeBMsIG0ntue7",
-          "url": "https://luma.com/islzi7v3",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-islzi7v3",
-              "slug": "islzi7v3"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-wHmWwdNue1Lr77W",
-          "url": "https://luma.com/80bnxbwi",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-quantstamp-mumbai-lounge-11-04",
-              "slug": "quantstamp-mumbai-lounge"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-K18sActQaYKOeCd",
-          "url": "https://luma.com/kz3klqjq",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-kz3klqjq",
-              "slug": "kz3klqjq"
             }
           ],
           "existedBefore": false

@@ -1,26 +1,5 @@
 [
   {
-    "id": "ma-aibc-world",
-    "name": "AIBC World",
-    "description": "Discover AIBC World, connecting innovators in AI, blockchain, and emerging tech through global events, networking, and insights shaping the future\n\nAIBC Europe: Rome\n\nThis November, all roads lead to Rome to witness tech luminaries (AIBC), gaming innovators (SiGMA), financial leaders and more as frontier technology meets the real world and scales digitally. Join 1,000 exhibitors, 300 speakers and 30,000 delegates for what augurs to become the most talked about frontier tech summit in Europe\n\nProgram\n\nBlockchain, AI and crypto exhibitors alongside payments and fintech exhibitors, an agenda with speaker sessions, ecosystem partners and media partners. Arrival day lets delegates settle in, register, and explore the venue at Fiera Roma, with optional city tours, informal networking meet-ups, and an initial walk-through. AIBC Road to Rome runs iGatherings and meetups in the buildup.",
-    "startDate": "2026-11-02T00:00:00.000Z",
-    "endDate": "2026-11-05T00:00:00.000Z",
-    "city": "Rome, Italy",
-    "country": "Italy",
-    "location": "Rome, Italy",
-    "url": "https://aibc.world/europe/",
-    "coverImage": null,
-    "source": "marketacross",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://aibc.world/europe/",
-      "fetchedAt": "2026-09-22T12:01:12.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "AIBC World",
-      "sha256": "b67352fa0031dee954adfc4f1d0b9e7de9a57aa84e5f7f9463bbda5f91020fb9"
-    }
-  },
-  {
     "id": "w3v-codecup-ai-x-solana-builder-arena-26-11-08",
     "name": "CodeCup: AI x Solana Builder Arena — Breakpoint 2026",
     "description": "CodeCup.CC - The First Web3 Coding Arena (on Solana)\n\nJoin us for the CodeCup: AI x Solana Builder Arena - Breakpoint Edition, an electrifying day of innovation and collaboration! On\n\nSunday, November 15, 2026, we're gathering at the iconic Olympia London for an extraordinary exploration of AI and blockchain technology, focusing on the Solana ecosystem. Whether you're a developer, entrepreneur, or tech enthusiast, this event is your gateway to cutting-edge insights and networking opportunities with industry leaders and peers.\n\nDive into a dynamic schedule packed with engaging talks, hands-on workshops, and spirited competitions that will challenge and inspire. The arena will buzz with creativity as participants collaborate on groundbreaking projects, exchanging ideas with some of the brightest minds in the field. Don't miss out on this unique chance to elevate your skills and\n\nbe part of the future of technology!",
@@ -945,19 +924,6 @@
       "breakpoint",
       "solana-breakpoint"
     ]
-  },
-  {
-    "id": "w3v-future-finance-summit-26-11-04",
-    "name": "Future Finance Summit 2026",
-    "description": "Future Finance Summit 2026: international conference on finance, geopolitics, digital assets, and AI in Warsaw, November 4.",
-    "startDate": "2026-11-04T08:00:00.000Z",
-    "endDate": "2026-11-04T20:00:00.000Z",
-    "city": "Warsaw",
-    "country": "PL",
-    "location": "Warsaw, PL",
-    "url": "https://wfw.futurefinancepoland.com/",
-    "coverImage": "/events/w3v-future-finance-summit-26-11-04-327039a9.webp",
-    "month": "November 2026"
   },
   {
     "id": "w3v-blockchain-summit-latam-colombia-26-11-04",
@@ -2864,151 +2830,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-monad-blitz-mumbai-devcon-edition-26-11-04",
-    "name": "Monad Blitz Mumbai: Devcon Edition",
-    "description": "Monad Blitz Mumbai: Devcon Edition: A one-day Monad hackathon in Mumbai on 4 November 2026 with a US$5,000 prize pool for teams of 2-3.",
-    "startDate": "2026-11-04T03:30:00.000Z",
-    "endDate": "2026-11-04T18:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/qk93a446",
-    "coverImage": "/events/w3v-monad-blitz-mumbai-devcon-edition-26-11-04-63efe811.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-yield-layer-social-impact-26-11-04",
-    "name": "The Yield Layer of Social Impact",
-    "description": "The Yield Layer of Social Impact: A half-day Mumbai side event on using staking and stablecoin yield to fund social impact.",
-    "startDate": "2026-11-04T04:30:00.000Z",
-    "endDate": "2026-11-04T10:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/7729jnr3",
-    "coverImage": "/events/w3v-yield-layer-social-impact-26-11-04-35f52683.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-onchain-legal-summit-devcon-india-26-11-04",
-    "name": "Onchain Legal Summit: Devcon India 2026",
-    "description": "Onchain Legal Summit:: Devcon India 2026: A Mumbai working summit on the legal status of onchain entities, DAOs, and AI agents.",
-    "startDate": "2026-11-04T05:30:00.000Z",
-    "endDate": "2026-11-04T11:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/cw0h549b",
-    "coverImage": "/events/w3v-onchain-legal-summit-devcon-india-26-11-04-37f6d87d.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-digital-asset-regulation-policy-global-compliance-26-11-04",
-    "name": "Digital Asset Regulation, Policy and Global Compliance Roundtable",
-    "description": "Digital Asset Regulation, Policy and Global Compliance Roundtable: a Mumbai roundtable on Indian digital asset regulation, tax and compliance",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T13:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/6gnkjcqx",
-    "coverImage": "/events/w3v-digital-asset-regulation-policy-global-complia-bb4b64e8.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-diyas-devcon-26-11-04",
-    "name": "Diyas : Near @Devcon ",
-    "description": "Diyas: Near @Devcon: Diwali side event in Mumbai on November 4, 2026, with NEAR AI persona cards and live cross-chain intent execution.",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T14:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/hr8w0hmd",
-    "coverImage": "/events/w3v-diyas-devcon-26-11-04-58039a2f.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-eva-symposium-iii-26-11-04",
-    "name": "EVA Symposium III",
-    "description": "EVA Research hosts the EVA Symposium III in Mumbai on Monday, November 2, 2026, from 10:00 to 16:00 IST during Devcon week. The formal academic and research symposium gathers leading cryptographers, computer scientists, and zero-knowledge researchers\n\nWhat to expect\n\nThe full-day symposium features peer-reviewed paper presentations, invited keynotes, and technical whiteboard panels:\n- Formal verification of smart contracts and consensus state transition systems.\n- Zero-Knowledge Virtual Machines (zkVMs): comparing proof recursion, lookup arguments, and constraint system efficiency.\n- Cryptographic primitives for verifiable computation, polynomial commitments, and folding schemes.\n- Open whiteboard workshops where researchers collaborate on unsolved problems in protocol security.\nA catered luncheon and coffee breaks provide ample networking time between sessions\n\nWho should attend\n\nThe symposium is aimed at cryptography researchers, computer science faculty and graduate students, formal verification engineers, and zero-knowledge protocol architects\n\nVenue and schedule\n\nThe symposium takes place at a conference auditorium in Mumbai on Monday, November 2, from 10:00 to 16:00 IST\n\nRegistration and admission\n\nAttendance is free with registration approval required. Applicants are asked to share their academic affiliation, research papers, or GitHub profiles when requesting admission.",
-    "startDate": "2026-11-04T11:30:00.000Z",
-    "endDate": "2026-11-04T17:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/ai6owvhz",
-    "coverImage": "/events/w3v-eva-symposium-iii-26-11-04-b20846b7.webp",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/ai6owvhz",
-      "fetchedAt": "2026-10-25T20:42:17.954Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "EVA Symposium III",
-      "sha256": "065b16f86dacd7ea2d150a1014f265443406db3defd121c8eafe735a0767714e"
-    }
-  },
-  {
-    "id": "w3v-x-quantus-happy-hour-devcon-mumbai-26-11-04",
-    "name": "NEAR x Quantus Happy Hour @ Devcon Mumbai",
-    "description": "The NEAR Foundation and Quantus host a networking Happy Hour during Devcon week in Mumbai on Thursday, November 5, 2026, from 18:00 to 21:00 IST. The gathering brings together developers, quantitative researchers, and venture partners\n\nWhat to expect\n\nThe three-hour happy hour offers a relaxed, social atmosphere with complimentary drinks, craft cocktails, and passed appetizers:\n- Conversations on Chain Abstraction, cross-chain messaging, and unified liquidity infrastructure on NEAR.\n- Insights from Quantus on quantitative crypto research, algorithmic market making, and automated execution strategies.\n- Discussions on developer ecosystem grants, accelerator tracks, and venture funding for multi-chain projects.\n- Unfiltered networking with founders, researchers, and ecosystem leaders visiting Mumbai\n\nWho should attend\n\nThe event welcomes software engineers, DeFi developers, quantitative traders, venture investors, and Web3 ecosystem contributors participating in Devcon 8 and India Blockchain Week\n\nVenue and schedule\n\nThe happy hour takes place at an upscale lounge in Mumbai on Thursday, November 5, from 18:00 to 21:00 IST\n\nRegistration and admission\n\nAdmission is free and approval-based on Luma. Space is limited to venue capacity, so attendees are encouraged to apply early and arrive promptly at 18:00 IST.",
-    "startDate": "2026-11-04T12:30:00.000Z",
-    "endDate": "2026-11-04T15:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/xuofsg0p",
-    "coverImage": "/events/w3v-x-quantus-happy-hour-devcon-mumbai-26-11-04-90cb4639.webp",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/xuofsg0p",
-      "fetchedAt": "2026-10-25T19:40:11.689Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "NEAR x Quantus Happy Hour @ Devcon Mumbai",
-      "sha256": "9804dc3bdf43cfe9eec17ef5b80c117d31bbcddff6f6856c52924d2288169b55"
-    }
-  },
-  {
-    "id": "w3v-money-layer-devcon-week-26-11-04",
-    "name": "Money Layer @Devcon Week",
-    "description": "The Money Layer Consortium presents Money Layer @Devcon Week in Mumbai on Wednesday, November 4, 2026, from 14:00 to 18:00 IST. The four-hour conference explores digital cash, programmable payments, and decentralized settlement infrastructure\n\nWhat to expect\n\nThe afternoon conference brings together leaders from monetary protocol design, banking, and crypto-native commerce:\n- Keynote on the evolution of digital cash: from sovereign stablecoins to privacy-preserving ecash (Cashu, Fedimint).\n- Panel on scalable payment channels: Lightning Network, state channels, and Layer 2 payment streaming protocols.\n- Merchant adoption case studies: deploying point-of-sale crypto payments across retail and e-commerce platforms with zero chargeback risk.\n- Regulatory frameworks for programmable payments, automated tax withholding, and programmable escrow.\nThe presentations conclude with an open tea and networking reception\n\nWho should attend\n\nThe conference is tailored for payments product managers, fintech executives, monetary economists, stablecoin developers, and Web3 engineers building consumer checkout flows\n\nVenue and schedule\n\nThe event takes place at a conference auditorium in Mumbai on Wednesday, November 4, from 14:00 to 18:00 IST\n\nRegistration and admission\n\nAttendance is free with registration approval required on Luma. Registered attendees receive presentation decks and speaker summaries following the conference.",
-    "startDate": "2026-11-04T13:00:00.000Z",
-    "endDate": "2026-11-04T16:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/islzi7v3",
-    "coverImage": "/events/w3v-money-layer-devcon-week-26-11-04-c2380545.webp",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/islzi7v3",
-      "fetchedAt": "2026-10-25T20:42:17.954Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Money Layer @Devcon Week",
-      "sha256": "a3a873e04fa7126fb2cf7ac59f0cd45717ba5cd3d24d84c73d2c00e21daed3a0"
-    }
-  },
-  {
-    "id": "w3v-capital-connect-26-11-04",
-    "name": "Capital connect",
-    "description": "Web3 Events hosts Capital Connect in Mumbai on Wednesday, November 4, 2026, from 20:00 to 23:00 IST. The curated investor and founder reception facilitates meaningful capital introductions and strategic partnerships during Devcon week\n\nWhat to expect\n\nCapital Connect provides a structured yet relaxed networking setting designed for high-signal discussions. Early-stage and growth-stage founders connect directly with global venture capital partners, angel syndicates, and ecosystem foundation grant leads. There are no podium pitches; instead, the format emphasizes 1-on-1 conversations, facilitated introductions, and curated discussion corners over gourmet appetizers and wine\n\nWho should attend\n\nThe gathering is reserved for venture capital partners, family office principals, angel investors, ecosystem fund directors, and vetted Web3 founders currently raising seed or Series A capital\n\nVenue and schedule\n\nThe reception is hosted at an upscale hospitality venue in central Mumbai on Wednesday, November 4, from 20:00 to 23:00 IST\n\nRegistration and admission\n\nTickets are complimentary but strictly invitation-only and subject to manual review. Founders must provide a project overview, and investors must verify their fund affiliation when requesting an RSVP.",
-    "startDate": "2026-11-04T14:30:00.000Z",
-    "endDate": "2026-11-04T17:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/kz3klqjq",
-    "coverImage": "/events/w3v-capital-connect-26-11-04-217626bc.webp",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/kz3klqjq",
-      "fetchedAt": "2026-10-25T20:42:17.954Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Capital connect",
-      "sha256": "b0ddb54fd7e31ab0dda0cd3f9ab5aa6e1597248a429fc0ce0861ab8e7b567b12"
-    }
-  },
-  {
     "id": "w3v-frontier-intelligence-hackathon-26-11-05",
     "name": "Frontier Of Intelligence Hackathon",
     "description": "Frontier Of Intelligence Hackathon: Two-day Mumbai hackathon, November 5-6, 2026, on autonomous AI agents and decentralized AI infrastructure.",
@@ -3148,20 +2969,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-host-evt-evt-jh2hreyMg1yNKpj",
-    "name": "Superteam Poland Co-work: Kraków",
-    "description": "## Superteam Poland Co-work: Kraków\n\nSuperteam Poland wpada do Krakowa na cały dzień coworkingu, brainstormingu i luźnych rozmów z web3 ekipą!\n\nSesje co-workingowe co KAZDĄ ŚRODĘ\n\nTo nie są warsztaty. To nie jest bootcamp. To po prostu przestrzeń, żeby popracować, spotkać innych builderów i wymienić się pomysłami.\n\n## Dlaczego warto?\n\n- Wpadaj z laptopem i popracuj razem z ekipą Superteam Poland\n- Poznasz lokalnych devów, designerów, kreatywnych i zajawkowiczów Solany\n- Pokaż, nad czym pracujesz albo po prostu wpadaj na kawę i pogadanki\n- Odkryj realne możliwości - granty, bounty, hackathony, współprace\n\nNiezależnie od tego, czy siedzisz w web3 od lat, czy dopiero się rozglądasz - wpadaj!\n\nPrzyjdź na cowork, poznaj super ludzi i zobacz, jak Superteam Poland może pomóc Ci rozwinąć pomysły.\n\n## Kiedy i gdzie?\n\nMiejsce: ul. Zabłocie 20, 30-701, sala 103 (piętro 1) Data: Każda Środa o 9:00 do 18:00 Updates: follow Superteam Poland via the official Superteam channels linked from superteam.fun\n\nBez agendy. Bez spiny. Tylko dobrzy ludzie, dobra energia i przestrzeń do budowania. Wpadaj!\n\n[ENG]\n\nSuperteam Poland is coming to Kraków for a day of casual coworking, brainstorming, and hanging out with the Web3 fam!\n\nCo-working sessions EVERY WEDNESDAY!\n\nThis isn't a workshop. This isn't a bootcamp. It's just a space to work, meet other builders, and exchange ideas.\n\n## Why join?\n\n- Bring your laptop and work alongside the Superteam Poland crew\n- Meet local devs, designers, creatives, and Solana enthusiasts\n- Share what you're building or just vibe and connect over coffee\n- Discover real opportunities - from grants to jobs to hackathons\n\nWhether you're deep in Web3 or just Solana-curious, you're welcome.\n\nCome co-work, meet awesome people, and see how Superteam Poland can help you level up your ideas.\n\n## When & Where?\n\nVenue: ul. Zabłocie 20, 30-701, sala 103 (piętro 1) Date: Every Wednesday at 9 am - 6 pm Updates: follow Superteam Poland via superteam.fun\n\nNo agenda. No pressure. Just good people, good energy, and space to build. Drop in!",
-    "startDate": "2026-11-04T08:00:00.000Z",
-    "endDate": "2026-11-04T17:00:00.000Z",
-    "city": "Kraków",
-    "country": "Poland",
-    "location": "Kraków, Poland",
-    "url": "https://luma.com/co-work39",
-    "coverImage": "/events/luma-host-evt-evt-jh2hreymg1ynkpj-d107e70b.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-zcash-presents-free-society-hackathon",
     "name": "Zcash Presents: Free Society Hackathon",
     "description": "Free Society Hackathon: an in-person Mumbai hackathon during Devcon with Zcash privacy and Bitrefill Agentic Commerce tracks.",
@@ -3173,26 +2980,6 @@
     "url": "https://luma.com/freesocietyhackathon",
     "coverImage": null,
     "month": "November 2026"
-  },
-  {
-    "id": "w3v-sidequest-happy-hour",
-    "name": "Sidequest: Happy Hour",
-    "description": "Sidequest hosts an evening Happy Hour in Mumbai on Wednesday, November 4, 2026, from 19:30 to 23:30 IST during Devcon week. The gathering brings together Web3 community managers, growth leads, ecosystem operators, and developer advocates for a fun, relaxed evening\n\nWhat to expect\n\nSidequest Happy Hour is designed as an antidote to dense technical sessions:\n- Engaging icebreaker games, trivia challenges, and casual Web3 pop quizzes with prizes.\n- Open discussion lounges exploring community building, hackathon organizing, and developer marketing tactics in emerging markets.\n- Curated cocktail menu, mocktails, and local Mumbai street food specialties served hot.\n- Upbeat playlist and casual atmosphere for building long-term friendships across ecosystems\n\nWho should attend\n\nThe mixer welcomes ecosystem community leads, developer relations advocates, marketing directors, hackathon organizers, and Web3 event producers from all protocols\n\nVenue and schedule\n\nThe meetup takes place at a vibrant rooftop venue in Mumbai on Wednesday, November 4, from 19:30 to 23:30 IST (14:00-18:00 UTC)\n\nRegistration and admission\n\nAdmission is free of charge via Luma. Registration approval is required to confirm attendance. Approved guests receive the venue coordinates prior to the evening.",
-    "startDate": "2026-11-04T14:00:00.000Z",
-    "endDate": "2026-11-04T18:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/2kj0jqf9",
-    "coverImage": null,
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/2kj0jqf9",
-      "fetchedAt": "2026-10-25T20:42:17.954Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Sidequest: Happy Hour",
-      "sha256": "f49ee3cab8632d9d89f7a5b42ef5f5447e1a1be3e2a79a7a337f9309d880a50d"
-    }
   },
   {
     "id": "w3v-perps--chai-with-hyprearn",
@@ -3440,220 +3227,6 @@
     "location": "Mumbai, India",
     "url": "https://lu.ma/czi58jpe",
     "coverImage": "/events/luma-evt-wa1k9h6tjnof3wg-15e9e670.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "name": "Bitcoin dev day in traditional Korea",
-    "description": "Calvin Kim hosts a day for Bitcoin developers to share open-source projects in Seoul. The schedule includes local and guest developer talks, group breakouts, lunch and a walk through Gyeongbokgung Palace, with a traditional Korean house as the meeting base.\n\nRegistration requires host approval.",
-    "startDate": "2026-11-04T10:00:00+09:00",
-    "endDate": "2026-11-04T17:00:00+09:00",
-    "timezone": "Asia/Seoul",
-    "city": "Seoul",
-    "country": "South Korea",
-    "location": "건강책방 일일호일, 52 Jahamun-ro, Jongno District, Seoul, South Korea",
-    "venueName": "건강책방 일일호일",
-    "streetAddress": "52 Jahamun-ro",
-    "addressLocality": "Jongno District",
-    "addressRegion": "Seoul",
-    "addressCountry": "KR",
-    "organizer": {
-      "type": "Organization",
-      "name": "Calvin Kim",
-      "url": "https://luma.com/user/usr-EfNFqDHqmG1WLIF"
-    },
-    "approvalRequired": true,
-    "locationHidden": false,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "coverImage": "/events/luma-evt-nrvflfwahjmqmto-d66a682a.webp",
-    "sourceVerification": {
-      "url": "https://luma.com/1pmwtapp",
-      "eventId": "evt-nRvFLfwAHjMqMTo",
-      "fetchedAt": "2026-10-20T09:30:45.137Z",
-      "method": "luma-page"
-    },
-    "registrationAvailability": "open",
-    "price": "Free",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/1pmwtapp",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "hosts": [
-      "Calvin Kim"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/1pmwtapp",
-      "fetchedAt": "2026-10-20T09:30:45.137Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Bitcoin dev day in traditional Korea · Luma",
-      "sha256": "88716cdefed3795d51a284a94d25d1a5bacde3e19fb475cdda141f0fb6813f54",
-      "evidence": [
-        {
-          "url": "https://luma.com/1pmwtapp",
-          "fetchedAt": "2026-10-20T09:30:45.137Z",
-          "sha256": "76b7cb8287a31abc2ff39ff3c812947dddbb35afc468d9d39de743c921f7ff72",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "id": "luma-evt-nRvFLfwAHjMqMTo",
-    "url": "https://luma.com/1pmwtapp",
-    "registrationUrl": "https://luma.com/1pmwtapp",
-    "source": "curated-reviewed",
-    "venueAddressSource": {
-      "checkedAt": "2026-10-20T09:30:45.137Z",
-      "urls": [
-        "https://luma.com/1pmwtapp"
-      ],
-      "venueName": "건강책방 일일호일",
-      "streetAddress": "52 Jahamun-ro",
-      "addressLocality": "Jongno District",
-      "addressCountry": "KR",
-      "location": "건강책방 일일호일, 52 Jahamun-ro, Jongno District, Seoul, South Korea"
-    }
-  },
-  {
-    "name": "Merkle Science Meet Hong Kong: Asia's Digital Asset & Compliance Gateway",
-    "description": "Merkle Science hosts an afternoon on digital-asset regulation and financial infrastructure in Asia-Pacific. The announced panels cover Hong Kong licensing, tokenized financial markets, cross-border compliance, and stablecoin payments. The programme also includes blockchain-intelligence and fraud-solution demonstrations, followed by drinks.\n\nRegistration is required; the organizer notes that the programme and speaker lineup may change.",
-    "startDate": "2026-11-04T13:30:00+08:00",
-    "endDate": "2026-11-04T19:00:00+08:00",
-    "timezone": "Asia/Hong_Kong",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "location": "Soho House Hong Kong, 33 Des Voeux Road West, Sheung Wan, Hong Kong",
-    "venueName": "Soho House Hong Kong",
-    "streetAddress": "33 Des Voeux Road West",
-    "addressLocality": "Sheung Wan",
-    "addressRegion": "Hong Kong Island",
-    "addressCountry": "HK",
-    "organizer": {
-      "type": "Organization",
-      "name": "Merkle Science",
-      "url": "https://luma.com/user/usr-p2FTACO9j6BDscl"
-    },
-    "approvalRequired": false,
-    "locationHidden": false,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "coverImage": "/events/luma-evt-47w3ugaayv9khhi-d2ec8609.webp",
-    "sourceVerification": {
-      "url": "https://luma.com/f092bwll",
-      "eventId": "evt-47w3UgAAyV9kHHi",
-      "fetchedAt": "2026-10-20T09:30:47.386Z",
-      "method": "luma-page"
-    },
-    "registrationAvailability": "open",
-    "price": "Free",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/f092bwll",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "hosts": [
-      "Thibaut Gravelle-Vivien",
-      "Merkle Science",
-      "TM",
-      "Christine Lee",
-      "Calvin To",
-      "Crystal",
-      "Roshan",
-      "Christopher McArthur",
-      "Adeline"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/f092bwll",
-      "fetchedAt": "2026-10-20T09:30:47.386Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Merkle Science Meet Hong Kong: Asia’s Digital Asset & Compliance Gateway · Luma",
-      "sha256": "5d36b1601b6ae4e4a73cf96f596f4b5131975c2197fe6a4bb3b1fc8e441abe6f",
-      "evidence": [
-        {
-          "url": "https://luma.com/f092bwll",
-          "fetchedAt": "2026-10-20T09:30:47.386Z",
-          "sha256": "a8af17012459aecaa6e83b92c5022748b6c965ab632e9a29c2cdf2d3eb369850",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    },
-    "id": "luma-evt-47w3UgAAyV9kHHi",
-    "url": "https://luma.com/f092bwll",
-    "registrationUrl": "https://luma.com/f092bwll",
-    "source": "curated-reviewed",
-    "venueAddressSource": {
-      "checkedAt": "2026-10-20T09:30:47.386Z",
-      "urls": [
-        "https://luma.com/f092bwll"
-      ],
-      "venueName": "Soho House Hong Kong",
-      "streetAddress": "33 Des Voeux Road West",
-      "addressLocality": "Sheung Wan",
-      "addressCountry": "HK",
-      "location": "Soho House Hong Kong, 33 Des Voeux Road West, Sheung Wan, Hong Kong"
-    }
-  },
-  {
-    "id": "luma-evt-YrxHIFQonKfchqd",
-    "name": "Gateway to CDDJAP Silicon Valley Demo Day",
-    "description": "CDDJAP Silicon Valley Demo Day Warm-Up\n\n18 curated startups and 12 leading VCs focusing on cutting-edge tracks of Agentic Commerce and Infra from Silicon Valley and HK, showcase the innovation frontier. Participating institutions include QBN Capital、Lingfeng Capital、CMBI、BitRock Capital、WaterDrop Capital、Amber.ac、Kingston Capital、FinTure Capital、Betatron Venture Group、HKU Web3 Institute  and HTX DAO. What you'll gain from this event:\n\n Dual-City Insights\n\nGain a panoramic view of the latest investment theses and cutting-edge projects in Agentic Commerce from Silicon Valley VCs, while capturing the most vibrant startup trends in Hong Kong.\n\n Trend Deep-Dive\n\nDeep-dive into Silicon Valley's Agentic Commerce innovation trends and explore the boundless possibilities of the agent economy.\n\n Direct Access to Top VCs\n\nConnect face-to-face with Silicon Valley VCs and leading ecosystem funds, unlocking direct access to premier venture capital networks.\n\nOpen to founders, investors, and innovators passionate about Agentic Commerce and the Agent Economy. Join us to connect with the best minds across Hong Kong and Silicon Valley!\n\nRegister link：\n\n“硅谷引力，香港创速”----CDDJAP 硅谷 Demo Day 预赛，\n\n11月4日，14:00-17:00，18个精选项目，12家硅谷及香港一线投资机构，聚焦 Agentic Commerce（智能体商业）与 Infra（基础设施）赛道，直观呈现创新最前沿。参加机构包括QBN Capital、Lingfeng Capital、BitRock Capital、WaterDrop Capital、Amber.ac、Kingston Capital、FinTure Capital、Betatron Venture Group、HKU Web3 Institute 、HTX DAO和DraperDragon等。参与活动，你将收获：\n\n 双城洞察\n\n一览硅谷风险投资基金对 Agentic Commerce 的最新投资逻辑与前沿项目，同时掌握香港在该领域最鲜活的创业趋势。\n\n 趋势探讨\n\n深度洞察硅谷 Agentic Commerce 创新趋势，探索智能体商业的无限可能。\n\n 资源对接\n\n直面硅谷 VC 与头部生态基金，助力创业团队链接顶级创投资源。\n\n欢迎关注智能体商业创新、希望链接硅谷创投资源的团队与个人，报名参与，共赴创新之约！\n\n报名链接：",
-    "startDate": "2026-11-04T06:00:00.000Z",
-    "endDate": "2026-11-04T09:00:00.000Z",
-    "city": "",
-    "country": "Hong Kong",
-    "location": "Hong Kong",
-    "url": "https://lu.ma/4mn3z8x3",
-    "coverImage": "/events/luma-evt-yrxhifqonkfchqd-18eee369.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-8F0EILQ0J6qPBBk",
-    "name": "Pour Decisions by Airwallex, Get Started HK & What You Building?",
-    "description": "Wednesday, 4 November 2026 | 6:00 to 8:00 PM | Hong Kong Island\n\nPour Decisions: Drinks & lessons learned from start-up mistakes\n\nBuilding a startup in Hong Kong is full of opportunity - and a fair share of avoidable landmines. The wrong company secretary, an outdated finance setup, or a corporate structure that isn't able to scale with you usually aren't obvious until they start costing you time and money.\n\nPour Decisions is an evening of unfiltered stories over drinks. No generic keynote speeches or corporate sales pitch! Just an honest, open discussion of the real-world friction founders face when scaling, and the battle-tested strategies to overcome them.\n\nWhat We're Covering\n\n- Insider Case Studies: Airwallex and Get Started HK break down real client scenarios to highlight the operational, financial, and structural bottlenecks that slow startups down.\n- Founder War Stories: Successful founders Tommie Lo (Preface) and Ryan Black (Buddy Bites) hit the stage to share their own \"Pour Decisions\". the actual stumbles they faced building high-growth ventures, what those lessons cost, and what they would do differently today with 20/20 hindsight.\n- Open Networking: Connect over drinks and light refreshments with fellow founders and entrepreneurs who are also in the trenches building.\n\nCo-hosted during Hong Kong FinTech Week x StartmeupHK, this is a space to swap war stories, gain sharp operational clarity, and build meaningful relationships while the city's founder community is in full force.\n\nAgenda\n\n- 5:45 PM. Doors Open - Registration & Refreshments\n- 6:00 PM. Welcome Remarks\n- 6:05 PM. Case Studies & Founder Fireside Chat (featuring Preface & Buddy Bites)\n- 6:45 PM. Open Networking & Drinks\n- 8:00 PM. End\n\nSpeaking\n\n- Tommie Lo, Founder & CEO, Preface. Preface is an Asia-based technology and upskilling company operating across Hong Kong, London, Singapore, and Tokyo, delivering AI-powered training to corporates and individuals. Tommie sits on the Global Panel of MIT Technology Review and the Advisory Council of Harvard Business Review.\n- Ryan Black, Co-founder & CEO, Buddy Bites. Buddy Bites is a Hong Kong-founded pet nutrition brand combining vet-approved subscription delivery with a sell-two-give-one pledge to animal shelters. Founded in 2020, the company has donated more than 15 million meals, raised USD 4.2 million in Series A funding, and is expanding into Taiwan, Japan, and South Korea.\n\nWho This Is For\n\n- Founders setting up or expanding a Hong Kong entity.\n- Established founders reviewing their current finance stack, compliance, or corporate governance setup.\n- Overseas entrepreneurs and operators weighing Hong Kong as a regional base during FinTech Week.\n\nRegistration and Privacy\n\nBy registering, you consent to the collection and use of your personal data by the hosts and Luma for the purposes of processing your registration, managing attendance, and sending communications about this and future events. Your data will be handled in accordance with Hong Kong's Personal Data (Privacy) Ordinance.\n\nPersonal data collected at registration will be used for event administration and post-event communications by What You Building, Airwallex, and Get Started HK only, and will not be shared with third parties.\n\nThis event will be photographed and may be filmed. By attending, you consent to the use of your image in event recaps, social media, and future marketing materials. If you prefer not to be photographed, please let a member of the host team know on arrival.\n\nRegistration is non-transferable. The hosts reserve the right to decline or revoke any registration at their discretion.",
-    "startDate": "2026-11-04T10:00:00.000Z",
-    "endDate": "2026-11-04T12:00:00.000Z",
-    "city": "",
-    "country": "Hong Kong",
-    "location": "Hong Kong",
-    "url": "https://lu.ma/dunxx97m",
-    "coverImage": "/events/luma-evt-8f0eilq0j6qpbbk-47e91cd5.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-p8GBiNmZfRmAhS9",
-    "name": "Digital Asset Regulation, Policy and Global Compliance Roundtable",
-    "description": "We welcome you to an exclusive conversation on the state of digital asset regulation, as it stands today and where it's headed.\n\nDigital asset business models are moving faster than the frameworks meant to govern them. The Parliamentary Standing Committee's recent call for self-regulation has rekindled policy debates. During Devcon week, Trilegal and Fractional are convening a roundtable in Mumbai to bring leaders from across leading international and Indian industry players into one room for a candid conversation on the Indian regulatory, policy and tax landscape, in which active participation is welcome.\n\nWhat we'll discuss\n\n1. An overview of Indian regulatory and tax considerations for digital assets. A practitioners' look at the latest legal developments in India, including on stablecoins, tokenisation and FIU registration, and what that means for anyone advising or building in this space.\n\n2. India and global markets. A comparative view across jurisdictions on how compliance regimes are taking shape, alongside a dedicated look at how different markets, including the U.\n\nS., E.\n\nU. and Singapore, are approaching the regulation of stablecoins and tokenised assets. Is the gap between India and these markets widening too much?\n\n3. An ideal regulatory and tax framework for India. Thoughts on what progressive regulation will look like for India. Is an omnibus regulator required or can existing regulators take charge? Is withholding tax essential? What is the role of GIFT City in such a framework? A debate on the pros and cons of each.\n\nSchedule\n\n4:00. 4:30 PM\n\nWelcome and registration 4:30. 5:45 PM\n\nRoundtable discussion 5:45. 6:30 PM\n\nMixer\n\nWho should attend\n\nFounders and operators building in digital assets, general counsel and in-house compliance leads, and legal, regulatory and tax practitioners working in this space.\n\nAbout the hosts\n\nTrilegal is one of India's leading full-service law firms, with over 25 years of experience and offices across Mumbai, Delhi, Gurugram, Bengaluru, Chennai, Pune, and GIFT City. The firm advises Fortune 500 companies, global investment funds, and technology and media giants, with deep expertise spanning fintech, digital assets, data protection, and regulatory policy.\n\nFractional is a global emerging-tech service-as-a-subscription firm working with founders, CXOs, and public companies across LegalOps, Finance Ops, Strategy, Technology, Operations, and Branding. The firm combines strategy with execution, supporting clients across North America, Europe, the Middle East, and APAC through both projects and managed services. Its work ranges from market entry and growth strategy to operating model design, technology, legal risk, and transformation, often stepping in on complex, cross-functional problems that sit between traditional consulting and an in-house operating team.",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T13:00:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "url": "https://lu.ma/6gnkjcqx",
-    "coverImage": "/events/luma-evt-p8gbinmzfrmahs9-dba5c4bb.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-HdBv5chLWvbN4Ry",
-    "name": "Diyas : Near @Devcon 🪔",
-    "description": "",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T14:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "url": "https://lu.ma/hr8w0hmd",
-    "coverImage": "/events/luma-evt-hdbv5chlwvbn4ry-2fac9545.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -4049,26 +3622,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-unfollow-002-mumbai-afterparty-with-zcash-bitrefill-7-1792432810004",
-    "name": "UNFOLLOW_002 Mumbai: Afterparty with Zcash & Bitrefill",
-    "description": "WebZero, Zcash and Bitrefill present UNFOLLOW_002 Mumbai, the official celebration and afterparty following the Free Society Hackathon during Devcon week. The event runs from 21:00 IST on Thursday, November 5, 2026, until 03:00 on Friday, November 6\n\nWhat to expect\n\nUNFOLLOW_002 continues WebZero's series of privacy-focused culture nights. The event features electronic music by underground international and local DJs, visual art installations, open bars and food stations. It provides a relaxed environment where hackathon finalists, cypherpunks, and crypto-commerce pioneers can unwind and connect after days of intensive building\n\nWho should attend\n\nThe afterparty welcomes Free Society Hackathon participants, Zcash ecosystem builders, Bitrefill community members, Ethereum developers, and privacy advocates attending Devcon 8 in Mumbai\n\nVenue and schedule\n\nThe event takes place in the MMRDA Area near the Bandra Kurla Complex (BKC) in Mumbai. Doors open at 21:00 IST on November 5, with music and celebrations continuing through 03:00 IST on November 6\n\nRegistration and admission\n\nRegistration is free via Luma and subject to approval. Guests must show their confirmation pass and valid government-issued photo ID at the door. Early arrival is recommended as entry is subject to venue capacity limits.",
-    "startDate": "2026-11-04T13:30:00.000Z",
-    "endDate": "2026-11-04T19:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/unfollowbombay",
-    "coverImage": null,
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/unfollowbombay",
-      "fetchedAt": "2026-10-25T20:42:17.955Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "UNFOLLOW_002 Mumbai: Afterparty with Zcash & Bitrefill",
-      "sha256": "a3c3de6cec200b8c9eb66db2918b16c8e159711a8acedd54036cba2b58a3614d"
-    }
-  },
-  {
     "id": "mu-316912416",
     "name": "From Job Description to Job Ready: Using AI to Close Your Skill Gaps",
     "description": "What if AI could do more than polish your resume or write a cover letter?\n\nWhat if it could help you become a stronger candidate for the job you actually want?\n\nIn this practical demonstration, Jeremy",
@@ -4108,19 +3661,6 @@
     "url": "https://lu.ma/8hg81fe3",
     "coverImage": "/events/luma-evt-valcyyfo783xayn-b21460d0.webp",
     "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-ethindia-26-11-04",
-    "name": "ETHIndia 2026",
-    "description": "ETHIndia 2026: A one-day Ethereum conference within Devcon in Mumbai on 4 November 2026, organized by Devfolio.",
-    "startDate": "2026-11-04T03:30:00.000Z",
-    "endDate": "2026-11-04T13:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://ethindia.co/",
-    "coverImage": "/events/w3v-ethindia-26-11-04-430d9360.webp",
     "month": "November 2026"
   },
   {
@@ -4907,84 +4447,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-ethereum-forward-defence-summit-26-11-04",
-    "name": "Ethereum Forward Defence Summit",
-    "description": "Ethereum Forward Defence Summit: a side event of keynotes and closed-door roundtables on Ethereum security in Mumbai on 4 November 2026.",
-    "startDate": "2026-11-03T23:00:00.000Z",
-    "endDate": "2026-11-04T06:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/vwmfpmaz",
-    "coverImage": "/events/w3v-ethereum-forward-defence-summit-26-11-04-5448cb36.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-stark-space-mumbai-day-2-26-11-04",
-    "name": "Stark Space Mumbai | Day 2",
-    "description": "Stark Space Mumbai | Day 2: A free Starknet builder day in Mumbai on November 4, 2026, covering Bitcoin, privacy and post-quantum security.",
-    "startDate": "2026-11-04T04:30:00.000Z",
-    "endDate": "2026-11-04T11:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/stark-space-mumbai-day-2",
-    "coverImage": "/events/w3v-stark-space-mumbai-day-2-26-11-04-5c280746.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-open-house-lil-room-mumbai-4th-26-11-04",
-    "name": "OPEN HOUSE by lil room Mumbai",
-    "description": "OPEN HOUSE by lil room Mumbai | 4th November | During Devcon India: Panels, builder demos and a closing party for builders in Mumbai.",
-    "startDate": "2026-11-04T05:30:00.000Z",
-    "endDate": "2026-11-04T14:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/gjfpaw4r",
-    "coverImage": "/events/w3v-open-house-lil-room-mumbai-4th-26-11-04-3d896650.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-best-event-stable-payments-stablecoins-26-11-04",
-    "name": "The Best Event: Stable - Payments & Stablecoins",
-    "description": "The Best Event: Stable - Payments & Stablecoins: Mumbai side event with fireside chats on payments, stablecoins and regulation.",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T14:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/TBE-Stable26",
-    "coverImage": "/events/w3v-best-event-stable-payments-stablecoins-26-11-0-31f095fe.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-trade-smarter-never-get-liquidated-clickoptions-26-11-04",
-    "name": "Trade Smarter. Never Get Liquidated | ClickOptions × NextWave",
-    "description": "Trade Smarter. Never Get Liquidated. | ClickOptions × NextWave: Live crypto trading competition in Mumbai on November 4, 2026, with rewards.",
-    "startDate": "2026-11-04T10:30:00.000Z",
-    "endDate": "2026-11-04T13:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/1t7wknyp",
-    "coverImage": "/events/w3v-trade-smarter-never-get-liquidated-clickoption-aa592459.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-toast-sumsub-unchained-summit-26-11-04",
-    "name": "Toast with Sumsub Before Unchained Summit",
-    "description": "Toast with Sumsub Before Unchained Summit: Cocktails and networking for crypto and digital asset professionals in Mumbai on November 4.",
-    "startDate": "2026-11-04T12:30:00.000Z",
-    "endDate": "2026-11-04T15:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/z0hipllt",
-    "coverImage": "/events/w3v-toast-sumsub-unchained-summit-26-11-04-15d0032c.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-opentechsummit-india-26-11-05",
     "name": "OpenTechSummit India 2026",
     "description": "OpenTechSummit India 2026: A one-day FOSSASIA side event in Mumbai on 5 November 2026 covering open source, Ethereum, AI and developer tools.",
@@ -5110,20 +4572,6 @@
     "location": "Mumbai, IN",
     "url": "https://luma.com/defi-32af",
     "coverImage": "/events/w3v-onchain-execution-dinner-deepflow-eureka-labs--8d0279b6.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-317153094",
-    "name": "Bitcoin 101",
-    "description": "AGENDA\n\n* What is bitcoin to you? Let's discuss!\n* Q&A\n\nWhile the meeting is free to all, we ask that you plan on purchasing at least something to drink as a \"thank you\" to the venue for allowing us t",
-    "startDate": "2026-11-04T18:00:00-07:00",
-    "endDate": "2026-11-04T18:00:00-07:00",
-    "city": "Phoenix",
-    "country": "us",
-    "location": "Phoenix, us",
-    "url": "https://www.meetup.com/arizona-bitcoin-meetup/events/317153094/",
-    "coverImage": "/events/mu-317153094-608d966d.webp",
-    "source": "meetup",
     "month": "November 2026"
   },
   {
@@ -5317,20 +4765,6 @@
     "month": "November 2026"
   },
   {
-    "id": "mu-316047399",
-    "name": "Open Bitcoin Q&A chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.\n\nGuide\n* The",
-    "startDate": "2026-11-04T20:00:00-05:00",
-    "endDate": "2026-11-04T20:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047399/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-BqdpbfI1RojW350",
     "name": "Crypto Mondays Culver City LA Meetup",
     "description": "",
@@ -5401,20 +4835,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-E5Jx9D0IsF3kqY5",
-    "name": "AI DevCon NYC",
-    "description": "",
-    "startDate": "2026-11-02T16:00:00.000Z",
-    "endDate": "2026-11-04T23:00:00.000Z",
-    "city": "Brooklyn",
-    "country": "United States",
-    "location": "Brooklyn, United States",
-    "url": "https://lu.ma/aidevcon-nyc2026",
-    "coverImage": "/events/luma-evt-e5jx9d0isf3kqy5-00c91543.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-DSmVp2B2E7Pwilu",
     "name": "StrongHER — Women's Strength Training",
     "description": "",
@@ -5439,20 +4859,6 @@
     "location": "Sunnyvale, United States",
     "url": "https://lu.ma/pnpsvnovsummit26",
     "coverImage": "/events/luma-evt-oilsmq7hyz8doht-a7839efe.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-a8oHhz61kihCz21",
-    "name": "Cinéma Tricot - Les Aimants",
-    "description": "",
-    "startDate": "2026-11-04T23:00:00.000Z",
-    "endDate": "2026-11-05T01:00:00.000Z",
-    "city": "Montréal",
-    "country": "Canada",
-    "location": "Montréal, Canada",
-    "url": "https://lu.ma/gq7x0m20",
-    "coverImage": "/events/luma-evt-a8ohhz61kihcz21-273331a5.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -5509,62 +4915,6 @@
     "location": "Cambridge, United States",
     "url": "https://lu.ma/zcaxtqsh",
     "coverImage": "/events/luma-evt-bju5tqhex1wkepr-f66e4463.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-Wh9NlYi9GwQqF2J",
-    "name": "FORWARD - WOMEN'S HEALTH SUMMIT",
-    "description": "",
-    "startDate": "2026-11-04T17:30:00.000Z",
-    "endDate": "2026-11-04T23:30:00.000Z",
-    "city": "San Francisco",
-    "country": "United States",
-    "location": "San Francisco, United States",
-    "url": "https://lu.ma/wkt3e8lq",
-    "coverImage": "/events/luma-evt-wh9nlyi9gwqqf2j-72451937.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-GyFA3IbvJA5LHYv",
-    "name": "Wednesday RIPPLE Making for Adults",
-    "description": "",
-    "startDate": "2026-11-04T18:30:00.000Z",
-    "endDate": "2026-11-04T19:30:00.000Z",
-    "city": "Los Altos",
-    "country": "United States",
-    "location": "Los Altos, United States",
-    "url": "https://lu.ma/mzei2fr5",
-    "coverImage": "/events/luma-evt-gyfa3ibvja5lhyv-c80ebdbd.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-GKvPT4GmbkMhIGo",
-    "name": "Agentic Payments Startup Pitches & Institutional Digital Assets Panel | Plug and Play's Crypto & Digital Assets Expo @ Silicon Valley Summit",
-    "description": "",
-    "startDate": "2026-11-04T21:30:00.000Z",
-    "endDate": "2026-11-04T23:00:00.000Z",
-    "city": "Sunnyvale",
-    "country": "United States",
-    "location": "Sunnyvale, United States",
-    "url": "https://lu.ma/xfm2b1yr",
-    "coverImage": "/events/luma-evt-gkvpt4gmbkmhigo-e8953a90.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-FmzXFA6C2S6GcK7",
-    "name": "Silicon Valley Capital for Democracy Roundtable",
-    "description": "",
-    "startDate": "2026-11-05T00:00:00.000Z",
-    "endDate": "2026-11-05T02:00:00.000Z",
-    "city": "Menlo Park",
-    "country": "United States",
-    "location": "Menlo Park, United States",
-    "url": "https://lu.ma/capital-for-democracy",
-    "coverImage": "/events/luma-evt-fmzxfa6c2s6gck7-c1b4e188.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -5663,20 +5013,6 @@
     }
   },
   {
-    "id": "luma-evt-ykpGvJMLZCTk2TP",
-    "name": "Stablecoin Sandwich Club: NYC",
-    "description": "",
-    "startDate": "2026-11-04T22:30:00.000Z",
-    "endDate": "2026-11-05T01:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/mtqnzcan",
-    "coverImage": "/events/luma-evt-ykpgvjmlzctk2tp-1ebf69f0.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-uwr8kFYfwz2pyVq",
     "name": "The Pragmatic Engineer Unplugged, presented by WorkOS",
     "description": "",
@@ -5730,19 +5066,6 @@
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317065021/",
     "coverImage": null,
     "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-buzoku-ai-crypto-meetup-15-1793457801872",
-    "name": "BUZOKU | AI & Crypto Meetup",
-    "description": "BUZOKU: a bi-monthly Barcelona meetup for builders, founders and investors working across Web3, AI, crypto and digital systems.",
-    "startDate": "2026-11-04T18:30:00.000Z",
-    "endDate": "2026-11-04T20:00:00.000Z",
-    "city": "Barcelona",
-    "country": "ES",
-    "location": "Barcelona, ES",
-    "url": "https://luma.com/v27ik7m7",
-    "coverImage": null,
     "month": "November 2026"
   },
   {
@@ -5815,34 +5138,6 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-silicon-valley/events/317065042/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-mBAHL16fOTQj9ai",
-    "name": "A Slice of Bitcoin Culture",
-    "description": "",
-    "startDate": "2026-11-04T16:00:00.000Z",
-    "endDate": "2026-11-04T19:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/uqs749ko",
-    "coverImage": "/events/luma-evt-mbahl16fotqj9ai-d61b5082.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-316047225",
-    "name": "Open Bitcoin Discussion",
-    "description": "Our weekly **open Bitcoin discussion**. To join, RSVP for the event that you can make\n\nThe usual format: live market dashboard to open, \\~20 minutes of curated slides, then open discussion. Bring your",
-    "startDate": "2026-11-04T20:00:00-05:00",
-    "endDate": "2026-11-04T20:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/meetup-group-cttlfnfm/events/316047225/",
     "coverImage": null,
     "source": "meetup",
     "month": "November 2026"
@@ -5946,20 +5241,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-7q5sJj37ZWkeNAc",
-    "name": "BUZOKU | AI & Crypto Meetup",
-    "description": "",
-    "startDate": "2026-11-04T18:30:00.000Z",
-    "endDate": "2026-11-04T20:00:00.000Z",
-    "city": "Barcelona",
-    "country": "Spain",
-    "location": "Barcelona, Spain",
-    "url": "https://lu.ma/v27ik7m7",
-    "coverImage": "/events/luma-evt-7q5sjj37zwkenac-d688c3d9.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-FyhuoitprIMCIGH",
     "name": "SYSTEM UPDATE with The Pragmatic Engineer",
     "description": "",
@@ -6011,72 +5292,6 @@
     "location": "Mumbai, IN",
     "url": "https://luma.com/qzlsn6lt",
     "coverImage": "/events/w3v-privacy-hub-devcon-8-26-11-03-ceb23968.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-truth-pays-queryable-data-prediction-markets-26-11-04",
-    "name": "Truth Pays: Queryable Data, Prediction Markets & Onchain Justice",
-    "description": "Truth Pays: Queryable Data, Prediction Markets & Onchain Justice: Dinner in Mumbai on onchain data, prediction markets and onchain justice.",
-    "startDate": "2026-11-04T12:30:00.000Z",
-    "endDate": "2026-11-04T16:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/qewnqhas",
-    "coverImage": "/events/w3v-truth-pays-queryable-data-prediction-markets-2-94e4166e.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-devcon-irl-event-26-11-04",
-    "name": "Devcon IRL Event",
-    "description": "Devcon IRL Event: A free Developer DAO meetup in Mumbai on November 4, 2026, with drinks, snacks, and a featured technical talk.",
-    "startDate": "2026-11-04T12:30:00.000Z",
-    "endDate": "2026-11-04T14:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/developer-7uu0",
-    "coverImage": "/events/w3v-devcon-irl-event-26-11-04-78fd0df1.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-sovrency-c8-launch-first-hardware-mpc-26-11-04",
-    "name": "Sovrency C8 Launch · The first hardware MPC wallet for stablecoins",
-    "description": "Sovrency C8 Launch The first hardware MPC wallet for stablecoins: Launch in Mumbai on November 4 with a live demo and the $999 pre-sale.",
-    "startDate": "2026-11-04T14:00:00.000Z",
-    "endDate": "2026-11-04T15:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/qwlh11yl",
-    "coverImage": "/events/w3v-sovrency-c8-launch-first-hardware-mpc-26-11-04-12537a27.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-seed-phrases-stay-home-wallet-dapp-26-11-04",
-    "name": "Seed Phrases Stay Home 🔐 | Wallet & dApp Walk",
-    "description": "Seed Phrases Stay Home | Wallet & dApp Walk: a free 45-minute Mumbai waterfront walk for wallet and dApp builders on 4 November 2026.",
-    "startDate": "2026-11-04T14:00:00.000Z",
-    "endDate": "2026-11-04T14:45:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/rkhah22j",
-    "coverImage": "/events/w3v-seed-phrases-stay-home-wallet-dapp-26-11-04-87d44af8.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-nof9IT86GJXTVip",
-    "name": "Offline Hangout + Speedfriending | GenZ Editie | Live Gitaar | Zuidoost",
-    "description": "",
-    "startDate": "2026-11-04T18:00:00.000Z",
-    "endDate": "2026-11-04T21:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/offline-hangout-gemeente-amsterdam-1",
-    "coverImage": "/events/luma-evt-nof9it86gjxtvip-a24c188e.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {
@@ -6312,20 +5527,6 @@
     "month": "December 2026"
   },
   {
-    "id": "mu-316047306",
-    "name": "Open Bitcoin Q&A Chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* \n* \n* https",
-    "startDate": "2026-11-04T19:00:00-06:00",
-    "endDate": "2026-11-04T19:00:00-06:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/satoshi-service-center/events/316047306/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-host-evt-evt-XpEsg0H2F3OHceq",
     "name": "SuperteamTR x Dev3pack: University Hackathon ⚡️ — Online + Istanbul",
     "description": "",
@@ -6394,62 +5595,6 @@
     "coverImage": "/events/mu-316913789-c59cc85d.webp",
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "mu-317243501",
-    "name": "Eastern Timezone Drupal Meetup - Lightning Talks",
-    "description": "Join us for an in-person meetup where we will join the Eastern Timezone Drupal Meetup zoom call together, and then if people are interested, we can grab something to eat/drink afterward.\n\nOn Zoom, Lig",
-    "startDate": "2026-11-04T17:45:00-05:00",
-    "endDate": "2026-11-04T17:45:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/drupalatlanta/events/317243501/",
-    "coverImage": "/events/mu-317243501-c330a004.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-317195011",
-    "name": "Bitcoin Builders #11",
-    "description": "**Bitcoin Builders** is a meetup for people exploring Bitcoin from a *product* perspective.\n\nThis event is about the tools, apps, and services that make Bitcoin usable, expressive, and valuable to rea",
-    "startDate": "2026-11-04T18:00:00-05:00",
-    "endDate": "2026-11-04T18:00:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/atlantabitdevs/events/317195011/",
-    "coverImage": "/events/mu-317195011-46bf7c99.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-317194269",
-    "name": "Bitcoin Builders #11",
-    "description": "**Bitcoin Builders** is a meetup for people exploring Bitcoin from a *product* perspective.\n\nThis event is about the tools, apps, and services that make Bitcoin usable, expressive, and valuable to rea",
-    "startDate": "2026-11-04T18:00:00-05:00",
-    "endDate": "2026-11-04T18:00:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/atlbitlab/events/317194269/",
-    "coverImage": "/events/mu-317194269-920b44e9.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-317003166",
-    "name": "Crypto Make Up Meeting",
-    "description": "Thank you for joining Wolf Pack. I cannot wait to see you on Wednesday's class. This meeting will delve into setting up an encrypted email account. Next we will secure crypto hot or cold wallet/broker",
-    "startDate": "2026-11-04T19:15:00-05:00",
-    "endDate": "2026-11-04T19:15:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/atlanta-meetup-and-trade-community/events/317003166/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
   },
   {
     "id": "mu-317029425",
@@ -6813,34 +5958,6 @@
     "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317081989/",
     "coverImage": null,
     "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-Cee7MkgZKD2Y7pk",
-    "name": "Matching Day Biolaunchpad",
-    "description": "",
-    "startDate": "2026-11-04T16:30:00.000Z",
-    "endDate": "2026-11-04T20:00:00.000Z",
-    "city": "Paris",
-    "country": "France",
-    "location": "Paris, France",
-    "url": "https://lu.ma/ecjfqiv3",
-    "coverImage": "/events/luma-evt-cee7mkgzkd2y7pk-dbe030e6.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-CSrDyoH3k7IPdrc",
-    "name": "Leading Legal AI Forward: A Private Dinner Hosted by Clio & Cosmonauts | Part II",
-    "description": "",
-    "startDate": "2026-11-04T18:30:00.000Z",
-    "endDate": "2026-11-04T22:30:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/cosmon-vkmf",
-    "coverImage": "/events/luma-evt-csrdyoh3k7ipdrc-e89cf110.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {
@@ -14439,7 +13556,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/www-marylandblockchainassociation-org/events/317475406/",
-    "coverImage": "/events/mu-317475406-975f5f2c.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -16325,10 +15442,7 @@
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317272174/",
     "coverImage": "/events/mu-317272174-638b4a68.webp",
     "source": "meetup",
-    "month": "December 2026",
-    "speakers": [
-      "Daniel Szego"
-    ]
+    "month": "December 2026"
   },
   {
     "id": "luma-evt-Yb4F1Nl4DJrQJlC",
@@ -17374,7 +16488,7 @@
     "name": "Physical AI × FDE | Silicon Valley Holiday Party",
     "description": "",
     "startDate": "2026-12-05T01:00:00.000Z",
-    "endDate": "2026-12-05T07:30:00.000Z",
+    "endDate": "2026-12-05T05:00:00.000Z",
     "city": "San Jose",
     "country": "United States",
     "location": "San Jose, United States",
@@ -20454,9 +19568,9 @@
   {
     "id": "w3v-perps-and-prediction-markets-hackathon",
     "name": "Perps and Prediction Markets Hackathon",
-    "description": "Perps and Prediction Markets: a five-day Solana hackathon for perpetuals and prediction-market builders with $101,000 in currently listed prizes and bounties.",
+    "description": "Build perpetuals or prediction-market products on Solana. Submissions close December 8 at 21:00 UTC, with $51,000 in listed prizes and bounties.",
     "startDate": "2026-12-01T09:00:00.000Z",
-    "endDate": "2026-12-05T21:00:00.000Z",
+    "endDate": "2026-12-08T21:00:00.000Z",
     "city": "Global",
     "country": "",
     "location": "Global",
@@ -22446,7 +21560,7 @@
   {
     "id": "w3v-long-tail-a-coingecko-api-hackathon-on-solana",
     "name": "Long Tail: a Coingecko API Hackathon on Solana ",
-    "description": "Long Tail: a Solana hackathon by CoinGecko and Superteam running December 1–15, 2026, with over $100,000 in prizes across four tracks.\nExcerpt",
+    "description": "Long Tail: a Solana hackathon by CoinGecko and Superteam running December 1–15, 2026, with over $100,000 in prizes across four tracks.",
     "startDate": "2026-12-01T12:00:00.000Z",
     "endDate": "2026-12-15T21:00:00.000Z",
     "city": "Global",
@@ -23278,7 +22392,7 @@
   },
   {
     "id": "luma-evt-PlHbAXu9Szc31s4",
-    "name": "Move Your Creative Project Forward (Austin)",
+    "name": "Move Your Creative Project Forward",
     "description": "",
     "startDate": "2026-12-10T01:00:00.000Z",
     "endDate": "2026-12-10T02:30:00.000Z",
@@ -23337,7 +22451,7 @@
     "name": " Arc UAE Community Conference Dubai",
     "description": "Arc UAE Community Conference: a fintech and onchain finance gathering in Dubai covering stablecoins, payments and settlement on Arc.",
     "startDate": "2026-12-11T08:00:00.000Z",
-    "endDate": "2026-12-12T13:00:00.000Z",
+    "endDate": "2026-12-11T13:00:00.000Z",
     "city": "Dubai",
     "country": "AE",
     "location": "Dubai, AE",
@@ -23556,7 +22670,7 @@
     "country": "us",
     "location": "Portland, us",
     "url": "https://www.meetup.com/chifoo-computer-human-interaction-forum-of-oregon/events/317402238/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317402238-c6c8913f.webp",
     "source": "meetup",
     "month": "December 2026"
   },
@@ -24022,13 +23136,13 @@
     "id": "w3v-merge-buenos-aires-2027",
     "name": "MERGE Buenos Aires 2027",
     "description": "MERGE Buenos Aires 2027: a three-day conference in Argentina covering digital assets, stablecoins, tokenization and institutional finance.",
-    "startDate": "2027-03-08T12:00:00.000Z",
-    "endDate": "2027-03-11T00:00:00.000Z",
+    "startDate": "2027-03-08T18:00:00.000Z",
+    "endDate": "2027-03-10T21:30:00.000Z",
     "city": "Ciudad Autónoma de Buenos Aires",
     "country": "AR",
     "location": "Ciudad Autónoma de Buenos Aires, AR",
     "url": "https://www.mmerge.io/es/merge-buenos-aires",
-    "coverImage": "/events/w3v-merge-buenos-aires-2027-48debbb3.webp",
+    "coverImage": "/events/w3v-merge-buenos-aires-2027-7b5dc4ba.webp",
     "month": "March 2027"
   },
   {
@@ -24043,5 +23157,298 @@
     "url": "https://solana.com/builder",
     "coverImage": null,
     "month": "March 2027"
+  },
+  {
+    "id": "luma-evt-BV7dFs6DK9oQkFe",
+    "name": "CryptoFridays x New Friendship Tech x StandWithCrypto x Avalanche Team1",
+    "description": "",
+    "startDate": "2026-12-05T03:30:00.000Z",
+    "endDate": "2026-12-05T07:00:00.000Z",
+    "city": "Los Angeles",
+    "country": "United States",
+    "location": "Los Angeles, United States",
+    "url": "https://lu.ma/56553967",
+    "coverImage": "/events/luma-evt-bv7dfs6dk9oqkfe-269f6de5.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-EECwWuZ5rqkZhnE",
+    "name": "Sunset Yards Un Invierno Mágico/ Winter Wonderland",
+    "description": "",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "endDate": "2026-12-05T20:00:00.000Z",
+    "city": "Brooklyn",
+    "country": "United States",
+    "location": "Brooklyn, United States",
+    "url": "https://lu.ma/901zbmvi",
+    "coverImage": "/events/luma-evt-eecwwuz5rqkzhne-228b6203.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-EGSst9DRctvWcNV",
+    "name": "Intro to Soldering & Electronics: Make a Mini Piano",
+    "description": "",
+    "startDate": "2026-12-05T19:00:00.000Z",
+    "endDate": "2026-12-05T22:00:00.000Z",
+    "city": "Brooklyn",
+    "country": "United States",
+    "location": "Brooklyn, United States",
+    "url": "https://lu.ma/z3n13d77",
+    "coverImage": "/events/luma-evt-egsst9drctvwcnv-610cf196.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-vIiKrjVbVvw3io8",
+    "name": "NYC Creator Atelier - Emcee x 21st x Gump x Compound.mov",
+    "description": "",
+    "startDate": "2026-12-05T20:00:00.000Z",
+    "endDate": "2026-12-05T23:00:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "New York, United States",
+    "url": "https://lu.ma/lutqgvze",
+    "coverImage": "/events/luma-evt-viikrjvbvvw3io8-e6769b9a.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-pve8mSXMkgbgUdj",
+    "name": "Silicon Valley Executive Hike: Founders, Investors & Tech Leaders",
+    "description": "",
+    "startDate": "2026-12-06T20:00:00.000Z",
+    "endDate": "2026-12-07T02:00:00.000Z",
+    "city": "Redwood City",
+    "country": "United States",
+    "location": "Redwood City, United States",
+    "url": "https://lu.ma/xceysou8",
+    "coverImage": "/events/luma-evt-pve8msxmkgbgudj-5f31ace6.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-aZMru6HvG4xLXjL",
+    "name": "born to create: let’s celebrate honicove’s anniversary!",
+    "description": "",
+    "startDate": "2026-12-10T23:30:00.000Z",
+    "endDate": "2026-12-11T02:00:00.000Z",
+    "city": "Miami",
+    "country": "United States",
+    "location": "Miami, United States",
+    "url": "https://lu.ma/mbqevxdc",
+    "coverImage": "/events/luma-evt-azmru6hvg4xlxjl-f3c13838.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "w3v-colombia-blockchain-week-27-11-19",
+    "name": "Colombia Blockchain Week 2026",
+    "description": "Colombia Blockchain Week 2026: a conference in Medellín covering Bitcoin, trading, stablecoins, tokenization and financial regulation.",
+    "startDate": "2026-12-11T14:00:00.000Z",
+    "endDate": "2026-12-13T00:00:00.000Z",
+    "city": "Las Palmas",
+    "country": "CO",
+    "location": "Las Palmas, CO",
+    "url": "https://colombiablockchainweek.com/",
+    "coverImage": "/events/w3v-colombia-blockchain-week-27-11-19-57802bff.webp",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-GoSpyffJMDkl7b5",
+    "name": "Dinner for Foodservice Leaders in Chicago: Confido x FirstBite",
+    "description": "",
+    "startDate": "2026-12-18T00:30:00.000Z",
+    "endDate": "2026-12-18T03:00:00.000Z",
+    "city": "Chicago",
+    "country": "United States",
+    "location": "Chicago, United States",
+    "url": "https://lu.ma/confido-ay56",
+    "coverImage": "/events/luma-evt-gospyffjmdkl7b5-aa015815.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "w3v-peer-summit-27-01-08",
+    "name": "PEER Summit",
+    "description": "PEER Summit: Invite-only frontier technology retreat at Sundance Resort, Utah, January 8–10, 2027, covering crypto, AI, robotics, biotech and energy.",
+    "startDate": "2027-01-08T16:00:00.000Z",
+    "endDate": "2027-01-11T02:00:00.000Z",
+    "city": "Sundance",
+    "country": "US",
+    "location": "Sundance, US",
+    "url": "https://peersummit.co/",
+    "coverImage": "/events/w3v-peer-summit-27-01-08-41424d49.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-european-web3-mica-hackathon-27-01-11",
+    "name": "European Web3 & MiCA Hackathon 2027",
+    "description": "Web3 & MiCA Hackathon: online training and product building on regulation, AI, crypto and tokenization, January 11–February 10, 2027.",
+    "startDate": "2027-01-11T09:00:00.000Z",
+    "endDate": "2027-02-10T19:00:00.000Z",
+    "city": "Global",
+    "country": "",
+    "location": "Global",
+    "url": "https://www.masterzblockchain.com/hackathon",
+    "coverImage": "/events/w3v-european-web3-mica-hackathon-27-01-11-547cd797.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-cfc-st-moritz-27-01-13",
+    "name": "CfC St. Moritz",
+    "description": "Web3Voyager: CfC St. Moritz, a digital assets and blockchain conference for investors, January 13–15, 2027, in St. Moritz, Switzerland.",
+    "startDate": "2027-01-13T08:00:00.000Z",
+    "endDate": "2027-01-15T18:00:00.000Z",
+    "city": "Saint Moritz",
+    "country": "CH",
+    "location": "Saint Moritz, CH",
+    "url": "https://cfc-stmoritz.com/",
+    "coverImage": "/events/w3v-cfc-st-moritz-27-01-13-165b048e.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-w3n-emerging-tech-festival-27-01-15",
+    "name": "W3N 2027: Emerging Tech Festival",
+    "description": "W3N 2027 brings Web3, AI and digital culture to Vaba Lava Narva in Estonia on January 15–16, with talks, panels and performances.",
+    "startDate": "2027-01-15T07:00:00.000Z",
+    "endDate": "2027-01-16T17:00:00.000Z",
+    "city": "Narva",
+    "country": "EE",
+    "location": "Narva, EE",
+    "url": "https://fienta.com/w3n-2026",
+    "coverImage": "/events/w3v-w3n-emerging-tech-festival-27-01-15-ea95f71a.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-bitcoinday-naples-27-01-16",
+    "name": "BitcoinDay Naples",
+    "description": "Web3Voyager: BitcoinDay Naples is a Bitcoin conference on strategy, investment and mining in Naples on January 16, 2027.",
+    "startDate": "2027-01-16T13:00:00.000Z",
+    "endDate": "2027-01-16T23:00:00.000Z",
+    "city": "Naples",
+    "country": "US",
+    "location": "Naples, US",
+    "url": "https://bitcoinday.io/",
+    "coverImage": "/events/w3v-bitcoinday-naples-27-01-16-c95eaee4.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-wealth-tech-executive-forum-davos-edition-27-01-18",
+    "name": "Wealth Tech Executive Forum | Davos Edition",
+    "description": "Web3Voyager: Wealth Tech Executive Forum in Davos Platz on January 18, 2027, covering wealth technology, tokenization and financial infrastructure.",
+    "startDate": "2027-01-18T08:00:00.000Z",
+    "endDate": "2027-01-18T11:30:00.000Z",
+    "city": "Davos Platz",
+    "country": "CH",
+    "location": "Davos Platz, CH",
+    "url": "https://luma.com/gfx017da",
+    "coverImage": "/events/w3v-wealth-tech-executive-forum-davos-edition-27-0-4a384212.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-ethglobal-lisbon-27-10-14",
+    "name": "ETHGlobal Lisbon 2027",
+    "description": "ETHGlobal Lisbon 2027 is an in-person Ethereum hackathon in Lisbon, Portugal, from October 14–16, 2027.",
+    "startDate": "2027-10-14T08:00:00.000Z",
+    "endDate": "2027-10-16T18:00:00.000Z",
+    "city": "Lisbon",
+    "country": "PT",
+    "location": "Lisbon, PT",
+    "url": "https://ethglobal.com/events/lisbon2027",
+    "coverImage": "/events/w3v-ethglobal-lisbon-27-10-14-d2509732.webp",
+    "month": "October 2027"
+  },
+  {
+    "id": "w3v-pragma-lisbon-27-10-15",
+    "name": "Pragma Lisbon 2027",
+    "description": "Pragma Lisbon 2027: An in-person Web3 conference for builders and leaders in Lisbon on October 15, 2027.",
+    "startDate": "2027-10-15T08:00:00.000Z",
+    "endDate": "2027-10-15T18:00:00.000Z",
+    "city": "Lisbon",
+    "country": "PT",
+    "location": "Lisbon, PT",
+    "url": "https://ethglobal.com/events/pragma-lisbon2027",
+    "coverImage": "/events/w3v-pragma-lisbon-27-10-15-7c17915a.webp",
+    "month": "October 2027"
+  },
+  {
+    "id": "w3v-cv-summit-27-10-25",
+    "name": "CV Summit 2027",
+    "description": "CV Summit brings finance and technology leaders to Kongresshaus Zurich on October 25–26, 2027 for a conference on digital assets and AI.",
+    "startDate": "2027-10-25T07:00:00.000Z",
+    "endDate": "2027-10-26T17:00:00.000Z",
+    "city": "Zürich",
+    "country": "CH",
+    "location": "Zürich, CH",
+    "url": "https://www.cvsummit.ch/event-info/",
+    "coverImage": "/events/w3v-cv-summit-27-10-25-1ac8b0ca.webp",
+    "month": "October 2027"
+  },
+  {
+    "id": "w3v-blockstories-horizon-madrid-summit-27-10-25",
+    "name": "Blockstories Horizon 2027: Madrid Summit ",
+    "description": "Web3Voyager: Blockstories Horizon Madrid Summit on digital asset strategy, stablecoins and tokenization in Madrid, October 25, 2027.",
+    "startDate": "2027-10-25T15:00:00.000Z",
+    "endDate": "2027-10-25T20:30:00.000Z",
+    "city": "Madrid",
+    "country": "ES",
+    "location": "Madrid, ES",
+    "url": "https://luma.com/blocks-2k18",
+    "coverImage": "/events/w3v-blockstories-horizon-madrid-summit-27-10-25-3aaea1c5.webp",
+    "month": "October 2027"
+  },
+  {
+    "id": "w3v-cryptocon-sydney-27-11-13",
+    "name": "CryptoCon Sydney",
+    "description": "CryptoCon Sydney: Crypto and Web3 conference in Sydney, November 13–14, 2027, covering regulation, investing, startups and blockchain infrastructure.",
+    "startDate": "2027-11-12T22:00:00.000Z",
+    "endDate": "2027-11-14T08:00:00.000Z",
+    "city": "Sydney",
+    "country": "AU",
+    "location": "Sydney, AU",
+    "url": "https://auscryptocon.com/",
+    "coverImage": "/events/w3v-cryptocon-sydney-27-11-13-fde43b54.webp",
+    "month": "November 2027"
+  },
+  {
+    "id": "w3v-blockstories-horizon-london-summit-27-11-15",
+    "name": "Blockstories Horizon 2027: London Summit ",
+    "description": "Web3Voyager: Blockstories Horizon London Summit on institutional digital assets, November 15, 2027, in London.",
+    "startDate": "2027-11-15T17:00:00.000Z",
+    "endDate": "2027-11-15T22:30:00.000Z",
+    "city": "London",
+    "country": "GB",
+    "location": "London, GB",
+    "url": "https://luma.com/blocks-883v",
+    "coverImage": "/events/w3v-blockstories-horizon-london-summit-27-11-15-f07e1ab9.webp",
+    "month": "November 2027"
+  },
+  {
+    "id": "w3v-blockstories-horizon-london-dinner-27-11-16",
+    "name": "Blockstories Horizon 2027: London Dinner ",
+    "description": "Blockstories Horizon London Dinner: An invitation-only executive dinner on digital assets in London on November 16, 2027.",
+    "startDate": "2027-11-16T19:00:00.000Z",
+    "endDate": "2027-11-16T22:30:00.000Z",
+    "city": "London",
+    "country": "GB",
+    "location": "London, GB",
+    "url": "https://luma.com/blocks-iwig",
+    "coverImage": "/events/w3v-blockstories-horizon-london-dinner-27-11-16-f824ff14.webp",
+    "month": "November 2027"
+  },
+  {
+    "id": "w3v-blockstories-horizon-paris-summit-27-11-25",
+    "name": "Blockstories Horizon 2027: Paris Summit ",
+    "description": "Web3Voyager: Blockstories Horizon Paris Summit on institutional digital assets, November 25, 2027, in Paris.",
+    "startDate": "2027-11-25T16:00:00.000Z",
+    "endDate": "2027-11-25T21:30:00.000Z",
+    "city": "Paris",
+    "country": "FR",
+    "location": "Paris, FR",
+    "url": "https://luma.com/blocks-nwze",
+    "coverImage": "/events/w3v-blockstories-horizon-paris-summit-27-11-25-ce0d915b.webp",
+    "month": "November 2027"
   }
 ]

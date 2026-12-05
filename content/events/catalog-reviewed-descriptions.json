@@ -238,16 +238,6 @@
       ]
     }
   },
-  "ma-aibc-world": {
-    "description": "AIBC World's European event focuses on AI, blockchain and other emerging technologies, bringing together companies and industry participants through conference sessions and exhibitions.\n\nThe stored organizer listing places the European edition in Rome alongside SiGMA. The primary page could not be refreshed during this audit, so confirm the current program, venue and admission details directly with AIBC before making plans.",
-    "descriptionSource": {
-      "url": "https://aibc.world/europe/",
-      "fetchedAt": "2026-09-22T12:01:12.000Z",
-      "method": "reviewed-stored-organizer-copy",
-      "pageTitle": "AIBC World",
-      "sha256": "050ee2727e0d7de8cc150467f618d6086a677d13d076c89e5c2784b5bfd1658f"
-    }
-  },
   "ma-blockcon-punta-cana-2026": {
     "description": "BlockCon Punta Cana is a Web3 business retreat at Barceló Bávaro Beach in the Dominican Republic from November 25 to 28, 2026. It covers finance, iGaming, venture capital, startups and the digital economy, including payments, stablecoins, tokenized assets and regulation. The announced format includes panels, startup and VC matchmaking, banking and Web3 roundtables and networking. The Community Pass covers the conference and exhibition but excludes accommodation and retreat activities. Business passes add daytime activities and meetings; VIP All-Inclusive includes a hotel stay and additional experiences. Check the organizer's current pass comparison for meal, activity and invitation-only access conditions\n\nEvent details\n\nDate: Nov 25 - 28, 2026, 13:00 Venue: Barcelo Bavaro Beach Event page: https://www.blockcon.co/\n\nThis listing reflects the organizer's published information for BlockCon Punta Cana 2026 on Nov 25 - 28, 2026 in Barceló Bávaro Beach, Punta Cana, Dominican Republic, Dominican Republic. Register and confirm ticket inclusions on the official event page.",
     "descriptionSource": {
@@ -608,114 +598,6 @@
       ]
     }
   },
-  "india-luma-qk93a446": {
-    "description": "Monad Blitz Mumbai is a one-day hackathon during Devcon week on\n\nWednesday, November 4, 2026. Monad Foundation, Kartikey Garg and The DeDen host the event. Luma lists the event from 09:00 IST on November 4 until midnight at the start of November 5. Experienced EVM developers and people building on Monad for the first time are welcome\n\nBuilding and submissions\n\nThe day begins with workshops and practical guidance on Monad, an EVM-compatible Layer 1 blockchain. Teams then work in the hacking area to turn an idea into a functioning prototype, with mentors available for hands-on help. The published sequence finishes with project submissions, MVP demonstrations and recognition of the winning teams. Food breaks and time to talk with other developers, founders, investors and creators are also part of the planned day.\n\nEvery hackathon submission must come from a team of two or three members. Projects must be built on Monad; the organizer does not prescribe a product category. Teams compete for a share of a US$5,000 prize pool, which is an award opportunity rather than a payment to every participant\n\nRegistration options\n\nThe organizer offers separate free application categories for Hackathon Registrations, General Admission and Content Creators. General admission is intended for founders, investors and other visitors meeting builders and viewing projects; the creator category is for people covering the event and its projects. All three categories require approval, and capacity is limited. The exact Mumbai venue is shared through\n\nregistration.\n\nThe organizer states that photography, livestreaming and audio or video recording may take place, and that attendance constitutes consent to recording and use of that material under its published event terms.",
-    "descriptionSource": {
-      "url": "https://luma.com/qk93a446",
-      "fetchedAt": "2026-10-15T08:48:35.761Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Monad Blitz Mumbai: Devcon Edition",
-      "sha256": "dc95c45b0371aee8c52dfc09988fa81d62d216cabbd962bbcb8f70aeb7540285",
-      "evidence": [
-        {
-          "url": "https://luma.com/qk93a446",
-          "fetchedAt": "2026-10-15T08:48:35.761Z",
-          "sha256": "aa95415f09ee4971efa5c8610bbd6eccf51c57ab241802b714e7aa82a3545af4",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "luma-batch-G3fjJAlPZ0oK9GC": {
-    "description": "Launchnodes and GSR Foundation co-host The Yield Layer of Social Impact on November 4, 2026, from 10:00 to 16:00 IST at IFBE, 10-12 Calicut Road, Ballard Estate, Fort, Mumbai. The organizer describes it as a half-day Devcon side event for donors, foundations, impact organizations, onchain capital providers and the protocols supporting onchain yield.\n\nThe central discussion is how staking and stablecoin yield could support social and environmental work while donors retain their principal. Sessions will examine infrastructure already built, the sources of donor capital, applications being developed on top of that infrastructure and the next steps for adoption. The planned format combines fireside conversations with yield protocols, an impact keynote and panels involving donors, foundations and builders.\n\nThe discussion includes Launchnodes' Lido Impact Staking and its Aave-based Stablecoin for Impact. These products form Impactstake.com, which connects donor capital with vetted impact organizations. The organizer describes a model in which yield goes to those organizations while principal remains staked and withdrawable. A further question is how institutions outside crypto can use this infrastructure and measure the resulting impact\n\nConfirmed speakers\n\n- Jaydeep Korde, Launchnodes.\n- Christopher Fabian, UNICEF.\n- James Newell, GSR Foundation.\n- Aleksandra Gusakova, Lido Labs.\n\nRegistration is free and requires host approval. The organizer is selecting an audience that includes Indian corporate philanthropy teams, onchain capital providers, and impact organizations already using or considering onchain tools.",
-    "descriptionSource": {
-      "url": "https://luma.com/7729jnr3",
-      "fetchedAt": "2026-10-15T08:48:36.401Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "The Yield Layer of Social Impact",
-      "sha256": "fce71bc18bb3293d75bc87ebbc507ec366b66eb943cb9b55cdb5cda69a328dca",
-      "evidence": [
-        {
-          "url": "https://luma.com/7729jnr3",
-          "fetchedAt": "2026-10-15T08:48:36.401Z",
-          "sha256": "2d8cb80b64ba587127b687c1c393636488066163e1ec16e83c394743db535649",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "luma-batch-kBSIe7BSMtDFldg": {
-    "description": "Entity's third Onchain Legal Summit takes place during Devcon India on November 4, 2026, from 11:00 to 17:00 IST. The Legal & Governance Hub hosts this working summit for founders, lawyers, protocol designers and governance specialists examining the legal status of onchain entities, DAOs, AI agents and autonomous systems\n\nQuestions on the program\n\nThe announced subjects include:\n\n- How DAO governance and compliance tools fit together, and how legal text can become computable contracts.\n- Agent personhood, ERC-8004 and Know Your Agent, including the legal status of autonomous protocols and whether AI agents can hold voting rights in a DAO.\n- Decentralized justice and AI arbitration for real-world disputes, and the use of onchain courts to resolve disagreements within DAOs.\n- Legal recognition of onchain entities, whether they can operate across borders, and the compliance obligations involved in forming and running them.\n- Registry infrastructure and the design of legal entities in Solidity and other programming environments.\n- Liability for autonomous code and the use of onchain civil records for marriages, death certificates and notarization.\n- How lawyers might express legal processes through APIs.\n\nThe India edition also examines online dispute resolution, digital public infrastructure and what national registries can learn from open registries. The organizer has published these themes but has not yet released a detailed agenda or session timetable. Speaker and partnership inquiries can be submitted through the form linked on the event page\n\nAdmission\n\nParticipation in the summit is free for Devcon 8 attendees. A separate valid Devcon ticket is required to enter the conference venue; registering on Luma or another external site does not provide Devcon admission. The public listing gives Mumbai as the location and requires registration to see the exact event address.",
-    "descriptionSource": {
-      "url": "https://luma.com/cw0h549b",
-      "fetchedAt": "2026-10-15T08:48:36.253Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Onchain Legal Summit :: Devcon India 2026",
-      "sha256": "f23bca6ea490baa5f9b772c8d344a99b739876bc42942e4df900f835eff1ecf7",
-      "evidence": [
-        {
-          "url": "https://luma.com/cw0h549b",
-          "fetchedAt": "2026-10-15T08:48:36.253Z",
-          "sha256": "d7eb8045a7b45f15b916653bebe8db9f3101be6da072a72557c5294a0b26319e",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-6gnkjcqx": {
-    "description": "Trilegal and Fractional host the Digital Asset Regulation, Policy and Global Compliance Roundtable in Mumbai on November 4, 2026, from 16:00 to 18:30 IST. The event is for digital-asset founders and operators, general counsel, in-house compliance leads, and legal, regulatory and tax practitioners. Attendees are invited to contribute to the discussion\n\nDiscussion areas\n\nThe first part examines India's current legal and tax treatment of digital assets, including stablecoins, tokenization and FIU registration, with a focus on what these developments mean for businesses and their advisers.\n\nA comparative discussion looks at compliance regimes in the United States, European Union and Singapore, particularly their treatment of stablecoins and tokenized assets. Participants will consider how India's approach compares with those markets.\n\nThe final policy discussion asks what a suitable Indian regulatory and tax framework could look like: whether a single dedicated regulator is needed or existing regulators can take responsibility, whether withholding tax is essential, and what role GIFT City should play. The hosts place the conversation in the context of renewed debate about industry self-regulation\n\nSchedule and venue\n- to 16:30 IST: welcome and registration.\n- to 17:45: roundtable discussion.\n- to 18:30: mixer.\n\nThe organizer's event-specific directions specify the 7th floor, Tower 2A, One World Centre, Lower Parel, Mumbai. This differs from the generic Trilegal map listing's 10th-floor office address. Registration is free and requires host approval.\n\nTrilegal is a law firm advising on matters including fintech, digital assets and regulatory policy. Fractional provides emerging-technology businesses with legal, finance, strategy, technology and operating support.",
-    "descriptionSource": {
-      "url": "https://luma.com/6gnkjcqx",
-      "fetchedAt": "2026-10-15T08:48:37.108Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Digital Asset Regulation, Policy and Global Compliance Roundtable",
-      "sha256": "72cd1064e3dd07ec872688c4f698b4d2c7a82296ba2b0dc28b137f5aee6abc96",
-      "evidence": [
-        {
-          "url": "https://luma.com/6gnkjcqx",
-          "fetchedAt": "2026-10-15T08:48:37.108Z",
-          "sha256": "2687f095936cebdbedc3027a780b1e144194c35b673c9a76c6c7aa642cf0c65e",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-hr8w0hmd": {
-    "description": "ArQ and Abhiraj Mengade host Diyas: NEAR @Devcon in Mumbai on November 4, 2026, from 16:00 to 20:00 IST. The Diwali-themed gathering uses a team game to demonstrate NEAR cross-chain intents, with participants playing the roles of chains, swaps and confidential transactions.\n\nBefore arrival, NEAR AI uses each attendee's RSVP answers to create a physical persona card with a custom animated face and fragments of an intent. Participants find five other people and combine their fragments into a valid cross-chain instruction. The organizer's example is a confidential swap from NEAR to Solana.\n\nThe completed instruction goes to an Executor Booth, where an operator executes a US$1 to US$2 onchain micro-intent, with a testnet fallback, and prints the transaction hash. The group receives a Polaroid with the hash and a trusted execution environment (TEE) attestation on the back. That proof can be exchanged at the desk for Diwali merchandise offered as a game reward rather than for sale.\n\nAttendees should complete the RSVP questionnaire and bring a phone and wallet handle. Solo participants can form groups at the door.\n\nRegistration is free and requires host approval. The organizer describes a Mumbai workspace and rooftop setting; the public location listing identifies Mumbai without a specific street address.",
-    "descriptionSource": {
-      "url": "https://luma.com/hr8w0hmd",
-      "fetchedAt": "2026-10-15T08:48:37.475Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Diyas : Near @Devcon",
-      "sha256": "e23c49371f5d88cd4d5f9847c083c35464e0c1a474477e33b2ca0952107fb958",
-      "evidence": [
-        {
-          "url": "https://luma.com/hr8w0hmd",
-          "fetchedAt": "2026-10-15T08:48:37.475Z",
-          "sha256": "77b3a4ef5e6cf6ea723b60f8296b8dedbfb0426c15fda0a1987ccc8552e49c59",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-ai6owvhz": {
-    "description": "EVA Research hosts the EVA Symposium III in Mumbai on Monday, November 2, 2026, from 10:00 to 16:00 IST during Devcon week. The formal academic and research symposium gathers leading cryptographers, computer scientists, and zero-knowledge researchers\n\nWhat to expect\n\nThe full-day symposium features peer-reviewed paper presentations, invited keynotes, and technical whiteboard panels:\n- Formal verification of smart contracts and consensus state transition systems.\n- Zero-Knowledge Virtual Machines (zkVMs): comparing proof recursion, lookup arguments, and constraint system efficiency.\n- Cryptographic primitives for verifiable computation, polynomial commitments, and folding schemes.\n- Open whiteboard workshops where researchers collaborate on unsolved problems in protocol security.\nA catered luncheon and coffee breaks provide ample networking time between sessions\n\nWho should attend\n\nThe symposium is aimed at cryptography researchers, computer science faculty and graduate students, formal verification engineers, and zero-knowledge protocol architects\n\nVenue and schedule\n\nThe symposium takes place at a conference auditorium in Mumbai on Monday, November 2, from 10:00 to 16:00 IST\n\nRegistration and admission\n\nAttendance is free with registration approval required. Applicants are asked to share their academic affiliation, research papers, or GitHub profiles when requesting admission.",
-    "descriptionSource": {
-      "url": "https://luma.com/ai6owvhz",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "EVA Symposium III",
-      "sha256": "065b16f86dacd7ea2d150a1014f265443406db3defd121c8eafe735a0767714e",
-      "evidence": [
-        {
-          "url": "https://luma.com/ai6owvhz",
-          "fetchedAt": "2026-10-15T08:48:37.862Z",
-          "sha256": "64f7db1a093880de3486caa778f9399ddb40b355051ce110da18fb6864660445",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-xuofsg0p": {
     "description": "The NEAR Foundation and Quantus host a networking Happy Hour during Devcon week in Mumbai on Thursday, November 5, 2026, from 18:00 to 21:00 IST. The gathering brings together developers, quantitative researchers, and venture partners\n\nWhat to expect\n\nThe three-hour happy hour offers a relaxed, social atmosphere with complimentary drinks, craft cocktails, and passed appetizers:\n- Conversations on Chain Abstraction, cross-chain messaging, and unified liquidity infrastructure on NEAR.\n- Insights from Quantus on quantitative crypto research, algorithmic market making, and automated execution strategies.\n- Discussions on developer ecosystem grants, accelerator tracks, and venture funding for multi-chain projects.\n- Unfiltered networking with founders, researchers, and ecosystem leaders visiting Mumbai\n\nWho should attend\n\nThe event welcomes software engineers, DeFi developers, quantitative traders, venture investors, and Web3 ecosystem contributors participating in Devcon 8 and India Blockchain Week\n\nVenue and schedule\n\nThe happy hour takes place at an upscale lounge in Mumbai on Thursday, November 5, from 18:00 to 21:00 IST\n\nRegistration and admission\n\nAdmission is free and approval-based on Luma. Space is limited to venue capacity, so attendees are encouraged to apply early and arrive promptly at 18:00 IST.",
     "descriptionSource": {
@@ -729,42 +611,6 @@
           "url": "https://luma.com/xuofsg0p",
           "fetchedAt": "2026-10-15T08:48:38.177Z",
           "sha256": "3d6275ef49d9407a3cbf2b2a4e6d77237306acabae37d946bdd39a77d7f2ad32",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-qzzu690f": {
-    "description": "Alpend hosts Collateral Call: Institutional Credit Night on November 4, 2026, in Mumbai's Bandra Kurla Complex. The private evening brings together funds, market makers, treasuries, asset issuers and teams building on Canton Network to discuss institutional credit: who supplies it, who borrows, which assets serve as collateral and how lending terms are set. The discussion also considers the confidentiality needs of regulated institutions moving assets and settlement onchain.\n\nThe evening runs on India Standard Time:\n- : Cocktails.\n- : Fireside conversation on institutional credit on Canton Network.\n- : Dinner and open conversation.\n- : Close.\n\nAttendance is complimentary and subject to approval, with limited capacity. Both Standard and VIP registration options require host approval. The organizer says the exact BKC venue will be shared with approved guests by November 1 and is within walking distance of Jio World Centre.\n\nAlpend is a decentralized money market on Canton Network, built by Palladium Labs, where users supply assets to earn yield and borrow against collateral. A small number of co-host partnerships are available; teams can contact Akshay Sinha through [@sinha_akshay on Telegram](https://t.me/sinha_akshay).",
-    "descriptionSource": {
-      "url": "https://luma.com/qzzu690f",
-      "fetchedAt": "2026-10-15T08:48:38.569Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Collateral Call: Institutional Credit Night by Alpend",
-      "sha256": "41d563f75349671808a33c0fa62221ccba1bee632162c2679ba57bc63fb38143",
-      "evidence": [
-        {
-          "url": "https://luma.com/qzzu690f",
-          "fetchedAt": "2026-10-15T08:48:38.569Z",
-          "sha256": "8b495140085250359ffe5d84dac532f492328264fe700548cad119d78b53e75c",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-islzi7v3": {
-    "description": "The Money Layer Consortium presents Money Layer @Devcon Week in Mumbai on Wednesday, November 4, 2026, from 14:00 to 18:00 IST. The four-hour conference explores digital cash, programmable payments, and decentralized settlement infrastructure\n\nWhat to expect\n\nThe afternoon conference brings together leaders from monetary protocol design, banking, and crypto-native commerce:\n- Keynote on the evolution of digital cash: from sovereign stablecoins to privacy-preserving ecash (Cashu, Fedimint).\n- Panel on scalable payment channels: Lightning Network, state channels, and Layer 2 payment streaming protocols.\n- Merchant adoption case studies: deploying point-of-sale crypto payments across retail and e-commerce platforms with zero chargeback risk.\n- Regulatory frameworks for programmable payments, automated tax withholding, and programmable escrow.\nThe presentations conclude with an open tea and networking reception\n\nWho should attend\n\nThe conference is tailored for payments product managers, fintech executives, monetary economists, stablecoin developers, and Web3 engineers building consumer checkout flows\n\nVenue and schedule\n\nThe event takes place at a conference auditorium in Mumbai on Wednesday, November 4, from 14:00 to 18:00 IST\n\nRegistration and admission\n\nAttendance is free with registration approval required on Luma. Registered attendees receive presentation decks and speaker summaries following the conference.",
-    "descriptionSource": {
-      "url": "https://luma.com/islzi7v3",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Money Layer @Devcon🇮🇳 Week",
-      "sha256": "a3a873e04fa7126fb2cf7ac59f0cd45717ba5cd3d24d84c73d2c00e21daed3a0",
-      "evidence": [
-        {
-          "url": "https://luma.com/islzi7v3",
-          "fetchedAt": "2026-10-15T08:48:38.701Z",
-          "sha256": "d91f3288f72ae9393b31b4cc25dd87a436364130d84547525585423e420a0036",
           "representation": "html"
         }
       ]
@@ -896,30 +742,6 @@
       ]
     }
   },
-  "india-luma-2kj0jqf9": {
-    "description": "Sidequest hosts an evening Happy Hour in Mumbai on Wednesday, November 4, 2026, from 19:30 to 23:30 IST during Devcon week. The gathering brings together Web3 community managers, growth leads, ecosystem operators, and developer advocates for a fun, relaxed evening\n\nWhat to expect\n\nSidequest Happy Hour is designed as an antidote to dense technical sessions:\n- Engaging icebreaker games, trivia challenges, and casual Web3 pop quizzes with prizes.\n- Open discussion lounges exploring community building, hackathon organizing, and developer marketing tactics in emerging markets.\n- Curated cocktail menu, mocktails, and local Mumbai street food specialties served hot.\n- Upbeat playlist and casual atmosphere for building long-term friendships across ecosystems\n\nWho should attend\n\nThe mixer welcomes ecosystem community leads, developer relations advocates, marketing directors, hackathon organizers, and Web3 event producers from all protocols\n\nVenue and schedule\n\nThe meetup takes place at a vibrant rooftop venue in Mumbai on Wednesday, November 4, from 19:30 to 23:30 IST (14:00-18:00 UTC)\n\nRegistration and admission\n\nAdmission is free of charge via Luma. Registration approval is required to confirm attendance. Approved guests receive the venue coordinates prior to the evening.",
-    "descriptionSource": {
-      "url": "https://luma.com/2kj0jqf9",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Sidequest: Happy Hour",
-      "sha256": "f49ee3cab8632d9d89f7a5b42ef5f5447e1a1be3e2a79a7a337f9309d880a50d",
-      "evidence": [
-        {
-          "url": "https://luma.com/2kj0jqf9",
-          "fetchedAt": "2026-10-15T08:48:33.889Z",
-          "sha256": "85c899eb832dc951dc2b0febd273b6462eef992f22ef6acea9784ff05f4250e2",
-          "representation": "html"
-        },
-        {
-          "url": "https://luma.com/SidequestMumbai?k=c",
-          "fetchedAt": "2026-10-15T08:57:08.027Z",
-          "sha256": "2b9c1a6e29ebc690ec46b94ff13976bf9598bb7b868a68aa9063d85906a1e2b1",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-ib9j3xxe": {
     "description": "Interspace Studio organizes Sidequest: Explore Mumbai from Wednesday, November 4, through Saturday, November 7, 2026. The initiative offers curated walking tours and cultural excursions across historic Mumbai neighborhoods\n\nWhat to expect\n\nEach excursion is guided by knowledgeable local hosts passionate about Mumbai's heritage, architecture, and cuisine:\n- Guided walks through historic South Mumbai, exploring Victorian Gothic architecture, the Gateway of India, and art deco promenades along Marine Drive.\n- Heritage food walks sampling iconic street food specialties, authentic Irani cafes, and coastal Maharashtrian dishes.\n- Small group cohorts (10 to 15 people) designed to encourage friendly dialogue and cross-cultural friendship among global builders\n\nWho should attend\n\nThe tours are designed for international developers, researchers, founders, and traveling companions visiting India for Devcon who want to experience the city's rich culture beyond conference halls\n\nVenue and schedule\n\nTours depart daily at scheduled morning and afternoon times from designated meeting hubs across South Mumbai and Bandra. Detailed route maps and timings are provided upon sign-up\n\nRegistration and admission\n\nParticipation is free with voluntary community sign-ups. Capacity per walking group is capped to preserve a personal, immersive tour experience.",
     "descriptionSource": {
@@ -975,24 +797,6 @@
           "url": "https://luma.com/jb4zsel1",
           "fetchedAt": "2026-10-15T08:48:25.506Z",
           "sha256": "edd40caac78ba363367510917986272a74c049f8d3b50d0ef4c6f306d25a997c",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-kz3klqjq": {
-    "description": "Web3 Events hosts Capital Connect in Mumbai on Wednesday, November 4, 2026, from 20:00 to 23:00 IST. The curated investor and founder reception facilitates meaningful capital introductions and strategic partnerships during Devcon week\n\nWhat to expect\n\nCapital Connect provides a structured yet relaxed networking setting designed for high-signal discussions. Early-stage and growth-stage founders connect directly with global venture capital partners, angel syndicates, and ecosystem foundation grant leads. There are no podium pitches; instead, the format emphasizes 1-on-1 conversations, facilitated introductions, and curated discussion corners over gourmet appetizers and wine\n\nWho should attend\n\nThe gathering is reserved for venture capital partners, family office principals, angel investors, ecosystem fund directors, and vetted Web3 founders currently raising seed or Series A capital\n\nVenue and schedule\n\nThe reception is hosted at an upscale hospitality venue in central Mumbai on Wednesday, November 4, from 20:00 to 23:00 IST\n\nRegistration and admission\n\nTickets are complimentary but strictly invitation-only and subject to manual review. Founders must provide a project overview, and investors must verify their fund affiliation when requesting an RSVP.",
-    "descriptionSource": {
-      "url": "https://luma.com/kz3klqjq",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Capital connect",
-      "sha256": "b0ddb54fd7e31ab0dda0cd3f9ab5aa6e1597248a429fc0ce0861ab8e7b567b12",
-      "evidence": [
-        {
-          "url": "https://luma.com/kz3klqjq",
-          "fetchedAt": "2026-10-15T08:48:39.670Z",
-          "sha256": "4e9ccc8ee6aa86794e6ed43295013534ed253552ff5b1c854c8d5a4b48b0b0ef",
           "representation": "html"
         }
       ]
