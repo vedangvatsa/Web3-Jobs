@@ -251063,7 +251063,8 @@
       },
       "account": "channel:product",
       "attemptId": "1d571aa5-6e30-419d-83f0-a2e664af994c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x497517bdab3f48b2b41f0e9cd01dd131aaca4d31"
     }
   ]
 }
