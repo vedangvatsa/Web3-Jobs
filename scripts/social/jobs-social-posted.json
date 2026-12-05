@@ -248127,7 +248127,8 @@
       },
       "account": "profile",
       "attemptId": "568e8a96-d877-453d-a4fa-c2a67149d309",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x411d3769ffa0f69230a2eaecd5969ff3401208c6"
     }
   ]
 }
