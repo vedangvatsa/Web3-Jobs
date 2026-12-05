@@ -100,6 +100,10 @@ async function main() {
     await resourceButton.focus();
     await page.keyboard.press('Enter');
     await page.getByRole('menu').waitFor();
+    const resourceMenuHrefs = await page.locator('[aria-label="Resources Dropdown"] a[href]').evaluateAll((links) =>
+      links.map((a) => a.getAttribute('href')).filter(Boolean),
+    );
+    assert.ok(resourceMenuHrefs.includes('/grants'), `Resources menu must link to /grants; got ${resourceMenuHrefs.join(', ')}`);
     assert.deepEqual(await headerState(page), baseline, 'Opening Resources moves the header');
     await page.keyboard.press('Escape');
     await page.getByRole('menu').waitFor({ state: 'hidden' });

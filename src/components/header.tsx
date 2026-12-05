@@ -17,10 +17,10 @@ import {
 import { Users, Building2 } from 'lucide-react';
 import { MobileNav } from './mobile-nav';
 import { PostNavCta } from './post-nav-cta';
+import { NavResourceDropdownLinks } from './nav-resource-dropdown-links';
 import {
   MAIN_NAV_LINKS,
   SITELINK_NAVIGATION_ITEMS,
-  RESOURCE_LINKS,
   EMPLOYEE_RESOURCES,
   EMPLOYER_RESOURCES,
 } from '@/lib/nav-config';
@@ -86,17 +86,7 @@ export function Header() {
               Resources <ChevronDown className="h-4 w-4" />
             </DropdownMenuTrigger>
             <DropdownMenuContent className="w-56" aria-label="Resources Dropdown">
-              {RESOURCE_LINKS.map((link) => {
-                const IconComponent = link.icon;
-                return (
-                  <DropdownMenuItem key={link.label} asChild>
-                    <Link href={link.href} prefetch={false} className="flex items-center gap-2">
-                      {IconComponent && <IconComponent className="h-4 w-4 text-muted-foreground" />}
-                      {link.label}
-                    </Link>
-                  </DropdownMenuItem>
-                );
-              })}
+              <NavResourceDropdownLinks />
               <DropdownMenuSeparator />
               <DropdownMenuSub>
                 <DropdownMenuSubTrigger className="gap-2">
