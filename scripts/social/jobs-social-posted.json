@@ -252763,6 +252763,40 @@
       "attemptId": "1663eeb8-3866-4345-94fd-7a7f85b7980a",
       "verification": "verified",
       "postId": "0x23e3677b415103cf0837a4da1bf99383d9c9d208"
+    },
+    {
+      "slug": "es3",
+      "company": "Hut 8",
+      "title": "Principal, Electrical SME",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T22:17:23.032Z",
+      "expectedText": "Hut 8 is hiring Principal, Electrical SME\n\nhttps://hashtagweb3.com/es3/fc",
+      "snapshot": {
+        "id": "5457199008",
+        "title": "Principal, Electrical SME",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457199008",
+        "date": "2026-11-09T16:59:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Nueces County, TX",
+        "department": "Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "es3"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Principal, Electrical SME\n\nhttps://hashtagweb3.com/es3/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/es3/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "2411781a-b6e2-4e60-b516-56fe4435ad38",
+      "verification": "creating"
     }
   ]
 }
