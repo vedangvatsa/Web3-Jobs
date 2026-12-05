@@ -244520,7 +244520,8 @@
       },
       "account": "channel:ai",
       "attemptId": "06a92b3e-1364-4785-b21d-829c08ea42e2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x889c2ea2ceff5081a4e5a705252825cc7778e35d"
     }
   ]
 }
