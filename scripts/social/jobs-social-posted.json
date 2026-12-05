@@ -244340,7 +244340,8 @@
       },
       "account": "channel:founders",
       "attemptId": "436ae2c1-eff4-4b18-8595-39acb14d774a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6c94c281149d6e75f2e57e40d83df88a980a30e2"
     }
   ]
 }
