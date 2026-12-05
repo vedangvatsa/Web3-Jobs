@@ -137,6 +137,9 @@
   "https://hashtagweb3.com/usd1occ?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/openbrl?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/masbills?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ldkprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/liquidbacking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/moexcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -413,6 +416,12 @@
   "B3 and six banks unite to build real-backed Open BRL stablecoin",
   "MAS issues S$100M tokenized bills settled with wholesale CBDC",
   "MAS settles S$100 million tokenised bill sale with wholesale CBDC",
+  "LDK Update Prevents Tracking of Private Lightning Channels",
+  "LDK Patch Blocks Probe Linking Private Channels to Their Funding Output",
+  "Liquid Network restores full bitcoin backing after exploit",
+  "Liquid Network restores full bitcoin backing two months after exploit",
+  "Moscow Exchange to Launch Crypto Trading on December 1",
+  "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -550,5 +559,8 @@
   "fp:285b|action|again|are|binanc|but|four|frozen|fully|hack",
   "fp:agency|cent|charter|comptroller|congress|depeg|drop|event|gould|investigat",
   "fp:back|bank|begin|brazilian|brl|major|of2027|open|operat|quarter",
-  "fp:100m|authority|bill|cbdc|digital|four|issu|ledger|network|november6"
+  "fp:100m|authority|bill|cbdc|digital|four|issu|ledger|network|november6",
+  "fp:attacker|block|chain|channel|ldk|lightn|link|original|output|patch",
+  "fp:back|breach|direct|exploit|follow|full|limit|liquid|miss|month",
+  "fp:center|clear|dec1|december1|ether|exchang|moscow|national|offer|through"
 ]

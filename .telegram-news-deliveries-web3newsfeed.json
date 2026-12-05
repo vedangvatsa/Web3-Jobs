@@ -1551,7 +1551,7 @@
     "sentAt": "2026-12-04T19:52:33.190Z"
   },
   "35cd0d02-ea0c-4d37-ac5d-1b997bd98dc9": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T03:59:55.197Z",
     "stories": [
       {
@@ -1579,6 +1579,8 @@
         "originalTitle": "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading"
       }
     ],
-    "slotKey": "2026-12-05:morning"
+    "slotKey": "2026-12-05:morning",
+    "messageId": 65873,
+    "sentAt": "2026-12-05T03:59:58.799Z"
   }
 }
