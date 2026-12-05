@@ -247104,6 +247104,46 @@
       "verification": "verified",
       "postId": "6b138df4553e4aa09ce7dc09",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534830820335816705"
+    },
+    {
+      "slug": "dsr",
+      "company": "Alpaca",
+      "title": "Senior Data Scientist, Research",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T04:04:28.404Z",
+      "expectedText": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/li",
+      "snapshot": {
+        "id": "6265262004",
+        "title": "Senior Data Scientist, Research",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6265262004",
+        "date": "2026-11-19T14:13:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Data Science & Analytics",
+        "active": true,
+        "dateVerified": true,
+        "slug": "dsr"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Senior Data Scientist: https://hashtagweb3.com/dsr/li",
+        "link": {
+          "url": "https://hashtagweb3.com/dsr/li",
+          "title": "Senior Data Scientist, Research at Alpaca | Hashtag Web3",
+          "description": "Join Alpaca as Senior Data Scientist, Research. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/dsr.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "8d498583-6048-4781-a856-a420dfc02386",
+      "verification": "creating"
     }
   ]
 }
