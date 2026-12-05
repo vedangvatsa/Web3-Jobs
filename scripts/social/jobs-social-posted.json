@@ -244673,6 +244673,47 @@
       "verification": "verified",
       "postId": "6b137107eaa13026b62df46c",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534799759816048640"
+    },
+    {
+      "slug": "mgr184",
+      "company": "Chainalysis",
+      "title": "Category Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-05T02:01:01.944Z",
+      "expectedText": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/li",
+      "snapshot": {
+        "id": "c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "title": "Category Manager",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "date": "2026-11-12T17:20:25.698+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote - USA",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Corporate Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr184"
+      },
+      "payload": {
+        "text": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mgr184/li",
+          "title": "Category Manager at Chainalysis | Hashtag Web3",
+          "description": "Join Chainalysis as Category Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mgr184.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "10311e73-7ddf-4176-9d6a-93c3b87d87c3",
+      "verification": "creating"
     }
   ]
 }
