@@ -250417,6 +250417,34 @@
       "verification": "verified",
       "postId": "6b140621c85efce53b09a4d4",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534959856559042560"
+    },
+    {
+      "slug": "rs23",
+      "company": "Stripe",
+      "title": "Renewals Specialist",
+      "platform": "facebook",
+      "postedAt": "2026-12-05T12:36:16.621Z",
+      "expectedText": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/fb",
+      "snapshot": {
+        "id": "8432344",
+        "title": "Renewals Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8432344",
+        "date": "2026-12-01T20:45:18-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Singapore",
+        "department": "1341 Renewals",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rs23"
+      },
+      "payload": {
+        "message": "Stripe is hiring Renewals Specialist: https://hashtagweb3.com/rs23/fb",
+        "link": "https://hashtagweb3.com/rs23/fb"
+      },
+      "attemptId": "f421c14e-8fc1-41a3-add4-baf4215e710f",
+      "verification": "creating"
     }
   ]
 }
