@@ -245057,7 +245057,8 @@
       },
       "account": "channel:dev",
       "attemptId": "8521f2db-d1b1-436e-97a2-bfe2f1b6614e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1814fc245d7d45c7797090ff8a21af459f9925dd"
     }
   ]
 }
