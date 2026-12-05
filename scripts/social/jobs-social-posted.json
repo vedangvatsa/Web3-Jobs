@@ -252354,6 +252354,40 @@
       "attemptId": "228d89a1-fe62-4764-ad85-7fd0ceebe297",
       "verification": "verified",
       "postId": "0x6aebef1648a708cd7c0776ce907a7f23e30c34a5"
+    },
+    {
+      "slug": "pm492",
+      "company": "Stripe",
+      "title": "Product Operations Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T19:27:28.202Z",
+      "expectedText": "Stripe is hiring Product Operations Manager\n\nhttps://hashtagweb3.com/pm492/fc",
+      "snapshot": {
+        "id": "8435342",
+        "title": "Product Operations Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8435342",
+        "date": "2026-12-01T18:19:19-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "NYC, SF, Seattle, US",
+        "department": "1522 GTM Product StratOps",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm492"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Operations Manager\n\nhttps://hashtagweb3.com/pm492/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm492/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "dfad78be-ed3f-474c-8607-f8fc29f157f1",
+      "verification": "creating"
     }
   ]
 }
