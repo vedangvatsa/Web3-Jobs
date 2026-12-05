@@ -250820,6 +250820,40 @@
       "attemptId": "6ef8efde-c4fd-43a2-8c6d-1a3e3bcc6fa1",
       "verification": "verified",
       "postId": "0xd07fc41e8fe6bd876eecd63b8efed0abe6e83855"
+    },
+    {
+      "slug": "eng784",
+      "company": "StraitsX",
+      "title": "Engineering Manager, Unified API",
+      "platform": "farcaster",
+      "postedAt": "2026-12-05T16:13:35.269Z",
+      "expectedText": "StraitsX is hiring Engineering Manager, Unified API\n\nhttps://hashtagweb3.com/eng784/fc",
+      "snapshot": {
+        "id": "5035560101",
+        "title": "Engineering Manager, Unified API",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5035560101",
+        "date": "2026-11-13T02:51:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Jakarta, Indonesia",
+        "department": "STX - Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng784"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Engineering Manager, Unified API\n\nhttps://hashtagweb3.com/eng784/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng784/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "4bbd88f4-0d8e-49f3-b97d-cf1986ae1c67",
+      "verification": "creating"
     }
   ]
 }
