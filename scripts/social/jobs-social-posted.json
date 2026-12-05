@@ -248789,6 +248789,35 @@
       "attemptId": "2f489b28-a329-4db7-a613-dc0666f71fb2",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "aso114",
+      "company": "Ramp",
+      "title": "Associate, GTM Finance",
+      "platform": "facebook",
+      "postedAt": "2026-12-05T09:24:55.368Z",
+      "expectedText": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/fb",
+      "snapshot": {
+        "id": "b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "title": "Associate, GTM Finance",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+        "date": "2026-11-23T18:02:43.597+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso114"
+      },
+      "payload": {
+        "message": "Ramp is hiring Associate, GTM Finance: https://hashtagweb3.com/aso114/fb",
+        "link": "https://hashtagweb3.com/aso114/fb"
+      },
+      "attemptId": "c4e68d22-b8a4-4081-8954-1cd6d7f589d8",
+      "verification": "creating"
     }
   ]
 }
