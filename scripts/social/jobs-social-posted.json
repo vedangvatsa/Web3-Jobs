@@ -244232,7 +244232,8 @@
       },
       "account": "channel:dev",
       "attemptId": "d834a3fa-cea2-46fa-a9a5-c6e4913f21a6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd32103170ab51c366bae2af8e422105f446c7e00"
     }
   ]
 }
