@@ -10409,5 +10409,121 @@
       "evidenceLogLine": "Telegram accepted 5 jobs for @web3hiring; message ID 16698; slot 2026-12-03:afternoon. Then: fetch failed (no Telegram accepted line for @jobsweb3).",
       "evidenceLogUrl": "https://github.com/vedangvatsa/Web3-Jobs/actions/runs/47117688197/job/144293334341"
     }
+  },
+  "27ec7f4b-f76e-4166-96b0-7475026dd578": {
+    "status": "reserved",
+    "reservedAt": "2026-12-05T09:19:06.991Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6262681004",
+          "title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004",
+          "date": "2026-11-16T13:30:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Afton, TX",
+          "department": "Early Careers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng795"
+        },
+        "key": "6262681004",
+        "slug": "eng795",
+        "url": "https://hashtagweb3.com/eng795?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas"
+      },
+      {
+        "snapshot": {
+          "id": "5498345008",
+          "title": "Growth Lead Argentina",
+          "company": "OpenFX",
+          "link": "https://job-boards.greenhouse.io/openfx/jobs/5498345008",
+          "date": "2026-12-01T16:47:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OpenFX [openfx]",
+          "location": "Miami, FL",
+          "department": "GTM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt196"
+        },
+        "key": "5498345008",
+        "slug": "mkt196",
+        "url": "https://hashtagweb3.com/mkt196?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OpenFX",
+        "title": "Growth Lead Argentina"
+      },
+      {
+        "snapshot": {
+          "id": "bnbchain-99384685",
+          "title": "Institutional Business Development Lead",
+          "company": "BNB Chain",
+          "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384685-institutional-business-development-lead",
+          "applyUrl": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384685-institutional-business-development-lead",
+          "date": "2026-11-10T07:53:06.000Z",
+          "dateVerified": true,
+          "dateSource": "BNB Chain Ecosystem Job Board",
+          "source": "BNB Chain Job Board [getro-bnbchain]",
+          "location": "United States, Remote",
+          "department": "(New Business Development)",
+          "active": true,
+          "slug": "sls579"
+        },
+        "key": "bnbchain-99384685",
+        "slug": "sls579",
+        "url": "https://hashtagweb3.com/sls579?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BNB Chain",
+        "title": "Institutional Business Development Lead"
+      },
+      {
+        "snapshot": {
+          "id": "df3b7383-2900-4e72-acb0-eb3c1667573c",
+          "title": "Senior Application Security Engineer",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/df3b7383-2900-4e72-acb0-eb3c1667573c",
+          "date": "2026-11-18T22:57:29.458+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec182"
+        },
+        "key": "df3b7383-2900-4e72-acb0-eb3c1667573c",
+        "slug": "sec182",
+        "url": "https://hashtagweb3.com/sec182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Senior Application Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8393544",
+          "title": "Specialist Solutions Architect, Payments",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8393544",
+          "date": "2026-11-18T04:42:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "LOCATION",
+          "department": "1154 Specialized Solutions Architecture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc25"
+        },
+        "key": "8393544",
+        "slug": "arc25",
+        "url": "https://hashtagweb3.com/arc25?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Specialist Solutions Architect"
+      }
+    ],
+    "message": "- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng795?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">2027 Environmental Health &amp; Safety Engineer Intern-Afton Texas</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Argentina</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/sls579?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Business Development Lead</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/sec182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Application Security Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/arc25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Payments</a>",
+    "slotKey": "2026-12-05:morning"
   }
 }
