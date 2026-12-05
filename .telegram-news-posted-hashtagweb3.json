@@ -163,6 +163,9 @@
   "https://hashtagweb3.com/alpacatok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/binanceint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -491,6 +494,12 @@
   "Binance Says $6.34 Billion Hack Began With Fake Job Interview",
   "Hacker Drains $1.47 Million From b14g Staking Platform",
   "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g",
+  "Tether reports $1.5 billion Q3 profit and $7.95 billion reserves",
+  "Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion",
+  "Y Combinator Seeks Startups for Crypto and AI Projects",
+  "Y Combinator's October crypto request puts AI fundraising and agent tools at the center",
+  "CFTC discusses legal liability for autonomous trading software",
+  "CFTC Frontier Forum presses who is liable when AI agents trade",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -654,5 +663,8 @@
   "fp:accelerat|anti|censorship|centerpiec|hegot|implementation|its2027|major|prioritiz|put",
   "fp:access|alongsid|alpaca|apis|approv|broker|can|clear|custody|exist",
   "fp:634b|access|attacker|attribut|began|binanc|campaign|cyber|download|dur",
-  "fp:147m|97m|b14g|caus|cod|cor|drain|flaw|hacker|incorrectly"
+  "fp:147m|97m|b14g|caus|cod|cor|drain|flaw|hacker|incorrectly",
+  "fp:15b|795b|agreement|bill|buffer|incom|most|near|operat|profit",
+  "fp:accelerator|blockchain|center|combinator|focus|fundrais|infrastructur|look|october|project",
+  "fp:autonomous|cftc|debat|discuss|dur|expert|forum|frontier|legal|liability"
 ]
