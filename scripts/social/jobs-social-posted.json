@@ -243955,6 +243955,35 @@
       "verification": "pending",
       "postId": "6b137062440ea31429508303",
       "error": "Buffer X publish failed for 6b137062440ea31429508303: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "mgr184",
+      "company": "Chainalysis",
+      "title": "Category Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-05T02:01:01.944Z",
+      "expectedText": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/th",
+      "snapshot": {
+        "id": "c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "title": "Category Manager",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c026ee0f-6967-4bcf-8846-342cec8ff523",
+        "date": "2026-11-12T17:20:25.698+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote - USA",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Corporate Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr184"
+      },
+      "payload": {
+        "text": "Chainalysis is hiring Category Manager: https://hashtagweb3.com/mgr184/th",
+        "link_attachment": "https://hashtagweb3.com/mgr184/th"
+      },
+      "attemptId": "d550019f-10b3-4974-86f9-56237da8f268",
+      "verification": "creating"
     }
   ]
 }
