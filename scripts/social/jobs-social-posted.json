@@ -250888,7 +250888,8 @@
       },
       "account": "channel:base",
       "attemptId": "ecc1ac18-45b8-46bb-a899-e1a47f8307c8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeae9f9939ea0731c6e3d178d79cf958c9928b60c"
     }
   ]
 }
