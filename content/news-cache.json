@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-04T22:28:01.338Z",
+  "generatedAt": "2026-12-05T01:59:27.909Z",
   "items": [
+    {
+      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "pubDate": "Sat, 05 Dec 2026 01:48:30 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+      "source": "The Block"
+    },
+    {
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000",
+      "creator": "Cheyenne Ligon",
+      "contentSnippet": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin Faces AI Cryptography Concerns Amid Market Volatility",
+      "link": "https://blockchain.news/news/bitcoin-ai-cryptography-concerns",
+      "pubDate": "Sat, 05 Dec 2026 00:45:08 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Bitcoin's cryptography remains secure despite AI-driven concerns, with no practical attacks on its elliptic curve signatures identified. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000",
+      "creator": "Will Canny",
+      "contentSnippet": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+      "pubDate": "Fri, 04 Dec 2026 22:50:41 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+      "source": "The Block"
+    },
+    {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000",
+      "creator": "Adrian Zmudzinski",
+      "contentSnippet": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
       "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
@@ -250,14 +306,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "pubDate": "Fri, 04 Dec 2026 12:27:35 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-      "source": "Decrypt"
-    },
-    {
       "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
       "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
       "pubDate": "Fri, 04 Dec 2026 11:31:59 +0000",
@@ -287,6 +335,14 @@
       "pubDate": "Fri, 04 Dec 2026 09:40:24 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 07:52:32 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
       "source": "Cointelegraph"
     },
     {
@@ -450,22 +506,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "pubDate": "Thu, 03 Dec 2026 15:26:36 +0000",
-      "creator": "Olivier Acuna",
-      "contentSnippet": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "pubDate": "Thu, 03 Dec 2026 14:32:11 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholde...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Sky co-founder resigns as foundation director after liquidity crunch",
       "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 14:19:39 +0000",
@@ -480,14 +520,6 @@
       "creator": "Staff",
       "contentSnippet": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Sequoia backs new crypto trading tech platform Twilight ",
-      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "creator": "Ian Allison",
-      "contentSnippet": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-      "source": "Coindesk"
     },
     {
       "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
