@@ -6563,7 +6563,7 @@
     "sentAt": "2026-12-05T12:31:47.103Z"
   },
   "ae0e7a15-1ffa-4069-bbc6-6b5738b1543a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-05T22:16:30.490Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -6678,6 +6678,8 @@
       }
     ],
     "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm361?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Regulatory and Privacy Intern</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/an180?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Threat Intelligence Analyst, Crypto</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls564?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Partner Account Manager, ISV</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng804?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Site Reliability Engineer</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/aso91?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate General Counsel, Structured Finance</a>",
-    "slotKey": "2026-12-05:evening"
+    "slotKey": "2026-12-05:evening",
+    "messageId": 156659,
+    "sentAt": "2026-12-05T22:16:35.667Z"
   }
 }
