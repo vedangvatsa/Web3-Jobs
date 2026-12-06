@@ -253598,6 +253598,46 @@
       "verification": "verified",
       "postId": "6b14b650b4760ec00e31b4b1",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535149035456823297"
+    },
+    {
+      "slug": "qa111",
+      "company": "dtcpay",
+      "title": "Penetration Testing Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-06T01:08:30.936Z",
+      "expectedText": "dtcpay is hiring Penetration Testing Engineer: https://hashtagweb3.com/qa111/li",
+      "snapshot": {
+        "id": "4009834201",
+        "title": "Penetration Testing Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009834201",
+        "date": "2026-11-20T05:23:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "Red Team",
+        "active": true,
+        "dateVerified": true,
+        "slug": "qa111"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Penetration Testing Engineer: https://hashtagweb3.com/qa111/li",
+        "link": {
+          "url": "https://hashtagweb3.com/qa111/li",
+          "title": "Penetration Testing Engineer at dtcpay | Hashtag Web3",
+          "description": "Join dtcpay as Penetration Testing Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/qa111.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "236ad722-d349-4115-b57f-5f15060bf88d",
+      "verification": "creating"
     }
   ]
 }
