@@ -254008,6 +254008,40 @@
       "attemptId": "77ed12e7-af19-4f24-961f-5a28f5acbe2e",
       "verification": "verified",
       "postId": "0xe17f860ef93309fadfa5c33568df9ce6308de5b7"
+    },
+    {
+      "slug": "aso118",
+      "company": "OKX",
+      "title": "Assistant VIP Relationship Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T01:13:10.969Z",
+      "expectedText": "OKX is hiring Assistant VIP Relationship Manager\n\nhttps://hashtagweb3.com/aso118/fc",
+      "snapshot": {
+        "id": "8217491003",
+        "title": "Assistant VIP Relationship Manager",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8217491003",
+        "date": "2026-11-26T03:23:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Poland (Remote)",
+        "department": "Global Commercial Center",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso118"
+      },
+      "payload": {
+        "text": "OKX is hiring Assistant VIP Relationship Manager\n\nhttps://hashtagweb3.com/aso118/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/aso118/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "4074f3c8-46a9-45d1-a073-eb928f00a826",
+      "verification": "creating"
     }
   ]
 }
