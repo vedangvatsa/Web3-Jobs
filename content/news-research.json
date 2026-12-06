@@ -248755,9 +248755,9 @@
         "The Block"
       ],
       "id": "251656c22356440c521a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T22:10:02.000Z",
       "lastSeenAt": "2026-12-04T04:57:05.467Z",
       "articleSlug": "upbitresign",
@@ -248779,7 +248779,21 @@
         "updatedAt": "2026-12-06T04:28:04.878Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and the Korea Times on Kim Hyoung-nyon's Dec 3 resignation; both confirm the reasons, the 13.1% stake, the three postponements and the March 31 2027 swap date. Draft passed quality and formatting audits at 674 words, both links return 200, hero image self-hosted and compressed to 332KB.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261203/dunamu-vice-chairman-quits-as-regulatory-hurdles-mount-over-naver-merger",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:34:20.204Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "32e82192de992da83a62": {
       "source": "Decrypt",
@@ -500320,6 +500334,23 @@
           ],
           "reviewedAt": "2026-12-06T04:24:13.286Z",
           "articleSlug": "nsapause"
+        },
+        "251656c22356440c521a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and the Korea Times on Kim Hyoung-nyon's Dec 3 resignation; both confirm the reasons, the 13.1% stake, the three postponements and the March 31 2027 swap date. Draft passed quality and formatting audits at 674 words, both links return 200, hero image self-hosted and compressed to 332KB.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261203/dunamu-vice-chairman-quits-as-regulatory-hurdles-mount-over-naver-merger",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:34:20.204Z",
+          "articleSlug": "upbitresign"
         }
       },
       "baselineSlugs": [
