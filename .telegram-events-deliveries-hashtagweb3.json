@@ -2708,5 +2708,48 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 156662,
     "sentAt": "2026-12-06T03:37:02.042Z"
+  },
+  "4c642154-94bb-4e0d-ab0c-121fc4c626c2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:33:43.318Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-bii-connect-tech-uae-edition",
+        "slug": "bii-connect-tech-uae-edition-dubai",
+        "name": "BII Connect Tech UAE Edition",
+        "startDate": "2027-01-21T09:00:00.000Z",
+        "keys": [
+          "premier-bii-connect-tech-uae-edition",
+          "page:bii-connect-tech-uae-edition-dubai:2027-01-21",
+          "event:biiconnecttechuaeedition:2027-01-21:dubai"
+        ]
+      },
+      {
+        "id": "premier-financial-club-retreat",
+        "slug": "financial-club-retreat-san-francisco",
+        "name": "Financial Club Retreat 2027",
+        "startDate": "2027-01-25T09:00:00.000Z",
+        "keys": [
+          "premier-financial-club-retreat",
+          "page:financial-club-retreat-san-francisco:2027-01-25",
+          "url:financialclub.com/retreats:2027-01-25",
+          "event:financialclubretreat2027:2027-01-25:san francisco"
+        ]
+      },
+      {
+        "id": "premier-satoshi-roundtable",
+        "slug": "satoshi-roundtable-san-juan",
+        "name": "Satoshi Roundtable 2027",
+        "startDate": "2027-01-25T09:00:00.000Z",
+        "keys": [
+          "premier-satoshi-roundtable",
+          "page:satoshi-roundtable-san-juan:2027-01-25",
+          "event:satoshiroundtable2027:2027-01-25:san juan"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-06:afternoon"
   }
 }
