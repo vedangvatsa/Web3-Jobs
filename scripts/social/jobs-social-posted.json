@@ -254534,6 +254534,39 @@
       "attemptId": "c8e790b4-15b5-4d65-9917-d392dbac25bc",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 19:38:28 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmzoAsEiF5Bi1GHz-Mb26o7\"}"
+    },
+    {
+      "slug": "sls514",
+      "company": "Ramp",
+      "title": "Account Executive, Stack",
+      "platform": "bluesky",
+      "postedAt": "2026-12-06T03:38:15.647Z",
+      "expectedText": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/bsky",
+      "snapshot": {
+        "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "title": "Account Executive, Stack",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "date": "2026-11-20T01:04:32.067+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls514"
+      },
+      "payload": {
+        "text": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls514/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls514.png?v=8",
+        "company": "Ramp",
+        "title": "Account Executive, Stack",
+        "description": "Join Ramp as Account Executive, Stack. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "50cf6e9c-5018-4e9e-b94f-8a53cfaeecbc",
+      "verification": "creating"
     }
   ]
 }
