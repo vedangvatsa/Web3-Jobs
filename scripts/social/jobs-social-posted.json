@@ -254111,7 +254111,8 @@
       },
       "account": "channel:base",
       "attemptId": "f3ecff61-2eac-4113-8f9a-8eb05f8e3870",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x68217fe98ace69131d95f99726257d7c8acddeeb"
     }
   ]
 }
