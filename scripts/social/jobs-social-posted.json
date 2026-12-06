@@ -255263,6 +255263,35 @@
       "attemptId": "f37bf899-7f09-4538-a005-cd94510cb6aa",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sls514",
+      "company": "Ramp",
+      "title": "Account Executive, Stack",
+      "platform": "facebook",
+      "postedAt": "2026-12-06T03:38:15.647Z",
+      "expectedText": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/fb",
+      "snapshot": {
+        "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "title": "Account Executive, Stack",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "date": "2026-11-20T01:04:32.067+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls514"
+      },
+      "payload": {
+        "message": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/fb",
+        "link": "https://hashtagweb3.com/sls514/fb"
+      },
+      "attemptId": "9b82e9bd-e4a5-4a7b-bca3-36d4455f1e81",
+      "verification": "creating"
     }
   ]
 }
