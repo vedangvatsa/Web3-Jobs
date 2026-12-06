@@ -2091,7 +2091,7 @@
     "sentAt": "2026-12-05T22:16:49.200Z"
   },
   "c59fdc6c-4b4a-4c25-9f64-eb279cce5535": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T03:37:44.239Z",
     "stories": [
       {
@@ -2125,6 +2125,8 @@
         "originalTitle": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
       }
     ],
-    "slotKey": "2026-12-06:morning"
+    "slotKey": "2026-12-06:morning",
+    "messageId": 193640,
+    "sentAt": "2026-12-06T03:37:46.727Z"
   }
 }

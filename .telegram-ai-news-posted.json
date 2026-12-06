@@ -164,6 +164,9 @@
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -494,6 +497,12 @@
   "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
   "OpenAI and Anthropic Address Cryptography Flaws",
   "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "Nvidia delays SEC filing amid executive investigation",
+  "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "OpenAI limits safety access for independent model evaluators",
+  "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "Anthropic and OpenAI publish shared model training metrics",
+  "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -658,5 +667,8 @@
   "fp:compensation|consent|creativ|creator|demand|disclosur|firm|forc|generativ|giv",
   "fp:creat|creator|cutt|eliminat|entirely|fully|generat|music|off|pay",
   "fp:allow|complet|deep|framework|function|geometric|hilbnet|introduc|learn|mathematical",
-  "fp:address|agency|anthropic|aren|cryptography|danger|federal|flaw|immediat|issu"
+  "fp:address|agency|anthropic|aren|cryptography|danger|federal|flaw|immediat|issu",
+  "fp:boss|chief|chipmaker|cit|continu|control|delay|executiv|fac|fault",
+  "fp:access|apollo|design|dur|evaluat|evaluator|exec|frontier|independent|limit",
+  "fp:anthropic|are|becom|compet|curv|establish|fast|figur|frontier|internal"
 ]
