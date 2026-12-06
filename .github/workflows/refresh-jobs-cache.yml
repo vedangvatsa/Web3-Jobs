@@ -324,6 +324,9 @@ jobs:
       - name: Test news social poster
         run: npx tsx --test scripts/social/post-news-social.test.ts
 
+      - name: Refresh articles index from published markdown
+        run: npx tsx scripts/generate-articles-index.ts && npx tsx scripts/generate-latest-articles.ts
+
       - name: Queue News to Buffer (X & LinkedIn)
         id: news-social
         env:

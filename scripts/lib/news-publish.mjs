@@ -5,6 +5,7 @@ import { tombstoneSlugs } from './event-retention.mjs';
 
 export function allowedNewsPath(file) {
   return file === 'content/news-research.json' || file === 'content/news-tips.md'
+    || file === 'content/articles-index.json' || file === 'content/latest-articles.json'
     || /^content\/articles\/[a-z0-9]+(?:-[a-z0-9]+)?\.md$/.test(file)
     || /^public\/images\/news\/[a-z0-9]+(?:-[a-z0-9]+)?\.(jpg|jpeg|png|webp)$/.test(file);
 }

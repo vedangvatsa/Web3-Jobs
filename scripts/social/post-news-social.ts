@@ -457,6 +457,12 @@ async function run() {
 
   const article = pickNextNewsArticle(articles, state.history, targetPlatform, forceSlug, liveCoverage);
   if (!article) {
+    if (forceSlug) {
+      console.error(
+        `Published news slug "${forceSlug}" was not found in content/articles-index.json. Regenerate the articles index after publishing news.`,
+      );
+      process.exit(1);
+    }
     console.log('All recent news articles have already been queued to X and LinkedIn.');
     return;
   }

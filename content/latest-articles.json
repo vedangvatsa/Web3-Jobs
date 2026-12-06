@@ -1,42 +1,42 @@
 [
   {
-    "slug": "bojspeech",
-    "title": "Bank of Japan executive calls for stablecoin reserve rules in IMF speech",
-    "description": "Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need regulation of reserves and links to central bank money, while no decision has been made on issuing a retail digital yen.",
+    "slug": "corepqc",
+    "title": "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
+    "description": "Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, called post-quantum signatures their top priority in a Dec. 3 statement and said they plan to draft the proposals by the end of January 2027.",
     "category": "News",
-    "publishedDate": "2026-11-29",
-    "image": "/images/news/bojspeech.jpg"
+    "publishedDate": "2026-12-06",
+    "image": "/images/news/corepqc.jpg"
   },
   {
-    "slug": "novatechruling",
-    "title": "New York court orders NovaTech founders to pay $1.37 billion",
-    "description": "A New York Supreme Court justice signed an order holding NovaTech founders Cynthia and Eddy Petion and their companies liable for $1.37 billion over a crypto Ponzi scheme that collapsed in 2023.",
+    "slug": "cftcframework",
+    "title": "CFTC finalizes public-interest test for prediction market contracts",
+    "description": "The CFTC approved a final rule on Dec. 4 outlining when event contracts covering sports, war or unlawful activity are contrary to the public interest and barred from US registered venues.",
     "category": "News",
-    "publishedDate": "2026-11-29",
-    "image": "/images/news/novatechruling.jpg"
+    "publishedDate": "2026-12-05",
+    "image": "/images/news/cftcframework.jpg"
   },
   {
-    "slug": "spainsepblac",
-    "title": "Spain gives its financial intelligence unit power to freeze crypto accounts without a judge",
-    "description": "Royal Decree-Law 44/2026 lets Spain's Sepblac freeze crypto, bank and payment accounts for up to five business days on its own authority, with court ratification required to extend.",
+    "slug": "coinbasequantum",
+    "title": "Coinbase declares Code Red to speed up post-quantum protections",
+    "description": "Brian Armstrong told staff on Dec. 3 that there is no immediate threat, then made quantum-resistant security the exchange's top priority through the end of the year.",
     "category": "News",
-    "publishedDate": "2026-11-29",
-    "image": "/images/news/spainsepblac.jpg"
+    "publishedDate": "2026-12-04",
+    "image": "/images/news/coinbasequantum.jpg"
   },
   {
-    "slug": "wlfirepay",
-    "title": "World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low",
-    "description": "The Trump family-linked project sold about $20 million of crypto on Nov. 27-28 to cut its Dolomite debt, lowering its WLFI liquidation trigger to roughly $0.00631 while the token fell more than half.",
+    "slug": "alpacatok",
+    "title": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares",
+    "description": "Alpaca Clearing's continuing membership application approval lets the broker-dealer hold tokenized stocks and the underlying shares in one FINRA-member framework, with more than 300 broker partners gaining access through existing APIs.",
     "category": "News",
-    "publishedDate": "2026-11-29",
-    "image": "/images/news/wlfirepay.jpg"
+    "publishedDate": "2026-12-03",
+    "image": "/images/news/alpacatok.jpg"
   },
   {
-    "slug": "binancewithdrawals",
-    "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack",
-    "description": "Binance said it fully lifted the withdrawal suspension from the October 29 hack, reopening nearly all networks while about $2.85 billion of the stolen crypto stays frozen and the Justice Department pursues a $1.1 billion forfeiture case.",
+    "slug": "fbiwarn",
+    "title": "FBI warns fake European VCs are draining crypto from US startups",
+    "description": "An FBI IC3 public service announcement dated Dec. 1 describes criminals posing as European venture capitalists who negotiate for months, then demand crypto collateral of at least 10% of the deal and steal it.",
     "category": "News",
-    "publishedDate": "2026-11-28",
-    "image": "/images/news/binancewithdrawals.jpg"
+    "publishedDate": "2026-12-03",
+    "image": "/images/news/fbiwarn.jpg"
   }
 ]

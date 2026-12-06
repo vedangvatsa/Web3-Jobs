@@ -192,7 +192,10 @@ test('the coordinator audits and publishes only ready article files plus the tru
   assert.equal(result.report.complete, false); assert.equal(result.report.publicationComplete, true);
   assert.deepEqual(result.report.counts, { published: 1, ready: 0, rejected: 0, deferred: 0, unreviewed: 1 });
   assert.deepEqual(h.audits, [['fee-vote']]); assert.equal(h.publications.length, 1);
-  assert.deepEqual(h.publications[0].files, ['content/news-research.json', 'content/articles/fee-vote.md', 'public/images/news/fee-vote.jpg']);
+  assert.deepEqual(h.publications[0].files, [
+    'content/news-research.json', 'content/articles/fee-vote.md', 'public/images/news/fee-vote.jpg',
+    'content/articles-index.json', 'content/latest-articles.json',
+  ]);
   const saved = h.publications[0].ledger;
   assert.equal(saved.runs[h.day].outcomes[h.id].status, 'published');
   assert.equal(saved.runs[h.day].outcomes[h.pendingId], undefined);

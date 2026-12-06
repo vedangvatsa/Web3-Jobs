@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { currentRun, loadResearch, writeReport, writeResearch } from './news-research.mjs';
 import { LEDGER_PATH, RESEARCH_DIR, finalizeResearch, researchReport, reportMarkdown } from './lib/news-research.mjs';
 import { pushNewsFiles } from './lib/news-publish.mjs';
@@ -35,6 +36,12 @@ export function publishNewsRun({ cwd = process.cwd(), dryRun = false, validate =
   const report = finalizeResearch(ledger, day, { validationErrors, allowBacklogPublication: publicationReady && ready.length > 0, now: publicationTime });
   const articlesChanged = report.publicationComplete && ready.length > 0;
   const files = [LEDGER_PATH, ...(articlesChanged ? draftPaths : [])];
+  if (articlesChanged) {
+    const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+    execFileSync(process.execPath, ['--import', 'tsx', path.join(repoRoot, 'scripts/generate-articles-index.ts')], { cwd, stdio: 'inherit' });
+    execFileSync(process.execPath, ['--import', 'tsx', path.join(repoRoot, 'scripts/generate-latest-articles.ts')], { cwd, stdio: 'inherit' });
+    files.push('content/articles-index.json', 'content/latest-articles.json');
+  }
   let sha;
   try {
     writeResearch(ledger, cwd); writeReport(ledger, day, cwd);
