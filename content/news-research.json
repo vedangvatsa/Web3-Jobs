@@ -251158,7 +251158,27 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T03:25:00.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "nsapause",
+      "draftProgress": {
+        "id": "ba89e557039f3cf4dc0b",
+        "day": "2026-12-06",
+        "articleSlug": "nsapause",
+        "note": "Read Bitcoin Magazine and heise; The Block 403. NYT primary still needs opening; draft not started.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:15:32.401Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a6007681f393275462cc": {
       "source": "Crypto Briefing",
