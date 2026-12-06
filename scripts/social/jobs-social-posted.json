@@ -234044,7 +234044,8 @@
       },
       "account": "channel:developers",
       "attemptId": "93ddebb3-7628-46d0-abc1-b05ab59787f9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbf3aa7cd8ac766a3c1494261fbb6b9f5528fe09b"
     }
   ]
 }
