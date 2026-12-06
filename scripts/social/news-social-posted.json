@@ -479,6 +479,26 @@
       "slot": "evening",
       "date": "2026-12-06",
       "queuedAt": "2026-12-06T14:08:25.856Z"
+    },
+    {
+      "slug": "cftcframework",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b158a0c0b3f568c37b8cfce",
+      "status": "queued",
+      "slot": "afternoon",
+      "date": "2026-12-06",
+      "queuedAt": "2026-12-06T16:15:08.184Z"
+    },
+    {
+      "slug": "cftcframework",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b158a0d0b3f568c37b8d02c",
+      "status": "queued",
+      "slot": "afternoon",
+      "date": "2026-12-06",
+      "queuedAt": "2026-12-06T16:15:08.184Z"
     }
   ]
 }
