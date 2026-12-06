@@ -252264,11 +252264,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "05df1dc19b2b4379eaba",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T17:31:26.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "duplicate",
+      "note": "The Defiant item covers the same Dec. 3 StarkWare Starknet L1 announcement already reported in content/articles/starknetvault.md (testnet target within 45 days, Q1 2027 mainnet). The Defiant page itself returned a Cloudflare challenge to WebFetch and curl; corroboration from Unchained, Onchainbeat and CoinStats search excerpts confirms the same event, which is already published as starknetvault.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:42:10.401Z",
+      "duplicateOf": "starknetvault",
+      "mergedInto": "ccca600bba5d740d85cc",
+      "lastReviewedDay": "2026-12-06"
     },
     "313f6d4f4ca3d2f11205": {
       "source": "The Defiant",
@@ -500539,6 +500551,20 @@
             }
           ],
           "reviewedAt": "2026-12-06T04:41:34.091Z"
+        },
+        "05df1dc19b2b4379eaba": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "The Defiant item covers the same Dec. 3 StarkWare Starknet L1 announcement already reported in content/articles/starknetvault.md (testnet target within 45 days, Q1 2027 mainnet). The Defiant page itself returned a Cloudflare challenge to WebFetch and curl; corroboration from Unchained, Onchainbeat and CoinStats search excerpts confirms the same event, which is already published as starknetvault.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:42:10.401Z",
+          "duplicateOf": "starknetvault",
+          "mergedInto": "ccca600bba5d740d85cc"
         }
       },
       "baselineSlugs": [
