@@ -252510,14 +252510,14 @@
         "id": "42289df1418f3b9504d4",
         "day": "2026-12-06",
         "articleSlug": "lidolend",
-        "note": "Sources listed are The Block and The Defiant only; neither fetched yet.",
+        "note": "The Block returned a Cloudflare challenge (403), not article text; The Defiant not yet attempted. No source read yet.",
         "sourceChecks": [
           {
             "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-            "outcome": "read"
+            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-06T04:16:15.110Z",
+        "updatedAt": "2026-12-06T04:16:37.916Z",
         "approved": false,
         "mustReview": true
       }
