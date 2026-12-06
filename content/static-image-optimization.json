@@ -2013,10 +2013,6 @@
       "sha256": "a028d031fa9d08c72377bb036e8acdd6654b9079dfdf137da8c8790101547785",
       "status": "optimized"
     },
-    "/events/india-luma-nyw6qigp-69f75f4d.webp": {
-      "sha256": "06ac2d6d9068d7bc26cd75d485c77b3423dc5c9fdfca7533ec370969ed56815f",
-      "status": "optimized"
-    },
     "/events/india-luma-tswdcctj-c612e9a8.webp": {
       "sha256": "1b4acd6f6d00f4b4b747e74196191a126942eeb488eb324ada02a81ad43be9c4",
       "status": "optimized"
@@ -4439,10 +4435,6 @@
     },
     "/events/luma-evt-bfz17fcvg4vfeou-e6a07e39.webp": {
       "sha256": "eb332ec92bb2076825063e09de2bef5c68d1c407a201345cdadc33bb585d16db",
-      "status": "optimized"
-    },
-    "/events/luma-evt-bgdtwgi0o8oylxo-9c3a1eb1.webp": {
-      "sha256": "faad216a0179bfddb466908b243e0fd4b0b12c9d27823dcee8f74126920dd7d5",
       "status": "optimized"
     },
     "/events/luma-evt-bgs0lr9okprodev-86c6d75d.webp": {
@@ -7277,10 +7269,6 @@
       "sha256": "719156f25df8530dffef273123d1f599f9afb4012ba326be65adc79dbac6a2e4",
       "status": "optimized"
     },
-    "/events/w3v-devcon-career-fair-26-11-06-0a416684.webp": {
-      "sha256": "fcd7bb229a1ad6adeac49ebfb2ac5d6f81de370b2cf06133fbe982d72bd080f1",
-      "status": "retained"
-    },
     "/events/w3v-devcon-ix-lisbon-1605836b.webp": {
       "sha256": "959e26fe138266cd3e5732f3674c30ed745b6e370802cfd362e2cfb3fb5bdb15",
       "status": "optimized"
@@ -7300,10 +7288,6 @@
     "/events/w3v-dwf-labs-haus-uae-edition-26-12-01-ca2661df.webp": {
       "sha256": "701f4c4e7f64b1163a1744de381589c953d31b3948877b3ea2f903b1ff15f104",
       "status": "optimized"
-    },
-    "/events/w3v-eip-hub-devcon-8-india-where-26-11-03-a9f302bc.webp": {
-      "sha256": "620a2ed4d4038cdf7e42aea3e1d35c720fe5b98b4475312589a447bbfbb210d1",
-      "status": "retained"
     },
     "/events/w3v-ethcc10-9ac3f815.webp": {
       "sha256": "fac93c3fa5f53087116053d5f333d58aba20d8c266c1bd75ec285da556968757",

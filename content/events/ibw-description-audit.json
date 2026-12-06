@@ -139,61 +139,6 @@
       ]
     },
     {
-      "id": "india-luma-nyw6qigp",
-      "slug": "sidequest-kulfi-ice-cream-hour",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 43,
-      "afterWords": 43,
-      "beforeSha256": "9084df6fa9c072c0dc69f02ce63e06ccafa25f73b4e75474240e5cacc17c3952",
-      "draftSha256": "9084df6fa9c072c0dc69f02ce63e06ccafa25f73b4e75474240e5cacc17c3952",
-      "afterSha256": "105e78af180e7490a0bac4fc4ae8ab3d6bbcacb251316bbf01338571e60b6a15",
-      "reason": "The direct event URL remains 404. The official calendar lists only Happy Hour, and the organizer website mentions afternoon ice cream only as a series activity. No event-specific replacement supports new dates, location or participation terms, so the exact current description is retained.",
-      "factsAdded": [],
-      "evidence": [
-        {
-          "url": "https://luma.com/nyw6qigp",
-          "fetchedAt": "2026-10-12T11:42:20.004Z",
-          "sha256": "9a8af3c16773a4d6c62232e51f30c8e6a1e609d0bce9622b616aee4b3eb44f3c",
-          "representation": "html",
-          "status": null,
-          "historical": true
-        },
-        {
-          "url": "https://luma.com/nyw6qigp",
-          "fetchedAt": "2026-10-15T08:48:33.165Z",
-          "sha256": "6dfa9d79d3dfffd1a4fb51bdd6dc77048663a36133a201fe794890c779b778cc",
-          "representation": "html",
-          "status": 404,
-          "historical": false
-        },
-        {
-          "url": "https://sidequest.interspace.zone/",
-          "fetchedAt": "2026-10-15T08:56:00.033Z",
-          "sha256": "831009df14ad3f24fc138c1ee04bffb51829e7fc9d55adb91348cfe5ce26fd25",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        },
-        {
-          "url": "https://luma.com/SidequestMumbai?k=c",
-          "fetchedAt": "2026-10-15T08:57:08.027Z",
-          "sha256": "2b9c1a6e29ebc690ec46b94ff13976bf9598bb7b868a68aa9063d85906a1e2b1",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The first receipt is the original October 12 successful verification retained in localEvent and content/events/current-catalog-audit.json. Today's event receipt is a 404; it must not replace the original descriptionSource timestamp as if the content had been reverified.",
-        "The October 14 prior audit also returned 404. Its /sidequest fallback was an unrelated New York calendar and supplies no Mumbai evidence.",
-        "Read the official site's public embedded Canva text. Its passport, general free-activity policy and deposits for unspecified capped activities do not establish new terms for this specific kulfi event.",
-        "localEvent and pendingEvent descriptions match exactly. No cancellation or new availability was inferred."
-      ],
-      "wordsAfter": 186
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "slug": "sidequest-explore-mumbai",
       "decision": "expanded",

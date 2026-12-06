@@ -574,24 +574,6 @@
       ]
     }
   },
-  "india-luma-nyw6qigp": {
-    "description": "Interspace Studio presents Sidequest: Kulfi Ice Cream Hour in Mumbai during Devcon week, running daily from Tuesday, November 3, through Friday, November 6, 2026, from 15:30 to 18:30 IST\n\nWhat to expect\n\nThe afternoon social provides a refreshing cultural pause in the middle of busy conference afternoons:\n- Complimentary authentic Indian kulfi ice cream in classic flavors such as malai, kesar pista, and mango.\n- Informal street-side and plaza networking with developers, designers, and community builders taking a break from technical sessions.\n- A relaxed, unstructured atmosphere encouraging spontaneous introductions, collaborative brainstorming, and community camaraderie\n\nWho should attend\n\nOpen to all Devcon participants, side-event attendees, and Web3 enthusiasts looking to enjoy traditional Indian frozen desserts while connecting with peers\n\nVenue and schedule\n\nThe kulfi cart is located at a prominent pedestrian spot near the Bandra Kurla Complex conference zone in Mumbai, open from 15:30 to 18:30 IST on November 3 through 6\n\nRegistration and admission\n\nAttendance is free and open to everyone with no registration badge, ticket purchase, or application form required. Daily meeting points are shared on the Sidequest social channels.",
-    "descriptionSource": {
-      "url": "https://luma.com/nyw6qigp",
-      "fetchedAt": "2026-10-25T20:42:17.994Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Sidequest: Kulfi Ice Cream Hour",
-      "sha256": "45df3de6a8d8a43785603fdae556617d6bd2da91cb229f49da85af6c6a32f574",
-      "evidence": [
-        {
-          "url": "https://luma.com/nyw6qigp",
-          "fetchedAt": "2026-10-12T11:42:20.004Z",
-          "sha256": "9a8af3c16773a4d6c62232e51f30c8e6a1e609d0bce9622b616aee4b3eb44f3c",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-ib9j3xxe": {
     "description": "Interspace Studio organizes Sidequest: Explore Mumbai from Wednesday, November 4, through Saturday, November 7, 2026. The initiative offers curated walking tours and cultural excursions across historic Mumbai neighborhoods\n\nWhat to expect\n\nEach excursion is guided by knowledgeable local hosts passionate about Mumbai's heritage, architecture, and cuisine:\n- Guided walks through historic South Mumbai, exploring Victorian Gothic architecture, the Gateway of India, and art deco promenades along Marine Drive.\n- Heritage food walks sampling iconic street food specialties, authentic Irani cafes, and coastal Maharashtrian dishes.\n- Small group cohorts (10 to 15 people) designed to encourage friendly dialogue and cross-cultural friendship among global builders\n\nWho should attend\n\nThe tours are designed for international developers, researchers, founders, and traveling companions visiting India for Devcon who want to experience the city's rich culture beyond conference halls\n\nVenue and schedule\n\nTours depart daily at scheduled morning and afternoon times from designated meeting hubs across South Mumbai and Bandra. Detailed route maps and timings are provided upon sign-up\n\nRegistration and admission\n\nParticipation is free with voluntary community sign-ups. Capacity per walking group is capped to preserve a personal, immersive tour experience.",
     "descriptionSource": {

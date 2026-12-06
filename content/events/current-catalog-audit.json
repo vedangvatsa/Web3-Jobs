@@ -150,23 +150,6 @@
       }
     },
     {
-      "id": "india-luma-nyw6qigp",
-      "oldSlug": "nyw6qigp",
-      "slug": "sidequest-kulfi-ice-cream-hour",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 147,
-      "characters": 282,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/nyw6qigp",
-        "fetchedAt": "2026-10-12T11:42:20.004Z",
-        "status": 200,
-        "sha256": "9a8af3c16773a4d6c62232e51f30c8e6a1e609d0bce9622b616aee4b3eb44f3c"
-      }
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "oldSlug": "ib9j3xxe",
       "slug": "sidequest-explore-mumbai",

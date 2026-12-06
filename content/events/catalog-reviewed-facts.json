@@ -150,52 +150,6 @@
       "method": "luma-page"
     }
   },
-  "india-luma-nyw6qigp": {
-    "name": "Sidequest: Kulfi Ice Cream Hour",
-    "startDate": "2026-11-03T10:00:00.000Z",
-    "endDate": "2026-11-06T13:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/nyw6qigp",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "venueName": "Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "coordinates": {
-      "latitude": 18.9582347,
-      "longitude": 72.8319514
-    },
-    "hosts": [
-      "Interspace Studio"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Sidequest Mumbai",
-      "url": "https://sidequest.interspace.zone/"
-    },
-    "price": "Free",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/nyw6qigp",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/nyw6qigp",
-      "eventId": "evt-gDuyYYoE2hJYziR",
-      "fetchedAt": "2026-10-12T11:42:20.004Z",
-      "method": "luma-page"
-    }
-  },
   "india-luma-ib9j3xxe": {
     "name": "Sidequest: Explore Mumbai",
     "startDate": "2026-11-03T23:00:00.000Z",

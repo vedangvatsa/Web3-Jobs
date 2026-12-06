@@ -184,26 +184,6 @@
       "candidates": []
     },
     {
-      "row": 43,
-      "date": "Nov-3 (Tue)",
-      "startTime": "20:30:00",
-      "endTime": "2:30:00",
-      "name": "EIP Hub (3-7 Nov)",
-      "organizer": "ECH Institute",
-      "category": "Networking",
-      "url": "https://luma.com/czi58jpe",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [],
-      "sourceMatches": [
-        {
-          "id": "w3v-eip-hub-devcon-8-india-where-26-11-03",
-          "file": "events-cache.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
       "row": 45,
       "date": "Nov-4 (Wed)",
       "startTime": "9:00:00",

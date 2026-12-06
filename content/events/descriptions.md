@@ -6912,40 +6912,6 @@ Featured Investors Include: Andreessen Horowitz (a16z), 1AM Gaming, 280 Capital,
 
 tech, SMB Investments Streetlife Ventures, SaaS Wealth Fund, Samsung Ventures, Sandbox, Sandbox Studios, Scope Ventures, Scrum Ventures, Shakti Capital, Shorewind Capital, Side Door Ventures, Singularity Capital, SmartGateVC, Software Growth Partners, Sonen Capital, Sony Ventures, Space Capital, Spatial Capital, Streetlife Ventures, Summit LP, Superstate, Syon Capital, TIRTA Ventures, TJC, TLS Dubai, TPG, Techstars, TenSquared Capital, Tencent, Tencent Games, Testnet, The Artemis Fund, Third Point Ventures, Tilden Capital Family Office, Touchdown Ventures, Transform Capital, Translink Capital, Tribe Capital, Tru Arrow Partners, Turan & Everle FO, UBS, Ulu Ventures, United Nations, VDOSH Ventures, VU Venture Fund, Valia Ventures, Verlinvest, Vesta Ventures, Vinthera, Void Venture Capital, Wadson Ventures, Walden Catalyst Ventures, Wells Fargo, Wilshire Lane Capital, Zahren Capital, aVenture, Alto Partners, and many more.
 
-<a id="event-aa73f4de20ca2f67"></a>
-
-## Sidequest: Kulfi Ice Cream Hour
-
-- Record: `india-luma-nyw6qigp`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-03T10:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/nyw6qigp>
-
-### About the event
-
-Interspace Studio presents Sidequest: Kulfi Ice Cream Hour in Mumbai during Devcon week, running daily from Tuesday, November 3, through Friday, November 6, 2026, from 15:30 to 18:30 IST
-
-### What to expect
-
-The afternoon social provides a refreshing cultural pause in the middle of busy conference afternoons:
-
-- Complimentary authentic Indian kulfi ice cream in classic flavors such as malai, kesar pista, and mango.
-- Informal street-side and plaza networking with developers, designers, and community builders taking a break from technical sessions.
-- A relaxed, unstructured atmosphere encouraging spontaneous introductions, collaborative brainstorming, and community camaraderie
-
-### Who should attend
-
-Open to all Devcon participants, side-event attendees, and Web3 enthusiasts looking to enjoy traditional Indian frozen desserts while connecting with peers
-
-Venue and schedule
-
-The kulfi cart is located at a prominent pedestrian spot near the Bandra Kurla Complex conference zone in Mumbai, open from 15:30 to 18:30 IST on November 3 through 6
-
-Registration and admission
-
-Attendance is free and open to everyone with no registration badge, ticket purchase, or application form required. Daily meeting points are shared on the Sidequest social channels.
-
 <a id="event-11efe893068c3b04"></a>
 
 ## Sidequest: Explore Mumbai
@@ -25227,18 +25193,6 @@ Applications are evaluated based on project traction, team background, and stage
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-a2bd1fe0d50e1b68"></a>
-
-## EIP Hub @ Devcon 8 India - Where Ethereum Standards Come Together
-
-- Record: `w3v-eip-hub-devcon-8-india-where-26-11-03`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-03T03:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/czi58jpe>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-9874d1fc32ae4895"></a>
 
 ## Your Crypto Data Problem, Solved in One Meeting \| Kryptos @ Devcon 8
@@ -25290,18 +25244,6 @@ A Bitcoin developer conference focused on transaction privacy, with talks and wo
 ### About the event
 
 Unchained Summit India takes place at Courtyard by Marriott Mumbai International Airport on November 5 and 6. Day one focuses on markets, finance and digital assets; day two covers Web3 infrastructure and emerging technology. Daily clock times have not been verified.
-
-<a id="event-443f3f602be96a36"></a>
-
-## Devcon Career Fair
-
-- Record: `w3v-devcon-career-fair-26-11-06`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T03:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://www.dev3pack.xyz/programs/career-fair>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-ecb7473faa8d8599"></a>
 
@@ -25372,18 +25314,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-06T09:00:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/auho5m0c>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b80a3e4b8222fc25"></a>
-
-## Let’s Study Bitcoin In English With Kimchi!!
-
-- Record: `luma-evt-BgdtWgi0O8Oylxo`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T10:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/wp7f0oap>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -38304,6 +38234,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-08e01ca3bca75bcd"></a>
+
+## Maker Basics: Soldering & Electronics
+
+- Record: `luma-evt-khQ8KL5Rj5j3N8K`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-07T15:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/j63yhcyx>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-61409ce3600d4d53"></a>
 
 ## Trust Circle: The Future Of Global Wealth co-hosted by Plasma
@@ -38999,6 +38941,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-08T16:30:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/qajh67gn>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b1d9ca014f88ce87"></a>
+
+## BBK x Senatsverwaltung Berlin
+
+- Record: `luma-evt-95B7P2SNcqzvSmM`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08T17:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/nxylhgm5>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -44333,6 +44287,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8676db64e56480f4"></a>
+
+## Digital Assets Week USA 2027
+
+- Record: `w3v-digital-assets-week-usa-27-05-15`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-15T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://daweek.org/usa/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e4562a2707ff8b43"></a>
 
 ## Dutch Blockchain Week 2027
@@ -44342,6 +44308,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-05-17T00:00:00.000+00:00
 - Description: Unverified stored copy
 - Original page: <https://dev.events/conferences/dutch-blockchain-week-2027-5ktwo30e>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a6fdf6c46c9ff13f"></a>
+
+## Dutch Blockchain Week 2027
+
+- Record: `w3v-dutch-blockchain-week-27-05-17`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-17T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://dutchblockchainweek.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -44370,6 +44348,54 @@ The conference unites professionals from digital asset exchanges, traditional ba
 - **Institutional Custody & DeFi Infrastructure:** MPC wallets, institutional staking, and verifiable security audits.
 - **Web3 Enterprise Innovation:** Supply chain tracing, decentralized identity (DID), and digital product passports across European industries.
 
+<a id="event-33a942c0537a1f63"></a>
+
+## Blockstories Horizon 2027: Milan Summit
+
+- Record: `w3v-blockstories-horizon-milan-summit-27-05-19`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-19T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-iqkp>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-16b66b8a242156c5"></a>
+
+## Milano Blockchain Week 2027
+
+- Record: `w3v-milano-blockchain-week-27-05-20`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-20T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://milanoblockchainweek.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d108f8820b2ffdd9"></a>
+
+## AIBC World 2027
+
+- Record: `w3v-aibc-world-27-05-24`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-24T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://aibc.world/rome/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3f6df5b877a81089"></a>
+
+## Blockstories Horizon 2027: Stockholm Summit
+
+- Record: `w3v-blockstories-horizon-stockholm-summit-27-05-25`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-25T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-ek22>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-635ae9eb57c000a8"></a>
 
 ## Crypto Valley Conference 2027
@@ -44391,6 +44417,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-05-26T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://nordicblockchain.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0299ca8b7c1ac90a"></a>
+
+## 9th Nordic Blockchain Conference 2027
+
+- Record: `w3v-nordic-blockchain-conference-27-05-26`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-26T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.nordicblockchain.com/conference-2027>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -44456,6 +44494,18 @@ This listing reflects the organizer's published information for NFC Summit 2027 
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-c9a09c579e30edb8"></a>
+
+## Unchained Summit Vietnam 2027
+
+- Record: `w3v-unchained-summit-vietnam-27-05-27`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-27T02:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://unchainedsummit.com/vietnam/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9813b78a5d94c0c1"></a>
 
 ## Adopting Bitcoin Arnhem 2027
@@ -44494,6 +44544,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-1631394d1b555311"></a>
+
+## ETHPrague 2027
+
+- Record: `w3v-ethprague-27-05-28`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-28T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://ethprague.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e2a1c20a7ae58165"></a>
+
+## IEEE International Conference on Blockchain and Cryptocurrency 2027
+
+- Record: `w3v-ieee-international-conference-blockchain-cryptocurrency-27-05-31`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-31T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.comsoc.org/conferences-events/ieee-international-conference-blockchain-and-cryptocurrency-2027>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0b44ae9270246f83"></a>
 
 ## Proof of Talk Paris 2027
@@ -44518,6 +44592,54 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-1058511b983e92c4"></a>
+
+## Vienna Blockchain Week 2027
+
+- Record: `w3v-vienna-blockchain-week-27-06-02`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-06-02T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://viennablockchainweek.org/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b1fcf881c923156f"></a>
+
+## Crypto Valley Conference
+
+- Record: `w3v-crypto-valley-conference-27-06-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-06-03T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://cryptovalleyconference.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d0c12ce7cc21c4de"></a>
+
+## SNB-CIF Conference on Cryptoassets and Financial Innovation
+
+- Record: `w3v-snb-cif-conference-cryptoassets-financial-innovation-27-06-04`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-06-04T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.snb.ch/de/services-events/events/scientific-conferences/snb_cif_conference/sem_2027_06_04>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-689b2a7d58c7d351"></a>
+
+## Blockstories Horizon 2027: Amsterdam Summit
+
+- Record: `w3v-blockstories-horizon-amsterdam-summit-27-06-07`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-06-07T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-ga7o>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a87bbae9234017fe"></a>
 
 ## Istanbul Blockchain Week 2027
@@ -44527,6 +44649,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-06-08T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://istanbulblockchainweek.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-647891543c96dcea"></a>
+
+## Money20/20 Europe
+
+- Record: `w3v-money20-20-europe-27-06-08`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-06-08T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://europe.money2020.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

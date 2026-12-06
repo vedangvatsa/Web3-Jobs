@@ -87,17 +87,6 @@
       "descriptionSha256": "cc123586bc45f98b76557c12462c8f3448215634d5ec7939a8b6c2bc6060b41a"
     },
     {
-      "id": "india-luma-nyw6qigp",
-      "slug": "sidequest-kulfi-ice-cream-hour",
-      "aliases": [
-        "nyw6qigp"
-      ],
-      "startDate": "2026-11-03T10:00:00.000Z",
-      "endDate": "2026-11-06T13:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "9084df6fa9c072c0dc69f02ce63e06ccafa25f73b4e75474240e5cacc17c3952"
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "slug": "sidequest-explore-mumbai",
       "aliases": [

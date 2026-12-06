@@ -26,28 +26,6 @@
   "lumaPrimaryPages": 46,
   "records": [
     {
-      "url": "https://luma.com/nyw6qigp",
-      "eventId": "evt-gDuyYYoE2hJYziR",
-      "status": "added",
-      "ids": [
-        "india-luma-nyw6qigp"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T10:00:00.000Z",
-      "endDate": "2026-11-06T13:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:39.353Z",
-      "published": [
-        {
-          "id": "india-luma-nyw6qigp",
-          "slug": "nyw6qigp"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/ib9j3xxe",
       "eventId": "evt-3RfkcjQcfrtCQtQ",
       "status": "added",
@@ -322,14 +300,7 @@
         "ibw-official-unchained-summit-day-2-11-06",
         "w3v-unchained-summit-india-26-11-05"
       ],
-      "before": [
-        {
-          "id": "ibw-official-unchained-summit-day-2-11-06",
-          "slug": "usd2",
-          "startDate": "2026-11-06T10:00:00+05:30",
-          "endDate": "2026-11-06T19:00:00+05:30"
-        }
-      ],
+      "before": [],
       "startDate": "2026-11-05",
       "endDate": "2026-11-06",
       "timezone": "Asia/Kolkata",
@@ -388,10 +359,6 @@
         "slug": "jb4zsel1"
       },
       {
-        "id": "india-luma-nyw6qigp",
-        "slug": "nyw6qigp"
-      },
-      {
         "id": "india-luma-ib9j3xxe",
         "slug": "ib9j3xxe"
       },
@@ -425,27 +392,6 @@
       "published": 17,
       "excluded": 2,
       "members": [
-        {
-          "entryId": "calev-jBSmYo9A1WcYiJd",
-          "url": "https://luma.com/nyw6qigp",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-nyw6qigp",
-              "slug": "nyw6qigp"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-zRkW1LTU2YMhmWA",
-          "url": "https://luma.com/czi58jpe",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [],
-          "existedBefore": true
-        },
         {
           "entryId": "calev-rK6wq4DtHACX0qI",
           "url": "https://luma.com/ib9j3xxe",
@@ -558,27 +504,6 @@
               "slug": "devcon"
             }
           ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-OATQxPtMn3NMcF5",
-          "url": "https://luma.com/nyw6qigp",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-nyw6qigp",
-              "slug": "nyw6qigp"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-Kpj5DTadDgTbTfy",
-          "url": "https://luma.com/czi58jpe",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [],
           "existedBefore": true
         },
         {

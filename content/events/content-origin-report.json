@@ -101,19 +101,6 @@
       ]
     },
     {
-      "id": "india-luma-nyw6qigp",
-      "slug": "nyw6qigp",
-      "name": "Sidequest: Kulfi Ice Cream Hour",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/nyw6qigp",
-        "fetchedAt": "2026-10-11T18:38:39.353Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "slug": "ib9j3xxe",
       "name": "Sidequest: Explore Mumbai",
