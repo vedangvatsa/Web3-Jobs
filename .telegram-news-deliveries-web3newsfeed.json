@@ -1684,7 +1684,7 @@
     "sentAt": "2026-12-06T03:42:35.295Z"
   },
   "071ac223-952c-4445-9eac-88221c11fec3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:37:39.166Z",
     "stories": [
       {
@@ -1712,6 +1712,8 @@
         "originalTitle": "Kim Yo Jong Rejects FBI Blame in the Binance Hack"
       }
     ],
-    "slotKey": "2026-12-06:afternoon"
+    "slotKey": "2026-12-06:afternoon",
+    "messageId": 65877,
+    "sentAt": "2026-12-06T13:37:48.756Z"
   }
 }

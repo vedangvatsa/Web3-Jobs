@@ -149,6 +149,9 @@
   "https://hashtagweb3.com/tetherbtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/njstaking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+  "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/vaneckgemini?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -449,6 +452,12 @@
   "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty",
   "Fidelity Files for NEAR and Hyperliquid ETFs",
   "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+  "Bitcoin developers plan post-quantum security proposals by January 2027",
+  "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
+  "VanEck Terminates Gemini Custody Agreements for Three Crypto ETFs",
+  "VanEck to end Gemini custody and clearing agreements for three crypto ETFs",
+  "North Korea Rejects FBI Blame for Binance Hack",
+  "Kim Yo Jong Rejects FBI Blame in the Binance Hack",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -598,5 +607,8 @@
   "fp:46m|access|account|balanc|can|dat|enabl|exchang|hack|later",
   "fp:000|about150|ardoino|ceo|holding150|indicat|owns50|paolo|quarter|reserv",
   "fp:against|ceas|coinbas|desist|dollar|drop|exchang|fin|fiv|jersey",
-  "fp:application|asset|etf|fidelity|fil|giant|hyperliquid|lineup|manager|near"
+  "fp:application|asset|etf|fidelity|fil|giant|hyperliquid|lineup|manager|near",
+  "fp:corallo|december3|end|focus|includ|january|january2027|main|matt|nam",
+  "fp:activ|agreement|around|chang|clear|coinbas|custodian|custody|effect|end",
+  "fp:allegation|binanc|blam|breach|deni|fbi|hack|jong|kim|korea"
 ]
