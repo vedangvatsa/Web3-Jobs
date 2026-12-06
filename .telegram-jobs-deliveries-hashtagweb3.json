@@ -6681,5 +6681,122 @@
     "slotKey": "2026-12-05:evening",
     "messageId": 156659,
     "sentAt": "2026-12-05T22:16:35.667Z"
+  },
+  "be963c61-bb05-42e2-bdbc-27107619b629": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T03:37:20.411Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8012601003",
+          "title": "Fraud Risk Strategy Expert",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8012601003",
+          "date": "2026-11-13T03:06:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "frse"
+        },
+        "key": "8012601003",
+        "slug": "frse",
+        "url": "https://hashtagweb3.com/frse?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Fraud Risk Strategy Expert"
+      },
+      {
+        "snapshot": {
+          "id": "170b6cbf-5f77-4c83-9243-82bb7dd86610",
+          "title": "Product Marketing Manager",
+          "company": "Matter Labs",
+          "link": "https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610",
+          "date": "2026-11-26T15:32:02.132+00:00",
+          "source": "Ashby: Matter Labs [matter-labs]",
+          "location": "Remote (United States)",
+          "department": "Go-To Market",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "applyUrl": "https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610/application",
+          "slug": "pm349",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "170b6cbf-5f77-4c83-9243-82bb7dd86610",
+        "slug": "pm349",
+        "url": "https://hashtagweb3.com/pm349?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Matter Labs",
+        "title": "Product Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8443661",
+          "title": "Director of Treasury Investments & Stablecoin",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8443661?gh_jid=8443661",
+          "date": "2026-12-03T18:21:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "New York, NY, United States",
+          "department": "Finance",
+          "active": true,
+          "salary": "$208k – $260k/yr",
+          "dateVerified": true,
+          "slug": "dtis"
+        },
+        "key": "8443661",
+        "slug": "dtis",
+        "url": "https://hashtagweb3.com/dtis?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Director of Treasury Investments & Stablecoin"
+      },
+      {
+        "snapshot": {
+          "id": "4010002201",
+          "title": "Senior AI Solutions Engineer (AI Agents)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010002201",
+          "date": "2026-11-25T06:12:47-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "AI Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng882"
+        },
+        "key": "4010002201",
+        "slug": "eng882",
+        "url": "https://hashtagweb3.com/eng882?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior AI Solutions Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8360001",
+          "title": "Software Engineering Intern - Waterloo University - Winter Session",
+          "company": "Brave",
+          "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+          "date": "2026-11-06T14:21:56-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Brave [brave]",
+          "location": "Canada",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng724"
+        },
+        "key": "8360001",
+        "slug": "eng724",
+        "url": "https://hashtagweb3.com/eng724?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Brave",
+        "title": "Software Engineering Intern"
+      }
+    ],
+    "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/frse?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Risk Strategy Expert</a>\n- Matter Labs is hiring <a href=\"https://hashtagweb3.com/pm349?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Marketing Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/dtis?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Treasury Investments &amp; Stablecoin</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/eng882?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior AI Solutions Engineer</a>\n- Brave is hiring <a href=\"https://hashtagweb3.com/eng724?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineering Intern</a>",
+    "slotKey": "2026-12-06:morning"
   }
 }
