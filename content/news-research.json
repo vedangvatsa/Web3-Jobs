@@ -249321,9 +249321,9 @@
         "The Defiant"
       ],
       "id": "5b63ae03cda1f00ff111",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T04:53:55.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "ripplexrp",
@@ -249345,7 +249345,27 @@
         "updatedAt": "2026-12-06T02:30:39.286Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "source-blocked",
+      "note": "CoinDesk's own Ripple story returned HTTP 429 again on a direct fetch, and the alternate Defiant report of the same Ripple 2027 priority announcement returned HTTP 403. The earlier-read Cointelegraph multi-protocol piece covers Solana, Injective, Zcash and NEAR timelines but does not report Ripple's own 2027 priority announcement, so no Ripple-specific fact is verified yet and no draft was started.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:55:46.363Z",
+      "retrySearches": [
+        "Find a readable second outlet besides Cointelegraph reporting Ripple's XRP Ledger post-quantum priority announcement of Dec. 4, 2026 with its stated 2027 timeline",
+        "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target",
+        "Retry the CoinDesk and The Defiant URLs after any Retry-After time, within the existing verification window"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "b6d32c49d8e0d5785e57": {
       "source": "CryptoSlate",
@@ -249472,9 +249492,9 @@
         "Bankless"
       ],
       "id": "7aa4bac2fdb4faf45e01",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T02:30:00.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "bisdollar",
@@ -249492,7 +249512,27 @@
         "updatedAt": "2026-12-06T02:25:59.893Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "source-blocked",
+      "note": "Bankless's account of the Dec. 3 BIS Bulletin was read earlier in this run, but the BeInCrypto coverage returned HTTP 403 and the CoinDesk report returned HTTP 429 on direct fetch, so a second independent readable source and the primary BIS bulletin were not opened; no draft was started.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/bis-stablecoins-dollar-pipeline-tether-index/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:55:46.363Z",
+      "retrySearches": [
+        "Find the primary BIS Bulletin or BIS working paper by Ahmed and Aldasoro on stablecoin demand lowering T-bill yields and lifting the dollar, published around Dec. 3, 2026",
+        "Find a second independent readable outlet besides Bankless confirming the BIS stablecoin T-bill yield and dollar findings",
+        "Retry the BeInCrypto and CoinDesk URLs after any Retry-After time, within the existing verification window"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "28271ac0d74ebe353015": {
       "source": "CryptoSlate",
@@ -499879,6 +499919,48 @@
           ],
           "reviewedAt": "2026-12-06T03:54:34.872Z",
           "articleSlug": "corepqc"
+        },
+        "5b63ae03cda1f00ff111": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "CoinDesk's own Ripple story returned HTTP 429 again on a direct fetch, and the alternate Defiant report of the same Ripple 2027 priority announcement returned HTTP 403. The earlier-read Cointelegraph multi-protocol piece covers Solana, Injective, Zcash and NEAR timelines but does not report Ripple's own 2027 priority announcement, so no Ripple-specific fact is verified yet and no draft was started.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:55:46.363Z",
+          "retrySearches": [
+            "Find a readable second outlet besides Cointelegraph reporting Ripple's XRP Ledger post-quantum priority announcement of Dec. 4, 2026 with its stated 2027 timeline",
+            "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target",
+            "Retry the CoinDesk and The Defiant URLs after any Retry-After time, within the existing verification window"
+          ]
+        },
+        "7aa4bac2fdb4faf45e01": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Bankless's account of the Dec. 3 BIS Bulletin was read earlier in this run, but the BeInCrypto coverage returned HTTP 403 and the CoinDesk report returned HTTP 429 on direct fetch, so a second independent readable source and the primary BIS bulletin were not opened; no draft was started.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/bis-stablecoins-dollar-pipeline-tether-index/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:55:46.363Z",
+          "retrySearches": [
+            "Find the primary BIS Bulletin or BIS working paper by Ahmed and Aldasoro on stablecoin demand lowering T-bill yields and lifting the dollar, published around Dec. 3, 2026",
+            "Find a second independent readable outlet besides Bankless confirming the BIS stablecoin T-bill yield and dollar findings",
+            "Retry the BeInCrypto and CoinDesk URLs after any Retry-After time, within the existing verification window"
+          ]
         }
       },
       "baselineSlugs": [
