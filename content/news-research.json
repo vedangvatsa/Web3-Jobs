@@ -249785,9 +249785,9 @@
         "The Defiant"
       ],
       "id": "30921026eedf1a9743a7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-06T21:42:27.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "corepqc",
@@ -249811,7 +249811,7 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Re-reviewed the restored draft against the editorial guide: re-read Bitcoin Magazine's Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, no concrete attacks) and Crypto Briefing's Dec. 3 report (Corallo statement, Script support and new output type, Dec. 2 US government findings) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "note": "Re-read Bitcoin Magazine Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, Armstrong Code Red) and Crypto Briefing Dec. 3 report (Corallo statement, Script support and new output type, SLH-DSA advice, Dec. 2 US government findings); both match the restored draft. Restored draft and hero image from recovery; quality and formatting audits clean for this file; 660 words; both outbound links HTTP 200; image 305KB; slug unowned; no duplicate coverage in content/articles.",
       "sourceChecks": [
         {
           "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
@@ -249822,7 +249822,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T03:54:34.872Z",
+      "reviewedAt": "2026-12-06T12:28:53.194Z",
       "lastReviewedDay": "2026-12-06"
     },
     "68402eb6b69b230c3655": {
@@ -501210,6 +501210,23 @@
             "Find independent reporting confirming the event in: CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "30921026eedf1a9743a7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read Bitcoin Magazine Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, Armstrong Code Red) and Crypto Briefing Dec. 3 report (Corallo statement, Script support and new output type, SLH-DSA advice, Dec. 2 US government findings); both match the restored draft. Restored draft and hero image from recovery; quality and formatting audits clean for this file; 660 words; both outbound links HTTP 200; image 305KB; slug unowned; no duplicate coverage in content/articles.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:28:53.194Z",
+          "articleSlug": "corepqc"
         }
       },
       "baselineSlugs": [
