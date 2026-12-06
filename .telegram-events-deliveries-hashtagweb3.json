@@ -2663,5 +2663,48 @@
     "slotKey": "2026-12-05:evening",
     "messageId": 156660,
     "sentAt": "2026-12-05T22:16:41.328Z"
+  },
+  "1b41e481-0fdb-4ed0-ac5d-ee2803f6011d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T03:36:59.410Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-digital-asset-yield-summit-zurich",
+        "slug": "digital-asset-yield-summit-zurich-opfikon",
+        "name": "Digital Asset Yield Summit Zurich 2027",
+        "startDate": "2027-01-18T09:00:00.000Z",
+        "keys": [
+          "premier-digital-asset-yield-summit-zurich",
+          "page:digital-asset-yield-summit-zurich-opfikon:2027-01-18",
+          "event:digitalassetyieldsummitzurich2027:2027-01-18:opfikon"
+        ]
+      },
+      {
+        "id": "premier-web3-hub-davos",
+        "slug": "web3-hub-davos-2027",
+        "name": "WEB3 HUB DAVOS 2027",
+        "startDate": "2027-01-18T13:38:00.000Z",
+        "keys": [
+          "premier-web3-hub-davos",
+          "page:web3-hub-davos-2027:2027-01-18",
+          "event:web3hubdavos2027:2027-01-18:davos"
+        ]
+      },
+      {
+        "id": "premier-pyth-davos-finance-elevated",
+        "slug": "pyth-davos-finance-elevated-2027",
+        "name": "Pyth at Davos Finance Elevated",
+        "startDate": "2027-01-20T14:00:00.000Z",
+        "keys": [
+          "premier-pyth-davos-finance-elevated",
+          "page:pyth-davos-finance-elevated-2027:2027-01-20",
+          "luma-url:/pyth-a5m7",
+          "event:pythatdavosfinanceelevated:2027-01-20:davos"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-06:morning"
   }
 }
