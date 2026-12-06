@@ -152,6 +152,8 @@
   "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/vaneckgemini?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -458,6 +460,10 @@
   "VanEck to end Gemini custody and clearing agreements for three crypto ETFs",
   "North Korea Rejects FBI Blame for Binance Hack",
   "Kim Yo Jong Rejects FBI Blame in the Binance Hack",
+  "Bithumb says October security breach lasted 15 days",
+  "Bithumb says October breach ran 15 days and exposed passports and wallet addresses",
+  "CFTC Allows Stock Perpetual Futures Trading Amid Legal Challenge",
+  "CFTC clears stock perpetual futures as an industry group sues to stop them",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -610,5 +616,7 @@
   "fp:application|asset|etf|fidelity|fil|giant|hyperliquid|lineup|manager|near",
   "fp:corallo|december3|end|focus|includ|january|january2027|main|matt|nam",
   "fp:activ|agreement|around|chang|clear|coinbas|custodian|custody|effect|end",
-  "fp:allegation|binanc|blam|breach|deni|fbi|hack|jong|kim|korea"
+  "fp:allegation|binanc|blam|breach|deni|fbi|hack|jong|kim|korea",
+  "fp:address|bithumb|breach|category|cryptocurrency|day|exchang|expos|includ|intruder",
+  "fp:allianc|allow|began|bid|capital|cftc|challeng|clear|emergency|futur"
 ]

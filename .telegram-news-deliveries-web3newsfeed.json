@@ -1717,7 +1717,7 @@
     "sentAt": "2026-12-06T13:37:48.756Z"
   },
   "5aff1741-1b1d-4d33-a2b3-e86ed6357650": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:45:54.068Z",
     "stories": [
       {
@@ -1737,6 +1737,8 @@
         "originalTitle": "CFTC clears stock perpetual futures as an industry group sues to stop them"
       }
     ],
-    "slotKey": "2026-12-06:evening"
+    "slotKey": "2026-12-06:evening",
+    "messageId": 65878,
+    "sentAt": "2026-12-06T13:45:56.905Z"
   }
 }
