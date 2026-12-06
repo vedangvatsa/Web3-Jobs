@@ -232860,7 +232860,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "1c2df6ec-e4a4-46e5-baf1-6776b6586fe3",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b157146b4760ec00e89f890"
     }
   ]
 }
