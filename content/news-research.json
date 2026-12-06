@@ -252097,7 +252097,27 @@
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
       "lastReviewedDay": "2026-12-04",
-      "nextReviewDate": "2026-12-05"
+      "nextReviewDate": "2026-12-05",
+      "articleSlug": "kalshimarketing",
+      "draftProgress": {
+        "id": "10f2cf6559c8f938fe01",
+        "day": "2026-12-06",
+        "articleSlug": "kalshimarketing",
+        "note": "BeInCrypto still 403; CNBC read on the Dec 3 CFTC proposal; CFTC primary doc located but not yet opened.",
+        "sourceChecks": [
+          {
+            "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:15:58.033Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "05df1dc19b2b4379eaba": {
       "source": "The Defiant",
