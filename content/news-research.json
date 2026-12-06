@@ -251180,9 +251180,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "ba89e557039f3cf4dc0b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T03:25:00.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "nsapause",
@@ -251212,7 +251212,33 @@
         "updatedAt": "2026-12-06T04:21:52.937Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Bitcoin Magazine, heise online and Cybernews in full; NYT primary and The Block returned 403. Verified the reported pause request, the FT confirmation, the Whitehouse quote, the RSA-2048 detail, the briefed-company list, bitcoin's secp256k1 exposure and Cloudflare's 2027 deadline across the three readable outlets. Draft nsapause.md passes quality and formatting audits; hero image compressed to 270KB; all four outbound links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:24:13.286Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "a6007681f393275462cc": {
       "source": "Crypto Briefing",
@@ -500245,6 +500271,35 @@
           ],
           "reviewedAt": "2026-12-06T04:20:00.701Z",
           "articleSlug": "omsbase"
+        },
+        "ba89e557039f3cf4dc0b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine, heise online and Cybernews in full; NYT primary and The Block returned 403. Verified the reported pause request, the FT confirmation, the Whitehouse quote, the RSA-2048 detail, the briefed-company list, bitcoin's secp256k1 exposure and Cloudflare's 2027 deadline across the three readable outlets. Draft nsapause.md passes quality and formatting audits; hero image compressed to 270KB; all four outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:24:13.286Z",
+          "articleSlug": "nsapause"
         }
       },
       "baselineSlugs": [
