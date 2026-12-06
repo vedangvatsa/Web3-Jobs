@@ -254439,8 +254439,9 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "786d366f-c4c4-4908-8f8f-288a188a00c0",
-      "verification": "pending",
-      "postId": "6b14b780917a597feb76d551"
+      "verification": "verified",
+      "postId": "6b14b780917a597feb76d551",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535150310038831104"
     }
   ]
 }
