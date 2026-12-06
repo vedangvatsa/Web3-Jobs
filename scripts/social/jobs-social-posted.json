@@ -233419,6 +233419,40 @@
       "attemptId": "28811bb7-5a8f-42e8-8172-66ab64e8fefa",
       "verification": "verified",
       "postId": "0x1271230b1035adfb0695df26157d3c495971328c"
+    },
+    {
+      "slug": "mkt187",
+      "company": "Block",
+      "title": "Square Content Marketing Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T16:16:12.746Z",
+      "expectedText": "Block is hiring Square Content Marketing Manager\n\nhttps://hashtagweb3.com/mkt187/fc",
+      "snapshot": {
+        "id": "5491913008",
+        "title": "Square Content Marketing Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5491913008?gh_jid=5491913008",
+        "date": "2026-11-24T14:30:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Melbourne, Australia",
+        "department": "20210 S&M - Marketing - Square Integrated Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt187"
+      },
+      "payload": {
+        "text": "Block is hiring Square Content Marketing Manager\n\nhttps://hashtagweb3.com/mkt187/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt187/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "56d2d668-7eb4-4959-9453-5343bc51d067",
+      "verification": "creating"
     }
   ]
 }
