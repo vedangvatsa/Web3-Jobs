@@ -255105,7 +255105,8 @@
       },
       "account": "channel:product",
       "attemptId": "3b1ea6c1-a1c0-4707-8413-cbe298bc62ff",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8e6f29448cdb7423017c8863b54cd451310803a3"
     }
   ]
 }
