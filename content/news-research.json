@@ -252594,9 +252594,9 @@
         "The Defiant"
       ],
       "id": "42289df1418f3b9504d4",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T14:00:00.000Z",
       "lastSeenAt": "2026-12-04T04:57:05.467Z",
       "articleSlug": "lidolend",
@@ -252614,7 +252614,26 @@
         "updatedAt": "2026-12-06T04:16:37.916Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "source-blocked",
+      "note": "The Block URL returns a Cloudflare 403 challenge and The Defiant article URL also returned 403 on a direct GET with the source-readiness User-Agent. No source text could be opened this round.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/lido-launches-lending-with-checks-for-stolen-collateral",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:34:39.244Z",
+      "retrySearches": [
+        "Find a readable independent report on Lido's Dec 3 2026 lending launch with stolen-funds collateral checks, or a Lido primary announcement",
+        "Retry The Block and The Defiant URLs after any Retry-After window"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "dd065d9b494a058d948b": {
       "source": "The Defiant",
@@ -500351,6 +500370,26 @@
           ],
           "reviewedAt": "2026-12-06T04:34:20.204Z",
           "articleSlug": "upbitresign"
+        },
+        "42289df1418f3b9504d4": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The Block URL returns a Cloudflare 403 challenge and The Defiant article URL also returned 403 on a direct GET with the source-readiness User-Agent. No source text could be opened this round.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/lido-launches-lending-with-checks-for-stolen-collateral",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:34:39.244Z",
+          "retrySearches": [
+            "Find a readable independent report on Lido's Dec 3 2026 lending launch with stolen-funds collateral checks, or a Lido primary announcement",
+            "Retry The Block and The Defiant URLs after any Retry-After window"
+          ]
         }
       },
       "baselineSlugs": [
