@@ -249885,28 +249885,28 @@
       "id": "9bd4a931d3bbccde75a9",
       "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T17:56:30.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles\": https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Read Bitcoin Magazine's Adam Back interview (rumors 'speculative and confused', January drafts for quantum-ready addresses, nine-developer pledge), which covers one leader's reassurance. The Block's original roundup of CZ, Saylor and other leaders still returns HTTP 403/JS challenge, so the named multi-leader claim cannot be verified yet.",
       "sourceChecks": [
         {
+          "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+          "outcome": "read"
+        },
+        {
           "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-04T04:57:27.723Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-04T04:57:34.104Z",
+      "reviewedAt": "2026-12-06T02:25:07.153Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: ‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-        "Find independent reporting confirming the event in: ‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Find readable coverage of CZ and Michael Saylor dismissing post-quantum bitcoin fears on Dec. 3, 2026, with their quoted remarks",
+        "Find a readable mirror or alternate outlet covering the same multi-leader post-quantum pushback as bitcoin fell below 0,000"
       ],
-      "lastReviewedDay": "2026-12-04",
-      "nextReviewDate": "2026-12-05"
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "96fbe35fdcda0951f6d7": {
       "source": "BeInCrypto",
@@ -499445,6 +499445,26 @@
             }
           ],
           "reviewedAt": "2026-12-06T02:25:01.632Z"
+        },
+        "9bd4a931d3bbccde75a9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Bitcoin Magazine's Adam Back interview (rumors 'speculative and confused', January drafts for quantum-ready addresses, nine-developer pledge), which covers one leader's reassurance. The Block's original roundup of CZ, Saylor and other leaders still returns HTTP 403/JS challenge, so the named multi-leader claim cannot be verified yet.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:25:07.153Z",
+          "retrySearches": [
+            "Find readable coverage of CZ and Michael Saylor dismissing post-quantum bitcoin fears on Dec. 3, 2026, with their quoted remarks",
+            "Find a readable mirror or alternate outlet covering the same multi-leader post-quantum pushback as bitcoin fell below 0,000"
+          ]
         }
       },
       "baselineSlugs": [
