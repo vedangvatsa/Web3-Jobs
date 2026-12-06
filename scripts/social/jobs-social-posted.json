@@ -255179,6 +255179,47 @@
       "attemptId": "e5b95d99-c667-4ce2-ab8b-ecfe7cd8f7a5",
       "verification": "verified",
       "postId": "0x70f50c5c7f781c734ba9925a1250e92327cf6986"
+    },
+    {
+      "slug": "sls514",
+      "company": "Ramp",
+      "title": "Account Executive, Stack",
+      "platform": "linkedin",
+      "postedAt": "2026-12-06T03:38:15.647Z",
+      "expectedText": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/li",
+      "snapshot": {
+        "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "title": "Account Executive, Stack",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "date": "2026-11-20T01:04:32.067+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls514"
+      },
+      "payload": {
+        "text": "Ramp is hiring Account Executive, Stack: https://hashtagweb3.com/sls514/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls514/li",
+          "title": "Account Executive, Stack at Ramp | Hashtag Web3",
+          "description": "Join Ramp as Account Executive, Stack. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls514.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "c1fe8e07-7994-4932-99c5-6173c15dfa1e",
+      "verification": "creating"
     }
   ]
 }
