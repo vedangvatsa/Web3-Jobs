@@ -6918,7 +6918,7 @@
     "sentAt": "2026-12-06T13:34:13.948Z"
   },
   "15005465-252d-4b09-b07c-06a55b1777cf": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:44:41.125Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7032,6 +7032,8 @@
       }
     ],
     "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/cmp208?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Compliance Lead</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/cou2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- CoinGecko is hiring <a href=\"https://hashtagweb3.com/apel?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior API Partnerships Executive</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/ops218?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Operations, Payments EMEA</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/eng697?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Engineering Intern</a>",
-    "slotKey": "2026-12-06:evening"
+    "slotKey": "2026-12-06:evening",
+    "messageId": 156669,
+    "sentAt": "2026-12-06T13:44:43.867Z"
   }
 }
