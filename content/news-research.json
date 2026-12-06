@@ -244726,11 +244726,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "1c427e2a23f93dc9cc2d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T07:28:07.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Actual GET to the CoinDesk lead returned HTTP 429 and the page was not readable, so its content could not be opened; the CryptoSlate URL in the candidate covers the 2009 wallet move rather than the warning itself, and the Defiant URL covers OpenAI test detection, so no source for the U.S. AI security warning story could be read this pass.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T02:17:27.944Z",
+      "retrySearches": [
+        "Readable coverage of the Dec. 2 2026 ONCD/NSA/CISA joint statement on AI-driven cryptographic discoveries, to compare against the existing nsaquantum article"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "52f89411af7cfbc1bd0e": {
       "source": "CoinDesk",
@@ -499352,6 +499366,21 @@
           "reviewedAt": "2026-12-06T02:16:59.375Z",
           "duplicateOf": "corepqc",
           "mergedInto": "30921026eedf1a9743a7"
+        },
+        "1c427e2a23f93dc9cc2d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Actual GET to the CoinDesk lead returned HTTP 429 and the page was not readable, so its content could not be opened; the CryptoSlate URL in the candidate covers the 2009 wallet move rather than the warning itself, and the Defiant URL covers OpenAI test detection, so no source for the U.S. AI security warning story could be read this pass.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:17:27.944Z",
+          "retrySearches": [
+            "Readable coverage of the Dec. 2 2026 ONCD/NSA/CISA joint statement on AI-driven cryptographic discoveries, to compare against the existing nsaquantum article"
+          ]
         }
       },
       "baselineSlugs": [
