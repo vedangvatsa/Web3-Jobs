@@ -242641,9 +242641,9 @@
         "The Defiant"
       ],
       "id": "609b79b07b7e0dcce202",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T06:10:19.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "metaplanetpolicy",
@@ -242669,7 +242669,29 @@
         "updatedAt": "2026-12-06T02:01:20.827Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Re-read Decrypt, Unchained, CryptoSlate and the Metaplanet policy notice PDF; restored draft facts match sources, word count now 600+, quality and formatting audits clean for this file, all four links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T02:03:52.661Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "e2281934b42e88bfe0af": {
       "source": "CoinDesk",
@@ -499201,6 +499223,31 @@
           ],
           "reviewedAt": "2026-12-06T01:44:56.673Z",
           "articleSlug": "solanaquantum"
+        },
+        "609b79b07b7e0dcce202": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read Decrypt, Unchained, CryptoSlate and the Metaplanet policy notice PDF; restored draft facts match sources, word count now 600+, quality and formatting audits clean for this file, all four links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:03:52.661Z",
+          "articleSlug": "metaplanetpolicy"
         }
       },
       "baselineSlugs": [
