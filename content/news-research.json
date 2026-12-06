@@ -248863,9 +248863,9 @@
         "Unchained"
       ],
       "id": "ccca600bba5d740d85cc",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T16:30:00.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "starknetvault",
@@ -248895,7 +248895,25 @@
         "updatedAt": "2026-12-06T02:17:54.552Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 3 StarkWare proposal against Unchained's press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent report (X post, four design rules, hard cap without figure), cross-checked the Oct. 22 93.52% poll against StarkWare's own blog post. Quality and formatting audits clean for this file; all five outbound links return 200; hero image self-hosted from Wikimedia (CC BY-SA 4.0).",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://starkware.co/blog/whats-next-following-the-starknet-l1-vote/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T02:30:21.831Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "90be412927bf40e1a38e": {
       "source": "The Defiant",
@@ -249316,7 +249334,23 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T02:30:00.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "bisdollar",
+      "draftProgress": {
+        "id": "7aa4bac2fdb4faf45e01",
+        "day": "2026-12-06",
+        "articleSlug": "bisdollar",
+        "note": "Read Bankless's account of the Dec. 3 BIS Bulletin by Ahmed and Aldasoro ($3.5B inflow trims 3-month T-bill yield ~4bp in 10 days, dollar +0.3%, two-thirds to three-quarters of holdings offshore, GENIUS Act Jan. 18 2027). BeInCrypto and CoinDesk coverage plus primary BIS bulletin and draft still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://www.bankless.com/read/news/bis-researchers-find-stablecoins-lower-t-bill-yields-and-lift-the-dollar",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T02:25:59.893Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "28271ac0d74ebe353015": {
       "source": "CryptoSlate",
@@ -499481,6 +499515,27 @@
             "Find readable coverage of CZ and Michael Saylor dismissing post-quantum bitcoin fears on Dec. 3, 2026, with their quoted remarks",
             "Find a readable mirror or alternate outlet covering the same multi-leader post-quantum pushback as bitcoin fell below 0,000"
           ]
+        },
+        "ccca600bba5d740d85cc": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 3 StarkWare proposal against Unchained's press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent report (X post, four design rules, hard cap without figure), cross-checked the Oct. 22 93.52% poll against StarkWare's own blog post. Quality and formatting audits clean for this file; all five outbound links return 200; hero image self-hosted from Wikimedia (CC BY-SA 4.0).",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://starkware.co/blog/whats-next-following-the-starknet-l1-vote/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:30:21.831Z",
+          "articleSlug": "starknetvault"
         }
       },
       "baselineSlugs": [
