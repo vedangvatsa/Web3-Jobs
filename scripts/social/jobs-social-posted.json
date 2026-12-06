@@ -255177,7 +255177,8 @@
       },
       "account": "channel:growth",
       "attemptId": "e5b95d99-c667-4ce2-ab8b-ecfe7cd8f7a5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x70f50c5c7f781c734ba9925a1250e92327cf6986"
     }
   ]
 }
