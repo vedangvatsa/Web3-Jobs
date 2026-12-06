@@ -244938,7 +244938,23 @@
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T02:10:57.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "articleSlug": "pqbdefense",
+      "draftProgress": {
+        "id": "7007584538e5b6e25df9",
+        "day": "2026-12-06",
+        "articleSlug": "pqbdefense",
+        "note": "Read CryptoSlate's PQB account (Oren Yomtov Dec. 1 release,  GPU estimate, no soft fork, four relay checks, MARA Slipstream, 4,696-byte lock). Second independent source and draft still needed; nsaquantum.md already mentions the Fireblocks launch in one paragraph.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/bitcoin-gets-a-new-quantum-defense-that-costs-just-3-in-computing-power-and-needs-no-fork/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T02:25:56.909Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7fcfebdbe6f00703bf65": {
       "source": "Crypto Briefing",
