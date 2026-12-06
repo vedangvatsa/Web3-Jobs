@@ -1867,10 +1867,12 @@
         "articleSlugs": [
           "corepqc"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-06T13:01:27.806Z",
         "buildId": "daily-20261206-47646351733-1",
-        "rolloutId": "daily-20261206-47646351733-1"
+        "rolloutId": "daily-20261206-47646351733-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-06T13:31:06.733Z"
       }
     ]
   }
