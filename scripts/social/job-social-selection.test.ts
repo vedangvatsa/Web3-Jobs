@@ -9,8 +9,9 @@ const fresh = {id: 'new-source', slug: 'fresh1', company: 'Fresh Employer', titl
 const oldSlugs = ['cmp101', 'mgr89'];
 
 async function fixture(t: TestContext, args: string[] = ['--platform', 'all']) {
-  const ledger: SocialState = JSON.parse(await fs.readFile(new URL('./jobs-social-posted.json', import.meta.url), 'utf8'));
-  const history = ledger.history.filter(entry => oldSlugs.includes(entry.slug));
+  const history: SocialHistoryEntry[] = JSON.parse(
+    await fs.readFile(new URL('./fixtures/recovery-cmp101-mgr89-history.json', import.meta.url), 'utf8'),
+  );
   assert.equal(history.length, 48);
   const state: SocialState = {lastIndex: 0, postedSlugs: [], pendingSlugs: [...oldSlugs], history: structuredClone(history)};
   const jobs = [...oldSlugs.map(slug => history.find(entry => entry.slug === slug)!.snapshot!), fresh];
