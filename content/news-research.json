@@ -252197,10 +252197,18 @@
         "id": "10f2cf6559c8f938fe01",
         "day": "2026-12-06",
         "articleSlug": "kalshimarketing",
-        "note": "BeInCrypto still 403; CNBC read on the Dec 3 CFTC proposal; CFTC primary doc located but not yet opened.",
+        "note": "Read CFTC primary press release 9333-26, CNBC Dec 3 report and InGame analysis of the NPRM; BeInCrypto still 403. Draft and image still needed.",
         "sourceChecks": [
           {
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+            "outcome": "read"
+          },
+          {
             "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.ingame.com/cftc-marketing-rules",
             "outcome": "read"
           },
           {
@@ -252208,7 +252216,7 @@
             "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-06T04:15:58.033Z",
+        "updatedAt": "2026-12-06T04:37:15.265Z",
         "approved": false,
         "mustReview": true
       }
