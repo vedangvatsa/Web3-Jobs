@@ -114,10 +114,6 @@ jobs:
         run: npx tsx scripts/ingest-ashby-board.ts "Hyperliquid Labs" "Hyperliquid Labs"
         continue-on-error: true
 
-      - name: Ingest Stork Network Ashby jobs
-        run: npx tsx scripts/ingest-ashby-board.ts stork "Stork Network"
-        continue-on-error: true
-
       - name: Ingest Succinct Labs Ashby jobs
         run: npx tsx scripts/ingest-ashby-board.ts succinct "Succinct Labs"
         continue-on-error: true

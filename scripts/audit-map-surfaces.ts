@@ -24,6 +24,28 @@ function read(rel: string): string {
   return fs.readFileSync(path.join(ROOT, rel), 'utf-8');
 }
 
+/** Catch duplicate object keys in static map tables (tsc reports TS1117). */
+function assertNoDuplicateQuotedKeys(rel: string) {
+  const text = read(rel);
+  const re = /^\s*['"]([^'"]+)['"]\s*:/gm;
+  const seen = new Map<string, number>();
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(text))) {
+    const key = match[1];
+    seen.set(key, (seen.get(key) ?? 0) + 1);
+  }
+  const dups = [...seen.entries()].filter(([, count]) => count > 1);
+  assert.equal(
+    dups.length,
+    0,
+    `${rel} has duplicate keys: ${dups.map(([key, count]) => `${key}×${count}`).join(', ')}`,
+  );
+}
+
+for (const rel of ['src/lib/event-map-locations.ts', 'src/lib/cbdc-map-locations.ts'] as const) {
+  assertNoDuplicateQuotedKeys(rel);
+}
+
 for (const rel of MAP_COMPONENTS) {
   assert.ok(fs.existsSync(path.join(ROOT, rel)), `missing map component ${rel}`);
 }
