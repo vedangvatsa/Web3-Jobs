@@ -245670,7 +245670,27 @@
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T08:56:27.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "satoshisweep",
+      "draftProgress": {
+        "id": "742185f7496efc870df6",
+        "day": "2026-12-06",
+        "articleSlug": "satoshisweep",
+        "note": "Sources read: Unchained count of 27 P2PK sweeps (1,350 BTC) and CryptoSlate Dec. 5 block-30,178 spend with Arkham not-Satoshi assessment. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T01:38:36.784Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "8cefcdad1b36ce2c0a63": {
       "source": "The Defiant",
