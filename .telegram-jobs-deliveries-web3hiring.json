@@ -11373,7 +11373,7 @@
     "sentAt": "2026-12-06T03:37:16.071Z"
   },
   "3636d79c-7748-4792-8ba4-f0839be716ac": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:33:57.353Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -11493,6 +11493,8 @@
       }
     ],
     "message": "- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/ops157?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior People Operations Generalist</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/infra104?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Infrastructure Facility Director</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ops143?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Operations Specialist</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/mgr326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Media &amp; KOL Manager</a>\n- BitGo is hiring <a href=\"https://hashtagweb3.com/infra78?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager - Tokenization &amp; Stablecoin Infrastructure</a>",
-    "slotKey": "2026-12-06:afternoon"
+    "slotKey": "2026-12-06:afternoon",
+    "messageId": 16709,
+    "sentAt": "2026-12-06T13:34:00.178Z"
   }
 }
