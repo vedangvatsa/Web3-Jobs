@@ -244639,9 +244639,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb6eed2e9428cd4c4fce",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T07:49:09.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "solanaquantum",
@@ -244663,7 +244663,21 @@
         "updatedAt": "2026-12-06T01:38:20.279Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the March 31, 2027 backup-key target and end-2027 Quantumglow consensus plan against two independently opened reports (Unchained reading the Solana post, CryptoSlate's quantum roundup). Draft passed quality and formatting audits; all four outbound links returned HTTP 200; hero image self-hosted and compressed to 298KB.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:44:56.673Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "1c427e2a23f93dc9cc2d": {
       "source": "CoinDesk",
@@ -499170,6 +499184,23 @@
             "Independent report confirming Zakura's Bonsai SPHINCS signature scheme and the broad consensus to deploy it to Zcash in December 2026",
             "Zcash Open Development Lab or ECC statement on the December post-quantum transparent-pool signature deployment"
           ]
+        },
+        "bb6eed2e9428cd4c4fce": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the March 31, 2027 backup-key target and end-2027 Quantumglow consensus plan against two independently opened reports (Unchained reading the Solana post, CryptoSlate's quantum roundup). Draft passed quality and formatting audits; all four outbound links returned HTTP 200; hero image self-hosted and compressed to 298KB.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:44:56.673Z",
+          "articleSlug": "solanaquantum"
         }
       },
       "baselineSlugs": [
