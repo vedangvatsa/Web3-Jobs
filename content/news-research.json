@@ -249795,18 +249795,18 @@
         "id": "30921026eedf1a9743a7",
         "day": "2026-12-06",
         "articleSlug": "corepqc",
-        "note": "Read Crypto Briefing and Bitcoin Magazine reports of the Dec 3 joint statement; draft and image still pending.",
+        "note": "Restored draft staged in recovery; re-read Bitcoin Magazine and Crypto Briefing in this session, both match the draft. Restoring files and running audits before recording the outcome.",
         "sourceChecks": [
-          {
-            "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
-            "outcome": "read"
-          },
           {
             "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
             "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-06T01:22:25.044Z",
+        "updatedAt": "2026-12-06T12:27:11.689Z",
         "approved": false,
         "mustReview": true
       },
@@ -250451,11 +250451,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "5ba191a0b16788291410",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T16:25:18.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Aave App Adds USDC and USDT Deposits From Solana\": https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.536Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Aave App Adds USDC and USDT Deposits From Solana",
+        "Find independent reporting confirming the event in: Aave App Adds USDC and USDT Deposits From Solana",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "082b7df5e55bc3c782ad": {
       "source": "CoinDesk",
@@ -250500,11 +250519,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "c09c70cf05ee04a700aa",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T15:25:09.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Superstate Launches APRIME Credit Fund on Solana\": https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.580Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Superstate Launches APRIME Credit Fund on Solana",
+        "Find independent reporting confirming the event in: Superstate Launches APRIME Credit Fund on Solana",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "235f0021d079ded775ce": {
       "source": "The Block",
@@ -250582,11 +250620,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "2d83cd9799837e7c8634",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T14:57:59.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Four Aave Loans Face Liquidation Near $1,400 Ether\": https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.620Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Four Aave Loans Face Liquidation Near $1,400 Ether",
+        "Find independent reporting confirming the event in: Four Aave Loans Face Liquidation Near $1,400 Ether",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "66f140d31592fa3d1398": {
       "source": "The Block",
@@ -250869,11 +250926,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "af39490fec257effd641",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T12:39:20.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ether Falls Below $1,500 on Coinbase, a 20-Month Low\": https://thedefiant.io/news/markets/ether-falls-below-1-500-on-coinbase-a-20-month-low -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/ether-falls-below-1-500-on-coinbase-a-20-month-low",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.774Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ether Falls Below $1,500 on Coinbase, a 20-Month Low",
+        "Find independent reporting confirming the event in: Ether Falls Below $1,500 on Coinbase, a 20-Month Low",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "81ef2ade21a267366c68": {
       "source": "CoinDesk",
@@ -251945,11 +252021,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "138d584a9ad2899cb63a",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T20:40:30.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion\": https://thedefiant.io/news/tradfi-and-fintech/veltri-new-investment-45-million-valuation-global-expansion -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/tradfi-and-fintech/veltri-new-investment-45-million-valuation-global-expansion",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.863Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion",
+        "Find independent reporting confirming the event in: Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "deab0549e6a813b1141c": {
       "source": "BeInCrypto",
@@ -252100,11 +252195,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "66417bc90fe7bc60bd23",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:28:46.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers\": https://thedefiant.io/frontier/ai/socradar-ties-ai-assisted-attack-to-737-793-card-numbers -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/socradar-ties-ai-assisted-attack-to-737-793-card-numbers",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.895Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers",
+        "Find independent reporting confirming the event in: SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "00fc22b1d646d1177e4d": {
       "source": "The Defiant",
@@ -252126,11 +252240,37 @@
       ],
       "alsoCoveredBy": [],
       "id": "00fc22b1d646d1177e4d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:27:49.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Google’s MedGemma 2 Adds Tool Use for Clinical Apps\": https://thedefiant.io/frontier/ai/google-s-medgemma-2-adds-tool-use-for-clinical-apps -> HTTP 403; https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/google-s-medgemma-2-adds-tool-use-for-clinical-apps",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.922Z"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:14.965Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
+        "Find independent reporting confirming the event in: Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "87206a68f697ce5b8bdf": {
       "source": "The Defiant",
@@ -252147,11 +252287,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "87206a68f697ce5b8bdf",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:26:15.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Amazon Requires Brands to Get Approval to Sell AI Toys\": https://thedefiant.io/frontier/ai/amazon-requires-brands-to-get-approval-to-sell-ai-toys -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/amazon-requires-brands-to-get-approval-to-sell-ai-toys",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:15.011Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Amazon Requires Brands to Get Approval to Sell AI Toys",
+        "Find independent reporting confirming the event in: Amazon Requires Brands to Get Approval to Sell AI Toys",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "4633cae4bccabcbdfb6d": {
       "source": "The Defiant",
@@ -252168,11 +252327,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "4633cae4bccabcbdfb6d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:17:35.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory\": https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:15.051Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
+        "Find independent reporting confirming the event in: Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "56027cb9790d565386fb": {
       "source": "The Defiant",
@@ -252189,11 +252367,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "56027cb9790d565386fb",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:04:42.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ai2 Releases Molmo 3 With 3D Vision and Open Weights\": https://thedefiant.io/frontier/ai/ai2-releases-molmo-3-with-3d-vision-and-open-weights -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/ai2-releases-molmo-3-with-3d-vision-and-open-weights",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:15.100Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ai2 Releases Molmo 3 With 3D Vision and Open Weights",
+        "Find independent reporting confirming the event in: Ai2 Releases Molmo 3 With 3D Vision and Open Weights",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "baddbcb0cf201324630f": {
       "source": "BeInCrypto",
@@ -252250,11 +252447,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f7a031580de760ec92d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T17:51:38.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"CoinMarketCap Reports $3.6 Billion in Crypto Liquidations\": https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T12:08:15.140Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T12:08:24.201Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
+        "Find independent reporting confirming the event in: CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "10f2cf6559c8f938fe01": {
       "source": "BeInCrypto",
@@ -500767,6 +500983,233 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-06T12:07:57.030Z",
           "automatic": true
+        },
+        "5ba191a0b16788291410": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Aave App Adds USDC and USDT Deposits From Solana\": https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.536Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Aave App Adds USDC and USDT Deposits From Solana",
+            "Find independent reporting confirming the event in: Aave App Adds USDC and USDT Deposits From Solana",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c09c70cf05ee04a700aa": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Superstate Launches APRIME Credit Fund on Solana\": https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.580Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Superstate Launches APRIME Credit Fund on Solana",
+            "Find independent reporting confirming the event in: Superstate Launches APRIME Credit Fund on Solana",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2d83cd9799837e7c8634": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Four Aave Loans Face Liquidation Near $1,400 Ether\": https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.620Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Four Aave Loans Face Liquidation Near $1,400 Ether",
+            "Find independent reporting confirming the event in: Four Aave Loans Face Liquidation Near $1,400 Ether",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "af39490fec257effd641": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ether Falls Below $1,500 on Coinbase, a 20-Month Low\": https://thedefiant.io/news/markets/ether-falls-below-1-500-on-coinbase-a-20-month-low -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/ether-falls-below-1-500-on-coinbase-a-20-month-low",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.774Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ether Falls Below $1,500 on Coinbase, a 20-Month Low",
+            "Find independent reporting confirming the event in: Ether Falls Below $1,500 on Coinbase, a 20-Month Low",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "138d584a9ad2899cb63a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion\": https://thedefiant.io/news/tradfi-and-fintech/veltri-new-investment-45-million-valuation-global-expansion -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/tradfi-and-fintech/veltri-new-investment-45-million-valuation-global-expansion",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.863Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion",
+            "Find independent reporting confirming the event in: Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "66417bc90fe7bc60bd23": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers\": https://thedefiant.io/frontier/ai/socradar-ties-ai-assisted-attack-to-737-793-card-numbers -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/socradar-ties-ai-assisted-attack-to-737-793-card-numbers",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.895Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers",
+            "Find independent reporting confirming the event in: SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "00fc22b1d646d1177e4d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Google’s MedGemma 2 Adds Tool Use for Clinical Apps\": https://thedefiant.io/frontier/ai/google-s-medgemma-2-adds-tool-use-for-clinical-apps -> HTTP 403; https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/google-s-medgemma-2-adds-tool-use-for-clinical-apps",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.922Z"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:14.965Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
+            "Find independent reporting confirming the event in: Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "87206a68f697ce5b8bdf": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Amazon Requires Brands to Get Approval to Sell AI Toys\": https://thedefiant.io/frontier/ai/amazon-requires-brands-to-get-approval-to-sell-ai-toys -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/amazon-requires-brands-to-get-approval-to-sell-ai-toys",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:15.011Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Amazon Requires Brands to Get Approval to Sell AI Toys",
+            "Find independent reporting confirming the event in: Amazon Requires Brands to Get Approval to Sell AI Toys",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "4633cae4bccabcbdfb6d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory\": https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:15.051Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
+            "Find independent reporting confirming the event in: Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "56027cb9790d565386fb": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ai2 Releases Molmo 3 With 3D Vision and Open Weights\": https://thedefiant.io/frontier/ai/ai2-releases-molmo-3-with-3d-vision-and-open-weights -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/ai2-releases-molmo-3-with-3d-vision-and-open-weights",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:15.100Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ai2 Releases Molmo 3 With 3D Vision and Open Weights",
+            "Find independent reporting confirming the event in: Ai2 Releases Molmo 3 With 3D Vision and Open Weights",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "9f7a031580de760ec92d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"CoinMarketCap Reports $3.6 Billion in Crypto Liquidations\": https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T12:08:15.140Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T12:08:24.201Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
+            "Find independent reporting confirming the event in: CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
         }
       },
       "baselineSlugs": [
@@ -501362,7 +501805,8 @@
         ],
         "total": 92,
         "checkedAt": "2026-12-06T01:15:34.671Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
