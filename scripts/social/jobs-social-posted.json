@@ -253640,6 +253640,34 @@
       "verification": "verified",
       "postId": "6b14b671b4760ec00e31c611",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535149172912570368"
+    },
+    {
+      "slug": "qa111",
+      "company": "dtcpay",
+      "title": "Penetration Testing Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-06T01:08:30.936Z",
+      "expectedText": "dtcpay is hiring Penetration Testing Engineer: https://hashtagweb3.com/qa111/fb",
+      "snapshot": {
+        "id": "4009834201",
+        "title": "Penetration Testing Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009834201",
+        "date": "2026-11-20T05:23:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "Red Team",
+        "active": true,
+        "dateVerified": true,
+        "slug": "qa111"
+      },
+      "payload": {
+        "message": "dtcpay is hiring Penetration Testing Engineer: https://hashtagweb3.com/qa111/fb",
+        "link": "https://hashtagweb3.com/qa111/fb"
+      },
+      "attemptId": "2eefbdbd-84c2-4ce6-900b-d26a3482f636",
+      "verification": "creating"
     }
   ]
 }
