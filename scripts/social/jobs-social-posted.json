@@ -255456,6 +255456,40 @@
       "attemptId": "7e84b896-e5f6-4e90-b9e7-e69ee81d7384",
       "verification": "verified",
       "postId": "0x020b9f4200ea69b807028d179b30b027dd05a6d5"
+    },
+    {
+      "slug": "mkt188",
+      "company": "Block",
+      "title": "Square Content Marketing Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T03:43:03.069Z",
+      "expectedText": "Block is hiring Square Content Marketing Manager\n\nhttps://hashtagweb3.com/mkt188/fc",
+      "snapshot": {
+        "id": "5493825008",
+        "title": "Square Content Marketing Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5493825008?gh_jid=5493825008",
+        "date": "2026-11-24T14:31:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20210 S&M - Marketing - Square Integrated Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt188"
+      },
+      "payload": {
+        "text": "Block is hiring Square Content Marketing Manager\n\nhttps://hashtagweb3.com/mkt188/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt188/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "fccb82a3-d3d8-4022-bd1a-e6dd19d5fe77",
+      "verification": "creating"
     }
   ]
 }
