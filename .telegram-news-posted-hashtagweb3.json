@@ -172,6 +172,9 @@
   "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/amplitude?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/solflareincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -518,6 +521,12 @@
   "Aave raises Bitcoin and Ether borrowing limits across V3 and V4",
   "CFTC Schedules Dec. 15 Roundtable on 24/7 Derivatives Trading",
   "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading",
+  "Coinbase Customer Contact Data Exposed via Analytics Vendor Breach",
+  "Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data",
+  "Solflare Validator Rewards Paused Due to Staking Provider Incident",
+  "Solflare Says Staking Provider Key Incident Stopped Validator Rewards",
+  "Meta Deletes 1.5 Million Teen Accounts in Australia",
+  "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -690,5 +699,8 @@
   "fp:414m|analyst|believ|earliest|early|ever|initiat|min|miner|mov",
   "fp:bank|between|border|cross|deposit|ensembl|explor|hkma|hong|hsbc",
   "fp:aav|bas|borrow|cbbtc|collateral|ether|governanc|limit|loan|maximum",
-  "fp:around|can|cftc|clock|comment|dec15|derivativ|examin|follow|on24"
+  "fp:around|can|cftc|clock|comment|dec15|derivativ|examin|follow|on24",
+  "fp:amplitud|analytic|breach|coinbas|contact|customer|expos|impact|incident|own",
+  "fp:156m|account|due|halt|incident|paus|personal|principal|provider|reward",
+  "fp:15m|account|aim|australia|ban|child|cut1|december|delet|follow"
 ]

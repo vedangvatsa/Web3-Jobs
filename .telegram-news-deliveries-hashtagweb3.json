@@ -1912,7 +1912,7 @@
     "sentAt": "2026-12-06T13:37:56.809Z"
   },
   "59d55ed9-9a4e-45ae-bfe1-594b8a53648e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:48:10.107Z",
     "stories": [
       {
@@ -1940,6 +1940,8 @@
         "originalTitle": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
       }
     ],
-    "slotKey": "2026-12-06:evening"
+    "slotKey": "2026-12-06:evening",
+    "messageId": 156670,
+    "sentAt": "2026-12-06T13:48:13.121Z"
   }
 }
