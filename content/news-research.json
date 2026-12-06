@@ -248952,9 +248952,9 @@
         "Unchained"
       ],
       "id": "ccca600bba5d740d85cc",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T16:30:00.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "starknetvault",
@@ -248986,7 +248986,7 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Verified the Dec. 3 StarkWare proposal against Unchained's press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent report (X post, four design rules, hard cap without figure), cross-checked the Oct. 22 93.52% poll against StarkWare's own blog post. Quality and formatting audits clean for this file; all five outbound links return 200; hero image self-hosted from Wikimedia (CC BY-SA 4.0).",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent Dec. 3 report (four design rules, 45-day testnet, 93.52% October poll, hard cap without figure) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
       "sourceChecks": [
         {
           "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
@@ -248995,13 +248995,9 @@
         {
           "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
           "outcome": "read"
-        },
-        {
-          "url": "https://starkware.co/blog/whats-next-following-the-starknet-l1-vote/",
-          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T02:30:21.831Z",
+      "reviewedAt": "2026-12-06T03:54:15.734Z",
       "lastReviewedDay": "2026-12-06"
     },
     "90be412927bf40e1a38e": {
@@ -499849,6 +499845,23 @@
           ],
           "reviewedAt": "2026-12-06T03:53:48.163Z",
           "articleSlug": "trumpcollateral"
+        },
+        "ccca600bba5d740d85cc": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent Dec. 3 report (four design rules, 45-day testnet, 93.52% October poll, hard cap without figure) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:54:15.734Z",
+          "articleSlug": "starknetvault"
         }
       },
       "baselineSlugs": [
