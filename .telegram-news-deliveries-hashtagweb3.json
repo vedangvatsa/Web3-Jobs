@@ -1910,5 +1910,36 @@
     "slotKey": "2026-12-06:afternoon",
     "messageId": 156667,
     "sentAt": "2026-12-06T13:37:56.809Z"
+  },
+  "59d55ed9-9a4e-45ae-bfe1-594b8a53648e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:48:10.107Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase Customer Contact Data Exposed via Analytics Vendor Breach",
+        "summary": "Coinbase reported no impact to its own systems or customer funds after the third-party security incident.",
+        "link": "https://hashtagweb3.com/amplitude?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data"
+      },
+      {
+        "index": -1,
+        "headline": "Solflare Validator Rewards Paused Due to Staking Provider Incident",
+        "summary": "A provider security incident halted rewards for 1.56 million SOL while user principal stayed safe in personal accounts.",
+        "link": "https://hashtagweb3.com/solflareincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solflare Says Staking Provider Key Incident Stopped Validator Rewards"
+      },
+      {
+        "index": 2,
+        "headline": "Meta Deletes 1.5 Million Teen Accounts in Australia",
+        "summary": "New government regulations aimed at protecting child health forced the removal of these accounts last December.",
+        "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
+      }
+    ],
+    "slotKey": "2026-12-06:evening"
   }
 }
