@@ -2130,7 +2130,7 @@
     "sentAt": "2026-12-06T03:37:46.727Z"
   },
   "a669cba2-1b56-4d5d-a4fc-3d57fdffe51d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:34:33.302Z",
     "stories": [
       {
@@ -2162,6 +2162,8 @@
         "originalTitle": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it"
       }
     ],
-    "slotKey": "2026-12-06:afternoon"
+    "slotKey": "2026-12-06:afternoon",
+    "messageId": 193642,
+    "sentAt": "2026-12-06T13:34:37.164Z"
   }
 }

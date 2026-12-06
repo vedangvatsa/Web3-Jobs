@@ -167,6 +167,9 @@
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
   "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
   "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -503,6 +506,12 @@
   "OpenAI is restricting its independent evaluators, Apollo Research exec says",
   "Anthropic and OpenAI publish shared model training metrics",
   "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+  "Stanford researchers transfer internal data between distinct AI models",
+  "AI models may be building Plato's vision of one shared factual world",
+  "Allen Institute trains AI agent using low cost environment",
+  "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+  "Clay Institute Delays $1M Prize for Riemann Hypothesis Proof",
+  "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -670,5 +679,8 @@
   "fp:address|agency|anthropic|aren|cryptography|danger|federal|flaw|immediat|issu",
   "fp:boss|chief|chipmaker|cit|continu|control|delay|executiv|fac|fault",
   "fp:access|apollo|design|dur|evaluat|evaluator|exec|frontier|independent|limit",
-  "fp:anthropic|are|becom|compet|curv|establish|fast|figur|frontier|internal"
+  "fp:anthropic|are|becom|compet|curv|establish|fast|figur|frontier|internal",
+  "fp:access|between|direct|distinct|enabl|factual|internal|knowledg|mapp|may",
+  "fp:allen|built|can|competitor|cost|creat|dollar|eighteen|environment|fak",
+  "fp:accept|award|but|call|clay|comprehend|delay|enormous|fully|historic"
 ]
