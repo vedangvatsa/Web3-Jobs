@@ -1844,5 +1844,36 @@
     "slotKey": "2026-12-05:evening",
     "messageId": 156661,
     "sentAt": "2026-12-05T22:22:42.260Z"
+  },
+  "d84e9444-7e56-4d32-b158-4928508ab2c2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T03:42:18.405Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "House Oversight Committee Investigates Delaware AI Company Proposal",
+        "summary": "Representative James Comer requested documents to determine if the plan limits legal liability for AI-managed business entities.",
+        "link": "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "House Oversight Chair Opens Investigation of Delaware Plan for AI-Run Companies"
+      },
+      {
+        "index": -1,
+        "headline": "Visa reports $25 billion in annual stablecoin settlement volume",
+        "summary": "The company reached this volume through 225 card programs, representing a 150% increase in activity.",
+        "link": "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Visa reports $25 billion annualized stablecoin settlement run rate in Q4"
+      },
+      {
+        "index": 2,
+        "headline": "Early Bitcoin worth $414 million moved this week",
+        "summary": "Analysts believe an early miner, rather than Satoshi Nakamoto, initiated these transactions.",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+        "source": "The Block",
+        "originalTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week"
+      }
+    ],
+    "slotKey": "2026-12-06:morning"
   }
 }
