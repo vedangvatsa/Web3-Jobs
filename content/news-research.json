@@ -251190,7 +251190,7 @@
         "id": "ba89e557039f3cf4dc0b",
         "day": "2026-12-06",
         "articleSlug": "nsapause",
-        "note": "Read Bitcoin Magazine and heise; The Block 403. NYT primary still needs opening; draft not started.",
+        "note": "Read Bitcoin Magazine, heise and Cybernews; NYT primary 403; The Block 403. Draft and image in progress.",
         "sourceChecks": [
           {
             "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
@@ -251199,9 +251199,17 @@
           {
             "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
             "outcome": "read"
+          },
+          {
+            "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-06T04:15:32.401Z",
+        "updatedAt": "2026-12-06T04:21:52.937Z",
         "approved": false,
         "mustReview": true
       }
