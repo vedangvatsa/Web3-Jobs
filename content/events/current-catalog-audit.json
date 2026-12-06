@@ -150,40 +150,6 @@
       }
     },
     {
-      "id": "india-luma-mc8pq06y",
-      "oldSlug": "mc8pq06y",
-      "slug": "world-of-desci-devcon",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 263,
-      "characters": 679,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/mc8pq06y",
-        "fetchedAt": "2026-10-12T11:42:08.172Z",
-        "status": 200,
-        "sha256": "efa9812d6d42d55cf6fdd5d560ff555c0250187f15d899e53886f1d396320837"
-      }
-    },
-    {
-      "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-      "oldSlug": "masc",
-      "slug": "media-accelerator-startup-cohort",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 225,
-      "characters": 639,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/mh0xmqg0",
-        "fetchedAt": "2026-10-12T11:42:17.660Z",
-        "status": 200,
-        "sha256": "7bd8ef52e495808e7ad5d78ea902f334f18a14ebc142a0f2c56cbc1cfc026ee7"
-      }
-    },
-    {
       "id": "india-luma-nyw6qigp",
       "oldSlug": "nyw6qigp",
       "slug": "sidequest-kulfi-ice-cream-hour",
@@ -198,23 +164,6 @@
         "fetchedAt": "2026-10-12T11:42:20.004Z",
         "status": 200,
         "sha256": "9a8af3c16773a4d6c62232e51f30c8e6a1e609d0bce9622b616aee4b3eb44f3c"
-      }
-    },
-    {
-      "id": "ibw-official-eip-hub-3-7-nov-11-03",
-      "oldSlug": "eh37n",
-      "slug": "eip-hub-devcon",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 304,
-      "characters": 767,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/czi58jpe",
-        "fetchedAt": "2026-10-12T11:42:26.804Z",
-        "status": 200,
-        "sha256": "bb251626ba54d5e152b8598be821009f6e8c1d9265872ecaf68026ee8032850d"
       }
     },
     {
@@ -302,23 +251,6 @@
         "fetchedAt": "2026-10-12T11:43:09.852Z",
         "status": 200,
         "sha256": "72a0258cf6249d8e9cc531c46b804cd750d9bc1da5f086840a2ebe246303d5ee"
-      }
-    },
-    {
-      "id": "india-luma-ub56pe38",
-      "oldSlug": "ub56pe38",
-      "slug": "frontier-of-intelligence-hackathon",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 234,
-      "characters": 783,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/ub56pe38",
-        "fetchedAt": "2026-10-12T11:43:12.335Z",
-        "status": 200,
-        "sha256": "03aedfadc32641c3fda3609ff03ba6345c65e69f1867ca3bffb3e1157a738249"
       }
     },
     {

@@ -140,38 +140,6 @@
       "candidates": []
     },
     {
-      "row": 32,
-      "date": "Nov-3 (Tue)",
-      "startTime": "9:00:00",
-      "endTime": "18:00:00",
-      "name": "World of DeSci (3-6 Nov)",
-      "organizer": "",
-      "category": "Hackathon/Workshop",
-      "url": "https://luma.com/mc8pq06y",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-mc8pq06y",
-          "slug": "descimumbai",
-          "name": "World of DeSci @DEVCON VIII, India",
-          "startDate": "2026-11-03T03:30:00.000Z",
-          "endDate": "2026-11-06T12:30:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-mc8pq06y",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "w3v-world-desci-devcon-viii-india-26-11-03",
-          "file": "events-cache.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
       "row": 33,
       "date": "Nov-3 (Tue)",
       "startTime": "9:00:00",
@@ -185,35 +153,6 @@
       "matchReason": "registration URL / previously verified identity",
       "published": [],
       "sourceMatches": [],
-      "candidates": []
-    },
-    {
-      "row": 34,
-      "date": "Nov-3 (Tue)",
-      "startTime": "9:00:00",
-      "endTime": "17:00:00",
-      "name": "Open Silicon, In Your Hands: IRIS Demo + Free Board (3-6 Nov)",
-      "organizer": "Crossbar",
-      "category": "Hackathon/Workshop",
-      "url": "https://luma.com/sjxszq4s",
-      "status": "added",
-      "reviewNote": "Use the organizer's explicit final-day 15:00 closing time rather than the generic 17:00 end timestamp. Free pickup is not free admission to Devcon.",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "ibw-sheet-evt-26jnyHUBFxt6ooC",
-          "slug": "irismumbai",
-          "name": "Open Silicon: IRIS Demo and Dabao Board Pickup",
-          "startDate": "2026-11-03T03:30:00.000Z",
-          "endDate": "2026-11-06T09:30:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "ibw-sheet-evt-26jnyHUBFxt6ooC",
-          "file": "ibw-side-events.json"
-        }
-      ],
       "candidates": []
     },
     {
@@ -245,38 +184,6 @@
       "candidates": []
     },
     {
-      "row": 40,
-      "date": "Nov-3 (Tue)",
-      "startTime": "15:00:00",
-      "endTime": "14:30:00",
-      "name": "Media Accelerator & Startup Cohort",
-      "organizer": "BFM Times x Devcon",
-      "category": "Conference/Summit",
-      "url": "https://luma.com/mh0xmqg0",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-          "slug": "acceleratormumbai",
-          "name": "Media Accelerator & Startup Cohort",
-          "startDate": "2026-11-03T09:30:00.000Z",
-          "endDate": "2026-11-06T09:00:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "india-luma-mh0xmqg0",
-          "file": "india-luma-events.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
       "row": 43,
       "date": "Nov-3 (Tue)",
       "startTime": "20:30:00",
@@ -287,30 +194,10 @@
       "url": "https://luma.com/czi58jpe",
       "status": "already-published",
       "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "ibw-official-eip-hub-3-7-nov-11-03",
-          "slug": "eiphub",
-          "name": "EIP Hub @ Devcon 8 India - Where Ethereum Standards Come Together",
-          "startDate": "2026-11-03T15:30:00.000Z",
-          "endDate": "2026-11-06T12:30:00.000Z"
-        }
-      ],
+      "published": [],
       "sourceMatches": [
         {
-          "id": "ibw-official-eip-hub-3-7-nov-11-03",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "india-luma-czi58jpe",
-          "file": "india-luma-events.json"
-        },
-        {
           "id": "w3v-eip-hub-devcon-8-india-where-26-11-03",
-          "file": "events-cache.json"
-        },
-        {
-          "id": "luma-evt-WA1k9H6TjNoF3wg",
           "file": "events-cache.json"
         }
       ],
@@ -356,38 +243,6 @@
         {
           "id": "premier-devcon-2026",
           "file": "curated-events.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
-      "row": 63,
-      "date": "Nov-5 (Thu)",
-      "startTime": "9:00:00",
-      "endTime": "17:00:00",
-      "name": "Frontier Of Intelligence Hackathon",
-      "organizer": "Lakshmi",
-      "category": "Hackathon/Workshop",
-      "url": "https://luma.com/ub56pe38",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-ub56pe38",
-          "slug": "foihackathon",
-          "name": "Frontier Of Intelligence Hackathon",
-          "startDate": "2026-11-05T03:30:00.000Z",
-          "endDate": "2026-11-06T11:30:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-ub56pe38",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "w3v-frontier-intelligence-hackathon-26-11-05",
-          "file": "events-cache.json"
         }
       ],
       "candidates": []

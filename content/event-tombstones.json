@@ -12649,5 +12649,123 @@
       "sidequest-chai-at-dawn",
       "luma-batch-hwywcsbqq3n6tlu"
     ]
+  },
+  "ibw-official-media-accelerator-startup-cohort-11-03": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "masc",
+      "media-accelerator-startup-cohort",
+      "india-luma-mh0xmqg0",
+      "acceleratormumbai",
+      "ibw-official-media-accelerator-startup-cohort-11-03"
+    ]
+  },
+  "ibw-official-eip-hub-3-7-nov-11-03": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "eiphub",
+      "eip-hub-devcon",
+      "eh37n",
+      "ehd8i",
+      "india-luma-czi58jpe",
+      "ibw-official-eip-hub-3-7-nov-11-03"
+    ]
+  },
+  "india-luma-mc8pq06y": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "descimumbai",
+      "world-of-desci-devcon",
+      "mc8pq06y",
+      "india-luma-mc8pq06y"
+    ]
+  },
+  "india-luma-ub56pe38": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "foihackathon",
+      "frontier-of-intelligence-hackathon",
+      "ub56pe38",
+      "india-luma-ub56pe38"
+    ]
+  },
+  "ibw-sheet-evt-26jnyHUBFxt6ooC": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "irismumbai",
+      "crossbar-iris-demo-devcon8",
+      "ibw-sheet-evt-26jnyhubfxt6ooc"
+    ]
+  },
+  "ibw-luma-evt-6fLWZpo8X0CcYxz": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "sechub",
+      "ibw-luma-evt-6flwzpo8x0ccyxz"
+    ]
+  },
+  "ibw-luma-evt-yB4ZxpGaCyYrvvA": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "zecsydevcon",
+      "ibw-luma-evt-yb4zxpgacyyrvva"
+    ]
+  },
+  "ibw-c9nw11qi": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "glamsterdam-mumbai",
+      "ibw-c9nw11qi"
+    ]
+  },
+  "india-luma-mh0xmqg0": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "india-luma-mh0xmqg0",
+      "masc"
+    ]
+  },
+  "india-luma-czi58jpe": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "india-luma-czi58jpe",
+      "ehd8i"
+    ]
+  },
+  "luma-crypto-3v83XedpM49zqTy": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "proof-brea",
+      "luma-crypto-3v83xedpm49zqty"
+    ]
+  },
+  "luma-crypto-Bx1HQlWNBsdddFP": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "next-finan",
+      "luma-crypto-bx1hqlwnbsdddfp"
+    ]
+  },
+  "luma-crypto-0cx5b6t5IfrCvgQ": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "rxse8qq7",
+      "zama-web3bridge-workshop",
+      "luma-crypto-0cx5b6t5ifrcvgq"
+    ]
+  },
+  "discovery-evt-FDr8AjPGzuXH10L": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "bitcoin-games-night",
+      "discovery-evt-fdr8ajpgzuxh10l"
+    ]
+  },
+  "discovery-evt-jHFnev6fVW7VZNJ": {
+    "until": "2027-12-06T12:30:50.038Z",
+    "slugs": [
+      "p2p-networking-hub-devcon-8",
+      "discovery-evt-jhfnev6fvw7vznj"
+    ]
   }
 }

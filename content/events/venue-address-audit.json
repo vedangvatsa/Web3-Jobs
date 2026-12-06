@@ -1718,22 +1718,6 @@
       "applied": false
     },
     {
-      "id": "india-luma-ub56pe38",
-      "url": "https://luma.com/ub56pe38",
-      "fetchedAt": "2026-10-19T20:14:56.472Z",
-      "sourceEventId": "evt-TuoJYVkPdsFFXSj",
-      "sourceName": "Frontier Of Intelligence Hackathon",
-      "sourceStartDate": "2026-11-05T03:30:00.000Z",
-      "sourceEndDate": "2026-11-06T11:30:00.000Z",
-      "sourceTimezone": "Asia/Calcutta",
-      "sha256": "c73ed30a8f55aba522b88445cf18e7d39a361018b4a422aca34bf69af8a1eb36",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Frontier Of Intelligence Hackathon",
-      "applied": false
-    },
-    {
       "id": "luma-batch-Qzy0En8R3B1O2Rp",
       "url": "https://luma.com/london-nov-06",
       "fetchedAt": "2026-10-19T20:15:01.076Z",

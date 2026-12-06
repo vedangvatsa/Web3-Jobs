@@ -87,29 +87,6 @@
       "descriptionSha256": "cc123586bc45f98b76557c12462c8f3448215634d5ec7939a8b6c2bc6060b41a"
     },
     {
-      "id": "india-luma-mc8pq06y",
-      "slug": "world-of-desci-devcon",
-      "aliases": [
-        "mc8pq06y"
-      ],
-      "startDate": "2026-11-03T03:30:00.000Z",
-      "endDate": "2026-11-06T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "181eea6ff13adef8bda0bcdae605ec9cf82f4a46c5b73427360a88c88a8f5b97"
-    },
-    {
-      "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-      "slug": "media-accelerator-startup-cohort",
-      "aliases": [
-        "masc",
-        "india-luma-mh0xmqg0"
-      ],
-      "startDate": "2026-11-03T09:30:00.000Z",
-      "endDate": "2026-11-06T09:00:00.000Z",
-      "timezone": "Asia/Calcutta",
-      "descriptionSha256": "3b87cf73e7c4e65f2d9dbccd00f5425dcd2c56f06a466a81e6d06bad11f9755a"
-    },
-    {
       "id": "india-luma-nyw6qigp",
       "slug": "sidequest-kulfi-ice-cream-hour",
       "aliases": [
@@ -119,19 +96,6 @@
       "endDate": "2026-11-06T13:00:00.000Z",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "9084df6fa9c072c0dc69f02ce63e06ccafa25f73b4e75474240e5cacc17c3952"
-    },
-    {
-      "id": "ibw-official-eip-hub-3-7-nov-11-03",
-      "slug": "eip-hub-devcon",
-      "aliases": [
-        "eh37n",
-        "ehd8i",
-        "india-luma-czi58jpe"
-      ],
-      "startDate": "2026-11-03T15:30:00.000Z",
-      "endDate": "2026-11-06T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "f404404561bc168b891ae2ccc57f28d6bbac7ea28bee825b37dda5ed25ca7743"
     },
     {
       "id": "india-luma-ib9j3xxe",
@@ -190,17 +154,6 @@
       "endDate": "2026-11-06",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "8a63192462cafcb74d6ced469385e42802467dcf62af1b657f61cd6e8588e83b"
-    },
-    {
-      "id": "india-luma-ub56pe38",
-      "slug": "frontier-of-intelligence-hackathon",
-      "aliases": [
-        "ub56pe38"
-      ],
-      "startDate": "2026-11-05T03:30:00.000Z",
-      "endDate": "2026-11-06T11:30:00.000Z",
-      "timezone": "Asia/Calcutta",
-      "descriptionSha256": "8b0f6e8a48e7108e5b59064f5ee0b6b4067d0fec193f4e49cfe24d143ae8f368"
     },
     {
       "id": "premier-bitcoin-amsterdam-2026",
@@ -2477,44 +2430,6 @@
       }
     },
     {
-      "id": "discovery-evt-FDr8AjPGzuXH10L",
-      "name": "Bitcoin Games Night",
-      "startDate": "2026-11-06T17:00:00+08:00",
-      "endDate": "2026-11-06T18:30:00+08:00",
-      "timezone": "Asia/Makassar",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-FDr8AjPGzuXH10L",
-      "url": "https://luma.com/gs1dx4j4",
-      "lane": "asia-africa",
-      "reason": "No inventory match. Primary publishes this exact November occurrence; not an inferred first-Friday repeat.",
-      "evidence": [
-        {
-          "url": "https://luma.com/gs1dx4j4",
-          "fetchedAt": "2026-10-20T08:06:41.655Z",
-          "excerpt": "Bitcoin Games Night. start_at=2026-11-06T09:00:00.000Z; end_at=2026-11-06T10:30:00.000Z; timezone=Asia/Makassar; visibility=public. Play Bitcoin-themed board games like Blockhunters, The Inflation Monster Game, and SHAmory. Bitcoin House Bali, Canggu. Community activity in both English & Bahasa Indonesia. Public address: Jl. Kayu Manis, Canggu, Kuta Utara, Badung, Bali 80351.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:57.035Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/2x/41ed5a1e-bfde-4afa-8580-65a0f908b433.jpg",
-        "fetchedAt": "2026-10-20T09:49:56.744Z",
-        "status": 200,
-        "local": "/events/discovery-evt-fdr8ajpgzuxh10l-02d233e0.webp",
-        "sourceSha256": "aa960736b7d0fbf0e2a7efec7d23c24f9a25687dbba0e07eea10a09b2bcab619",
-        "sha256": "33ad6fa410691facf80584d0c362aaa4a5f67c7254d1e3b202b47675d4dac418",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 137106
-      }
-    },
-    {
       "id": "discovery-evt-Nr9CNLkcyZkdgCa",
       "name": "Bitcoin Indonesia Community Meetup Tangerang 07 November 2026",
       "startDate": "2026-11-07T10:00:00+07:00",
@@ -2702,45 +2617,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 94838
-      }
-    },
-    {
-      "id": "discovery-evt-jHFnev6fVW7VZNJ",
-      "name": "P2P Networking Hub @ Devcon 8",
-      "startDate": "2026-11-03T03:30:00.000Z",
-      "endDate": "2026-11-06T09:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-jHFnev6fVW7VZNJ",
-      "url": "https://luma.com/cz51ibrc",
-      "lane": "india",
-      "reason": "No identity match in any inventory collection. Dedicated Devcon community hub with its own public registration and explicit parent-ticket requirement. Published main Devcon does not represent this separate program identity.",
-      "evidence": [
-        {
-          "url": "https://luma.com/cz51ibrc",
-          "fetchedAt": "2026-10-20T08:51:06.933Z",
-          "excerpt": "A vendor-neutral home at Devcon for the people who build and maintain Ethereum's networking layer. Organised by ProbeLab, Ethereum Foundation, HOPR and Optimum. All times Mumbai IST; hub open 09:00-18:00, closing 15:00 Friday 6 Nov. Schedule is a draft and may change. A valid Devcon ticket is required; registration does not grant access to Devcon. start_at 2026-11-03T03:30:00.000Z; end_at 2026-11-06T09:30:00.000Z; timezone Asia/Kolkata; visibility public; public venue Jio World Convention Centre; require_approval false.",
-          "sha256": "16abe67a4a9008739a8b0effc07546e7a85486eb39713918d04861d277d7391c",
-          "representation": "HTTP response HTML, organizer program and embedded event data"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:05.631Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/kc/4df9deeb-8246-4042-86f9-92acb57cb13b.png",
-        "fetchedAt": "2026-10-20T09:50:03.623Z",
-        "status": 200,
-        "local": "/events/discovery-evt-jhfnev6fvw7vznj-352415ca.webp",
-        "sourceSha256": "2c12c4db9a86ae6412978f5beecbc390a0134fe36af84c7659c658892e3f1e96",
-        "sha256": "173780385414343327217103c27e575d00b281ae58dacfef9c4371369c82c1d5",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 38028
       }
     },
     {
@@ -3641,20 +3517,6 @@
           "fetchedAt": "2026-10-20",
           "excerpt": "Running Bitcoin Singapore. Events: 0.",
           "representation": "Linked public registration-group calendar rendered text"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/qzlsn6lt",
-      "reason": "New identity with clear Ethereum privacy relevance, but the same primary page conflicts on closing time. Structured end is November 6 at 15:00 IST; body says November 3-6, 10:00-17:00 IST. No time selected or invented.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/qzlsn6lt",
-          "fetchedAt": "2026-10-20T08:52:24.113Z",
-          "excerpt": "Privacy Hub, Devcon 8. Tracks: private onchain banking, practical privacy, core onchain privacy, AI-human layer. Body: 3-6 November 2026, 10 AM to 5 PM IST. Embedded start_at 2026-11-03T04:30:00.000Z and end_at 2026-11-06T09:30:00.000Z, Asia/Kolkata. Valid Devcon ticket required.",
-          "sha256": "42cc1592f558fc690179fecca31e6cec7800e2aa7b61d25089a4fb8164d35678",
-          "representation": "HTTP response HTML, conflicting body and embedded schedule"
         }
       ]
     },
@@ -5797,12 +5659,6 @@
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/gs1dx4j4",
-      "result": "verified-new",
-      "note": "6 November Bitcoin Games Night, Bali; independently dated occurrence.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/1s6rr12e",
       "result": "verified-new",
       "note": "7 November Tangerang community discussion; organizer also requires attendance confirmation through its linked form.",
@@ -6382,18 +6238,6 @@
       "url": "https://www.bing.com/search?q=%22Superteam+India%22+%22luma%22+%22events%22",
       "result": "irrelevant-search",
       "note": "Returned unrelated consumer-complaint results; discarded.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/cz51ibrc",
-      "result": "verified-new",
-      "note": "P2P Networking Hub. Public, requires a separate Devcon ticket, exact schedule and cover verified.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/qzlsn6lt",
-      "result": "held-conflicting-hours",
-      "note": "Privacy Hub: November 6 structured end is 15:00 IST, but body says 10:00-17:00 across November 3-6. No closing-time guess.",
       "lane": "india"
     },
     {

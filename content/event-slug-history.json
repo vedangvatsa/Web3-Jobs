@@ -69,23 +69,6 @@
     "slug": "devcon",
     "aliases": []
   },
-  "ibw-official-media-accelerator-startup-cohort-11-03": {
-    "slug": "masc",
-    "aliases": [
-      "media-accelerator-startup-cohort",
-      "india-luma-mh0xmqg0",
-      "acceleratormumbai"
-    ]
-  },
-  "ibw-official-eip-hub-3-7-nov-11-03": {
-    "slug": "eiphub",
-    "aliases": [
-      "eip-hub-devcon",
-      "eh37n",
-      "ehd8i",
-      "india-luma-czi58jpe"
-    ]
-  },
   "ibw-official-pragma-mumbai-11-05": {
     "slug": "pragmamumbai",
     "aliases": [
@@ -526,13 +509,6 @@
       "catalystmumbai"
     ]
   },
-  "india-luma-mc8pq06y": {
-    "slug": "descimumbai",
-    "aliases": [
-      "world-of-desci-devcon",
-      "mc8pq06y"
-    ]
-  },
   "india-luma-nyw6qigp": {
     "slug": "nyw6qigp",
     "aliases": [
@@ -543,13 +519,6 @@
     "slug": "ib9j3xxe",
     "aliases": [
       "sidequest-explore-mumbai"
-    ]
-  },
-  "india-luma-ub56pe38": {
-    "slug": "foihackathon",
-    "aliases": [
-      "frontier-of-intelligence-hackathon",
-      "ub56pe38"
     ]
   },
   "india-luma-tswdcctj": {
@@ -604,16 +573,8 @@
     "slug": "bitcoin-beginners-2026-10-25",
     "aliases": []
   },
-  "discovery-evt-jHFnev6fVW7VZNJ": {
-    "slug": "p2p-networking-hub-devcon-8",
-    "aliases": []
-  },
   "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
     "slug": "bitcoin-seoul-privacy-edition",
-    "aliases": []
-  },
-  "discovery-evt-FDr8AjPGzuXH10L": {
-    "slug": "bitcoin-games-night",
     "aliases": []
   },
   "discovery-evt-9GcHU8LiDqzsXhJ": {
@@ -988,12 +949,6 @@
       "token2049-singapore"
     ]
   },
-  "ibw-sheet-evt-26jnyHUBFxt6ooC": {
-    "slug": "irismumbai",
-    "aliases": [
-      "crossbar-iris-demo-devcon8"
-    ]
-  },
   "token2049-evt-JZv1H985Ggdevr9": {
     "slug": "tech-summit",
     "aliases": []
@@ -1008,10 +963,6 @@
   },
   "ibw-luma-evt-QTjNSAnTUo9U0Nd": {
     "slug": "assassin",
-    "aliases": []
-  },
-  "ibw-luma-evt-6fLWZpo8X0CcYxz": {
-    "slug": "sechub",
     "aliases": []
   },
   "ibw-luma-evt-KCJhfbrKPukDWTG": {
@@ -1072,10 +1023,6 @@
     "slug": "longstable",
     "aliases": []
   },
-  "ibw-luma-evt-yB4ZxpGaCyYrvvA": {
-    "slug": "zecsydevcon",
-    "aliases": []
-  },
   "ibw-luma-evt-vDX2V51hGW9MGEn": {
     "slug": "familyoffices",
     "aliases": []
@@ -1103,20 +1050,6 @@
   "luma-crypto-3Mznc44ZsOJ4MS5": {
     "slug": "build-breabui",
     "aliases": []
-  },
-  "luma-crypto-3v83XedpM49zqTy": {
-    "slug": "proof-brea",
-    "aliases": []
-  },
-  "luma-crypto-Bx1HQlWNBsdddFP": {
-    "slug": "next-finan",
-    "aliases": []
-  },
-  "luma-crypto-0cx5b6t5IfrCvgQ": {
-    "slug": "rxse8qq7",
-    "aliases": [
-      "zama-web3bridge-workshop"
-    ]
   },
   "luma-crypto-2LCyHGGKlcqXm47": {
     "slug": "2xdeh8y1",
@@ -1374,10 +1307,6 @@
       "bitcoin-asia",
       "bitcoin-asia-2027"
     ]
-  },
-  "ibw-c9nw11qi": {
-    "slug": "glamsterdam-mumbai",
-    "aliases": []
   },
   "ibw-t0e7b24u": {
     "slug": "chillplants",

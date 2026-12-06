@@ -48,44 +48,6 @@
       ]
     },
     {
-      "url": "https://luma.com/czi58jpe",
-      "eventId": "evt-WA1k9H6TjNoF3wg",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-eip-hub-3-7-nov-11-03",
-        "india-luma-czi58jpe"
-      ],
-      "before": [
-        {
-          "id": "ibw-official-eip-hub-3-7-nov-11-03",
-          "slug": "eh37n",
-          "startDate": "2026-11-03T15:00:00.000Z",
-          "endDate": "2026-11-06T21:00:00.000Z",
-          "name": "EIP Hub @ Devcon 8 (India)"
-        },
-        {
-          "id": "india-luma-czi58jpe",
-          "slug": "ehd8i",
-          "startDate": "2026-11-03T15:00:00.000Z",
-          "endDate": "2026-11-06T21:00:00.000Z",
-          "name": "EIP Hub @ Devcon 8 (India)"
-        }
-      ],
-      "startDate": "2026-11-03T15:30:00.000Z",
-      "endDate": "2026-11-06T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:41.354Z",
-      "published": [
-        {
-          "id": "ibw-official-eip-hub-3-7-nov-11-03",
-          "slug": "eh37n"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/ib9j3xxe",
       "eventId": "evt-3RfkcjQcfrtCQtQ",
       "status": "added",
@@ -179,88 +141,6 @@
         {
           "id": "india-luma-jb4zsel1",
           "slug": "jb4zsel1"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/mc8pq06y",
-      "eventId": "evt-7t3sShtMaxamGmO",
-      "status": "added",
-      "ids": [
-        "india-luma-mc8pq06y"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T03:30:00.000Z",
-      "endDate": "2026-11-06T12:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:54.068Z",
-      "published": [
-        {
-          "id": "india-luma-mc8pq06y",
-          "slug": "mc8pq06y"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/mh0xmqg0",
-      "eventId": "evt-A50Gu0jztJ9sS1j",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-media-accelerator-startup-cohort-11-03",
-        "india-luma-mh0xmqg0"
-      ],
-      "before": [
-        {
-          "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-          "slug": "masc",
-          "startDate": "2026-11-03T09:30:00.000Z",
-          "endDate": "2026-11-06T09:00:00.000Z",
-          "name": "Media Accelerator & Startup Cohort"
-        },
-        {
-          "id": "india-luma-mh0xmqg0",
-          "slug": "masc",
-          "startDate": "2026-11-03T09:30:00.000Z",
-          "endDate": "2026-11-06T09:00:00.000Z",
-          "name": "Media Accelerator & Startup Cohort"
-        }
-      ],
-      "startDate": "2026-11-03T09:30:00.000Z",
-      "endDate": "2026-11-06T09:00:00.000Z",
-      "timezone": "Asia/Calcutta",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:56.330Z",
-      "published": [
-        {
-          "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-          "slug": "masc"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/ub56pe38",
-      "eventId": "evt-TuoJYVkPdsFFXSj",
-      "status": "added",
-      "ids": [
-        "india-luma-ub56pe38"
-      ],
-      "before": [],
-      "startDate": "2026-11-05T03:30:00.000Z",
-      "endDate": "2026-11-06T11:30:00.000Z",
-      "timezone": "Asia/Calcutta",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:01.524Z",
-      "published": [
-        {
-          "id": "india-luma-ub56pe38",
-          "slug": "ub56pe38"
         }
       ]
     },
@@ -444,12 +324,6 @@
       ],
       "before": [
         {
-          "id": "premier-unchained-summit-india-2026",
-          "slug": "unchained-summit",
-          "startDate": "2026-11-05T09:00:00+05:30",
-          "endDate": "2026-11-06T18:00:00+05:30"
-        },
-        {
           "id": "ibw-official-unchained-summit-day-2-11-06",
           "slug": "usd2",
           "startDate": "2026-11-06T10:00:00+05:30",
@@ -514,20 +388,12 @@
         "slug": "jb4zsel1"
       },
       {
-        "id": "india-luma-mc8pq06y",
-        "slug": "mc8pq06y"
-      },
-      {
         "id": "india-luma-nyw6qigp",
         "slug": "nyw6qigp"
       },
       {
         "id": "india-luma-ib9j3xxe",
         "slug": "ib9j3xxe"
-      },
-      {
-        "id": "india-luma-ub56pe38",
-        "slug": "ub56pe38"
       },
       {
         "id": "india-luma-tswdcctj",
@@ -577,12 +443,7 @@
           "url": "https://luma.com/czi58jpe",
           "platform": "luma",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-eip-hub-3-7-nov-11-03",
-              "slug": "eh37n"
-            }
-          ],
+          "published": [],
           "existedBefore": true
         },
         {
@@ -687,19 +548,6 @@
           "existedBefore": false
         },
         {
-          "entryId": "calev-2TRrHRP6O8ZaKFq",
-          "url": "https://luma.com/mc8pq06y",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-mc8pq06y",
-              "slug": "mc8pq06y"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-1jNXMvvfubLU0Gx",
           "url": "https://devcon.org/en/?utm_source=web3meetups",
           "platform": "external",
@@ -708,19 +556,6 @@
             {
               "id": "premier-devcon-2026",
               "slug": "devcon"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-G2ZUyN8RndWCOMJ",
-          "url": "https://luma.com/mh0xmqg0",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-              "slug": "masc"
             }
           ],
           "existedBefore": true
@@ -743,12 +578,7 @@
           "url": "https://luma.com/czi58jpe",
           "platform": "luma",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-eip-hub-3-7-nov-11-03",
-              "slug": "eh37n"
-            }
-          ],
+          "published": [],
           "existedBefore": true
         },
         {
@@ -792,19 +622,6 @@
             }
           ],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-ZkEjq4qqT2kl4Eo",
-          "url": "https://luma.com/ub56pe38",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-ub56pe38",
-              "slug": "ub56pe38"
-            }
-          ],
-          "existedBefore": false
         },
         {
           "entryId": "calev-b0WzsAfRHOjta0K",

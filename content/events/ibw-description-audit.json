@@ -139,73 +139,6 @@
       ]
     },
     {
-      "id": "india-luma-mc8pq06y",
-      "slug": "world-of-desci-devcon",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 102,
-      "afterWords": 213,
-      "beforeSha256": "810e09033f341c41f8481b97d217527b2194aaea505306b50ea9413b07bc1f62",
-      "draftSha256": "181eea6ff13adef8bda0bcdae605ec9cf82f4a46c5b73427360a88c88a8f5b97",
-      "afterSha256": "181eea6ff13adef8bda0bcdae605ec9cf82f4a46c5b73427360a88c88a8f5b97",
-      "reason": "The current description compresses four distinct daily themes and omits rejuvenation, biopreservation, climate technology, project-display and volunteering routes, and the hub's supporters. The current organizer text supports a fuller day-by-day account.",
-      "factsAdded": [
-        "Complete Body, Mind, Heart and Soul topic lists mapped to the four published event dates.",
-        "Project-display and on-site volunteer applications, alongside existing talk and workshop proposal options.",
-        "ETHPanda and LXDAO support, the named venue and the overall event window.",
-        "Explicit distinction between a free hub RSVP and the separate Devcon admission ticket."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/mc8pq06y",
-          "fetchedAt": "2026-10-15T08:48:30.158Z",
-          "sha256": "fd64d00e32678ed2d34629f69dccec366f4cecf9583af77b538484bff3228871",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The source's 2024 and 2025 editions were not used as evidence of 2026 sessions or speakers.",
-        "The multi-day start/end record is described as an overall window, not proof of identical daily opening hours."
-      ]
-    },
-    {
-      "id": "ibw-official-media-accelerator-startup-cohort-11-03",
-      "slug": "media-accelerator-startup-cohort",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 93,
-      "afterWords": 165,
-      "beforeSha256": "73a4d1cfc7f40455fd0fcee9361c0dd554208108adca09974a07c6ccc378dd16",
-      "draftSha256": "3b87cf73e7c4e65f2d9dbccd00f5425dcd2c56f06a466a81e6d06bad11f9755a",
-      "afterSha256": "3b87cf73e7c4e65f2d9dbccd00f5425dcd2c56f06a466a81e6d06bad11f9755a",
-      "reason": "Retains all existing funding and selection qualifications, adding the stated project focus, intended participants and the distinction between the overall four-day window and a session schedule. Avoids importing the calendar's unrelated Dubai boilerplate.",
-      "factsAdded": [
-        "Ethereum, decentralized applications and blockchain infrastructure as the stated startup focus.",
-        "Developer, media and ecosystem-partner participation, and venture-capital introductions offered to selected founders.",
-        "The published start/end window, explicitly distinguished from a daily program."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/mh0xmqg0",
-          "fetchedAt": "2026-10-15T08:48:32.738Z",
-          "sha256": "7097202a8f2c2e35bee7859d97c5611aa2cad6da38bac04b7c937623325abb50",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [
-        "The presenting calendar's generic description still names TOKEN2049 Dubai, while this event's body, title context, venue and dates specify Devcon 8 in Mumbai. Only event-specific Mumbai content was used."
-      ],
-      "sourceNotes": [
-        "The US$500,000 figure remains an advertised upper bound for eligible startups, not a guaranteed award or an amount per startup. The 50 rewards/credits recipients are selected startups, not all registrants.",
-        "The source does not say that the free cohort RSVP grants admission to the main Devcon conference, so no such access claim was added."
-      ]
-    },
-    {
       "id": "india-luma-nyw6qigp",
       "slug": "sidequest-kulfi-ice-cream-hour",
       "decision": "expanded",
@@ -259,53 +192,6 @@
         "localEvent and pendingEvent descriptions match exactly. No cancellation or new availability was inferred."
       ],
       "wordsAfter": 186
-    },
-    {
-      "id": "ibw-official-eip-hub-3-7-nov-11-03",
-      "slug": "eip-hub-devcon",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 99,
-      "afterWords": 330,
-      "beforeSha256": "bf5eff18035912158a9728407203b80eb8cad8e4e6060f85787357e674f3539d",
-      "draftSha256": "f404404561bc168b891ae2ccc57f28d6bbac7ea28bee825b37dda5ed25ca7743",
-      "afterSha256": "f404404561bc168b891ae2ccc57f28d6bbac7ea28bee825b37dda5ed25ca7743",
-      "reason": "The short summary leaves out substantive daily technical topics, contributor activities and named participants on the linked official site. It also omits a material hours conflict. Reviewed both current Luma and the official site's Event/FAQ structured records; expose the conflict rather than guessing a corrected start time.",
-      "factsAdded": [
-        "Meta EIPs, devnets, AllCoreDevs, testing, ENS, security, specification editing, tooling and enterprise use cases in their published daily themes.",
-        "EIP Office Hours, specification reviews and EIPsInsight dashboards.",
-        "Official site's six named 2026 participants and four speaker-proposal formats with rolling review.",
-        "The organizing collaboration and explicit free-RSVP versus Devcon-ticket distinction.",
-        "All three conflicting published time representations."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/czi58jpe",
-          "fetchedAt": "2026-10-15T08:48:34.041Z",
-          "sha256": "27d17a1d8cf55ca54b2a6306f54b270fbbe06c9568075914b4edde435909bbb7",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        },
-        {
-          "url": "https://www.eiphub.xyz/",
-          "fetchedAt": "2026-10-15T08:57:29.105Z",
-          "sha256": "006deeab1c527f09f9892a3437548d6e9edff93bf238e405340bd0ea9fedeccc",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [
-        "Actual current Luma JSON-LD startDate is 2026-11-03T21:00:00.000+05:30, not 20:00; it matches localEvent.startDate 2026-11-03T15:30:00.000Z. Luma body says 09:00 AM to 05:00 PM IST on November 3 to 6. Luma endDate is November 6 at 18:00.",
-        "The linked official website's Event and four subEvents specify 09:00 to 18:00 each day. This corroborates the morning start in Luma prose but conflicts with its 17:00 closing time and 21:00 structured start. No date/time factChanges are proposed without organizer resolution; the attendee description states the disagreement.",
-        "Luma labels the detailed schedule as coming soon while the official website already names six participants. Names are attributed to the website without assigning times or invented session subjects."
-      ],
-      "sourceNotes": [
-        "The official website has an empty static body but a substantive captured JSON-LD @graph containing the 2026 Event, performers, dated subEvents and FAQ. Those structured records were read in full; the supplemental Markdown alone would miss them.",
-        "The website also mentions a student-support initiative without defining a benefit or award. No free Devcon ticket or support allocation was promised.",
-        "All canonical identifiers and local aliases, including the older id containing 3-7-nov, remain unchanged."
-      ]
     },
     {
       "id": "india-luma-ib9j3xxe",
@@ -512,40 +398,6 @@
         "No separate startup demo day or additional pitch program was confirmed on these current primary pages. The verified Pitch Challenge is included as part of this summit rather than invented as a separate event.",
         "Daily clock times are not supplied by the verified program. Date-only metadata should remain date-only. Day-specific topic lists follow the labeled day sections; additional program-wide topic descriptions and speaker bios are not assigned invented days or talk slots.",
         "Prices and benefits come from the main organizer page and its structured offers. The buy-tickets page independently confirms dates and venue but its initial readable body does not expose checkout-specific terms."
-      ]
-    },
-    {
-      "id": "india-luma-ub56pe38",
-      "slug": "frontier-of-intelligence-hackathon",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 104,
-      "afterWords": 240,
-      "beforeSha256": "996b0b427e4f165f095f0a53421d07865b8b53c73bbe48af361eca03c0d39a4e",
-      "draftSha256": "8b0f6e8a48e7108e5b59064f5ee0b6b4067d0fec193f4e49cfe24d143ae8f368",
-      "afterSha256": "8b0f6e8a48e7108e5b59064f5ee0b6b4067d0fec193f4e49cfe24d143ae8f368",
-      "reason": "The live description compresses three substantive technical tracks and omits the grand-prize judging criteria, research-prize scope, several project categories and the actual event interval. The organizer supports a complete track-and-award explanation.",
-      "factsAdded": [
-        "November 5 at 09:00 to November 6 at 17:00 IST in 2026 and the named host Lakshmi.",
-        "Agent financial/governance actions, smart-contract interactions, agent commerce and execution layers.",
-        "Compute markets and model marketplaces in the infrastructure track, plus defense/cyber coordination in the applications track.",
-        "Grand-prize criteria: technical depth, originality, real-world potential and scalability.",
-        "Research-prize eligibility examples and the conditional nature of accelerator, grant and venture-capital opportunities.",
-        "Private venue access through registration."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/ub56pe38",
-          "fetchedAt": "2026-10-15T08:48:40.740Z",
-          "sha256": "09dcf87a318d71341b187fc75ae52b65852a68006c13832c80cd4cf7dcb902ec",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "No total prize pool, team limit, judging schedule, application deadline or funding guarantee was invented. The time interval is the listed event interval, not a claim that the venue provides overnight accommodation."
       ]
     },
     {

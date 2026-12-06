@@ -17,17 +17,6 @@
     },
     "note": "This is a multi-week build period with Mumbai pickup, not a continuous six-week in-person venue event. Remove the misleading zero-price direct-shipping ticket."
   },
-  "34": {
-    "decision": "add",
-    "slug": "crossbar-iris-demo-devcon8",
-    "title": "Open Silicon: IRIS Demo and Dabao Board Pickup",
-    "description": "CrossBar demonstrates Infra-Red In-Situ inspection of its Daric chip at the Devcon 8 Impact Space in Jio World Centre. Visitors can inspect the chip against its published design and discuss hardware wallets, MPC and open-silicon development.\n\nThe organizer lists booth hours of November 3–5, 09:00–17:00 IST, and November 6, 09:00–15:00 IST. A Devcon 8 ticket is required. Register for a pickup slot to reserve a limited-edition Dabao development board; unregistered visitors may watch the inspection, but take-home boards are limited to registered visitors.",
-    "overrides": {
-      "endDate": "2026-11-06T09:30:00.000Z",
-      "price": "Devcon 8 ticket required; board pickup is free"
-    },
-    "note": "Use the organizer's explicit final-day 15:00 closing time rather than the generic 17:00 end timestamp. Free pickup is not free admission to Devcon."
-  },
   "45": {
     "decision": "existing",
     "note": "The vanity registration URL resolves to Luma event evt-sD01HYVKTNfEzrf, already published at /monad-blitz-mumbai. Do not create a duplicate."
