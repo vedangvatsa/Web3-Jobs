@@ -265,7 +265,6 @@ export const EVENT_MAP_CITY_COORDINATES: Record<string, [number, number]> = {
   'melbourne|AU': [-37.814, 144.96332],
   'surry hills|AU': [-33.88374, 151.21282],
   'buenos aires|AR': [-34.61315, -58.37723],
-  'jakarta|ID': [-6.21462, 106.84513],
   'bogor|ID': [-6.59444, 106.78917],
   'subang jaya|MY': [3.04384, 101.58062],
   'dublin|IE': [53.33306, -6.24889],

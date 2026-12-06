@@ -473,7 +473,6 @@ const FRESH_FEEDS: FeedConfig[] = [
   { company: 'Blockstream',          type: 'ashby',      slug: 'blockstream',            url: 'https://api.ashbyhq.com/posting-api/job-board/blockstream?includeCompensation=true' },
   { company: 'Wormhole Labs',        type: 'ashby',      slug: 'wormholelabs',           url: 'https://api.ashbyhq.com/posting-api/job-board/wormholelabs?includeCompensation=true' },
   { company: 'Moonshot',             type: 'ashby',      slug: 'moonshot',               url: 'https://api.ashbyhq.com/posting-api/job-board/moonshot?includeCompensation=true' },
-  { company: 'Stork Network',        type: 'ashby',      slug: 'stork',                  url: 'https://api.ashbyhq.com/posting-api/job-board/stork?includeCompensation=true' },
   { company: 'Sentient',             type: 'ashby',      slug: 'sentient',               url: 'https://api.ashbyhq.com/posting-api/job-board/sentient?includeCompensation=true' },
   { company: 'Squads',               type: 'ashby',      slug: 'squads',                 url: 'https://api.ashbyhq.com/posting-api/job-board/squads?includeCompensation=true' },
   { company: 'Bastion',              type: 'ashby',      slug: 'Bastion',                url: 'https://api.ashbyhq.com/posting-api/job-board/Bastion?includeCompensation=true' },
