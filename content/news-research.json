@@ -250048,7 +250048,23 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T20:00:01.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "xxibuy",
+      "draftProgress": {
+        "id": "55e9685e5a6011532055",
+        "day": "2026-12-06",
+        "articleSlug": "xxibuy",
+        "note": "Read Bitcoin Magazine Dec 3 report of XXI's 93.59 BTC / M buy; need independent second source.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:48:51.508Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "6c0f5c1ca9cd30b1d791": {
       "source": "Unchained",
