@@ -248348,21 +248348,11 @@
       ],
       "alsoCoveredBy": [],
       "id": "7366828bf040b7eaaab3",
-      "status": "rejected",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 0,
       "expiresAt": "2026-12-06T17:02:17.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z",
-      "reason": "price-chatter",
-      "note": "Read the CryptoSlate liquidations report in its source list: price levels, liquidation tallies and ETF flow data only. The headline event is Bitcoin's price decline, not a filing, vote or other concrete event.",
-      "sourceChecks": [
-        {
-          "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-06T01:22:45.006Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z"
     },
     "82c518bfa5b9fe17a228": {
       "source": "Crypto Briefing",
@@ -251215,11 +251205,21 @@
         "Decrypt"
       ],
       "id": "9af00f8bfb29abbbbd1d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:49:01.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "price-chatter",
+      "note": "Read the Cointelegraph market wrap: it reports equity and crypto price moves plus expert commentary after the Dec 2 agency advisory. No concrete event beyond price action; the underlying agency statement is already covered by content/articles/nsaquantum.md.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:22:45.018Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "66417bc90fe7bc60bd23": {
       "source": "The Defiant",
@@ -253406,11 +253406,21 @@
         "The Defiant"
       ],
       "id": "cf603734a848910919b9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T16:40:07.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "price-chatter",
+      "note": "Read the CryptoSlate price report in its source list: a first drop below 0,000 since 2024 with realized-loss and cost-basis analysis. Price movement and analysis, not a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:22:50.007Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "d30a3b1e8e79ea23eb1a": {
       "source": "The Block",
@@ -498805,17 +498815,29 @@
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
         },
-        "7366828bf040b7eaaab3": {
+        "9af00f8bfb29abbbbd1d": {
           "status": "rejected",
           "reason": "price-chatter",
-          "note": "Read the CryptoSlate liquidations report in its source list: price levels, liquidation tallies and ETF flow data only. The headline event is Bitcoin's price decline, not a filing, vote or other concrete event.",
+          "note": "Read the Cointelegraph market wrap: it reports equity and crypto price moves plus expert commentary after the Dec 2 agency advisory. No concrete event beyond price action; the underlying agency statement is already covered by content/articles/nsaquantum.md.",
           "sourceChecks": [
             {
-              "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+              "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed",
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-06T01:22:45.006Z"
+          "reviewedAt": "2026-12-06T01:22:45.018Z"
+        },
+        "cf603734a848910919b9": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the CryptoSlate price report in its source list: a first drop below 0,000 since 2024 with realized-loss and cost-basis analysis. Price movement and analysis, not a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:22:50.007Z"
         }
       },
       "baselineSlugs": [
