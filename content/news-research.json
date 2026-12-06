@@ -250643,7 +250643,7 @@
         "id": "5c91174fa5d37cd926e2",
         "day": "2026-12-06",
         "articleSlug": "omsbase",
-        "note": "Read Decrypt, Polygon blog and crypto.news; CoinDesk and The Defiant blocked. Draft and image still needed.",
+        "note": "Read Decrypt, Polygon blog and crypto.news; CoinDesk 429 and The Defiant 403. Draft and image still needed.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
@@ -250658,7 +250658,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-06T04:13:31.084Z",
+        "updatedAt": "2026-12-06T04:18:01.693Z",
         "approved": false,
         "mustReview": true
       }
