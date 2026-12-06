@@ -232863,6 +232863,46 @@
       "verification": "verified",
       "postId": "6b157146b4760ec00e89f890",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535349780902948865"
+    },
+    {
+      "slug": "pch",
+      "company": "Hut 8",
+      "title": "Partner, Commercial Development",
+      "platform": "linkedin",
+      "postedAt": "2026-12-06T14:29:21.178Z",
+      "expectedText": "Hut 8 is hiring Partner, Commercial Development: https://hashtagweb3.com/pch/li",
+      "snapshot": {
+        "id": "5457184008",
+        "title": "Partner, Commercial Development",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457184008",
+        "date": "2026-11-09T15:50:04-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami",
+        "department": "Development",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pch"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Partner, Commercial Development: https://hashtagweb3.com/pch/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pch/li",
+          "title": "Partner, Commercial Development at Hut 8 | Hashtag Web3",
+          "description": "Join Hut 8 as Partner, Commercial Development. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pch.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "a0d29138-26e6-4229-91db-4984a21dfba9",
+      "verification": "creating"
     }
   ]
 }
