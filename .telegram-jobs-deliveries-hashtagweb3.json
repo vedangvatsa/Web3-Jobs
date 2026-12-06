@@ -6800,5 +6800,119 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 156663,
     "sentAt": "2026-12-06T03:37:23.890Z"
+  },
+  "3e13efa0-6164-428b-9fe4-ce4fc3740f42": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:34:10.929Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8406660",
+          "title": "Integration Reliability Engineer, Payments",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8406660",
+          "date": "2026-11-20T12:51:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Toronto",
+          "department": "8581 Global Payments Experiences",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng832"
+        },
+        "key": "8406660",
+        "slug": "eng832",
+        "url": "https://hashtagweb3.com/eng832?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Integration Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8333339",
+          "title": "Senior Manager/Director | Digital Assets & Tokenisation",
+          "company": "Capco",
+          "link": "https://job-boards.greenhouse.io/capco/jobs/8333339",
+          "date": "2026-11-08T21:01:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Capco [capco]",
+          "location": "China - Hong Kong",
+          "department": "Business Consulting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr221"
+        },
+        "key": "8333339",
+        "slug": "mgr221",
+        "url": "https://hashtagweb3.com/mgr221?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Capco",
+        "title": "Senior Manager/Director | Digital Assets & Tokenisation"
+      },
+      {
+        "snapshot": {
+          "id": "8225270003",
+          "title": "Senior / Staff Engineer, Frontend Liquidity Platform",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8225270003",
+          "date": "2026-12-04T03:54:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fe29"
+        },
+        "key": "8225270003",
+        "slug": "fe29",
+        "url": "https://hashtagweb3.com/fe29?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior / Staff Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8970329002",
+          "title": "Data Strategist",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8970329002?gh_jid=8970329002",
+          "date": "2026-12-04T01:13:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "Hong Kong",
+          "department": "Sourcing and Vendor Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ds27"
+        },
+        "key": "8970329002",
+        "slug": "ds27",
+        "url": "https://hashtagweb3.com/ds27?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Data Strategist"
+      },
+      {
+        "snapshot": {
+          "id": "64ecc485-f6fb-4052-ad47-f50aeda07edd",
+          "title": "Portfolio Manager & Director (ADGM / VARA)",
+          "company": "Animoca Brands",
+          "link": "https://jobs.lever.co/animocabrands/64ecc485-f6fb-4052-ad47-f50aeda07edd",
+          "date": "2026-11-09T06:35:05.848Z",
+          "source": "Lever: Animoca Brands [animocabrands]",
+          "location": "Hybrid (Dubai)",
+          "workplaceType": "hybrid",
+          "department": "Animoca Brands Limited",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr238"
+        },
+        "key": "64ecc485-f6fb-4052-ad47-f50aeda07edd",
+        "slug": "mgr238",
+        "url": "https://hashtagweb3.com/mgr238?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Animoca Brands",
+        "title": "Portfolio Manager & Director"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng832?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integration Reliability Engineer, Payments</a>\n- Capco is hiring <a href=\"https://hashtagweb3.com/mgr221?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/fe29?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Engineer, Frontend Liquidity Platform</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/ds27?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Strategist</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mgr238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Portfolio Manager &amp; Director</a>",
+    "slotKey": "2026-12-06:afternoon"
   }
 }
