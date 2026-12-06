@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T03:36:55.026Z",
+  "generatedAt": "2026-12-06T11:56:28.769Z",
   "items": [
     {
-      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-      "pubDate": "Sat, 05 Dec 2026 21:31:28 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
-      "source": "The Block"
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "pubDate": "Sun, 06 Dec 2026 11:37:58 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "source": "Decrypt"
     },
     {
       "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -16,14 +16,6 @@
       "creator": "Zack Abrams",
       "contentSnippet": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
       "source": "The Block"
-    },
-    {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not ne...",
-      "source": "Coindesk"
     },
     {
       "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -346,28 +338,12 @@
       "source": "The Block"
     },
     {
-      "title": "SEC Fines Nasdaq $8M for Violating Listing Rule in Microcap IPO Reviews",
-      "link": "https://blockchain.news/news/sec-fines-nasdaq-8m-listing-rule-violation",
-      "pubDate": "Fri, 04 Dec 2026 14:27:29 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC fined Nasdaq $8 million for failing to comply with Listing Rule 5101 in its review of microcap IPO applications between 2024 and 2025. (Read M...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
       "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 04 Dec 2026 13:49:00 +0000",
       "creator": "Zoltan Vardai",
       "contentSnippet": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging t...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "link": "https://blockchain.news/news/sec-charges-freedom-holding-timur-turlov-fraud",
-      "pubDate": "Fri, 04 Dec 2026 13:43:03 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC has charged Freedom Holding Corp. and CEO Timur Turlov with fraud for misleading investors about access to U.S. securities and financial pract...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -506,14 +482,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 18:49:01 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
       "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
       "pubDate": "Thu, 03 Dec 2026 18:04:54 +0000",
@@ -599,14 +567,6 @@
       "pubDate": "Wed, 02 Dec 2026 17:36:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order ca...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-      "pubDate": "Wed, 02 Dec 2026 17:06:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without ...",
       "source": "Decrypt"
     },
     {
