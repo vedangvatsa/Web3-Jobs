@@ -250242,30 +250242,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "66f140d31592fa3d1398",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-06T14:49:09.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023\": https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-05T02:11:18.584Z"
-        }
-      ],
-      "reviewedAt": "2026-12-05T02:11:32.234Z",
+      "reason": "price-chatter",
+      "note": "Story is market-price action only: equities plunging and bitcoin touching its realized price level, with no filing, vote, launch, ruling or other concrete non-market event. The Block URL returned HTTP 403 and the listed Defiant links cover a different asset (ether on Coinbase), so no separate event exists to verify.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T02:23:48.707Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
         "Find independent reporting confirming the event in: Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-05",
-      "nextReviewDate": "2026-12-06"
+      "lastReviewedDay": "2026-12-06"
     },
     "2fe5f4ba0477fe8f190c": {
       "source": "The Defiant",
@@ -251270,11 +251261,21 @@
         "The Defiant"
       ],
       "id": "6699a6200e472a1be707",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T22:27:13.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full Asia Express piece: it is Cointelegraph's weekly multi-country roundup (Nvidia smuggling testimony, JPCrypto-ISAC/SEAL pact, Metaplanet US unit, South Korea tax delay, Binance Bhutan approval, China and Vietnam rules) with no single concrete event of its own to verify or attribute.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T02:25:01.632Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "83a436285078b042fee5": {
       "source": "The Block",
@@ -499425,6 +499426,25 @@
           "reviewedAt": "2026-12-06T02:23:44.597Z",
           "duplicateOf": "metaplanetpolicy",
           "mergedInto": "609b79b07b7e0dcce202"
+        },
+        "66f140d31592fa3d1398": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Story is market-price action only: equities plunging and bitcoin touching its realized price level, with no filing, vote, launch, ruling or other concrete non-market event. The Block URL returned HTTP 403 and the listed Defiant links cover a different asset (ether on Coinbase), so no separate event exists to verify.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T02:23:48.707Z"
+        },
+        "6699a6200e472a1be707": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full Asia Express piece: it is Cointelegraph's weekly multi-country roundup (Nvidia smuggling testimony, JPCrypto-ISAC/SEAL pact, Metaplanet US unit, South Korea tax delay, Binance Bhutan approval, China and Vietnam rules) with no single concrete event of its own to verify or attribute.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:25:01.632Z"
         }
       },
       "baselineSlugs": [
