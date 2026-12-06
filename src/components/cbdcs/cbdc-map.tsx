@@ -15,8 +15,11 @@ function fitMapToGroups(map: L.Map, groups: CbdcMapGroup[], selected: CbdcMapGro
   if (selected) {
     map.setView(selected.coordinates, 6, { animate: false });
   } else if (groups.length) {
-    const bounds = L.latLngBounds(groups.map((group) => group.coordinates));
-    map.fitBounds(bounds.pad(0.12), { padding: [32, 32], maxZoom: 4, animate: false });
+    map.fitBounds(groups.map((group) => group.coordinates), {
+      padding: [32, 32],
+      maxZoom: 4,
+      animate: false,
+    });
   }
   map.panInsideBounds(worldBounds, { animate: false });
 }
@@ -59,14 +62,13 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
 
   return (
     <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_19rem]">
-      <div className="relative isolate z-0 h-[520px] overflow-hidden rounded-xl border [&_.leaflet-container]:!size-full [&_.leaflet-container]:bg-sky-100">
+      <div className="relative isolate z-0 h-[520px] overflow-hidden rounded-xl border [&_.leaflet-container]:!size-full [&_.leaflet-container]:bg-sky-100 [&_.leaflet-control-attribution]:hidden">
         <MapContainer
           center={[20, 0]}
           zoom={2}
           minZoom={2}
           className="!size-full"
           scrollWheelZoom
-          attributionControl={false}
           zoomAnimation={false}
           fadeAnimation={false}
           worldCopyJump={false}

@@ -60,6 +60,11 @@ assert.match(
 const cbdcMap = read('src/components/cbdcs/cbdc-map.tsx');
 const eventMap = read('src/components/event-map.tsx');
 assert.match(cbdcMap, /VectorBasemap/, 'CBDC map should use VectorBasemap');
+assert.doesNotMatch(
+  cbdcMap,
+  /attributionControl=\{false\}/,
+  'CBDC map must keep Leaflet attribution enabled when VectorBasemap registers CARTO credits',
+);
 assert.match(eventMap, /TileLayer/, 'Events map should use raster tiles (no VectorBasemap)');
 
 for (const rel of ['src/app/cbdcs/layout.tsx', 'src/app/events/layout.tsx']) {
