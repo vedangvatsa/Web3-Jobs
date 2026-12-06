@@ -242651,12 +242651,8 @@
         "id": "609b79b07b7e0dcce202",
         "day": "2026-12-06",
         "articleSlug": "metaplanetpolicy",
-        "note": "Sources read: CryptoSlate transfer/ranking piece, Decrypt sale-policy story, Unchained capital-policy story. Research done; article draft and hero image still needed.",
+        "note": "Re-read Decrypt, Unchained and CryptoSlate for the Dec. 4 capital-policy revision and Superplanet transfer; draft and hero image still needed.",
         "sourceChecks": [
-          {
-            "url": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
-            "outcome": "read"
-          },
           {
             "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
             "outcome": "read"
@@ -242664,9 +242660,13 @@
           {
             "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
             "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-06T01:38:15.042Z",
+        "updatedAt": "2026-12-06T01:46:37.868Z",
         "approved": false,
         "mustReview": true
       }
