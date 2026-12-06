@@ -244833,7 +244833,7 @@
         "id": "b4a62e8297cd1fb7ce7b",
         "day": "2026-12-06",
         "articleSlug": "trumpcollateral",
-        "note": "Sources read: Decrypt liquidation-range calculations on the Blockchain.com loan and Unchained on the title-transfer 8-K. Draft and image pending.",
+        "note": "Re-read Decrypt liquidation-range analysis and Unchained 8-K title-transfer story; draft and hero image still needed.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
@@ -244844,7 +244844,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-06T01:38:41.539Z",
+        "updatedAt": "2026-12-06T01:48:50.238Z",
         "approved": false,
         "mustReview": true
       }
