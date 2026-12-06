@@ -254963,6 +254963,41 @@
       "attemptId": "095a3bc5-9b4d-42cb-8673-67884ad4c252",
       "verification": "verified",
       "postId": "0xf1d3165db5ad1d87c501cd654daa90b833adf930"
+    },
+    {
+      "slug": "sls514",
+      "company": "Ramp",
+      "title": "Account Executive, Stack",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T03:38:15.647Z",
+      "expectedText": "Ramp is hiring Account Executive, Stack\n\nhttps://hashtagweb3.com/sls514/fc",
+      "snapshot": {
+        "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "title": "Account Executive, Stack",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "date": "2026-11-20T01:04:32.067+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls514"
+      },
+      "payload": {
+        "text": "Ramp is hiring Account Executive, Stack\n\nhttps://hashtagweb3.com/sls514/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls514/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "f8b760f5-20cd-4541-8a75-f957d173ec5f",
+      "verification": "creating"
     }
   ]
 }
