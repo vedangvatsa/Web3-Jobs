@@ -254711,6 +254711,41 @@
       "attemptId": "dc9b4116-863a-47b8-8117-d53f4b11261c",
       "verification": "verified",
       "postId": "0x15a3069bd197141579bce3b29bcb5c7db9df06dd"
+    },
+    {
+      "slug": "sls514",
+      "company": "Ramp",
+      "title": "Account Executive, Stack",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T03:38:15.647Z",
+      "expectedText": "Ramp is hiring Account Executive, Stack\n\nhttps://hashtagweb3.com/sls514/fc",
+      "snapshot": {
+        "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "title": "Account Executive, Stack",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+        "date": "2026-11-20T01:04:32.067+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls514"
+      },
+      "payload": {
+        "text": "Ramp is hiring Account Executive, Stack\n\nhttps://hashtagweb3.com/sls514/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls514/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "767e8940-b28b-4e15-b802-a1e2ddc6eecf",
+      "verification": "creating"
     }
   ]
 }
