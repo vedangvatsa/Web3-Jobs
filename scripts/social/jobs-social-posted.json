@@ -233594,6 +233594,46 @@
       "attemptId": "79194759-91c1-4942-a568-0c476410dffa",
       "verification": "verified",
       "postId": "0xf0fa8909401a32a9e4684358a312a4f822f3ff63"
+    },
+    {
+      "slug": "mkt187",
+      "company": "Block",
+      "title": "Square Content Marketing Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-06T16:16:12.746Z",
+      "expectedText": "Block is hiring Square Content Marketing Manager: https://hashtagweb3.com/mkt187/li",
+      "snapshot": {
+        "id": "5491913008",
+        "title": "Square Content Marketing Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5491913008?gh_jid=5491913008",
+        "date": "2026-11-24T14:30:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Melbourne, Australia",
+        "department": "20210 S&M - Marketing - Square Integrated Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt187"
+      },
+      "payload": {
+        "text": "Block is hiring Square Content Marketing Manager: https://hashtagweb3.com/mkt187/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt187/li",
+          "title": "Square Content Marketing Manager at Block | Hashtag Web3",
+          "description": "Join Block as Square Content Marketing Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt187.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "05410dd9-60fe-4129-aa62-e443f431cbd7",
+      "verification": "creating"
     }
   ]
 }
