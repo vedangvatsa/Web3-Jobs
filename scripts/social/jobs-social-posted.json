@@ -255354,6 +255354,38 @@
       "attemptId": "c01d0797-87a5-4147-95fc-76305c13ba71",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 05-Dec-26 19:43:17 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmFdfUHQ4yAqVRg0UBa3ZJE\"}"
+    },
+    {
+      "slug": "mkt188",
+      "company": "Block",
+      "title": "Square Content Marketing Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-06T03:43:03.069Z",
+      "expectedText": "Block is hiring Square Content Marketing Manager: https://hashtagweb3.com/mkt188/bsky",
+      "snapshot": {
+        "id": "5493825008",
+        "title": "Square Content Marketing Manager",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5493825008?gh_jid=5493825008",
+        "date": "2026-11-24T14:31:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20210 S&M - Marketing - Square Integrated Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt188"
+      },
+      "payload": {
+        "text": "Block is hiring Square Content Marketing Manager: https://hashtagweb3.com/mkt188/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt188/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt188.png?v=8",
+        "company": "Block",
+        "title": "Square Content Marketing Manager",
+        "description": "Join Block as Square Content Marketing Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "39dcc68d-2117-44b9-9187-e3f91db4d5e3",
+      "verification": "creating"
     }
   ]
 }
