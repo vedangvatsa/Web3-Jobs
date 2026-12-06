@@ -253938,11 +253938,23 @@
         "Bankless"
       ],
       "id": "36359d32821cc1babe23",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T10:54:21.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "duplicate",
+      "note": "Opened and read Decrypt's Morning Minute report of the same Dec. 3 statement by the nine Bitcoin developers (same signers, post-quantum signatures as top priority, proposals by end of January 2027) that content/articles/corepqc.md already covers; same event, no new development.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T02:16:59.375Z",
+      "duplicateOf": "corepqc",
+      "mergedInto": "30921026eedf1a9743a7",
+      "lastReviewedDay": "2026-12-06"
     },
     "39778ca3eb235548f8af": {
       "source": "BeInCrypto",
@@ -499326,6 +499338,20 @@
           ],
           "reviewedAt": "2026-12-06T02:14:33.194Z",
           "articleSlug": "trumpcollateral"
+        },
+        "36359d32821cc1babe23": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Opened and read Decrypt's Morning Minute report of the same Dec. 3 statement by the nine Bitcoin developers (same signers, post-quantum signatures as top priority, proposals by end of January 2027) that content/articles/corepqc.md already covers; same event, no new development.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T02:16:59.375Z",
+          "duplicateOf": "corepqc",
+          "mergedInto": "30921026eedf1a9743a7"
         }
       },
       "baselineSlugs": [
