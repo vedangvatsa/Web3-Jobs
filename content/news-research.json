@@ -252168,30 +252168,38 @@
       ],
       "alsoCoveredBy": [],
       "id": "10f2cf6559c8f938fe01",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T17:50:08.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Kalshi and Polymarket Face New US Rules: Here's What Could Be Banned\": https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "verified-event",
+      "note": "Read CFTC primary press release 9333-26 on the Dec. 3 NPRM, CNBC's report on marketing and incentive provisions with the Kalshi statement, and InGame's account of the rule text; BeInCrypto remains Cloudflare-challenged. Drafted kalshimarketing with self-hosted Wikimedia CFTC headquarters hero (284KB); word count 813; quality and formatting audits clean for this file; all three distinct external links return HTTP 200.",
       "sourceChecks": [
         {
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.ingame.com/cftc-marketing-rules",
+          "outcome": "read"
+        },
+        {
           "url": "https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-04T04:57:30.421Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-04T04:57:34.104Z",
+      "reviewedAt": "2026-12-06T04:41:07.231Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Kalshi and Polymarket Face New US Rules: Here's What Could Be Banned",
         "Find independent reporting confirming the event in: Kalshi and Polymarket Face New US Rules: Here's What Could Be Banned",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-04",
-      "nextReviewDate": "2026-12-05",
+      "lastReviewedDay": "2026-12-06",
       "articleSlug": "kalshimarketing",
       "draftProgress": {
         "id": "10f2cf6559c8f938fe01",
@@ -500484,6 +500492,31 @@
             "Find a FinCEN primary notice or a second independent report confirming the 30-day MEXC order delay to Jan 9 2027",
             "Retry the CoinDesk article after its 429 rate limit clears"
           ]
+        },
+        "10f2cf6559c8f938fe01": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CFTC primary press release 9333-26 on the Dec. 3 NPRM, CNBC's report on marketing and incentive provisions with the Kalshi statement, and InGame's account of the rule text; BeInCrypto remains Cloudflare-challenged. Drafted kalshimarketing with self-hosted Wikimedia CFTC headquarters hero (284KB); word count 813; quality and formatting audits clean for this file; all three distinct external links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.ingame.com/cftc-marketing-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:41:07.231Z",
+          "articleSlug": "kalshimarketing"
         }
       },
       "baselineSlugs": [
