@@ -244050,11 +244050,42 @@
       ],
       "alsoCoveredBy": [],
       "id": "d7ac77812ea4e7bd14e9",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T04:32:15.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "No source for this hearing story could be opened. CoinDesk returned HTTP 429 on fetch, and all four The Defiant URLs returned HTTP 403 in the availability pass. Nothing was read, so no facts are verified.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/house-lawmakers-say-nvidia-lawyer-contradicted-huang",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/warren-to-discuss-doj-referral-for-nvidia-s-jensen-huang",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/trump-urges-congress-to-end-hearings-on-nvidia-s-huang",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:39:19.135Z",
+      "retrySearches": [
+        "Readable report of Nvidia general counsel contradicting CEO Jensen Huang before Congress on Dec. 3, 2026 with the specific statements exchanged",
+        "Primary congressional hearing transcript or written testimony where Nvidia counsel and Huang gave conflicting accounts"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "81b226f9a53590c09838": {
       "source": "Crypto Briefing",
@@ -248958,11 +248989,38 @@
         "Decrypt"
       ],
       "id": "886cd0d668230012ddf8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T12:10:56.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Read the Decrypt report on Zakura's Bonsai SPHINCS scheme and the December deployment consensus. CoinDesk returned HTTP 429 on fetch and The Block returned HTTP 403 in the availability pass; the CryptoSlate quantum roundup mentions Zcash developers reprioritizing but does not corroborate the Bonsai December timeline, so a second independent source confirming the upgrade schedule is still missing.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:39:19.135Z",
+      "retrySearches": [
+        "Independent report confirming Zakura's Bonsai SPHINCS signature scheme and the broad consensus to deploy it to Zcash in December 2026",
+        "Zcash Open Development Lab or ECC statement on the December post-quantum transparent-pool signature deployment"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "5b63ae03cda1f00ff111": {
       "source": "CoinDesk",
@@ -252367,11 +252425,38 @@
         "The Defiant"
       ],
       "id": "66e94f5c1456cf98ed80",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T23:08:22.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Read the Crypto Briefing report on the OCC conditional approval for Payward National Trust Company. CoinDesk returned HTTP 429 on fetch, The Block and The Defiant returned HTTP 403 in the availability pass, and both Crypto Briefing URLs are the same site, so no second independent outlet could be opened.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/payward-kraken-occ-conditional-trust-charter/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:39:19.135Z",
+      "retrySearches": [
+        "Find an independent outlet other than Crypto Briefing confirming the OCC conditional approval of Payward National Trust Company and its remaining conditions",
+        "OCC news release or public order approving Payward National Trust Company charter conditions"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "cae2d0084b2bf5a11280": {
       "source": "The Defiant",
@@ -498997,6 +499082,94 @@
             }
           ],
           "reviewedAt": "2026-12-06T01:36:32.337Z"
+        },
+        "66e94f5c1456cf98ed80": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Crypto Briefing report on the OCC conditional approval for Payward National Trust Company. CoinDesk returned HTTP 429 on fetch, The Block and The Defiant returned HTTP 403 in the availability pass, and both Crypto Briefing URLs are the same site, so no second independent outlet could be opened.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/payward-kraken-occ-conditional-trust-charter/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:39:19.135Z",
+          "retrySearches": [
+            "Find an independent outlet other than Crypto Briefing confirming the OCC conditional approval of Payward National Trust Company and its remaining conditions",
+            "OCC news release or public order approving Payward National Trust Company charter conditions"
+          ]
+        },
+        "d7ac77812ea4e7bd14e9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "No source for this hearing story could be opened. CoinDesk returned HTTP 429 on fetch, and all four The Defiant URLs returned HTTP 403 in the availability pass. Nothing was read, so no facts are verified.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/house-lawmakers-say-nvidia-lawyer-contradicted-huang",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/warren-to-discuss-doj-referral-for-nvidia-s-jensen-huang",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/trump-urges-congress-to-end-hearings-on-nvidia-s-huang",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:39:19.135Z",
+          "retrySearches": [
+            "Readable report of Nvidia general counsel contradicting CEO Jensen Huang before Congress on Dec. 3, 2026 with the specific statements exchanged",
+            "Primary congressional hearing transcript or written testimony where Nvidia counsel and Huang gave conflicting accounts"
+          ]
+        },
+        "886cd0d668230012ddf8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Decrypt report on Zakura's Bonsai SPHINCS scheme and the December deployment consensus. CoinDesk returned HTTP 429 on fetch and The Block returned HTTP 403 in the availability pass; the CryptoSlate quantum roundup mentions Zcash developers reprioritizing but does not corroborate the Bonsai December timeline, so a second independent source confirming the upgrade schedule is still missing.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:39:19.135Z",
+          "retrySearches": [
+            "Independent report confirming Zakura's Bonsai SPHINCS signature scheme and the broad consensus to deploy it to Zcash in December 2026",
+            "Zcash Open Development Lab or ECC statement on the December post-quantum transparent-pool signature deployment"
+          ]
         }
       },
       "baselineSlugs": [
