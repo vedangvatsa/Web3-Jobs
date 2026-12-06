@@ -253152,11 +253152,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "1bd97a7f0fb98c3d6974",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T21:48:33.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Read the Cointelegraph report of FinCEN's 30-day delay pushing the MEXC transfer ban effective date from Dec 10 to Jan 9 2027. CoinDesk returned HTTP 429 on both WebFetch and a direct GET, so the second independent source could not be opened this round.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:35:07.365Z",
+      "retrySearches": [
+        "Find a FinCEN primary notice or a second independent report confirming the 30-day MEXC order delay to Jan 9 2027",
+        "Retry the CoinDesk article after its 429 rate limit clears"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "2915d19fd0ff310762c4": {
       "source": "Cointelegraph",
@@ -500435,6 +500454,26 @@
           "reviewedAt": "2026-12-06T04:34:53.348Z",
           "retrySearches": [
             "Find a second independent report of Rune Christensen leaving the Sky Frontier Foundation board on Dec 3 2026, readable without login",
+            "Retry the CoinDesk article after its 429 rate limit clears"
+          ]
+        },
+        "1bd97a7f0fb98c3d6974": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Cointelegraph report of FinCEN's 30-day delay pushing the MEXC transfer ban effective date from Dec 10 to Jan 9 2027. CoinDesk returned HTTP 429 on both WebFetch and a direct GET, so the second independent source could not be opened this round.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:35:07.365Z",
+          "retrySearches": [
+            "Find a FinCEN primary notice or a second independent report confirming the 30-day MEXC order delay to Jan 9 2027",
             "Retry the CoinDesk article after its 429 rate limit clears"
           ]
         }
