@@ -253554,7 +253554,8 @@
       },
       "account": "channel:growth",
       "attemptId": "ffc67265-2177-44d1-9339-e545c605c054",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9f5ef84eb302a59f3270b303b50062fa4805e945"
     }
   ]
 }
