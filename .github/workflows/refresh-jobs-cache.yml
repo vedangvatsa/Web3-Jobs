@@ -61,6 +61,10 @@ on:
         description: 'Bypass posting window check for manual / catch-up posting'
         type: boolean
         default: false
+      news_social_slug:
+        description: 'Optional published news slug to queue on Buffer instead of the next backlog article'
+        type: string
+        default: ''
       diagnose_telegram:
         description: 'Only diagnose bot/channel access (no posts)'
         type: boolean
@@ -329,7 +333,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SOCIAL_PUBLISH_SLOT: ${{ needs.gate.outputs.slot }}
           SOCIAL_PUBLISH_DATE: ${{ needs.gate.outputs.social_date }}
-        run: npx tsx scripts/social/post-news-social.ts
+          NEWS_SOCIAL_SLUG: ${{ github.event.inputs.news_social_slug }}
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ -n "$NEWS_SOCIAL_SLUG" ]; then
+            ARGS+=(--slug "$NEWS_SOCIAL_SLUG")
+          fi
+          npx tsx scripts/social/post-news-social.ts "${ARGS[@]}"
 
       - name: Persist news social history
         if: ${{ always() && steps.news-social.outcome == 'success' }}
