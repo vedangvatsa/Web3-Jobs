@@ -2165,5 +2165,40 @@
     "slotKey": "2026-12-06:afternoon",
     "messageId": 193642,
     "sentAt": "2026-12-06T13:34:37.164Z"
+  },
+  "037ba021-1c9f-47d9-809a-3e580c9b40dd": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:45:37.380Z",
+    "stories": [
+      {
+        "index": 8,
+        "original_title": "Agentic coding outruns the processes meant to govern it",
+        "headline": "Enterprise governance struggles to manage AI-generated code volume",
+        "summary": "Automated coding agents are producing software faster than existing security and compliance protocols can verify or control.",
+        "event_rationale": "This addresses the operational and security challenges of deploying autonomous coding agents at an enterprise scale.",
+        "link": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Agentic coding outruns the processes meant to govern it"
+      },
+      {
+        "index": 23,
+        "original_title": "AI-accelerated attacks shrink a company takeover to four hours",
+        "headline": "AI-driven cyberattacks reduce vulnerability exploitation time to hours",
+        "summary": "Automated reconnaissance and intrusion tools are compressing the window for patching systems, outpacing traditional security response cycles.",
+        "event_rationale": "This highlights a critical shift in the cybersecurity threat landscape caused by the automation of offensive AI capabilities.",
+        "link": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+        "source": "SiliconANGLE",
+        "originalTitle": "AI-accelerated attacks shrink a company takeover to four hours"
+      },
+      {
+        "index": 1,
+        "headline": "Tidal to Remove 29 Million AI Songs and Ban Uploads",
+        "summary": "The streaming platform will delete existing AI tracks and stop future uploads to satisfy artists and listeners.",
+        "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "source": "Wired",
+        "originalTitle": "Tidal Is Building a Safe Haven From AI Music Slop"
+      }
+    ],
+    "slotKey": "2026-12-06:evening"
   }
 }
