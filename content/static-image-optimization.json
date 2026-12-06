@@ -6441,10 +6441,6 @@
       "sha256": "498c53fbf2f4c69164525329dd5f47ca86271221209a2663cf59cb5abd6ee820",
       "status": "retained"
     },
-    "/events/mu-317272174-638b4a68.webp": {
-      "sha256": "498c53fbf2f4c69164525329dd5f47ca86271221209a2663cf59cb5abd6ee820",
-      "status": "retained"
-    },
     "/events/mu-317272317-6fe85055.webp": {
       "sha256": "40c2fb591cb37373d85bb5751c7cd96a03bf1fb4d23cc4510f007a94b25c698b",
       "status": "optimized"
