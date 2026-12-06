@@ -248759,7 +248759,27 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T22:10:02.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "articleSlug": "upbitresign",
+      "draftProgress": {
+        "id": "251656c22356440c521a",
+        "day": "2026-12-06",
+        "articleSlug": "upbitresign",
+        "note": "Read Cointelegraph and Korea Times on Kim Hyung-nyon Dec 3 resignation; draft and hero image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261203/dunamu-vice-chairman-quits-as-regulatory-hurdles-mount-over-naver-merger",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:28:04.878Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "32e82192de992da83a62": {
       "source": "Decrypt",
@@ -500897,7 +500917,9 @@
         "checkedAt": "2026-12-06T01:15:34.671Z"
       },
       "validationErrors": [
-        "Typecheck failed; no articles may publish on a red tree"
+        "nsapause.md: under 600 words",
+        "Typecheck failed; no articles may publish on a red tree",
+        "Source link HTTP 403: https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
       ]
     }
   }
