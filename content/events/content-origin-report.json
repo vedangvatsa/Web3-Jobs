@@ -101,19 +101,6 @@
       ]
     },
     {
-      "id": "luma-batch-HWyWCSbQQ3n6tLU",
-      "slug": "rsm1xrxt",
-      "name": "Sidequest: Chai at Dawn",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/rsm1xrxt",
-        "fetchedAt": "2026-10-11T18:38:37.988Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "india-luma-mc8pq06y",
       "slug": "mc8pq06y",
       "name": "World of DeSci @DEVCON VIII, India",

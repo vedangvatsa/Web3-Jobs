@@ -24757,40 +24757,6 @@ Here to help businesses get more capital and expertise as they need to scale up,
 
 Our message to international businesses and entrepreneurs is simple: attend our international events and get in touch well before. We want to help as many entrepreneurs as possible to get the investment and international opportunities via our trusted network. When your business and your community prospers, everyone prospers.
 
-<a id="event-8529e817fed9ad63"></a>
-
-## Sidequest: Chai at Dawn
-
-- Record: `luma-batch-HWyWCSbQQ3n6tLU`
-- Source: [luma-batch-events.json](sources/luma-batch-events.json)
-- Starts: 2026-11-03T02:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/rsm1xrxt>
-
-### About the event
-
-Interspace Studio hosts Sidequest: Chai at Dawn in Mumbai throughout Devcon week, running from Tuesday, November 3, through Friday, November 6, 2026, from 08:00 to 09:30 IST each morning
-
-### What to expect
-
-The morning gathering offers a relaxed start before intense conference days:
-
-- Fresh, piping-hot traditional cutting chai brewed with aromatic spices and ginger by local tea masters.
-- Light morning snacks, including fresh bun maska, biscuits, and seasonal fruit.
-- Casual, open-air conversations with early-bird developers, researchers, and Ethereum contributors arriving ahead of the morning keynote sessions
-
-### Who should attend
-
-The gathering welcomes all Devcon attendees, hackathon builders, and visitors who enjoy early mornings and authentic local tea culture
-
-Venue and schedule
-
-The chai cart is stationed at a designated open-air gathering spot within walking distance of the Jio World Convention Centre in BKC, Mumbai, daily from 08:00 to 09:30 IST
-
-Registration and admission
-
-Participation is free and completely open. No conference badge, ticketing scan, or pre-approval is required. Exact daily coordinates are published on the Sidequest community channels.
-
 <a id="event-dbebf1c5328edd3d"></a>
 
 ## MONEY MAKER
@@ -25780,42 +25746,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-05T03:30:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/ub56pe38>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-eeca94b0c42557b4"></a>
-
-## Cocktails with World Markets and RWA.xyz
-
-- Record: `luma-evt-pSbjRrWH7IE2fv5`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T00:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/f9a1qi3t>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b11eb58d9a4d51d1"></a>
-
-## SYSTEM UPDATE with The Pragmatic Engineer
-
-- Record: `luma-evt-FyhuoitprIMCIGH`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/systemupdate>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-0bbe1df07cc5d34c"></a>
-
-## CPG Finance Leaders Dinner with Confido & Ember Search
-
-- Record: `luma-evt-XTr71j3AfZTv3Wu`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T02:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/confido-e9ae>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -39554,6 +39484,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f136ad02576b1367"></a>
+
+## 42AI Fireside Chat #2: Inside the Launchpad (YC, Speedrun)
+
+- Record: `luma-evt-MgdsEZ2soaJUW7G`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/34597rqz>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ac7e15bc62946bc8"></a>
+
+## Bienvenidos a charla en Español.
+
+- Record: `mu-317490884`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-08T18:30:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/des-moines-spanish-conversation-group/events/317490884/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f6759d2e27d10458"></a>
 
 ## Bitcoin Workshop Meetup (2nd Tuesdays)
@@ -40435,6 +40389,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b8fd2a7fc053ebc0"></a>
+
+## Going Global & Getting Merry: Holiday Happy Hour with Airwallex and FNN
+
+- Record: `luma-evt-mpiYB0DE84ogR48`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-10T02:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/os6mzaw7>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a1805a64842a5cb2"></a>
 
 ## W3H MIX Webinar — Private Today, Exposed Tomorrow? Quantum-Safe Privacy for Web3
@@ -40866,6 +40832,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-10T16:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/tcaifkqy>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-42df2b22d2d5e6b6"></a>
+
+## IA en producción: gobernanza, observabilidad y cyberseguridad con casos prácticos
+
+- Record: `luma-evt-Ehx2fljP2xUD0C2`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-10T17:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/63xsk8nq>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

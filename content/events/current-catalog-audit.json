@@ -150,23 +150,6 @@
       }
     },
     {
-      "id": "luma-batch-HWyWCSbQQ3n6tLU",
-      "oldSlug": "rsm1xrxt",
-      "slug": "sidequest-chai-at-dawn",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 146,
-      "characters": 303,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/rsm1xrxt",
-        "fetchedAt": "2026-10-12T11:42:06.091Z",
-        "status": 200,
-        "sha256": "f4db0df6f11fb6da8f77cacf050532e3902baee74514a7e2d8f934c1dd07b810"
-      }
-    },
-    {
       "id": "india-luma-mc8pq06y",
       "oldSlug": "mc8pq06y",
       "slug": "world-of-desci-devcon",

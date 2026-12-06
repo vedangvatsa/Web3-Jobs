@@ -139,61 +139,6 @@
       ]
     },
     {
-      "id": "luma-batch-HWyWCSbQQ3n6tLU",
-      "slug": "sidequest-chai-at-dawn",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 49,
-      "afterWords": 49,
-      "beforeSha256": "8c7e9908b0b7dac125ee90d9cd9495ce656d14160529ddbb78911853d27ca534",
-      "draftSha256": "8c7e9908b0b7dac125ee90d9cd9495ce656d14160529ddbb78911853d27ca534",
-      "afterSha256": "ae0ddd6d861a68fc77200c0e3b017db07b9a7ccb9fa6b84d439a2e8b7be0424a",
-      "reason": "The direct event URL returns 404. The correctly linked Sidequest Mumbai calendar now lists only Happy Hour, and the official website gives series-wide information without a replacement event-specific listing. Retain the exact existing description and its original successful verification date.",
-      "factsAdded": [],
-      "evidence": [
-        {
-          "url": "https://luma.com/rsm1xrxt",
-          "fetchedAt": "2026-10-12T11:42:06.091Z",
-          "sha256": "f4db0df6f11fb6da8f77cacf050532e3902baee74514a7e2d8f934c1dd07b810",
-          "representation": "html",
-          "status": null,
-          "historical": true
-        },
-        {
-          "url": "https://luma.com/rsm1xrxt",
-          "fetchedAt": "2026-10-15T08:48:30.165Z",
-          "sha256": "d0e558cec9689bcc0cc89d081c65bac88c4bf6d39809088e7709ebeb99075db8",
-          "representation": "html",
-          "status": 404,
-          "historical": false
-        },
-        {
-          "url": "https://sidequest.interspace.zone/",
-          "fetchedAt": "2026-10-15T08:56:00.033Z",
-          "sha256": "831009df14ad3f24fc138c1ee04bffb51829e7fc9d55adb91348cfe5ce26fd25",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        },
-        {
-          "url": "https://luma.com/SidequestMumbai?k=c",
-          "fetchedAt": "2026-10-15T08:57:08.027Z",
-          "sha256": "2b9c1a6e29ebc690ec46b94ff13976bf9598bb7b868a68aa9063d85906a1e2b1",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The October 12 content receipt is retained from localEvent.descriptionSource.evidence and is corroborated by content/events/current-catalog-audit.json. It is not a fresh successful fetch. The October 15 event receipt is a 404 and must not become fresh content provenance.",
-        "The earlier October 14 audit also received 404. Its fallback https://luma.com/sidequest belongs to an unrelated New York coworking calendar and was excluded.",
-        "Read the official site's public Canva text embedded in captured HTML after the helper returned an empty body. It mentions chai as one of the series activities, a passport and deposits for unspecified capped activities, but no Chai at Dawn date, hours or meeting point. Those series-wide terms were not assigned to this event.",
-        "localEvent and pendingEvent descriptions are identical. Preserve existing descriptionSource timestamps and aliases. No cancellation, new location or registration availability is inferred from the 404."
-      ],
-      "wordsAfter": 175
-    },
-    {
       "id": "india-luma-mc8pq06y",
       "slug": "world-of-desci-devcon",
       "decision": "expanded",

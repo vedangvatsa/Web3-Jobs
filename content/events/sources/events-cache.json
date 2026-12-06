@@ -3901,20 +3901,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-XTr71j3AfZTv3Wu",
-    "name": "CPG Finance Leaders Dinner with Confido & Ember Search",
-    "description": "",
-    "startDate": "2026-11-06T02:00:00.000Z",
-    "endDate": "2026-11-06T05:00:00.000Z",
-    "city": "Los Angeles",
-    "country": "United States",
-    "location": "Los Angeles, United States",
-    "url": "https://lu.ma/confido-e9ae",
-    "coverImage": "/events/luma-evt-xtr71j3afztv3wu-86d186c7.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-host-evt-evt-Fhp8UoAf4T7kEgc",
     "name": "Sports Meets Solana: The Future of Sports is On-chain ⚽",
     "description": "",
@@ -4847,20 +4833,6 @@
     "url": "https://www.meetup.com/ppwofil/events/317136068/",
     "coverImage": null,
     "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-FyhuoitprIMCIGH",
-    "name": "SYSTEM UPDATE with The Pragmatic Engineer",
-    "description": "",
-    "startDate": "2026-11-06T01:00:00.000Z",
-    "endDate": "2026-11-06T04:00:00.000Z",
-    "city": "San Francisco",
-    "country": "United States",
-    "location": "San Francisco, United States",
-    "url": "https://lu.ma/systemupdate",
-    "coverImage": "/events/luma-evt-fyhuoitprimcigh-7aa52cb3.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {
@@ -6372,20 +6344,6 @@
     "location": "London, GB",
     "url": "https://luma.com/a9yvvi96",
     "coverImage": null,
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-pSbjRrWH7IE2fv5",
-    "name": "Cocktails with World Markets and RWA.xyz",
-    "description": "",
-    "startDate": "2026-11-06T00:00:00.000Z",
-    "endDate": "2026-11-06T03:00:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/f9a1qi3t",
-    "coverImage": "/events/luma-evt-psbjrrwh7ie2fv5-3ec07d52.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {
@@ -14923,10 +14881,7 @@
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317272174/",
     "coverImage": "/events/mu-317272174-638b4a68.webp",
     "source": "meetup",
-    "month": "December 2026",
-    "speakers": [
-      "Daniel Szego"
-    ]
+    "month": "December 2026"
   },
   {
     "id": "luma-evt-Yb4F1Nl4DJrQJlC",
@@ -22572,7 +22527,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047411/",
-    "coverImage": null,
+    "coverImage": "/events/mu-316047411-6daf4076.webp",
     "source": "meetup",
     "month": "December 2026"
   },
@@ -24213,5 +24168,61 @@
     "coverImage": "/events/eb-1118-5d4ae323.webp",
     "source": "eventbrite",
     "month": "November 2027"
+  },
+  {
+    "id": "luma-evt-MgdsEZ2soaJUW7G",
+    "name": "42AI Fireside Chat #2: Inside the Launchpad (YC, Speedrun)",
+    "description": "",
+    "startDate": "2026-12-08T18:00:00.000Z",
+    "endDate": "2026-12-08T20:00:00.000Z",
+    "city": "Paris",
+    "country": "France",
+    "location": "Paris, France",
+    "url": "https://lu.ma/34597rqz",
+    "coverImage": "/events/luma-evt-mgdsez2soajuw7g-8e98ae0f.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317490884",
+    "name": "Bienvenidos a charla en Español.",
+    "description": "Bienvenidos! Charlamos en Español. Somos buenas gente.",
+    "startDate": "2026-12-08T18:30:00-06:00",
+    "endDate": "2026-12-08T18:30:00-06:00",
+    "city": "West Des Moines",
+    "country": "us",
+    "location": "West Des Moines, us",
+    "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317490884/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-mpiYB0DE84ogR48",
+    "name": "Going Global & Getting Merry: Holiday Happy Hour with Airwallex and FNN",
+    "description": "",
+    "startDate": "2026-12-10T02:00:00.000Z",
+    "endDate": "2026-12-10T05:30:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://lu.ma/os6mzaw7",
+    "coverImage": "/events/luma-evt-mpiyb0de84ogr48-8173dae6.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-Ehx2fljP2xUD0C2",
+    "name": "IA en producción: gobernanza, observabilidad y cyberseguridad con casos prácticos",
+    "description": "",
+    "startDate": "2026-12-10T17:00:00.000Z",
+    "endDate": "2026-12-10T20:00:00.000Z",
+    "city": "Barcelona",
+    "country": "Spain",
+    "location": "Barcelona, Spain",
+    "url": "https://lu.ma/63xsk8nq",
+    "coverImage": "/events/luma-evt-ehx2fljp2xud0c2-d6be1c7a.webp",
+    "source": "luma",
+    "month": "December 2026"
   }
 ]

@@ -87,17 +87,6 @@
       "descriptionSha256": "cc123586bc45f98b76557c12462c8f3448215634d5ec7939a8b6c2bc6060b41a"
     },
     {
-      "id": "luma-batch-HWyWCSbQQ3n6tLU",
-      "slug": "sidequest-chai-at-dawn",
-      "aliases": [
-        "rsm1xrxt"
-      ],
-      "startDate": "2026-11-03T02:30:00.000Z",
-      "endDate": "2026-11-06T04:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "8c7e9908b0b7dac125ee90d9cd9495ce656d14160529ddbb78911853d27ca534"
-    },
-    {
       "id": "india-luma-mc8pq06y",
       "slug": "world-of-desci-devcon",
       "aliases": [

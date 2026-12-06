@@ -26,36 +26,6 @@
   "lumaPrimaryPages": 46,
   "records": [
     {
-      "url": "https://luma.com/rsm1xrxt",
-      "eventId": "evt-HWyWCSbQQ3n6tLU",
-      "status": "verified-updated",
-      "ids": [
-        "luma-batch-HWyWCSbQQ3n6tLU"
-      ],
-      "before": [
-        {
-          "id": "luma-batch-HWyWCSbQQ3n6tLU",
-          "slug": "rsm1xrxt",
-          "startDate": "2026-11-03T02:30:00.000Z",
-          "endDate": "2026-11-06T04:00:00.000Z",
-          "name": "Sidequest: Chai at Dawn"
-        }
-      ],
-      "startDate": "2026-11-03T02:30:00.000Z",
-      "endDate": "2026-11-06T04:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:37.988Z",
-      "published": [
-        {
-          "id": "luma-batch-HWyWCSbQQ3n6tLU",
-          "slug": "rsm1xrxt"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/nyw6qigp",
       "eventId": "evt-gDuyYYoE2hJYziR",
       "status": "added",
@@ -484,11 +454,6 @@
           "slug": "usd2",
           "startDate": "2026-11-06T10:00:00+05:30",
           "endDate": "2026-11-06T19:00:00+05:30"
-        },
-        {
-          "id": "w3v-unchained-summit-india-26-11-05",
-          "startDate": "2026-11-05T03:30:00.000Z",
-          "endDate": "2026-11-06T03:30:00.000Z"
         }
       ],
       "startDate": "2026-11-05",
@@ -594,19 +559,6 @@
       "published": 17,
       "excluded": 2,
       "members": [
-        {
-          "entryId": "calev-lfea46o20wVRuvK",
-          "url": "https://luma.com/rsm1xrxt",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-HWyWCSbQQ3n6tLU",
-              "slug": "rsm1xrxt"
-            }
-          ],
-          "existedBefore": true
-        },
         {
           "entryId": "calev-jBSmYo9A1WcYiJd",
           "url": "https://luma.com/nyw6qigp",
@@ -733,19 +685,6 @@
           "status": "unverified-excluded",
           "published": [],
           "existedBefore": false
-        },
-        {
-          "entryId": "calev-SfdwUDA9vh0QCW5",
-          "url": "https://luma.com/rsm1xrxt",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-HWyWCSbQQ3n6tLU",
-              "slug": "rsm1xrxt"
-            }
-          ],
-          "existedBefore": true
         },
         {
           "entryId": "calev-2TRrHRP6O8ZaKFq",
