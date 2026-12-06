@@ -6916,5 +6916,122 @@
     "slotKey": "2026-12-06:afternoon",
     "messageId": 156666,
     "sentAt": "2026-12-06T13:34:13.948Z"
+  },
+  "15005465-252d-4b09-b07c-06a55b1777cf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:44:41.125Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8331424",
+          "title": "Crypto Compliance Lead, DeFi",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
+          "date": "2026-11-25T22:06:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY",
+          "department": "[INACTIVE] Crypto Compliance",
+          "active": true,
+          "salary": "$140k – $165k/yr",
+          "dateVerified": true,
+          "slug": "cmp208"
+        },
+        "key": "8331424",
+        "slug": "cmp208",
+        "url": "https://hashtagweb3.com/cmp208?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Crypto Compliance Lead"
+      },
+      {
+        "snapshot": {
+          "id": "4759149005",
+          "title": "Senior Counsel",
+          "company": "FalconX",
+          "link": "https://job-boards.greenhouse.io/falconx/jobs/4759149005",
+          "date": "2026-12-01T14:56:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: FalconX [falconx]",
+          "location": "New York City, NY",
+          "department": "Legal",
+          "active": true,
+          "salary": "$247k – $280k/yr",
+          "dateVerified": true,
+          "slug": "cou2"
+        },
+        "key": "4759149005",
+        "slug": "cou2",
+        "url": "https://hashtagweb3.com/cou2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "FalconX",
+        "title": "Senior Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "a4815514-512a-49ec-b5cc-2fae42321ba7",
+          "title": "Senior API Partnerships Executive (L3)",
+          "company": "CoinGecko",
+          "link": "https://jobs.lever.co/coingecko/a4815514-512a-49ec-b5cc-2fae42321ba7",
+          "date": "2026-12-02T02:33:22.621Z",
+          "source": "Lever: CoinGecko [coingecko]",
+          "location": "Remote (Singapore)",
+          "workplaceType": "remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "apel"
+        },
+        "key": "a4815514-512a-49ec-b5cc-2fae42321ba7",
+        "slug": "apel",
+        "url": "https://hashtagweb3.com/apel?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinGecko",
+        "title": "Senior API Partnerships Executive"
+      },
+      {
+        "snapshot": {
+          "id": "4731927006",
+          "title": "Director of Operations, Payments EMEA",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4731927006",
+          "date": "2026-12-01T10:55:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "Zürich, Switzerland",
+          "department": "Financial Services",
+          "active": true,
+          "salary": "€150k – €205k/yr",
+          "dateVerified": true,
+          "slug": "ops218"
+        },
+        "key": "4731927006",
+        "slug": "ops218",
+        "url": "https://hashtagweb3.com/ops218?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Director of Operations"
+      },
+      {
+        "snapshot": {
+          "id": "5055922101",
+          "title": "Intern, Engineering",
+          "company": "Bitpanda",
+          "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+          "date": "2026-12-01T07:23:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bitpanda [bitpanda]",
+          "location": "Vienna, Austria",
+          "department": "Engineering & Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng697"
+        },
+        "key": "5055922101",
+        "slug": "eng697",
+        "url": "https://hashtagweb3.com/eng697?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitpanda",
+        "title": "Intern, Engineering"
+      }
+    ],
+    "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/cmp208?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Compliance Lead</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/cou2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- CoinGecko is hiring <a href=\"https://hashtagweb3.com/apel?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior API Partnerships Executive</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/ops218?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Operations, Payments EMEA</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/eng697?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Engineering Intern</a>",
+    "slotKey": "2026-12-06:evening"
   }
 }
