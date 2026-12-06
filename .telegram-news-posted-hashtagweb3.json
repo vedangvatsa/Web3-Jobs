@@ -166,6 +166,9 @@
   "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -500,6 +503,12 @@
   "Y Combinator's October crypto request puts AI fundraising and agent tools at the center",
   "CFTC discusses legal liability for autonomous trading software",
   "CFTC Frontier Forum presses who is liable when AI agents trade",
+  "House Oversight Committee Investigates Delaware AI Company Proposal",
+  "House Oversight Chair Opens Investigation of Delaware Plan for AI-Run Companies",
+  "Visa reports $25 billion in annual stablecoin settlement volume",
+  "Visa reports $25 billion annualized stablecoin settlement run rate in Q4",
+  "Early Bitcoin worth $414 million moved this week",
+  "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -666,5 +675,8 @@
   "fp:147m|97m|b14g|caus|cod|cor|drain|flaw|hacker|incorrectly",
   "fp:15b|795b|agreement|bill|buffer|incom|most|near|operat|profit",
   "fp:accelerator|blockchain|center|combinator|focus|fundrais|infrastructur|look|october|project",
-  "fp:autonomous|cftc|debat|discuss|dur|expert|forum|frontier|legal|liability"
+  "fp:autonomous|cftc|debat|discuss|dur|expert|forum|frontier|legal|liability",
+  "fp:business|chair|comer|committe|delawar|determin|document|entity|hous|investigat",
+  "fp:150|25b|activity|annual|annualiz|card|increas|program|rat|reach",
+  "fp:414m|analyst|believ|earliest|early|ever|initiat|min|miner|mov"
 ]

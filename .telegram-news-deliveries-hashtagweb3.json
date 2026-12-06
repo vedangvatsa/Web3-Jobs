@@ -1846,7 +1846,7 @@
     "sentAt": "2026-12-05T22:22:42.260Z"
   },
   "d84e9444-7e56-4d32-b158-4928508ab2c2": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T03:42:18.405Z",
     "stories": [
       {
@@ -1874,6 +1874,8 @@
         "originalTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week"
       }
     ],
-    "slotKey": "2026-12-06:morning"
+    "slotKey": "2026-12-06:morning",
+    "messageId": 156664,
+    "sentAt": "2026-12-06T03:42:28.392Z"
   }
 }
