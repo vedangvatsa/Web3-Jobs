@@ -250717,11 +250717,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a7491e3017db84e236b8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T13:09:32.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "price-chatter",
+      "note": "The item is a market roundup of ALGO, STRK and QRL price moves against falling bitcoin; it reports no launch, vote, ruling, filing or other concrete event. The Defiant page itself is Cloudflare-blocked (HTTP 403 challenge), so the headline, feed summary and sibling Defiant market items were used only to classify the topic.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:14:16.110Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "af39490fec257effd641": {
       "source": "The Defiant",
@@ -500104,6 +500114,18 @@
           ],
           "reviewedAt": "2026-12-06T04:10:46.590Z",
           "articleSlug": "focildrop"
+        },
+        "a7491e3017db84e236b8": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The item is a market roundup of ALGO, STRK and QRL price moves against falling bitcoin; it reports no launch, vote, ruling, filing or other concrete event. The Defiant page itself is Cloudflare-blocked (HTTP 403 challenge), so the headline, feed summary and sibling Defiant market items were used only to classify the topic.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:14:16.110Z"
         }
       },
       "baselineSlugs": [
