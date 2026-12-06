@@ -1715,5 +1715,28 @@
     "slotKey": "2026-12-06:afternoon",
     "messageId": 65877,
     "sentAt": "2026-12-06T13:37:48.756Z"
+  },
+  "5aff1741-1b1d-4d33-a2b3-e86ed6357650": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:45:54.068Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bithumb says October security breach lasted 15 days",
+        "summary": "The cryptocurrency exchange revealed that intruders stole up to 19 categories of personal data, including passports and wallet addresses.",
+        "link": "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bithumb says October breach ran 15 days and exposed passports and wallet addresses"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Allows Stock Perpetual Futures Trading Amid Legal Challenge",
+        "summary": "The Capital Markets Alliance lost its bid for an emergency halt as trading began on November 3.",
+        "link": "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC clears stock perpetual futures as an industry group sues to stop them"
+      }
+    ],
+    "slotKey": "2026-12-06:evening"
   }
 }
