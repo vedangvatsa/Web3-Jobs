@@ -249660,9 +249660,9 @@
         "The Defiant"
       ],
       "id": "30921026eedf1a9743a7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T21:42:27.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "corepqc",
@@ -249686,18 +249686,18 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Read the full Crypto Briefing and Bitcoin Magazine reports of the nine-developer Dec 3 joint statement (quotes, signers, end-of-January 2027 target, BIP-360/361 context). Draft corepqc.md passes quality and formatting audits for this file; hero image self-hosted and compressed (305KB); both outbound links return HTTP 200. Note: npx tsc --noEmit reports a pre-existing unrelated error in src/lib/event-map-locations.ts:268 (duplicate object key), untouched by this work.",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Bitcoin Magazine's Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, no concrete attacks) and Crypto Briefing's Dec. 3 report (Corallo statement, Script support and new output type, Dec. 2 US government findings) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
       "sourceChecks": [
-        {
-          "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
-          "outcome": "read"
-        },
         {
           "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
           "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T01:29:58.917Z",
+      "reviewedAt": "2026-12-06T03:54:34.872Z",
       "lastReviewedDay": "2026-12-06"
     },
     "68402eb6b69b230c3655": {
@@ -499862,6 +499862,23 @@
           ],
           "reviewedAt": "2026-12-06T03:54:15.734Z",
           "articleSlug": "starknetvault"
+        },
+        "30921026eedf1a9743a7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Bitcoin Magazine's Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, no concrete attacks) and Crypto Briefing's Dec. 3 report (Corallo statement, Script support and new output type, Dec. 2 US government findings) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:54:34.872Z",
+          "articleSlug": "corepqc"
         }
       },
       "baselineSlugs": [
