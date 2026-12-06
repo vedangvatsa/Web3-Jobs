@@ -2753,5 +2753,51 @@
     "slotKey": "2026-12-06:afternoon",
     "messageId": 156665,
     "sentAt": "2026-12-06T13:33:46.380Z"
+  },
+  "c33ff0c1-d59a-4bd9-8afd-b590328bfef2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:44:17.009Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-global-software-testing-awards",
+        "slug": "global-software-testing-awards-las-vegas",
+        "name": "Global Software Testing Awards",
+        "startDate": "2027-01-25T09:00:00.000Z",
+        "keys": [
+          "premier-global-software-testing-awards",
+          "page:global-software-testing-awards-las-vegas:2027-01-25",
+          "url:globalsoftwaretestingawards.com/global-awards:2027-01-25",
+          "event:globalsoftwaretestingawards:2027-01-25:las vegas"
+        ]
+      },
+      {
+        "id": "luma-crypto-WKS74g9x0VfUNtY",
+        "slug": "keiochain",
+        "name": "Keio ChainHack 2027 - Shaping the Future of AI & Web3",
+        "startDate": "2027-01-30T04:00:00.000Z",
+        "keys": [
+          "luma-crypto-wks74g9x0vfunty",
+          "keio-chain",
+          "page:keiochain:2027-01-30",
+          "luma:evt-wks74g9x0vfunty",
+          "luma-url:/nkel1orp",
+          "event:keiochainhack2027shapingthefutureofaiweb3:2027-01-30:minato city"
+        ]
+      },
+      {
+        "id": "premier-web-summit-qatar",
+        "slug": "web-summit-qatar-doha",
+        "name": "Web Summit Qatar 2027",
+        "startDate": "2027-01-31T18:25:00.000Z",
+        "keys": [
+          "premier-web-summit-qatar",
+          "page:web-summit-qatar-doha:2027-01-31",
+          "event:websummitqatar2027:2027-01-31:doha"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-06:evening"
   }
 }
