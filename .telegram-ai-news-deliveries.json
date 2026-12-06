@@ -2089,5 +2089,42 @@
     "slotKey": "2026-12-05:evening",
     "messageId": 193639,
     "sentAt": "2026-12-05T22:16:49.200Z"
+  },
+  "c59fdc6c-4b4a-4c25-9f64-eb279cce5535": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T03:37:44.239Z",
+    "stories": [
+      {
+        "index": 9,
+        "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "headline": "Nvidia delays SEC filing amid executive investigation",
+        "summary": "The chipmaker cited internal management control issues while chief executive officer Jensen Huang faces an ongoing federal investigation.",
+        "event_rationale": "This story details Nvidia delaying its official SEC filing due to corporate governance issues, which is distinct from market trading or chip releases.",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch",
+        "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+      },
+      {
+        "index": 12,
+        "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "headline": "OpenAI limits safety access for independent model evaluators",
+        "summary": "Safety researchers report restricted access during a pilot program designed to evaluate risk thresholds in frontier models.",
+        "event_rationale": "This story addresses specific access restrictions imposed on third-party model auditors, distinct from general safety benchmarks or lab policy announcements.",
+        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "source": "TechCrunch",
+        "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+      },
+      {
+        "index": 6,
+        "original_title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+        "headline": "Anthropic and OpenAI publish shared model training metrics",
+        "summary": "The competing labs published internal pretraining loss curves to establish shared safety thresholds for frontier model progress.",
+        "event_rationale": "This story covers a joint metric-sharing effort between leading labs to monitor capabilities, distinct from individual model releases or safety test manipulation.",
+        "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+        "source": "The Decoder",
+        "originalTitle": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
+      }
+    ],
+    "slotKey": "2026-12-06:morning"
   }
 }
