@@ -253762,7 +253762,8 @@
         "description": "Join OKX as Assistant VIP Relationship Manager. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "016eec59-38c1-4c1b-8b83-bb283f042ee6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n3xncuue4y2s"
     }
   ]
 }
