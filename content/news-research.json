@@ -244612,7 +244612,27 @@
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T07:49:09.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "solanaquantum",
+      "draftProgress": {
+        "id": "bb6eed2e9428cd4c4fce",
+        "day": "2026-12-06",
+        "articleSlug": "solanaquantum",
+        "note": "Sources read: Unchained and CryptoSlate both confirm the March 31, 2027 post-quantum backup-key target and end-2027 consensus plan. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T01:38:20.279Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1c427e2a23f93dc9cc2d": {
       "source": "CoinDesk",
