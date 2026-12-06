@@ -253403,7 +253403,23 @@
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T17:30:00.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "nairobimininglab",
+      "draftProgress": {
+        "id": "2c21da92de0dc5a64a90",
+        "day": "2026-12-06",
+        "articleSlug": "nairobimininglab",
+        "note": "Read Bitcoin Magazine Dec 4 launch report; seeking independent second source for the Nairobi open-source mining lab.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:45:46.339Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "32b4a7284301482cc7fd": {
       "source": "The Defiant",
