@@ -132,17 +132,6 @@
     "slug": "bitcoin-amsterdam",
     "aliases": []
   },
-  "luma-batch-evtaPGKR2FFDEuck": {
-    "slug": "tbe-devcon26",
-    "aliases": [
-      "afterdark-devcon",
-      "afterdarkmumbai"
-    ]
-  },
-  "luma-batch-hIZnQMK5SVTWgj8": {
-    "slug": "ena53peq",
-    "aliases": []
-  },
   "luma-batch-KupO2QEcLws6KMf": {
     "slug": "8uhc300o",
     "aliases": [
@@ -629,14 +618,6 @@
     "slug": "bitcoin-seoul-privacy-edition",
     "aliases": []
   },
-  "mu-312669067": {
-    "slug": "stockholm-bitcoin-meetup-54",
-    "aliases": []
-  },
-  "mu-316748938": {
-    "slug": "satoshi-radio-meetup-bitcoin-amsterdam",
-    "aliases": []
-  },
   "discovery-evt-FDr8AjPGzuXH10L": {
     "slug": "bitcoin-games-night",
     "aliases": []
@@ -1073,14 +1054,6 @@
     "slug": "foundervc",
     "aliases": []
   },
-  "ibw-luma-evt-hIZnQMK5SVTWgj8": {
-    "slug": "ctparty",
-    "aliases": []
-  },
-  "ibw-luma-evt-d7PXEaGekwoGpzw": {
-    "slug": "daovote",
-    "aliases": []
-  },
   "ibw-luma-evt-0Hr9OEq92aSEqFs": {
     "slug": "stepfarming",
     "aliases": []
@@ -1099,10 +1072,6 @@
   },
   "ibw-luma-evt-QkWwyZht8EIQiUy": {
     "slug": "dontghost",
-    "aliases": []
-  },
-  "ibw-official-kast-gold-party-mumbai-11-05": {
-    "slug": "kast-gold",
     "aliases": []
   },
   "ibw-luma-evt-u4DFCi8nOPYqY7A": {

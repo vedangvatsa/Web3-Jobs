@@ -179,19 +179,6 @@
       ]
     },
     {
-      "id": "india-luma-xuofsg0p",
-      "slug": "xuofsg0p",
-      "name": "NEAR x Quantus Happy Hour @ Devcon Mumbai",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/xuofsg0p",
-        "fetchedAt": "2026-10-11T18:38:59.640Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "premier-blockchain-summit-latam-2026",
       "slug": "blockchain-summit-latam",
       "name": "Blockchain Summit Latam Colombia 2026",
@@ -275,19 +262,6 @@
       ]
     },
     {
-      "id": "india-luma-5u1evsou",
-      "slug": "5u1evsou",
-      "name": "Builders Brunch, Mumbai 🇮🇳",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/5u1evsou",
-        "fetchedAt": "2026-10-11T18:39:02.079Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "premier-bitcoin-amsterdam-2026",
       "slug": "bitcoin-amsterdam",
       "name": "Bitcoin Amsterdam 2026",
@@ -310,19 +284,6 @@
         "Ben Arc",
         "BITCOINS ULTIMATE VIP EXPERIENCE",
         "PARTNER WITH BITCOIN AMSTERDAM"
-      ]
-    },
-    {
-      "id": "luma-batch-evtaPGKR2FFDEuck",
-      "slug": "tbe-devcon26",
-      "name": "The Best Event: Afterdark Devcon",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/TBE-Devcon26",
-        "fetchedAt": "2026-10-11T18:38:46.732Z"
-      },
-      "sections": [
-        "About the event"
       ]
     },
     {

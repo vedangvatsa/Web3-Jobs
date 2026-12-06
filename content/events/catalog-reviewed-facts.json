@@ -433,45 +433,6 @@
       "method": "luma-page"
     }
   },
-  "india-luma-xuofsg0p": {
-    "name": "NEAR x Quantus Happy Hour @ Devcon Mumbai",
-    "startDate": "2026-11-05T12:30:00.000Z",
-    "endDate": "2026-11-05T15:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/xuofsg0p",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Quantus",
-      "NEAR Foundation"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Quantus",
-      "url": "https://www.quantus.com/"
-    },
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/xuofsg0p",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/xuofsg0p",
-      "eventId": "evt-MAFgva0mxz3MYuB",
-      "fetchedAt": "2026-10-15T08:48:38.177Z",
-      "method": "luma-page"
-    }
-  },
   "luma-crypto-ktYtj2edpeRFLQd": {
     "name": "Hong Kong Digital Asset Summit by Cosmoverse",
     "startDate": "2026-11-05T01:00:00.000Z",
@@ -567,93 +528,6 @@
       "fetchedAt": "2026-10-12T11:43:12.335Z",
       "method": "luma-page"
     }
-  },
-  "india-luma-5u1evsou": {
-    "name": "Builders Brunch, Mumbai 🇮🇳",
-    "startDate": "2026-11-05T07:30:00.000Z",
-    "endDate": "2026-11-05T10:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/5u1evsou",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Buildify"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Buildify",
-      "url": "https://buildify.club/"
-    },
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/5u1evsou",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/5u1evsou",
-      "eventId": "evt-UClggf2K63MGkUL",
-      "fetchedAt": "2026-10-12T11:43:14.548Z",
-      "method": "luma-page"
-    }
-  },
-  "luma-batch-evtaPGKR2FFDEuck": {
-    "name": "The Best Event: Afterdark Devcon",
-    "startDate": "2026-11-05T13:30:00.000Z",
-    "endDate": "2026-11-05T20:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/TBE-Devcon26",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "The Best Event",
-      "Tobias Bauer",
-      "Brent Fulfer",
-      "Mihir Odhrani"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "The Best Event",
-      "url": "https://thebestevent.com/"
-    },
-    "price": "Free general admission; US$99 VIP",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "TBE AfterDark Pass",
-        "url": "https://luma.com/TBE-Devcon26",
-        "price": 0,
-        "availability": "InStock"
-      },
-      {
-        "name": "The Best VIP Pass",
-        "url": "https://luma.com/TBE-Devcon26",
-        "price": 99,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/TBE-Devcon26",
-      "eventId": "evt-aPGKR2FFDEuckm2",
-      "fetchedAt": "2026-10-15T08:48:41.885Z",
-      "method": "luma-page"
-    },
-    "venueName": "Bağlami"
   },
   "luma-batch-cFXe8eT3nFr409n": {
     "name": "MONEY MAKER",

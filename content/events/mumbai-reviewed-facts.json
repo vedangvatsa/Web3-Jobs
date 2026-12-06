@@ -68,10 +68,6 @@
       "description": "Sidequest offers free guided walks through different parts of Mumbai during Devcon week. Attendees should check the organizer's calendar for each day's meeting point.",
       "note": "Structured span is November 4 at 04:30 to November 7 at 08:30 IST; copy refers generally to Devcon week and afternoon walks. Preserve the source span without inventing daily sessions."
     },
-    "xuofsg0p": {
-      "title": "NEAR x Quantus",
-      "description": "NEAR and Quantus host a happy hour during Devcon Mumbai, focused on quantum-resistant infrastructure and confidential cross-chain transactions."
-    },
     "80bnxbwi": {
       "title": "Quantstamp x Common Defense",
       "description": "Quantstamp and Common Defense host an evening for people working in Web3, AI and security during Devcon. Food and drinks are provided. Entry requires an approved registration QR code."
@@ -79,19 +75,6 @@
     "ub56pe38": {
       "title": "Frontier Of Intelligence",
       "description": "Frontier of Intelligence is a hackathon covering autonomous AI agents, decentralized AI infrastructure and real-world applications. The announced tracks include onchain agent coordination, verifiable inference and distributed compute."
-    },
-    "5u1evsou": {
-      "title": "Builders Brunch",
-      "description": "Buildify hosts a brunch for Ethereum builders, founders and creators during Devcon in Mumbai. The event is scheduled for November 5 from 13:00 to 16:00 IST; the venue is to be announced."
-    },
-    "tbe-devcon26": {
-      "title": "The Best Event",
-      "description": "The Best Event's Afterdark program includes VIP networking from 19:00 to 21:00 IST, followed by the main event until 01:30. VIP networking is limited to VIP ticket holders; general admission to the main event is first come, first served."
-    },
-    "ena53peq": {
-      "title": "Biggest CT",
-      "description": "The organizer describes a meetup for crypto traders, builders and creators. Its structured schedule says November 5, while the description says December 6 from 16:00 to 19:00.",
-      "conflict": "Structured schedule says November 5, 2026 at 19:30 to November 6 at 01:00 IST; description says December 6 at 16:00 to 19:00. Existing record retained for review and excluded from the dated public catalog."
     },
     "np3wx7v5": {
       "title": "MONEY MAKER",

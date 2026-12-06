@@ -1187,61 +1187,6 @@
       }
     },
     {
-      "id": "mu-316748938",
-      "slug": "satoshi-radio-meetup-bitcoin-amsterdam",
-      "name": "Satoshi Radio Meetup (Bitcoin Amsterdam)",
-      "startDate": "2026-11-05T18:00:00+01:00",
-      "endDate": "2026-11-05T22:00:00+01:00",
-      "beforeSha256": "acd18f7204aa6691d997048ec6a69ffe2bc1f5733c2d299507f51ec7d95ce456",
-      "afterSha256": "33912507b1df078641b6474a35e1f4d99cd5be24d09bba5393ec88438bb0afd9",
-      "beforeDescription": "Satoshi Radio listeners meet at Café de Roemer in Haarlem during Bitcoin Amsterdam. Registration is free and capacity is limited. An optional buffet is paid separately; the café accepts Bitcoin payments.",
-      "changes": [
-        {
-          "before": "An optional buffet is paid separately;",
-          "after": "An optional buffet is paid for separately;",
-          "reason": "Adds the missing preposition in 'pay for' when referring to the buffet rather than a bill."
-        }
-      ],
-      "facts": {
-        "name": "Satoshi Radio Meetup (Bitcoin Amsterdam)",
-        "startDate": "2026-11-05T18:00:00+01:00",
-        "endDate": "2026-11-05T22:00:00+01:00",
-        "city": "Haarlem",
-        "country": "Netherlands",
-        "location": "Café de Roemer, Botermarkt 17, Haarlem, Netherlands",
-        "venueName": "Café de Roemer",
-        "streetAddress": "Botermarkt 17",
-        "addressCountry": "NL",
-        "organizer": {
-          "type": "Organization",
-          "name": "Satoshi Radio Meetup",
-          "url": "https://www.meetup.com/satoshi-radio-meetup/"
-        },
-        "visibility": "public",
-        "attendanceMode": "offline",
-        "id": "mu-316748938",
-        "url": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
-        "registrationUrl": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
-        "source": "curated-reviewed",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-20T09:30:37.285Z",
-          "urls": [
-            "https://www.meetup.com/satoshi-radio-meetup/events/316748938/"
-          ],
-          "venueName": "Café de Roemer",
-          "streetAddress": "Botermarkt 17",
-          "addressLocality": "Haarlem",
-          "addressCountry": "NL",
-          "location": "Café de Roemer, Botermarkt 17, Haarlem, Netherlands"
-        },
-        "coverImage": "/events/mu-316748938-beb0e222.webp",
-        "addressLocality": "Haarlem",
-        "month": "November 2026",
-        "slug": "satoshi-radio-meetup-bitcoin-amsterdam",
-        "aliases": []
-      }
-    },
-    {
       "id": "w3v-solana-demo-day--london-2026",
       "slug": "solana-demo-day-london",
       "name": "Solana Demo Day | London 2026",

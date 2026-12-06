@@ -336,47 +336,6 @@
       ]
     },
     {
-      "id": "luma-batch-evtaPGKR2FFDEuck",
-      "slug": "afterdark-devcon",
-      "olderSlug": "tbe-devcon26",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "96dc19ccb858c0180f837d5c04a5d1596a274fc2f05e0ee282f98b76ad1cc11d",
-      "currentHash": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058",
-      "olderHash": "7893f216c64a77b4502f0788c917900f8f7d47111c4aa31d9b6cedaae5c03519",
-      "proposedHash": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058",
-      "currentSource": {
-        "url": "https://luma.com/TBE-Devcon26",
-        "fetchedAt": "2026-10-15T08:48:41.885Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "The Best Event: Afterdark Devcon",
-        "sha256": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058",
-        "evidence": [
-          {
-            "url": "https://luma.com/TBE-Devcon26",
-            "fetchedAt": "2026-10-15T08:48:41.885Z",
-            "sha256": "bc1551d711f60f00f6f45494fcb55b4c9dfdc9921f012ad383bbc0a5f3142d72",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://luma.com/TBE-Devcon26",
-        "fetchedAt": "2026-10-14T11:50:10.227Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "The Best Event: Afterdark Devcon",
-        "sha256": "7893f216c64a77b4502f0788c917900f8f7d47111c4aa31d9b6cedaae5c03519",
-        "evidence": [
-          {
-            "url": "https://luma.com/TBE-Devcon26",
-            "fetchedAt": "2026-10-14T11:50:10.227Z",
-            "sha256": "cb591e3eca69912538d149704e5fe8ea15a24b22c27acf5bd4deb00799fffd2a"
-          }
-        ]
-      },
-      "proof": []
-    },
-    {
       "id": "premier-nabsummit",
       "slug": "north-american-blockchain-summit",
       "olderSlug": "north-american-blockchain-summit",

@@ -1,20 +1,5 @@
 [
   {
-    "url": "https://luma.com/kfh8wkql",
-    "file": "india-luma-events.json",
-    "id": "india-luma-kfh8wkql",
-    "slug": "notneils-stealth-founder-dinner",
-    "description": "notneils hosts a small founder dinner during Devcon on November 5, 2026, from 19:00 to 22:00 IST. The public listing invites applications from founders planning to launch a token in the next few months.\n\nThe host is developing a product for teams launching tokens, focused on alignment between founders and token holders. Details of the stealth project will be discussed in person. A small number of VC partners are expected to join the founders, with conversation about introductions, fundraising and go-to-market work.\n\nThe host pays for dinner. Registration requires host approval.",
-    "contains": [
-      "tokens where founders and holders",
-      "founders only",
-      "Dinner is on us"
-    ],
-    "sideEventFor": [
-      "devcon"
-    ]
-  },
-  {
     "url": "https://www.dev3pack.xyz/programs/career-fair",
     "file": "curated-events.json",
     "id": "curated-dev3pack-career-fair-2026",

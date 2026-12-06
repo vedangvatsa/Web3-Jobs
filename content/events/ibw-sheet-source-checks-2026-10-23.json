@@ -166,51 +166,5 @@
         "method": "luma-page"
       }
     }
-  },
-  {
-    "row": 71,
-    "url": "https://luma.com/ena53peq",
-    "finalUrl": "https://luma.com/ena53peq",
-    "status": 200,
-    "fetchedAt": "2026-10-23T06:19:49.330Z",
-    "htmlSha256": "53a89350bfecf23b2e8fb0fab25f91c53817aca43c70600298c3cb445954e107",
-    "pageTitle": "Biggest CT G.A.Y Party · Luma",
-    "eventId": "evt-hIZnQMK5SVTWgj8",
-    "published": [],
-    "patch": {
-      "name": "Biggest CT G.A.Y Party",
-      "startDate": "2026-11-05T14:00:00.000Z",
-      "endDate": "2026-11-05T19:30:00.000Z",
-      "description": "## Biggest CT G.A.Y Party\n\n\n## Gather Align Yield\n\n\n## About Event\n\nOPEN FOR ALL — builders, traders, creators, and anyone active in crypto Twitter or crypto IRL.\n\nA high-signal crypto IRL meetup built for people who are not just watching CT but actively moving in it.\n\nThis is where traders meet builders, creators meet founders, and random conversations turn into real opportunities.\n\nNo boring panels. No passive listening.\nJust real people, real conversations, and real alpha in one room.\n\n\n## 🔥 Why You Shouldn’t Miss This\n\n\n• High-quality networking – Meet serious traders, builders, and Web3 operators from CT and your city\n• Real conversations, real value – Market talk, strategy sharing, project ideas, and alpha flows naturally\n• Builder x trader energy – Connect with people actively shipping, trading, and scaling in crypto\n• Opportunity zone – Collabs, partnerships, and future deals often start here\n• Unfiltered crypto talk – No scripts, no filters, just what is actually happening in the space\n\n\n## ✨ What You’ll Get\n\n\n• Exclusive IRL networking with CT-native crowd\n• Early connections with active builders and traders\n• Community-driven discussions around trends and opportunities\n• Light food, drinks and a chill environment for real conversations\n\n\n## 📅 Event Details\n\n\n• 🗓 Date: 6th December\n• ⏰ Time: 4 PM to 7 PM\n• 📍 Venue: To be shared with registered attendees\n\n\n## 🚀 Limited Spots Only\n\nThis is not a mass event. It is a curated room of people who are actually building or actively involved in crypto.\n\nIf you are early, curious, or already deep in the space, this is where you should be.\n\nReserve your spot and show up ready to connect.",
-      "timezone": "Asia/Kolkata",
-      "registrationUrl": "https://luma.com/ena53peq",
-      "coverImage": "https://images.lumacdn.com/uploads/2j/dce59160-e84b-466d-9d0b-79c9736b612b.jpg",
-      "attendanceMode": "offline",
-      "visibility": "public",
-      "locationHidden": true,
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "hosts": [
-        "Secret Society"
-      ],
-      "price": "Free",
-      "approvalRequired": true,
-      "ticketOffers": [
-        {
-          "name": "Standard",
-          "url": "https://luma.com/ena53peq",
-          "price": 0,
-          "availability": "InStock"
-        }
-      ],
-      "registrationAvailability": "open",
-      "sourceVerification": {
-        "url": "https://luma.com/ena53peq",
-        "eventId": "evt-hIZnQMK5SVTWgj8",
-        "fetchedAt": "2026-10-23T06:19:49.330Z",
-        "method": "luma-page"
-      }
-    }
   }
 ]

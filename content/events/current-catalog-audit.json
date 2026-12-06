@@ -252,23 +252,6 @@
       }
     },
     {
-      "id": "india-luma-xuofsg0p",
-      "oldSlug": "xuofsg0p",
-      "slug": "near-quantus-happy-hour",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 143,
-      "characters": 532,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/xuofsg0p",
-        "fetchedAt": "2026-10-12T11:42:55.784Z",
-        "status": 200,
-        "sha256": "5778ab4b3f51e6198f6efd8d72b94685a384d9c014747e11d109155a5151df5c"
-      }
-    },
-    {
       "id": "premier-blockchain-summit-latam-2026",
       "oldSlug": "blockchain-summit-latam",
       "slug": "blockchain-summit-latam",
@@ -356,23 +339,6 @@
       }
     },
     {
-      "id": "india-luma-5u1evsou",
-      "oldSlug": "5u1evsou",
-      "slug": "builders-brunch-mumbai",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 186,
-      "characters": 342,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/5u1evsou",
-        "fetchedAt": "2026-10-12T11:43:14.548Z",
-        "status": 200,
-        "sha256": "e60b92d210368ed4843485a3b27144c486d295888aef8ac28a4b1a505c56d1ac"
-      }
-    },
-    {
       "id": "premier-bitcoin-amsterdam-2026",
       "oldSlug": "bitcoin-amsterdam",
       "slug": "bitcoin-amsterdam",
@@ -386,25 +352,6 @@
         "fetchedAt": "2026-10-12T11:25:23.356Z",
         "status": 200,
         "sha256": "42430b9e75ed4ac838741ae480b06ef7150b08066990d5a169a3aa9f34bee33f"
-      }
-    },
-    {
-      "id": "luma-batch-evtaPGKR2FFDEuck",
-      "oldSlug": "tbe-devcon26",
-      "slug": "tbe-devcon26",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 237,
-      "characters": 499,
-      "factChanges": {
-        "registrationUrl": "https://luma.com/TBE-Devcon26"
-      },
-      "source": {
-        "url": "https://luma.com/TBE-Devcon26",
-        "fetchedAt": "2026-10-12T11:43:17.150Z",
-        "status": 200,
-        "sha256": "a5137c4727f87310998a3cca10c46eccf5164c9dcf2bffd89ccbf1dbe2554083"
       }
     },
     {

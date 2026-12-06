@@ -119,44 +119,6 @@
     }
   },
   {
-    "id": "luma-crypto-T2tQkKnZEqXWxYO",
-    "slug": "superteam-sti",
-    "name": "Superteam India Community Call [2026]",
-    "description": "Superteam is a network of operators, devs & grantees working on promising Solana projects.\n\nSimply put, it is a gated Slack Workspace for those who satisfy the membership criteria. There's no treasury, take-rate/commissions, or token sale. From its inception, Superteam has chosen to be a collective of sovereigns over a sovereign collective. Any revenue generated is captured by the individual members or teams that self-organize and win a bounty, and secure a grant or venture funding for their ideas.\n\nThe community is the product. And members have exclusive access to the product.\n\nOur community call is the one time every week when Superteam India members get together to,\n\n- celebrate wins\n- share project updates & demos\n- find teammates or ask for help\n- hear from the occasional guest speakers\n- get updates, alpha & news you can use about Superteam & the wider Solana ecosystem\n\nEvery Thursday, 6pm. Join us!",
-    "startDate": "2026-11-05T12:30:00.000Z",
-    "endDate": "2026-11-05T13:10:00.000Z",
-    "location": "Online (Zoom)",
-    "url": "https://luma.com/stin-commcall-2026",
-    "registrationUrl": "https://luma.com/stin-commcall-2026",
-    "coverImage": "/events/luma-crypto-t2tqkknzeqxwxyo-ea890114.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/stin-commcall-2026",
-      "fetchedAt": "2026-10-30T21:50:21.588Z",
-      "method": "luma-page",
-      "sha256": "afa1b8209d8d104eacaa388bf71cfacf85976d436ebcdb83c864f55588a2e85a"
-    }
-  },
-  {
-    "id": "luma-crypto-vU811G7xGdKFIos",
-    "slug": "build-brea3",
-    "name": "Build For Breakpoint: Why Your Customers Are Still Choosing Your Competitor",
-    "description": "Workshop led by Peter The Speaker\n\nYour customers aren't choosing your competitor because of a feature gap. They're choosing them for reasons you haven't bothered to ask about.\n\nWe'll dig into what actually drives customer decisions beneath the stated reasons: the jobs they're hiring your product to do, the switching costs they're weighing, and the unspoken trade-offs that keep them loyal to someone else. You'll map your own customer base against this framework live, testing your assumptions against what's really going on.\n\nWalk out with a clear-eyed read on why you're losing deals you thought you'd win, and a plan to close the gap.\n\nAbout Build for Breakpoint\n\nYou have until Nov 18 to apply for accelerators that have $125m in funding available. The key to success is showing PMF, and Build for Breakpoint gives you the plan, mentors, and community to win.\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org\n\n- This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event you agree that SuperteamUK can capture any footage of you, and contact you directly about future events, major news, and more.",
-    "startDate": "2026-11-05T16:00:00.000Z",
-    "endDate": "2026-11-05T17:00:00.000Z",
-    "location": "Somerset House",
-    "url": "https://luma.com/build-for-breakpoint-why-your-customers-are-still",
-    "registrationUrl": "https://luma.com/build-for-breakpoint-why-your-customers-are-still",
-    "coverImage": "/events/luma-crypto-vu811g7xgdkfios-4a6d2462.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/build-for-breakpoint-why-your-customers-are-still",
-      "fetchedAt": "2026-10-30T21:50:22.531Z",
-      "method": "luma-page",
-      "sha256": "387d1f7af7de3e154fc190b7665659e04677283e79549e1ca49b8bcaaf4dc328"
-    }
-  },
-  {
     "id": "luma-crypto-3v83XedpM49zqTy",
     "slug": "proof-brea",
     "name": "Proof of Breakfast – DevCon Side Event",
@@ -18328,6 +18290,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-EFSETfxhG7d9Ldo",
+    "slug": "botty-apac",
+    "name": "BOTTY APAC REGIONAL LAUNCH IN SINGAPORE | Non-Custodial Automated Execution for Digital Assets",
+    "description": "BOTTY APAC REGIONAL LAUNCH IN SINGAPORE. Web3 community event in Singapore.",
+    "startDate": "2026-12-11T09:30:00.000Z",
+    "endDate": "2026-12-11T12:30:00.000Z",
+    "city": "Singapore",
+    "country": "Singapore",
+    "location": "Singapore, Singapore",
+    "url": "https://luma.com/ocwdhoqe",
+    "registrationUrl": "https://luma.com/ocwdhoqe",
+    "coverImage": "/events/luma-crypto-efsetfxhg7d9ldo-556c20e9.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-JIrLEAmvAmEeGo8",
     "slug": "robot-hack",
     "name": "Robot Hackathon: Sim Jam",
@@ -18404,6 +18381,21 @@
       "latitude": 40.988052,
       "longitude": 29.030121
     }
+  },
+  {
+    "id": "luma-crypto-y8wlUd2GtsgePwJ",
+    "slug": "smbc-cfo-h",
+    "name": "SMBC CFO Hackathon",
+    "description": "SMBC CFO Hackathon. Web3 community event in New York, United States.",
+    "startDate": "2026-12-11T16:00:00.000Z",
+    "endDate": "2026-12-11T19:30:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "277 Park Avenue, 277 Park Ave, New York, NY 10172, USA",
+    "url": "https://luma.com/amn4qqi6",
+    "registrationUrl": "https://luma.com/amn4qqi6",
+    "coverImage": "/events/luma-crypto-y8wlud2gtsgepwj-a30131ef.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-X6RpJwCu1LT00Bs",
@@ -18639,6 +18631,21 @@
     "url": "https://luma.com/ierz8cmr",
     "registrationUrl": "https://luma.com/ierz8cmr",
     "coverImage": "/events/luma-crypto-diojmrxairetbdm-dcac1da2.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-G7CII7uIg8CPt7o",
+    "slug": "backend-ha",
+    "name": "Backend hackathon: real-time alerts in Go",
+    "description": "Backend hackathon: real-time alerts in Go. Web3 community event in Dubai, United Arab Emirates.",
+    "startDate": "2026-12-12T07:00:00.000Z",
+    "endDate": "2026-12-12T19:00:00.000Z",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "location": "DIFC Innovation One, 674G+R86 Innovation One - Zaa'beel Second - DIFC - Dubai - United Arab Emirates",
+    "url": "https://luma.com/xcuv1bwu",
+    "registrationUrl": "https://luma.com/xcuv1bwu",
+    "coverImage": "/events/luma-crypto-g7cii7uig8cpt7o-53cda9e7.webp",
     "source": "luma-crypto"
   },
   {

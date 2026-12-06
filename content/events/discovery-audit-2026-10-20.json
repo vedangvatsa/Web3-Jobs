@@ -156,18 +156,6 @@
       "descriptionSha256": "28ec61f82e82ecd216ac6c2d8a1a37349b8326309927431c836aff8233ca402f"
     },
     {
-      "id": "luma-evt-b6kmwqzyuuetkip",
-      "slug": "free-society-hackathon",
-      "aliases": [
-        "freesocietyhackathon"
-      ],
-      "startDate": "2026-11-04T05:30:00.000Z",
-      "endDate": "2026-11-05T09:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "eventStatus": "EventScheduled",
-      "descriptionSha256": "be83145f97c54e84ac9798fcc4a45acaaa8d038e5fe37df40c16e41c9046af63"
-    },
-    {
       "id": "premier-blockchain-summit-latam-2026",
       "slug": "blockchain-summit-latam",
       "aliases": [],
@@ -226,54 +214,12 @@
       "descriptionSha256": "8b0f6e8a48e7108e5b59064f5ee0b6b4067d0fec193f4e49cfe24d143ae8f368"
     },
     {
-      "id": "india-luma-5u1evsou",
-      "slug": "builders-brunch-mumbai",
-      "aliases": [
-        "5u1evsou"
-      ],
-      "startDate": "2026-11-05T07:30:00.000Z",
-      "endDate": "2026-11-05T10:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "3ba959a01f1c02952615d113481272a32e665f99f2896a0ab90f8b67e41cb73d"
-    },
-    {
       "id": "premier-bitcoin-amsterdam-2026",
       "slug": "bitcoin-amsterdam",
       "aliases": [],
       "startDate": "2026-11-05T09:00:00+01:00",
       "endDate": "2026-11-06T18:00:00+01:00",
       "descriptionSha256": "671db22067f1392dcb7b223f4d81ad740c6660b97ed739333e3c2d7419dbc1f1"
-    },
-    {
-      "id": "india-luma-xuofsg0p",
-      "slug": "near-quantus-happy-hour",
-      "aliases": [
-        "xuofsg0p"
-      ],
-      "startDate": "2026-11-05T12:30:00.000Z",
-      "endDate": "2026-11-05T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "d8e8a85ffd9de155c2813e716d796f00e40714d155b64dc86da0d237030bca1e"
-    },
-    {
-      "id": "india-luma-kfh8wkql",
-      "slug": "notneils-stealth-founder-dinner",
-      "aliases": [],
-      "startDate": "2026-11-05T13:30:00.000Z",
-      "endDate": "2026-11-05T16:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "b4921fe60293c361506129535e3a323a2deab70520ad2a08e563cef8508e4d34"
-    },
-    {
-      "id": "luma-batch-evtaPGKR2FFDEuck",
-      "slug": "afterdark-devcon",
-      "aliases": [
-        "tbe-devcon26"
-      ],
-      "startDate": "2026-11-05T13:30:00.000Z",
-      "endDate": "2026-11-05T20:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058"
     },
     {
       "id": "curated-dev3pack-career-fair-2026",
@@ -2350,80 +2296,6 @@
       }
     },
     {
-      "id": "mu-316893847",
-      "name": "Socratic seminar BitcoinAmsterdam, November 5, 2026",
-      "startDate": "2026-11-05T17:30:00+01:00",
-      "endDate": "2026-11-05T19:30:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/bitdevs-amsterdam/events/316893847/",
-      "lane": "europe",
-      "reason": "Distinct technical community meetup, not the global conference main event. No matching source identity; organizer explicitly permits attendance without a Bitcoin Amsterdam ticket.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/bitdevs-amsterdam/events/316893847/",
-          "fetchedAt": "2026-10-20T08:04:16.599Z",
-          "excerpt": "startDate: 2026-11-05T17:30:00+01:00; endDate: 2026-11-05T19:30:00+01:00. Doors open at 17:00. We will start promptly at 17:30. The location is at Bitcoin Amsterdam Conference, SugarFactory Kristalpromenade 7, 1165 PD Halfweg. No ticket is required to attend. We will publish the agenda a few days before the event.",
-          "sha256": "449d07841b56f647a7f48f91a72bea48d29c81febeff5fa30036ea484e7910d7",
-          "representation": "Public HTML and Event JSON-LD field excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:28.810Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/c/0/9/3/600_508489299.jpeg",
-        "fetchedAt": "2026-10-20T09:49:35.283Z",
-        "status": 200,
-        "local": "/events/mu-316893847-9a79496b.webp",
-        "sourceSha256": "9f83046ee5f8f15788b39f243314d42620a9102ee3321af86ac3d7afd75199ad",
-        "sha256": "211acf95a59dee065df31d1adf9fa68c45d6c7023c8c0320716fa766a512cc9d",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 54006
-      }
-    },
-    {
-      "id": "mu-312669067",
-      "name": "Stockholm Bitcoin Meetup #54",
-      "startDate": "2026-11-05T17:30:00+01:00",
-      "endDate": "2026-11-05T23:00:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/swedish-bitcoin-meetups/events/312669067/",
-      "lane": "europe",
-      "reason": "No matching source ID, URL or dated event name.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/swedish-bitcoin-meetups/events/312669067/",
-          "fetchedAt": "2026-10-20T08:05:06.351Z",
-          "excerpt": "startDate: 2026-11-05T17:30:00+01:00; endDate: 2026-11-05T23:00:00+01:00. Sue Ellen, Tulegatan 17, Stockholm. We discuss bitcoin and its current and potential role in the global economy. This is a Bitcoin Only-event.",
-          "sha256": "3a16a3026c3d3905f315d95f837f2d14a1bac133f042fa584e740b1e86d720d0",
-          "representation": "Public HTML and Event JSON-LD excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:32.259Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/b/7/d/9/600_507407065.jpeg",
-        "fetchedAt": "2026-10-20T09:49:37.135Z",
-        "status": 200,
-        "local": "/events/mu-312669067-7dc8c5e2.webp",
-        "sourceSha256": "7d8ca7de5f260ac42fafac2a9eab6b3da234a47bce08329bcca9d3ea6c426548",
-        "sha256": "bbab48ab74a57ea9ba827c7d311b1ce8d6967eb686639f5bf1fbed5be79a79d4",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 15200
-      }
-    },
-    {
       "id": "mu-316768461",
       "name": "Krypto-skatt v/ Reese Legal",
       "startDate": "2026-11-25T17:00:00+01:00",
@@ -2495,42 +2367,6 @@
         "width": 600,
         "height": 337,
         "bytes": 61672
-      }
-    },
-    {
-      "id": "mu-316748938",
-      "name": "Satoshi Radio Meetup (Bitcoin Amsterdam)",
-      "startDate": "2026-11-05T18:00:00+01:00",
-      "endDate": "2026-11-05T22:00:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
-      "lane": "europe",
-      "reason": "Separate listener community meetup, not the Bitcoin Amsterdam main conference. No matching ID, URL or name/date in known identities.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
-          "fetchedAt": "2026-10-20T08:08:08.565Z",
-          "excerpt": "startDate: 2026-11-05T18:00:00+01:00; endDate: 2026-11-05T22:00:00+01:00. Café de Roemer, Botermarkt 17, Haarlem. Meld je aan (gratis) via deze meetup pagina zodat we weten hoe veel mensen er komen. Er is een beperkte capaciteit beschikbaar. Op locatie betaal je €26,50 voor het overheerlijke buffet.",
-          "representation": "Public HTML and Event JSON-LD excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:37.285Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/4/a/4/1/600_536359009.jpeg",
-        "fetchedAt": "2026-10-20T09:49:42.723Z",
-        "status": 200,
-        "local": "/events/mu-316748938-beb0e222.webp",
-        "sourceSha256": "aebbcf1ce8d2d1fc479a9bd8ae178186c2f76c54e23c96dd319594e7f3979a11",
-        "sha256": "75ec8ccb09486649c41fa093261617d8cc2a1c42fc39d4e43657725e2c99fe36",
-        "originalWidth": 600,
-        "originalHeight": 337,
-        "width": 600,
-        "height": 337,
-        "bytes": 20176
       }
     },
     {
@@ -2916,91 +2752,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 38028
-      }
-    },
-    {
-      "id": "discovery-evt-mC0qvi7LT4zh1da",
-      "name": "Devcon Builders Evening by Canton x Ledger x OpenZeppelin",
-      "startDate": "2026-11-05T10:30:00.000Z",
-      "endDate": "2026-11-05T13:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-mC0qvi7LT4zh1da",
-      "url": "https://luma.com/4s9s062i",
-      "lane": "india",
-      "reason": "No match across runtime, all source records, held identities or tombstones. Public reviewed applications are allowed; exact venue is withheld and retained at city level.",
-      "evidence": [
-        {
-          "url": "https://luma.com/4s9s062i",
-          "fetchedAt": "2026-10-20T08:58:07.150Z",
-          "excerpt": "Thursday, 5 November 2026, 4:00 to 7:00 PM IST. Keynotes from Canton Foundation, Ledger and OpenZeppelin: speakers and topics announced soon. Open Q&A. Smart-contract and protocol devs, security researchers, founders and engineers in RWA, custody or fintech. Every application reviewed; approved RSVP and QR check-in only. Curated by Wagmi Tribe. start_at 2026-11-05T10:30:00.000Z; end_at 2026-11-05T13:30:00.000Z; public visibility; guests-only venue; require_approval true.",
-          "sha256": "ac2adfad751e0be23cc92572c8e3466f4c4a362d3baffd4edd437c70167ad6a5",
-          "representation": "HTTP response HTML and public embedded event data; hidden venue omitted"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:08.675Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/h2/8d04825a-9d1a-483d-bfa7-d4cde2e0efca.png",
-        "fetchedAt": "2026-10-20T09:50:05.620Z",
-        "status": 200,
-        "local": "/events/discovery-evt-mc0qvi7lt4zh1da-74e4f9b4.webp",
-        "sourceSha256": "e9f3e6fb6a462aa703003810ccdb87f04eff1892d62fa9b3c4f444e85d5172a8",
-        "sha256": "5ffe70ea724e82de599010299f1494bd18bc6e6fc0968629fb461abbc0ca1012",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 76008
-      }
-    },
-    {
-      "id": "discovery-evt-7zy6MxoDBJx7klg",
-      "name": "Mastering Bitcoin (MB) Cohort - Season 8 - Orientation Session",
-      "startDate": "2026-11-05T14:30:00.000Z",
-      "endDate": "2026-11-05T15:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-7zy6MxoDBJx7klg",
-      "url": "https://luma.com/qito7z0l",
-      "lane": "india",
-      "reason": "New orientation-session identity in the India-led Bitshala program, not an inferred whole-cohort duration. Explicit Discord location and organizer instructions establish online attendance despite Luma's offline enum.",
-      "evidence": [
-        {
-          "url": "https://luma.com/qito7z0l",
-          "fetchedAt": "2026-10-20T08:58:10.390Z",
-          "excerpt": "Orientation Session of Mastering Bitcoin Cohort Season 8. Starts 05 November 2026, Thursdays 8:00 PM IST (2:30 PM UTC). Based on Mastering Bitcoin (3rd ed.); no coding experience required. Apply at app.bitshala.org; join Discord for the cohorts. Manual location is https://discord.com/invite/STeQFVEWf9, although location_type is offline. start_at 2026-11-05T14:30:00.000Z; end_at 2026-11-05T15:30:00.000Z; Asia/Kolkata; public; require_approval false.",
-          "sha256": "5110ae1f40889c25373260b2a3fb892c88d3bcda33ebd46f89316c676c4295e8",
-          "representation": "HTTP response HTML and public embedded event data"
-        },
-        {
-          "url": "https://bitshala.org/cohorts",
-          "fetchedAt": "2026-10-20T09:00:29.927Z",
-          "excerpt": "Cohorts are open to everyone, everywhere. All sessions are conducted in English. Bitshala started in India and our community is strongest here. Scheduled live sessions. We deliberately don't put dates on this page; check current registrations.",
-          "sha256": "81d2cae55385b7295775d2ccd6daed4c08197f8e5e40c82e2a6a1b331299c7a1",
-          "representation": "Primary organizer HTTP response HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:31:09.027Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/6j/0d3c8aab-8dc9-44db-98b6-da1dedbddb66.jpg",
-        "fetchedAt": "2026-10-20T09:50:05.865Z",
-        "status": 200,
-        "local": "/events/discovery-evt-7zy6mxodbjx7klg-f7f8e00f.webp",
-        "sourceSha256": "847e9d5ba282618598c7706112b985a0f50ec2dc9908905f80452d1fc1287385",
-        "sha256": "7e71ace108f37f24e79dedaa5fbca13fa48bff5c4bf3e49b4f374c8b1c02c223",
-        "originalWidth": 1600,
-        "originalHeight": 1378,
-        "width": 1600,
-        "height": 1378,
-        "bytes": 49852
       }
     },
     {
@@ -3976,21 +3727,6 @@
       ]
     },
     {
-      "url": "https://luma.com/xuofsg0p",
-      "id": "india-luma-xuofsg0p",
-      "reason": "Same evt-MAFgva0mxz3MYuB as the protected published NEAR x Quantus Happy Hour. Existing hold concerns fresh 17:30-20:30 IST versus protected 18:00-21:00 IST. Current organizer calendar still shows the changed times; no new identity and no overwrite.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/NEAR-community",
-          "fetchedAt": "2026-10-20T08:51:27.486Z",
-          "excerpt": "NEAR x Quantus Networking Mixer @ Devcon Mumbai, evt-MAFgva0mxz3MYuB, start_at 2026-11-05T12:00:00.000Z, end_at 2026-11-05T15:00:00.000Z, Asia/Kolkata. Existing held case uses the same identity.",
-          "sha256": "a1ccacb033e71b32702c6dce6f0ee130db46b1a0430fd93b744a2600282b196c",
-          "representation": "Official organizer calendar HTML, upcoming data"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/3xweds1f",
       "id": "luma-evt-CsOMOHKU1XlKEFj",
       "reason": "Exact existing accommodation-coordination hold, also present as an unpublished cache source. No evidence that it has become a scheduled Web3 program; not relabeled as a new event.",
@@ -4189,12 +3925,6 @@
       "url": "https://devcon.org/en/",
       "id": "premier-devcon-2026",
       "reason": "Main Devcon is already published; distinct community programs are matched separately.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/freesocietyhackathon",
-      "id": "luma-evt-b6kmwqzyuuetkip",
-      "reason": "Protected active Free Society source evt-B6kmWqZYUUeTkIP, explicitly preserved. Afterparty has a different ID and is reviewed separately.",
       "lane": "india"
     },
     {
@@ -5724,18 +5454,6 @@
       "lane": "europe"
     },
     {
-      "url": "https://www.meetup.com/bitdevs-amsterdam/events/316893847/",
-      "result": "verified-new",
-      "note": "Independent Socratic seminar at SugarFactory. Organizer explicitly says no conference ticket is required.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://www.meetup.com/swedish-bitcoin-meetups/events/312669067/",
-      "result": "verified-new",
-      "note": "November 5 Bitcoin-only discussion at Sue Ellen.",
-      "lane": "europe"
-    },
-    {
       "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
       "result": "verified-new",
       "note": "November 25 crypto-tax presentation by Reese Legal, including DeFi transactions and reporting.",
@@ -5769,12 +5487,6 @@
       "url": "https://www.meetup.com/females-fit-for-finance/events/316585521/",
       "result": "verified-new",
       "note": "November 19 introductory talk for women by Margot Richter. Free attendance, voluntary donations.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://www.meetup.com/satoshi-radio-meetup/events/316748938/",
-      "result": "verified-new",
-      "note": "November 5 listener meetup in Haarlem, not the Bitcoin Amsterdam main conference.",
       "lane": "europe"
     },
     {
@@ -6714,18 +6426,6 @@
       "lane": "india"
     },
     {
-      "url": "https://luma.com/4s9s062i",
-      "result": "verified-new",
-      "note": "Canton, Ledger and OpenZeppelin Builders Evening, November 5, 16:00-19:00 IST. Public reviewed applications; speakers and keynote topics still unannounced.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/qito7z0l",
-      "result": "verified-new-online",
-      "note": "Mastering Bitcoin orientation, November 5, 20:00-21:00 IST. Luma location_type says offline, but location is a Discord URL and description explicitly directs participants online. Proposed mode is online.",
-      "lane": "india"
-    },
-    {
       "url": "https://luma.com/nyeumys1",
       "result": "verified-new-online",
       "note": "Mastering Lightning orientation, November 18, 20:00-21:00 IST, Discord. Intermediate Bitcoin knowledge required.",
@@ -6741,12 +6441,6 @@
       "url": "https://luma.com/guz9u3ic",
       "result": "held-relevance",
       "note": "CyberSwaraj smartphone privacy workshop, without substantive crypto program. Hosting in a Bitcoin community venue alone is insufficient.",
-      "lane": "india"
-    },
-    {
-      "url": "https://luma.com/freesocietyhackathon",
-      "result": "duplicate-protected",
-      "note": "Active protected source evt-B6kmWqZYUUeTkIP. No edits to its content or identity. Its independently registered afterparty is a separate candidate.",
       "lane": "india"
     },
     {

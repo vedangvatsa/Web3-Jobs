@@ -418,40 +418,6 @@
       "wordsAfter": 190
     },
     {
-      "id": "india-luma-xuofsg0p",
-      "slug": "near-quantus-happy-hour",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 76,
-      "afterWords": 86,
-      "beforeSha256": "b149e77104ccd8d2b4d070f886c3da817e0dafa15ec9a3ec43398b171d99b194",
-      "draftSha256": "d8e8a85ffd9de155c2813e716d796f00e40714d155b64dc86da0d237030bca1e",
-      "afterSha256": "ddca4f13033bebdcc072cc638f7ddc41f31e48d69359c03ee0517bbfc33f9b4b",
-      "reason": "The primary description is genuinely brief and already supplies the two substantive discussion themes. Current public event data and JSON-LD agree on November 5, replacing the November 4 date in the live and local records.",
-      "factsAdded": [
-        "The organizer currently schedules the happy hour for November 5, 2026, 18:00 to 21:00 IST."
-      ],
-      "factChanges": {
-        "startDate": "2026-11-05T12:30:00.000Z",
-        "endDate": "2026-11-05T15:30:00.000Z"
-      },
-      "evidence": [
-        {
-          "url": "https://luma.com/xuofsg0p",
-          "fetchedAt": "2026-10-15T08:48:38.177Z",
-          "sha256": "3d6275ef49d9407a3cbf2b2a4e6d77237306acabae37d946bdd39a77d7f2ad32",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [
-        "The live, local and pending records say November 4. The October 15 primary capture's event.start_at/event.end_at and Event JSON-LD both say November 5. The proposed date change follows those two consistent current primary representations; it does not infer a date from Devcon's schedule."
-      ],
-      "sourceNotes": [],
-      "wordsAfter": 190
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "slug": "ethglobal-mumbai",
       "decision": "expanded",
@@ -635,75 +601,6 @@
       "conflicts": [],
       "sourceNotes": [
         "No total prize pool, team limit, judging schedule, application deadline or funding guarantee was invented. The time interval is the listed event interval, not a claim that the venue provides overnight accommodation."
-      ]
-    },
-    {
-      "id": "india-luma-5u1evsou",
-      "slug": "builders-brunch-mumbai",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 53,
-      "afterWords": 65,
-      "beforeSha256": "99632b7bb7d283c3eaf7bb32eb08ccb308f1adb3b1f690b25e474aa1b1efbdb7",
-      "draftSha256": "3ba959a01f1c02952615d113481272a32e665f99f2896a0ab90f8b67e41cb73d",
-      "afterSha256": "ac2927e1ea93001634893b04fea48f8d22fe8791433e88b9ed798f1d45a030e0",
-      "reason": "The current edition has a short brunch description and logistics; most remaining source text concerns previous events. Keep it brief and retain the actual partnership contacts without importing earlier event programs.",
-      "factsAdded": [
-        "Explicit November 5, 2026 identity and the organizer's two public partnership contacts."
-      ],
-      "evidence": [
-        {
-          "url": "https://luma.com/5u1evsou",
-          "fetchedAt": "2026-10-15T08:48:43.584Z",
-          "sha256": "9329dd72c686b58d4a8d9f722580a50fb1cb3bcfb07957f0c87580528cb359d1",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The linked Hong Kong, Malaysia, Vietnam and Institutional Onchain events are explicitly previous editions. Their talks, audiences and any benefits are not assigned to the Mumbai brunch."
-      ],
-      "wordsAfter": 177
-    },
-    {
-      "id": "luma-batch-evtaPGKR2FFDEuck",
-      "slug": "tbe-devcon26",
-      "decision": "expanded",
-      "changed": true,
-      "beforeWords": 77,
-      "afterWords": 163,
-      "beforeSha256": "96dc19ccb858c0180f837d5c04a5d1596a274fc2f05e0ee282f98b76ad1cc11d",
-      "draftSha256": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058",
-      "afterSha256": "745e9d7168c20e376b98318305bf805a9868670880e75e974621c2c0604d5058",
-      "reason": "Restores Bağlami from verified pending work and adds the public ticket-level admission and drink conditions that the current summary omits. The lengthy sponsor biographies do not justify an equally lengthy event description.",
-      "factsAdded": [
-        "Bağlami in BKC as the publicly named venue, preserving the verified pending addition.",
-        "Free AfterDark Pass drinks last only while supplies remain, entry is first-come and VIP space/food/drinks are excluded.",
-        "The US$99 VIP Pass includes guaranteed priority entrance, the VIP area and premium VIP-bar drinks.",
-        "Neither ticket type requires host approval; exact-location access remains registration-gated.",
-        "The organizer lists Golden Ratio Group, Brickken and Zoth as supporters."
-      ],
-      "factChanges": {
-        "venueName": "Bağlami",
-        "price": "Free general admission; US$99 VIP"
-      },
-      "evidence": [
-        {
-          "url": "https://luma.com/TBE-Devcon26",
-          "fetchedAt": "2026-10-15T08:48:41.885Z",
-          "sha256": "bc1551d711f60f00f6f45494fcb55b4c9dfdc9921f012ad383bbc0a5f3142d72",
-          "representation": "html",
-          "status": 200,
-          "historical": false
-        }
-      ],
-      "conflicts": [],
-      "sourceNotes": [
-        "The free and VIP amounts, benefits and require_approval=false values come from public ticket_types in the hashed Luma HTML, not its generic free JSON-LD offer.",
-        "Preserve locationHidden=true. Publicly naming Bağlami does not authorize inferring a street address from approximate coordinates.",
-        "The source's 3,000+ attendance promotion is not treated as confirmed attendance. No unnamed headliner is converted into a current artist booking."
       ]
     },
     {
