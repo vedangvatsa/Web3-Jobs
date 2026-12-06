@@ -1236,57 +1236,6 @@
       ]
     },
     {
-      "row": 72,
-      "entryId": "calev-pg0EElO4ziT4LzT",
-      "identity": "luma:evt-iDGxZPHdJdh7Gdq",
-      "eventId": "evt-iDGxZPHdJdh7Gdq",
-      "platform": "luma",
-      "name": "Perps & Chai with HyprEarn @Devcon 8",
-      "url": "https://luma.com/58b4n6e6",
-      "period": "future",
-      "timing": "upcoming",
-      "calendarStart": "2026-11-06T11:00:00.000Z",
-      "calendarEnd": "2026-11-06T14:00:00.000Z",
-      "status": "added",
-      "kind": "source-only-record-enriched",
-      "reason": "Verified public primary page; enriched the existing source-only identity in events-cache.json.",
-      "sourceMatchesBefore": [
-        {
-          "file": "events-cache.json",
-          "id": "w3v-perps--chai-with-hyprearn",
-          "name": "Perps & Chai with HyprEarn ",
-          "startDate": "2026-11-06T11:00:00.000Z",
-          "endDate": "2026-11-06T14:00:00.000Z"
-        }
-      ],
-      "runtimeBefore": [],
-      "runtimeAfter": [
-        {
-          "id": "w3v-perps--chai-with-hyprearn",
-          "slug": "perps-and-chai-hyprearn-mumbai",
-          "startDate": "2026-11-06T11:00:00.000Z",
-          "endDate": "2026-11-06T14:00:00.000Z"
-        }
-      ],
-      "primary": {
-        "url": "https://luma.com/58b4n6e6",
-        "finalUrl": "https://luma.com/58b4n6e6",
-        "canonicalUrl": "https://luma.com/58b4n6e6",
-        "httpStatus": 200,
-        "fetchedAt": "2026-10-16T08:52:19.197Z",
-        "sha256": "c2dd81696575fe5eee1fc9571c11b08d5a455db592e35c01cc2c8dbd836acd07",
-        "title": "Perps & Chai with HyprEarn @Devcon 8 · Luma",
-        "visibility": "public",
-        "startDate": "2026-11-06T11:00:00.000Z",
-        "endDate": "2026-11-06T14:00:00.000Z",
-        "timezone": "Asia/Kolkata",
-        "locationHidden": true,
-        "approvalRequired": true,
-        "cancelled": false
-      },
-      "identityProof": []
-    },
-    {
       "row": 73,
       "entryId": "calev-h9GyTiphD0e5tGz",
       "identity": "luma:evt-KnTTqKu0yEQO5wQ",

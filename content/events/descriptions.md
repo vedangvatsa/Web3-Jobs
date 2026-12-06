@@ -7524,91 +7524,6 @@ Get in touch
 
 The decision-makers driving digital asset adoption across Asia Pacific will be in the room. Secure your place.
 
-<a id="event-4f96b0e0007fb4dc"></a>
-
-## NTU Master of Science in Blockchain (MSBT) Programme 2026 Ho Chi Minh City Information Session
-
-- Record: `luma-crypto-2LCyHGGKlcqXm47`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-06T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/2xdeh8y1>
-
-### About the Event
-
-Join us in Ho Chi Minh City for the 2026 NTU Master of Science in Blockchain (MSBT) Programme Information Session, bringing together prospective students, NTU faculty, academic researchers, and industry leaders from the blockchain, AI, fintech, and digital asset sectors.
-
-Discover what NTU's MSBT programme has to offer, explore the latest developments in blockchain and AI, and gain insights into how these technologies are transforming industries and creating new career opportunities.
-
-Featuring distinguished speakers from academia and industry, the event includes programme introductions, a programme Q&A, an industry leader talk on the next generation of digital asset markets, and a panel discussion on how blockchain and AI are reshaping industries and careers.
-
-The evening will conclude with a networking session, offering opportunities to connect with NTU faculty, industry professionals, and fellow attendees.
-
-### Event Details
-
-- Date: Friday, 6 November 2026
-- Time:
-- 5:30 PM -
-- 9:00 PM (Vietnam Time, UTC+7)
-- Venue: Bamboo & Lotus Hall, Oakwood Residence Saigon, 1056A Nguyen Van Linh Street, Tan Hung Ward, District 7, Ho Chi Minh City, Vietnam
-- Host: Nanyang Technological University, Singapore (NTU) / NTU Centre in Computational Technologies for Finance (CCTF)
-
-### Event Highlights
-
-- Programme Insights: Explore NTU's MSBT programme, curriculum, and learning opportunities, and have your questions answered by NTU faculty.
-- Industry Perspectives: Gain insights into digital asset markets, blockchain infrastructure, and emerging industry trends.
-- Blockchain & AI: Discover how blockchain and AI are reshaping industries and enabling new applications.
-- Career Opportunities: Explore emerging talent needs, technical and non-technical roles, and pathways across research and industry.
-- Networking: Connect with NTU faculty, academic researchers, industry leaders, and fellow participants.
-
-### Featured Guests & Speakers
-
-Keynote Speakers
-
-- Prof. Tianwei Zhang - MSBT Programme Director and Associate Director, NTU-CCTF
-- Ms. Lap Duong - Deputy Chief Operating Officer, CAEX
-
-Panel Discussion
-
-Beyond the Classroom: How Blockchain and AI Are Reshaping Industries and Careers
-
-- Panel Moderator: Prof. Huy Pham - RMIT University Vietnam
-- Prof. Tianwei Zhang - MSBT Programme Director, NTU
-- Ms. Vu Tran Ai Tam - Business Development Director, OKX Global
-- Ms. Lap Duong - Deputy Chief Operating Officer, CAEX
-- Ms. Jane Nguyen - Head of Partnerships & Ecosystem Growth, Orochi Network
-
-Event Host
-
-- David Nguyen - Terminal 3
-
-### Event Agenda
-
-- 17:30-19:00 | Registration, Food & Networking
-- 19:00-19:10 | Introduction to NTU Centre in Computational Technologies for Finance (CCTF)
-- 19:10-19:25 | Introduction to NTU's Master of Science in Blockchain (MSBT)
-- 19:25-19:40 | Programme Q&A
-- 19:40-20:00 | Industry Leader Talk
-
-Building the Next Generation of Digital Asset Markets
-
-- 20:00-20:30 | Panel Discussion
-
-Beyond the Classroom: How Blockchain and AI Are Reshaping Industries and Careers
-
-A dialogue on blockchain, AI, industry transformation, and career opportunities.
-
-- 20:30-21:00 | Networking and Open Q&A
-
-### Who Should Attend?
-
-- Prospective students interested in NTU's Master of Science in Blockchain programme
-- University students and graduates exploring blockchain, AI, fintech, Web3, and digital assets
-- Engineers, researchers, and working professionals looking to develop their expertise or explore new career paths
-- Entrepreneurs, developers, and industry practitioners interested in emerging technologies and networking opportunities
-
-We look forward to welcoming you in Ho Chi Minh City!
-
 <a id="event-eccca112788d7fa2"></a>
 
 ## The WolfSwap x Crypto.com Mixer: Bitcoin Amsterdam Edition
@@ -25257,18 +25172,6 @@ Unchained Summit India takes place at Courtyard by Marriott Mumbai International
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-9e71353a1c0b4880"></a>
-
-## Bitcoin and Coffee
-
-- Record: `mu-316884574`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T08:00:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/bitcoin-open-blockchain-community-chicago/events/316884574/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e5e2165bb2a2a131"></a>
 
 ## Bitcoin Happy Hour @ The Hike
@@ -25328,41 +25231,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/quilla-rvp4>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-562a929f919c1b54"></a>
-
-## Perps & Chai with HyprEarn @Devcon 8
-
-- Record: `w3v-perps--chai-with-hyprearn`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/58b4n6e6>
-
-### About the event
-
-HyprEarn hosts Perps & Chai with HyprEarn @Devcon 8 in Mumbai on Wednesday, November 4, 2026, from 15:00 to 18:00 IST. The afternoon meetup combines traditional Mumbai chai culture with cutting-edge discussions on decentralized perpetual contracts and yield generation
-
-### What to expect
-
-The session brings together derivatives traders and DeFi developers over traditional afternoon tea:
-
-- Live demonstration of HyprEarn's perpetual yield strategies, automated vault rebalancing, and delta-neutral earning vaults.
-- Discussions on perpetual DEX liquidity fragmentation, funding rate arbitrage, and oracle latency mitigation.
-- Freshly brewed authentic Mumbai cutting chai, masala chai, herbal infusions, and traditional savory snacks like samosas and kachoris.
-- Casual whiteboard sessions and networking with quantitative developers and risk managers
-
-### Who should attend
-
-The meetup is tailored for perpetual DEX traders, DeFi yield farmers, smart contract engineers, liquidity providers, and quantitative finance enthusiasts
-
-Venue and schedule
-
-The event takes place at a private hospitality lounge in the Bandra Kurla Complex (BKC), Mumbai, on Wednesday, November 4, from 15:00 to 18:00 IST
-
-Registration and admission
-
-Admission is free and approval-based on Luma. Space is limited to ensure a comfortable cafe setting. Approved attendees will receive the venue address upon confirmation.
 
 <a id="event-c4aac69285c761b3"></a>
 

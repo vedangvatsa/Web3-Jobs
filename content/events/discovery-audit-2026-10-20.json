@@ -200,15 +200,6 @@
       "descriptionSha256": "0e98f4c6d98b4a706b5c0971c18da7b6808c547b8746c8e0a4edb23b2f792e54"
     },
     {
-      "id": "w3v-perps--chai-with-hyprearn",
-      "slug": "perps-and-chai-hyprearn-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-06T11:00:00.000Z",
-      "endDate": "2026-11-06T14:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "e01c130d19fc424b7749839697b7e9c716493d29b816558a7f6983df32cbe769"
-    },
-    {
       "id": "india-luma-tswdcctj",
       "slug": "unofficial-devcon-afterparty",
       "aliases": [

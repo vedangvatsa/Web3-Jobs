@@ -2221,10 +2221,6 @@
       "sha256": "00a357ca1fd21eb671dc3a6e1c3a365b0f6749f1d470e10f4e53bacb26434624",
       "status": "optimized"
     },
-    "/events/luma-crypto-2lcyhggklcqxm47-8f60ae07.webp": {
-      "sha256": "c593e837aa1b04b9c0329781d7b997f78420066ec22ee67fc725f15a0b4cf0c5",
-      "status": "optimized"
-    },
     "/events/luma-crypto-2lh3kyk1n2ud6iv-c51916cc.webp": {
       "sha256": "9853cb5b5828f5779410f3176dd3f196b476d6f684ac8bb9ab45d86ddc09ee5f",
       "status": "optimized"
@@ -6317,10 +6313,6 @@
       "sha256": "7ea97e8eca996b5faa8e05c70ffa78e348efe0fa3bd2420503adb8ca87438ffa",
       "status": "optimized"
     },
-    "/events/mu-316884574-848e55ae.webp": {
-      "sha256": "b493c17d9c47597434a1177f606cf200524eee29605cbbb2f8bf0cd544f40cf9",
-      "status": "retained"
-    },
     "/events/mu-316901080-e8ffd8c4.webp": {
       "sha256": "b79f212165ffc633784a80a7a0b4e7d49f0d4e20e2ffa5375bb367c7b066397b",
       "status": "retained"
@@ -7463,10 +7455,6 @@
     },
     "/events/w3v-perps-and-prediction-markets-hackathon-9dd0dc18.webp": {
       "sha256": "ff9bdc35f4201499b29ad3cbdec56c044834778d19c746b9300d9218bd2447a5",
-      "status": "optimized"
-    },
-    "/events/w3v-perps-chai-with-hyprearn-d4be7d4b.webp": {
-      "sha256": "9e86591946adc48a938279b9f4e85d6f835979d2fcdfd8929abbad1459123d93",
       "status": "optimized"
     },
     "/events/w3v-pr1me-london-series-exclusive-dinner-web3-26-1-0ca6811e.webp": {

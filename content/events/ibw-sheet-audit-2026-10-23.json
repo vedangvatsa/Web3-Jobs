@@ -488,34 +488,6 @@
       "candidates": []
     },
     {
-      "row": 77,
-      "date": "Nov-6 (Fri)",
-      "startTime": "16:30:00",
-      "endTime": "19:30:00",
-      "name": "Perps & Chai with HyprEarn",
-      "organizer": "HyprEarn",
-      "category": "Networking",
-      "url": "https://luma.com/58b4n6e6",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "w3v-perps--chai-with-hyprearn",
-          "slug": "hyprearnmumbai",
-          "name": "Perps & Chai with HyprEarn @Devcon 8",
-          "startDate": "2026-11-06T11:00:00.000Z",
-          "endDate": "2026-11-06T14:00:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "w3v-perps--chai-with-hyprearn",
-          "file": "events-cache.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
       "row": 78,
       "date": "Nov-6 (Fri)",
       "startTime": "21:30:00",

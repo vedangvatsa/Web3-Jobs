@@ -2903,71 +2903,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-perps--chai-with-hyprearn",
-    "name": "Perps & Chai with HyprEarn @Devcon 8",
-    "description": "HyprEarn hosts Perps & Chai with HyprEarn @Devcon 8 in Mumbai on Wednesday, November 4, 2026, from 15:00 to 18:00 IST. The afternoon meetup combines traditional Mumbai chai culture with cutting-edge discussions on decentralized perpetual contracts and yield generation\n\nWhat to expect\n\nThe session brings together derivatives traders and DeFi developers over traditional afternoon tea:\n- Live demonstration of HyprEarn's perpetual yield strategies, automated vault rebalancing, and delta-neutral earning vaults.\n- Discussions on perpetual DEX liquidity fragmentation, funding rate arbitrage, and oracle latency mitigation.\n- Freshly brewed authentic Mumbai cutting chai, masala chai, herbal infusions, and traditional savory snacks like samosas and kachoris.\n- Casual whiteboard sessions and networking with quantitative developers and risk managers\n\nWho should attend\n\nThe meetup is tailored for perpetual DEX traders, DeFi yield farmers, smart contract engineers, liquidity providers, and quantitative finance enthusiasts\n\nVenue and schedule\n\nThe event takes place at a private hospitality lounge in the Bandra Kurla Complex (BKC), Mumbai, on Wednesday, November 4, from 15:00 to 18:00 IST\n\nRegistration and admission\n\nAdmission is free and approval-based on Luma. Space is limited to ensure a comfortable cafe setting. Approved attendees will receive the venue address upon confirmation.",
-    "startDate": "2026-11-06T11:00:00.000Z",
-    "endDate": "2026-11-06T14:00:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "url": "https://luma.com/58b4n6e6",
-    "coverImage": "/events/w3v-perps-chai-with-hyprearn-d4be7d4b.webp",
-    "month": "November 2026",
-    "source": "luma-india",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/58b4n6e6",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "hosts": [
-      "Abhay S",
-      "Abhinav",
-      "HyprEarn",
-      "DappLooker"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/58b4n6e6",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/58b4n6e6",
-      "eventId": "evt-iDGxZPHdJdh7Gdq",
-      "fetchedAt": "2026-10-16T08:52:19.197Z",
-      "method": "luma-page"
-    },
-    "slug": "hyprearnmumbai",
-    "sideEventFor": [
-      "devcon",
-      "ibw"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/58b4n6e6",
-      "fetchedAt": "2026-10-25T20:42:17.955Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Perps & Chai with HyprEarn @Devcon 8 · Luma",
-      "sha256": "f06ad60dbc2410dd1db296ae7957a7f3bdae4ac36f1648d09ea816773c023708",
-      "evidence": [
-        {
-          "url": "https://luma.com/58b4n6e6",
-          "fetchedAt": "2026-10-16T08:52:19.197Z",
-          "sha256": "c2dd81696575fe5eee1fc9571c11b08d5a455db592e35c01cc2c8dbd836acd07",
-          "representation": "html"
-        }
-      ]
-    },
-    "aliases": [
-      "perps-and-chai-hyprearn-mumbai"
-    ]
-  },
-  {
     "id": "luma-host-evt-evt-SV4yx5HDhLqpdja",
     "name": "Superteam UAE Members Lunch (MEMBERS ONLY)",
     "description": "Superteam UAE Members Lunch (MEMBERS ONLY)\n\n11th November, Wednesday 1:00 PM. 4:00 PM Venue: Details will be shared upon approval\n\nJoin us for the Superteam UAE Members Lunch, a relaxed afternoon bringing our community together in a private setting.\n\nCome connect with fellow members, exchange ideas, catch up, and enjoy great food and conversations with the Superteam UAE community.\n\n> What to Expect > A relaxed, members-only atmosphere > Time to connect and catch up with fellow Superteam UAE members > Conversations, ideas, and community updates > Great food and plenty of time to socialize > > Please Note: > This is an invite-only event. RSVP required. no +1s, no walk-ins. > This event is for Superteam UAE members only > Dress Code: Smart Casual; NO flip-flops, NO beachwear/swimwear, NO sportswear.\n\nPhotos will be taken during the event. By participating, you agree to their use for promotional purposes.\n\nFollow us on X: @SuperteamAE\n\nWe're excited to see you there!",
@@ -3509,20 +3444,6 @@
     "location": "London, GB",
     "url": "https://luma.com/solanareset",
     "coverImage": null,
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-316884574",
-    "name": "Bitcoin and Coffee",
-    "description": "Monthly Bitcoin and Coffee meetup on the first Friday each month. Coffee, conversation, and Bitcoin at Fork and Coin with the Chicago Bitcoin Collective. Free, public, beginners welcome.",
-    "startDate": "2026-11-06T08:00:00-06:00",
-    "endDate": "2026-11-06T08:00:00-06:00",
-    "city": "Chicago",
-    "country": "us",
-    "location": "Chicago, us",
-    "url": "https://www.meetup.com/bitcoin-open-blockchain-community-chicago/events/316884574/",
-    "coverImage": "/events/mu-316884574-848e55ae.webp",
-    "source": "meetup",
     "month": "November 2026"
   },
   {

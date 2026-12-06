@@ -22,20 +22,5 @@
     "sideEventFor": [
       "devcon"
     ]
-  },
-  {
-    "url": "https://luma.com/58b4n6e6",
-    "file": "events-cache.json",
-    "id": "w3v-perps--chai-with-hyprearn",
-    "slug": "perps-and-chai-hyprearn-mumbai",
-    "description": "HyprEarn hosts Perps & Chai in Mumbai on November 6, 2026, from 16:30 to 19:30 IST during Devcon 8. Registration requires host approval, and the exact venue is shared with registered guests.\n\nThe event brings perpetual-futures traders, builders, protocol and ecosystem teams, and investors active in DeFi together for conversations over chai. Topics include perpetuals, DeFi and the development of on-chain trading. The published format is curated networking rather than a schedule of talks or pitches.\n\nHyprEarn describes its product as an AI trading desk connecting perpetual DEXs, including Hyperliquid, Lighter, Pacifica, Arcus and Decibel on Aptos. Its stated features include AI-generated entry, exit and sizing suggestions, one-click execution and non-custodial agents.",
-    "contains": [
-      "November 6, 2026",
-      "Curated networking over chai",
-      "Registration is approval-based"
-    ],
-    "sideEventFor": [
-      "devcon"
-    ]
   }
 ]

@@ -1740,22 +1740,6 @@
       "applied": false
     },
     {
-      "id": "w3v-perps--chai-with-hyprearn",
-      "url": "https://luma.com/58b4n6e6",
-      "fetchedAt": "2026-10-19T20:15:02.386Z",
-      "sourceEventId": "evt-iDGxZPHdJdh7Gdq",
-      "sourceName": "Perps & Chai with HyprEarn @Devcon 8",
-      "sourceStartDate": "2026-11-06T11:00:00.000Z",
-      "sourceEndDate": "2026-11-06T14:00:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "893ec7f39fa39fb82e22b7efd5ad59e03bf954809f8c3d1d94039fda02f5344c",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Perps & Chai with HyprEarn @Devcon 8",
-      "applied": false
-    },
-    {
       "id": "india-luma-tswdcctj",
       "url": "https://luma.com/tswdcctj",
       "fetchedAt": "2026-10-19T20:15:03.418Z",
