@@ -242641,9 +242641,9 @@
         "The Defiant"
       ],
       "id": "609b79b07b7e0dcce202",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T06:10:19.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "metaplanetpolicy",
@@ -242671,12 +242671,8 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Re-read Decrypt, Unchained, CryptoSlate and the Metaplanet policy notice PDF; restored draft facts match sources, word count now 600+, quality and formatting audits clean for this file, all four links return 200.",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
       "sourceChecks": [
-        {
-          "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
-          "outcome": "read"
-        },
         {
           "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
           "outcome": "read"
@@ -242684,13 +242680,9 @@
         {
           "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
           "outcome": "read"
-        },
-        {
-          "url": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
-          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T02:03:52.661Z",
+      "reviewedAt": "2026-12-06T03:52:55.442Z",
       "lastReviewedDay": "2026-12-06"
     },
     "e2281934b42e88bfe0af": {
@@ -244667,9 +244659,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb6eed2e9428cd4c4fce",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T07:49:09.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "solanaquantum",
@@ -244693,7 +244685,7 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Verified the March 31, 2027 backup-key target and end-2027 Quantumglow consensus plan against two independently opened reports (Unchained reading the Solana post, CryptoSlate's quantum roundup). Draft passed quality and formatting audits; all four outbound links returned HTTP 200; hero image self-hosted and compressed to 298KB.",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
       "sourceChecks": [
         {
           "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
@@ -244704,7 +244696,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T01:44:56.673Z",
+      "reviewedAt": "2026-12-06T03:52:55.442Z",
       "lastReviewedDay": "2026-12-06"
     },
     "1c427e2a23f93dc9cc2d": {
@@ -245872,11 +245864,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "8cefcdad1b36ce2c0a63",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T08:29:50.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"SlowMist Finds Malware Lure in Qwen Lookalike on Ollama\": https://thedefiant.io/frontier/ai/slowmist-finds-malware-lure-in-qwen-lookalike-on-ollama -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/slowmist-finds-malware-lure-in-qwen-lookalike-on-ollama",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:16.791Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.148Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: SlowMist Finds Malware Lure in Qwen Lookalike on Ollama",
+        "Find independent reporting confirming the event in: SlowMist Finds Malware Lure in Qwen Lookalike on Ollama",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "b8744fd2c589202e974e": {
       "source": "Crypto Briefing",
@@ -248532,11 +248543,37 @@
         "The Defiant"
       ],
       "id": "bcd7340af201b533837f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T17:50:49.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"SEC Chair Atkins signals broader tokenized securities rulemaking in coming months\": https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709 -> HTTP 403; https://thedefiant.io/converge/regulation/sec-chair-seeks-broader-rules-for-tokenized-securities -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:21.809Z"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/sec-chair-seeks-broader-rules-for-tokenized-securities",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:16.949Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.149Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+        "Find independent reporting confirming the event in: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "c84a7a4aecca7dc9f21b": {
       "source": "Crypto Briefing",
@@ -248990,11 +249027,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "90be412927bf40e1a38e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T14:21:28.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade\": https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:17.138Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.149Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
+        "Find independent reporting confirming the event in: Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "7fb94959a0bd3deb52e2": {
       "source": "CryptoSlate",
@@ -249053,11 +249109,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "45ba308d81e63cea1c4b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T16:44:01.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Baseten Raises $3 Billion at Up to $30 Billion Valuation\": https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:17.193Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.149Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+        "Find independent reporting confirming the event in: Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "41aba244450d9a612f41": {
       "source": "The Block",
@@ -249976,11 +250051,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "a737366c9f3bb035d303",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T18:03:43.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin Signature Claim Stops Short of a Break\": https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:17.441Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.149Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin Signature Claim Stops Short of a Break",
+        "Find independent reporting confirming the event in: Bitcoin Signature Claim Stops Short of a Break",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "9bd4a931d3bbccde75a9": {
       "source": "The Block",
@@ -250188,11 +250282,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "d9f302c6911b040498c2",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T16:46:23.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide\": https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-06T03:45:17.503Z"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:45:33.149Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide",
+        "Find independent reporting confirming the event in: Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "5ba191a0b16788291410": {
       "source": "The Defiant",
@@ -499549,6 +499662,167 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-06T03:44:59.322Z",
           "automatic": true
+        },
+        "8cefcdad1b36ce2c0a63": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"SlowMist Finds Malware Lure in Qwen Lookalike on Ollama\": https://thedefiant.io/frontier/ai/slowmist-finds-malware-lure-in-qwen-lookalike-on-ollama -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/slowmist-finds-malware-lure-in-qwen-lookalike-on-ollama",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:16.791Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.148Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: SlowMist Finds Malware Lure in Qwen Lookalike on Ollama",
+            "Find independent reporting confirming the event in: SlowMist Finds Malware Lure in Qwen Lookalike on Ollama",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "bcd7340af201b533837f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"SEC Chair Atkins signals broader tokenized securities rulemaking in coming months\": https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709 -> HTTP 403; https://thedefiant.io/converge/regulation/sec-chair-seeks-broader-rules-for-tokenized-securities -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:21.809Z"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/sec-chair-seeks-broader-rules-for-tokenized-securities",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:16.949Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.149Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+            "Find independent reporting confirming the event in: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "90be412927bf40e1a38e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade\": https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:17.138Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.149Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
+            "Find independent reporting confirming the event in: Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "45ba308d81e63cea1c4b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Baseten Raises $3 Billion at Up to $30 Billion Valuation\": https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:17.193Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.149Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+            "Find independent reporting confirming the event in: Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "a737366c9f3bb035d303": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Signature Claim Stops Short of a Break\": https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:17.441Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.149Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Signature Claim Stops Short of a Break",
+            "Find independent reporting confirming the event in: Bitcoin Signature Claim Stops Short of a Break",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "d9f302c6911b040498c2": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide\": https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-06T03:45:17.503Z"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:45:33.149Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide",
+            "Find independent reporting confirming the event in: Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "609b79b07b7e0dcce202": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:52:55.442Z",
+          "articleSlug": "metaplanetpolicy"
+        },
+        "bb6eed2e9428cd4c4fce": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:52:55.442Z",
+          "articleSlug": "solanaquantum"
         }
       },
       "baselineSlugs": [
