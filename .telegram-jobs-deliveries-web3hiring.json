@@ -11371,5 +11371,128 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 237,
     "sentAt": "2026-12-06T03:37:16.071Z"
+  },
+  "3636d79c-7748-4792-8ba4-f0839be716ac": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:33:57.353Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "eb4c6c2d-24d9-4879-b0a5-d0ddc373643f",
+          "title": "Senior People Operations Generalist",
+          "company": "Chainlink Labs",
+          "link": "https://jobs.ashbyhq.com/chainlink-labs/eb4c6c2d-24d9-4879-b0a5-d0ddc373643f",
+          "date": "2026-11-09",
+          "dateVerified": true,
+          "source": "Ashby: Chainlink Labs [chainlink-labs]",
+          "location": "Remote (United States)",
+          "workplaceType": "Remote",
+          "department": "People",
+          "active": true,
+          "slug": "ops157"
+        },
+        "key": "eb4c6c2d-24d9-4879-b0a5-d0ddc373643f",
+        "slug": "ops157",
+        "url": "https://hashtagweb3.com/ops157?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainlink Labs",
+        "title": "Senior People Operations Generalist"
+      },
+      {
+        "snapshot": {
+          "id": "daaa1d43f5f8",
+          "title": "AI Infrastructure Facility Director/Lead",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead",
+          "date": "2026-11-30",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Remote (Austin, TX)",
+          "isRemote": true,
+          "department": "AI Cloud",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead",
+            "checkedAt": "2026-12-01T00:18:00.816Z",
+            "bodySha256": "15ac8101f62ebc8dabb394c94b6843a0176cc100280aeceacc3457450af487cc",
+            "provider": "breezy",
+            "datePosted": "2026-11-30"
+          },
+          "slug": "infra104"
+        },
+        "key": "daaa1d43f5f8",
+        "slug": "infra104",
+        "url": "https://hashtagweb3.com/infra104?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "AI Infrastructure Facility Director/Lead"
+      },
+      {
+        "snapshot": {
+          "id": "5491246008",
+          "title": "Senior Risk Operations Specialist",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5491246008?gh_jid=5491246008",
+          "date": "2026-12-03T11:32:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Tokyo, Japan",
+          "department": "30102 Risk - Risk Ops - Square",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops143"
+        },
+        "key": "5491246008",
+        "slug": "ops143",
+        "url": "https://hashtagweb3.com/ops143?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Risk Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "bnbchain-99384652",
+          "title": "Media & KOL Manager",
+          "company": "BNB Chain",
+          "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384652-media-kol-manager",
+          "applyUrl": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384652-media-kol-manager",
+          "date": "2026-11-10T07:45:11.000Z",
+          "dateVerified": true,
+          "dateSource": "BNB Chain Ecosystem Job Board",
+          "source": "BNB Chain Job Board [getro-bnbchain]",
+          "location": "Remote",
+          "department": "(Media Relations)",
+          "active": true,
+          "slug": "mgr326"
+        },
+        "key": "bnbchain-99384652",
+        "slug": "mgr326",
+        "url": "https://hashtagweb3.com/mgr326?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BNB Chain",
+        "title": "Media & KOL Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8932821002",
+          "title": "Senior Product Manager - Tokenization & Stablecoin Infrastructure",
+          "company": "BitGo",
+          "link": "https://job-boards.greenhouse.io/bitgo/jobs/8932821002",
+          "date": "2026-11-11T20:03:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BitGo [bitgo]",
+          "location": "New York, NY",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra78"
+        },
+        "key": "8932821002",
+        "slug": "infra78",
+        "url": "https://hashtagweb3.com/infra78?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BitGo",
+        "title": "Senior Product Manager"
+      }
+    ],
+    "message": "- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/ops157?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior People Operations Generalist</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/infra104?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Infrastructure Facility Director</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ops143?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Operations Specialist</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/mgr326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Media &amp; KOL Manager</a>\n- BitGo is hiring <a href=\"https://hashtagweb3.com/infra78?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager - Tokenization &amp; Stablecoin Infrastructure</a>",
+    "slotKey": "2026-12-06:afternoon"
   }
 }
