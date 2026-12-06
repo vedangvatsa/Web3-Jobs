@@ -248851,7 +248851,35 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T16:30:00.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "articleSlug": "starknetvault",
+      "draftProgress": {
+        "id": "ccca600bba5d740d85cc",
+        "day": "2026-12-06",
+        "articleSlug": "starknetvault",
+        "note": "Read the Unchained press-release account (Starknet L1 vault, transfers-only, hash-function security, Q1 2027 target, STRK holder vote, open questions) and the Onchainbeat report (45-day testnet, 93.52% October poll, hard cap without figure). The Block returned HTTP 403 and The Defiant returned HTTP 403 on direct GET; draft and hero image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://thedefiant.io/news/blockchains/starkware-proposes-moving-starknet-settlement-off-ethereum",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-06T02:17:54.552Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "90be412927bf40e1a38e": {
       "source": "The Defiant",
