@@ -254286,7 +254286,8 @@
       },
       "account": "channel:product",
       "attemptId": "57661d12-1c4b-4abb-93ee-d0652a94bb02",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa111c03f25e158d5f543a4bd66f7766986f6bf06"
     }
   ]
 }
