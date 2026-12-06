@@ -11251,5 +11251,123 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 16706,
     "sentAt": "2026-12-06T03:37:11.751Z"
+  },
+  "2aaf75fe-d689-4d64-84f1-c5a47ff853b0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T03:37:13.628Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "b113cd97-5c66-48a1-8949-8a748becad47",
+          "title": "Forward Deployed Engineer, Payments",
+          "company": "Polygon Labs",
+          "link": "https://jobs.ashbyhq.com/polygon-labs/b113cd97-5c66-48a1-8949-8a748becad47",
+          "date": "2026-11-19T00:15:31.842+00:00",
+          "source": "Ashby: Polygon Labs [polygon-labs]",
+          "location": "USA - Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng830"
+        },
+        "key": "b113cd97-5c66-48a1-8949-8a748becad47",
+        "slug": "eng830",
+        "url": "https://hashtagweb3.com/eng830?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Polygon Labs",
+        "title": "Forward Deployed Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5481625008",
+          "title": "Senior Machine Learning Engineer, Platform",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5481625008?gh_jid=5481625008",
+          "date": "2026-11-13T11:55:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "10402 Engineering  - Product Platform Engineering",
+          "active": true,
+          "salary": "$228.7k – $343.1k/yr",
+          "dateVerified": true,
+          "slug": "eng501"
+        },
+        "key": "5481625008",
+        "slug": "eng501",
+        "url": "https://hashtagweb3.com/eng501?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Machine Learning Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8405746",
+          "title": "Payments Performance Strategist",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8405746",
+          "date": "2026-11-24T07:16:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "1342 Payment Performance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pps3"
+        },
+        "key": "8405746",
+        "slug": "pps3",
+        "url": "https://hashtagweb3.com/pps3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Payments Performance Strategist"
+      },
+      {
+        "snapshot": {
+          "id": "4d0d5b42-caca-47cc-8131-12cccd5691a5",
+          "title": "Senior Protocol Engineer",
+          "company": "Morpho",
+          "link": "https://jobs.ashbyhq.com/morpho/4d0d5b42-caca-47cc-8131-12cccd5691a5",
+          "date": "2026-11-27T13:58:23.887+00:00",
+          "source": "Ashby: Morpho [Morpho]",
+          "location": "Remote (Paris)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Protocol",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng904"
+        },
+        "key": "4d0d5b42-caca-47cc-8131-12cccd5691a5",
+        "slug": "eng904",
+        "url": "https://hashtagweb3.com/eng904?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Morpho",
+        "title": "Senior Protocol Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5499582008",
+          "title": "Senior Director of Sales",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5499582008",
+          "date": "2026-12-02T16:28:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "New York City, NY, San Francisco, CA, Miami, FL",
+          "department": "Sales",
+          "active": true,
+          "salary": "$250k – $300k/yr",
+          "dateVerified": true,
+          "slug": "sls584"
+        },
+        "key": "5499582008",
+        "slug": "sls584",
+        "url": "https://hashtagweb3.com/sls584?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Senior Director of Sales"
+      }
+    ],
+    "message": "- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/eng830?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer, Payments</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng501?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Machine Learning Engineer, Platform</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pps3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payments Performance Strategist</a>\n- Morpho is hiring <a href=\"https://hashtagweb3.com/eng904?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Protocol Engineer</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/sls584?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director of Sales</a>",
+    "slotKey": "2026-12-06:morning"
   }
 }
