@@ -249466,7 +249466,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T04:04:08.809Z",
+      "reviewedAt": "2026-12-06T04:10:46.590Z",
       "duplicateOf": "metaplanetpolicy",
       "lastReviewedDay": "2026-12-06",
       "mergedInto": "609b79b07b7e0dcce202"
@@ -250559,11 +250559,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "2fe5f4ba0477fe8f190c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T14:42:17.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "verified-event",
+      "note": "Opened/read Unchained Dec 4 report and Crypto Briefing Dec 4 report of ACDE #250 (Dec 3): all six execution clients backed removing FOCIL/EIP-7805 from Hegotá; co-champions Thiery and Song withdrew; formal sign-off at consensus call Dec 17; package centers on EIP-8141 Frame Transactions. No existing article covers this event.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/ethereum-developers-shelve-censorship-resistance-feature-as-post-quantum-work-takes-over/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/ethereum-teams-back-removing-focil-hegota/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://eipsinsight.com/calls/acde/250",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:10:46.590Z",
+      "articleSlug": "focildrop",
+      "lastReviewedDay": "2026-12-06"
     },
     "a9ffe60c642a393983d6": {
       "source": "CoinDesk",
@@ -250823,7 +250842,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T04:04:08.809Z",
+      "reviewedAt": "2026-12-06T04:10:46.590Z",
       "lastReviewedDay": "2026-12-06"
     },
     "9c9f578d0ea33f4930da": {
@@ -254177,7 +254196,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T04:04:08.809Z",
+      "reviewedAt": "2026-12-06T04:10:46.590Z",
       "lastReviewedDay": "2026-12-06"
     },
     "c6855a584e2bc45b2419": {
@@ -254297,7 +254316,7 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T04:04:08.809Z",
+      "reviewedAt": "2026-12-06T04:10:46.589Z",
       "duplicateOf": "corepqc",
       "lastReviewedDay": "2026-12-06",
       "mergedInto": "30921026eedf1a9743a7"
@@ -499999,7 +500018,7 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-06T04:04:08.809Z",
+          "reviewedAt": "2026-12-06T04:10:46.589Z",
           "duplicateOf": "corepqc",
           "mergedInto": "30921026eedf1a9743a7"
         },
@@ -500013,7 +500032,7 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-06T04:04:08.809Z",
+          "reviewedAt": "2026-12-06T04:10:46.590Z",
           "duplicateOf": "metaplanetpolicy",
           "mergedInto": "609b79b07b7e0dcce202"
         },
@@ -500027,7 +500046,7 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-06T04:04:08.809Z"
+          "reviewedAt": "2026-12-06T04:10:46.590Z"
         },
         "b1bf611aef6246f08f51": {
           "status": "rejected",
@@ -500039,7 +500058,28 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-06T04:04:08.809Z"
+          "reviewedAt": "2026-12-06T04:10:46.590Z"
+        },
+        "2fe5f4ba0477fe8f190c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Opened/read Unchained Dec 4 report and Crypto Briefing Dec 4 report of ACDE #250 (Dec 3): all six execution clients backed removing FOCIL/EIP-7805 from Hegotá; co-champions Thiery and Song withdrew; formal sign-off at consensus call Dec 17; package centers on EIP-8141 Frame Transactions. No existing article covers this event.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/ethereum-developers-shelve-censorship-resistance-feature-as-post-quantum-work-takes-over/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/ethereum-teams-back-removing-focil-hegota/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://eipsinsight.com/calls/acde/250",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:10:46.590Z",
+          "articleSlug": "focildrop"
         }
       },
       "baselineSlugs": [
