@@ -233487,7 +233487,8 @@
       },
       "account": "channel:ai",
       "attemptId": "bafe148d-83df-48c4-966c-ff5adbdaa55e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x21c219510f80e7b6462a93cd0008bf89b56b50be"
     }
   ]
 }
