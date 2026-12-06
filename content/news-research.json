@@ -249195,9 +249195,9 @@
         "The Defiant"
       ],
       "id": "30921026eedf1a9743a7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T21:42:27.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "corepqc",
@@ -249219,7 +249219,21 @@
         "updatedAt": "2026-12-06T01:22:25.044Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the full Crypto Briefing and Bitcoin Magazine reports of the nine-developer Dec 3 joint statement (quotes, signers, end-of-January 2027 target, BIP-360/361 context). Draft corepqc.md passes quality and formatting audits for this file; hero image self-hosted and compressed (305KB); both outbound links return HTTP 200. Note: npx tsc --noEmit reports a pre-existing unrelated error in src/lib/event-map-locations.ts:268 (duplicate object key), untouched by this work.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:29:58.917Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "68402eb6b69b230c3655": {
       "source": "Unchained",
@@ -498838,6 +498852,23 @@
             }
           ],
           "reviewedAt": "2026-12-06T01:22:50.007Z"
+        },
+        "30921026eedf1a9743a7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the full Crypto Briefing and Bitcoin Magazine reports of the nine-developer Dec 3 joint statement (quotes, signers, end-of-January 2027 target, BIP-360/361 context). Draft corepqc.md passes quality and formatting audits for this file; hero image self-hosted and compressed (305KB); both outbound links return HTTP 200. Note: npx tsc --noEmit reports a pre-existing unrelated error in src/lib/event-map-locations.ts:268 (duplicate object key), untouched by this work.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:29:58.917Z",
+          "articleSlug": "corepqc"
         }
       },
       "baselineSlugs": [
