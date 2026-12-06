@@ -11253,7 +11253,7 @@
     "sentAt": "2026-12-06T03:37:11.751Z"
   },
   "2aaf75fe-d689-4d64-84f1-c5a47ff853b0": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T03:37:13.628Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -11368,6 +11368,8 @@
       }
     ],
     "message": "- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/eng830?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer, Payments</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng501?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Machine Learning Engineer, Platform</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pps3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payments Performance Strategist</a>\n- Morpho is hiring <a href=\"https://hashtagweb3.com/eng904?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Protocol Engineer</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/sls584?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director of Sales</a>",
-    "slotKey": "2026-12-06:morning"
+    "slotKey": "2026-12-06:morning",
+    "messageId": 237,
+    "sentAt": "2026-12-06T03:37:16.071Z"
   }
 }
