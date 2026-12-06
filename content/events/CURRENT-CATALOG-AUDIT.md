@@ -14,7 +14,6 @@ Reviewed the 229 published records present at the start of this audit. The resul
 ## Sources requiring follow-up
 
 - AIBC Europe: primary page returned HTTP 403. The revised copy explicitly distinguishes the stored listing from a fresh verification.
-- ETHGlobal Mumbai and Pragma Mumbai: primary pages returned HTTP 500. Previously reviewed descriptions remain; no new program details were invented.
 - Wealth Tech Executive Forum Geneva: organizer prose says August 27, 2026, while structured scheduling data lists 2027. The description flags the conflict and asks attendees to confirm with the host.
 - Africa Prediction Markets Summit: the new date banner says June 3–4, 2027, but the agenda and FAQ still describe a one-day format. The published description distinguishes the new dates from the unconfirmed daily timetable.
 - Eight India Blockchain & AI Tour city ticket links return tour-wide content. Descriptions no longer present the generic page as a verified city-specific agenda or venue announcement.

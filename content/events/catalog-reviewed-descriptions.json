@@ -1,21 +1,4 @@
 {
-  "luma-batch-Qzy0En8R3B1O2Rp": {
-    "description": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband, which must be worn at all times on site! Please keep the space as you found it out of respect for the other members and venue staff.\n\nFor more info, reach out to us on the Solana UK Telegram (https://t.me/+LsyQs0RHOX1iYTY0).\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org (https://superteamuk.org)\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.",
-    "descriptionSource": {
-      "url": "https://luma.com/london-nov-06",
-      "fetchedAt": "2026-10-12T11:43:26.587Z",
-      "method": "official-section",
-      "pageTitle": "Co-Working Fridays : London Chapter",
-      "sha256": "10ccdec70e63993e2885139459958d2d22761ba98078d75cb5b9241b2974eee1",
-      "evidence": [
-        {
-          "url": "https://luma.com/london-nov-06",
-          "fetchedAt": "2026-10-12T11:43:26.587Z",
-          "sha256": "35a89fec3511a0438471208f54cc7d2dab518aba7cabf71aa07ecd3cb8064ac2"
-        }
-      ]
-    }
-  },
   "luma-batch-evtIbEJtZTwhozec": {
     "description": "Kick off DAS London with Lukka for an evening built around good drinks, great food, and even better company.\n\nWe're bringing together people from across digital assets, capital markets, and institutional finance for a private cocktail reception on the first night of DAS - a chance to get out of conference mode, settle in with a drink, and spend the evening with some of the people shaping where the market goes next.\n\nExpect a great room, a strong crowd, and a proper London evening.\n\nRegistration is subject to approval.",
     "descriptionSource": {
@@ -306,23 +289,6 @@
       ]
     }
   },
-  "premier-bitcoin-amsterdam-2026": {
-    "description": "Bitcoin Amsterdam takes place at SugarFactory on November 5 and 6, 2026. Its fifth edition brings together capital allocators, founders, developers and legislators. The organizer's explicitly labeled 2026 speaker list includes Jack Mallers of Strike, David Bailey of Nakamoto, Khing Oei of Treasury and Willem Middelkoop of Commodity Discovery Fund.\n\nThe program includes stages, demos and workshops, private small-group roundtables, speed networking and an expo floor. Meetup of Meetups is scheduled on the expo floor on November 5. Attendees can also meet hiring companies and explore job opportunities.\n\nThe Bitcoin for Corporations Symposium takes place the day before the main conference, with closed-door sessions on institutional adoption and treasury strategy. Check its separate\n\nregistration rather than assuming it is included in a conference pass.",
-    "descriptionSource": {
-      "url": "https://www.bitcoin.amsterdam/",
-      "fetchedAt": "2026-10-14T11:50:09.942Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Bitcoin Amsterdam 2026",
-      "sha256": "5bf491d4529fe75e944b323a2699bc6518557090532cf40e3eeb92d052a12ba8",
-      "evidence": [
-        {
-          "url": "https://www.bitcoin.amsterdam/",
-          "fetchedAt": "2026-10-14T11:50:09.942Z",
-          "sha256": "9f34f375de9800ee597bca86d57bb7cf8451f784a2b9e78a9f770bc440694c35"
-        }
-      ]
-    }
-  },
   "premier-bitcoinhistorico": {
     "description": "The National Bitcoin Office of El Salvador and CUBO+ organize Bitcoin Histórico in San Salvador on November 11 and 12, 2026. Talks, workshops and other activities take place across the Centro Histórico, including the National Palace, National Theater, BINAES and Plaza Gerardo Barrios. Keynote speeches at the National Palace are streamed to giant screens in the plaza.\n\nThe organizer's 2026 speaker list includes Max Keiser, Stacy Herbert, Jimmy Song, Giacomo Zucco, Saifedean Ammous and Pierre Rochard. The main conference language is English, with Spanish translations for key sessions.\n\nTickets are payable exclusively in Bitcoin. They are non-refundable but transferable through the organizer's contact form. Genesis Crown Pass holders receive priority speaker-networking opportunities; other attendees can participate in public Q&A and community meetups.",
     "descriptionSource": {
@@ -490,36 +456,6 @@
       "sha256": "e2bd3d7dd2c5d290b4366a7e56fa7101c901957ef727193f5a015cde769baa01"
     }
   },
-  "premier-devcon-2026": {
-    "description": "The Ethereum Foundation hosts Devcon 8 at Jio World Centre in Mumbai's Bandra Kurla Complex from November 3 to 6, 2026. The four-day conference is for developers, researchers, open-source contributors, designers, artists and community organizers working on Ethereum and decentralized systems. Curious beginners are welcome as well as experienced contributors\n\nThe 2026 program\n\nDevcon has nine tracks:\n\n- Core Protocol covers Ethereum research, its roadmap, consensus and staking, including the protocol's longer-term development.\n- Privacy & Consent examines digital identity, self-sovereign identity and consent, alongside the effects of these systems on the communities using them.\n- Security focuses on threat modeling, formal verification and operational security.\n- Futures Worth Building considers coordination, public goods and open source, and how builders, communities and artists can influence technological choices.\n- Users, Builders & Agents addresses wallets, account abstraction and user experience, with attention to security and privacy for people and agents using Ethereum.\n- Rights, Freedoms & Governance uses case studies to examine human rights, DAOs and digital self-governance, including where these tools have failed.\n- Applied Cryptography looks at practical uses of zero-knowledge proofs, multiparty computation and fully homomorphic encryption.\n- Permissionless Networks covers peer-to-peer infrastructure, censorship resistance and connectivity under hostile network conditions.\n- Open & Verifiable Stack examines open hardware, firmware and software, and how to verify the systems beneath an application.\n\nPublished session formats include five-minute lightning talks with two minutes for questions, 20-minute talks with five minutes for questions, 25-minute AMAs, fireside chats or roundtables, and hour-long hands-on workshops. Community hubs provide topic-focused educational spaces alongside coworking, art, music and interactive experiences. Announced speakers include Vitalik Buterin, Audrey Tang, Justin Drake, Roger Dingledine, Sandeep Nailwal, Hart Montgomery, Zachary Williamson and Fatemeh Fannizadeh. These tracks and formats describe the program; they are not a day-by-day session timetable\n\nTickets and attendance\n\nGeneral-admission tickets are sold in limited-quantity waves with purchase windows. The homepage currently lists US$499 when paying in ETH and US$999 in fiat, including 18% GST. Standard inclusions are four-day access, catering, hot drinks and event merchandise, with exceptions for some ticket types. Current availability and inclusions should be checked in the official ticket shop.\n\nCommunity discounts require eligibility verification and a self-claimed discount code. They cover qualifying Indian residents and Ethereum or open-source contributors and participants. Review-based applications include student and Sanctuary Tech Builder tickets; approved applicants receive a voucher to purchase a ticket. The student route requires enrollment in an accredited degree program and relevant academic or community involvement. Short courses, bootcamps and online-only programs do not qualify. The FAQ lists October 23 as the final student application deadline, with responses by October 30.\n\nGeneral-admission tickets are transferable, can be purchased for someone else and allow entry with a QR code. Orders are limited to two tickets. Discounted tickets are non-transferable, must be claimed by the attendee and require ID at registration. Attendees under 16 must come with a parent or guardian who also holds a Devcon ticket.\n\nThe venue is accessible to attendees with disabilities. Sessions will be recorded and streamed on the organizer's YouTube channel. Devcon overlaps with Diwali travel, and the official travel guide includes accommodation and transport information.",
-    "descriptionSource": {
-      "url": "https://devcon.org/en/",
-      "fetchedAt": "2026-10-15T08:56:00.034Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Devcon 2026",
-      "sha256": "3cd9f170b1e11f636cd9d536b3019cbebb8d8020dc164342e854bf7eb43b0927",
-      "evidence": [
-        {
-          "url": "https://devcon.org/en/",
-          "fetchedAt": "2026-10-15T08:48:30.175Z",
-          "sha256": "7b1769c6996bf43105bb4e8e07169752873f795bbba5b98c4fedf64beed5ad3c",
-          "representation": "html"
-        },
-        {
-          "url": "https://devcon.org/en/speaker-applications/",
-          "fetchedAt": "2026-10-15T08:56:00.033Z",
-          "sha256": "49618dcdb00ed2c52b3a68c7ed116da682c31f24f03eed0d50cb3a011371be6e",
-          "representation": "html"
-        },
-        {
-          "url": "https://devcon.org/en/tickets/faq/",
-          "fetchedAt": "2026-10-15T08:56:00.034Z",
-          "sha256": "1f4671cb5c606911bb86ce867630036bab7e41d49e4fa6739b8ff852c6279f1a",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-0ej7kbb0": {
     "description": "Secret Society presents ETHwali, a special community celebration in Mumbai on Sunday, November 8, 2026, from 18:00 to 23:30 IST. The event unites the international Ethereum community to celebrate the Hindu festival of lights, Diwali, in authentic Indian style\n\nWhat to expect\n\nETHwali transforms the venue into a vibrant festival of lights, honoring culture, friendship, and collective success:\n- Traditional Diwali lighting with earthen lamps (diyas), rangoli floor art, and festive floral decor.\n- Authentic Indian festive cuisine, including regional street food stations, savory delicacies, and celebratory sweets (mithai).\n- Live cultural music, acoustic sets, and upbeat DJ performances.\n- Heartfelt community toasts reflecting on milestones achieved across Devcon and India Blockchain Week\n\nWho should attend\n\nThe celebration warmly welcomes local and international Ethereum developers, researchers, founders, community managers, and their partners looking to experience traditional Indian festive culture and close out Devcon week together\n\nVenue and schedule\n\nThe celebration takes place at a festive rooftop and banquet venue in Mumbai on Sunday evening, November 8, from 18:00 to 23:30 IST. Traditional Indian attire or smart-casual wear is celebrated\n\nRegistration and admission\n\nTickets are free via Luma and subject to venue capacity limits. Registration is free and requires host approval. Guests receive the full venue coordinates and dress code details upon confirmation.",
     "descriptionSource": {
@@ -533,42 +469,6 @@
           "url": "https://luma.com/0ej7kbb0",
           "fetchedAt": "2026-10-15T08:48:44.821Z",
           "sha256": "4cea79d385124e7c9e79c5a7aa43260833321c0701a834d77d304b766f1d59e2",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "luma-batch-cFXe8eT3nFr409n": {
-    "description": "MONEY MAKER, hosted by namic, takes place at IFBE in Mumbai on November 6, 2026, from 13:00 IST until 01:00 on November 7.\n\nThe event examines the history and design of money, how it is created, who controls it, why people trust it and how monetary systems influence economies, institutions and behavior.\n\nThe announced subjects include fiat currencies, central banking, monetary policy, stablecoins, incentive design, security, privacy and artificial intelligence. The speaker brief compares physical and digital money, centralized and decentralized systems, and the tradeoffs and unresolved problems of existing models.\n\nThe organizer invites original research, practical case studies, historical analysis, technical talks and proposals for alternative monetary models. These are requested contributions rather than a published list of confirmed sessions. Talks are followed by dinner, drinks and an after-party with live DJs and performers. Speaking and sponsorship inquiries go to [@daonamic on X](https://x.com/daonamic).\n\nRegistration is free and the listed ticket does not require host approval. IFBE is at 10-12 Calicut Road, Ballard Estate, Fort, Mumbai, Maharashtra 400001.",
-    "descriptionSource": {
-      "url": "https://luma.com/np3wx7v5",
-      "fetchedAt": "2026-10-15T08:48:43.230Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "MONEY MAKER",
-      "sha256": "58256dc9877a66aa587f185af6992a501ab4fb2a9ff2f7fa62d3b77c735d3ab0",
-      "evidence": [
-        {
-          "url": "https://luma.com/np3wx7v5",
-          "fetchedAt": "2026-10-15T08:48:43.230Z",
-          "sha256": "7b272d5ddcb13eb56a439e9d7f44992d1eb733152948073a3e31fb0cc10d7d61",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06": {
-    "description": "QuillAudits hosts Ship Safe: Devcon Mumbai Security Sessions on November 6, 2026, from 16:00 to 20:00 IST. The session is intended for founders, CTOs and protocol engineers building on Ethereum and L2s, as well as auditors, security researchers and teams working on DeFi, real-world assets and stablecoins.\n\nThe announced program covers:\n- Exploit teardowns of major 2026 incidents, tracing the vulnerable code, why the audit missed the issue and how the fix worked.\n- An audit-readiness clinic on defining scope, documenting invariants, improving test coverage and deciding what to freeze before review.\n- AI-assisted attacks and defense, including faster bug discovery, AI-assisted auditing and formal verification for teams working to tight deadlines.\n- A panel of founders, auditors and researchers discussing accumulated security debt across L2s, real-world asset systems and stablecoin infrastructure, including what they would do differently.\n\nNetworking and drinks begin at 18:45 IST. Registration is free, seats are limited and the host reviews every application. The exact venue in Bandra Kurla Complex is shared with confirmed attendees.",
-    "descriptionSource": {
-      "url": "https://luma.com/quilla-rvp4",
-      "fetchedAt": "2026-10-15T08:48:43.745Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits",
-      "sha256": "0e98f4c6d98b4a706b5c0971c18da7b6808c547b8746c8e0a4edb23b2f792e54",
-      "evidence": [
-        {
-          "url": "https://luma.com/quilla-rvp4",
-          "fetchedAt": "2026-10-15T08:48:43.745Z",
-          "sha256": "ef6672c4b30842f17cdec1467a36c59bf399229be8dbe0fba63fc5d0fc40cd9a",
           "representation": "html"
         }
       ]
@@ -634,24 +534,6 @@
       ]
     }
   },
-  "india-luma-tswdcctj": {
-    "description": "Web3 Events hosts an energetic community Devcon Afterparty in Mumbai on Friday, November 6, 2026, from 21:30 IST until 01:00 on November 7. The social gathering celebrates the conclusion of the main Devcon 8 conference sessions, bringing together international Ethereum contributors, researchers and local builders\n\nWhat to expect\n\nThe evening features live DJ performances, a curated selection of cocktails and drinks, and open-floor social networking. Unlike formal conference sessions, there are no panels, keynotes or sponsor pitches. The venue offers a high-energy dance floor alongside lounge seating for relaxed conversations with developers and teams from across the global Web3 ecosystem\n\nWho should attend\n\nThe party is open to Devcon 8 attendees, hackathon participants, founders, smart-contract auditors and Web3 enthusiasts visiting Mumbai who want to celebrate a full week of Ethereum technical milestones with fellow community members\n\nVenue and schedule\n\nThe party takes place at a premium nightlife venue in Mumbai on November 6, beginning at 21:30 IST and running late into the night until 01:00 IST on Saturday, November 7\n\nRegistration and admission\n\nRSVP is free via Luma and subject to venue capacity limits. Guests are encouraged to arrive early with a valid ID and their confirmation QR code, as entry is managed on a first-come, first-served basis at the door.",
-    "descriptionSource": {
-      "url": "https://luma.com/tswdcctj",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Devcon Afterparty",
-      "sha256": "9d561cfa2338b60b67f2f2e1492f9bf371bb25417e1baf456a0e6036ea9e4813",
-      "evidence": [
-        {
-          "url": "https://luma.com/tswdcctj",
-          "fetchedAt": "2026-10-15T08:48:44.305Z",
-          "sha256": "b1f4abbeaa7704539068d4b85c2fa9f03e769dc7b3272e6bf1a5cbf83a54951e",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-v0fimew1": {
     "description": "Mandala Network and community lead Gurnaman host the Mumbai Edition of Crypto Afterhours on Wednesday, November 4, 2026, from 20:00 to 23:30 IST. The evening salon offers a laid-back environment for meaningful connection away from crowded convention halls\n\nWhat to expect\n\nCrypto Afterhours creates a relaxed living-room atmosphere where founders, operators, and developers can unwind and discuss the human side of building in Web3. The evening includes ambient lounge music, craft cocktails, mocktails, and finger foods. Conversations center around startup survival, scaling decentralized communities, product-market fit, and personal experiences navigating volatile market cycles\n\nWho should attend\n\nThis gathering is open to Web3 founders, technical leads, community builders, product managers, and international delegates seeking genuine peer connection and candid conversations in Mumbai\n\nVenue and schedule\n\nThe event takes place at a private boutique venue in Bandra West, Mumbai, on November 4, running from 20:00 to 23:30 IST\n\nRegistration and admission\n\nAdmission is free and approval-based via Luma. Capacity is capped to maintain a comfortable, non-crowded atmosphere. Approved guests receive the venue location prior to the event.",
     "descriptionSource": {
@@ -707,72 +589,6 @@
           "url": "https://ethglobal.com/rules",
           "fetchedAt": "2026-10-15T09:01:54.351Z",
           "sha256": "89bd7145ede1e341daa36817a2e45ace77d00658740f06b2542835e84e7ebd4d",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "premier-unchained-summit-india-2026": {
-    "description": "Aeternum organizes Unchained Summit India on November 5 and 6, 2026, at Courtyard by Marriott Mumbai International Airport in Andheri East. The conference is for institutional finance teams, investors, founders, developers, exchanges, policymakers and advisers working with digital assets and Web3\n\nTwo-day program\n\nNovember 5 focuses on markets, finance and digital assets. Its announced topics are regulation and policy, tokenization and real-world assets, trading and markets, institutional adoption, stablecoins and payments, wealth and portfolio management, capital markets, and custody, liquidity and prime services.\n\nNovember 6 focuses on Web3 infrastructure and emerging technology. Its announced subjects are AI and agentic systems, DeFi, blockchain scaling and infrastructure, security and digital trust, staking and network economics, consumer Web3 applications, emerging technologies, and interoperability and chain abstraction.\n\nAcross the program, the organizer's topic descriptions also cover India's digital-asset regulation, taxation and compliance; tokenized funds, securities and commodities; payment rails for settlement, remittances, treasury and commerce; machine payments and decentralized intelligence; and enterprise blockchain uses in settlement, trade, identity, data and tokenization\n\nAnnounced speakers\n\nThe current India roster includes:\n- S B Seker, Head of APAC at Binance; Praneeth Srikanti, Partner at Ethereal Ventures; and Prabal Banerjee, Co-Founder of Avail.\n- Sanat Rao, Chief Investment Officer at Monarq Asset Management; Sumit Gupta, Co-Founder of CoinDCX; and Ashish Singhal, Co-Founder of CoinSwitch.\n- Dilip Chenoy, Chairperson of Bharat Web3 Association; Roshan Prabhakar, Head of Product for India at Coinbase; Rajagopal Menon, Vice President at WazirX; and Saumya Saxena, Global Builder Lead at Base.\n- Aishwary Gupta, Global Head of Business at Polygon Labs; Kunaal Patel, Head of Institutional for Asia and MENA at Ondo Finance; Haley Lowy, Chief of Staff at SingularityNET; and Dinesh Dahiya, Vice President at OpenZeppelin.\n- Punit Agarwal, Founder and CEO of KoinX; Jaideep Reddy, Partner at Trilegal; and Uttam Singh, Senior Developer Relations Engineer at Alchemy.\n\nThe organizer maintains the [full India speaker roster](https://unchainedsummit.com/india/speakers)\n\nUnchained Pitch Challenge\n\nThe Pitch Challenge takes place on November 5 within the summit. It accepts applications from Web3 startups under five years old, including protocols, DeFi projects, tokenized real-world asset projects and cross-chain tools. Teams may be at any funding stage. Applications should demonstrate product or technical strength, together with traction or an innovative roadmap.\n\nApplicants submit a pitch deck for advisory-panel review. Only selected finalists are invited to pitch on stage, and winners are announced during the summit. The organizer describes press exposure and potential investor introductions as benefits; the page does not promise investment or a cash award.\n\nThe [pitch application page](https://unchainedsummit.com/india/pitch-competition/) contains conflicting cutoffs: its timeline says applications close October 25, with finalist selection on October 30, while its application callout says October 30. Applicants should confirm the cutoff with the organizer rather than rely on the later date\n\nTickets and attendance\n\nEarly-bird tickets are listed at US$149 for Standard and US$229 for VIP through October 26, 2026, with tax included. Standard includes conference sessions, networking and exhibition areas, lunch and coffee breaks. VIP adds access to the VIP and speaker lounge. The published last-chance prices are US$199 and US$299 respectively.\n\nOnly registered ticket holders may attend the summit and its networking events, and payment secures the booking. Registration may remain available until the first day if capacity allows. The FAQ specifies prior written authorization 90 days before the summit for ticket substitutions. The event is conducted in English without translation services, and the organizer encourages business-formal or smart-casual dress.\n\nPersonal audio/video recording is permitted. Publishing or transmitting recordings requires permission, with an exception for clips under one minute used in blogging or press coverage.\n\nThe venue address is C.\n\nT.\n\nS. No. 215, Andheri Kurla Road, Andheri East, Mumbai, Maharashtra 400059.",
-    "descriptionSource": {
-      "url": "https://unchainedsummit.com/india/",
-      "fetchedAt": "2026-10-15T09:00:10.430Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Unchained Summit India 2026",
-      "sha256": "59060dcc78ec02a5ad1409e83389a0344e09b3e61558721cd291dd8a440ad463",
-      "evidence": [
-        {
-          "url": "https://unchainedsummit.com/india/",
-          "fetchedAt": "2026-10-15T08:48:40.181Z",
-          "sha256": "861faaa354fa08493de2295a56052c7ed29a0b0f0460d134a9a831752f8ab0a7",
-          "representation": "html"
-        },
-        {
-          "url": "https://unchainedsummit.com/india/pitch-competition/",
-          "fetchedAt": "2026-10-15T08:56:23.705Z",
-          "sha256": "68ba2c92b82fb88d77c2d153b86f3290f8b8295a00b32f3c584403ce6592770b",
-          "representation": "html"
-        },
-        {
-          "url": "https://unchainedsummit.com/india/speakers",
-          "fetchedAt": "2026-10-15T08:57:22.947Z",
-          "sha256": "dd0c1dd2d46c6fbab3a8c689a034e056087f05d8fe6407ceaa33f58d80a8c3f5",
-          "representation": "html"
-        },
-        {
-          "url": "https://unchainedsummit.com/india/buy-tickets",
-          "fetchedAt": "2026-10-15T09:00:10.430Z",
-          "sha256": "f6e04697a1d7a76238e1720de2ae66ff31ce8cef96efa7fb01b0c40d1b660b35",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "ibw-official-pragma-mumbai-11-05": {
-    "description": "ETHGlobal hosts Pragma Mumbai on Friday, November 6, 2026, at the Jio World Convention Centre in Bandra Kurla Complex, Mumbai. The one-day, single-track summit brings together visionary founders, core developers, and researchers for high-density technical discourse\n\nWhat to expect\n\nPragma features a curated, single-track schedule emphasizing substantive technical discussions:\n- In-depth keynote presentations and whiteboard debates exploring Ethereum's scaling frontiers, zero-knowledge virtual machines, and decentralized liquidity design.\n- Practical demonstrations of cutting-edge developer tooling, cross-chain messaging primitives, and cryptographic security standards.\n- Dedicated conversation pauses between sessions, supported by catered lunches, coffee lounges, and an interactive attendee portal for scheduling 1-on-1 bilateral meetings\n\nWho should attend\n\nThe summit is designed for Web3 founders, senior protocol developers, technical architects, and research scientists committed to advancing decentralized technologies\n\nVenue and schedule\n\nThe summit takes place at the Jio World Convention Centre in Bandra Kurla Complex, Mumbai, on Friday, November 6, 2026\n\nRegistration and admission\n\nAdmission is managed through application on ETHGlobal's event portal. Attendees must secure an approved ticket pass prior to the summit date.",
-    "descriptionSource": {
-      "url": "https://ethglobal.com/events",
-      "fetchedAt": "2026-10-25T20:42:17.996Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Pragma Mumbai",
-      "sha256": "6d55f6ef793a9196e60f3a46fb7d3b405c3c95223430dc42fc4396a45f04d13a",
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/events",
-          "fetchedAt": "2026-10-15T08:56:23.700Z",
-          "sha256": "f0fbca5c47600a8f7f2fbbda3003bbf966e489c2b2e878326164d856cfc27983",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/pragma",
-          "fetchedAt": "2026-10-15T08:58:59.660Z",
-          "sha256": "42bed9d9a37e45b0ae066bd70ea19117a2d2aa4bdc77914b22438981e602531a",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/events/pragma-mumbai/info",
-          "fetchedAt": "2026-10-15T08:57:55.392Z",
-          "sha256": "679ed6c9d0429ff70e40268f049e7a8ee10b85ac19618a25ffa37d3001f320a1",
           "representation": "html"
         }
       ]
@@ -843,16 +659,6 @@
       "method": "reviewed-primary-sources",
       "pageTitle": "Home - Binance Blockchain Week 2026 | Bangkok, Nov 28–29",
       "sha256": "1583bdb1e2d267c0e1c6fcb185403e32043dab79f65a98c5303450bb9fad7756"
-    }
-  },
-  "ma-bitcoin-mena": {
-    "description": "Following extensive discussions with our local partners, we have decided to reschedule Bitcoin MENA to 2027. We will share the precise dates in the upcoming months.\n\n## Organizer update\n\nThe organizer is committed to returning to the UAE in Winter 2027. Exact new dates have not been announced. The previous December 2026 dates should not be used for travel planning.\n\n## Existing tickets\n\nYour ticket automatically carries over to the new dates. You do not need to do anything. Ticket holders may also request a refund through the organizer's contact form.\n\n## Sponsors\n\nYour commitment carries forward to 2027, and our team will be in touch directly to walk through the details and make sure everything you planned for still delivers.",
-    "descriptionSource": {
-      "url": "https://mena.b.tc/event-update",
-      "fetchedAt": "2026-11-25T08:52:48.445Z",
-      "method": "official-section",
-      "pageTitle": "Bitcoin MENA - Event Update",
-      "sha256": "91958976b85c5de938389c94f536df1fc2395bbc4fbbc6284edf1c52048e6767"
     }
   },
   "luma-evt-pJHThGT11BBYohC": {

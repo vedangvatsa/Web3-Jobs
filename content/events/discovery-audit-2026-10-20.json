@@ -19,15 +19,6 @@
       "descriptionSha256": "aacd84e5ce590ad14c0ee79506d5842f7bb8ef161c089f16ca2e8e5e8d4fd15d"
     },
     {
-      "id": "curated-shanhaiwoo-mumbai-extension-2026",
-      "slug": "shanhaiwoo-mumbai-extension",
-      "aliases": [],
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "3e14418766ca1f1e63ff0c299d7b320420413c6f6467b6cc42223f68b6511a63"
-    },
-    {
       "id": "luma-crypto-8dntupEO60aiWT5",
       "slug": "solana-hacker-house-london",
       "aliases": [
@@ -67,24 +58,6 @@
       "startDate": "2026-11-02",
       "endDate": "2026-11-06",
       "descriptionSha256": "c7bdc51be6f7bf79258b6e593677c5d22b5698a929181da9a4eee658a2eb19ee"
-    },
-    {
-      "id": "premier-devcon-2026",
-      "slug": "devcon",
-      "aliases": [],
-      "startDate": "2026-11-03",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "6b33e8f5f63f8e1543fd47c06d86494ae5a78541df3092ec1fb5546394838a6f"
-    },
-    {
-      "id": "curated-alchemy-devcon-meetings-2026",
-      "slug": "alchemy-devcon-meetings",
-      "aliases": [],
-      "startDate": "2026-11-03",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "cc123586bc45f98b76557c12462c8f3448215634d5ec7939a8b6c2bc6060b41a"
     },
     {
       "id": "india-luma-ib9j3xxe",
@@ -127,88 +100,6 @@
       "endDate": "2026-11-07",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "79d79b915e26dd63664332c4493bca6a3c3e53f01366ed7d18543ba5890b8884"
-    },
-    {
-      "id": "premier-unchained-summit-india-2026",
-      "slug": "unchained-summit",
-      "aliases": [
-        "usd1",
-        "ibw-official-unchained-summit-day-1-11-05",
-        "ibw-official-unchained-summit-day-2-11-06",
-        "usi",
-        "w3v-unchained-summit-india-26-11-05",
-        "usd2"
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "8a63192462cafcb74d6ced469385e42802467dcf62af1b657f61cd6e8588e83b"
-    },
-    {
-      "id": "premier-bitcoin-amsterdam-2026",
-      "slug": "bitcoin-amsterdam",
-      "aliases": [],
-      "startDate": "2026-11-05T09:00:00+01:00",
-      "endDate": "2026-11-06T18:00:00+01:00",
-      "descriptionSha256": "671db22067f1392dcb7b223f4d81ad740c6660b97ed739333e3c2d7419dbc1f1"
-    },
-    {
-      "id": "curated-dev3pack-career-fair-2026",
-      "slug": "dev3pack-devcon-career-fair",
-      "aliases": [],
-      "startDate": "2026-11-06",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "62e8a33fef776c56a1077258e5bf8d60e41679af69c371cfee5b0c6da19e5f41"
-    },
-    {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "slug": "pragma-mumbai",
-      "aliases": [],
-      "startDate": "2026-11-06",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "0c7e9ec5f3df2d452b043198b48e7a861a85747c294edb6a95a33a26cecd3029"
-    },
-    {
-      "id": "luma-batch-cFXe8eT3nFr409n",
-      "slug": "money-maker",
-      "aliases": [
-        "np3wx7v5"
-      ],
-      "startDate": "2026-11-06T07:30:00.000Z",
-      "endDate": "2026-11-06T19:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "b2e789821fb0202fda714ad681136524f292ee42c75b9a7cf7e788a75ea62d9c"
-    },
-    {
-      "id": "luma-batch-Qzy0En8R3B1O2Rp",
-      "slug": "london-nov-06",
-      "aliases": [],
-      "startDate": "2026-11-06T10:00:00.000Z",
-      "endDate": "2026-11-06T20:00:00.000Z",
-      "timezone": "Europe/London",
-      "descriptionSha256": "854c602e194ff2bfc0033e7af0982d322c323055cd7a30300f90693621d44fe1"
-    },
-    {
-      "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-      "slug": "ship-safe",
-      "aliases": [],
-      "startDate": "2026-11-06T10:30:00.000Z",
-      "endDate": "2026-11-06T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "0e98f4c6d98b4a706b5c0971c18da7b6808c547b8746c8e0a4edb23b2f792e54"
-    },
-    {
-      "id": "india-luma-tswdcctj",
-      "slug": "unofficial-devcon-afterparty",
-      "aliases": [
-        "tswdcctj"
-      ],
-      "startDate": "2026-11-06T16:00:00.000Z",
-      "endDate": "2026-11-06T19:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "d316332b10316220ee1c9435885ac509e58df53bfea7abdcd8dbf462a48d8c71"
     },
     {
       "id": "premier-bitcoin-korea-2026",
@@ -616,15 +507,6 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-04",
       "descriptionSha256": "ec10c327dae1f95ac9a45b593d9ef20dc38923aff40cb5b6ff1e96a16d1c23c0"
-    },
-    {
-      "id": "ma-bitcoin-mena",
-      "slug": "bitcoin-mena",
-      "aliases": [],
-      "startDate": "2026-12-07T00:00:00.000Z",
-      "endDate": "2026-12-08T00:00:00.000Z",
-      "eventStatus": "EventPostponed",
-      "descriptionSha256": "c3dd242039583b7b7b44a25554b7aa6b9406f61509178185a9ac9a784fc9f2e5"
     },
     {
       "id": "luma-batch-gu8tBdih1P3Z2rD",
@@ -3543,21 +3425,6 @@
       ]
     },
     {
-      "url": "https://ethglobal.com/events/pragma-mumbai",
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "reason": "Existing Pragma identity is active, but its prior calendar-date hold remains unresolved. Website index says November 6, IBW sheet says November 5 and earlier Devcon calendar row says November 4. Direct primary event page again returns 500. Not a new identity or a proposed date change.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/events/pragma-mumbai",
-          "fetchedAt": "2026-10-20T08:55:48.129Z",
-          "excerpt": "HTTP 500 from the primary event page. Prior held inventory identity and existing November 6 runtime record preserved.",
-          "sha256": "f95f14fadd6b415e6a91b7b3f42827f199840a750038fa0860cfb2e5400af496",
-          "representation": "HTTP error response"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/3xweds1f",
       "id": "luma-evt-CsOMOHKU1XlKEFj",
       "reason": "Exact existing accommodation-coordination hold, also present as an unpublished cache source. No evidence that it has become a scheduled Web3 program; not relabeled as a new event.",
@@ -3751,12 +3618,6 @@
       "id": "premier-bitcoinhistorico",
       "reason": "Already active as premier-bitcoinhistorico. Organizer confirms the current November 11–12 dates; no second conference identity needed.",
       "lane": "americas"
-    },
-    {
-      "url": "https://devcon.org/en/",
-      "id": "premier-devcon-2026",
-      "reason": "Main Devcon is already published; distinct community programs are matched separately.",
-      "lane": "india"
     },
     {
       "url": "https://ethglobal.com/events/mumbai",
@@ -5765,12 +5626,6 @@
       "lane": "india"
     },
     {
-      "url": "https://ethglobal.com/events/pragma-mumbai",
-      "result": "held-unavailable",
-      "note": "HTTP 500. Prior calendar-date hold remains; existing November 6 listing was not changed.",
-      "lane": "india"
-    },
-    {
       "url": "https://luma.com/ethglobal",
       "result": "checked-complete",
       "note": "Three public upcoming entries, has_more=false. The two India meetups are existing-unpublished identities. New York conference excluded from this lane.",
@@ -6098,12 +5953,6 @@
       "url": "https://devcon.org/en/community-hubs/",
       "result": "unavailable",
       "note": "HTTP 404. Main Devcon page links the accepted-hubs forum announcement instead.",
-      "lane": "india"
-    },
-    {
-      "url": "https://devcon.org/en/",
-      "result": "duplicate-and-discovery",
-      "note": "Main Devcon is November 3-6, Mumbai, already published. Followed its official link to the 14 accepted community hubs.",
       "lane": "india"
     },
     {

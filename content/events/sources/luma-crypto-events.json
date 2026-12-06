@@ -119,48 +119,6 @@
     }
   },
   {
-    "id": "luma-crypto-ynpyBNFruHUdriF",
-    "slug": "2cwyujqm",
-    "name": "SUYE - ART Ordinals BTC Meetup - Ordinal.io - Museum ETA",
-    "description": "🍻 BTC AMSTERDAM AFTER HOURS - ART, TALKS & GOOD VIBES! 🎨₿\n\nDuring BTC Amsterdam, SUYE ART Gallery & Web3 HQ is bringing together artists, builders, collectors, and the Bitcoin community for an evening of inspiring talks, creative ART, drinks, and good vibes!\n\nMeet the projects and people building at the intersection of ART, Bitcoin, and Web3:\n\n🎨 Project SUYE - Where physical ART meets Web3, connecting artists, collectors, and communities worldwide. \n\n🚀 Ordinal.io - Discover the new marketplace for Bitcoin digital collectibles and Ordinals.\n\n👾 MYO - Make Your Own, Mint Your Own, Mind Your Own - A creative universe collaborating with 55+ global street artists, on BTC bringing physical and digital ART together. \n\n🪐 PlanetsBitcoin - Explore an expanding Bitcoin-powered universe where ART, collectibles, and gaming collide. \n\nART; The London Police, Chris RWK, MYO, MOTOMICHI (on Ordinals)\n\nExpect talks, creative conversations, new connections, and plenty of ART!\n\n📅 Friday, November 6, 2026\n\n🕕 18:00\n- 📍 SUYE ART Gallery & Web3 HQ - Amsterdam\n\n🍺 Grab a beer or a glass of wine, enjoy the amazing ART, meet the creators, and connect with the community.\n\nNo complicate\n\n:\n- just creative minds, big ideas, and good vibes!\n\nWhere ART meets Bitcoin & Web3. ₿✨\n\n#BTCAmsterdam #SUYE #Ordinalio #MYO #PlanetsBitcoin #Bitcoin #Ordinals #Web3Art",
-    "startDate": "2026-11-06T17:00:00.000Z",
-    "endDate": "2026-11-06T20:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Marnixstraat 127, 1015 VK Amsterdam, Netherlands",
-    "url": "https://luma.com/2cwyujqm",
-    "registrationUrl": "https://luma.com/2cwyujqm",
-    "coverImage": "/events/luma-crypto-ynpybnfruhudrif-b05ee741.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/2cwyujqm",
-      "fetchedAt": "2026-10-30T21:50:25.543Z",
-      "method": "luma-page",
-      "sha256": "00568008b11db3359137c1926d664844881bff56b9cf78e8a7a8f35506b96e54"
-    }
-  },
-  {
-    "id": "luma-crypto-vaT2S2VUTmlJI3x",
-    "slug": "azrnakmq",
-    "name": "The WolfSwap x Crypto.com Mixer: Bitcoin Amsterdam Edition",
-    "description": "Crypto.com and the WolfSwap Community are throwing a mixer in Amsterdam, and you're on the list.\n\nOne evening at Pllek, on the IJ waterfront, with sand under your feet and the skyline across the water. Plus an exciting live trading competition hosted by the one and only CoinBaron, streaming live on X. Come watch and see who takes the winning prize.\n\n- Free entry. registration is approval-based so sign up before spots run out\n- Two drinks on us and bar stays open after that\n- Live trading competition you don't want to miss\n\nWho it's for\n\nWolfswap.app and Crypto.com communities and anyone who wants to come party with us. Come network, have a good time, and join the Crofam if you haven't yet.\n\nPllek, T.\n\nT. Neveritaweg 59, 1033 WB Amsterdam Friday 6 November, 18:00 to 23:00 CET Free NDSM ferry from Amsterdam Centraal, ~15 min ride\n\nSpace is limited. Hit One-Click Apply Today.\n\nBy registering for the event, you acknowledge having read the Crypto.com Global Marketing Privacy Notice, which is published at: \n\nThe Crypto.com Main App is offered in the European Union through Foris DAX MT Limited, a limited liability company incorporated in Malta and duly authorized by the Malta Financial Services Authority as a Crypto-Asset Service Provider pursuant to Regulation 2023/1114 on Markets in Crypto-Assets as implemented in Malta by the Markets in Crypto Assets Act.\n\nTrading or holding crypto-assets carries risks and may not be suitable for all. Please note that past performance is not a guarantee of future performance. Carefully consider whether investing in crypto-assets is suitable for you in light of your financial condition and risk tolerance. You can find more information on the risks involved with trading or holding crypto-assets here.",
-    "startDate": "2026-11-06T17:00:00.000Z",
-    "endDate": "2026-11-06T21:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Pllek, T.T. Neveritaweg 59, 1033 WB Amsterdam, Netherlands",
-    "url": "https://luma.com/azrnakmq",
-    "registrationUrl": "https://luma.com/azrnakmq",
-    "coverImage": "/events/luma-crypto-vat2s2vutmlji3x-654c94a2.webp",
-    "source": "luma-crypto",
-    "descriptionSource": {
-      "url": "https://luma.com/azrnakmq",
-      "fetchedAt": "2026-10-30T21:50:25.543Z",
-      "method": "luma-page",
-      "sha256": "8940fd9bb976995c3b002ac0f983d605ead516d52375dff1b819a256073575c6"
-    }
-  },
-  {
     "id": "luma-crypto-futrlVtSKm5AC1e",
     "slug": "cwufkzk1",
     "name": "London Workshop: Vaults in Practice – How Financial Institutions Capture Onchain Yield",

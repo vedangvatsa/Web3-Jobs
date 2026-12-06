@@ -94,59 +94,6 @@
       "proof": []
     },
     {
-      "id": "premier-bitcoin-amsterdam-2026",
-      "slug": "bitcoin-amsterdam",
-      "olderSlug": "bitcoin-amsterdam",
-      "decision": "apply-unsuperseded-description",
-      "reason": "Primary page now explicitly distinguishes 2026 speakers and names practical program formats.",
-      "baselineHash": "b7f661d9005b95ecb211b784adcd71016321a1d08c5c919e0094074941295dd1",
-      "currentHash": "b7f661d9005b95ecb211b784adcd71016321a1d08c5c919e0094074941295dd1",
-      "olderHash": "671db22067f1392dcb7b223f4d81ad740c6660b97ed739333e3c2d7419dbc1f1",
-      "proposedHash": "671db22067f1392dcb7b223f4d81ad740c6660b97ed739333e3c2d7419dbc1f1",
-      "currentSource": {
-        "url": "https://www.bitcoin.amsterdam/",
-        "fetchedAt": "2026-10-12T11:25:23.356Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Bitcoin Amsterdam 2026",
-        "sha256": "b7f661d9005b95ecb211b784adcd71016321a1d08c5c919e0094074941295dd1",
-        "evidence": [
-          {
-            "url": "https://www.bitcoin.amsterdam/",
-            "fetchedAt": "2026-10-12T11:25:23.356Z",
-            "sha256": "42430b9e75ed4ac838741ae480b06ef7150b08066990d5a169a3aa9f34bee33f",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://www.bitcoin.amsterdam/",
-        "fetchedAt": "2026-10-14T11:50:09.942Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Bitcoin Amsterdam 2026",
-        "sha256": "671db22067f1392dcb7b223f4d81ad740c6660b97ed739333e3c2d7419dbc1f1",
-        "evidence": [
-          {
-            "url": "https://www.bitcoin.amsterdam/",
-            "fetchedAt": "2026-10-14T11:50:09.942Z",
-            "sha256": "9f34f375de9800ee597bca86d57bb7cf8451f784a2b9e78a9f770bc440694c35"
-          }
-        ]
-      },
-      "proof": [
-        {
-          "url": "https://www.bitcoin.amsterdam/",
-          "resolvedUrl": "https://www.bitcoin.amsterdam/",
-          "checkedAt": "2026-10-14T11:50:09.942Z",
-          "status": 200,
-          "sha256": "9f34f375de9800ee597bca86d57bb7cf8451f784a2b9e78a9f770bc440694c35",
-          "title": "Bitcoin Amsterdam 2026 | Nov 5-6, SugarFactory, Amsterdam",
-          "descriptions": [
-            "Bitcoin Amsterdam brings together the global Bitcoin community for talks, networking, and experiences in Amsterdam."
-          ]
-        }
-      ]
-    },
-    {
       "id": "premier-bitcoinhistorico",
       "slug": "bitcoin-historico",
       "olderSlug": "bitcoin-historico",
@@ -521,140 +468,9 @@
           ]
         }
       ]
-    },
-    {
-      "id": "premier-unchained-summit-india-2026",
-      "slug": "unchained-summit",
-      "olderSlug": "unchained-summit",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "fa983403c0631f6de2d9a59ea41b59194a23017348483257b651111f58ab0759",
-      "currentHash": "8a63192462cafcb74d6ced469385e42802467dcf62af1b657f61cd6e8588e83b",
-      "olderHash": "55aadd3cfcf2d84b48554e7a578182935de643d23b0ed1bbea43fbb9c3c2ebb0",
-      "proposedHash": "8a63192462cafcb74d6ced469385e42802467dcf62af1b657f61cd6e8588e83b",
-      "currentSource": {
-        "url": "https://unchainedsummit.com/india/",
-        "fetchedAt": "2026-10-15T09:00:10.430Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Unchained Summit India 2026",
-        "sha256": "8a63192462cafcb74d6ced469385e42802467dcf62af1b657f61cd6e8588e83b",
-        "evidence": [
-          {
-            "url": "https://unchainedsummit.com/india/",
-            "fetchedAt": "2026-10-15T08:48:40.181Z",
-            "sha256": "861faaa354fa08493de2295a56052c7ed29a0b0f0460d134a9a831752f8ab0a7",
-            "representation": "html"
-          },
-          {
-            "url": "https://unchainedsummit.com/india/pitch-competition/",
-            "fetchedAt": "2026-10-15T08:56:23.705Z",
-            "sha256": "68ba2c92b82fb88d77c2d153b86f3290f8b8295a00b32f3c584403ce6592770b",
-            "representation": "html"
-          },
-          {
-            "url": "https://unchainedsummit.com/india/speakers",
-            "fetchedAt": "2026-10-15T08:57:22.947Z",
-            "sha256": "dd0c1dd2d46c6fbab3a8c689a034e056087f05d8fe6407ceaa33f58d80a8c3f5",
-            "representation": "html"
-          },
-          {
-            "url": "https://unchainedsummit.com/india/buy-tickets",
-            "fetchedAt": "2026-10-15T09:00:10.430Z",
-            "sha256": "f6e04697a1d7a76238e1720de2ae66ff31ce8cef96efa7fb01b0c40d1b660b35",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://unchainedsummit.com/india/pitch-competition/",
-        "fetchedAt": "2026-10-14T11:12:51.626Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Unchained Summit India 2026",
-        "sha256": "55aadd3cfcf2d84b48554e7a578182935de643d23b0ed1bbea43fbb9c3c2ebb0",
-        "evidence": [
-          {
-            "url": "https://unchainedsummit.com/india/",
-            "fetchedAt": "2026-10-11T18:39:09.228Z",
-            "sha256": "77ec204532b68b3501fbbfdb6d1c6d3d26c0d9a976ac24bcf295eb19485d917a"
-          },
-          {
-            "url": "https://unchainedsummit.com/india/pitch-competition/",
-            "fetchedAt": "2026-10-14T11:12:51.626Z",
-            "sha256": "a65834ad965b6f57cfe677b3701a2052b68e20c877959b405d1bb4ee237c715c",
-            "representation": "html"
-          }
-        ]
-      },
-      "proof": []
     }
   ],
-  "additions": [
-    {
-      "id": "curated-shanhaiwoo-mumbai-extension-2026",
-      "slug": "shanhaiwoo-mumbai-extension",
-      "decision": "add-primary-reverified-event",
-      "baselineHash": null,
-      "currentHash": null,
-      "olderHash": "1565998153b9388f9e2e6d595cefe99a484d40b79459e7e2b3eb684a3eea0cbd",
-      "proposedHash": "80bbd7ab28116b230a0f30ed74107832a0c66653e1c6620c191203c013a09698",
-      "proof": {
-        "url": "https://luma.com/47rm8enp",
-        "resolvedUrl": "https://luma.com/47rm8enp",
-        "status": 200,
-        "fetchedAt": "2026-10-15T14:02:54.454Z",
-        "sha256": "b205d2ce7437849b9567a71a9a2caf55e5087dfbd179a41bca8e5410241443da",
-        "contentType": "text/html; charset=utf-8",
-        "title": "ShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营 · Luma",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/td/2da2ef84-03d5-426d-ba37-9cf54cff9a07.png",
-        "text": "Skip to ContentPresented byShanHaiWoo 山海坞FollowHosted ByShanHaiWooContact the HostReport EventAIShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营ShanHaiWoo 山海坞Register to See AddressGet TicketsWelcome! Please choose your desired ticket type:Woo Connect Pass / 产业连接通行证 ​9 Left​Require ApprovalWoo Build Pass / 共建通行证​Require Approval Request to JoinAbout Event​Accelerating Next-Generation Applications​加速下一代应用落地​A Shenzhen-centered frontier technology builder village, with global extensions in Mumbai and Hong Kong.​以深圳为主场、孟买与香港为全球延伸的前沿科技共创计划。​📍 Oct. 15–31, 2026 · Shenzhen Core Program / 深圳主场​📍 Nov. 1–6, 2026 · Mumbai Devcon Extension / 孟买 Devcon 延伸​📍 Nov. 10, 2026 · Hong Kong Finale / 香港闭幕式​Building Tomorrow’s Tech, Together​一起构建明日科技​What Is ShanHaiWoo GBA?​什么是山海坞 GBA？​ShanHaiWoo GBA is a frontier technology co-creation program centered in Shenzhen.​This October, engineers, researchers, founders, designers, and creators from around the world will gather in Shenzhen to turn ideas and prototypes into real, usable products.​The core program takes place in Shenzhen from October 15–31, bringing together co-building, a 72-hour hackathon, industry connections, hard-tech visits, factory tours, and public programs.​Mumbai and Hong Kong serve as lighter global extensions after the Shenzhen Core Program, focusing on Devcon, international community connections, and the season finale.​山海坞 GBA 是一个以深圳为主场的前沿科技共创计划。​今年十月，来自全球的工程师、研究人员、创业者、设计师与创造者将在深圳相聚，把想法和原型转化为真实、可用的产品。​10 月 15–31 日，山海坞的核心活动将在深圳集中发生，包括共同建造、72 小时创客松、产业连接、硬科技参访、工厂行和公众活动。​孟买与香港是深圳主场之后的全球延伸节点，重点是 Devcon、国际社区连接与本季收官。​Come to move your ideas forward, find the right collaborators, and build something real.​在这里，推进你的想法，找到合适的伙伴，并把作品真正做出来。​Who’s Joining?​谁会加入？​We welcome individual builders and early-stage teams from different backgrounds.​我们欢迎不同背景的个人 Builder 与早期项目团队加入。​Individual Builders / 个人 Builder​Developers, researchers, designers, product builders, operators, growth professionals, AI-native builders, independent creators—and anyone who builds or wants to start building.​开发者、研究人员、设计师、产品经理、运营与增长从业者、AI 原生开发者、独立创作者，以及所有正在创造或准备开始创造的人。​Startups / 初创团队​Early-stage teams building real-world applications across AI, Physical AI, smart hardware, robotics, privacy, open source, or other frontier technologies.​正在 AI、Physical AI、智能硬件、机器人、隐私、开源或其他前沿技术领域构建真实应用的早期团队。​You can join with a working prototype, an early idea, or a problem you are determined to solve. What matters most is your commitment to building something real.​你可以带着产品原型、早期想法，或一个决心解决的问题加入。最重要的是，你愿意把它真正做出来。​What We’re Building​我们关注的方向​Technology is moving fast. What we need now are products and applications that create real value for people.​技术正在快速发展。现在更需要的是能够真正解决问题、为人们创造价值的产品与应用。​AI and Agentic Applications​AI 与智能体应用​AI-native products, autonomous agents, multimodal experiences, domain-specific copilots, developer tools, and new forms of human–AI collaboration.​AI 原生产品、自主 Agent、多模态体验、垂直领域 Copilot、开发者工具，以及新型人机协作方式。​Smart Hardware, Robotics and Physical AI​智能硬件、机器人与 Physical AI​Intelligent devices, robotics, embedded systems, wearables, sensors, edge AI, AI toys, and desktop robots.​智能设备、机器人、嵌入式系统、可穿戴设备、传感器、边缘 AI、AI 玩具与桌面机器人。​Privacy and Trusted Systems​隐私技术与可信系统​Privacy-enhancing technologies, secure data systems, local-first architectures, health data security, and tools that give people greater control over their data.​隐私增强技术、安全数据系统、本地优先架构、健康数据安全，以及帮助用户更好掌控个人数据的工具。​Open Source and Developer Infrastructure​开源与开发者基础设施​Open models, datasets, developer tools, research software, shared infrastructure, and sustainable open-source communities.​开放模型、数据集、开发者工具、科研软件、共享基础设施与可持续的开源社区。​AI Imaging and Digital Creativity​AI 影像与数字文创​AI short films, short-form series, visual storytelling, digital figurines, and new forms of cultural creativity.​AI 短片、短剧、视觉叙事、数字手办与新型数字文创。​These are examples, not limits. Cross-disciplinary ideas are especially welcome.​以上方向只是起点，而非限制。我们尤其欢迎跨领域的探索。​Key Program Dates​核心日程​Oct. 15–18｜ShanHai Cyber Opening​10.15–10.18｜山海赛博开园​Opening ceremony, hardware showcase, AI × hardware experiences, and community gatherings.​开幕式、硬件展、AI × 硬件体验与社区连接。​Oct. 17｜Woocon 0​10.17｜Woocon 0 坞民大会​Opening Ceremony: 14:30–15:30​ShanHaiWoo Town Hall 16:00–18:00​开幕式：14:30–15:30​坞民大会：16:00–18:00​Oct. 19｜Shenzhen Hardware Startup Map​10.19｜深圳硬件创业地图​Shenzhen’s hardware ecosystem, supply chain overview, and a closed-door technology company visit.​深圳硬件创业地图、产业链拆解与闭门科技企业参访。​The 15:00 company visit requires a separate application and approval.​15:00 科技企业参访为闭门活动，需要单独报名审核。​Oct. 20｜Woocon 1​10.20｜Woocon 1 坞民大会​15:00–17:00​Oct. 21–23｜72-Hour AI × Hardware Hackathon​10.21–10.23｜72 小时 AI × 硬件创客松​An open-application hackathon for around 80 participants, featuring:​面向公众开放报名、审核录取，预计约 80 人参与，包括：​Kunpeng Workshop: AI × Wearables × AR / 鲲鹏工作坊：AI × 可穿戴 × AR​Nüwa Workshop: AI Toys × Desktop Robots / 女娲工作坊：AI 玩具 × 桌面机器人​“Nomad Life” Co-Creation Workshop / “游民人生”共创工作坊​AI Imaging Workshop / AI 影像工作坊​30-minute Going Global Workshop / 约 30 分钟出海工作坊​Demo Day on the afternoon of Oct. 23 / 10 月 23 日下午 Demo Day​A pass is not required to apply. Woo Connect Pass holders receive priority review.​无需购买 Pass 即可报名。Woo Connect Pass 持有者享有优先审核权益。​Oct. 24｜Crazy Weekend: ShanHaiWoo Maker Festival​10.24｜Crazy Weekend：山海造物节​A public event for around 100–300 participants, featuring:​面向公众开放，预计约 100–300 人参与，包括：​Project showcases / 项目展示​Market stalls / 市集摆摊​Sellathon / 卖客松​AI Tavern / AI 小酒馆​AI imaging and digital creativity / AI 影像及文创展示​Music program / 音乐活动​Public open space / 公众开放空间​Oct. 26｜Hard Tech Frontier Overview​10.26｜硬科技前沿概览​Hard-tech product showcases, concept spaces, and visits to key partner companies.​硬科技产品展示、集合空间与重点合作企业参访。​Closed-door program for around 30 participants.​闭门活动，预计约 30 人参与。​Oct. 27–28｜Shenzhen Factory Tour​10.27–10.28｜深圳工厂行​A closed-door program exploring how products move from demos to prototyping, pilot production, and mass manufacturing.​了解产品如何从 Demo 进入打样、小批量试产与实际量产。​Around 30 participants. Priority application is available to Woo Connect Pass holders.​预计约 30 人参与，Woo Connect Pass 持有者享有优先申请权益。​Oct. 27｜Woocon 2​10.27｜Woocon 2 坞民大会​15:00–17:00​Oct. 29–30｜Frontier Technology Conference Visits​10.29–10.30｜前沿科技大会参访​AI conference, cloud technology, developer ecosystems, and industry connections.​AI大会、云技术、开发者生态与产业连接。​Oct. 31｜Shenzhen Demos, Recap and Founders’ Night​10.31｜深圳 Demo、Recap 与创业者之夜​Project demos, Shenzhen recap, founder and investor exchange, dinner, and party.​项目 Demo、深圳阶段 Recap、创业者与投资人交流、晚餐及 Party。​Around 80–100 participants.​预计约 80–100 人参与。​Resident Life​坞民日常​Woocon · ShanHaiWoo Town Hall​Woocon 坞民大会​Woocon is ShanHaiWoo’s recurring resident gathering. All Woo Connect and Woo Build residents may join.​Woocon 是山海坞的日常社区活动，Woo Connect 与 Woo Build 坞民均可参加。​SBT Soulbound Talks​SBT 灵魂对话​After each Woocon, residents are randomly placed into groups of three to four. Within two to three days, each group holds a three-hour in-depth conversation at a time decided by its members.​每次 Woocon 结束后，坞民将被随机分为 3–4 人小组。各小组在 Woocon 结束后的第 2–3 天内，完成一次持续 3 小时的深度对话，具体时间由小组成员自行决定。​What Does It Feel Like?​在山海坞会有怎样的体验？​The core ShanHaiWoo experience takes place in Shenzhen—not just to work, but to find your rhythm, your collaborators, and your reason to build again.​山海坞的核心体验发生在深圳。这不只是一段工作旅程，也是寻找创造节奏、合作伙伴和重新出发理由的过程。​Live and Build / 共同生活与创造​Stay wherever you choose. We will work with the venue and nearby hotels to seek discounted rates where possible.​住宿地点可自由选择。我们将与深圳活动场地及周边酒店沟通，尽量为坞民争取优惠价格。​Spend your days alongside other builders through shared workspaces, Woocon, SBT, workshops, and collaborative activities.​参与者将在共享工作空间中共同创造，并通过 Woocon、SBT、Workshop 和社区活动建立连接。​Sprint / 集中冲刺​Move from ideas to prototypes, from feedback to iteration, and from demos toward manufacturing.​从想法到原型，从反馈到迭代，再从 Demo 走向制造。​Learn / 深度学习​Learn from founders, engineers, researchers, product leaders, manufacturers, and industry partners.​向创业者、工程师、研究人员、产品负责人、制造企业与产业伙伴学习。​Share / 开放分享​Share projects, experiences, and lessons with the wider builder community.​与更广泛的 Builder 社区分享项目、经验与实践。​Grow / 持续成长​Find collaborators and connect with the ecosystem, partnerships, community, and opportunities that may support your next stage.​找到合适的合作伙伴，并连接下一阶段所需的生态、合作、社区与机会。​ShanHaiWoo Passes​山海坞通行证​Both pass holders are Woo Residents and may join Woocon, SBT, regular workshops, build sessions, Office Hours, and community programs.​两种 Pass 的持有者都是 Woo Residents／坞民，均可参加 Woocon、SBT、常规 Workshop、Build Sessions、Office Hours 与社区活动。​Woo Connect Pass｜产业连接通行证​Price: US$199​价格：US$199​Includes:​包含：​Main co-creation space / 主营地共创空间​Workshops and Build Sessions / Workshop 与 Build Sessions​All Woocon assemblies / 全部 Woocon 坞民大会​SBT Soulbound Talks / SBT 灵魂对话​Office Hours​Priority application for technology company visits / 科技企业参访优先申请​Priority application for hard-tech visits / 硬科技参访优先申请​Priority application for the Shenzhen Factory Tour / 深圳工厂行优先申请​Priority application for other closed-door programs / 其他闭门及限制人数活动优先申请​Selected meal benefits / 部分餐饮权益​Exclusive Woo Connect merchandise pack / Woo Connect 专属周边礼包​Best for builders who want to explore Shenzhen’s hard-tech and manufacturing ecosystem, connect with companies and factories, and understand how products move from demos to mass production.​适合希望深入了解深圳硬科技与制造生态，连接企业、工厂与供应链，并了解产品如何从 Demo 走向量产的 Builder。​Woo Build Pass｜共建通行证​Price: US$49​价格：US$49​Includes:​包含：​Main co-creation space / 主营地共创空间​Regular workshops and Build Sessions / 常规 Workshop 与 Build Sessions​All Woocon assemblies / 全部 Woocon 坞民大会​SBT Soulbound Talks / SBT 灵魂对话​Office Hours​Regular community programs / 山海坞日常社区活动​Best for builders who want to use the co-creation space, join community programs, and focus on building their own projects and prototypes.​适合希望使用共创空间、参加社区活动，并专注推进个人项目和原型的 Builder。​Woo Build Pass does not include priority access to closed-door industry programs. Holders may apply if additional places become available.​Woo Build Pass 不包含闭门产业活动的优先权益。如仍有开放名额，可根据单场活动规则另行申请。​Priority application does not guarantee admission. Closed-door and limited-capacity programs require a separate application, approval, or invitation.​优先申请不代表自动获得活动名额。闭门及限制人数活动需要单独报名审核或邀请。​Global Extensions​全球延伸​Nov. 1–6｜Mumbai Devcon Extension​11.1–11.6｜孟买 Devcon 延伸​Continue connecting with global developers and technology communities during Devcon.​在 Devcon 期间继续连接全球开发者与科技社区。​Nov. 10｜Hong Kong Finale​11.10｜香港闭幕式​A public closing event featuring the annual recap, project and community showcases, keynote, and panel discussions.​面向公众开放的本季闭幕活动，包括年度 Recap、项目与社区成果分享、Keynote 与主题 Panel。​Separate registration will be required.​需要通过单场活动页面另行登记。​Do I Need to Join the Whole Program?​我需要全程参与吗？​No. You may join based on your own schedule.​不需要。你可以根据自己的时间安排参与。​That said, we encourage you to stay for as long as possible during the Shenzhen Core Program. The more time you spend in the village, the more opportunities you will have to develop your work, build meaningful relationships, and experience the community in depth.​不过，我们仍建议尽可能长时间地参与深圳主场。停留得越久，就越有机会深入推进项目、建立长期连接，并获得更完整的社区体验。​Accommodation and Transportation​住宿与交通​Accommodation is not included. We will work with the Shenzhen venue and nearby hotels to seek discounted rates for Woo Residents where possible. Details will be shared in the pre-event guide.​Pass 不包含住宿。我们将与深圳活动场地及周边酒店沟通，尽量为坞民争取优惠价格，具体信息以行前指南为准。​Passes do not include intercity transportation.​Pass 不包含城市间交通。​About ShanHaiWoo​关于山海坞​Inspired by the imaginative worlds of Chinese mythology, ShanHaiWoo brings people from diverse backgrounds together to live, build, and create.​By fostering a culture of care, openness, mutual support, and professionalism, we encourage everyone to express themselves and contribute to the community. Together, participants shape ShanHaiWoo into the kind of community they most want to be part of.​山海坞从中国神话的想象世界中获得灵感，邀请不同背景的人共同生活、创造与协作。​我们希望营造一个真诚、开放、彼此支持且具有专业精神的环境。每位参与者不仅构建自己的作品，也共同塑造一个理想中的创造者社区。​Website 官网：https://www.shanhaiwoo.com​Telegram：https://t.me/+oK48BwpNhlRjN2U1​X：@shanhaiwooLocationPlease register to see the exact location of this event.Presented byShanHaiWoo 山海坞FollowHosted ByShanHaiWooContact the HostReport EventAI",
-        "event": {
-          "id": "evt-bGMOr0uNsEtzEBS",
-          "name": "ShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营",
-          "start": "2026-10-15T01:00:00.000Z",
-          "end": "2026-11-10T10:00:00.000Z",
-          "timezone": "Asia/Shanghai",
-          "cover": "https://images.lumacdn.com/uploads/ru/c7bcb94a-6f0d-4809-80d7-e8d21df0d7c7.png",
-          "locationHidden": true
-        }
-      },
-      "sourceFile": "content/events/sources/curated-events.json",
-      "coverCheck": {
-        "url": "https://images.lumacdn.com/uploads/ru/c7bcb94a-6f0d-4809-80d7-e8d21df0d7c7.png",
-        "status": 200,
-        "contentType": "image/png",
-        "fetchedAt": "2026-10-15T14:07:57.456Z",
-        "sha256": "63edc4fd3f7b561347af44375f4abe09c7425553cf5e26337aedc027b338e6c5"
-      }
-    },
-    {
-      "id": "curated-alchemy-devcon-meetings-2026",
-      "slug": "alchemy-devcon-meetings",
-      "decision": "add-primary-reverified-event",
-      "baselineHash": null,
-      "currentHash": null,
-      "olderHash": "94a959942ab5d04cb04e9c3d8c71cffcffa65df5b9b3544c53070078fa990e47",
-      "proposedHash": "a83ae40f83fa493e84a4c1a166bf5647c5acb8ae76fcecd7c4bda343770db7b2",
-      "proof": {
-        "url": "https://www.alchemy.com/events/devcon-2026",
-        "resolvedUrl": "https://www.alchemy.com/events/devcon-2026",
-        "status": 200,
-        "fetchedAt": "2026-10-15T14:02:53.793Z",
-        "sha256": "be1e642cd52874f8a6b2cb22c05bf8e9d7f83cbea811220f1b014329c6464a1d",
-        "contentType": "text/html; charset=utf-8",
-        "title": "Devcon 2026",
-        "image": "https://media.alchemy.com/events/devcon-2026-banner.jpg",
-        "text": "<iframe title=\"Google Tag Manager (noscript)\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-MZCPFXZP\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe>Skip to content3 November – 6 November 2026Devcon 2026Devcon returns in 2026 in Mumbai. Join us for the Ethereum Foundation's flagship gathering of developers, researchers, and builders.Want to meet our team during Devcon week in Mumbai? Fill in the form and we'll set it up.Mumbai, IndiaEvent websiteFull nameEmail addressCompany URLHow can we help?SubmitDevcon is heading to MumbaiThe Ethereum Foundation's flagship developer conference lands in Mumbai for its first-ever Indian edition. Devcon brings together blockchain developers, researchers, and crypto-native builders for four days of technical deep-dives, scaling research, and ecosystem-defining conversations.We're planning side events for the week and will share details as they're locked in. If you're a builder heading to Mumbai and want to talk infrastructure, fill in the form and we'll connect.We look forward to seeing you in Mumbai!Have questions for the events team?Reach out to: [email protected] and we will get back to you as soon as possible.Full nameEmail addressCompany URLHow can we help?Submit"
-      },
-      "sourceFile": "content/events/sources/curated-events.json",
-      "coverCheck": {
-        "url": "https://media.alchemy.com/events/devcon-2026-banner.jpg",
-        "status": 200,
-        "contentType": "image/jpeg",
-        "fetchedAt": "2026-10-15T14:07:58.397Z",
-        "sha256": "15608a1ecd231268a23ddd0c470b694f8732c88df6d976aac134a19e70449ae0"
-      }
-    }
-  ],
+  "additions": [],
   "protectedIds": [
     "ibw-official-mip-20-road-to-devcon-10-24",
     "premier-ibt-mumbai-2026",
@@ -712,35 +528,6 @@
     "india-luma-0ej7kbb0"
   ],
   "freshChecks": [
-    {
-      "url": "https://luma.com/47rm8enp",
-      "resolvedUrl": "https://luma.com/47rm8enp",
-      "status": 200,
-      "fetchedAt": "2026-10-15T14:02:54.454Z",
-      "sha256": "b205d2ce7437849b9567a71a9a2caf55e5087dfbd179a41bca8e5410241443da",
-      "contentType": "text/html; charset=utf-8",
-      "title": "ShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营 · Luma",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/td/2da2ef84-03d5-426d-ba37-9cf54cff9a07.png",
-      "event": {
-        "id": "evt-bGMOr0uNsEtzEBS",
-        "name": "ShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营",
-        "start": "2026-10-15T01:00:00.000Z",
-        "end": "2026-11-10T10:00:00.000Z",
-        "timezone": "Asia/Shanghai",
-        "cover": "https://images.lumacdn.com/uploads/ru/c7bcb94a-6f0d-4809-80d7-e8d21df0d7c7.png",
-        "locationHidden": true
-      }
-    },
-    {
-      "url": "https://www.alchemy.com/events/devcon-2026",
-      "resolvedUrl": "https://www.alchemy.com/events/devcon-2026",
-      "status": 200,
-      "fetchedAt": "2026-10-15T14:02:53.793Z",
-      "sha256": "be1e642cd52874f8a6b2cb22c05bf8e9d7f83cbea811220f1b014329c6464a1d",
-      "contentType": "text/html; charset=utf-8",
-      "title": "Devcon 2026",
-      "image": "https://media.alchemy.com/events/devcon-2026-banner.jpg"
-    },
     {
       "url": "https://media.alchemy.com/events/devcon-2026-banner.jpg",
       "resolvedUrl": "https://media.alchemy.com/events/devcon-2026-banner.jpg",

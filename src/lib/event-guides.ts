@@ -525,34 +525,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
       },
     ],
   },
-  devcon: {
-    summaryLead:
-      "Devcon 8 runs November 3 to 6, 2026 at the Jio World Centre in Bandra Kurla Complex, Mumbai. Organized by the Ethereum Foundation, it spans four days of talks, workshops, coworking and community-led hubs. The site lists general admission from 499 dollars via ETH and 999 dollars via fiat, plus reduced community and application-based tiers, all including 18 percent GST. Tracks include core protocol, security, privacy and governance. The travel guide notes the overlap with Diwali season and urges early hotel booking near the venue. Ticket sales began with an ETH-only early bird wave followed by additional waves in July.",
-    ticketPricing: "General Admission from $499 via ETH and $999 via fiat, Community from $149, Applications from $25, includes 18 percent GST",
-    sections: [
-      {
-        heading: "Venue and dates",
-        content: [
-          "The official site names Mumbai, India and November 3 to 6, 2026. The venue is the Jio World Centre at G Block, Bandra Kurla Complex in Mumbai. The event is presented as Devcon 8 India, the Ethereum Foundation's annual developer conference.",
-          "The format mixes talks, workshops, coworking, art and community hubs. Community hubs are described as community-led spaces built around a set topic. Volunteer applications for this edition are listed as closed.",
-        ],
-      },
-      {
-        heading: "Tickets",
-        content: [
-          "The site lists General Admission in sale waves, priced at 499 dollars when paid in ETH and 999 dollars when paid in fiat. Community discounts start from 149 dollars and application-based discounts start from 25 dollars. All prices are shown as including 18 percent GST.",
-          "General tickets are anon-friendly with a limit of two per order and are transferable. Discounted tickets must be claimed by the attendee and are not transferable. Indian resident discounts are verified through the ticket shop.",
-        ],
-      },
-      {
-        heading: "Program and trip notes",
-        content: [
-          "Listed tracks include Core Protocol, Privacy and Consent, Security, Futures Worth Building, Users Builders and Agents, Rights Freedoms and Governance, Applied Cryptography, Permissionless Networks and Open and Verifiable Stack. Speaker applications and supporter applications are linked on the site.",
-          "The travel guide notes a welcome booth at the airport and metro access near the venue. It warns that Devcon overlaps Diwali season and advises booking lodging early. Past speaker names shown on the site include Vitalik Buterin, Aya Miyaguchi and Justin Drake.",
-        ],
-      },
-    ],
-  },
   devconnect: {
     summaryLead:
       "Devconnect is the Ethereum Foundation's community gathering built around independent events rather than a single main stage. The current site recaps the 2025 edition in Buenos Aires, held November 17 to 22 at La Rural in Palermo, with more than 14,000 attendees from over 130 countries. It lists over 80 exhibiting teams across eight districts and more than 500 community events around the city. No dates or host city for a 2026 edition are published on the official site. Travelers should check devconnect.org for updates before making travel plans this year.",
@@ -577,35 +549,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
         content: [
           "Since no 2026 details are published, the practical step is to watch devconnect.org for an announcement. Past editions rotated cities, with Istanbul in 2023 and Amsterdam in 2022 also linked.",
           "Anyone booking travel now should treat timing and location as unconfirmed. Pricing is listed on the official site when announced.",
-        ],
-      },
-    ],
-  },
-  "bitcoin-amsterdam": {
-    summaryLead:
-      "Bitcoin Amsterdam runs November 5 to 6, 2026 at the Sugarfactory in Halfweg, near Amsterdam. The site lists a two-day conference pass at 197 euros and a Whale pass at 2121 euros, with a 5 percent discount for bitcoin payment. Programming centers on Bitcoin as money, mining, policy and financial infrastructure, with stages, an expo and side events. Past speakers named on the site include Jack Mallers, Adam Back, Elizabeth Stark and Edward Snowden. The venue address is listed as Kristalpromenade 7 in the Netherlands. A Bitcoin for Corporations symposium is linked as a companion program for attendees.",
-    ticketPricing: "Two-day pass EUR 197, Whale pass EUR 2121, 5 percent off when paid in bitcoin",
-    speakers: "Previous speakers include Jack Mallers, Adam Back, Elizabeth Stark, Edward Snowden, Pierre Rochard and Obi Nwosu",
-    sections: [
-      {
-        heading: "Dates and venue",
-        content: [
-          "The site gives November 5 to 6, 2026 and names the Sugarfactory as venue. The contact address is listed as Kristalpromenade 7, Halfweg in the Netherlands. The event is presented as a two-day Bitcoin conference with stages and an expo.",
-          "A Bitcoin for Corporations symposium in Amsterdam is linked alongside the main program. Travel, press, sponsor and FAQ pages are linked from the main nav.",
-        ],
-      },
-      {
-        heading: "Tickets",
-        content: [
-          "The site lists a two-day conference pass at 197 euros covering stages, keynotes, panels and the expo. A Whale pass is listed at 2121 euros with access to a curated lounge, a second stage, Whale Night and side events. Both offer 5 percent off when paid in bitcoin.",
-          "Sales run through linked euro and bitcoin checkout pages. The site notes a price increase timer but gives no future price on the fetched page. Check the tickets page before paying.",
-        ],
-      },
-      {
-        heading: "Speakers and focus",
-        content: [
-          "The site labels its speaker lists as previous speakers. Names shown include Jack Mallers of Strike, Adam Back of Blockstream, Elizabeth Stark of Lightning Labs, Edward Snowden, Pierre Rochard and Obi Nwosu of Fedi.",
-          "The agenda focus is Bitcoin growth, technical work and policy in Europe. Speaker applications run through an apply page. No attendance figure is published on the fetched page.",
         ],
       },
     ],

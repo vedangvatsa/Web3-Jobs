@@ -183,43 +183,6 @@
     }
   },
   {
-    "id": "premier-devcon-2026",
-    "slug": "devcon",
-    "name": "Devcon 2026",
-    "description": "The Ethereum Foundation hosts Devcon 8 at Jio World Centre in Mumbai from November 3 to 6. The four-day program includes talks, workshops and community spaces covering Ethereum, cryptography, privacy, security and open-source systems.",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Jio World Centre, Mumbai, India",
-    "url": "https://devcon.org/",
-    "website": "https://devcon.org/",
-    "coverImage": "/events/premier-devcon-2026-3cd5a51d.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "descriptionSource": {
-      "url": "https://devcon.org/en/",
-      "fetchedAt": "2026-10-11T18:39:06.895Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Devcon 2026",
-      "sha256": "3363d3ec5bde127a8113930787173c88ff4d45ed583e913401883b6ff738f2fd",
-      "evidence": [
-        {
-          "url": "https://devcon.org/en/",
-          "fetchedAt": "2026-10-11T18:39:06.895Z",
-          "sha256": "8159fab70a5432faa48cdaa9d975d23015f9c0e3e508e6894e914008f2d73126"
-        }
-      ]
-    },
-    "timezone": "Asia/Kolkata",
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "attendanceMode": "offline",
-    "venueName": "Jio World Centre"
-  },
-  {
     "id": "premier-cosmoverse-2026",
     "slug": "cosmoverse",
     "name": "Cosmoverse 2026",
@@ -898,21 +861,6 @@
     "coverImage": "/events/side-denver-solana-coworking-hub-2bd34efe.webp"
   },
   {
-    "id": "side-ibw2026-ship-safe",
-    "name": "Ship Safe: Devcon Mumbai Security Sessions",
-    "description": "Interactive smart contract security workshop, attack vectors analysis, and live audit demos by QuillAudits. Takes place 6 November 2026 in Mumbai.",
-    "startDate": "2026-11-06T16:00:00.000Z",
-    "endDate": "2026-11-06T20:00:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "url": "https://quillaudits.com",
-    "website": "https://quillaudits.com",
-    "source": "curated-premier",
-    "slug": "ship-safe-devcon-mumbai-security-sessions",
-    "coverImage": "/logo/partners/ibw.png"
-  },
-  {
     "twitter": null,
     "source": "curated-premier",
     "coverImage": "/events/premier-blockchain-summit-latam-2026-016016ad.webp",
@@ -935,72 +883,6 @@
       "method": "official-section",
       "pageTitle": "Blockchain Summit Latam Colombia 2026",
       "sha256": "22fd8379285c424e5edbb5bfe53c028ea7b47a06e88228b1676cbf6e763f665a"
-    }
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-unchained-summit-india-2026-a27d19f0.webp",
-    "id": "premier-unchained-summit-india-2026",
-    "slug": "unchainedmumbai",
-    "name": "Unchained Summit India 2026",
-    "description": "Unchained Summit India takes place at Courtyard by Marriott Mumbai International Airport on November 5 and 6. Day one focuses on markets, finance and digital assets; day two covers Web3 infrastructure and emerging technology. Daily clock times have not been verified.",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Courtyard by Marriott Mumbai International Airport, Mumbai, India",
-    "url": "https://unchainedsummit.com/india",
-    "website": "https://unchainedsummit.com/india",
-    "registrationUrl": "https://unchainedsummit.com/india",
-    "descriptionSource": {
-      "url": "https://unchainedsummit.com/india/",
-      "fetchedAt": "2026-10-11T18:39:09.228Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Unchained Summit India 2026",
-      "sha256": "fa983403c0631f6de2d9a59ea41b59194a23017348483257b651111f58ab0759",
-      "evidence": [
-        {
-          "url": "https://unchainedsummit.com/india/",
-          "fetchedAt": "2026-10-11T18:39:09.228Z",
-          "sha256": "77ec204532b68b3501fbbfdb6d1c6d3d26c0d9a976ac24bcf295eb19485d917a"
-        }
-      ]
-    },
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "timezone": "Asia/Kolkata",
-    "attendanceMode": "offline",
-    "venueName": "Courtyard by Marriott Mumbai International Airport",
-    "aliases": [
-      "unchained-summit"
-    ]
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-bitcoin-amsterdam-2026-20089934.webp",
-    "id": "premier-bitcoin-amsterdam-2026",
-    "slug": "bitcoin-amsterdam",
-    "name": "Bitcoin Amsterdam 2026",
-    "description": "## 2026 ticket\n\nPAST Sponsor\n\nTitl\n\nMOO\n\n2 Bloc\n\n1 Bloc\n\nofficial Venue Partne\n\nOur Stage is Set for Those Who Dare to Drea\n\nEuropean focused\n\nBitcoin Amsterdam is the premier forum to explore Bitcoin's rapid growth, innovations, and transformative applications shaping its future\n\nDriving bitcoin Forward\n\nThis year, Bitcoin Amsterdam is returning to the Sugar Factory and joining the builders, capital allocators, and pioneers on one pivotal stage\n\nexperience\n\nBitcoin is at the center of politics and regulation - Bitcoin Amsterdam unites leaders to shape a fair, thriving future across Europe\n\nAn Unprecedented Conference Experienc\n\nJack Mallers\n\nStrike Jack Mallers is the Founder and CEO of Strike, the global Bitcoin app. Prior to Strike, Jack was one of the first application developers on top of Bitcoin's Lightning Network. Jack has spent the last decade of his life in the Bitcoin space, pioneering efforts in distributed systems infrastructure, architecture, and application development\n\nEdward Snowden\n\nEdward Snowden is a privacy advocate and former intelligence contractor whose 2013 disclosures revealed the scope of global government surveillance programs, sparking an international debate on privacy, security, and civil liberties. Since then, he has become a prominent voice on digital privacy, encryption, and the relationship between technology and individual freedom, contributing to discussions on the societal implications of surveillance in the digital age\n\nPierre Rochard\n\nPierre Rochard has researched and written about Bitcoin since 2013. He co-founded the Satoshi Nakamoto Institute in 2014 to curate the best primary source literature. In addition to developing open-source Bitcoin software, Pierre is an outspoken advocate for Bitcoin's decentralized governance. He co-hosts the Noded Bitcoin Podcast and the Bitcoin for Advisors Podcast. Pierre served as the Bitcoin and Lightning product manager at Kraken for three years before joining Riot as the VP of Research\n\nObi Nwosu\n\nObi Nwosu is cofounder and CEO of Fedi and a zealous advocate for Bitcoin mass adoption. He previously founded the Bitcoin exchange Coinfloor, and holds board positions at ₿trust and Gridless Comput\n\nAdam Back\n\nCo-founder and CEO of Blockstream, Dr. Adam Back, invented Hashcash, the proof-of-work algorithm cited by Satoshi Nakamoto in the Bitcoin whitepaper, as the future basis for its mining function. Throughout his two-decade-long vocation as an applied cryptographer and security architect, he has held senior roles with a number of technology companies, including Microsoft, EMC, PI, VMware, and Zero-Knowledge Systems, as well as advised many more companies on cryptography and peer-to-peer finance. Dr. Adam Back holds a computer science Ph.D. in distributed systems from the University of Exeter\n\nElizabeth Stark\n\nElizabeth Stark is CEO and Founder of Lightning Labs, where she is building a programmable financial layer for the internet with fast, scalable bitcoin transactions\n\nJoana Cotar\n\nIndependent Member of the German Parliament. Founder of the \"\"Bitcoin im Bundestag\"\" initiative. The initiative is committed to raising awareness and educating members of the German Bundestag about Bitcoin. It aims to ensure that political decision-makers are always up to date and can adequately consider the impact of Bitcoin on society\n\nBen Arc\n\nBen Arc is a developer, educator, and open-source contributor focused on improving Bitcoin's usability through Lightning Network tools and self-custody solutions. He is best known for creating and maintaining projects such as LNbits, which help individuals and businesses build on Bitcoin with accessible, open-source infrastructure. Ben is an active advocate for decentralized technologies, privacy, and expanding practical Bitcoin adoption around the world\n\nCameron & Tyler Winklevos\n\nSaifedean Ammou\n\nGilles Rot\n\nDavid Baile\n\nKhing Oe\n\nPeter McCormac\n\nEXPERIENC\n\nBITCOINS ULTIMATE VIP EXPERIENCE\n\nThe legendary Bitcoin Conference Whale Pass is the ultimate all-access experience at Bitcoin Amsterdam 2026. Go backstage with our speakers. Enjoy premium services and network with the industry's best. Are you ready to go all-in\n\nPARTNER WITH BITCOIN AMSTERDAM\n\nShowcase your brand with one of the largest exposition of Bitcoin companies in the world. Featuring turn-key expo hall solutions, digital and physical branding, hosted networking experiences and more. Contact our sales team today\n\nSUGARFACTOR\n\nStay Tuned",
-    "startDate": "2026-11-05T09:00:00+01:00",
-    "endDate": "2026-11-06T18:00:00+01:00",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Sugar Factory, Amsterdam, Netherlands",
-    "venueName": "Sugar Factory",
-    "url": "https://www.bitcoin.amsterdam/",
-    "website": "https://www.bitcoin.amsterdam/",
-    "registrationUrl": "https://www.bitcoin.amsterdam/",
-    "descriptionSource": {
-      "url": "https://www.bitcoin.amsterdam/",
-      "fetchedAt": "2026-09-20T00:20:45.951Z",
-      "method": "official-section",
-      "pageTitle": "Bitcoin.Amsterdam",
-      "sha256": "75a2fd45943ace571b7d4ef5d6471e0dc01bdabd141e6722b68804098e862ad4"
     }
   },
   {
@@ -1608,136 +1490,6 @@
       "sha256": "523e178ffdbcd198560307090b50ae046caf79101aae49e34f6ef752fff99d55"
     },
     "coverImage": "/events/hong-kong-fintech-week-2026.webp"
-  },
-  {
-    "id": "curated-shanhaiwoo-mumbai-extension-2026",
-    "slug": "shanhaiwoo-mumbai-extension",
-    "name": "ShanHaiWoo Mumbai Devcon Extension",
-    "description": "ShanHaiWoo hosts the Mumbai Devcon Extension from Sunday, November 1, through Friday, November 6, 2026. The week-long residency and community pop-up connects international builders, cypherpunks, and digital nomad researchers visiting India for Devcon\n\nWhat to expect\n\nThe extension serves as an open collaboration space and cultural bridge:\n- Daily co-working sprints with high-speed internet, collaborative whiteboards, and private meeting zones.\n- Pop-up technical salons discussing crypto-native culture, network states, public goods funding, and open-source cryptographic libraries.\n- Guided community excursions, local street food walks, and evening fireside chats exploring decentralized philosophy and decentralized physical infrastructure\n\nWho should attend\n\nThe pop-up welcomes international developers, open-source researchers, crypto anthropologists, community builders, and Devcon attendees seeking community co-living and collaborative workspaces in Mumbai\n\nVenue and schedule\n\nThe residency runs daily from November 1 to November 6 in Mumbai, located within convenient commuting distance of the main Devcon venue at Bandra Kurla Complex\n\nRegistration and admission\n\nRegistration is open via ShanHaiWoo's Global Builder Village program. Space is allocated on an application-review basis to maintain an intimate, collaborative working environment.",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "timezone": "Asia/Kolkata",
-    "attendanceMode": "offline",
-    "url": "https://luma.com/47rm8enp",
-    "registrationUrl": "https://luma.com/47rm8enp",
-    "registrationAvailability": "to-be-announced",
-    "coverImage": "/events/curated-shanhaiwoo-mumbai-extension-2026-c8a731f4.webp",
-    "source": "curated-premier",
-    "organizer": {
-      "type": "Organization",
-      "name": "ShanHaiWoo",
-      "url": "https://www.shanhaiwoo.com/"
-    },
-    "sideEventFor": [
-      "devcon"
-    ],
-    "descriptionSource": {
-      "url": "https://luma.com/47rm8enp",
-      "fetchedAt": "2026-10-25T20:42:17.975Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "ShanHaiWoo Mumbai Devcon Extension",
-      "sha256": "815b9cf00b1db344425ecc062f8f523c24a89100fd8f9d552d3e4151f8aa5f36",
-      "evidence": [
-        {
-          "url": "https://luma.com/47rm8enp",
-          "fetchedAt": "2026-10-14T11:12:50.118Z",
-          "sha256": "c37ca8685b328b2a4a1e3d941d4fa19be3166299e620515942de6eff4e35644e",
-          "representation": "html"
-        },
-        {
-          "url": "https://luma.com/47rm8enp",
-          "fetchedAt": "2026-10-15T14:02:54.454Z",
-          "sha256": "b205d2ce7437849b9567a71a9a2caf55e5087dfbd179a41bca8e5410241443da",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  {
-    "id": "curated-alchemy-devcon-meetings-2026",
-    "slug": "alchemy-devcon-meetings",
-    "name": "Alchemy Meetings at Devcon Mumbai",
-    "description": "Alchemy hosts dedicated partner and developer meetings during Devcon week in Mumbai from Tuesday, November 3, through Friday, November 6, 2026. The sessions offer one-on-one technical architecture consultations with Alchemy's core engineering and product leadership\n\nWhat to expect\n\nThese private meetings provide direct access to Alchemy specialists:\n- Architecture review and node infrastructure optimization for high-throughput decentralized applications and decentralized finance protocols.\n- Technical guidance on implementing Smart Account modular infrastructure, account abstraction (ERC-4337), and session keys.\n- Strategic consultations regarding custom Rollup infrastructure, Subgraphs, webhooks, and developer tooling integrations.\n- Direct feedback channels with Alchemy product managers to influence roadmap priorities and enterprise support tiers\n\nWho should attend\n\nMeetings are open to CTOs, engineering leads, protocol architects, and senior developers currently building or scaling Web3 projects who need tailored infrastructure advisory\n\nVenue and schedule\n\nMeetings take place across multiple hospitality suites near the Jio World Convention Centre in Bandra Kurla Complex (BKC), Mumbai, from November 3 to 6\n\nRegistration and admission\n\nBuilders must submit a meeting request form specifying their project details, technical stack, and specific discussion topics. Alchemy's team coordinates confirmed calendar slots and private suite access.",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "timezone": "Asia/Kolkata",
-    "attendanceMode": "offline",
-    "url": "https://www.alchemy.com/events/devcon-2026",
-    "registrationUrl": "https://www.alchemy.com/events/devcon-2026",
-    "coverImage": "/events/curated-alchemy-devcon-meetings-2026-b0653256.webp",
-    "source": "curated-premier",
-    "organizer": {
-      "type": "Organization",
-      "name": "Alchemy",
-      "url": "https://www.alchemy.com/"
-    },
-    "sideEventFor": [
-      "devcon"
-    ],
-    "descriptionSource": {
-      "url": "https://www.alchemy.com/events/devcon-2026",
-      "fetchedAt": "2026-10-25T20:42:17.975Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Alchemy Meetings at Devcon Mumbai",
-      "sha256": "bfa43ddf3388ac2ebf0ada3a81dc045ef7b66b63ab5c5f4bab819bb8df989be9",
-      "evidence": [
-        {
-          "url": "https://www.alchemy.com/events/devcon-2026",
-          "fetchedAt": "2026-10-14T11:12:50.750Z",
-          "sha256": "f8ae8de277f079ccded6d01a0fee90f7a9a0f3aca45fbc54e7fc441e91f79116",
-          "representation": "html"
-        },
-        {
-          "url": "https://www.alchemy.com/events/devcon-2026",
-          "fetchedAt": "2026-10-15T14:02:53.793Z",
-          "sha256": "be1e642cd52874f8a6b2cb22c05bf8e9d7f83cbea811220f1b014329c6464a1d",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  {
-    "id": "curated-dev3pack-career-fair-2026",
-    "name": "Dev3pack Devcon Career Fair 2026",
-    "startDate": "2026-11-06",
-    "location": "Jio World Centre, Mumbai, India",
-    "coverImage": "/events/curated-dev3pack-career-fair-2026-90870444.webp",
-    "source": "curated",
-    "url": "https://www.dev3pack.xyz/programs/career-fair",
-    "slug": "dev3pack-devcon-career-fair",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "venueName": "Jio World Centre",
-    "approvalRequired": true,
-    "description": "Dev3pack's Career Fair takes place at Jio World Centre in Mumbai on November 6, 2026, inside the Devcon India campus. It is open to women and students with a valid Devcon ticket. The primary page confirms the day and venue but does not publish clock times.\n\nThe program includes a hiring floor with partner booths, career workshops on portfolios and interviews, a professional headshot setup with grooming, and a talent competition where builders can pitch and demo their work. A CV is optional but recommended for the application.\n\nCareer Fair\n\nregistration is free, but a Devcon ticket is required to enter. Accepted applicants who do not already have a ticket can receive a $99 Day Pass voucher for Career Fair attendance or a 10% discount on a full four-day Devcon ticket. Application approval is required before those offers are sent.\n\nHiring partners must have at least three open roles and keep a team member at their booth throughout the day. Booths are free, places are limited, and participating companies receive a curated set of candidate profiles before the event. The organizer specifically welcomes applications from Indian startups.",
-    "sideEventFor": [
-      "devcon"
-    ],
-    "timezone": "Asia/Kolkata",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "descriptionSource": {
-      "url": "https://www.dev3pack.xyz/programs/career-fair",
-      "fetchedAt": "2026-10-16T08:52:16.902Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Devcon Career Fair",
-      "sha256": "68096228a3026ddc2c88a36df1bff7c4e42c0fa67fdc5606b2a0f66fa398ba9b",
-      "evidence": [
-        {
-          "url": "https://www.dev3pack.xyz/programs/career-fair",
-          "fetchedAt": "2026-10-16T08:52:16.902Z",
-          "sha256": "c72c64bcc13162a088e652cdae6dfb666e1b8e0d44d9d202651e3ddcc007d70e",
-          "representation": "html"
-        }
-      ]
-    }
   },
   {
     "id": "premier-hk-web3-festival-2027",
@@ -5146,28 +4898,6 @@
       "method": "official-section",
       "pageTitle": "Gitex Global 2026 Dubai",
       "sha256": "62334e66c51676c6bfa390ad93de0ba29824af0e0f7fd880daab8e412e525fd8"
-    }
-  },
-  {
-    "id": "premier-money-alpha-360",
-    "slug": "money-alpha-360",
-    "name": "Money Alpha 360 2026",
-    "description": "Attend the Money Alpha 360 2026 , a comprehensive finance and innovation summit, held from 17th to 19th December 2026 , in Delhi, India. This event unites leaders from across the financial atmospher including fintech, wealth management, digital assets, AI-pushed finance, and investment sectors at the India Expo Centre and Mart in Greater Noida, Delhi/NCR. The event blends big-scale exhibitions, multi-music conferences, live product demos, investor and VC networking hubs, startup innovation zones, and an awards night to understand industry excellence. It's designed to drive business growth, foster partnerships, exhibit cutting-edge financial technologies, and spark meaningful conversations on the future of money, markets, and generations. Organized By India Expo Centre and Mart is considered one of India's main exhibition and conference venues. It is a world-class integrated exhibition and convention centre located in Greater Noida, Uttar Pradesh. Event Highlights Connect with 100+ exhibitors Engage with 12000+ industry visitors Get a live technology demonstration Connect with investors and business tycoons in the Networking zone Take part in product talks and demo sessions MSME/Startup Pavilion - Innovation Spotlight Alpha Themes: AI impact on Fintech, WealthTech, InvestTech, CryptoTech How Money Alpha 360&deg; Stands Apart? Unified Financial Ecosystem: FinTech, banking, wealth, insurance, digital assets, and investors in one place. Beyond Traditional Events: Multiple finance sectors combined under one platform. Future-Ready Focus: Insights into next-gen financial innovations. 360&deg; Industry View: Technology, markets, regulation, and assets together. Collaboration Platform: Connects leaders, innovators, and investors. Focus Area FinTech. Wealth Tech. Invest Tech. Digital Assets. Blockchain. AI. Deep Tech. Trading. Start-Up's. Networking & Engagement Zones Leadership Lounge. Investor and VC's Zone. Buyer-Seller Rooms. Startup Pitch Pod. Innovation Showcase. Match-making Hub. Networking Mixer. Money Alpha 360&deg; India 2026 unites finance leaders to drive innovation, collaboration, and the future of money.",
-    "startDate": "2026-12-17T20:18:00.000Z",
-    "endDate": "2026-12-19T20:18:00.000Z",
-    "city": "Greater Noida",
-    "country": "India",
-    "location": "Greater Noida, India",
-    "url": "https://moneyalpha360.com/main/",
-    "registrationUrl": "https://moneyalpha360.com/main/",
-    "coverImage": "/events/premier-money-alpha-360-2e0cff42.webp",
-    "source": "curated-premier",
-    "descriptionSource": {
-      "url": "https://moneyalpha360.com/main/",
-      "fetchedAt": "2026-11-27T12:00:00.000Z",
-      "method": "official-section",
-      "pageTitle": "Money Alpha 360 2026",
-      "sha256": "84c04673e9a84af6291842cd1e1c80b78d7c730b9f3934bda9380073541372d7"
     }
   },
   {

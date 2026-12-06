@@ -29,21 +29,6 @@
       "applied": false
     },
     {
-      "id": "curated-alchemy-devcon-meetings-2026",
-      "status": "not-announced",
-      "evidence": [
-        {
-          "url": "https://www.alchemy.com/events/devcon-2026",
-          "fetchedAt": "2026-10-19T19:56:54.663Z",
-          "claim": "Alchemy offers individually arranged meetings in Mumbai and says side-event details are still being finalized; no meeting venue is published.",
-          "excerpt": "Want to meet our team during Devcon week in Mumbai? Fill in the form and we'll set it up. Mumbai, India. ... We're planning side events for the week and will share details as they're locked in."
-        }
-      ],
-      "note": "This is a meeting-request opportunity. The page's link to Devcon does not establish that Alchemy's meetings take place at the Devcon venue. No address inferred and no form submitted.",
-      "name": "Alchemy Meetings at Devcon Mumbai",
-      "applied": false
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "status": "verified",
       "patch": {
@@ -104,153 +89,6 @@
       ],
       "note": "Follow-up resolves the venue using freshly fetched, publicly embedded same-event data. The /events directory establishes id 527 and slug mumbai; /info/start and /info/details contain that exact event's own venueLocation. The public RSC event object is marked published=true, with no hidden/private venue restriction found. Only ordinary unauthenticated page GETs and embedded JSON parsing were used; no API, authenticated page, map inference or CAPTCHA bypass. The earlier main-page HTTP 500 does not invalidate the independently accessible public event record. Preserve approvalRequired=true, dates and descriptions; no hall or entrance is inferred.",
       "name": "ETHGlobal Mumbai 2026",
-      "applied": true
-    },
-    {
-      "id": "premier-unchained-summit-india-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "Courtyard by Marriott Mumbai International Airport",
-        "streetAddress": "CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400059",
-        "addressCountry": "IN",
-        "location": "Courtyard by Marriott Mumbai International Airport, CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East, Mumbai, Maharashtra 400059, India",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:54:58.431Z",
-          "urls": [
-            "https://unchainedsummit.com/india/",
-            "https://www.marriott.com/en-us/hotels/bomcy-courtyard-mumbai-international-airport/events/"
-          ],
-          "venueName": "Courtyard by Marriott Mumbai International Airport",
-          "streetAddress": "CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East",
-          "addressLocality": "Mumbai",
-          "addressCountry": "IN",
-          "location": "Courtyard by Marriott Mumbai International Airport, CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East, Mumbai, Maharashtra 400059, India"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://unchainedsummit.com/india/",
-          "fetchedAt": "2026-10-19T19:54:58.207Z",
-          "claim": "The organizer's current India edition explicitly confirms the hotel; its public Event JSON-LD also supplies CTS 215, Andheri Kurla Road, Andheri East, Mumbai 400059.",
-          "excerpt": "05 - 06 November 2026 — Courtyard by Marriott Mumbai International Airport. ... Venue: Courtyard by Marriott Mumbai International Airport. Located in Andheri East, Courtyard by Marriott Mumbai International Airport places Unchained Summit India close to Mumbai's key financial and business hubs."
-        },
-        {
-          "url": "https://www.marriott.com/en-us/hotels/bomcy-courtyard-mumbai-international-airport/events/",
-          "fetchedAt": "2026-10-19T19:54:58.431Z",
-          "claim": "The hotel's official Marriott events page publishes the complete street address in both its visible footer and public Hotel JSON-LD.",
-          "excerpt": "COURTYARD BY MARRIOTT MUMBAI INTERNATIONAL AIRPORT — CTS 215, OPPOSITE PVR CINEMAS SANGAM, ANDHERI KURLA ROAD, ANDHERI EAST, MUMBAI, MAHARASHTRA, INDIA, 400059."
-        }
-      ],
-      "note": "Marriott's overview and older map/fact-sheet routes returned access errors, but its normal public events page rendered successfully and corroborated the organizer's published address. No particular meeting room is claimed.",
-      "name": "Unchained Summit India 2026",
-      "applied": true
-    },
-    {
-      "id": "curated-dev3pack-career-fair-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "Jio World Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400098",
-        "addressCountry": "IN",
-        "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:56:56.808Z",
-          "urls": [
-            "https://www.dev3pack.xyz/programs/career-fair",
-            "https://www.jioworldcentre.com/contact-us/"
-          ],
-          "venueName": "Jio World Centre",
-          "streetAddress": "G Block, Bandra Kurla Complex",
-          "addressLocality": "Mumbai",
-          "addressCountry": "IN",
-          "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://www.dev3pack.xyz/programs/career-fair",
-          "fetchedAt": "2026-10-19T19:56:56.808Z",
-          "claim": "Dev3pack explicitly names Jio World Centre and states that the fair is inside the Devcon campus.",
-          "excerpt": "When and where is it? 6 November at Jio World Centre, Mumbai — on the Devcon India campus, same building, same week. ... Yes. The Career Fair is inside Devcon India at Jio World Centre. A Devcon ticket is required to get in."
-        },
-        {
-          "url": "https://www.jioworldcentre.com/contact-us/",
-          "fetchedAt": "2026-10-19T19:53:33.399Z",
-          "claim": "The venue's official contact page establishes its street, state and postal code.",
-          "excerpt": "Jio World Centre — G Block, Bandra Kurla Complex, Mumbai 400 098, Maharashtra, India."
-        }
-      ],
-      "note": "Campus address only; no hall or entrance has been invented. Preserve approvalRequired=true, the women/student eligibility restriction and the Devcon-ticket requirement. Use the official venue postcode 400098 rather than an unsourced map postcode.",
-      "name": "Dev3pack Devcon Career Fair 2026",
-      "applied": true
-    },
-    {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "status": "verified",
-      "patch": {
-        "venueName": "Jio World Convention Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400098",
-        "addressCountry": "IN",
-        "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T21:00:47.811Z",
-          "urls": [
-            "https://ethglobal.com/pragma",
-            "https://ethglobal.com/events/pragma-mumbai/info/start",
-            "https://ethglobal.com/events/pragma-mumbai/info/details",
-            "https://www.jioworldcentre.com/contact-us/",
-            "https://ethglobal.com/events/pragma-mumbai"
-          ],
-          "venueName": "Jio World Convention Centre",
-          "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-          "addressLocality": "Mumbai",
-          "addressCountry": "IN",
-          "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/pragma",
-          "fetchedAt": "2026-10-19T21:00:22.658Z",
-          "claim": "The current public Pragma page's ordinary embedded React Server Component data identifies the exact Mumbai record. This listing itself has no venue field.",
-          "excerpt": "id: 530; name: Pragma Mumbai; slug: pragma-mumbai; startTime: 2026-11-06T00:00:00.000Z; endTime: 2026-11-06T00:00:00.000Z; status: future."
-        },
-        {
-          "url": "https://ethglobal.com/events/pragma-mumbai/info/start",
-          "fetchedAt": "2026-10-19T21:00:47.811Z",
-          "claim": "An unauthenticated HTTP 200 response embeds the exact published Pragma Mumbai event 530 with its own venueLocation, independently of its parent ETHGlobal Mumbai event.",
-          "excerpt": "id: 530; name: Pragma Mumbai; slug: pragma-mumbai; published: true; venueLocation.name: Jio World Convention Centre; venueLocation.address: Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India."
-        },
-        {
-          "url": "https://ethglobal.com/events/pragma-mumbai/info/details",
-          "fetchedAt": "2026-10-19T21:00:24.941Z",
-          "claim": "The current public details page also embeds event 530, slug pragma-mumbai, with the same venueLocation, providing fresh same-event organizer confirmation.",
-          "excerpt": "venueLocation: {name: Jio World Convention Centre, address: Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India}."
-        },
-        {
-          "url": "https://www.jioworldcentre.com/contact-us/",
-          "fetchedAt": "2026-10-19T19:53:33.399Z",
-          "claim": "The already opened official venue contact page independently corroborates the campus postal address.",
-          "excerpt": "Jio World Centre — G Block, Bandra Kurla Complex, Mumbai 400 098, Maharashtra, India."
-        },
-        {
-          "url": "https://ethglobal.com/events/pragma-mumbai",
-          "fetchedAt": "2026-10-19T19:55:44.356Z",
-          "claim": "Earlier retrieval limitation: the main Pragma event page returned HTTP 500 with the event title but no readable venue or public JSON-LD address.",
-          "excerpt": "Pragma Mumbai"
-        }
-      ],
-      "note": "Follow-up confirms the address in Pragma Mumbai's own freshly fetched public event record (id 530), not by transferring its parent event's venue. The /pragma listing identifies the exact record; /info/start and /info/details supply its explicit venueLocation, with published=true and no hidden/private venue restriction found. Ordinary unauthenticated page GETs and embedded JSON parsing only; no API, authenticated page, map inference or CAPTCHA bypass. The current public record says November 6, matching the target's event date despite the legacy 11-05 ID suffix. Preserve the ID, dates, protected description and approvalRequired=true; no hall or entrance is inferred.",
-      "name": "Pragma Mumbai",
       "applied": true
     },
     {
@@ -387,47 +225,6 @@
       "note": "No named venue or detailed address. Date discrepancy: the city page says November 21, the ticket page spans November 21–22, and the target is November 22 only. No date or registration changes are proposed.",
       "name": "India Blockchain & AI Tour 2026 - Chandigarh",
       "applied": false
-    },
-    {
-      "id": "premier-bitcoin-amsterdam-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "SugarFactory",
-        "streetAddress": "Kristalpromenade 7",
-        "addressLocality": "Halfweg",
-        "postalCode": "1165 PD",
-        "addressCountry": "NL",
-        "location": "SugarFactory, Kristalpromenade 7, 1165 PD Halfweg, Netherlands",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:54:53.238Z",
-          "urls": [
-            "https://www.bitcoin.amsterdam/",
-            "https://sugarfactory.nl/en/contact/"
-          ],
-          "venueName": "SugarFactory",
-          "streetAddress": "Kristalpromenade 7",
-          "addressLocality": "Halfweg",
-          "addressCountry": "NL",
-          "location": "SugarFactory, Kristalpromenade 7, 1165 PD Halfweg, Netherlands"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://www.bitcoin.amsterdam/",
-          "fetchedAt": "2026-10-19T19:54:50.557Z",
-          "claim": "event-to-venue: the current 2026 organizer page names SugarFactory",
-          "excerpt": "Bitcoin Amsterdam 2026 | Nov 5-6, SugarFactory, Amsterdam. ... NOV 5-6, 2026. SUGARFACTORY, AMSTERDAM."
-        },
-        {
-          "url": "https://sugarfactory.nl/en/contact/",
-          "fetchedAt": "2026-10-19T19:54:53.238Z",
-          "claim": "venue-to-address: the venue operator explicitly distinguishes its visitor venue from its office",
-          "excerpt": "SugarFactory Venue. Kristalpromenade 7. 1165 PD Halfweg. The Netherlands. SugarFactory Office: Haarlemmerstraatweg 11, 1165 MJ Halfweg, The Netherlands."
-        }
-      ],
-      "note": "The venue's postal locality is Halfweg, despite Amsterdam in the event branding and target city. Use the explicitly labelled venue address, not the separate office address. The contact page also translates the street as Crystal Promenade 7 in one section; its footer provides the Dutch Kristalpromenade 7 used in the proposal. Preserve all registration, pass-specific and closed-door programme restrictions. Dates match the target.",
-      "name": "Bitcoin Amsterdam 2026",
-      "applied": true
     },
     {
       "id": "premier-unbanked",
@@ -1403,33 +1200,6 @@
       "applied": true
     },
     {
-      "id": "ma-bitcoin-mena",
-      "status": "conflict",
-      "evidence": [
-        {
-          "url": "https://mena.b.tc/event-update",
-          "fetchedAt": "2026-10-19T19:55:55.277Z",
-          "claim": "The organizer has postponed the event to 2027 without precise replacement dates, conflicting with the assigned December 2026 schedule.",
-          "excerpt": "Bitcoin MENA is moving to 2027 ... we have decided to reschedule Bitcoin MENA to 2027. We will share the precise dates in the upcoming months."
-        },
-        {
-          "url": "https://mena.b.tc/",
-          "fetchedAt": "2026-10-19T19:55:55.423Z",
-          "claim": "The current landing page promotes 2027 and names ADNEC, but does not validate a December 2026 event there.",
-          "excerpt": "JOIN US IN 2027 ... The Venue — ADNEC CENTER ABU DHABI"
-        },
-        {
-          "url": "https://mena.b.tc/faq",
-          "fetchedAt": "2026-10-19T19:55:55.350Z",
-          "claim": "The detailed venue/address on the FAQ is explicitly attached to the previous 2025 edition.",
-          "excerpt": "When and where is Bitcoin Mena? December 8th & 9th, 2025 — Marina Hall, ADNEC Centre Abu Dhabi — Al Khaleej Al Arabi St - Al Rawdah - W59 01 — Abu Dhabi — United Arab Emirates"
-        }
-      ],
-      "note": "Resolve the catalog's postponed-edition/date identity before enriching its venue. ADNEC appears on the 2027 landing page, while the detailed FAQ and travel information are explicitly for 2025. No prior-edition address is proposed for the assigned December 7–8, 2026 record.",
-      "name": "Bitcoin Mena",
-      "applied": false
-    },
-    {
       "id": "premier-gbshow",
       "status": "conflict",
       "evidence": [
@@ -1640,16 +1410,6 @@
       "applied": false
     },
     {
-      "id": "curated-shanhaiwoo-mumbai-extension-2026",
-      "url": "https://luma.com/47rm8enp",
-      "fetchedAt": "2026-10-19T20:14:32.378Z",
-      "status": "blocked",
-      "note": "Event name needs review: ShanHaiWoo GBA 2026: Global Builder Village 山海坞·大湾区 2026：全球创造者共创营",
-      "evidence": [],
-      "name": "ShanHaiWoo Mumbai Devcon Extension",
-      "applied": false
-    },
-    {
       "id": "luma-crypto-8dntupEO60aiWT5",
       "url": "https://luma.com/london-hh-26",
       "fetchedAt": "2026-10-19T20:14:34.799Z",
@@ -1705,54 +1465,6 @@
       "note": "HTTP 404",
       "evidence": [],
       "name": "Sidequest: Explore Mumbai",
-      "applied": false
-    },
-    {
-      "id": "luma-batch-Qzy0En8R3B1O2Rp",
-      "url": "https://luma.com/london-nov-06",
-      "fetchedAt": "2026-10-19T20:15:01.076Z",
-      "sourceEventId": "evt-IEfUWWnbT7drAou",
-      "sourceName": "Co-Working Fridays : London Chapter",
-      "sourceStartDate": "2026-11-06T10:00:00.000Z",
-      "sourceEndDate": "2026-11-06T20:00:00.000Z",
-      "sourceTimezone": "Europe/London",
-      "sha256": "e8fa6570d42067b58ab6029f46df65fc0237c63da616aec361066a68cb49e58e",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Co-Working Fridays : London Chapter",
-      "applied": false
-    },
-    {
-      "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-      "url": "https://luma.com/quilla-rvp4",
-      "fetchedAt": "2026-10-19T20:15:01.261Z",
-      "sourceEventId": "evt-KjyZmKpC0MKoGUc",
-      "sourceName": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits",
-      "sourceStartDate": "2026-11-06T10:30:00.000Z",
-      "sourceEndDate": "2026-11-06T14:30:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "b7c0595ff50c4647d3d6249fe021416db1c0ca2789359d138e371c31bdaad6c0",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits",
-      "applied": false
-    },
-    {
-      "id": "india-luma-tswdcctj",
-      "url": "https://luma.com/tswdcctj",
-      "fetchedAt": "2026-10-19T20:15:03.418Z",
-      "sourceEventId": "evt-KnTTqKu0yEQO5wQ",
-      "sourceName": "Devcon Afterparty",
-      "sourceStartDate": "2026-11-06T16:00:00.000Z",
-      "sourceEndDate": "2026-11-06T19:30:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "50849ebe721e2b09ad99049a7b1ca9e1813f2f8e3ddb25079400accb95636f8d",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Devcon Afterparty",
       "applied": false
     },
     {

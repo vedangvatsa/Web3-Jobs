@@ -88,19 +88,6 @@
       ]
     },
     {
-      "id": "premier-devcon-2026",
-      "slug": "devcon",
-      "name": "Devcon 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://devcon.org/en/",
-        "fetchedAt": "2026-10-11T18:39:06.895Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "slug": "ib9j3xxe",
       "name": "Sidequest: Explore Mumbai",
@@ -155,19 +142,6 @@
       ]
     },
     {
-      "id": "premier-unchained-summit-india-2026",
-      "slug": "unchained-summit",
-      "name": "Unchained Summit India 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://unchainedsummit.com/india/",
-        "fetchedAt": "2026-10-11T18:39:09.228Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "luma-crypto-ktYtj2edpeRFLQd",
       "slug": "hkdasc",
       "name": "Hong Kong Digital Asset Summit by Cosmoverse",
@@ -181,97 +155,6 @@
         "PARTNER",
         "THE VENUE",
         "Business Day | 4 November (Invite Only)"
-      ]
-    },
-    {
-      "id": "premier-bitcoin-amsterdam-2026",
-      "slug": "bitcoin-amsterdam",
-      "name": "Bitcoin Amsterdam 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.bitcoin.amsterdam/",
-        "fetchedAt": "2026-09-20T00:20:45.951Z"
-      },
-      "sections": [
-        "European focused",
-        "Driving bitcoin Forward",
-        "experience",
-        "Jack Mallers",
-        "Edward Snowden",
-        "Pierre Rochard",
-        "Obi Nwosu",
-        "Adam Back",
-        "Elizabeth Stark",
-        "Joana Cotar",
-        "Ben Arc",
-        "BITCOINS ULTIMATE VIP EXPERIENCE",
-        "PARTNER WITH BITCOIN AMSTERDAM"
-      ]
-    },
-    {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "slug": "pragma-mumbai",
-      "name": "Pragma Mumbai",
-      "status": "source-backed",
-      "source": {
-        "url": "https://ethglobal.com/events/pragma-mumbai",
-        "fetchedAt": "2026-10-11T18:39:08.061Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-cFXe8eT3nFr409n",
-      "slug": "np3wx7v5",
-      "name": "MONEY MAKER",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/np3wx7v5",
-        "fetchedAt": "2026-10-11T18:38:47.717Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "luma-batch-Qzy0En8R3B1O2Rp",
-      "slug": "london-nov-06",
-      "name": "Co-Working Fridays : London Chapter",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/london-nov-06",
-        "fetchedAt": "2026-09-22T11:31:03.000Z"
-      },
-      "sections": [
-        "About the event",
-        "About Superteam UK"
-      ]
-    },
-    {
-      "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-      "slug": "ship-safe",
-      "name": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/quilla-rvp4",
-        "fetchedAt": "2026-10-11T18:39:03.106Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-tswdcctj",
-      "slug": "tswdcctj",
-      "name": "Devcon Afterparty",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/tswdcctj",
-        "fetchedAt": "2026-10-11T18:39:03.623Z"
-      },
-      "sections": [
-        "About the event"
       ]
     },
     {
@@ -1022,22 +905,6 @@
         "About the event",
         "Format",
         "Track record"
-      ]
-    },
-    {
-      "id": "ma-bitcoin-mena",
-      "slug": "bitcoin-mena",
-      "name": "Bitcoin Mena",
-      "status": "source-backed",
-      "source": {
-        "url": "https://mena.b.tc/event-update",
-        "fetchedAt": "2026-09-20T07:57:02.155Z"
-      },
-      "sections": [
-        "About the event",
-        "Organizer update",
-        "Existing tickets",
-        "Sponsors"
       ]
     },
     {

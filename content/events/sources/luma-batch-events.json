@@ -232,76 +232,6 @@
     }
   },
   {
-    "id": "luma-batch-cFXe8eT3nFr409n",
-    "slug": "moneymaker",
-    "name": "MONEY MAKER",
-    "description": "MONEY MAKER examines monetary systems, central banking, stablecoins, incentive design, security, privacy and AI. The organizer plans talks followed by dinner and an after-party. This is not ETHGlobal Mumbai, despite the spreadsheet's Day 1 link.",
-    "startDate": "2026-11-06T07:30:00.000Z",
-    "endDate": "2026-11-06T19:30:00.000Z",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "IFBE, 10-12, Calicut Rd, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
-    "url": "https://luma.com/np3wx7v5",
-    "registrationUrl": "https://luma.com/np3wx7v5",
-    "coverImage": "https://images.lumacdn.com/uploads/ry/cd402ca4-723a-4485-9ba7-1d641b17ad15.png",
-    "source": "luma-batch",
-    "hosts": [
-      "namic"
-    ],
-    "price": "Free",
-    "approvalRequired": false,
-    "timezone": "Asia/Kolkata",
-    "neighborhood": "Ballard Estate",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "venueName": "IFBE",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/np3wx7v5",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/np3wx7v5",
-      "eventId": "evt-cFXe8eT3nFr409n",
-      "fetchedAt": "2026-10-11T18:38:47.717Z",
-      "method": "luma-page"
-    },
-    "streetAddress": "10-12, Calicut Rd, Ballard Estate, Fort, Mumbai",
-    "coordinates": {
-      "latitude": 18.9351924,
-      "longitude": 72.83818400000001
-    },
-    "descriptionSource": {
-      "url": "https://luma.com/np3wx7v5",
-      "fetchedAt": "2026-10-11T18:38:47.717Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "MONEY MAKER",
-      "sha256": "f7956da8f81e77a9cf343fa06ea1f25aad93e9ebcd0091c8b4ae9f4152337ad4",
-      "evidence": [
-        {
-          "url": "https://luma.com/np3wx7v5",
-          "fetchedAt": "2026-10-11T18:38:47.717Z",
-          "sha256": "6a3bf9c9388c0faf73f926aef18e28af003353958ba09d8f345a85e232039644"
-        }
-      ]
-    },
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "aliases": [
-      "np3wx7v5"
-    ]
-  },
-  {
     "id": "luma-batch-gu8tBdih1P3Z2rD",
     "slug": "sezdubaiapril2026",
     "name": "SEZ Dubai 2026: General Admission Ticket",
@@ -353,40 +283,6 @@
       "pageTitle": "SEZ Dubai 2026: General Admission Ticket",
       "sha256": "18e4bb3224703fe89d7a38bdff1a4fd82c7e4f39b5404d7e69921c899d6bb378"
     }
-  },
-  {
-    "id": "luma-batch-Qzy0En8R3B1O2Rp",
-    "slug": "london-nov-06",
-    "name": "Co-Working Fridays : London Chapter",
-    "description": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry is via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband, which must be worn at all times on site! Please keep the space as you found it out of respect for the other members and venue staff.\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly about future events, major news, and more.",
-    "startDate": "2026-11-06T10:00:00.000Z",
-    "endDate": "2026-11-06T20:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "Somerset House, London, United Kingdom",
-    "url": "https://luma.com/london-nov-06",
-    "registrationUrl": "https://luma.com/london-nov-06",
-    "coverImage": "/events/luma-batch-Qzy0En8R3B1O2Rp-609a935f.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Superteam UK"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "timezone": "Europe/London",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "sourceVerification": {
-      "url": "https://luma.com/london-nov-06",
-      "eventId": "calev-Qzy0En8R3B1O2Rp",
-      "fetchedAt": "2026-09-22T11:31:03.000Z",
-      "method": "luma-page",
-      "apifyRunId": "WHcLsVUsFvlHmcVYz"
-    },
-    "sideEventFor": [
-      "breakpoint",
-      "solana-breakpoint"
-    ]
   },
   {
     "id": "luma-batch-tb3bhmuaB0JH86P",

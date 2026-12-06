@@ -1,78 +1,4 @@
 {
-  "premier-unchained-summit-india-2026": {
-    "expectedStartDate": "2026-11-05",
-    "checkedAt": "2026-10-19T19:54:58.431Z",
-    "patch": {
-      "venueName": "Courtyard by Marriott Mumbai International Airport",
-      "streetAddress": "CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400059",
-      "addressCountry": "IN",
-      "location": "Courtyard by Marriott Mumbai International Airport, CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East, Mumbai, Maharashtra 400059, India",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:54:58.431Z",
-        "urls": [
-          "https://unchainedsummit.com/india/",
-          "https://www.marriott.com/en-us/hotels/bomcy-courtyard-mumbai-international-airport/events/"
-        ],
-        "venueName": "Courtyard by Marriott Mumbai International Airport",
-        "streetAddress": "CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "location": "Courtyard by Marriott Mumbai International Airport, CTS 215, Opposite PVR Cinemas Sangam, Andheri Kurla Road, Andheri East, Mumbai, Maharashtra 400059, India"
-      }
-    }
-  },
-  "curated-dev3pack-career-fair-2026": {
-    "expectedStartDate": "2026-11-06",
-    "checkedAt": "2026-10-19T19:56:56.808Z",
-    "patch": {
-      "venueName": "Jio World Centre",
-      "streetAddress": "G Block, Bandra Kurla Complex",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400098",
-      "addressCountry": "IN",
-      "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:56:56.808Z",
-        "urls": [
-          "https://www.dev3pack.xyz/programs/career-fair",
-          "https://www.jioworldcentre.com/contact-us/"
-        ],
-        "venueName": "Jio World Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "location": "Jio World Centre, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400098, India"
-      }
-    }
-  },
-  "premier-bitcoin-amsterdam-2026": {
-    "expectedStartDate": "2026-11-05T09:00:00+01:00",
-    "checkedAt": "2026-10-19T19:54:53.238Z",
-    "patch": {
-      "venueName": "SugarFactory",
-      "streetAddress": "Kristalpromenade 7",
-      "addressLocality": "Halfweg",
-      "postalCode": "1165 PD",
-      "addressCountry": "NL",
-      "location": "SugarFactory, Kristalpromenade 7, 1165 PD Halfweg, Netherlands",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:54:53.238Z",
-        "urls": [
-          "https://www.bitcoin.amsterdam/",
-          "https://sugarfactory.nl/en/contact/"
-        ],
-        "venueName": "SugarFactory",
-        "streetAddress": "Kristalpromenade 7",
-        "addressLocality": "Halfweg",
-        "addressCountry": "NL",
-        "location": "SugarFactory, Kristalpromenade 7, 1165 PD Halfweg, Netherlands"
-      }
-    }
-  },
   "premier-unbanked": {
     "expectedStartDate": "2026-11-09",
     "checkedAt": "2026-10-19T19:55:23.517Z",
@@ -875,34 +801,6 @@
           "https://ethglobal.com/events/mumbai/info/details",
           "https://www.jioworldcentre.com/contact-us/",
           "https://ethglobal.com/events/mumbai"
-        ],
-        "venueName": "Jio World Convention Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India"
-      }
-    }
-  },
-  "ibw-official-pragma-mumbai-11-05": {
-    "expectedStartDate": "2026-11-06",
-    "checkedAt": "2026-10-19T21:00:47.811Z",
-    "patch": {
-      "venueName": "Jio World Convention Centre",
-      "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400098",
-      "addressCountry": "IN",
-      "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T21:00:47.811Z",
-        "urls": [
-          "https://ethglobal.com/pragma",
-          "https://ethglobal.com/events/pragma-mumbai/info/start",
-          "https://ethglobal.com/events/pragma-mumbai/info/details",
-          "https://www.jioworldcentre.com/contact-us/",
-          "https://ethglobal.com/events/pragma-mumbai"
         ],
         "venueName": "Jio World Convention Centre",
         "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",

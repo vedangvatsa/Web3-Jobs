@@ -456,44 +456,6 @@
       }
     },
     {
-      "id": "ma-bitcoin-mena",
-      "slug": "bitcoin-mena",
-      "name": "Bitcoin Mena",
-      "startDate": "2026-12-07T00:00:00.000Z",
-      "endDate": "2026-12-08T00:00:00.000Z",
-      "beforeSha256": "c3dd242039583b7b7b44a25554b7aa6b9406f61509178185a9ac9a784fc9f2e5",
-      "afterSha256": "91958976b85c5de938389c94f536df1fc2395bbc4fbbc6284edf1c52048e6767",
-      "beforeDescription": "Following extensive discussions with our local partners we have decided to reschedule Bitcoin MENA to 2027. We will share the precise dates in the upcoming months.\n\n## Organizer update\n\nThe organizer is committed to returning to the UAE in Winter 2027. Exact new dates have not been announced. The previous December 2026 dates should not be used for travel planning.\n\n## Existing tickets\n\nYour ticket automatically carries over to the new dates. You do not need to do anything. Ticket holders may also request a refund through the organizer's contact form.\n\n## Sponsors\n\nYour commitment carries forward to 2027, and our team will be in touch directly to walk through the details and make sure everything you planned for still delivers.",
-      "changes": [
-        {
-          "before": "Following extensive discussions with our local partners we have decided",
-          "after": "Following extensive discussions with our local partners, we have decided",
-          "reason": "Separates the long introductory phrase from the main clause with a comma."
-        }
-      ],
-      "facts": {
-        "id": "ma-bitcoin-mena",
-        "name": "Bitcoin Mena",
-        "startDate": "2026-12-07T00:00:00.000Z",
-        "endDate": "2026-12-08T00:00:00.000Z",
-        "city": "Abu Dhabi",
-        "country": "United Arab Emirates",
-        "location": "Abu Dhabi, UAE",
-        "url": "https://mena.b.tc/",
-        "coverImage": "/events/ma-bitcoin-mena-bfc9c9d4.webp",
-        "source": "marketacross",
-        "month": "December 2026",
-        "eventStatus": "EventPostponed",
-        "sourceReview": {
-          "url": "https://mena.b.tc/event-update",
-          "checkedAt": "2026-10-19T19:55:55.277Z",
-          "reason": "The organizer postponed Bitcoin MENA to 2027 and has not announced precise replacement dates. Retain the original dates for identity/history and display postponed status; do not reuse the 2025 venue address."
-        },
-        "slug": "bitcoin-mena",
-        "aliases": []
-      }
-    },
-    {
       "id": "luma-evt-pJHThGT11BBYohC",
       "slug": "cryptomondays-blockchain-futurist-kickoff",
       "name": "CryptoMondays Wall Street, Fort Lauderdale and Miami Chapters come together to bring you the Official Blockchain Futurist Conference Kickoff",
@@ -1039,84 +1001,6 @@
           "latitude": 51.513861899999995,
           "longitude": -0.0823131
         },
-        "month": "November 2026",
-        "aliases": []
-      }
-    },
-    {
-      "id": "luma-batch-Qzy0En8R3B1O2Rp",
-      "slug": "london-nov-06",
-      "name": "Co-Working Fridays : London Chapter",
-      "startDate": "2026-11-06T10:00:00.000Z",
-      "endDate": "2026-11-06T20:00:00.000Z",
-      "timezone": "Europe/London",
-      "beforeSha256": "854c602e194ff2bfc0033e7af0982d322c323055cd7a30300f90693621d44fe1",
-      "afterSha256": "10ccdec70e63993e2885139459958d2d22761ba98078d75cb5b9241b2974eee1",
-      "beforeDescription": "Join SuperteamUK every Friday at our co-working space for builders, leaders and creatives at the frontier of tech in London (Every Friday: 10:00AM - 8:30PM)!\n\nAttendance is free but entry via approval only, so make sure to register and be accepted for your name to be on the guestlist.\n\nCome and meet and collaborate with like-minded developers & builders, discover new team members, and gain insights from industry leaders.\n\nOn arrival you will receive your event wristband which must be worn at all times on site! Please keep the safe as you found it to represent the other members and venue staff.\n\nFor more info, reach out to us on the Solana UK Telegram (https://t.me/+LsyQs0RHOX1iYTY0).\n\nAbout Superteam UK\n\nSuperteam is a global co-operative organised into regional non-profit organisations across 20+ countries focused on supporting founders and talent building at the frontier of tech.\n\nLearn more and apply for membership at superteamuk.org (https://superteamuk.org)\n\n* This is a strictly invite-only event. Each ticket allows admission for one participant only. Do note that you will have to show the confirmation QR code/email of registration for approval for entry.\n\n** Limited spaces available, even after confirmation. Please arrive early to avoid disappointment.\n\nBy signing up to this event you agree that Solana, The SRI, & SuperteamUK can capture any footage of you, and contact you directly about future events, major news, and more.",
-      "changes": [
-        {
-          "before": "Attendance is free but entry via approval only",
-          "after": "Attendance is free but entry is via approval only",
-          "reason": "Adds the missing finite verb to the entry clause."
-        },
-        {
-          "before": "your event wristband which must be worn",
-          "after": "your event wristband, which must be worn",
-          "reason": "Punctuates the supplementary relative clause."
-        },
-        {
-          "before": "Please keep the safe as you found it to represent the other members and venue staff.",
-          "after": "Please keep the space as you found it out of respect for the other members and venue staff.",
-          "reason": "Corrects the word errors 'safe' and 'represent' in the venue-care instruction."
-        },
-        {
-          "before": "By signing up to this event you agree that Solana, The SRI, & SuperteamUK can capture any footage of you, and contact you directly",
-          "after": "By signing up to this event, you agree that Solana, The SRI, & SuperteamUK can capture any footage of you and contact you directly",
-          "reason": "Punctuates the introductory clause and shared-subject verbs without changing consent terms."
-        }
-      ],
-      "facts": {
-        "id": "luma-batch-Qzy0En8R3B1O2Rp",
-        "slug": "london-nov-06",
-        "name": "Co-Working Fridays : London Chapter",
-        "startDate": "2026-11-06T10:00:00.000Z",
-        "endDate": "2026-11-06T20:00:00.000Z",
-        "city": "London",
-        "country": "United Kingdom",
-        "location": "London, United Kingdom",
-        "url": "https://luma.com/london-nov-06",
-        "registrationUrl": "https://luma.com/london-nov-06",
-        "coverImage": "/events/luma-batch-Qzy0En8R3B1O2Rp-609a935f.webp",
-        "source": "luma-batch",
-        "hosts": [
-          "Superteam UK"
-        ],
-        "price": "Free",
-        "approvalRequired": true,
-        "timezone": "Europe/London",
-        "attendanceMode": "offline",
-        "visibility": "public",
-        "sourceVerification": {
-          "url": "https://luma.com/london-nov-06",
-          "eventId": "evt-IEfUWWnbT7drAou",
-          "fetchedAt": "2026-10-12T11:43:26.587Z",
-          "method": "luma-page"
-        },
-        "locationHidden": true,
-        "organizer": {
-          "type": "Organization",
-          "name": "Superteam",
-          "url": "https://superteam.fun/"
-        },
-        "ticketOffers": [
-          {
-            "name": "Standard",
-            "url": "https://luma.com/london-nov-06",
-            "price": 0,
-            "availability": "InStock"
-          }
-        ],
-        "registrationAvailability": "open",
         "month": "November 2026",
         "aliases": []
       }

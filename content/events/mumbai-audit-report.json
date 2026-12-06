@@ -49,36 +49,6 @@
       ]
     },
     {
-      "url": "https://luma.com/np3wx7v5",
-      "eventId": "evt-cFXe8eT3nFr409n",
-      "status": "verified-updated",
-      "ids": [
-        "luma-batch-cFXe8eT3nFr409n"
-      ],
-      "before": [
-        {
-          "id": "luma-batch-cFXe8eT3nFr409n",
-          "slug": "np3wx7v5",
-          "startDate": "2026-11-06T07:30:00.000Z",
-          "endDate": "2026-11-06T19:30:00.000Z",
-          "name": "MONEY MAKER"
-        }
-      ],
-      "startDate": "2026-11-06T07:30:00.000Z",
-      "endDate": "2026-11-06T19:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:47.717Z",
-      "published": [
-        {
-          "id": "luma-batch-cFXe8eT3nFr409n",
-          "slug": "np3wx7v5"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/li3sv90r",
       "eventId": "evt-xDD0qoNkCRNAE8s",
       "status": "added",
@@ -119,58 +89,6 @@
         {
           "id": "india-luma-jb4zsel1",
           "slug": "jb4zsel1"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/quilla-rvp4",
-      "eventId": "evt-KjyZmKpC0MKoGUc",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06"
-      ],
-      "before": [
-        {
-          "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-          "slug": "ship-safe",
-          "startDate": "2026-11-06T10:30:00.000Z",
-          "endDate": "2026-11-06T14:30:00.000Z",
-          "name": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits"
-        }
-      ],
-      "startDate": "2026-11-06T10:30:00.000Z",
-      "endDate": "2026-11-06T14:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:03.106Z",
-      "published": [
-        {
-          "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-          "slug": "ship-safe"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/tswdcctj",
-      "eventId": "evt-KnTTqKu0yEQO5wQ",
-      "status": "added",
-      "ids": [
-        "india-luma-tswdcctj"
-      ],
-      "before": [],
-      "startDate": "2026-11-06T16:00:00.000Z",
-      "endDate": "2026-11-06T19:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:03.623Z",
-      "published": [
-        {
-          "id": "india-luma-tswdcctj",
-          "slug": "tswdcctj"
         }
       ]
     },
@@ -219,52 +137,6 @@
       ]
     },
     {
-      "url": "https://devcon.org/en/",
-      "status": "verified-updated",
-      "ids": [
-        "premier-devcon-2026"
-      ],
-      "before": [
-        {
-          "id": "premier-devcon-2026",
-          "slug": "devcon",
-          "startDate": "2026-11-03",
-          "endDate": "2026-11-07"
-        }
-      ],
-      "startDate": "2026-11-03",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "clockTimesVerified": false,
-      "fetchedAt": "2026-10-11T18:39:06.895Z",
-      "published": [
-        {
-          "id": "premier-devcon-2026",
-          "slug": "devcon"
-        }
-      ]
-    },
-    {
-      "url": "https://ethglobal.com/events/pragma-mumbai",
-      "status": "verified-updated",
-      "ids": [
-        "ibw-official-pragma-mumbai-11-05"
-      ],
-      "before": [],
-      "startDate": "2026-11-06",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "clockTimesVerified": false,
-      "fetchedAt": "2026-10-11T18:39:08.061Z",
-      "retrievedVia": "https://r.jina.ai/https://ethglobal.com/events/pragma-mumbai",
-      "published": [
-        {
-          "id": "ibw-official-pragma-mumbai-11-05",
-          "slug": "pragma-mumbai"
-        }
-      ]
-    },
-    {
       "url": "https://ethglobal.com/events/mumbai",
       "status": "verified-updated",
       "ids": [
@@ -288,28 +160,6 @@
         {
           "id": "premier-ethmumbai-2026",
           "slug": "ethglobal1"
-        }
-      ]
-    },
-    {
-      "url": "https://unchainedsummit.com/india/",
-      "status": "verified-updated",
-      "ids": [
-        "premier-unchained-summit-india-2026",
-        "ibw-official-unchained-summit-day-1-11-05",
-        "ibw-official-unchained-summit-day-2-11-06",
-        "w3v-unchained-summit-india-26-11-05"
-      ],
-      "before": [],
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-06",
-      "timezone": "Asia/Kolkata",
-      "clockTimesVerified": false,
-      "fetchedAt": "2026-10-11T18:39:09.228Z",
-      "published": [
-        {
-          "id": "premier-unchained-summit-india-2026",
-          "slug": "unchained-summit"
         }
       ]
     },
@@ -363,10 +213,6 @@
         "slug": "ib9j3xxe"
       },
       {
-        "id": "india-luma-tswdcctj",
-        "slug": "tswdcctj"
-      },
-      {
         "id": "india-luma-v0fimew1",
         "slug": "v0fimew1"
       },
@@ -375,13 +221,7 @@
         "slug": "0ej7kbb0"
       }
     ],
-    "removedPublished": [
-      {
-        "id": "ibw-official-unchained-summit-day-2-11-06",
-        "slug": "usd2",
-        "aliasOf": "premier-unchained-summit-india-2026"
-      }
-    ],
+    "removedPublished": [],
     "verifiedCanonicalEvents": 52
   },
   "coverage": [
@@ -404,19 +244,6 @@
             }
           ],
           "existedBefore": false
-        },
-        {
-          "entryId": "calev-c1gJID84nZVP6ru",
-          "url": "https://luma.com/np3wx7v5",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-cFXe8eT3nFr409n",
-              "slug": "np3wx7v5"
-            }
-          ],
-          "existedBefore": true
         }
       ]
     },
@@ -498,12 +325,7 @@
           "url": "https://devcon.org/en/?utm_source=web3meetups",
           "platform": "external",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "premier-devcon-2026",
-              "slug": "devcon"
-            }
-          ],
+          "published": [],
           "existedBefore": true
         },
         {
@@ -540,12 +362,7 @@
           "url": "https://ethglobal.com/events/pragma-mumbai?utm_source=web3meetups",
           "platform": "external",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-pragma-mumbai-11-05",
-              "slug": "pragma-mumbai"
-            }
-          ],
+          "published": [],
           "existedBefore": true
         },
         {
@@ -566,52 +383,8 @@
           "url": "https://unchainedsummit.com/india/?utm_source=web3meetups",
           "platform": "external",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "premier-unchained-summit-india-2026",
-              "slug": "unchained-summit"
-            }
-          ],
+          "published": [],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-qmk16wS7ZptPB0K",
-          "url": "https://luma.com/np3wx7v5",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "luma-batch-cFXe8eT3nFr409n",
-              "slug": "np3wx7v5"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-0xRXXUF1WnMv1zO",
-          "url": "https://luma.com/quilla-rvp4",
-          "platform": "luma",
-          "status": "verified-updated",
-          "published": [
-            {
-              "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-              "slug": "ship-safe"
-            }
-          ],
-          "existedBefore": true
-        },
-        {
-          "entryId": "calev-K98OObVwA6hA69A",
-          "url": "https://luma.com/tswdcctj",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-tswdcctj",
-              "slug": "tswdcctj"
-            }
-          ],
-          "existedBefore": false
         },
         {
           "entryId": "calev-SBuEoE3A2JMaB5s",

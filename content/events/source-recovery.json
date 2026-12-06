@@ -1,19 +1,6 @@
 {
   "repairs": [
     {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "kind": "reviewed",
-      "sourceUrl": "https://ethglobal.com/events/pragma-mumbai",
-      "variant": "reader",
-      "contains": [
-        "Join us on November 4, 2026 in Mumbai",
-        "Pragma is designed to be a different kind of event",
-        "Grand Hyatt Mumbai"
-      ],
-      "description": "Pragma is designed to be a different kind of event. We bring together a small group of founders and builders to discuss the future of web3 and reflect on the past.\n\n## Mumbai summit\n\nJoin ETHGlobal on 4 November 2026 in Mumbai for a summit showcasing the best of Web3. The venue is Grand Hyatt Mumbai.\n\n## What makes Pragma special\n\n• No parallel sessions\n• Invite only\n• Top founders\n• Curated content\n• Beginner friendly\n• Intimate discussions\n\n## Tickets\n\nThe organizer lists early-bird Network, Hacker and General passes. Full access covers talks, interviews and panels, with opportunities to connect with speakers and attendees. See the organizer's checkout for the current pass conditions.",
-      "reason": "The organizer's event page confirms 4 November, correcting the older 5 November side-calendar entry."
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "kind": "reviewed",
       "sourceUrl": "https://ethglobal.com/events/mumbai",
@@ -102,26 +89,6 @@
       ],
       "eventId": "evt-32pSpWnXECleHBG",
       "reason": "Located the exact ETHWomen registration page and corrected its dates and Florida venue from the organizer's current event data."
-    },
-    {
-      "id": "ma-bitcoin-mena",
-      "kind": "reviewed",
-      "sourceUrl": "https://mena.b.tc/event-update",
-      "contains": [
-        "Bitcoin MENA is moving to 2027",
-        "reschedule Bitcoin MENA to 2027",
-        "We will share the precise dates in the upcoming months"
-      ],
-      "description": "Following extensive discussions with our local partners we have decided to reschedule Bitcoin MENA to 2027. We will share the precise dates in the upcoming months.\n\n## Organizer update\n\nThe organizer is committed to returning to the UAE in Winter 2027. Exact new dates have not been announced. The previous December 2026 dates should not be used for travel planning.\n\n## Existing tickets\n\nYour ticket automatically carries over to the new dates. You do not need to do anything. Ticket holders may also request a refund through the organizer's contact form.\n\n## Sponsors\n\nYour commitment carries forward to 2027, and our team will be in touch directly to walk through the details and make sure everything you planned for still delivers.",
-      "patch": {
-        "eventStatus": "EventPostponed",
-        "registrationAvailability": "postponed"
-      },
-      "clearFields": [
-        "ticketOffers",
-        "price"
-      ],
-      "reason": "The 2026 event has officially been moved to 2027 without precise replacement dates. Publish the actual postponement announcement instead of a fabricated description or new date."
     }
   ],
   "relatedRepairs": []

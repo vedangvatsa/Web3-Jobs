@@ -134,22 +134,6 @@
       }
     },
     {
-      "id": "premier-devcon-2026",
-      "oldSlug": "devcon",
-      "slug": "devcon",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 234,
-      "characters": 974,
-      "source": {
-        "url": "https://devcon.org/en/",
-        "fetchedAt": "2026-10-12T11:25:19.745Z",
-        "status": 200,
-        "sha256": "2f3e44bd52e177dad185e48ea4036e374cf386c7aa36c91808931e113d698991"
-      }
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "oldSlug": "ib9j3xxe",
       "slug": "sidequest-explore-mumbai",
@@ -202,22 +186,6 @@
       }
     },
     {
-      "id": "premier-unchained-summit-india-2026",
-      "oldSlug": "unchained-summit",
-      "slug": "unchained-summit",
-      "candidate": true,
-      "outcome": "genuinely-short-source",
-      "descriptionChanged": false,
-      "previousCharacters": 267,
-      "characters": 267,
-      "source": {
-        "url": "https://unchainedsummit.com/india/",
-        "fetchedAt": "2026-10-12T11:25:22.905Z",
-        "status": 200,
-        "sha256": "af363551c2350c6b04cbe32c311f0621bc2f0c01de9a69c8f3bc61591c2a56f4"
-      }
-    },
-    {
       "id": "luma-crypto-ktYtj2edpeRFLQd",
       "oldSlug": "hkdasc",
       "slug": "cosmoverse",
@@ -234,126 +202,6 @@
         "fetchedAt": "2026-10-12T11:43:09.852Z",
         "status": 200,
         "sha256": "72a0258cf6249d8e9cc531c46b804cd750d9bc1da5f086840a2ebe246303d5ee"
-      }
-    },
-    {
-      "id": "premier-bitcoin-amsterdam-2026",
-      "oldSlug": "bitcoin-amsterdam",
-      "slug": "bitcoin-amsterdam",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 4598,
-      "characters": 466,
-      "source": {
-        "url": "https://www.bitcoin.amsterdam/",
-        "fetchedAt": "2026-10-12T11:25:23.356Z",
-        "status": 200,
-        "sha256": "42430b9e75ed4ac838741ae480b06ef7150b08066990d5a169a3aa9f34bee33f"
-      }
-    },
-    {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "oldSlug": "pragma-mumbai",
-      "slug": "pragma-mumbai",
-      "candidate": true,
-      "outcome": "unavailable",
-      "descriptionChanged": false,
-      "previousCharacters": 214,
-      "characters": 214,
-      "latestAttempt": {
-        "status": 500,
-        "fetchedAt": "2026-10-12T11:43:22.055Z"
-      },
-      "source": {
-        "url": "https://ethglobal.com/events/pragma-mumbai",
-        "fetchedAt": "2026-10-12T11:43:22.055Z",
-        "status": 500
-      }
-    },
-    {
-      "id": "luma-batch-cFXe8eT3nFr409n",
-      "oldSlug": "np3wx7v5",
-      "slug": "money-maker",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 245,
-      "characters": 563,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/np3wx7v5",
-        "fetchedAt": "2026-10-12T11:43:24.268Z",
-        "status": 200,
-        "sha256": "ed4b10cfa9c407d9ea95de39ed3700dd3ffedabaa4e5ff9c3ba3db35bd374a2a"
-      }
-    },
-    {
-      "id": "luma-batch-Qzy0En8R3B1O2Rp",
-      "oldSlug": "london-nov-06",
-      "slug": "london-nov-06",
-      "candidate": false,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 1392,
-      "characters": 1453,
-      "factChanges": {
-        "locationHidden": true,
-        "location": "London, United Kingdom",
-        "organizer": {
-          "type": "Organization",
-          "name": "Superteam",
-          "url": "https://superteam.fun/"
-        },
-        "ticketOffers": [
-          {
-            "name": "Standard",
-            "url": "https://luma.com/london-nov-06",
-            "price": 0,
-            "availability": "InStock"
-          }
-        ],
-        "registrationAvailability": "open"
-      },
-      "source": {
-        "url": "https://luma.com/london-nov-06",
-        "fetchedAt": "2026-10-12T11:43:26.587Z",
-        "status": 200,
-        "sha256": "35a89fec3511a0438471208f54cc7d2dab518aba7cabf71aa07ecd3cb8064ac2"
-      }
-    },
-    {
-      "id": "ibw-official-ship-safe-devcon-mumbai-security-sessions-11-06",
-      "oldSlug": "ship-safe",
-      "slug": "ship-safe",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 255,
-      "characters": 637,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/quilla-rvp4",
-        "fetchedAt": "2026-10-12T11:43:28.840Z",
-        "status": 200,
-        "sha256": "3e36527391f97f37bc314e2c33703b969b7658e3f401e93ab8350b5fc707e6c8"
-      }
-    },
-    {
-      "id": "india-luma-tswdcctj",
-      "oldSlug": "tswdcctj",
-      "slug": "unofficial-devcon-afterparty",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 116,
-      "characters": 277,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/tswdcctj",
-        "fetchedAt": "2026-10-12T11:43:31.047Z",
-        "status": 200,
-        "sha256": "bfcf6aa5698ec9ac659a4fa9ea0a986a9a8e3e5de01cf3957a79003934f5d194"
       }
     },
     {
@@ -1332,22 +1180,6 @@
         "fetchedAt": "2026-10-12T11:25:32.832Z",
         "status": 200,
         "sha256": "e9d5ccfd346b31d6a1d185f7769f3e7c4f22ef6eef92ddd8f3d8178057e51d99"
-      }
-    },
-    {
-      "id": "ma-bitcoin-mena",
-      "oldSlug": "bitcoin-mena",
-      "slug": "bitcoin-mena",
-      "candidate": false,
-      "outcome": "reviewed-no-change",
-      "descriptionChanged": false,
-      "previousCharacters": 735,
-      "characters": 735,
-      "source": {
-        "url": "https://mena.b.tc/event-update",
-        "fetchedAt": "2026-10-12T11:25:33.701Z",
-        "status": 200,
-        "sha256": "a0d31e7a9271412a0e920294b28e30f158a8eeea8e7db86b53747bc85364b73c"
       }
     },
     {

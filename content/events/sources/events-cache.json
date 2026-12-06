@@ -625,28 +625,6 @@
     }
   },
   {
-    "id": "ma-bitcoin-mena",
-    "name": "Bitcoin Mena",
-    "description": "Following extensive discussions with our local partners, we have decided to reschedule Bitcoin MENA to 2027. We will share the precise dates in the upcoming months.\n\n## Organizer update\n\nThe organizer is committed to returning to the UAE in Winter 2027. Exact new dates have not been announced. The previous December 2026 dates should not be used for travel planning.\n\n## Existing tickets\n\nYour ticket automatically carries over to the new dates. You do not need to do anything. Ticket holders may also request a refund through the organizer's contact form.\n\n## Sponsors\n\nYour commitment carries forward to 2027, and our team will be in touch directly to walk through the details and make sure everything you planned for still delivers.",
-    "startDate": "2026-12-07T00:00:00.000Z",
-    "endDate": "2026-12-08T00:00:00.000Z",
-    "city": "Abu Dhabi, UAE",
-    "country": "UAE",
-    "location": "Abu Dhabi, UAE",
-    "url": "https://mena.b.tc/",
-    "coverImage": "/events/ma-bitcoin-mena-bfc9c9d4.webp",
-    "source": "marketacross",
-    "month": "December 2026",
-    "descriptionSource": {
-      "url": "https://mena.b.tc/event-update",
-      "fetchedAt": "2026-11-25T08:52:48.445Z",
-      "method": "official-section",
-      "pageTitle": "Bitcoin MENA - Event Update",
-      "sha256": "91958976b85c5de938389c94f536df1fc2395bbc4fbbc6284edf1c52048e6767"
-    },
-    "slug": "bitcoinmena"
-  },
-  {
     "id": "ci-https---conferenceindex-org-event-global-blockchain-show-gbs-2026-december-abu-dhabi-ae",
     "name": "Global Blockchain Show (GBS)",
     "description": "Global Blockchain Show scheduled on December 10-11, 2026 at Abu Dhabi, United Arab Emirates is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
@@ -982,41 +960,6 @@
     "url": "https://btcpp.dev/seoul",
     "registrationUrl": "https://btcpp.dev/seoul",
     "source": "curated-reviewed"
-  },
-  {
-    "id": "w3v-unchained-summit-india-26-11-05",
-    "name": "Unchained Summit India 2026",
-    "description": "Unchained Summit India takes place at Courtyard by Marriott Mumbai International Airport on November 5 and 6. Day one focuses on markets, finance and digital assets; day two covers Web3 infrastructure and emerging technology. Daily clock times have not been verified.",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-06",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Courtyard by Marriott Mumbai International Airport, Mumbai, India",
-    "url": "https://unchainedsummit.com/india/",
-    "coverImage": "/events/w3v-unchained-summit-india-26-11-05-012fbb17.webp",
-    "month": "November 2026",
-    "timezone": "Asia/Kolkata",
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "attendanceMode": "offline",
-    "descriptionSource": {
-      "url": "https://unchainedsummit.com/india/",
-      "fetchedAt": "2026-10-11T18:39:09.228Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Unchained Summit India 2026",
-      "sha256": "fa983403c0631f6de2d9a59ea41b59194a23017348483257b651111f58ab0759",
-      "evidence": [
-        {
-          "url": "https://unchainedsummit.com/india/",
-          "fetchedAt": "2026-10-11T18:39:09.228Z",
-          "sha256": "77ec204532b68b3501fbbfdb6d1c6d3d26c0d9a976ac24bcf295eb19485d917a"
-        }
-      ]
-    },
-    "slug": "usi",
-    "venueName": "Courtyard by Marriott Mumbai International Airport"
   },
   {
     "id": "w3v-bitcoin-korea-conference-coex-26-11-07",
@@ -2804,32 +2747,6 @@
     }
   },
   {
-    "id": "w3v-money-maker-26-11-06",
-    "name": "MONEY MAKER",
-    "description": "MONEY MAKER: A Mumbai conference on November 6, 2026 covering monetary policy, central banking, stablecoins, and the design of money.",
-    "startDate": "2026-11-06T07:30:00.000Z",
-    "endDate": "2026-11-06T19:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/np3wx7v5",
-    "coverImage": "/events/w3v-money-maker-26-11-06-0eac1ad5.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-ship-safe-devcon-mumbai-security-sessions-26-11-06",
-    "name": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits",
-    "description": "Ship Safe: Devcon Mumbai Security Sessions by QuillAudits: Security sessions in Mumbai, November 6, 2026, on exploits and audit readiness.",
-    "startDate": "2026-11-06T10:30:00.000Z",
-    "endDate": "2026-11-06T14:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/quilla-rvp4",
-    "coverImage": "/events/w3v-ship-safe-devcon-mumbai-security-sessions-26-1-ae6e400e.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-445-crew-x-solana-breakpoint--community-run",
     "name": "445 CREW x Solana Breakpoint | Community Run",
     "description": "445 CREW x Solana Breakpoint | Community Run\nLumaSkip to Content Hosted By Chars 445CREW 368 Going Crypto Fitness Running Featured in Breakpoint 2026 Community Events 445 CREW x Solana Breakpoint | Community Run Hosted by Chars 445CREW Fulham Pier London, United Kingdom\n\nRegistration Approval Required Your\n\nregistration is subject to host approval. Welcome! To join the event, please register below. About Event Start Breakpoint moving with 445 CREW.\n\nJoin us for a 5K community run bringing together builders, creators, founders and friends of Solana. All paces are welcome and no one gets left behind. 09:15 Arrival 09:30 Run starts After the run, stick around at Fulham Pier to socialise, connect, meet new people and continue the conversations. Move. Connect. Build. Together. www.445crew.com Location Fulham Pier London SW6 6HH, UK Hosted By Chars 445CREW 368 Going Crypto Fitness Runnin\n\nTickets Standard",
@@ -2943,26 +2860,6 @@
     "coverImage": "/events/luma-host-evt-evt-dz0mxgbpcszczxs-82a51727.webp",
     "source": "luma-trusted",
     "month": "December 2026"
-  },
-  {
-    "id": "w3v-devcon-afterparty-26-11-06",
-    "name": "Devcon Afterparty",
-    "description": "Web3 Events hosts an energetic community Devcon Afterparty in Mumbai on Friday, November 6, 2026, from 21:30 IST until 01:00 on November 7. The social gathering celebrates the conclusion of the main Devcon 8 conference sessions, bringing together international Ethereum contributors, researchers and local builders\n\nWhat to expect\n\nThe evening features live DJ performances, a curated selection of cocktails and drinks, and open-floor social networking. Unlike formal conference sessions, there are no panels, keynotes or sponsor pitches. The venue offers a high-energy dance floor alongside lounge seating for relaxed conversations with developers and teams from across the global Web3 ecosystem\n\nWho should attend\n\nThe party is open to Devcon 8 attendees, hackathon participants, founders, smart-contract auditors and Web3 enthusiasts visiting Mumbai who want to celebrate a full week of Ethereum technical milestones with fellow community members\n\nVenue and schedule\n\nThe party takes place at a premium nightlife venue in Mumbai on November 6, beginning at 21:30 IST and running late into the night until 01:00 IST on Saturday, November 7\n\nRegistration and admission\n\nRSVP is free via Luma and subject to venue capacity limits. Guests are encouraged to arrive early with a valid ID and their confirmation QR code, as entry is managed on a first-come, first-served basis at the door.",
-    "startDate": "2026-11-06T16:00:00.000Z",
-    "endDate": "2026-11-06T19:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/tswdcctj",
-    "coverImage": "/events/w3v-devcon-afterparty-26-11-06-ab11e104.webp",
-    "month": "November 2026",
-    "descriptionSource": {
-      "url": "https://luma.com/tswdcctj",
-      "fetchedAt": "2026-10-25T20:42:17.955Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Devcon Afterparty",
-      "sha256": "9d561cfa2338b60b67f2f2e1492f9bf371bb25417e1baf456a0e6036ea9e4813"
-    }
   },
   {
     "id": "w3v-mumbai-edition-crypto-afterhours-26-11-07",
@@ -4081,32 +3978,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-your-crypto-data-problem-solved-one-26-11-03",
-    "name": "Your Crypto Data Problem, Solved in One Meeting | Kryptos @ Devcon 8",
-    "description": "Your Crypto Data Problem, Solved in One Meeting | Kryptos @ Devcon 8: Meetings on crypto data and CARF reporting in Mumbai, November 3-6.",
-    "startDate": "2026-11-03T06:30:00.000Z",
-    "endDate": "2026-11-06T16:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/l5289trw",
-    "coverImage": "/events/w3v-your-crypto-data-problem-solved-one-26-11-03-17269dc1.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-india-house-26-11-06",
-    "name": "The India house",
-    "description": "The India house: A Mumbai side event for Indian founders, Web3 builders and investors featuring regional food, Garba and networking.",
-    "startDate": "2026-11-06T12:30:00.000Z",
-    "endDate": "2026-11-06T20:30:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/i4bpbsxn",
-    "coverImage": "/events/w3v-india-house-26-11-06-f3d537be.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-monad-india-community-meetup-devcon-mumbai-26-11-07",
     "name": "Monad India Community Meetup - Devcon Mumbai 26' Edition",
     "description": "Monad India Community Meetup - Devcon Mumbai 26' Edition: Monad community meetup in Mumbai, November 7, 2026, with networking and an activity.",
@@ -4243,20 +4114,6 @@
     "month": "April 2027"
   },
   {
-    "id": "luma-host-evt-evt-yF8RxlUaE6ktQ4u",
-    "name": "Ethereum Community Coworking Day @ Encode Hub",
-    "description": "",
-    "startDate": "2026-11-06T09:00:00.000Z",
-    "endDate": "2026-11-06T18:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://luma.com/auho5m0c",
-    "coverImage": "/events/luma-host-evt-evt-yf8rxluae6ktq4u-1058d270.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-KcyYcaMDMTnddyK",
     "name": "Toronto Finance Leaders Dinner w/ Rillet & Airwallex",
     "description": "",
@@ -4380,19 +4237,6 @@
     "url": "https://lu.ma/zcaxtqsh",
     "coverImage": "/events/luma-evt-bju5tqhex1wkepr-f66e4463.webp",
     "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-devcon-girlies-diwali-party-in-mumbai",
-    "name": "Devcon Girlies Diwali Party in Mumbai",
-    "description": "Devcon Girlies Diwali Party: a women-only Devcon week celebration in Mumbai hosted by Babes Net, SheFi, Dev3Pack and Sol Sisters.",
-    "startDate": "2026-11-06T13:30:00.000Z",
-    "endDate": "2026-11-06T16:00:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/4jt54kqx",
-    "coverImage": "/events/w3v-devcon-girlies-diwali-party-in-mumbai-c2cfe985.webp",
     "month": "November 2026"
   },
   {
@@ -4674,19 +4518,6 @@
     "url": "https://lu.ma/rzk1407q",
     "coverImage": "/events/luma-evt-5fsmatduexjdl8i-1832437b.webp",
     "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-yield-farming-try-step-farming-defi-26-11-06",
-    "name": "Yield Farming? Try Step Farming 🥾 | DeFi Users' Walk",
-    "description": "Yield Farming? Try Step Farming | DeFi Users' Walk: free DeFi walking meetup in Mumbai on 6 November 2026; Devcon 8 ticket required.",
-    "startDate": "2026-11-06T14:00:00.000Z",
-    "endDate": "2026-11-06T14:45:00.000Z",
-    "city": "Mumbai",
-    "country": "IN",
-    "location": "Mumbai, IN",
-    "url": "https://luma.com/zmsks9jh",
-    "coverImage": "/events/w3v-yield-farming-try-step-farming-defi-26-11-06-d40223b6.webp",
     "month": "November 2026"
   },
   {
@@ -5052,20 +4883,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-host-evt-evt-2cAnZH8JAM24HBD",
-    "name": "Chainlink Community Pulse (English) – October Edition",
-    "description": "",
-    "startDate": "2026-11-06T20:00:00.000Z",
-    "endDate": "2026-11-06T21:00:00.000Z",
-    "city": "",
-    "country": "",
-    "location": "TBA",
-    "url": "https://luma.com/cloctpulse",
-    "coverImage": "/events/luma-host-evt-evt-2canzh8jam24hbd-5bff61d9.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-ZMHHGIja0ON2I7A",
     "name": "Understanding DISC: Communicate, Connect & Build Stronger Relationships with Coach Cheryl McDonald",
     "description": "",
@@ -5231,62 +5048,6 @@
     "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317081989/",
     "coverImage": null,
     "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-yF8RxlUaE6ktQ4u",
-    "name": "Ethereum Community Coworking Day @ Encode Hub",
-    "description": "",
-    "startDate": "2026-11-06T09:00:00.000Z",
-    "endDate": "2026-11-06T18:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/auho5m0c",
-    "coverImage": "/events/luma-evt-yf8rxluae6ktq4u-b3989f48.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-16Bzgx8dBou0zzT",
-    "name": "BYBIT VIP AFTER HOURS",
-    "description": "",
-    "startDate": "2026-11-06T16:00:00.000Z",
-    "endDate": "2026-11-06T21:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/1fpg614a",
-    "coverImage": "/events/luma-evt-16bzgx8dbou0zzt-6ab5c1c5.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-ynpyBNFruHUdriF",
-    "name": "SUYE - ART Ordinals BTC Meetup - Ordinal.io - Museum ETA",
-    "description": "",
-    "startDate": "2026-11-06T17:00:00.000Z",
-    "endDate": "2026-11-06T20:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/2cwyujqm",
-    "coverImage": "/events/luma-evt-ynpybnfruhudrif-30b58da4.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-wHcHKHhP8ehAv2n",
-    "name": "Real World Cryptography Paris Meetup 5",
-    "description": "",
-    "startDate": "2026-11-06T18:00:00.000Z",
-    "endDate": "2026-11-06T21:00:00.000Z",
-    "city": "Le Kremlin-Bicêtre",
-    "country": "France",
-    "location": "Le Kremlin-Bicêtre, France",
-    "url": "https://lu.ma/f11wyf7c",
-    "coverImage": "/events/luma-evt-whchkhhp8ehav2n-a8318e69.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {
@@ -6373,20 +6134,6 @@
     "url": "https://www.meetup.com/carpoolcrypto/events/317208919/",
     "coverImage": null,
     "source": "meetup",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-2D6TS6bkkxPw4CY",
-    "name": "Bitcoin Happy Hour @ The Hike",
-    "description": "",
-    "startDate": "2026-11-06T09:00:00.000Z",
-    "endDate": "2026-11-06T15:00:00.000Z",
-    "city": "",
-    "country": "South Korea",
-    "location": "South Korea",
-    "url": "https://lu.ma/yt3km21i",
-    "coverImage": "/events/luma-evt-2d6ts6bkkxpw4cy-b047f70a.webp",
-    "source": "luma",
     "month": "November 2026"
   },
   {

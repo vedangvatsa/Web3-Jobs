@@ -7,28 +7,6 @@
   "failures": [],
   "records": [
     {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "outcome": "recovered",
-      "sourceUrl": "https://ethglobal.com/events/pragma-mumbai",
-      "reason": "The organizer's event page confirms 4 November, correcting the older 5 November side-calendar entry.",
-      "fetchedAt": "2026-09-20T08:54:20.881Z",
-      "characters": 695,
-      "changes": [
-        "description",
-        "descriptionSource",
-        "website",
-        "registrationUrl",
-        "startDate",
-        "endDate",
-        "timezone",
-        "venueName",
-        "location",
-        "postalCode",
-        "approvalRequired",
-        "slug"
-      ]
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "outcome": "recovered",
       "sourceUrl": "https://ethglobal.com/events/mumbai",
@@ -134,23 +112,6 @@
         "sourceVerification",
         "url",
         "website"
-      ]
-    },
-    {
-      "id": "ma-bitcoin-mena",
-      "outcome": "recovered",
-      "sourceUrl": "https://mena.b.tc/event-update",
-      "reason": "The 2026 event has officially been moved to 2027 without precise replacement dates. Publish the actual postponement announcement instead of a fabricated description or new date.",
-      "fetchedAt": "2026-09-20T07:57:02.155Z",
-      "characters": 735,
-      "changes": [
-        "description",
-        "descriptionSource",
-        "website",
-        "registrationUrl",
-        "eventStatus",
-        "registrationAvailability",
-        "slug"
       ]
     }
   ]

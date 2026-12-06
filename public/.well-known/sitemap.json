@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-06T21:06:33.065Z",
+  "generatedAt": "2026-12-06T21:18:17.777Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 4498,
+  "count": 4495,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -2950,12 +2950,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/bitcoinmena",
-      "lastmod": "2026-12-07",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/bitdao",
       "lastmod": "2026-12-06",
       "changefreq": "monthly",
@@ -5682,12 +5676,6 @@
     {
       "url": "https://hashtagweb3.com/crypto-com",
       "lastmod": "2026-12-05",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/crypto-conference-miami-2026",
-      "lastmod": "2026-12-04",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -12851,7 +12839,7 @@
     },
     {
       "url": "https://hashtagweb3.com/keyrock",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-06",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -15085,12 +15073,6 @@
       "url": "https://hashtagweb3.com/monddestpr",
       "lastmod": "2026-12-06",
       "changefreq": "monthly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/money-alpha-360-greater-noida",
-      "lastmod": "2026-12-17",
-      "changefreq": "weekly",
       "priority": 0.6
     },
     {
@@ -18052,7 +18034,7 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/pm507",
+      "url": "https://hashtagweb3.com/pm506",
       "lastmod": "2026-11-16",
       "changefreq": "daily",
       "priority": 0.8
@@ -22894,12 +22876,6 @@
       "priority": 0.7
     },
     {
-      "url": "https://hashtagweb3.com/sywl",
-      "lastmod": "2026-12-03",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/t3-technology-conference-las-vegas",
       "lastmod": "2027-03-22",
       "changefreq": "weekly",
@@ -23880,6 +23856,12 @@
     {
       "url": "https://hashtagweb3.com/tr159",
       "lastmod": "2026-12-05",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/tr160",
+      "lastmod": "2026-12-06",
       "changefreq": "daily",
       "priority": 0.8
     },

@@ -1,11 +1,4 @@
 {
   "checkedAt": "2026-10-19",
-  "events": {
-    "premier-devcon-2026": {
-      "eventSource": "https://devcon.org/en/",
-      "venue": "Jio World Centre",
-      "address": "G Block, Bandra Kurla Complex (BKC), Mumbai, India",
-      "attendance": "Physical four-day conference; general admission has no eligibility criteria. Student discount restrictions do not restrict general admission."
-    }
-  }
+  "events": {}
 }

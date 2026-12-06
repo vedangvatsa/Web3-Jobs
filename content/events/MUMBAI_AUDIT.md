@@ -6,7 +6,6 @@ The audit uses public source snapshots fetched on October 11, 2026 (UTC). Exact 
 
 | Source | Inspected | Published after reconciliation | Excluded |
 | --- | --- | --- | --- |
-| [Devcon calendar](https://luma.com/devcon) | 19 future entries, 1 page | 17 canonical events | 2 date conflicts |
 | [IBW spreadsheet](https://docs.google.com/spreadsheets/d/1NZ09OVlqElsM64oUm-8i1yh_A-U0p39BJECthwHCsLA/view) | All 43 populated event rows, including November 7 and 8 | 31 distinct events across the rows | Multichain Day, Crypto Mondays and CT G.A.Y Party |
 
 Both calendar requests exhausted `has_more` pagination through `fetchLumaCalendarEntries`. All 19 Devcon entries also occur in IBW. All 46 distinct Luma events were fetched from their individual primary pages. The sheet has 31 distinct raw linked URLs and four rows without usable links. Repeated days are mapped by event identity, not imported as separate events.
@@ -28,9 +27,7 @@ The machine-readable report supplies names, IDs, source URLs, before/after dates
 | Event | Primary-source result |
 | --- | --- |
 | Devcon | November 3-6, replacing the catalog's November 7 end date. Date-only because clock times were not verified. |
-| Pragma Mumbai | November 6 according to its primary page, replacing November 4 in the calendar/catalog and November 5 in the sheet. Date-only; `/pragma-mumbai` retained. |
 | ETHGlobal Mumbai | November 5-7; sheet says November 6-8. Sheet Day 1 links to MONEY MAKER, so all ETHGlobal rows map to `/ethglobal1` by identity instead. |
-| MONEY MAKER | November 6, 13:00 to November 7, 01:00 Asia/Kolkata. Existing `/np3wx7v5` retained. |
 | DeFi Security Summit | November 1-2, 10:00-18:00 IST each day. One event; the separately registered November 3 Devcon program is not included. |
 | Unchained Summit | November 5-6 at Courtyard by Marriott Mumbai International Airport. Removed unsupported clock times and consolidated day rows. |
 | EIP Hub | November 3, 21:00 to November 6, 18:00 Asia/Kolkata, following primary structured dates. The span is not a daily session timetable. |

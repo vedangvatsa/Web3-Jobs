@@ -69,52 +69,13 @@
     }
   },
   {
-    "name": "Devcon 2026",
-    "url": "https://devcon.org",
-    "emails": [
-      "support@devcon.org"
-    ],
-    "event": {
-      "id": "premier-devcon-2026",
-      "slug": "devcon",
-      "name": "Devcon 2026",
-      "description": "The Ethereum Foundation's premier gathering for builders, researchers and core protocol contributors, heading to Mumbai.",
-      "startDate": "2026-11-03T09:00:00.000Z",
-      "endDate": "2026-11-06T18:00:00.000Z",
-      "city": "Mumbai",
-      "country": "India",
-      "location": "Mumbai, India",
-      "url": "https://devcon.org",
-      "website": "https://devcon.org",
-      "coverImage": "https://www.devcon.org/assets/images/new-og.jpg",
-      "twitter": null,
-      "source": "curated-premier"
-    }
-  },
-  {
     "name": "Cosmoverse 2026",
     "url": "https://cosmoverse.org",
     "emails": [
       "michael@cosmoverse.org",
       "contact@cosmoverse.org",
       "lucas@cosmoverse.org"
-    ],
-    "event": {
-      "id": "premier-cosmoverse-2026",
-      "slug": "cosmoverse",
-      "name": "Cosmoverse 2026",
-      "description": "The Cosmos and IBC ecosystem's flagship conference bringing appchain teams, validators and interchain founders together in Hong Kong.",
-      "startDate": "2026-11-05T09:00:00.000Z",
-      "endDate": "2026-11-06T18:00:00.000Z",
-      "city": "Hong Kong",
-      "country": "Hong Kong",
-      "location": "Grand Hyatt, Hong Kong",
-      "url": "https://cosmoverse.org",
-      "website": "https://cosmoverse.org",
-      "coverImage": "https://framerusercontent.com/images/Ol6JZHzkoOMo3CwJIvZEouHJO18.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
+    ]
   },
   {
     "name": "Solana Breakpoint 2026",

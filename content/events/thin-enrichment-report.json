@@ -2,17 +2,6 @@
   "applied": true,
   "records": [
     {
-      "id": "ibw-official-pragma-mumbai-11-05",
-      "words": 193,
-      "source": {
-        "url": "https://ethglobal.com/events/pragma-mumbai",
-        "fetchedAt": "2026-09-21T05:12:52.988Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Pragma Mumbai",
-        "sha256": "29adc3c3078ed915db7c2edff92424fb8109fb5ad8a6153c61bdcb16fb499f6f"
-      }
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "words": 230,
       "source": {
@@ -54,17 +43,6 @@
         "method": "reviewed-primary-sources",
         "pageTitle": "Signal Week 2027",
         "sha256": "a5910fd60d2417cbc775d8ac4687a057aa1aee73d2c671086a895e01ba36f028"
-      }
-    },
-    {
-      "id": "premier-devcon-2026",
-      "words": 213,
-      "source": {
-        "url": "https://devcon.org/en/",
-        "fetchedAt": "2026-09-21T05:12:53.000Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Devcon 8 India",
-        "sha256": "34dfa6ca4ad1e1decc33508d9952ec24082a971202152512891c5bad6d213364"
       }
     }
   ]

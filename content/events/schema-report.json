@@ -2343,19 +2343,6 @@
       ]
     },
     {
-      "id": "ma-bitcoin-mena",
-      "name": "Bitcoin Mena",
-      "url": "https://hashtagweb3.com/bitcoin-mena",
-      "eligible": false,
-      "issues": [
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "luma-crypto-pYLG6dXSHjBHqX4",
       "name": "Ecox Network - Block Mondays Dubai",
       "url": "https://hashtagweb3.com/ecox-network-block",
