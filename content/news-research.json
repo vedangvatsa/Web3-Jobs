@@ -250637,7 +250637,31 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T13:45:02.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "articleSlug": "omsbase",
+      "draftProgress": {
+        "id": "5c91174fa5d37cd926e2",
+        "day": "2026-12-06",
+        "articleSlug": "omsbase",
+        "note": "Read Decrypt, Polygon blog and crypto.news; CoinDesk and The Defiant blocked. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+            "outcome": "read"
+          },
+          {
+            "url": "https://polygon.technology/blog/polygon-oms-supports-base",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/polygon-labs-expands-open-money-stack-to-base-for-cross-border-payments/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:13:31.084Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "68428e27c7495863835b": {
       "source": "Decrypt",
