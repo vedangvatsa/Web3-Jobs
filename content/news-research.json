@@ -252504,7 +252504,23 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T14:00:00.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "articleSlug": "lidolend",
+      "draftProgress": {
+        "id": "42289df1418f3b9504d4",
+        "day": "2026-12-06",
+        "articleSlug": "lidolend",
+        "note": "Sources listed are The Block and The Defiant only; neither fetched yet.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:16:15.110Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "dd065d9b494a058d948b": {
       "source": "The Defiant",
