@@ -1879,7 +1879,7 @@
     "sentAt": "2026-12-06T03:42:28.392Z"
   },
   "892e26e3-543d-474d-a16b-ec538ce39cff": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:37:42.406Z",
     "stories": [
       {
@@ -1907,6 +1907,8 @@
         "originalTitle": "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading"
       }
     ],
-    "slotKey": "2026-12-06:afternoon"
+    "slotKey": "2026-12-06:afternoon",
+    "messageId": 156667,
+    "sentAt": "2026-12-06T13:37:56.809Z"
   }
 }

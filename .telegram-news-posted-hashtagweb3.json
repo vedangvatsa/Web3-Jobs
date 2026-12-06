@@ -169,6 +169,9 @@
   "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+  "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -509,6 +512,12 @@
   "Visa reports $25 billion annualized stablecoin settlement run rate in Q4",
   "Early Bitcoin worth $414 million moved this week",
   "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+  "HKMA and Swift test tokenized deposits for cross-border payments",
+  "HKMA and Swift explore tokenized deposits for cross-border payments",
+  "Aave raises collateral borrowing limits for wrapped Bitcoin.",
+  "Aave raises Bitcoin and Ether borrowing limits across V3 and V4",
+  "CFTC Schedules Dec. 15 Roundtable on 24/7 Derivatives Trading",
+  "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -678,5 +687,8 @@
   "fp:autonomous|cftc|debat|discuss|dur|expert|forum|frontier|legal|liability",
   "fp:business|chair|comer|committe|delawar|determin|document|entity|hous|investigat",
   "fp:150|25b|activity|annual|annualiz|card|increas|program|rat|reach",
-  "fp:414m|analyst|believ|earliest|early|ever|initiat|min|miner|mov"
+  "fp:414m|analyst|believ|earliest|early|ever|initiat|min|miner|mov",
+  "fp:bank|between|border|cross|deposit|ensembl|explor|hkma|hong|hsbc",
+  "fp:aav|bas|borrow|cbbtc|collateral|ether|governanc|limit|loan|maximum",
+  "fp:around|can|cftc|clock|comment|dec15|derivativ|examin|follow|on24"
 ]
