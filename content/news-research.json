@@ -249744,11 +249744,21 @@
         "Bitcoin Magazine"
       ],
       "id": "93cba468e582163daa52",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T16:58:47.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "price-chatter",
+      "note": "Read the Decrypt report in full. The story is price analysis of bitcoin's drop below $53,000: technical indicators, EMA levels, RSI, Fibonacci extensions and fund-flow commentary, with no discrete filed event beyond price movement itself.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:36:32.337Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "73e38a7d7e4c25e43dc2": {
       "source": "Cointelegraph",
@@ -498891,6 +498901,18 @@
             }
           ],
           "reviewedAt": "2026-12-06T01:30:45.068Z"
+        },
+        "93cba468e582163daa52": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Decrypt report in full. The story is price analysis of bitcoin's drop below $53,000: technical indicators, EMA levels, RSI, Fibonacci extensions and fund-flow commentary, with no discrete filed event beyond price movement itself.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:36:32.337Z"
         }
       },
       "baselineSlugs": [
@@ -499486,7 +499508,10 @@
         ],
         "total": 92,
         "checkedAt": "2026-12-06T01:15:34.671Z"
-      }
+      },
+      "validationErrors": [
+        "Typecheck failed; no articles may publish on a red tree"
+      ]
     }
   }
 }
