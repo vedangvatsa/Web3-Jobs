@@ -244857,9 +244857,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b4a62e8297cd1fb7ce7b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-06T05:14:43.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "trumpcollateral",
@@ -244883,7 +244883,7 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Rechecked the restored draft against the Decrypt liquidation-range analysis (BRTI 7,832.09, calculated range 9,152-1,506, 74/87 LTV mechanics, Section 5.6), the Unchained 8-K title-transfer story (8.15%, no maturity, UCC-1, Coinbase collar to Sept. 272027), and the Cointelegraph report of the 5M margin-call transfer citing Reuters; all three opened and read, SEC filing URL returns 200, Decrypt attribution trimmed to the cap, draft expanded to 654 words, audits clean for this file, hero image restored.",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
       "sourceChecks": [
         {
           "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
@@ -244892,17 +244892,9 @@
         {
           "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
           "outcome": "read"
-        },
-        {
-          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-          "outcome": "read"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
-          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-06T02:14:33.194Z",
+      "reviewedAt": "2026-12-06T03:53:48.163Z",
       "lastReviewedDay": "2026-12-06"
     },
     "7007584538e5b6e25df9": {
@@ -499840,6 +499832,23 @@
           ],
           "reviewedAt": "2026-12-06T03:53:26.553Z",
           "articleSlug": "satoshisweep"
+        },
+        "b4a62e8297cd1fb7ce7b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:53:48.163Z",
+          "articleSlug": "trumpcollateral"
         }
       },
       "baselineSlugs": [
