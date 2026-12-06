@@ -233769,6 +233769,38 @@
       "attemptId": "ebc8ed82-b5b5-448c-b02b-94f704e8cb3d",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 06-Dec-26 14:22:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQVXOqRkgWpdbrFVuU_cqX8\"}"
+    },
+    {
+      "slug": "cm16",
+      "company": "OKX",
+      "title": "Community Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-06T22:22:37.684Z",
+      "expectedText": "OKX is hiring Community Manager: https://hashtagweb3.com/cm16/bsky",
+      "snapshot": {
+        "id": "8214022003",
+        "title": "Community Manager",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8214022003",
+        "date": "2026-11-25T05:35:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Poland (Remote); Sliema, Malta",
+        "department": "Global Commercial Center",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm16"
+      },
+      "payload": {
+        "text": "OKX is hiring Community Manager: https://hashtagweb3.com/cm16/bsky",
+        "linkUrl": "https://hashtagweb3.com/cm16/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cm16.png?v=8",
+        "company": "OKX",
+        "title": "Community Manager",
+        "description": "Join OKX as Community Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "5debb623-3921-462e-aced-9fa0dee54f40",
+      "verification": "creating"
     }
   ]
 }
