@@ -253399,9 +253399,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "2c21da92de0dc5a64a90",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T17:30:00.000Z",
       "lastSeenAt": "2026-12-06T01:15:34.671Z",
       "articleSlug": "nairobimininglab",
@@ -253419,7 +253419,25 @@
         "updatedAt": "2026-12-06T04:45:46.339Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Bitcoin Magazine's Dec. 4 launch report, StartupNews Africa's independent account, and crypto.news's field-testing and Stratum V2 coverage; all three opened and read. Drafted nairobimininglab with self-hosted Wikimedia Gigiri Nairobi hero (226KB); word count 674; quality and formatting audits clean; all three distinct external links return HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+          "outcome": "read"
+        },
+        {
+          "url": "https://startupnews.africa/2026/12/04/nairobi-open-bitcoin-mining-lab-gridless/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/nairobi-bitcoin-mining-lab/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:47:47.085Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "32b4a7284301482cc7fd": {
       "source": "The Defiant",
@@ -500668,6 +500686,27 @@
           ],
           "reviewedAt": "2026-12-06T04:45:24.621Z",
           "articleSlug": "cloudflarepq"
+        },
+        "2c21da92de0dc5a64a90": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine's Dec. 4 launch report, StartupNews Africa's independent account, and crypto.news's field-testing and Stratum V2 coverage; all three opened and read. Drafted nairobimininglab with self-hosted Wikimedia Gigiri Nairobi hero (226KB); word count 674; quality and formatting audits clean; all three distinct external links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+              "outcome": "read"
+            },
+            {
+              "url": "https://startupnews.africa/2026/12/04/nairobi-open-bitcoin-mining-lab-gridless/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/nairobi-bitcoin-mining-lab/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:47:47.085Z",
+          "articleSlug": "nairobimininglab"
         }
       },
       "baselineSlugs": [
