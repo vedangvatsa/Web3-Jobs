@@ -252660,11 +252660,34 @@
       ],
       "alsoCoveredBy": [],
       "id": "dd065d9b494a058d948b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T13:26:07.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Read the Unchained report of Rune Christensen's Dec 3 resignation from the Sky Frontier Foundation board. CoinDesk returned HTTP 429 and The Defiant returned HTTP 403, so a second independent source could not be opened.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/people/rune-christensen-says-he-s-leaving-sky-frontier-foundation-board",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:34:53.348Z",
+      "retrySearches": [
+        "Find a second independent report of Rune Christensen leaving the Sky Frontier Foundation board on Dec 3 2026, readable without login",
+        "Retry the CoinDesk article after its 429 rate limit clears"
+      ],
+      "lastReviewedDay": "2026-12-06",
+      "nextReviewDate": "2026-12-07"
     },
     "3be8c6cd7aa8c529d1d4": {
       "source": "The Defiant",
@@ -500389,6 +500412,30 @@
           "retrySearches": [
             "Find a readable independent report on Lido's Dec 3 2026 lending launch with stolen-funds collateral checks, or a Lido primary announcement",
             "Retry The Block and The Defiant URLs after any Retry-After window"
+          ]
+        },
+        "dd065d9b494a058d948b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Unchained report of Rune Christensen's Dec 3 resignation from the Sky Frontier Foundation board. CoinDesk returned HTTP 429 and The Defiant returned HTTP 403, so a second independent source could not be opened.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/people/rune-christensen-says-he-s-leaving-sky-frontier-foundation-board",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:34:53.348Z",
+          "retrySearches": [
+            "Find a second independent report of Rune Christensen leaving the Sky Frontier Foundation board on Dec 3 2026, readable without login",
+            "Retry the CoinDesk article after its 429 rate limit clears"
           ]
         }
       },
