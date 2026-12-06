@@ -252519,7 +252519,31 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T15:04:08.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "articleSlug": "cloudflarepq",
+      "draftProgress": {
+        "id": "bb28ffdd90c950cdb7ba",
+        "day": "2026-12-06",
+        "articleSlug": "cloudflarepq",
+        "note": "Read Cloudflare Project Quantum Leap blog (Dec 3) and OnchainBeat independent report; The Defiant URL Cloudflare-challenged. Draft and image needed.",
+        "sourceChecks": [
+          {
+            "url": "https://blog.cloudflare.com/project-quantum-leap",
+            "outcome": "read"
+          },
+          {
+            "url": "https://onchainbeat.com/news/2026/12/cloudflare-moves-full-post-quantum-switch-up-to-2027/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/frontier/markets/cloudflare-moves-full-post-quantum-deadline-up-to-2027",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-06T04:42:49.568Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "32a3aee3dfc168761c0c": {
       "source": "The Defiant",
