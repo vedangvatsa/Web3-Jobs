@@ -256093,6 +256093,36 @@
       "attemptId": "ab8f136a-5dd9-4213-8a34-4cbbd2c3c50f",
       "verification": "verified",
       "postId": "691827047618629_1168059642467936"
+    },
+    {
+      "slug": "ops194",
+      "company": "Bybit",
+      "title": "User Operations Lead",
+      "platform": "x",
+      "postedAt": "2026-12-06T13:34:18.986Z",
+      "expectedText": "Bybit is hiring User Operations Lead\n\nhttps://hashtagweb3.com/ops194/x",
+      "snapshot": {
+        "id": "5034315101",
+        "title": "User Operations Lead",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034315101",
+        "date": "2026-11-20T02:24:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Marketing Ops",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops194"
+      },
+      "payload": {
+        "text": "Bybit is hiring User Operations Lead\n\nhttps://hashtagweb3.com/ops194/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "c64840bb-5b2d-4a78-b4db-056e8b406f16",
+      "verification": "creating"
     }
   ]
 }
