@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-06T14:08:24.993Z",
+  "generatedAt": "2026-12-06T16:14:28.114Z",
   "items": [
+    {
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "pubDate": "Sun, 06 Dec 2026 16:01:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ethereum Foundation Issues Security Warning on BN254 Curve",
+      "link": "https://blockchain.news/news/ethereum-foundation-bn254-security-warning",
+      "pubDate": "Sun, 06 Dec 2026 15:52:41 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The Ethereum Foundation warns that the BN254 curve, used in Tornado Cash and other SNARK systems, is insecure against classical attacks. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "source": "Decrypt"
+    },
     {
       "title": "France’s DeFi liability proposal could leave platforms paying",
       "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -306,14 +330,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "x402 Protocol Introduced for HTTP Payments in AI and API Services",
-      "link": "https://blockchain.news/news/x402-http-payment-protocol",
-      "pubDate": "Fri, 04 Dec 2026 16:22:22 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "x402, an open payment protocol by Coinbase, enables programmatic payments for APIs and AI services using the HTTP 402 status code. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
       "pubDate": "Fri, 04 Dec 2026 16:16:47 +0000",
@@ -559,14 +575,6 @@
       "pubDate": "Wed, 02 Dec 2026 21:16:04 +0000",
       "creator": "Staff",
       "contentSnippet": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechani...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-      "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-      "pubDate": "Wed, 02 Dec 2026 18:36:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the proc...",
       "source": "Decrypt"
     },
     {
