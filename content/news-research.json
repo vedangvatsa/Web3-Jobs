@@ -253768,11 +253768,25 @@
         "Unchained"
       ],
       "id": "b77e9ea2441877f10671",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T19:40:40.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "opinion",
+      "note": "The candidate is an Aptos CEO remark ranking AI above quantum as a crypto threat, not a concrete event (launch, vote, ruling, filing, hack, raise, upgrade). Read Unchained's Dec. 4 analysis 'Is AI a Bigger Threat to Crypto Than Quantum?', which is commentary building on prior Zcash/HAWK/lattice findings rather than a new Aptos development. The Block URL returned HTTP 403/Cloudflare challenge and could not be opened.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/is-ai-a-bigger-threat-to-crypto-than-quantum/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:48:37.352Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "b41cb9d5b2c9758c6c10": {
       "source": "Unchained",
@@ -500707,6 +500721,22 @@
           ],
           "reviewedAt": "2026-12-06T04:47:47.085Z",
           "articleSlug": "nairobimininglab"
+        },
+        "b77e9ea2441877f10671": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "The candidate is an Aptos CEO remark ranking AI above quantum as a crypto threat, not a concrete event (launch, vote, ruling, filing, hack, raise, upgrade). Read Unchained's Dec. 4 analysis 'Is AI a Bigger Threat to Crypto Than Quantum?', which is commentary building on prior Zcash/HAWK/lattice findings rather than a new Aptos development. The Block URL returned HTTP 403/Cloudflare challenge and could not be opened.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/is-ai-a-bigger-threat-to-crypto-than-quantum/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:48:37.352Z"
         }
       },
       "baselineSlugs": [
