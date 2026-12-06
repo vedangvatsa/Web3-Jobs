@@ -1877,5 +1877,36 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 156664,
     "sentAt": "2026-12-06T03:42:28.392Z"
+  },
+  "892e26e3-543d-474d-a16b-ec538ce39cff": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:37:42.406Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "HKMA and Swift test tokenized deposits for cross-border payments",
+        "summary": "Banks including HSBC will link tokenized deposits between Swift's network and Hong Kong's Project Ensemble initiative.",
+        "link": "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "HKMA and Swift explore tokenized deposits for cross-border payments"
+      },
+      {
+        "index": -1,
+        "headline": "Aave raises collateral borrowing limits for wrapped Bitcoin.",
+        "summary": "Governance Proposal 536 raised maximum loan-to-value ratios for WBTC and cbBTC to 81% based on risk data.",
+        "link": "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aave raises Bitcoin and Ether borrowing limits across V3 and V4"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Schedules Dec. 15 Roundtable on 24/7 Derivatives Trading",
+        "summary": "Regulators will examine if derivatives markets can operate around the clock following a prior public comment period.",
+        "link": "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading"
+      }
+    ],
+    "slotKey": "2026-12-06:afternoon"
   }
 }
