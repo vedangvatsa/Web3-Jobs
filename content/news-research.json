@@ -242422,11 +242422,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "96b24fab4e0875ea21a0",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T08:40:02.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "85d76f2fe3c061ea8ab5": {
       "source": "Cointelegraph",
@@ -242443,11 +242449,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "85d76f2fe3c061ea8ab5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T05:46:06.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "7278c7fee44f9404cfeb": {
       "source": "Crypto Briefing",
@@ -242641,7 +242653,7 @@
         "The Defiant"
       ],
       "id": "609b79b07b7e0dcce202",
-      "status": "ready",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T06:10:19.000Z",
@@ -242670,20 +242682,12 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [
-        {
-          "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
-          "outcome": "read"
-        },
-        {
-          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-06T03:52:55.442Z",
-      "lastReviewedDay": "2026-12-06"
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "lastReviewedDay": "2026-12-06",
+      "automatic": true
     },
     "e2281934b42e88bfe0af": {
       "source": "CoinDesk",
@@ -243196,11 +243200,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "08f5d6b24a89fe8859ed",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T07:30:13.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "aa47b1fd72ad9dd23a50": {
       "source": "BeInCrypto",
@@ -244603,11 +244613,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "894310aa834f25c3b448",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T09:25:48.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "bb6eed2e9428cd4c4fce": {
       "source": "The Defiant",
@@ -244659,7 +244675,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb6eed2e9428cd4c4fce",
-      "status": "ready",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T07:49:09.000Z",
@@ -244684,20 +244700,12 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [
-        {
-          "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-06T03:52:55.442Z",
-      "lastReviewedDay": "2026-12-06"
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "lastReviewedDay": "2026-12-06",
+      "automatic": true
     },
     "1c427e2a23f93dc9cc2d": {
       "source": "CoinDesk",
@@ -244759,11 +244767,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "52f89411af7cfbc1bd0e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T06:46:21.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "308280bc8ecedfbda472": {
       "source": "The Defiant",
@@ -244857,7 +244871,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b4a62e8297cd1fb7ce7b",
-      "status": "ready",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T05:14:43.000Z",
@@ -244882,20 +244896,12 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [
-        {
-          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-          "outcome": "read"
-        },
-        {
-          "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-06T03:53:48.163Z",
-      "lastReviewedDay": "2026-12-06"
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "lastReviewedDay": "2026-12-06",
+      "automatic": true
     },
     "7007584538e5b6e25df9": {
       "source": "CryptoSlate",
@@ -245687,11 +245693,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "440a9a1733ebf4cefc9a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T09:20:35.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "a86a45407c9fd1c5aaa4": {
       "source": "Crypto Briefing",
@@ -245708,11 +245720,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a86a45407c9fd1c5aaa4",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T09:15:24.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "a21ee1db1e689b55074f": {
       "source": "BeInCrypto",
@@ -245801,7 +245819,7 @@
         "The Defiant"
       ],
       "id": "742185f7496efc870df6",
-      "status": "ready",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T08:56:27.000Z",
@@ -245826,20 +245844,12 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [
-        {
-          "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-06T03:53:26.553Z",
-      "lastReviewedDay": "2026-12-06"
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "lastReviewedDay": "2026-12-06",
+      "automatic": true
     },
     "8cefcdad1b36ce2c0a63": {
       "source": "The Defiant",
@@ -245903,11 +245913,17 @@
         "The Defiant"
       ],
       "id": "b8744fd2c589202e974e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T08:29:09.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "68dc7ecfb7bb658470bd": {
       "source": "Chainwire",
@@ -245924,11 +245940,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "68dc7ecfb7bb658470bd",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T08:00:07.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "6dcb80674e47d29af604": {
       "source": "BeInCrypto",
@@ -245985,11 +246007,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "91c17215457c48d1cac8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T07:31:50.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "7543109c23ce3d252c32": {
       "source": "Crypto Briefing",
@@ -246011,11 +246039,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "7543109c23ce3d252c32",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T05:02:27.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "557e9d42af7296c59ece": {
       "source": "CryptoSlate",
@@ -246032,11 +246066,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "557e9d42af7296c59ece",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T04:50:17.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "59a2b010f65be7cb6b28": {
       "source": "Crypto Briefing",
@@ -246053,11 +246093,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "59a2b010f65be7cb6b28",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T04:34:44.000Z",
-      "lastSeenAt": "2026-12-03T09:45:54.285Z"
+      "lastSeenAt": "2026-12-03T09:45:54.285Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "ef7da24a77023dcb71db": {
       "source": "Crypto Briefing",
@@ -248755,7 +248801,7 @@
         "The Block"
       ],
       "id": "251656c22356440c521a",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T22:10:02.000Z",
@@ -248986,7 +249032,7 @@
         "Unchained"
       ],
       "id": "ccca600bba5d740d85cc",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T16:30:00.000Z",
@@ -249487,7 +249533,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "8ab9f32f5e38c1a25d4e",
-      "status": "rejected",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-07T03:40:33.000Z",
@@ -249502,8 +249548,7 @@
       ],
       "reviewedAt": "2026-12-06T04:10:46.590Z",
       "duplicateOf": "metaplanetpolicy",
-      "lastReviewedDay": "2026-12-06",
-      "mergedInto": "609b79b07b7e0dcce202"
+      "lastReviewedDay": "2026-12-06"
     },
     "7aa4bac2fdb4faf45e01": {
       "source": "BeInCrypto",
@@ -249740,7 +249785,7 @@
         "The Defiant"
       ],
       "id": "30921026eedf1a9743a7",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T21:42:27.000Z",
@@ -250609,7 +250654,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2fe5f4ba0477fe8f190c",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T14:42:17.000Z",
@@ -250683,7 +250728,7 @@
         "The Defiant"
       ],
       "id": "5c91174fa5d37cd926e2",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T13:45:02.000Z",
@@ -250906,11 +250951,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a7eb802ec1a3222b6cc1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T12:00:02.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "cee0c0bc396f511d2d18": {
       "source": "CoinDesk",
@@ -250970,11 +251021,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "9c9f578d0ea33f4930da",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T11:15:22.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "6b141eb4f1363470e5d7": {
       "source": "The Defiant",
@@ -250991,11 +251048,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "6b141eb4f1363470e5d7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T11:03:13.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "55c5148dfd67ae3cc328": {
       "source": "The Defiant",
@@ -251012,11 +251075,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "55c5148dfd67ae3cc328",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:51:46.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "f9d2ebe04a3c19bea5de": {
       "source": "The Defiant",
@@ -251033,11 +251102,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f9d2ebe04a3c19bea5de",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:21:57.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "7aa70b07c062530e89b1": {
       "source": "Decrypt",
@@ -251061,11 +251136,17 @@
         "Unchained"
       ],
       "id": "7aa70b07c062530e89b1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:12:22.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "68356597e843c0414653": {
       "source": "The Block",
@@ -251089,11 +251170,17 @@
         "Bitcoin Magazine"
       ],
       "id": "68356597e843c0414653",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T09:55:28.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "97ecf4a0661b4a2972bb": {
       "source": "Crypto Briefing",
@@ -251230,7 +251317,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "ba89e557039f3cf4dc0b",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-07T03:25:00.000Z",
@@ -252194,7 +252281,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "10f2cf6559c8f938fe01",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T17:50:08.000Z",
@@ -252280,7 +252367,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "05df1dc19b2b4379eaba",
-      "status": "rejected",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T17:31:26.000Z",
@@ -252295,7 +252382,6 @@
       ],
       "reviewedAt": "2026-12-06T04:42:10.401Z",
       "duplicateOf": "starknetvault",
-      "mergedInto": "ccca600bba5d740d85cc",
       "lastReviewedDay": "2026-12-06"
     },
     "313f6d4f4ca3d2f11205": {
@@ -252531,7 +252617,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb28ffdd90c950cdb7ba",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T15:04:08.000Z",
@@ -252875,11 +252961,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "10f94b070196a63f97ac",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T12:00:00.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "f2954da589979fba4494": {
       "source": "CoinDesk",
@@ -252932,11 +253024,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "369905493964c83e5a01",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:54:40.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "fb4c2c97828dc8a39f21": {
       "source": "Unchained",
@@ -252953,11 +253051,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "fb4c2c97828dc8a39f21",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:15:40.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "02b908211207effb2592": {
       "source": "Chainwire",
@@ -252974,11 +253078,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "02b908211207effb2592",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T10:00:16.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-06"
     },
     "8c89e5db26ab7a0b84a8": {
       "source": "Decrypt",
@@ -253415,7 +253525,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2c21da92de0dc5a64a90",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
       "attempts": 1,
       "expiresAt": "2026-12-07T17:30:00.000Z",
@@ -254704,7 +254814,7 @@
         "Bankless"
       ],
       "id": "36359d32821cc1babe23",
-      "status": "rejected",
+      "status": "pending",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
       "attempts": 2,
       "expiresAt": "2026-12-07T10:54:21.000Z",
@@ -254719,8 +254829,7 @@
       ],
       "reviewedAt": "2026-12-06T04:10:46.589Z",
       "duplicateOf": "corepqc",
-      "lastReviewedDay": "2026-12-06",
-      "mergedInto": "30921026eedf1a9743a7"
+      "lastReviewedDay": "2026-12-06"
     },
     "39778ca3eb235548f8af": {
       "source": "BeInCrypto",
@@ -500265,108 +500374,6 @@
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
         },
-        "609b79b07b7e0dcce202": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
-              "outcome": "read"
-            },
-            {
-              "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:52:55.442Z",
-          "articleSlug": "metaplanetpolicy"
-        },
-        "bb6eed2e9428cd4c4fce": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:52:55.442Z",
-          "articleSlug": "solanaquantum"
-        },
-        "742185f7496efc870df6": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:53:26.553Z",
-          "articleSlug": "satoshisweep"
-        },
-        "b4a62e8297cd1fb7ce7b": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-              "outcome": "read"
-            },
-            {
-              "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:53:48.163Z",
-          "articleSlug": "trumpcollateral"
-        },
-        "ccca600bba5d740d85cc": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent Dec. 3 report (four design rules, 45-day testnet, 93.52% October poll, hard cap without figure) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:54:15.734Z",
-          "articleSlug": "starknetvault"
-        },
-        "30921026eedf1a9743a7": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-reviewed the restored draft against the editorial guide: re-read Bitcoin Magazine's Dec. 3 report (nine-developer statement, signers, end-of-January 2027 proposals, BIP-360/361 context, no concrete attacks) and Crypto Briefing's Dec. 3 report (Corallo statement, Script support and new output type, Dec. 2 US government findings) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [
-            {
-              "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T03:54:34.872Z",
-          "articleSlug": "corepqc"
-        },
         "5b63ae03cda1f00ff111": {
           "status": "deferred",
           "reason": "source-blocked",
@@ -500409,34 +500416,6 @@
             "Retry the BeInCrypto and CoinDesk URLs after any Retry-After time, within the existing verification window"
           ]
         },
-        "36359d32821cc1babe23": {
-          "status": "rejected",
-          "reason": "duplicate",
-          "note": "Reopened Decrypt's Morning Minute report: same Dec. 3 joint statement by the nine Bitcoin Core developers (post-quantum signatures as top priority, proposals by end of January 2027) already covered by content/articles/corepqc.md; no new development in this lead.",
-          "sourceChecks": [
-            {
-              "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:10:46.589Z",
-          "duplicateOf": "corepqc",
-          "mergedInto": "30921026eedf1a9743a7"
-        },
-        "8ab9f32f5e38c1a25d4e": {
-          "status": "rejected",
-          "reason": "duplicate",
-          "note": "Opened and read Crypto Briefing's report of the same Dec. 4 Metaplanet capital-allocation revision (staged sales up to 15 percent of group holdings, 100,000 BTC end-2026 target withdrawn) that content/articles/metaplanetpolicy.md already covers with the company policy notice PDF.",
-          "sourceChecks": [
-            {
-              "url": "https://cryptobriefing.com/metaplanet-may-sell-15-percent-bitcoin/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:10:46.590Z",
-          "duplicateOf": "metaplanetpolicy",
-          "mergedInto": "609b79b07b7e0dcce202"
-        },
         "cee0c0bc396f511d2d18": {
           "status": "rejected",
           "reason": "price-chatter",
@@ -500461,27 +500440,6 @@
           ],
           "reviewedAt": "2026-12-06T04:10:46.590Z"
         },
-        "2fe5f4ba0477fe8f190c": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Opened/read Unchained Dec 4 report and Crypto Briefing Dec 4 report of ACDE #250 (Dec 3): all six execution clients backed removing FOCIL/EIP-7805 from Hegotá; co-champions Thiery and Song withdrew; formal sign-off at consensus call Dec 17; package centers on EIP-8141 Frame Transactions. No existing article covers this event.",
-          "sourceChecks": [
-            {
-              "url": "https://unchainedcrypto.com/ethereum-developers-shelve-censorship-resistance-feature-as-post-quantum-work-takes-over/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cryptobriefing.com/ethereum-teams-back-removing-focil-hegota/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://eipsinsight.com/calls/acde/250",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:10:46.590Z",
-          "articleSlug": "focildrop"
-        },
         "a7491e3017db84e236b8": {
           "status": "rejected",
           "reason": "price-chatter",
@@ -500493,81 +500451,6 @@
             }
           ],
           "reviewedAt": "2026-12-06T04:14:16.110Z"
-        },
-        "5c91174fa5d37cd926e2": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Polygon's Dec. 3 announcement, Decrypt and crypto.news; verified the Base rollout, the five stack components, the DefiLlama stablecoin figure as cited by both outlets, Boiron and Base growth quotes, and the Coinme licence counts. CoinDesk 429 and The Defiant 403 were not needed. Draft omsbase.md passes quality and formatting audits; hero image downloaded, compressed to 173KB; all four outbound links return 200.",
-          "sourceChecks": [
-            {
-              "url": "https://polygon.technology/blog/polygon-oms-supports-base",
-              "outcome": "read"
-            },
-            {
-              "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-              "outcome": "read"
-            },
-            {
-              "url": "https://crypto.news/polygon-labs-expands-open-money-stack-to-base-for-cross-border-payments/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-              "outcome": "blocked"
-            },
-            {
-              "url": "https://thedefiant.io/converge/tradfi-and-fintech/polygon-extends-bank-to-stablecoin-payment-stack-to-base",
-              "outcome": "blocked"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:20:00.701Z",
-          "articleSlug": "omsbase"
-        },
-        "ba89e557039f3cf4dc0b": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Bitcoin Magazine, heise online and Cybernews in full; NYT primary and The Block returned 403. Verified the reported pause request, the FT confirmation, the Whitehouse quote, the RSA-2048 detail, the briefed-company list, bitcoin's secp256k1 exposure and Cloudflare's 2027 deadline across the three readable outlets. Draft nsapause.md passes quality and formatting audits; hero image compressed to 270KB; all four outbound links return 200.",
-          "sourceChecks": [
-            {
-              "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-              "outcome": "blocked"
-            },
-            {
-              "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-              "outcome": "blocked"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:24:13.286Z",
-          "articleSlug": "nsapause"
-        },
-        "251656c22356440c521a": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Cointelegraph and the Korea Times on Kim Hyoung-nyon's Dec 3 resignation; both confirm the reasons, the 13.1% stake, the three postponements and the March 31 2027 swap date. Draft passed quality and formatting audits at 674 words, both links return 200, hero image self-hosted and compressed to 332KB.",
-          "sourceChecks": [
-            {
-              "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261203/dunamu-vice-chairman-quits-as-regulatory-hurdles-mount-over-naver-merger",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:34:20.204Z",
-          "articleSlug": "upbitresign"
         },
         "42289df1418f3b9504d4": {
           "status": "deferred",
@@ -500633,31 +500516,6 @@
             "Retry the CoinDesk article after its 429 rate limit clears"
           ]
         },
-        "10f2cf6559c8f938fe01": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read CFTC primary press release 9333-26 on the Dec. 3 NPRM, CNBC's report on marketing and incentive provisions with the Kalshi statement, and InGame's account of the rule text; BeInCrypto remains Cloudflare-challenged. Drafted kalshimarketing with self-hosted Wikimedia CFTC headquarters hero (284KB); word count 813; quality and formatting audits clean for this file; all three distinct external links return HTTP 200.",
-          "sourceChecks": [
-            {
-              "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.ingame.com/cftc-marketing-rules",
-              "outcome": "read"
-            },
-            {
-              "url": "https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/",
-              "outcome": "blocked"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:41:07.231Z",
-          "articleSlug": "kalshimarketing"
-        },
         "43f56bb16300ab940f4a": {
           "status": "rejected",
           "reason": "out-of-scope",
@@ -500669,74 +500527,6 @@
             }
           ],
           "reviewedAt": "2026-12-06T04:41:34.091Z"
-        },
-        "05df1dc19b2b4379eaba": {
-          "status": "rejected",
-          "reason": "duplicate",
-          "note": "The Defiant item covers the same Dec. 3 StarkWare Starknet L1 announcement already reported in content/articles/starknetvault.md (testnet target within 45 days, Q1 2027 mainnet). The Defiant page itself returned a Cloudflare challenge to WebFetch and curl; corroboration from Unchained, Onchainbeat and CoinStats search excerpts confirms the same event, which is already published as starknetvault.",
-          "sourceChecks": [
-            {
-              "url": "https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain",
-              "outcome": "blocked"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:42:10.401Z",
-          "duplicateOf": "starknetvault",
-          "mergedInto": "ccca600bba5d740d85cc"
-        },
-        "bb28ffdd90c950cdb7ba": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Cloudflare's Dec. 3 Project Quantum Leap post (primary), OnchainBeat's independent report, and PostQuantum.com's detailed analysis of the 2029-to-2027 schedule change; The Defiant URL returned a Cloudflare challenge. Drafted cloudflarepq with self-hosted Wikimedia Cloudflare office hero (279KB); word count 720; quality and formatting audits clean; all five distinct outbound links return HTTP 200 (NSA joint-statement URL omitted after it returned 403; quotes attributed via the Cloudflare post).",
-          "sourceChecks": [
-            {
-              "url": "https://blog.cloudflare.com/project-quantum-leap",
-              "outcome": "read"
-            },
-            {
-              "url": "https://onchainbeat.com/news/2026/12/cloudflare-moves-full-post-quantum-switch-up-to-2027/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://blog.cloudflare.com/post-quantum-roadmap/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://thedefiant.io/frontier/markets/cloudflare-moves-full-post-quantum-deadline-up-to-2027",
-              "outcome": "blocked"
-            },
-            {
-              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
-              "outcome": "blocked"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:45:24.621Z",
-          "articleSlug": "cloudflarepq"
-        },
-        "2c21da92de0dc5a64a90": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Bitcoin Magazine's Dec. 4 launch report, StartupNews Africa's independent account, and crypto.news's field-testing and Stratum V2 coverage; all three opened and read. Drafted nairobimininglab with self-hosted Wikimedia Gigiri Nairobi hero (226KB); word count 674; quality and formatting audits clean; all three distinct external links return HTTP 200.",
-          "sourceChecks": [
-            {
-              "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-              "outcome": "read"
-            },
-            {
-              "url": "https://startupnews.africa/2026/12/04/nairobi-open-bitcoin-mining-lab-gridless/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://crypto.news/nairobi-bitcoin-mining-lab/",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-06T04:47:47.085Z",
-          "articleSlug": "nairobimininglab"
         },
         "b77e9ea2441877f10671": {
           "status": "rejected",
@@ -500753,6 +500543,230 @@
             }
           ],
           "reviewedAt": "2026-12-06T04:48:37.352Z"
+        },
+        "96b24fab4e0875ea21a0": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "85d76f2fe3c061ea8ab5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "609b79b07b7e0dcce202": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "08f5d6b24a89fe8859ed": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "894310aa834f25c3b448": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "bb6eed2e9428cd4c4fce": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "52f89411af7cfbc1bd0e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "b4a62e8297cd1fb7ce7b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "440a9a1733ebf4cefc9a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "a86a45407c9fd1c5aaa4": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "742185f7496efc870df6": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "b8744fd2c589202e974e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "68dc7ecfb7bb658470bd": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "91c17215457c48d1cac8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "7543109c23ce3d252c32": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "557e9d42af7296c59ece": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "59a2b010f65be7cb6b28": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "a7eb802ec1a3222b6cc1": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "9c9f578d0ea33f4930da": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "6b141eb4f1363470e5d7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "55c5148dfd67ae3cc328": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "f9d2ebe04a3c19bea5de": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "7aa70b07c062530e89b1": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "68356597e843c0414653": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "10f94b070196a63f97ac": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "369905493964c83e5a01": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "fb4c2c97828dc8a39f21": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
+        },
+        "02b908211207effb2592": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T12:07:57.030Z",
+          "automatic": true
         }
       },
       "baselineSlugs": [
@@ -501348,12 +501362,7 @@
         ],
         "total": 92,
         "checkedAt": "2026-12-06T01:15:34.671Z"
-      },
-      "validationErrors": [
-        "nsapause.md: under 600 words",
-        "Typecheck failed; no articles may publish on a red tree",
-        "Source link HTTP 403: https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
-      ]
+      }
     }
   }
 }
