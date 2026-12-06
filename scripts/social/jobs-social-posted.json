@@ -256154,6 +256154,38 @@
       "attemptId": "461355c2-28c5-4b99-a55a-3799b918dd24",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 06-Dec-26 05:34:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AW-TNb_CPJ7AuffFOWgFNZs\"}"
+    },
+    {
+      "slug": "ops194",
+      "company": "Bybit",
+      "title": "User Operations Lead",
+      "platform": "bluesky",
+      "postedAt": "2026-12-06T13:34:18.986Z",
+      "expectedText": "Bybit is hiring User Operations Lead: https://hashtagweb3.com/ops194/bsky",
+      "snapshot": {
+        "id": "5034315101",
+        "title": "User Operations Lead",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034315101",
+        "date": "2026-11-20T02:24:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Marketing Ops",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops194"
+      },
+      "payload": {
+        "text": "Bybit is hiring User Operations Lead: https://hashtagweb3.com/ops194/bsky",
+        "linkUrl": "https://hashtagweb3.com/ops194/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/ops194.png?v=8",
+        "company": "Bybit",
+        "title": "User Operations Lead",
+        "description": "Join Bybit as User Operations Lead. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "75bade46-27f8-49ca-a78e-b815cf997f71",
+      "verification": "creating"
     }
   ]
 }
