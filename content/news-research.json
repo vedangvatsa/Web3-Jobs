@@ -252515,9 +252515,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb28ffdd90c950cdb7ba",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T15:04:08.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "cloudflarepq",
@@ -252543,7 +252543,37 @@
         "updatedAt": "2026-12-06T04:42:49.568Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cloudflare's Dec. 3 Project Quantum Leap post (primary), OnchainBeat's independent report, and PostQuantum.com's detailed analysis of the 2029-to-2027 schedule change; The Defiant URL returned a Cloudflare challenge. Drafted cloudflarepq with self-hosted Wikimedia Cloudflare office hero (279KB); word count 720; quality and formatting audits clean; all five distinct outbound links return HTTP 200 (NSA joint-statement URL omitted after it returned 403; quotes attributed via the Cloudflare post).",
+      "sourceChecks": [
+        {
+          "url": "https://blog.cloudflare.com/project-quantum-leap",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/cloudflare-moves-full-post-quantum-switch-up-to-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://blog.cloudflare.com/post-quantum-roadmap/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/markets/cloudflare-moves-full-post-quantum-deadline-up-to-2027",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:45:24.621Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "32a3aee3dfc168761c0c": {
       "source": "The Defiant",
@@ -500589,6 +500619,39 @@
           "reviewedAt": "2026-12-06T04:42:10.401Z",
           "duplicateOf": "starknetvault",
           "mergedInto": "ccca600bba5d740d85cc"
+        },
+        "bb28ffdd90c950cdb7ba": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cloudflare's Dec. 3 Project Quantum Leap post (primary), OnchainBeat's independent report, and PostQuantum.com's detailed analysis of the 2029-to-2027 schedule change; The Defiant URL returned a Cloudflare challenge. Drafted cloudflarepq with self-hosted Wikimedia Cloudflare office hero (279KB); word count 720; quality and formatting audits clean; all five distinct outbound links return HTTP 200 (NSA joint-statement URL omitted after it returned 403; quotes attributed via the Cloudflare post).",
+          "sourceChecks": [
+            {
+              "url": "https://blog.cloudflare.com/project-quantum-leap",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/cloudflare-moves-full-post-quantum-switch-up-to-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blog.cloudflare.com/post-quantum-roadmap/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/markets/cloudflare-moves-full-post-quantum-deadline-up-to-2027",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:45:24.621Z",
+          "articleSlug": "cloudflarepq"
         }
       },
       "baselineSlugs": [
