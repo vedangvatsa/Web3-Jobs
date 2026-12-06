@@ -164395,5 +164395,284 @@
     "company": "BNB Chain",
     "title": "Events Manager",
     "newSlug": "mgr329"
+  },
+  "cmp180": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+    "newSlug": "cmp236"
+  },
+  "cmp179": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp235"
+  },
+  "cmp235": {
+    "id": "8447266",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266",
+    "company": "Robinhood",
+    "title": "Chief Compliance Officer, RH Lithuania"
+  },
+  "pm456": {
+    "id": "4009568201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009568201",
+    "company": "dtcpay",
+    "title": "Senior Product Manager (Payment Network/Channel Integration)"
+  },
+  "ren": {
+    "id": "8357043",
+    "link": "https://stripe.com/jobs/search?gh_jid=8357043",
+    "company": "Stripe",
+    "title": "Head of Renewals, EMEA & APAC"
+  },
+  "pm372": {
+    "id": "8350767",
+    "link": "https://www.coinbase.com/careers/positions/8350767?gh_jid=8350767",
+    "company": "Coinbase",
+    "title": "Product Marketing Manager - EMEA"
+  },
+  "ops153": {
+    "id": "5029213101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5029213101",
+    "company": "Bybit",
+    "title": "Asset/Wallet Operations"
+  },
+  "ops166": {
+    "id": "5026014101",
+    "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5026014101",
+    "company": "BVNK",
+    "title": "Payment Operations Analyst"
+  },
+  "arc34": {
+    "id": "8325009",
+    "link": "https://stripe.com/jobs/search?gh_jid=8325009",
+    "company": "Stripe",
+    "title": "Solutions Architect (ANZ)"
+  },
+  "mgr303": {
+    "id": "ey-1445541433",
+    "link": "https://careers.ey.com/ey/job/Senior-Manager-Blockchain-&-Digital-Assets-Lead%2C-Technology-Risk-%28Financial-Services-Assurance%29-048583/1445541433/",
+    "company": "EY",
+    "title": "Senior Manager - Blockchain & Digital Assets Lead, Technology Risk (Financial Services Assurance)"
+  },
+  "qa100": {
+    "id": "8bf09ec0-58fd-4f63-8eb8-6769bac0d12a",
+    "link": "https://jobs.ashbyhq.com/grvt/8bf09ec0-58fd-4f63-8eb8-6769bac0d12a",
+    "company": "GRVT",
+    "title": "QA Automation Engineer"
+  },
+  "qa99": {
+    "id": "1efa5302-6757-47b7-8d69-a820370d0c3d",
+    "link": "https://jobs.ashbyhq.com/grvt/1efa5302-6757-47b7-8d69-a820370d0c3d",
+    "company": "GRVT",
+    "title": "QA Automation Engineer"
+  },
+  "pm371": {
+    "id": "8356842",
+    "link": "https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842",
+    "company": "Coinbase",
+    "title": "Product Manager II, Payment Experiences"
+  },
+  "pm370": {
+    "id": "8351165",
+    "link": "https://www.coinbase.com/careers/positions/8351165?gh_jid=8351165",
+    "company": "Coinbase",
+    "title": "Group Product Manager, AI Foundations"
+  },
+  "sls427": {
+    "id": "8d516dbd-e5b7-43da-922f-1417ead4d082",
+    "link": "https://jobs.ashbyhq.com/ramp/8d516dbd-e5b7-43da-922f-1417ead4d082",
+    "company": "Ramp",
+    "title": "Account Executive | Inside Sales"
+  },
+  "pct": {
+    "id": "ckba-payment-channel-team-lead",
+    "link": "mailto:join@ckba.build?subject=Application%20for%20Payment%20Channel%20Team%20Lead",
+    "company": "CKBA",
+    "title": "Payment Channel Team Lead"
+  },
+  "cetr": {
+    "id": "8357602",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8357602?t=gh_src=&gh_jid=8357602",
+    "company": "Robinhood",
+    "title": "Customer Experience Team Lead, RHM Executive Office"
+  },
+  "dev43": {
+    "id": "8357329",
+    "link": "https://job-boards.greenhouse.io/drweng/jobs/8357329",
+    "company": "DRW",
+    "title": "Software Developer"
+  },
+  "infra68": {
+    "id": "8356838",
+    "link": "https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838",
+    "company": "Coinbase",
+    "title": "Payments Infrastructure Product Manager"
+  },
+  "sls495": {
+    "id": "9a472074-a5cb-4619-b8eb-72375d883b75",
+    "link": "https://jobs.ashbyhq.com/batoncorporation/9a472074-a5cb-4619-b8eb-72375d883b75",
+    "company": "pump.fun",
+    "title": "Business Development - Trading Terminal ($200k - $1m + bonus)"
+  },
+  "sls494": {
+    "id": "895ce469-6f4a-4480-a958-a6a25bf61559",
+    "link": "https://jobs.ashbyhq.com/batoncorporation/895ce469-6f4a-4480-a958-a6a25bf61559",
+    "company": "pump.fun",
+    "title": "Business Development - Prediction Markets ($200k - $1m + bonus)"
+  },
+  "ob16": {
+    "id": "8356970",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8356970?t=gh_src=&gh_jid=8356970",
+    "company": "Robinhood",
+    "title": "Registration and Onboarding Specialist"
+  },
+  "mrmm": {
+    "id": "bf04ec46-c232-49fe-85f9-091f915faff4",
+    "link": "https://jobs.lever.co/anchorage/bf04ec46-c232-49fe-85f9-091f915faff4",
+    "company": "Anchorage Digital",
+    "title": "Member of Global Risk Management, Market Risk"
+  },
+  "sls493": {
+    "id": "60bfa56a-7b64-460d-b3a1-2bf80ced82ef",
+    "link": "https://jobs.ashbyhq.com/batoncorporation/60bfa56a-7b64-460d-b3a1-2bf80ced82ef",
+    "company": "pump.fun",
+    "title": "Business Development - Perps ($200k - $1m salary + bonus)"
+  },
+  "sls426": {
+    "id": "9410287b-5dca-4f1b-9003-d16bee42e9bb",
+    "link": "https://jobs.lever.co/anchorage/9410287b-5dca-4f1b-9003-d16bee42e9bb",
+    "company": "Anchorage Digital",
+    "title": "Member of Accounting, Regulated Trading & Derivatives"
+  },
+  "ec5": {
+    "id": "43904e24-639b-4e46-8988-85a90ec1357a",
+    "link": "https://jobs.ashbyhq.com/rain/43904e24-639b-4e46-8988-85a90ec1357a",
+    "company": "Rain",
+    "title": "Events Coordinator"
+  },
+  "sls424": {
+    "id": "8350920",
+    "link": "https://stripe.com/jobs/search?gh_jid=8350920",
+    "company": "Stripe",
+    "title": "Revenue and Go-to-Market Accounting Lead"
+  },
+  "cde": {
+    "id": "5430678008",
+    "link": "http://block.xyz/careers/jobs/5430678008?gh_jid=5430678008",
+    "company": "Block",
+    "title": "Creative Director, Experiential"
+  },
+  "cs18": {
+    "id": "b74db47a-d1b9-4da8-986a-a13b99659fcd",
+    "link": "https://jobs.ashbyhq.com/story/b74db47a-d1b9-4da8-986a-a13b99659fcd",
+    "company": "Story Protocol",
+    "title": "Head of Client Services"
+  },
+  "be109": {
+    "id": "8346036",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8346036?t=gh_src=&gh_jid=8346036",
+    "company": "Robinhood",
+    "title": "Senior Backend Engineer, Growth"
+  },
+  "ic3": {
+    "id": "8237533",
+    "link": "https://stripe.com/jobs/search?gh_jid=8237533",
+    "company": "Stripe",
+    "title": "Implementation Consultant"
+  },
+  "pbe": {
+    "id": "8350712",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8350712?t=gh_src=&gh_jid=8350712",
+    "company": "Robinhood",
+    "title": "President, Bitstamp Europe"
+  },
+  "sls423": {
+    "id": "8354768",
+    "link": "https://stripe.com/jobs/search?gh_jid=8354768",
+    "company": "Stripe",
+    "title": "Sales Manager, SMB Hunter"
+  },
+  "ops151": {
+    "id": "6146994004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6146994004",
+    "company": "Alpaca",
+    "title": "Crypto Operations Associate - EMEA Coverage"
+  },
+  "sls422": {
+    "id": "8319491",
+    "link": "https://stripe.com/jobs/search?gh_jid=8319491",
+    "company": "Stripe",
+    "title": "Account Executive, Startups - Existing Business"
+  },
+  "rcdf": {
+    "id": "24507184-c9c0-44ba-859b-a3538669d450",
+    "link": "https://jobs.lever.co/unlimit/24507184-c9c0-44ba-859b-a3538669d450",
+    "company": "Unlimit",
+    "title": "Regional Commercial Director"
+  },
+  "sls421": {
+    "id": "4725951006",
+    "link": "https://www.fireblocks.com/careers/position?gh_jid=4725951006",
+    "company": "Fireblocks",
+    "title": "Sales Director, DACH"
+  },
+  "job435": {
+    "id": "bamboo-yellowcard-435",
+    "link": "https://yellowcard.bamboohr.com/careers/435",
+    "company": "Yellow Card",
+    "title": "Senior Treasury & Liquidity Specialist"
+  },
+  "ob15": {
+    "id": "5028392101",
+    "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5028392101",
+    "company": "BVNK",
+    "title": "Onboarding Analyst - US"
+  },
+  "int41": {
+    "id": "5208e27a-2bca-498e-a7e1-efb981279847",
+    "link": "https://jobs.ashbyhq.com/Augustus/5208e27a-2bca-498e-a7e1-efb981279847",
+    "company": "Augustus",
+    "title": "Internship"
+  },
+  "ops186": {
+    "id": "5025877101",
+    "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5025877101",
+    "company": "BVNK",
+    "title": "Treasury Operations Analyst"
+  },
+  "ops149": {
+    "id": "5025344101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5025344101",
+    "company": "Bybit",
+    "title": "Senior Workplace Operations Manager"
+  },
+  "eed": {
+    "id": "5025343101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5025343101",
+    "company": "Bybit",
+    "title": "Employee Experience Director"
+  },
+  "ldd": {
+    "id": "5025345101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5025345101",
+    "company": "Bybit",
+    "title": "Senior Learning & Development Director"
+  },
+  "sls419": {
+    "id": "f6b5cd5e-7540-4845-b938-37985544be56",
+    "link": "https://jobs.lever.co/certik/f6b5cd5e-7540-4845-b938-37985544be56",
+    "company": "CertiK",
+    "title": "Web3 Business Development ( Europe / UAE / North America )"
+  },
+  "pm505": {
+    "id": "c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "link": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "company": "HIFI",
+    "title": "Product Manager, Cards",
+    "newSlug": "pm507"
   }
 }
