@@ -61,6 +61,30 @@ test('pickNextNewsArticle respects liveBufferSlugs when local history is empty',
   assert.equal(picked?.slug, 'story-2', 'Must skip story-1 because it is already live in Buffer');
 });
 
+test('pickNextNewsArticle skips ledger gaps when each Buffer channel already has the slug', () => {
+  const articles: NewsArticle[] = [
+    { ...mockArticle, slug: 'stuck-story', publishedDate: '2026-12-03' },
+    { ...mockArticle, slug: 'fresh-story', publishedDate: '2026-12-06' },
+  ];
+
+  const history: NewsSocialReceipt[] = [
+    {
+      slug: 'stuck-story',
+      platform: 'linkedin',
+      channelId: 'c-li',
+      postId: 'p-li',
+      status: 'queued',
+      queuedAt: '2026-12-03',
+    },
+  ];
+
+  const picked = pickNextNewsArticle(articles, history, 'all', undefined, {
+    x: new Set(['stuck-story']),
+    linkedin: new Set(['stuck-story']),
+  });
+  assert.equal(picked?.slug, 'fresh-story');
+});
+
 test('pickNextNewsArticle returns null when all articles are posted', () => {
   const articles: NewsArticle[] = [
     { ...mockArticle, slug: 'story-1', publishedDate: '2026-11-08' },

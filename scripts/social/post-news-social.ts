@@ -250,6 +250,9 @@ Output ONLY JSON matching:
   return fallback;
 }
 
+/** Slugs already present on Buffer, per channel (local ledger can lag one side). */
+export type LiveBufferCoverage = Set<string> | { x?: Set<string>; linkedin?: Set<string> };
+
 /**
  * Pick the newest unposted news article.
  */
@@ -258,7 +261,7 @@ export function pickNextNewsArticle(
   history: NewsSocialReceipt[],
   platform: 'x' | 'linkedin' | 'all' = 'all',
   forceSlug?: string,
-  liveBufferSlugs?: Set<string>,
+  liveBufferSlugs?: LiveBufferCoverage,
 ): NewsArticle | null {
   if (forceSlug) {
     return articles.find((a) => a.slug === forceSlug) || null;
@@ -267,11 +270,14 @@ export function pickNextNewsArticle(
   const postedX = new Set(history.filter((h) => h.platform === 'x').map((h) => h.slug));
   const postedLinkedIn = new Set(history.filter((h) => h.platform === 'linkedin').map((h) => h.slug));
 
-  if (liveBufferSlugs) {
+  if (liveBufferSlugs instanceof Set) {
     for (const slug of liveBufferSlugs) {
       if (platform === 'all' || platform === 'x') postedX.add(slug);
       if (platform === 'all' || platform === 'linkedin') postedLinkedIn.add(slug);
     }
+  } else if (liveBufferSlugs) {
+    for (const slug of liveBufferSlugs.x ?? []) postedX.add(slug);
+    for (const slug of liveBufferSlugs.linkedin ?? []) postedLinkedIn.add(slug);
   }
 
   for (const article of articles) {
@@ -443,14 +449,13 @@ async function run() {
   // Pre-fetch live Buffer channel history to avoid double-posting even if local state was reset/desynced
   const liveXTexts = bufferToken ? await fetchChannelRecentTexts(bufferToken, xChannelId) : [];
   const liveLiTexts = bufferToken ? await fetchChannelRecentTexts(bufferToken, linkedInChannelId) : [];
-  const liveSlugs = new Set<string>();
+  const liveCoverage: { x: Set<string>; linkedin: Set<string> } = { x: new Set(), linkedin: new Set() };
   for (const a of articles) {
-    if (liveXTexts.some((t) => t.includes(`/${a.slug}`)) && liveLiTexts.some((t) => t.includes(`/${a.slug}`))) {
-      liveSlugs.add(a.slug);
-    }
+    if (liveXTexts.some((t) => t.includes(`/${a.slug}`))) liveCoverage.x.add(a.slug);
+    if (liveLiTexts.some((t) => t.includes(`/${a.slug}`))) liveCoverage.linkedin.add(a.slug);
   }
 
-  const article = pickNextNewsArticle(articles, state.history, targetPlatform, forceSlug, liveSlugs);
+  const article = pickNextNewsArticle(articles, state.history, targetPlatform, forceSlug, liveCoverage);
   if (!article) {
     console.log('All recent news articles have already been queued to X and LinkedIn.');
     return;
