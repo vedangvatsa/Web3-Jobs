@@ -244782,7 +244782,27 @@
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 0,
       "expiresAt": "2026-12-06T05:14:43.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "articleSlug": "trumpcollateral",
+      "draftProgress": {
+        "id": "b4a62e8297cd1fb7ce7b",
+        "day": "2026-12-06",
+        "articleSlug": "trumpcollateral",
+        "note": "Sources read: Decrypt liquidation-range calculations on the Blockchain.com loan and Unchained on the title-transfer 8-K. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-06T01:38:41.539Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7007584538e5b6e25df9": {
       "source": "CryptoSlate",
