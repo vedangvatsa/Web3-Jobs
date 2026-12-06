@@ -249256,11 +249256,18 @@
       ],
       "alsoCoveredBy": [],
       "id": "8ab9f32f5e38c1a25d4e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T03:40:33.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 4 Metaplanet capital-allocation policy notice (15% sale guideline, 100,000 BTC target withdrawn) already covered by content/articles/metaplanetpolicy.md, which cites the company policy notice PDF, Unchained, Decrypt and the CEO post.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-06T02:23:44.597Z",
+      "duplicateOf": "metaplanetpolicy",
+      "mergedInto": "609b79b07b7e0dcce202",
+      "lastReviewedDay": "2026-12-06"
     },
     "7aa4bac2fdb4faf45e01": {
       "source": "BeInCrypto",
@@ -499409,6 +499416,15 @@
           "retrySearches": [
             "Readable coverage of the Dec. 2 2026 ONCD/NSA/CISA joint statement on AI-driven cryptographic discoveries, to compare against the existing nsaquantum article"
           ]
+        },
+        "8ab9f32f5e38c1a25d4e": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 4 Metaplanet capital-allocation policy notice (15% sale guideline, 100,000 BTC target withdrawn) already covered by content/articles/metaplanetpolicy.md, which cites the company policy notice PDF, Unchained, Decrypt and the CEO post.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-06T02:23:44.597Z",
+          "duplicateOf": "metaplanetpolicy",
+          "mergedInto": "609b79b07b7e0dcce202"
         }
       },
       "baselineSlugs": [
