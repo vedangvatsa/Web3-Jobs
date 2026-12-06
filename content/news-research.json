@@ -250633,9 +250633,9 @@
         "The Defiant"
       ],
       "id": "5c91174fa5d37cd926e2",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T13:45:02.000Z",
       "lastSeenAt": "2026-12-04T04:57:05.467Z",
       "articleSlug": "omsbase",
@@ -250661,7 +250661,33 @@
         "updatedAt": "2026-12-06T04:18:01.693Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Polygon's Dec. 3 announcement, Decrypt and crypto.news; verified the Base rollout, the five stack components, the DefiLlama stablecoin figure as cited by both outlets, Boiron and Base growth quotes, and the Coinme licence counts. CoinDesk 429 and The Defiant 403 were not needed. Draft omsbase.md passes quality and formatting audits; hero image downloaded, compressed to 173KB; all four outbound links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://polygon.technology/blog/polygon-oms-supports-base",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/polygon-labs-expands-open-money-stack-to-base-for-cross-border-payments/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/polygon-extends-bank-to-stablecoin-payment-stack-to-base",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:20:00.701Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "68428e27c7495863835b": {
       "source": "Decrypt",
@@ -500182,6 +500208,35 @@
             }
           ],
           "reviewedAt": "2026-12-06T04:14:16.110Z"
+        },
+        "5c91174fa5d37cd926e2": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Polygon's Dec. 3 announcement, Decrypt and crypto.news; verified the Base rollout, the five stack components, the DefiLlama stablecoin figure as cited by both outlets, Boiron and Base growth quotes, and the Coinme licence counts. CoinDesk 429 and The Defiant 403 were not needed. Draft omsbase.md passes quality and formatting audits; hero image downloaded, compressed to 173KB; all four outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://polygon.technology/blog/polygon-oms-supports-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/polygon-labs-expands-open-money-stack-to-base-for-cross-border-payments/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/polygon-extends-bank-to-stablecoin-payment-stack-to-base",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:20:00.701Z",
+          "articleSlug": "omsbase"
         }
       },
       "baselineSlugs": [
