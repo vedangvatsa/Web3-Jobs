@@ -249202,7 +249202,27 @@
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T04:53:55.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "articleSlug": "ripplexrp",
+      "draftProgress": {
+        "id": "5b63ae03cda1f00ff111",
+        "day": "2026-12-06",
+        "articleSlug": "ripplexrp",
+        "note": "CoinDesk primary returned HTTP 429. Read Cointelegraph's Dec. 3 related multi-protocol piece (Solana March 2027 recovery keys, Injective lattice plans, Zcash Bonsai, NEAR end-2027), which does not cover Ripple's own 2027 priority announcement. The Defiant alternate and a readable CoinDesk retry still needed; no Ripple-specific facts verified yet.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-06T02:30:39.286Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b6d32c49d8e0d5785e57": {
       "source": "CryptoSlate",
