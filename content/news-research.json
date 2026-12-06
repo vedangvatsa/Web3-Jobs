@@ -248348,11 +248348,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7366828bf040b7eaaab3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-06T17:02:17.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "price-chatter",
+      "note": "Read the CryptoSlate liquidations report from its source list: price levels, liquidation tallies and ETF flow data only. The headline event is Bitcoin's price decline, not a filing, vote or other concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:30:45.068Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "82c518bfa5b9fe17a228": {
       "source": "Crypto Briefing",
@@ -498869,6 +498879,18 @@
           ],
           "reviewedAt": "2026-12-06T01:29:58.917Z",
           "articleSlug": "corepqc"
+        },
+        "7366828bf040b7eaaab3": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the CryptoSlate liquidations report from its source list: price levels, liquidation tallies and ETF flow data only. The headline event is Bitcoin's price decline, not a filing, vote or other concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T01:30:45.068Z"
         }
       },
       "baselineSlugs": [
