@@ -6802,7 +6802,7 @@
     "sentAt": "2026-12-06T03:37:23.890Z"
   },
   "3e13efa0-6164-428b-9fe4-ce4fc3740f42": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:34:10.929Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -6913,6 +6913,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng832?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integration Reliability Engineer, Payments</a>\n- Capco is hiring <a href=\"https://hashtagweb3.com/mgr221?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/fe29?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Engineer, Frontend Liquidity Platform</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/ds27?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Strategist</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mgr238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Portfolio Manager &amp; Director</a>",
-    "slotKey": "2026-12-06:afternoon"
+    "slotKey": "2026-12-06:afternoon",
+    "messageId": 156666,
+    "sentAt": "2026-12-06T13:34:13.948Z"
   }
 }
