@@ -11623,7 +11623,7 @@
     "sentAt": "2026-12-06T13:34:04.592Z"
   },
   "a401febf-ff13-4a78-95cf-b866ca7d09c8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T13:44:26.860Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -11744,6 +11744,8 @@
       }
     ],
     "message": "- Zero Hash is hiring <a href=\"https://hashtagweb3.com/mgr186?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Project Manager, Auth</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp169?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Manager, Derivatives Trade Reporting</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr309?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager, Israel</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/cc12?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Commercial Counsel</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/pm486?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Trading</a>",
-    "slotKey": "2026-12-06:evening"
+    "slotKey": "2026-12-06:evening",
+    "messageId": 16710,
+    "sentAt": "2026-12-06T13:44:29.466Z"
   }
 }
