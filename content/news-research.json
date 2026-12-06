@@ -251594,11 +251594,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "43f56bb16300ab940f4a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T00:29:17.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing report: Amazon's Ergo open-weight model launch at AWS re:Invent and Nvidia's Nemotron updates are AI/cloud infrastructure news with no blockchain, crypto, or Web3 event. Out of scope for hashtagweb3.com.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/amazon-ergo-open-weight-ai-nvidia-nemotron/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T04:41:34.091Z",
+      "lastReviewedDay": "2026-12-06"
     },
     "d401fed3d3082905b1ca": {
       "source": "Crypto Briefing",
@@ -500517,6 +500527,18 @@
           ],
           "reviewedAt": "2026-12-06T04:41:07.231Z",
           "articleSlug": "kalshimarketing"
+        },
+        "43f56bb16300ab940f4a": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing report: Amazon's Ergo open-weight model launch at AWS re:Invent and Nvidia's Nemotron updates are AI/cloud infrastructure news with no blockchain, crypto, or Web3 event. Out of scope for hashtagweb3.com.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/amazon-ergo-open-weight-ai-nvidia-nemotron/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:41:34.091Z"
         }
       },
       "baselineSlugs": [
