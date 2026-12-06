@@ -254358,6 +254358,46 @@
       "attemptId": "8da76210-ebd8-416e-b06d-432085c49fdc",
       "verification": "verified",
       "postId": "0xd615c53b9d9f06c3a40e54d2ab34b5b9ef2b027c"
+    },
+    {
+      "slug": "aso118",
+      "company": "OKX",
+      "title": "Assistant VIP Relationship Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-06T01:13:10.969Z",
+      "expectedText": "OKX is hiring Assistant VIP Relationship Manager: https://hashtagweb3.com/aso118/li",
+      "snapshot": {
+        "id": "8217491003",
+        "title": "Assistant VIP Relationship Manager",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8217491003",
+        "date": "2026-11-26T03:23:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Poland (Remote)",
+        "department": "Global Commercial Center",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso118"
+      },
+      "payload": {
+        "text": "OKX is hiring Assistant VIP Relationship Manager: https://hashtagweb3.com/aso118/li",
+        "link": {
+          "url": "https://hashtagweb3.com/aso118/li",
+          "title": "Assistant VIP Relationship Manager at OKX | Hashtag Web3",
+          "description": "Join OKX as Assistant VIP Relationship Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/aso118.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "df35a46a-dbc6-47fb-89fa-ac6af121b619",
+      "verification": "creating"
     }
   ]
 }
