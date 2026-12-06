@@ -146,6 +146,9 @@
   "https://hashtagweb3.com/nbubill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgostacks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mercadobitcoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherbtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/njstaking?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -440,6 +443,12 @@
   "BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients",
   "Mercado Bitcoin resumes account access after $46 million hack",
   "Mercado Bitcoin to restore account access Monday after $46M hack",
+  "Tether CEO Reports Holding 150,000 Bitcoin",
+  "Tether CEO Says Company Holds About 150,000 Bitcoin",
+  "New Jersey Drops Coinbase Staking Order and Penalty",
+  "New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty",
+  "Fidelity Files for NEAR and Hyperliquid ETFs",
+  "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -586,5 +595,8 @@
   "fp:499|63b|asset|binanc|btc|cover|emergency|hack|loss|moves7",
   "fp:access|approv|bank|bill|central|cit|clear|committe|concern|draft",
   "fp:bitgo|bond|client|earn|institution|institutional|month|pair|requirement|reward",
-  "fp:46m|access|account|balanc|can|dat|enabl|exchang|hack|later"
+  "fp:46m|access|account|balanc|can|dat|enabl|exchang|hack|later",
+  "fp:000|about150|ardoino|ceo|holding150|indicat|owns50|paolo|quarter|reserv",
+  "fp:against|ceas|coinbas|desist|dollar|drop|exchang|fin|fiv|jersey",
+  "fp:application|asset|etf|fidelity|fil|giant|hyperliquid|lineup|manager|near"
 ]

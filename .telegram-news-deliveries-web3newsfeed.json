@@ -1650,7 +1650,7 @@
     "sentAt": "2026-12-05T22:19:07.947Z"
   },
   "8da94546-38a8-4dc4-a9d0-82fb66b4e3af": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-06T03:42:20.875Z",
     "stories": [
       {
@@ -1679,6 +1679,8 @@
         "originalTitle": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs"
       }
     ],
-    "slotKey": "2026-12-06:morning"
+    "slotKey": "2026-12-06:morning",
+    "messageId": 65876,
+    "sentAt": "2026-12-06T03:42:35.295Z"
   }
 }
