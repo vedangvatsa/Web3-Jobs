@@ -253136,6 +253136,40 @@
       "attemptId": "4aa08d1f-eb1d-4bb8-b7d2-bbc3d6b4b84c",
       "verification": "verified",
       "postId": "0x96796ac81cc6633d5181695e224db1b1f7a783d3"
+    },
+    {
+      "slug": "qa111",
+      "company": "dtcpay",
+      "title": "Penetration Testing Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T01:08:30.936Z",
+      "expectedText": "dtcpay is hiring Penetration Testing Engineer\n\nhttps://hashtagweb3.com/qa111/fc",
+      "snapshot": {
+        "id": "4009834201",
+        "title": "Penetration Testing Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009834201",
+        "date": "2026-11-20T05:23:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "Red Team",
+        "active": true,
+        "dateVerified": true,
+        "slug": "qa111"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Penetration Testing Engineer\n\nhttps://hashtagweb3.com/qa111/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/qa111/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "6ee2e08e-b75e-48f4-bffd-442dd452645e",
+      "verification": "creating"
     }
   ]
 }
