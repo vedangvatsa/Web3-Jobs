@@ -1,5 +1,13 @@
 [
   {
+    "slug": "cloudflarepq",
+    "title": "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
+    "description": "Cloudflare said on Dec. 3 it will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than its 2029 target, citing AI-accelerated research and a joint US agency statement.",
+    "category": "News",
+    "publishedDate": "2026-12-06",
+    "image": "/images/news/cloudflarepq.jpg"
+  },
+  {
     "slug": "corepqc",
     "title": "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
     "description": "Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, called post-quantum signatures their top priority in a Dec. 3 statement and said they plan to draft the proposals by the end of January 2027.",
@@ -8,35 +16,27 @@
     "image": "/images/news/corepqc.jpg"
   },
   {
-    "slug": "cftcframework",
-    "title": "CFTC finalizes public-interest test for prediction market contracts",
-    "description": "The CFTC approved a final rule on Dec. 4 outlining when event contracts covering sports, war or unlawful activity are contrary to the public interest and barred from US registered venues.",
+    "slug": "focildrop",
+    "title": "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority",
+    "description": "All six execution-client teams backed removing the censorship-resistance feature from the Hegotá upgrade on the Dec. 3 core developers call, with formal sign-off deferred to the consensus layer on Dec. 17.",
     "category": "News",
-    "publishedDate": "2026-12-05",
-    "image": "/images/news/cftcframework.jpg"
+    "publishedDate": "2026-12-06",
+    "image": "/images/news/focildrop.jpg"
   },
   {
-    "slug": "coinbasequantum",
-    "title": "Coinbase declares Code Red to speed up post-quantum protections",
-    "description": "Brian Armstrong told staff on Dec. 3 that there is no immediate threat, then made quantum-resistant security the exchange's top priority through the end of the year.",
+    "slug": "kalshimarketing",
+    "title": "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges",
+    "description": "The CFTC published a Dec. 3 proposal that would bar high-pressure marketing, hold exchanges responsible for third-party promoters, and put its review in front of trading incentive programs at Kalshi, Polymarket and other venues.",
     "category": "News",
-    "publishedDate": "2026-12-04",
-    "image": "/images/news/coinbasequantum.jpg"
+    "publishedDate": "2026-12-06",
+    "image": "/images/news/kalshimarketing.jpg"
   },
   {
-    "slug": "alpacatok",
-    "title": "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares",
-    "description": "Alpaca Clearing's continuing membership application approval lets the broker-dealer hold tokenized stocks and the underlying shares in one FINRA-member framework, with more than 300 broker partners gaining access through existing APIs.",
+    "slug": "metaplanetpolicy",
+    "title": "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
+    "description": "Metaplanet revised its capital allocation policy on Dec. 4 to allow staged sales of roughly 15% of group bitcoin holdings and withdrew its target of holding 100,000 BTC by the end of 2026.",
     "category": "News",
-    "publishedDate": "2026-12-03",
-    "image": "/images/news/alpacatok.jpg"
-  },
-  {
-    "slug": "fbiwarn",
-    "title": "FBI warns fake European VCs are draining crypto from US startups",
-    "description": "An FBI IC3 public service announcement dated Dec. 1 describes criminals posing as European venture capitalists who negotiate for months, then demand crypto collateral of at least 10% of the deal and steal it.",
-    "category": "News",
-    "publishedDate": "2026-12-03",
-    "image": "/images/news/fbiwarn.jpg"
+    "publishedDate": "2026-12-06",
+    "image": "/images/news/metaplanetpolicy.jpg"
   }
 ]

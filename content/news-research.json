@@ -242653,7 +242653,7 @@
         "The Defiant"
       ],
       "id": "609b79b07b7e0dcce202",
-      "status": "rejected",
+      "status": "published",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T06:10:19.000Z",
@@ -242682,12 +242682,22 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "stale",
-      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [],
-      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "reason": "verified-event",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:52:55.442Z",
       "lastReviewedDay": "2026-12-06",
-      "automatic": true
+      "automatic": true,
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "e2281934b42e88bfe0af": {
       "source": "CoinDesk",
@@ -244675,7 +244685,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb6eed2e9428cd4c4fce",
-      "status": "rejected",
+      "status": "published",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T07:49:09.000Z",
@@ -244700,12 +244710,22 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "stale",
-      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [],
-      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "reason": "verified-event",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:52:55.442Z",
       "lastReviewedDay": "2026-12-06",
-      "automatic": true
+      "automatic": true,
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "1c427e2a23f93dc9cc2d": {
       "source": "CoinDesk",
@@ -244871,7 +244891,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b4a62e8297cd1fb7ce7b",
-      "status": "rejected",
+      "status": "published",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T05:14:43.000Z",
@@ -244896,12 +244916,22 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "stale",
-      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [],
-      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "reason": "verified-event",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:53:48.163Z",
       "lastReviewedDay": "2026-12-06",
-      "automatic": true
+      "automatic": true,
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "7007584538e5b6e25df9": {
       "source": "CryptoSlate",
@@ -245819,7 +245849,7 @@
         "The Defiant"
       ],
       "id": "742185f7496efc870df6",
-      "status": "rejected",
+      "status": "published",
       "firstSeenAt": "2026-12-03T09:45:54.285Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T08:56:27.000Z",
@@ -245844,12 +245874,22 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "stale",
-      "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-      "sourceChecks": [],
-      "reviewedAt": "2026-12-06T12:07:57.030Z",
+      "reason": "verified-event",
+      "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-06T03:53:26.553Z",
       "lastReviewedDay": "2026-12-06",
-      "automatic": true
+      "automatic": true,
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "8cefcdad1b36ce2c0a63": {
       "source": "The Defiant",
@@ -248801,7 +248841,7 @@
         "The Block"
       ],
       "id": "251656c22356440c521a",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T22:10:02.000Z",
@@ -248839,7 +248879,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T04:34:20.204Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "32e82192de992da83a62": {
       "source": "Decrypt",
@@ -249032,7 +249073,7 @@
         "Unchained"
       ],
       "id": "ccca600bba5d740d85cc",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T16:30:00.000Z",
@@ -249078,7 +249119,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T03:54:15.734Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "90be412927bf40e1a38e": {
       "source": "The Defiant",
@@ -250712,7 +250754,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2fe5f4ba0477fe8f190c",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T14:42:17.000Z",
@@ -250735,7 +250777,8 @@
       ],
       "reviewedAt": "2026-12-06T04:10:46.590Z",
       "articleSlug": "focildrop",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "a9ffe60c642a393983d6": {
       "source": "CoinDesk",
@@ -250786,7 +250829,7 @@
         "The Defiant"
       ],
       "id": "5c91174fa5d37cd926e2",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T13:45:02.000Z",
@@ -250840,7 +250883,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T04:20:00.701Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "68428e27c7495863835b": {
       "source": "Decrypt",
@@ -251394,7 +251438,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "ba89e557039f3cf4dc0b",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-07T03:25:00.000Z",
@@ -251452,7 +251496,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T04:24:13.286Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "a6007681f393275462cc": {
       "source": "Crypto Briefing",
@@ -252498,7 +252543,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "10f2cf6559c8f938fe01",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 2,
       "expiresAt": "2026-12-06T17:50:08.000Z",
@@ -252557,7 +252602,8 @@
         "updatedAt": "2026-12-06T04:37:15.265Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "05df1dc19b2b4379eaba": {
       "source": "The Defiant",
@@ -252834,7 +252880,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb28ffdd90c950cdb7ba",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-06T15:04:08.000Z",
@@ -252892,7 +252938,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T04:45:24.621Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "32a3aee3dfc168761c0c": {
       "source": "The Defiant",
@@ -253742,7 +253789,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2c21da92de0dc5a64a90",
-      "status": "pending",
+      "status": "published",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
       "attempts": 1,
       "expiresAt": "2026-12-07T17:30:00.000Z",
@@ -253780,7 +253827,8 @@
         }
       ],
       "reviewedAt": "2026-12-06T04:47:47.085Z",
-      "lastReviewedDay": "2026-12-06"
+      "lastReviewedDay": "2026-12-06",
+      "publishedAt": "2026-12-06T12:29:38.047Z"
     },
     "32b4a7284301482cc7fd": {
       "source": "The Defiant",
@@ -500778,12 +500826,22 @@
           "automatic": true
         },
         "609b79b07b7e0dcce202": {
-          "status": "rejected",
-          "reason": "stale",
-          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [],
-          "reviewedAt": "2026-12-06T12:07:57.030Z",
-          "automatic": true
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 4 account (15% staged-sale guideline, 44,000 BTC basis, 100,000 BTC target withdrawn, 210,000 BTC kept without date) and Decrypt's Dec. 4 report (roughly 6,600 BTC, buyback mechanics, Superplanet 2,100 BTC stake) in this session; facts match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:52:55.442Z",
+          "articleSlug": "metaplanetpolicy",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
         },
         "08f5d6b24a89fe8859ed": {
           "status": "rejected",
@@ -500802,12 +500860,22 @@
           "automatic": true
         },
         "bb6eed2e9428cd4c4fce": {
-          "status": "rejected",
-          "reason": "stale",
-          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [],
-          "reviewedAt": "2026-12-06T12:07:57.030Z",
-          "automatic": true
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 report (March 31, 2027 backup-key target, Falcon-512/ML-DSA-44/SLH-DSA-128s, Quantumglow end-2027) and CryptoSlate's Dec. 3 quantum roundup in this session; both confirm the draft's dates and scheme names. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:52:55.442Z",
+          "articleSlug": "solanaquantum",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
         },
         "52f89411af7cfbc1bd0e": {
           "status": "rejected",
@@ -500818,12 +500886,22 @@
           "automatic": true
         },
         "b4a62e8297cd1fb7ce7b": {
-          "status": "rejected",
-          "reason": "stale",
-          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [],
-          "reviewedAt": "2026-12-06T12:07:57.030Z",
-          "automatic": true
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Decrypt's Dec. 4 liquidation-range analysis (BRTI benchmark, 74/87 LTV math, Section 5.6, title transfer vs Coinbase collar) and Unchained's Dec. 3 account of the 8-K (8.15% rate, no maturity, UCC-1, Coinbase collar to Sept. 27 2027) in this session; both match the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:53:48.163Z",
+          "articleSlug": "trumpcollateral",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
         },
         "440a9a1733ebf4cefc9a": {
           "status": "rejected",
@@ -500842,12 +500920,22 @@
           "automatic": true
         },
         "742185f7496efc870df6": {
-          "status": "rejected",
-          "reason": "stale",
-          "note": "Verification window ended after 72 hours. Previous blocker: Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
-          "sourceChecks": [],
-          "reviewedAt": "2026-12-06T12:07:57.030Z",
-          "automatic": true
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 count (27 P2PK block rewards, 1,350 BTC, blocks 29,989-33,935, two bursts, P2WSH destinations) and CryptoSlate's Dec. 5 report on the block-30,178 spend with Arkham's not-Satoshi assessment in this session; both confirm the draft's figures. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:53:26.553Z",
+          "articleSlug": "satoshisweep",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
         },
         "b8744fd2c589202e974e": {
           "status": "rejected",
@@ -501228,6 +501316,206 @@
           ],
           "reviewedAt": "2026-12-06T12:28:53.194Z",
           "articleSlug": "corepqc",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "251656c22356440c521a": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and the Korea Times on Kim Hyoung-nyon's Dec 3 resignation; both confirm the reasons, the 13.1% stake, the three postponements and the March 31 2027 swap date. Draft passed quality and formatting audits at 674 words, both links return 200, hero image self-hosted and compressed to 332KB.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261203/dunamu-vice-chairman-quits-as-regulatory-hurdles-mount-over-naver-merger",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:34:20.204Z",
+          "articleSlug": "upbitresign",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "ccca600bba5d740d85cc": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Re-reviewed the restored draft against the editorial guide: re-read Unchained's Dec. 3 press-release account (transfers-only vault chain, hash-function security, no pause button, withdrawal delays, Q1 2027 target, STRK holder vote, open consensus/bridge questions) and Onchainbeat's independent Dec. 3 report (four design rules, 45-day testnet, 93.52% October poll, hard cap without figure) in this session; both match the draft. Quality and formatting audits report no issues for this file; hero image and article file present.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/starkware-plans-quantum-safe-starknet-l1-to-hold-strk/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T03:54:15.734Z",
+          "articleSlug": "starknetvault",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "2fe5f4ba0477fe8f190c": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Opened/read Unchained Dec 4 report and Crypto Briefing Dec 4 report of ACDE #250 (Dec 3): all six execution clients backed removing FOCIL/EIP-7805 from Hegotá; co-champions Thiery and Song withdrew; formal sign-off at consensus call Dec 17; package centers on EIP-8141 Frame Transactions. No existing article covers this event.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/ethereum-developers-shelve-censorship-resistance-feature-as-post-quantum-work-takes-over/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/ethereum-teams-back-removing-focil-hegota/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://eipsinsight.com/calls/acde/250",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:10:46.590Z",
+          "articleSlug": "focildrop",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "5c91174fa5d37cd926e2": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read Polygon's Dec. 3 announcement, Decrypt and crypto.news; verified the Base rollout, the five stack components, the DefiLlama stablecoin figure as cited by both outlets, Boiron and Base growth quotes, and the Coinme licence counts. CoinDesk 429 and The Defiant 403 were not needed. Draft omsbase.md passes quality and formatting audits; hero image downloaded, compressed to 173KB; all four outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://polygon.technology/blog/polygon-oms-supports-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/polygon-labs-expands-open-money-stack-to-base-for-cross-border-payments/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/polygon-extends-bank-to-stablecoin-payment-stack-to-base",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:20:00.701Z",
+          "articleSlug": "omsbase",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "ba89e557039f3cf4dc0b": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine, heise online and Cybernews in full; NYT primary and The Block returned 403. Verified the reported pause request, the FT confirmation, the Whitehouse quote, the RSA-2048 detail, the briefed-company list, bitcoin's secp256k1 exposure and Cloudflare's 2027 deadline across the three readable outlets. Draft nsapause.md passes quality and formatting audits; hero image compressed to 270KB; all four outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:24:13.286Z",
+          "articleSlug": "nsapause",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "10f2cf6559c8f938fe01": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read CFTC primary press release 9333-26 on the Dec. 3 NPRM, CNBC's report on marketing and incentive provisions with the Kalshi statement, and InGame's account of the rule text; BeInCrypto remains Cloudflare-challenged. Drafted kalshimarketing with self-hosted Wikimedia CFTC headquarters hero (284KB); word count 813; quality and formatting audits clean for this file; all three distinct external links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.ingame.com/cftc-marketing-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/kalshi-polymarket-new-cftc-rules-advertising-ban/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:41:07.231Z",
+          "articleSlug": "kalshimarketing",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "bb28ffdd90c950cdb7ba": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read Cloudflare's Dec. 3 Project Quantum Leap post (primary), OnchainBeat's independent report, and PostQuantum.com's detailed analysis of the 2029-to-2027 schedule change; The Defiant URL returned a Cloudflare challenge. Drafted cloudflarepq with self-hosted Wikimedia Cloudflare office hero (279KB); word count 720; quality and formatting audits clean; all five distinct outbound links return HTTP 200 (NSA joint-statement URL omitted after it returned 403; quotes attributed via the Cloudflare post).",
+          "sourceChecks": [
+            {
+              "url": "https://blog.cloudflare.com/project-quantum-leap",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/cloudflare-moves-full-post-quantum-switch-up-to-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blog.cloudflare.com/post-quantum-roadmap/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/markets/cloudflare-moves-full-post-quantum-deadline-up-to-2027",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:45:24.621Z",
+          "articleSlug": "cloudflarepq",
+          "publishedAt": "2026-12-06T12:29:38.047Z"
+        },
+        "2c21da92de0dc5a64a90": {
+          "status": "published",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine's Dec. 4 launch report, StartupNews Africa's independent account, and crypto.news's field-testing and Stratum V2 coverage; all three opened and read. Drafted nairobimininglab with self-hosted Wikimedia Gigiri Nairobi hero (226KB); word count 674; quality and formatting audits clean; all three distinct external links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+              "outcome": "read"
+            },
+            {
+              "url": "https://startupnews.africa/2026/12/04/nairobi-open-bitcoin-mining-lab-gridless/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/nairobi-bitcoin-mining-lab/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-06T04:47:47.085Z",
+          "articleSlug": "nairobimininglab",
           "publishedAt": "2026-12-06T12:29:38.047Z"
         }
       },
@@ -501830,10 +502118,34 @@
         "status": "completed",
         "completedAt": "2026-12-06T12:29:38.047Z",
         "publishedIds": [
-          "30921026eedf1a9743a7"
+          "609b79b07b7e0dcce202",
+          "bb6eed2e9428cd4c4fce",
+          "b4a62e8297cd1fb7ce7b",
+          "742185f7496efc870df6",
+          "251656c22356440c521a",
+          "ccca600bba5d740d85cc",
+          "30921026eedf1a9743a7",
+          "2fe5f4ba0477fe8f190c",
+          "5c91174fa5d37cd926e2",
+          "ba89e557039f3cf4dc0b",
+          "10f2cf6559c8f938fe01",
+          "bb28ffdd90c950cdb7ba",
+          "2c21da92de0dc5a64a90"
         ],
         "articleSlugs": [
-          "corepqc"
+          "metaplanetpolicy",
+          "solanaquantum",
+          "trumpcollateral",
+          "satoshisweep",
+          "upbitresign",
+          "starknetvault",
+          "corepqc",
+          "focildrop",
+          "omsbase",
+          "nsapause",
+          "kalshimarketing",
+          "cloudflarepq",
+          "nairobimininglab"
         ],
         "pendingIds": [
           "47402179ed72ab4972bb",
@@ -501857,11 +502169,9 @@
           "82c518bfa5b9fe17a228",
           "d2c7a96db29538bdf2d8",
           "d66f14b2b34f340cc933",
-          "251656c22356440c521a",
           "32e82192de992da83a62",
           "f74644060f8a1205462e",
           "028ba9be50da25a9c5dc",
-          "ccca600bba5d740d85cc",
           "90be412927bf40e1a38e",
           "7fb94959a0bd3deb52e2",
           "c1c4dc05a87b361e3c61",
@@ -501899,9 +502209,7 @@
           "235f0021d079ded775ce",
           "73452ba7fa6331a0ecf3",
           "2d83cd9799837e7c8634",
-          "2fe5f4ba0477fe8f190c",
           "a9ffe60c642a393983d6",
-          "5c91174fa5d37cd926e2",
           "af39490fec257effd641",
           "81ef2ade21a267366c68",
           "e9875604edc93d3b46c2",
@@ -501910,7 +502218,6 @@
           "39a9769ad8c78ca85717",
           "41c89d1d136a84544b20",
           "04e816fe395f95c0d213",
-          "ba89e557039f3cf4dc0b",
           "a6007681f393275462cc",
           "ea14daac4c162b552e1a",
           "a7b1e23eb41592ef0e8d",
@@ -501939,7 +502246,6 @@
           "56027cb9790d565386fb",
           "baddbcb0cf201324630f",
           "9f7a031580de760ec92d",
-          "10f2cf6559c8f938fe01",
           "05df1dc19b2b4379eaba",
           "313f6d4f4ca3d2f11205",
           "a9fb837b79f25451768c",
@@ -501950,7 +502256,6 @@
           "6548f73558191037e654",
           "aa72891ee7f3a447ad54",
           "825c717c527362acaafa",
-          "bb28ffdd90c950cdb7ba",
           "32a3aee3dfc168761c0c",
           "badbdc7e00b9ea3148ce",
           "ee077bafa354b0334f78",
@@ -501974,7 +502279,6 @@
           "2915d19fd0ff310762c4",
           "d243829421535dd7f038",
           "3451e7507ed25f0b910e",
-          "2c21da92de0dc5a64a90",
           "32b4a7284301482cc7fd",
           "5b5aa0c08c3acb8ca81b",
           "e5c14bdca2b036d5f5f0",
