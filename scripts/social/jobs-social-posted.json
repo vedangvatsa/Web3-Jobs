@@ -234151,6 +234151,40 @@
       "attemptId": "24c06c8d-0f9d-40fc-8f25-0f53a414667a",
       "verification": "verified",
       "postId": "0xa4c382d71800799fd985d78b8801afcfc1d6457e"
+    },
+    {
+      "slug": "cm16",
+      "company": "OKX",
+      "title": "Community Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-06T22:22:37.684Z",
+      "expectedText": "OKX is hiring Community Manager\n\nhttps://hashtagweb3.com/cm16/fc",
+      "snapshot": {
+        "id": "8214022003",
+        "title": "Community Manager",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8214022003",
+        "date": "2026-11-25T05:35:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Poland (Remote); Sliema, Malta",
+        "department": "Global Commercial Center",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm16"
+      },
+      "payload": {
+        "text": "OKX is hiring Community Manager\n\nhttps://hashtagweb3.com/cm16/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cm16/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "9ad3dcd4-adc0-484c-bba0-3baedb3ca5ae",
+      "verification": "creating"
     }
   ]
 }
