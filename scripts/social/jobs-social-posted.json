@@ -254321,7 +254321,8 @@
       },
       "account": "channel:design",
       "attemptId": "f2306016-ec10-455c-aa8a-c2ebe41af685",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3e8ef9cf295d0fdc0934c9560e4c3f517930faee"
     }
   ]
 }
