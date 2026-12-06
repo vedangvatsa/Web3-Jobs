@@ -1682,5 +1682,36 @@
     "slotKey": "2026-12-06:morning",
     "messageId": 65876,
     "sentAt": "2026-12-06T03:42:35.295Z"
+  },
+  "071ac223-952c-4445-9eac-88221c11fec3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-06T13:37:39.166Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bitcoin developers plan post-quantum security proposals by January 2027",
+        "summary": "Nine developers, including Matt Corallo and Pieter Wuille, named post-quantum signatures their main focus on December 3.",
+        "link": "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals"
+      },
+      {
+        "index": -1,
+        "headline": "VanEck Terminates Gemini Custody Agreements for Three Crypto ETFs",
+        "summary": "The changes take effect around February 2027, while Coinbase Custody will remain an active custodian for the funds.",
+        "link": "https://hashtagweb3.com/vaneckgemini?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "VanEck to end Gemini custody and clearing agreements for three crypto ETFs"
+      },
+      {
+        "index": -1,
+        "headline": "North Korea Rejects FBI Blame for Binance Hack",
+        "summary": "Kim Yo Jong denied the allegations and suggested the United States might be responsible for the security breach.",
+        "link": "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Kim Yo Jong Rejects FBI Blame in the Binance Hack"
+      }
+    ],
+    "slotKey": "2026-12-06:afternoon"
   }
 }
