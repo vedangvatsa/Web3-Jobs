@@ -237210,6 +237210,36 @@
       "account": "channel:ethereum",
       "attemptId": "fc1b2b2b-f8b3-43c0-ba3d-c6e31fba8c5e",
       "verification": "creating"
+    },
+    {
+      "slug": "ops206",
+      "company": "OKX",
+      "title": "Operations & Control Specialist",
+      "platform": "x",
+      "postedAt": "2026-12-07T20:38:32.369Z",
+      "expectedText": "OKX is hiring Operations & Control Specialist\n\nhttps://hashtagweb3.com/ops206/x",
+      "snapshot": {
+        "id": "8214672003",
+        "title": "Operations & Control Specialist",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8214672003",
+        "date": "2026-11-23T22:20:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops206"
+      },
+      "payload": {
+        "text": "OKX is hiring Operations & Control Specialist\n\nhttps://hashtagweb3.com/ops206/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "b00f0542-be70-40bd-b0d8-600f69072e37",
+      "verification": "creating"
     }
   ]
 }
