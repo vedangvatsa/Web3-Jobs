@@ -52,14 +52,6 @@
       "descriptionSha256": "ebba6efd59b519c3453bd3cc221fc34f6989904cc53acaac70afe76608954bf7"
     },
     {
-      "id": "premier-hk-fintech-week-2026",
-      "slug": "hong-kong-fintech-week-2026",
-      "aliases": [],
-      "startDate": "2026-11-02",
-      "endDate": "2026-11-06",
-      "descriptionSha256": "c7bdc51be6f7bf79258b6e593677c5d22b5698a929181da9a4eee658a2eb19ee"
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "slug": "sidequest-explore-mumbai",
       "aliases": [
@@ -69,26 +61,6 @@
       "endDate": "2026-11-07T03:00:00.000Z",
       "timezone": "Asia/Kolkata",
       "descriptionSha256": "28ec61f82e82ecd216ac6c2d8a1a37349b8326309927431c836aff8233ca402f"
-    },
-    {
-      "id": "premier-blockchain-summit-latam-2026",
-      "slug": "blockchain-summit-latam",
-      "aliases": [],
-      "startDate": "2026-11-04T08:00:00-05:00",
-      "endDate": "2026-11-06T18:00:00-05:00",
-      "descriptionSha256": "8c30d18498f9c2a13d5cfc1e8ffb7ac3ccab81caa397fbf038ca154d926caf2a"
-    },
-    {
-      "id": "premier-cosmoverse-2026",
-      "slug": "cosmoverse",
-      "aliases": [
-        "hong-kong-digital-asset-summit",
-        "hkdasc",
-        "luma-crypto-ktytj2edperflqd"
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-06",
-      "descriptionSha256": "6b73802c2462441fd46ac111b461ad40f55b3022cb99920a6f5b4d4999923548"
     },
     {
       "id": "premier-ethmumbai-2026",
@@ -960,43 +932,6 @@
       }
     },
     {
-      "id": "w3v-bitcoin-seoul-privacy-edition-26-11-05",
-      "name": "bitcoin++ Seoul, Privacy Edition 2026",
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-06",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "url": "https://btcpp.dev/seoul",
-      "lane": "global",
-      "reason": "Exact name, date and organizer URL match in source cache; absent from runtime and not tombstoned. Replace generic cache clock values with date-only organizer values.",
-      "evidence": [
-        {
-          "url": "https://btcpp.dev/seoul",
-          "fetchedAt": "2026-10-20T08:03:34.625Z",
-          "excerpt": "bitcoin++ Seoul, privacy edition · Nov 5 - 6, 2026. Community House -- Masil · Seoul, South Korea. Compete to build the most private bitcoin solution (protocol, application, payments, etc). Agenda: JoinMarket Feeder Coinjoins; Silent Payments for Multiparty Wallets; Real World Ecash Privacy.",
-          "sha256": "a4d26f0014fdc9cbdd101e170bc73b5b824b7b88aa9f4aae3e3a2776d4647ec0",
-          "representation": "HTTP response HTML and Event JSON-LD"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:29:46.537Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://btcpp.dev/social-cards/conference/seoul.jpg?v=654a295aaf97",
-        "fetchedAt": "2026-10-20T09:49:02.006Z",
-        "status": 200,
-        "local": "/events/w3v-bitcoin-seoul-privacy-edition-26-11-05-ffa910c9.webp",
-        "sourceSha256": "72647db85a26b298e0a31d75cac33e509dfa6e85f7505c74a57a2a99a912a67e",
-        "sha256": "56bc33aeeabf93378027757ff5e609d16bd7c8e46f4e977602fd30a4bf2678b0",
-        "originalWidth": 1200,
-        "originalHeight": 630,
-        "width": 1200,
-        "height": 630,
-        "bytes": 72660
-      }
-    },
-    {
       "id": "w3v-bluechip26-crypto-safety-conference-26-11-10",
       "name": "Bluechip26: The Crypto Safety Conference",
       "startDate": "2026-11-10",
@@ -1824,162 +1759,6 @@
         "width": 1600,
         "height": 1600,
         "bytes": 68140
-      }
-    },
-    {
-      "id": "discovery-evt-9GcHU8LiDqzsXhJ",
-      "name": "Montreal VibeStation",
-      "startDate": "2026-11-06T14:30:00.000Z",
-      "endDate": "2026-11-06T23:00:00.000Z",
-      "timezone": "America/Toronto",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-9GcHU8LiDqzsXhJ",
-      "url": "https://luma.com/8mzapssx",
-      "lane": "americas",
-      "reason": "Explicit November 6 occurrence; distinct ID and URL.",
-      "evidence": [
-        {
-          "url": "https://luma.com/8mzapssx",
-          "fetchedAt": "2026-10-20T08:06:49.520Z",
-          "excerpt": "evt-9GcHU8LiDqzsXhJ; Montreal VibeStation; 2026-11-06T14:30:00.000Z to 23:00:00.000Z; America/Toronto; Montréal, Canada; public, open, approval true, guests-only address. Coworking, project work, team formation; drinks, snacks and lunch; free with approval.",
-          "sha256": "f42860d516b00a283c1af7cec86b1cf914aaddeb03e856ab7a7e84fc7200d135",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:18.628Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/xe/f30bb02b-99fc-4f1b-af66-3694971ef23f.png",
-        "fetchedAt": "2026-10-20T09:49:29.024Z",
-        "status": 200,
-        "local": "/events/discovery-evt-ucvyelutcmrfegu-2b66225c.webp",
-        "sourceSha256": "9271a1c79f6c9147b175a71d6e216c27580b0f6935381478d87b258da9a41059",
-        "sha256": "3264774bce1b326514c85096721232c6bb827a1237f4e58e0702096e2650d374",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 61788
-      }
-    },
-    {
-      "id": "discovery-evt-Cf2DX1IsDlCw6ND",
-      "name": "Toronto VibeStation",
-      "startDate": "2026-11-06T14:30:00.000Z",
-      "endDate": "2026-11-06T23:00:00.000Z",
-      "timezone": "America/Toronto",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-Cf2DX1IsDlCw6ND",
-      "url": "https://luma.com/axcqt5r3",
-      "lane": "americas",
-      "reason": "Explicit November 6 occurrence; distinct ID and URL.",
-      "evidence": [
-        {
-          "url": "https://luma.com/axcqt5r3",
-          "fetchedAt": "2026-10-20T08:06:50.111Z",
-          "excerpt": "evt-Cf2DX1IsDlCw6ND; Toronto VibeStation; 2026-11-06T14:30:00.000Z to 23:00:00.000Z; America/Toronto; Toronto, Canada; public, open, approval true, guests-only address. Coworking, project work and finding team members; drinks, snacks and lunch; free with approval.",
-          "sha256": "ad5ade8f0342db8549302b2fb0e1ede91d33e190dd2c1093f6f3ecb80d71aecf",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:19.610Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/of/441cfe7d-c114-42ae-9e48-43654501c52d.png",
-        "fetchedAt": "2026-10-20T09:49:29.166Z",
-        "status": 200,
-        "local": "/events/discovery-evt-fcjhbklpkjjhs08-0f48898e.webp",
-        "sourceSha256": "e4b24966c3b613e5a629a03c426e77ecfec436f5f8a63f41cd2dd55cb4c1a874",
-        "sha256": "6b3848e6374e7dc5a55dfa540c2cb121d30a5884173d05fa663838852b61ff84",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 53744
-      }
-    },
-    {
-      "id": "discovery-evt-1u0oRbzo0ZHzK0Q",
-      "name": "Vancouver VibeStation",
-      "startDate": "2026-11-06T16:30:00.000Z",
-      "endDate": "2026-11-07T01:00:00.000Z",
-      "timezone": "America/Vancouver",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-1u0oRbzo0ZHzK0Q",
-      "url": "https://luma.com/8auwgdns",
-      "lane": "americas",
-      "reason": "Explicit November 6 occurrence; timestamps preserved exactly from this event rather than extrapolated from prior weeks.",
-      "evidence": [
-        {
-          "url": "https://luma.com/8auwgdns",
-          "fetchedAt": "2026-10-20T08:06:50.733Z",
-          "excerpt": "evt-1u0oRbzo0ZHzK0Q; Vancouver VibeStation; 2026-11-06T16:30:00.000Z to 2026-11-07T01:00:00.000Z; America/Vancouver; Vancouver, Canada; public, open, approval true, guests-only address. Coworking, project work and team formation; drinks, snacks and lunch; free with approval.",
-          "sha256": "ee9e2e9fb83f54d89b8f53ef4ac754698a38abafc853d02e2264d48813c8b4b2",
-          "representation": "html; __NEXT_DATA__; only public city retained"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:19.838Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/fu/a7de904a-1152-4af6-9239-5796a082b8ad.png",
-        "fetchedAt": "2026-10-20T09:49:29.967Z",
-        "status": 200,
-        "local": "/events/discovery-evt-61qmi4lir0kzsdr-151ce3d6.webp",
-        "sourceSha256": "dbdf8ad8adb8f52ddfbea5968972144cb4640af902d323c4a1c07e20bebcadad",
-        "sha256": "bca7914547d89b6219e9b1b92aa1fd979050de9a580d11795fcb72bad01a22b7",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 59252
-      }
-    },
-    {
-      "id": "discovery-evt-bN8FJAZ0ukYeTOL",
-      "name": "Skyline Coworking",
-      "startDate": "2026-11-06T14:30:00.000Z",
-      "endDate": "2026-11-06T22:30:00.000Z",
-      "timezone": "America/New_York",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-bN8FJAZ0ukYeTOL",
-      "url": "https://luma.com/8hday6u7",
-      "lane": "americas",
-      "reason": "Explicit November 6 occurrence; distinct event ID and URL.",
-      "evidence": [
-        {
-          "url": "https://luma.com/8hday6u7",
-          "fetchedAt": "2026-10-20T08:07:33.789Z",
-          "excerpt": "evt-bN8FJAZ0ukYeTOL; Skyline Coworking; 2026-11-06T14:30:00.000Z to 22:30:00.000Z; America/New_York; New York, United States; public, open, approval true, guests-only address. Open Friday coworking for the Solana community; coffee and snacks.",
-          "sha256": "35907a75404042a71f28ab1487510929aff7ed70fdfcfd0d83612a52971f453a",
-          "representation": "html; __NEXT_DATA__; withheld location details excluded"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:23.414Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/lw/75936e65-09de-423b-8541-84fc80d77fbc.jpg",
-        "fetchedAt": "2026-10-20T09:49:32.032Z",
-        "status": 200,
-        "local": "/events/discovery-evt-bn8fjaz0ukyetol-366801df.webp",
-        "sourceSha256": "6f0e55eb067996fc2f70dad371d8bfa6d045aa1d1fe6675745828245556caa30",
-        "sha256": "98c45feeefe13ae359407f5f790afd9d69fe8e6c769d406ebd3ebfe046dd6ba0",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 240190
       }
     },
     {
@@ -3584,12 +3363,6 @@
       "lane": "global"
     },
     {
-      "url": "https://blockchainsummit.la/colombia2026/",
-      "id": "premier-blockchain-summit-latam-2026",
-      "reason": "Already active for November 4-6 in Bogotá. w3v-blockchain-summit-latam-colombia-26-11-04 is a source alias, not a recovery opportunity.",
-      "lane": "global"
-    },
-    {
       "url": "https://auscryptocon.com/",
       "id": "premier-auscryptocon-2026",
       "reason": "Australian Crypto Convention lead is the active CryptoCon Sydney 2026 identity, November 28-29.",
@@ -4015,12 +3788,6 @@
       "url": "https://www.bitblockmine.com/",
       "result": "postponed-undated",
       "note": "Organizer says coming Fall 2027. Cached November 20-21, 2026 must not be recovered.",
-      "lane": "global"
-    },
-    {
-      "url": "https://btcpp.dev/seoul",
-      "result": "verified",
-      "note": "November 5-6, 2026, Community House Masil, Seoul; privacy-focused Bitcoin conference and hackathon.",
       "lane": "global"
     },
     {

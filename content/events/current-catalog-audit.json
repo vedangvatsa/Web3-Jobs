@@ -30,43 +30,6 @@
       }
     },
     {
-      "id": "premier-cosmoverse-2026",
-      "oldSlug": "cosmoverse",
-      "slug": "cosmoverse",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 969,
-      "characters": 829,
-      "factChanges": {
-        "name": "Hong Kong Digital Asset Summit by Cosmoverse",
-        "startDate": "2026-11-05",
-        "endDate": "2026-11-06",
-        "registrationUrl": "https://luma.com/cosmoversehongkong",
-        "location": "Grand Hyatt Hong Kong, Hong Kong",
-        "price": "USD 288",
-        "ticketOffers": [
-          {
-            "url": "https://luma.com/cosmoversehongkong",
-            "name": "Summit Pass",
-            "price": 288,
-            "priceCurrency": "USD"
-          }
-        ],
-        "sourceReview": {
-          "url": "https://cosmoverse.org/",
-          "checkedAt": "2026-10-12T11:25:18.413Z",
-          "reason": "Primary page body checked against catalog-fact-revisions.json."
-        }
-      },
-      "source": {
-        "url": "https://cosmoverse.org/",
-        "fetchedAt": "2026-10-12T11:25:18.413Z",
-        "status": 200,
-        "sha256": "339393e6818515ca1b79b0e7407849603a15621e1987f1a58ebc977db4f71c93"
-      }
-    },
-    {
       "id": "luma-crypto-8dntupEO60aiWT5",
       "oldSlug": "shhlon",
       "slug": "solana-hacker-house-london",
@@ -118,22 +81,6 @@
       }
     },
     {
-      "id": "premier-hk-fintech-week-2026",
-      "oldSlug": "hong-kong-fintech-week-2026",
-      "slug": "hong-kong-fintech-week-2026",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 700,
-      "characters": 653,
-      "source": {
-        "url": "https://www.fintechweek.hk/",
-        "fetchedAt": "2026-10-12T11:25:19.166Z",
-        "status": 200,
-        "sha256": "ebde12ed4133bf943d40edc36d39137e7cd12782562d632fff99ca3689e156d5"
-      }
-    },
-    {
       "id": "india-luma-ib9j3xxe",
       "oldSlug": "ib9j3xxe",
       "slug": "sidequest-explore-mumbai",
@@ -148,22 +95,6 @@
         "fetchedAt": "2026-10-12T11:42:31.416Z",
         "status": 200,
         "sha256": "95483408cab08ca8452e9956e573898e39144c51b9dff628c63842226513ad2f"
-      }
-    },
-    {
-      "id": "premier-blockchain-summit-latam-2026",
-      "oldSlug": "blockchain-summit-latam",
-      "slug": "blockchain-summit-latam",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 6293,
-      "characters": 718,
-      "source": {
-        "url": "https://blockchainsummit.la/colombia2026/",
-        "fetchedAt": "2026-10-12T11:25:22.350Z",
-        "status": 200,
-        "sha256": "3fdaaa50ecec538dce1b8884bd93ca4d699eb463ac5bc8592735b8c9469b85bb"
       }
     },
     {
@@ -183,25 +114,6 @@
         "url": "https://ethglobal.com/events/mumbai",
         "fetchedAt": "2026-10-12T11:43:07.398Z",
         "status": 500
-      }
-    },
-    {
-      "id": "luma-crypto-ktYtj2edpeRFLQd",
-      "oldSlug": "hkdasc",
-      "slug": "cosmoverse",
-      "candidate": false,
-      "outcome": "reviewed-no-change",
-      "descriptionChanged": false,
-      "previousCharacters": 1625,
-      "characters": 1625,
-      "factChanges": {
-        "city": "Hong Kong Island"
-      },
-      "source": {
-        "url": "https://luma.com/cosmoversehongkong",
-        "fetchedAt": "2026-10-12T11:43:09.852Z",
-        "status": 200,
-        "sha256": "72a0258cf6249d8e9cc531c46b804cd750d9bc1da5f086840a2ebe246303d5ee"
       }
     },
     {
@@ -1652,12 +1564,7 @@
   "publication": {
     "before": 229,
     "after": 227,
-    "removed": [
-      {
-        "id": "luma-crypto-ktYtj2edpeRFLQd",
-        "slug": "hkdasc"
-      }
-    ],
+    "removed": [],
     "added": [],
     "currentDescriptionsChanged": 135,
     "currentCanonicalSlugsChanged": 151,

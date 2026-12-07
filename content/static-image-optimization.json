@@ -213,16 +213,8 @@
       "sha256": "fdd3b33015abbf528bd3b0a40e0c6af7ee69d627d86b42acb1f88fd3af8db72c",
       "status": "retained"
     },
-    "/events/discovery-evt-61qmi4lir0kzsdr-151ce3d6.webp": {
-      "sha256": "8308c64b89fcd4c355166b640606933ca98deb330852793197cd46398403f420",
-      "status": "optimized"
-    },
     "/events/discovery-evt-a7ryc6d7msabgem-b3b4db3c.webp": {
       "sha256": "ace3a6fea9d7206adcb7baed756feb1bf9e6b1172d63e58cb61564c1481f6ed4",
-      "status": "optimized"
-    },
-    "/events/discovery-evt-bn8fjaz0ukyetol-366801df.webp": {
-      "sha256": "b88fa85cb3e61ca754ebc645a0123104ca3e8709b6cfae22194c14fea4f743b8",
       "status": "optimized"
     },
     "/events/discovery-evt-bqdpbfi1rojw350-36bca9f5.webp": {
@@ -263,10 +255,6 @@
     },
     "/events/discovery-evt-p1lafzldoat7vik-8b57acfb.webp": {
       "sha256": "7a9acdeee4e67975f68023666f05c904a10bf931485ca83b8dfb29e39ec35150",
-      "status": "optimized"
-    },
-    "/events/discovery-evt-ucvyelutcmrfegu-2b66225c.webp": {
-      "sha256": "dad6bafd8ec5c99e20f34ab35318ff541dadcecbcd2e8aa4b6d05e8b2dfc2555",
       "status": "optimized"
     },
     "/events/discovery-evt-umnvkyy1q3q7jge-321a8cbf.webp": {
@@ -1953,10 +1941,6 @@
       "sha256": "86c8bca49efac511aadc044b5a9f850beb84bf415c5b076937b0bca4d5065955",
       "status": "optimized"
     },
-    "/events/hong-kong-fintech-week-2026.webp": {
-      "sha256": "40687a85c2abd3751187011cb4464b3b5fd10f7e28850177ec4b8f458cbecab7",
-      "status": "retained"
-    },
     "/events/ibw-mgxg6ko8.webp": {
       "sha256": "1406af8f32b33e1b2f54036f293f41d56ed88e9c8283bd3f04475a7e8e91840e",
       "status": "retained"
@@ -3179,10 +3163,6 @@
     },
     "/events/luma-crypto-ksg5vgkcxhbueax-fbd82baf.webp": {
       "sha256": "6fbf7988a9d2fe4460856cd5dcaa01bfb69fe27e8b283f7f6f6c1f35557b392e",
-      "status": "optimized"
-    },
-    "/events/luma-crypto-ktytj2edperflqd-791f87eb.webp": {
-      "sha256": "73cacb117f3e13c22cd11f33013de040b9944ad4b9cb00a7429cb1dc75253484",
       "status": "optimized"
     },
     "/events/luma-crypto-kyupseiindhcqhe-f18f6ec0.webp": {
@@ -5557,10 +5537,6 @@
       "sha256": "2e1bd5c0239d24bde685beb5b5cb98d66e335489c35c9d83dd7ca79dffb3326b",
       "status": "retained"
     },
-    "/events/luma-evt-xuotinv5f1hhdol-ff7d6ab2.webp": {
-      "sha256": "694ac775e8d0fe1321cdacad67adffb1e0cda51d11d7641a3a207bbce76687dc",
-      "status": "optimized"
-    },
     "/events/luma-evt-xvge9tpsfujaztu-de8bddef.webp": {
       "sha256": "fc1019c5327679452e64ebdbf1cefbf147c96b6c5581cead2764df5f973f8813",
       "status": "optimized"
@@ -6245,10 +6221,6 @@
       "sha256": "d92702b18e15a29ed283666b14c053c53e987e79c765f7b7e00a7f2be935144b",
       "status": "retained"
     },
-    "/events/mu-317029425-bea3479e.webp": {
-      "sha256": "30534d92b338489059107cda867dc9f0e43f04b42e67f01bb73885fe16a37b1c",
-      "status": "retained"
-    },
     "/events/mu-317033605-d11ba217.webp": {
       "sha256": "f600ddd95b46a1d8ff23a05435db4b70a1709d8f80d203e16fb2f51ced2e15fe",
       "status": "retained"
@@ -6549,10 +6521,6 @@
       "sha256": "e7c2e70138b4dde8eb2ba69d42012fcd6917342735ab45b93905303d3e667328",
       "status": "optimized"
     },
-    "/events/premier-blockchain-summit-latam-2026-016016ad.webp": {
-      "sha256": "1e4e6d248825ef3f461ecc6799843e44cc0a17d5c2e685f630fbc13baccf142d",
-      "status": "retained"
-    },
     "/events/premier-blockies-bfd75bad.webp": {
       "sha256": "410cb1f9d95c0db9396a65ea0c3acd84dff31b4dc1734467bcb94c266891ccf2",
       "status": "optimized"
@@ -6580,10 +6548,6 @@
     "/events/premier-convergence-india-expo-2b3f9386.webp": {
       "sha256": "a5025f5aaa302e6a2cd09d0fdbf33bd0921fb12f5b17b5892fcced0d57bc99a4",
       "status": "optimized"
-    },
-    "/events/premier-cosmoverse-2026-68f0aedd.webp": {
-      "sha256": "44ac14af53d03731ac3a85bb8e1b87c8607279e9a537cdf33fc3357a49e1aa3a",
-      "status": "retained"
     },
     "/events/premier-credit-collections-summit-asia-8164ebd9.webp": {
       "sha256": "a78a1e53e20668d1dda04ebedb4a83b7f890cfd70100e2b91ec15b6f372d6750",
@@ -6817,10 +6781,6 @@
       "sha256": "e1bd501869883bfd35e1115ec64e77c83696cfa0bf4a3befded261713c5eecb0",
       "status": "optimized"
     },
-    "/events/premier-money-alpha-360-2e0cff42.webp": {
-      "sha256": "dbf3c323f9d4b70e51b3e1dc2a388527c1665037e4c87d2c4e53b5fb84033afd",
-      "status": "optimized"
-    },
     "/events/premier-money-expo-abu-dhabi-58b58fce.webp": {
       "sha256": "72851b40d1a2a37271fadf30a43734df1f3fb9d35003a83f0b704d1ad26fdff0",
       "status": "optimized"
@@ -7044,10 +7004,6 @@
     "/events/w3v-bitcoin-rails-unconference-doing-business-bitc-c282193a.webp": {
       "sha256": "8246970e06b6f7b5c46cb6f3fa7f177fe4ff86555cac8a9605bfcdec25d15b64",
       "status": "retained"
-    },
-    "/events/w3v-bitcoin-seoul-privacy-edition-26-11-05-ffa910c9.webp": {
-      "sha256": "4b91354196958e18cc5a8891d83be49ea91162828e06454109766b80c5a658e0",
-      "status": "optimized"
     },
     "/events/w3v-bitcoin-thailand-conference-2026-4222799d.webp": {
       "sha256": "1748ae23010e1e57149eeb0d2618c92bf1422826e88cc08414425ff5ee584424",

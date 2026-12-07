@@ -49,11 +49,6 @@
     "method": "human-editorial-polish-conservative",
     "words": 233
   },
-  "premier-cosmoverse-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 117
-  },
   "premier-ethmumbai-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
@@ -164,11 +159,6 @@
     "method": "human-editorial-polish-v2",
     "words": 22
   },
-  "premier-blockchain-summit-latam-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 98
-  },
   "premier-bitcoin-korea-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
@@ -238,11 +228,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
     "words": 372
-  },
-  "premier-hk-fintech-week-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 92
   },
   "luma-evt-b6kmwqzyuuetkip": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -479,26 +464,6 @@
     "method": "human-editorial-polish-conservative",
     "words": 568
   },
-  "discovery-evt-9GcHU8LiDqzsXhJ": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 34
-  },
-  "discovery-evt-Cf2DX1IsDlCw6ND": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 31
-  },
-  "discovery-evt-1u0oRbzo0ZHzK0Q": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 31
-  },
-  "discovery-evt-bN8FJAZ0ukYeTOL": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 27
-  },
   "discovery-evt-OXTmaGCYwsFUJLV": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
@@ -663,11 +628,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
     "words": 330
-  },
-  "luma-crypto-ktYtj2edpeRFLQd": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 226
   },
   "luma-crypto-3Mznc44ZsOJ4MS5": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -2924,11 +2884,6 @@
     "method": "human-editorial-polish-v2",
     "words": 15
   },
-  "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 34
-  },
   "w3v-bitcoin-korea-conference-coex-26-11-07": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3778,11 +3733,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 29
-  },
-  "mu-317029425": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 40
   },
   "mu-315045010": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",

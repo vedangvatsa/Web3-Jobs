@@ -183,33 +183,6 @@
     }
   },
   {
-    "id": "premier-cosmoverse-2026",
-    "slug": "cosmoverse",
-    "name": "Cosmoverse 2026",
-    "description": "Premier summit connecting central banks, regulators, and financial institutions with blockchain infrastructure leaders. Policy dialogue, institutional adoption, and capital markets. Hong Kong, November 2026, at the Grand Hyatt Hong Kong\n\nProgram\n\nCosmoverse 2026 introduces a redesigned event experience engineered to maximize strategic engagement, high-value dealflow, policy dialogue and infrastructure-level understanding - covering infrastructure for secure settlement, interoperability across systems, and the deployment of sovereign and institutional-grade networks supporting modern financial markets. High-level discussions between central banks, regulators, banks, payment networks, and infrastructure providers run alongside investor networking and the Executive Lounge\n\nWho attends\n\nTrusted by 2,200+ industry-leading financial institutions - a summit built for decision-makers at the intersection of finance, regulation and sovereign infrastructure.",
-    "startDate": "2026-11-01T09:00:00+08:00",
-    "endDate": "2026-11-02T18:00:00+08:00",
-    "city": "Hong Kong",
-    "country": "HK",
-    "location": "Grand Hyatt Hong Kong, 1 Harbour Road, Wan Chai, Hong Kong, HK",
-    "url": "https://cosmoverse.org",
-    "website": "https://cosmoverse.org",
-    "coverImage": "/events/premier-cosmoverse-2026-68f0aedd.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "venueName": "Grand Hyatt Hong Kong",
-    "streetAddress": "1 Harbour Road, Wan Chai",
-    "addressLocality": "Hong Kong",
-    "addressCountry": "HK",
-    "descriptionSource": {
-      "url": "https://cosmoverse.org/",
-      "fetchedAt": "2026-09-22T12:01:12.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Cosmoverse | Institutional Digital Assets & Finance Summit — 2026 in Hong Kong",
-      "sha256": "01441a9c407f90114e94a85cb05db7c68db11827daffd74106517721deb9ec0c"
-    }
-  },
-  {
     "id": "premier-ethmumbai-2026",
     "slug": "ethglobalmumbai",
     "name": "ETHGlobal Mumbai 2026",
@@ -863,31 +836,6 @@
   {
     "twitter": null,
     "source": "curated-premier",
-    "coverImage": "/events/premier-blockchain-summit-latam-2026-016016ad.webp",
-    "id": "premier-blockchain-summit-latam-2026",
-    "slug": "blockchain-summit-latam",
-    "name": "Blockchain Summit Latam Colombia 2026",
-    "description": "## BLOCKCHAIN SUMMIT LATA\n\n4, 5 y 6 de Noviembr\n\nBlockchainSummitLatamBlockchainSummitLatamBogotá, Colombi\n\nEl futuro del sistema financiero: una mirada regional\n\nBSL Colombia 2026 reunirá a autoridades, líderes del sistema financiero, representantes de la academia y actores del ecosistema tecnológico de América Latina para analizar los principales desafíos y oportunidades de la transformación financiera.\n\nLas conversaciones abordarán la innovación financiera, la modernización de los sistemas de pago, la evolución regulatoria, los activos digitales, tokenización y las nuevas formas de dinero e infraestructura financiera.\n\nUn espacio regional de diálogo y análisis para conectar experiencias, perspectivas y aprendizajes, promoviendo la colaboración entre el sector público y privado\n\nLo que encontrarás en el BSL Colombia 202\n\nInfraestructura financiera digital\n\nAnálisis de la evolución del sistema financiero, los nuevos medios de pago, la tokenización y las infraestructuras digitales de la región\n\nRegulación e institucionalidad financiera\n\nPerspectivas de autoridades, reguladores y bancos centrales sobre innovación, estabilidad y evolución normativa\n\nDiálogo estratégico regional\n\nArticulación de alto nivel entre el sector público, la banca, los mercados de capitales y el ecosistema tecnológico financiero\n\nImpacto económico y financiero\n\nInnovación aplicada a la competitividad, la productividad, la inclusión y el desarrollo económico regional\n\nAgenda\n\n- Día 1: Regulación, Infraestructura Financiera y Evolución Institucional 2026-11-04\n\n- Día 2: Tokenización, Stablecoins y Nueva Infraestructura Financiera 2026-11-05\n\n- Día 3: Integración de Mercados, Confianza Institucional y Sistema Financiero 2030 2026-11-0\n\nWelcome Coffee, acreditación, networking y apertura de stand\n\nPalabras de Apertur\n\nKeynote - \"Interoperabilidad, pagos de alto valor y dinero digital: el nuevo mapa de infraestructura\n\nKeynote - \"De la supervisión tradicional a los activos digitales: prioridades regulatorias para Colombia\n\nKeynote - \"Un mercado, tres economías: cómo nuam está construyendo la nueva infraestructura regional de capitales\n\nKeynote - \"El Salvador después de la Ley de Activos Digitales: lecciones desde la regulación y el mercado\n\nCoffee Brunch + networking + stand\n\nKeynote - \"Finanzas abiertas y tokenización: la próxima agenda regulatoria de Colombia\n\nKeynote - \"Brasil frente a los activos virtuales: marco regulatorio, supervisión y evolución del mercado\n\nPanel - \"El sistema financiero en transformación: infraestructura, innovación y nuevos modelos institucionales\n\nKeynote - \"Cómo integrar stablecoins en banca: controles, gobernanza y operación\n\nPanel - \"De la regulación al mercado: qué falta para escalar los activos digitales en América Latina\n\nCoffee de cierre + networking + stand\n\nWelcome Coffee + networking + apertura de stand\n\nKeynote - \"Bre-B y el salto a los pagos inmediatos: qué cambia para Colombia\n\nPanel - \"Mercados de capitales tokenizados: nuevos activos y adopción institucional\n\nKeynote - \"Activos digitales como motor de inclusión financiera: el caso colombiano\n\nKeynote - \"Stablecoins como rail financiero: pagos, liquidez y nueva infraestructura monetaria\n\nKeynote - \"Stablecoins más allá del dólar: nuevos usos, monedas y mercados\n\nPanel - \"Stablecoins a escala institucional: integración, compliance y gestión de riesgos\n\nKeynote - \"Autocustodia para mercados emergentes: inclusión financiera desde Fedi\n\nPanel - \"Pagos transfronterizos y finanzas tokenizadas: stablecoins y nueva infraestructura global\n\nKeynote - \"Escalar una fintech global: licencias, compliance y expansión internacional\n\nKeynote - Cuando el avance en infraestructura financiera modifica el mercado de capitales\n\nPanel - \"Confianza en los activos digitales: regulación, ciberseguridad y gobernanza institucional\n\nKeynote - \"Activos digitales a escala institucional: custodia, seguridad y confianza para el sistema financiero\n\nPanel - \"Banca, mercados de capitales y activos digitales: convergencia y nuevas oportunidades\n\nPanel - \"De la innovación a escala: nuevos modelos financieros en Colombia\n\nKeynote - \"De la infraestructura financiera a las finanzas programables: la próxima década del dinero y los mercados\"\n\nConclusiones y Clausur\n\nCofee final + networking + stand\n\nWorkshops\n\nTodos los Workshops se realizarán en la sala previamente acordad\n\nIntroduction Busines\n\nNo te quedes sin tu entrada al eventomás importante de Tecnología Blockchain en LATA\n\nVenueUniversidad Externado de Colombi\n\nUbicación Estratégica\n\nLa Universidad Externado de Colombia está ubicada en el corazón del centro histórico de Bogotá, en el tradicional sector de La Candelaria. Su campus ofrece un entorno académico e institucional privilegiado, cercano a importantes entidades públicas, culturales y empresariales de la capital\n\nInfraestructura de primer nivel\n\nLos edificios H e I de la Universidad Externado cuentan con espacios modernos y funcionales, salones equipados, soporte audiovisual y áreas especialmente dispuestas para conferencias, encuentros profesionales y networking\n\nEntorno institucional\n\nUn entorno académico y profesional alineado con el carácter de BSL Colombia, preparado para recibir a autoridades, reguladores, líderes del sistema financiero, académicos, empresas tecnológicas y referentes internacionales\n\nSpeakersSpeaker\n\nAna María Priet\n\nJuan Pablo Córdob\n\nJuan Carlos Reye\n\nShenny Gonzále\n\nNagel Paulin\n\nCarol Báe\n\nNicolás Molin\n\nJuan Sebastián Pered\n\nWillian Santo\n\nRegina Pedros\n\nJorge Corredo\n\nNubia Liliana Abril Río\n\nJudith Vergar\n\nRafael Teruszki\n\nLissa Parr\n\nAldo Fuerte\n\nLuisa Cárdena\n\nOmar Castelblanc\n\nJuan Pablo Rodrígue\n\nMiguel Caler\n\nLuis Miguel Arroyav\n\nSebastián Zapat\n\nSergio Covaled\n\nEduardo Sanmiguel Góme\n\nCamilo Gantiva Hidalg\n\nRodrigo Sain\n\nSponsorsSponsor\n\nEXCLUSIVE PARTNE\n\nSTRATEGIC PARTNE\n\nMARKET PARTNE\n\nCONTENT PARTNE\n\nInstitucionesInstitucione\n\nMedia partnersMedia partner\n\nCommunityCommunity partners",
-    "startDate": "2026-11-04T08:00:00-05:00",
-    "endDate": "2026-11-06T18:00:00-05:00",
-    "city": "Bogotá",
-    "country": "Colombia",
-    "location": "Universidad Externado de Colombia, Bogotá, Colombia",
-    "url": "https://blockchainsummit.la/colombia2026/",
-    "website": "https://blockchainsummit.la/colombia2026/",
-    "registrationUrl": "https://blockchainsummit.la/colombia2026/",
-    "venueName": "Universidad Externado de Colombia",
-    "descriptionSource": {
-      "url": "https://blockchainsummit.la/colombia2026/",
-      "fetchedAt": "2026-09-20T00:20:43.960Z",
-      "method": "official-section",
-      "pageTitle": "Blockchain Summit Latam Colombia 2026",
-      "sha256": "22fd8379285c424e5edbb5bfe53c028ea7b47a06e88228b1676cbf6e763f665a"
-    }
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
     "coverImage": "/events/premier-bitcoin-korea-2026-648d9456.webp",
     "id": "premier-bitcoin-korea-2026",
     "slug": "bitcoin-korea",
@@ -1464,32 +1412,6 @@
       "pageTitle": "India Blockchain & AI Tour 2026",
       "sha256": "495175b885e9e7a2a9b9b7b8c3db998a820572d4bce9c1266e1a658f8af7140a"
     }
-  },
-  {
-    "id": "premier-hk-fintech-week-2026",
-    "slug": "hong-kong-fintech-week-2026",
-    "name": "Hong Kong FinTech Week x StartmeupHK Festival 2026",
-    "description": "Hong Kong FinTech Week and StartmeupHK run from November 2 to 6, 2026, at the Hong Kong Convention and Exhibition Centre and other venues around the city. The combined event brings together finance, technology and entrepreneurship communities.\n\nThe program is organized around AI+, Finance+ and Go Global, covering AI, fintech, Web3 and related technology sectors. The Global Fast Track program offers startup investor matchmaking and meetings with corporate partners.\n\nUse the current agenda to check each session's venue and registration requirements. Conference tickets and startup-program participation have separate application or access conditions.",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-06",
-    "city": "Hong Kong",
-    "country": "HK",
-    "location": "Hong Kong Convention and Exhibition Centre, Hong Kong, HK",
-    "url": "https://www.fintechweek.hk/",
-    "website": "https://www.fintechweek.hk/",
-    "twitter": null,
-    "source": "curated-premier",
-    "venueName": "Hong Kong Convention and Exhibition Centre",
-    "addressLocality": "Hong Kong",
-    "addressCountry": "HK",
-    "descriptionSource": {
-      "url": "https://www.fintechweek.hk/",
-      "fetchedAt": "2026-09-22T12:14:29.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Hong Kong FinTech Week x StartmeupHK 2026 | Nov 2-6",
-      "sha256": "523e178ffdbcd198560307090b50ae046caf79101aae49e34f6ef752fff99d55"
-    },
-    "coverImage": "/events/hong-kong-fintech-week-2026.webp"
   },
   {
     "id": "premier-hk-web3-festival-2027",

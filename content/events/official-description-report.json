@@ -35,21 +35,6 @@
       "preview": "The Bridge Between TradFi & Digital Assets. The Institutional Summit for Digital Assets. Paris, July 6-7, 2027."
     },
     {
-      "id": "premier-cosmoverse-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.cosmoverse.org/",
-        "fetchedAt": "2026-09-20T00:20:08.439Z",
-        "method": "event-jsonld",
-        "pageTitle": "Cosmoverse | Institutional Digital Assets & Finance Summit — 2026 in Hong Kong",
-        "sha256": "c7ae293f7106b6e765a0e3bee2280095a9b56166f64056dc25f6b81cdc184104"
-      },
-      "previousStartDate": "2026-11-05T09:00:00+08:00",
-      "characters": 118,
-      "preview": "Premier summit connecting central banks, regulators, and financial institutions with blockchain infrastructure leaders"
-    },
-    {
       "id": "premier-ethmumbai-2026",
       "file": "curated-events.json",
       "name": "ETHGlobal Mumbai 2026",
@@ -333,21 +318,6 @@
       "previousStartDate": "2026-09-28T08:00:00-04:00",
       "characters": 155,
       "preview": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City."
-    },
-    {
-      "id": "premier-blockchain-summit-latam-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://blockchainsummit.la/colombia2026/",
-        "fetchedAt": "2026-09-20T00:20:43.960Z",
-        "method": "official-section",
-        "pageTitle": "Blockchain Summit Latam Colombia 2026",
-        "sha256": "e8658c145b2e229bb55806240d7874a140710c6e87d4b8bcc52ed4d586382c70"
-      },
-      "previousStartDate": "2026-11-04T08:00:00-05:00",
-      "characters": 6293,
-      "preview": "## BLOCKCHAIN SUMMIT LATAM\n\n## 4, 5 y 6 de Noviembre\n\n## BlockchainSummitLatamBlockchainSummitLatamBogotá, Colombia\n\n## El futuro del sistema financiero: una mirada regional\n\nBSL Colombia 2026 reunirá a autoridades, líderes del sistema financiero, representantes de la academia y actores del ecosistema tecnológico de América Latina para analizar los principales desafíos y oportunidades de la transformación financiera.\n\nLas conversaciones abordarán la innovación financiera, la modernización de los sistemas de pago, la evolución regulatoria, los activos digitales, tokenización y las nuevas formas de dinero e infraestructura financiera.\n\nUn espacio regional de diálogo y análisis para conectar experiencias, perspectivas y aprendizajes, promoviendo la colaboración entre el sector público y priva"
     },
     {
       "id": "premier-bitcoin-korea-2026",

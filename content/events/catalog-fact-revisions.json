@@ -1,29 +1,4 @@
 {
-  "premier-cosmoverse-2026": {
-    "contains": [
-      "5–6 November",
-      "Grand Hyatt"
-    ],
-    "patch": {
-      "name": "Hong Kong Digital Asset Summit by Cosmoverse",
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-06",
-      "registrationUrl": "https://luma.com/cosmoversehongkong",
-      "venueName": "Grand Hyatt Hong Kong",
-      "city": "Hong Kong",
-      "country": "Hong Kong",
-      "location": "Grand Hyatt Hong Kong, Hong Kong",
-      "price": "USD 288",
-      "ticketOffers": [
-        {
-          "url": "https://luma.com/cosmoversehongkong",
-          "name": "Summit Pass",
-          "price": 288,
-          "priceCurrency": "USD"
-        }
-      ]
-    }
-  },
   "premier-planx": {
     "contains": [
       "25–26 November 2026",

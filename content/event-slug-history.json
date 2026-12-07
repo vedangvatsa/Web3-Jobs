@@ -47,27 +47,11 @@
       "ready-for-the-run-pune"
     ]
   },
-  "premier-cosmoverse-2026": {
-    "slug": "cosmoverse",
-    "aliases": [
-      "hong-kong-digital-asset-summit",
-      "hkdasc",
-      "luma-crypto-ktytj2edperflqd"
-    ]
-  },
   "luma-crypto-8dntupEO60aiWT5": {
     "slug": "shhlon",
     "aliases": [
       "solana-hacker-house-london"
     ]
-  },
-  "premier-hk-fintech-week-2026": {
-    "slug": "hong-kong-fintech-week-2026",
-    "aliases": []
-  },
-  "premier-blockchain-summit-latam-2026": {
-    "slug": "blockchain-summit-latam",
-    "aliases": []
   },
   "premier-ethmumbai-2026": {
     "slug": "ethglobal1",
@@ -75,13 +59,6 @@
       "ethglobal-mumbai",
       "ethglobalmumbai"
     ]
-  },
-  "luma-crypto-ktYtj2edpeRFLQd": {
-    "slug": "hkdasc",
-    "aliases": [
-      "hong-kong-digital-asset-summit"
-    ],
-    "canonicalId": "premier-cosmoverse-2026"
   },
   "luma-batch-KupO2QEcLws6KMf": {
     "slug": "8uhc300o",
@@ -490,26 +467,6 @@
   },
   "mu-317049329": {
     "slug": "bitcoin-beginners-2026-10-25",
-    "aliases": []
-  },
-  "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
-    "slug": "bitcoin-seoul-privacy-edition",
-    "aliases": []
-  },
-  "discovery-evt-9GcHU8LiDqzsXhJ": {
-    "slug": "montreal-vibestation-2026-11-06",
-    "aliases": []
-  },
-  "discovery-evt-Cf2DX1IsDlCw6ND": {
-    "slug": "toronto-vibestation-2026-11-06",
-    "aliases": []
-  },
-  "discovery-evt-bN8FJAZ0ukYeTOL": {
-    "slug": "skyline-coworking-2026-11-06",
-    "aliases": []
-  },
-  "discovery-evt-1u0oRbzo0ZHzK0Q": {
-    "slug": "vancouver-vibestation-2026-11-06",
     "aliases": []
   },
   "w3v-b-only-26-11-07": {

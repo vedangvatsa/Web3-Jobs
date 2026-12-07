@@ -55,61 +55,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-f269d022687d8cf8"></a>
-
-## Hong Kong FinTech Week x StartmeupHK Festival 2026
-
-- Record: `premier-hk-fintech-week-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-02
-- Description: Source-backed
-- Original page: <https://www.fintechweek.hk/>
-
-### About the event
-
-Hong Kong FinTech Week and StartmeupHK run from November 2 to 6, 2026, at the Hong Kong Convention and Exhibition Centre and other venues around the city. The combined event brings together finance, technology and entrepreneurship communities.
-
-The program is organized around AI+, Finance+ and Go Global, covering AI, fintech, Web3 and related technology sectors. The Global Fast Track program offers startup investor matchmaking and meetings with corporate partners.
-
-Use the current agenda to check each session's venue and registration requirements. Conference tickets and startup-program participation have separate application or access conditions.
-
-<a id="event-df26f71b598fc8ab"></a>
-
-## Blockchain Summit Latam Colombia 2026
-
-- Record: `premier-blockchain-summit-latam-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-04T08:00:00-05:00
-- Description: Source-backed
-- Original page: <https://blockchainsummit.la/colombia2026/>
-
-### About the event
-
-Blockchain Summit Latam Colombia 2026 se celebra del 4 al 6 de noviembre en la Universidad Externado de Colombia, Bogotá. Reúne a autoridades, instituciones financieras, representantes de la academia y empresas tecnológicas de América Latina.
-
-El primer día aborda regulación, infraestructura financiera y evolución institucional. El segundo se centra en tokenización, stablecoins y nuevos sistemas financieros. El tercero trata la integración de mercados y la confianza institucional.
-
-La agenda anunciada incluye charlas, paneles y workshops sobre pagos inmediatos, custodia, cumplimiento, mercados de capitales y pagos transfronterizos. Consulta el programa oficial para los horarios y participantes de cada sesión.
-
-<a id="event-5a90a4056685d05d"></a>
-
-## Hong Kong Digital Asset Summit by Cosmoverse
-
-- Record: `premier-cosmoverse-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-05
-- Description: Source-backed
-- Original page: <https://cosmoverse.org>
-- Original page: <https://luma.com/cosmoversehongkong>
-
-### About the event
-
-Cosmoverse's Hong Kong Digital Asset Summit takes place at Grand Hyatt Hong Kong on November 5 and 6, 2026. It brings together financial institutions, policymakers and blockchain infrastructure teams to discuss digital assets in regulated markets.
-
-The program covers tokenization, payments, custody, settlement and sovereign blockchain infrastructure through institutional roundtables, fireside interviews, debates and technical briefings. Closed-door roundtables follow the Chatham House Rule and prohibit phones and cameras.
-
-The Summit Pass covers both summit days with coffee breaks and lunch. Executive options add a VIP dinner, VC soirée, investor networking and lounge access; a hotel package is also available. Business Day on November 4 is invitation-only and is not automatically included in a summit or hotel booking.
-
 <a id="event-5c1fe3fdffde2832"></a>
 
 ## ETHGlobal Mumbai 2026
@@ -5609,64 +5554,6 @@ Discover the latest fintech innovations and new financial technology trends Find
 
 Participants practice sending Bitcoin on testnet, using test funds rather than real money. The organizer asks attendees to install the Blockstream wallet on an Android phone or iPhone before the workshop.
 
-<a id="event-4b8c7c7b8bf9c18a"></a>
-
-## Montreal VibeStation
-
-- Record: `discovery-evt-9GcHU8LiDqzsXhJ`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-06T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/8mzapssx>
-
-### About the event
-
-A Superteam Canada coworking day in Montréal, with workspace for projects and opportunities to meet collaborators. Lunch, snacks and drinks are included. Attendance is free with approval, and the address is shared with guests.
-
-<a id="event-c3d4df5ec500bb67"></a>
-
-## Skyline Coworking
-
-- Record: `discovery-evt-bN8FJAZ0ukYeTOL`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-06T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/8hday6u7>
-
-### About the event
-
-The Solana community meets for Friday coworking hosted by Skyline in New York. Coffee and snacks are included.
-
-Registration requires approval; the address is shared with guests.
-
-<a id="event-c31954b28b28b591"></a>
-
-## Toronto VibeStation
-
-- Record: `discovery-evt-Cf2DX1IsDlCw6ND`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-06T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/axcqt5r3>
-
-### About the event
-
-Superteam Canada's Toronto coworking day provides space for project work and meeting potential teammates. Lunch, snacks and drinks are provided. Attendance is free with approval; the address is shared with guests.
-
-<a id="event-4103a4214ae4406c"></a>
-
-## Vancouver VibeStation
-
-- Record: `discovery-evt-1u0oRbzo0ZHzK0Q`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-06T16:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/8auwgdns>
-
-### About the event
-
-Superteam Canada hosts a coworking day in Vancouver for project work and finding collaborators. Lunch, snacks and drinks are included. Attendance is free with approval; the address is shared with guests.
-
 <a id="event-2bee32439aa71708"></a>
 
 ## Bitcoin Indonesia Community Meetup Tangerang 07 November 2026
@@ -6932,36 +6819,6 @@ This isn't just a lead-in to Breakpoint. It's where the ecosystem shows up early
 Interested in sponsoring? Please reach out to events@solana.org
 
 See you in London!
-
-<a id="event-4fdf209d0ed5ff11"></a>
-
-## Hong Kong Digital Asset Summit by Cosmoverse
-
-- Record: `luma-crypto-ktYtj2edpeRFLQd`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-05T01:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/cosmoversehongkong>
-
-### About the event
-
-The Hong Kong Digital Asset Summit is an institutional event focused on how digital asset infrastructure interfaces with institutional markets.
-
-Held at the Grand Hyatt alongside Hong Kong FinTech Week, the Summit brings together global blockchain infrastructure providers and institutional market participants for structured dialogue on deployment within Hong Kong's regulatory framework
-
-### PARTNER
-
-Standard event sponsorship delivers a logo, a booth, and a list of badge scans. The Hong Kong Digital Asset Summit is structured differently.
-
-Partnership structures range from targeted business development packages to full event association under your brand. If your organization needs to be present where the APAC digital asset market is being shaped in 2026, tell us your objectives.
-
-Get in touch
-
-A closed-door day reserved for confirmed speakers and partners, with private, focused engagement among senior institutional leaders and capital allocators. Participation is by invitation only.
-
-Get in touch
-
-The decision-makers driving digital asset adoption across Asia Pacific will be in the room. Secure your place.
 
 <a id="event-be46db2b9e560200"></a>
 
@@ -21680,6 +21537,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-3f3bfe6838d8a6e8"></a>
+
+## POLYU × ETH HK HUB \| Digital Trust and Emerging Technologies Forum
+
+- Record: `luma-crypto-UiH5rHbAYTuOIDO`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-14T05:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/q5dyh3s5>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-16462919cab1a15f"></a>
 
 ## AWIC DC Holiday Reunion
@@ -23120,6 +22989,18 @@ Ammous氏の回答は、イベント当日に上映するビデオメッセー�
 
 Date: Jan 31, 2027, 14:00 (Asia/Tokyo) Venue: HASEKO - KUMA HALL Hosts: Kensuke ITO, ichinaka Tickets: Free Registration: open Event page:
 
+<a id="event-13da5bc9394c27fc"></a>
+
+## Singapore Blockchain Connect : Building Consensus, Creating Connections (Consensus Asia Edition)
+
+- Record: `luma-crypto-y2qGh73rgfetKw5`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-03T10:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/sbw_consensushongkong>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-20714cb10308b254"></a>
 
 ## Rcube Crypto Alpha Talk #3 \| The Next Frontier of Alpha
@@ -24415,20 +24296,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-802606c3cbeee11f"></a>
-
-## bitcoin++ Seoul, Privacy Edition 2026
-
-- Record: `w3v-bitcoin-seoul-privacy-edition-26-11-05`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-05
-- Description: Source-backed
-- Original page: <https://btcpp.dev/seoul>
-
-### About the event
-
-A Bitcoin developer conference focused on transaction privacy, with talks and workshops on CoinJoin, silent payments, ecash and privacy-preserving wallets. An accompanying hackathon asks teams to build Bitcoin privacy protocols, applications or payment tools.
-
 <a id="event-e6e0bda545b1181a"></a>
 
 ## Nigeria Blockchain & AI Week 2026
@@ -24450,30 +24317,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-06T12:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://events.mlh.com/events/15200-solana-hackathon>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-24b0596cd7c0c8f2"></a>
-
-## Beginning Concepts to Foreign and Crypto Trading
-
-- Record: `mu-317029425`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T19:15:00-05:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/atlanta-meetup-and-trade-community/events/317029425/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-78d9cebd0fb54eca"></a>
-
-## CEC x Google Gemini AI Workshop & Mini Buildathon
-
-- Record: `luma-evt-XuOTiNV5f1hHDOL`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T19:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/1lbty2g9>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -41922,6 +41765,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-29c25084429d2dd2"></a>
+
+## DavosWeb3 Roundtable 2027
+
+- Record: `w3v-davosweb3-roundtable-27-01-20`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T14:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://davosweb3.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-7cb7a51845b840bf"></a>
 
 ## Chicago Blockchain & Web3 Conference
@@ -41967,6 +41822,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-22
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/frostbyte-meme-coin-launch-the-community-powered-crypto-revolution-tickets-2005480199262>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8a59b13dc1ceef0f"></a>
+
+## Satoshi Roundtable XIII
+
+- Record: `w3v-satoshi-roundtable-xiii-27-01-25`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-25T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://satoshiroundtable.org/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42060,6 +41927,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d7388066c29ef427"></a>
+
+## TOK27: Tokenisation, Stablecoins and the Future of Global Markets
+
+- Record: `w3v-tok27-tokenisation-stablecoins-future-global-markets-27-01-26`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T09:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.gdf.io/events/tok27-tokenisation-stablecoins-and-the-future-of-global-markets/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e45c4724530e25c0"></a>
 
 ## Insider One Connect Zürich: Die Zukunft der Digital Customer Experience
@@ -42120,6 +41999,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-683a75fd96f6f8dd"></a>
+
+## Blockstories Horizon 2027: Paris Summit
+
+- Record: `w3v-blockstories-horizon-paris-summit-27-01-28`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-28T16:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-jjan>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b1ac43b90c94417b"></a>
 
 ## XRP Community Night Berlin
@@ -42153,6 +42044,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-29T03:30:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.hackcelerate.org>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-2c49273065c5dffc"></a>
+
+## Plan ₿ Forum El Salvador 2027
+
+- Record: `w3v-plan-forum-el-salvador-27-01-29`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-29T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://planb.sv/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42201,6 +42104,30 @@ Announced speakers include Sasha Mills (Bank of England) and leaders from instit
 
 Ticket tiers start at £699 (excl. 20% VAT), with a VIP option at £2,199 that adds access to the VIP Night Party with speakers, sponsors and media at the 5-star venue, and a team option at £9,999 - the best return is achieved by bringing a team.
 
+<a id="event-e33c87ca03d98f25"></a>
+
+## Consensus Hong Kong 2027
+
+- Record: `w3v-consensus-hong-kong-27-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://consensus-hongkong.coindesk.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b4cb9b55f049e7ac"></a>
+
+## Consensus Hong Kong Institutional Summit
+
+- Record: `w3v-consensus-hong-kong-institutional-summit-27-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://consensus-hongkong.coindesk.com/institutional-summit-hong-kong/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-83b80149d1aeebcd"></a>
 
 ## THE FUTURE OF FINANCE \| AI, RWA & Financial Infrastructure
@@ -42210,6 +42137,30 @@ Ticket tiers start at £699 (excl. 20% VAT), with a VIP option at £2,199 that a
 - Starts: 2027-02-01T05:00:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/o8uemj3d>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f2b0d01d4fb269c0"></a>
+
+## Cayman Crypto Week 2027
+
+- Record: `w3v-cayman-crypto-week-27-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T14:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://ccw2027.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-70bc1bee6967aaf0"></a>
+
+## Blockstories Leadership Dinner: London
+
+- Record: `w3v-blockstories-leadership-dinner-london-27-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T19:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-1ejq>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42237,6 +42188,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a98f23ef5551ed8d"></a>
+
+## CONNECT by Cointelegraph: Hong Kong Edition
+
+- Record: `w3v-connect-cointelegraph-hong-kong-edition-27-02-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/4ma42g8l>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-650fdbb08ba0152e"></a>
+
+## RWA SUMMIT HONG KONG 2027
+
+- Record: `w3v-rwa-summit-hong-kong-27-02-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/rwasummit>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-febd5816e1553777"></a>
 
 ## RWA SUMMIT HONG KONG 2027
@@ -42261,6 +42236,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7617db4014333704"></a>
+
+## Digital Assets Week Dubai 2027
+
+- Record: `w3v-digital-assets-week-dubai-27-02-04`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-04T05:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://daweek.org/dubai/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d900b39280b296e0"></a>
 
 ## The Sovereign Summit
@@ -42273,6 +42260,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f8fca724b3ebf358"></a>
+
+## Arbitrum Open House São Paulo: Online Buildathon
+
+- Record: `w3v-arbitrum-open-house-s-o-paulo-27-02-08`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-08T09:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://openhouse.arbitrum.io/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a3121cd90357d686"></a>
+
+## Financial Cryptography and Data Security 2027
+
+- Record: `w3v-financial-cryptography-data-security-27-02-08`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-08T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://fc27.ifca.ai/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0cd18bd26786b173"></a>
 
 ## London Crypto & HNWI Sector February Networking At Davys At St.James
@@ -42282,6 +42293,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/london-crypto-hnwi-sector-february-networking-at-davys-at-stjames-tickets-2000379958304>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-241cb84733946143"></a>
+
+## Africa Tech Summit Nairobi 2027
+
+- Record: `w3v-africa-tech-summit-nairobi-27-02-10`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-10T06:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.africatechsummit.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42321,6 +42344,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a462fad61db9ff88"></a>
+
+## Blockstories Horizon 2027: Madrid Summit
+
+- Record: `w3v-blockstories-horizon-madrid-summit-27-02-18`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-18T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-9a6h>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-447e92553b394c7c"></a>
 
 ## SP:  Curso de Marketing de Relacionamento Digital pré-lançamento
@@ -42330,6 +42365,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-20
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.br/e/sp-curso-de-marketing-de-relacionamento-digital-pre-lancamento-tickets-2005077070493>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9641fa6f42001c2b"></a>
+
+## Wealth Tech Executive Forum – Geneva
+
+- Record: `w3v-wealth-tech-executive-forum-geneva-27-02-23`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-23T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://wealthtech-executiveforum.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42357,6 +42404,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9115b1edc2238f2d"></a>
+
+## Adopting Bitcoin Cape Town 2027
+
+- Record: `w3v-adopting-bitcoin-cape-town-27-02-26`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-26T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://za27.adoptingbitcoin.org/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cd012ebe34df988a"></a>
+
+## The Enclave
+
+- Record: `w3v-enclave-27-03-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-01T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://enclave.thetie.io/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-c73423d8e8eaa088"></a>
 
 ## London Crypto + HNWI Sector March City Networking At The Gherkin
@@ -42381,6 +42452,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-34ec3675581715fa"></a>
+
+## Digital Assets Week Hong Kong 2027
+
+- Record: `w3v-digital-assets-week-hong-kong-27-03-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-03T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://daweek.org/hong-kong-agenda-27/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3ae1a4772ca24a77"></a>
+
+## Blockstories Horizon 2027: Zurich Summit
+
+- Record: `w3v-blockstories-horizon-zurich-summit-27-03-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-03T16:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-amnl>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-7dbed2c86f6a37cb"></a>
 
 ## 28th NextGen Payments & RegTech Forum
@@ -42402,6 +42497,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-03-04
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.fr/e/sharp-2027-the-hardware-security-conference-in-singapore-tickets-1999538433280>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4b876c832df10e94"></a>
+
+## Blockchain Summit 2027 Spring
+
+- Record: `w3v-blockchain-summit-2027-spring-27-03-04`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-04T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/bcs2027>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a315202224d085a8"></a>
+
+## CBC Summit Europe
+
+- Record: `w3v-cbc-summit-europe-27-03-04`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-04T09:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.cbcsummit.io/europe>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42465,6 +42584,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6b9fcb8f2e7fdb8e"></a>
+
+## Money Motion 2027
+
+- Record: `w3v-money-motion-27-03-10`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-10T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.money-motion.eu/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-73aa41f179cdb6e2"></a>
 
 ## Bitcoin/Altcoins & Cryptocurrency Enthusiast Night - Crypto Gathering
@@ -42525,6 +42656,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8a378534ae48a5f0"></a>
+
+## Global Blockchain Congress
+
+- Record: `w3v-global-blockchain-congress-27-03-18`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-18T05:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.gbc-uae.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-4fc6e0ddb5fb1858"></a>
 
 ## XRP AUSTRALIA 2027 🇦🇺
@@ -42582,6 +42725,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-03-23
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/london-crypto-fintech-industry-march-networking-at-davys-at-stjames-tickets-2001389837881>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-67fed199b1a8ad69"></a>
+
+## Mining Disrupt 2027
+
+- Record: `w3v-mining-disrupt-27-03-22`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-23T00:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://miningdisrupt.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42742,6 +42897,18 @@ Registration: requires approval from the organiser
 
 Event page:
 
+<a id="event-4506b4d51eafed07"></a>
+
+## Digital Asset Summit NYC 2027
+
+- Record: `w3v-digital-asset-summit-nyc-27-03-30`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-30T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://blockworks.com/event/digital-asset-summit-nyc>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a4cf6950233e21f4"></a>
 
 ## Crypto Meets Traditional Financial Planning
@@ -42763,6 +42930,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-03-31T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.strategy.com/world27>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b00d99a1763f1f7a"></a>
+
+## Bitcoin for Corporations 2027
+
+- Record: `w3v-bitcoin-corporations-27-03-31`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-31T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://software.strategy.com/world27/bitcoin-for-corporations>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42812,6 +42991,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-05T09:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.teamz.co.jp/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-acbecdfdc78d0d0a"></a>
+
+## Private Money Summit
+
+- Record: `w3v-private-money-summit-27-04-05`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-05T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://theprivatemoneysummit.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42879,6 +43070,18 @@ TEAMZ Web3/AIサミットは、スポンサーやVC、メディアなどが集�
 
 チケットは一般パスからVIPパスまで複数の tiers を用意しています。最安価格でチケットを購入し、行列をスキップ。到着したらすぐにイベントへご入場いただけます。TEAMZ 2027では、待ち時間を限りなくゼロに近づけることを目指した改善施策を実施します。
 
+<a id="event-bb0a7036b5332222"></a>
+
+## DC Blockchain Summit 2027
+
+- Record: `w3v-dc-blockchain-summit-27-04-06`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-06T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.dcblockchainsummit.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-75e566e0e0d443b5"></a>
 
 ## CRYPTO ASSETS CONFERENCE 2027 - #CAC27
@@ -42903,6 +43106,42 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7a0a2fab25edf733"></a>
+
+## UN:BLOCK 2027
+
+- Record: `w3v-un-block-27-04-07`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-07T06:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://unblockeurope.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7bda3ff277878a08"></a>
+
+## Crypto Assets Conference
+
+- Record: `w3v-crypto-assets-conference-27-04-07`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-07T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://crypto-assets-conference.de/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d46ea68e7dde51dc"></a>
+
+## Blockstories Horizon 2027: Frankfurt Dinner
+
+- Record: `w3v-blockstories-horizon-frankfurt-dinner-27-04-07`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-07T17:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-3usu>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-2eb2e54bc83239bb"></a>
 
 ## Future Fintech Awards & Conference Las Vegas 2027
@@ -42912,6 +43151,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-08
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.ca/e/future-fintech-awards-conference-las-vegas-2027-tickets-2004646409374>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-db22f8be281cb371"></a>
+
+## Digital Euro Conference 2027
+
+- Record: `w3v-digital-euro-conference-27-04-08`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-08T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://digital-euro-conference.de/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42951,6 +43202,54 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d8ab811b82aa1720"></a>
+
+## The Agora Cannes 2027
+
+- Record: `w3v-agora-cannes-27-04-13`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-13T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://agora.kaiko.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f82daacf25c87b0f"></a>
+
+## Blockstories Leadership Dinner: Cannes
+
+- Record: `w3v-blockstories-leadership-dinner-cannes-27-04-13`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-13T17:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/blocks-2xlw>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-5e5e1b74fbb81e0b"></a>
+
+## ETHGlobal Cannes 2027
+
+- Record: `w3v-ethglobal-cannes-27-04-14`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-14T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://ethglobal.com/events/cannes2027/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-89eee09cf9f9be3b"></a>
+
+## Stablecon EMEA
+
+- Record: `w3v-stablecon-emea-27-04-14`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-14T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://stablecon.com/emea/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e51bf25ee90aa45b"></a>
 
 ## HackerX - Zurich (AI) - Employer Ticket - 4/15
@@ -42960,6 +43259,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-15
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/hackerx-zurich-ai-employer-ticket-415-tickets-2004785833395>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-739f278e9649e971"></a>
+
+## Digital Assets Forum Abu Dhabi 2027
+
+- Record: `w3v-digital-assets-forum-abu-dhabi-27-04-15`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-15T05:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://eblockchainconvention.com/digital-assets-forum-abu-dhabi/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b0ef094e8c93431b"></a>
+
+## Pragma Cannes 2027
+
+- Record: `w3v-pragma-cannes-27-04-15`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-15T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://ethglobal.com/events/pragma-cannes2027/info>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -42999,6 +43322,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-122f5f1b9df70ba7"></a>
+
+## Hong Kong Web3 Festival 2027
+
+- Record: `w3v-hong-kong-web3-festival-27-04-19`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-19T01:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.web3festival.org/hongkong2027/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-498e62c4161549e2"></a>
 
 ## CoinFerenceX Dubai 2027
@@ -43008,6 +43343,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-19T05:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://coinferencex.com/dubai>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-216517279a04646f"></a>
+
+## Wealth Tech Executive Forum Dubai 2027
+
+- Record: `w3v-wealth-tech-executive-forum-dubai-27-04-19`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-19T10:30:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/09ucswsa>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -43060,6 +43407,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-31e943548b6888aa"></a>
+
+## Swiss Bitcoin Conference
+
+- Record: `w3v-swiss-bitcoin-conference-27-04-23`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-23T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://swiss-bitcoin-conference.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-10bec59a5ad5b602"></a>
 
 ## Web3 & Blockchain Innovation Forum 2027
@@ -43108,6 +43467,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d2ac6b704ee80f4e"></a>
+
+## Money20/20 Asia 2027
+
+- Record: `w3v-money20-20-asia-27-04-27`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-27T02:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://asia.money2020.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cfc76e4eae692468"></a>
+
+## Lugano Summit 2027
+
+- Record: `w3v-lugano-summit-27-04-28`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-28T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.luganosummit.org/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b1ec2f13bc02ccfc"></a>
 
 ## Blockchain Forum 2027
@@ -43132,6 +43515,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-c49cb608957c7f89"></a>
+
+## Digital Asset Yield Summit Miami 2027
+
+- Record: `w3v-digital-asset-yield-summit-miami-27-05-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-03T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://daysevent.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-4d023bcb5c77a5a4"></a>
 
 ## Consensus 2027
@@ -43139,6 +43534,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Record: `ma-consensus-2027`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-05-04T00:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://consensus.coindesk.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-73a398d7dcb2fb9e"></a>
+
+## Consensus Miami 2027
+
+- Record: `w3v-consensus-miami-27-05-04`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-04T13:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://consensus.coindesk.com/>
 

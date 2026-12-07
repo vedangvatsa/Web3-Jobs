@@ -4,40 +4,6 @@ import type { EventEditorialArticle } from "./events";
 // Facts sourced from each event's official website / organizer announcements.
 export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
 
-
-
-  cosmoverse: {
-    summaryLead:
-      "Cosmoverse, the Cosmos ecosystem's flagship conference, arrives at the Grand Hyatt in Hong Kong on November 5 and 6, gathering appchain teams, validators, interchain infrastructure builders, and the researchers stewarding IBC, the busiest interoperability protocol in production.",
-    sections: [
-      {
-        heading: "The appchain thesis, live",
-        content: [
-          "Cosmos articulated sovereign-application-chain design years before modularity became industry vocabulary, and Cosmoverse remains where that thesis gets evaluated honestly: IBC usage statistics, shared-security economics, liquid staking dynamics, consumer-chain performance reviews, and the governance battles that come with real decentralization. Speakers include the core contributors who maintain CometBFT, the SDK, and IBC itself, plus teams running the highest-volume appchains.",
-          "Hong Kong hosting sharpens the institutional angle. The city's licensed-crypto regime actively courts issuers and trading platforms, and Cosmos-based infrastructure increasingly appears in those licensing conversations, giving this edition a finance-layer texture previous editions in other cities did not have.",
-        ],
-      },
-      {
-        heading: "Workshops and participation",
-        content: [
-          "Hands-on workshops cover building with CosmWasm, deploying rollapps and appchains, and integrating IBC v2, taught by maintainers rather than advocates. Validator and delegate communities hold governance caucuses around the event, and side events lean technical rather than promotional.",
-          "Grand Hyatt Hong Kong sits on the harbour in Wan Chai with direct MTR access and the convention district's hotel stock nearby. November is Hong Kong's best weather month; flights from regional hubs are frequent, and visa arrangements differ sharply by nationality for mainland-connected travel, so verify requirements early.",
-        ],
-      },
-      {
-        heading: "Interchain governance in person",
-        content: [
-          "Cosmos governance debates carry real consequences: shared-security parameter changes, hub spending decisions, and IBC upgrades all pass through community processes that Cosmoverse convenes physically. Validator operators and large delegators hold side caucuses whose outcomes shape on-chain votes in subsequent weeks, making attendance strategically relevant beyond content consumption.",
-          "Grand Hyatt Hong Kong places attendees above the Wan Chai harbourfront with MRT access beneath the building. Hong Kong's November climate is the year's finest, dry days in the mid-twenties Celsius, and Victoria Peak hikes before morning sessions become a tradition among regulars. Regional flights converge efficiently on HKG from every Asian hub.",
-                  "Cosmos's technological contributions understate its market visibility, and Cosmoverse serves as corrective education. IBC carries billions in monthly cross-chain transfers across dozens of connected zones, CometBFT consensus powers chains far beyond Cosmos branding, and interchain security lets consumer chains rent validator security from the ATOM-staked set. Sessions quantify these contributions with usage data rarely surfaced elsewhere. Hong Kong hosting adds regulatory relevance: the city's licensed exchanges evaluate Cosmos-based infrastructure for custody and settlement products, and previous Cosmoverse editions attracted fund managers seeking appchain-thesis exposure through liquid staking derivatives and MEV infrastructure plays rather than direct token accumulation alone.",
-                  "Cosmoverse tickets historically include workshop access tiers, and hands-on sessions require separate capacity reservations once the schedule publishes. Hong Kong's Grand Hyatt books out for conference dates quickly, though Wan Chai and Causeway Bay alternatives keep commutes under fifteen minutes.",
-                  "Cosmoverse recordings publish free afterward like Devcon content, reinforcing attendance-as-access philosophy, and Hong Kong's harbourfront setting gives interchain discussions a fittingly global backdrop each morning and evening.",
-                  "Interchain Foundation staff distribute governance participation guides at registration, and first-time attendees benefit from the validator-hosted orientation sessions scheduled before main programming begins each morning.",
-        ],
-      },
-    ],
-  },
-
   ethmumbai: {
     summaryLead:
       "ETHGlobal Mumbai runs November 6 to 8, immediately following India Blockchain Week in the same city, applying the classic ETHGlobal hackathon format to one of the largest developer populations on Earth: team formation Friday night, weekend-long building with protocol mentors on the floor, and judged demos Sunday.",

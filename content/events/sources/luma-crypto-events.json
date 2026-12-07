@@ -49,76 +49,6 @@
     ]
   },
   {
-    "id": "luma-crypto-ktYtj2edpeRFLQd",
-    "slug": "hkdasc",
-    "name": "Hong Kong Digital Asset Summit by Cosmoverse",
-    "description": "The Hong Kong Digital Asset Summit is an institutional event focused on how digital asset infrastructure interfaces with institutional markets.\n\nHeld at the Grand Hyatt alongside Hong Kong FinTech Week, the Summit brings together global blockchain infrastructure providers and institutional market participants for structured dialogue on deployment within Hong Kong's regulatory framework\n\nPARTNER\n\nStandard event sponsorship delivers a logo, a booth, and a list of badge scans. The Hong Kong Digital Asset Summit is structured differently.\n\nPartnership structures range from targeted business development packages to full event association under your brand. If your organization needs to be present where the APAC digital asset market is being shaped in 2026, tell us your objectives.\n\nGet in touch\n\nA closed-door day reserved for confirmed speakers and partners, with private, focused engagement among senior institutional leaders and capital allocators. Participation is by invitation only.\n\nGet in touch\n\nThe decision-makers driving digital asset adoption across Asia Pacific will be in the room. Secure your place.",
-    "startDate": "2026-11-05T01:00:00.000Z",
-    "endDate": "2026-11-06T10:00:00.000Z",
-    "city": "Hong Kong Island",
-    "country": "Hong Kong",
-    "location": "Grand Hyatt Hong Kong, 1 Harbour Rd, Wan Chai, Hong Kong",
-    "url": "https://luma.com/cosmoversehongkong",
-    "registrationUrl": "https://luma.com/cosmoversehongkong",
-    "coverImage": "/events/luma-crypto-ktytj2edperflqd-791f87eb.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "Cosmoverse Labs"
-    ],
-    "price": "USD 288",
-    "timezone": "Asia/Hong_Kong",
-    "neighborhood": "Wan Chai",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "venueName": "Grand Hyatt Hong Kong",
-    "streetAddress": "Hong Kong Convention And Exhibition Centre, 1 Harbour Rd, Wan Chai",
-    "addressLocality": "Hong Kong Island",
-    "addressRegion": "Hong Kong Island",
-    "addressCountry": "HK",
-    "coordinates": {
-      "latitude": 22.281407299999998,
-      "longitude": 114.1721379
-    },
-    "organizer": {
-      "type": "Organization",
-      "name": "Cosmoverse",
-      "url": "https://www.cosmoverse.org/"
-    },
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Summit Pass",
-        "url": "https://luma.com/cosmoversehongkong",
-        "price": 288,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      },
-      {
-        "name": "Executive Pass",
-        "url": "https://luma.com/cosmoversehongkong",
-        "price": 1188,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      },
-      {
-        "name": "Executive + Hotel",
-        "url": "https://luma.com/cosmoversehongkong",
-        "price": 1388,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/cosmoversehongkong",
-      "eventId": "evt-ktYtj2edpeRFLQd",
-      "fetchedAt": "2026-09-19T23:54:06.785Z",
-      "method": "luma-api",
-      "apifyRunId": "uAC0NtYT5fM5WLkuu"
-    }
-  },
-  {
     "id": "luma-crypto-futrlVtSKm5AC1e",
     "slug": "cwufkzk1",
     "name": "London Workshop: Vaults in Practice – How Financial Institutions Capture Onchain Yield",
@@ -18999,6 +18929,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-UiH5rHbAYTuOIDO",
+    "slug": "polyu-eth-",
+    "name": "POLYU × ETH HK HUB | Digital Trust and Emerging Technologies Forum",
+    "description": "POLYU × ETH HK HUB. Web3 community event in Hong Kong.",
+    "startDate": "2026-12-14T05:00:00.000Z",
+    "endDate": "2026-12-14T08:00:00.000Z",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "location": "Hong Kong, Hong Kong",
+    "url": "https://luma.com/q5dyh3s5",
+    "registrationUrl": "https://luma.com/q5dyh3s5",
+    "coverImage": "/events/luma-crypto-uih5rhbaytuoido-720feeed.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-alAZAWlZsQ0NJl5",
     "slug": "awicdc",
     "name": "AWIC DC Holiday Reunion",
@@ -20688,6 +20633,21 @@
       "latitude": 35.713528,
       "longitude": 139.75954339999998
     }
+  },
+  {
+    "id": "luma-crypto-y2qGh73rgfetKw5",
+    "slug": "singapore-",
+    "name": "Singapore Blockchain Connect : Building Consensus, Creating Connections (Consensus Asia Edition)",
+    "description": "Singapore Blockchain Connect : Building Consensus, Creating Connections (Consensus Asia Edition). Web3 community event in Hong Kong.",
+    "startDate": "2027-02-03T10:30:00.000Z",
+    "endDate": "2027-02-03T13:30:00.000Z",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "location": "Kowloon, Hong Kong",
+    "url": "https://luma.com/sbw_consensushongkong",
+    "registrationUrl": "https://luma.com/sbw_consensushongkong",
+    "coverImage": "/events/luma-crypto-y2qgh73rgfetkw5-023b9129.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-DgK7AHUK3YwLhqq",

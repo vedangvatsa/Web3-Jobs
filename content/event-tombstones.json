@@ -12988,5 +12988,75 @@
       "premier-money-alpha-360",
       "coinpedia-money-alpha-360"
     ]
+  },
+  "premier-cosmoverse-2026": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "cosmoverse",
+      "hong-kong-digital-asset-summit",
+      "hkdasc",
+      "luma-crypto-ktytj2edperflqd",
+      "premier-cosmoverse-2026",
+      "cosmoverse-2026"
+    ]
+  },
+  "premier-blockchain-summit-latam-2026": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "blockchain-summit-latam",
+      "premier-blockchain-summit-latam-2026",
+      "blockchain-summit-latam-2026"
+    ]
+  },
+  "premier-hk-fintech-week-2026": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "hong-kong-fintech-week-2026",
+      "premier-hk-fintech-week-2026",
+      "hk-fintech-week-2026"
+    ]
+  },
+  "w3v-bitcoin-seoul-privacy-edition-26-11-05": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "bitcoin-seoul-privacy-edition",
+      "w3v-bitcoin-seoul-privacy-edition-26-11-05"
+    ]
+  },
+  "luma-crypto-ktYtj2edpeRFLQd": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "hkdasc",
+      "hong-kong-digital-asset-summit",
+      "luma-crypto-ktytj2edperflqd"
+    ]
+  },
+  "discovery-evt-9GcHU8LiDqzsXhJ": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "montreal-vibestation-2026-11-06",
+      "discovery-evt-9gchu8lidqzsxhj"
+    ]
+  },
+  "discovery-evt-Cf2DX1IsDlCw6ND": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "toronto-vibestation-2026-11-06",
+      "discovery-evt-cf2dx1isdlcw6nd"
+    ]
+  },
+  "discovery-evt-1u0oRbzo0ZHzK0Q": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "vancouver-vibestation-2026-11-06",
+      "discovery-evt-1u0orbzo0zhzk0q"
+    ]
+  },
+  "discovery-evt-bN8FJAZ0ukYeTOL": {
+    "until": "2027-12-07T01:41:33.380Z",
+    "slugs": [
+      "skyline-coworking-2026-11-06",
+      "discovery-evt-bn8fjaz0ukyetol"
+    ]
   }
 }
