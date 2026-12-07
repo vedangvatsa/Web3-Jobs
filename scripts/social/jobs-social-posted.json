@@ -237651,7 +237651,8 @@
       },
       "account": "channel:base",
       "attemptId": "e850bf63-f868-4d2d-9ebc-668543de516d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9cd9726433fb8686473afa9ce9c96976429a3261"
     }
   ]
 }
