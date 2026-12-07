@@ -235962,6 +235962,34 @@
       "verification": "pending",
       "postId": "6b162e13c54b0ff2c980a677",
       "error": "Buffer X publish failed for 6b162e13c54b0ff2c980a677: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+    },
+    {
+      "slug": "eng910",
+      "company": "Stripe",
+      "title": "Analytics Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-07T03:54:54.205Z",
+      "expectedText": "Stripe is hiring Analytics Engineer: https://hashtagweb3.com/eng910/th",
+      "snapshot": {
+        "id": "8430938",
+        "title": "Analytics Engineer",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8430938",
+        "date": "2026-11-30T18:42:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "New York or San Francisco",
+        "department": "9001 Privy - R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng910"
+      },
+      "payload": {
+        "text": "Stripe is hiring Analytics Engineer: https://hashtagweb3.com/eng910/th",
+        "link_attachment": "https://hashtagweb3.com/eng910/th"
+      },
+      "attemptId": "5d8b7fba-bd93-4000-bfd2-54275ef06364",
+      "verification": "creating"
     }
   ]
 }
