@@ -57516,5 +57516,23 @@
   "workable:e2902d7db7": {
     "date": "2026-12-05",
     "dateVerified": true
+  },
+  "https://hk.linkedin.com/jobs/view/infra-devops-engineer-at-bit-official-4497146076": {
+    "date": "2026-12-06T15:31:58.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:5041201101": {
+    "date": "2026-12-06T07:10:01-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "https://the-arena.notion.site/The-Arena-QA-Engineer-25057861ca8480c78a9ad4980fd9474e?pvs=25": {
+    "date": "2025-08-28T11:46:52.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:8441541": {
+    "date": "2026-12-06T19:17:18-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
   }
 }

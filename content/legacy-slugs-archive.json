@@ -164674,5 +164674,271 @@
     "company": "HIFI",
     "title": "Product Manager, Cards",
     "newSlug": "pm507"
+  },
+  "cmp185": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+    "newSlug": "cmp236"
+  },
+  "cmp181": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp154"
+  },
+  "qa110": {
+    "id": "5288059007",
+    "link": "https://boards.greenhouse.io/parallel/jobs/5288059007?gh_jid=5288059007",
+    "company": "Parallel",
+    "title": "Senior Supplier Quality Engineer"
+  },
+  "fe33": {
+    "id": "0c422449-5b05-41ee-a000-0d5c04f78bea",
+    "link": "https://jobs.ashbyhq.com/phantom/0c422449-5b05-41ee-a000-0d5c04f78bea",
+    "company": "Phantom",
+    "title": "UX Researcher"
+  },
+  "pm377": {
+    "id": "8934164002",
+    "link": "https://job-boards.greenhouse.io/bitgo/jobs/8934164002",
+    "company": "BitGo",
+    "title": "Head of Design, Product Design"
+  },
+  "pm376": {
+    "id": "8934163002",
+    "link": "https://job-boards.greenhouse.io/bitgo/jobs/8934163002",
+    "company": "BitGo",
+    "title": "Head of Design, Product Design"
+  },
+  "ispw": {
+    "id": "8348533",
+    "link": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533",
+    "company": "Coinbase",
+    "title": "Inbound Specialist II, Premium & Wealth"
+  },
+  "p2ny": {
+    "id": "8184381003",
+    "link": "https://a16z.com/about/jobs/?gh_jid=8184381003",
+    "company": "a16z crypto",
+    "title": "Partner 22, New York Events Space Lead"
+  },
+  "sls440": {
+    "id": "deb7c7aa-6425-4310-9106-54e4a344e0ac",
+    "link": "https://jobs.ashbyhq.com/paxos/deb7c7aa-6425-4310-9106-54e4a344e0ac",
+    "company": "Paxos",
+    "title": "Senior Accountant, Corporate"
+  },
+  "aso83": {
+    "id": "2e9df755-13ae-4e42-994b-fe5a7056bdb9",
+    "link": "https://jobs.ashbyhq.com/paxos/2e9df755-13ae-4e42-994b-fe5a7056bdb9",
+    "company": "Paxos",
+    "title": "Operational Risk, Senior Associate"
+  },
+  "rec57": {
+    "id": "a61cec5d-af70-41fc-9241-826698c5d054",
+    "link": "https://jobs.ashbyhq.com/rain/a61cec5d-af70-41fc-9241-826698c5d054",
+    "company": "Rain",
+    "title": "Technical Recruiter"
+  },
+  "pm375": {
+    "id": "8360386",
+    "link": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
+    "company": "Coinbase",
+    "title": "Senior Product Manager, Payments & TRUST Network"
+  },
+  "eng725": {
+    "id": "8347602",
+    "link": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
+    "company": "Coinbase",
+    "title": "Senior Machine Learning Engineer"
+  },
+  "rec56": {
+    "id": "9ef1c3f4-c5bb-46ae-b03c-3f79205e1102",
+    "link": "https://jobs.ashbyhq.com/ramp/9ef1c3f4-c5bb-46ae-b03c-3f79205e1102",
+    "company": "Ramp",
+    "title": "Senior Brand Design Recruiter"
+  },
+  "cmp154": {
+    "id": "801699e2-d9da-4407-ae31-2b88af6eb649",
+    "link": "https://jobs.ashbyhq.com/trm-labs/801699e2-d9da-4407-ae31-2b88af6eb649",
+    "company": "TRM Labs",
+    "title": "Solutions Architect, Onchain Compliance"
+  },
+  "epd": {
+    "id": "5464688008",
+    "link": "http://block.xyz/careers/jobs/5464688008?gh_jid=5464688008",
+    "company": "Block",
+    "title": "Ecosystem Partner Development Lead"
+  },
+  "ces": {
+    "id": "802f1884-f16c-4b04-b387-af3462788e37",
+    "link": "https://jobs.ashbyhq.com/polymarket/802f1884-f16c-4b04-b387-af3462788e37",
+    "company": "Polymarket",
+    "title": "Customer Experience Specialist"
+  },
+  "be112": {
+    "id": "8353516",
+    "link": "https://stripe.com/jobs/search?gh_jid=8353516",
+    "company": "Stripe",
+    "title": "Backend Engineer, Internationalisation"
+  },
+  "sls435": {
+    "id": "5405190008",
+    "link": "http://block.xyz/careers/jobs/5405190008?gh_jid=5405190008",
+    "company": "Block",
+    "title": "Territory Account Executive, Stamford"
+  },
+  "ro4": {
+    "id": "8360026",
+    "link": "https://job-boards.greenhouse.io/blockchain/jobs/8360026",
+    "company": "Blockchain.com",
+    "title": "Senior Risk Officer"
+  },
+  "ro3": {
+    "id": "8360014",
+    "link": "https://job-boards.greenhouse.io/blockchain/jobs/8360014",
+    "company": "Blockchain.com",
+    "title": "Senior Risk Officer"
+  },
+  "eng724": {
+    "id": "8360001",
+    "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+    "company": "Brave",
+    "title": "Software Engineering Intern - Waterloo University - Winter Session"
+  },
+  "eng849": {
+    "id": "39407e7e-4ad3-412d-9fbe-1bec34d047b4",
+    "link": "https://jobs.ashbyhq.com/injective-labs/39407e7e-4ad3-412d-9fbe-1bec34d047b4",
+    "company": "Injective Labs",
+    "title": "Golang/Blockchain Engineer"
+  },
+  "sls434": {
+    "id": "4699618006",
+    "link": "https://www.fireblocks.com/careers/position?gh_jid=4699618006",
+    "company": "Fireblocks",
+    "title": "Sales Director, Banking"
+  },
+  "ms2": {
+    "id": "8079209",
+    "link": "https://ripple.com/careers/all-jobs/job/8079209?gh_jid=8079209",
+    "company": "Ripple",
+    "title": "Head of Managed Services"
+  },
+  "sls433": {
+    "id": "ffdc2d01-83a7-4b62-9356-45a3f07f63a5",
+    "link": "https://jobs.ashbyhq.com/rain/ffdc2d01-83a7-4b62-9356-45a3f07f63a5",
+    "company": "Rain",
+    "title": "Associate Account Manager"
+  },
+  "int68": {
+    "id": "a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
+    "link": "https://jobs.ashbyhq.com/ledger/a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
+    "company": "Ledger",
+    "title": "Consolidation Intern"
+  },
+  "sls432": {
+    "id": "34a3f837-7fb5-492d-bf28-003e9dd26277",
+    "link": "https://jobs.ashbyhq.com/rain/34a3f837-7fb5-492d-bf28-003e9dd26277",
+    "company": "Rain",
+    "title": "Associate Account Manager"
+  },
+  "asp2": {
+    "id": "7a6e5274-d82d-40ac-b396-592318f68d76",
+    "link": "https://jobs.ashbyhq.com/kraken.com/7a6e5274-d82d-40ac-b396-592318f68d76",
+    "company": "Kraken",
+    "title": "Affiliate Marketing Specialist - Kraken Pro (EMEA)"
+  },
+  "pm374": {
+    "id": "8348327",
+    "link": "https://stripe.com/jobs/search?gh_jid=8348327",
+    "company": "Stripe",
+    "title": "OpenRouter Product Accounting"
+  },
+  "aso82": {
+    "id": "00c6f6f6-1c20-4540-a405-5c9ecc22f552",
+    "link": "https://jobs.lever.co/swissborg/00c6f6f6-1c20-4540-a405-5c9ecc22f552",
+    "company": "SwissBorg",
+    "title": "Assistant(e) Juridique"
+  },
+  "be111": {
+    "id": "8359515",
+    "link": "https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515",
+    "company": "Coinbase",
+    "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)"
+  },
+  "fe32": {
+    "id": "8359446",
+    "link": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
+    "company": "Coinbase",
+    "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)"
+  },
+  "infra71": {
+    "id": "8197696003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8197696003",
+    "company": "OKX",
+    "title": "Senior Management, Platform & Infrastructure Audit"
+  },
+  "infra103": {
+    "id": "8197695003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8197695003",
+    "company": "OKX",
+    "title": "Senior Management, Platform & Infrastructure Audit"
+  },
+  "mgr236": {
+    "id": "8350923",
+    "link": "https://stripe.com/jobs/search?gh_jid=8350923",
+    "company": "Stripe",
+    "title": "Partner Development Manager, Ecosystem Partnerships"
+  },
+  "fe31": {
+    "id": "8356850",
+    "link": "https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850",
+    "company": "Coinbase",
+    "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)"
+  },
+  "ppe": {
+    "id": "a8daf670-8985-47a2-97b7-27892097e672",
+    "link": "https://jobs.lever.co/moonpay/a8daf670-8985-47a2-97b7-27892097e672",
+    "company": "MoonPay",
+    "title": "Senior HR Business Partner (ER)"
+  },
+  "arc36": {
+    "id": "8336705",
+    "link": "https://stripe.com/jobs/search?gh_jid=8336705",
+    "company": "Stripe",
+    "title": "Manager, Solutions Architecture"
+  },
+  "an121": {
+    "id": "f0dc5b8d-1353-46a7-a519-80d7df3bcfe1",
+    "link": "https://jobs.ashbyhq.com/chainalysis-careers/f0dc5b8d-1353-46a7-a519-80d7df3bcfe1",
+    "company": "Chainalysis",
+    "title": "Senior Deal Desk Analyst"
+  },
+  "an120": {
+    "id": "b9cd38a8-1774-4bd5-8f24-3925fe2874c9",
+    "link": "https://jobs.lever.co/moonpay/b9cd38a8-1774-4bd5-8f24-3925fe2874c9",
+    "company": "MoonPay",
+    "title": "Principal Risk Analyst"
+  },
+  "mgr235": {
+    "id": "8345667",
+    "link": "https://ripple.com/careers/all-jobs/job/8345667?gh_jid=8345667",
+    "company": "Ripple",
+    "title": "Quantitative DeFi Specialist"
+  },
+  "arc35": {
+    "id": "8331445",
+    "link": "https://stripe.com/jobs/search?gh_jid=8331445",
+    "company": "Stripe",
+    "title": "Specialist Solutions Architect, Fraud & Risk"
+  },
+  "pm445": {
+    "id": "5473940008",
+    "link": "https://job-boards.greenhouse.io/openfx/jobs/5473940008",
+    "company": "OpenFX",
+    "title": "Senior Talent Partner (Product)"
   }
 }
