@@ -519,6 +519,26 @@
       "slot": "afternoon",
       "date": "2026-12-07",
       "queuedAt": "2026-12-07T14:04:13.076Z"
+    },
+    {
+      "slug": "kalshimarketing",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b17194648e0166de66cf80e",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-12-07",
+      "queuedAt": "2026-12-07T20:38:30.491Z"
+    },
+    {
+      "slug": "kalshimarketing",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b171947f7feee742bc87929",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-12-07",
+      "queuedAt": "2026-12-07T20:38:30.491Z"
     }
   ]
 }
