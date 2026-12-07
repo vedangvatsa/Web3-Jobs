@@ -236858,7 +236858,8 @@
       },
       "account": "profile",
       "attemptId": "f7a54dd3-a067-4262-aae9-2abdfec0889e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3e7dc5bdda529e6842e53e989cd76202bc687e8e"
     }
   ]
 }
