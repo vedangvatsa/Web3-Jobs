@@ -236660,6 +236660,46 @@
       "verification": "verified",
       "postId": "6b162edbc54b0ff2c980ef1f",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535553346099908608"
+    },
+    {
+      "slug": "eng910",
+      "company": "Stripe",
+      "title": "Analytics Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-07T03:54:54.205Z",
+      "expectedText": "Stripe is hiring Analytics Engineer: https://hashtagweb3.com/eng910/li",
+      "snapshot": {
+        "id": "8430938",
+        "title": "Analytics Engineer",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8430938",
+        "date": "2026-11-30T18:42:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "New York or San Francisco",
+        "department": "9001 Privy - R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng910"
+      },
+      "payload": {
+        "text": "Stripe is hiring Analytics Engineer: https://hashtagweb3.com/eng910/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng910/li",
+          "title": "Analytics Engineer at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Analytics Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng910.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "70486c0b-f5e4-4924-9839-b156f9f23d25",
+      "verification": "creating"
     }
   ]
 }
