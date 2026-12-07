@@ -238628,7 +238628,8 @@
       },
       "account": "channel:product",
       "attemptId": "ccd60b79-abeb-494b-a746-29bb6d1185b1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x55bc1b88ca55e4f198be4ede5ba1ddbe9e8301eb"
     }
   ]
 }
