@@ -1943,5 +1943,36 @@
     "slotKey": "2026-12-06:evening",
     "messageId": 156670,
     "sentAt": "2026-12-06T13:48:13.121Z"
+  },
+  "7ff5ae94-fa9e-4911-b646-c6ee147b4c0d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T03:59:09.130Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Solana Validators Advised to Mitigate Linux Kernel Vulnerability",
+        "summary": "Anza instructed Ubuntu users to restrict network traffic while awaiting a security patch for a kernel flaw.",
+        "link": "https://hashtagweb3.com/anzalinux?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anza Tells Solana Validators to Mitigate Critical Linux Kernel Flaw"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC investigates Polymarket over compliance with 2022 settlement terms",
+        "summary": "Regulators are checking if the prediction market allowed American users despite a previous agreement to exclude them.",
+        "link": "https://hashtagweb3.com/cftcprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC reopens probe into whether Polymarket broke its 2022 US-user settlement"
+      },
+      {
+        "index": 2,
+        "headline": "Ethereum Foundation warns against Tornado Cash cryptography",
+        "summary": "Cryptographers are questioning the technical assumptions behind the foundation's recent security alert.",
+        "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says"
+      }
+    ],
+    "slotKey": "2026-12-07:morning"
   }
 }
