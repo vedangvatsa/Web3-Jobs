@@ -237373,6 +237373,40 @@
       "attemptId": "7defc0f7-8a1e-4400-8b60-be47b202cb2c",
       "verification": "verified",
       "postId": "0x07254c645b487bfc45a2aecf1de18a70acbc7b67"
+    },
+    {
+      "slug": "ops206",
+      "company": "OKX",
+      "title": "Operations & Control Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-07T20:38:32.369Z",
+      "expectedText": "OKX is hiring Operations & Control Specialist\n\nhttps://hashtagweb3.com/ops206/fc",
+      "snapshot": {
+        "id": "8214672003",
+        "title": "Operations & Control Specialist",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8214672003",
+        "date": "2026-11-23T22:20:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops206"
+      },
+      "payload": {
+        "text": "OKX is hiring Operations & Control Specialist\n\nhttps://hashtagweb3.com/ops206/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops206/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "8218a079-3d16-48bf-a326-83b67d6b04d1",
+      "verification": "creating"
     }
   ]
 }
