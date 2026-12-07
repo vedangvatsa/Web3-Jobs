@@ -253563,7 +253563,23 @@
         "OCC news release or public order approving Payward National Trust Company charter conditions"
       ],
       "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "nextReviewDate": "2026-12-07",
+      "articleSlug": "paywardtrust",
+      "draftProgress": {
+        "id": "66e94f5c1456cf98ed80",
+        "day": "2026-12-07",
+        "articleSlug": "paywardtrust",
+        "note": "Re-read CryptoSlate Dec 6 OCC story; Crypto Briefing was read earlier. Need Payward primary press release recheck before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-07T04:06:09.596Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "cae2d0084b2bf5a11280": {
       "source": "The Defiant",
