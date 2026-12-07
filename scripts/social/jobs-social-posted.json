@@ -236824,7 +236824,8 @@
         "description": "Join Block as Account Manager, SMB. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "182e0101-8d65-4e03-b9a5-5746abb29fb6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n43iveq4ss2q"
     }
   ]
 }
