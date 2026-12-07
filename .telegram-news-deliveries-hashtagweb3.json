@@ -2009,5 +2009,36 @@
     "slotKey": "2026-12-07:afternoon",
     "messageId": 156678,
     "sentAt": "2026-12-07T14:09:06.923Z"
+  },
+  "4adea03b-95bb-4ade-857f-6b52173def8a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T20:40:42.457Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "CFTC Proposes Marketing and Bonus Rules for Prediction Markets",
+        "summary": "The proposed rules ban aggressive promotions and require regulatory review of trading incentives for prediction platforms.",
+        "link": "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges"
+      },
+      {
+        "index": -1,
+        "headline": "Solana Plans Post-Quantum Security Upgrades by 2027",
+        "summary": "Developers plan to launch backup keys by March 2027 and complete a hash-based consensus overhaul by year-end.",
+        "link": "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solana sets March 2027 date for post-quantum backup keys on mainnet"
+      },
+      {
+        "index": -1,
+        "headline": "StarkWare proposes quantum-secure Starknet settlement vault",
+        "summary": "StarkWare plans a 2027 mainnet launch for a hash-based vault to handle STRK token settlements independently of Ethereum.",
+        "link": "https://hashtagweb3.com/starknetvault?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement"
+      }
+    ],
+    "slotKey": "2026-12-07:evening"
   }
 }
