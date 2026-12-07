@@ -238012,6 +238012,36 @@
       "attemptId": "39417659-b347-4c23-98bf-275214f5afbb",
       "verification": "verified",
       "postId": "691827047618629_1170003892273511"
+    },
+    {
+      "slug": "eng731",
+      "company": "Hut 8",
+      "title": "Supply Chain Engineering, Principal",
+      "platform": "x",
+      "postedAt": "2026-12-07T20:43:57.324Z",
+      "expectedText": "Hut 8 is hiring Supply Chain Engineering\n\nhttps://hashtagweb3.com/eng731/x",
+      "snapshot": {
+        "id": "5457262008",
+        "title": "Supply Chain Engineering, Principal",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457262008",
+        "date": "2026-11-09T13:08:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami, FL",
+        "department": "Engineering, Procurement, and Construction",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng731"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Supply Chain Engineering\n\nhttps://hashtagweb3.com/eng731/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "2f8b7134-99c4-45f5-9e06-a9455bc944cc",
+      "verification": "creating"
     }
   ]
 }
