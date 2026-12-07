@@ -359,6 +359,14 @@
     "lastUrl": "https://hashtagweb3.com/sls512",
     "updatedAt": "2026-11-28T12:14:09.982Z"
   },
+  "8370799": {
+    "slugs": [
+      "sls463"
+    ],
+    "lastSlug": "sls463",
+    "lastUrl": "https://hashtagweb3.com/sls463",
+    "updatedAt": "2026-12-07T20:38:52.224Z"
+  },
   "8372949": {
     "slugs": [
       "pm392"
@@ -423,6 +431,14 @@
     "lastUrl": "https://hashtagweb3.com/mkt165",
     "updatedAt": "2026-11-21T23:53:58.189Z"
   },
+  "8396110": {
+    "slugs": [
+      "mgr195"
+    ],
+    "lastSlug": "mgr195",
+    "lastUrl": "https://hashtagweb3.com/mgr195",
+    "updatedAt": "2026-12-07T20:38:52.224Z"
+  },
   "8396624": {
     "slugs": [
       "rec73"
@@ -486,6 +502,14 @@
     "lastSlug": "eng832",
     "lastUrl": "https://hashtagweb3.com/eng832",
     "updatedAt": "2026-12-06T13:34:13.948Z"
+  },
+  "8420875": {
+    "slugs": [
+      "cmp212"
+    ],
+    "lastSlug": "cmp212",
+    "lastUrl": "https://hashtagweb3.com/cmp212",
+    "updatedAt": "2026-12-07T20:38:52.224Z"
   },
   "8421891": {
     "slugs": [
@@ -2438,5 +2462,21 @@
     "lastSlug": "cesv",
     "lastUrl": "https://hashtagweb3.com/cesv",
     "updatedAt": "2026-12-07T14:05:41.593Z"
+  },
+  "5315032007": {
+    "slugs": [
+      "mkt201"
+    ],
+    "lastSlug": "mkt201",
+    "lastUrl": "https://hashtagweb3.com/mkt201",
+    "updatedAt": "2026-12-07T20:38:52.224Z"
+  },
+  "bnbchain-99621295": {
+    "slugs": [
+      "mgr330"
+    ],
+    "lastSlug": "mgr330",
+    "lastUrl": "https://hashtagweb3.com/mgr330",
+    "updatedAt": "2026-12-07T20:38:52.224Z"
   }
 }

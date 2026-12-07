@@ -7275,7 +7275,7 @@
     "sentAt": "2026-12-07T14:05:41.593Z"
   },
   "4632db4e-4711-4779-bf21-cd9d4bbd5811": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T20:38:47.125Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7389,6 +7389,8 @@
       }
     ],
     "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/mgr195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Workplace Manager</a>\n- Parallel is hiring <a href=\"https://hashtagweb3.com/mkt201?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Marketing</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/mgr330?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content &amp; Creator Partnerships Manager</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp212?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Associate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Sales Development</a>",
-    "slotKey": "2026-12-07:evening"
+    "slotKey": "2026-12-07:evening",
+    "messageId": 156682,
+    "sentAt": "2026-12-07T20:38:52.224Z"
   }
 }
