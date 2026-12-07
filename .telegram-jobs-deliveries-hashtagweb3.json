@@ -7037,7 +7037,7 @@
     "sentAt": "2026-12-06T13:44:43.867Z"
   },
   "730a3a25-d993-43fa-acd0-168396d8cc63": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T03:53:50.142Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7150,6 +7150,8 @@
       }
     ],
     "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec141?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Assurance Analyst</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/trs?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Tech Recruiting Program Specialist</a>\n- DriveWealth is hiring <a href=\"https://hashtagweb3.com/pm359?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Owner</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt199?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Mexico</a>\n- Ava Labs is hiring <a href=\"https://hashtagweb3.com/eng744?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Full-Stack Engineer, Fortary</a>",
-    "slotKey": "2026-12-07:morning"
+    "slotKey": "2026-12-07:morning",
+    "messageId": 156672,
+    "sentAt": "2026-12-07T03:53:53.171Z"
   }
 }
