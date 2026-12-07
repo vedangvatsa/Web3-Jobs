@@ -248525,11 +248525,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "c84a7a4aecca7dc9f21b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T03:41:41.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "ffcdd75bb9dd5fbda64a": {
       "source": "Crypto Briefing",
@@ -248546,11 +248552,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ffcdd75bb9dd5fbda64a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T01:51:15.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "7366828bf040b7eaaab3": {
       "source": "The Defiant",
@@ -248628,11 +248640,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "82c518bfa5b9fe17a228",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T02:26:04.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "d2c7a96db29538bdf2d8": {
       "source": "Crypto Briefing",
@@ -248649,11 +248667,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "d2c7a96db29538bdf2d8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T01:52:21.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "d66f14b2b34f340cc933": {
       "source": "Crypto Briefing",
@@ -249470,7 +249494,7 @@
         "Bankless"
       ],
       "id": "7aa4bac2fdb4faf45e01",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 1,
       "expiresAt": "2026-12-07T02:30:00.000Z",
@@ -249491,26 +249515,18 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "source-blocked",
-      "note": "Bankless's account of the Dec. 3 BIS Bulletin was read earlier in this run, but the BeInCrypto coverage returned HTTP 403 and the CoinDesk report returned HTTP 429 on direct fetch, so a second independent readable source and the primary BIS bulletin were not opened; no draft was started.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bis-stablecoins-dollar-pipeline-tether-index/",
-          "outcome": "blocked"
-        },
-        {
-          "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-          "outcome": "blocked"
-        }
-      ],
-      "reviewedAt": "2026-12-06T03:55:46.363Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Bankless's account of the Dec. 3 BIS Bulletin was read earlier in this run, but the BeInCrypto coverage returned HTTP 403 and the CoinDesk report returned HTTP 429 on direct fetch, so a second independent readable source and the primary BIS bulletin were not opened; no draft was started.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
       "retrySearches": [
         "Find the primary BIS Bulletin or BIS working paper by Ahmed and Aldasoro on stablecoin demand lowering T-bill yields and lifting the dollar, published around Dec. 3, 2026",
         "Find a second independent readable outlet besides Bankless confirming the BIS stablecoin T-bill yield and dollar findings",
         "Retry the BeInCrypto and CoinDesk URLs after any Retry-After time, within the existing verification window"
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-07",
+      "automatic": true
     },
     "28271ac0d74ebe353015": {
       "source": "CryptoSlate",
@@ -251247,11 +251263,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "04e816fe395f95c0d213",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T03:30:51.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "ba89e557039f3cf4dc0b": {
       "source": "Bitcoin Magazine",
@@ -251379,11 +251401,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a6007681f393275462cc",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T03:09:09.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "ea14daac4c162b552e1a": {
       "source": "BeInCrypto",
@@ -251400,30 +251428,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "ea14daac4c162b552e1a",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 3,
       "expiresAt": "2026-12-07T03:04:00.000Z",
       "lastSeenAt": "2026-12-04T04:57:05.467Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival\": https://beincrypto.com/are-we-heading-toward-ai-singularity/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/are-we-heading-toward-ai-singularity/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-06T01:16:06.602Z"
-        }
-      ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival\": https://beincrypto.com/are-we-heading-toward-ai-singularity/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
         "Find independent reporting confirming the event in: Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-07",
+      "automatic": true
     },
     "a7b1e23eb41592ef0e8d": {
       "source": "Crypto Briefing",
@@ -251440,11 +251461,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a7b1e23eb41592ef0e8d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T02:41:28.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "9814375271b87d3bfb70": {
       "source": "Crypto Briefing",
@@ -251461,11 +251488,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "9814375271b87d3bfb70",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T02:06:48.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "911fe245730718e66385": {
       "source": "Crypto Briefing",
@@ -251482,11 +251515,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "911fe245730718e66385",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T02:04:57.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "66625808eba76a5e9ae6": {
       "source": "Crypto Briefing",
@@ -251508,11 +251547,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "66625808eba76a5e9ae6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T01:44:25.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "81addf0cc385f76a6608": {
       "source": "Crypto Briefing",
@@ -251529,11 +251574,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "81addf0cc385f76a6608",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T01:43:29.000Z",
-      "lastSeenAt": "2026-12-04T04:57:05.467Z"
+      "lastSeenAt": "2026-12-04T04:57:05.467Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-07T03:53:42.564Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-07"
     },
     "ef9c996bccd823bbff89": {
       "source": "Crypto Briefing",
@@ -505257,6 +505308,110 @@
           "note": "Already covered by /strive48; matched this story's URL or headline.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-07T01:36:33.640Z",
+          "automatic": true
+        },
+        "c84a7a4aecca7dc9f21b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "ffcdd75bb9dd5fbda64a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "82c518bfa5b9fe17a228": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "d2c7a96db29538bdf2d8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "7aa4bac2fdb4faf45e01": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Bankless's account of the Dec. 3 BIS Bulletin was read earlier in this run, but the BeInCrypto coverage returned HTTP 403 and the CoinDesk report returned HTTP 429 on direct fetch, so a second independent readable source and the primary BIS bulletin were not opened; no draft was started.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "04e816fe395f95c0d213": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "a6007681f393275462cc": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "ea14daac4c162b552e1a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival\": https://beincrypto.com/are-we-heading-toward-ai-singularity/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "a7b1e23eb41592ef0e8d": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "9814375271b87d3bfb70": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "911fe245730718e66385": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "66625808eba76a5e9ae6": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
+          "automatic": true
+        },
+        "81addf0cc385f76a6608": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-07T03:53:42.564Z",
           "automatic": true
         }
       },
