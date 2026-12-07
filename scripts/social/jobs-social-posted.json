@@ -237940,6 +237940,46 @@
       "verification": "verified",
       "postId": "6b171a33e12f9c771311a5ce",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535806040672550912"
+    },
+    {
+      "slug": "ops206",
+      "company": "OKX",
+      "title": "Operations & Control Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-07T20:38:32.369Z",
+      "expectedText": "OKX is hiring Operations & Control Specialist: https://hashtagweb3.com/ops206/li",
+      "snapshot": {
+        "id": "8214672003",
+        "title": "Operations & Control Specialist",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8214672003",
+        "date": "2026-11-23T22:20:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops206"
+      },
+      "payload": {
+        "text": "OKX is hiring Operations & Control Specialist: https://hashtagweb3.com/ops206/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ops206/li",
+          "title": "Operations & Control Specialist at OKX | Hashtag Web3",
+          "description": "Join OKX as Operations & Control Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops206.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "c10ffc09-aa55-41dd-a13d-591badce6963",
+      "verification": "creating"
     }
   ]
 }
