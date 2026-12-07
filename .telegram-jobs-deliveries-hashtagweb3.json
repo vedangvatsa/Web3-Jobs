@@ -7035,5 +7035,121 @@
     "slotKey": "2026-12-06:evening",
     "messageId": 156669,
     "sentAt": "2026-12-06T13:44:43.867Z"
+  },
+  "730a3a25-d993-43fa-acd0-168396d8cc63": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T03:53:50.142Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+          "title": "Security Assurance Analyst",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+          "date": "2026-12-01T03:43:55.708Z",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec141"
+        },
+        "key": "0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+        "slug": "sec141",
+        "url": "https://hashtagweb3.com/sec141?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Security Assurance Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8917642002",
+          "title": "Tech Recruiting Program Specialist",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8917642002?gh_jid=8917642002",
+          "date": "2026-11-25T10:26:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "New York, NY",
+          "department": "Recruiting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "trs"
+        },
+        "key": "8917642002",
+        "slug": "trs",
+        "url": "https://hashtagweb3.com/trs?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Tech Recruiting Program Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8221636003",
+          "title": "Product Owner, Execution Services - Options",
+          "company": "DriveWealth",
+          "link": "https://boards.greenhouse.io/drivewealth/jobs/8221636003?gh_jid=8221636003",
+          "date": "2026-12-03T12:21:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DriveWealth [drivewealth]",
+          "location": "Chicago, IL",
+          "department": "Product",
+          "active": true,
+          "salary": "$145k – $165k/yr",
+          "dateVerified": true,
+          "slug": "pm359"
+        },
+        "key": "8221636003",
+        "slug": "pm359",
+        "url": "https://hashtagweb3.com/pm359?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DriveWealth",
+        "title": "Product Owner"
+      },
+      {
+        "snapshot": {
+          "id": "5498597008",
+          "title": "Growth Lead Mexico",
+          "company": "OpenFX",
+          "link": "https://job-boards.greenhouse.io/openfx/jobs/5498597008",
+          "date": "2026-12-01T22:47:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OpenFX [openfx]",
+          "location": "Miami, FL",
+          "department": "GTM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt199"
+        },
+        "key": "5498597008",
+        "slug": "mkt199",
+        "url": "https://hashtagweb3.com/mkt199?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OpenFX",
+        "title": "Growth Lead Mexico"
+      },
+      {
+        "snapshot": {
+          "id": "f5e96b5c-d3b4-4c41-8986-17dc73b19b4b",
+          "title": "Senior Full-Stack Engineer, Fortary",
+          "company": "Ava Labs",
+          "link": "https://jobs.ashbyhq.com/ava-labs/f5e96b5c-d3b4-4c41-8986-17dc73b19b4b",
+          "date": "2026-11-20T01:57:01.243+00:00",
+          "source": "Ashby: Ava Labs [ava-labs]",
+          "location": "Remote (USA)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng744"
+        },
+        "key": "f5e96b5c-d3b4-4c41-8986-17dc73b19b4b",
+        "slug": "eng744",
+        "url": "https://hashtagweb3.com/eng744?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ava Labs",
+        "title": "Senior Full-Stack Engineer"
+      }
+    ],
+    "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec141?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Assurance Analyst</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/trs?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Tech Recruiting Program Specialist</a>\n- DriveWealth is hiring <a href=\"https://hashtagweb3.com/pm359?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Owner</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt199?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Mexico</a>\n- Ava Labs is hiring <a href=\"https://hashtagweb3.com/eng744?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Full-Stack Engineer, Fortary</a>",
+    "slotKey": "2026-12-07:morning"
   }
 }
