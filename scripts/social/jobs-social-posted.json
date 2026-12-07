@@ -234909,6 +234909,40 @@
       "attemptId": "9cda92c4-d35e-471c-8b79-df03311ef378",
       "verification": "verified",
       "postId": "0x16715641b42ae0d3521d323e4640775446c80d3d"
+    },
+    {
+      "slug": "an103",
+      "company": "Bybit",
+      "title": "Client Services Analyst - Swedish",
+      "platform": "farcaster",
+      "postedAt": "2026-12-07T01:26:47.416Z",
+      "expectedText": "Bybit is hiring Client Services Analyst\n\nhttps://hashtagweb3.com/an103/fc",
+      "snapshot": {
+        "id": "5042162101",
+        "title": "Client Services Analyst - Swedish",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042162101",
+        "date": "2026-11-19T05:06:51-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Europe - Remote",
+        "department": "Client Services",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an103"
+      },
+      "payload": {
+        "text": "Bybit is hiring Client Services Analyst\n\nhttps://hashtagweb3.com/an103/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an103/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "344d4ada-71ad-4705-a667-c8664d50b07a",
+      "verification": "creating"
     }
   ]
 }
