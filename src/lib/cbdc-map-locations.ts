@@ -179,21 +179,30 @@ export function groupCbdcsForMap(cbdcs: CbdcProfile[]): CbdcMapGroup[] {
   const groups = new Map<string, CbdcMapGroup>();
 
   for (const cbdc of cbdcs) {
-    const coords = getCountryCoordinates(cbdc.country);
-    if (!coords) continue;
+    const countries = cbdc.country
+      .split(',')
+      .map((part) => part.trim())
+      .filter(Boolean);
 
-    const key = `${coords[0].toFixed(2)},${coords[1].toFixed(2)}`;
-    const existing = groups.get(key);
-    if (existing) {
-      existing.cbdcs.push(cbdc);
-    } else {
-      groups.set(key, {
-        key,
-        label: `${cbdc.country} (${cbdc.digitalCurrency})`,
-        country: cbdc.country,
-        cbdcs: [cbdc],
-        coordinates: coords,
-      });
+    for (const countryName of countries) {
+      const coords = getCountryCoordinates(countryName);
+      if (!coords) continue;
+
+      const key = `${coords[0].toFixed(2)},${coords[1].toFixed(2)}`;
+      const existing = groups.get(key);
+      if (existing) {
+        if (!existing.cbdcs.some((item) => item.id === cbdc.id)) {
+          existing.cbdcs.push(cbdc);
+        }
+      } else {
+        groups.set(key, {
+          key,
+          label: `${countryName} (${cbdc.digitalCurrency})`,
+          country: countryName,
+          cbdcs: [cbdc],
+          coordinates: coords,
+        });
+      }
     }
   }
 
