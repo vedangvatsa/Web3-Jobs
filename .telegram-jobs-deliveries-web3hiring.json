@@ -12235,7 +12235,7 @@
     "sentAt": "2026-12-07T14:03:59.934Z"
   },
   "8e9375bf-32b6-4d6f-8a2a-effd0fdfad8d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T14:04:02.627Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -12346,6 +12346,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/pm398?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Custom Objects</a>\n- BTSE is hiring <a href=\"https://hashtagweb3.com/oa2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">總務 Office Administrator</a>\n- DriveWealth is hiring <a href=\"https://hashtagweb3.com/eng921?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Data Engineer, Options</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/aso78?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Human Resources Associate</a>\n- Meow is hiring <a href=\"https://hashtagweb3.com/chi11?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief of Staff</a>",
-    "slotKey": "2026-12-07:afternoon"
+    "slotKey": "2026-12-07:afternoon",
+    "messageId": 241,
+    "sentAt": "2026-12-07T14:04:05.607Z"
   }
 }
