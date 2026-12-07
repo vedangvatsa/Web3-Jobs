@@ -157,6 +157,9 @@
   "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/efbn254?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cloudflarepq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -473,6 +476,12 @@
   "Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion",
   "Y Combinator Seeks Startups for Crypto and AI Projects",
   "Y Combinator's October crypto request puts AI fundraising and agent tools at the center",
+  "Ethereum Foundation Warns BN254 Curve Insecure, Advises Withdrawals",
+  "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw",
+  "CFTC Proposes New Rules for Prediction Market Marketing",
+  "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges",
+  "Cloudflare Moves Post-Quantum Security Deadline to 2027",
+  "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -630,5 +639,8 @@
   "fp:allianc|allow|began|bid|capital|cftc|challeng|clear|emergency|futur",
   "fp:are|broker|capital|custody|dealer|draft|examin|federal|firm|handl",
   "fp:15b|buffer|earn|increas|near|nearly|operat|primarily|profit|reserv",
-  "fp:accelerator|automat|blockchain|center|combinator|financ|founder|fundrais|october|project"
+  "fp:accelerator|automat|blockchain|center|combinator|financ|founder|fundrais|october|project",
+  "fp:advis|bn254|cash|com|cryptographic|curv|due|foundation|insecur|researcher",
+  "fp:aggressiv|approval|bonus|cftc|december|exchang|incentiv|promotion|propos|proposal",
+  "fp:all|cloudflar|deadlin|due|early|full|government|mov|post|quantum"
 ]
