@@ -237979,7 +237979,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "c10ffc09-aa55-41dd-a13d-591badce6963",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b171a55e12f9c771311b94a"
     }
   ]
 }
