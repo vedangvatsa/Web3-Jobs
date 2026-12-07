@@ -254441,11 +254441,21 @@
         "CryptoSlate"
       ],
       "id": "19939df36bcfa12575c6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T01:33:03.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "price-chatter",
+      "note": "Read the CryptoSlate Dec. 5 analysis of Maple syrupUSDC XRP-backed loans. It computes how far XRP would need to fall, 2.2% and 3.9%, to reach LlamaRisk-reported margin-call thresholds, and states that public dashboard estimates cannot establish whether a notice was sent. No margin call, liquidation or other discrete event has occurred; the piece is threshold and price analysis.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:17:04.822Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "06d1a02d6cc7a9a6c7fb": {
       "source": "The Defiant",
@@ -506427,6 +506437,18 @@
           ],
           "reviewedAt": "2026-12-07T04:16:21.046Z",
           "articleSlug": "efbn254"
+        },
+        "19939df36bcfa12575c6": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the CryptoSlate Dec. 5 analysis of Maple syrupUSDC XRP-backed loans. It computes how far XRP would need to fall, 2.2% and 3.9%, to reach LlamaRisk-reported margin-call thresholds, and states that public dashboard estimates cannot establish whether a notice was sent. No margin call, liquidation or other discrete event has occurred; the piece is threshold and price analysis.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:17:04.822Z"
         }
       },
       "baselineSlugs": [
