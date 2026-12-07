@@ -237103,7 +237103,8 @@
       },
       "account": "channel:build",
       "attemptId": "0775fedb-f858-4b25-a6c9-e1365f998a18",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x163035c1f501be229869460dc5b8678a78092d04"
     }
   ]
 }
