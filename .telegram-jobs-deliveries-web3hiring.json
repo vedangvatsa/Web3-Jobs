@@ -12233,5 +12233,119 @@
     "slotKey": "2026-12-07:afternoon",
     "messageId": 16714,
     "sentAt": "2026-12-07T14:03:59.934Z"
+  },
+  "8e9375bf-32b6-4d6f-8a2a-effd0fdfad8d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T14:04:02.627Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8315951",
+          "title": "Staff Product Manager, Custom Objects",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8315951",
+          "date": "2026-11-12T15:19:08-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "San Francisco, CA",
+          "department": "8566 Developer Platform - PM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm398"
+        },
+        "key": "8315951",
+        "slug": "pm398",
+        "url": "https://hashtagweb3.com/pm398?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "07263820-3c26-49b6-8e0b-5ed9f2a7f901",
+          "title": "辦公室行政/總務 (Senior) Office Administrator",
+          "company": "BTSE",
+          "link": "https://jobs.lever.co/BTSE/07263820-3c26-49b6-8e0b-5ed9f2a7f901",
+          "date": "2026-11-11T01:36:17.472Z",
+          "source": "Lever: BTSE [BTSE]",
+          "location": "Taipei",
+          "workplaceType": "onsite",
+          "department": "BTSE",
+          "active": true,
+          "dateVerified": true,
+          "slug": "oa2"
+        },
+        "key": "07263820-3c26-49b6-8e0b-5ed9f2a7f901",
+        "slug": "oa2",
+        "url": "https://hashtagweb3.com/oa2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BTSE",
+        "title": "辦公室行政/總務 (Senior) Office Administrator"
+      },
+      {
+        "snapshot": {
+          "id": "8225793003",
+          "title": "Staff Data Engineer, Options",
+          "company": "DriveWealth",
+          "link": "https://boards.greenhouse.io/drivewealth/jobs/8225793003?gh_jid=8225793003",
+          "date": "2026-12-04T16:32:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DriveWealth [drivewealth]",
+          "location": "Office - Hyderabad, India",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng921"
+        },
+        "key": "8225793003",
+        "slug": "eng921",
+        "url": "https://hashtagweb3.com/eng921?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DriveWealth",
+        "title": "Staff Data Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8346469",
+          "title": "Human Resources Associate",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8346469",
+          "date": "2026-12-03T10:16:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "Human Resources",
+          "active": true,
+          "salary": "$80k – $110k/yr",
+          "dateVerified": true,
+          "slug": "aso78"
+        },
+        "key": "8346469",
+        "slug": "aso78",
+        "url": "https://hashtagweb3.com/aso78?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Human Resources Associate"
+      },
+      {
+        "snapshot": {
+          "id": "af0cbed1-eb74-4982-848f-74142f72b85a",
+          "title": "Chief of Staff",
+          "company": "Meow",
+          "link": "https://talent.superteam.fun/jobs/chief-of-staff-at-meow-af0cbed1-eb74-4982-848f-74142f72b85a",
+          "date": "2026-11-23T09:41:13.987787+00:00",
+          "source": "Superteam: Meow [superteam]",
+          "location": "Onsite · New York, United States",
+          "department": "Full-Time",
+          "active": true,
+          "dateVerified": true,
+          "slug": "chi11"
+        },
+        "key": "af0cbed1-eb74-4982-848f-74142f72b85a",
+        "slug": "chi11",
+        "url": "https://hashtagweb3.com/chi11?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Meow",
+        "title": "Chief of Staff"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/pm398?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Custom Objects</a>\n- BTSE is hiring <a href=\"https://hashtagweb3.com/oa2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">總務 Office Administrator</a>\n- DriveWealth is hiring <a href=\"https://hashtagweb3.com/eng921?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Data Engineer, Options</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/aso78?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Human Resources Associate</a>\n- Meow is hiring <a href=\"https://hashtagweb3.com/chi11?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief of Staff</a>",
+    "slotKey": "2026-12-07:afternoon"
   }
 }
