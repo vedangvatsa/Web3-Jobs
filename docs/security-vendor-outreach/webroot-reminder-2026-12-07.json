@@ -1,0 +1,41 @@
+{
+  "vendor": "Webroot",
+  "dispatchedAt": "2026-12-07T10:10:51.763Z",
+  "results": [
+    {
+      "desk": "BrightCloud Threat Intelligence",
+      "email": "notify@bcti.opentext.com",
+      "httpStatus": 200,
+      "deliveryId": "01a24ffb-fd98-78b7-8761-dfcb468ee95c",
+      "lastEvent": "delivered"
+    },
+    {
+      "desk": "Webroot Security Operations",
+      "email": "security@webroot.com",
+      "httpStatus": 200,
+      "deliveryId": "01a24ffb-fffd-7568-b280-50ac63aab72e",
+      "lastEvent": "delivered"
+    },
+    {
+      "desk": "Webroot Abuse Escalation",
+      "email": "abuse@webroot.com",
+      "httpStatus": 200,
+      "deliveryId": "01a24ffc-02a3-7c67-907d-9a2732a10a26",
+      "lastEvent": "delivered"
+    },
+    {
+      "desk": "Webroot Threat Research Desk",
+      "email": "wr-threatresearch@opentext.com",
+      "httpStatus": 200,
+      "deliveryId": "01a24ffc-0564-7257-9911-bd4dfbe8898e",
+      "lastEvent": "suppressed"
+    },
+    {
+      "desk": "Webroot Technical Support",
+      "email": "support@webroot.com",
+      "httpStatus": 200,
+      "deliveryId": "01a24ffc-07cc-73b7-b039-16170cfab4e0",
+      "lastEvent": "suppressed"
+    }
+  ]
+}
