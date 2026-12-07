@@ -1887,10 +1887,12 @@
         "articleSlugs": [
           "efbn254"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-07T04:22:48.323Z",
         "buildId": "daily-20261207-47745275617-1",
-        "rolloutId": "daily-20261207-47745275617-1"
+        "rolloutId": "daily-20261207-47745275617-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-07T04:52:54.142Z"
       }
     ]
   }
