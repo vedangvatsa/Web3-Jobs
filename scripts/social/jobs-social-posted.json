@@ -235960,7 +235960,8 @@
       "account": "hashtag_web3",
       "attemptId": "a3f44acd-fbbd-4458-9927-32936c945b25",
       "verification": "pending",
-      "postId": "6b162e13c54b0ff2c980a677"
+      "postId": "6b162e13c54b0ff2c980a677",
+      "error": "Buffer X publish failed for 6b162e13c54b0ff2c980a677: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
     }
   ]
 }
