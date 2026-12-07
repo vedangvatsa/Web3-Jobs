@@ -236793,6 +236793,38 @@
       "attemptId": "4368670a-92b6-4ebb-bea1-04ce6437adcb",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 07-Dec-26 06:04:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AwcUE7bVircOAImEv_1EApW\"}"
+    },
+    {
+      "slug": "sls323",
+      "company": "Block",
+      "title": "Account Manager, SMB",
+      "platform": "bluesky",
+      "postedAt": "2026-12-07T14:04:23.366Z",
+      "expectedText": "Block is hiring Account Manager, SMB: https://hashtagweb3.com/sls323/bsky",
+      "snapshot": {
+        "id": "5490210008",
+        "title": "Account Manager, SMB",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5490210008?gh_jid=5490210008",
+        "date": "2026-11-19T19:32:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20405 S&M - Sales - Square Account Management",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls323"
+      },
+      "payload": {
+        "text": "Block is hiring Account Manager, SMB: https://hashtagweb3.com/sls323/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls323/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls323.png?v=8",
+        "company": "Block",
+        "title": "Account Manager, SMB",
+        "description": "Join Block as Account Manager, SMB. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "182e0101-8d65-4e03-b9a5-5746abb29fb6",
+      "verification": "creating"
     }
   ]
 }
