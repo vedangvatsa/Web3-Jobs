@@ -1740,5 +1740,36 @@
     "slotKey": "2026-12-06:evening",
     "messageId": 65878,
     "sentAt": "2026-12-06T13:45:56.905Z"
+  },
+  "951cf1c7-1234-4b90-8309-e71a2b040475": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T03:57:00.401Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "White House Reviews SEC Draft on Crypto Broker-Dealer Rules",
+        "summary": "Federal regulators are examining new requirements for how crypto firms handle capital, custody, and recordkeeping.",
+        "link": "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "White House Starts Review of SEC Crypto Broker-Dealer Rule Draft"
+      },
+      {
+        "index": -1,
+        "headline": "Tether Reports $1.5 Billion Q3 Profit and $8 Billion Reserve",
+        "summary": "The company increased its reserve buffer to nearly $8 billion, primarily through earnings from US Treasury holdings.",
+        "link": "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion"
+      },
+      {
+        "index": -1,
+        "headline": "Y Combinator Seeks Startups for Crypto and AI Projects",
+        "summary": "The accelerator is recruiting founders to build blockchain tools for AI finance, stablecoins, and automated agent trading systems.",
+        "link": "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Y Combinator's October crypto request puts AI fundraising and agent tools at the center"
+      }
+    ],
+    "slotKey": "2026-12-07:morning"
   }
 }
