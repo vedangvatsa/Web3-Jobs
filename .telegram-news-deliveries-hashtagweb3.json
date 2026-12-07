@@ -2011,7 +2011,7 @@
     "sentAt": "2026-12-07T14:09:06.923Z"
   },
   "4adea03b-95bb-4ade-857f-6b52173def8a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T20:40:42.457Z",
     "stories": [
       {
@@ -2039,6 +2039,8 @@
         "originalTitle": "StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement"
       }
     ],
-    "slotKey": "2026-12-07:evening"
+    "slotKey": "2026-12-07:evening",
+    "messageId": 156683,
+    "sentAt": "2026-12-07T20:40:51.032Z"
   }
 }

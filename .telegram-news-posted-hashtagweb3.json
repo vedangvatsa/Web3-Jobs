@@ -181,6 +181,9 @@
   "https://hashtagweb3.com/upbitresign?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nairobimininglab?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/metaplanetpolicy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/starknetvault?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -545,6 +548,12 @@
   "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
   "Metaplanet alters strategy to permit selling 15% of Bitcoin",
   "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
+  "CFTC Proposes Marketing and Bonus Rules for Prediction Markets",
+  "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges",
+  "Solana Plans Post-Quantum Security Upgrades by 2027",
+  "Solana sets March 2027 date for post-quantum backup keys on mainnet",
+  "StarkWare proposes quantum-secure Starknet settlement vault",
+  "StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -726,5 +735,8 @@
   "fp:against|alert|are|assumption|behind|can|cash|cryptographer|cryptography|foundation",
   "fp:acquisition|cap|chairman|dec3|delay|down|due|dunamu|hyoung|kim",
   "fp:and256|block|btrust|equipment|foundation|grant|gridless|lab|location|min",
-  "fp:000|about15|allocation|alter|btc|by2026|cancel|dec4|drops100|firm"
+  "fp:000|about15|allocation|alter|btc|by2026|cancel|dec4|drops100|firm",
+  "fp:aggressiv|ban|bonus|cftc|exchang|incentiv|promotion|propos|regulatory|requir",
+  "fp:backup|bas|by2027|complet|consensus|dat|end|hash|mainnet|march2027",
+  "fp:2027|bas|handl|hash|independently|mainnet|propos|quantum|replac|saf"
 ]
