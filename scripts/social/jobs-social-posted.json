@@ -235959,7 +235959,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "a3f44acd-fbbd-4458-9927-32936c945b25",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b162e13c54b0ff2c980a677"
     }
   ]
 }
