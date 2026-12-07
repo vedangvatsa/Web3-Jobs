@@ -257421,7 +257421,27 @@
       "firstSeenAt": "2026-12-06T01:15:34.671Z",
       "attempts": 0,
       "expiresAt": "2026-12-08T08:38:18.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "articleSlug": "bincoldwallet",
+      "draftProgress": {
+        "id": "eb7ce547340b0a8386db",
+        "day": "2026-12-07",
+        "articleSlug": "bincoldwallet",
+        "note": "Read CryptoSlate and Gulf News on the Dec 5 cold-wallet migration notice. Draft still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/binance-plans-to-move-crypto-to-new-wallets-heres-what-customers-will-see/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://gulfnews.com/business/markets/binance-to-move-crypto-assets-to-new-wallets-commits-10-million-to-security-1.500772444",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-07T04:06:14.257Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "16a7b025c6620b2505ab": {
       "source": "The Defiant",
