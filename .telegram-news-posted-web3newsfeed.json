@@ -154,6 +154,9 @@
   "https://hashtagweb3.com/kimjong?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bithumbnotice?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/equityperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherq3?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/yccrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -464,6 +467,12 @@
   "Bithumb says October breach ran 15 days and exposed passports and wallet addresses",
   "CFTC Allows Stock Perpetual Futures Trading Amid Legal Challenge",
   "CFTC clears stock perpetual futures as an industry group sues to stop them",
+  "White House Reviews SEC Draft on Crypto Broker-Dealer Rules",
+  "White House Starts Review of SEC Crypto Broker-Dealer Rule Draft",
+  "Tether Reports $1.5 Billion Q3 Profit and $8 Billion Reserve",
+  "Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion",
+  "Y Combinator Seeks Startups for Crypto and AI Projects",
+  "Y Combinator's October crypto request puts AI fundraising and agent tools at the center",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -618,5 +627,8 @@
   "fp:activ|agreement|around|chang|clear|coinbas|custodian|custody|effect|end",
   "fp:allegation|binanc|blam|breach|deni|fbi|hack|jong|kim|korea",
   "fp:address|bithumb|breach|category|cryptocurrency|day|exchang|expos|includ|intruder",
-  "fp:allianc|allow|began|bid|capital|cftc|challeng|clear|emergency|futur"
+  "fp:allianc|allow|began|bid|capital|cftc|challeng|clear|emergency|futur",
+  "fp:are|broker|capital|custody|dealer|draft|examin|federal|firm|handl",
+  "fp:15b|buffer|earn|increas|near|nearly|operat|primarily|profit|reserv",
+  "fp:accelerator|automat|blockchain|center|combinator|financ|founder|fundrais|october|project"
 ]
