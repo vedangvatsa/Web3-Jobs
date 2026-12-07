@@ -254850,11 +254850,21 @@
         "Decrypt"
       ],
       "id": "5b0cc583ceb1430a206c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T18:22:11.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "price-chatter",
+      "note": "Read the Decrypt Dec. 4 report of Standard Chartered research head Geoffrey Kendrick cutting bitcoin price forecasts through 2030, from 100000 to 60000 for end-2026 and 200000 to 100000 for 2027. The development is a bank analyst revising price targets, which is prediction and price commentary rather than a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:17:08.824Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "d34e26b5c7b0522b457c": {
       "source": "BeInCrypto",
@@ -255043,11 +255053,21 @@
         "BeInCrypto"
       ],
       "id": "2867e7717d0515bb6090",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T17:02:57.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "price-chatter",
+      "note": "Read the BeInCrypto Dec. 4 report on the November US payrolls miss of minus 6000 jobs against expectations, December 9 Fed hike odds near 97 percent, and bitcoin trading at 51145 dollars down 6.2 percent in 24 hours. The story is macro data and price movement commentary with no discrete non-market event.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:17:23.429Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "cf603734a848910919b9": {
       "source": "CoinDesk",
@@ -506449,6 +506469,30 @@
             }
           ],
           "reviewedAt": "2026-12-07T04:17:04.822Z"
+        },
+        "5b0cc583ceb1430a206c": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Decrypt Dec. 4 report of Standard Chartered research head Geoffrey Kendrick cutting bitcoin price forecasts through 2030, from 100000 to 60000 for end-2026 and 200000 to 100000 for 2027. The development is a bank analyst revising price targets, which is prediction and price commentary rather than a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:17:08.824Z"
+        },
+        "2867e7717d0515bb6090": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the BeInCrypto Dec. 4 report on the November US payrolls miss of minus 6000 jobs against expectations, December 9 Fed hike odds near 97 percent, and bitcoin trading at 51145 dollars down 6.2 percent in 24 hours. The story is macro data and price movement commentary with no discrete non-market event.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:17:23.429Z"
         }
       },
       "baselineSlugs": [
