@@ -12478,7 +12478,7 @@
     "sentAt": "2026-12-07T20:38:38.002Z"
   },
   "d0eff9a0-667f-481e-8d26-801dc1180cb1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T20:38:39.674Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -12600,6 +12600,8 @@
       }
     ],
     "message": "- D3 Global is hiring <a href=\"https://hashtagweb3.com/sls539?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development</a>\n- Aave Labs is hiring <a href=\"https://hashtagweb3.com/mkt154?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Growth Marketing Manager, Aave App</a>\n- Liminal is hiring <a href=\"https://hashtagweb3.com/mgr320?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Project Manager</a>\n- Transak is hiring <a href=\"https://hashtagweb3.com/sls383?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Development Representative</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Channel Sales Technical Integration Manager</a>",
-    "slotKey": "2026-12-07:evening"
+    "slotKey": "2026-12-07:evening",
+    "messageId": 242,
+    "sentAt": "2026-12-07T20:38:42.563Z"
   }
 }
