@@ -238173,7 +238173,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "d4a97438-b525-4eec-b99c-5e8e998c084a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5191937e1c945550b9c0ac816d8a55590c24cace"
     }
   ]
 }
