@@ -238313,7 +238313,8 @@
       },
       "account": "channel:dev",
       "attemptId": "08988061-4998-4a7f-bb70-4a28b065aefe",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfe45fd9d68cebad0750652a8217e45aec0a5d921"
     }
   ]
 }
