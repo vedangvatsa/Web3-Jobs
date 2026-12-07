@@ -1806,5 +1806,36 @@
     "slotKey": "2026-12-07:afternoon",
     "messageId": 65880,
     "sentAt": "2026-12-07T14:09:01.637Z"
+  },
+  "9a35d52d-d081-454a-a10d-f4a4e69dc2eb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T20:39:40.009Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Dunamu Vice Chairman Resigns Over Regulatory Delays",
+        "summary": "Kim Hyoung-nyon stepped down Dec. 3 as regulatory delays and ownership limits threatened Naver Financial's acquisition of Upbit.",
+        "link": "https://hashtagweb3.com/upbitresign?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Dunamu vice chairman Kim Hyoung-nyon resigns over regulatory pressure on the Naver merger"
+      },
+      {
+        "index": -1,
+        "headline": "Gridless and Partners Launch Bitcoin Mining Lab in Nairobi",
+        "summary": "Located at Node NBO, the project provides equipment, grants, and rural test sites for developers.",
+        "link": "https://hashtagweb3.com/nairobimininglab?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi"
+      },
+      {
+        "index": -1,
+        "headline": "Metaplanet allows bitcoin sales and abandons 100,000 BTC goal",
+        "summary": "A December 4 policy revision permits the company to sell up to 15% of its bitcoin holdings in stages.",
+        "link": "https://hashtagweb3.com/metaplanetpolicy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target"
+      }
+    ],
+    "slotKey": "2026-12-07:evening"
   }
 }
