@@ -235816,6 +235816,46 @@
       "attemptId": "5c6a6483-6ddf-4465-bf85-6e704deabf3d",
       "verification": "verified",
       "postId": "0x1b4a2464755b3102e655f274205854e63f3e797b"
+    },
+    {
+      "slug": "tbp",
+      "company": "OKX",
+      "title": "Global Tax Business Partner",
+      "platform": "linkedin",
+      "postedAt": "2026-12-07T01:31:18.926Z",
+      "expectedText": "OKX is hiring Global Tax Business Partner: https://hashtagweb3.com/tbp/li",
+      "snapshot": {
+        "id": "8215100003",
+        "title": "Global Tax Business Partner",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
+        "date": "2026-11-24T02:26:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong; Singapore",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tbp"
+      },
+      "payload": {
+        "text": "OKX is hiring Global Tax Business Partner: https://hashtagweb3.com/tbp/li",
+        "link": {
+          "url": "https://hashtagweb3.com/tbp/li",
+          "title": "Global Tax Business Partner at OKX | Hashtag Web3",
+          "description": "Join OKX as Global Tax Business Partner. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/tbp.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "610df9b1-88db-4932-8b5d-38eca236b014",
+      "verification": "creating"
     }
   ]
 }
