@@ -160,6 +160,9 @@
   "https://hashtagweb3.com/efbn254?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cloudflarepq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/upbitresign?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nairobimininglab?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/metaplanetpolicy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -482,6 +485,12 @@
   "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges",
   "Cloudflare Moves Post-Quantum Security Deadline to 2027",
   "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
+  "Dunamu Vice Chairman Resigns Over Regulatory Delays",
+  "Dunamu vice chairman Kim Hyoung-nyon resigns over regulatory pressure on the Naver merger",
+  "Gridless and Partners Launch Bitcoin Mining Lab in Nairobi",
+  "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+  "Metaplanet allows bitcoin sales and abandons 100,000 BTC goal",
+  "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -642,5 +651,8 @@
   "fp:accelerator|automat|blockchain|center|combinator|financ|founder|fundrais|october|project",
   "fp:advis|bn254|cash|com|cryptographic|curv|due|foundation|insecur|researcher",
   "fp:aggressiv|approval|bonus|cftc|december|exchang|incentiv|promotion|propos|proposal",
-  "fp:all|cloudflar|deadlin|due|early|full|government|mov|post|quantum"
+  "fp:all|cloudflar|deadlin|due|early|full|government|mov|post|quantum",
+  "fp:acquisition|chairman|dec3|delay|down|dunamu|financial|hyoung|kim|limit",
+  "fp:block|btrust|equipment|grant|gridless|lab|locat|min|nairobi|nbo",
+  "fp:000|abandons100|about15|allow|btc|december4|drops100|goal|may|metaplanet"
 ]

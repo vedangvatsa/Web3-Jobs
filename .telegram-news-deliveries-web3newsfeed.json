@@ -1808,7 +1808,7 @@
     "sentAt": "2026-12-07T14:09:01.637Z"
   },
   "9a35d52d-d081-454a-a10d-f4a4e69dc2eb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T20:39:40.009Z",
     "stories": [
       {
@@ -1836,6 +1836,8 @@
         "originalTitle": "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target"
       }
     ],
-    "slotKey": "2026-12-07:evening"
+    "slotKey": "2026-12-07:evening",
+    "messageId": 65882,
+    "sentAt": "2026-12-07T20:39:46.405Z"
   }
 }
