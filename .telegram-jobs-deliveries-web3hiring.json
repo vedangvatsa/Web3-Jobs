@@ -12476,5 +12476,130 @@
     "slotKey": "2026-12-07:evening",
     "messageId": 16715,
     "sentAt": "2026-12-07T20:38:38.002Z"
+  },
+  "d0eff9a0-667f-481e-8d26-801dc1180cb1": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T20:38:39.674Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5487073008",
+          "title": "Business Development, AI solutions",
+          "company": "D3 Global",
+          "link": "https://job-boards.greenhouse.io/d3/jobs/5487073008",
+          "date": "2026-11-18T16:10:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: D3 Global [d3]",
+          "location": "Los Angeles, CA",
+          "department": "Commercial",
+          "active": true,
+          "salary": "$40k – $75k/yr",
+          "dateVerified": true,
+          "slug": "sls539"
+        },
+        "key": "5487073008",
+        "slug": "sls539",
+        "url": "https://hashtagweb3.com/sls539?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "D3 Global",
+        "title": "Business Development"
+      },
+      {
+        "snapshot": {
+          "id": "32531d75-7491-47db-a877-469b63f6b632",
+          "title": "Senior Growth Marketing Manager, Aave App",
+          "company": "Aave Labs",
+          "link": "https://jobs.eu.lever.co/aavelabs/32531d75-7491-47db-a877-469b63f6b632",
+          "date": "2026-11-16T21:03:20.485Z",
+          "source": "Lever: Aave Labs [aavelabs]",
+          "location": "Hybrid (London, England)",
+          "workplaceType": "hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt154"
+        },
+        "key": "32531d75-7491-47db-a877-469b63f6b632",
+        "slug": "mkt154",
+        "url": "https://hashtagweb3.com/mkt154?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Aave Labs",
+        "title": "Senior Growth Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "keka-liminal-172660",
+          "title": "Technical Project Manager",
+          "company": "Liminal",
+          "link": "https://liminal.keka.com/careers/jobdetails/172660",
+          "location": "Taipei, Taiwan",
+          "department": "Commercial",
+          "type": "Full-time",
+          "date": "2026-12-03T09:14:49.060Z",
+          "dateVerified": true,
+          "dateSource": "Keka.JobPosting.publishedOn",
+          "source": "Keka: Liminal [liminal]",
+          "applyUrl": "https://liminal.keka.com/careers/jobdetails/172660",
+          "active": true,
+          "slug": "mgr320"
+        },
+        "key": "keka-liminal-172660",
+        "slug": "mgr320",
+        "url": "https://hashtagweb3.com/mgr320?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Liminal",
+        "title": "Technical Project Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5d7a9535909b01",
+          "title": "Sales Development Representative",
+          "company": "Transak",
+          "link": "https://transak-inc.breezy.hr/p/5d7a9535909b01-sales-development-representative",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Transak [transak-inc]",
+          "location": "Miami, FL",
+          "isRemote": false,
+          "department": "",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://transak-inc.breezy.hr/p/5d7a9535909b01-sales-development-representative",
+            "checkedAt": "2026-12-03T09:32:12.245Z",
+            "bodySha256": "1d9231b15cfba4a6321c35cca8a2633fe8afd6d5613eb1df990bc3c041096c20",
+            "provider": "breezy",
+            "datePosted": "2026-12-01"
+          },
+          "slug": "sls383"
+        },
+        "key": "5d7a9535909b01",
+        "slug": "sls383",
+        "url": "https://hashtagweb3.com/sls383?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Transak",
+        "title": "Sales Development Representative"
+      },
+      {
+        "snapshot": {
+          "id": "5183226008",
+          "title": "Channel Sales Technical Integration Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5183226008?gh_jid=5183226008",
+          "date": "2026-11-12T13:21:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "20258 Channel Sales Support",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls476"
+        },
+        "key": "5183226008",
+        "slug": "sls476",
+        "url": "https://hashtagweb3.com/sls476?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Channel Sales Technical Integration Manager"
+      }
+    ],
+    "message": "- D3 Global is hiring <a href=\"https://hashtagweb3.com/sls539?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development</a>\n- Aave Labs is hiring <a href=\"https://hashtagweb3.com/mkt154?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Growth Marketing Manager, Aave App</a>\n- Liminal is hiring <a href=\"https://hashtagweb3.com/mgr320?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Project Manager</a>\n- Transak is hiring <a href=\"https://hashtagweb3.com/sls383?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Development Representative</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Channel Sales Technical Integration Manager</a>",
+    "slotKey": "2026-12-07:evening"
   }
 }
