@@ -237406,7 +237406,8 @@
       },
       "account": "channel:web3",
       "attemptId": "8218a079-3d16-48bf-a326-83b67d6b04d1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1f1b60189860d47b8cfb6330508f21018ea1607d"
     }
   ]
 }
