@@ -236657,7 +236657,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "ae133753-c7a1-49a6-b742-ba306aeae3ea",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b162edbc54b0ff2c980ef1f"
     }
   ]
 }
