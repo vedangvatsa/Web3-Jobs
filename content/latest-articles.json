@@ -1,5 +1,13 @@
 [
   {
+    "slug": "efbn254",
+    "title": "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw",
+    "description": "Ethereum Foundation researchers Justin Drake and Antonio Sanso wrote on Dec. 6 that the BN254 curve should be treated as insecure against classical attackers and advised Tornado Cash users to withdraw calmly over the coming weeks.",
+    "category": "News",
+    "publishedDate": "2026-12-07",
+    "image": "/images/news/efbn254.jpg"
+  },
+  {
     "slug": "cloudflarepq",
     "title": "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
     "description": "Cloudflare said on Dec. 3 it will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than its 2029 target, citing AI-accelerated research and a joint US agency statement.",
@@ -30,13 +38,5 @@
     "category": "News",
     "publishedDate": "2026-12-06",
     "image": "/images/news/kalshimarketing.jpg"
-  },
-  {
-    "slug": "metaplanetpolicy",
-    "title": "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
-    "description": "Metaplanet revised its capital allocation policy on Dec. 4 to allow staged sales of roughly 15% of group bitcoin holdings and withdrew its target of holding 100,000 BTC by the end of 2026.",
-    "category": "News",
-    "publishedDate": "2026-12-06",
-    "image": "/images/news/metaplanetpolicy.jpg"
   }
 ]
