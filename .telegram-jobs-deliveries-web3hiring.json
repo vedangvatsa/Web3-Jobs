@@ -11997,7 +11997,7 @@
     "sentAt": "2026-12-07T03:53:41.588Z"
   },
   "548f952e-3438-45b5-823d-afc037fda1ed": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-07T03:53:43.257Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -12114,6 +12114,8 @@
       }
     ],
     "message": "- Rain is hiring <a href=\"https://hashtagweb3.com/eng767?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analytics Engineer, Finance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/cmp218?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Compliance Intern</a>\n- Douro Labs is hiring <a href=\"https://hashtagweb3.com/pm480?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer</a>\n- Lido is hiring <a href=\"https://hashtagweb3.com/eng700?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SecOps Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm389?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Design Manager, Treasury</a>",
-    "slotKey": "2026-12-07:morning"
+    "slotKey": "2026-12-07:morning",
+    "messageId": 240,
+    "sentAt": "2026-12-07T03:53:45.512Z"
   }
 }
