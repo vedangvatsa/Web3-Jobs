@@ -7273,5 +7273,122 @@
     "slotKey": "2026-12-07:afternoon",
     "messageId": 156677,
     "sentAt": "2026-12-07T14:05:41.593Z"
+  },
+  "4632db4e-4711-4779-bf21-cd9d4bbd5811": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T20:38:47.125Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8396110",
+          "title": "Workplace Manager",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8396110",
+          "date": "2026-11-19T11:55:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "Workplace Team",
+          "active": true,
+          "salary": "$125k – $160k/yr",
+          "dateVerified": true,
+          "slug": "mgr195"
+        },
+        "key": "8396110",
+        "slug": "mgr195",
+        "url": "https://hashtagweb3.com/mgr195?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Workplace Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5315032007",
+          "title": "Head of Marketing",
+          "company": "Parallel",
+          "link": "https://boards.greenhouse.io/parallel/jobs/5315032007?gh_jid=5315032007",
+          "date": "2026-12-02T17:01:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Parallel [parallel]",
+          "location": "Los Angeles, CA",
+          "department": "Commercial",
+          "active": true,
+          "salary": "$170k – $200k/yr",
+          "dateVerified": true,
+          "slug": "mkt201"
+        },
+        "key": "5315032007",
+        "slug": "mkt201",
+        "url": "https://hashtagweb3.com/mkt201?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Parallel",
+        "title": "Head of Marketing"
+      },
+      {
+        "snapshot": {
+          "id": "bnbchain-99621295",
+          "title": "Content & Creator Partnerships Manager",
+          "company": "BNB Chain",
+          "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99621295-content-creator-partnerships-manager",
+          "applyUrl": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99621295-content-creator-partnerships-manager",
+          "date": "2026-11-12T02:58:32.000Z",
+          "dateVerified": true,
+          "dateSource": "BNB Chain Ecosystem Job Board",
+          "source": "BNB Chain Job Board [getro-bnbchain]",
+          "location": "United States, Remote",
+          "department": "(Content Creation)",
+          "active": true,
+          "slug": "mgr330"
+        },
+        "key": "bnbchain-99621295",
+        "slug": "mgr330",
+        "url": "https://hashtagweb3.com/mgr330?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BNB Chain",
+        "title": "Content & Creator Partnerships Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8420875",
+          "title": "Compliance Associate",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8420875",
+          "date": "2026-11-27T10:36:48-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "Malta",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp212"
+        },
+        "key": "8420875",
+        "slug": "cmp212",
+        "url": "https://hashtagweb3.com/cmp212?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Compliance Associate"
+      },
+      {
+        "snapshot": {
+          "id": "8370799",
+          "title": "Manager, Sales Development (Japan)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8370799",
+          "date": "2026-11-10T05:09:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Tokyo, Japan",
+          "department": "1130 Global Sales Development Mgrs",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls463"
+        },
+        "key": "8370799",
+        "slug": "sls463",
+        "url": "https://hashtagweb3.com/sls463?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Manager, Sales Development"
+      }
+    ],
+    "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/mgr195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Workplace Manager</a>\n- Parallel is hiring <a href=\"https://hashtagweb3.com/mkt201?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Marketing</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/mgr330?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content &amp; Creator Partnerships Manager</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp212?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Associate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Sales Development</a>",
+    "slotKey": "2026-12-07:evening"
   }
 }
