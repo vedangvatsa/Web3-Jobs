@@ -237033,7 +237033,8 @@
       },
       "account": "channel:dev",
       "attemptId": "c6eb0fb7-b700-4572-8bb5-670c5ecf4db9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd20ad8fa4990502188d4193a69eae5685593cff2"
     }
   ]
 }
