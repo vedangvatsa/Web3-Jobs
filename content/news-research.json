@@ -249324,7 +249324,7 @@
       "id": "5b63ae03cda1f00ff111",
       "status": "deferred",
       "firstSeenAt": "2026-12-04T04:57:05.467Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-07T04:53:55.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "articleSlug": "ripplexrp",
@@ -249348,7 +249348,7 @@
         "mustReview": true
       },
       "reason": "source-blocked",
-      "note": "CoinDesk's own Ripple story returned HTTP 429 again on a direct fetch, and the alternate Defiant report of the same Ripple 2027 priority announcement returned HTTP 403. The earlier-read Cointelegraph multi-protocol piece covers Solana, Injective, Zcash and NEAR timelines but does not report Ripple's own 2027 priority announcement, so no Ripple-specific fact is verified yet and no draft was started.",
+      "note": "Retried CoinDesk's Ripple quantum-priority story (HTTP 429 again) and The Defiant alternate (HTTP 403 again) with the readiness User-Agent. The earlier-read Cointelegraph multi-protocol piece does not report Ripple's own 2027 XRP Ledger priority announcement, so no Ripple-specific fact is verified from an opened source.",
       "sourceChecks": [
         {
           "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
@@ -249359,14 +249359,13 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-06T03:55:46.363Z",
+      "reviewedAt": "2026-12-07T04:03:04.837Z",
       "retrySearches": [
         "Find a readable second outlet besides Cointelegraph reporting Ripple's XRP Ledger post-quantum priority announcement of Dec. 4, 2026 with its stated 2027 timeline",
-        "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target",
-        "Retry the CoinDesk and The Defiant URLs after any Retry-After time, within the existing verification window"
+        "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target"
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "b6d32c49d8e0d5785e57": {
       "source": "CryptoSlate",
@@ -253449,11 +253448,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "0379582acea0de227227",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T01:03:29.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"House Releases Nvidia Chip Testimony as Filing Slips\": https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.786Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.912Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: House Releases Nvidia Chip Testimony as Filing Slips",
+        "Find independent reporting confirming the event in: House Releases Nvidia Chip Testimony as Filing Slips",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "b82ba129f908bee01a58": {
       "source": "Crypto Briefing",
@@ -253562,11 +253580,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "cae2d0084b2bf5a11280",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T22:07:56.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"OKX Seeks US National Trust Bank Charter for Crypto Custody\": https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.847Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: OKX Seeks US National Trust Bank Charter for Crypto Custody",
+        "Find independent reporting confirming the event in: OKX Seeks US National Trust Bank Charter for Crypto Custody",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "1bd97a7f0fb98c3d6974": {
       "source": "Cointelegraph",
@@ -253651,7 +253688,7 @@
       "id": "d243829421535dd7f038",
       "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-07T20:37:43.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "reason": "source-blocked",
@@ -253662,17 +253699,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-06T01:16:03.546Z"
+          "checkedAt": "2026-12-07T03:54:01.790Z"
         }
       ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Democrats push to block World Liberty Financial bank charter after crypto turmoil",
         "Find independent reporting confirming the event in: Democrats push to block World Liberty Financial bank charter after crypto turmoil",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "3451e7507ed25f0b910e": {
       "source": "Unchained",
@@ -253689,11 +253726,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3451e7507ed25f0b910e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T19:15:00.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"How Idle Bitcoin Could Earn a Yield by Funding Real Businesses\": https://unchainedcrypto.com/how-idle-bitcoin-could-earn-a-yield-by-funding-real-businesses/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/how-idle-bitcoin-could-earn-a-yield-by-funding-real-businesses/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:54:01.947Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: How Idle Bitcoin Could Earn a Yield by Funding Real Businesses",
+        "Find independent reporting confirming the event in: How Idle Bitcoin Could Earn a Yield by Funding Real Businesses",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "0c59d689dbf2eacc2b49": {
       "source": "Bankless",
@@ -253829,7 +253885,7 @@
       "id": "5b5aa0c08c3acb8ca81b",
       "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-07T16:00:00.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "reason": "source-blocked",
@@ -253840,17 +253896,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-06T01:16:03.585Z"
+          "checkedAt": "2026-12-07T03:54:01.824Z"
         }
       ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
         "Find independent reporting confirming the event in: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "e5c14bdca2b036d5f5f0": {
       "source": "The Block",
@@ -253869,7 +253925,7 @@
       "id": "e5c14bdca2b036d5f5f0",
       "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-07T15:41:36.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "reason": "source-blocked",
@@ -253880,17 +253936,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-06T01:16:03.621Z"
+          "checkedAt": "2026-12-07T03:54:01.854Z"
         }
       ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
         "Find independent reporting confirming the event in: Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "0ec415f6896c2a185cf6": {
       "source": "The Defiant",
@@ -253907,11 +253963,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "0ec415f6896c2a185cf6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T15:25:12.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance\": https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.900Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+        "Find independent reporting confirming the event in: Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "9abf5c431975aaccee64": {
       "source": "BeInCrypto",
@@ -254031,11 +254106,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "17f2739e1a248560a451",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T22:45:54.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Pump.fun Says Its 1% Same-Block Launch Fee Is Live\": https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.930Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
+        "Find independent reporting confirming the event in: Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "96ed90df0d5d46032ff6": {
       "source": "The Defiant",
@@ -254052,11 +254146,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "96ed90df0d5d46032ff6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T22:19:27.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"King Charles Hosts Launch of 10 Nonbinding AI Principles\": https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.961Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: King Charles Hosts Launch of 10 Nonbinding AI Principles",
+        "Find independent reporting confirming the event in: King Charles Hosts Launch of 10 Nonbinding AI Principles",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "8a914b5f018f44bdd8a1": {
       "source": "BeInCrypto",
@@ -254155,11 +254268,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "b41cb9d5b2c9758c6c10",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T18:50:00.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028\": https://unchainedcrypto.com/project-eleven-ceo-says-the-nsa-should-have-moved-its-2035-quantum-deadline-to-2028/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/project-eleven-ceo-says-the-nsa-should-have-moved-its-2035-quantum-deadline-to-2028/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:54:01.984Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028",
+        "Find independent reporting confirming the event in: Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "731b393dc610497b361c": {
       "source": "Cointelegraph",
@@ -254197,11 +254329,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "04d1966fa1b402c1b138",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T01:53:27.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff\": https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:51.990Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+        "Find independent reporting confirming the event in: Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "877a54e676d83b15cf7a": {
       "source": "The Block",
@@ -254295,11 +254446,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "06d1a02d6cc7a9a6c7fb",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T01:22:23.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Crypto Market Sheds $257 Billion as Bitcoin Drops 17%\": https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.017Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+        "Find independent reporting confirming the event in: Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "16a96a646f2b163e46e2": {
       "source": "Crypto Briefing",
@@ -254342,11 +254512,37 @@
       ],
       "alsoCoveredBy": [],
       "id": "100e3186839e65c83a2a",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T00:15:27.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin\": https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin -> HTTP 403; https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.045Z"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.072Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+        "Find independent reporting confirming the event in: Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "dbc9a1614f2f7d19a9f5": {
       "source": "CryptoSlate",
@@ -254428,7 +254624,7 @@
       "id": "f3f020d63d27915f102f",
       "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-07T22:13:31.000Z",
       "lastSeenAt": "2026-12-05T02:10:51.808Z",
       "reason": "source-blocked",
@@ -254439,17 +254635,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-06T01:16:03.736Z"
+          "checkedAt": "2026-12-07T03:54:01.880Z"
         }
       ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
         "Find independent reporting confirming the event in: Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "03f7261de4af572d974f": {
       "source": "Cointelegraph",
@@ -254476,11 +254672,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "03f7261de4af572d974f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T21:18:52.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Read Cointelegraph's Dec. 4 report of Binance's Friday advisory urging Android users to update Chrome/WebView (versions below 146, patches older than Aug. 5, 2025) and change saved passwords. The two Crypto Briefing URLs in the candidate list cover Sam Altman and post-quantum encryption warnings, a different story, so no second independent outlet covering Binance's Chrome advisory could be opened. Google's Chrome release blog returned HTTP 429 on retry.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chromereleases.googleblog.com/2026/03/chrome-for-android-update_12.html",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:03:04.837Z",
+      "retrySearches": [
+        "Find an independent outlet besides Cointelegraph reporting Binance's Dec. 4 2026 Android Chrome security advisory and its version cutoffs",
+        "Binance official blog or X post announcing the Android Chrome vulnerability warning for users"
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "96e4ae5058ed2744f5f0": {
       "source": "Bitcoin Magazine",
@@ -254850,28 +255065,35 @@
       "id": "d30a3b1e8e79ea23eb1a",
       "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-07T16:16:47.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum\": https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Availability-only GET checks for \"‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum\": https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629 -> HTTP 403; https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
         {
           "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-06T01:16:03.851Z"
+          "checkedAt": "2026-12-07T03:54:01.965Z"
+        },
+        {
+          "url": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.161Z"
         }
       ],
-      "reviewedAt": "2026-12-06T01:16:22.369Z",
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
         "Find independent reporting confirming the event in: ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "af2a09908135fb29112a": {
       "source": "Cointelegraph",
@@ -254914,11 +255136,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "d00727cd8878a8d13d22",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T15:52:01.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals\": https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.208Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+        "Find independent reporting confirming the event in: Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "4236e21fc1a687a4991d": {
       "source": "Cointelegraph",
@@ -255185,11 +255426,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "eca017f70fa2a06b284e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T08:31:37.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Glassnode Reports Record $4B in Bitcoin Realized Losses\": https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.236Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Glassnode Reports Record $4B in Bitcoin Realized Losses",
+        "Find independent reporting confirming the event in: Glassnode Reports Record $4B in Bitcoin Realized Losses",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "ba4984a03db8f9521d84": {
       "source": "Cointelegraph",
@@ -255248,11 +255508,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "93013da7ddbc3419534d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T06:44:02.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"US Bitcoin ETFs Shed $715.6 Million, Most Since May\": https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.264Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: US Bitcoin ETFs Shed $715.6 Million, Most Since May",
+        "Find independent reporting confirming the event in: US Bitcoin ETFs Shed $715.6 Million, Most Since May",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "3b8675338f5b9af89ed6": {
       "source": "The Defiant",
@@ -255269,11 +255548,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3b8675338f5b9af89ed6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T06:41:44.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"3,700 Bitcoin From Early Mining Rewards Move to SegWit\": https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.304Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: 3,700 Bitcoin From Early Mining Rewards Move to SegWit",
+        "Find independent reporting confirming the event in: 3,700 Bitcoin From Early Mining Rewards Move to SegWit",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "f5baddc1abbafd27a70f": {
       "source": "Cointelegraph",
@@ -255332,11 +255630,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3599babbf67ed09ae05b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T01:30:21.000Z",
-      "lastSeenAt": "2026-12-06T01:15:34.671Z"
+      "lastSeenAt": "2026-12-06T01:15:34.671Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Liquidators Receive About 40,287 WETH From Two Aave Loans\": https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.333Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Liquidators Receive About 40,287 WETH From Two Aave Loans",
+        "Find independent reporting confirming the event in: Liquidators Receive About 40,287 WETH From Two Aave Loans",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "9fd95cf2c73158fe4a88": {
       "source": "Crypto Briefing",
@@ -255561,11 +255878,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "b8cf90d6c04cae4dee6c",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T23:19:27.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9\": https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.361Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+        "Find independent reporting confirming the event in: FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "ca469a57d21e123e4e48": {
       "source": "Crypto Briefing",
@@ -255603,11 +255939,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "5509a7c9ea231ebedb21",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T22:59:38.000Z",
-      "lastSeenAt": "2026-12-05T02:10:51.808Z"
+      "lastSeenAt": "2026-12-05T02:10:51.808Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Anthropic Shares Claude Loss Data to Inform AI Speed Limits\": https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-07T03:53:52.387Z"
+        }
+      ],
+      "reviewedAt": "2026-12-07T03:54:05.913Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+        "Find independent reporting confirming the event in: Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "49206c45390fee068d91": {
       "source": "The Defiant",
@@ -256713,11 +257068,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "eff1a22208667da9d7d6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-06T01:15:34.671Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T19:37:44.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "price-chatter",
+      "note": "Read the Crypto Briefing piece. It is on-chain realized-loss and market-cap analysis of the ongoing bear market (cumulative $284B realized losses, $8B single-day record on Dec. 3, supply-in-profit metrics) with analyst commentary about bottom formation, not a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-holders-284b-realized-losses-bear-market/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:03:04.837Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "a29bdf78cc2e2dc596b5": {
       "source": "The Block",
@@ -256816,11 +257181,21 @@
         "Bitcoin Magazine"
       ],
       "id": "f502ef94373673724644",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-06T01:15:34.671Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T17:56:00.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "price-chatter",
+      "note": "Read Bitcoin Magazine's Dec. 5 report on the Anthropic/OpenAI joint statement and the bitcoin bounce to about $44,700 that followed. The piece is intraday price reporting tied to the statement, with no discrete non-market event beyond price moves.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:03:04.837Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "7e04f9c5105e9fbfbf82": {
       "source": "The Defiant",
@@ -257033,11 +257408,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "16a7b025c6620b2505ab",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-06T01:15:34.671Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T08:16:57.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "price-chatter",
+      "note": "Read Bitcoin Magazine's Dec. 6 rebound coverage covering the same bounce above $44,000/$47,000 after Saturday's low near $40,880. Pure price movement reporting with no discrete non-market event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:03:04.837Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "7112bc667355ee58844a": {
       "source": "The Defiant",
@@ -505413,6 +505798,536 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-07T03:53:42.564Z",
           "automatic": true
+        },
+        "0379582acea0de227227": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"House Releases Nvidia Chip Testimony as Filing Slips\": https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.786Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.912Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: House Releases Nvidia Chip Testimony as Filing Slips",
+            "Find independent reporting confirming the event in: House Releases Nvidia Chip Testimony as Filing Slips",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "cae2d0084b2bf5a11280": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"OKX Seeks US National Trust Bank Charter for Crypto Custody\": https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.847Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: OKX Seeks US National Trust Bank Charter for Crypto Custody",
+            "Find independent reporting confirming the event in: OKX Seeks US National Trust Bank Charter for Crypto Custody",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "d243829421535dd7f038": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Democrats push to block World Liberty Financial bank charter after crypto turmoil\": https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.790Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+            "Find independent reporting confirming the event in: Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3451e7507ed25f0b910e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"How Idle Bitcoin Could Earn a Yield by Funding Real Businesses\": https://unchainedcrypto.com/how-idle-bitcoin-could-earn-a-yield-by-funding-real-businesses/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/how-idle-bitcoin-could-earn-a-yield-by-funding-real-businesses/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.947Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: How Idle Bitcoin Could Earn a Yield by Funding Real Businesses",
+            "Find independent reporting confirming the event in: How Idle Bitcoin Could Earn a Yield by Funding Real Businesses",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "5b5aa0c08c3acb8ca81b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction\": https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.824Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+            "Find independent reporting confirming the event in: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "e5c14bdca2b036d5f5f0": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight\": https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.854Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+            "Find independent reporting confirming the event in: Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "0ec415f6896c2a185cf6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance\": https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.900Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+            "Find independent reporting confirming the event in: Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "17f2739e1a248560a451": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Pump.fun Says Its 1% Same-Block Launch Fee Is Live\": https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.930Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
+            "Find independent reporting confirming the event in: Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "96ed90df0d5d46032ff6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"King Charles Hosts Launch of 10 Nonbinding AI Principles\": https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.961Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: King Charles Hosts Launch of 10 Nonbinding AI Principles",
+            "Find independent reporting confirming the event in: King Charles Hosts Launch of 10 Nonbinding AI Principles",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "b41cb9d5b2c9758c6c10": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028\": https://unchainedcrypto.com/project-eleven-ceo-says-the-nsa-should-have-moved-its-2035-quantum-deadline-to-2028/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/project-eleven-ceo-says-the-nsa-should-have-moved-its-2035-quantum-deadline-to-2028/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.984Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028",
+            "Find independent reporting confirming the event in: Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "04d1966fa1b402c1b138": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff\": https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:51.990Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+            "Find independent reporting confirming the event in: Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "06d1a02d6cc7a9a6c7fb": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Crypto Market Sheds $257 Billion as Bitcoin Drops 17%\": https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.017Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+            "Find independent reporting confirming the event in: Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "100e3186839e65c83a2a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin\": https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin -> HTTP 403; https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.045Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.072Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+            "Find independent reporting confirming the event in: Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f3f020d63d27915f102f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion\": https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.880Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+            "Find independent reporting confirming the event in: Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "d30a3b1e8e79ea23eb1a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum\": https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629 -> HTTP 403; https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:54:01.965Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.161Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+            "Find independent reporting confirming the event in: ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "d00727cd8878a8d13d22": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals\": https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.208Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+            "Find independent reporting confirming the event in: Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "eca017f70fa2a06b284e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Glassnode Reports Record $4B in Bitcoin Realized Losses\": https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.236Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Glassnode Reports Record $4B in Bitcoin Realized Losses",
+            "Find independent reporting confirming the event in: Glassnode Reports Record $4B in Bitcoin Realized Losses",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "93013da7ddbc3419534d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"US Bitcoin ETFs Shed $715.6 Million, Most Since May\": https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.264Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: US Bitcoin ETFs Shed $715.6 Million, Most Since May",
+            "Find independent reporting confirming the event in: US Bitcoin ETFs Shed $715.6 Million, Most Since May",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3b8675338f5b9af89ed6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"3,700 Bitcoin From Early Mining Rewards Move to SegWit\": https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.304Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 3,700 Bitcoin From Early Mining Rewards Move to SegWit",
+            "Find independent reporting confirming the event in: 3,700 Bitcoin From Early Mining Rewards Move to SegWit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3599babbf67ed09ae05b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Liquidators Receive About 40,287 WETH From Two Aave Loans\": https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.333Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Liquidators Receive About 40,287 WETH From Two Aave Loans",
+            "Find independent reporting confirming the event in: Liquidators Receive About 40,287 WETH From Two Aave Loans",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "b8cf90d6c04cae4dee6c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9\": https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.361Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+            "Find independent reporting confirming the event in: FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "5509a7c9ea231ebedb21": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Anthropic Shares Claude Loss Data to Inform AI Speed Limits\": https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-07T03:53:52.387Z"
+            }
+          ],
+          "reviewedAt": "2026-12-07T03:54:05.913Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+            "Find independent reporting confirming the event in: Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "eff1a22208667da9d7d6": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Crypto Briefing piece. It is on-chain realized-loss and market-cap analysis of the ongoing bear market (cumulative $284B realized losses, $8B single-day record on Dec. 3, supply-in-profit metrics) with analyst commentary about bottom formation, not a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-holders-284b-realized-losses-bear-market/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:03:04.837Z"
+        },
+        "f502ef94373673724644": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read Bitcoin Magazine's Dec. 5 report on the Anthropic/OpenAI joint statement and the bitcoin bounce to about $44,700 that followed. The piece is intraday price reporting tied to the statement, with no discrete non-market event beyond price moves.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:03:04.837Z"
+        },
+        "16a7b025c6620b2505ab": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read Bitcoin Magazine's Dec. 6 rebound coverage covering the same bounce above $44,000/$47,000 after Saturday's low near $40,880. Pure price movement reporting with no discrete non-market event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:03:04.837Z"
+        },
+        "03f7261de4af572d974f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Cointelegraph's Dec. 4 report of Binance's Friday advisory urging Android users to update Chrome/WebView (versions below 146, patches older than Aug. 5, 2025) and change saved passwords. The two Crypto Briefing URLs in the candidate list cover Sam Altman and post-quantum encryption warnings, a different story, so no second independent outlet covering Binance's Chrome advisory could be opened. Google's Chrome release blog returned HTTP 429 on retry.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chromereleases.googleblog.com/2026/03/chrome-for-android-update_12.html",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:03:04.837Z",
+          "retrySearches": [
+            "Find an independent outlet besides Cointelegraph reporting Binance's Dec. 4 2026 Android Chrome security advisory and its version cutoffs",
+            "Binance official blog or X post announcing the Android Chrome vulnerability warning for users"
+          ]
+        },
+        "5b63ae03cda1f00ff111": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Retried CoinDesk's Ripple quantum-priority story (HTTP 429 again) and The Defiant alternate (HTTP 403 again) with the readiness User-Agent. The earlier-read Cointelegraph multi-protocol piece does not report Ripple's own 2027 XRP Ledger priority announcement, so no Ripple-specific fact is verified from an opened source.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:03:04.837Z",
+          "retrySearches": [
+            "Find a readable second outlet besides Cointelegraph reporting Ripple's XRP Ledger post-quantum priority announcement of Dec. 4, 2026 with its stated 2027 timeline",
+            "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target"
+          ]
         }
       },
       "baselineSlugs": [
