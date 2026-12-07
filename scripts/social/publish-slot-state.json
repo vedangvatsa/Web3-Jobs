@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-06",
+  "deployed": "2026-12-07",
   "ingested": "2026-12-07",
   "dailyDeployments": {
     "2026-10-23": [
@@ -1887,12 +1887,14 @@
         "articleSlugs": [
           "efbn254"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-07T04:22:48.323Z",
         "buildId": "daily-20261207-47745275617-1",
         "rolloutId": "daily-20261207-47745275617-1",
         "buildState": "READY",
-        "observedAt": "2026-12-07T04:52:54.142Z"
+        "observedAt": "2026-12-07T04:53:27.710Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-07T04:53:27.710Z"
       }
     ]
   }
