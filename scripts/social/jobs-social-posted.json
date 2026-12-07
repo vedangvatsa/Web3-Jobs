@@ -236860,6 +236860,40 @@
       "attemptId": "f7a54dd3-a067-4262-aae9-2abdfec0889e",
       "verification": "verified",
       "postId": "0x3e7dc5bdda529e6842e53e989cd76202bc687e8e"
+    },
+    {
+      "slug": "sls323",
+      "company": "Block",
+      "title": "Account Manager, SMB",
+      "platform": "farcaster",
+      "postedAt": "2026-12-07T14:04:23.366Z",
+      "expectedText": "Block is hiring Account Manager, SMB\n\nhttps://hashtagweb3.com/sls323/fc",
+      "snapshot": {
+        "id": "5490210008",
+        "title": "Account Manager, SMB",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5490210008?gh_jid=5490210008",
+        "date": "2026-11-19T19:32:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20405 S&M - Sales - Square Account Management",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls323"
+      },
+      "payload": {
+        "text": "Block is hiring Account Manager, SMB\n\nhttps://hashtagweb3.com/sls323/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls323/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "df3607bc-88ef-4c80-82f9-1f2af6bc7f0b",
+      "verification": "creating"
     }
   ]
 }
