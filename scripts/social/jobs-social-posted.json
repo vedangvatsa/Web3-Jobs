@@ -236548,6 +236548,40 @@
       "attemptId": "f08d9043-c186-4be2-90a0-c44f9b82dde5",
       "verification": "verified",
       "postId": "0x0805ba563cf5628e8bb72eda3ae5a8bf527d8614"
+    },
+    {
+      "slug": "eng910",
+      "company": "Stripe",
+      "title": "Analytics Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-07T03:54:54.205Z",
+      "expectedText": "Stripe is hiring Analytics Engineer\n\nhttps://hashtagweb3.com/eng910/fc",
+      "snapshot": {
+        "id": "8430938",
+        "title": "Analytics Engineer",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8430938",
+        "date": "2026-11-30T18:42:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "New York or San Francisco",
+        "department": "9001 Privy - R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng910"
+      },
+      "payload": {
+        "text": "Stripe is hiring Analytics Engineer\n\nhttps://hashtagweb3.com/eng910/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng910/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "4b4bac0c-3ed9-41d5-8cdf-54d4f7b41276",
+      "verification": "creating"
     }
   ]
 }
