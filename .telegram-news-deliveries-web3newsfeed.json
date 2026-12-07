@@ -1773,5 +1773,36 @@
     "slotKey": "2026-12-07:morning",
     "messageId": 65879,
     "sentAt": "2026-12-07T03:57:11.006Z"
+  },
+  "7bd9b3bd-d144-4bb8-8053-c2a0af16fa7b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T14:08:53.371Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Ethereum Foundation Warns BN254 Curve Insecure, Advises Withdrawals",
+        "summary": "Researchers advised Tornado Cash users to withdraw funds over coming weeks due to cryptographic security risks.",
+        "link": "https://hashtagweb3.com/efbn254?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Proposes New Rules for Prediction Market Marketing",
+        "summary": "A December proposal targets aggressive promotion and requires regulatory approval for trading incentives on prediction platforms.",
+        "link": "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges"
+      },
+      {
+        "index": -1,
+        "headline": "Cloudflare Moves Post-Quantum Security Deadline to 2027",
+        "summary": "The company will update all products and systems two years early due to AI research and government recommendations.",
+        "link": "https://hashtagweb3.com/cloudflarepq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cloudflare Moves Full Post-Quantum Deadline Up to 2027"
+      }
+    ],
+    "slotKey": "2026-12-07:afternoon"
   }
 }
