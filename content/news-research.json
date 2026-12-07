@@ -258120,11 +258120,29 @@
       ],
       "alsoCoveredBy": [],
       "id": "be5edd106ebb4c27aec6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-06T01:15:34.671Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-08T16:00:02.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Opened and read the Chainwire Dec. 5 release on XRPL Lending Network analytics; both other candidate URLs also returned HTTP 200 but are Chainwire releases from the same PR wire covering the same launch. No independent outlet reporting the launch could be opened, so the two-site minimum is not met.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/05/xrpl-lending-network-brings-broker-analytics-and-reporting-to-the-xrpl-community/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/06/xrpl-lending-network-launches-market-infrastructure-to-support-xrp-and-rlusd-lending/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:19:35.168Z",
+      "retrySearches": [
+        "Find an independent outlet other than Chainwire reporting the XRPL Lending Network launch of its Lending Terminal analytics for XRPL native lending"
+      ],
+      "lastReviewedDay": "2026-12-07",
+      "nextReviewDate": "2026-12-08"
     },
     "29f548210c157db66c8a": {
       "source": "The Defiant",
@@ -506493,6 +506511,25 @@
             }
           ],
           "reviewedAt": "2026-12-07T04:17:23.429Z"
+        },
+        "be5edd106ebb4c27aec6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Opened and read the Chainwire Dec. 5 release on XRPL Lending Network analytics; both other candidate URLs also returned HTTP 200 but are Chainwire releases from the same PR wire covering the same launch. No independent outlet reporting the launch could be opened, so the two-site minimum is not met.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/05/xrpl-lending-network-brings-broker-analytics-and-reporting-to-the-xrpl-community/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/06/xrpl-lending-network-launches-market-infrastructure-to-support-xrp-and-rlusd-lending/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:19:35.168Z",
+          "retrySearches": [
+            "Find an independent outlet other than Chainwire reporting the XRPL Lending Network launch of its Lending Terminal analytics for XRPL native lending"
+          ]
         }
       },
       "baselineSlugs": [
