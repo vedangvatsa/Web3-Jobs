@@ -236196,7 +236196,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "65db80a6-7c36-4011-be43-d92a7bfa7a29",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x82a444f264bc24ef3dd5837a18d4910e3d4d48a2"
     }
   ]
 }
