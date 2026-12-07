@@ -254951,7 +254951,31 @@
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
       "attempts": 0,
       "expiresAt": "2026-12-07T17:06:10.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "articleSlug": "efbn254",
+      "draftProgress": {
+        "id": "0e9484d0cdb9e63274c7",
+        "day": "2026-12-07",
+        "articleSlug": "efbn254",
+        "note": "Read the EF primary post plus Decrypt and BeInCrypto. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/why-ethereum-foundation-tornado-cash-withdraw/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-07T04:06:05.201Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2867e7717d0515bb6090": {
       "source": "Cointelegraph",
