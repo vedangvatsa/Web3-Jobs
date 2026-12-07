@@ -238663,7 +238663,8 @@
       },
       "account": "channel:design",
       "attemptId": "19c08fa9-ee8a-42c1-b61b-c9b14343248c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1f950d822e7b2eefcf26917143021a20d2a4c9f0"
     }
   ]
 }
