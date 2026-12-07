@@ -2847,5 +2847,51 @@
     "slotKey": "2026-12-07:morning",
     "messageId": 156671,
     "sentAt": "2026-12-07T03:53:26.070Z"
+  },
+  "3bc89997-31d3-43fe-a0e9-2f22707c1828": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T14:04:06.189Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-fintech-revolution-summit-bahrain",
+        "slug": "fintech-revolution-summit-bahrain-web3-event",
+        "name": "Fintech Revolution Summit Bahrain 2027",
+        "startDate": "2027-02-03T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-revolution-summit-bahrain",
+          "page:fintech-revolution-summit-bahrain-web3-event:2027-02-03",
+          "url:fintechrevolutionseries.com/bahrain:2027-02-03",
+          "event:fintechrevolutionsummitbahrain2027:2027-02-03:manama"
+        ]
+      },
+      {
+        "id": "luma-crypto-DgK7AHUK3YwLhqq",
+        "slug": "rcubealpha",
+        "name": "Rcube Crypto Alpha Talk #3 | The Next Frontier of Alpha",
+        "startDate": "2027-02-03T17:00:00.000Z",
+        "keys": [
+          "luma-crypto-dgk7ahuk3ywlhqq",
+          "rcube-cryp",
+          "page:rcubealpha:2027-02-03",
+          "luma:evt-dgk7ahuk3ywlhqq",
+          "luma-url:/gkyp1ub8",
+          "event:rcubecryptoalphatalk3thenextfrontierofalpha:2027-02-03:paris"
+        ]
+      },
+      {
+        "id": "premier-sovereign-summit",
+        "slug": "sovereign-summit-miami-beach",
+        "name": "The Sovereign Summit 2027",
+        "startDate": "2027-02-04T09:00:00.000Z",
+        "keys": [
+          "premier-sovereign-summit",
+          "page:sovereign-summit-miami-beach:2027-02-04",
+          "event:thesovereignsummit2027:2027-02-04:miami beach"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-07:afternoon"
   }
 }
