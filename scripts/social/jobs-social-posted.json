@@ -237239,7 +237239,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "b00f0542-be70-40bd-b0d8-600f69072e37",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b17195802be411e0778c6d7"
     }
   ]
 }
