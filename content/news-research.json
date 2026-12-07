@@ -254963,9 +254963,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "0e9484d0cdb9e63274c7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-05T02:10:51.808Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-07T17:06:10.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "articleSlug": "efbn254",
@@ -254991,7 +254991,25 @@
         "updatedAt": "2026-12-07T04:06:05.201Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Re-read the restored draft against the Ethereum Foundation Dec. 6 post, Decrypt and BeInCrypto. Verified the insecurity warning, the L1 no-action statement, the withdrawal guidance, the 490 million dollar Tornado Cash figure, the 97 million dollar RAILGUN and Privacy Pools figure, the Drake quote as reported by BeInCrypto, and the NSA and Aerugo context. Fixed the Drake quote attribution and reduced BeInCrypto and Decrypt mentions to the caps.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/why-ethereum-foundation-tornado-cash-withdraw/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-07T04:16:21.046Z",
+      "lastReviewedDay": "2026-12-07"
     },
     "2867e7717d0515bb6090": {
       "source": "Cointelegraph",
@@ -506388,6 +506406,27 @@
             "Find a readable second outlet besides Cointelegraph reporting Ripple's XRP Ledger post-quantum priority announcement of Dec. 4, 2026 with its stated 2027 timeline",
             "Find Ripple's own official blog post or statement on XRP Ledger post-quantum defenses and its 2027 target"
           ]
+        },
+        "0e9484d0cdb9e63274c7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read the restored draft against the Ethereum Foundation Dec. 6 post, Decrypt and BeInCrypto. Verified the insecurity warning, the L1 no-action statement, the withdrawal guidance, the 490 million dollar Tornado Cash figure, the 97 million dollar RAILGUN and Privacy Pools figure, the Drake quote as reported by BeInCrypto, and the NSA and Aerugo context. Fixed the Drake quote attribution and reduced BeInCrypto and Decrypt mentions to the caps.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/why-ethereum-foundation-tornado-cash-withdraw/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-07T04:16:21.046Z",
+          "articleSlug": "efbn254"
         }
       },
       "baselineSlugs": [
@@ -506996,7 +507035,8 @@
         ],
         "total": 94,
         "checkedAt": "2026-12-07T01:36:33.640Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
