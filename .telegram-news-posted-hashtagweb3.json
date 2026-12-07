@@ -178,6 +178,9 @@
   "https://hashtagweb3.com/anzalinux?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftcprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://hashtagweb3.com/upbitresign?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nairobimininglab?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/metaplanetpolicy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -536,6 +539,12 @@
   "CFTC reopens probe into whether Polymarket broke its 2022 US-user settlement",
   "Ethereum Foundation warns against Tornado Cash cryptography",
   "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+  "Dunamu Vice Chairman Resigns Due to Regulatory Merger Delays",
+  "Dunamu vice chairman Kim Hyoung-nyon resigns over regulatory pressure on the Naver merger",
+  "Open-Source Bitcoin Mining Lab Opens in Nairobi",
+  "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+  "Metaplanet alters strategy to permit selling 15% of Bitcoin",
+  "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -714,5 +723,8 @@
   "fp:15m|account|aim|australia|ban|child|cut1|december|delet|follow",
   "fp:advis|anza|await|critical|flaw|instruct|kernel|linux|mitigat|network",
   "fp:agreement|allow|american|are|brok|cftc|check|complianc|despit|exclud",
-  "fp:against|alert|are|assumption|behind|can|cash|cryptographer|cryptography|foundation"
+  "fp:against|alert|are|assumption|behind|can|cash|cryptographer|cryptography|foundation",
+  "fp:acquisition|cap|chairman|dec3|delay|down|due|dunamu|hyoung|kim",
+  "fp:and256|block|btrust|equipment|foundation|grant|gridless|lab|location|min",
+  "fp:000|about15|allocation|alter|btc|by2026|cancel|dec4|drops100|firm"
 ]
