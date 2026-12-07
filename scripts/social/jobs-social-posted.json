@@ -235254,7 +235254,8 @@
       },
       "account": "profile",
       "attemptId": "6b78a3ce-a8f9-4187-8805-2ba2fef1194c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe5b3e4ac621cf955679314fba335a747080b500d"
     }
   ]
 }
