@@ -1,12 +1,28 @@
 {
-  "generatedAt": "2026-12-06T22:21:27.517Z",
+  "generatedAt": "2026-12-07T01:25:35.164Z",
   "items": [
     {
-      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-      "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-      "pubDate": "Sun, 06 Dec 2026 20:13:40 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 06 Dec 2026 23:49:31 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 06 Dec 2026 23:18:18 +0000",
+      "creator": "Andrew Fenton",
+      "contentSnippet": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks a...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "pubDate": "Sun, 06 Dec 2026 22:39:01 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
       "source": "The Block"
     },
     {
@@ -16,14 +32,6 @@
       "creator": "Nikhilesh De",
       "contentSnippet": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How sh...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-      "pubDate": "Sun, 06 Dec 2026 17:14:44 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
-      "source": "The Block"
     },
     {
       "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
@@ -48,6 +56,14 @@
       "creator": "Blockchain.News",
       "contentSnippet": "The Ethereum Foundation warns that the BN254 curve, used in Tornado Cash and other SNARK systems, is insecure against classical attacks. (Read More)",
       "source": "Blockchain.News"
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "source": "Decrypt"
     },
     {
       "title": "France’s DeFi liability proposal could leave platforms paying",
@@ -378,14 +394,6 @@
       "source": "The Block"
     },
     {
-      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-      "pubDate": "Fri, 04 Dec 2026 15:41:36 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
-      "source": "The Block"
-    },
-    {
       "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
       "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 04 Dec 2026 13:49:00 +0000",
@@ -474,22 +482,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 22:27:13 +0000",
-      "creator": "Andrew Fenton",
-      "contentSnippet": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smu...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
       "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
       "pubDate": "Thu, 03 Dec 2026 21:16:02 +0000",
@@ -535,6 +527,14 @@
       "pubDate": "Thu, 03 Dec 2026 13:52:44 +0000",
       "creator": "Agent",
       "contentSnippet": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "pubDate": "Thu, 03 Dec 2026 11:28:20 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
       "source": "Decrypt"
     },
     {
