@@ -235571,6 +235571,40 @@
       "attemptId": "11fd076b-221d-4f20-a9e6-132261f4d4bb",
       "verification": "verified",
       "postId": "0xd2b1b27e69426d6bdb00a9860511731ae0c3a997"
+    },
+    {
+      "slug": "tbp",
+      "company": "OKX",
+      "title": "Global Tax Business Partner",
+      "platform": "farcaster",
+      "postedAt": "2026-12-07T01:31:18.926Z",
+      "expectedText": "OKX is hiring Global Tax Business Partner\n\nhttps://hashtagweb3.com/tbp/fc",
+      "snapshot": {
+        "id": "8215100003",
+        "title": "Global Tax Business Partner",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
+        "date": "2026-11-24T02:26:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong; Singapore",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tbp"
+      },
+      "payload": {
+        "text": "OKX is hiring Global Tax Business Partner\n\nhttps://hashtagweb3.com/tbp/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/tbp/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "69ca571d-0b24-4d6a-89d6-41d8862252fd",
+      "verification": "creating"
     }
   ]
 }
