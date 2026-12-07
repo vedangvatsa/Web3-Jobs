@@ -235189,6 +235189,38 @@
       "attemptId": "b643dce6-58bd-4801-b1f7-8309038b9964",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 06-Dec-26 17:31:36 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AADUDGus8zk3gPuQx2wHLQE\"}"
+    },
+    {
+      "slug": "tbp",
+      "company": "OKX",
+      "title": "Global Tax Business Partner",
+      "platform": "bluesky",
+      "postedAt": "2026-12-07T01:31:18.926Z",
+      "expectedText": "OKX is hiring Global Tax Business Partner: https://hashtagweb3.com/tbp/bsky",
+      "snapshot": {
+        "id": "8215100003",
+        "title": "Global Tax Business Partner",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
+        "date": "2026-11-24T02:26:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong; Singapore",
+        "department": "Finance Department",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tbp"
+      },
+      "payload": {
+        "text": "OKX is hiring Global Tax Business Partner: https://hashtagweb3.com/tbp/bsky",
+        "linkUrl": "https://hashtagweb3.com/tbp/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/tbp.png?v=8",
+        "company": "OKX",
+        "title": "Global Tax Business Partner",
+        "description": "Join OKX as Global Tax Business Partner. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "26f950f5-4fda-43a7-8701-fdad572c9172",
+      "verification": "creating"
     }
   ]
 }
