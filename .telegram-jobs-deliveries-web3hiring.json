@@ -11995,5 +11995,125 @@
     "slotKey": "2026-12-07:morning",
     "messageId": 16711,
     "sentAt": "2026-12-07T03:53:41.588Z"
+  },
+  "548f952e-3438-45b5-823d-afc037fda1ed": {
+    "status": "reserved",
+    "reservedAt": "2026-12-07T03:53:43.257Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "21acac5a-dbfc-4cdf-b6be-35783bd3ce73",
+          "title": "Analytics Engineer, Finance",
+          "company": "Rain",
+          "link": "https://jobs.ashbyhq.com/rain/21acac5a-dbfc-4cdf-b6be-35783bd3ce73",
+          "date": "2026-11-12T15:07:32.597+00:00",
+          "source": "Ashby: Rain [rain]",
+          "location": "New York, NY",
+          "department": "Technology and Product",
+          "salary": "$150,000–$200,000 per year (USD)",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/rain/21acac5a-dbfc-4cdf-b6be-35783bd3ce73/application",
+          "slug": "eng767",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "21acac5a-dbfc-4cdf-b6be-35783bd3ce73",
+        "slug": "eng767",
+        "url": "https://hashtagweb3.com/eng767?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Rain",
+        "title": "Analytics Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8421058",
+          "title": "Crypto Compliance Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
+          "date": "2026-12-01T03:00:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "Bitstamp G and A",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "cmp218"
+        },
+        "key": "8421058",
+        "slug": "cmp218",
+        "url": "https://hashtagweb3.com/cmp218?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Crypto Compliance Intern"
+      },
+      {
+        "snapshot": {
+          "id": "2e4e9f49-aa77-4a54-b67e-51d6891a93dc",
+          "title": "Senior Product Designer",
+          "company": "Douro Labs",
+          "link": "https://jobs.ashbyhq.com/dourolabs.xyz/2e4e9f49-aa77-4a54-b67e-51d6891a93dc",
+          "date": "2026-11-30T11:57:52.102+00:00",
+          "source": "Ashby: Douro Labs [dourolabs.xyz]",
+          "location": "Europe - Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "📈 Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm480"
+        },
+        "key": "2e4e9f49-aa77-4a54-b67e-51d6891a93dc",
+        "slug": "pm480",
+        "url": "https://hashtagweb3.com/pm480?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Douro Labs",
+        "title": "Senior Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "1d0e6286-bc5f-487e-b1ca-a09597f50912",
+          "title": "Senior SecOps Engineer",
+          "company": "Lido",
+          "link": "https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912",
+          "date": "2026-12-01T15:55:48.751+00:00",
+          "source": "Ashby: Lido [Lido.fi]",
+          "location": "Worldwide",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "SecOps",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng700"
+        },
+        "key": "1d0e6286-bc5f-487e-b1ca-a09597f50912",
+        "slug": "eng700",
+        "url": "https://hashtagweb3.com/eng700?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Lido",
+        "title": "Senior SecOps Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8260290",
+          "title": "Product Design Manager, Treasury",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8260290",
+          "date": "2026-11-11T15:50:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US",
+          "department": "8811 Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm389"
+        },
+        "key": "8260290",
+        "slug": "pm389",
+        "url": "https://hashtagweb3.com/pm389?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Product Design Manager"
+      }
+    ],
+    "message": "- Rain is hiring <a href=\"https://hashtagweb3.com/eng767?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analytics Engineer, Finance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/cmp218?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Compliance Intern</a>\n- Douro Labs is hiring <a href=\"https://hashtagweb3.com/pm480?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer</a>\n- Lido is hiring <a href=\"https://hashtagweb3.com/eng700?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SecOps Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm389?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Design Manager, Treasury</a>",
+    "slotKey": "2026-12-07:morning"
   }
 }
