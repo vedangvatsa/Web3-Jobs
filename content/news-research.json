@@ -253569,14 +253569,22 @@
         "id": "66e94f5c1456cf98ed80",
         "day": "2026-12-07",
         "articleSlug": "paywardtrust",
-        "note": "Re-read CryptoSlate Dec 6 OCC story; Crypto Briefing was read earlier. Need Payward primary press release recheck before drafting.",
+        "note": "Re-read CryptoSlate Dec 6, Crypto Briefing Dec 4 and the Payward primary press release of Dec 4 on the OCC conditional approval of Payward National Trust Company. All three sources opened this round; draft and image still needed.",
         "sourceChecks": [
           {
             "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
             "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/payward-kraken-occ-conditional-trust-charter/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-07T04:06:09.596Z",
+        "updatedAt": "2026-12-07T04:19:38.273Z",
         "approved": false,
         "mustReview": true
       }
@@ -253664,7 +253672,31 @@
         "Retry the CoinDesk article after its 429 rate limit clears"
       ],
       "lastReviewedDay": "2026-12-06",
-      "nextReviewDate": "2026-12-07"
+      "nextReviewDate": "2026-12-07",
+      "articleSlug": "mexcdelay",
+      "draftProgress": {
+        "id": "1bd97a7f0fb98c3d6974",
+        "day": "2026-12-07",
+        "articleSlug": "mexcdelay",
+        "note": "Opened the FinCEN Dec 4 news release primary source and re-read the Cointelegraph report this round; CoinDesk still returned HTTP 429 with the readiness UA. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-07T04:20:01.315Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2915d19fd0ff310762c4": {
       "source": "Cointelegraph",
