@@ -247847,7 +247847,8 @@
       },
       "account": "channel:developers",
       "attemptId": "dca2b932-2cd6-49bb-8122-44c7c56988ff",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7865671c908beeaa354343889fa7083f68320f01"
     }
   ]
 }
