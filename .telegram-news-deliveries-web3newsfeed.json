@@ -1905,5 +1905,36 @@
     "slotKey": "2026-12-08:afternoon",
     "messageId": 65884,
     "sentAt": "2026-12-08T14:52:01.875Z"
+  },
+  "16b926f6-f19a-4b9a-9ba5-4a12e738cf48": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T22:31:56.452Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Solana Schedules Post-Quantum Backup Keys for March 2027",
+        "summary": "Developers also plan to complete a hash-based consensus overhaul by late 2027, according to a published roadmap.",
+        "link": "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solana sets March 2027 date for post-quantum backup keys on mainnet"
+      },
+      {
+        "index": -1,
+        "headline": "HKMA and Swift test tokenized deposits for payments",
+        "summary": "HSBC and Standard Chartered will link tokenized deposits between Swift and Project Ensemble for international settlement.",
+        "link": "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "HKMA and Swift explore tokenized deposits for cross-border payments"
+      },
+      {
+        "index": -1,
+        "headline": "European Entity Loses $106 Million in Exchange Account Theft",
+        "summary": "Investigator ZachXBT reported the stolen assets were laundered using instant exchanges and the privacy coin Monero.",
+        "link": "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Mystery $106 million theft drains EU entity exchange accounts"
+      }
+    ],
+    "slotKey": "2026-12-08:evening"
   }
 }
