@@ -1,12 +1,44 @@
 {
-  "generatedAt": "2026-12-08T00:39:11.289Z",
+  "generatedAt": "2026-12-08T04:13:30.192Z",
   "items": [
     {
-      "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "pubDate": "Tue, 08 Dec 2026 04:02:52 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million a...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 03:22:43 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure s...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+      "pubDate": "Tue, 08 Dec 2026 01:27:08 +0000",
+      "creator": "Stephen Alpher",
+      "contentSnippet": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Strategy Buys $24,100,000 in Bitcoin Amid Massive Price Drop",
+      "link": "https://dailyhodl.com/2026/12/07/strategy-buys-24100000-in-bitcoin-amid-massive-price-drop/",
+      "pubDate": "Tue, 08 Dec 2026 01:06:52 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Strategy Inc acquired 500 BTC for $24.1 million and repurchased $292.7 million of preferred stock, funded by common stock sales, boosting holdings to ...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
       "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
       "pubDate": "Mon, 07 Dec 2026 23:21:40 +0000",
       "creator": "Jesse Hamilton",
-      "contentSnippet": "A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction ...",
+      "contentSnippet": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and predict...",
       "source": "Coindesk"
     },
     {
@@ -434,22 +466,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
-      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-      "source": "Decrypt"
-    },
-    {
       "title": "France’s DeFi liability proposal could leave platforms paying",
       "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
@@ -495,14 +511,6 @@
       "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000",
       "creator": "Adrian Zmudzinski",
       "contentSnippet": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 04 Dec 2026 21:18:52 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
       "source": "Cointelegraph"
     },
     {
@@ -575,14 +583,6 @@
       "pubDate": "Fri, 04 Dec 2026 12:27:35 +0000",
       "creator": "Agent",
       "contentSnippet": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "pubDate": "Thu, 03 Dec 2026 21:16:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong s...",
       "source": "Decrypt"
     },
     {
