@@ -245161,7 +245161,8 @@
       },
       "account": "channel:growth",
       "attemptId": "f4490465-c63c-4049-8ef6-6643b80adaba",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xccdc0ebe8f8807ac171d021422d735fef0b7e155"
     }
   ]
 }
