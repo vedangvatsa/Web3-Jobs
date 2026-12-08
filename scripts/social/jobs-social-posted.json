@@ -242984,7 +242984,8 @@
       },
       "account": "profile",
       "attemptId": "1e31b5c0-1243-49a8-9768-9751ec84a1e6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd5fbfbfffecaf3b39c5874077baf9cc61f2ed8b9"
     }
   ]
 }
