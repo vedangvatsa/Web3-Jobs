@@ -241907,7 +241907,8 @@
       },
       "account": "channel:design",
       "attemptId": "64af28d3-9576-422c-9404-7c1624631ab9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x56daaa76caf86624c82f44bdefda2cbaadcd82a7"
     }
   ]
 }
