@@ -242181,7 +242181,8 @@
       },
       "account": "profile",
       "attemptId": "47f73cf6-8893-4605-acb7-c0d174565f39",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1a08de4c6a160d7fa95290c9eb39d088505b5d51"
     }
   ]
 }
