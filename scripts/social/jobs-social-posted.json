@@ -243737,6 +243737,38 @@
       "attemptId": "d7adabd8-d759-4f65-abb4-856d3132fed2",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 07-Dec-26 23:59:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ApoImGnMfAVPOFE_3HBxvAH\"}"
+    },
+    {
+      "slug": "pt5",
+      "company": "Hut 8",
+      "title": "Tax, Partner",
+      "platform": "bluesky",
+      "postedAt": "2026-12-08T07:58:59.088Z",
+      "expectedText": "Hut 8 is hiring Tax, Partner: https://hashtagweb3.com/pt5/bsky",
+      "snapshot": {
+        "id": "5457190008",
+        "title": "Tax, Partner",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457190008",
+        "date": "2026-11-09T12:31:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami, FL",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pt5"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Tax, Partner: https://hashtagweb3.com/pt5/bsky",
+        "linkUrl": "https://hashtagweb3.com/pt5/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pt5.png?v=8",
+        "company": "Hut 8",
+        "title": "Tax, Partner",
+        "description": "Join Hut 8 as Tax, Partner. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6878625a-a960-400d-ab23-9aa02ebae9bc",
+      "verification": "creating"
     }
   ]
 }
