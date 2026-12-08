@@ -240583,7 +240583,8 @@
       },
       "account": "profile",
       "attemptId": "ff61d2bb-d3cc-4408-9589-73ec7647306c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8439ba5f2ee6fcab7ec61148c66f2e5158f9a90f"
     }
   ]
 }
