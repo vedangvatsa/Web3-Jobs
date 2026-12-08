@@ -260132,9 +260132,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "79714f48c30313815385",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T20:27:34.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "articleSlug": "nsaclearance",
@@ -260156,7 +260156,25 @@
         "updatedAt": "2026-12-08T00:57:14.870Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Unchained and Decrypt in full plus the Anthropic/OpenAI joint statement; distinct from nsapause (NYT pause story) as the Reuters clearance proposal is a new development. Audits and tsc clean; hero self-hosted from Wikimedia.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/nsa-weighs-security-clearances-and-a-first-look-at-ai-code-breaking-work-reuters-reports/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-08T01:04:49.695Z",
+      "lastReviewedDay": "2026-12-08"
     },
     "791f3572e08df7affcdc": {
       "source": "Crypto Briefing",
@@ -513503,6 +513521,27 @@
             "Find independent reporting confirming the event in: Best AI Trading Bots for 2027: What Traders Should Know",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "79714f48c30313815385": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Unchained and Decrypt in full plus the Anthropic/OpenAI joint statement; distinct from nsapause (NYT pause story) as the Reuters clearance proposal is a new development. Audits and tsc clean; hero self-hosted from Wikimedia.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/nsa-weighs-security-clearances-and-a-first-look-at-ai-code-breaking-work-reuters-reports/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-08T01:04:49.695Z",
+          "articleSlug": "nsaclearance"
         }
       },
       "baselineSlugs": [
