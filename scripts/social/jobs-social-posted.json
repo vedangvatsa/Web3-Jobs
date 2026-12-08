@@ -241073,7 +241073,8 @@
       },
       "account": "channel:product",
       "attemptId": "1a2c1019-a7d3-46b4-afd2-86216583709e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9ff1cab52021f311fd12a89113f20863694a3b88"
     }
   ]
 }
