@@ -245128,6 +245128,40 @@
       "attemptId": "200897bd-985a-473d-bf97-5eaaf5dcd77f",
       "verification": "verified",
       "postId": "0xb680b7848f1a7f71e12cb2f56eebc77f5117964b"
+    },
+    {
+      "slug": "mgr127",
+      "company": "OKX",
+      "title": "Controls & Governance Manager - OKX SG",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T08:03:52.273Z",
+      "expectedText": "OKX is hiring Controls & Governance Manager\n\nhttps://hashtagweb3.com/mgr127/fc",
+      "snapshot": {
+        "id": "8217448003",
+        "title": "Controls & Governance Manager - OKX SG",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8217448003",
+        "date": "2026-11-25T21:41:40-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Singapore",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr127"
+      },
+      "payload": {
+        "text": "OKX is hiring Controls & Governance Manager\n\nhttps://hashtagweb3.com/mgr127/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr127/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "f4490465-c63c-4049-8ef6-6643b80adaba",
+      "verification": "creating"
     }
   ]
 }
