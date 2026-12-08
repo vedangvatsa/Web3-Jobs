@@ -244811,7 +244811,8 @@
       },
       "account": "channel:developers",
       "attemptId": "54633830-14d0-48a7-81a9-18e597d2b28b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcd45841a35bbc08870c650280645e8bd96a19618"
     }
   ]
 }
