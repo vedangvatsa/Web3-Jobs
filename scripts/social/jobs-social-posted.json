@@ -242825,6 +242825,34 @@
       "attemptId": "295bff89-bed1-4d88-9688-fe9e003c20a5",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ops161",
+      "company": "Hut 8",
+      "title": "Project Accounting, Partner",
+      "platform": "facebook",
+      "postedAt": "2026-12-08T06:33:33.557Z",
+      "expectedText": "Hut 8 is hiring Project Accounting: https://hashtagweb3.com/ops161/fb",
+      "snapshot": {
+        "id": "5457185008",
+        "title": "Project Accounting, Partner",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457185008",
+        "date": "2026-11-09T12:50:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops161"
+      },
+      "payload": {
+        "message": "Hut 8 is hiring Project Accounting: https://hashtagweb3.com/ops161/fb",
+        "link": "https://hashtagweb3.com/ops161/fb"
+      },
+      "attemptId": "f2f2885d-1030-47f5-aaa2-e842418cea85",
+      "verification": "creating"
     }
   ]
 }
