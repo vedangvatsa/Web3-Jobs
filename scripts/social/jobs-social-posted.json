@@ -243708,6 +243708,34 @@
       "attemptId": "96b32c60-695a-4de3-a83c-f54d09cf7235",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "pt5",
+      "company": "Hut 8",
+      "title": "Tax, Partner",
+      "platform": "threads",
+      "postedAt": "2026-12-08T07:58:59.088Z",
+      "expectedText": "Hut 8 is hiring Tax, Partner: https://hashtagweb3.com/pt5/th",
+      "snapshot": {
+        "id": "5457190008",
+        "title": "Tax, Partner",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457190008",
+        "date": "2026-11-09T12:31:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami, FL",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pt5"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Tax, Partner: https://hashtagweb3.com/pt5/th",
+        "link_attachment": "https://hashtagweb3.com/pt5/th"
+      },
+      "attemptId": "d7adabd8-d759-4f65-abb4-856d3132fed2",
+      "verification": "creating"
     }
   ]
 }
