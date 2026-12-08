@@ -7511,5 +7511,121 @@
     "slotKey": "2026-12-08:morning",
     "messageId": 156685,
     "sentAt": "2026-12-08T04:14:11.410Z"
+  },
+  "8a5ed2fc-ed0f-42d3-9143-862a7715e280": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T14:51:30.559Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6254345004",
+          "title": "FP&A - Capex",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6254345004",
+          "date": "2026-11-10T16:22:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Dallas, TX",
+          "department": "Data Centers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fc7"
+        },
+        "key": "6254345004",
+        "slug": "fc7",
+        "url": "https://hashtagweb3.com/fc7?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "FP&A - Capex"
+      },
+      {
+        "snapshot": {
+          "id": "cfee7b88-324b-4244-8f06-f4d18d202f53",
+          "title": "Associate Product Manager - Compliance",
+          "company": "Fin",
+          "link": "https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53",
+          "date": "2026-11-24T18:14:33.499+00:00",
+          "source": "Ashby: Fin [fin]",
+          "location": "New York, NY",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm463"
+        },
+        "key": "cfee7b88-324b-4244-8f06-f4d18d202f53",
+        "slug": "pm463",
+        "url": "https://hashtagweb3.com/pm463?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fin",
+        "title": "Associate Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "9b67a741-849b-43a5-8a2f-4607c4c71f50",
+          "title": "Staff Product Designer",
+          "company": "Sapiom",
+          "link": "https://jobs.ashbyhq.com/sapiom/9b67a741-849b-43a5-8a2f-4607c4c71f50",
+          "date": "2026-11-11T21:38:34.302+00:00",
+          "source": "Ashby: Sapiom [sapiom]",
+          "location": "San Francisco, CA",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm448"
+        },
+        "key": "9b67a741-849b-43a5-8a2f-4607c4c71f50",
+        "slug": "pm448",
+        "url": "https://hashtagweb3.com/pm448?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sapiom",
+        "title": "Staff Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "4505099009",
+          "title": "Junior Security & IT Engineer",
+          "company": "Securitize",
+          "link": "https://job-boards.greenhouse.io/securitize/jobs/4505099009",
+          "date": "2026-11-12T11:52:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Securitize [securitize]",
+          "location": "Spain",
+          "department": "Information & Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec172"
+        },
+        "key": "4505099009",
+        "slug": "sec172",
+        "url": "https://hashtagweb3.com/sec172?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Securitize",
+        "title": "Junior Security & IT Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8927052002",
+          "title": "Formal Methods Research and Development",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002",
+          "date": "2026-11-09T11:45:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "London, England, United Kingdom",
+          "department": "Software Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fmrd"
+        },
+        "key": "8927052002",
+        "slug": "fmrd",
+        "url": "https://hashtagweb3.com/fmrd?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Formal Methods Research and Development"
+      }
+    ],
+    "message": "- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/fc7?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">FP&amp;A - Capex</a>\n- Fin is hiring <a href=\"https://hashtagweb3.com/pm463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Product Manager - Compliance</a>\n- Sapiom is hiring <a href=\"https://hashtagweb3.com/pm448?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Designer</a>\n- Securitize is hiring <a href=\"https://hashtagweb3.com/sec172?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Security &amp; IT Engineer</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/fmrd?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Formal Methods Research and Development</a>",
+    "slotKey": "2026-12-08:afternoon"
   }
 }
