@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-08T19:25:25.764Z",
+  "generatedAt": "2026-12-08T22:31:05.386Z",
   "items": [
+    {
+      "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+      "pubDate": "Tue, 08 Dec 2026 22:16:53 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+      "source": "The Block"
+    },
+    {
+      "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+      "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+      "pubDate": "Tue, 08 Dec 2026 22:04:15 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
+      "source": "The Block"
+    },
+    {
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 21:19:13 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Faces Crisis as Cryptography Warning Triggers Record Losses",
+      "link": "https://blockchain.news/news/bitcoin-cryptography-crisis-record-losses",
+      "pubDate": "Tue, 08 Dec 2026 20:36:45 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Bitcoin drops 27% in three days after cryptography concerns, marking its largest dollar losses ever. Long-term holders see deep value below Realized P...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "UK Regulators Approve USDC, EURC for Digital Securities Sandbox",
+      "link": "https://blockchain.news/news/uk-regulators-approve-usdc-eurc-sandbox",
+      "pubDate": "Tue, 08 Dec 2026 19:52:27 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The Bank of England and FCA have approved USDC and EURC as settlement assets for the UK's Digital Securities Sandbox, advancing tokenized markets. (Re...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "pubDate": "Tue, 08 Dec 2026 19:38:12 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+      "source": "The Block"
+    },
+    {
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 19:36:24 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
@@ -24,14 +80,6 @@
       "creator": "Oliver Knight",
       "contentSnippet": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn product...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 08 Dec 2026 18:14:25 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to of...",
-      "source": "Cointelegraph"
     },
     {
       "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
@@ -136,14 +184,6 @@
       "creator": "Nikhilesh De",
       "contentSnippet": "Congress is already gearing up for hearings and investigations in the new year. Crypto won't be spared.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Tether to Invest in Ethena Labs to Boost DeFi Liquidity with Stablecoins",
-      "link": "https://blockchain.news/news/tether-investment-ethena-labs-defi-liquidity",
-      "pubDate": "Tue, 08 Dec 2026 14:21:22 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Tether announces a strategic investment in Ethena Labs to expand USD₮, USA₮, and XAU₮ liquidity across decentralized finance markets. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "SEC Charges 26 Individuals, 8 Entities in Cross-Border Fraud Crackdown",
@@ -402,20 +442,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
-      "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
-      "pubDate": "Mon, 07 Dec 2026 21:01:03 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "In the filing on Monday, Kalshi said the Supreme Court could intervene if the lower courts remain divided following the CFTC's rulemaking.",
-      "source": "The Block"
-    },
-    {
-      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-      "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-      "pubDate": "Mon, 07 Dec 2026 20:41:02 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-      "source": "The Block"
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 07 Dec 2026 20:21:25 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contract...",
+      "source": "Cointelegraph"
     },
     {
       "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
@@ -439,14 +471,6 @@
       "pubDate": "Mon, 07 Dec 2026 16:52:29 +0000",
       "creator": "Nate Kostar",
       "contentSnippet": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventuall...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 13:29:45 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybac...",
       "source": "Cointelegraph"
     },
     {
