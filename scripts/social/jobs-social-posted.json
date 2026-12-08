@@ -241038,7 +241038,8 @@
       },
       "account": "channel:ai",
       "attemptId": "903e0da6-494b-419d-aa95-223d79e3dd2c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x66c3dcd51924e8055c2eb86323d13b8d7fe893dd"
     }
   ]
 }
