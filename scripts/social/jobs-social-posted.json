@@ -246106,6 +246106,35 @@
       "attemptId": "4ec66d7f-f562-4b74-a82b-31e98fb774c6",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "mgr306",
+      "company": "Robinhood",
+      "title": "Sourcing Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-08T14:56:52.406Z",
+      "expectedText": "Robinhood is hiring Sourcing Manager: https://hashtagweb3.com/mgr306/th",
+      "snapshot": {
+        "id": "8375545",
+        "title": "Sourcing Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8375545?t=gh_src=&gh_jid=8375545",
+        "date": "2026-11-25T22:18:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+        "department": "Procurement and Insurance",
+        "active": true,
+        "salary": "$110.5k – $130k/yr",
+        "dateVerified": true,
+        "slug": "mgr306"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Sourcing Manager: https://hashtagweb3.com/mgr306/th",
+        "link_attachment": "https://hashtagweb3.com/mgr306/th"
+      },
+      "attemptId": "b40ae578-79fc-4a19-8d3a-fdffc2fd50d7",
+      "verification": "creating"
     }
   ]
 }
