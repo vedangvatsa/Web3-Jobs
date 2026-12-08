@@ -12832,7 +12832,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://script.capital&size=128"
   },
   {
     "slug": "deribit",
@@ -13795,7 +13796,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ripio.com&size=128"
   },
   {
     "slug": "6th-man-vc",
@@ -20561,7 +20563,8 @@
         "name": "Paper Ventures",
         "deals": 2
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://polychain.capital&size=128"
   },
   {
     "slug": "maximum-frequency-vc",
@@ -21271,7 +21274,8 @@
         "name": "Blockchain Builders Fund",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tridig.io&size=128"
   },
   {
     "slug": "nexo-vc",
@@ -21666,7 +21670,8 @@
         "name": "Algorand Foundation",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://a100x.vc&size=128"
   },
   {
     "slug": "lifex-vc",
@@ -26687,7 +26692,8 @@
         "name": "Crypto.com Capital",
         "deals": 2
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ldcap.com&size=128"
   },
   {
     "slug": "swissborg-vc",
@@ -27860,7 +27866,8 @@
         "name": "LedgerPrime",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://terra.money&size=128"
   },
   {
     "slug": "blockchain-customer-support",
@@ -28219,7 +28226,8 @@
     "socialLinks": {
       "twitter": "https://x.com/abrarsayyed251",
       "crunchbase": "https://www.crunchbase.com/organization/crowd-token-fund"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://crowdvcs.com&size=128"
   },
   {
     "slug": "coinhako-vc",
@@ -29202,7 +29210,8 @@
         "name": "Arrington XRP Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ascendex.com&size=128"
   },
   {
     "slug": "the-spartan-group",
@@ -30508,7 +30517,8 @@
         "name": "1kx",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://altonomy.com&size=128"
   },
   {
     "slug": "neo",
@@ -31038,7 +31048,8 @@
         "name": "3Commas",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ledgerprime.com&size=128"
   },
   {
     "slug": "chiron",
@@ -31400,7 +31411,8 @@
         "name": "gumi Cryptos Capital (gCC)",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://apollocap.io&size=128"
   },
   {
     "slug": "iposharks",
@@ -33097,7 +33109,8 @@
         "name": "Mask Network",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jsquare.co&size=128"
   },
   {
     "slug": "superlayer",
@@ -35958,7 +35971,8 @@
     "socialLinks": {
       "twitter": "https://x.com/GAM3GIRLVC",
       "crunchbase": "https://www.crunchbase.com/organization/gam3girl-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gam3girl.ventures&size=128"
   },
   {
     "slug": "parsiq",
@@ -36883,7 +36897,8 @@
         "name": "Wave Digital Assets",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lunex.vc&size=128"
   },
   {
     "slug": "mantle-network-vc",
@@ -37186,7 +37201,8 @@
         "name": "BlockVC",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://evernewcap.com&size=128"
   },
   {
     "slug": "consensys-vc-2",
@@ -37432,7 +37448,8 @@
         "name": "GSR",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://enjinstarter.com&size=128"
   },
   {
     "slug": "globant-vc",
@@ -37804,7 +37821,8 @@
         "name": "Animoca Brands",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cubes.ventures&size=128"
   },
   {
     "slug": "magma",
@@ -37964,7 +37982,8 @@
         "name": "MH Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://goodgamesguild.com&size=128"
   },
   {
     "slug": "cv-vc",
@@ -38922,7 +38941,8 @@
         "name": "gumi Cryptos Capital (gCC)",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://upsidedao.com.au&size=128"
   },
   {
     "slug": "qtum",
@@ -39086,7 +39106,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pangeablockchain.ch&size=128"
   },
   {
     "slug": "blockchain-valley-vc",
@@ -39239,7 +39260,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/bwarelabs/",
       "crunchbase": "https://www.crunchbase.com/organization/bware-labs"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bwarelabs.com&size=128"
   },
   {
     "slug": "cumberland",
@@ -39965,7 +39987,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://reflectiveventures.io&size=128"
   },
   {
     "slug": "bhex-com",
@@ -39986,7 +40009,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/blue-helix",
       "crunchbase": "https://www.crunchbase.com/organization/bhex"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bhex.com&size=128"
   },
   {
     "slug": "embarca-vc",
@@ -40022,7 +40046,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://embarca.tech&size=128"
   },
   {
     "slug": "ivc",
@@ -41260,7 +41285,8 @@
         "name": "Genblock Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://newmancapital.com&size=128"
   },
   {
     "slug": "planet-n-group-of-companies",
@@ -43560,7 +43586,8 @@
         "name": "Fulgur Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://finlab.de&size=128"
   },
   {
     "slug": "innmind",
@@ -43979,7 +44006,8 @@
         "name": "AU21 Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://legion.ventures&size=128"
   },
   {
     "slug": "outpost",
@@ -44000,7 +44028,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/outpost-vc",
       "crunchbase": "https://www.crunchbase.com/organization/outpostcapital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://outpostvc.com&size=128"
   },
   {
     "slug": "forbole-vc",
@@ -44556,7 +44585,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/firstblockcapital",
       "crunchbase": "https://www.crunchbase.com/organization/first-block-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://firstblock.capital&size=128"
   },
   {
     "slug": "oak-grove-vc",
@@ -44576,7 +44606,8 @@
     "investorRank": 18933,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/oak-grove-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://oakgrove.vc&size=128"
   },
   {
     "slug": "sam-lessin",
@@ -45320,7 +45351,8 @@
       "linkedin": "https://www.linkedin.com/company/creditease/",
       "twitter": "https://x.com/CreditEaseCorp",
       "crunchbase": "https://www.crunchbase.com/organization/creditease"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://english.creditease.cn&size=128"
   },
   {
     "slug": "possible-vc",
@@ -45719,7 +45751,8 @@
         "name": "Skyland Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://wagmiventures.io&size=128"
   },
   {
     "slug": "utxo-management",
@@ -47171,7 +47204,8 @@
         "name": "CSP DAO",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://x21digital.com&size=128"
   },
   {
     "slug": "anagram-vc",
@@ -47956,7 +47990,8 @@
         "name": "Republic",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moonrockcapital.io&size=128"
   },
   {
     "slug": "arbitrum-vc-2",
@@ -50747,7 +50782,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://acherontrading.com&size=128"
   },
   {
     "slug": "caladan-vc",
@@ -53532,7 +53568,8 @@
         "name": "Lemniscap",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sterling.vc&size=128"
   },
   {
     "slug": "enflux",
@@ -54255,7 +54292,8 @@
         "name": "Zee Prime Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://momentum6.com&size=128"
   },
   {
     "slug": "masterkey-vc",
@@ -54516,7 +54554,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://11-11ventures.com&size=128"
   },
   {
     "slug": "kyros-vc",
@@ -54855,7 +54894,8 @@
         "name": "CGV FoF",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://m2mcapital.space&size=128"
   },
   {
     "slug": "double-peak-group",
@@ -55282,7 +55322,8 @@
     "investorRank": 28378,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/attention-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://attcap.com&size=128"
   },
   {
     "slug": "web3port",
@@ -55345,7 +55386,8 @@
         "name": "Chain Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://web3port.us&size=128"
   },
   {
     "slug": "red-queen-fund",
@@ -55366,7 +55408,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/red-queen-investment-fund",
       "crunchbase": "https://www.crunchbase.com/organization/red-queen-fund"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://redqueenfund.com&size=128"
   },
   {
     "slug": "wormhole-vc",
@@ -55706,7 +55749,8 @@
         "name": "Nirvana Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://capital-chain.com&size=128"
   },
   {
     "slug": "zc-capital",
@@ -55855,7 +55899,8 @@
         "name": "NGC Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://okg.com&size=128"
   },
   {
     "slug": "mapleblock",
@@ -55967,7 +56012,8 @@
         "name": "Node Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mapleblock.capital&size=128"
   },
   {
     "slug": "stake-capital-group",
@@ -56397,7 +56443,8 @@
         "name": "BlockVC",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://8dcapital.com&size=128"
   },
   {
     "slug": "daxos",
@@ -56938,7 +56985,8 @@
     "investorRank": 30369,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/ratio-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ratio.ventures&size=128"
   },
   {
     "slug": "xvc-tech",
@@ -57084,7 +57132,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/mxc-exchange/",
       "crunchbase": "https://www.crunchbase.com/organization/mxc-exchange"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mxc.com&size=128"
   },
   {
     "slug": "daocin",
@@ -57104,7 +57153,8 @@
     "investorRank": 30629,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/daocin-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://daocin.com&size=128"
   },
   {
     "slug": "onepiece-labs",
@@ -57906,7 +57956,8 @@
       "linkedin": "https://www.linkedin.com/company/hashcib/",
       "twitter": "https://x.com/hashcib",
       "crunchbase": "https://www.crunchbase.com/organization/hashcib"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hashcib.com&size=128"
   },
   {
     "slug": "korify",
@@ -58038,7 +58089,8 @@
         "name": "Dutch Crypto Investors",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gtaventures.org&size=128"
   },
   {
     "slug": "mon-co",
@@ -58058,7 +58110,8 @@
     "investorRank": 31917,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/liquidx-group"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mon.co&size=128"
   },
   {
     "slug": "artichoke",
@@ -58593,7 +58646,8 @@
         "name": "Momentum 6",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://basics.vip&size=128"
   },
   {
     "slug": "neuralhash",
@@ -59085,7 +59139,8 @@
         "name": "imToken",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://280.xyz&size=128"
   },
   {
     "slug": "l2-iterative-venture",
@@ -59214,7 +59269,8 @@
         "name": "Chainlink Labs",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://singularitydao.ai&size=128"
   },
   {
     "slug": "taram",
@@ -59257,7 +59313,8 @@
     "socialLinks": {
       "twitter": "https://x.com/LandScape_Hold",
       "crunchbase": "https://www.crunchbase.com/organization/landscape-capital-4c5e"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://landscapecapital.xyz&size=128"
   },
   {
     "slug": "archimedes-labs",
@@ -60111,7 +60168,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/chakra-growth-fund",
       "crunchbase": "https://www.crunchbase.com/organization/chakra-growth-fund"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://chakragrowthcapital.com&size=128"
   },
   {
     "slug": "majinx",
@@ -60785,7 +60843,8 @@
       "linkedin": "https://www.linkedin.com/company/nft-ventures",
       "twitter": "https://x.com/NFTVentures",
       "crunchbase": "https://www.crunchbase.com/organization/nft-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nftventures.com&size=128"
   },
   {
     "slug": "tally-capital",
@@ -60963,7 +61022,8 @@
         "name": "Hyperchain Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vc.platinum.fund&size=128"
   },
   {
     "slug": "depin-x",
@@ -61284,7 +61344,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/tisiwi-vc/",
       "crunchbase": "https://www.crunchbase.com/organization/tisiwi-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tisiwi.com&size=128"
   },
   {
     "slug": "node-kapital",
@@ -61508,7 +61569,8 @@
         "name": "Momentum 6",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bscstation.finance&size=128"
   },
   {
     "slug": "yay-network",
@@ -61588,7 +61650,8 @@
     "investorRank": 34677,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/whaleground"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://whaleground.com&size=128"
   },
   {
     "slug": "golden-record-vc",
@@ -61633,7 +61696,8 @@
         "name": "Psalion VC",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gr.ventures&size=128"
   },
   {
     "slug": "viabtc",
@@ -62002,7 +62066,8 @@
     ],
     "investmentStages": [
       "Early Stage Venture"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sentorinvestments.com.au&size=128"
   },
   {
     "slug": "ghaf-capital",
@@ -62304,7 +62369,8 @@
         "name": "Quantstamp",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://panony.com&size=128"
   },
   {
     "slug": "red-building-capital",
@@ -62627,7 +62693,8 @@
     "socialLinks": {
       "twitter": "https://x.com/chainridgevc",
       "crunchbase": "https://www.crunchbase.com/organization/chainridge"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://chainridge.vc&size=128"
   },
   {
     "slug": "scytale-digital",
@@ -62937,7 +63004,8 @@
         "name": "Alliance DAO",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://expeditions.dcg.co&size=128"
   },
   {
     "slug": "arcane",
@@ -63480,7 +63548,8 @@
     "investorRank": 37304,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/ergodic-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ergodicfund.com&size=128"
   },
   {
     "slug": "tyr-capital",
@@ -64210,7 +64279,8 @@
         "name": "Fulgur Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://etclabs.org&size=128"
   },
   {
     "slug": "all-blue-capital",
@@ -64487,7 +64557,8 @@
       "linkedin": "https://www.linkedin.com/company/77379962",
       "twitter": "https://x.com/decubate",
       "crunchbase": "https://www.crunchbase.com/organization/decubate"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://decubate.com&size=128"
   },
   {
     "slug": "genesis-accel",
@@ -64650,7 +64721,8 @@
       "linkedin": "https://www.linkedin.com/company/missiongate",
       "twitter": "https://x.com/MissionGateVC",
       "crunchbase": "https://www.crunchbase.com/organization/mission-gate-inc"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://missiongate.com&size=128"
   },
   {
     "slug": "bitrise",
@@ -65255,7 +65327,8 @@
         "name": "Signum Growth Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idgblockchain.vc&size=128"
   },
   {
     "slug": "symbiote",
@@ -65938,7 +66011,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/mina-foundation",
       "crunchbase": "https://www.crunchbase.com/organization/mina-foundation"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://minafoundation.com&size=128"
   },
   {
     "slug": "plan-b-fund",
@@ -65979,7 +66053,8 @@
     "investorRank": 40882,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/ai-list"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ailist.io&size=128"
   },
   {
     "slug": "criterion-vc",
@@ -66366,7 +66441,8 @@
         "name": "Christophe Lassuyt",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://e-magine.com&size=128"
   },
   {
     "slug": "ikigai-asset-management",
@@ -66577,7 +66653,8 @@
     "investorRank": 42182,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/coinw-com"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://coinw.me&size=128"
   },
   {
     "slug": "rocktree",
@@ -66918,7 +66995,8 @@
         "name": "Poolz Finance",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tomochain.com&size=128"
   },
   {
     "slug": "koji-capital",
@@ -67036,7 +67114,8 @@
         "name": "Jets Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idgcvb.com&size=128"
   },
   {
     "slug": "swadharma-source-vc",
@@ -67270,7 +67349,8 @@
         "name": "Oasis Protocol Foundation",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://arkn.io&size=128"
   },
   {
     "slug": "hyperchain",
@@ -67390,7 +67470,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://en.blockchain-founders.io&size=128"
   },
   {
     "slug": "w3-fund",
@@ -67605,7 +67686,8 @@
         "name": "New Form Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://druidventures.com&size=128"
   },
   {
     "slug": "motier-vc",
@@ -68013,7 +68095,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/lancercapital",
       "crunchbase": "https://www.crunchbase.com/organization/lancer-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lancergrp.com&size=128"
   },
   {
     "slug": "flickshot",
@@ -68060,7 +68143,8 @@
         "name": "Arriba Studio",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://flickshot.ae&size=128"
   },
   {
     "slug": "distributed-global",
@@ -68180,7 +68264,8 @@
         "name": "Signum Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://distributedglobal.com&size=128"
   },
   {
     "slug": "dominance-vc",
@@ -68270,7 +68355,8 @@
       "Data Center",
       "Energy",
       "Renewable Energy"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nural.capital&size=128"
   },
   {
     "slug": "round-13-digital-asset-fund",
@@ -68312,7 +68398,8 @@
     "socialLinks": {
       "twitter": "https://x.com/coindglobal",
       "crunchbase": "https://www.crunchbase.com/organization/coind"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://coindglobal.com&size=128"
   },
   {
     "slug": "timechain",
@@ -68416,7 +68503,8 @@
         "name": "Chromia Innovation Lab",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://atka.capital&size=128"
   },
   {
     "slug": "ideatree",
@@ -68699,7 +68787,8 @@
         "name": "Seedthrift Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cspdao.network&size=128"
   },
   {
     "slug": "synapse-network",
@@ -68797,7 +68886,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://piratacapital.com&size=128"
   },
   {
     "slug": "interchain-vc",
@@ -69032,7 +69122,8 @@
         "name": "MZ Web3 Fund",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://arriba.studio&size=128"
   },
   {
     "slug": "regolith",
@@ -69138,7 +69229,8 @@
         "name": "X21 Digital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gd10.capital&size=128"
   },
   {
     "slug": "morningstar-vc",
@@ -69652,7 +69744,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/shatter-tech-venture-holdings-inc",
       "crunchbase": "https://www.crunchbase.com/organization/shatter-tech-holdings"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://shattertech.ph&size=128"
   },
   {
     "slug": "abo-digital",
@@ -69757,7 +69850,8 @@
         "name": "TrustSwap",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://r-930capital.com&size=128"
   },
   {
     "slug": "rok-capital",
@@ -69860,7 +69954,8 @@
         "name": "Delphi Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://polygonstudios.com&size=128"
   },
   {
     "slug": "vamient",
@@ -70063,7 +70158,8 @@
         "name": "FTX Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://solarecofund.com&size=128"
   },
   {
     "slug": "hillrise-vc",
@@ -70324,7 +70420,8 @@
         "name": "Wealth Union",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://avalonwealthclub.com&size=128"
   },
   {
     "slug": "paris-hilton",
@@ -70447,7 +70544,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/11418305/",
       "crunchbase": "https://www.crunchbase.com/organization/mstate-growth-lab"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mstate.io&size=128"
   },
   {
     "slug": "stacks-accelerator",
@@ -70540,7 +70638,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/veris-ventures/",
       "crunchbase": "https://www.crunchbase.com/organization/veris-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://verisventures.xyz&size=128"
   },
   {
     "slug": "the-crypto-times",
@@ -70585,7 +70684,8 @@
       "linkedin": "https://www.linkedin.com/company/coinseeker-co/",
       "twitter": "https://x.com/coinseeker_co",
       "crunchbase": "https://www.crunchbase.com/organization/coinseeker"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://coinseeker.co&size=128"
   },
   {
     "slug": "d64-vc",
@@ -70627,7 +70727,8 @@
     "investorRank": 49467,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/north-rock-digital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://northrockdigital.com&size=128"
   },
   {
     "slug": "webn-group",
@@ -70877,7 +70978,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/roseon/",
       "crunchbase": "https://www.crunchbase.com/organization/roseon-finance"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://roseon.finance&size=128"
   },
   {
     "slug": "r8-capital",
@@ -70959,7 +71061,8 @@
         "name": "Scytale Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://matterblock.com&size=128"
   },
   {
     "slug": "rocinante-research",
@@ -71098,7 +71201,8 @@
         "name": "BlackDragon",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://oiginvest.com&size=128"
   },
   {
     "slug": "alphemy",
@@ -71152,7 +71256,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/dchained-capital",
       "crunchbase": "https://www.crunchbase.com/organization/dchained-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dchainedcapital.com&size=128"
   },
   {
     "slug": "artemis-capital",
@@ -71437,7 +71542,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/ellipti/",
       "crunchbase": "https://www.crunchbase.com/organization/ellipti"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ellipti.io&size=128"
   },
   {
     "slug": "tenzor",
@@ -71534,7 +71640,8 @@
         "name": "VU Venture Partners",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://stateless.vc&size=128"
   },
   {
     "slug": "nftb",
@@ -71736,7 +71843,8 @@
     "socialLinks": {
       "twitter": "https://x.com/alpen",
       "crunchbase": "https://www.crunchbase.com/organization/alpen-capital-2d69"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://alpen.vc&size=128"
   },
   {
     "slug": "zkvalidator",
@@ -71938,7 +72046,8 @@
         "name": "Outlier Ventures",
         "deals": 2
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://plassa.capital&size=128"
   },
   {
     "slug": "lif",
@@ -71991,7 +72100,8 @@
         "name": "SNZ Holding",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lif.global&size=128"
   },
   {
     "slug": "smo-capital",
@@ -72125,7 +72235,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gmjp.lol&size=128"
   },
   {
     "slug": "moonboots",
@@ -72311,7 +72422,8 @@
       "linkedin": "https://www.linkedin.com/company/stratosxyz/",
       "twitter": "https://x.com/StratosXYZ",
       "crunchbase": "https://www.crunchbase.com/organization/stratos-3388"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://stratos.xyz&size=128"
   },
   {
     "slug": "2-punks-capital",
@@ -72598,7 +72710,8 @@
     "investorRank": 54469,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/gerstenbrot-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gerstenbrot.com&size=128"
   },
   {
     "slug": "iosg-vc",
@@ -73223,7 +73336,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://decomh.com&size=128"
   },
   {
     "slug": "harbour-industrial-capital",
@@ -73336,7 +73450,8 @@
         "name": "Double Peak Group",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://7oclockcapital.com&size=128"
   },
   {
     "slug": "press-start-capital",
@@ -73442,7 +73557,8 @@
         "name": "Spark Digital Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://focuslabs.io&size=128"
   },
   {
     "slug": "snglr-capital-ag",
@@ -73581,7 +73697,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://darq.capital&size=128"
   },
   {
     "slug": "electric-ant",
@@ -73625,7 +73742,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/epiclabs-io",
       "crunchbase": "https://www.crunchbase.com/organization/epic-labs"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://epiclabs.io&size=128"
   },
   {
     "slug": "xunlei",
@@ -73689,7 +73807,8 @@
     "investorRank": 58151,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/499block"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://499.io&size=128"
   },
   {
     "slug": "metapurse",
@@ -73737,7 +73856,8 @@
         "name": "Ascensive Assets",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://metapurse.fund&size=128"
   },
   {
     "slug": "wwventures",
@@ -73980,7 +74100,8 @@
         "name": "Node Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://consensus-lab.com&size=128"
   },
   {
     "slug": "pg",
@@ -74001,7 +74122,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/pgodira",
       "crunchbase": "https://www.crunchbase.com/organization/pg-4fa9"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pg-group.io&size=128"
   },
   {
     "slug": "zenith-vc",
@@ -74192,7 +74314,8 @@
     ],
     "investmentStages": [
       "M&A"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cultur3.capital&size=128"
   },
   {
     "slug": "block-crafters-capital",
@@ -74248,7 +74371,8 @@
         "name": "JLAB | JD capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockcrafters.capital&size=128"
   },
   {
     "slug": "dfg",
@@ -74438,7 +74562,8 @@
         "name": "Psalion VC",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blocklabscapital.com&size=128"
   },
   {
     "slug": "blackdragon",
@@ -74723,7 +74848,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://genesis.vc&size=128"
   },
   {
     "slug": "ocular",
@@ -74798,7 +74924,8 @@
     "investorRank": 60662,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/inclusion-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://inclusion.one&size=128"
   },
   {
     "slug": "abc-accelerator",
@@ -75346,7 +75473,8 @@
     "socialLinks": {
       "twitter": "https://x.com/onebit_ventures",
       "crunchbase": "https://www.crunchbase.com/organization/onebit-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://onebit.ventures&size=128"
   },
   {
     "slug": "chain-catcher",
@@ -75680,7 +75808,8 @@
         "name": "Blizzard Fund",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockseed.vc&size=128"
   },
   {
     "slug": "sparq",
@@ -75756,7 +75885,8 @@
     ],
     "investmentStages": [
       "M&A"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://xcelerator.berkeley.edu&size=128"
   },
   {
     "slug": "shrishti-sahu",
@@ -75841,7 +75971,8 @@
         "name": "Spark Digital Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vbc.ventures&size=128"
   },
   {
     "slug": "israeli-blockchain",
@@ -76243,7 +76374,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/distributedcapital",
       "crunchbase": "https://www.crunchbase.com/organization/distributed-capital-partners-cd36"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://distributedcapital.io&size=128"
   },
   {
     "slug": "graph-paper-capital",
@@ -76459,7 +76591,8 @@
     "investorRank": 65533,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/asteroid-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asteroid.capital&size=128"
   },
   {
     "slug": "decentralab",
@@ -76619,7 +76752,8 @@
     "investorRank": 66373,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/animoca-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animoca-capital.com&size=128"
   },
   {
     "slug": "solidity-vc",
@@ -76749,7 +76883,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/jackdaw-capital-llp",
       "crunchbase": "https://www.crunchbase.com/organization/jackdaw-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jackdawcapital.com&size=128"
   },
   {
     "slug": "nabais",
@@ -76771,7 +76906,8 @@
       "linkedin": "https://www.linkedin.com/company/nabaiscapital/",
       "twitter": "https://x.com/nabais_capital",
       "crunchbase": "https://www.crunchbase.com/organization/nabais-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nabais.capital&size=128"
   },
   {
     "slug": "east-chain-co",
@@ -76792,7 +76928,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/east-chain-co/",
       "crunchbase": "https://www.crunchbase.com/organization/east-chain-co"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://eastchain.co&size=128"
   },
   {
     "slug": "binary-builders",
@@ -77060,7 +77197,8 @@
     "investorRank": 67606,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/bankless"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://banklesshq.com&size=128"
   },
   {
     "slug": "sergei-kovalev",
@@ -77209,7 +77347,8 @@
     "investorRank": 68085,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/b21-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://b21.capital&size=128"
   },
   {
     "slug": "techstars-web3-accelerator",
@@ -77527,7 +77666,8 @@
     "socialLinks": {
       "twitter": "https://x.com/sergey_nog",
       "crunchbase": "https://www.crunchbase.com/organization/sergey-gorbunov-3447"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sergeyg.tech&size=128"
   },
   {
     "slug": "maple-leaf-capital",
@@ -77592,7 +77732,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/jeco-capital/",
       "crunchbase": "https://www.crunchbase.com/organization/jeco-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jeco.capital&size=128"
   },
   {
     "slug": "yunt-capital",
@@ -77740,7 +77881,8 @@
         "name": "Chainlink",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://369.io&size=128"
   },
   {
     "slug": "blue7",
@@ -77966,7 +78108,8 @@
         "name": "IVC",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gravitonaccelerator.com&size=128"
   },
   {
     "slug": "koyamaki-vc",
@@ -77998,7 +78141,8 @@
       "Cloud Computing",
       "Cloud Infrastructure",
       "IaaS"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://koyamaki.io&size=128"
   },
   {
     "slug": "optio",
@@ -78083,7 +78227,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/defiance-capital/",
       "crunchbase": "https://www.crunchbase.com/organization/defiance-capital-96c1"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://defiance.capital&size=128"
   },
   {
     "slug": "orange-cap-capital",
@@ -78105,7 +78250,8 @@
       "linkedin": "https://www.linkedin.com/company/spencerventures/",
       "twitter": "https://x.com/sgsand1",
       "crunchbase": "https://www.crunchbase.com/organization/spencer-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://spencer.vc&size=128"
   },
   {
     "slug": "carbyn",
@@ -78144,7 +78290,8 @@
         "name": "Blockchain Founders Fund",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://carbyngroup.com&size=128"
   },
   {
     "slug": "levitate-labs",
@@ -78186,7 +78333,8 @@
     "investorRank": 73878,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/city-labs-7873"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://citylabs.co.kr&size=128"
   },
   {
     "slug": "ordway-selections",
@@ -78250,7 +78398,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/blockhype/",
       "crunchbase": "https://www.crunchbase.com/organization/block-hype"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockhy.pe&size=128"
   },
   {
     "slug": "alpha-praetorian-capital",
@@ -78459,7 +78608,8 @@
         "name": "Decima Fund",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://web3.mzfund.co.jp&size=128"
   },
   {
     "slug": "ushark",
@@ -78523,7 +78673,8 @@
     "investorRank": 75341,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/brian-flynn"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://founderpartners.co&size=128"
   },
   {
     "slug": "peech",
@@ -78653,7 +78804,8 @@
     "socialLinks": {
       "twitter": "https://x.com/honeydao_",
       "crunchbase": "https://www.crunchbase.com/organization/honey-dao"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://honeydao.com&size=128"
   },
   {
     "slug": "despace-protocol",
@@ -78805,7 +78957,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/innovionofficial",
       "crunchbase": "https://www.crunchbase.com/organization/innovion-95b3"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://innovion.co&size=128"
   },
   {
     "slug": "sensei",
@@ -78957,7 +79110,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/tupix-capital",
       "crunchbase": "https://www.crunchbase.com/organization/tupix-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tupixcapital.com&size=128"
   },
   {
     "slug": "osten-moove",
@@ -79169,7 +79323,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/jlaunchpad/",
       "crunchbase": "https://www.crunchbase.com/organization/jlaunchpad"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jlaunchpad.com&size=128"
   },
   {
     "slug": "vestigium",
@@ -79190,7 +79345,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/vestigium-alliance/",
       "crunchbase": "https://www.crunchbase.com/organization/vestigium"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vestigium.io&size=128"
   },
   {
     "slug": "nucleus-adventure-capital",
@@ -79591,7 +79747,8 @@
     "investmentStages": [
       "M&A",
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://shuttlefund.com&size=128"
   },
   {
     "slug": "initial-vc",
@@ -79672,7 +79829,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/mentha-partners/",
       "crunchbase": "https://www.crunchbase.com/organization/mentha-partners"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mentha.partners&size=128"
   },
   {
     "slug": "starbase-vc",
@@ -79798,7 +79956,8 @@
         "name": "Polychain",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fbg.capital&size=128"
   },
   {
     "slug": "hedef-girisim",
@@ -79874,7 +80033,8 @@
     ],
     "investmentStages": [
       "Seed"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://evangelion.capital&size=128"
   },
   {
     "slug": "dead-king-society",
@@ -79938,7 +80098,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/chainforest",
       "crunchbase": "https://www.crunchbase.com/organization/chainforest"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://chainforest.xyz&size=128"
   },
   {
     "slug": "jwc-vc",
@@ -80329,7 +80490,8 @@
         "name": "ZMT Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://btc12.com&size=128"
   },
   {
     "slug": "vibe-capital",
@@ -80405,7 +80567,8 @@
         "name": "NexusOne",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://coinbene.com&size=128"
   },
   {
     "slug": "dreamboat",
@@ -80513,7 +80676,8 @@
     "investorRank": 87790,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/dao-kondr-vc"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kondr.io&size=128"
   },
   {
     "slug": "cooper-turley",
@@ -80556,7 +80720,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/blockasset",
       "crunchbase": "https://www.crunchbase.com/organization/blockasset-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockasset.ventures&size=128"
   },
   {
     "slug": "payson-johnston",
@@ -80798,7 +80963,8 @@
       "linkedin": "https://www.linkedin.com/company/bitcoinerventures/",
       "twitter": "https://x.com/BitcoinerVC",
       "crunchbase": "https://www.crunchbase.com/organization/bitcoiner-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bitcoinerventures.com&size=128"
   },
   {
     "slug": "keith-ubben",
@@ -80819,7 +80985,8 @@
     "socialLinks": {
       "twitter": "https://x.com/keithubben",
       "crunchbase": "https://www.crunchbase.com/organization/keith-ubben-9df6"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rother.com&size=128"
   },
   {
     "slug": "acacia-digital",
@@ -80919,7 +81086,8 @@
     ],
     "investmentStages": [
       "M&A"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fenbushi.digital&size=128"
   },
   {
     "slug": "tegan-kline",
@@ -81081,7 +81249,8 @@
     "investorRank": 94038,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/dfj-vinacapital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dfj-vinacapital.com&size=128"
   },
   {
     "slug": "foresight-x",
@@ -81179,7 +81348,8 @@
     "socialLinks": {
       "twitter": "https://x.com/assemblyers",
       "crunchbase": "https://www.crunchbase.com/organization/assembly-partners"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://assembly.partners&size=128"
   },
   {
     "slug": "inazuma",
@@ -81285,7 +81455,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/grizzly-capital",
       "crunchbase": "https://www.crunchbase.com/organization/grizzly-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://grizzly.capital&size=128"
   },
   {
     "slug": "wca-international",
@@ -81305,7 +81476,8 @@
     "investorRank": 96661,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/wca-international"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://wcainternational.cz&size=128"
   },
   {
     "slug": "friendly-trading-2",
@@ -81370,7 +81542,8 @@
       "linkedin": "https://www.linkedin.com/company/akaventures/",
       "twitter": "https://x.com/vietnam_cz",
       "crunchbase": "https://www.crunchbase.com/organization/aka-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://aka.ventures&size=128"
   },
   {
     "slug": "idexo",
@@ -81454,7 +81627,8 @@
         "name": "Warburg Serres Investments",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://definancex.vc&size=128"
   },
   {
     "slug": "verse2",
@@ -81740,7 +81914,8 @@
       "linkedin": "https://www.linkedin.com/company/mtgx",
       "twitter": "https://x.com/mtgxdigital",
       "crunchbase": "https://www.crunchbase.com/organization/mtgx"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mtgx.se&size=128"
   },
   {
     "slug": "t3e",
@@ -81827,7 +82002,8 @@
     "investorRank": 100915,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/definitive-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://definitive.capital&size=128"
   },
   {
     "slug": "moonchain",
@@ -81950,7 +82126,8 @@
         "name": "Node Kapital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://avisaventures.com&size=128"
   },
   {
     "slug": "lupa-x-capital",
@@ -82038,7 +82215,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/nkbgroup",
       "crunchbase": "https://www.crunchbase.com/organization/nkb-group"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nkbgroup.io&size=128"
   },
   {
     "slug": "blockhub-dao",
@@ -82101,7 +82279,8 @@
         "name": "STC Capital",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kretos.ventures&size=128"
   },
   {
     "slug": "t-fund",
@@ -82122,7 +82301,8 @@
     "socialLinks": {
       "twitter": "https://x.com/TFund_official",
       "crunchbase": "https://www.crunchbase.com/organization/t-fund-96b8"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://t.fund&size=128"
   },
   {
     "slug": "gear-vc",
@@ -82151,7 +82331,8 @@
     ],
     "focusSectors": [
       "Blockchain"
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gearventures.com&size=128"
   },
   {
     "slug": "new-layer-capital",
@@ -82269,7 +82450,8 @@
         "name": "Founderheads,",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://citizencapital.fund&size=128"
   },
   {
     "slug": "lionschain",
@@ -82290,7 +82472,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/lionschain-capital/",
       "crunchbase": "https://www.crunchbase.com/organization/lionschain-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lionschaincapital.com&size=128"
   },
   {
     "slug": "chain-renaissance-capital",
@@ -82450,7 +82633,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/foundersventures/",
       "crunchbase": "https://www.crunchbase.com/organization/founders-ventures-6fbb"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://foundersventures.com&size=128"
   },
   {
     "slug": "blockin-venture",
@@ -82514,7 +82698,8 @@
     "investorRank": 109956,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/ctf-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ctf.capital&size=128"
   },
   {
     "slug": "ternary",
@@ -82557,7 +82742,8 @@
       "linkedin": "https://www.linkedin.com/company/wyre/",
       "twitter": "https://x.com/CapitalWyre",
       "crunchbase": "https://www.crunchbase.com/organization/wyre-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sendwyre.com&size=128"
   },
   {
     "slug": "foshine-investment-management",
@@ -82577,7 +82763,8 @@
     "investorRank": 110829,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/foshine-investment-management"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://foshineinvest.com&size=128"
   },
   {
     "slug": "hiblock-alliance-hi-blk",
@@ -82707,7 +82894,8 @@
     "investorRank": 114987,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/fj-syndicates"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fjsyndicates.com&size=128"
   },
   {
     "slug": "jack-yang",
@@ -82750,7 +82938,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/nodeseeds",
       "crunchbase": "https://www.crunchbase.com/organization/nodeseeds"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nodeseeds.com&size=128"
   },
   {
     "slug": "scalingx",
@@ -82865,7 +83054,8 @@
         "name": "Kommune.one",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://seedco.in&size=128"
   },
   {
     "slug": "tokenomik",
@@ -82886,7 +83076,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/tokenomik",
       "crunchbase": "https://www.crunchbase.com/organization/tokenomik-inc"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tokenomik.io&size=128"
   },
   {
     "slug": "jsc-gdi-fund",
@@ -82906,7 +83097,8 @@
     "investorRank": 118562,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/jsc-gdi-fund"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gdifund.com&size=128"
   },
   {
     "slug": "mhc-digital-finance",
@@ -82991,7 +83183,8 @@
     "investorRank": 121005,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/maeve-ventures"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://maeve.ventures&size=128"
   },
   {
     "slug": "moon-equity-holdings",
@@ -83012,7 +83205,8 @@
     "socialLinks": {
       "linkedin": "https://www.linkedin.com/company/moon-equity-holdings-corp",
       "crunchbase": "https://www.crunchbase.com/organization/moon-equity-holdings"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moonequityholdingscorp.com&size=128"
   },
   {
     "slug": "thomas-hessler",
@@ -83062,7 +83256,8 @@
         "name": "Outlier Ventures",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://thomashessler.com&size=128"
   },
   {
     "slug": "ventorylabs",
@@ -83105,7 +83300,8 @@
     "investorRank": 122757,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/cabin-vc-dbc7"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cabin.vc&size=128"
   },
   {
     "slug": "azdag",
@@ -83149,7 +83345,8 @@
       "linkedin": "https://www.linkedin.com/company/alternity/",
       "twitter": "https://x.com/alternitycap",
       "crunchbase": "https://www.crunchbase.com/organization/alternity-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://alternity.capital&size=128"
   },
   {
     "slug": "purechain",
@@ -83472,7 +83669,8 @@
     "investorRank": 128470,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/rana-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rana.capital&size=128"
   },
   {
     "slug": "bitfwd",
@@ -83792,7 +83990,8 @@
     "investorRank": 135018,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/azer-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://azer.capital&size=128"
   },
   {
     "slug": "greenhornscapital",
@@ -83868,7 +84067,8 @@
     "socialLinks": {
       "linkedin": "https://in.linkedin.com/company/dctcapital",
       "crunchbase": "https://www.crunchbase.com/organization/dctcapital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dctcapital.co&size=128"
   },
   {
     "slug": "hc-capital",
@@ -83889,7 +84089,8 @@
     "socialLinks": {
       "twitter": "https://x.com/hc_capital",
       "crunchbase": "https://www.crunchbase.com/organization/hc-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hulkcrypto.com&size=128"
   },
   {
     "slug": "x-force-capital",
@@ -83911,7 +84112,8 @@
       "linkedin": "https://www.linkedin.com/company/x-force-foundation/",
       "twitter": "https://x.com/X__Force",
       "crunchbase": "https://www.crunchbase.com/organization/x-force-capital"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://xforcecapital.com&size=128"
   },
   {
     "slug": "jun-gong",
@@ -84008,7 +84210,8 @@
     "socialLinks": {
       "twitter": "https://x.com/CaCapital_",
       "crunchbase": "https://www.crunchbase.com/organization/ca-capital-1271"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ca-capital.xyz&size=128"
   },
   {
     "slug": "strategic-round-capital",
@@ -84096,7 +84299,8 @@
         "name": "Momentum 6",
         "deals": 1
       }
-    ]
+    ],
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://infinitycapital.info&size=128"
   },
   {
     "slug": "long-crypto-group-lcg",
@@ -84193,7 +84397,8 @@
     "investorRank": 151470,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/1nvst"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://1nvst.com&size=128"
   },
   {
     "slug": "1par-research",
@@ -84290,7 +84495,8 @@
     "investorRank": 165080,
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/kyle-wang-328c"
-    }
+    },
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://valhalla.capital&size=128"
   },
   {
     "slug": "michael-gu",
