@@ -12963,5 +12963,123 @@
     "slotKey": "2026-12-08:afternoon",
     "messageId": 16719,
     "sentAt": "2026-12-08T14:50:56.986Z"
+  },
+  "02e5b97e-af16-4c57-9520-0eda69b666ea": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T14:51:18.425Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "95c9e8d7-493b-4dcf-91b5-02e47732a626",
+          "title": "Trading Systems Analyst",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626",
+          "date": "2026-11-12T17:58:33.905+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Kalshi Trading",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an137"
+        },
+        "key": "95c9e8d7-493b-4dcf-91b5-02e47732a626",
+        "slug": "an137",
+        "url": "https://hashtagweb3.com/an137?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Trading Systems Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "4546557f-2ecd-46fe-addd-458f8ab97ee6",
+          "title": "Head of Internal Communications",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/4546557f-2ecd-46fe-addd-458f8ab97ee6",
+          "date": "2026-11-13T21:58:13.808+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote-US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "People and Culture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int59"
+        },
+        "key": "4546557f-2ecd-46fe-addd-458f8ab97ee6",
+        "slug": "int59",
+        "url": "https://hashtagweb3.com/int59?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Head of Internal Communications"
+      },
+      {
+        "snapshot": {
+          "id": "5496168008",
+          "title": "Senior Treasury Analyst",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5496168008?gh_jid=5496168008",
+          "date": "2026-12-03T13:30:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "New York, NY, United States of America",
+          "department": "30315 Foundational - SFS - Ops",
+          "active": true,
+          "salary": "$83.9k – $125.9k/yr",
+          "dateVerified": true,
+          "slug": "an197"
+        },
+        "key": "5496168008",
+        "slug": "an197",
+        "url": "https://hashtagweb3.com/an197?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Treasury Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "ec7277f7-4757-4863-967c-eecaee0d0740",
+          "title": "AI Platform Engineer",
+          "company": "Polygon Labs",
+          "link": "https://jobs.ashbyhq.com/polygon-labs/ec7277f7-4757-4863-967c-eecaee0d0740",
+          "date": "2026-11-12T23:50:17.718+00:00",
+          "source": "Ashby: Polygon Labs [polygon-labs]",
+          "location": "EMEA - Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng779"
+        },
+        "key": "ec7277f7-4757-4863-967c-eecaee0d0740",
+        "slug": "eng779",
+        "url": "https://hashtagweb3.com/eng779?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Polygon Labs",
+        "title": "AI Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8445520",
+          "title": "Manager, IT Support",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8445520?gh_jid=8445520",
+          "date": "2026-12-04T03:19:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Information Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr284"
+        },
+        "key": "8445520",
+        "slug": "mgr284",
+        "url": "https://hashtagweb3.com/mgr284?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Manager, IT Support"
+      }
+    ],
+    "message": "- Kalshi is hiring <a href=\"https://hashtagweb3.com/an137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trading Systems Analyst</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/int59?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Internal Communications</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/an197?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Analyst</a>\n- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/eng779?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Platform Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mgr284?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, IT Support</a>",
+    "slotKey": "2026-12-08:afternoon"
   }
 }
