@@ -248281,6 +248281,34 @@
       "attemptId": "fbb5b454-1d21-40a6-a0ec-e6bcff585af5",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sls520",
+      "company": "Ripple",
+      "title": "Account Executive",
+      "platform": "facebook",
+      "postedAt": "2026-12-08T22:32:34.243Z",
+      "expectedText": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/fb",
+      "snapshot": {
+        "id": "8304345",
+        "title": "Account Executive",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+        "date": "2026-11-11T11:47:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls520"
+      },
+      "payload": {
+        "message": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/fb",
+        "link": "https://hashtagweb3.com/sls520/fb"
+      },
+      "attemptId": "f6a38b0c-051a-466f-b405-2c9d907276c4",
+      "verification": "creating"
     }
   ]
 }
