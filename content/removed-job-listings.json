@@ -33746,5 +33746,21 @@
     "blockedSlugs": [
       "int44"
     ]
+  },
+  "6262681004": {
+    "id": "6262681004",
+    "title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas",
+    "company": "Galaxy Digital",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004",
+    "date": "2026-11-16T13:30:45-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+    "location": "Afton, TX",
+    "department": "Early Careers",
+    "active": false,
+    "dateVerified": true,
+    "slug": "eng795",
+    "removedReason": "non_web3_role",
+    "evidence": "Owner requested removal of /eng795; non-web3 role (2027 Environmental Health & Safety Engineer Intern-Afton Texas, Galaxy Digital)."
   }
 }
