@@ -238910,6 +238910,40 @@
       "attemptId": "4147fbd0-e152-4e1a-8006-682e6ad8a807",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n44mgiurw72r"
+    },
+    {
+      "slug": "iss",
+      "company": "Ramp",
+      "title": "IT Site Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T00:40:41.595Z",
+      "expectedText": "Ramp is hiring IT Site Specialist\n\nhttps://hashtagweb3.com/iss/fc",
+      "snapshot": {
+        "id": "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "title": "IT Site Specialist",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "date": "2026-11-19T16:43:34.003+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "New York, NY (HQ)",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "iss"
+      },
+      "payload": {
+        "text": "Ramp is hiring IT Site Specialist\n\nhttps://hashtagweb3.com/iss/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/iss/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "1a360ce2-e084-4f12-92db-25145be7e4aa",
+      "verification": "creating"
     }
   ]
 }
