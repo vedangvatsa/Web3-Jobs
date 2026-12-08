@@ -240723,7 +240723,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "70789cdc-2181-44a3-af97-d15089ba1c8e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xff53dd90034b2acddc13fe3b1cf4b85bba3ffb0f"
     }
   ]
 }
