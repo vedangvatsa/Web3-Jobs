@@ -7629,5 +7629,129 @@
     "slotKey": "2026-12-08:afternoon",
     "messageId": 156688,
     "sentAt": "2026-12-08T14:51:33.849Z"
+  },
+  "ebe02934-ea70-499e-a1f4-a342a6af9490": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T22:31:17.797Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5042463101",
+          "title": "[EU] ICT Risk Management Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042463101",
+          "date": "2026-11-19T07:10:13-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Vienna, Austria",
+          "department": "Europe",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng636"
+        },
+        "key": "5042463101",
+        "slug": "eng636",
+        "url": "https://hashtagweb3.com/eng636?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "[EU] ICT Risk Management Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "e6393cca0c9e",
+          "title": "Product Designer",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Singapore, SG",
+          "isRemote": false,
+          "department": "Product Management",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
+            "checkedAt": "2026-12-03T09:32:05.347Z",
+            "bodySha256": "e5f6224bf4969a3b27552de2a405f7eb2d62a6c5eb92c417d51845765bee8822",
+            "provider": "breezy",
+            "datePosted": "2026-12-02"
+          },
+          "slug": "pm494"
+        },
+        "key": "e6393cca0c9e",
+        "slug": "pm494",
+        "url": "https://hashtagweb3.com/pm494?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "e484dfab-2bec-43a2-8883-56fbf0da7d14",
+          "title": "Liquidity Partnerships Lead",
+          "company": "Open Standard",
+          "link": "https://jobs.ashbyhq.com/openstandard/e484dfab-2bec-43a2-8883-56fbf0da7d14",
+          "date": "2026-11-24T23:23:57.628+00:00",
+          "source": "Ashby: Open Standard [openstandard]",
+          "location": "Hybrid (New York City)",
+          "department": "Capital Markets",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "applyUrl": "https://jobs.ashbyhq.com/openstandard/e484dfab-2bec-43a2-8883-56fbf0da7d14/application",
+          "slug": "lp",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "e484dfab-2bec-43a2-8883-56fbf0da7d14",
+        "slug": "lp",
+        "url": "https://hashtagweb3.com/lp?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Open Standard",
+        "title": "Liquidity Partnerships Lead"
+      },
+      {
+        "snapshot": {
+          "id": "6266835004",
+          "title": "2027 Finance (Treasury) Intern - NYC",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004",
+          "date": "2026-11-19T16:45:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "New York",
+          "department": "Early Careers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int62"
+        },
+        "key": "6266835004",
+        "slug": "int62",
+        "url": "https://hashtagweb3.com/int62?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "2027 Finance"
+      },
+      {
+        "snapshot": {
+          "id": "4010236201",
+          "title": "Senior Product Manager (Payment Network/Channel Integration)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010236201",
+          "date": "2026-12-05T16:31:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Singapore",
+          "department": "Enterprise & Partnership Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm505"
+        },
+        "key": "4010236201",
+        "slug": "pm505",
+        "url": "https://hashtagweb3.com/pm505?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Product Manager"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/eng636?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">ICT Risk Management Engineer</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/pm494?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Designer</a>\n- Open Standard is hiring <a href=\"https://hashtagweb3.com/lp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Liquidity Partnerships Lead</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/int62?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">2027 Finance Intern</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm505?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>",
+    "slotKey": "2026-12-08:evening"
   }
 }
