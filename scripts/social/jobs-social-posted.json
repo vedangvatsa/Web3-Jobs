@@ -244362,7 +244362,8 @@
       },
       "account": "channel:growth",
       "attemptId": "323a2ff2-08a7-4dc2-b6c0-8ef141a7a50e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x64e0c60440004a827a12fda169b428abe646489b"
     }
   ]
 }
