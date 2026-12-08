@@ -239909,7 +239909,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "0ed22eec-b05c-4e0c-89d0-6dfbc6e1c305",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
