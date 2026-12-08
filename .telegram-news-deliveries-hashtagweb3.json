@@ -2109,5 +2109,36 @@
     "slotKey": "2026-12-08:afternoon",
     "messageId": 156689,
     "sentAt": "2026-12-08T14:53:39.936Z"
+  },
+  "58b37301-33d1-4de8-9042-71f3090a57c5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T22:34:32.443Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "White House Reviews SEC Draft Crypto Broker Rule",
+        "summary": "The unpublished proposal updates capital, custody, and recordkeeping rules for crypto asset broker-dealers.",
+        "link": "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "White House Starts Review of SEC Crypto Broker-Dealer Rule Draft"
+      },
+      {
+        "index": -1,
+        "headline": "Researcher Claims Bitcoin Prize by Exploiting PHP Flaw",
+        "summary": "Winning $2,020 on Oct. 25 demonstrated that recently patched PHP vulnerabilities remain exploitable on unupdated servers.",
+        "link": "https://hashtagweb3.com/phpctf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Researcher claims Steal My Bitcoin prize by exploiting patched PHP flaw"
+      },
+      {
+        "index": 1,
+        "headline": "Bitcoin quantum security upgrade may take until mid-2027",
+        "summary": "Developers may agree on a fix soon, but migrating wallets and dormant coins will take several years.",
+        "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+        "source": "The Block",
+        "originalTitle": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho"
+      }
+    ],
+    "slotKey": "2026-12-08:evening"
   }
 }
