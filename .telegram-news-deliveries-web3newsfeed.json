@@ -1874,7 +1874,7 @@
     "sentAt": "2026-12-08T04:14:51.748Z"
   },
   "90472fa5-cf89-483b-bf84-9687a4e24bd8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T14:51:58.621Z",
     "stories": [
       {
@@ -1902,6 +1902,8 @@
         "originalTitle": "Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt"
       }
     ],
-    "slotKey": "2026-12-08:afternoon"
+    "slotKey": "2026-12-08:afternoon",
+    "messageId": 65884,
+    "sentAt": "2026-12-08T14:52:01.875Z"
   }
 }
