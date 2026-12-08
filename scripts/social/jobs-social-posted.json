@@ -241664,6 +241664,40 @@
       "attemptId": "8c33bef6-dcc0-46f7-996d-abc34e811912",
       "verification": "verified",
       "postId": "0x12bbb39465ea10324065a924222b28410d2200b2"
+    },
+    {
+      "slug": "sec191",
+      "company": "dtcpay",
+      "title": "Security Operations Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T04:20:57.849Z",
+      "expectedText": "dtcpay is hiring Security Operations Engineer\n\nhttps://hashtagweb3.com/sec191/fc",
+      "snapshot": {
+        "id": "4009835201",
+        "title": "Security Operations Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009835201",
+        "date": "2026-11-20T05:34:39-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "SOC",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec191"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Security Operations Engineer\n\nhttps://hashtagweb3.com/sec191/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec191/fc"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "5c1e2491-2d80-405a-9e49-d33f0e76bd51",
+      "verification": "creating"
     }
   ]
 }
