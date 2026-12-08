@@ -242026,6 +242026,34 @@
       "attemptId": "3ccf3d91-a917-47af-a93c-950dff4c90fd",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec191",
+      "company": "dtcpay",
+      "title": "Security Operations Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-08T04:20:57.849Z",
+      "expectedText": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/fb",
+      "snapshot": {
+        "id": "4009835201",
+        "title": "Security Operations Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009835201",
+        "date": "2026-11-20T05:34:39-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "SOC",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec191"
+      },
+      "payload": {
+        "message": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/fb",
+        "link": "https://hashtagweb3.com/sec191/fb"
+      },
+      "attemptId": "7fa41036-a62c-4b66-8a44-02c32e5bb5cc",
+      "verification": "creating"
     }
   ]
 }
