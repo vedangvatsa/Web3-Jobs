@@ -242251,7 +242251,8 @@
       },
       "account": "channel:web3",
       "attemptId": "0a47c9d9-329e-4b6d-8d0f-0f249b352bf6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x90e918b4eefb3a7ded506949a42a2593eb81398e"
     }
   ]
 }
