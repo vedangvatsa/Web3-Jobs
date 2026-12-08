@@ -55,93 +55,6 @@
       "method": "luma-page"
     }
   },
-  "india-luma-li3sv90r": {
-    "name": "Shaktipith - Women only residency",
-    "startDate": "2026-11-01T16:00:00.000Z",
-    "endDate": "2026-11-08T17:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/li3sv90r",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "venueName": "Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "coordinates": {
-      "latitude": 18.9582347,
-      "longitude": 72.8319514
-    },
-    "hosts": [
-      "Web3 events"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Web3 Events",
-      "url": "https://web3events.in/"
-    },
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/li3sv90r",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/li3sv90r",
-      "eventId": "evt-xDD0qoNkCRNAE8s",
-      "fetchedAt": "2026-10-12T11:41:48.400Z",
-      "method": "luma-page"
-    }
-  },
-  "india-luma-jb4zsel1": {
-    "name": "Catalyst - Founder residency at Devcon",
-    "startDate": "2026-11-01T17:00:00.000Z",
-    "endDate": "2026-11-08T18:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/jb4zsel1",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "venueName": "Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "coordinates": {
-      "latitude": 18.9582347,
-      "longitude": 72.8319514
-    },
-    "hosts": [
-      "Web3 events"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/jb4zsel1",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/jb4zsel1",
-      "eventId": "evt-l58uYCtUXqOWZzo",
-      "fetchedAt": "2026-10-12T11:41:50.625Z",
-      "method": "luma-page"
-    }
-  },
   "w3v-codecup-ai-x-solana-builder-arena-26-11-08": {
     "name": "CodeCup: AI x Solana Builder Arena — Breakpoint 2026",
     "startDate": "2026-11-08T10:00:00.000Z",
@@ -188,39 +101,6 @@
       "url": "https://luma.com/ol25ta77",
       "eventId": "evt-vgWXB5qezoXEUVS",
       "fetchedAt": "2026-10-12T11:43:35.531Z",
-      "method": "luma-page"
-    }
-  },
-  "india-luma-0ej7kbb0": {
-    "name": "🪔 ETHwali",
-    "startDate": "2026-11-08T12:30:00.000Z",
-    "endDate": "2026-11-08T18:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/0ej7kbb0",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, India",
-    "hosts": [
-      "Secret Society"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/0ej7kbb0",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/0ej7kbb0",
-      "eventId": "evt-8iVE1CPkAcmDV2H",
-      "fetchedAt": "2026-10-12T11:43:37.800Z",
       "method": "luma-page"
     }
   },
@@ -1327,15 +1207,6 @@
     "sourceReview": {
       "url": "https://www.globalblockchainshow.com/abu-dhabi/",
       "checkedAt": "2026-10-12T11:25:30.528Z",
-      "reason": "Primary page body checked against catalog-fact-revisions.json."
-    }
-  },
-  "premier-bitcoin-korea-2026": {
-    "venueName": "COEX Samsung (November 7); Korea Federation of Banks (November 8)",
-    "location": "Seoul, South Korea",
-    "sourceReview": {
-      "url": "https://www.bitcoinkoreaconference.com/en",
-      "checkedAt": "2026-10-12T11:25:24.465Z",
       "reason": "Primary page body checked against catalog-fact-revisions.json."
     }
   },

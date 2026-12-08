@@ -45,66 +45,6 @@
       "candidates": []
     },
     {
-      "row": 17,
-      "date": "Nov-1 (Sun)",
-      "startTime": "21:30:00",
-      "endTime": "22:30:00",
-      "name": "Shaktipith - Women only residency (1-8 Nov)",
-      "organizer": "Web3 Events",
-      "category": "Networking",
-      "url": "https://luma.com/li3sv90r",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-li3sv90r",
-          "slug": "shaktipith",
-          "name": "Shaktipith - Women only residency",
-          "startDate": "2026-11-01T16:00:00.000Z",
-          "endDate": "2026-11-08T17:00:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-li3sv90r",
-          "file": "ibw-side-events.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
-      "row": 18,
-      "date": "Nov-1 (Sun)",
-      "startTime": "22:30:00",
-      "endTime": "23:30:00",
-      "name": "Catalyst - Founder residency at Devcon (1-8 Nov)",
-      "organizer": "Web3 Events",
-      "category": "Networking",
-      "url": "https://luma.com/jb4zsel1",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-jb4zsel1",
-          "slug": "catalystmumbai",
-          "name": "Catalyst - Founder residency at Devcon",
-          "startDate": "2026-11-01T17:00:00.000Z",
-          "endDate": "2026-11-08T18:00:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-jb4zsel1",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "w3v-catalyst-founder-residency-devcon-26-11-01",
-          "file": "events-cache.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
       "row": 19,
       "date": "Nov-2 (Mon)",
       "startTime": "10:00:00",
@@ -214,38 +154,6 @@
       "matchReason": "registration URL / previously verified identity",
       "published": [],
       "sourceMatches": [],
-      "candidates": []
-    },
-    {
-      "row": 83,
-      "date": "Nov-8 (Sun)",
-      "startTime": "18:00:00",
-      "endTime": "23:30:00",
-      "name": "ETHwali",
-      "organizer": "Secret Society",
-      "category": "Networking",
-      "url": "https://luma.com/0ej7kbb0",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-0ej7kbb0",
-          "slug": "ethwali",
-          "name": "ETHwali",
-          "startDate": "2026-11-08T12:30:00.000Z",
-          "endDate": "2026-11-08T18:00:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-0ej7kbb0",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "w3v-ethwali-26-11-08",
-          "file": "events-cache.json"
-        }
-      ],
       "candidates": []
     }
   ]

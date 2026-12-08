@@ -571,34 +571,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
       },
     ],
   },
-  ethlisbon: {
-    summaryLead:
-      "ETHLisbon is a builder gathering in Lisbon organized around a hackathon, running since 2021. The official site currently details the May 9 to 11, 2025 edition at AIhub by Unicorn Factory in the Alvalade district, with 15,000 dollars in listed bounties. Named participants span Gnosis, Kusama, Rootstock, Filecoin Foundation, Wormhole and Bankless Ventures. The 2025 venue is described as a hacker house for collaboration and testing. No dates, ticket prices or attendance figures for 2026 are published on the official site at this time for the next edition in Portugal's capital.",
-    speakers: "2025 names include builders from Gnosis, Kusama, Rootstock, Filecoin Foundation, Wormhole, Fuel Network and Bankless Ventures",
-    sections: [
-      {
-        heading: "Format and venue",
-        content: [
-          "The site frames ETHLisbon as a hackathon-led builder event. The 2025 edition is listed as May 9 to 11 at AIhub by Unicorn Factory in Lisbon's Alvalade district. The venue is pitched as a hacker house for working and testing.",
-          "The 2025 bounty pool is listed at 15,000 dollars across tracks tied to Olas, Gnosis Pay, Rootstock and Kusama. A hacker pack link holds full bounty terms.",
-        ],
-      },
-      {
-        heading: "People",
-        content: [
-          "Speakers, judges and mentors named for 2025 span Stefan George of Gnosis, Jose Macedo of Delphi, Raul Kripalani of the Ethereum Foundation, David Mihal of Fuel, Simao Cruz of Lightshift and teams from Wormhole, Filecoin Foundation and Rootstock.",
-          "No 2026 speaker list appears on the fetched page. No ticket prices or attendance figures appear either. Past partners and highlights are linked for background.",
-        ],
-      },
-      {
-        heading: "Planning note",
-        content: [
-          "Since no 2026 dates are published, confirm timing on ethlisbon.org before booking. The FAQ covers team size, cost, remote access and scholarships for the 2025 setup only.",
-          "Contact runs through a linked form. Pricing is listed on the official site when announced.",
-        ],
-      },
-    ],
-  },
   ethbelgrade: {
     summaryLead:
       "ETHBelgrade runs August 26 to 27, 2026 at the Sava Congress Center in Belgrade as part of Belgrade Blockchain Week. The site bills it as a welcoming Ethereum event for builders and researchers, with two stages and an agenda covering Solidity, Glamsterdam, stablecoins, DeFi and tokenization. Speakers named include staff from geth, Lido, CoW Protocol, Yearn, L2BEAT, Canton Foundation and the University of Belgrade. Sponsors listed include Tenderly, DeFi Saver, Yearn and Lido. Ticket sales are linked through an external platform. Pricing and attendance figures are listed on the official site when confirmed.",

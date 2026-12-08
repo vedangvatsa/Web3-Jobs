@@ -30,18 +30,6 @@
       "endDate": "2026-12-11"
     }
   },
-  "premier-bitcoin-korea-2026": {
-    "contains": [
-      "Nov 7",
-      "COEX Samsung",
-      "Nov 8",
-      "Korea Federation of Banks"
-    ],
-    "patch": {
-      "venueName": "COEX Samsung (November 7); Korea Federation of Banks (November 8)",
-      "location": "Seoul, South Korea"
-    }
-  },
   "w3v-proof-of-talk-abu-dhabi": {
     "contains": [
       "There is no ticket to buy",

@@ -4,116 +4,977 @@
     "twitter": "https://x.com/0xproject",
     "crunchbase": "https://crunchbase.com/organization/0x-project"
   },
+  "1inch": {
+    "linkedin": "https://www.linkedin.com/company/1inchnetwork",
+    "twitter": "https://x.com/1inch",
+    "crunchbase": "https://www.crunchbase.com/organization/1inch-customer-service"
+  },
+  "21bitcoin": {
+    "twitter": "https://x.com/21bitcoinApp",
+    "linkedin": "https://www.linkedin.com/company/21bitcoin/",
+    "crunchbase": "https://www.crunchbase.com/organization/21bitcoin"
+  },
+  "21shares": {
+    "linkedin": "https://www.linkedin.com/company/21shares/",
+    "twitter": "https://x.com/21shares",
+    "crunchbase": "https://www.crunchbase.com/organization/amun"
+  },
+  "3commas": {
+    "linkedin": "https://www.linkedin.com/company/3commas-io",
+    "twitter": "https://x.com/3commas_io",
+    "crunchbase": "https://www.crunchbase.com/organization/3-commas"
+  },
   "a16z-crypto": {
     "linkedin": "https://www.linkedin.com/company/a16z-crypto",
     "crunchbase": "https://www.crunchbase.com/organization/a16z-crypto"
+  },
+  "aave": {
+    "linkedin": "https://www.linkedin.com/company/aaveaave/",
+    "twitter": "https://x.com/AaveAave",
+    "crunchbase": "https://www.crunchbase.com/organization/ethlend"
   },
   "aave-labs": {
     "linkedin": "https://www.linkedin.com/company/aaveaave",
     "twitter": "https://x.com/aaveaave",
     "crunchbase": "https://crunchbase.com/organization/ethlend"
   },
+  "acala": {
+    "linkedin": "https://www.linkedin.com/company/acalanetwork",
+    "twitter": "https://x.com/AcalaNetwork",
+    "crunchbase": "https://www.crunchbase.com/organization/acala-network"
+  },
+  "across-protocol": {
+    "linkedin": "https://www.linkedin.com/company/across-protocol",
+    "crunchbase": "https://www.crunchbase.com/organization/across-protocol"
+  },
+  "agoric": {
+    "linkedin": "https://www.linkedin.com/company/agoric",
+    "twitter": "https://x.com/agoric",
+    "crunchbase": "https://www.crunchbase.com/organization/agoric"
+  },
+  "airtm": {
+    "linkedin": "https://www.linkedin.com/company/airtm",
+    "crunchbase": "https://www.crunchbase.com/organization/airtm"
+  },
+  "ajaib-crypto": {
+    "linkedin": "https://www.linkedin.com/company/ajaib-id/",
+    "twitter": "https://x.com/ajaib_investasi",
+    "crunchbase": "https://www.crunchbase.com/organization/pt-takjub-finansial-teknologi"
+  },
   "alchemy": {
     "linkedin": "https://www.linkedin.com/company/alchemyinc",
     "twitter": "https://x.com/alchemyplatform",
     "crunchbase": "https://crunchbase.com/organization/alchemy-insights"
+  },
+  "aleo": {
+    "linkedin": "https://www.linkedin.com/company/aleohq",
+    "twitter": "https://x.com/aleohq",
+    "crunchbase": "https://www.crunchbase.com/organization/aleo-673f"
+  },
+  "alpaca": {
+    "linkedin": "https://www.linkedin.com/company/alpacamarkets/",
+    "twitter": "https://x.com/AlpacaHQ",
+    "crunchbase": "https://www.crunchbase.com/organization/alpacadb"
+  },
+  "altitude-development-partners": {
+    "website": "https://altitudedp.com",
+    "twitter": "https://x.com/altitudedp"
+  },
+  "altitudedp": {
+    "website": "https://altitudedp.com",
+    "twitter": "https://x.com/altitudedp"
+  },
+  "altonomy": {
+    "linkedin": "https://www.linkedin.com/company/altonomy",
+    "twitter": "https://x.com/altonomy",
+    "crunchbase": "https://www.crunchbase.com/organization/altonomy"
   },
   "anchorage-digital": {
     "linkedin": "https://www.linkedin.com/company/anchorage",
     "twitter": "https://x.com/anchorage",
     "crunchbase": "https://crunchbase.com/organization/anchorage"
   },
+  "ancient8": {
+    "linkedin": "https://www.linkedin.com/company/ancient8/",
+    "twitter": "https://x.com/Ancient8_gg",
+    "crunchbase": "https://www.crunchbase.com/organization/ancient8"
+  },
+  "animoca-brands": {
+    "linkedin": "https://www.linkedin.com/company/animoca-brands",
+    "twitter": "https://x.com/animocabrands",
+    "crunchbase": "https://www.crunchbase.com/organization/animoca-brands-corporation"
+  },
+  "ankr": {
+    "twitter": "https://twitter.com/ankr",
+    "linkedin": "https://www.linkedin.com/company/ankr/",
+    "crunchbase": "https://www.crunchbase.com/organization/ankr"
+  },
+  "applied-blockchain": {
+    "linkedin": "https://www.linkedin.com/company/applied-blockchain/",
+    "twitter": "https://x.com/appblockchain",
+    "crunchbase": "https://www.crunchbase.com/organization/applied-blockchain"
+  },
   "aptos-labs": {
     "linkedin": "https://www.linkedin.com/company/aptoslabs",
     "twitter": "https://x.com/aptoslabs",
     "crunchbase": "https://crunchbase.com/organization/aptos-96b4"
   },
-  "offchain-labs": {
-    "linkedin": "https://www.linkedin.com/company/arbitrum",
-    "twitter": "https://x.com/arbitrum",
-    "crunchbase": "https://crunchbase.com/organization/arbitrum-e0c8"
+  "aquanow": {
+    "twitter": "https://x.com/aquanow",
+    "linkedin": "https://www.linkedin.com/company/aquanow/",
+    "crunchbase": "https://www.crunchbase.com/organization/aquanow"
+  },
+  "arch-network": {
+    "crunchbase": "https://www.crunchbase.com/organization/arch-68db"
+  },
+  "arcus": {
+    "twitter": "https://x.com/arcus_xyz",
+    "linkedin": "https://www.linkedin.com/company/arcus-xyz"
+  },
+  "argus-labs": {
+    "twitter": "https://x.com/ArgusLabs_",
+    "linkedin": "https://www.linkedin.com/company/arguslabs/"
+  },
+  "arrakis-finance": {
+    "twitter": "https://x.com/ArrakisFinance"
+  },
+  "artemis": {
+    "linkedin": "https://www.linkedin.com/company/artemis-xyz/",
+    "twitter": "https://x.com/Artemis__xyz",
+    "crunchbase": "https://www.crunchbase.com/organization/artemis-xyz"
+  },
+  "asset-reality": {
+    "linkedin": "https://www.linkedin.com/company/asset-reality",
+    "crunchbase": "https://www.crunchbase.com/organization/asset-reality"
+  },
+  "augustus": {
+    "crunchbase": "https://www.crunchbase.com/organization/augustus-86bf"
+  },
+  "auros": {
+    "twitter": "https://x.com/Auros_global",
+    "linkedin": "https://www.linkedin.com/company/aurosglobal",
+    "crunchbase": "https://www.crunchbase.com/organization/auros-54be"
+  },
+  "ava-labs": {
+    "linkedin": "https://www.linkedin.com/company/avalabsofficial",
+    "twitter": "https://x.com/avalabsofficial",
+    "crunchbase": "https://www.crunchbase.com/organization/ava-labs"
+  },
+  "aws": {
+    "website": "https://aws.amazon.com",
+    "linkedin": "https://www.linkedin.com/company/amazon-web-services",
+    "twitter": "https://x.com/awscloud"
+  },
+  "axiom": {
+    "twitter": "https://x.com/axiom_xyz"
+  },
+  "aza-finance": {
+    "linkedin": "https://www.linkedin.com/company/azafinance",
+    "crunchbase": "https://www.crunchbase.com/organization/aza-finance"
+  },
+  "azra-games": {
+    "linkedin": "https://www.linkedin.com/company/azra-games",
+    "twitter": "https://x.com/AzraGames",
+    "crunchbase": "https://www.crunchbase.com/organization/azra-games"
+  },
+  "aztec": {
+    "linkedin": "https://www.linkedin.com/company/aztec-protocol/",
+    "twitter": "https://x.com/aztecnetwork",
+    "crunchbase": "https://www.crunchbase.com/organization/aztec-protocol"
+  },
+  "b2c2": {
+    "linkedin": "https://www.linkedin.com/company/11062604/",
+    "twitter": "https://x.com/B2C2Group",
+    "crunchbase": "https://www.crunchbase.com/organization/b2c2-ltd"
+  },
+  "bastion": {
+    "linkedin": "https://www.linkedin.com/company/bastionplatforms",
+    "crunchbase": "https://www.crunchbase.com/organization/bastion-0cf6"
+  },
+  "bcb-group": {
+    "linkedin": "https://www.linkedin.com/company/bcbgroup/",
+    "twitter": "https://x.com/BCBcrypto",
+    "crunchbase": "https://www.crunchbase.com/organization/bcb-group"
+  },
+  "beam": {
+    "linkedin": "https://www.linkedin.com/company/beammw",
+    "twitter": "https://x.com/beamprivacy",
+    "crunchbase": "https://www.crunchbase.com/organization/beam-0b5a"
+  },
+  "beincrypto": {
+    "linkedin": "https://www.linkedin.com/company/beincrypto/",
+    "twitter": "https://x.com/beincrypto",
+    "crunchbase": "https://www.crunchbase.com/organization/beincrypto"
+  },
+  "biconomy": {
+    "linkedin": "https://www.linkedin.com/company/biconomy/",
+    "twitter": "https://x.com/biconomy",
+    "crunchbase": "https://www.crunchbase.com/organization/biconomy"
+  },
+  "binance": {
+    "linkedin": "https://www.linkedin.com/company/binance/",
+    "twitter": "https://x.com/_binancejapan",
+    "crunchbase": "https://www.crunchbase.com/organization/binance-japan"
+  },
+  "bison": {
+    "twitter": "https://x.com/bisonapp"
+  },
+  "bit2me": {
+    "twitter": "https://x.com/Bit2Me",
+    "linkedin": "https://linkedin.com/company/bit2me",
+    "crunchbase": "https://www.crunchbase.com/organization/bit2me"
+  },
+  "bitaccess": {
+    "twitter": "https://twitter.com/bitaccess"
+  },
+  "bitbank": {
+    "twitter": "https://twitter.com/bitbank_inc/",
+    "linkedin": "https://www.linkedin.com/company/bitbank-inc-",
+    "crunchbase": "https://www.crunchbase.com/organization/bitbank-inc-"
+  },
+  "bitcoin-suisse": {
+    "twitter": "https://x.com/BitcoinSuisse_",
+    "linkedin": "https://www.linkedin.com/company/bitcoinsuissegroup",
+    "crunchbase": "https://www.crunchbase.com/organization/bitcoin-suisse"
+  },
+  "bitdeer": {
+    "linkedin": "https://www.linkedin.com/company/bitdeer-group/",
+    "crunchbase": "https://www.crunchbase.com/organization/bitdeer"
+  },
+  "bitfinex": {
+    "linkedin": "https://www.linkedin.com/company/bitfinex/",
+    "twitter": "https://x.com/bitfinex",
+    "crunchbase": "https://www.crunchbase.com/organization/bitfinex"
+  },
+  "bitflyer": {
+    "linkedin": "https://www.linkedin.com/company/3963967",
+    "twitter": "https://x.com/bitFlyer",
+    "crunchbase": "https://www.crunchbase.com/organization/bitflyer"
+  },
+  "bitget": {
+    "linkedin": "https://www.linkedin.com/company/bitget-global",
+    "crunchbase": "https://www.crunchbase.com/organization/bitget-com"
+  },
+  "bitgo": {
+    "linkedin": "https://www.linkedin.com/company/bitgo-inc",
+    "twitter": "https://x.com/bitgo",
+    "crunchbase": "https://crunchbase.com/organization/bitgo"
+  },
+  "bitkub": {
+    "linkedin": "https://www.linkedin.com/company/bitkub/",
+    "twitter": "https://x.com/BitkubOfficial",
+    "crunchbase": "https://www.crunchbase.com/organization/bitkub-online"
+  },
+  "bitmama": {
+    "twitter": "https://twitter.com/bitmamaexchange",
+    "linkedin": "https://www.linkedin.com/company/bitmamaexchange/",
+    "crunchbase": "https://www.crunchbase.com/organization/bitmama-a019"
+  },
+  "bitnomial": {
+    "linkedin": "https://www.linkedin.com/company/bitnomial/",
+    "twitter": "https://x.com/bitnomial",
+    "crunchbase": "https://www.crunchbase.com/organization/bitnomial"
+  },
+  "bitnovo": {
+    "twitter": "https://twitter.com/bitnovo",
+    "linkedin": "https://www.linkedin.com/company/bitnovo/",
+    "crunchbase": "https://www.crunchbase.com/organization/bitnovo"
+  },
+  "bitoasis": {
+    "website": "https://bitoasis.net",
+    "twitter": "https://x.com/bitoasis",
+    "linkedin": "https://www.linkedin.com/company/bitoasis-technologies-fze",
+    "crunchbase": "https://www.crunchbase.com/organization/bitoasis"
+  },
+  "bitonic": {
+    "twitter": "https://x.com/bitonic"
+  },
+  "bitpanda": {
+    "linkedin": "https://www.linkedin.com/company/bitpanda",
+    "twitter": "https://x.com/bitpanda",
+    "crunchbase": "https://www.crunchbase.com/organization/bitpanda"
+  },
+  "bitpoint": {
+    "twitter": "https://x.com/bitpointjp",
+    "crunchbase": "https://www.crunchbase.com/organization/bitpoint-japan"
+  },
+  "bitso": {
+    "linkedin": "https://www.linkedin.com/company/bitso-sapi-de-cv",
+    "twitter": "https://x.com/bitso",
+    "crunchbase": "https://www.crunchbase.com/organization/bitso"
+  },
+  "bitvavo": {
+    "linkedin": "https://www.linkedin.com/company/bitvavocom",
+    "twitter": "https://x.com/bitvavocom",
+    "crunchbase": "https://www.crunchbase.com/organization/bitvavo"
+  },
+  "blockchain-com": {
+    "linkedin": "https://www.linkedin.com/company/blockchain",
+    "twitter": "https://x.com/blockchain",
+    "crunchbase": "https://www.crunchbase.com/organization/blockchain-info"
+  },
+  "blockdaemon": {
+    "linkedin": "https://www.linkedin.com/company/blockdaemon",
+    "twitter": "https://x.com/blockdaemonhq",
+    "crunchbase": "https://www.crunchbase.com/organization/blockdaemon"
+  },
+  "blockstream": {
+    "linkedin": "https://www.linkedin.com/company/blockstream",
+    "twitter": "https://x.com/blockstream",
+    "crunchbase": "https://crunchbase.com/organization/blockstream"
+  },
+  "blockworks": {
+    "linkedin": "https://www.linkedin.com/company/the-blockworks-group",
+    "twitter": "https://x.com/blockworks",
+    "crunchbase": "https://www.crunchbase.com/organization/blockworks-group"
+  },
+  "bluefin": {
+    "twitter": "https://twitter.com/bluefinapp",
+    "linkedin": "https://www.linkedin.com/company/bluefinapp/",
+    "crunchbase": "https://www.crunchbase.com/organization/fireflyexchange"
+  },
+  "bob": {
+    "twitter": "https://twitter.com/build_on_bob",
+    "crunchbase": "https://www.crunchbase.com/organization/build-on-bitcoin"
+  },
+  "boost": {
+    "twitter": "https://twitter.com/boost_xyz"
+  },
+  "brale": {
+    "linkedin": "https://www.linkedin.com/company/brale",
+    "twitter": "https://x.com/brale_xyz",
+    "crunchbase": "https://www.crunchbase.com/organization/brale"
+  },
+  "brave": {
+    "linkedin": "https://www.linkedin.com/company/brave-software/",
+    "twitter": "https://x.com/brave",
+    "crunchbase": "https://www.crunchbase.com/organization/brave-software"
+  },
+  "breet": {
+    "twitter": "https://x.com/breetapp",
+    "linkedin": "https://www.linkedin.com/company/inbreetic"
+  },
+  "breeze": {
+    "linkedin": "https://linkedin.com/company/zuz-bitcoin",
+    "twitter": "https://x.com/breez_tech",
+    "crunchbase": "https://www.crunchbase.com/organization/breez"
+  },
+  "bridge": {
+    "linkedin": "https://www.linkedin.com/company/bridge-apis",
+    "twitter": "https://x.com/StableCoin",
+    "crunchbase": "https://www.crunchbase.com/organization/bridge-05d0"
+  },
+  "btse": {
+    "linkedin": "https://www.linkedin.com/company/btsecom/",
+    "twitter": "https://x.com/btse_official",
+    "crunchbase": "https://www.crunchbase.com/organization/btse"
   },
   "bullish": {
     "twitter": "https://twitter.com/Bullish",
     "linkedin": "https://linkedin.com/company/bebullish"
+  },
+  "bvnk": {
+    "linkedin": "https://www.linkedin.com/company/bvnk",
+    "twitter": "https://x.com/BVNKFinance",
+    "crunchbase": "https://www.crunchbase.com/organization/bvnk"
+  },
+  "bybit": {
+    "linkedin": "https://www.linkedin.com/company/bybitexchange",
+    "twitter": "https://x.com/Bybit_Official",
+    "crunchbase": "https://www.crunchbase.com/organization/bybit"
+  },
+  "cashlink": {
+    "linkedin": "https://de.linkedin.com/company/cashlink",
+    "crunchbase": "https://www.crunchbase.com/organization/cashlink"
+  },
+  "centrifuge": {
+    "linkedin": "https://www.linkedin.com/company/centrifugehq/",
+    "twitter": "https://x.com/centrifuge",
+    "crunchbase": "https://www.crunchbase.com/organization/centrifuge"
+  },
+  "certik": {
+    "linkedin": "https://www.linkedin.com/company/certik",
+    "twitter": "https://x.com/CertiKTech",
+    "crunchbase": "https://www.crunchbase.com/organization/certik"
+  },
+  "certora": {
+    "linkedin": "https://www.linkedin.com/company/certora",
+    "crunchbase": "https://www.crunchbase.com/organization/certora"
+  },
+  "cex-io": {
+    "linkedin": "https://www.linkedin.com/company/cex-io",
+    "twitter": "https://x.com/cex_io",
+    "crunchbase": "https://www.crunchbase.com/organization/cex-io"
   },
   "chainalysis": {
     "linkedin": "https://www.linkedin.com/company/chainalysis",
     "twitter": "https://x.com/chainalysis",
     "crunchbase": "https://crunchbase.com/organization/chainalysis"
   },
+  "chaincode-labs": {
+    "linkedin": "https://www.linkedin.com/company/chaincode-labs/",
+    "twitter": "https://x.com/chaincodelabs",
+    "crunchbase": "https://www.crunchbase.com/organization/chaincode"
+  },
+  "chaingpt": {
+    "crunchbase": "https://www.crunchbase.com/organization/chaingpt"
+  },
   "chainlink-labs": {
     "linkedin": "https://www.linkedin.com/company/chainlink-labs",
     "twitter": "https://x.com/chainlinklabs",
     "crunchbase": "https://crunchbase.com/organization/chainlink-labs"
+  },
+  "chainstack": {
+    "linkedin": "https://www.linkedin.com/company/chainstack/",
+    "twitter": "https://x.com/ChainstackHQ",
+    "crunchbase": "https://www.crunchbase.com/organization/chainstack"
+  },
+  "change": {
+    "twitter": "https://twitter.com/changefinance",
+    "linkedin": "https://www.linkedin.com/company/changeinvest/",
+    "crunchbase": "https://www.crunchbase.com/organization/change-finance"
   },
   "circle": {
     "linkedin": "https://www.linkedin.com/company/circle-internet-financial",
     "twitter": "https://x.com/circle",
     "crunchbase": "https://crunchbase.com/organization/circle-2"
   },
+  "ckba": {
+    "website": "https://www.ckba.build",
+    "twitter": "https://x.com/ckba_build",
+    "linkedin": "https://www.linkedin.com/company/common-knowledge-base-association"
+  },
+  "cleanspark": {
+    "linkedin": "https://www.linkedin.com/company/42359322",
+    "twitter": "https://x.com/CleanSpark_Inc",
+    "crunchbase": "https://www.crunchbase.com/organization/stratean"
+  },
+  "codex": {
+    "linkedin": "https://www.linkedin.com/company/codex-pbc",
+    "crunchbase": "https://www.crunchbase.com/organization/codex-e6a9"
+  },
   "coinbase": {
     "linkedin": "https://www.linkedin.com/company/coinbase",
     "twitter": "https://x.com/coinbase",
     "crunchbase": "https://crunchbase.com/organization/coinbase"
+  },
+  "coincash": {
+    "linkedin": "https://www.linkedin.com/company/coincash",
+    "twitter": "https://twitter.com/CoinCashEU",
+    "crunchbase": "https://www.crunchbase.com/organization/coincash-payments-ltd"
+  },
+  "coincorner": {
+    "twitter": "https://x.com/CoinCorner",
+    "linkedin": "https://www.linkedin.com/company/coincorner"
+  },
+  "coindcx": {
+    "linkedin": "https://www.linkedin.com/company/coindcx",
+    "twitter": "https://x.com/coindcx",
+    "crunchbase": "https://www.crunchbase.com/organization/coindcx"
+  },
+  "coindesk": {
+    "linkedin": "https://www.linkedin.com/company/coindesk",
+    "twitter": "https://x.com/CoinDesk",
+    "crunchbase": "https://www.crunchbase.com/organization/coindesk"
+  },
+  "coinext": {
+    "twitter": "https://x.com/Coinext_oficial",
+    "linkedin": "https://www.linkedin.com/company/coinext/",
+    "crunchbase": "https://www.crunchbase.com/organization/coinext"
+  },
+  "coinfinity": {
+    "twitter": "https://x.com/coinfinity",
+    "linkedin": "https://linkedin.com/company/coinfinity/"
+  },
+  "coinflow": {
+    "linkedin": "https://www.linkedin.com/company/coinflow-labs",
+    "crunchbase": "https://www.crunchbase.com/organization/coinflow-labs"
+  },
+  "coingecko": {
+    "linkedin": "https://www.linkedin.com/company/coingecko",
+    "twitter": "https://x.com/coingecko",
+    "crunchbase": "https://www.crunchbase.com/organization/coingecko"
+  },
+  "coinhako": {
+    "linkedin": "https://www.linkedin.com/company/3661897",
+    "twitter": "https://x.com/coinhako",
+    "crunchbase": "https://www.crunchbase.com/organization/coinhako"
+  },
+  "coinjar": {
+    "linkedin": "https://www.linkedin.com/company/coinjar",
+    "twitter": "https://x.com/GetCoinJar",
+    "crunchbase": "https://www.crunchbase.com/organization/coinjar"
+  },
+  "coinlist": {
+    "linkedin": "https://www.linkedin.com/company/11170966/",
+    "twitter": "https://x.com/coinlist",
+    "crunchbase": "https://www.crunchbase.com/organization/coinlist"
+  },
+  "coinme": {
+    "linkedin": "https://www.linkedin.com/company/coinme",
+    "twitter": "https://x.com/Coinme",
+    "crunchbase": "https://www.crunchbase.com/organization/coinme"
+  },
+  "coinmotion": {
+    "linkedin": "https://www.linkedin.com/company/coinmotion/"
+  },
+  "coinshares": {
+    "linkedin": "https://www.linkedin.com/company/coinshares",
+    "twitter": "https://x.com/coinsharesco",
+    "crunchbase": "https://www.crunchbase.com/organization/coinshares"
+  },
+  "coinsph": {
+    "linkedin": "https://www.linkedin.com/company/coins-ph",
+    "twitter": "https://x.com/coinsph",
+    "crunchbase": "https://www.crunchbase.com/organization/coins-ph"
+  },
+  "coinstore": {
+    "linkedin": "https://www.linkedin.com/company/coinstore",
+    "twitter": "https://x.com/coinstore_en",
+    "crunchbase": "https://www.crunchbase.com/organization/coinstore"
+  },
+  "coinswitch": {
+    "linkedin": "https://www.linkedin.com/company/coinswitch/",
+    "twitter": "https://x.com/coinswitch",
+    "crunchbase": "https://www.crunchbase.com/organization/coinswitch"
+  },
+  "cointelegraph": {
+    "linkedin": "https://www.linkedin.com/company/cointelegraph",
+    "twitter": "https://x.com/cointelegraph",
+    "crunchbase": "https://www.crunchbase.com/organization/cointelegraph"
+  },
+  "complyadvantage": {
+    "linkedin": "https://www.linkedin.com/company/complyadvantage",
+    "twitter": "https://x.com/complyadvantage",
+    "crunchbase": "https://www.crunchbase.com/organization/comply-advantage"
+  },
+  "conduit": {
+    "linkedin": "https://www.linkedin.com/company/conduitxyz",
+    "twitter": "https://x.com/conduitxyz",
+    "crunchbase": "https://www.crunchbase.com/organization/conduit-169e"
   },
   "consensys": {
     "linkedin": "https://www.linkedin.com/company/consensys-diligence",
     "twitter": "https://x.com/consensys",
     "crunchbase": "https://www.crunchbase.com/organization/consensys-academy"
   },
+  "consensys-metamask-linea": {
+    "linkedin": "https://www.linkedin.com/company/consensys-software-inc",
+    "twitter": "https://x.com/consensys",
+    "crunchbase": "https://www.crunchbase.com/organization/consensus-systems"
+  },
+  "copper-co": {
+    "linkedin": "https://www.linkedin.com/company/copperco",
+    "twitter": "https://x.com/CopperHQ",
+    "crunchbase": "https://www.crunchbase.com/organization/copper-05c5"
+  },
+  "cosmos": {
+    "twitter": "https://x.com/cosmos_hq",
+    "crunchbase": "https://www.crunchbase.com/organization/cosmos-network"
+  },
+  "courtyard": {
+    "linkedin": "https://www.linkedin.com/company/courtyard-io",
+    "crunchbase": "https://www.crunchbase.com/organization/courtyard"
+  },
+  "cryptio": {
+    "linkedin": "https://www.linkedin.com/company/cryptio",
+    "twitter": "https://x.com/cryptio_co",
+    "crunchbase": "https://www.crunchbase.com/organization/cryptio"
+  },
+  "crypto": {
+    "linkedin": "https://www.linkedin.com/company/cryptocom",
+    "twitter": "https://x.com/cryptocom",
+    "crunchbase": "https://www.crunchbase.com/organization/crypto-com"
+  },
   "crypto-com": {
     "linkedin": "https://www.linkedin.com/company/cryptocom",
     "twitter": "https://x.com/cryptocom",
     "crunchbase": "https://www.crunchbase.com/organization/crypto-com"
+  },
+  "crystal-intelligence": {
+    "linkedin": "https://www.linkedin.com/company/crystalintelligence",
+    "twitter": "https://x.com/crystalplatform",
+    "crunchbase": "https://www.crunchbase.com/organization/crystal-5c46"
+  },
+  "dakota": {
+    "linkedin": "https://www.linkedin.com/company/dakotahq/",
+    "twitter": "https://x.com/dakota_xyz",
+    "crunchbase": "https://www.crunchbase.com/organization/dakota-ridge"
+  },
+  "dapper-labs": {
+    "linkedin": "https://www.linkedin.com/company/dapper-labs",
+    "twitter": "https://x.com/dapperlabs",
+    "crunchbase": "https://www.crunchbase.com/organization/dapper-labs"
   },
   "dcg": {
     "linkedin": "https://www.linkedin.com/company/digital-currency-group",
     "twitter": "https://x.com/dcgco",
     "crunchbase": "https://crunchbase.com/organization/digital-currency-group"
   },
+  "deblock": {
+    "linkedin": "https://www.linkedin.com/company/deblock/",
+    "twitter": "https://twitter.com/DeblockApp"
+  },
+  "delphi-digital": {
+    "linkedin": "https://www.linkedin.com/company/delphi-digital",
+    "twitter": "https://x.com/Delphi_Digital",
+    "crunchbase": "https://www.crunchbase.com/organization/delphi-digital"
+  },
+  "dfns": {
+    "website": "https://dfns.co",
+    "twitter": "https://x.com/dfnsHQ",
+    "linkedin": "https://www.linkedin.com/company/dfnshq/",
+    "crunchbase": "https://www.crunchbase.com/organization/xkey"
+  },
+  "dharma-labs": {
+    "linkedin": "https://www.linkedin.com/company/dharma-protocol/",
+    "twitter": "https://x.com/Dharma_HQ",
+    "crunchbase": "https://www.crunchbase.com/organization/dharma-labs"
+  },
+  "dialectic": {
+    "twitter": "https://twitter.com/Dialectic_Group"
+  },
+  "digital-asset": {
+    "linkedin": "https://www.linkedin.com/company/digital-asset-holdings-llc",
+    "crunchbase": "https://www.crunchbase.com/organization/digital-asset-2"
+  },
+  "digital-currency-group": {
+    "linkedin": "https://www.linkedin.com/company/digital-currency-group",
+    "twitter": "https://x.com/DCGco",
+    "crunchbase": "https://www.crunchbase.com/organization/digital-currency-group"
+  },
+  "double-jump-tokyo": {
+    "twitter": "https://x.com/doublejumptokyo",
+    "linkedin": "https://www.linkedin.com/company/doublejump-tokyo",
+    "crunchbase": "https://www.crunchbase.com/organization/doublejump-tokyo"
+  },
   "doublezero": {
     "linkedin": "https://www.linkedin.com/company/doublezerofoundation",
     "crunchbase": "https://crunchbase.com/organization/doublezero"
+  },
+  "drw": {
+    "linkedin": "https://www.linkedin.com/company/drw/",
+    "twitter": "https://x.com/DRWTrading",
+    "crunchbase": "https://www.crunchbase.com/organization/drw-trading-group"
+  },
+  "dscvr": {
+    "linkedin": "https://www.linkedin.com/company/dscvrone",
+    "twitter": "https://x.com/dscvr1",
+    "crunchbase": "https://www.crunchbase.com/organization/dscvr"
+  },
+  "dunamu": {
+    "linkedin": "https://linkedin.com/company/dunamu",
+    "crunchbase": "https://www.crunchbase.com/organization/dunamu"
+  },
+  "dune": {
+    "linkedin": "https://www.linkedin.com/company/dune-analytics",
+    "twitter": "https://x.com/Dune",
+    "crunchbase": "https://www.crunchbase.com/organization/dune-4e62"
+  },
+  "dv-trading": {
+    "linkedin": "https://www.linkedin.com/company/dvchain",
+    "twitter": "https://x.com/dv_chain",
+    "crunchbase": "https://www.crunchbase.com/organization/dv-chain"
+  },
+  "dydx": {
+    "linkedin": "https://www.linkedin.com/company/dydx",
+    "twitter": "https://x.com/dydx",
+    "crunchbase": "https://www.crunchbase.com/organization/dydx-trading-inc"
+  },
+  "eco-protocol": {
+    "linkedin": "https://www.linkedin.com/company/ecoproto/",
+    "twitter": "https://x.com/eco",
+    "crunchbase": "https://www.crunchbase.com/organization/eco-66cd"
+  },
+  "ellipsis-labs": {
+    "linkedin": "https://www.linkedin.com/company/ellipsis-labs",
+    "twitter": "https://x.com/ellipsis_labs",
+    "crunchbase": "https://www.crunchbase.com/organization/ellipsis-labs"
+  },
+  "elliptic": {
+    "linkedin": "https://www.linkedin.com/company/ellipticco",
+    "twitter": "https://x.com/elliptic",
+    "crunchbase": "https://www.crunchbase.com/organization/elliptic"
+  },
+  "espresso-systems": {
+    "linkedin": "https://www.linkedin.com/company/espresso-sys",
+    "twitter": "https://x.com/EspressoSys",
+    "crunchbase": "https://crunchbase.com/organization/espresso-systems"
+  },
+  "ethena": {
+    "linkedin": "https://www.linkedin.com/company/ethena-labs",
+    "crunchbase": "https://www.crunchbase.com/organization/ethena-b5a5"
   },
   "ethena-labs": {
     "linkedin": "https://www.linkedin.com/company/ethena-labs",
     "twitter": "https://x.com/ethena_labs",
     "crunchbase": "https://crunchbase.com/organization/ethena-b5a5"
   },
+  "ethereum-foundation": {
+    "linkedin": "https://www.linkedin.com/company/ethereum/",
+    "twitter": "https://x.com/ethereum",
+    "crunchbase": "https://www.crunchbase.com/organization/ethereum"
+  },
+  "etherscan": {
+    "linkedin": "https://www.linkedin.com/company/etherscan",
+    "twitter": "https://x.com/etherscan",
+    "crunchbase": "https://www.crunchbase.com/organization/etherscan"
+  },
+  "ethgas": {
+    "twitter": "https://x.com/ETHGASofficial",
+    "crunchbase": "https://www.crunchbase.com/organization/ethgas"
+  },
+  "etoro": {
+    "linkedin": "https://www.linkedin.com/company/etoro/",
+    "twitter": "https://x.com/eToro",
+    "crunchbase": "https://www.crunchbase.com/organization/etoro-usa"
+  },
   "falconx": {
     "linkedin": "https://www.linkedin.com/company/18758988",
     "twitter": "https://x.com/falconxnetwork",
     "crunchbase": "https://crunchbase.com/organization/falconx"
   },
+  "fasset": {
+    "linkedin": "https://www.linkedin.com/company/fassethq",
+    "crunchbase": "https://www.crunchbase.com/organization/fasset"
+  },
+  "figment": {
+    "linkedin": "https://www.linkedin.com/company/figment-io",
+    "twitter": "https://x.com/Figment_io",
+    "crunchbase": "https://www.crunchbase.com/organization/figment-networks"
+  },
+  "figure": {
+    "linkedin": "https://www.linkedin.com/company/figuretechnologies",
+    "twitter": "https://x.com/figure",
+    "crunchbase": "https://www.crunchbase.com/organization/figure-66e9"
+  },
   "filecoin-foundation": {
     "linkedin": "https://www.linkedin.com/company/filecoin-foundation",
     "crunchbase": "https://crunchbase.com/organization/filecoin-foundation"
+  },
+  "finoa": {
+    "linkedin": "https://www.linkedin.com/company/finoa-io/",
+    "twitter": "https://x.com/Finoa_io",
+    "crunchbase": "https://www.crunchbase.com/organization/finoa"
+  },
+  "finst": {
+    "twitter": "https://twitter.com/finst_official",
+    "linkedin": "https://www.linkedin.com/company/finst-official",
+    "crunchbase": "https://www.crunchbase.com/organization/finst"
   },
   "fireblocks": {
     "linkedin": "https://www.linkedin.com/company/fireblocks",
     "twitter": "https://x.com/fireblockshq",
     "crunchbase": "https://crunchbase.com/organization/fireblocks"
   },
+  "flitpay": {
+    "twitter": "https://twitter.com/flitpayofficial",
+    "linkedin": "https://www.linkedin.com/company/flitpay",
+    "crunchbase": "https://www.crunchbase.com/organization/flitpay"
+  },
   "flow-traders": {
     "linkedin": "https://www.linkedin.com/company/flow-traders",
     "twitter": "https://x.com/flowtraders",
     "crunchbase": "https://crunchbase.com/organization/flow-traders"
+  },
+  "flowdesk": {
+    "linkedin": "https://www.linkedin.com/company/flowdesk-france",
+    "twitter": "https://x.com/flowdesk_co",
+    "crunchbase": "https://www.crunchbase.com/organization/flowdesk"
+  },
+  "fomo-labs": {
+    "linkedin": "https://www.linkedin.com/company/tryfomo/",
+    "twitter": "https://x.com/tryfomo",
+    "crunchbase": "https://www.crunchbase.com/organization/fomo-ac27"
+  },
+  "fomo-pay": {
+    "linkedin": "https://www.linkedin.com/company/fomo-pay",
+    "twitter": "https://twitter.com/FOMOPayOfficial",
+    "crunchbase": "https://www.crunchbase.com/organization/fomo-pay"
+  },
+  "fonbnk": {
+    "linkedin": "https://www.linkedin.com/company/fonbnk-inc/",
+    "twitter": "https://x.com/fonbnk1",
+    "crunchbase": "https://www.crunchbase.com/organization/fonbnk"
   },
   "foundry": {
     "linkedin": "https://www.linkedin.com/company/foundrydigital",
     "twitter": "https://x.com/foundryservices",
     "crunchbase": "https://crunchbase.com/organization/foundry-digital-070f"
   },
+  "foxbit": {
+    "linkedin": "https://www.linkedin.com/company/foxbit/",
+    "twitter": "https://x.com/foxbit",
+    "crunchbase": "https://www.crunchbase.com/organization/foxbit"
+  },
+  "fuze": {
+    "linkedin": "https://www.linkedin.com/company/fuzehq",
+    "twitter": "https://x.com/fuzefinance"
+  },
+  "galaxy-digital": {
+    "linkedin": "https://www.linkedin.com/company/galaxyhq",
+    "twitter": "https://x.com/galaxydigitalhq",
+    "crunchbase": "https://www.crunchbase.com/organization/galaxy-digital-lp"
+  },
+  "gelato": {
+    "linkedin": "https://www.linkedin.com/company/gelato-eth/",
+    "twitter": "https://x.com/gelatonetwork",
+    "crunchbase": "https://www.crunchbase.com/organization/gelato-network"
+  },
+  "gelato-network": {
+    "linkedin": "https://www.linkedin.com/company/gelato-eth",
+    "twitter": "https://x.com/gelatonetwork",
+    "crunchbase": "https://crunchbase.com/organization/gelato-network"
+  },
+  "gemini": {
+    "linkedin": "https://www.linkedin.com/company/geminitrust",
+    "twitter": "https://x.com/gemini",
+    "crunchbase": "https://www.crunchbase.com/organization/gemini-99b2"
+  },
+  "genies": {
+    "linkedin": "https://www.linkedin.com/company/genies-inc/",
+    "twitter": "https://x.com/genies",
+    "crunchbase": "https://www.crunchbase.com/organization/blend-systems"
+  },
+  "gensyn": {
+    "linkedin": "https://www.linkedin.com/company/gensynai",
+    "twitter": "https://x.com/gensynai",
+    "crunchbase": "https://crunchbase.com/organization/gensyn"
+  },
+  "ginco": {
+    "twitter": "https://x.com/ginco_inc",
+    "linkedin": "https://www.linkedin.com/company/ginco-web3",
+    "crunchbase": "https://www.crunchbase.com/organization/ginco-e94c"
+  },
+  "goldsky": {
+    "linkedin": "https://www.linkedin.com/company/goldsky-io/",
+    "twitter": "https://x.com/goldskyio",
+    "crunchbase": "https://www.crunchbase.com/organization/goldsky"
+  },
   "grayscale": {
     "linkedin": "https://www.linkedin.com/company/grayscale-investments",
     "twitter": "https://x.com/grayscaleinvest",
     "crunchbase": "https://crunchbase.com/organization/grayscale-bitcoin-trust"
   },
+  "groma": {
+    "linkedin": "https://www.linkedin.com/company/gromabiz/",
+    "twitter": "https://x.com/GromaCorp",
+    "crunchbase": "https://www.crunchbase.com/organization/groma-1cd8"
+  },
+  "grvt": {
+    "linkedin": "https://www.linkedin.com/company/89825345",
+    "twitter": "https://x.com/grvt_io",
+    "crunchbase": "https://www.crunchbase.com/organization/grvt"
+  },
   "halliday": {
     "linkedin": "https://www.linkedin.com/company/halliday",
     "twitter": "https://x.com/HallidayHQ",
     "crunchbase": "https://crunchbase.com/organization/halliday"
+  },
+  "harmony": {
+    "linkedin": "https://www.linkedin.com/company/harmony-one/",
+    "twitter": "https://x.com/harmonyprotocol",
+    "crunchbase": "https://www.crunchbase.com/organization/harmony-9000"
+  },
+  "hashkey-group": {
+    "linkedin": "https://www.linkedin.com/company/hashkey-digital-asset-group",
+    "twitter": "https://x.com/HashKeyGroup",
+    "crunchbase": "https://www.crunchbase.com/organization/hashkey-group-1c71"
+  },
+  "hashport": {
+    "linkedin": "https://www.linkedin.com/company/hashport/",
+    "twitter": "https://x.com/hashport_io",
+    "crunchbase": "https://www.crunchbase.com/organization/hashport"
+  },
+  "hata": {
+    "twitter": "https://x.com/hataglobal/",
+    "linkedin": "https://www.linkedin.com/company/hataglobal/",
+    "crunchbase": "https://www.crunchbase.com/organization/hata-9973"
+  },
+  "hex-trust": {
+    "linkedin": "https://www.linkedin.com/company/13752894",
+    "twitter": "https://x.com/Hex_Trust",
+    "crunchbase": "https://www.crunchbase.com/organization/hex-trust"
+  },
+  "hifi": {
+    "website": "https://www.hifi.com/",
+    "twitter": "https://x.com/hifiHQ",
+    "linkedin": "https://www.linkedin.com/company/hifi-bridge",
+    "crunchbase": "https://www.crunchbase.com/organization/hifi-bridge"
+  },
+  "hologram": {
+    "linkedin": "https://www.linkedin.com/company/hologramlabs",
+    "twitter": "https://x.com/hologramlabs",
+    "crunchbase": "https://www.crunchbase.com/organization/hologram-xyz"
+  },
+  "honeycoin": {
+    "twitter": "https://twitter.com/honeycoinapp",
+    "linkedin": "https://linkedin.com/company/honeycoin"
+  },
+  "horizen-labs": {
+    "linkedin": "https://www.linkedin.com/company/horizenlabs/",
+    "twitter": "https://x.com/horizenlabs",
+    "crunchbase": "https://www.crunchbase.com/organization/horizen-labs"
+  },
+  "hut-8": {
+    "linkedin": "https://www.linkedin.com/company/hut8corp",
+    "crunchbase": "https://www.crunchbase.com/organization/hut-8"
+  },
+  "hype": {
+    "linkedin": "https://www.linkedin.com/company/hype-partners/",
+    "twitter": "https://x.com/hypepartners"
+  },
+  "immunefi": {
+    "linkedin": "https://www.linkedin.com/company/immunefi",
+    "twitter": "https://x.com/immunefi",
+    "crunchbase": "https://crunchbase.com/organization/immunefi"
+  },
+  "immutable": {
+    "linkedin": "https://www.linkedin.com/company/immutable-1",
+    "twitter": "https://x.com/immutable",
+    "crunchbase": "https://www.crunchbase.com/organization/immutable-systems"
+  },
+  "impossible-cloud": {
+    "linkedin": "https://www.linkedin.com/company/impossiblecloud",
+    "crunchbase": "https://www.crunchbase.com/organization/impossible-cloud"
+  },
+  "impossible-finance": {
+    "linkedin": "https://www.linkedin.com/company/impossible-finance",
+    "twitter": "https://x.com/ImpossibleFi",
+    "crunchbase": "https://www.crunchbase.com/organization/impossible-finance"
+  },
+  "infosys": {
+    "website": "https://infosys.com",
+    "linkedin": "https://www.linkedin.com/company/infosys",
+    "twitter": "https://x.com/Infosys"
+  },
+  "infstones": {
+    "linkedin": "https://www.linkedin.com/company/infstones",
+    "twitter": "https://x.com/infstones",
+    "crunchbase": "https://www.crunchbase.com/organization/infinity-stones"
+  },
+  "injective": {
+    "linkedin": "https://www.linkedin.com/company/injective-protocol",
+    "twitter": "https://x.com/Injective_",
+    "crunchbase": "https://www.crunchbase.com/organization/injective-protocol"
+  },
+  "injective-labs": {
+    "twitter": "https://twitter.com/injectivelabs",
+    "linkedin": "https://www.linkedin.com/company/injectivelabs"
+  },
+  "institute-of-free-technology": {
+    "linkedin": "https://www.linkedin.com/company/institute-of-free-technologies/",
+    "twitter": "https://twitter.com/InstituteFT"
+  },
+  "intellecteu": {
+    "twitter": "https://twitter.com/intellecteu",
+    "linkedin": "https://www.linkedin.com/company/intellecteu",
+    "crunchbase": "https://www.crunchbase.com/organization/intellecteu"
+  },
+  "interchain-foundation": {
+    "linkedin": "https://www.linkedin.com/company/interchain-foundation/",
+    "twitter": "https://x.com/interchain_io",
+    "crunchbase": "https://www.crunchbase.com/organization/interchain-foundation"
   },
   "jito-labs": {
     "linkedin": "https://www.linkedin.com/company/jito-labs",
@@ -125,35 +986,271 @@
     "twitter": "https://x.com/jump_",
     "crunchbase": "https://www.crunchbase.com/organization/jump-crypto"
   },
+  "kappa-lab": {
+    "twitter": "https://x.com/KappaLab_io",
+    "linkedin": "https://www.linkedin.com/company/kappalab"
+  },
+  "kast": {
+    "linkedin": "https://www.linkedin.com/company/kastxyz",
+    "twitter": "https://x.com/KASTxyz",
+    "crunchbase": "https://www.crunchbase.com/organization/kast-finance"
+  },
+  "keyrock": {
+    "linkedin": "https://www.linkedin.com/company/keyrock/",
+    "crunchbase": "https://www.crunchbase.com/organization/keyrock"
+  },
   "kiln": {
     "linkedin": "https://www.linkedin.com/company/kiln-fi",
     "twitter": "https://x.com/kiln_finance",
     "crunchbase": "https://crunchbase.com/organization/kiln-60d9"
+  },
+  "koinx": {
+    "twitter": "https://x.com/getkoinx",
+    "linkedin": "https://www.linkedin.com/company/getkoinx"
   },
   "kraken": {
     "linkedin": "https://www.linkedin.com/company/kraken-exchange",
     "twitter": "https://x.com/krakenfx",
     "crunchbase": "https://crunchbase.com/organization/kraken"
   },
+  "ledger": {
+    "linkedin": "https://www.linkedin.com/company/ledgerhq",
+    "twitter": "https://x.com/Ledger",
+    "crunchbase": "https://www.crunchbase.com/organization/ledger-2"
+  },
+  "legend": {
+    "twitter": "https://x.com/legendapp",
+    "linkedin": "https://www.linkedin.com/company/legend-labs/",
+    "crunchbase": "https://www.crunchbase.com/organization/legend-labs-1273"
+  },
+  "lemon": {
+    "twitter": "https://twitter.com/lemonapp_ar",
+    "linkedin": "https://www.linkedin.com/company/lemonlat",
+    "crunchbase": "https://www.crunchbase.com/organization/lemon-cash"
+  },
+  "lens-protocol": {
+    "linkedin": "https://www.linkedin.com/company/avaraxyz",
+    "twitter": "https://x.com/LC",
+    "crunchbase": "https://www.crunchbase.com/organization/lens-protocol"
+  },
+  "lightspark": {
+    "linkedin": "https://www.linkedin.com/company/lightspark-group/",
+    "twitter": "https://x.com/lightspark",
+    "crunchbase": "https://www.crunchbase.com/organization/lightspark"
+  },
+  "liminal-custody": {
+    "linkedin": "https://www.linkedin.com/company/liminalcustody/",
+    "twitter": "https://twitter.com/liminalcustody",
+    "crunchbase": "https://www.crunchbase.com/organization/liminal-d5a3"
+  },
+  "linen-app": {
+    "linkedin": "https://www.linkedin.com/company/getlinenapp",
+    "crunchbase": "https://www.crunchbase.com/organization/bloqboard"
+  },
+  "liquity": {
+    "linkedin": "https://www.linkedin.com/company/49076754",
+    "twitter": "https://x.com/LiquityProtocol",
+    "crunchbase": "https://www.crunchbase.com/organization/liquity-1d3e"
+  },
+  "lisk": {
+    "twitter": "https://x.com/Lisk",
+    "linkedin": "https://www.linkedin.com/company/lisk",
+    "crunchbase": "https://www.crunchbase.com/organization/lisk"
+  },
+  "logos": {
+    "linkedin": "https://www.linkedin.com/company/logoscirclelondon",
+    "twitter": "https://x.com/Logos_network",
+    "crunchbase": "https://www.crunchbase.com/organization/logos-3139"
+  },
+  "loopscale": {
+    "linkedin": "https://www.linkedin.com/company/loopscale",
+    "crunchbase": "https://www.crunchbase.com/organization/loopscale"
+  },
+  "luno": {
+    "linkedin": "https://www.linkedin.com/company/lunomoney/",
+    "twitter": "https://x.com/lunomoney",
+    "crunchbase": "https://www.crunchbase.com/organization/lunomoney"
+  },
+  "m0": {
+    "linkedin": "https://www.linkedin.com/company/m-zero-labs",
+    "twitter": "https://x.com/m0labs",
+    "crunchbase": "https://crunchbase.com/organization/m-0-labs"
+  },
+  "magic-eden": {
+    "linkedin": "https://www.linkedin.com/company/magic-eden",
+    "twitter": "https://x.com/MagicEden",
+    "crunchbase": "https://www.crunchbase.com/organization/magic-eden"
+  },
+  "makina": {
+    "twitter": "https://x.com/makinafi"
+  },
+  "mantle": {
+    "linkedin": "https://www.linkedin.com/company/0xmantle",
+    "twitter": "https://x.com/0xMantle",
+    "crunchbase": "https://www.crunchbase.com/organization/mantle-network"
+  },
+  "mantra": {
+    "linkedin": "https://www.linkedin.com/company/mantraomniverse",
+    "crunchbase": "https://www.crunchbase.com/organization/mantra-40bc"
+  },
+  "marketnode": {
+    "linkedin": "https://www.linkedin.com/company/marketnode",
+    "crunchbase": "https://www.crunchbase.com/organization/marketnode"
+  },
   "matter-labs": {
     "linkedin": "https://www.linkedin.com/company/thematter",
     "twitter": "https://x.com/the_matter_labs",
     "crunchbase": "https://crunchbase.com/organization/matter-labs"
+  },
+  "merge": {
+    "linkedin": "https://www.linkedin.com/company/mergemoney/",
+    "crunchbase": "https://www.crunchbase.com/organization/merge-d8fd"
+  },
+  "merkle-science": {
+    "linkedin": "https://www.linkedin.com/company/merklescience",
+    "twitter": "https://x.com/merklescience",
+    "crunchbase": "https://www.crunchbase.com/organization/merkle-science"
+  },
+  "messari": {
+    "linkedin": "https://www.linkedin.com/company/messari",
+    "twitter": "https://x.com/messaricrypto",
+    "crunchbase": "https://www.crunchbase.com/organization/messari"
+  },
+  "midchains": {
+    "linkedin": "https://www.linkedin.com/company/midchains/",
+    "twitter": "https://x.com/MidChains_"
+  },
+  "milo": {
+    "twitter": "https://x.com/MiloCredit",
+    "crunchbase": "https://www.crunchbase.com/organization/milo-credit"
+  },
+  "moon": {
+    "website": "https://paywithmoon.com/"
+  },
+  "moonpay": {
+    "linkedin": "https://www.linkedin.com/company/moonpay",
+    "twitter": "https://x.com/moonpay",
+    "crunchbase": "https://www.crunchbase.com/organization/moonpay"
+  },
+  "morph": {
+    "linkedin": "https://www.linkedin.com/company/morphl2/",
+    "twitter": "https://x.com/MorphL2",
+    "crunchbase": "https://www.crunchbase.com/organization/morph-0827"
   },
   "morpho": {
     "linkedin": "https://www.linkedin.com/company/morpho-labs",
     "twitter": "https://x.com/morpholabs",
     "crunchbase": "https://crunchbase.com/organization/morpho-labs"
   },
+  "mt-pelerin": {
+    "linkedin": "https://www.linkedin.com/company/mt-pelerin/",
+    "twitter": "https://x.com/mtpelerin",
+    "crunchbase": "https://www.crunchbase.com/organization/mt-pelerin"
+  },
+  "mudrex": {
+    "linkedin": "https://www.linkedin.com/company/mudrex",
+    "twitter": "https://x.com/officialmudrex",
+    "crunchbase": "https://www.crunchbase.com/organization/mudrex"
+  },
+  "mural": {
+    "linkedin": "https://www.linkedin.com/company/mural-xyz",
+    "twitter": "https://x.com/mural_xyz",
+    "crunchbase": "https://crunchbase.com/organization/mural-2ee9"
+  },
+  "mycrypto": {
+    "linkedin": "https://www.linkedin.com/company/mycrypto/",
+    "twitter": "https://x.com/mycrypto",
+    "crunchbase": "https://www.crunchbase.com/organization/mycrypto"
+  },
   "mysten-labs": {
     "linkedin": "https://www.linkedin.com/company/mysten-labs",
     "twitter": "https://x.com/mysten_labs",
     "crunchbase": "https://crunchbase.com/organization/mysten-labs"
   },
+  "n1": {
+    "twitter": "https://x.com/N1Chain"
+  },
+  "n3xt": {
+    "linkedin": "https://www.linkedin.com/company/n3xtio/",
+    "crunchbase": "https://www.crunchbase.com/organization/n3xt-5efa"
+  },
+  "nansen": {
+    "linkedin": "https://www.linkedin.com/company/nansen/",
+    "twitter": "https://x.com/nansen_ai",
+    "crunchbase": "https://www.crunchbase.com/organization/nansen-1c5a"
+  },
+  "nbx": {
+    "twitter": "https://twitter.com/nbxcom"
+  },
+  "ndax": {
+    "linkedin": "https://www.linkedin.com/company/13320836/",
+    "twitter": "https://x.com/ndaxio",
+    "crunchbase": "https://www.crunchbase.com/organization/ndax"
+  },
+  "nestcoin": {
+    "linkedin": "https://www.linkedin.com/company/nestcoin/",
+    "twitter": "https://x.com/nestcoin",
+    "crunchbase": "https://www.crunchbase.com/organization/nestcoin"
+  },
+  "netcoins": {
+    "twitter": "https://twitter.com/Netcoins"
+  },
+  "nethermind": {
+    "linkedin": "https://www.linkedin.com/company/18421489/",
+    "crunchbase": "https://www.crunchbase.com/organization/nethermind"
+  },
+  "nexus": {
+    "linkedin": "https://www.linkedin.com/company/nexus/",
+    "twitter": "https://x.com/nexuslabs",
+    "crunchbase": "https://www.crunchbase.com/organization/nexus-laboratories"
+  },
+  "nibiru": {
+    "linkedin": "https://www.linkedin.com/company/nibiruchain",
+    "twitter": "https://x.com/NibiruChain",
+    "crunchbase": "https://www.crunchbase.com/organization/nibiru"
+  },
+  "nil-foundation": {
+    "linkedin": "https://www.linkedin.com/company/nil-foundation",
+    "twitter": "https://x.com/nil_foundation",
+    "crunchbase": "https://www.crunchbase.com/organization/nil-foundation"
+  },
+  "nimbus": {
+    "twitter": "https://x.com/ethnimbus"
+  },
+  "noble": {
+    "linkedin": "https://www.linkedin.com/company/noblexyz",
+    "twitter": "https://x.com/noble_xyz",
+    "crunchbase": "https://www.crunchbase.com/organization/noble-957d"
+  },
+  "norbloc": {
+    "linkedin": "https://www.linkedin.com/company/norbloc/",
+    "twitter": "https://x.com/norbloc_swe",
+    "crunchbase": "https://www.crunchbase.com/organization/norbloc"
+  },
   "notabene": {
     "linkedin": "https://www.linkedin.com/company/notabene-id",
     "twitter": "https://x.com/notabene_id",
     "crunchbase": "https://crunchbase.com/organization/notabene-86d2"
+  },
+  "nous-research": {
+    "linkedin": "https://www.linkedin.com/company/nousresearch",
+    "twitter": "https://x.com/nousresearch",
+    "crunchbase": "https://www.crunchbase.com/organization/nous-research"
+  },
+  "o1labs": {
+    "linkedin": "https://www.linkedin.com/company/o1labs",
+    "twitter": "https://x.com/o1_labs",
+    "crunchbase": "https://www.crunchbase.com/organization/o-1-labs"
+  },
+  "oasis-labs": {
+    "linkedin": "https://www.linkedin.com/company/oasis-labs",
+    "twitter": "https://x.com/OasisLabs",
+    "crunchbase": "https://www.crunchbase.com/organization/oasis-labs"
+  },
+  "offchain-labs": {
+    "linkedin": "https://www.linkedin.com/company/arbitrum",
+    "twitter": "https://x.com/arbitrum",
+    "crunchbase": "https://crunchbase.com/organization/arbitrum-e0c8"
   },
   "okx": {
     "linkedin": "https://www.linkedin.com/company/okxofficial",
@@ -164,6 +1261,73 @@
     "linkedin": "https://www.linkedin.com/company/ondo-finance",
     "twitter": "https://x.com/ondofinance",
     "crunchbase": "https://crunchbase.com/organization/ondo-finance"
+  },
+  "opensea": {
+    "linkedin": "https://www.linkedin.com/company/opensea-io",
+    "twitter": "https://x.com/opensea",
+    "crunchbase": "https://crunchbase.com/organization/opensea"
+  },
+  "openzeppelin": {
+    "linkedin": "https://www.linkedin.com/company/openzeppelin/",
+    "twitter": "https://x.com/openzeppelin",
+    "crunchbase": "https://www.crunchbase.com/organization/openzeppelin"
+  },
+  "optimism-foundation": {
+    "twitter": "https://x.com/Optimism",
+    "linkedin": "https://www.linkedin.com/company/optimism-foundation"
+  },
+  "p2p-org": {
+    "linkedin": "https://www.linkedin.com/company/p2p-org",
+    "twitter": "https://x.com/p2pvalidator",
+    "crunchbase": "https://crunchbase.com/organization/p2p-validator"
+  },
+  "pantera-capital": {
+    "linkedin": "https://www.linkedin.com/company/pantera-capital",
+    "twitter": "https://x.com/PanteraCapital",
+    "crunchbase": "https://www.crunchbase.com/organization/pantera-capital"
+  },
+  "paradigm": {
+    "linkedin": "https://www.linkedin.com/company/paradigm-xyz",
+    "twitter": "https://x.com/paradigm",
+    "crunchbase": "https://www.crunchbase.com/organization/paradigm-b23a"
+  },
+  "parity-technologies": {
+    "linkedin": "https://www.linkedin.com/company/paritytech",
+    "twitter": "https://x.com/paritytech",
+    "crunchbase": "https://crunchbase.com/organization/ethcore"
+  },
+  "parsec-finance": {
+    "linkedin": "https://www.linkedin.com/company/parsecfinance",
+    "twitter": "https://x.com/parsec_finance",
+    "crunchbase": "https://www.crunchbase.com/organization/parsec-finance"
+  },
+  "particle-network": {
+    "linkedin": "https://www.linkedin.com/company/particlenetwork",
+    "twitter": "https://x.com/ParticleNtwrk",
+    "crunchbase": "https://www.crunchbase.com/organization/particle-network"
+  },
+  "passes": {
+    "linkedin": "https://www.linkedin.com/company/passes",
+    "crunchbase": "https://www.crunchbase.com/organization/moment-bf23"
+  },
+  "pave-bank": {
+    "linkedin": "https://www.linkedin.com/company/pavebank",
+    "crunchbase": "https://www.crunchbase.com/organization/pave-bank"
+  },
+  "paxos": {
+    "linkedin": "https://www.linkedin.com/company/paxos",
+    "twitter": "https://x.com/paxosglobal",
+    "crunchbase": "https://crunchbase.com/organization/paxos"
+  },
+  "paymium": {
+    "twitter": "https://x.com/paymium_en",
+    "linkedin": "https://www.linkedin.com/company/paymium/",
+    "crunchbase": "https://www.crunchbase.com/organization/paymium"
+  },
+  "pdax": {
+    "twitter": "https://x.com/pdaxph",
+    "linkedin": "https://www.linkedin.com/company/pdaxph",
+    "crunchbase": "https://www.crunchbase.com/organization/pixo-22df"
   },
   "phantom": {
     "linkedin": "https://www.linkedin.com/company/phantomwallet",
@@ -179,158 +1343,58 @@
     "twitter": "https://x.com/plumenetwork",
     "crunchbase": "https://crunchbase.com/organization/plume-networks"
   },
+  "pod-network": {
+    "linkedin": "https://www.linkedin.com/company/pod-dot-network/",
+    "crunchbase": "https://www.crunchbase.com/organization/pod-network"
+  },
   "polychain-capital": {
     "linkedin": "https://www.linkedin.com/company/polychain-capital",
     "twitter": "https://x.com/polychain",
     "crunchbase": "https://crunchbase.com/organization/polychain-capital"
   },
-  "rain": {
-    "linkedin": "https://www.linkedin.com/company/rainxyz",
-    "twitter": "https://x.com/raincards",
-    "crunchbase": "https://crunchbase.com/organization/rain-855d"
-  },
-  "ripple": {
-    "linkedin": "https://www.linkedin.com/company/rippleofficial",
-    "twitter": "https://x.com/ripple",
-    "crunchbase": "https://www.crunchbase.com/organization/ripple-labs"
-  },
-  "sei-labs": {
-    "linkedin": "https://www.linkedin.com/company/sei-labs",
-    "twitter": "https://x.com/seinetwork",
-    "crunchbase": "https://www.crunchbase.com/organization/sei-labs"
-  },
-  "stellar": {
-    "linkedin": "https://www.linkedin.com/company/stellar-development-foundation",
-    "twitter": "https://x.com/stellarorg",
-    "crunchbase": "https://crunchbase.com/organization/stellar"
-  },
-  "superstate": {
-    "linkedin": "https://www.linkedin.com/company/superstate",
-    "twitter": "https://x.com/superstatefunds",
-    "crunchbase": "https://crunchbase.com/organization/superstate-317d"
-  },
-  "talos": {
-    "linkedin": "https://www.linkedin.com/company/talos-trading",
-    "twitter": "https://x.com/talostrading",
-    "crunchbase": "https://crunchbase.com/organization/talos-trading"
-  },
-  "uniswap-labs": {
-    "linkedin": "https://www.linkedin.com/company/uniswaporg",
-    "crunchbase": "https://crunchbase.com/organization/uniswap-labs"
-  },
-  "wintermute": {
-    "linkedin": "https://www.linkedin.com/company/wintermute",
-    "twitter": "https://x.com/wintermute_t",
-    "crunchbase": "https://crunchbase.com/organization/wintermute-trading"
-  },
-  "across-protocol": {
-    "linkedin": "https://www.linkedin.com/company/across-protocol",
-    "crunchbase": "https://www.crunchbase.com/organization/across-protocol"
-  },
-  "bitgo": {
-    "linkedin": "https://www.linkedin.com/company/bitgo-inc",
-    "twitter": "https://x.com/bitgo",
-    "crunchbase": "https://crunchbase.com/organization/bitgo"
-  },
-  "blockstream": {
-    "linkedin": "https://www.linkedin.com/company/blockstream",
-    "twitter": "https://x.com/blockstream",
-    "crunchbase": "https://crunchbase.com/organization/blockstream"
-  },
-  "espresso-systems": {
-    "linkedin": "https://www.linkedin.com/company/espresso-sys",
-    "twitter": "https://x.com/EspressoSys",
-    "crunchbase": "https://crunchbase.com/organization/espresso-systems"
-  },
-  "lens-protocol": {
-    "linkedin": "https://www.linkedin.com/company/avaraxyz",
-    "twitter": "https://x.com/LC",
-    "crunchbase": "https://www.crunchbase.com/organization/lens-protocol"
-  },
-  "opensea": {
-    "linkedin": "https://www.linkedin.com/company/opensea-io",
-    "twitter": "https://x.com/opensea",
-    "crunchbase": "https://crunchbase.com/organization/opensea"
-  },
-  "parity-technologies": {
-    "linkedin": "https://www.linkedin.com/company/paritytech",
-    "twitter": "https://x.com/paritytech",
-    "crunchbase": "https://crunchbase.com/organization/ethcore"
-  },
-  "paxos": {
-    "linkedin": "https://www.linkedin.com/company/paxos",
-    "twitter": "https://x.com/paxosglobal",
-    "crunchbase": "https://crunchbase.com/organization/paxos"
-  },
-  "redstone-oracles": {
-    "linkedin": "https://www.linkedin.com/company/redstone-finance",
-    "twitter": "https://x.com/redstone_defi",
-    "crunchbase": "https://crunchbase.com/organization/redstone-1853"
-  },
-  "securitize": {
-    "linkedin": "https://www.linkedin.com/company/securitize",
-    "twitter": "https://x.com/securitize",
-    "crunchbase": "https://www.crunchbase.com/organization/securitize-inc"
-  },
-  "toku": {
-    "linkedin": "https://www.linkedin.com/company/usetoku",
-    "twitter": "https://x.com/usetoku",
-    "crunchbase": "https://crunchbase.com/organization/workdao"
-  },
-  "trm-labs": {
-    "linkedin": "https://www.linkedin.com/company/trmlabs",
-    "twitter": "https://x.com/trmlabs",
-    "crunchbase": "https://crunchbase.com/organization/trm-labs"
-  },
-  "yellow-card": {
-    "linkedin": "https://www.linkedin.com/company/yellowcardapp",
-    "twitter": "https://x.com/yellowcard_app",
-    "crunchbase": "https://www.crunchbase.com/organization/yellow-card"
-  },
-  "1inch": {
-    "linkedin": "https://www.linkedin.com/company/1inchnetwork",
-    "twitter": "https://x.com/1inch",
-    "crunchbase": "https://www.crunchbase.com/organization/1inch-customer-service"
-  },
-  "immunefi": {
-    "linkedin": "https://www.linkedin.com/company/immunefi",
-    "twitter": "https://x.com/immunefi",
-    "crunchbase": "https://crunchbase.com/organization/immunefi"
-  },
-  "p2p-org": {
-    "linkedin": "https://www.linkedin.com/company/p2p-org",
-    "twitter": "https://x.com/p2pvalidator",
-    "crunchbase": "https://crunchbase.com/organization/p2p-validator"
-  },
-  "safe": {
-    "linkedin": "https://www.linkedin.com/company/safe-ecosystem",
-    "twitter": "https://x.com/safe",
-    "crunchbase": "https://crunchbase.com/organization/gnosis-ee45"
-  },
-  "gelato-network": {
-    "linkedin": "https://www.linkedin.com/company/gelato-eth",
-    "twitter": "https://x.com/gelatonetwork",
-    "crunchbase": "https://crunchbase.com/organization/gelato-network"
-  },
-  "gensyn": {
-    "linkedin": "https://www.linkedin.com/company/gensynai",
-    "twitter": "https://x.com/gensynai",
-    "crunchbase": "https://crunchbase.com/organization/gensyn"
-  },
-  "m0": {
-    "linkedin": "https://www.linkedin.com/company/m-zero-labs",
-    "twitter": "https://x.com/m0labs",
-    "crunchbase": "https://crunchbase.com/organization/m-0-labs"
-  },
-  "mural": {
-    "linkedin": "https://www.linkedin.com/company/mural-xyz",
-    "twitter": "https://x.com/mural_xyz",
-    "crunchbase": "https://crunchbase.com/organization/mural-2ee9"
-  },
   "polygon-labs": {
     "linkedin": "https://www.linkedin.com/company/polygonlabs",
     "twitter": "https://x.com/0xpolygonlabs",
     "crunchbase": "https://crunchbase.com/organization/polygontechnology"
+  },
+  "polymarket": {
+    "linkedin": "https://www.linkedin.com/company/polymarket",
+    "twitter": "https://x.com/polymarket",
+    "crunchbase": "https://www.crunchbase.com/organization/polymarket"
+  },
+  "ponto": {
+    "linkedin": "https://www.linkedin.com/company/pontosoftware",
+    "twitter": "https://x.com/WithPonto",
+    "crunchbase": "https://www.crunchbase.com/organization/ponto"
+  },
+  "project-eleven": {
+    "linkedin": "https://www.linkedin.com/company/p-11",
+    "crunchbase": "https://www.crunchbase.com/organization/project-11"
+  },
+  "qcp-capital": {
+    "twitter": "https://twitter.com/QCPgroup",
+    "linkedin": "https://www.linkedin.com/company/qcp-group/",
+    "crunchbase": "https://www.crunchbase.com/organization/qcp-ab39"
+  },
+  "quantstamp": {
+    "linkedin": "https://www.linkedin.com/company/quantstamp/",
+    "twitter": "https://x.com/Quantstamp",
+    "crunchbase": "https://www.crunchbase.com/organization/quantstamp-technologies"
+  },
+  "quicknode": {
+    "linkedin": "https://www.linkedin.com/company/quicknode",
+    "twitter": "https://x.com/quiknode",
+    "crunchbase": "https://www.crunchbase.com/organization/quiknode"
+  },
+  "r3": {
+    "linkedin": "https://www.linkedin.com/company/r3cev-llc",
+    "twitter": "https://x.com/inside_r3",
+    "crunchbase": "https://www.crunchbase.com/organization/r3-cev"
+  },
+  "rain": {
+    "linkedin": "https://www.linkedin.com/company/rainxyz",
+    "twitter": "https://x.com/raincards",
+    "crunchbase": "https://crunchbase.com/organization/rain-855d"
   },
   "ramp": {
     "linkedin": "https://www.linkedin.com/company/ramp",
@@ -341,349 +1405,414 @@
     "twitter": "https://x.com/rampnetwork",
     "crunchbase": "https://crunchbase.com/organization/ramp-3b7b"
   },
+  "range": {
+    "linkedin": "https://www.linkedin.com/company/rangesecurity",
+    "crunchbase": "https://www.crunchbase.com/organization/range-labs-980e"
+  },
+  "redstone-oracles": {
+    "linkedin": "https://www.linkedin.com/company/redstone-finance",
+    "twitter": "https://x.com/redstone_defi",
+    "crunchbase": "https://crunchbase.com/organization/redstone-1853"
+  },
+  "relai": {
+    "twitter": "https://x.com/Relai_app",
+    "linkedin": "https://www.linkedin.com/company/relai-app",
+    "crunchbase": "https://www.crunchbase.com/organization/relai"
+  },
+  "reserve": {
+    "linkedin": "https://www.linkedin.com/company/reserveprotocol/",
+    "twitter": "https://x.com/reserveprotocol",
+    "crunchbase": "https://www.crunchbase.com/organization/reserve-3696"
+  },
+  "revolut": {
+    "linkedin": "https://www.linkedin.com/company/revolut",
+    "twitter": "https://x.com/Revolut",
+    "crunchbase": "https://www.crunchbase.com/organization/revolut"
+  },
+  "riot-platforms": {
+    "linkedin": "https://www.linkedin.com/company/riot-platforms",
+    "twitter": "https://x.com/RiotPlatforms",
+    "crunchbase": "https://www.crunchbase.com/organization/riot-platforms"
+  },
+  "ripio": {
+    "linkedin": "https://www.linkedin.com/company/ripio/",
+    "twitter": "https://x.com/RipioApp",
+    "crunchbase": "https://www.crunchbase.com/organization/bitpagos"
+  },
+  "ripple": {
+    "linkedin": "https://www.linkedin.com/company/rippleofficial",
+    "twitter": "https://x.com/ripple",
+    "crunchbase": "https://www.crunchbase.com/organization/ripple-labs"
+  },
+  "ritual": {
+    "linkedin": "https://www.linkedin.com/company/ritualnet",
+    "crunchbase": "https://www.crunchbase.com/organization/ritual-d669"
+  },
+  "river-financial": {
+    "linkedin": "https://www.linkedin.com/company/riverfinancial",
+    "twitter": "https://x.com/river",
+    "crunchbase": "https://www.crunchbase.com/organization/river-financial"
+  },
+  "robinhood": {
+    "linkedin": "https://www.linkedin.com/company/robinhood",
+    "twitter": "https://x.com/robinhoodapp",
+    "crunchbase": "https://www.crunchbase.com/organization/robinhood"
+  },
+  "safe": {
+    "linkedin": "https://www.linkedin.com/company/safe-ecosystem",
+    "twitter": "https://x.com/safe",
+    "crunchbase": "https://crunchbase.com/organization/gnosis-ee45"
+  },
+  "safello": {
+    "twitter": "https://twitter.com/SafelloAB",
+    "linkedin": "https://www.linkedin.com/company/safello",
+    "crunchbase": "https://www.crunchbase.com/organization/safello"
+  },
+  "sardine": {
+    "linkedin": "https://www.linkedin.com/company/sardineai",
+    "twitter": "https://x.com/sardine",
+    "crunchbase": "https://www.crunchbase.com/organization/sardine"
+  },
+  "sbi-vc-trade": {
+    "twitter": "https://twitter.com/sbivc_official",
+    "linkedin": "https://www.linkedin.com/company/sbi-vc%E3%83%88%E3%83%AC%E3%83%BC%E3%83%89/",
+    "crunchbase": "https://www.crunchbase.com/organization/sbi-vc-trade"
+  },
+  "sec3": {
+    "linkedin": "https://www.linkedin.com/company/sec3dev/",
+    "twitter": "https://x.com/Sec3dev",
+    "crunchbase": "https://www.crunchbase.com/organization/sec3-db89"
+  },
+  "securitize": {
+    "linkedin": "https://www.linkedin.com/company/securitize",
+    "twitter": "https://x.com/securitize",
+    "crunchbase": "https://www.crunchbase.com/organization/securitize-inc"
+  },
+  "sei-labs": {
+    "linkedin": "https://www.linkedin.com/company/sei-labs",
+    "twitter": "https://x.com/seinetwork",
+    "crunchbase": "https://www.crunchbase.com/organization/sei-labs"
+  },
+  "sequence": {
+    "linkedin": "https://www.linkedin.com/company/horizon-blockchain-games",
+    "twitter": "https://x.com/0xHorizonGames",
+    "crunchbase": "https://www.crunchbase.com/organization/horizon-blockchain-games"
+  },
+  "sfox": {
+    "linkedin": "https://www.linkedin.com/company/sfox/",
+    "twitter": "https://x.com/sfox",
+    "crunchbase": "https://www.crunchbase.com/organization/sfox"
+  },
   "skip-protocol": {
     "linkedin": "https://www.linkedin.com/company/skip-protocol",
     "twitter": "https://x.com/skipprotocol",
     "crunchbase": "https://www.crunchbase.com/organization/skip-protocol"
+  },
+  "sky-mavis": {
+    "linkedin": "https://www.linkedin.com/company/skymavis",
+    "crunchbase": "https://www.crunchbase.com/organization/sky-mavis"
+  },
+  "solflare": {
+    "crunchbase": "https://www.crunchbase.com/organization/solflare-1593"
+  },
+  "sorare": {
+    "linkedin": "https://www.linkedin.com/company/sorare",
+    "twitter": "https://x.com/sorarehq",
+    "crunchbase": "https://www.crunchbase.com/organization/sorare"
+  },
+  "soter-insure": {
+    "linkedin": "https://www.linkedin.com/company/soter-insure",
+    "twitter": "https://x.com/soter_insure",
+    "crunchbase": "https://www.crunchbase.com/organization/soter-insure"
+  },
+  "sphere": {
+    "linkedin": "https://linkedin.com/company/sphere-laboratories",
+    "twitter": "https://x.com/sphere_labs",
+    "crunchbase": "https://www.crunchbase.com/organization/sphere-29de"
+  },
+  "spiko": {
+    "linkedin": "https://www.linkedin.com/company/spiko-tech",
+    "twitter": "https://x.com/Spiko_finance",
+    "crunchbase": "https://www.crunchbase.com/organization/spiko"
+  },
+  "spindl": {
+    "linkedin": "https://www.linkedin.com/company/spindlxyz",
+    "twitter": "https://x.com/spindl_xyz",
+    "crunchbase": "https://www.crunchbase.com/organization/spindl"
+  },
+  "spruce": {
+    "linkedin": "https://www.linkedin.com/company/sprucesystemsinc/",
+    "twitter": "https://x.com/sprucesystems",
+    "crunchbase": "https://www.crunchbase.com/organization/spruce-systems"
+  },
+  "stacks": {
+    "linkedin": "https://www.linkedin.com/company/blockstack-labs/",
+    "twitter": "https://x.com/stacks",
+    "crunchbase": "https://www.crunchbase.com/organization/stacks"
+  },
+  "starkware": {
+    "linkedin": "https://www.linkedin.com/company/starkware",
+    "twitter": "https://x.com/StarkWareLtd",
+    "crunchbase": "https://www.crunchbase.com/organization/starkware-industries-ltd"
+  },
+  "stellar": {
+    "linkedin": "https://www.linkedin.com/company/stellar-development-foundation",
+    "twitter": "https://x.com/stellarorg",
+    "crunchbase": "https://crunchbase.com/organization/stellar"
+  },
+  "streamingfast": {
+    "linkedin": "https://www.linkedin.com/company/streamingfastio/",
+    "twitter": "https://x.com/streamingfastio",
+    "crunchbase": "https://www.crunchbase.com/organization/dfuse-5725"
+  },
+  "stronghold": {
+    "linkedin": "https://www.linkedin.com/company/strongholdpay",
+    "twitter": "https://x.com/strongholdpay",
+    "crunchbase": "https://www.crunchbase.com/organization/stronghold"
+  },
+  "structure": {
+    "twitter": "https://x.com/structure_fi",
+    "crunchbase": "https://www.crunchbase.com/organization/structure-2aab"
+  },
+  "superstate": {
+    "linkedin": "https://www.linkedin.com/company/superstate",
+    "twitter": "https://x.com/superstatefunds",
+    "crunchbase": "https://crunchbase.com/organization/superstate-317d"
+  },
+  "swan-bitcoin": {
+    "linkedin": "https://www.linkedin.com/company/swanbitcoin/",
+    "twitter": "https://x.com/swanbitcoin",
+    "crunchbase": "https://www.crunchbase.com/organization/swanbitcoin"
+  },
+  "swissborg": {
+    "linkedin": "https://www.linkedin.com/company/swissborg",
+    "twitter": "https://x.com/swissborg",
+    "crunchbase": "https://www.crunchbase.com/organization/swissborg"
+  },
+  "swissquote": {
+    "linkedin": "https://www.linkedin.com/company/swissquote",
+    "twitter": "https://x.com/Swissquote"
+  },
+  "syndica": {
+    "linkedin": "https://www.linkedin.com/company/syndica-io",
+    "crunchbase": "https://www.crunchbase.com/organization/syndica"
+  },
+  "synfutures": {
+    "linkedin": "https://www.linkedin.com/company/synfutures",
+    "twitter": "https://x.com/SynFuturesDefi",
+    "crunchbase": "https://www.crunchbase.com/organization/synfutures"
+  },
+  "szns": {
+    "crunchbase": "https://www.crunchbase.com/organization/szns-solutions"
+  },
+  "talos": {
+    "linkedin": "https://www.linkedin.com/company/talos-trading",
+    "twitter": "https://x.com/talostrading",
+    "crunchbase": "https://crunchbase.com/organization/talos-trading"
+  },
+  "tangany": {
+    "linkedin": "https://www.linkedin.com/company/11444632",
+    "twitter": "https://twitter.com/tangany",
+    "crunchbase": "https://www.crunchbase.com/organization/tangany"
+  },
+  "taurus": {
+    "twitter": "https://x.com/taurus_hq",
+    "linkedin": "https://linkedin.com/company/taurus-sa",
+    "crunchbase": "https://www.crunchbase.com/organization/taurus-group-f126"
   },
   "taxbit": {
     "linkedin": "https://www.linkedin.com/company/taxbitteam",
     "twitter": "https://x.com/taxbit",
     "crunchbase": "https://crunchbase.com/organization/taxbit"
   },
-  "turnkey": {
-    "linkedin": "https://www.linkedin.com/company/trans-tech-turnkey-pvt.-ltd.",
-    "twitter": "https://x.com/turnkeyhq",
-    "crunchbase": "https://www.crunchbase.com/organization/turn-key-f9fb"
-  },
-  "coinmotion": {
-    "linkedin": "https://www.linkedin.com/company/coinmotion/"
-  },
-  "pdax": {
-    "twitter": "https://x.com/pdaxph",
-    "linkedin": "https://www.linkedin.com/company/pdaxph"
-  },
-  "foxbit": {
-    "linkedin": "https://www.linkedin.com/company/foxbit/",
-    "twitter": "https://x.com/foxbit"
-  },
-  "finoa": {
-    "linkedin": "https://www.linkedin.com/company/finoa-io/",
-    "twitter": "https://x.com/Finoa_io"
-  },
-  "taurus": {
-    "twitter": "https://x.com/taurus_hq",
-    "linkedin": "https://linkedin.com/company/taurus-sa"
-  },
-  "xrex": {
-    "twitter": "https://x.com/xrexinc",
-    "linkedin": "https://www.linkedin.com/company/xrexinc/"
-  },
-  "finst": {
-    "twitter": "https://twitter.com/finst_official",
-    "linkedin": "https://www.linkedin.com/company/finst-official"
-  },
-  "breet": {
-    "twitter": "https://x.com/breetapp",
-    "linkedin": "https://www.linkedin.com/company/inbreetic"
-  },
-  "bit2me": {
-    "twitter": "https://x.com/Bit2Me",
-    "linkedin": "https://linkedin.com/company/bit2me"
-  },
-  "honeycoin": {
-    "twitter": "https://twitter.com/honeycoinapp",
-    "linkedin": "https://linkedin.com/company/honeycoin"
-  },
-  "dunamu": {
-    "linkedin": "https://linkedin.com/company/dunamu"
-  },
-  "21bitcoin": {
-    "twitter": "https://x.com/21bitcoinApp",
-    "linkedin": "https://www.linkedin.com/company/21bitcoin/"
-  },
-  "aquanow": {
-    "twitter": "https://x.com/aquanow",
-    "linkedin": "https://www.linkedin.com/company/aquanow/"
-  },
-  "bison": {
-    "twitter": "https://x.com/bisonapp"
-  },
-  "bitbank": {
-    "twitter": "https://twitter.com/bitbank_inc/"
-  },
-  "bitcoin-suisse": {
-    "twitter": "https://x.com/BitcoinSuisse_",
-    "linkedin": "https://www.linkedin.com/company/bitcoinsuissegroup"
-  },
-  "bitmama": {
-    "twitter": "https://twitter.com/bitmamaexchange"
-  },
-  "bitnovo": {
-    "twitter": "https://twitter.com/bitnovo",
-    "linkedin": "https://www.linkedin.com/company/bitnovo/"
-  },
-  "cashlink": {
-    "linkedin": "https://de.linkedin.com/company/cashlink"
-  },
-  "change": {
-    "twitter": "https://twitter.com/changefinance",
-    "linkedin": "https://www.linkedin.com/company/changeinvest/"
-  },
-  "coincash": {
-    "linkedin": "https://www.linkedin.com/company/coincash",
-    "twitter": "https://twitter.com/CoinCashEU"
-  },
-  "coincorner": {
-    "twitter": "https://x.com/CoinCorner",
-    "linkedin": "https://www.linkedin.com/company/coincorner"
-  },
-  "coinext": {
-    "twitter": "https://x.com/Coinext_oficial",
-    "linkedin": "https://www.linkedin.com/company/coinext/"
-  },
-  "coinfinity": {
-    "twitter": "https://x.com/coinfinity",
-    "linkedin": "https://linkedin.com/company/coinfinity/"
-  },
-  "deblock": {
-    "linkedin": "https://www.linkedin.com/company/deblock/",
-    "twitter": "https://twitter.com/DeblockApp"
-  },
-  "double-jump-tokyo": {
-    "twitter": "https://x.com/doublejumptokyo",
-    "linkedin": "https://www.linkedin.com/company/doublejump-tokyo"
-  },
-  "flitpay": {
-    "twitter": "https://twitter.com/flitpayofficial"
-  },
-  "fomo-pay": {
-    "linkedin": "https://www.linkedin.com/company/fomo-pay",
-    "twitter": "https://twitter.com/FOMOPayOfficial"
-  },
-  "fuze": {
-    "linkedin": "https://www.linkedin.com/company/fuzehq",
-    "twitter": "https://x.com/fuzefinance"
-  },
-  "ginco": {
-    "twitter": "https://x.com/ginco_inc"
-  },
-  "hata": {
-    "twitter": "https://x.com/hataglobal/",
-    "linkedin": "https://www.linkedin.com/company/hataglobal/"
-  },
-  "koinx": {
-    "twitter": "https://x.com/getkoinx",
-    "linkedin": "https://www.linkedin.com/company/getkoinx"
-  },
-  "lemon": {
-    "twitter": "https://twitter.com/lemonapp_ar",
-    "linkedin": "https://www.linkedin.com/company/lemonlat"
-  },
-  "liminal-custody": {
-    "linkedin": "https://www.linkedin.com/company/liminalcustody/",
-    "twitter": "https://twitter.com/liminalcustody"
-  },
-  "midchains": {
-    "linkedin": "https://www.linkedin.com/company/midchains/",
-    "twitter": "https://x.com/MidChains_"
-  },
-  "mt-pelerin": {
-    "linkedin": "https://www.linkedin.com/company/mt-pelerin/"
-  },
-  "nbx": {
-    "twitter": "https://twitter.com/nbxcom"
-  },
-  "netcoins": {
-    "twitter": "https://twitter.com/Netcoins"
-  },
-  "paymium": {
-    "twitter": "https://x.com/paymium_en",
-    "linkedin": "https://www.linkedin.com/company/paymium/"
-  },
-  "relai": {
-    "twitter": "https://x.com/Relai_app",
-    "linkedin": "https://www.linkedin.com/company/relai-app"
-  },
-  "safello": {
-    "twitter": "https://twitter.com/SafelloAB"
-  },
-  "sbi-vc-trade": {
-    "twitter": "https://twitter.com/sbivc_official"
-  },
-  "tangany": {
-    "linkedin": "https://www.linkedin.com/company/11444632",
-    "twitter": "https://twitter.com/tangany"
-  },
-  "waltio": {
-    "twitter": "https://twitter.com/Get_Waltio",
-    "linkedin": "https://www.linkedin.com/company/waltio/"
-  },
-  "zumo": {
-    "linkedin": "https://www.linkedin.com/company/zumo-enterprise/",
-    "twitter": "https://twitter.com/zumopay"
-  },
-  "swissquote": {
-    "linkedin": "https://www.linkedin.com/company/swissquote",
-    "twitter": "https://x.com/Swissquote"
-  },
-  "ankr": {
-    "twitter": "https://twitter.com/ankr"
-  },
-  "applied-blockchain": {
-    "linkedin": "https://www.linkedin.com/company/applied-blockchain/",
-    "twitter": "https://x.com/appblockchain"
-  },
-  "arcus": {
-    "twitter": "https://x.com/arcus_xyz",
-    "linkedin": "https://www.linkedin.com/company/arcus-xyz"
-  },
-  "argus-labs": {
-    "twitter": "https://x.com/ArgusLabs_",
-    "linkedin": "https://www.linkedin.com/company/arguslabs/"
-  },
-  "arrakis-finance": {
-    "twitter": "https://x.com/ArrakisFinance"
-  },
-  "auros": {
-    "twitter": "https://x.com/Auros_global",
-    "linkedin": "https://www.linkedin.com/company/aurosglobal"
-  },
-  "axiom": {
-    "twitter": "https://x.com/axiom_xyz"
-  },
-  "bitaccess": {
-    "twitter": "https://twitter.com/bitaccess"
-  },
-  "bitonic": {
-    "twitter": "https://x.com/bitonic"
-  },
-  "bluefin": {
-    "twitter": "https://twitter.com/bluefinapp"
-  },
-  "bob": {
-    "twitter": "https://twitter.com/build_on_bob"
-  },
-  "boost": {
-    "twitter": "https://twitter.com/boost_xyz"
-  },
-  "dialectic": {
-    "twitter": "https://twitter.com/Dialectic_Group"
-  },
-  "eco-protocol": {
-    "linkedin": "https://www.linkedin.com/company/ecoproto/",
-    "twitter": "https://x.com/eco"
-  },
-  "hype": {
-    "linkedin": "https://www.linkedin.com/company/hype-partners/",
-    "twitter": "https://x.com/hypepartners"
-  },
-  "injective-labs": {
-    "twitter": "https://twitter.com/injectivelabs",
-    "linkedin": "https://www.linkedin.com/company/injectivelabs"
-  },
-  "institute-of-free-technology": {
-    "linkedin": "https://www.linkedin.com/company/institute-of-free-technologies/",
-    "twitter": "https://twitter.com/InstituteFT"
-  },
-  "intellecteu": {
-    "twitter": "https://twitter.com/intellecteu",
-    "linkedin": "https://www.linkedin.com/company/intellecteu"
-  },
-  "kappa-lab": {
-    "twitter": "https://x.com/KappaLab_io",
-    "linkedin": "https://www.linkedin.com/company/kappalab"
-  },
-  "legend": {
-    "twitter": "https://x.com/legendapp"
-  },
-  "lisk": {
-    "twitter": "https://x.com/Lisk",
-    "linkedin": "https://www.linkedin.com/company/lisk"
-  },
-  "makina": {
-    "twitter": "https://x.com/makinafi"
-  },
-  "n1": {
-    "twitter": "https://x.com/N1Chain"
-  },
-  "nimbus": {
-    "twitter": "https://x.com/ethnimbus"
-  },
-  "optimism-foundation": {
-    "twitter": "https://x.com/Optimism",
-    "linkedin": "https://www.linkedin.com/company/optimism-foundation"
-  },
-  "qcp-capital": {
-    "twitter": "https://twitter.com/QCPgroup",
-    "linkedin": "https://www.linkedin.com/company/qcp-group/"
-  },
-  "quantstamp": {
-    "linkedin": "https://www.linkedin.com/company/quantstamp/",
-    "twitter": "https://x.com/Quantstamp"
+  "tazapay": {
+    "linkedin": "https://sg.linkedin.com/company/tazapay",
+    "crunchbase": "https://www.crunchbase.com/organization/tazapay"
+  },
+  "telcoin": {
+    "linkedin": "https://www.linkedin.com/company/telcoin",
+    "twitter": "https://x.com/telcoin",
+    "crunchbase": "https://www.crunchbase.com/organization/telcoin"
+  },
+  "tendermint": {
+    "twitter": "https://x.com/tendermint_team",
+    "crunchbase": "https://www.crunchbase.com/organization/tendermint"
   },
   "the-better-money-company": {
-    "twitter": "https://x.com/bettermoney_co"
+    "twitter": "https://x.com/bettermoney_co",
+    "linkedin": "https://www.linkedin.com/company/the-better-money-company/",
+    "crunchbase": "https://www.crunchbase.com/organization/the-better-money-company"
+  },
+  "the-block": {
+    "linkedin": "https://www.linkedin.com/company/theblockcrypto/",
+    "crunchbase": "https://www.crunchbase.com/organization/the-block-crypto"
+  },
+  "the-sandbox": {
+    "linkedin": "https://www.linkedin.com/company/thesandbox-game",
+    "twitter": "https://x.com/thesandboxgame",
+    "crunchbase": "https://www.crunchbase.com/organization/the-sandbox-f24f"
+  },
+  "the-tie": {
+    "linkedin": "https://www.linkedin.com/company/thetie/",
+    "twitter": "https://x.com/TheTIEIO",
+    "crunchbase": "https://www.crunchbase.com/organization/the-tie"
+  },
+  "toku": {
+    "linkedin": "https://www.linkedin.com/company/usetoku",
+    "twitter": "https://x.com/usetoku",
+    "crunchbase": "https://crunchbase.com/organization/workdao"
+  },
+  "trail-of-bits": {
+    "linkedin": "https://www.linkedin.com/company/trail-of-bits",
+    "twitter": "https://x.com/trailofbits",
+    "crunchbase": "https://www.crunchbase.com/organization/trail-of-bits"
+  },
+  "transak": {
+    "linkedin": "https://www.linkedin.com/company/transak",
+    "twitter": "https://x.com/transak",
+    "crunchbase": "https://www.crunchbase.com/organization/transak"
   },
   "trilitech": {
     "linkedin": "https://www.linkedin.com/company/trilitech",
     "twitter": "https://twitter.com/trilitech"
   },
+  "trm-labs": {
+    "linkedin": "https://www.linkedin.com/company/trmlabs",
+    "twitter": "https://x.com/trmlabs",
+    "crunchbase": "https://crunchbase.com/organization/trm-labs"
+  },
+  "trust-wallet": {
+    "linkedin": "https://www.linkedin.com/company/trustwallet/",
+    "twitter": "https://x.com/trustwalletapp",
+    "crunchbase": "https://www.crunchbase.com/organization/trust-wallet"
+  },
+  "turnkey": {
+    "linkedin": "https://www.linkedin.com/company/trans-tech-turnkey-pvt.-ltd.",
+    "twitter": "https://x.com/turnkeyhq",
+    "crunchbase": "https://www.crunchbase.com/organization/turn-key-f9fb"
+  },
+  "twenty-one-capital": {
+    "twitter": "https://x.com/Twentyone_capit",
+    "crunchbase": "https://www.crunchbase.com/organization/twenty-one-capital"
+  },
+  "uniswap-labs": {
+    "linkedin": "https://www.linkedin.com/company/uniswaporg",
+    "crunchbase": "https://crunchbase.com/organization/uniswap-labs"
+  },
+  "unlimit": {
+    "linkedin": "https://www.linkedin.com/company/unlimit-com/",
+    "twitter": "https://x.com/Unlimit_com",
+    "crunchbase": "https://www.crunchbase.com/organization/Unlimint"
+  },
   "usual": {
     "linkedin": "https://www.linkedin.com/company/usualmoney/",
     "twitter": "https://x.com/usualmoney"
   },
+  "utila": {
+    "linkedin": "https://www.linkedin.com/company/utila-io",
+    "twitter": "https://x.com/utila_io",
+    "crunchbase": "https://www.crunchbase.com/organization/utila-1da8"
+  },
+  "validation-cloud": {
+    "linkedin": "https://www.linkedin.com/company/validationcloud/",
+    "twitter": "https://x.com/ValidationCloud",
+    "crunchbase": "https://www.crunchbase.com/organization/validation-cloud"
+  },
+  "valr": {
+    "linkedin": "https://www.linkedin.com/company/valr",
+    "twitter": "https://x.com/valrdotcom",
+    "crunchbase": "https://www.crunchbase.com/organization/valr"
+  },
   "veefriends": {
     "twitter": "https://x.com/veefriends"
   },
+  "veem": {
+    "linkedin": "https://www.linkedin.com/company/veem",
+    "twitter": "https://x.com/GoVeem",
+    "crunchbase": "https://www.crunchbase.com/organization/goveem"
+  },
   "violet": {
-    "twitter": "https://twitter.com/violetidentity"
+    "twitter": "https://twitter.com/violetidentity",
+    "linkedin": "https://www.linkedin.com/company/violetprotocol/",
+    "crunchbase": "https://www.crunchbase.com/organization/violet-9fb5"
+  },
+  "waltio": {
+    "twitter": "https://twitter.com/Get_Waltio",
+    "linkedin": "https://www.linkedin.com/company/waltio/"
+  },
+  "web3-foundation": {
+    "linkedin": "https://www.linkedin.com/company/web3foundation",
+    "twitter": "https://x.com/web3foundation",
+    "crunchbase": "https://www.crunchbase.com/organization/web3-foundation"
+  },
+  "weex": {
+    "linkedin": "https://www.linkedin.com/company/weex-global",
+    "twitter": "https://x.com/WEEX_Official",
+    "crunchbase": "https://www.crunchbase.com/organization/weex-b589"
+  },
+  "wintermute": {
+    "linkedin": "https://www.linkedin.com/company/wintermute",
+    "twitter": "https://x.com/wintermute_t",
+    "crunchbase": "https://crunchbase.com/organization/wintermute-trading"
+  },
+  "wirex": {
+    "linkedin": "https://www.linkedin.com/company/wirex-limited/",
+    "twitter": "https://x.com/wirexapp",
+    "crunchbase": "https://www.crunchbase.com/organization/wirex-limited"
+  },
+  "woo-network": {
+    "linkedin": "https://www.linkedin.com/company/woonetwork",
+    "twitter": "https://x.com/WOOnetwork",
+    "crunchbase": "https://www.crunchbase.com/organization/woonetwork"
+  },
+  "world": {
+    "linkedin": "https://www.linkedin.com/company/worldofficial",
+    "twitter": "https://x.com/worldcoin",
+    "crunchbase": "https://www.crunchbase.com/organization/worldcoin"
+  },
+  "xapo-bank": {
+    "crunchbase": "https://www.crunchbase.com/organization/xapo"
+  },
+  "xrex": {
+    "twitter": "https://x.com/xrexinc",
+    "linkedin": "https://www.linkedin.com/company/xrexinc/",
+    "crunchbase": "https://www.crunchbase.com/organization/xrex-inc"
+  },
+  "yellow-card": {
+    "linkedin": "https://www.linkedin.com/company/yellowcardapp",
+    "twitter": "https://x.com/yellowcard_app",
+    "crunchbase": "https://www.crunchbase.com/organization/yellow-card"
+  },
+  "yuga-labs": {
+    "linkedin": "https://www.linkedin.com/company/yuga-labs",
+    "twitter": "https://x.com/yugalabs",
+    "crunchbase": "https://www.crunchbase.com/organization/yuga-labs"
+  },
+  "zama": {
+    "linkedin": "https://www.linkedin.com/company/zama-ai",
+    "twitter": "https://x.com/zama_fhe",
+    "crunchbase": "https://www.crunchbase.com/organization/zama-aa23"
   },
   "zenledger": {
     "linkedin": "https://www.linkedin.com/company/zenledger-io/",
-    "twitter": "https://twitter.com/ZenLedgerIO"
+    "twitter": "https://twitter.com/ZenLedgerIO",
+    "crunchbase": "https://www.crunchbase.com/organization/zenledger"
+  },
+  "zero-hash": {
+    "linkedin": "https://www.linkedin.com/company/zerohash",
+    "twitter": "https://x.com/ZeroHashX",
+    "crunchbase": "https://www.crunchbase.com/organization/zero-hash"
   },
   "zircuit": {
     "twitter": "https://twitter.com/zircuit"
   },
-  "ckba": {
-    "website": "https://www.ckba.build",
-    "twitter": "https://x.com/ckba_build",
-    "linkedin": "https://www.linkedin.com/company/common-knowledge-base-association"
+  "zodia-custody": {
+    "linkedin": "https://www.linkedin.com/company/zodiacustody",
+    "twitter": "https://x.com/ZodiaCustody",
+    "crunchbase": "https://www.crunchbase.com/organization/zodia-custody"
   },
-  "infosys": {
-    "website": "https://infosys.com",
-    "linkedin": "https://www.linkedin.com/company/infosys",
-    "twitter": "https://x.com/Infosys"
-  },
-  "hifi": {
-    "website": "https://www.hifi.com/",
-    "twitter": "https://x.com/hifiHQ"
-  },
-  "bitoasis": {
-    "website": "https://bitoasis.net",
-    "twitter": "https://x.com/bitoasis",
-    "linkedin": "https://www.linkedin.com/company/bitoasis-technologies-fze"
-  },
-  "altitude-development-partners": {
-    "website": "https://altitudedp.com",
-    "twitter": "https://x.com/altitudedp"
-  },
-  "altitudedp": {
-    "website": "https://altitudedp.com",
-    "twitter": "https://x.com/altitudedp"
-  },
-  "dfns": {
-    "website": "https://dfns.co",
-    "twitter": "https://x.com/dfnsHQ",
-    "linkedin": "https://www.linkedin.com/company/dfnshq/"
-  },
-  "moon": {
-    "website": "https://paywithmoon.com/"
-  },
-  "aws": {
-    "website": "https://aws.amazon.com",
-    "linkedin": "https://www.linkedin.com/company/amazon-web-services",
-    "twitter": "https://x.com/awscloud"
+  "zumo": {
+    "linkedin": "https://www.linkedin.com/company/zumo-enterprise/",
+    "twitter": "https://twitter.com/zumopay"
   }
 }

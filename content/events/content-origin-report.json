@@ -32,47 +32,6 @@
       ]
     },
     {
-      "id": "india-luma-li3sv90r",
-      "slug": "li3sv90r",
-      "name": "Shaktipith - Women only residency",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/li3sv90r",
-        "fetchedAt": "2026-10-11T18:38:50.072Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-jb4zsel1",
-      "slug": "jb4zsel1",
-      "name": "Catalyst - Founder residency at Devcon",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/jb4zsel1",
-        "fetchedAt": "2026-10-11T18:38:50.691Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "premier-bitcoin-korea-2026",
-      "slug": "bitcoin-korea",
-      "name": "Bitcoin Korea Conference 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.bitcoinkoreaconference.com/en",
-        "fetchedAt": "2026-09-22T12:01:12.000Z"
-      },
-      "sections": [
-        "About the event",
-        "Program",
-        "Venue"
-      ]
-    },
-    {
       "id": "w3v-codecup-ai-x-solana-builder-arena-26-11-08",
       "slug": "codecup",
       "name": "CodeCup: AI x Solana Builder Arena - Breakpoint 2026",
@@ -80,19 +39,6 @@
       "source": {
         "url": "https://luma.com/ol25ta77",
         "fetchedAt": "2026-09-19T23:54:56.925Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "india-luma-0ej7kbb0",
-      "slug": "0ej7kbb0",
-      "name": "ETHwali",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/0ej7kbb0",
-        "fetchedAt": "2026-10-11T18:39:04.672Z"
       },
       "sections": [
         "About the event"

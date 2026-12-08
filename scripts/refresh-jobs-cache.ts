@@ -633,6 +633,11 @@ async function refreshJobsCache() {
     { board: 'parallel', company: 'Parallel' },
     { board: 'proof', company: 'Proof' },
     { board: 'aligned', company: 'Aligned' },
+    // --- 2025+ funded CSV discovery (verified via official careers pages) ---
+    { board: 'courtyardinc', company: 'Courtyard' },
+    { board: 'twentyonecapital', company: 'Twenty One Capital' },
+    { board: 'azragamesoa', company: 'Azra Games' },
+    { board: 'assetreality', company: 'Asset Reality' },
     // --- Competitor gap: web3-titled roles only (mixed employers; ownership-safe) ---
     { board: 'capco', company: 'Capco', web3TitlesOnly: true },
     { board: 'okta', company: 'Okta', web3TitlesOnly: 'strict' },
@@ -802,6 +807,8 @@ async function refreshJobsCache() {
     // --- Competitor gap pass (175-probe strict ingest, Nov 2026) ---
     { board: 'hivemind-capital', company: 'Hivemind Capital' },
     { board: 'overmind', company: 'Overmind' },
+    // --- 2025+ funded CSV discovery (verified via official careers pages) ---
+    { board: 'milocredit', company: 'Milo' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
     { board: 'getmidas', company: 'Midas' }, // crunchbase csv 2026-12-08
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
@@ -1084,6 +1091,13 @@ async function refreshJobsCache() {
     { board: 'fin', company: 'Fin' },
     { board: 'liquid', company: 'Liquid' },
     { board: 'teameigen', company: 'EigenLayer' },
+    // --- 2025+ funded CSV discovery (verified via official careers pages & __appData) ---
+    { board: 'PaveBank', company: 'Pave Bank' },
+    { board: 'pod-network', company: 'pod network' },
+    { board: 'soterinsure', company: 'Soter Insure' },
+    { board: 'hifi', company: 'HIFI' },
+    { board: 'mergemoney', company: 'Merge' },
+    { board: 'reserve', company: 'Reserve' },
     { board: 'meter', company: 'Meter', web3TitlesOnly: true },
     { board: 'toogeza', company: 'Toogeza', web3TitlesOnly: true },
     { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08
@@ -1268,6 +1282,10 @@ async function refreshJobsCache() {
     { board: 'giottus', company: 'Giottus' },
     { board: 'ajaib', company: 'Ajaib Crypto' },
     { board: 'thetie', company: 'The Tie' },
+    // --- Expanded Web3 CSV discovery (verified via official careers pages) ---
+    { board: 'chaingpt', company: 'ChainGPT' },
+    { board: 'norbloc-se', company: 'norbloc' },
+    { board: 'zodia-custody', company: 'Zodia Custody' },
   ];
 
   for (const wb of WORKABLE_BOARDS) {

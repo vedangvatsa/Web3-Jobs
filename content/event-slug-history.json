@@ -59,10 +59,6 @@
       "community-call"
     ]
   },
-  "premier-bitcoin-korea-2026": {
-    "slug": "bitcoin-korea",
-    "aliases": []
-  },
   "w3v-codecup-ai-x-solana-builder-arena-26-11-08": {
     "slug": "codecup",
     "aliases": []
@@ -411,29 +407,6 @@
       "signal-week"
     ]
   },
-  "india-luma-li3sv90r": {
-    "slug": "shaktipith",
-    "aliases": [
-      "shaktipith-women-residency",
-      "li3sv90r"
-    ]
-  },
-  "india-luma-jb4zsel1": {
-    "slug": "jb4zsel1",
-    "aliases": [
-      "catalyst-founder-residency",
-      "catalyst-founder-residency-devcon",
-      "w3v-catalyst-founder-residency-devcon-26-11-01",
-      "catalystmumbai"
-    ]
-  },
-  "india-luma-0ej7kbb0": {
-    "slug": "ethwali",
-    "aliases": [
-      "0ej7kbb0",
-      "w3v-ethwali-26-11-08"
-    ]
-  },
   "w3v-global-blockchain-show-2026-abu-dhabi": {
     "slug": "global-blockchain-show-abu-dhabi-2026",
     "aliases": [],
@@ -445,10 +418,6 @@
   },
   "w3v-b-only-26-11-07": {
     "slug": "b-only",
-    "aliases": []
-  },
-  "discovery-evt-D20BjeUukzo2qyO": {
-    "slug": "bitcoin-indonesia-community-meetup-yogyakarta-08-november",
     "aliases": []
   },
   "discovery-evt-WfbYLayE3xUknIz": {

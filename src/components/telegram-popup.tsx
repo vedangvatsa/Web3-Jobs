@@ -57,7 +57,7 @@ export function PromoPopup() {
               'h-10 w-full bg-zinc-900 text-white hover:bg-zinc-800 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-200'
             )}
           >
-            Web3 Jobs Feed
+            Jobs Feed
           </a>
           <a
             href="https://t.me/eventsweb3"
@@ -69,7 +69,7 @@ export function PromoPopup() {
               'h-10 w-full border-zinc-200 text-zinc-900 hover:bg-zinc-50 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-800 dark:hover:text-zinc-100'
             )}
           >
-            Web3 Events Feed
+            Events Feed
           </a>
           <a
             href="https://t.me/web3newsfeed"
@@ -81,7 +81,7 @@ export function PromoPopup() {
               'h-10 w-full border-zinc-200 text-zinc-900 hover:bg-zinc-50 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-800 dark:hover:text-zinc-100'
             )}
           >
-            Web3 News Feed
+            News Feed
           </a>
           <a
             href="https://t.me/hashtagweb3"
@@ -93,7 +93,7 @@ export function PromoPopup() {
               'h-10 w-full border-zinc-200 text-zinc-900 hover:bg-zinc-50 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-800 dark:hover:text-zinc-100'
             )}
           >
-            Web3 Networking Group
+            Networking Group
           </a>
         </div>
 

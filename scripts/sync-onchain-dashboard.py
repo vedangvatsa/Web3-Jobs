@@ -164,12 +164,13 @@ try:
         hacks_raw = json.loads(r.read())
     sorted_hacks = sorted(hacks_raw, key=lambda x: x.get('date', 0), reverse=True)[:5]
     for h in sorted_hacks:
-        amt = h.get('amount', 0)
-        dt = datetime.fromtimestamp(h.get('date', 0), timezone.utc).strftime('%b %d, %Y')
+        amt = float(h.get('amount') or 0)
+        dt = datetime.fromtimestamp(h.get('date') or 0, timezone.utc).strftime('%b %d, %Y')
+        amt_str = f"${amt/1e6:.2f}M" if amt >= 1e6 else (f"${amt/1e3:.0f}k" if amt > 0 else "Undisclosed")
         recent_hacks.append({
             'name': h.get('name'),
             'date': dt,
-            'amount': f"${amt/1e6:.2f}M" if amt >= 1e6 else f"${amt/1e3:.0f}k",
+            'amount': amt_str,
             'technique': h.get('technique') or 'Smart Contract Exploit',
             'chain': h.get('targetType') or 'Multi-chain'
         })

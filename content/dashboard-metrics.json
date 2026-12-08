@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-30T22:00:56.580949+00:00",
+  "updatedAt": "2026-12-08T22:00:21.802689+00:00",
   "freshness": {
     "defillamaBlocks": "fetched-at-sync",
     "visaModules": "script-snapshot",
     "rwaTreasuries": "script-snapshot"
   },
   "overview": {
-    "totalStablecoinMarketCap": "$281.30 Billion",
+    "totalStablecoinMarketCap": "$282.00 Billion",
     "tokenizedTreasuriesMarketCap": "$14.80 Billion",
     "visaAdjustedVolume30d": "$1.79 Trillion",
     "activePaymentAddresses30d": "38.4 Million",
-    "totalDeFiTvl": "$58.13B",
-    "dex24hVolume": "$5.94B",
-    "fees24h": "$56.7M",
+    "totalDeFiTvl": "$51.64B",
+    "dex24hVolume": "$8.55B",
+    "fees24h": "$61.0M",
     "agenticPaymentsTotalVolume": "$59.21M",
     "lendingTotalBorrowed": "$755.14B",
     "cumulativeAdjustedVolume": "$8.96T"
@@ -21,17 +21,17 @@
     {
       "name": "Tether",
       "symbol": "USDT",
-      "amount": "$173.47B",
-      "rawAmount": 173467297595.36212,
-      "share": 61.7,
+      "amount": "$172.23B",
+      "rawAmount": 172228506131.46933,
+      "share": 61.1,
       "chains": 131,
       "color": "#10b981"
     },
     {
       "name": "USD Coin",
       "symbol": "USDC",
-      "amount": "$69.18B",
-      "rawAmount": 69175925341.68633,
+      "amount": "$69.24B",
+      "rawAmount": 69235003505.6106,
       "share": 24.6,
       "chains": 165,
       "color": "#3b82f6"
@@ -39,35 +39,35 @@
     {
       "name": "Ethena USDe",
       "symbol": "USDe",
-      "amount": "$4.90B",
-      "rawAmount": 4902974213.891267,
-      "share": 1.7,
+      "amount": "$4.57B",
+      "rawAmount": 4574293383.59925,
+      "share": 1.6,
       "chains": 34,
       "color": "#8b5cf6"
     },
     {
-      "name": "Dai",
-      "symbol": "DAI",
-      "amount": "$3.71B",
-      "rawAmount": 3711239272.8437233,
-      "share": 1.3,
-      "chains": 50,
+      "name": "Sky Dollar",
+      "symbol": "USDS",
+      "amount": "$4.20B",
+      "rawAmount": 4203130150.4014134,
+      "share": 1.5,
+      "chains": 9,
       "color": "#f59e0b"
     },
     {
-      "name": "Sky Dollar",
-      "symbol": "USDS",
-      "amount": "$3.07B",
-      "rawAmount": 3069672108.6830506,
-      "share": 1.1,
-      "chains": 9,
+      "name": "Dai",
+      "symbol": "DAI",
+      "amount": "$3.57B",
+      "rawAmount": 3573420409.0396123,
+      "share": 1.3,
+      "chains": 50,
       "color": "#06b6d4"
     },
     {
       "name": "Ripple USD",
       "symbol": "RLUSD",
-      "amount": "$2.71B",
-      "rawAmount": 2712904273.0328817,
+      "amount": "$2.87B",
+      "rawAmount": 2869161762.042089,
       "share": 1.0,
       "chains": 6,
       "color": "#ec4899"
@@ -75,76 +75,76 @@
     {
       "name": "Global Dollar",
       "symbol": "USDG",
-      "amount": "$2.59B",
-      "rawAmount": 2587346177.4849086,
+      "amount": "$2.50B",
+      "rawAmount": 2497355022.739294,
       "share": 0.9,
       "chains": 9,
       "color": "#64748b"
     },
     {
-      "name": "World Liberty Financial USD",
-      "symbol": "USD1",
-      "amount": "$2.44B",
-      "rawAmount": 2444733179.0613565,
+      "name": "PayPal USD",
+      "symbol": "PYUSD",
+      "amount": "$2.46B",
+      "rawAmount": 2457130086.759712,
       "share": 0.9,
-      "chains": 9,
+      "chains": 22,
       "color": "#a855f7"
     }
   ],
   "topSettlementChains": [
     {
       "name": "Ethereum",
-      "amount": "$126.77B",
-      "rawAmount": 126769688856.53969,
-      "share": 45.1,
+      "amount": "$127.85B",
+      "rawAmount": 127846295402.67087,
+      "share": 45.3,
       "color": "#6366f1"
     },
     {
       "name": "Tron",
-      "amount": "$92.56B",
-      "rawAmount": 92559172205.2606,
-      "share": 32.9,
+      "amount": "$92.04B",
+      "rawAmount": 92038139796.3145,
+      "share": 32.6,
       "color": "#ef4444"
     },
     {
-      "name": "BSC",
-      "amount": "$12.61B",
-      "rawAmount": 12606562504.99408,
-      "share": 4.5,
+      "name": "Solana",
+      "amount": "$13.04B",
+      "rawAmount": 13039036712.618057,
+      "share": 4.6,
       "color": "#f59e0b"
     },
     {
-      "name": "Solana",
-      "amount": "$12.57B",
-      "rawAmount": 12572100630.489086,
-      "share": 4.5,
+      "name": "BSC",
+      "amount": "$13.03B",
+      "rawAmount": 13033503477.290833,
+      "share": 4.6,
       "color": "#10b981"
     },
     {
       "name": "Hyperliquid L1",
-      "amount": "$5.87B",
-      "rawAmount": 5870385254.031002,
-      "share": 2.1,
+      "amount": "$5.73B",
+      "rawAmount": 5729670738.814192,
+      "share": 2.0,
       "color": "#06b6d4"
     },
     {
       "name": "Base",
-      "amount": "$4.74B",
-      "rawAmount": 4741664635.78129,
+      "amount": "$4.77B",
+      "rawAmount": 4773962663.274835,
       "share": 1.7,
       "color": "#3b82f6"
     },
     {
       "name": "Arbitrum",
-      "amount": "$3.84B",
-      "rawAmount": 3837132284.2355404,
-      "share": 1.4,
+      "amount": "$3.56B",
+      "rawAmount": 3561666751.6681557,
+      "share": 1.3,
       "color": "#8b5cf6"
     },
     {
       "name": "Polygon",
-      "amount": "$2.88B",
-      "rawAmount": 2879205636.380619,
+      "amount": "$2.73B",
+      "rawAmount": 2733132009.2808766,
       "share": 1.0,
       "color": "#ec4899"
     }
@@ -153,129 +153,118 @@
     {
       "name": "Ethereum",
       "tokenSymbol": "ETH",
-      "tvl": "$35.73B",
-      "rawTvl": 35726825418.21574,
-      "share": 53.9,
+      "tvl": "$32.24B",
+      "rawTvl": 32239962017.16757,
+      "share": 54.6,
       "color": "#6366f1"
     },
     {
       "name": "Solana",
       "tokenSymbol": "SOL",
-      "tvl": "$4.59B",
-      "rawTvl": 4587803573.566702,
-      "share": 6.9,
+      "tvl": "$4.18B",
+      "rawTvl": 4183428667.8650837,
+      "share": 7.1,
       "color": "#ef4444"
-    },
-    {
-      "name": "Base",
-      "tokenSymbol": "BAS",
-      "tvl": "$4.54B",
-      "rawTvl": 4536614224.787185,
-      "share": 6.8,
-      "color": "#f59e0b"
     },
     {
       "name": "Tron",
       "tokenSymbol": "TRX",
-      "tvl": "$4.23B",
-      "rawTvl": 4234867670.3784933,
+      "tvl": "$3.79B",
+      "rawTvl": 3794551916.587269,
       "share": 6.4,
+      "color": "#f59e0b"
+    },
+    {
+      "name": "Base",
+      "tokenSymbol": "BAS",
+      "tvl": "$3.68B",
+      "rawTvl": 3680785763.3708653,
+      "share": 6.2,
       "color": "#10b981"
     },
     {
       "name": "BSC",
       "tokenSymbol": "BNB",
-      "tvl": "$4.16B",
-      "rawTvl": 4164337358.3633842,
-      "share": 6.3,
+      "tvl": "$3.59B",
+      "rawTvl": 3594277867.733055,
+      "share": 6.1,
       "color": "#06b6d4"
     },
     {
       "name": "Hyperliquid L1",
       "tokenSymbol": "HYPE",
-      "tvl": "$2.32B",
-      "rawTvl": 2323738500.5086966,
-      "share": 3.5,
+      "tvl": "$2.18B",
+      "rawTvl": 2178553425.498234,
+      "share": 3.7,
       "color": "#3b82f6"
-    },
-    {
-      "name": "Bitcoin",
-      "tokenSymbol": "BTC",
-      "tvl": "$1.38B",
-      "rawTvl": 1375676429.2647882,
-      "share": 2.1,
-      "color": "#8b5cf6"
     },
     {
       "name": "Arbitrum",
       "tokenSymbol": "ARB",
-      "tvl": "$1.18B",
-      "rawTvl": 1182079434.5069883,
+      "tvl": "$1.05B",
+      "rawTvl": 1048492441.176332,
       "share": 1.8,
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "Robinhood Chain",
+      "tokenSymbol": "ROB",
+      "tvl": "$0.92B",
+      "rawTvl": 921312151.8660942,
+      "share": 1.6,
       "color": "#ec4899"
     }
   ],
   "topSectors": [
     {
-      "name": "Bridge",
-      "tvl": "$44.11B",
-      "rawTvl": 44111843783.19779,
-      "share": 22.6,
+      "name": "Lending",
+      "tvl": "$38.19B",
+      "rawTvl": 38193965095.80723,
+      "share": 22.3,
       "color": "#3b82f6"
     },
     {
-      "name": "Lending",
-      "tvl": "$43.61B",
-      "rawTvl": 43610536957.56612,
-      "share": 22.3,
+      "name": "Bridge",
+      "tvl": "$36.99B",
+      "rawTvl": 36985907859.2919,
+      "share": 21.6,
       "color": "#10b981"
     },
     {
       "name": "Liquid Staking",
-      "tvl": "$37.93B",
-      "rawTvl": 37928744634.36271,
-      "share": 19.4,
+      "tvl": "$32.72B",
+      "rawTvl": 32718060097.389755,
+      "share": 19.1,
       "color": "#8b5cf6"
     },
     {
       "name": "Dexs",
-      "tvl": "$10.50B",
-      "rawTvl": 10495903644.1288,
-      "share": 5.4,
+      "tvl": "$9.55B",
+      "rawTvl": 9547175705.257906,
+      "share": 5.6,
       "color": "#f59e0b"
     },
     {
       "name": "Staking Pool",
-      "tvl": "$10.02B",
-      "rawTvl": 10022690012.105206,
+      "tvl": "$8.74B",
+      "rawTvl": 8737726276.404896,
       "share": 5.1,
       "color": "#ec4899"
     },
     {
       "name": "Risk Curators",
-      "tvl": "$9.03B",
-      "rawTvl": 9028112416.076984,
-      "share": 4.6,
+      "tvl": "$7.96B",
+      "rawTvl": 7963128413.8832,
+      "share": 4.7,
       "color": "#06b6d4"
     }
   ],
   "topDexs": [
     {
-      "name": "Uniswap V3",
-      "volume24h": "$932.0M",
-      "raw24h": 931983742,
-      "change_1d": 151.55,
-      "chains": [
-        "Ethereum",
-        "Arbitrum",
-        "OP Mainnet"
-      ]
-    },
-    {
       "name": "Uniswap V4",
-      "volume24h": "$824.7M",
-      "raw24h": 824658374,
-      "change_1d": 34.48,
+      "volume24h": "$955.0M",
+      "raw24h": 955022914,
+      "change_1d": 39.73,
       "chains": [
         "Ethereum",
         "OP Mainnet",
@@ -283,10 +272,19 @@
       ]
     },
     {
+      "name": "Kalshi",
+      "volume24h": "$866.7M",
+      "raw24h": 866705557,
+      "change_1d": 5.88,
+      "chains": [
+        "Off Chain"
+      ]
+    },
+    {
       "name": "Aero Slipstream",
-      "volume24h": "$821.9M",
-      "raw24h": 821928719,
-      "change_1d": 33.59,
+      "volume24h": "$699.1M",
+      "raw24h": 699057602,
+      "change_1d": 8.24,
       "chains": [
         "Arc",
         "Ethereum",
@@ -294,34 +292,34 @@
       ]
     },
     {
-      "name": "Kalshi",
-      "volume24h": "$730.6M",
-      "raw24h": 730570797,
-      "change_1d": 2.21,
-      "chains": [
-        "Off Chain"
-      ]
-    },
-    {
-      "name": "Metric V1",
-      "volume24h": "$614.2M",
-      "raw24h": 614209859,
-      "change_1d": 147.84,
+      "name": "Uniswap V3",
+      "volume24h": "$610.3M",
+      "raw24h": 610310012,
+      "change_1d": -37.58,
       "chains": [
         "Ethereum",
-        "Base",
-        "Robinhood Chain"
+        "Arbitrum",
+        "OP Mainnet"
       ]
     },
     {
       "name": "PancakeSwap AMM V3",
-      "volume24h": "$387.3M",
-      "raw24h": 387250431,
-      "change_1d": 5.15,
+      "volume24h": "$427.6M",
+      "raw24h": 427622169,
+      "change_1d": -0.95,
       "chains": [
         "BSC",
         "Ethereum",
         "Polygon zkEVM"
+      ]
+    },
+    {
+      "name": "Flashnet",
+      "volume24h": "$273.3M",
+      "raw24h": 273315595,
+      "change_1d": 14.55,
+      "chains": [
+        "Spark"
       ]
     }
   ],
@@ -329,80 +327,80 @@
     {
       "name": "Tether",
       "category": "Stablecoin Issuer",
-      "fee24h": "$16.91M",
-      "rawFee": 16913083,
-      "change_1d": -0.12
+      "fee24h": "$16.69M",
+      "rawFee": 16693689,
+      "change_1d": -1.74
     },
     {
       "name": "Circle USDC",
       "category": "Stablecoin Issuer",
-      "fee24h": "$6.82M",
-      "rawFee": 6816150,
-      "change_1d": 0.25
-    },
-    {
-      "name": "Polymarket US",
-      "category": "Prediction Market",
-      "fee24h": "$4.16M",
-      "rawFee": 4159134,
-      "change_1d": -8.13
+      "fee24h": "$6.75M",
+      "rawFee": 6752144,
+      "change_1d": -1.19
     },
     {
       "name": "Hyperliquid Perps",
       "category": "Derivatives",
-      "fee24h": "$2.98M",
-      "rawFee": 2980927,
-      "change_1d": 101.66
+      "fee24h": "$4.49M",
+      "rawFee": 4488312,
+      "change_1d": 35.56
     },
     {
-      "name": "Polymarket International",
+      "name": "Polymarket US",
       "category": "Prediction Market",
-      "fee24h": "$1.36M",
-      "rawFee": 1361677,
-      "change_1d": -5.41
+      "fee24h": "$2.30M",
+      "rawFee": 2298672,
+      "change_1d": -48.41
     },
     {
       "name": "PumpSwap",
       "category": "Dexs",
-      "fee24h": "$1.34M",
-      "rawFee": 1336118,
-      "change_1d": 13.29
+      "fee24h": "$1.31M",
+      "rawFee": 1311982,
+      "change_1d": 24.89
+    },
+    {
+      "name": "Fragment",
+      "category": "NFT Marketplace",
+      "fee24h": "$1.22M",
+      "rawFee": 1222228,
+      "change_1d": 9.67
     }
   ],
   "recentHacks": [
     {
-      "name": "POTS Money",
-      "date": "Nov 29, 2026",
-      "amount": "$5.72M",
-      "technique": "Private Key Compromised",
-      "chain": "DeFi Protocol"
-    },
-    {
-      "name": "EYEONTHESKY (EOS)",
-      "date": "Nov 29, 2026",
-      "amount": "$69k",
-      "technique": "Arithmetic Error",
-      "chain": "DeFi Protocol"
-    },
-    {
-      "name": "Atoshi Bridge",
-      "date": "Nov 27, 2026",
-      "amount": "$60k",
-      "technique": "Deployer Key Compromised",
-      "chain": "DeFi Protocol"
-    },
-    {
-      "name": "SVT",
-      "date": "Nov 26, 2026",
-      "amount": "$57k",
+      "name": "MSTFinance",
+      "date": "Dec 07, 2026",
+      "amount": "$2.60M",
       "technique": "Swap Logic Flaw",
       "chain": "DeFi Protocol"
     },
     {
-      "name": "Bullpen",
-      "date": "Nov 24, 2026",
-      "amount": "$2.57M",
+      "name": "IOTA EVM",
+      "date": "Dec 06, 2026",
+      "amount": "Undisclosed",
+      "technique": "Smart Contract Exploit",
+      "chain": "DeFi Protocol"
+    },
+    {
+      "name": "Hegic",
+      "date": "Dec 06, 2026",
+      "amount": "$1.88M",
+      "technique": "Private Key Compromised",
+      "chain": "DeFi Protocol"
+    },
+    {
+      "name": "Dory",
+      "date": "Dec 06, 2026",
+      "amount": "$2.31M",
       "technique": "Unknown",
+      "chain": "DeFi Protocol"
+    },
+    {
+      "name": "TokenWorks",
+      "date": "Dec 05, 2026",
+      "amount": "Undisclosed",
+      "technique": "Arbitrary External Call",
       "chain": "DeFi Protocol"
     }
   ],

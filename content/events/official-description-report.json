@@ -308,25 +308,6 @@
       "preview": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City."
     },
     {
-      "id": "premier-bitcoin-korea-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.bitcoinkoreaconference.com/en",
-        "fetchedAt": "2026-09-20T00:20:46.364Z",
-        "method": "event-jsonld",
-        "pageTitle": "Bitcoin Korea Conference - COEX",
-        "sha256": "54b78d0b56eaadcc1880584fa6718cbb0b353b822f29447d0aa0c16767b3c311"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-07T09:00:00+09:00",
-        "endDate": "2026-11-08T18:00:00+09:00"
-      },
-      "previousStartDate": "2026-11-07T09:00:00+09:00",
-      "characters": 146,
-      "preview": "Bitcoin Korea Conference in Seoul led by Community, South Korea. Two days of Bitcoin education, workshop, lightning market, and community building"
-    },
-    {
       "id": "premier-singapore-blockchain-week-2026",
       "file": "curated-events.json",
       "status": "source-backed",

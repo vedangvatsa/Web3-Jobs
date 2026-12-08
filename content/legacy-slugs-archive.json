@@ -165166,5 +165166,177 @@
     "company": "BNB Chain",
     "title": "Media & KOL Manager",
     "newSlug": "mgr335"
+  },
+  "ops223": {
+    "id": "4010257201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010257201",
+    "company": "dtcpay",
+    "title": "Fraud Risk Operations Manager (Anti-Fraud)"
+  },
+  "associate00465": {
+    "id": "mercuryo-465",
+    "link": "https://mercuryo.bamboohr.com/careers/465",
+    "company": "Mercuryo",
+    "title": "Associate Counsel, US"
+  },
+  "compliance-62676": {
+    "id": "102001750",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/legal-counsel-commercial--privacy/62.676",
+    "company": "Utila",
+    "title": "Legal Counsel, Commercial & Privacy"
+  },
+  "product-c167a": {
+    "id": "102001752",
+    "link": "https://www.comeet.com/jobs/utila/D9.00F/senior-product-designer/C1.67A",
+    "company": "Utila",
+    "title": "Senior Product Designer"
+  },
+  "cmp240": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)"
+  },
+  "dvc": {
+    "id": "8960337002",
+    "link": "https://www.janestreet.com/join-jane-street/apply/8960337002?gh_jid=8960337002",
+    "company": "Jane Street",
+    "title": "Data Vendor Coordinator"
+  },
+  "job442": {
+    "id": "bamboo-yellowcard-442",
+    "link": "https://yellowcard.bamboohr.com/careers/442",
+    "company": "Yellow Card",
+    "title": "Legal Counsel, Corporate & Contracts (Francophone Africa)"
+  },
+  "job440": {
+    "id": "bamboo-yellowcard-440",
+    "link": "https://yellowcard.bamboohr.com/careers/440",
+    "company": "Yellow Card",
+    "title": "Executive Assistant - Finance"
+  },
+  "job00462": {
+    "id": "mercuryo-462",
+    "link": "https://mercuryo.bamboohr.com/careers/462",
+    "company": "Mercuryo",
+    "title": "Treasury Assistant"
+  },
+  "compliance00460": {
+    "id": "mercuryo-460",
+    "link": "https://mercuryo.bamboohr.com/careers/460",
+    "company": "Mercuryo",
+    "title": "Compliance Officer"
+  },
+  "mgr298": {
+    "id": "8951035002",
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8951035002",
+    "company": "Figure",
+    "title": "Underwriting Manager - Construction",
+    "retiredReason": "removed-by-owner"
+  },
+  "cmp200": {
+    "id": "4672b218-b858-4a34-a5c4-44abef5550e5",
+    "link": "https://jobs.ashbyhq.com/plasma/4672b218-b858-4a34-a5c4-44abef5550e5",
+    "company": "Plasma",
+    "title": "Head of Compliance and Licensing"
+  },
+  "sls526": {
+    "id": "8241299",
+    "link": "https://stripe.com/jobs/search?gh_jid=8241299",
+    "company": "Stripe",
+    "title": "Account Executive, Existing Business"
+  },
+  "pm513": {
+    "id": "c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "link": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "company": "HIFI",
+    "title": "Product Manager, Cards"
+  },
+  "sm5": {
+    "id": "5457315008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457315008",
+    "company": "Hut 8",
+    "title": "Superintendent - Mechanical, Principal",
+    "retiredReason": "removed-by-owner"
+  },
+  "aso138": {
+    "id": "gs-oracle-188114",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/188114",
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru"
+  },
+  "aso94": {
+    "id": "163275e2-02f8-44f5-898c-b38ad9f22b36",
+    "link": "https://ats.rippling.com/riot-platforms-careers/jobs/163275e2-02f8-44f5-898c-b38ad9f22b36",
+    "company": "Riot Platforms",
+    "title": "Administrative Assistant"
+  },
+  "cetm": {
+    "id": "8205711",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8205711?t=gh_src=&gh_jid=8205711",
+    "company": "Robinhood",
+    "title": "Customer Experience Team Lead, Money"
+  },
+  "sec173": {
+    "id": "1f9cd167-9c7f-4998-8a1a-c40754e09578",
+    "link": "https://ats.rippling.com/riot-platforms-careers/jobs/1f9cd167-9c7f-4998-8a1a-c40754e09578",
+    "company": "Riot Platforms",
+    "title": "Director, OT Security"
+  },
+  "cmp238": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate"
+  },
+  "sls596": {
+    "id": "bnbchain-99384686",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384686-payments-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Payments Business Development Lead"
+  },
+  "sls595": {
+    "id": "bnbchain-99384685",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384685-institutional-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Institutional Business Development Lead"
+  },
+  "mgr336": {
+    "id": "bnbchain-99384653",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384653-events-manager",
+    "company": "BNB Chain",
+    "title": "Events Manager"
+  },
+  "mgr335": {
+    "id": "bnbchain-99384652",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384652-media-kol-manager",
+    "company": "BNB Chain",
+    "title": "Media & KOL Manager"
+  },
+  "ms5": {
+    "id": "5457193008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457193008",
+    "company": "Hut 8",
+    "title": "Mechanical SME, Principal",
+    "retiredReason": "removed-by-owner"
+  },
+  "ssc2": {
+    "id": "5457270008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457270008",
+    "company": "Hut 8",
+    "title": "Strategic Sourcing, Construction, Principal",
+    "retiredReason": "removed-by-owner"
+  },
+  "om24": {
+    "id": "5cdeb84b-39fc-465e-a730-b13b69d2e3d4",
+    "link": "https://jobs.ashbyhq.com/batoncorporation/5cdeb84b-39fc-465e-a730-b13b69d2e3d4",
+    "company": "pump.fun",
+    "title": "Head of OOH Media ($250k - $400k +bonus)"
+  },
+  "eng877": {
+    "id": "ey-1213080601",
+    "link": "https://careers.ey.com/ey/job/Berlin-%28Senior%29-Consultant-Digital-Engineering-&-Emerging-Technologies-%28Financial-Services%29-%28wmd%29-BE-10117/1213080601/",
+    "company": "EY",
+    "title": "(Senior) Consultant Digital Engineering & Emerging Technologies (Financial Services) (w/m/d)"
   }
 }

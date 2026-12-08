@@ -17,6 +17,7 @@ import { hasCuratedEventGuide } from '@/lib/event-page-quality';
 import { getEventBySlug, getEvents } from '@/lib/events-server';
 import { getEventSlug } from '@/lib/events';
 import { getCompanies, getCompanyBySlug, hasPublishedCompanyProfile } from '@/lib/companies';
+import { getInvestorBySlug } from '@/lib/investors';
 import { REJECTED_ATS_BOARDS } from '@/lib/job-source-policy';
 import { getCompanySlug } from '@/lib/job-slugs';
 import { fmtInt, hiringReportStats } from '@/lib/hiring-report-stats';
@@ -192,6 +193,11 @@ const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
     '/companies': {
       title: normalizePreviewTitle('Top Web3 Companies Hiring'),
       description: 'Browse Web3 companies hiring in DeFi, crypto, and blockchain infrastructure.',
+      ogImageUrl: STATIC_OG.companies,
+    },
+    '/investors': {
+      title: normalizePreviewTitle('Top Web3 Investors & VCs'),
+      description: 'Explore top Web3, crypto, and blockchain venture capital firms, funds, and angel investors.',
       ogImageUrl: STATIC_OG.companies,
     },
     '/glossary': {
@@ -376,6 +382,19 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
 
   const companySlug = path.match(/^\/companies\/([^/]+)$/)?.[1];
   if (companySlug && COMPANY_SLUGS.has(companySlug)) return resolveKnownOgPreviewMeta(`/${companySlug}`);
+
+  const investorSlug = path.slice(1);
+  if (/^\/[^/]+$/.test(path)) {
+    const investor = await getInvestorBySlug(investorSlug);
+    if (investor) {
+      return {
+        title: normalizePreviewTitle(`${investor.name} - Web3 Investor`),
+        description: investor.shortDescription || investor.description.slice(0, 160),
+        ogImageUrl: STATIC_OG.companies,
+        canonicalUrl,
+      };
+    }
+  }
 
   const jobSlug = path.match(/^\/jobs\/([^/]+)$/)?.[1];
   if (jobSlug) return resolveJobMetadata(jobSlug);

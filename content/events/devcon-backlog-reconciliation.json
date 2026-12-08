@@ -42,58 +42,6 @@
   ],
   "descriptionRows": [
     {
-      "id": "india-luma-li3sv90r",
-      "slug": "shaktipith-women-residency",
-      "olderSlug": "shaktipith-women-residency",
-      "decision": "keep-current-superseding-review",
-      "reason": "October 15 primary review supersedes October 14 copy; preserve entire current record.",
-      "baselineHash": "7d1281099c11a5bc64920ffa2f5b09039a6220c834f7266cb2995d5c70fbed3b",
-      "currentHash": "5b6ccf3ecbfade07311d8467491d42cca487579c7332740809f63b0d4a72e163",
-      "olderHash": "e91a9fcf4d4cee8eeca3f135534eee3d025ff4f7cf393f0be2f63c78cb1b24f9",
-      "proposedHash": "5b6ccf3ecbfade07311d8467491d42cca487579c7332740809f63b0d4a72e163",
-      "currentSource": {
-        "url": "https://luma.com/li3sv90r",
-        "fetchedAt": "2026-10-15T08:57:01.191Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Shaktipith - Women only residency",
-        "sha256": "5b6ccf3ecbfade07311d8467491d42cca487579c7332740809f63b0d4a72e163",
-        "evidence": [
-          {
-            "url": "https://luma.com/li3sv90r",
-            "fetchedAt": "2026-10-15T08:48:25.042Z",
-            "sha256": "1b79cc3a33cb559b1adcdb50b5251b0fc45fcab3aab581d6bde562485687b4b4",
-            "representation": "html"
-          },
-          {
-            "url": "https://shakti.web3events.in/",
-            "fetchedAt": "2026-10-15T08:57:01.191Z",
-            "sha256": "c298a5168ac5b773de4fe6a685869d56674138fa7f250427063eadf77e0dc39e",
-            "representation": "html"
-          }
-        ]
-      },
-      "olderSource": {
-        "url": "https://luma.com/li3sv90r",
-        "fetchedAt": "2026-10-14T11:49:55.597Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "Shaktipith - Women only residency",
-        "sha256": "e91a9fcf4d4cee8eeca3f135534eee3d025ff4f7cf393f0be2f63c78cb1b24f9",
-        "evidence": [
-          {
-            "url": "https://luma.com/li3sv90r",
-            "fetchedAt": "2026-10-14T11:49:55.597Z",
-            "sha256": "eb98fc56aeb6c3ce2ac1f4e5fbd6d7f5277fddf5be1e214445bf8ca740448d9c"
-          },
-          {
-            "url": "https://shakti.web3events.in/",
-            "fetchedAt": "2026-10-14T11:53:02.763Z",
-            "sha256": "c298a5168ac5b773de4fe6a685869d56674138fa7f250427063eadf77e0dc39e"
-          }
-        ]
-      },
-      "proof": []
-    },
-    {
       "id": "premier-bitcoinhistorico",
       "slug": "bitcoin-historico",
       "olderSlug": "bitcoin-historico",

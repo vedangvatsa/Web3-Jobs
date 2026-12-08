@@ -13165,5 +13165,57 @@
       "bitcoin-indonesia-community-meetup-makassar-07-november",
       "discovery-evt-l7t2b9ipccz8g6z"
     ]
+  },
+  "premier-ethlisbon-2026": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "premier-ethlisbon-2026",
+      "ethlisbon-2026",
+      "ethlisbon"
+    ]
+  },
+  "premier-bitcoin-korea-2026": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "bitcoin-korea",
+      "premier-bitcoin-korea-2026",
+      "bitcoin-korea-2026"
+    ]
+  },
+  "india-luma-li3sv90r": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "shaktipith",
+      "shaktipith-women-residency",
+      "li3sv90r",
+      "india-luma-li3sv90r"
+    ]
+  },
+  "india-luma-jb4zsel1": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "jb4zsel1",
+      "catalyst-founder-residency",
+      "catalyst-founder-residency-devcon",
+      "w3v-catalyst-founder-residency-devcon-26-11-01",
+      "catalystmumbai",
+      "india-luma-jb4zsel1"
+    ]
+  },
+  "india-luma-0ej7kbb0": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "ethwali",
+      "0ej7kbb0",
+      "w3v-ethwali-26-11-08",
+      "india-luma-0ej7kbb0"
+    ]
+  },
+  "discovery-evt-D20BjeUukzo2qyO": {
+    "until": "2027-12-08T21:17:00.847Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-yogyakarta-08-november",
+      "discovery-evt-d20bjeuukzo2qyo"
+    ]
   }
 }

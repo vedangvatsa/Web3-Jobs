@@ -2,13 +2,14 @@ import slugTypesJson from '../../content/slug-types.json';
 import legacyGrantSlugsJson from '../../content/grants/legacy-slugs.json';
 import legacyArchiveJson from '../../content/legacy-slugs-archive.json';
 import jobsRuntimeJson from '../../content/jobs-runtime.json';
+import investorsRuntimeJson from '../../content/investors-runtime.json';
 import type { Job } from '@/types';
 import { getPopupSlugs } from '@/lib/popups';
 import { resolveLearnRoute } from '@/lib/learn-routes';
 import { hasLiveJobRootOwner } from '@/lib/job-root-ownership';
 import type { ArchivedSlugRecord } from '@/lib/job-guides';
 
-export type SlugType = 'event' | 'company' | 'popup' | 'glossary' | 'resource' | 'article' | 'job' | 'learn' | 'grant' | 'api' | 'cbdc';
+export type SlugType = 'event' | 'company' | 'popup' | 'glossary' | 'resource' | 'article' | 'job' | 'learn' | 'grant' | 'api' | 'cbdc' | 'investor';
 
 type SlugTypesData = {
   events: string[];
@@ -51,6 +52,9 @@ const legacyArchive = legacyArchiveJson as Record<string, ArchivedSlugRecord>;
 const legacyJobSlugSet = new Set(
   Object.keys(legacyArchive).map((s) => s.toLowerCase().trim()),
 );
+const investorSlugSet = new Set(
+  (Array.isArray(investorsRuntimeJson) ? investorsRuntimeJson : []).map((inv: { slug?: string }) => (inv.slug || '').toLowerCase().trim()).filter(Boolean),
+);
 
 export function classifySlug(slug: string): SlugType {
   const norm = slug.toLowerCase().trim();
@@ -70,5 +74,6 @@ export function classifySlug(slug: string): SlugType {
   if (articleSet.has(norm)) return 'article';
   if (grantSet.has(norm) || legacyGrantSlugSet.has(norm)) return 'grant';
   if (apiSet.has(norm)) return 'api';
+  if (investorSlugSet.has(norm)) return 'investor';
   return 'job';
 }

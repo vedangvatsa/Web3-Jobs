@@ -3,7 +3,6 @@
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import type { DashboardMetrics } from '@/lib/dashboard';
 import { formatDashboardDatasetDate } from '@/lib/dashboard-labels';
-import { DashboardSourceNote } from '@/components/dashboard/dashboard-source-note';
 import { ExternalLink } from 'lucide-react';
 
 interface DashboardClientProps {
@@ -38,7 +37,6 @@ export function DashboardClient({ data }: DashboardClientProps) {
 
   return (
     <div className="space-y-10">
-      <DashboardSourceNote data={data} />
       {/* SECTION 1: MACRO & ON-CHAIN OVERVIEW */}
       <section className="space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-border/60 pb-3">

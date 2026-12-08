@@ -23,7 +23,7 @@ export const SITE_STATS = {
  telegramCommunityMembersFormatted: '18,000+',
 } as const;
 
-export type CommunityFeedVariant = 'hiring' | 'company-hiring' | 'news' | 'community';
+export type CommunityFeedVariant = 'hiring' | 'company-hiring' | 'investors' | 'news' | 'community';
 
 export const COMMUNITY_FEED_BANNERS: Record<
   CommunityFeedVariant,
@@ -40,6 +40,12 @@ export const COMMUNITY_FEED_BANNERS: Record<
     label: 'company & hiring feed',
     count: SITE_STATS.telegramSubscribersFormatted,
     audience: 'subscribers',
+  },
+  investors: {
+    href: SITE_STATS.telegramCommunityUrl,
+    label: 'Networking Group',
+    count: SITE_STATS.telegramCommunityMembersFormatted,
+    audience: 'members',
   },
   news: {
     href: SITE_STATS.telegramNewsUrl,

@@ -235,8 +235,9 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
 };
 
 function faviconUrlForDomain(domain: string): string {
-  if (domain === 'very.org' || domain === 'www.very.org') return 'https://very.org/favicon-32x32.png';
-  return `https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://${domain}&size=128`;
+  const cleanDomain = domain.replace(/^www\./i, '');
+  if (cleanDomain === 'very.org') return 'https://very.org/favicon-32x32.png';
+  return `https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://${cleanDomain}&size=128`;
 }
 
 const LOGO_PATHS = (slug: string): string[] => {
@@ -283,6 +284,7 @@ export const FAVICON_FIRST_SLUGS: ReadonlySet<string> = new Set([
   'gsr-markets',
   'gsrmarkets',
   'injective-labs',
+  'chainlink',
 ]);
 
 export function resolveCompanyLogo(companySlug: string): string | null {
@@ -299,9 +301,9 @@ export function resolveCompanyLogo(companySlug: string): string | null {
 export function getCompanyFaviconUrl(website: string | null | undefined): string | null {
   if (!website || !website.trim()) return null;
   try {
-    const host = new URL(website.startsWith('http') ? website : `https://${website}`).hostname;
-    const branding = Object.values(verifiedBranding).find(row => new URL(row.website).hostname === host);
-    if (branding) return branding.logo || null;
+    const host = new URL(website.startsWith('http') ? website : `https://${website}`).hostname.replace(/^www\./i, '');
+    const branding = Object.values(verifiedBranding).find(row => new URL(row.website).hostname.replace(/^www\./i, '') === host);
+    if (branding?.logo) return branding.logo;
     const targetHost = host.includes('franklintempleton.com') ? 'careers.franklintempleton.com' : host;
     return faviconUrlForDomain(targetHost);
   } catch {

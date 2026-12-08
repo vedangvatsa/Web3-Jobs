@@ -33747,109 +33747,64 @@
       "int44"
     ]
   },
-  "6262681004": {
-    "id": "6262681004",
-    "title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas",
-    "company": "Galaxy Digital",
-    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004",
-    "date": "2026-11-16T13:30:45-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
-    "location": "Afton, TX",
-    "department": "Early Careers",
-    "active": false,
-    "dateVerified": true,
+  "greenhouse:6262681004": {
     "slug": "eng795",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /eng795; non-web3 role (2027 Environmental Health & Safety Engineer Intern-Afton Texas, Galaxy Digital)."
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /eng795; non-web3 role (2027 Environmental Health & Safety Engineer Intern-Afton Texas, Galaxy Digital).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "eng795"
+    ]
   },
-  "8951035002": {
-    "id": "8951035002",
-    "title": "Underwriting Manager - Construction",
-    "company": "Figure",
-    "link": "https://job-boards.greenhouse.io/figure/jobs/8951035002",
-    "date": "2026-11-24T14:50:10-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Figure [figure]",
-    "location": "Remote",
-    "department": "Customer Operations",
-    "active": false,
-    "salary": "$101.6k \u2013 $152.4k/yr",
-    "dateVerified": true,
+  "greenhouse:8951035002": {
     "slug": "mgr298",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /mgr298; non-web3 construction/mechanical role (Underwriting Manager - Construction, Figure)."
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8951035002",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /mgr298; non-web3 construction/mechanical role (Underwriting Manager - Construction, Figure).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "mgr298"
+    ]
   },
-  "5457315008": {
-    "id": "5457315008",
-    "title": "Superintendent - Mechanical, Principal",
-    "company": "Hut 8",
-    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457315008",
-    "date": "2026-11-16T11:30:03-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Hut 8 [hut8]",
-    "location": "Project Based | Various U.S. Locations (Travel Required",
-    "department": "Engineering, Procurement, and Construction",
-    "active": false,
-    "dateVerified": true,
+  "greenhouse:5457315008": {
     "slug": "sm5",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /sm5; non-web3 construction/mechanical role (Superintendent - Mechanical, Principal, Hut 8)."
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457315008",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /sm5; non-web3 construction/mechanical role (Superintendent - Mechanical, Principal, Hut 8).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "sm5"
+    ]
   },
-  "5457193008": {
-    "id": "5457193008",
-    "title": "Mechanical SME, Principal",
-    "company": "Hut 8",
-    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457193008",
-    "date": "2026-11-10T00:49:34-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Hut 8 [hut8]",
-    "location": "Nueces County, TX",
-    "department": "Operations",
-    "active": false,
-    "dateVerified": true,
+  "greenhouse:5457193008": {
     "slug": "ms5",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /ms5; non-web3 construction/mechanical role (Mechanical SME, Principal, Hut 8)."
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457193008",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /ms5; non-web3 construction/mechanical role (Mechanical SME, Principal, Hut 8).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "ms5"
+    ]
   },
-  "abb2cdba3285": {
-    "id": "abb2cdba3285",
-    "title": "Principal Construction Manager",
-    "company": "Bitdeer",
-    "link": "https://bitdeer.breezy.hr/p/abb2cdba3285-principal-construction-manager",
-    "date": "2026-11-10",
-    "dateVerified": true,
-    "dateSource": "Breezy.JobPosting.datePosted",
-    "source": "Breezy: Bitdeer [bitdeer]",
-    "location": "Wenatchee, WA",
-    "isRemote": false,
-    "department": null,
-    "active": false,
-    "dateEvidence": {
-      "url": "https://bitdeer.breezy.hr/p/abb2cdba3285-principal-construction-manager",
-      "checkedAt": "2026-11-11T00:09:50.602Z",
-      "bodySha256": "a9b507e76feff7b5288ea9b66280befbf7485aff7883063775432a60c87e23f5",
-      "provider": "breezy",
-      "datePosted": "2026-11-10"
-    },
+  "breezy:bitdeer.breezy.hr:abb2cdba3285": {
     "slug": "mgr246",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /mgr246; non-web3 construction/mechanical role (Principal Construction Manager, Bitdeer)."
+    "link": "https://bitdeer.breezy.hr/p/abb2cdba3285-principal-construction-manager",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /mgr246; non-web3 construction/mechanical role (Principal Construction Manager, Bitdeer).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "mgr246"
+    ]
   },
-  "5457270008": {
-    "id": "5457270008",
-    "title": "Strategic Sourcing, Construction, Principal",
-    "company": "Hut 8",
-    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457270008",
-    "date": "2026-11-09T16:06:07-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Hut 8 [hut8]",
-    "location": "Miami, FL",
-    "department": "Engineering, Procurement, and Construction",
-    "active": false,
-    "dateVerified": true,
+  "greenhouse:5457270008": {
     "slug": "ssc2",
-    "removedReason": "non_web3_role",
-    "evidence": "Owner requested removal of /ssc2; non-web3 construction/mechanical role (Strategic Sourcing, Construction, Principal, Hut 8)."
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457270008",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /ssc2; non-web3 construction/mechanical role (Strategic Sourcing, Construction, Principal, Hut 8).",
+    "checkedAt": "2026-12-08T21:15:45.954Z",
+    "blockedSlugs": [
+      "ssc2"
+    ]
   }
 }

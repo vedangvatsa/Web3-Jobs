@@ -380,8 +380,7 @@
   },
   "ashby:hifi": {
     "companies": [
-      "HIFI",
-      "Hifi"
+      "HIFI"
     ],
     "organizationId": "2a191518-137c-4f96-bad5-867d9a635537",
     "owner": "HIFI",
@@ -1543,5 +1542,45 @@
     "organizationId": "decd89f8-b20c-459b-908c-f72c8e63ec06",
     "owner": "RWA.xyz",
     "website": "https://www.rwa.xyz/"
+  },
+  "ashby:pavebank": {
+    "companies": [
+      "Pave Bank"
+    ],
+    "organizationId": "e3df9488-55c5-43e6-a3e0-c47faa4ae7d1",
+    "owner": "Pave Bank",
+    "website": "https://pavebank.com"
+  },
+  "ashby:pod-network": {
+    "companies": [
+      "pod network"
+    ],
+    "organizationId": "321bf6b3-dd6c-4af3-a449-fe528eddae5d",
+    "owner": "pod.network",
+    "website": "https://pod.network/"
+  },
+  "ashby:soterinsure": {
+    "companies": [
+      "Soter Insure"
+    ],
+    "organizationId": "138c1d30-0d33-46f9-af4a-d83fddb21960",
+    "owner": "Soter",
+    "website": "https://www.soter.insure/"
+  },
+  "ashby:mergemoney": {
+    "companies": [
+      "Merge"
+    ],
+    "organizationId": "a2a1384d-1a52-436c-b526-150fe238aff9",
+    "owner": "Merge Money Ltd.",
+    "website": "https://www.merge.money/"
+  },
+  "ashby:reserve": {
+    "companies": [
+      "Reserve"
+    ],
+    "organizationId": "14a6aa5b-2236-406c-9fd5-19306775865c",
+    "owner": "Reserve",
+    "website": "https://reserve.org"
   }
 }

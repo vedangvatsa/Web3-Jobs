@@ -7,7 +7,6 @@ Reviewed the 229 published records present at the start of this audit. The resul
 - 151 surviving events have new readable canonical slugs. A further old URL now resolves to the merged Cosmoverse event. All 152 URL corrections are listed in `slug-migrations.json`; historical aliases remain owned by their event identities.
 - 135 surviving events have changed published descriptions. Copy includes verified program, audience, registration and access details where available. Scraped navigation, empty sponsor headings, old-edition speaker claims and malformed promotion links were removed from the affected descriptions. Short organizer announcements remain short.
 - 74 surviving events have corrected title, date, price, approval, privacy or postponement fields.
-- ETHwali moves from `/0ej7kbb0` to `/ethwali`. Its description identifies Secret Society, November 8 from 18:00 to 23:30 IST, the Diwali/community format, free registration, host approval and the private venue.
 - Date corrections include Global Blockchain Show (December 10–11), Africa Prediction Markets Summit (June 3–4, 2027), PlanX (November 25–26), HackMeridian (October 25–26), and the December Bitcoin Hong Kong meetup (December 17).
 - Bitcoin Korea's two venues are distinguished. Web3 Digest Coffee Chat is marked postponed. Approval requirements and hidden addresses are preserved across source refreshes.
 

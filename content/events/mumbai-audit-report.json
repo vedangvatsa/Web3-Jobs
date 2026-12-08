@@ -26,72 +26,6 @@
   "lumaPrimaryPages": 46,
   "records": [
     {
-      "url": "https://luma.com/li3sv90r",
-      "eventId": "evt-xDD0qoNkCRNAE8s",
-      "status": "added",
-      "ids": [
-        "india-luma-li3sv90r"
-      ],
-      "before": [],
-      "startDate": "2026-11-01T16:00:00.000Z",
-      "endDate": "2026-11-08T17:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:50.072Z",
-      "published": [
-        {
-          "id": "india-luma-li3sv90r",
-          "slug": "li3sv90r"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/jb4zsel1",
-      "eventId": "evt-l58uYCtUXqOWZzo",
-      "status": "added",
-      "ids": [
-        "india-luma-jb4zsel1"
-      ],
-      "before": [],
-      "startDate": "2026-11-01T17:00:00.000Z",
-      "endDate": "2026-11-08T18:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:38:50.691Z",
-      "published": [
-        {
-          "id": "india-luma-jb4zsel1",
-          "slug": "jb4zsel1"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0ej7kbb0",
-      "eventId": "evt-8iVE1CPkAcmDV2H",
-      "status": "added",
-      "ids": [
-        "india-luma-0ej7kbb0"
-      ],
-      "before": [],
-      "startDate": "2026-11-08T12:30:00.000Z",
-      "endDate": "2026-11-08T18:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:04.672Z",
-      "published": [
-        {
-          "id": "india-luma-0ej7kbb0",
-          "slug": "0ej7kbb0"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/u1m2yuic",
       "status": "unavailable-excluded",
       "httpStatus": 404,
@@ -127,20 +61,7 @@
   "publication": {
     "runtimeEvents": 231,
     "baselineEvents": 208,
-    "addedPublished": [
-      {
-        "id": "india-luma-li3sv90r",
-        "slug": "li3sv90r"
-      },
-      {
-        "id": "india-luma-jb4zsel1",
-        "slug": "jb4zsel1"
-      },
-      {
-        "id": "india-luma-0ej7kbb0",
-        "slug": "0ej7kbb0"
-      }
-    ],
+    "addedPublished": [],
     "removedPublished": [],
     "verifiedCanonicalEvents": 52
   },
@@ -191,32 +112,6 @@
           "status": "verified-updated",
           "published": [],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-PtwaE12yk3YHFPf",
-          "url": "https://luma.com/li3sv90r",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-li3sv90r",
-              "slug": "li3sv90r"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
-          "entryId": "calev-6FB5ZgzLTqHGos8",
-          "url": "https://luma.com/jb4zsel1",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-jb4zsel1",
-              "slug": "jb4zsel1"
-            }
-          ],
-          "existedBefore": false
         },
         {
           "entryId": "calev-EcMa3Gwgv5vUxHs",
@@ -273,19 +168,6 @@
           "status": "verified-updated",
           "published": [],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-cViS5IhzwbsAePt",
-          "url": "https://luma.com/0ej7kbb0",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-0ej7kbb0",
-              "slug": "0ej7kbb0"
-            }
-          ],
-          "existedBefore": false
         }
       ]
     }

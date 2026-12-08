@@ -8,6 +8,8 @@ import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { classifySlug } from '@/lib/slug-classifier';
 import { getCompanyBySlug, getCompanies, hasPublishedCompanyProfile } from '@/lib/companies';
 import { CompanyDetailView } from '@/components/company-detail-view';
+import { getInvestorBySlug } from '@/lib/investors';
+import { InvestorDetailView } from '@/components/investor-detail-view';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Metadata } from 'next';
@@ -153,6 +155,33 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           description,
           site: '@hashtag_web3',
           images: [ogImageUrl],
+        },
+      };
+    }
+  }
+
+  if (slugType === 'investor') {
+    const investor = await getInvestorBySlug(slug);
+    if (investor) {
+      const titleSeg = `${investor.name} - Web3 Investor`;
+      const description = investor.shortDescription || investor.description.slice(0, 160);
+      const canonicalUrl = `https://hashtagweb3.com/${investor.slug}`;
+      const isIndexable = investor.description.length >= 160 && investor.investmentCount >= 3;
+      return {
+        title: seoTitleSegment(titleSeg),
+        description,
+        alternates: { canonical: canonicalUrl },
+        robots: isIndexable ? { index: true, follow: true } : { index: false, follow: true },
+        openGraph: {
+          type: 'website',
+          title: seoSocialTitle(titleSeg),
+          description,
+          url: canonicalUrl,
+        },
+        twitter: {
+          card: 'summary_large_image',
+          title: seoSocialTitle(titleSeg),
+          description,
         },
       };
     }
@@ -621,6 +650,16 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       permanentRedirect(`/${cbdc.slug}`);
     }
     return <CbdcDetailView cbdc={cbdc} />;
+  }
+
+  // Investor page
+  if (slugType === 'investor') {
+    const investor = await getInvestorBySlug(slug);
+    if (!investor) notFound();
+    if (slug !== investor.slug) {
+      permanentRedirect(`/${investor.slug}`);
+    }
+    return <InvestorDetailView slug={investor.slug} />;
   }
 
   // Event page

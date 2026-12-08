@@ -47,65 +47,6 @@
       }
     },
     {
-      "id": "india-luma-li3sv90r",
-      "oldSlug": "li3sv90r",
-      "slug": "shaktipith-women-residency",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 137,
-      "characters": 233,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/li3sv90r",
-        "fetchedAt": "2026-10-12T11:41:48.400Z",
-        "status": 200,
-        "sha256": "c73dcdbc2e4092cc09e5da597e0f92e8e49af2af788c80f2409d701cc1e8751e"
-      }
-    },
-    {
-      "id": "india-luma-jb4zsel1",
-      "oldSlug": "jb4zsel1",
-      "slug": "catalyst-founder-residency",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 178,
-      "characters": 300,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/jb4zsel1",
-        "fetchedAt": "2026-10-12T11:41:50.625Z",
-        "status": 200,
-        "sha256": "9807e3880da859a71fe05d611b167ed1b85884fb0f1c8d195abc6192c66d05d8"
-      }
-    },
-    {
-      "id": "premier-bitcoin-korea-2026",
-      "oldSlug": "bitcoin-korea",
-      "slug": "bitcoin-korea",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 672,
-      "characters": 637,
-      "factChanges": {
-        "venueName": "COEX Samsung (November 7); Korea Federation of Banks (November 8)",
-        "location": "Seoul, South Korea",
-        "sourceReview": {
-          "url": "https://www.bitcoinkoreaconference.com/en",
-          "checkedAt": "2026-10-12T11:25:24.465Z",
-          "reason": "Primary page body checked against catalog-fact-revisions.json."
-        }
-      },
-      "source": {
-        "url": "https://www.bitcoinkoreaconference.com/en",
-        "fetchedAt": "2026-10-12T11:25:24.465Z",
-        "status": 200,
-        "sha256": "bfe205e3813621306d731b1c2327778fd6f4fe5f7e8103d2226b6ef7108c0ff7"
-      }
-    },
-    {
       "id": "w3v-codecup-ai-x-solana-builder-arena-26-11-08",
       "oldSlug": "codecup",
       "slug": "codecup",
@@ -122,25 +63,6 @@
         "fetchedAt": "2026-10-12T11:43:35.531Z",
         "status": 200,
         "sha256": "8182299e224fc99d5e7a7b794295dc42cce0ace953445aadc0d5e783b08482c1"
-      }
-    },
-    {
-      "id": "india-luma-0ej7kbb0",
-      "oldSlug": "0ej7kbb0",
-      "slug": "ethwali",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 156,
-      "characters": 615,
-      "factChanges": {
-        "name": "🪔 ETHwali"
-      },
-      "source": {
-        "url": "https://luma.com/0ej7kbb0",
-        "fetchedAt": "2026-10-12T11:43:37.800Z",
-        "status": 200,
-        "sha256": "1e267d4d3df8c4d397af5bb5ed5f795a8cc8e717a9c9e0d0c3611f7d85a65b4c"
       }
     },
     {

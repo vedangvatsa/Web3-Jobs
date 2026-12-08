@@ -55,36 +55,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-5f74a11441d9e42a"></a>
-
-## ETHLisbon 2026
-
-- Record: `premier-ethlisbon-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-06T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://ethlisbon.org>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-387359814f579bcb"></a>
-
-## Bitcoin Korea Conference 2026
-
-- Record: `premier-bitcoin-korea-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-07T09:00:00+09:00
-- Description: Source-backed
-- Original page: <https://www.bitcoinkoreaconference.com/en>
-
-### About the event
-
-Bitcoin Korea Conference takes place in Seoul on November 7 and 8, 2026, at two venues: COEX Samsung on the first day and the Korea Federation of Banks in Myeongdong on the second.
-
-The program includes Bitcoin talks, workshops and a Lightning Market where attendees can make Bitcoin payments. Onsite staff can help new users install a wallet. Announced topics include Bitcoin development and Korea's crypto-asset tax framework.
-
-General, Premium and VIP tickets cover both days. A separate Main Day ticket is available for November 7 only. Ticket QR codes are sent by email; check pass-specific party and dinner access before attending.
-
 <a id="event-29b8aa3a9877ec5b"></a>
 
 ## The (un)Banked London 2026
@@ -5429,20 +5399,6 @@ Discover the latest fintech innovations and new financial technology trends Find
 
 Participants practice sending Bitcoin on testnet, using test funds rather than real money. The organizer asks attendees to install the Blockstream wallet on an Android phone or iPhone before the workshop.
 
-<a id="event-6e1559d5ff8dbc6a"></a>
-
-## Bitcoin Indonesia Community Meetup Yogyakarta 08 November 2026
-
-- Record: `discovery-evt-D20BjeUukzo2qyO`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-08T10:00:00+07:00
-- Description: Source-backed
-- Original page: <https://luma.com/cwcni6mx>
-
-### About the event
-
-Bitcoin Indonesia's Yogyakarta meetup focuses on self-custody, private keys and practical considerations for keeping Bitcoin secure. The discussion is intended to be accessible without advanced technical knowledge. Admission is free; attendees pay for their own food and drinks.
-
 <a id="event-865434a2af6375b5"></a>
 
 ## MD Blockchain Association Virtual Happy Hour
@@ -6216,112 +6172,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Date & Time:** Tuesday, September 28, 2027 from 11:00 AM to 1:00 PM EDT
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
-
-<a id="event-e48170ea79f49a06"></a>
-
-## Shaktipith - Women only residency
-
-- Record: `india-luma-li3sv90r`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/li3sv90r>
-
-### About the event
-
-Shaktipith Network presents the Shaktipith Women Only Residency in Mumbai, running throughout Devcon and India Blockchain Week from Monday, November 2, through Sunday, November 8, 2026. The residency provides a secure, empowering co-living and collaborative space exclusively for women building in Web3
-
-### What to expect
-
-The week-long residency is designed to accelerate women founders and technical leaders in decentralized technology:
-
-- Safe, private co-living accommodations with high-speed internet, dedicated work desks, and quiet call areas.
-- Daily peer-led skill shares covering smart contract engineering, tokenomics, technical writing, and venture fundraising.
-- Private office hours with prominent women venture capitalists, startup executives, and protocol founders.
-- Wellness and mindfulness mornings featuring yoga, meditation, and healthy communal meals prepared by personal chefs.
-- Closed-door demo circles where residents pitch and receive constructive feedback on their projects
-
-### Who should attend
-
-The residency is reserved for women founders, software engineers, smart contract developers, researchers, and community leaders actively building decentralized technologies
-
-Venue and schedule
-
-The residency operates 24/7 from November 2 to November 8 at a private luxury villa and hospitality property in Mumbai with full security and private amenities
-
-Registration and admission
-
-Applications are reviewed through an application form. Accepted residents receive full check-in information, schedule details, and residency guidelines.
-
-<a id="event-e7cfb329853d9fbd"></a>
-
-## Catalyst - Founder residency at Devcon
-
-- Record: `india-luma-jb4zsel1`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-01T17:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/jb4zsel1>
-
-### About the event
-
-Web3 Events hosts Catalyst: Founder Residency during Devcon week in Mumbai, running from Tuesday, November 3, through Saturday, November 7, 2026. The residency provides a curated co-living and collaborative headquarters for active crypto startup founders
-
-### What to expect
-
-Catalyst creates an intensive, high-support environment where founders can work, sleep, and connect throughout Devcon week:
-
-- Dedicated high-speed fiber internet work desks, private phone booths, and meeting rooms for investor calls.
-- Daily peer masterminds and founder circles addressing hiring, token design, and growth challenges.
-- Private office hours with visiting venture capitalists, angel investors, and experienced operators.
-- Daily catered breakfast, coffee, late-night brain food, and quiet workspaces away from the noisy conference floors
-
-### Who should attend
-
-The residency is strictly reserved for founders, CEOs, and technical co-founders of venture-backed or bootstrapped Web3 startups building core protocol infrastructure or breakthrough consumer applications
-
-Venue and schedule
-
-The residency operates 24 hours a day from November 3 through November 7 at a private hospitality facility in Mumbai located near major conference transit lines
-
-Registration and admission
-
-Applications are evaluated based on project traction, team background, and stage of development. Approved founders receive check-in credentials, residency passes, and room details.
-
-<a id="event-a8eecceb3f7b8300"></a>
-
-## 🪔 ETHwali
-
-- Record: `india-luma-0ej7kbb0`
-- Source: [ibw-side-events.json](sources/ibw-side-events.json)
-- Starts: 2026-11-08T12:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/0ej7kbb0>
-
-### About the event
-
-Secret Society presents ETHwali, a special community celebration in Mumbai on Sunday, November 8, 2026, from 18:00 to 23:30 IST. The event unites the international Ethereum community to celebrate the Hindu festival of lights, Diwali, in authentic Indian style
-
-### What to expect
-
-ETHwali transforms the venue into a vibrant festival of lights, honoring culture, friendship, and collective success:
-
-- Traditional Diwali lighting with earthen lamps (diyas), rangoli floor art, and festive floral decor.
-- Authentic Indian festive cuisine, including regional street food stations, savory delicacies, and celebratory sweets (mithai).
-- Live cultural music, acoustic sets, and upbeat DJ performances.
-- Heartfelt community toasts reflecting on milestones achieved across Devcon and India Blockchain Week
-
-### Who should attend
-
-The celebration warmly welcomes local and international Ethereum developers, researchers, founders, community managers, and their partners looking to experience traditional Indian festive culture and close out Devcon week together
-
-Venue and schedule
-
-The celebration takes place at a festive rooftop and banquet venue in Mumbai on Sunday evening, November 8, from 18:00 to 23:30 IST. Traditional Indian attire or smart-casual wear is celebrated
-
-Registration and admission
-
-Tickets are free via Luma and subject to venue capacity limits. Registration is free and requires host approval. Guests receive the full venue coordinates and dress code details upon confirmation.
 
 <a id="event-1ace7c3f36f85819"></a>
 
@@ -23751,18 +23601,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-f5625b36ca8106c7"></a>
-
-## Solana Developer Hackathon 2026
-
-- Record: `w3v-solana-developer-hackathon-2026`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-10-12T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://www.encodeclub.com/programmes/solana-hackathon-2026>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e767e9861f0dde30"></a>
 
 ## IslandDAO Brazil
@@ -23835,41 +23673,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-0fbe319fca8d154c"></a>
-
-## Catalyst - Founder residency at Devcon
-
-- Record: `w3v-catalyst-founder-residency-devcon-26-11-01`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-01T17:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/jb4zsel1>
-
-### About the event
-
-Web3 Events hosts Catalyst: Founder Residency during Devcon week in Mumbai, running from Tuesday, November 3, through Saturday, November 7, 2026. The residency provides a curated co-living and collaborative headquarters for active crypto startup founders
-
-### What to expect
-
-Catalyst creates an intensive, high-support environment where founders can work, sleep, and connect throughout Devcon week:
-
-- Dedicated high-speed fiber internet work desks, private phone booths, and meeting rooms for investor calls.
-- Daily peer masterminds and founder circles addressing hiring, token design, and growth challenges.
-- Private office hours with visiting venture capitalists, angel investors, and experienced operators.
-- Daily catered breakfast, coffee, late-night brain food, and quiet workspaces away from the noisy conference floors
-
-### Who should attend
-
-The residency is strictly reserved for founders, CEOs, and technical co-founders of venture-backed or bootstrapped Web3 startups building core protocol infrastructure or breakthrough consumer applications
-
-Venue and schedule
-
-The residency operates 24 hours a day from November 3 through November 7 at a private hospitality facility in Mumbai located near major conference transit lines
-
-Registration and admission
-
-Applications are evaluated based on project traction, team background, and stage of development. Approved founders receive check-in credentials, residency passes, and room details.
-
 <a id="event-5c6624ef2a72cd10"></a>
 
 ## CDT Maker Club - Electronics & Repair Fundamentals
@@ -23879,18 +23682,6 @@ Applications are evaluated based on project traction, team background, and stage
 - Starts: 2026-11-02T18:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/h0gc5v6p>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-c4aac69285c761b3"></a>
-
-## MLH Solana Hackathon
-
-- Record: `w3v-mlh-solana-hackathon`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-06T12:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://events.mlh.com/events/15200-solana-hackathon>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -23907,18 +23698,6 @@ An organizer description has not been verified for this record. Any previous cop
 ### About the event
 
 AlpineChain's fourth B-Only conference in Annecy includes Bitcoin talks, workshops, pleb talks and two community evenings. The three-day pass includes the listed lunches and dinners. Accommodation and travel are not included.
-
-<a id="event-bd828881ec45f600"></a>
-
-## Bitcoin Korea Conference - COEX
-
-- Record: `w3v-bitcoin-korea-conference-coex-26-11-07`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-07T00:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://www.bitcoinkoreaconference.com/en>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-0490605ac31e4fcf"></a>
 
@@ -23956,30 +23735,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-9515df1c88a1a9d0"></a>
-
-## Free women only hike: Berzosa del Lozoya & Pico del Águila 🏔️ (moderate)
-
-- Record: `luma-evt-VscABIjeaqxrWyX`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-08T07:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/hhw7v5y3>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a9600073f2bd5c6c"></a>
-
-## Spanish & English Language Conversation Online
-
-- Record: `mu-317255630`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-08T09:00:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/ciudad-de-mexico/events/317255630/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e3df002d8dfd3938"></a>
 
 ## CodeCup: AI x Solana Builder Arena — Breakpoint 2026
@@ -24001,65 +23756,6 @@ Sunday, November 15, 2026, we're gathering at the iconic Olympia London for an e
 Dive into a dynamic schedule packed with engaging talks, hands-on workshops, and spirited competitions that will challenge and inspire. The arena will buzz with creativity as participants collaborate on groundbreaking projects, exchanging ideas with some of the brightest minds in the field. Don't miss out on this unique chance to elevate your skills and
 
 be part of the future of technology!
-
-<a id="event-cbda707365e279b2"></a>
-
-## Litchfield Festival of Arts
-
-- Record: `mu-317134635`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-08T12:00:00-07:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/westvalleywinegroup/events/317134635/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-ccfb469670842ac2"></a>
-
-## ETHwali
-
-- Record: `w3v-ethwali-26-11-08`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-08T12:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/0ej7kbb0>
-
-### About the event
-
-Secret Society presents ETHwali, a special community celebration in Mumbai on Sunday, November 8, 2026, from 18:00 to 23:30 IST. The event unites the international Ethereum community to celebrate the Hindu festival of lights, Diwali, in authentic Indian style
-
-### What to expect
-
-ETHwali transforms the venue into a vibrant festival of lights, honoring culture, friendship, and collective success:
-
-- Traditional Diwali lighting with earthen lamps (diyas), rangoli floor art, and festive floral decor.
-- Authentic Indian festive cuisine, including regional street food stations, savory delicacies, and celebratory sweets (mithai).
-- Live cultural music, acoustic sets, and upbeat DJ performances.
-- Heartfelt community toasts reflecting on milestones achieved across Devcon and India Blockchain Week
-
-### Who should attend
-
-The celebration warmly welcomes local and international Ethereum developers, researchers, founders, community managers, and their partners looking to experience traditional Indian festive culture and close out Devcon week together
-
-Venue and schedule
-
-The celebration takes place at a festive rooftop and banquet venue in Mumbai on Sunday evening, November 8, from 18:00 to 23:30 IST. Traditional Indian attire or smart-casual wear is celebrated
-
-Registration and admission
-
-Tickets are free via Luma and subject to venue capacity limits. Registration is free and requires host approval. Guests receive the full venue coordinates and dress code details upon confirmation.
-
-<a id="event-a3f8f424265c0215"></a>
-
-## Devin's Trading Desk: Forex, Futures, Crypto, Stocks & Options
-
-- Record: `luma-evt-8K68kl1G0Y64sG2`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-08T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/id3r4jxd>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-acb5f3db181a977d"></a>
 

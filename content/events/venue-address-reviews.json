@@ -120,66 +120,6 @@
       }
     }
   },
-  "premier-bitcoin-korea-2026": {
-    "expectedStartDate": "2026-11-07T09:00:00+09:00",
-    "checkedAt": "2026-10-19T20:01:33.330Z",
-    "patch": {
-      "venueAddresses": [
-        {
-          "name": "COEX",
-          "streetAddress": "513 Yeongdong-daero, Gangnam-gu",
-          "addressLocality": "Seoul",
-          "dateLabel": "7 November 2026",
-          "sourceUrl": "https://www.bitcoinkoreaconference.com/en",
-          "verification": {
-            "checkedAt": "2026-10-19T20:01:33.330Z",
-            "urls": [
-              "https://www.bitcoinkoreaconference.com/en"
-            ],
-            "venueName": "COEX",
-            "streetAddress": "513 Yeongdong-daero, Gangnam-gu",
-            "addressLocality": "Seoul",
-            "location": "513 Yeongdong-daero, Gangnam-gu, Seoul"
-          }
-        },
-        {
-          "name": "Korea Federation of Banks",
-          "streetAddress": "19 Myeongdong 11-gil, Jung-gu (2F International Conference Room)",
-          "addressLocality": "Seoul",
-          "dateLabel": "8 November 2026",
-          "sourceUrl": "https://www.bitcoinkoreaconference.com/en",
-          "verification": {
-            "checkedAt": "2026-10-19T20:01:33.330Z",
-            "urls": [
-              "https://www.bitcoinkoreaconference.com/en"
-            ],
-            "venueName": "Korea Federation of Banks",
-            "streetAddress": "19 Myeongdong 11-gil, Jung-gu (2F International Conference Room)",
-            "addressLocality": "Seoul",
-            "location": "19 Myeongdong 11-gil, Jung-gu (2F International Conference Room), Seoul"
-          }
-        },
-        {
-          "name": "Community House Masil",
-          "streetAddress": "14 Myeongdong 11-gil, Jung-gu",
-          "addressLocality": "Seoul",
-          "dateLabel": "8 November 2026",
-          "sourceUrl": "https://www.bitcoinkoreaconference.com/en",
-          "verification": {
-            "checkedAt": "2026-10-19T20:01:33.330Z",
-            "urls": [
-              "https://www.bitcoinkoreaconference.com/en"
-            ],
-            "venueName": "Community House Masil",
-            "streetAddress": "14 Myeongdong 11-gil, Jung-gu",
-            "addressLocality": "Seoul",
-            "location": "14 Myeongdong 11-gil, Jung-gu, Seoul"
-          }
-        }
-      ],
-      "location": "Seoul, South Korea"
-    }
-  },
   "premier-bitcoinhistorico": {
     "expectedStartDate": "2026-11-11T09:00:00.000Z",
     "checkedAt": "2026-10-19T20:22:40.240Z",

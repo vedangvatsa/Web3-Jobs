@@ -5,6 +5,18 @@ import { Building2 } from 'lucide-react';
 import { ResponsiveImage } from './responsive-image';
 import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
+function extractGstaticDomain(url: string): string | null {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname !== 't0.gstatic.com') return null;
+    const targetUrl = parsed.searchParams.get('url');
+    if (!targetUrl) return null;
+    return new URL(targetUrl).hostname.replace(/^www\./i, '');
+  } catch {
+    return null;
+  }
+}
+
 export function CompanyLogo({
   logoSrc,
   faviconUrl,
@@ -30,7 +42,7 @@ export function CompanyLogo({
   if (!src) {
     const initial = (name || 'C').trim().charAt(0).toUpperCase();
     return (
-      <div className={`flex items-center justify-center rounded-lg font-bold text-foreground/70 select-none ${size}`}>
+      <div className={`flex items-center justify-center rounded-lg border border-border/50 bg-muted/50 font-semibold text-muted-foreground select-none ${size}`}>
         <span>{initial}</span>
       </div>
     );
@@ -50,7 +62,11 @@ export function CompanyLogo({
           setSrc(faviconUrl);
           return;
         }
-        const initial = (name || 'C').trim().charAt(0).toUpperCase();
+        const gstaticDomain = extractGstaticDomain(src);
+        if (gstaticDomain) {
+          setSrc(`https://icons.duckduckgo.com/ip3/${gstaticDomain}.ico`);
+          return;
+        }
         setSrc(null);
       }}
     />

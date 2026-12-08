@@ -394,53 +394,6 @@
       "applied": true
     },
     {
-      "id": "premier-bitcoin-korea-2026",
-      "status": "multi-venue",
-      "publicVenues": [
-        {
-          "name": "COEX",
-          "streetAddress": "513 Yeongdong-daero, Gangnam-gu",
-          "addressLocality": "Seoul",
-          "dateLabel": "7 November 2026"
-        },
-        {
-          "name": "Korea Federation of Banks",
-          "streetAddress": "19 Myeongdong 11-gil, Jung-gu (2F International Conference Room)",
-          "addressLocality": "Seoul",
-          "dateLabel": "8 November 2026"
-        },
-        {
-          "name": "Community House Masil",
-          "streetAddress": "14 Myeongdong 11-gil, Jung-gu",
-          "addressLocality": "Seoul",
-          "dateLabel": "8 November 2026"
-        }
-      ],
-      "evidence": [
-        {
-          "url": "https://www.bitcoinkoreaconference.com/en",
-          "fetchedAt": "2026-10-19T20:01:33.330Z",
-          "claim": "The current organizer location section assigns COEX and its actual street address to November 7, 2026.",
-          "excerpt": "DAY 1 · NOVEMBER 7, 2026 COEX 513 Yeongdong-daero, Gangnam-gu, Seoul"
-        },
-        {
-          "url": "https://www.bitcoinkoreaconference.com/en",
-          "fetchedAt": "2026-10-19T20:01:33.330Z",
-          "claim": "The second main location is Korea Federation of Banks on November 8, with a public room-specific address.",
-          "excerpt": "DAY 2 · NOVEMBER 8, 2026 Korea Federation of Banks 19 Myeongdong 11-gil, Jung-gu, Seoul (2F International Conference Room)"
-        },
-        {
-          "url": "https://www.bitcoinkoreaconference.com/en",
-          "fetchedAt": "2026-10-19T20:01:33.330Z",
-          "claim": "The current page additionally lists Community House Masil in the November 8 location block.",
-          "excerpt": "Community House Masil 14 Myeongdong 11-gil, Jung-gu, Seoul"
-        }
-      ],
-      "note": "No single-venue/address patch. publicVenues structures the three already-verified organizer location blocks in evidence order, including the room at Korea Federation of Banks and Community House Masil in the November 8 block. Names, streets, Seoul locality and date labels come from those existing primary-source records; no new venue research or event-date change was made. The organizer's unrelated Daegu business-registration address and its 41935 postcode are not event addresses. No additional region, country or postcode detail is inferred.",
-      "name": "Bitcoin Korea Conference 2026",
-      "applied": true
-    },
-    {
       "id": "premier-bitcoinhistorico",
       "status": "multi-venue",
       "publicVenues": [
@@ -1220,38 +1173,6 @@
       "applied": false
     },
     {
-      "id": "india-luma-li3sv90r",
-      "url": "https://luma.com/li3sv90r",
-      "fetchedAt": "2026-10-19T20:14:36.096Z",
-      "sourceEventId": "evt-xDD0qoNkCRNAE8s",
-      "sourceName": "Shaktipith - Women only residency",
-      "sourceStartDate": "2026-11-01T16:00:00.000Z",
-      "sourceEndDate": "2026-11-08T17:00:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "783b8ab69e6c96fc8107a9935a2d1fc310b878b4a19261708e89888c6482a975",
-      "status": "not-announced",
-      "note": "Anonymous source only names a city/area or has no venue address.",
-      "evidence": [],
-      "name": "Shaktipith - Women only residency",
-      "applied": false
-    },
-    {
-      "id": "india-luma-jb4zsel1",
-      "url": "https://luma.com/jb4zsel1",
-      "fetchedAt": "2026-10-19T20:14:37.374Z",
-      "sourceEventId": "evt-l58uYCtUXqOWZzo",
-      "sourceName": "Catalyst - Founder residency at Devcon",
-      "sourceStartDate": "2026-11-01T17:00:00.000Z",
-      "sourceEndDate": "2026-11-08T18:00:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "95678188871898e35b0f325c46bb82a990388eea5c2b75e961a7e64f393c21ee",
-      "status": "not-announced",
-      "note": "Anonymous source only names a city/area or has no venue address.",
-      "evidence": [],
-      "name": "Catalyst - Founder residency at Devcon",
-      "applied": false
-    },
-    {
       "id": "w3v-codecup-ai-x-solana-builder-arena-26-11-08",
       "url": "https://luma.com/ol25ta77",
       "fetchedAt": "2026-10-19T20:15:04.805Z",
@@ -1265,22 +1186,6 @@
       "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
       "evidence": [],
       "name": "CodeCup: AI x Solana Builder Arena - Breakpoint 2026",
-      "applied": false
-    },
-    {
-      "id": "india-luma-0ej7kbb0",
-      "url": "https://luma.com/0ej7kbb0",
-      "fetchedAt": "2026-10-19T20:15:05.056Z",
-      "sourceEventId": "evt-8iVE1CPkAcmDV2H",
-      "sourceName": "🪔 ETHwali",
-      "sourceStartDate": "2026-11-08T12:30:00.000Z",
-      "sourceEndDate": "2026-11-08T18:00:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "34ae9cb81d17799c76d1a0cfaa9081494f4c9e13bd8e47d3c6e48ad3447e7338",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "ETHwali",
       "applied": false
     },
     {
