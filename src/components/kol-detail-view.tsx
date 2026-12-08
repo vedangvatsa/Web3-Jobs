@@ -1,10 +1,11 @@
 import { getKolBySlug, kolAvatarUrl } from '@/lib/kol';
 import { CompanyLogo } from '@/components/company-logo';
-import { MapPin, Mic2 } from 'lucide-react';
+import { Linkedin, MapPin, Mic2 } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import type { BreadcrumbList, Person, WithContext } from 'schema-dts';
 import { OutboundLink } from '@/components/tracking/outbound-link';
 import { XBrandIcon } from '@/components/x-brand-icon';
+import { CrunchbaseBrandIcon } from '@/components/crunchbase-brand-icon';
 import { DetailPageHeader } from '@/components/detail-page-header';
 import { getImageVariants } from '@/lib/responsive-images-server';
 
@@ -27,7 +28,9 @@ export async function KolDetailView({ slug }: { slug: string }) {
     description: kol.shortDescription || kol.description.slice(0, 160),
     url: `https://hashtagweb3.com/${kol.slug}`,
     ...(kol.location && { homeLocation: kol.location }),
-    ...(xUrl && { sameAs: [xUrl] }),
+    ...((social?.linkedin || social?.twitter || social?.crunchbase || xUrl) && {
+      sameAs: [social?.linkedin, social?.twitter ?? xUrl, social?.crunchbase].filter(Boolean) as string[],
+    }),
     ...(avatarSrc && { image: avatarSrc }),
   };
 
@@ -93,6 +96,40 @@ export async function KolDetailView({ slug }: { slug: string }) {
                       <XBrandIcon className="h-4 w-4 shrink-0" />
                       <span className="truncate">@{kol.xHandle.replace(/^@/, '')}</span>
                     </OutboundLink>
+                  )}
+                  {(social?.linkedin || social?.twitter || social?.crunchbase) && (
+                    <span className="inline-flex shrink-0 items-center gap-1">
+                      {social.linkedin && (
+                        <OutboundLink
+                          href={social.linkedin}
+                          label={`${kol.name} on LinkedIn`}
+                          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                        >
+                          <Linkedin className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          <span className="sr-only">{kol.name} on LinkedIn</span>
+                        </OutboundLink>
+                      )}
+                      {social.twitter && (
+                        <OutboundLink
+                          href={social.twitter}
+                          label={`${kol.name} on X`}
+                          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                        >
+                          <XBrandIcon className="h-4 w-4 shrink-0" />
+                          <span className="sr-only">{kol.name} on X</span>
+                        </OutboundLink>
+                      )}
+                      {social.crunchbase && (
+                        <OutboundLink
+                          href={social.crunchbase}
+                          label={`${kol.name} on Crunchbase`}
+                          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                        >
+                          <CrunchbaseBrandIcon className="h-4 w-4 shrink-0" />
+                          <span className="sr-only">{kol.name} on Crunchbase</span>
+                        </OutboundLink>
+                      )}
+                    </span>
                   )}
                 </>
               }

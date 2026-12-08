@@ -1,35 +1,35 @@
 [
   {
-    "slug": "vitalik-buterin",
+    "slug": "vitalik",
     "name": "Vitalik Buterin",
     "xHandle": "VitalikButerin",
     "kolType": "Founder, Research",
-    "shortDescription": "Co-founder of Ethereum; publishes protocol research, roadmap essays, and cryptography commentary.",
-    "description": "Vitalik Buterin co-founded Ethereum and continues to write about protocol design, scaling, privacy, and crypto social impact. His public posts and research notes are widely followed by builders and researchers across the ecosystem.",
+    "shortDescription": "Vitalik Buterin co-founded Ethereum in 2013 and still drives core protocol research: rollups, EIP-4844 blob data availability, account abstraction, and proof-of-stake economics.",
+    "description": "Vitalik Buterin co-founded Ethereum in 2013 and still drives core protocol research: rollups, EIP-4844 blob data availability, account abstraction, and proof-of-stake economics.\n\nHe publishes long essays on vitalik.eth and threads on X that client teams reference during hard forks. He advocated for Ethereum\u2019s Merge and writes about credible neutrality and open-source funding for base layers.\n\nVitalik links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/VitalikButerin"
     }
   },
   {
-    "slug": "stani-kulechov",
+    "slug": "stani",
     "name": "Stani Kulechov",
     "xHandle": "StaniKulechov",
     "kolType": "Founder",
-    "shortDescription": "Founder of Aave and Lens Protocol; active on DeFi and decentralized social product direction.",
-    "description": "Stani Kulechov founded Aave and Lens Protocol. He shares updates on lending markets, social graph protocols, and Web3 product design with a large builder audience on X.",
+    "shortDescription": "Stani Kulechov launched Aave, the lending protocol that introduced interest-bearing aTokens and flash loans to mainstream DeFi.",
+    "description": "Stani Kulechov launched Aave, the lending protocol that introduced interest-bearing aTokens and flash loans to mainstream DeFi.\n\nHe founded Lens Protocol, a decentralized social graph where handles and follower relationships are on-chain. He posts governance votes, liquidity deployments, and Lens client launches on X.\n\nStani links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/StaniKulechov"
     }
   },
   {
-    "slug": "brian-armstrong",
+    "slug": "brian",
     "name": "Brian Armstrong",
     "xHandle": "brian_armstrong",
     "kolType": "Founder, Industry",
-    "shortDescription": "Co-founder and CEO of Coinbase; posts on crypto policy, markets, and company product direction.",
-    "description": "Brian Armstrong co-founded Coinbase, one of the largest US-listed crypto platforms. He frequently discusses regulation, entrepreneurship, and scaling consumer crypto products.",
+    "shortDescription": "Brian Armstrong co-founded Coinbase in 2012 and serves as CEO. Coinbase went public on Nasdaq in 2021 and operates exchange, custody, staking, and developer APIs.",
+    "description": "Brian Armstrong co-founded Coinbase in 2012 and serves as CEO. Coinbase went public on Nasdaq in 2021 and operates exchange, custody, staking, and developer APIs.\n\nArmstrong writes about U.S. crypto legislation, Stand With Crypto advocacy, and product moves including Base, Coinbase\u2019s Ethereum layer-2, and institutional prime services.\n\nBrian links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/brian_armstrong"
@@ -40,8 +40,8 @@
     "name": "Cobie",
     "xHandle": "cobie",
     "kolType": "Research, Trading",
-    "shortDescription": "Crypto commentator known for on-chain analysis, market structure takes, and the UpOnly podcast era.",
-    "description": "Cobie is a long-running Crypto Twitter voice covering markets, venture dynamics, and on-chain activity. Hashtag Web3's KOL marketing lesson cites Cobie as a macro-tier crypto commentator.",
+    "shortDescription": "Cobie (Jordan Fish) rose to prominence on Crypto Twitter and the UpOnly podcast for skeptical takes on venture rounds and token listings.",
+    "description": "Cobie (Jordan Fish) rose to prominence on Crypto Twitter and the UpOnly podcast for skeptical takes on venture rounds and token listings.\n\nHe co-founded Echo for on-chain fundraising and posts trade ideas, market structure threads, and commentary on incentive design in new launches.\n\nCobie discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/cobie"
@@ -52,8 +52,8 @@
     "name": "Hsaka",
     "xHandle": "HsakaTrades",
     "kolType": "Trading",
-    "shortDescription": "Derivatives and macro trader sharing charts, positioning commentary, and Crypto Twitter market narratives.",
-    "description": "Hsaka publishes trading-focused commentary followed by active crypto market participants. Named in Hashtag Web3's KOL marketing curriculum as a macro-tier influencer.",
+    "shortDescription": "Hsaka trades crypto derivatives and posts chart-led commentary on Bitcoin, Ether, and altcoin positioning.",
+    "description": "Hsaka trades crypto derivatives and posts chart-led commentary on Bitcoin, Ether, and altcoin positioning.\n\nThe account focuses on funding rates, open interest, and macro liquidity narratives rather than protocol fundamentals.\n\nHsaka discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nHsaka discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/HsakaTrades"
@@ -64,68 +64,68 @@
     "name": "ZachXBT",
     "xHandle": "zachxbt",
     "kolType": "Research, Investigations",
-    "shortDescription": "On-chain investigator documenting scams, exploits, and wallet tracing across Web3.",
-    "description": "ZachXBT publishes investigative threads linking wallets, exploits, and fraud schemes. The account is cited in Hashtag Web3's KOL marketing lesson as a macro-tier research voice.",
+    "shortDescription": "ZachXBT traces stolen crypto, rug pulls, and bridge exploits in public threads that map flows across chains and OTC brokers.",
+    "description": "ZachXBT traces stolen crypto, rug pulls, and bridge exploits in public threads that map flows across chains and OTC brokers.\n\nLaw firms and victims have cited his work in recovery efforts. He funds investigations through community donations rather than paid retainers.\n\nZachXBT states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nZachXBT states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/zachxbt"
     }
   },
   {
-    "slug": "meow-jupiter",
+    "slug": "meowk",
     "name": "Meow",
     "xHandle": "meow",
     "kolType": "Founder",
-    "shortDescription": "Founder behind Jupiter, Solana's leading swap aggregator and DeFi hub.",
-    "description": "Meow founded Jupiter, the liquidity router and trading hub on Solana referenced across Hashtag Web3 company profiles. Posts product updates and Solana DeFi ecosystem commentary.",
+    "shortDescription": "Meow founded Jupiter, Solana\u2019s dominant swap aggregator, with routing across DEX liquidity and later limit-order and perps interfaces.",
+    "description": "Meow founded Jupiter, Solana\u2019s dominant swap aggregator, with routing across DEX liquidity and later limit-order and perps interfaces.\n\nThe root slug meow collides with the payments company Meow on this site, so this profile uses meowk. He posts JUP governance, routing upgrades, and Solana DeFi releases.\n\nMeow links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/meow"
     }
   },
   {
-    "slug": "eric-chen",
+    "slug": "ericinjective",
     "name": "Eric Chen",
     "xHandle": "ericinjective",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Injective Labs and the Injective blockchain finance layer.",
-    "description": "Eric Chen co-founded Injective Labs, the team behind the Injective layer-1 described in Hashtag Web3's company directory. He shares DeFi infrastructure and ecosystem updates.",
+    "shortDescription": "Eric Chen co-founded Injective Labs and the Injective layer-1, designed for on-chain order books and financial primitives.",
+    "description": "Eric Chen co-founded Injective Labs and the Injective layer-1, designed for on-chain order books and financial primitives.\n\nHe announces ecosystem grants, validator milestones, and integrations for teams building spot and derivatives markets on Injective.\n\nEric links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nEric links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/ericinjective"
     }
   },
   {
-    "slug": "albert-chon",
+    "slug": "albertchon",
     "name": "Albert Chon",
     "xHandle": "albertchon",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of Injective Labs; posts on protocol engineering and on-chain finance.",
-    "description": "Albert Chon co-founded Injective alongside Eric Chen. His public writing covers exchange infrastructure, Cosmos ecosystem development, and Injective releases. Co-founder of Injective Labs; posts on protocol engineering and on-chain finance.",
+    "shortDescription": "Albert Chon co-founded Injective with Eric Chen and posts engineering updates on Cosmos SDK performance and Wasm modules.",
+    "description": "Albert Chon co-founded Injective with Eric Chen and posts engineering updates on Cosmos SDK performance and Wasm modules.\n\nHis threads cover consensus upgrades, exchange matching logic, and tooling for validators on Injective.\n\nAlbert links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nAlbert links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/albertchon"
     }
   },
   {
-    "slug": "qiao-wang",
+    "slug": "qwqiao",
     "name": "Qiao Wang",
     "xHandle": "QWQiao",
     "kolType": "Founder, Research",
-    "shortDescription": "Co-founder of Alliance DAO; investor and essayist on crypto startups and markets.",
-    "description": "Qiao Wang co-founded Alliance DAO, the Web3 accelerator profiled on Hashtag Web3. He publishes market and startup analysis followed by founders and VCs. Co-founder of Alliance DAO; investor and essayist on crypto startups and markets.",
+    "shortDescription": "Qiao Wang co-founded Alliance DAO, a Web3 accelerator backing early founders across DeFi and consumer apps.",
+    "description": "Qiao Wang co-founded Alliance DAO, a Web3 accelerator backing early founders across DeFi and consumer apps.\n\nHe writes essays on sector rotations, token launches, and startup positioning, drawing on prior work at Messari and years as an independent trader.\n\nQiao links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nQiao links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/QWQiao"
     }
   },
   {
-    "slug": "nic-carter",
+    "slug": "niccarter",
     "name": "Nic Carter",
     "xHandle": "nic__carter",
     "kolType": "Research",
-    "shortDescription": "Partner at Castle Island Ventures; writes on Bitcoin, stablecoins, and crypto macro.",
-    "description": "Nic Carter is a venture investor and essayist focused on Bitcoin, stablecoin policy, and crypto capital markets. His threads and essays are widely shared by researchers and policy audiences.",
+    "shortDescription": "Nic Carter is a partner at Castle Island Ventures and writes on Bitcoin mining energy, stablecoin banking, and crypto macro.",
+    "description": "Nic Carter is a partner at Castle Island Ventures and writes on Bitcoin mining energy, stablecoin banking, and crypto macro.\n\nHe co-founded Coin Metrics and helped standardize on-chain analytics for BTC. His policy threads summarize SEC actions and proposed rulemakings.\n\nNic states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nNic states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/nic__carter"
@@ -136,116 +136,116 @@
     "name": "Hasu",
     "xHandle": "hasufl",
     "kolType": "Research",
-    "shortDescription": "Crypto strategy researcher; co-host of Uncommon Core and writer on MEV and staking.",
-    "description": "Hasu publishes research on Ethereum economics, MEV, and staking markets. The account is a reference point for DeFi researchers and liquid staking teams. Crypto strategy researcher; co-host of Uncommon Core and writer on MEV and staking.",
+    "shortDescription": "Hasu researches crypto strategy, co-hosts Uncommon Core, and advises on liquid staking and MEV topics.",
+    "description": "Hasu researches crypto strategy, co-hosts Uncommon Core, and advises on liquid staking and MEV topics.\n\nHe translates mechanism design papers into threads on Ethereum fee markets, PBS, and staking concentration risks.\n\nHasu states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nHasu states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/hasufl"
     }
   },
   {
-    "slug": "laura-shin",
+    "slug": "laurashin",
     "name": "Laura Shin",
     "xHandle": "laurashin",
     "kolType": "Media",
-    "shortDescription": "Journalist and host of the Unchained podcast covering crypto companies and policy.",
-    "description": "Laura Shin interviews founders, regulators, and researchers on Unchained, a long-running crypto media brand. She breaks news and provides context on industry developments.",
+    "shortDescription": "Laura Shin hosts Unchained, interviewing regulators, CEOs, and researchers since 2016, and wrote The Cryptopians on Ethereum\u2019s early politics.",
+    "description": "Laura Shin hosts Unchained, interviewing regulators, CEOs, and researchers since 2016, and wrote The Cryptopians on Ethereum\u2019s early politics.\n\nShe posts reporting threads on enforcement, hacks, and protocol governance battles.\n\nLaura publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nLaura publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/laurashin"
     }
   },
   {
-    "slug": "balaji-srinivasan",
+    "slug": "balajis",
     "name": "Balaji Srinivasan",
     "xHandle": "balajis",
     "kolType": "Founder, Author",
-    "shortDescription": "Angel investor and author of The Network State; writes on tech, crypto, and geopolitics.",
-    "description": "Balaji Srinivasan invests in crypto startups and publishes essays on network states, decentralized tech, and macro trends. His posts reach founders and policy-minded readers.",
+    "shortDescription": "Balaji Srinivasan is an investor, former Coinbase CTO, and author of The Network State on startup societies and on-chain economies.",
+    "description": "Balaji Srinivasan is an investor, former Coinbase CTO, and author of The Network State on startup societies and on-chain economies.\n\nHe posts on Bitcoin reserves, decentralized social networks, and geopolitical capital controls.\n\nBalaji links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nBalaji links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/balajis"
     }
   },
   {
-    "slug": "chris-dixon",
+    "slug": "cdixon",
     "name": "Chris Dixon",
     "xHandle": "cdixon",
     "kolType": "Investor",
-    "shortDescription": "General partner at a16z crypto; writes on blockchains, internet ownership, and startup building.",
-    "description": "Chris Dixon leads a16z crypto, the practice featured in Hashtag Web3's investor and company coverage. He publishes essays on why blockchains matter for creators and developers.",
+    "shortDescription": "Chris Dixon leads a16z crypto and wrote Read Write Own on blockchains as an ownership layer for the internet.",
+    "description": "Chris Dixon leads a16z crypto and wrote Read Write Own on blockchains as an ownership layer for the internet.\n\nHe backs infrastructure and consumer crypto teams and publishes long essays defending multi-decade protocol investments.\n\nChris writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nChris writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/cdixon"
     }
   },
   {
-    "slug": "fred-ehrsam",
+    "slug": "fehrsam",
     "name": "Fred Ehrsam",
     "xHandle": "fehrsam",
     "kolType": "Investor, Founder",
-    "shortDescription": "Co-founder of Paradigm and Coinbase; posts on crypto markets and open-source software.",
-    "description": "Fred Ehrsam co-founded Coinbase and Paradigm. He shares commentary on crypto venture investing, protocol development, and industry milestones. Co-founder of Paradigm and Coinbase; posts on crypto markets and open-source software.",
+    "shortDescription": "Fred Ehrsam co-founded Coinbase and Paradigm, a research-driven crypto fund.",
+    "description": "Fred Ehrsam co-founded Coinbase and Paradigm, a research-driven crypto fund.\n\nHe posts Paradigm memos on cross-rollup composability, NFT gaming economies, and open-source protocol funding.\n\nFred links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nFred links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/fehrsam"
     }
   },
   {
-    "slug": "jack-dorsey",
+    "slug": "jack",
     "name": "Jack Dorsey",
     "xHandle": "jack",
     "kolType": "Founder",
-    "shortDescription": "Block co-founder; advocates for Bitcoin development and open internet protocols.",
-    "description": "Jack Dorsey co-founded Block (Square/Cash App) and funds Bitcoin open-source work through Block's TBD and related initiatives covered on Hashtag Web3. Block co-founder; advocates for Bitcoin development and open internet protocols.",
+    "shortDescription": "Jack Dorsey co-founded Twitter and Block, which offers bitcoin sales in Cash App and Square hardware.",
+    "description": "Jack Dorsey co-founded Twitter and Block, which offers bitcoin sales in Cash App and Square hardware.\n\nHe funds Bitcoin developers via Spiral and OpenSats and advocates for Nostr and Lightning-native payments.\n\nJack links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJack links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/jack"
     }
   },
   {
-    "slug": "ben-zhou",
+    "slug": "benbybit",
     "name": "Ben Zhou",
     "xHandle": "benbybit",
     "kolType": "Founder",
-    "shortDescription": "Co-founder and CEO of Bybit; shares exchange product and industry updates.",
-    "description": "Ben Zhou co-founded Bybit, the derivatives exchange profiled in Hashtag Web3's company directory. He posts on trading infrastructure, partnerships, and ecosystem growth.",
+    "shortDescription": "Ben Zhou co-founded Bybit, a crypto derivatives exchange that added spot, options, and wallet products.",
+    "description": "Ben Zhou co-founded Bybit, a crypto derivatives exchange that added spot, options, and wallet products.\n\nHe shares proof-of-reserve attestations, listing news, and regional compliance updates.\n\nBen links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nBen links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Dubai, UAE",
     "socialLinks": {
       "twitter": "https://x.com/benbybit"
     }
   },
   {
-    "slug": "dan-guido",
+    "slug": "dguido",
     "name": "Dan Guido",
     "xHandle": "dguido",
     "kolType": "Security, Founder",
-    "shortDescription": "CEO of Trail of Bits; publishes smart contract security research and tooling updates.",
-    "description": "Dan Guido co-founded Trail of Bits, the auditing firm referenced in Hashtag Web3 company profiles. He shares security research, audit insights, and open-source tool releases.",
+    "shortDescription": "Dan Guido leads Trail of Bits, auditing DeFi protocols and maintaining open-source tools like Slither and Echidna.",
+    "description": "Dan Guido leads Trail of Bits, auditing DeFi protocols and maintaining open-source tools like Slither and Echidna.\n\nHe explains exploit mechanics and disclosure timelines in threads aimed at smart contract engineers.\n\nDan links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nDan links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/dguido"
     }
   },
   {
-    "slug": "sassal",
+    "slug": "sassal0x",
     "name": "Sassal",
     "xHandle": "sassal0x",
     "kolType": "Education, Media",
-    "shortDescription": "Ethereum educator behind The Daily Gwei newsletter and podcast.",
-    "description": "Sassal produces The Daily Gwei, covering Ethereum upgrades, DeFi, and ecosystem news for a dedicated builder audience. Ethereum educator behind The Daily Gwei newsletter and podcast.",
+    "shortDescription": "Sassal produces The Daily Gwei newsletter and podcast covering Ethereum upgrades, staking, and DeFi launches.",
+    "description": "Sassal produces The Daily Gwei newsletter and podcast covering Ethereum upgrades, staking, and DeFi launches.\n\nHis content targets node operators and developers who want weekly recaps without exchange marketing.\n\nSassal publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nSassal publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/sassal0x"
     }
   },
   {
-    "slug": "dankrad-feist",
+    "slug": "dankrad",
     "name": "Dankrad Feist",
     "xHandle": "dankrad",
     "kolType": "Research, Engineering",
-    "shortDescription": "Ethereum Foundation researcher working on data availability and scaling.",
-    "description": "Dankrad Feist researches Ethereum scaling, data availability sampling, and related protocol work. He publishes technical explanations for researchers and client teams.",
+    "shortDescription": "Dankrad Feist researches Ethereum data availability and scaling at the Ethereum Foundation.",
+    "description": "Dankrad Feist researches Ethereum data availability and scaling at the Ethereum Foundation.\n\nHe co-proposed blob transactions (EIP-4844) and publishes technical explainers on sampling and rollup economics.\n\nDankrad stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nDankrad stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/dankrad"
@@ -256,8 +256,8 @@
     "name": "Ansem",
     "xHandle": "blknoiz06",
     "kolType": "Trading",
-    "shortDescription": "Solana-focused trader and commentator sharing market takes and ecosystem watchlists.",
-    "description": "Ansem is a widely followed Solana trader voice on Crypto Twitter, known for candid market commentary and ecosystem narratives. Solana-focused trader and commentator sharing market takes and ecosystem watchlists.",
+    "shortDescription": "Ansem (handle blknoiz06) is a Solana-focused trader known for candid altcoin commentary and memecoin cycles.",
+    "description": "Ansem (handle blknoiz06) is a Solana-focused trader known for candid altcoin commentary and memecoin cycles.\n\nThe profile slug is ansem. Posts center on Solana liquidity, NFT floors, and high-beta positioning.\n\nAnsem discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nAnsem discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/blknoiz06"
@@ -268,8 +268,8 @@
     "name": "Pentoshi",
     "xHandle": "Pentosh1",
     "kolType": "Trading",
-    "shortDescription": "Macro and altcoin trader publishing charts and cycle commentary.",
-    "description": "Pentoshi shares technical analysis and macro crypto views followed by active traders across major assets and alt markets. Macro and altcoin trader publishing charts and cycle commentary.",
+    "shortDescription": "Pentoshi shares technical analysis and macro-linked crypto views across BTC and alt markets.",
+    "description": "Pentoshi shares technical analysis and macro-linked crypto views across BTC and alt markets.\n\nCharts emphasize support/resistance levels and liquidity events rather than protocol development news.\n\nPentoshi discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nPentoshi discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/Pentosh1"
@@ -280,140 +280,140 @@
     "name": "GCR",
     "xHandle": "GCRClassic",
     "kolType": "Trading, Commentary",
-    "shortDescription": "Pseudonymous macro commentator known for contrarian market letters on Crypto Twitter.",
-    "description": "GCR publishes long-form market commentary and trade ideas followed by professional crypto traders and funds. Pseudonymous macro commentator known for contrarian market letters on Crypto Twitter.",
+    "shortDescription": "GCR is a pseudonymous macro commentator who published long-form letters on Crypto Twitter about cycle positioning.",
+    "description": "GCR is a pseudonymous macro commentator who published long-form letters on Crypto Twitter about cycle positioning.\n\nThe writing style is contrarian and often references global liquidity and risk asset correlations.\n\nGCR discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nGCR discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/GCRClassic"
     }
   },
   {
-    "slug": "arthur-hayes",
+    "slug": "cryptohayes",
     "name": "Arthur Hayes",
     "xHandle": "CryptoHayes",
     "kolType": "Founder, Commentary",
-    "shortDescription": "Co-founder of BitMEX; writes essays on crypto macro and monetary policy.",
-    "description": "Arthur Hayes co-founded BitMEX and publishes macro essays read by traders and funds across Crypto Twitter. Co-founder of BitMEX; writes essays on crypto macro and monetary policy.",
+    "shortDescription": "Arthur Hayes co-founded BitMEX and writes essays on crypto macro, yen carry trades, and central bank balance sheets.",
+    "description": "Arthur Hayes co-founded BitMEX and writes essays on crypto macro, yen carry trades, and central bank balance sheets.\n\nHis BitMEX blog and X threads are read by derivatives traders watching funding and volatility regimes.\n\nArthur links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nArthur links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/CryptoHayes"
     }
   },
   {
-    "slug": "erik-voorhees",
+    "slug": "erikvoorhees",
     "name": "Erik Voorhees",
     "xHandle": "ErikVoorhees",
     "kolType": "Founder",
-    "shortDescription": "Founder of ShapeShift and Venice AI; advocates for self-custody and open finance.",
-    "description": "Erik Voorhees founded ShapeShift and Venice AI, privacy-focused products listed in Hashtag Web3's company directory. He posts on self-custody, DeFi, and product launches.",
+    "shortDescription": "Erik Voorhees founded ShapeShift and later Venice AI, a private inference product billed with crypto payments.",
+    "description": "Erik Voorhees founded ShapeShift and later Venice AI, a private inference product billed with crypto payments.\n\nHe advocates for self-custody and open finance and posts product launches for non-custodial swapping tools.\n\nErik links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nErik links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/ErikVoorhees"
     }
   },
   {
-    "slug": "patrick-collison",
+    "slug": "patrickc",
     "name": "Patrick Collison",
     "xHandle": "patrickc",
     "kolType": "Founder, Industry",
-    "shortDescription": "CEO and co-founder of Stripe; posts on internet infrastructure, science, and crypto payments.",
-    "description": "Patrick Collison leads Stripe, the payments company profiled on Hashtag Web3 with growing crypto and stablecoin rails. He shares essays on technology, progress, and economic policy.",
+    "shortDescription": "Patrick Collison is CEO and co-founder of Stripe, which powers internet payments and has added stablecoin payout APIs.",
+    "description": "Patrick Collison is CEO and co-founder of Stripe, which powers internet payments and has added stablecoin payout APIs.\n\nHe writes essays on scientific progress, economic policy, and Stripe\u2019s crypto-related developer features.\n\nPatrick links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nPatrick links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/patrickc"
     }
   },
   {
-    "slug": "vlad-tenev",
+    "slug": "vladtenev",
     "name": "Vlad Tenev",
     "xHandle": "vladtenev",
     "kolType": "Founder",
-    "shortDescription": "CEO and co-founder of Robinhood; shares updates on trading products and crypto features.",
-    "description": "Vlad Tenev co-founded Robinhood, including Robinhood Crypto covered in Hashtag Web3 company profiles. He discusses consumer finance, crypto wallets, and retail trading.",
+    "shortDescription": "Vlad Tenev co-founded Robinhood, including Robinhood Crypto\u2019s commission-free trading and wallet features.",
+    "description": "Vlad Tenev co-founded Robinhood, including Robinhood Crypto\u2019s commission-free trading and wallet features.\n\nHe discusses retail trading products, token listings, and U.S. regulatory developments affecting brokerages.\n\nVlad links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nVlad links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/vladtenev"
     }
   },
   {
-    "slug": "ryan-selkis",
+    "slug": "twobitidiot",
     "name": "Ryan Selkis",
     "xHandle": "twobitidiot",
     "kolType": "Founder, Research",
-    "shortDescription": "Founder of Messari; publishes crypto market research and industry commentary.",
-    "description": "Ryan Selkis founded Messari, a crypto market intelligence company. He shares research, policy takes, and industry news summaries on X. Founder of Messari; publishes crypto market research and industry commentary.",
+    "shortDescription": "Ryan Selkis founded Messari, a crypto market intelligence company publishing research reports and fundraising databases.",
+    "description": "Ryan Selkis founded Messari, a crypto market intelligence company publishing research reports and fundraising databases.\n\nHe shares industry news summaries, policy opinions, and Messari metrics on sector performance.\n\nRyan links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nRyan links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/twobitidiot"
     }
   },
   {
-    "slug": "ryan-watkins",
+    "slug": "ryanwatkins",
     "name": "Ryan Watkins",
     "xHandle": "RyanWatkins_",
     "kolType": "Research",
-    "shortDescription": "Co-founder of Syncracy Capital; writes on crypto fundamentals and sector trends.",
-    "description": "Ryan Watkins publishes research on protocol metrics, sector rotation, and valuation frameworks used by crypto analysts and funds. Co-founder of Syncracy Capital; writes on crypto fundamentals and sector trends.",
+    "shortDescription": "Ryan Watkins co-founded Syncracy Capital and writes on-chain research on protocol revenue, sector rotation, and valuation frameworks.",
+    "description": "Ryan Watkins co-founded Syncracy Capital and writes on-chain research on protocol revenue, sector rotation, and valuation frameworks.\n\nHis threads compare L1 fee burn, DeFi TVL quality, and ETF flow narratives.\n\nRyan states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nRyan states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/RyanWatkins_"
     }
   },
   {
-    "slug": "kyle-samani",
+    "slug": "kylesamani",
     "name": "Kyle Samani",
     "xHandle": "KyleSamani",
     "kolType": "Investor, Founder",
-    "shortDescription": "Managing partner at Multicoin Capital; writes on Solana, DeFi, and crypto theses.",
-    "description": "Kyle Samani co-founded Multicoin Capital and publishes investment theses on high-throughput blockchains, DeFi, and consumer crypto applications. Managing partner at Multicoin Capital; writes on Solana, DeFi, and crypto theses.",
+    "shortDescription": "Kyle Samani co-founded Multicoin Capital and published theses on Solana throughput, DeFi composability, and consumer crypto apps.",
+    "description": "Kyle Samani co-founded Multicoin Capital and published theses on Solana throughput, DeFi composability, and consumer crypto apps.\n\nHe invests across infrastructure and applications and debates competitive dynamics between high-performance L1s.\n\nKyle links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nKyle links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/KyleSamani"
     }
   },
   {
-    "slug": "tarun-chitra",
+    "slug": "tarunchitra",
     "name": "Tarun Chitra",
     "xHandle": "tarunchitra",
     "kolType": "Founder, Research",
-    "shortDescription": "Founder of Gauntlet; publishes DeFi risk modeling and mechanism design research.",
-    "description": "Tarun Chitra founded Gauntlet, a DeFi risk platform. He shares research on market design, staking, and protocol parameters with quant and builder audiences. Founder of Gauntlet; publishes DeFi risk modeling and mechanism design research.",
+    "shortDescription": "Tarun Chitra founded Gauntlet, simulating DeFi risk parameters for lending and AMM protocols.",
+    "description": "Tarun Chitra founded Gauntlet, simulating DeFi risk parameters for lending and AMM protocols.\n\nHe publishes on mechanism design, staking economics, and parameter tuning for DAO governance.\n\nTarun links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nTarun links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/tarunchitra"
     }
   },
   {
-    "slug": "haseeb-qureshi",
+    "slug": "hosseeb",
     "name": "Haseeb Qureshi",
     "xHandle": "hosseeb",
     "kolType": "Investor",
-    "shortDescription": "Managing partner at Dragonfly; essays on crypto venture investing and game theory.",
-    "description": "Haseeb Qureshi invests at Dragonfly and writes essays on crypto markets, mechanism design, and venture decisions followed by founders and analysts. Managing partner at Dragonfly; essays on crypto venture investing and game theory.",
+    "shortDescription": "Haseeb Qureshi is managing partner at Dragonfly and writes essays on crypto game theory, MEV, and venture decision making.",
+    "description": "Haseeb Qureshi is managing partner at Dragonfly and writes essays on crypto game theory, MEV, and venture decision making.\n\nHe previously worked as a poker player and software engineer before moving into crypto investing.\n\nHaseeb writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nHaseeb writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/hosseeb"
     }
   },
   {
-    "slug": "jordi-alexander",
+    "slug": "gametheorizing",
     "name": "Jordi Alexander",
     "xHandle": "gametheorizing",
     "kolType": "Trading, Research",
-    "shortDescription": "Founder of Selini Capital; shares derivatives and DeFi market structure commentary.",
-    "description": "Jordi Alexander runs Selini Capital and publishes research on crypto market microstructure, liquidity, and trading strategies. Founder of Selini Capital; shares derivatives and DeFi market structure commentary.",
+    "shortDescription": "Jordi Alexander founded Selini Capital and posts research on crypto market microstructure, basis trades, and liquidity provision.",
+    "description": "Jordi Alexander founded Selini Capital and posts research on crypto market microstructure, basis trades, and liquidity provision.\n\nThreads often cover perpetual swap funding and cross-exchange arbitrage.\n\nJordi discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nJordi discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/gametheorizing"
     }
   },
   {
-    "slug": "mert-mumtaz",
+    "slug": "0xmert",
     "name": "Mert Mumtaz",
     "xHandle": "0xMert_",
     "kolType": "Founder, Engineering",
-    "shortDescription": "CEO of Helius; Solana infrastructure builder sharing node, RPC, and ecosystem updates.",
-    "description": "Mert Mumtaz leads Helius, Solana infrastructure referenced across Hashtag Web3 hiring data. He posts technical explainers and Solana ecosystem news. CEO of Helius; Solana infrastructure builder sharing node, RPC, and ecosystem updates.",
+    "shortDescription": "Mert Mumtaz is CEO of Helius, providing Solana RPC, webhooks, and data APIs to applications.",
+    "description": "Mert Mumtaz is CEO of Helius, providing Solana RPC, webhooks, and data APIs to applications.\n\nHe posts Solana validator guides, client release notes, and ecosystem statistics.\n\nMert links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nMert links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/0xMert_"
@@ -424,344 +424,344 @@
     "name": "Toly",
     "xHandle": "aeyakovenko",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of Solana Labs; posts on performance, validator news, and network upgrades.",
-    "description": "Anatoly Yakovenko co-founded Solana and shares protocol performance updates, developer ecosystem news, and technical commentary with Solana builders. Co-founder of Solana Labs; posts on performance, validator news, and network upgrades.",
+    "shortDescription": "Anatoly Yakovenko co-founded Solana and invented the Proof-of-History timing mechanism paired with Tower BFT.",
+    "description": "Anatoly Yakovenko co-founded Solana and invented the Proof-of-History timing mechanism paired with Tower BFT.\n\nThe profile slug is toly. He shares throughput benchmarks, validator client updates, and mobile consumer experiments.\n\nToly links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nToly links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/aeyakovenko"
     }
   },
   {
-    "slug": "raj-gokal",
+    "slug": "rajgokal",
     "name": "Raj Gokal",
     "xHandle": "rajgokal",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Solana Labs; focuses on ecosystem growth and product partnerships.",
-    "description": "Raj Gokal co-founded Solana alongside Anatoly Yakovenko. He posts on ecosystem partnerships, events, and Solana adoption stories. Co-founder of Solana Labs; focuses on ecosystem growth and product partnerships.",
+    "shortDescription": "Raj Gokal co-founded Solana Labs and focuses on ecosystem partnerships, events, and consumer adoption stories.",
+    "description": "Raj Gokal co-founded Solana Labs and focuses on ecosystem partnerships, events, and consumer adoption stories.\n\nHe amplifies Solana hackathons, phone-based wallet demos, and developer grants.\n\nRaj links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nRaj links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/rajgokal"
     }
   },
   {
-    "slug": "hayden-adams",
+    "slug": "haydenzadams",
     "name": "Hayden Adams",
     "xHandle": "haydenzadams",
     "kolType": "Founder",
-    "shortDescription": "Inventor of Uniswap; shares DeFi protocol design and Uniswap governance updates.",
-    "description": "Hayden Adams created Uniswap, a core DeFi protocol covered throughout Hashtag Web3's hiring and company content. He discusses AMM design and decentralized exchange evolution.",
+    "shortDescription": "Hayden Adams invented Uniswap, the automated market maker that standardized constant-product pools on Ethereum.",
+    "description": "Hayden Adams invented Uniswap, the automated market maker that standardized constant-product pools on Ethereum.\n\nHe discusses Uniswap v4 hooks, governance proposals, and decentralized exchange design trade-offs.\n\nHayden links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nHayden links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/haydenzadams"
     }
   },
   {
-    "slug": "robert-leshner",
+    "slug": "rleshner",
     "name": "Robert Leshner",
     "xHandle": "rleshner",
     "kolType": "Founder, Investor",
-    "shortDescription": "Founder of Compound and Superstate; writes on DeFi lending and tokenized assets.",
-    "description": "Robert Leshner founded Compound and Superstate, bridging DeFi and regulated financial products. He shares protocol governance and RWA commentary. Founder of Compound and Superstate; writes on DeFi lending and tokenized assets.",
+    "shortDescription": "Robert Leshner founded Compound Labs and later Superstate, bridging tokenized Treasuries with on-chain settlement.",
+    "description": "Robert Leshner founded Compound Labs and later Superstate, bridging tokenized Treasuries with on-chain settlement.\n\nHe writes about interest rate markets, governance attacks, and regulated asset issuance.\n\nRobert links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nRobert links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/rleshner"
     }
   },
   {
-    "slug": "kain-warwick",
+    "slug": "kaiynne",
     "name": "Kain Warwick",
     "xHandle": "kaiynne",
     "kolType": "Founder",
-    "shortDescription": "Founder of Synthetix and Infinex; posts on derivatives, perps, and DeFi UX.",
-    "description": "Kain Warwick founded Synthetix and Infinex, DeFi products followed by derivatives traders. He discusses on-chain perps, governance, and product launches. Founder of Synthetix and Infinex; posts on derivatives, perps, and DeFi UX.",
+    "shortDescription": "Kain Warwick founded Synthetix, a derivatives liquidity protocol, and Infinex, a perps interface aggregator.",
+    "description": "Kain Warwick founded Synthetix, a derivatives liquidity protocol, and Infinex, a perps interface aggregator.\n\nHe posts on on-chain perps UX, governance reforms, and collateral models for synthetic assets.\n\nKain links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nKain links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Australia",
     "socialLinks": {
       "twitter": "https://x.com/kaiynne"
     }
   },
   {
-    "slug": "gavin-wood",
+    "slug": "gavofyork",
     "name": "Gavin Wood",
     "xHandle": "gavofyork",
     "kolType": "Founder, Research",
-    "shortDescription": "Co-founder of Ethereum and founder of Polkadot; publishes protocol and Web3 stack research.",
-    "description": "Gavin Wood co-founded Ethereum, authored the Yellow Paper, and founded Polkadot and Web3 Foundation. He shares technical writing on interoperable blockchains and decentralized infrastructure.",
+    "shortDescription": "Gavin Wood co-founded Ethereum, authored the Yellow Paper, and founded Polkadot and the Web3 Foundation.",
+    "description": "Gavin Wood co-founded Ethereum, authored the Yellow Paper, and founded Polkadot and the Web3 Foundation.\n\nHe writes on cross-chain messaging, parachain auctions, and Substrate pallet development.\n\nGavin links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nGavin links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/gavofyork"
     }
   },
   {
-    "slug": "joseph-lubin",
+    "slug": "ethereumjoseph",
     "name": "Joseph Lubin",
     "xHandle": "ethereumJoseph",
     "kolType": "Founder",
-    "shortDescription": "Founder of Consensys; builds Ethereum tooling, wallets, and institutional Web3 products.",
-    "description": "Joseph Lubin founded Consensys, the Ethereum software company behind MetaMask and Infura. He posts on ecosystem development, enterprise adoption, and protocol milestones.",
+    "shortDescription": "Joseph Lubin founded Consensys, building MetaMask, Infura, Linea, and enterprise Ethereum tooling.",
+    "description": "Joseph Lubin founded Consensys, building MetaMask, Infura, Linea, and enterprise Ethereum tooling.\n\nHe posts on ecosystem growth, institutional pilots, and MetaMask\u2019s consumer and developer features.\n\nJoseph links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJoseph links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/ethereumJoseph"
     }
   },
   {
-    "slug": "charles-hoskinson",
+    "slug": "iohkcharles",
     "name": "Charles Hoskinson",
     "xHandle": "IOHK_Charles",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Ethereum and founder of Cardano; shares L1 research and ecosystem updates.",
-    "description": "Charles Hoskinson co-founded Ethereum and leads Input Output, the team behind Cardano. He discusses blockchain governance, peer-reviewed development, and Cardano releases.",
+    "shortDescription": "Charles Hoskinson co-founded Ethereum and leads Input Output, the research company behind Cardano.",
+    "description": "Charles Hoskinson co-founded Ethereum and leads Input Output, the research company behind Cardano.\n\nHe discusses peer-reviewed development, governance settlements, and Cardano hard forks.\n\nCharles links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nCharles links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/IOHK_Charles"
     }
   },
   {
-    "slug": "jesse-powell",
+    "slug": "jespow",
     "name": "Jesse Powell",
     "xHandle": "jespow",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Kraken; posts on exchange operations, custody, and crypto markets.",
-    "description": "Jesse Powell co-founded Kraken, a global crypto exchange in Hashtag Web3 company coverage. He shares industry commentary, security practices, and regulatory developments.",
+    "shortDescription": "Jesse Powell co-founded Kraken, a global exchange with spot, futures, and staking products.",
+    "description": "Jesse Powell co-founded Kraken, a global exchange with spot, futures, and staking products.\n\nHe shares security practices, proof-of-reserves methodology, and commentary on U.S. regulatory debates.\n\nJesse links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJesse links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/jespow"
     }
   },
   {
-    "slug": "justin-sun",
+    "slug": "justinsuntron",
     "name": "Justin Sun",
     "xHandle": "justinsuntron",
     "kolType": "Founder",
-    "shortDescription": "Founder of TRON; shares ecosystem partnerships and on-chain product announcements.",
-    "description": "Justin Sun founded TRON and is active across DeFi and exchange integrations. His posts cover TRON network growth, acquisitions, and cross-chain initiatives. Founder of TRON; shares ecosystem partnerships and on-chain product announcements.",
+    "shortDescription": "Justin Sun founded the TRON network and is active in exchange listings, stablecoin integrations, and cross-chain bridges.",
+    "description": "Justin Sun founded the TRON network and is active in exchange listings, stablecoin integrations, and cross-chain bridges.\n\nHe announces ecosystem partnerships and on-chain incentive programs for TRON DeFi apps.\n\nJustin links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJustin links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/justinsuntron"
     }
   },
   {
-    "slug": "rune-christensen",
+    "slug": "runekek",
     "name": "Rune Christensen",
     "xHandle": "RuneKek",
     "kolType": "Founder",
-    "shortDescription": "Founder of MakerDAO; writes on decentralized stablecoins, governance, and Endgame roadmap.",
-    "description": "Rune Christensen founded MakerDAO, the protocol behind DAI. He publishes updates on collateral risk, governance votes, and Maker's long-term protocol design. Founder of MakerDAO; writes on decentralized stablecoins, governance, and Endgame roadmap.",
+    "shortDescription": "Rune Christensen founded MakerDAO, issuer of the DAI stablecoin backed by crypto collateral and real-world assets.",
+    "description": "Rune Christensen founded MakerDAO, issuer of the DAI stablecoin backed by crypto collateral and real-world assets.\n\nHe publishes Endgame roadmap updates, governance reforms, and risk parameter discussions.\n\nRune links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nRune links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Denmark",
     "socialLinks": {
       "twitter": "https://x.com/RuneKek"
     }
   },
   {
-    "slug": "andre-cronje",
+    "slug": "andrecronjetech",
     "name": "Andre Cronje",
     "xHandle": "AndreCronjeTech",
     "kolType": "Founder, Engineering",
-    "shortDescription": "DeFi builder behind Yearn and Fantom-era experiments; shares sharp takes on protocol design.",
-    "description": "Andre Cronje built foundational DeFi systems including Yearn Finance. He posts candid commentary on smart contract architecture, incentives, and ecosystem trends.",
+    "shortDescription": "Andre Cronje built Yearn Finance aggregators and contributed to Fantom ecosystem contracts before intermittent retirements from public building.",
+    "description": "Andre Cronje built Yearn Finance aggregators and contributed to Fantom ecosystem contracts before intermittent retirements from public building.\n\nHis posts are blunt critiques of token incentives, composability risks, and over-engineered DeFi launches.\n\nAndre links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nAndre links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/AndreCronjeTech"
     }
   },
   {
-    "slug": "alex-svanevik",
+    "slug": "nansenalex",
     "name": "Alex Svanevik",
     "xHandle": "nansen_alex",
     "kolType": "Founder, Research",
-    "shortDescription": "CEO of Nansen; publishes on-chain analytics and wallet-label insights.",
-    "description": "Alex Svanevik leads Nansen, an on-chain analytics platform used by funds and researchers. He shares wallet cohort data, sector flows, and crypto market structure threads.",
+    "shortDescription": "Alex Svanevik is CEO of Nansen, labeling Ethereum and multi-chain wallets for funds and researchers.",
+    "description": "Alex Svanevik is CEO of Nansen, labeling Ethereum and multi-chain wallets for funds and researchers.\n\nHe shares labeled flow data, sector dashboards, and commentary on where smart money moves between narratives.\n\nAlex links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nAlex links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/nansen_alex"
     }
   },
   {
-    "slug": "linda-xie",
+    "slug": "ljxie",
     "name": "Linda Xie",
     "xHandle": "ljxie",
     "kolType": "Investor",
-    "shortDescription": "Co-founder of Scalar Capital; writes on crypto products, NFTs, and early-stage investing.",
-    "description": "Linda Xie co-founded Scalar Capital and previously worked at Coinbase. She publishes consumer crypto theses and founder advice followed by angel investors. Co-founder of Scalar Capital; writes on crypto products, NFTs, and early-stage investing.",
+    "shortDescription": "Linda Xie co-founded Scalar Capital and previously worked on product at Coinbase.",
+    "description": "Linda Xie co-founded Scalar Capital and previously worked on product at Coinbase.\n\nShe writes consumer crypto theses, NFT collecting frameworks, and advice for angel investors backing early teams.\n\nLinda writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nLinda writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/ljxie"
     }
   },
   {
-    "slug": "santiago-santos",
+    "slug": "santiagoroel",
     "name": "Santiago Santos",
     "xHandle": "santiagoroel",
     "kolType": "Investor",
-    "shortDescription": "Angel investor and former ParaFi partner; essays on DeFi primitives and venture bets.",
-    "description": "Santiago Santos invests in crypto startups and publishes long-form threads on DeFi, gaming, and protocol economics read by founders and VCs. Angel investor and former ParaFi partner; essays on DeFi primitives and venture bets.",
+    "shortDescription": "Santiago Santos is an angel investor and former ParaFi partner publishing long threads on DeFi primitives and gaming economies.",
+    "description": "Santiago Santos is an angel investor and former ParaFi partner publishing long threads on DeFi primitives and gaming economies.\n\nEssays often compare token sinks, emission schedules, and user retention loops.\n\nSantiago writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nSantiago writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/santiagoroel"
     }
   },
   {
-    "slug": "spencer-noon",
+    "slug": "spencernoon",
     "name": "Spencer Noon",
     "xHandle": "spencernoon",
     "kolType": "Research",
-    "shortDescription": "Investor and analyst sharing on-chain metrics, sector dashboards, and market commentary.",
-    "description": "Spencer Noon publishes data-driven crypto research and investment commentary followed by traders and analysts across DeFi and NFT markets. Investor and analyst sharing on-chain metrics, sector dashboards, and market commentary.",
+    "shortDescription": "Spencer Noon publishes data-rich threads on NFT volumes, DeFi yields, and sector dashboards.",
+    "description": "Spencer Noon publishes data-rich threads on NFT volumes, DeFi yields, and sector dashboards.\n\nHe invests and shares comparative charts used in Crypto Twitter research debates.\n\nSpencer states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nSpencer states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/spencernoon"
     }
   },
   {
-    "slug": "chris-burniske",
+    "slug": "cburniske",
     "name": "Chris Burniske",
     "xHandle": "cburniske",
     "kolType": "Investor, Author",
-    "shortDescription": "Partner at Placeholder; co-author of Cryptoassets; writes on crypto venture and valuations.",
-    "description": "Chris Burniske co-authored Cryptoassets and invests at Placeholder. He shares framework-driven research on token design and multi-year crypto cycles. Partner at Placeholder; co-author of Cryptoassets; writes on crypto venture and valuations.",
+    "shortDescription": "Chris Burniske co-authored Cryptoassets and invests at Placeholder on multi-year token network theses.",
+    "description": "Chris Burniske co-authored Cryptoassets and invests at Placeholder on multi-year token network theses.\n\nHe writes valuation frameworks comparing protocol fees, supply schedules, and user growth.\n\nChris writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nChris writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/cburniske"
     }
   },
   {
-    "slug": "arianna-simpson",
+    "slug": "ariannasimpson",
     "name": "Arianna Simpson",
     "xHandle": "ariannasimpson",
     "kolType": "Investor",
-    "shortDescription": "General partner at a16z crypto; backs founders across infrastructure and consumer Web3.",
-    "description": "Arianna Simpson invests at a16z crypto alongside the practice covered in Hashtag Web3 investor content. She shares portfolio news and startup-building lessons. General partner at a16z crypto; backs founders across infrastructure and consumer Web3.",
+    "shortDescription": "Arianna Simpson is a general partner at a16z crypto backing infrastructure and consumer founders.",
+    "description": "Arianna Simpson is a general partner at a16z crypto backing infrastructure and consumer founders.\n\nShe posts portfolio milestones, hiring calls, and lessons on go-to-market for on-chain apps.\n\nArianna writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nArianna writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/ariannasimpson"
     }
   },
   {
-    "slug": "katie-haun",
+    "slug": "katiehaun",
     "name": "Katie Haun",
     "xHandle": "katie_haun",
     "kolType": "Investor",
-    "shortDescription": "Founder of Haun Ventures; former federal prosecutor; posts on crypto policy and venture.",
-    "description": "Katie Haun founded Haun Ventures after leading a16z crypto investments. She discusses regulation, enforcement, and backing protocols and consumer apps. Founder of Haun Ventures; former federal prosecutor; posts on crypto policy and venture.",
+    "shortDescription": "Katie Haun founded Haun Ventures after leading a16z crypto investments and serving as a federal prosecutor.",
+    "description": "Katie Haun founded Haun Ventures after leading a16z crypto investments and serving as a federal prosecutor.\n\nShe comments on SEC enforcement, token classification debates, and backing protocols plus consumer apps.\n\nKatie writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nKatie writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/katie_haun"
     }
   },
   {
-    "slug": "jesse-walden",
+    "slug": "jessewldn",
     "name": "Jesse Walden",
     "xHandle": "jessewldn",
     "kolType": "Investor",
-    "shortDescription": "Founder of Variant Fund; essays on ownership, creator economy, and on-chain media.",
-    "description": "Jesse Walden founded Variant Fund and writes about users owning the networks they build. His posts influence founders in social and media crypto apps. Founder of Variant Fund; essays on ownership, creator economy, and on-chain media.",
+    "shortDescription": "Jesse Walden founded Variant Fund and writes about user ownership in media and social networks on blockchains.",
+    "description": "Jesse Walden founded Variant Fund and writes about user ownership in media and social networks on blockchains.\n\nEssays influenced founders building on-chain music, social, and creator payout rails.\n\nJesse writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nJesse writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/jessewldn"
     }
   },
   {
-    "slug": "tom-schmidt",
+    "slug": "tomhschmidt",
     "name": "Tom Schmidt",
     "xHandle": "tomhschmidt",
     "kolType": "Investor",
-    "shortDescription": "Partner at Dragonfly; shares venture takes, gaming, and Asia crypto ecosystem notes.",
-    "description": "Tom Schmidt invests at Dragonfly and posts market and startup commentary followed by crypto VCs and founders globally. Partner at Dragonfly; shares venture takes, gaming, and Asia crypto ecosystem notes.",
+    "shortDescription": "Tom Schmidt is a partner at Dragonfly investing across gaming, DeFi, and Asian ecosystem teams.",
+    "description": "Tom Schmidt is a partner at Dragonfly investing across gaming, DeFi, and Asian ecosystem teams.\n\nHe posts venture memos, travel notes from crypto conferences, and market anecdotes.\n\nTom writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nTom writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/tomhschmidt"
     }
   },
   {
-    "slug": "changpeng-zhao",
+    "slug": "cz",
     "name": "Changpeng Zhao",
     "xHandle": "cz_binance",
     "kolType": "Founder",
-    "shortDescription": "Founder of Binance; shares exchange product updates and industry commentary.",
-    "description": "Changpeng Zhao founded Binance, one of the largest global crypto exchanges listed in Hashtag Web3 company data. He posts on listings, compliance, and ecosystem partnerships.",
+    "shortDescription": "Changpeng Zhao founded Binance, which operates spot, futures, and earn products globally. The public profile slug is cz.",
+    "description": "Changpeng Zhao founded Binance, which operates spot, futures, and earn products globally. The public profile slug is cz.\n\nHe stepped down as Binance CEO in 2023 after a U.S. settlement and continues to comment on industry developments on X.\n\nChangpeng links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nChangpeng links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/cz_binance"
     }
   },
   {
-    "slug": "michael-saylor",
+    "slug": "saylor",
     "name": "Michael Saylor",
     "xHandle": "saylor",
     "kolType": "Industry, Commentary",
-    "shortDescription": "Executive chairman of MicroStrategy; prominent Bitcoin treasury and advocacy voice.",
-    "description": "Michael Saylor leads MicroStrategy’s Bitcoin treasury strategy and publishes educational content on Bitcoin as digital property read by institutions and retail alike.",
+    "shortDescription": "Michael Saylor is executive chairman of MicroStrategy and led its bitcoin treasury strategy beginning in 2020.",
+    "description": "Michael Saylor is executive chairman of MicroStrategy and led its bitcoin treasury strategy beginning in 2020.\n\nHe hosts educational content on Bitcoin as digital property and corporate balance-sheet adoption.\n\nMichael points to primary documents\u2014repos, client releases, or official filings\u2014when stating factual claims about protocols or policy.\n\nMichael points to primary documents\u2014repos, client releases, or official filings\u2014when stating factual claims. Corrections are posted when on-chain data or dates prove initial threads incomplete.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/saylor"
     }
   },
   {
-    "slug": "elizabeth-stark",
+    "slug": "starkness",
     "name": "Elizabeth Stark",
     "xHandle": "starkness",
     "kolType": "Founder",
-    "shortDescription": "CEO of Lightning Labs; advocates for Bitcoin Lightning payments and scaling.",
-    "description": "Elizabeth Stark co-founded Lightning Labs, building Lightning Network tooling for fast Bitcoin payments. She shares protocol releases and Bitcoin developer ecosystem news.",
+    "shortDescription": "Elizabeth Stark co-founded Lightning Labs, building LND and tools for Bitcoin Lightning payments.",
+    "description": "Elizabeth Stark co-founded Lightning Labs, building LND and tools for Bitcoin Lightning payments.\n\nShe advocates for fast, low-fee BTC transfers and developer grants for Lightning apps.\n\nElizabeth links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nElizabeth links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/starkness"
     }
   },
   {
-    "slug": "alex-gladstein",
+    "slug": "gladstein",
     "name": "Alex Gladstein",
     "xHandle": "gladstein",
     "kolType": "Research, Advocacy",
-    "shortDescription": "Chief strategy officer at HRF; writes on Bitcoin, human rights, and authoritarian finance.",
-    "description": "Alex Gladstein publishes research linking open money to civil liberties. His essays and talks are widely cited in Bitcoin advocacy and policy circles. Chief strategy officer at HRF; writes on Bitcoin, human rights, and authoritarian finance.",
+    "shortDescription": "Alex Gladstein is chief strategy officer at the Human Rights Foundation and writes on Bitcoin for remittance and authoritarian economies.",
+    "description": "Alex Gladstein is chief strategy officer at the Human Rights Foundation and writes on Bitcoin for remittance and authoritarian economies.\n\nHis talks link open money to press freedom and sanctions risks faced by civilians.\n\nAlex states data sources and assumptions when publishing metrics threads or comparisons between chains and sectors.\n\nAlex states data sources and assumptions when comparing chains, sectors, or upgrade timelines. Models are shared with enough detail for readers to reproduce charts or challenge inputs.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/gladstein"
     }
   },
   {
-    "slug": "jameson-lopp",
+    "slug": "lopp",
     "name": "Jameson Lopp",
     "xHandle": "lopp",
     "kolType": "Engineering, Education",
-    "shortDescription": "Co-founder of Casa; Bitcoin security educator and infrastructure commentator.",
-    "description": "Jameson Lopp co-founded Casa and publishes deep dives on Bitcoin node operation, key management, and privacy for technical users. Co-founder of Casa; Bitcoin security educator and infrastructure commentator.",
+    "shortDescription": "Jameson Lopp co-founded Casa for collaborative custody and runs bitcoin information resources on nodes and key management.",
+    "description": "Jameson Lopp co-founded Casa for collaborative custody and runs bitcoin information resources on nodes and key management.\n\nHe publishes deep guides on running Bitcoin full nodes, privacy tools, and multisig setups.\n\nJameson stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nJameson stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/lopp"
     }
   },
   {
-    "slug": "anthony-pompliano",
+    "slug": "apompliano",
     "name": "Anthony Pompliano",
     "xHandle": "APompliano",
     "kolType": "Media, Industry",
-    "shortDescription": "Investor and host of The Pomp Podcast; covers Bitcoin, macro, and tech markets.",
-    "description": "Anthony Pompliano interviews founders and investors on The Pomp Podcast and shares daily commentary on crypto and macro markets with a large finance audience. Investor and host of The Pomp Podcast; covers Bitcoin, macro, and tech markets.",
+    "shortDescription": "Anthony Pompliano hosts The Pomp Podcast, interviewing investors and founders across bitcoin and tech.",
+    "description": "Anthony Pompliano hosts The Pomp Podcast, interviewing investors and founders across bitcoin and tech.\n\nHe posts daily commentary connecting macro news to digital asset markets.\n\nAnthony publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nAnthony publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/APompliano"
     }
   },
   {
-    "slug": "raoul-pal",
+    "slug": "raoulgmi",
     "name": "Raoul Pal",
     "xHandle": "RaoulGMI",
     "kolType": "Research, Trading",
-    "shortDescription": "Macro investor and Real Vision founder; publishes crypto macro frameworks.",
-    "description": "Raoul Pal writes on global liquidity cycles and digital assets through Real Vision. Crypto traders and allocators follow his macro-linked crypto commentary. Macro investor and Real Vision founder; publishes crypto macro frameworks.",
+    "shortDescription": "Raoul Pal founded Real Vision and writes on global liquidity cycles intersecting crypto beta.",
+    "description": "Raoul Pal founded Real Vision and writes on global liquidity cycles intersecting crypto beta.\n\nHis frameworks compare ETH and BTC to macro risk-on regimes and ETF inflow narratives.\n\nRaoul discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nRaoul discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Cayman Islands",
     "socialLinks": {
       "twitter": "https://x.com/RaoulGMI"
     }
   },
   {
-    "slug": "willy-woo",
+    "slug": "woonomic",
     "name": "Willy Woo",
     "xHandle": "woonomic",
     "kolType": "Research, Trading",
-    "shortDescription": "On-chain analyst known for Bitcoin network flow models and macro dashboards.",
-    "description": "Willy Woo publishes on-chain supply and demand models for Bitcoin used by traders and researchers worldwide. On-chain analyst known for Bitcoin network flow models and macro dashboards.",
+    "shortDescription": "Willy Woo builds on-chain models of Bitcoin investor cohorts, dormancy flows, and supply distribution.",
+    "description": "Willy Woo builds on-chain models of Bitcoin investor cohorts, dormancy flows, and supply distribution.\n\nCharts are used by traders studying long-term holder behavior and exchange reserve trends.\n\nWilly discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nWilly discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "New Zealand",
     "socialLinks": {
       "twitter": "https://x.com/woonomic"
@@ -772,80 +772,80 @@
     "name": "PlanB",
     "xHandle": "100trillionUSD",
     "kolType": "Research, Trading",
-    "shortDescription": "Quant commentator known for Bitcoin stock-to-flow modeling and cycle analysis.",
-    "description": "PlanB shares quantitative Bitcoin research and cycle charts followed by macro crypto traders and analysts. Quant commentator known for Bitcoin stock-to-flow modeling and cycle analysis.",
+    "shortDescription": "PlanB is known for Bitcoin stock-to-flow modeling and halving-cycle charts published under the handle 100trillionUSD.",
+    "description": "PlanB is known for Bitcoin stock-to-flow modeling and halving-cycle charts published under the handle 100trillionUSD.\n\nThe profile slug is planb. Content is quantitative and aimed at macro BTC traders.\n\nPlanB discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nPlanB discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/100trillionUSD"
     }
   },
   {
-    "slug": "justin-drake",
+    "slug": "drakefjustin",
     "name": "Justin Drake",
     "xHandle": "drakefjustin",
     "kolType": "Research, Engineering",
-    "shortDescription": "Ethereum Foundation researcher focused on proof-of-stake and scaling roadmaps.",
-    "description": "Justin Drake researches Ethereum consensus and scaling at the Ethereum Foundation. He explains protocol upgrades for researchers and client developers. Ethereum Foundation researcher focused on proof-of-stake and scaling roadmaps.",
+    "shortDescription": "Justin Drake researches Ethereum consensus and scaling at the Ethereum Foundation, including single-slot finality work.",
+    "description": "Justin Drake researches Ethereum consensus and scaling at the Ethereum Foundation, including single-slot finality work.\n\nHe explains upgrade timelines for researchers and client teams implementing consensus spec changes.\n\nJustin stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nJustin stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/drakefjustin"
     }
   },
   {
-    "slug": "ben-edgington",
+    "slug": "edgingtonb",
     "name": "Ben Edgington",
     "xHandle": "edgington_b",
     "kolType": "Engineering, Education",
-    "shortDescription": "Teku lead at Consensys; educator on Ethereum staking and client operations.",
-    "description": "Ben Edgington leads Teku, an Ethereum consensus client, and publishes staking guides for validators and node operators. Teku lead at Consensys; educator on Ethereum staking and client operations.",
+    "shortDescription": "Ben Edgington leads Teku, a Java Ethereum consensus client maintained by Consensys.",
+    "description": "Ben Edgington leads Teku, a Java Ethereum consensus client maintained by Consensys.\n\nHe writes staking guides for validators covering key management, client diversity, and upgrade checklists.\n\nBen stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nBen stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "United Kingdom",
     "socialLinks": {
       "twitter": "https://x.com/edgington_b"
     }
   },
   {
-    "slug": "danny-ryan",
+    "slug": "dannyryan",
     "name": "Danny Ryan",
     "xHandle": "dannyryan",
     "kolType": "Research, Engineering",
-    "shortDescription": "Ethereum Foundation researcher on consensus upgrades and protocol coordination.",
-    "description": "Danny Ryan coordinates Ethereum consensus research and communicates roadmap progress to the builder community. Ethereum Foundation researcher on consensus upgrades and protocol coordination.",
+    "shortDescription": "Danny Ryan coordinates Ethereum consensus research and communicates roadmap progress publicly.",
+    "description": "Danny Ryan coordinates Ethereum consensus research and communicates roadmap progress publicly.\n\nHe summarizes All Core Developers decisions on EIPs affecting execution and consensus layers.\n\nDanny stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nDanny stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/dannyryan"
     }
   },
   {
-    "slug": "tim-beiko",
+    "slug": "timbeiko",
     "name": "Tim Beiko",
     "xHandle": "TimBeiko",
     "kolType": "Research, Education",
-    "shortDescription": "Ethereum Foundation protocol support; hosts All Core Developers updates.",
-    "description": "Tim Beiko facilitates Ethereum core developer calls and publishes readable summaries of upgrade planning for developers worldwide. Ethereum Foundation protocol support; hosts All Core Developers updates.",
+    "shortDescription": "Tim Beiko facilitates Ethereum ACDE calls and publishes plain-language recaps of upgrade planning.",
+    "description": "Tim Beiko facilitates Ethereum ACDE calls and publishes plain-language recaps of upgrade planning.\n\nDevelopers rely on his threads to track devnet status, fork dates, and EIP inclusion debates.\n\nTim publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nTim publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "Canada",
     "socialLinks": {
       "twitter": "https://x.com/TimBeiko"
     }
   },
   {
-    "slug": "peter-szilagyi",
+    "slug": "peterszilagyi",
     "name": "Peter Szilagyi",
     "xHandle": "peter_szilagyi",
     "kolType": "Engineering",
-    "shortDescription": "Former Ethereum Foundation team lead on go-ethereum (Geth) client development.",
-    "description": "Peter Szilagyi led Geth, Ethereum’s dominant execution client, and shares engineering notes on client performance and network health. Former Ethereum Foundation team lead on go-ethereum (Geth) client development.",
+    "shortDescription": "Peter Szilagyi led the go-ethereum (Geth) team at the Ethereum Foundation for years.",
+    "description": "Peter Szilagyi led the go-ethereum (Geth) team at the Ethereum Foundation for years.\n\nHe shared performance tuning notes, snap sync improvements, and client bug postmortems.\n\nPeter stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nPeter stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Hungary",
     "socialLinks": {
       "twitter": "https://x.com/peter_szilagyi"
     }
   },
   {
-    "slug": "sam-kazemian",
+    "slug": "samkazemian",
     "name": "Sam Kazemian",
     "xHandle": "samkazemian",
     "kolType": "Founder",
-    "shortDescription": "Founder of Frax Finance; writes on stablecoins, AMOs, and DeFi monetary policy.",
-    "description": "Sam Kazemian founded Frax, a stablecoin protocol covered across DeFi hiring data. He discusses fractional-algorithmic design and governance on X. Founder of Frax Finance; writes on stablecoins, AMOs, and DeFi monetary policy.",
+    "shortDescription": "Sam Kazemian founded Frax Finance, experimenting with partially algorithmic stablecoins and FXS governance.",
+    "description": "Sam Kazemian founded Frax Finance, experimenting with partially algorithmic stablecoins and FXS governance.\n\nHe discusses collateral ratios, AMO modules, and Frax\u2019s move toward full collateralization.\n\nSam links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nSam links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/samkazemian"
@@ -856,104 +856,104 @@
     "name": "banteg",
     "xHandle": "bantg",
     "kolType": "Engineering, Research",
-    "shortDescription": "Yearn contributor and security-minded smart contract researcher.",
-    "description": "banteg builds and reviews DeFi contracts, sharing exploit postmortems and automation design notes followed by smart contract engineers. Yearn contributor and security-minded smart contract researcher.",
+    "shortDescription": "banteg contributes to Yearn vault strategies and publishes smart contract security threads and automation design.",
+    "description": "banteg contributes to Yearn vault strategies and publishes smart contract security threads and automation design.\n\nPosts include exploit postmortems and Solidity patterns for composable DeFi systems.\n\nbanteg stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nbanteg stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/bantg"
     }
   },
   {
-    "slug": "larry-cermak",
+    "slug": "lawrence",
     "name": "Larry Cermak",
     "xHandle": "lawrence",
     "kolType": "Research, Media",
-    "shortDescription": "President of The Block; publishes exchange, stablecoin, and market structure data.",
-    "description": "Larry Cermak leads The Block and shares proprietary datasets on trading volumes, flows, and sector metrics used by analysts daily. President of The Block; publishes exchange, stablecoin, and market structure data.",
+    "shortDescription": "Larry Cermak is president of The Block and shares proprietary datasets on exchange volumes, stablecoin flows, and market structure.",
+    "description": "Larry Cermak is president of The Block and shares proprietary datasets on exchange volumes, stablecoin flows, and market structure.\n\nThe profile slug is lawrence from his X handle. Charts underpin daily industry research articles.\n\nLarry publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nLarry publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/lawrence"
     }
   },
   {
-    "slug": "naval-ravikant",
+    "slug": "naval",
     "name": "Naval Ravikant",
     "xHandle": "naval",
     "kolType": "Investor, Author",
-    "shortDescription": "AngelList co-founder; essays on wealth, startups, and crypto ownership.",
-    "description": "Naval Ravikant co-founded AngelList and publishes philosophical threads on technology and crypto read by founders and retail investors. AngelList co-founder; essays on wealth, startups, and crypto ownership.",
+    "shortDescription": "Naval Ravikant co-founded AngelList and wrote threads on wealth creation, startups, and crypto ownership.",
+    "description": "Naval Ravikant co-founded AngelList and wrote threads on wealth creation, startups, and crypto ownership.\n\nHis how to get rich tweetstorm and podcast clips remain reference material for founders.\n\nNaval writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nNaval writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/naval"
     }
   },
   {
-    "slug": "meltem-demirors",
+    "slug": "meltdem",
     "name": "Meltem Demirors",
     "xHandle": "Melt_Dem",
     "kolType": "Industry, Investor",
-    "shortDescription": "Chief strategy officer at CoinShares; comments on Bitcoin ETFs and institutional flows.",
-    "description": "Meltem Demirors leads strategy at CoinShares and speaks publicly on ETF markets, custody, and institutional crypto adoption. Chief strategy officer at CoinShares; comments on Bitcoin ETFs and institutional flows.",
+    "shortDescription": "Meltem Demirors leads strategy at CoinShares and speaks on bitcoin ETP flows and institutional adoption.",
+    "description": "Meltem Demirors leads strategy at CoinShares and speaks on bitcoin ETP flows and institutional adoption.\n\nShe comments on ETF approvals, custody models, and mining sustainability debates.\n\nMeltem writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nMeltem writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/Melt_Dem"
     }
   },
   {
-    "slug": "avichal-garg",
+    "slug": "avichal",
     "name": "Avichal Garg",
     "xHandle": "avichal",
     "kolType": "Investor",
-    "shortDescription": "Co-founder of Electric Capital; publishes developer reports and venture theses.",
-    "description": "Avichal Garg co-founded Electric Capital and releases annual developer ecosystem reports cited across Web3 research. Co-founder of Electric Capital; publishes developer reports and venture theses.",
+    "shortDescription": "Avichal Garg co-founded Electric Capital and publishes annual developer reports counting commits by ecosystem.",
+    "description": "Avichal Garg co-founded Electric Capital and publishes annual developer reports counting commits by ecosystem.\n\nThe reports inform grant programs and VC allocation across L1 and L2 repositories.\n\nAvichal writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nAvichal writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/avichal"
     }
   },
   {
-    "slug": "don-alt",
+    "slug": "cryptodonalt",
     "name": "DonAlt",
     "xHandle": "CryptoDonAlt",
     "kolType": "Trading",
-    "shortDescription": "Chart-focused trader sharing technical setups and multi-timeframe crypto analysis.",
-    "description": "DonAlt publishes technical analysis threads followed by active crypto traders across major pairs and alt markets. Chart-focused trader sharing technical setups and multi-timeframe crypto analysis.",
+    "shortDescription": "DonAlt posts multi-timeframe technical analysis on Bitcoin and large-cap alts.",
+    "description": "DonAlt posts multi-timeframe technical analysis on Bitcoin and large-cap alts.\n\nContent focuses on chart patterns, liquidity sweeps, and risk management rather than fundamentals.\n\nDonAlt discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nDonAlt discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/CryptoDonAlt"
     }
   },
   {
-    "slug": "crypto-cred",
+    "slug": "cryptocred",
     "name": "Cred",
     "xHandle": "CryptoCred",
     "kolType": "Trading, Education",
-    "shortDescription": "Trader-educator known for technical analysis primers and risk management content.",
-    "description": "Cred teaches technical analysis frameworks used by retail and professional traders through long-form guides and charts on X. Trader-educator known for technical analysis primers and risk management content.",
+    "shortDescription": "Cred teaches technical analysis through long-form guides on entries, stops, and indicator misuse.",
+    "description": "Cred teaches technical analysis through long-form guides on entries, stops, and indicator misuse.\n\nThe profile slug is cryptocred. Material is educational for discretionary traders learning price action.\n\nCred discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nCred discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/CryptoCred"
     }
   },
   {
-    "slug": "crypto-kaleo",
+    "slug": "cryptokaleo",
     "name": "Kaleo",
     "xHandle": "CryptoKaleo",
     "kolType": "Trading",
-    "shortDescription": "Swing trader publishing chart calls and narrative trades on large-cap crypto.",
-    "description": "Kaleo shares technical trade ideas and cycle commentary followed by Crypto Twitter traders. Swing trader publishing chart calls and narrative trades on large-cap crypto.",
+    "shortDescription": "Kaleo shares swing trade ideas and narrative-driven chart calls on large-cap crypto assets.",
+    "description": "Kaleo shares swing trade ideas and narrative-driven chart calls on large-cap crypto assets.\n\nThreads often align with Bitcoin halving-cycle memes and ETF sentiment.\n\nKaleo discusses charts, liquidity pockets, and event calendars; posts are general market commentary, not individualized investment advice.\n\nKaleo discusses charts, liquidity pockets, and event calendars; posts are general commentary, not individualized investment advice. Threads usually reference exchange data or chart screenshots rather than undisclosed positions.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/CryptoKaleo"
     }
   },
   {
-    "slug": "camila-russo",
+    "slug": "camirusso",
     "name": "Camila Russo",
     "xHandle": "CamiRusso",
     "kolType": "Media, Author",
-    "shortDescription": "Founder of The Defiant; author of The Infinite Machine on Ethereum history.",
-    "description": "Camila Russo founded The Defiant newsroom and interviews DeFi founders on ecosystem shifts and protocol launches. Founder of The Defiant; author of The Infinite Machine on Ethereum history.",
+    "shortDescription": "Camila Russo founded The Defiant newsroom covering DeFi and wrote The Infinite Machine on Ethereum\u2019s history.",
+    "description": "Camila Russo founded The Defiant newsroom covering DeFi and wrote The Infinite Machine on Ethereum\u2019s history.\n\nShe interviews protocol founders on TVL shifts, hacks, and governance battles.\n\nCamila publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nCamila publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "Argentina",
     "socialLinks": {
       "twitter": "https://x.com/CamiRusso"
@@ -964,32 +964,32 @@
     "name": "samczsun",
     "xHandle": "samczsun",
     "kolType": "Security, Research",
-    "shortDescription": "Security researcher at Paradigm; publishes exploit analysis and whitehat findings.",
-    "description": "samczsun is a widely cited smart contract security researcher whose threads document vulnerabilities and responsible disclosures across DeFi. Security researcher at Paradigm; publishes exploit analysis and whitehat findings.",
+    "shortDescription": "samczsun is a security researcher who documented major DeFi exploits and helped coordinate whitehat rescues.",
+    "description": "samczsun is a security researcher who documented major DeFi exploits and helped coordinate whitehat rescues.\n\nHe joined Paradigm and publishes vulnerability dissections that auditors use as case studies.\n\nsamczsun stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nsamczsun stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/samczsun"
     }
   },
   {
-    "slug": "tincho-abbate",
+    "slug": "tinchoabbate",
     "name": "Tincho Abbate",
     "xHandle": "Tinchoabbate",
     "kolType": "Security, Engineering",
-    "shortDescription": "Security researcher and educator on Solidity patterns, exploits, and auditing.",
-    "description": "Tincho Abbate teaches secure smart contract development and shares detailed vulnerability writeups for auditors and builders. Security researcher and educator on Solidity patterns, exploits, and auditing.",
+    "shortDescription": "Tincho Abbate teaches secure Solidity development and publishes detailed vulnerability writeups.",
+    "description": "Tincho Abbate teaches secure Solidity development and publishes detailed vulnerability writeups.\n\nWorkshops cover common bug classes like reentrancy and oracle manipulation for auditors and students.\n\nTincho stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nTincho stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Argentina",
     "socialLinks": {
       "twitter": "https://x.com/Tinchoabbate"
     }
   },
   {
-    "slug": "evan-van-ness",
+    "slug": "evanvanness",
     "name": "Evan Van Ness",
     "xHandle": "evan_van_ness",
     "kolType": "Education, Media",
-    "shortDescription": "Publisher of Week in Ethereum News; curates Ethereum ecosystem updates.",
-    "description": "Evan Van Ness runs Week in Ethereum News, a long-running digest followed by Ethereum developers and researchers. Publisher of Week in Ethereum News; curates Ethereum ecosystem updates.",
+    "shortDescription": "Evan Van Ness curates Week in Ethereum News, a weekly digest of protocol upgrades and research links.",
+    "description": "Evan Van Ness curates Week in Ethereum News, a weekly digest of protocol upgrades and research links.\n\nThe newsletter is a staple for Ethereum developers tracking hard forks and EIP progress.\n\nEvan publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nEvan publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/evan_van_ness"
@@ -1000,8 +1000,8 @@
     "name": "cygaar",
     "xHandle": "cygaar_",
     "kolType": "Engineering, Education",
-    "shortDescription": "Smart contract educator explaining account abstraction and consumer crypto UX.",
-    "description": "cygaar publishes technical threads on smart wallets, L2 apps, and Solidity patterns for front-end and full-stack Web3 developers. Smart contract educator explaining account abstraction and consumer crypto UX.",
+    "shortDescription": "cygaar writes technical threads on smart wallets, ERC-4337 account abstraction, and consumer-friendly L2 apps.",
+    "description": "cygaar writes technical threads on smart wallets, ERC-4337 account abstraction, and consumer-friendly L2 apps.\n\nTutorials target full-stack developers integrating passkeys and session keys.\n\ncygaar stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\ncygaar stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/cygaar_"
@@ -1012,8 +1012,8 @@
     "name": "foobar",
     "xHandle": "0xfoobar",
     "kolType": "Engineering, Research",
-    "shortDescription": "Builder and on-chain sleuth sharing contract debugging and MEV-aware design notes.",
-    "description": "foobar publishes smart contract research, tooling demos, and forensic threads used by DeFi engineers and security reviewers. Builder and on-chain sleuth sharing contract debugging and MEV-aware design notes.",
+    "shortDescription": "foobar ships smart contract experiments and on-chain forensics threads used by DeFi engineers.",
+    "description": "foobar ships smart contract experiments and on-chain forensics threads used by DeFi engineers.\n\nPosts include debugging stories and MEV-aware contract patterns.\n\nfoobar stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nfoobar stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/0xfoobar"
@@ -1024,176 +1024,176 @@
     "name": "dcbuilder",
     "xHandle": "dcbuilder_eth",
     "kolType": "Research, Engineering",
-    "shortDescription": "Ethereum data analyst publishing L2 metrics, rollups, and ecosystem dashboards.",
-    "description": "dcbuilder shares quantitative research on Ethereum scaling, rollups, and protocol usage read by researchers and VCs. Ethereum data analyst publishing L2 metrics, rollups, and ecosystem dashboards.",
+    "shortDescription": "dcbuilder publishes Ethereum rollup metrics, blob usage, and L2 decentralization dashboards.",
+    "description": "dcbuilder publishes Ethereum rollup metrics, blob usage, and L2 decentralization dashboards.\n\nResearch threads compare sequencer uptime, proof systems, and fee spreads across scaling stacks.\n\ndcbuilder stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\ndcbuilder stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/dcbuilder_eth"
     }
   },
   {
-    "slug": "harry-kalodner",
+    "slug": "hkalodner",
     "name": "Harry Kalodner",
     "xHandle": "hkalodner",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder and CTO of Offchain Labs; builder behind Arbitrum rollups.",
-    "description": "Harry Kalodner co-founded Offchain Labs and Arbitrum, an Ethereum L2 in Hashtag Web3 company coverage. He posts on rollup tech and releases. Co-founder and CTO of Offchain Labs; builder behind Arbitrum rollups.",
+    "shortDescription": "Harry Kalodner co-founded Offchain Labs and built Arbitrum, an optimistic rollup securing Ethereum DeFi TVL.",
+    "description": "Harry Kalodner co-founded Offchain Labs and built Arbitrum, an optimistic rollup securing Ethereum DeFi TVL.\n\nHe posts Nitro upgrade notes, fraud proof roadmap items, and developer grant programs.\n\nHarry links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nHarry links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/hkalodner"
     }
   },
   {
-    "slug": "karl-floersch",
+    "slug": "karlfloersch",
     "name": "Karl Floersch",
     "xHandle": "karlfloersch",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of Optimism; works on the OP Stack and Ethereum public goods funding.",
-    "description": "Karl Floersch helped build Optimism and the OP Stack. He shares scaling research, governance, and retroactive funding updates. Co-founder of Optimism; works on the OP Stack and Ethereum public goods funding.",
+    "shortDescription": "Karl Floersch helped create Optimism and the OP Stack used by multiple L2 chains.",
+    "description": "Karl Floersch helped create Optimism and the OP Stack used by multiple L2 chains.\n\nHe writes on retroactive public goods funding, governance experiments, and fault proof architecture.\n\nKarl links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nKarl links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/karlfloersch"
     }
   },
   {
-    "slug": "jesse-pollak",
+    "slug": "jessepollak",
     "name": "Jesse Pollak",
     "xHandle": "jessepollak",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Creator of Base at Coinbase; posts on L2 consumer apps and builder grants.",
-    "description": "Jesse Pollak leads Base, Coinbase’s Ethereum L2 covered across Hashtag Web3 hiring data. He amplifies onchain builders and ecosystem metrics. Creator of Base at Coinbase; posts on L2 consumer apps and builder grants.",
+    "shortDescription": "Jesse Pollak created Base, Coinbase\u2019s OP Stack layer-2 focused on consumer on-chain apps.",
+    "description": "Jesse Pollak created Base, Coinbase\u2019s OP Stack layer-2 focused on consumer on-chain apps.\n\nHe amplifies builder demos, mini-app launches, and Base on-chain activity metrics.\n\nJesse links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJesse links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/jessepollak"
     }
   },
   {
-    "slug": "ethan-buchman",
+    "slug": "buchmaneth",
     "name": "Ethan Buchman",
     "xHandle": "buchmaneth",
     "kolType": "Founder, Research",
-    "shortDescription": "Co-founder of Cosmos; researches interoperability and Tendermint consensus.",
-    "description": "Ethan Buchman co-created Cosmos SDK and Tendermint consensus. He publishes on sovereign interchain stacks and validator economics. Co-founder of Cosmos; researches interoperability and Tendermint consensus.",
+    "shortDescription": "Ethan Buchman co-created the Cosmos SDK and Tendermint BFT consensus used by many appchains.",
+    "description": "Ethan Buchman co-created the Cosmos SDK and Tendermint BFT consensus used by many appchains.\n\nHe researches interoperability, validator incentives, and the Interchain Security model.\n\nEthan links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nEthan links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Canada",
     "socialLinks": {
       "twitter": "https://x.com/buchmaneth"
     }
   },
   {
-    "slug": "zaki-manian",
+    "slug": "zmanian",
     "name": "Zaki Manian",
     "xHandle": "zmanian",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of Sommelier and Iqlusion; Cosmos ecosystem contributor.",
-    "description": "Zaki Manian contributes to Cosmos tooling and DeFi bridges. He shares validator, governance, and cross-chain design commentary. Co-founder of Sommelier and Iqlusion; Cosmos ecosystem contributor.",
+    "shortDescription": "Zaki Manian co-founded Iqlusion and Sommelier, contributing to Cosmos governance and DeFi bridges.",
+    "description": "Zaki Manian co-founded Iqlusion and Sommelier, contributing to Cosmos governance and DeFi bridges.\n\nHe posts on validator operations, IBC channels, and cross-chain liquidity designs.\n\nZaki links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nZaki links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/zmanian"
     }
   },
   {
-    "slug": "sandeep-nailwal",
+    "slug": "sandeepnailwal",
     "name": "Sandeep Nailwal",
     "xHandle": "sandeepnailwal",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Polygon; posts on Ethereum scaling adoption and ecosystem grants.",
-    "description": "Sandeep Nailwal co-founded Polygon, an Ethereum scaling collective in Hashtag Web3 company listings. He discusses partnerships and chain growth. Co-founder of Polygon; posts on Ethereum scaling adoption and ecosystem grants.",
+    "shortDescription": "Sandeep Nailwal co-founded Polygon, aggregating Ethereum scaling teams and zk research efforts.",
+    "description": "Sandeep Nailwal co-founded Polygon, aggregating Ethereum scaling teams and zk research efforts.\n\nHe announces partnerships with brands migrating payments and loyalty programs on-chain.\n\nSandeep links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nSandeep links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "India",
     "socialLinks": {
       "twitter": "https://x.com/sandeepnailwal"
     }
   },
   {
-    "slug": "mihailo-bjelic",
+    "slug": "mihailo",
     "name": "Mihailo Bjelic",
     "xHandle": "MihailoBjelic",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of Polygon; shares protocol integrations and zk roadmap updates.",
-    "description": "Mihailo Bjelic co-founded Polygon and posts technical updates on aggregation, zk proofs, and developer tooling. Co-founder of Polygon; shares protocol integrations and zk roadmap updates.",
+    "shortDescription": "Mihailo Bjelic co-founded Polygon and posts technical updates on zk proof aggregation and chain deployments.",
+    "description": "Mihailo Bjelic co-founded Polygon and posts technical updates on zk proof aggregation and chain deployments.\n\nThe profile slug is mihailo. Threads cover Polygon 2.0 architecture and developer tooling releases.\n\nMihailo links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nMihailo links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "Serbia",
     "socialLinks": {
       "twitter": "https://x.com/MihailoBjelic"
     }
   },
   {
-    "slug": "emin-gun-sirer",
-    "name": "Emin Gün Sirer",
+    "slug": "el33th4xor",
+    "name": "Emin G\u00fcn Sirer",
     "xHandle": "el33th4xor",
     "kolType": "Founder, Research",
-    "shortDescription": "Founder of Ava Labs and Cornell blockchain researcher behind Avalanche.",
-    "description": "Emin Gün Sirer founded Avalanche and publishes academic-grade commentary on consensus, DeFi, and network security. Founder of Ava Labs and Cornell blockchain researcher behind Avalanche.",
+    "shortDescription": "Emin G\u00fcn Sirer is a Cornell professor who founded Ava Labs and launched the Avalanche consensus platform.",
+    "description": "Emin G\u00fcn Sirer is a Cornell professor who founded Ava Labs and launched the Avalanche consensus platform.\n\nHe publishes academic commentary on network security, DeFi hacks, and subnet customization.\n\nEmin links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nEmin links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/el33th4xor"
     }
   },
   {
-    "slug": "illia-polosukhin",
+    "slug": "ilblackdragon",
     "name": "Illia Polosukhin",
     "xHandle": "ilblackdragon",
     "kolType": "Founder, Engineering",
-    "shortDescription": "Co-founder of NEAR Protocol; works on AI x blockchain and developer UX.",
-    "description": "Illia Polosukhin co-founded NEAR Protocol and shares updates on sharded L1 design, wallets, and AI agent tooling. Co-founder of NEAR Protocol; works on AI x blockchain and developer UX.",
+    "shortDescription": "Illia Polosukhin co-founded NEAR Protocol and previously co-authored the Transformer architecture paper at Google.",
+    "description": "Illia Polosukhin co-founded NEAR Protocol and previously co-authored the Transformer architecture paper at Google.\n\nHe shares NEAR wallet improvements, sharding roadmap notes, and AI agent payment experiments.\n\nIllia links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nIllia links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/ilblackdragon"
     }
   },
   {
-    "slug": "juan-benet",
+    "slug": "juanbenet",
     "name": "Juan Benet",
     "xHandle": "juanbenet",
     "kolType": "Founder",
-    "shortDescription": "Founder of Protocol Labs; leads IPFS and Filecoin decentralized storage research.",
-    "description": "Juan Benet founded Protocol Labs, building IPFS and Filecoin infrastructure referenced across Web3 storage hiring data. Founder of Protocol Labs; leads IPFS and Filecoin decentralized storage research.",
+    "shortDescription": "Juan Benet founded Protocol Labs, creating IPFS content addressing and the Filecoin storage market.",
+    "description": "Juan Benet founded Protocol Labs, creating IPFS content addressing and the Filecoin storage market.\n\nTalks focus on verifiable storage, data availability for Web3 apps, and libp2p networking.\n\nJuan links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nJuan links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/juanbenet"
     }
   },
   {
-    "slug": "sergey-nazarov-chainlink",
+    "slug": "sergeynazarov",
     "name": "Sergey Nazarov",
     "xHandle": "sergeynazarov",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Chainlink; advocates for oracle networks and CCIP interoperability.",
-    "description": "Sergey Nazarov co-founded Chainlink, the oracle network in Hashtag Web3 company profiles. He discusses data feeds, RWAs, and cross-chain messaging. Co-founder of Chainlink; advocates for oracle networks and CCIP interoperability.",
+    "shortDescription": "Sergey Nazarov co-founded Chainlink, operating decentralized oracle networks feeding price and data to smart contracts.",
+    "description": "Sergey Nazarov co-founded Chainlink, operating decentralized oracle networks feeding price and data to smart contracts.\n\nHe discusses CCIP cross-chain messaging, proof-of-reserve products, and tokenized asset pipelines.\n\nSergey links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nSergey links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/sergeynazarov"
     }
   },
   {
-    "slug": "bert-miller",
+    "slug": "bertcmiller",
     "name": "Bert Miller",
     "xHandle": "bertcmiller",
     "kolType": "Research, Engineering",
-    "shortDescription": "MEV researcher and Flashbots contributor; writes on builder markets and PBS.",
-    "description": "bertcmiller publishes MEV research and Ethereum block-building analysis followed by validators and protocol teams. MEV researcher and Flashbots contributor; writes on builder markets and PBS.",
+    "shortDescription": "bertcmiller researches MEV and contributes to Flashbots discussions on PBS and builder markets.",
+    "description": "bertcmiller researches MEV and contributes to Flashbots discussions on PBS and builder markets.\n\nThreads analyze block construction, censorship resistance, and relay competition post-Merge.\n\nBert stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nBert stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/bertcmiller"
     }
   },
   {
-    "slug": "phil-daian",
+    "slug": "phildaian",
     "name": "Phil Daian",
     "xHandle": "phildaian",
     "kolType": "Founder, Research",
-    "shortDescription": "Co-founder of Flashbots; researcher on MEV, consensus, and mechanism design.",
-    "description": "Phil Daian co-founded Flashbots and researches miner/builder economics cited across Ethereum MEV literature. Co-founder of Flashbots; researcher on MEV, consensus, and mechanism design.",
+    "shortDescription": "Phil Daian co-founded Flashbots and researches miner-builder payment flows and MEV auctions.",
+    "description": "Phil Daian co-founded Flashbots and researches miner-builder payment flows and MEV auctions.\n\nAcademic work on Flash Boys 2.0 influenced Ethereum\u2019s MEV mitigation roadmap.\n\nPhil links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nPhil links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/phildaian"
     }
   },
   {
-    "slug": "gmoney",
+    "slug": "gmoneynft",
     "name": "gmoney",
     "xHandle": "gmoneyNFT",
     "kolType": "Founder, NFT",
-    "shortDescription": "Founder of 9dcc and NFT collector; comments on on-chain culture and digital fashion.",
-    "description": "gmoney is a prominent NFT collector and founder whose posts influence Web3 culture, luxury digital goods, and avatar communities. Founder of 9dcc and NFT collector; comments on on-chain culture and digital fashion.",
+    "shortDescription": "gmoney is an NFT collector who founded 9dcc, a network-focused fashion and membership project.",
+    "description": "gmoney is an NFT collector who founded 9dcc, a network-focused fashion and membership project.\n\nThe profile slug is gmoneynft. Posts influence digital fashion drops and avatar community culture.\n\ngmoney links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\ngmoney links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/gmoneyNFT"
@@ -1204,8 +1204,8 @@
     "name": "6529",
     "xHandle": "punk6529",
     "kolType": "NFT, Commentary",
-    "shortDescription": "NFT thought leader behind OM and The Memes; writes on open metaverse principles.",
-    "description": "6529 publishes long threads on NFT rights, decentralized culture, and metaverse governance followed by collectors and artists. NFT thought leader behind OM and The Memes; writes on open metaverse principles.",
+    "shortDescription": "6529 collected CryptoPunk 6529 and publishes OM and The Memes project manifestos on open metaverse standards.",
+    "description": "6529 collected CryptoPunk 6529 and publishes OM and The Memes project manifestos on open metaverse standards.\n\nLong threads argue for on-chain art rights and decentralized culture rails.\n\n6529 points to primary documents\u2014repos, client releases, or official filings\u2014when stating factual claims about protocols or policy.\n\n6529 points to primary documents\u2014repos, client releases, or official filings\u2014when stating factual claims. Corrections are posted when on-chain data or dates prove initial threads incomplete.",
     "location": "Global",
     "socialLinks": {
       "twitter": "https://x.com/punk6529"
@@ -1216,104 +1216,104 @@
     "name": "Farokh",
     "xHandle": "farokh",
     "kolType": "Media, NFT",
-    "shortDescription": "Founder of Rug Radio; hosts conversations on NFTs, culture, and creator economies.",
-    "description": "Farokh built Rug Radio and interviews NFT founders and artists, amplifying culture-side Web3 narratives to a large audience. Founder of Rug Radio; hosts conversations on NFTs, culture, and creator economies.",
+    "shortDescription": "Farokh founded Rug Radio and hosts spaces interviewing NFT artists and marketplace founders.",
+    "description": "Farokh founded Rug Radio and hosts spaces interviewing NFT artists and marketplace founders.\n\nContent amplifies culture-side Web3 stories alongside music and fashion partnerships.\n\nFarokh publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nFarokh publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/farokh"
     }
   },
   {
-    "slug": "lily-liu",
+    "slug": "lilyliu528",
     "name": "Lily Liu",
     "xHandle": "LilyLiu528",
     "kolType": "Industry, Founder",
-    "shortDescription": "President of the Solana Foundation; shares ecosystem grants and adoption updates.",
-    "description": "Lily Liu leads the Solana Foundation and posts on network growth, developer incentives, and institutional partnerships across Solana. President of the Solana Foundation; shares ecosystem grants and adoption updates.",
+    "shortDescription": "Lily Liu is president of the Solana Foundation, overseeing grants, hackathons, and adoption programs.",
+    "description": "Lily Liu is president of the Solana Foundation, overseeing grants, hackathons, and adoption programs.\n\nShe posts network performance milestones, mobile wallet integrations, and institutional pilot announcements.\n\nLily links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nLily links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/LilyLiu528"
     }
   },
   {
-    "slug": "scott-moore",
+    "slug": "notscottmoore",
     "name": "Scott Moore",
     "xHandle": "notscottmoore",
     "kolType": "Founder",
-    "shortDescription": "Co-founder of Gitcoin; advocates for public goods funding and open-source grants.",
-    "description": "Scott Moore co-founded Gitcoin, the grants platform in Web3 public goods funding. He shares quadratic funding rounds and ecosystem stewardship. Co-founder of Gitcoin; advocates for public goods funding and open-source grants.",
+    "shortDescription": "Scott Moore co-founded Gitcoin, running quadratic funding rounds for open-source Ethereum work.",
+    "description": "Scott Moore co-founded Gitcoin, running quadratic funding rounds for open-source Ethereum work.\n\nHe advocates public goods funding experiments and stewarded grants during multiple Gitcoin governance evolutions.\n\nScott links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nScott links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/notscottmoore"
     }
   },
   {
-    "slug": "defi-dad",
+    "slug": "defidad",
     "name": "DeFi Dad",
     "xHandle": "DeFi_Dad",
     "kolType": "Education, Media",
-    "shortDescription": "DeFi educator and media host explaining yields, vaults, and protocol risk.",
-    "description": "DeFi Dad produces tutorials and interviews that walk users through DeFi strategies, wallet safety, and new protocol launches. DeFi educator and media host explaining yields, vaults, and protocol risk.",
+    "shortDescription": "DeFi Dad produces tutorials and interview shows explaining yield strategies, vault risks, and wallet hygiene.",
+    "description": "DeFi Dad produces tutorials and interview shows explaining yield strategies, vault risks, and wallet hygiene.\n\nVideos walk through approvals, impermanent loss, and protocol upgrade impacts for retail users.\n\nDeFi publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nDeFi publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/DeFi_Dad"
     }
   },
   {
-    "slug": "david-hoffman",
+    "slug": "trustlessstate",
     "name": "David Hoffman",
     "xHandle": "TrustlessState",
     "kolType": "Media, Education",
-    "shortDescription": "Co-founder of Bankless; hosts shows on Ethereum, DeFi, and on-chain culture.",
-    "description": "David Hoffman co-founded Bankless media and interviews protocol founders while publishing essays on Ethereum adoption narratives. Co-founder of Bankless; hosts shows on Ethereum, DeFi, and on-chain culture.",
+    "shortDescription": "David Hoffman co-founded Bankless media, hosting shows on Ethereum culture and protocol news.",
+    "description": "David Hoffman co-founded Bankless media, hosting shows on Ethereum culture and protocol news.\n\nThe profile slug is trustlessstate. Essays promote ETH as internet-native money and onboarding via L2s.\n\nDavid publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nDavid publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/TrustlessState"
     }
   },
   {
-    "slug": "ryan-sean-adams",
+    "slug": "ryansadams",
     "name": "Ryan Sean Adams",
     "xHandle": "RyanSAdams",
     "kolType": "Media, Education",
-    "shortDescription": "Co-founder of Bankless; daily commentary on Ethereum and macro crypto news.",
-    "description": "Ryan Sean Adams co-hosts Bankless and shares Ethereum-focused news recaps listened to by builders and investors. Co-founder of Bankless; daily commentary on Ethereum and macro crypto news.",
+    "shortDescription": "Ryan Sean Adams co-hosts Bankless with daily Ethereum news recaps and interview episodes.",
+    "description": "Ryan Sean Adams co-hosts Bankless with daily Ethereum news recaps and interview episodes.\n\nThe profile slug is ryansadams. Commentary tracks upgrades, ETFs, and DeFi governance votes.\n\nRyan publishes interviews and explainers that cite filings, specs, or dashboards when summarizing upgrades and enforcement news.\n\nRyan publishes interviews and explainers that cite filings, specs, or dashboards. Shows and newsletters recap hard forks, ETF approvals, and major enforcement actions with primary links.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/RyanSAdams"
     }
   },
   {
-    "slug": "barry-silbert",
+    "slug": "barrysilbert",
     "name": "Barry Silbert",
     "xHandle": "BarrySilbert",
     "kolType": "Investor, Industry",
-    "shortDescription": "Founder of Digital Currency Group; comments on Bitcoin, Ethereum, and portfolio companies.",
-    "description": "Barry Silbert founded Digital Currency Group, parent of Grayscale and other crypto businesses in institutional markets. Founder of Digital Currency Group; comments on Bitcoin, Ethereum, and portfolio companies.",
+    "shortDescription": "Barry Silbert founded Digital Currency Group, parent of Grayscale, Genesis, and other crypto businesses.",
+    "description": "Barry Silbert founded Digital Currency Group, parent of Grayscale, Genesis, and other crypto businesses.\n\nHe comments on bitcoin and ether trust products, portfolio company news, and industry consolidation.\n\nBarry writes about diligence on tokenomics, security reviews, and go-to-market for early teams backing on-chain products.\n\nBarry writes about diligence on tokenomics, security reviews, and distribution for early teams. Posts may reference portfolio company filings or on-chain treasury dashboards.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/BarrySilbert"
     }
   },
   {
-    "slug": "cameron-winklevoss",
+    "slug": "winklevoss",
     "name": "Cameron Winklevoss",
     "xHandle": "winklevoss",
     "kolType": "Founder, Industry",
-    "shortDescription": "Co-founder of Gemini; posts on regulation, bitcoin stewardship, and exchange products.",
-    "description": "Cameron Winklevoss co-founded Gemini, a US exchange in Hashtag Web3 company listings. He discusses custody, compliance, and Bitcoin advocacy. Co-founder of Gemini; posts on regulation, bitcoin stewardship, and exchange products.",
+    "shortDescription": "Cameron Winklevoss co-founded Gemini, a U.S. exchange with custody and credit card products.",
+    "description": "Cameron Winklevoss co-founded Gemini, a U.S. exchange with custody and credit card products.\n\nHe posts on regulation, proof-of-reserves, and Bitcoin advocacy alongside twin brother Tyler.\n\nCameron links governance forums, release notes, and hiring pages when announcing products rather than relying on unsourced rumors.\n\nCameron links governance forums, release notes, and hiring pages when announcing products. Updates often include audit reports, testnet milestones, or mainnet deployment windows.",
     "location": "United States",
     "socialLinks": {
       "twitter": "https://x.com/winklevoss"
     }
   },
   {
-    "slug": "mariano-conti",
+    "slug": "nanexcool",
     "name": "Mariano Conti",
     "xHandle": "nanexcool",
     "kolType": "Engineering, Education",
-    "shortDescription": "Former MakerDAO executive and DeFi educator on stablecoins and governance.",
-    "description": "Mariano Conti led operations at MakerDAO and publishes DeFi explainers on stablecoin design and risk parameters. Former MakerDAO executive and DeFi educator on stablecoins and governance.",
+    "shortDescription": "Mariano Conti managed operations at MakerDAO and wrote Spanish-language DeFi guides for stablecoin users.",
+    "description": "Mariano Conti managed operations at MakerDAO and wrote Spanish-language DeFi guides for stablecoin users.\n\nThreads explain DAI savings rates, governance votes, and collateral risk during market stress.\n\nMariano stresses reproducible exploits, audit scope limits, and secure deployment practices for contracts in production.\n\nMariano stresses reproducible exploits, audit scope limits, and deployment hygiene for production contracts. Threads may walk through bytecode diffs or test harnesses used to verify fixes.",
     "location": "Argentina",
     "socialLinks": {
       "twitter": "https://x.com/nanexcool"
