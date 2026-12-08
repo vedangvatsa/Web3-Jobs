@@ -182,7 +182,8 @@
     "test:prerender-budget": "tsx scripts/test-prerender-budget.ts",
     "test:static-route-sources": "tsx scripts/test-static-route-sources.ts",
     "test:production-detail-cache": "tsx scripts/test-production-detail-cache.ts",
-    "ingest:enterprise": "npx tsx scripts/ingest-enterprise-jobs.ts"
+    "ingest:enterprise": "npx tsx scripts/ingest-enterprise-jobs.ts",
+    "import:crunchbase-people-kols": "tsx scripts/import-crunchbase-people-kols.ts"
   },
   "engines": {
     "node": "24.x"

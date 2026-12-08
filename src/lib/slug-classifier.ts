@@ -1,6 +1,5 @@
 import slugTypesJson from '../../content/slug-types.json';
 import legacyGrantSlugsJson from '../../content/grants/legacy-slugs.json';
-import legacyKolSlugsJson from '../../content/kols/legacy-slugs.json';
 import legacyArchiveJson from '../../content/legacy-slugs-archive.json';
 import jobsRuntimeJson from '../../content/jobs-runtime.json';
 import investorsRuntimeJson from '../../content/investors-runtime.json';
@@ -49,13 +48,6 @@ const cbdcSet = new Set((data.cbdcs ?? []).map((s) => s.toLowerCase().trim()));
 const legacyGrantSlugSet = new Set(
   Object.keys(legacyGrantSlugsJson as Record<string, string>).map((s) => s.toLowerCase().trim()),
 );
-const legacyKolSlugSet = new Set(
-  Object.keys(legacyKolSlugsJson as Record<string, string>).map((s) => s.toLowerCase().trim()),
-);
-const legacyKolTargetSet = new Set(
-  Object.values(legacyKolSlugsJson as Record<string, string>).map((s) => s.toLowerCase().trim()),
-);
-
 const legacyArchive = legacyArchiveJson as Record<string, ArchivedSlugRecord>;
 const legacyJobSlugSet = new Set(
   Object.keys(legacyArchive).map((s) => s.toLowerCase().trim()),
@@ -86,6 +78,6 @@ export function classifySlug(slug: string): SlugType {
   if (grantSet.has(norm) || legacyGrantSlugSet.has(norm)) return 'grant';
   if (apiSet.has(norm)) return 'api';
   if (investorSlugSet.has(norm)) return 'investor';
-  if (kolSlugSet.has(norm) || legacyKolTargetSet.has(norm) || legacyKolSlugSet.has(norm)) return 'kol';
+  if (kolSlugSet.has(norm)) return 'kol';
   return 'job';
 }

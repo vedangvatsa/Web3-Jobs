@@ -223,10 +223,7 @@ def main() -> None:
     if len(enrichments) != 110:
         raise SystemExit(f"Expected 110 enrichments, got {len(enrichments)}")
 
-    legacy = shorten_slugs(kols)
-    legacy_path.parent.mkdir(exist_ok=True)
-    legacy_path.write_text(json.dumps(legacy, indent=2) + "\n")
-    print("slug renames", len(legacy))
+    shorten_slugs(kols)  # canonical short slugs only; no legacy redirect map
 
     missing = []
     for kol in kols:

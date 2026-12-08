@@ -14,9 +14,6 @@ const imageRedirects = JSON.parse(readFileSync(path.join(projectRoot, 'content/i
 const articleLegacySlugs = JSON.parse(
   readFileSync(path.join(projectRoot, 'content/articles/legacy-slugs.json'), 'utf8'),
 );
-const kolLegacySlugs = JSON.parse(
-  readFileSync(path.join(projectRoot, 'content/kols/legacy-slugs.json'), 'utf8'),
-);
 const nomadToolPaths = JSON.parse(readFileSync(path.join(projectRoot, 'content/nomads/tool-paths.json'), 'utf8'));
 const nomadLegacyRoutes = JSON.parse(readFileSync(path.join(projectRoot, 'content/nomads/legacy-routes.json'), 'utf8'));
 const nomadCities = JSON.parse(readFileSync(path.join(projectRoot, 'content/nomads/cities.json'), 'utf8'));
@@ -183,11 +180,6 @@ const nextConfig = {
       { source: '/veryai', destination: '/very-ai', permanent: true },
       ...Object.entries(canonicalEventRedirects).filter(([source, destination]) => source !== destination).map(([source, destination]) => ({ source: `/${source}`, destination: `/${destination}`, permanent: true })),
       ...Object.entries(articleLegacySlugs).map(([source, destination]) => ({
-        source: `/${source}`,
-        destination: `/${destination}`,
-        permanent: true,
-      })),
-      ...Object.entries(kolLegacySlugs).map(([source, destination]) => ({
         source: `/${source}`,
         destination: `/${destination}`,
         permanent: true,
