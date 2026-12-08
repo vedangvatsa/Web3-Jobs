@@ -238874,7 +238874,8 @@
         "link_attachment": "https://hashtagweb3.com/iss/th"
       },
       "attemptId": "6f27bbe4-3406-43f4-9268-2b76d509b217",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 07-Dec-26 16:40:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARhXQR0btavPwQoy4RWet3y\"}"
     }
   ]
 }
