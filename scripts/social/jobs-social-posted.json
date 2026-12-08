@@ -241944,6 +241944,46 @@
       "attemptId": "8deb39bf-9e26-40e3-9b9f-8b77a1988e02",
       "verification": "verified",
       "postId": "0x5be50bbc1f0d527e228fe6c7eabebbdcdb637161"
+    },
+    {
+      "slug": "sec191",
+      "company": "dtcpay",
+      "title": "Security Operations Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-08T04:20:57.849Z",
+      "expectedText": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/li",
+      "snapshot": {
+        "id": "4009835201",
+        "title": "Security Operations Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009835201",
+        "date": "2026-11-20T05:34:39-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "SOC",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec191"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec191/li",
+          "title": "Security Operations Engineer at dtcpay | Hashtag Web3",
+          "description": "Join dtcpay as Security Operations Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec191.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "02c4a5eb-e650-4166-92f5-dae70647b6dd",
+      "verification": "creating"
     }
   ]
 }
