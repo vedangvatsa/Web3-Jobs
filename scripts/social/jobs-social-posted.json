@@ -248963,6 +248963,40 @@
       "attemptId": "1d83b7e7-599d-4504-b336-94b9248087a9",
       "verification": "verified",
       "postId": "0x3c141e905a05fb8b9d772ab478bab0c6bd99c73e"
+    },
+    {
+      "slug": "infra95",
+      "company": "dtcpay",
+      "title": "Infrastructure Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T22:36:58.737Z",
+      "expectedText": "dtcpay is hiring Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra95/fc",
+      "snapshot": {
+        "id": "4009713201",
+        "title": "Infrastructure Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009713201",
+        "date": "2026-11-18T02:44:32-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Singapore",
+        "department": "Infra",
+        "active": true,
+        "dateVerified": true,
+        "slug": "infra95"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra95/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/infra95/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "3a8c15a4-bf17-4ab4-a816-4f80e70817e4",
+      "verification": "creating"
     }
   ]
 }
