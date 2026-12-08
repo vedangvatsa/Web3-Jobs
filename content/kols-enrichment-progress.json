@@ -1,0 +1,1443 @@
+{
+  "version": 1,
+  "completed": {
+    "stani": {
+      "confidence": "low-confidence",
+      "words": 95,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:45.292Z"
+    },
+    "sandeepnailwal": {
+      "confidence": "low-confidence",
+      "words": 69,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:45.439Z"
+    },
+    "brian": {
+      "confidence": "low-confidence",
+      "words": 86,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)"
+      ],
+      "updatedAt": "2026-12-08T23:23:45.213Z"
+    },
+    "iohkcharles": {
+      "confidence": "low-confidence",
+      "words": 66,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Charles_Hoskinson"
+      ],
+      "updatedAt": "2026-12-08T23:23:44.268Z"
+    },
+    "gavofyork": {
+      "confidence": "low-confidence",
+      "words": 63,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Gavin_Wood"
+      ],
+      "updatedAt": "2026-12-08T23:23:45.922Z"
+    },
+    "defidad": {
+      "confidence": "low-confidence",
+      "words": 62,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:47.364Z"
+    },
+    "bhorowitz": {
+      "confidence": "low-confidence",
+      "words": 97,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ben_Horowitz"
+      ],
+      "updatedAt": "2026-12-08T23:23:47.593Z"
+    },
+    "avichal": {
+      "confidence": "low-confidence",
+      "words": 71,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:47.524Z"
+    },
+    "sam": {
+      "confidence": "low-confidence",
+      "words": 78,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:47.905Z"
+    },
+    "lessin": {
+      "confidence": "low-confidence",
+      "words": 72,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:49.808Z"
+    },
+    "salil": {
+      "confidence": "low-confidence",
+      "words": 65,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:49.617Z"
+    },
+    "dazzla75": {
+      "confidence": "web",
+      "words": 111,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Darren_Patterson"
+      ],
+      "updatedAt": "2026-12-08T23:23:49.729Z"
+    },
+    "lashit": {
+      "confidence": "low-confidence",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:50.166Z"
+    },
+    "edwardwest": {
+      "confidence": "low-confidence",
+      "words": 62,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Edward_West"
+      ],
+      "updatedAt": "2026-12-08T23:23:51.875Z"
+    },
+    "lostonlogic": {
+      "confidence": "low-confidence",
+      "words": 87,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:51.856Z"
+    },
+    "moshaikhs": {
+      "confidence": "low-confidence",
+      "words": 80,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q135525873"
+      ],
+      "updatedAt": "2026-12-08T23:23:51.855Z"
+    },
+    "steve": {
+      "confidence": "low-confidence",
+      "words": 88,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:52.395Z"
+    },
+    "matthuang": {
+      "confidence": "low-confidence",
+      "words": 70,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:53.972Z"
+    },
+    "nathanmccauley": {
+      "confidence": "low-confidence",
+      "words": 63,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:54.126Z"
+    },
+    "rajgokal": {
+      "confidence": "low-confidence",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:53.948Z"
+    },
+    "ciara": {
+      "confidence": "low-confidence",
+      "words": 93,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:54.519Z"
+    },
+    "tusharjain": {
+      "confidence": "low-confidence",
+      "words": 77,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tushar_Jain"
+      ],
+      "updatedAt": "2026-12-08T23:23:56.649Z"
+    },
+    "wbrads": {
+      "confidence": "low-confidence",
+      "words": 83,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:56.225Z"
+    },
+    "pbartstephens": {
+      "confidence": "low-confidence",
+      "words": 89,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:56.341Z"
+    },
+    "flexthought": {
+      "confidence": "low-confidence",
+      "words": 96,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q115947477"
+      ],
+      "updatedAt": "2026-12-08T23:23:56.620Z"
+    },
+    "jubos": {
+      "confidence": "low-confidence",
+      "words": 69,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:58.397Z"
+    },
+    "arjun": {
+      "confidence": "web",
+      "words": 108,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Arjun_Sethi_(entrepreneur)"
+      ],
+      "updatedAt": "2026-12-08T23:23:57.592Z"
+    },
+    "christopher": {
+      "confidence": "low-confidence",
+      "words": 43,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:58.846Z"
+    },
+    "felciano": {
+      "confidence": "low-confidence",
+      "words": 80,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:58.715Z"
+    },
+    "davidwieland": {
+      "confidence": "low-confidence",
+      "words": 55,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:23:59.620Z"
+    },
+    "andrewchen": {
+      "confidence": "low-confidence",
+      "words": 76,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Andrew_Chen_Kah_Eng"
+      ],
+      "updatedAt": "2026-12-08T23:24:00.437Z"
+    },
+    "jeffjordan": {
+      "confidence": "low-confidence",
+      "words": 69,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jeff_Jordan_(venture_capitalist)"
+      ],
+      "updatedAt": "2026-12-08T23:24:00.419Z"
+    },
+    "caroline": {
+      "confidence": "low-confidence",
+      "words": 90,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:00.843Z"
+    },
+    "anil": {
+      "confidence": "low-confidence",
+      "words": 74,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:01.724Z"
+    },
+    "edmond": {
+      "confidence": "low-confidence",
+      "words": 82,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:02.517Z"
+    },
+    "bryan": {
+      "confidence": "low-confidence",
+      "words": 80,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:02.517Z"
+    },
+    "garious14": {
+      "confidence": "web",
+      "words": 101,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Greg_Fitzgerald"
+      ],
+      "updatedAt": "2026-12-08T23:24:03.321Z"
+    },
+    "bo": {
+      "confidence": "low-confidence",
+      "words": 62,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q58406811"
+      ],
+      "updatedAt": "2026-12-08T23:24:03.836Z"
+    },
+    "peter": {
+      "confidence": "web",
+      "words": 114,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Peter_Levine"
+      ],
+      "updatedAt": "2026-12-08T23:24:04.135Z"
+    },
+    "novogratz": {
+      "confidence": "low-confidence",
+      "words": 82,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Michael_Novogratz"
+      ],
+      "updatedAt": "2026-12-08T23:24:03.676Z"
+    },
+    "shanaggarwal": {
+      "confidence": "low-confidence",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:05.397Z"
+    },
+    "juanbenet": {
+      "confidence": "low-confidence",
+      "words": 75,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Juan_Benet"
+      ],
+      "updatedAt": "2026-12-08T23:24:06.054Z"
+    },
+    "diogomonica": {
+      "confidence": "low-confidence",
+      "words": 77,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Diogo_M%C3%B3nica"
+      ],
+      "updatedAt": "2026-12-08T23:24:04.983Z"
+    },
+    "jdkanani": {
+      "confidence": "low-confidence",
+      "words": 45,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:06.186Z"
+    },
+    "edisanluciano": {
+      "confidence": "low-confidence",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:07.013Z"
+    },
+    "collectionist": {
+      "confidence": "low-confidence",
+      "words": 42,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:07.636Z"
+    },
+    "fittechinsider": {
+      "confidence": "low-confidence",
+      "words": 69,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jonathan_Miller"
+      ],
+      "updatedAt": "2026-12-08T23:24:08.288Z"
+    },
+    "peterboboff": {
+      "confidence": "low-confidence",
+      "words": 88,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:08.161Z"
+    },
+    "aryannava": {
+      "confidence": "low-confidence",
+      "words": 64,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:09.031Z"
+    },
+    "jenniferhli": {
+      "confidence": "low-confidence",
+      "words": 56,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jennifer_Li"
+      ],
+      "updatedAt": "2026-12-08T23:24:09.698Z"
+    },
+    "ktmboyle": {
+      "confidence": "low-confidence",
+      "words": 71,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Katherine_Boyle_(venture_capitalist)"
+      ],
+      "updatedAt": "2026-12-08T23:24:10.153Z"
+    },
+    "seemaamble": {
+      "confidence": "low-confidence",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:10.382Z"
+    },
+    "joseph": {
+      "confidence": "web",
+      "words": 115,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Joseph_Lau"
+      ],
+      "updatedAt": "2026-12-08T23:24:11.125Z"
+    },
+    "jespow": {
+      "confidence": "low-confidence",
+      "words": 97,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jesse_Powell"
+      ],
+      "updatedAt": "2026-12-08T23:24:12.479Z"
+    },
+    "andreea": {
+      "confidence": "low-confidence",
+      "words": 64,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:12.098Z"
+    },
+    "nathanieledavid": {
+      "confidence": "low-confidence",
+      "words": 86,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nathaniel_David"
+      ],
+      "updatedAt": "2026-12-08T23:24:12.280Z"
+    },
+    "cochranearchie": {
+      "confidence": "low-confidence",
+      "words": 52,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Archie_Cochrane"
+      ],
+      "updatedAt": "2026-12-08T23:24:14.054Z"
+    },
+    "merschmax": {
+      "confidence": "low-confidence",
+      "words": 53,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:14.108Z"
+    },
+    "henrybrodie": {
+      "confidence": "low-confidence",
+      "words": 39,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:14.585Z"
+    },
+    "zanelackey": {
+      "confidence": "low-confidence",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:14.576Z"
+    },
+    "eriktorenberg": {
+      "confidence": "low-confidence",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:16.154Z"
+    },
+    "davidu": {
+      "confidence": "web",
+      "words": 116,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/David_Ulevitch"
+      ],
+      "updatedAt": "2026-12-08T23:24:16.149Z"
+    },
+    "veradittakit": {
+      "confidence": "low-confidence",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:16.542Z"
+    },
+    "startupman": {
+      "confidence": "low-confidence",
+      "words": 57,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/David_Hirsch"
+      ],
+      "updatedAt": "2026-12-08T23:24:16.673Z"
+    },
+    "zalia": {
+      "confidence": "low-confidence",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:18.069Z"
+    },
+    "tony": {
+      "confidence": "low-confidence",
+      "words": 62,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tony_Schmidt_(footballer)"
+      ],
+      "updatedAt": "2026-12-08T23:24:18.864Z"
+    },
+    "ethereumjoseph": {
+      "confidence": "web",
+      "words": 113,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Joseph_Lubin_(entrepreneur)"
+      ],
+      "updatedAt": "2026-12-08T23:24:17.721Z"
+    },
+    "marat": {
+      "confidence": "low-confidence",
+      "words": 50,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:18.613Z"
+    },
+    "jadler0": {
+      "confidence": "low-confidence",
+      "words": 74,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/John_Adler"
+      ],
+      "updatedAt": "2026-12-08T23:24:20.241Z"
+    },
+    "lorimerjenkins": {
+      "confidence": "low-confidence",
+      "words": 88,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:20.083Z"
+    },
+    "benjamin": {
+      "confidence": "low-confidence",
+      "words": 93,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Benjamin_Harrison_Reeves"
+      ],
+      "updatedAt": "2026-12-08T23:24:21.141Z"
+    },
+    "katiehaun": {
+      "confidence": "web",
+      "words": 111,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Katie_Haun"
+      ],
+      "updatedAt": "2026-12-08T23:24:20.625Z"
+    },
+    "mingxing": {
+      "confidence": "low-confidence",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:22.045Z"
+    },
+    "evgeny": {
+      "confidence": "low-confidence",
+      "words": 59,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q115947478"
+      ],
+      "updatedAt": "2026-12-08T23:24:22.439Z"
+    },
+    "will": {
+      "confidence": "low-confidence",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:22.648Z"
+    },
+    "david": {
+      "confidence": "web",
+      "words": 107,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/David_Ripley"
+      ],
+      "updatedAt": "2026-12-08T23:24:23.305Z"
+    },
+    "shawn": {
+      "confidence": "low-confidence",
+      "words": 72,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:24.090Z"
+    },
+    "madan": {
+      "confidence": "low-confidence",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:24.399Z"
+    },
+    "illscience": {
+      "confidence": "low-confidence",
+      "words": 65,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q141746725"
+      ],
+      "updatedAt": "2026-12-08T23:24:24.856Z"
+    },
+    "0xsamharrison": {
+      "confidence": "low-confidence",
+      "words": 58,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Samuel_Harrison"
+      ],
+      "updatedAt": "2026-12-08T23:24:25.425Z"
+    },
+    "sarahtavel": {
+      "confidence": "low-confidence",
+      "words": 86,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q110475767"
+      ],
+      "updatedAt": "2026-12-08T23:24:26.183Z"
+    },
+    "dhaber": {
+      "confidence": "web",
+      "words": 188,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/David_Haber"
+      ],
+      "updatedAt": "2026-12-08T23:24:26.537Z"
+    },
+    "tom": {
+      "confidence": "low-confidence",
+      "words": 66,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:27.000Z"
+    },
+    "jorgecondebio": {
+      "confidence": "low-confidence",
+      "words": 69,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q59686527"
+      ],
+      "updatedAt": "2026-12-08T23:24:27.526Z"
+    },
+    "tocelot": {
+      "confidence": "low-confidence",
+      "words": 53,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:28.210Z"
+    },
+    "bonkat": {
+      "confidence": "low-confidence",
+      "words": 45,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:28.499Z"
+    },
+    "astrange": {
+      "confidence": "low-confidence",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:28.780Z"
+    },
+    "disruptepreneur": {
+      "confidence": "low-confidence",
+      "words": 84,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:29.077Z"
+    },
+    "aleximm": {
+      "confidence": "low-confidence",
+      "words": 46,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:29.782Z"
+    },
+    "davidgeorge83": {
+      "confidence": "low-confidence",
+      "words": 66,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:30.182Z"
+    },
+    "amirorad": {
+      "confidence": "low-confidence",
+      "words": 83,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:30.592Z"
+    },
+    "twobitidiot": {
+      "confidence": "low-confidence",
+      "words": 92,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:30.643Z"
+    },
+    "bkroberts": {
+      "confidence": "low-confidence",
+      "words": 43,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:31.353Z"
+    },
+    "jinzhoulin": {
+      "confidence": "low-confidence",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:31.708Z"
+    },
+    "nikil": {
+      "confidence": "low-confidence",
+      "words": 55,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:32.174Z"
+    },
+    "aeyakovenko7": {
+      "confidence": "low-confidence",
+      "words": 94,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:32.244Z"
+    },
+    "niccary": {
+      "confidence": "low-confidence",
+      "words": 65,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:32.926Z"
+    },
+    "bkbuchanan": {
+      "confidence": "low-confidence",
+      "words": 46,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:33.272Z"
+    },
+    "alanvaksman": {
+      "confidence": "low-confidence",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:33.751Z"
+    },
+    "kavitagupta19": {
+      "confidence": "low-confidence",
+      "words": 46,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:24:33.815Z"
+    },
+    "adam3us": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Adam_Back"
+      ],
+      "updatedAt": "2026-12-08T23:44:48.163Z"
+    },
+    "cdixon": {
+      "confidence": "low-confidence",
+      "words": 32,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chris_Dixon"
+      ],
+      "updatedAt": "2026-12-08T23:44:47.447Z"
+    },
+    "martincasado": {
+      "confidence": "low-confidence",
+      "words": 31,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Martin_Casado"
+      ],
+      "updatedAt": "2026-12-08T23:44:48.287Z"
+    },
+    "arampell": {
+      "confidence": "low-confidence",
+      "words": 32,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:48.686Z"
+    },
+    "rishiknarang": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:49.212Z"
+    },
+    "domblockwall": {
+      "confidence": "low-confidence",
+      "words": 34,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:50.063Z"
+    },
+    "faisalaftab": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:50.348Z"
+    },
+    "mdudas": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:50.666Z"
+    },
+    "huiosforever": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/William_Huston"
+      ],
+      "updatedAt": "2026-12-08T23:44:50.690Z"
+    },
+    "ivanovinvest77": {
+      "confidence": "low-confidence",
+      "words": 30,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Oleg_Ivanov"
+      ],
+      "updatedAt": "2026-12-08T23:44:51.990Z"
+    },
+    "ethosventures": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:52.711Z"
+    },
+    "jolly": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:52.537Z"
+    },
+    "seanironstag": {
+      "confidence": "low-confidence",
+      "words": 22,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:52.417Z"
+    },
+    "zaklamedaille": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:53.792Z"
+    },
+    "justinherzig": {
+      "confidence": "low-confidence",
+      "words": 20,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:54.313Z"
+    },
+    "jesse": {
+      "confidence": "low-confidence",
+      "words": 25,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:54.580Z"
+    },
+    "maxwellelevated": {
+      "confidence": "low-confidence",
+      "words": 34,
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q43912368"
+      ],
+      "updatedAt": "2026-12-08T23:44:54.824Z"
+    },
+    "igauci": {
+      "confidence": "low-confidence",
+      "words": 44,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:55.584Z"
+    },
+    "bryank": {
+      "confidence": "low-confidence",
+      "words": 8,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:56.302Z"
+    },
+    "sarah": {
+      "confidence": "low-confidence",
+      "words": 20,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:56.667Z"
+    },
+    "mario": {
+      "confidence": "low-confidence",
+      "words": 30,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mario_Grigorov"
+      ],
+      "updatedAt": "2026-12-08T23:44:57.396Z"
+    },
+    "cooz": {
+      "confidence": "low-confidence",
+      "words": 39,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:57.419Z"
+    },
+    "michael": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:58.136Z"
+    },
+    "chao": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Deng_Chao"
+      ],
+      "updatedAt": "2026-12-08T23:44:59.734Z"
+    },
+    "olaf": {
+      "confidence": "low-confidence",
+      "words": 41,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Olaf_Carlson-Wee"
+      ],
+      "updatedAt": "2026-12-08T23:44:58.483Z"
+    },
+    "philip": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:44:59.429Z"
+    },
+    "scottarmy": {
+      "confidence": "low-confidence",
+      "words": 30,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/George_Scott_(British_Army_officer)"
+      ],
+      "updatedAt": "2026-12-08T23:45:00.633Z"
+    },
+    "stacey": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:00.564Z"
+    },
+    "saqr": {
+      "confidence": "low-confidence",
+      "words": 32,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:01.390Z"
+    },
+    "lukamjankovic": {
+      "confidence": "low-confidence",
+      "words": 27,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:01.821Z"
+    },
+    "connor": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:02.574Z"
+    },
+    "zach": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:02.737Z"
+    },
+    "remy": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:03.423Z"
+    },
+    "lukegtstow": {
+      "confidence": "low-confidence",
+      "words": 37,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:03.758Z"
+    },
+    "vitaly": {
+      "confidence": "low-confidence",
+      "words": 32,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:04.423Z"
+    },
+    "patrick": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Patrick_Lowry"
+      ],
+      "updatedAt": "2026-12-08T23:45:04.751Z"
+    },
+    "max": {
+      "confidence": "low-confidence",
+      "words": 37,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Max_Hooper"
+      ],
+      "updatedAt": "2026-12-08T23:45:05.584Z"
+    },
+    "stefan": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:05.822Z"
+    },
+    "heinrich": {
+      "confidence": "low-confidence",
+      "words": 31,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:06.167Z"
+    },
+    "jalbsanand": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:06.860Z"
+    },
+    "natlspencer": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nathaniel_T._Spencer"
+      ],
+      "updatedAt": "2026-12-08T23:45:07.560Z"
+    },
+    "bettina": {
+      "confidence": "low-confidence",
+      "words": 33,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bettina_Warburg"
+      ],
+      "updatedAt": "2026-12-08T23:45:07.928Z"
+    },
+    "kellyeros": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:07.962Z"
+    },
+    "rebootdude": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:08.746Z"
+    },
+    "ronchow": {
+      "confidence": "low-confidence",
+      "words": 37,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:09.499Z"
+    },
+    "nabil": {
+      "confidence": "low-confidence",
+      "words": 28,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:09.990Z"
+    },
+    "robert": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:10.013Z"
+    },
+    "josephclay": {
+      "confidence": "low-confidence",
+      "words": 37,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Joseph_Clay"
+      ],
+      "updatedAt": "2026-12-08T23:45:11.407Z"
+    },
+    "samuel": {
+      "confidence": "low-confidence",
+      "words": 38,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Samuel_Lee"
+      ],
+      "updatedAt": "2026-12-08T23:45:11.611Z"
+    },
+    "joeltrethowan": {
+      "confidence": "low-confidence",
+      "words": 35,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:11.775Z"
+    },
+    "indyjohar": {
+      "confidence": "low-confidence",
+      "words": 40,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:11.904Z"
+    },
+    "abhayjeet": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:13.566Z"
+    },
+    "anoop": {
+      "confidence": "low-confidence",
+      "words": 36,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:13.500Z"
+    },
+    "jpkenobi": {
+      "confidence": "low-confidence",
+      "words": 25,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:13.904Z"
+    },
+    "mattestache": {
+      "confidence": "low-confidence",
+      "words": 23,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:13.967Z"
+    },
+    "ben": {
+      "confidence": "low-confidence",
+      "words": 37,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:15.437Z"
+    },
+    "joemccann": {
+      "confidence": "low-confidence",
+      "words": 41,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Joe_McCann"
+      ],
+      "updatedAt": "2026-12-08T23:45:16.178Z"
+    },
+    "jmhstrong": {
+      "confidence": "low-confidence",
+      "words": 33,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jonathan_Herman"
+      ],
+      "updatedAt": "2026-12-08T23:45:16.321Z"
+    },
+    "faisalorakzai1": {
+      "confidence": "low-confidence",
+      "words": 30,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:15.846Z"
+    },
+    "peternoszek": {
+      "confidence": "low-confidence",
+      "words": 33,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:17.228Z"
+    },
+    "marionawfal": {
+      "confidence": "web",
+      "words": 58,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mario_Nawfal"
+      ],
+      "updatedAt": "2026-12-08T23:45:18.933Z"
+    },
+    "kokyatmove": {
+      "confidence": "csv",
+      "words": 51,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:20.158Z"
+    },
+    "antwilson": {
+      "confidence": "csv",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:20.670Z"
+    },
+    "amaliagrochal": {
+      "confidence": "csv",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:20.155Z"
+    },
+    "anndylian": {
+      "confidence": "csv",
+      "words": 67,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:20.671Z"
+    },
+    "samthapaliya": {
+      "confidence": "csv",
+      "words": 116,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:21.963Z"
+    },
+    "rajchowdhury": {
+      "confidence": "csv",
+      "words": 69,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:22.091Z"
+    },
+    "raghuraghuram": {
+      "confidence": "web",
+      "words": 86,
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Raghuram_Rajan"
+      ],
+      "updatedAt": "2026-12-08T23:45:23.302Z"
+    },
+    "ahansjee": {
+      "confidence": "csv",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:22.521Z"
+    },
+    "jeffreysilv": {
+      "confidence": "csv",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:23.946Z"
+    },
+    "richardmuirhead": {
+      "confidence": "csv",
+      "words": 103,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:24.074Z"
+    },
+    "dror": {
+      "confidence": "csv",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:24.346Z"
+    },
+    "guillaume": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:25.150Z"
+    },
+    "ulisse": {
+      "confidence": "csv",
+      "words": 54,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:25.758Z"
+    },
+    "charles": {
+      "confidence": "csv",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:25.974Z"
+    },
+    "daniel": {
+      "confidence": "csv",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:26.275Z"
+    },
+    "sylvia": {
+      "confidence": "csv",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:27.018Z"
+    },
+    "germans": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:27.784Z"
+    },
+    "soiny": {
+      "confidence": "csv",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:27.550Z"
+    },
+    "karl": {
+      "confidence": "csv",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:28.056Z"
+    },
+    "ajay": {
+      "confidence": "csv",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:28.383Z"
+    },
+    "judy": {
+      "confidence": "csv",
+      "words": 62,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:28.911Z"
+    },
+    "paul": {
+      "confidence": "csv",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:29.389Z"
+    },
+    "gaston": {
+      "confidence": "csv",
+      "words": 50,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:29.439Z"
+    },
+    "randy": {
+      "confidence": "csv",
+      "words": 64,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:29.737Z"
+    },
+    "salah": {
+      "confidence": "csv",
+      "words": 61,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:30.264Z"
+    },
+    "trevor": {
+      "confidence": "csv",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:30.756Z"
+    },
+    "josepho": {
+      "confidence": "csv",
+      "words": 48,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:30.789Z"
+    },
+    "sergio": {
+      "confidence": "csv",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:31.159Z"
+    },
+    "terry": {
+      "confidence": "csv",
+      "words": 45,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:31.682Z"
+    },
+    "robertb": {
+      "confidence": "csv",
+      "words": 48,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:32.102Z"
+    },
+    "victoria": {
+      "confidence": "csv",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:32.205Z"
+    },
+    "stefanm": {
+      "confidence": "csv",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:32.548Z"
+    },
+    "anne": {
+      "confidence": "csv",
+      "words": 69,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:33.072Z"
+    },
+    "christine": {
+      "confidence": "csv",
+      "words": 63,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:33.545Z"
+    },
+    "shankar": {
+      "confidence": "csv",
+      "words": 50,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:33.586Z"
+    },
+    "joe": {
+      "confidence": "csv",
+      "words": 58,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:33.913Z"
+    },
+    "tovah": {
+      "confidence": "csv",
+      "words": 61,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:34.428Z"
+    },
+    "dale": {
+      "confidence": "csv",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:34.896Z"
+    },
+    "miranda": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:34.948Z"
+    },
+    "miriam": {
+      "confidence": "csv",
+      "words": 65,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:35.354Z"
+    },
+    "glenn": {
+      "confidence": "csv",
+      "words": 60,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:35.782Z"
+    },
+    "dominic": {
+      "confidence": "csv",
+      "words": 46,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:36.250Z"
+    },
+    "mike": {
+      "confidence": "csv",
+      "words": 59,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:36.401Z"
+    },
+    "michaelg": {
+      "confidence": "csv",
+      "words": 55,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:36.742Z"
+    },
+    "andre": {
+      "confidence": "csv",
+      "words": 53,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:37.216Z"
+    },
+    "bhrat": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:37.600Z"
+    },
+    "zack": {
+      "confidence": "csv",
+      "words": 73,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:37.779Z"
+    },
+    "brendan": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:38.086Z"
+    },
+    "adam": {
+      "confidence": "csv",
+      "words": 50,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:38.582Z"
+    },
+    "trevorkoverko": {
+      "confidence": "csv",
+      "words": 47,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:38.769Z"
+    },
+    "rohamg": {
+      "confidence": "csv",
+      "words": 91,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.025Z"
+    },
+    "kendrickesq": {
+      "confidence": "csv",
+      "words": 50,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:38.869Z"
+    },
+    "meltdem": {
+      "confidence": "csv",
+      "words": 87,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.209Z"
+    },
+    "gabusch": {
+      "confidence": "csv",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.367Z"
+    },
+    "namdar": {
+      "confidence": "csv",
+      "words": 52,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.421Z"
+    },
+    "etherscan1": {
+      "confidence": "csv",
+      "words": 57,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.643Z"
+    },
+    "yesboxx": {
+      "confidence": "csv",
+      "words": 56,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.802Z"
+    },
+    "nathandoctor": {
+      "confidence": "csv",
+      "words": 46,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:39.919Z"
+    },
+    "tarunchitra": {
+      "confidence": "csv",
+      "words": 49,
+      "sourceUrls": [],
+      "updatedAt": "2026-12-08T23:45:40.068Z"
+    }
+  }
+}

@@ -529,13 +529,25 @@ function main() {
       if (h) preferredByHandle.set(h, k.slug);
     }
   }
-  const mapped = people.map(rowToKol);
-  const kols = mapped.filter((k) => descriptionMeetsBar(k.description, k.shortDescription));
-  const skippedThinContent = mapped.length - kols.length;
+  const pairs = people.map((row) => ({ row, kol: rowToKol(row) }));
+  const kols = pairs.map((p) => p.kol);
+  const skippedThinContent = kols.filter(
+    (k) => !descriptionMeetsBar(k.description, k.shortDescription),
+  ).length;
+  if (kols.length < 400) {
+    console.error(
+      `Only ${kols.length} KOLs survived the CSV funnel (${people.length} streamed). Aborting; relax filters or fix CSV path.`,
+    );
+    process.exit(1);
+  }
   assignSlugs(kols, preferredByHandle);
   const importSources: Record<string, CsvPersonRow> = {};
   for (let i = 0; i < kols.length; i++) {
-    importSources[kols[i].slug] = people[i];
+    const slug = kols[i].slug;
+    const row = pairs[i].row;
+    importSources[slug] = row;
+    const cb = normalizeCrunchbasePerson(row.crunchbaseUrl);
+    if (cb) importSources[`cb:${cb.toLowerCase()}`] = row;
   }
   const below100Words = kols.filter((k) => kolDescriptionWordCount(k.description) < 100).length;
   const belowQualityBar = kols.filter((k) => !descriptionMeetsBar(k.description, k.shortDescription)).length;

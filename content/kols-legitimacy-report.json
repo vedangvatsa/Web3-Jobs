@@ -1,0 +1,205 @@
+{
+  "generatedAt": "2026-12-08T23:45:21.799Z",
+  "countBefore": 1090,
+  "countAfter": 1090,
+  "removedCount": 0,
+  "removedSlugs": [],
+  "removed": [],
+  "sampleRemoved": [],
+  "sampleKept": [
+    {
+      "slug": "stani",
+      "name": "Stani Kulechov",
+      "kolType": "Founder, Industry",
+      "score": 100,
+      "reasons": [
+        "KEEP:manual_notable_name"
+      ]
+    },
+    {
+      "slug": "jenniferhli",
+      "name": "Jennifer Li",
+      "kolType": "Investor",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "huiosforever",
+      "name": "William Huston",
+      "kolType": "Founder, Industry",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "antwilson",
+      "name": "Anthony Wilson",
+      "kolType": "Founder, Industry",
+      "score": 133,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "etherscan1",
+      "name": "Matthew Tan",
+      "kolType": "Founder, Industry",
+      "score": 133,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "mhdempsey",
+      "name": "Michael Dempsey",
+      "kolType": "Investor",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "sean",
+      "name": "Sean Keegan",
+      "kolType": "Investor",
+      "score": 115,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "riazb",
+      "name": "Riaz Bordie",
+      "kolType": "Founder, Industry",
+      "score": 123,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "scottjag",
+      "name": "Scott Jagodzinski",
+      "kolType": "Founder, Industry",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "karim",
+      "name": "Karim Salman",
+      "kolType": "Founder, Industry",
+      "score": 143,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "hai",
+      "name": "Hai Nguyen",
+      "kolType": "Industry",
+      "score": 127,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "drew",
+      "name": "Drew Graves",
+      "kolType": "Industry",
+      "score": 127,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "maged",
+      "name": "Maged Barakat",
+      "kolType": "Founder, Industry",
+      "score": 103,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "carlos",
+      "name": "Carlos L. Tellez",
+      "kolType": "Founder, Industry",
+      "score": 115,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "glralf",
+      "name": "Ralf Glabischnig",
+      "kolType": "Investor",
+      "score": 100,
+      "reasons": []
+    },
+    {
+      "slug": "zcryptokid",
+      "name": "Zachary Friedman",
+      "kolType": "Founder, Industry",
+      "score": 100,
+      "reasons": [
+        "KEEP:exec_at_known_web3_org"
+      ]
+    },
+    {
+      "slug": "shzhv13",
+      "name": "Ilman Shazhaev",
+      "kolType": "Founder, Industry",
+      "score": 100,
+      "reasons": []
+    },
+    {
+      "slug": "emre",
+      "name": "Emre Yuasa",
+      "kolType": "Industry",
+      "score": 84,
+      "reasons": []
+    },
+    {
+      "slug": "gaurav",
+      "name": "Gaurav Malhotra",
+      "kolType": "Industry",
+      "score": 100,
+      "reasons": [
+        "KEEP:exec_at_known_web3_org"
+      ]
+    },
+    {
+      "slug": "delence",
+      "name": "Delence A Sheares Sr.",
+      "kolType": "Founder, Industry",
+      "score": 100,
+      "reasons": [
+        "KEEP:exec_at_known_web3_org"
+      ]
+    }
+  ]
+}

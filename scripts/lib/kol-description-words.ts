@@ -7,5 +7,4 @@ export function descriptionWordCount(text: string): number {
     .filter(Boolean).length;
 }
 
-/** Soft target for audits — imports do not pad to reach this. */
-export const MIN_KOL_DESCRIPTION_WORDS = 45;
+export const MIN_KOL_DESCRIPTION_WORDS = 100;

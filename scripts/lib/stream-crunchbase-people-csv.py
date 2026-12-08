@@ -90,6 +90,15 @@ WEAK_TITLE = re.compile(
     re.I,
 )
 WEAK_ADVISOR = re.compile(r"\badvisor\b", re.I)
+ORG_AS_NAME = re.compile(
+    r"^(the\s+)?(aave|uniswap|coinbase|binance|ethereum|polygon|solana|chainlink|ledger|metamask|opensea|"
+    r"kraken|paradigm|consensys|alchemy|messari)(\s+(labs|protocol|foundation|ventures|network))?$",
+    re.I,
+)
+COMPANY_NAME_SUFFIX = re.compile(
+    r"\b(inc\.?|llc\.?|ltd\.?|protocol|foundation|ventures|capital|network|exchange|dao|labs|studios|holdings|group)\s*\.?$",
+    re.I,
+)
 
 
 def load_allowlist() -> set[str]:
@@ -304,6 +313,10 @@ def quality_row(row: dict) -> bool:
         return False
     name = (row.get("Full Name") or "").strip()
     if not name:
+        return False
+    if ORG_AS_NAME.match(name.strip()):
+        return False
+    if len(name.split()) <= 2 and COMPANY_NAME_SUFFIX.search(name) and not EXEC_TITLE.search(row.get("Job Title") or ""):
         return False
     title = (row.get("Job Title") or "").strip().lower()
     if title == name.lower():
