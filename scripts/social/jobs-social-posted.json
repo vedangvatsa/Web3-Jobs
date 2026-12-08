@@ -245126,7 +245126,8 @@
       },
       "account": "channel:design",
       "attemptId": "200897bd-985a-473d-bf97-5eaaf5dcd77f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb680b7848f1a7f71e12cb2f56eebc77f5117964b"
     }
   ]
 }
