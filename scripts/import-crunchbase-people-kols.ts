@@ -9,6 +9,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { CompanySocialLinks } from '../src/lib/company-socials';
+import { resolveKolAvatarUrl } from '../src/lib/kol';
 import {
   buildKolDescription,
   buildKolShortDescription,
@@ -27,6 +28,7 @@ type Web3Kol = {
   shortDescription: string;
   description: string;
   location: string;
+  faviconUrl?: string;
   socialLinks: CompanySocialLinks;
 };
 
@@ -116,6 +118,19 @@ function normalizeLinkedIn(raw: string) {
     u.search = '';
     u.hash = '';
     return u.toString().replace(/\/$/, '');
+  } catch {
+    return undefined;
+  }
+}
+
+function normalizeProfileImageUrl(raw: string | undefined): string | undefined {
+  const v = (raw || '').trim();
+  if (!v || v === '-') return undefined;
+  try {
+    const u = new URL(v.includes('://') ? v : `https://${v}`);
+    u.search = '';
+    u.hash = '';
+    return u.toString();
   } catch {
     return undefined;
   }
@@ -478,7 +493,7 @@ function rowToKol(row: CsvPerson): Web3Kol {
   if (li) social.linkedin = li;
   if (tw) social.twitter = tw;
   if (cb) social.crunchbase = cb;
-  return {
+  const base: Web3Kol = {
     slug: slugFromName(row.fullName),
     name: row.fullName,
     xHandle: handle,
@@ -488,6 +503,9 @@ function rowToKol(row: CsvPerson): Web3Kol {
     location: formatLocation(row.location),
     socialLinks: social,
   };
+  const csvImage = normalizeProfileImageUrl(row.profileImageUrl);
+  const faviconUrl = csvImage ?? resolveKolAvatarUrl(base) ?? undefined;
+  return faviconUrl ? { ...base, faviconUrl } : base;
 }
 
 function parseStreamStats(stderr: string) {
@@ -593,6 +611,7 @@ function main() {
     withLinkedin: kols.filter((k) => k.socialLinks.linkedin).length,
     withTwitter: kols.filter((k) => k.socialLinks.twitter || k.xHandle).length,
     withCrunchbase: kols.filter((k) => k.socialLinks.crunchbase).length,
+    withAvatarUrl: kols.filter((k) => k.faviconUrl).length,
     exampleSlugs: kols.slice(0, 10).map((k) => k.slug),
   };
   console.log(JSON.stringify(report, null, 2));

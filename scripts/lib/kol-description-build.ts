@@ -13,6 +13,8 @@ export type CsvPersonRow = {
   foundedOrgs: string;
   investments: string;
   fameScore?: number;
+  /** Populated when the Crunchbase people CSV includes a profile image column. */
+  profileImageUrl?: string;
 };
 
 export type BuildDescriptionOptions = { supplementalTexts?: string[] };

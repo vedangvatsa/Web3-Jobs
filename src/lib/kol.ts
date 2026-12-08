@@ -26,9 +26,58 @@ export interface KolSummary {
 let cachedKols: Web3Kol[] | null = null;
 let cachedKolBySlug: Map<string, Web3Kol> | null = null;
 
+/**
+ * KOL avatar URL resolution (first match wins; UI falls back to initials when null).
+ *
+ * 1. `faviconUrl` on the record (imported from CSV image columns or manual overrides)
+ * 2. X handle → https://unavatar.io/x/{handle}
+ * 3. LinkedIn profile → https://unavatar.io/linkedin/{vanity-slug} (slug from linkedin.com/in/…)
+ * 4. Crunchbase — not used here: no stable public person-image CDN in our CSV export
+ * 5. `CompanyLogo` renders initials when this returns null
+ *
+ * Alternatives for higher coverage: mirror approved headshots on our CDN, Wikipedia thumbs from
+ * `scripts/enrich-kol-descriptions-web.ts`, or a one-off avatar enrich job with verified URLs.
+ */
+export type KolAvatarInput = Pick<Web3Kol, 'xHandle' | 'faviconUrl' | 'socialLinks'>;
+
+function unavatarX(handle: string): string {
+  return `https://unavatar.io/x/${encodeURIComponent(handle)}`;
+}
+
+function unavatarLinkedIn(vanitySlug: string): string {
+  return `https://unavatar.io/linkedin/${encodeURIComponent(vanitySlug)}`;
+}
+
+export function linkedInVanitySlug(linkedinUrl: string | undefined): string | null {
+  if (!linkedinUrl?.trim()) return null;
+  try {
+    const u = new URL(linkedinUrl.includes('://') ? linkedinUrl : `https://${linkedinUrl}`);
+    if (!u.hostname.includes('linkedin.com')) return null;
+    const parts = u.pathname.split('/').filter(Boolean);
+    const inIdx = parts.indexOf('in');
+    if (inIdx >= 0 && parts[inIdx + 1]) return parts[inIdx + 1];
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+export function resolveKolAvatarUrl(kol: KolAvatarInput): string | null {
+  const stored = kol.faviconUrl?.trim();
+  if (stored) return stored;
+
+  const handle = kol.xHandle.replace(/^@/, '').trim();
+  if (handle) return unavatarX(handle);
+
+  const liSlug = linkedInVanitySlug(kol.socialLinks?.linkedin);
+  if (liSlug) return unavatarLinkedIn(liSlug);
+
+  return null;
+}
+
 function normalizeKol(raw: Web3Kol): Web3Kol {
   const handle = raw.xHandle.replace(/^@/, '').trim();
-  const faviconUrl = raw.faviconUrl ?? (handle ? `https://unavatar.io/x/${encodeURIComponent(handle)}` : undefined);
+  const faviconUrl = raw.faviconUrl ?? resolveKolAvatarUrl({ ...raw, xHandle: handle }) ?? undefined;
   return { ...raw, xHandle: handle, faviconUrl };
 }
 
@@ -55,8 +104,6 @@ export async function getKolBySlug(slug: string): Promise<Web3Kol | undefined> {
   return cachedKolBySlug?.get(slug.toLowerCase());
 }
 
-export function kolAvatarUrl(kol: Pick<Web3Kol, 'xHandle' | 'faviconUrl'>): string | null {
-  if (kol.faviconUrl) return kol.faviconUrl;
-  const handle = kol.xHandle.replace(/^@/, '').trim();
-  return handle ? `https://unavatar.io/x/${encodeURIComponent(handle)}` : null;
+export function kolAvatarUrl(kol: KolAvatarInput): string | null {
+  return resolveKolAvatarUrl(kol);
 }

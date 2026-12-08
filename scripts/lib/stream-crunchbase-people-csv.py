@@ -109,6 +109,21 @@ def norm_cb(url: str) -> str:
     return (url or "").strip().lower().split("?")[0].rstrip("/")
 
 
+def pick_profile_image(row: dict) -> str:
+    for key in (
+        "Profile Image",
+        "Profile Image URL",
+        "Image URL",
+        "Avatar URL",
+        "Photo URL",
+        "profile_image_url",
+    ):
+        v = (row.get(key) or "").strip()
+        if v and v != "-":
+            return v.split("?")[0]
+    return ""
+
+
 def twitter_handle(url: str) -> str:
     if not url or url.strip() in ("-", ""):
         return ""
@@ -384,6 +399,7 @@ def main() -> None:
                     "personRank": row.get("Person Rank", "").strip(),
                     "fameScore": score,
                     "fameReasons": reasons,
+                    "profileImageUrl": pick_profile_image(row),
                 }
             )
     kept.sort(key=lambda r: (-r["fameScore"], parse_rank(r.get("personRank") or "") or 999999999, r["fullName"].lower()))
