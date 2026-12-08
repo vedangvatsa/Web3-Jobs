@@ -245680,7 +245680,8 @@
       },
       "account": "channel:founders",
       "attemptId": "efa1b5e2-a04d-4a3c-9731-4683d700125f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x042e46e47df4e3a0787e240dad0fc4bf701e1cb5"
     }
   ]
 }
