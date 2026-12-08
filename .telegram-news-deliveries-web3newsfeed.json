@@ -1907,7 +1907,7 @@
     "sentAt": "2026-12-08T14:52:01.875Z"
   },
   "16b926f6-f19a-4b9a-9ba5-4a12e738cf48": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T22:31:56.452Z",
     "stories": [
       {
@@ -1935,6 +1935,8 @@
         "originalTitle": "Mystery $106 million theft drains EU entity exchange accounts"
       }
     ],
-    "slotKey": "2026-12-08:evening"
+    "slotKey": "2026-12-08:evening",
+    "messageId": 65885,
+    "sentAt": "2026-12-08T22:31:59.933Z"
   }
 }

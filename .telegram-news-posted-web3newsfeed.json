@@ -169,6 +169,9 @@
   "https://hashtagweb3.com/starknetvault?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftcframework?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cmudap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -509,6 +512,12 @@
   "CFTC finalizes public-interest test for prediction market contracts",
   "Hong Kong Central Bank Launches Tokenized Debt Platform",
   "Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt",
+  "Solana Schedules Post-Quantum Backup Keys for March 2027",
+  "Solana sets March 2027 date for post-quantum backup keys on mainnet",
+  "HKMA and Swift test tokenized deposits for payments",
+  "HKMA and Swift explore tokenized deposits for cross-border payments",
+  "European Entity Loses $106 Million in Exchange Account Theft",
+  "Mystery $106 million theft drains EU entity exchange accounts",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -678,5 +687,8 @@
   "fp:allow|bas|currency|goe|integration|international|liv|local|money|open",
   "fp:chain|early2027|handl|hash|holder|mainnet|network|propos|quantum|replac",
   "fp:activity|cannot|cftc|contract|event|finaliz|illegal|interest|involv|list",
-  "fp:asset|bank|central|cmu|currency|debt|digital|enable24|hkma|hong"
+  "fp:asset|bank|central|cmu|currency|debt|digital|enable24|hkma|hong",
+  "fp:also|backup|bas|complet|consensus|dat|hash|late2027|mainnet|march2027",
+  "fp:between|border|charter|cross|deposit|ensembl|explor|hkma|hsbc|international",
+  "fp:106m|account|asset|coin|drain|entity|european|exchang|instant|investigator"
 ]
