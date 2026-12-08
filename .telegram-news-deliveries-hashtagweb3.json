@@ -2042,5 +2042,37 @@
     "slotKey": "2026-12-07:evening",
     "messageId": 156683,
     "sentAt": "2026-12-07T20:40:51.032Z"
+  },
+  "36729c31-c890-4f71-a009-e6c97fcc1d9f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T06:36:32.542Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Early Bitcoin Miners Move 1,350 BTC to New Addresses",
+        "summary": "Twenty-seven dormant 2009 reward blocks were spent in December, though Arkham confirmed Satoshi Nakamoto was not involved.",
+        "link": "https://hashtagweb3.com/satoshisweep?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Owners move 1,350 BTC from 2009 mining rewards into new addresses"
+      },
+      {
+        "index": -1,
+        "headline": "Polygon Launches Open Money Stack on Coinbase's Base Network",
+        "summary": "The platform allows businesses to process cross-border payouts in USDC or local currency through one integration.",
+        "link": "https://hashtagweb3.com/omsbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Polygon Open Money Stack goes live on Base for USDC payouts"
+      },
+      {
+        "index": 17,
+        "headline": "Intercontinental Exchange to accept USDC as collateral for crypto futures",
+        "summary": "The company will permit the stablecoin for margin calls starting December 21 to enable near real-time settlement.",
+        "event_rationale": "This covers a new institutional use case for stablecoins at a major global exchange, distinct from previous stablecoin regulatory or volume reports.",
+        "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "NYSE parent ICE to allow USDC as collateral for crypto futures"
+      }
+    ],
+    "slotKey": "2026-12-08:morning"
   }
 }
