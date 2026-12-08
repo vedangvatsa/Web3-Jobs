@@ -248371,6 +248371,38 @@
       "attemptId": "f2326a88-57ee-4b20-9636-078f89e52f7f",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 08-Dec-26 14:37:15 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Al2eYvSMzlMc54tznjplzw-\"}"
+    },
+    {
+      "slug": "infra95",
+      "company": "dtcpay",
+      "title": "Infrastructure Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-08T22:36:58.737Z",
+      "expectedText": "dtcpay is hiring Infrastructure Engineer: https://hashtagweb3.com/infra95/bsky",
+      "snapshot": {
+        "id": "4009713201",
+        "title": "Infrastructure Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009713201",
+        "date": "2026-11-18T02:44:32-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Singapore",
+        "department": "Infra",
+        "active": true,
+        "dateVerified": true,
+        "slug": "infra95"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Infrastructure Engineer: https://hashtagweb3.com/infra95/bsky",
+        "linkUrl": "https://hashtagweb3.com/infra95/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/infra95.png?v=8",
+        "company": "dtcpay",
+        "title": "Infrastructure Engineer",
+        "description": "Join dtcpay as Infrastructure Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "c90ca7b9-62df-4231-9216-fed34dc4d77a",
+      "verification": "creating"
     }
   ]
 }
