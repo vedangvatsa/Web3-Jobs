@@ -243604,6 +243604,47 @@
       "attemptId": "87906e33-3ada-4b30-894a-ed017ccf285f",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "asl",
+      "company": "TRM Labs",
+      "title": "AI Scientist (LATAM)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-08T06:38:23.241Z",
+      "expectedText": "TRM Labs is hiring AI Scientist: https://hashtagweb3.com/asl/li",
+      "snapshot": {
+        "id": "e069ef89-1171-4242-afe7-ec662be7fd15",
+        "title": "AI Scientist (LATAM)",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+        "date": "2026-11-11T20:10:31.112+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "asl"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring AI Scientist: https://hashtagweb3.com/asl/li",
+        "link": {
+          "url": "https://hashtagweb3.com/asl/li",
+          "title": "AI Scientist (LATAM) at TRM Labs | Hashtag Web3",
+          "description": "Join TRM Labs as AI Scientist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/asl.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "cb6897db-e3ee-4e5c-85f5-de2ea5f47423",
+      "verification": "creating"
     }
   ]
 }
