@@ -238846,6 +238846,35 @@
       "attemptId": "f47d6032-bb01-4d9a-afe3-f62dba36a860",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "iss",
+      "company": "Ramp",
+      "title": "IT Site Specialist",
+      "platform": "threads",
+      "postedAt": "2026-12-08T00:40:41.595Z",
+      "expectedText": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/th",
+      "snapshot": {
+        "id": "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "title": "IT Site Specialist",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "date": "2026-11-19T16:43:34.003+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "New York, NY (HQ)",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "iss"
+      },
+      "payload": {
+        "text": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/th",
+        "link_attachment": "https://hashtagweb3.com/iss/th"
+      },
+      "attemptId": "6f27bbe4-3406-43f4-9268-2b76d509b217",
+      "verification": "creating"
     }
   ]
 }
