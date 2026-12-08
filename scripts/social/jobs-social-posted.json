@@ -242638,6 +242638,40 @@
       "attemptId": "b2cf2c91-ba01-4ae2-9c30-4ec81efb0657",
       "verification": "verified",
       "postId": "0xfe0558bab2bce531bda8c4d7a74983ec30a9b5af"
+    },
+    {
+      "slug": "ops161",
+      "company": "Hut 8",
+      "title": "Project Accounting, Partner",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T06:33:33.557Z",
+      "expectedText": "Hut 8 is hiring Project Accounting\n\nhttps://hashtagweb3.com/ops161/fc",
+      "snapshot": {
+        "id": "5457185008",
+        "title": "Project Accounting, Partner",
+        "company": "Hut 8",
+        "link": "https://job-boards.greenhouse.io/hut8/jobs/5457185008",
+        "date": "2026-11-09T12:50:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Hut 8 [hut8]",
+        "location": "Miami",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops161"
+      },
+      "payload": {
+        "text": "Hut 8 is hiring Project Accounting\n\nhttps://hashtagweb3.com/ops161/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops161/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "5f0cc5a0-3bf4-4740-9621-3d2f0bc750e5",
+      "verification": "creating"
     }
   ]
 }
