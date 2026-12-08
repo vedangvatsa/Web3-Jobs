@@ -240161,7 +240161,8 @@
       },
       "account": "channel:solana",
       "attemptId": "403a2cdc-5ef2-49b9-8854-7c23552f5bb8",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
