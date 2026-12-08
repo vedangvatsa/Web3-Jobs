@@ -644,6 +644,17 @@ async function refreshJobsCache() {
     { board: 'future', company: 'Future Works', web3TitlesOnly: true },
     { board: 'disco', company: 'DISCO', web3TitlesOnly: true },
     { board: 'ideo', company: 'IDEO CoLab Ventures', web3TitlesOnly: true },
+    { board: 'icapitalnetwork', company: 'iCapital' }, // crunchbase csv 2026-12-08
+    { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08
+    { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
+    { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
+    { board: 'sidecarhealth', company: 'Sidecar Health' }, // crunchbase csv 2026-12-08
+    { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
+    { board: 'dealpath', company: 'Dealpath' }, // crunchbase csv 2026-12-08
+    { board: 'via99', company: 'VIA' }, // crunchbase csv 2026-12-08
+    { board: 'courtyardinc', company: 'Courtyard' }, // crunchbase csv 2026-12-08
+    { board: 'assetreality', company: 'Asset Reality' }, // crunchbase csv 2026-12-08
+    { board: 'virtu', company: 'Virtu Financial' }, // crunchbase csv 2026-12-08
   ];
 
   for (const gh of GREENHOUSE_BOARDS) {
@@ -792,6 +803,8 @@ async function refreshJobsCache() {
     { board: 'hivemind-capital', company: 'Hivemind Capital' },
     { board: 'overmind', company: 'Overmind' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
+    { board: 'getmidas', company: 'Midas' }, // crunchbase csv 2026-12-08
+    { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
   ];
 
   for (const lv of LEVER_BOARDS) {
@@ -1073,6 +1086,14 @@ async function refreshJobsCache() {
     { board: 'teameigen', company: 'EigenLayer' },
     { board: 'meter', company: 'Meter', web3TitlesOnly: true },
     { board: 'toogeza', company: 'Toogeza', web3TitlesOnly: true },
+    { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08
+    { board: 'Payrails', company: 'Payrails' }, // crunchbase csv 2026-12-08
+    { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
+    { board: 'PaveBank', company: 'Pave Bank' }, // crunchbase csv 2026-12-08
+    { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
+    { board: 'pod-network', company: 'pod network' }, // crunchbase csv 2026-12-08
+    { board: 'mergemoney', company: 'Merge' }, // crunchbase csv 2026-12-08
+    { board: 'ltv', company: 'LTV.ai' }, // crunchbase csv 2026-12-08
   ];
 
   for (const ab of ASHBY_BOARDS) {

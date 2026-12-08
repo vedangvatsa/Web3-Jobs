@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-08T21:47:33.489Z",
+  "csvPath": "/Users/vedang/Downloads/crypto_companies_global.csv",
+  "rowLimit": 2500,
+  "fundedOnly": true,
+  "minJobs": 1,
+  "probed": 2500,
+  "approved": 2,
+  "skipped": 2498,
+  "imports": [
+    {
+      "company": "Virtu Financial",
+      "website": "https://www.virtu.com/",
+      "slug": "virtu-financial",
+      "provider": "greenhouse",
+      "board": "virtu",
+      "jobCount": 43,
+      "discoveredVia": "careers-html",
+      "ingestUrl": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs?content=true",
+      "totalFundingUsd": 3095000000,
+      "fundingStage": "IPO"
+    },
+    {
+      "company": "LTV.ai",
+      "website": "https://ltv.ai/",
+      "slug": "ltv-ai",
+      "provider": "ashby",
+      "board": "ltv",
+      "jobCount": 6,
+      "discoveredVia": "careers-html",
+      "ingestUrl": "https://api.ashbyhq.com/posting-api/job-board/ltv",
+      "totalFundingUsd": 5200000,
+      "fundingStage": "Early Stage Venture"
+    }
+  ]
+}

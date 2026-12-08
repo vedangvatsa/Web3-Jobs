@@ -46,6 +46,7 @@
     "fetch:startupcredits-deals": "tsx scripts/fetch-startupcredits-deals-cache.ts",
     "audit:startupcredits": "tsx scripts/audit-startupcredits-coverage.ts",
     "import:startupcredits": "tsx scripts/import-startupcredits-from-fyi.ts",
+    "import:crypto-companies-csv": "tsx scripts/import-crypto-companies-csv.ts",
     "verify:grants-liveness": "tsx scripts/verify-grant-liveness.ts",
     "sync:free-crypto-apis": "npx tsx scripts/sync-free-crypto-apis.ts",
     "sync:cbdcs": "npx tsx scripts/sync-cbdc-catalog.ts",
