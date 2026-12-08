@@ -240968,7 +240968,8 @@
       },
       "account": "channel:solana",
       "attemptId": "acbb32a2-2490-48b3-ad4a-5e89fa8a1fea",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa33b4c15cbfb1acf7f05b117ba0c7ec9e9ec41ce"
     }
   ]
 }
