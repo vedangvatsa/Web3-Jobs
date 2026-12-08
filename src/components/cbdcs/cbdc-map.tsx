@@ -100,9 +100,17 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
                       <Link
                         key={c.id}
                         href={`/${c.slug}`}
-                        className="block text-xs font-medium text-sky-700 dark:text-sky-400 hover:underline truncate"
+                        className="block text-xs font-medium text-sky-700 dark:text-sky-400 hover:underline"
+                        title={c.country}
                       >
-                        {c.digitalCurrency} ({c.status})
+                        <span className="block truncate">
+                          {c.digitalCurrency} ({c.status})
+                        </span>
+                        {c.country.includes(',') ? (
+                          <span className="block truncate text-[10px] font-normal text-muted-foreground">
+                            with {c.country}
+                          </span>
+                        ) : null}
                       </Link>
                     ))}
                   </div>
@@ -151,6 +159,9 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
                     <span>·</span>
                     <span>{c.type}</span>
                   </div>
+                  {c.country.includes(',') ? (
+                    <p className="text-[10px] text-muted-foreground line-clamp-2">Joint: {c.country}</p>
+                  ) : null}
                 </Link>
               ))}
             </div>

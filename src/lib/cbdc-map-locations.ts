@@ -175,36 +175,70 @@ export function getCountryCoordinates(countryName: string): [number, number] | n
   return null;
 }
 
+/** Map pin label: first jurisdiction when catalog stores "A, B, …" for cross-border work. */
+export function getMapPrimaryCountry(countryField: string): string {
+  const trimmed = countryField.trim();
+  if (!trimmed.includes(',')) return trimmed;
+  return trimmed.split(',')[0].trim();
+}
+
+/** Every jurisdiction that should surface this CBDC on the map (cross-border rows list each partner). */
+export function expandMapJurisdictions(countryField: string): string[] {
+  const trimmed = countryField.trim();
+  if (!trimmed) return [];
+  if (!trimmed.includes(',')) return [trimmed];
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const part of trimmed.split(',')) {
+    const name = part.trim();
+    if (!name) continue;
+    const key = name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(name);
+  }
+  return out;
+}
+
+function addCbdcToMapGroup(
+  groups: Map<string, CbdcMapGroup>,
+  mapCountry: string,
+  coords: [number, number],
+  cbdc: CbdcProfile,
+) {
+  const key = `${coords[0].toFixed(2)},${coords[1].toFixed(2)}`;
+  const existing = groups.get(key);
+  if (existing) {
+    if (existing.cbdcs.some((row) => row.slug === cbdc.slug)) return;
+    existing.cbdcs.push(cbdc);
+    return;
+  }
+  groups.set(key, {
+    key,
+    label: `${mapCountry} (${cbdc.digitalCurrency})`,
+    country: mapCountry,
+    cbdcs: [cbdc],
+    coordinates: coords,
+  });
+}
+
 export function groupCbdcsForMap(cbdcs: CbdcProfile[]): CbdcMapGroup[] {
   const groups = new Map<string, CbdcMapGroup>();
 
   for (const cbdc of cbdcs) {
-    const countries = cbdc.country
-      .split(',')
-      .map((part) => part.trim())
-      .filter(Boolean);
-
-    for (const countryName of countries) {
-      const coords = getCountryCoordinates(countryName);
+    for (const jurisdiction of expandMapJurisdictions(cbdc.country)) {
+      const coords = getCountryCoordinates(jurisdiction);
       if (!coords) continue;
-
-      const key = `${coords[0].toFixed(2)},${coords[1].toFixed(2)}`;
-      const existing = groups.get(key);
-      if (existing) {
-        if (!existing.cbdcs.some((item) => item.id === cbdc.id)) {
-          existing.cbdcs.push(cbdc);
-        }
-      } else {
-        groups.set(key, {
-          key,
-          label: `${countryName} (${cbdc.digitalCurrency})`,
-          country: countryName,
-          cbdcs: [cbdc],
-          coordinates: coords,
-        });
-      }
+      const mapCountry = getMapPrimaryCountry(jurisdiction);
+      addCbdcToMapGroup(groups, mapCountry, coords, cbdc);
     }
   }
 
-  return Array.from(groups.values());
+  for (const group of groups.values()) {
+    group.cbdcs.sort((a, b) => a.digitalCurrency.localeCompare(b.digitalCurrency));
+  }
+
+  return Array.from(groups.values()).sort(
+    (a, b) => b.cbdcs.length - a.cbdcs.length || a.country.localeCompare(b.country),
+  );
 }

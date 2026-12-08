@@ -75,6 +75,12 @@ assert.match(read('src/app/cbdcs/layout.tsx'), /maplibre-gl\/dist\/maplibre-gl\.
 const cbdcs = getCbdcsSync();
 const cbdcGroups = groupCbdcsForMap(cbdcs);
 assert.ok(cbdcGroups.length > 0, 'CBDC map groups should not be empty');
+for (const group of cbdcGroups) {
+  assert.ok(
+    !group.country.includes(','),
+    `CBDC map sidebar must use one place per pin, not joint catalog strings: ${group.country}`,
+  );
+}
 const unmappedCbdcCountries = [
   ...new Set(
     cbdcs
