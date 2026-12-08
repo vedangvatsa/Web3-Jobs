@@ -1872,5 +1872,36 @@
     "slotKey": "2026-12-08:morning",
     "messageId": 65883,
     "sentAt": "2026-12-08T04:14:51.748Z"
+  },
+  "90472fa5-cf89-483b-bf84-9687a4e24bd8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T14:51:58.621Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "StarkWare proposes quantum-safe chain to handle Starknet settlement",
+        "summary": "The hash-secured network requires a token holder vote and targets mainnet launch in early 2027.",
+        "link": "https://hashtagweb3.com/starknetvault?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC finalizes public interest rule for prediction markets",
+        "summary": "Registered US venues cannot list event contracts involving war, sports, or illegal activities under the new regulation.",
+        "link": "https://hashtagweb3.com/cftcframework?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC finalizes public-interest test for prediction market contracts"
+      },
+      {
+        "index": -1,
+        "headline": "Hong Kong Central Bank Launches Tokenized Debt Platform",
+        "summary": "Ten banks joined the HKMA service on November 25 to enable 24-hour multi-currency settlement of digital securities.",
+        "link": "https://hashtagweb3.com/cmudap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt"
+      }
+    ],
+    "slotKey": "2026-12-08:afternoon"
   }
 }
