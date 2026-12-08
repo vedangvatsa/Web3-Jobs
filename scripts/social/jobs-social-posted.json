@@ -245960,7 +245960,8 @@
       },
       "account": "channel:growth",
       "attemptId": "f3f530d4-3e9c-4b2d-943f-39c3fc1c521b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe2d444200333a8a397fe3fa33d81861427772ec0"
     }
   ]
 }
