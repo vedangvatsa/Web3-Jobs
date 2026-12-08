@@ -245400,7 +245400,8 @@
       },
       "account": "profile",
       "attemptId": "c63320d7-35ca-4097-bf6b-8d3bbce1e729",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x59d5753fc592c3b7faea3775e8f0d198c74e8433"
     }
   ]
 }
