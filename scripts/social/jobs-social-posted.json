@@ -246385,6 +246385,41 @@
       "attemptId": "5b61337f-27e6-47ab-a9fb-bd4c045eb750",
       "verification": "verified",
       "postId": "0x2d7940a06d4a98f1f2e79099f40412eb4b5e69d7"
+    },
+    {
+      "slug": "mgr306",
+      "company": "Robinhood",
+      "title": "Sourcing Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T14:56:52.406Z",
+      "expectedText": "Robinhood is hiring Sourcing Manager\n\nhttps://hashtagweb3.com/mgr306/fc",
+      "snapshot": {
+        "id": "8375545",
+        "title": "Sourcing Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8375545?t=gh_src=&gh_jid=8375545",
+        "date": "2026-11-25T22:18:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+        "department": "Procurement and Insurance",
+        "active": true,
+        "salary": "$110.5k – $130k/yr",
+        "dateVerified": true,
+        "slug": "mgr306"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Sourcing Manager\n\nhttps://hashtagweb3.com/mgr306/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr306/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "4d03a0e9-1c93-4e17-8a24-5a44f842d064",
+      "verification": "creating"
     }
   ]
 }
