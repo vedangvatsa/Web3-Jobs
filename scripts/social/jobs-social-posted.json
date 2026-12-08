@@ -248059,6 +248059,40 @@
       "attemptId": "572298b8-a701-4c80-b04c-ecb3704e1a42",
       "verification": "verified",
       "postId": "0x2f78e1101f941fbabe278a74f69c15eb3f0e0c78"
+    },
+    {
+      "slug": "sls520",
+      "company": "Ripple",
+      "title": "Account Executive",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T22:32:34.243Z",
+      "expectedText": "Ripple is hiring Account Executive\n\nhttps://hashtagweb3.com/sls520/fc",
+      "snapshot": {
+        "id": "8304345",
+        "title": "Account Executive",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+        "date": "2026-11-11T11:47:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls520"
+      },
+      "payload": {
+        "text": "Ripple is hiring Account Executive\n\nhttps://hashtagweb3.com/sls520/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls520/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "f5466f66-b520-4c7e-9ee5-23d829c8e5e2",
+      "verification": "creating"
     }
   ]
 }
