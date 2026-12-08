@@ -245855,7 +245855,8 @@
       },
       "account": "channel:ai",
       "attemptId": "8b935119-625e-4bd8-bfbf-37095f2720e0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcdad97181554b1154d769b7ed08850af1a47b5bf"
     }
   ]
 }
