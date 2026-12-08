@@ -244257,7 +244257,8 @@
       },
       "account": "channel:ai",
       "attemptId": "2c164584-b52a-4b06-afcb-5a616235a060",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf8c51c5b9c9b87fe40fc9ceb222bcaac9bf7b561"
     }
   ]
 }
