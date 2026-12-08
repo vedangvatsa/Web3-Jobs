@@ -243200,7 +243200,8 @@
       },
       "account": "channel:developers",
       "attemptId": "4cc06554-ef7e-4692-8302-c63100ce221d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf4327629e5cc196409955c146a92f75d23d3cba9"
     }
   ]
 }
