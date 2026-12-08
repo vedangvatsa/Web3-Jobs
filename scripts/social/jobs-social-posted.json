@@ -245163,6 +245163,46 @@
       "attemptId": "f4490465-c63c-4049-8ef6-6643b80adaba",
       "verification": "verified",
       "postId": "0xccdc0ebe8f8807ac171d021422d735fef0b7e155"
+    },
+    {
+      "slug": "mgr127",
+      "company": "OKX",
+      "title": "Controls & Governance Manager - OKX SG",
+      "platform": "linkedin",
+      "postedAt": "2026-12-08T08:03:52.273Z",
+      "expectedText": "OKX is hiring Controls & Governance Manager: https://hashtagweb3.com/mgr127/li",
+      "snapshot": {
+        "id": "8217448003",
+        "title": "Controls & Governance Manager - OKX SG",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8217448003",
+        "date": "2026-11-25T21:41:40-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Singapore",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr127"
+      },
+      "payload": {
+        "text": "OKX is hiring Controls & Governance Manager: https://hashtagweb3.com/mgr127/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mgr127/li",
+          "title": "Controls & Governance Manager - OKX SG at OKX | Hashtag Web3",
+          "description": "Join OKX as Controls & Governance Manager - OK. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mgr127.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "09d37f1b-f79f-4574-bd87-e37b1a0d87ea",
+      "verification": "creating"
     }
   ]
 }
