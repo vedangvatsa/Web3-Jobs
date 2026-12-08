@@ -130,9 +130,12 @@ def quality_row(row: dict) -> bool:
 
 def main() -> None:
     if len(sys.argv) < 2:
-        print("Canonical output only (no legacy redirect map).
-
-Usage: stream-crunchbase-people-csv.py <csv> [limit]", file=sys.stderr); sys.exit(2)
+        print(
+            "Canonical output only (no legacy redirect map).\n\n"
+            "Usage: stream-crunchbase-people-csv.py <csv> [limit]",
+            file=sys.stderr,
+        )
+        sys.exit(2)
     path, limit = sys.argv[1], (int(sys.argv[2]) if len(sys.argv) >= 3 and sys.argv[2].strip() else None)
     allowlist = load_allowlist()
     scanned = web3_count = famous_count = 0
