@@ -243308,7 +243308,8 @@
       },
       "account": "channel:base",
       "attemptId": "b63a461a-7448-4d08-86f6-94f3f1321284",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9a4a1d41287527e250f33cc080895e4bbfe19c43"
     }
   ]
 }
