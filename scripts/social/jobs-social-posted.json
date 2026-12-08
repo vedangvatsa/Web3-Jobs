@@ -248240,6 +248240,46 @@
       "attemptId": "09e469c8-1346-445b-9a4d-0effb1d4041a",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sls520",
+      "company": "Ripple",
+      "title": "Account Executive",
+      "platform": "linkedin",
+      "postedAt": "2026-12-08T22:32:34.243Z",
+      "expectedText": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/li",
+      "snapshot": {
+        "id": "8304345",
+        "title": "Account Executive",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+        "date": "2026-11-11T11:47:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls520"
+      },
+      "payload": {
+        "text": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls520/li",
+          "title": "Account Executive at Ripple | Hashtag Web3",
+          "description": "Join Ripple as Account Executive. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls520.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "fbb5b454-1d21-40a6-a0ec-e6bcff585af5",
+      "verification": "creating"
     }
   ]
 }
