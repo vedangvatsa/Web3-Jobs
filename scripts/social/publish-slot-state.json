@@ -1896,6 +1896,22 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-07T04:53:27.710Z"
       }
+    ],
+    "2026-12-08": [
+      {
+        "date": "2026-12-08",
+        "id": "47955453133-1",
+        "sourceCommit": "1dd6e5e9884a3af1abc690af23041bc7b060375e",
+        "jobsCheckedAt": "2026-12-08T00:49:35.854Z",
+        "newsCompletedAt": "2026-12-08T01:06:47.964Z",
+        "articleSlugs": [
+          "nsaclearance"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-08T01:07:46.118Z",
+        "buildId": "daily-20261208-47955453133-1",
+        "rolloutId": "daily-20261208-47955453133-1"
+      }
     ]
   }
 }
