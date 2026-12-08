@@ -2987,5 +2987,48 @@
     "slotKey": "2026-12-08:morning",
     "messageId": 156684,
     "sentAt": "2026-12-08T04:13:48.913Z"
+  },
+  "c1fd3dc4-ed44-4c36-a5cd-a94cdaabcf5d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T14:50:56.874Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-money-expo-mexico",
+        "slug": "money-expo-mexico-mexico-city",
+        "name": "Money Expo Mexico 2027",
+        "startDate": "2027-02-17T09:00:00.000Z",
+        "keys": [
+          "premier-money-expo-mexico",
+          "page:money-expo-mexico-mexico-city:2027-02-17",
+          "url:moneyexpoglobal.com/mexico/en:2027-02-17",
+          "event:moneyexpomexico2027:2027-02-17:mexico city"
+        ]
+      },
+      {
+        "id": "premier-fintech-meetup",
+        "slug": "fintech-meetup-las-vegas",
+        "name": "Fintech Meetup 2027",
+        "startDate": "2027-02-22T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-meetup",
+          "page:fintech-meetup-las-vegas:2027-02-22",
+          "event:fintechmeetup2027:2027-02-22:las vegas"
+        ]
+      },
+      {
+        "id": "premier-industrial-metaverse-conference",
+        "slug": "industrial-metaverse-conference-heilbronn",
+        "name": "Industrial Metaverse Conference 2027",
+        "startDate": "2027-02-23T10:00:00.000Z",
+        "keys": [
+          "premier-industrial-metaverse-conference",
+          "page:industrial-metaverse-conference-heilbronn:2027-02-23",
+          "event:industrialmetaverseconference2027:2027-02-23:heilbronn"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-08:afternoon"
   }
 }
