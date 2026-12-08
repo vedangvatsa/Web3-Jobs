@@ -246915,7 +246915,8 @@
         "description": "Join Block as Channel Sales Support Agent. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "d4495658-4fbf-4396-8f1c-0d24fc1bf9ba",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n46lecsbzt2u"
     }
   ]
 }
