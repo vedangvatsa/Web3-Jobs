@@ -239947,6 +239947,41 @@
       "attemptId": "1d9e9ca3-2f07-4d89-9c60-0d0b01395067",
       "verification": "verified",
       "postId": "0x3755a2dc31ade228131137adaa7bce4c83aad7f5"
+    },
+    {
+      "slug": "ops215",
+      "company": "Robinhood",
+      "title": "Crypto Operations Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T00:44:35.414Z",
+      "expectedText": "Robinhood is hiring Crypto Operations Specialist\n\nhttps://hashtagweb3.com/ops215/fc",
+      "snapshot": {
+        "id": "8417407",
+        "title": "Crypto Operations Specialist",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
+        "date": "2026-11-30T17:23:46-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "New York, NY",
+        "department": "Crypto Operations",
+        "active": true,
+        "salary": "$89k – $105k/yr",
+        "dateVerified": true,
+        "slug": "ops215"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Crypto Operations Specialist\n\nhttps://hashtagweb3.com/ops215/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops215/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "dd0c05e1-aa8e-411d-b2dc-eabc4ac4558b",
+      "verification": "creating"
     }
   ]
 }
