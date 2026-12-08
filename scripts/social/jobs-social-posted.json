@@ -244601,7 +244601,8 @@
       },
       "account": "profile",
       "attemptId": "c7c879b6-b088-4aa3-afc8-61df01f00ee5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1ba39c808fab9ecd2ccef0ac41d16069b446ec9b"
     }
   ]
 }
