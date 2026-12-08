@@ -245245,6 +245245,34 @@
       "attemptId": "f0eecc9f-0a5f-42a5-b7d9-588bc359091b",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr127",
+      "company": "OKX",
+      "title": "Controls & Governance Manager - OKX SG",
+      "platform": "facebook",
+      "postedAt": "2026-12-08T08:03:52.273Z",
+      "expectedText": "OKX is hiring Controls & Governance Manager: https://hashtagweb3.com/mgr127/fb",
+      "snapshot": {
+        "id": "8217448003",
+        "title": "Controls & Governance Manager - OKX SG",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8217448003",
+        "date": "2026-11-25T21:41:40-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Singapore",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr127"
+      },
+      "payload": {
+        "message": "OKX is hiring Controls & Governance Manager: https://hashtagweb3.com/mgr127/fb",
+        "link": "https://hashtagweb3.com/mgr127/fb"
+      },
+      "attemptId": "c709e6df-89fe-4798-962b-169f7517e5b9",
+      "verification": "creating"
     }
   ]
 }
