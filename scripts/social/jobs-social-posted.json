@@ -245366,7 +245366,8 @@
         "description": "Join Stripe as Sales Manager, Tax. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "e11b6710-e1b3-4d96-ab2a-1b9f3851dd76",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n463z47fxw2t"
     }
   ]
 }
