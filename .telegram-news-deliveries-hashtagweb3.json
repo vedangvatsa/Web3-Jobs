@@ -2076,5 +2076,36 @@
     "slotKey": "2026-12-08:morning",
     "messageId": 156686,
     "sentAt": "2026-12-08T06:36:42.263Z"
+  },
+  "55ea2215-9727-4b98-9b0a-b4d459484bb4": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T14:53:30.224Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "NSA Considers Clearances for AI Code-Breaking Researchers",
+        "summary": "Major AI companies paused cryptography work while the agency prepares to review their code-breaking findings.",
+        "link": "https://hashtagweb3.com/nsaclearance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA weighs security clearances for AI cryptography researchers"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC approves rule restricting certain prediction market contracts",
+        "summary": "The measure bars US registered platforms from offering event contracts tied to sports, war, or unlawful activities.",
+        "link": "https://hashtagweb3.com/cftcframework?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC finalizes public-interest test for prediction market contracts"
+      },
+      {
+        "index": -1,
+        "headline": "SEC sues eight Colorado firms over $37 million crypto scam",
+        "summary": "Regulators allege the fraudulent advisory and trading entities caused over $37 million in investor losses since August 2024.",
+        "link": "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC charges eight Colorado firms in $37 million fake crypto platform scam"
+      }
+    ],
+    "slotKey": "2026-12-08:afternoon"
   }
 }
