@@ -187,6 +187,9 @@
   "https://hashtagweb3.com/satoshisweep?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/omsbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://hashtagweb3.com/nsaclearance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftcframework?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -563,6 +566,11 @@
   "Polygon Open Money Stack goes live on Base for USDC payouts",
   "Intercontinental Exchange to accept USDC as collateral for crypto futures",
   "NYSE parent ICE to allow USDC as collateral for crypto futures",
+  "NSA Considers Clearances for AI Code-Breaking Researchers",
+  "NSA weighs security clearances for AI cryptography researchers",
+  "CFTC approves rule restricting certain prediction market contracts",
+  "CFTC finalizes public-interest test for prediction market contracts",
+  "SEC sues eight Colorado firms over $37 million crypto scam",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -750,5 +758,8 @@
   "fp:2027|bas|handl|hash|independently|mainnet|propos|quantum|replac|saf",
   "fp:350|address|arkham|block|btc|confirm|december|dormant2009|early|from2009",
   "fp:allow|bas|border|business|coinbas|cross|currency|goe|integration|liv",
-  "fp:accept|allow|call|collateral|december21|enabl|exchang|futur|ice|intercontinental"
+  "fp:accept|allow|call|collateral|december21|enabl|exchang|futur|ice|intercontinental",
+  "fp:agency|break|clearanc|cod|consider|cryptography|find|major|nsa|paus",
+  "fp:activity|approv|bar|certain|cftc|contract|event|finaliz|interest|measur",
+  "fp:37m|advisory|alleg|august2024|caus|charg|colorado|eight|entity|fak"
 ]

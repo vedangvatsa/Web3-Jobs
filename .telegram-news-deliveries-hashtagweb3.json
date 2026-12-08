@@ -2078,7 +2078,7 @@
     "sentAt": "2026-12-08T06:36:42.263Z"
   },
   "55ea2215-9727-4b98-9b0a-b4d459484bb4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T14:53:30.224Z",
     "stories": [
       {
@@ -2106,6 +2106,8 @@
         "originalTitle": "SEC charges eight Colorado firms in $37 million fake crypto platform scam"
       }
     ],
-    "slotKey": "2026-12-08:afternoon"
+    "slotKey": "2026-12-08:afternoon",
+    "messageId": 156689,
+    "sentAt": "2026-12-08T14:53:39.936Z"
   }
 }
