@@ -1,8 +1,14 @@
+import json
+from pathlib import Path
+
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import FancyBboxPatch
+
+PAPER_DIR = Path(__file__).resolve().parent
+METRICS_PATH = PAPER_DIR / '.figure-metrics.json'
 
 plt.rcParams.update({
     'font.family': 'serif',
@@ -58,7 +64,7 @@ def make_fig1_pipeline():
                         arrowprops=dict(arrowstyle='->', color=C_BLUE, lw=1.3))
     ax.set_xlim(-0.02, (n - 1) * spacing + box_w + 0.10)
     ax.set_ylim(0.0, 1.45)
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure1_pipeline.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure1_pipeline.png', bbox_inches='tight')
     plt.close(fig)
 
 def make_fig2_points():
@@ -72,7 +78,7 @@ def make_fig2_points():
                 f'{int(h)} pts', ha='center', va='bottom', fontsize=8, fontweight='bold', color=C_SLATE)
     ax.set_ylim(0, 75)
     ax.set_ylabel('Maximum Points')
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure2_points.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure2_points.png', bbox_inches='tight')
     plt.close(fig)
 
 def make_fig3_curve():
@@ -94,13 +100,37 @@ def make_fig3_curve():
     ax.set_xlim(0, 82)
     ax.set_ylim(0, 72)
     ax.legend(loc='lower right', frameon=False, fontsize=7.5)
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure3_curve.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure3_curve.png', bbox_inches='tight')
     plt.close(fig)
 
-def make_fig4_concentration():
+def load_metrics() -> dict:
+    if not METRICS_PATH.exists():
+        return {}
+    return json.loads(METRICS_PATH.read_text(encoding='utf-8'))
+
+
+def short_sector_label(name: str) -> str:
+    replacements = {
+        'Exchanges and Custody': 'Exchanges',
+        'Fintech and Payments': 'Fintech',
+        'Trading and Quant': 'Trading',
+        'Security and Auditing': 'Security',
+        'AI and DePIN': 'AI DePIN',
+        'DeFi Protocols': 'DeFi',
+        'Venture and Research': 'Venture',
+        'Infrastructure and Tooling': 'Infra',
+        'L1 and L2 Protocols': 'L1 L2',
+        'Prediction Markets': 'Prediction',
+        'Web3 Infrastructure': 'Web3 Infra',
+    }
+    return replacements.get(name, name[:10])
+
+
+def make_fig4_concentration(metrics: dict):
     tiers = ['Top 10\nEmployers', 'Top 25\nEmployers', 'Top 50\nEmployers', 'Top 100\nEmployers']
-    jobs_cum = [388, 640, 861, 1115]
-    pct_cum = [34.8, 57.4, 77.2, 100.0]
+    concentration = metrics.get('concentration', {})
+    jobs_cum = concentration.get('jobs', [388, 640, 861, 1115])
+    pct_cum = concentration.get('pct', [34.8, 57.4, 77.2, 100.0])
     fig, ax = plt.subplots(figsize=(5.2, 1.9), dpi=300)
     x = np.arange(len(tiers))
     bars = ax.bar(x, pct_cum, color=[C_NAVY, C_BLUE, C_TEAL, '#64748b'], width=0.48, edgecolor='none')
@@ -112,12 +142,16 @@ def make_fig4_concentration():
     ax.set_xticklabels(tiers)
     ax.set_ylim(0, 125)
     ax.set_ylabel('Cumulative Share (%)')
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure4_concentration.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure4_concentration.png', bbox_inches='tight')
     plt.close(fig)
 
-def make_fig5_sectors():
-    sectors = ['Exchanges', 'Fintech', 'Trading', 'Security', 'AI DePIN', 'DeFi', 'Venture', 'Infra', 'L1 L2', 'Prediction', 'Web3 Infra']
-    shares = [35.2, 20.6, 10.2, 8.7, 8.1, 5.2, 3.7, 3.5, 3.0, 1.2, 0.7]
+def make_fig5_sectors(metrics: dict):
+    sector_labels = metrics.get('sector_labels', [])
+    shares = metrics.get('sector_shares', [])
+    if not sector_labels or not shares:
+        sector_labels = ['Exchanges', 'Fintech', 'Trading', 'Security', 'AI DePIN', 'DeFi', 'Venture', 'Infra', 'L1 L2', 'Prediction', 'Web3 Infra']
+        shares = [35.2, 20.6, 10.2, 8.7, 8.1, 5.2, 3.7, 3.5, 3.0, 1.2, 0.7]
+    sectors = [short_sector_label(label) for label in sector_labels]
     fig, ax = plt.subplots(figsize=(5.4, 2.0), dpi=300)
     x = np.arange(len(sectors))
     bars = ax.bar(x, shares, color=[C_NAVY if s > 15 else (C_BLUE if s > 5 else C_TEAL) for s in shares], width=0.55, edgecolor='none')
@@ -127,14 +161,20 @@ def make_fig5_sectors():
                 f'{h:.1f}%', ha='center', va='bottom', fontsize=7, color=C_SLATE)
     ax.set_xticks(x)
     ax.set_xticklabels(sectors, rotation=35, ha='right')
-    ax.set_ylim(0, 42)
+    ax.set_ylim(0, max(42, max(shares) + 8 if shares else 42))
     ax.set_ylabel('Share of Open Roles (%)')
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure5_sectors.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure5_sectors.png', bbox_inches='tight')
     plt.close(fig)
 
-def make_fig6_remote():
-    subsectors = ['Infra', 'Security', 'Web3 Infra', 'DeFi', 'AI DePIN', 'Exchanges', 'L1 L2', 'Fintech', 'Prediction', 'Trading', 'Venture']
-    remote_shares = [77, 76, 50, 43, 42, 42, 39, 33, 23, 6, 5]
+def make_fig6_remote(metrics: dict):
+    remote_map = metrics.get('remote_by_sector', {})
+    if remote_map:
+        ordered = sorted(remote_map.items(), key=lambda item: item[1], reverse=True)
+        subsectors = [short_sector_label(name) for name, _ in ordered]
+        remote_shares = [value for _, value in ordered]
+    else:
+        subsectors = ['Infra', 'Security', 'Web3 Infra', 'DeFi', 'AI DePIN', 'Exchanges', 'L1 L2', 'Fintech', 'Prediction', 'Trading', 'Venture']
+        remote_shares = [77, 76, 50, 43, 42, 42, 39, 33, 23, 6, 5]
     colors = [C_TEAL if s >= 50 else (C_BLUE if s >= 30 else C_RED) for s in remote_shares]
     fig, ax = plt.subplots(figsize=(5.4, 2.0), dpi=300)
     x = np.arange(len(subsectors))
@@ -147,14 +187,15 @@ def make_fig6_remote():
     ax.set_xticklabels(subsectors, rotation=35, ha='right')
     ax.set_ylim(0, 92)
     ax.set_ylabel('Remote Share (%)')
-    fig.savefig('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper/figure6_remote.png', bbox_inches='tight')
+    fig.savefig(PAPER_DIR / 'figure6_remote.png', bbox_inches='tight')
     plt.close(fig)
 
 if __name__ == '__main__':
+    metrics = load_metrics()
     make_fig1_pipeline()
     make_fig2_points()
     make_fig3_curve()
-    make_fig4_concentration()
-    make_fig5_sectors()
-    make_fig6_remote()
+    make_fig4_concentration(metrics)
+    make_fig5_sectors(metrics)
+    make_fig6_remote(metrics)
     print('All figures built successfully.')

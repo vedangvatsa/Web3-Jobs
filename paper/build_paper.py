@@ -1,10 +1,13 @@
 import re
 import subprocess
+import sys
 from pathlib import Path
 
-PAPER_DIR = Path('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/paper')
-PUBLIC_PDF = Path('/Users/vedang/.gemini/antigravity/scratch/Web3-Jobs/public/whitepaper-top100-web3-employers.pdf')
-BRAIN_PDF = Path('/Users/vedang/.gemini/antigravity/brain/d8e0523d-8c6b-4440-8112-6fd00000dadf/whitepaper-top100-web3-employers.pdf')
+REPO_ROOT = Path(__file__).resolve().parent.parent
+PAPER_DIR = Path(__file__).resolve().parent
+PUBLIC_PDF = REPO_ROOT / 'public' / 'whitepaper-top100-web3-employers.pdf'
+RENDER_SCRIPT = PAPER_DIR / 'render_top100_whitepaper.py'
+PYTHON_BIN = '/opt/homebrew/bin/python3.12'
 
 TEX_CONTENT = r'''\documentclass{article}
 \usepackage{iclr2024_conference,times}
@@ -550,37 +553,38 @@ Commodity Futures Trading Commission. ``Order of Registration for KalshiEX LLC a
 \end{document}
 '''
 
-def main():
-    # Validation checks
-    assert '2026' not in TEX_CONTENT, 'Violation: Found 2026 in tex content'
-    assert '—' not in TEX_CONTENT, 'Violation: Found emdash in tex content'
-    assert 'Stripe' not in TEX_CONTENT, 'Violation: Found Stripe in tex content'
-    assert 'Robinhood' not in TEX_CONTENT, 'Violation: Found Robinhood in tex content'
-    assert 'CKBA' not in TEX_CONTENT, 'Violation: Found CKBA in tex content'
-    assert 'A Verifiable Methodology, Labor Dynamics, and Governance Framework' not in TEX_CONTENT, 'Violation: Found removed subheading'
-    assert 'percent' not in TEX_CONTENT.lower(), 'Violation: Found percent instead of % symbol in tex content'
+def validate_tex(tex: str) -> None:
+    assert '2026' not in tex, 'Violation: Found 2026 in tex content'
+    assert '—' not in tex, 'Violation: Found emdash in tex content'
+    assert 'Stripe' not in tex, 'Violation: Found Stripe in tex content'
+    assert 'Robinhood' not in tex, 'Violation: Found Robinhood in tex content'
+    assert 'CKBA' not in tex, 'Violation: Found CKBA in tex content'
+    assert 'A Verifiable Methodology, Labor Dynamics, and Governance Framework' not in tex, 'Violation: Found removed subheading'
+    assert 'percent' not in tex.lower(), 'Violation: Found percent instead of % symbol in tex content'
 
-    # Check for colons in text outside of href
-    text_without_href = re.sub(r'\\url\{[^}]+\}', '', TEX_CONTENT)
+    text_without_href = re.sub(r'\\url\{[^}]+\}', '', tex)
     text_without_href = re.sub(r'\\href\{[^}]+\}', '', text_without_href)
     colons = [line for line in text_without_href.splitlines() if ':' in line]
     assert len(colons) == 0, f'Violation: Found colon in lines: {colons}'
 
+
+def main():
+    subprocess.run([PYTHON_BIN, str(RENDER_SCRIPT)], cwd=PAPER_DIR, check=True)
+
     tex_file = PAPER_DIR / 'top100_paper.tex'
-    tex_file.write_text(TEX_CONTENT)
-    print(f'Wrote {tex_file}')
+    tex = tex_file.read_text(encoding='utf-8')
+    validate_tex(tex)
 
     print('Compiling with tectonic...')
     res = subprocess.run(['tectonic', '--keep-logs', str(tex_file.name)], cwd=PAPER_DIR, check=True, capture_output=True, text=True)
     print(res.stdout)
-    
+
     compiled_pdf = PAPER_DIR / 'top100_paper.pdf'
     assert compiled_pdf.exists(), 'Compilation failed: PDF not found'
-    
+
     compiled_pdf_bytes = compiled_pdf.read_bytes()
     PUBLIC_PDF.write_bytes(compiled_pdf_bytes)
-    BRAIN_PDF.write_bytes(compiled_pdf_bytes)
-    print(f'Successfully copied {len(compiled_pdf_bytes)} bytes to {PUBLIC_PDF} and {BRAIN_PDF}')
+    print(f'Successfully copied {len(compiled_pdf_bytes)} bytes to {PUBLIC_PDF}')
 
 if __name__ == '__main__':
     main()
