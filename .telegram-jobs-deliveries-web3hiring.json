@@ -12845,7 +12845,7 @@
     "sentAt": "2026-12-08T04:14:03.300Z"
   },
   "fb183e71-c269-4629-bc6c-9dfc06b035ad": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T14:50:53.888Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -12960,6 +12960,8 @@
       }
     ],
     "message": "- Kalshi is hiring <a href=\"https://hashtagweb3.com/an137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trading Systems Analyst</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/int59?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Internal Communications</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/an197?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Analyst</a>\n- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/eng779?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Platform Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mgr284?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, IT Support</a>",
-    "slotKey": "2026-12-08:afternoon"
+    "slotKey": "2026-12-08:afternoon",
+    "messageId": 16719,
+    "sentAt": "2026-12-08T14:50:56.986Z"
   }
 }
