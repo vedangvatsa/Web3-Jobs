@@ -247603,7 +247603,8 @@
         "description": "Join Ripple as Account Executive. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "9b5711a3-103a-491c-9910-eaf98f8a50df",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n46vqgzyev2a"
     }
   ]
 }
