@@ -164940,5 +164940,231 @@
     "link": "https://job-boards.greenhouse.io/openfx/jobs/5473940008",
     "company": "OpenFX",
     "title": "Senior Talent Partner (Product)"
+  },
+  "sls442": {
+    "id": "1012",
+    "link": "https://bitso.bamboohr.com/careers/1012",
+    "company": "Bitso",
+    "title": "Head of VIP Accounts",
+    "newSlug": "sls593"
+  },
+  "cmp189": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+    "newSlug": "cmp239"
+  },
+  "cmp187": {
+    "id": "351",
+    "link": "https://fasset.bamboohr.com/careers/351",
+    "company": "Fasset",
+    "title": "Compliance Operations Associate",
+    "newSlug": "cmp238"
+  },
+  "eng919": {
+    "id": "8443733",
+    "link": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+    "company": "Coinbase",
+    "title": "Software Engineer"
+  },
+  "an198": {
+    "id": "8439452",
+    "link": "https://www.coinbase.com/careers/positions/8439452?gh_jid=8439452",
+    "company": "Coinbase",
+    "title": "Complaints Analyst III"
+  },
+  "cp6": {
+    "id": "4cf6c1f5-c714-4b9f-b4d0-2ebe57a620b8",
+    "link": "https://jobs.ashbyhq.com/story/4cf6c1f5-c714-4b9f-b4d0-2ebe57a620b8",
+    "company": "Story Protocol",
+    "title": "Creative Producer"
+  },
+  "ob23": {
+    "id": "gs-oracle-190240",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190240",
+    "company": "Goldman Sachs",
+    "title": "PWM Operations - Client Onboarding – Senior Analyst - Hyderabad"
+  },
+  "an194": {
+    "id": "8434570",
+    "link": "https://www.coinbase.com/careers/positions/8434570?gh_jid=8434570",
+    "company": "Coinbase",
+    "title": "Complaints Analyst III"
+  },
+  "int81": {
+    "id": "6275578004",
+    "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004",
+    "company": "Galaxy Digital",
+    "title": "2027 Data Center Finance Intern - NYC"
+  },
+  "analyst441": {
+    "id": "bamboo-yellowcard-441",
+    "link": "https://yellowcard.bamboohr.com/careers/441",
+    "company": "Yellow Card",
+    "title": "Quality Assurance Analyst"
+  },
+  "pri2": {
+    "id": "8210619",
+    "link": "https://job-boards.greenhouse.io/luno/jobs/8210619",
+    "company": "Luno",
+    "title": "Head of Privacy"
+  },
+  "eng895": {
+    "id": "8417630",
+    "link": "https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630",
+    "company": "Coinbase",
+    "title": "Senior Software Engineer, Native Mobile"
+  },
+  "eng894": {
+    "id": "8417596",
+    "link": "https://www.coinbase.com/careers/positions/8417596?gh_jid=8417596",
+    "company": "Coinbase",
+    "title": "Staff Software Engineer, Native Mobile"
+  },
+  "eng893": {
+    "id": "8417588",
+    "link": "https://www.coinbase.com/careers/positions/8417588?gh_jid=8417588",
+    "company": "Coinbase",
+    "title": "Senior Staff Software Engineer, Native Mobile"
+  },
+  "cmp229": {
+    "id": "8414893",
+    "link": "https://www.coinbase.com/careers/positions/8414893?gh_jid=8414893",
+    "company": "Coinbase",
+    "title": "EDD Compliance Analyst III"
+  },
+  "eng886": {
+    "id": "gs-oracle-189474",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189474",
+    "company": "Goldman Sachs",
+    "title": "Wealth Management-Birmingham-Associate-Software Engineering"
+  },
+  "arc52": {
+    "id": "5047220101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047220101",
+    "company": "Bybit",
+    "title": "AI Agent Architect"
+  },
+  "fs38": {
+    "id": "7950769",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/7950769?t=gh_src=&gh_jid=7950769",
+    "company": "Robinhood",
+    "title": "Senior Full Stack Engineer, Credit Cards & Banking"
+  },
+  "pm431": {
+    "id": "8406995",
+    "link": "https://stripe.com/jobs/search?gh_jid=8406995",
+    "company": "Stripe",
+    "title": "Product Manager, Payment Methods, EMEA"
+  },
+  "mkt171": {
+    "id": "8406140",
+    "link": "https://stripe.com/jobs/search?gh_jid=8406140",
+    "company": "Stripe",
+    "title": "Forward Deployed AI Accelerator, Marketing"
+  },
+  "stbs": {
+    "id": "4940388101",
+    "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4940388101",
+    "company": "Bybit",
+    "title": "Strategy & Technical Branding Specialist — CTO Office"
+  },
+  "ins2": {
+    "id": "798b3f09-9fc8-4ae2-8491-7b24c3588e5c",
+    "link": "https://jobs.ashbyhq.com/trm-labs/798b3f09-9fc8-4ae2-8491-7b24c3588e5c",
+    "company": "TRM Labs",
+    "title": "Lead Instructor, EMEA"
+  },
+  "pm440": {
+    "id": "jpm-oracle-210775539",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775539",
+    "company": "JPMorgan Chase",
+    "title": "Kinexys- Engagement Manager- GTM Strategy & Business Support for Digital Assets Products- Vice President"
+  },
+  "mgr330": {
+    "id": "bnbchain-99621295",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99621295-content-creator-partnerships-manager",
+    "company": "BNB Chain",
+    "title": "Content & Creator Partnerships Manager"
+  },
+  "aso105": {
+    "id": "jpm-oracle-210807518",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807518",
+    "company": "JPMorgan Chase",
+    "title": "Kinexys- GTM Strategy & Business – Senior Associate"
+  },
+  "ms4": {
+    "id": "5457187008",
+    "link": "https://job-boards.greenhouse.io/hut8/jobs/5457187008",
+    "company": "Hut 8",
+    "title": "Principal, Mechanical SME"
+  },
+  "eng738": {
+    "id": "8278991",
+    "link": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
+    "company": "Coinbase",
+    "title": "Software Engineer-1, Money Movement"
+  },
+  "aso104": {
+    "id": "jpm-oracle-210807283",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807283",
+    "company": "JPMorgan Chase",
+    "title": "Kinexys- GTM Strategy & Business – Senior Associate"
+  },
+  "int55": {
+    "id": "248a6400-c18e-4627-9c8c-1b1054869075",
+    "link": "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075",
+    "company": "Category Labs",
+    "title": "Research Intern, Summer 2027"
+  },
+  "cmp236": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+    "newSlug": "cmp240"
+  },
+  "pm507": {
+    "id": "c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "link": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06",
+    "company": "HIFI",
+    "title": "Product Manager, Cards",
+    "newSlug": "pm513"
+  },
+  "aso135": {
+    "id": "gs-oracle-188114",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/188114",
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru",
+    "newSlug": "aso138"
+  },
+  "sls586": {
+    "id": "bnbchain-99384686",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384686-payments-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Payments Business Development Lead",
+    "newSlug": "sls596"
+  },
+  "sls579": {
+    "id": "bnbchain-99384685",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384685-institutional-business-development-lead",
+    "company": "BNB Chain",
+    "title": "Institutional Business Development Lead",
+    "newSlug": "sls595"
+  },
+  "mgr329": {
+    "id": "bnbchain-99384653",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384653-events-manager",
+    "company": "BNB Chain",
+    "title": "Events Manager",
+    "newSlug": "mgr336"
+  },
+  "mgr326": {
+    "id": "bnbchain-99384652",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/99384652-media-kol-manager",
+    "company": "BNB Chain",
+    "title": "Media & KOL Manager",
+    "newSlug": "mgr335"
   }
 }
