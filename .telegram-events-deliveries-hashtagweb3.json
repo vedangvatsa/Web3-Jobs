@@ -3032,5 +3032,49 @@
     "slotKey": "2026-12-08:afternoon",
     "messageId": 156687,
     "sentAt": "2026-12-08T14:51:00.259Z"
+  },
+  "b25b8803-0a99-48d7-9ffe-4e361239ac57": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T22:30:49.912Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-gftn-forum-japan",
+        "slug": "gftn-forum-japan-chuo-city",
+        "name": "GFTN Forum Japan 2027",
+        "startDate": "2027-02-24T09:00:00.000Z",
+        "keys": [
+          "premier-gftn-forum-japan",
+          "page:gftn-forum-japan-chuo-city:2027-02-24",
+          "event:gftnforumjapan2027:2027-02-24:chuo city"
+        ]
+      },
+      {
+        "id": "premier-digital-transformation-summit-india",
+        "slug": "digital-transformation-summit-india-mumbai",
+        "name": "Digital Transformation Summit India 2027",
+        "startDate": "2027-02-24T09:00:00.000Z",
+        "keys": [
+          "premier-digital-transformation-summit-india",
+          "page:digital-transformation-summit-india-mumbai:2027-02-24",
+          "url:digitransformationsummit.com/india:2027-02-24",
+          "event:digitaltransformationsummitindia2027:2027-02-24:mumbai"
+        ]
+      },
+      {
+        "id": "premier-mega-mexico-gaming",
+        "slug": "mega-mexico-gaming-mexico-city",
+        "name": "MEGA Mexico Gaming 2027",
+        "startDate": "2027-02-24T09:00:00.000Z",
+        "keys": [
+          "premier-mega-mexico-gaming",
+          "page:mega-mexico-gaming-mexico-city:2027-02-24",
+          "url:eventus-international.com/mega:2027-02-24",
+          "event:megamexicogaming2027:2027-02-24:mexico city"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-08:evening"
   }
 }
