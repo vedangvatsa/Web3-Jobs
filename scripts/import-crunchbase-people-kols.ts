@@ -506,22 +506,47 @@ function parseStreamStats(stderr: string) {
 }
 
 function main() {
-  if (!fs.existsSync(csvPath)) {
-    console.error(`CSV not found: ${csvPath}`);
-    process.exit(1);
+  const emitPath = arg('emit') || process.env.KOL_EMIT_JSONL;
+  let stats:
+    | {
+        rowsScanned: number;
+        web3Relevant: number;
+        famousQuality: number;
+        dedupedPool: number;
+        emitted: number;
+      }
+    | undefined;
+  let people: CsvPerson[];
+  if (emitPath) {
+    if (!fs.existsSync(emitPath)) {
+      console.error(`Emit JSONL not found: ${emitPath}`);
+      process.exit(1);
+    }
+    people = fs
+      .readFileSync(emitPath, 'utf8')
+      .split('\n')
+      .filter(Boolean)
+      .map((l) => JSON.parse(l));
+    const n = people.length;
+    stats = { rowsScanned: 0, web3Relevant: n, famousQuality: n, dedupedPool: n, emitted: n };
+  } else {
+    if (!fs.existsSync(csvPath)) {
+      console.error(`CSV not found: ${csvPath}`);
+      process.exit(1);
+    }
+    const pyArgs = [STREAM_PY, csvPath];
+    if (limitArg) pyArgs.push(limitArg);
+    const proc = spawnSync('python3', pyArgs, { encoding: 'utf8', maxBuffer: 1024 * 1024 * 256 });
+    if (proc.status !== 0) {
+      console.error(proc.stderr || proc.stdout);
+      process.exit(proc.status ?? 1);
+    }
+    stats = parseStreamStats(proc.stderr || '');
+    people = (proc.stdout || '')
+      .split('\n')
+      .filter(Boolean)
+      .map((l) => JSON.parse(l));
   }
-  const pyArgs = [STREAM_PY, csvPath];
-  if (limitArg) pyArgs.push(limitArg);
-  const proc = spawnSync('python3', pyArgs, { encoding: 'utf8', maxBuffer: 1024 * 1024 * 256 });
-  if (proc.status !== 0) {
-    console.error(proc.stderr || proc.stdout);
-    process.exit(proc.status ?? 1);
-  }
-  const stats = parseStreamStats(proc.stderr || '');
-  const people: CsvPerson[] = (proc.stdout || '')
-    .split('\n')
-    .filter(Boolean)
-    .map((l) => JSON.parse(l));
   const preferredByHandle = new Map<string, string>();
   if (fs.existsSync(KOLS_PATH)) {
     for (const k of JSON.parse(fs.readFileSync(KOLS_PATH, 'utf8')) as Web3Kol[]) {

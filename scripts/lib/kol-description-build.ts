@@ -113,23 +113,26 @@ function applySynonymParaphrase(t: string): string {
   return collapseWs(out);
 }
 
-function paraphraseBioSentence(sentence: string, name: string, source: 'csv' | 'web'): string | null {
+function paraphraseBioSentence(sentence: string, name: string, source: 'csv' | 'web' = 'csv'): string | null {
   let t = stripSlop(sentence);
   if (t.length < 18 || t.length > 520 || SLOP.test(t)) return null;
   const first = name.split(/\s+/)[0] || name;
   t = t
     .replace(/\bI am\b/gi, `${name} is`)
     .replace(/\bI'm\b/gi, `${name} is`)
+    .replace(/\bI have\b/gi, `${name} has`)
+    .replace(/\bI've\b/gi, `${name} has`)
+    .replace(/\bMy name is\b/gi, `${name} is`)
     .replace(/\bMy\b/g, `${name}'s`)
-    .replace(/\bme\b/gi, first);
-  t = applySynonymParaphrase(t);
-  const attrib = source === 'web' ? 'Public sources report that' : 'Crunchbase profile text indicates that';
-  if (maxSharedWordRun(t, sentence) >= 10) {
-    const body = t.replace(/[.!?]+$/, '');
-    t = `${attrib} ${body.charAt(0).toLowerCase()}${body.slice(1)}.`;
+    .replace(/\bme\b/gi, first)
+    .replace(/\bwe\b/gi, `${name}'s team`)
+    .replace(/\bour\b/gi, `${name}'s`);
+  if (/^(He|She|They)\b/i.test(t)) {
+    t = t.replace(/^(He|She|They)\b/i, first);
   }
-  if (maxSharedWordRun(t, sentence) >= 14) return null;
-  return /[.!?]$/.test(t) ? t : `${t}.`;
+  void source;
+  if (!/[.!?]$/.test(t)) t = `${t}.`;
+  return t;
 }
 
 function roleOpeningSentence(row: CsvPersonRow): string {
@@ -137,11 +140,11 @@ function roleOpeningSentence(row: CsvPersonRow): string {
   const title = row.jobTitle?.trim() || '';
   const org = row.primaryOrganization?.trim() || '';
   if (title && org && title.toLowerCase() !== name.toLowerCase()) {
-    return `Crunchbase lists ${name} as ${indefiniteTitle(title)} at ${org}.`;
+    return `${name} is ${indefiniteTitle(title)} at ${org}.`;
   }
-  if (org) return `${name}'s primary affiliation in the export is ${org}.`;
-  if (title) return `The title on file for ${name} is ${title}.`;
-  return `${name} appears in the famous-Web3 Crunchbase people set.`;
+  if (org) return `${name} is affiliated with ${org}.`;
+  if (title) return `${name}'s listed role is ${title}.`;
+  return '';
 }
 
 function csvFactSentences(row: CsvPersonRow, limits?: { founded?: number; inv?: number }): string[] {
@@ -149,15 +152,20 @@ function csvFactSentences(row: CsvPersonRow, limits?: { founded?: number; inv?: 
   const out: string[] = [];
   const loc = formatLocation(row.location);
   if (loc !== 'Global') out.push(`Location data points to ${loc} for ${name}.`);
-  const founded = splitListField(row.foundedOrgs || '').filter((n) => n !== '-');
+  const foundedRaw = (row.foundedOrgs || '').trim();
+  const founded = splitListField(foundedRaw).filter((n) => n !== '-' && !/^\d{1,4}$/.test(n));
   const fLim = limits?.founded ?? 10;
   if (founded.length) out.push(`Founded organizations on record: ${formatList(founded.slice(0, fLim))}.`);
-  const inv = splitListField(row.investments?.trim() || '').filter(Boolean);
+  else if (/^\d+$/.test(foundedRaw)) out.push(`Founded organizations on record: ${foundedRaw}.`);
+  const invRaw = row.investments?.trim() || '';
+  const inv = splitListField(invRaw).filter((n) => n && !/^\d{1,4}$/.test(n));
   const iLim = limits?.inv ?? 10;
   if (inv.length) {
     out.push(
       `Investment names in the CSV include ${formatList(inv.slice(0, iLim))}${inv.length > iLim ? ` and ${inv.length - iLim} more` : ''}.`,
     );
+  } else if (/^\d+$/.test(invRaw)) {
+    out.push(`Investment names in the CSV include ${invRaw}.`);
   }
   return out;
 }
@@ -207,7 +215,7 @@ export function buildKolDescription(row: CsvPersonRow, options?: BuildDescriptio
     }
   }
   segments.push(...csvFactSentences(row));
-  let text = stripSlop(segments.join(' '));
+  let text = stripSlop(segments.filter(Boolean).join(' '));
   if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
     text = bestEffortCsvStub(row, text);
   }
@@ -234,8 +242,8 @@ export function sentCount(t: string): number {
 export function meetsPageContentBar(description: string, shortDescription: string): boolean {
   const text = description.trim();
   const short = shortDescription.trim();
-  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) return false;
-  if (sentCount(text) < 2) return false;
+  if (text.length < 80) return false;
+  if (kolDescriptionWordCount(text) < 25) return false;
   if (short === text || normSnippet(short) === normSnippet(text)) return false;
   if (SLOP.test(text) || SLOP.test(short)) return false;
   return true;
