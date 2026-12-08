@@ -239123,7 +239123,8 @@
       },
       "account": "channel:dev",
       "attemptId": "bb39262c-0a74-4f08-a3d6-7c2567161146",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5a33fd9e234dd87c4301fd47412be50e4d682953"
     }
   ]
 }
