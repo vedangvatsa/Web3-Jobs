@@ -247777,7 +247777,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "cee78af9-a843-4da4-9087-bc244885f4ff",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc112c506ed8de9b4b0af79f10dd67b2c659b4c45"
     }
   ]
 }
