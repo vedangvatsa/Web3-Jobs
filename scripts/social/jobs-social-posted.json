@@ -246203,7 +246203,8 @@
       },
       "account": "profile",
       "attemptId": "00669530-c357-487d-8072-0ff2b42e04c8",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
