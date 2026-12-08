@@ -239159,7 +239159,8 @@
       },
       "account": "channel:developers",
       "attemptId": "5ae49fd2-6c18-4123-8449-64d38d20b458",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9629a57ca902a381cb98ccd04b6c8fcc9a490cff"
     }
   ]
 }
