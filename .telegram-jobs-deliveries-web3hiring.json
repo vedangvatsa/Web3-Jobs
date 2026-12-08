@@ -13209,5 +13209,129 @@
     "slotKey": "2026-12-08:evening",
     "messageId": 16720,
     "sentAt": "2026-12-08T22:31:06.298Z"
+  },
+  "0fd63437-fe53-4e6c-b0a0-51968e4f55b3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T22:31:11.154Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8934099002",
+          "title": "Senior Applied Scientist, Property Analytics",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8934099002",
+          "date": "2026-11-12T12:27:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Remote",
+          "department": "Data Engineering",
+          "active": true,
+          "salary": "$132k – $198k/yr",
+          "dateVerified": true,
+          "slug": "aspa"
+        },
+        "key": "8934099002",
+        "slug": "aspa",
+        "url": "https://hashtagweb3.com/aspa?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Senior Applied Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "8394092",
+          "title": "University Talent Acquisition Analyst",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8394092",
+          "date": "2026-11-16T15:37:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "Talent Acquisition - University",
+          "active": true,
+          "salary": "$70k – $90k/yr",
+          "dateVerified": true,
+          "slug": "rec69"
+        },
+        "key": "8394092",
+        "slug": "rec69",
+        "url": "https://hashtagweb3.com/rec69?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "University Talent Acquisition Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "6268865004",
+          "title": "Head of US, Multimodal Clearing",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6268865004",
+          "date": "2026-11-24T07:48:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Crypto",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mc"
+        },
+        "key": "6268865004",
+        "slug": "mc",
+        "url": "https://hashtagweb3.com/mc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Head of US"
+      },
+      {
+        "snapshot": {
+          "id": "8379538",
+          "title": "Account Executive, Commercial Hunter",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8379538",
+          "date": "2026-11-11T12:03:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Chicago",
+          "department": "1651 Velocity - Account Executives (NA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls290"
+        },
+        "key": "8379538",
+        "slug": "sls290",
+        "url": "https://hashtagweb3.com/sls290?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "82a9bd812da7",
+          "title": "Client Services Manager",
+          "company": "Zero Hash",
+          "link": "https://zero-hash.breezy.hr/p/82a9bd812da7-client-services-manager",
+          "date": "2026-11-11",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Zero Hash [zero-hash]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "department": "Revenue",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://zero-hash.breezy.hr/p/82a9bd812da7-client-services-manager",
+            "checkedAt": "2026-11-12T01:39:14.938Z",
+            "bodySha256": "e9029967b5f363914b6114a775aca3bc79b580e42fc223d1aa3b5d2b64d1ddab",
+            "provider": "breezy",
+            "datePosted": "2026-11-11"
+          },
+          "slug": "mgr179"
+        },
+        "key": "82a9bd812da7",
+        "slug": "mgr179",
+        "url": "https://hashtagweb3.com/mgr179?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Zero Hash",
+        "title": "Client Services Manager"
+      }
+    ],
+    "message": "- Figure is hiring <a href=\"https://hashtagweb3.com/aspa?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Applied Scientist</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/rec69?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">University Talent Acquisition Analyst</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of US</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls290?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Commercial Hunter</a>\n- Zero Hash is hiring <a href=\"https://hashtagweb3.com/mgr179?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Services Manager</a>",
+    "slotKey": "2026-12-08:evening"
   }
 }
