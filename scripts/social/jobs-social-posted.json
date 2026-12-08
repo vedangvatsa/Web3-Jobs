@@ -241942,7 +241942,8 @@
       },
       "account": "channel:growth",
       "attemptId": "8deb39bf-9e26-40e3-9b9f-8b77a1988e02",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5be50bbc1f0d527e228fe6c7eabebbdcdb637161"
     }
   ]
 }
