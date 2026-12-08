@@ -246824,6 +246824,36 @@
       "attemptId": "60a5fea4-8173-4244-a956-35ed9672f17e",
       "verification": "verified",
       "postId": "691827047618629_1170816775525556"
+    },
+    {
+      "slug": "sls533",
+      "company": "Block",
+      "title": "Channel Sales Support Agent",
+      "platform": "x",
+      "postedAt": "2026-12-08T19:26:49.650Z",
+      "expectedText": "Block is hiring Channel Sales Support Agent\n\nhttps://hashtagweb3.com/sls533/x",
+      "snapshot": {
+        "id": "5485447008",
+        "title": "Channel Sales Support Agent",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5485447008?gh_jid=5485447008",
+        "date": "2026-11-17T13:00:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20258 Channel Sales Support",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls533"
+      },
+      "payload": {
+        "text": "Block is hiring Channel Sales Support Agent\n\nhttps://hashtagweb3.com/sls533/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "61419bcc-98dd-4d8f-8d62-612b980dfa59",
+      "verification": "creating"
     }
   ]
 }
