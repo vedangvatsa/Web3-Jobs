@@ -2941,5 +2941,49 @@
     "slotKey": "2026-12-07:evening",
     "messageId": 156681,
     "sentAt": "2026-12-07T20:38:27.077Z"
+  },
+  "346fc235-0957-4645-81f8-f79aba0a3c9c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T04:13:46.318Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-bharat-fintech-summit",
+        "slug": "bharat-fintech-summit-mumbai",
+        "name": "Bharat Fintech Summit 2027",
+        "startDate": "2027-02-10T09:00:00.000Z",
+        "keys": [
+          "premier-bharat-fintech-summit",
+          "page:bharat-fintech-summit-mumbai:2027-02-10",
+          "event:bharatfintechsummit2027:2027-02-10:mumbai"
+        ]
+      },
+      {
+        "id": "premier-africa-tech-summit",
+        "slug": "africa-tech-summit-nairobi",
+        "name": "Africa Tech Summit 2027",
+        "startDate": "2027-02-10T18:34:00.000Z",
+        "keys": [
+          "premier-africa-tech-summit",
+          "page:africa-tech-summit-nairobi:2027-02-10",
+          "url:africatechsummit.com/nairobi:2027-02-10",
+          "event:africatechsummit2027:2027-02-10:nairobi"
+        ]
+      },
+      {
+        "id": "premier-australia-nextgen-payments-regtech-forum",
+        "slug": "australia-nextgen-payments-regtech-forum-sydney",
+        "name": "Australia NextGen Payments and RegTech Forum 2027",
+        "startDate": "2027-02-11T09:00:00.000Z",
+        "keys": [
+          "premier-australia-nextgen-payments-regtech-forum",
+          "page:australia-nextgen-payments-regtech-forum-sydney:2027-02-11",
+          "url:qubevents.com/nextgen-payments-regtech-australia:2027-02-11",
+          "event:australianextgenpaymentsandregtechforum2027:2027-02-11:sydney"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-08:morning"
   }
 }
