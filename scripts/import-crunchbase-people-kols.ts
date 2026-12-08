@@ -26,11 +26,55 @@ function normalizeLinkedIn(raw:string){ if(!raw||raw==='-')return undefined; try
 function normalizeCrunchbasePerson(raw:string){ if(!raw||raw==='-')return undefined; const lower=raw.toLowerCase(); if(!lower.includes('crunchbase.com')||!lower.includes('/person/'))return undefined; try{const u=new URL(raw.includes('://')?raw:`https://${raw}`); u.search=''; u.hash=''; return u.toString().replace(/\/$/,'');}catch{return undefined;}}
 function formatLocation(raw:string){ if(!raw||raw==='-')return 'Global'; const parts=raw.split(';').map(p=>p.trim()).filter(Boolean); const country=parts.find(p=>/united states|singapore|malta|switzerland|united kingdom|canada|germany|france|uae/i.test(p)); return (country||parts[parts.length-1]||'Global').replace(/North America|Europe|Asia|Africa|Oceania/i,'').trim()||'Global'; }
 function kolTypeFromTitle(title:string,org:string){ const t=`${title} ${org}`.toLowerCase(); if(/\b(founder|co-founder|ceo|cto|coo|chief)\b/.test(t))return 'Founder, Industry'; if(/\b(general partner|managing partner|venture partner|investor|vc)\b/.test(t))return 'Investor'; if(/\b(research|scientist|professor)\b/.test(t))return 'Research'; if(/\b(journalist|author|host|media|editor)\b/.test(t))return 'Media, Education'; if(/\b(engineer|developer|protocol)\b/.test(t))return 'Engineering'; return 'Industry'; }
-function buildDescription(row:CsvPerson){ const chunks:string[]=[]; if(row.shortDescription?.trim())chunks.push(row.shortDescription.replace(/\s+/g,' ').trim()); const full=row.fullDescription?.trim(); if(full&&full!==row.shortDescription)chunks.push(full.replace(/\s+/g,' ').trim().slice(0,900)); if(row.jobTitle&&row.jobTitle!==row.fullName){const role=row.primaryOrganization?`${row.jobTitle} at ${row.primaryOrganization}`:row.jobTitle; chunks.push(`${row.fullName} is ${role}.`);} if(row.foundedOrgs&&row.foundedOrgs!=='-')chunks.push(`Founded organizations listed in Crunchbase include ${row.foundedOrgs.replace(/\s+/g,' ').trim().slice(0,400)}.`); return chunks.join('\n\n').slice(0,2400);} 
+function collapseWs(s: string){ return s.replace(/\s+/g,' ').trim(); }
+function normSnippet(s: string){ return collapseWs(s).toLowerCase().slice(0, 160); }
+function splitListField(raw: string){ return raw.split(/[,;|]/).map((p)=>p.trim()).filter(Boolean); }
+function buildDescription(row:CsvPerson){
+  const chunks: string[] = [];
+  const short = row.shortDescription ? collapseWs(row.shortDescription) : '';
+  const full = row.fullDescription ? collapseWs(row.fullDescription) : '';
+  if (short.length >= 40) chunks.push(short);
+  else if (full.length >= 40) chunks.push(full.slice(0, 900));
+  else if (full) chunks.push(full.slice(0, 320));
+  if (full && short && normSnippet(full) !== normSnippet(short)) {
+    const shortLower = short.toLowerCase();
+    if (!full.toLowerCase().startsWith(shortLower.slice(0, Math.min(80, shortLower.length)))) {
+      const tail = full.length > short.length ? full.slice(short.length).trim() : full;
+      if (tail.length >= 50 && normSnippet(tail) !== normSnippet(short)) chunks.push(tail.slice(0, 700));
+    }
+  }
+  const title = row.jobTitle?.trim();
+  const org = row.primaryOrganization?.trim();
+  if (title && title !== row.fullName) {
+    const roleLine = org ? `${row.fullName} is ${title} at ${org}.` : `${row.fullName}'s listed role is ${title}.`;
+    if (!chunks.some((c)=>c.toLowerCase().includes(title.toLowerCase()))) chunks.push(roleLine);
+  }
+  const founded = row.foundedOrgs?.trim();
+  if (founded && founded !== '-') {
+    const names = splitListField(founded).slice(0, 4);
+    if (names.length === 1) chunks.push(`Founded ${names[0]}.`);
+    else if (names.length > 1) chunks.push(`Founded ${names.slice(0, -1).join(', ')}, and ${names[names.length - 1]}.`);
+  }
+  const inv = row.investments?.trim();
+  if (inv && inv !== '-' && inv.length > 50) {
+    const names = splitListField(inv).slice(0, 3);
+    if (names.length) {
+      const suffix = inv.length > 140 ? ', among other Crunchbase-listed deals' : '';
+      chunks.push(`Crunchbase investment history includes ${names.join(', ')}${suffix}.`);
+    }
+  }
+  return chunks.filter(Boolean).join('\n\n').slice(0, 2400);
+}
+function meetsPageContentBar(kol: Web3Kol): boolean {
+  const text = kol.description.trim();
+  if (text.length < 90) return false;
+  const sentences = text.split(/[.!?]+\s+/).filter((s)=>s.trim().length > 12);
+  return sentences.length >= 2 || text.length >= 180;
+}
 function slugFromName(name:string){return name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
 function loadOccupied(){const o=new Set(RESERVED); const companies=JSON.parse(fs.readFileSync(path.join(ROOT,'content/companies-runtime.json'),'utf8')) as Record<string,unknown>; for(const k of Object.keys(companies))o.add(k.toLowerCase()); const investors=JSON.parse(fs.readFileSync(path.join(ROOT,'content/investors-runtime.json'),'utf8')) as Array<{slug?:string}>; for(const inv of investors)if(inv.slug)o.add(inv.slug.toLowerCase()); const slugTypes=JSON.parse(fs.readFileSync(path.join(ROOT,'content/slug-types.json'),'utf8')) as Record<string,string[]>; for(const arr of Object.values(slugTypes))if(Array.isArray(arr))for(const s of arr)o.add(String(s).toLowerCase()); return o;}
 function assignSlugs(kols: Web3Kol[], preferredByHandle: Map<string, string>): void{ const occupied=loadOccupied(); const assigned=new Set<string>(); for(const kol of kols){ const old=kol.slug.toLowerCase(); const handle=normHandle(kol.xHandle); const pref=preferredByHandle.get(handle); const candidates=[pref,ONE_WORD.test(old)&&old.length<=16?old:'',ONE_WORD.test(handle)&&handle.length<=16?handle:'',slugFromName(kol.name.split(/\s+/)[0]||kol.name)].filter((c):c is string=>Boolean(c)); let chosen=candidates.find(c=>!assigned.has(c)&&(!occupied.has(c)||preferredByHandle.get(handle)===c)); if(!chosen){const base=(handle||slugFromName(kol.name)).slice(0,16); let i=0; do{chosen=i===0?base:`${base.slice(0,Math.max(2,16-String(i).length))}${i}`; i+=1;}while(assigned.has(chosen)||(occupied.has(chosen)&&preferredByHandle.get(handle)!==chosen));} assigned.add(chosen); if(chosen!==old){kol.slug=chosen;} } return; }
 function rowToKol(row:CsvPerson){ const handle=twitterHandleFromUrl(row.twitter); const description=buildDescription(row); const firstPara=description.split('\n\n')[0]||description; const social:CompanySocialLinks={}; const tw=normalizeTwitterUrl(row.twitter,handle); const li=normalizeLinkedIn(row.linkedin); const cb=normalizeCrunchbasePerson(row.crunchbaseUrl); if(li)social.linkedin=li; if(tw)social.twitter=tw; if(cb)social.crunchbase=cb; return {slug:slugFromName(row.fullName),name:row.fullName,xHandle:handle,kolType:kolTypeFromTitle(row.jobTitle,row.primaryOrganization),shortDescription:firstPara.length>200?`${firstPara.slice(0,197)}...`:firstPara,description,location:formatLocation(row.location),socialLinks:social}; }
 function parseStreamStats(stderr:string){ const m=stderr.match(/# csv-stats rows_scanned=(\d+) web3_relevant=(\d+) famous_quality=(\d+) deduped_pool=(\d+) emitted=(\d+)/); return m?{rowsScanned:+m[1],web3Relevant:+m[2],famousQuality:+m[3],dedupedPool:+m[4],emitted:+m[5]}:undefined; }
-function main(){ if(!fs.existsSync(csvPath)){console.error(`CSV not found: ${csvPath}`); process.exit(1);} const pyArgs=[STREAM_PY,csvPath]; if(limitArg)pyArgs.push(limitArg); const proc=spawnSync('python3',pyArgs,{encoding:'utf8',maxBuffer:1024*1024*768}); if(proc.status!==0){console.error(proc.stderr||proc.stdout); process.exit(proc.status??1);} const stats=parseStreamStats(proc.stderr||''); const people:CsvPerson[]=(proc.stdout||'').split('\n').filter(Boolean).map(l=>JSON.parse(l)); const preferredByHandle=new Map<string,string>(); if(fs.existsSync(KOLS_PATH)){for(const k of JSON.parse(fs.readFileSync(KOLS_PATH,'utf8')) as Web3Kol[]){const h=normHandle(k.xHandle); if(h)preferredByHandle.set(h,k.slug);}} const kols=people.map(rowToKol); assignSlugs(kols, preferredByHandle); const report={funnel:stats,writtenKols:kols.length,withLinkedin:kols.filter(k=>k.socialLinks.linkedin).length,withTwitter:kols.filter(k=>k.socialLinks.twitter||k.xHandle).length,withCrunchbase:kols.filter(k=>k.socialLinks.crunchbase).length,exampleSlugs:kols.slice(0,10).map(k=>k.slug)}; console.log(JSON.stringify(report,null,2)); if(!apply){console.log('\nDry run. Pass --apply to write catalogs.'); return;} fs.writeFileSync(KOLS_PATH,`${JSON.stringify(kols,null,2)}\n`); fs.writeFileSync(RUNTIME_PATH,`${JSON.stringify(kols,null,2)}\n`); }
+function main(){ if(!fs.existsSync(csvPath)){console.error(`CSV not found: ${csvPath}`); process.exit(1);} const pyArgs=[STREAM_PY,csvPath]; if(limitArg)pyArgs.push(limitArg); const proc=spawnSync('python3',pyArgs,{encoding:'utf8',maxBuffer:1024*1024*256}); if(proc.status!==0){console.error(proc.stderr||proc.stdout); process.exit(proc.status??1);} const stats=parseStreamStats(proc.stderr||''); const people:CsvPerson[]=(proc.stdout||'').split('\n').filter(Boolean).map(l=>JSON.parse(l)); const preferredByHandle=new Map<string,string>(); if(fs.existsSync(KOLS_PATH)){for(const k of JSON.parse(fs.readFileSync(KOLS_PATH,'utf8')) as Web3Kol[]){const h=normHandle(k.xHandle); if(h)preferredByHandle.set(h,k.slug);}} const mapped=people.map(rowToKol); const skippedThin=mapped.filter((k)=>!meetsPageContentBar(k)).length; const kols=mapped.filter(meetsPageContentBar); assignSlugs(kols, preferredByHandle); const report={funnel:stats,streamedPeople:people.length,skippedThinContent:skippedThin,writtenKols:kols.length,withLinkedin:kols.filter(k=>k.socialLinks.linkedin).length,withTwitter:kols.filter(k=>k.socialLinks.twitter||k.xHandle).length,withCrunchbase:kols.filter(k=>k.socialLinks.crunchbase).length,exampleSlugs:kols.slice(0,10).map(k=>k.slug)}; console.log(JSON.stringify(report,null,2)); if(!apply){console.log('\nDry run. Pass --apply to write catalogs.'); return;} fs.writeFileSync(KOLS_PATH,`${JSON.stringify(kols,null,2)}\n`); fs.writeFileSync(RUNTIME_PATH,`${JSON.stringify(kols,null,2)}\n`); }
 main();
