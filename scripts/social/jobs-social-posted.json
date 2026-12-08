@@ -241317,6 +241317,38 @@
       "attemptId": "de0f3e69-008c-475c-adac-acd7fb187b5d",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 07-Dec-26 20:21:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUWbJ4HRBBsiuYYdl8yBfJX\"}"
+    },
+    {
+      "slug": "sec191",
+      "company": "dtcpay",
+      "title": "Security Operations Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-08T04:20:57.849Z",
+      "expectedText": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/bsky",
+      "snapshot": {
+        "id": "4009835201",
+        "title": "Security Operations Engineer",
+        "company": "dtcpay",
+        "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009835201",
+        "date": "2026-11-20T05:34:39-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: dtcpay [dtcpay]",
+        "location": "Malaysia",
+        "department": "SOC",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec191"
+      },
+      "payload": {
+        "text": "dtcpay is hiring Security Operations Engineer: https://hashtagweb3.com/sec191/bsky",
+        "linkUrl": "https://hashtagweb3.com/sec191/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sec191.png?v=8",
+        "company": "dtcpay",
+        "title": "Security Operations Engineer",
+        "description": "Join dtcpay as Security Operations Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "f8dff331-9200-45e8-bbd3-6e88e9c5d722",
+      "verification": "creating"
     }
   ]
 }
