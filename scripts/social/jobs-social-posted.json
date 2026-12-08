@@ -245857,6 +245857,40 @@
       "attemptId": "8b935119-625e-4bd8-bfbf-37095f2720e0",
       "verification": "verified",
       "postId": "0xcdad97181554b1154d769b7ed08850af1a47b5bf"
+    },
+    {
+      "slug": "sls388",
+      "company": "Stripe",
+      "title": "Sales Manager, Tax",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T14:51:58.410Z",
+      "expectedText": "Stripe is hiring Sales Manager, Tax\n\nhttps://hashtagweb3.com/sls388/fc",
+      "snapshot": {
+        "id": "8411219",
+        "title": "Sales Manager, Tax",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8411219",
+        "date": "2026-12-01T16:53:39-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "London",
+        "department": "1641 Product Sales - RFA ex Billing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls388"
+      },
+      "payload": {
+        "text": "Stripe is hiring Sales Manager, Tax\n\nhttps://hashtagweb3.com/sls388/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls388/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "313bbdbe-d156-486a-9189-a8a70c8214cf",
+      "verification": "creating"
     }
   ]
 }
