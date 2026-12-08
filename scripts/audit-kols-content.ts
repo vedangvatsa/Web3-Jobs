@@ -2,6 +2,7 @@
 /** Summarize KOL page content + social coverage in content/kols.json */
 import fs from 'node:fs';
 import path from 'node:path';
+import { descriptionWordCount, MIN_KOL_DESCRIPTION_WORDS } from './lib/kol-description-words';
 
 const KOLS_PATH = path.join(process.cwd(), 'content/kols.json');
 const SLOP = /\b(delve|landscape|thought leader|passionate|exciting journey|spearhead|game.?changer|cutting.?edge|ecosystem builder|visionary|at the forefront|blockchain enthusiast|crypto enthusiast|web3 enthusiast)\b/i;
@@ -29,9 +30,23 @@ function main(): void {
   let slop = 0;
   let oldBoiler = 0;
   let zeroIcons = 0;
+  let thin = 0;
+  let below100Words = 0;
+  let shortEqualsDesc = 0;
+  let minWords = Number.POSITIVE_INFINITY;
+  const wordLens: number[] = [];
   for (const k of kols) {
     const d = k.description ?? '';
+    const short = k.shortDescription ?? '';
+    const wc = descriptionWordCount(d);
+    wordLens.push(wc);
+    if (wc < minWords) minWords = wc;
+    if (wc < MIN_KOL_DESCRIPTION_WORDS) below100Words++;
     if (d.length >= 400) ge400++;
+    if (d.length < 80 || (sentCount(d) < 1 && d.length < 140) || wc < MIN_KOL_DESCRIPTION_WORDS) thin++;
+    if (short.trim() === d.trim() || short.trim().toLowerCase().slice(0, 160) === d.trim().toLowerCase().slice(0, 160)) {
+      shortEqualsDesc++;
+    }
     if (sentCount(d) <= 1) oneSentence++;
     const s = k.socialLinks ?? {};
     const hasX = Boolean(s.twitter || k.xHandle);
@@ -42,15 +57,22 @@ function main(): void {
     if (OLD_BOILER.test(d)) oldBoiler++;
   }
   const lens = kols.map((k) => (k.description ?? '').length).sort((a, b) => a - b);
+  wordLens.sort((a, b) => a - b);
+  if (!Number.isFinite(minWords)) minWords = 0;
   console.log(
     JSON.stringify(
       {
         total: n,
+        minDescriptionWords: minWords,
+        pctBelow100Words: Math.round((1000 * below100Words) / n) / 10,
+        medianDescriptionWords: wordLens[Math.floor(n / 2)] ?? 0,
         pctDescriptionGe400: Math.round((1000 * ge400) / n) / 10,
         pctOneSentenceOrLess: Math.round((1000 * oneSentence) / n) / 10,
         pctLinkedinAndX: Math.round((1000 * liAndX) / n) / 10,
         pctZeroIconRow: Math.round((1000 * zeroIcons) / n) / 10,
         slopPhraseHits: slop,
+        thinPages: thin,
+        shortEqualsDescription: shortEqualsDesc,
         oldFoundedBoilerplate: oldBoiler,
         medianDescriptionLen: lens[Math.floor(n / 2)],
         p10DescriptionLen: lens[Math.floor(n / 10)],
