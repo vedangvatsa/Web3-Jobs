@@ -238876,6 +238876,39 @@
       "attemptId": "6f27bbe4-3406-43f4-9268-2b76d509b217",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 07-Dec-26 16:40:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARhXQR0btavPwQoy4RWet3y\"}"
+    },
+    {
+      "slug": "iss",
+      "company": "Ramp",
+      "title": "IT Site Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-12-08T00:40:41.595Z",
+      "expectedText": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/bsky",
+      "snapshot": {
+        "id": "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "title": "IT Site Specialist",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "date": "2026-11-19T16:43:34.003+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "New York, NY (HQ)",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "iss"
+      },
+      "payload": {
+        "text": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/bsky",
+        "linkUrl": "https://hashtagweb3.com/iss/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/iss.png?v=8",
+        "company": "Ramp",
+        "title": "IT Site Specialist",
+        "description": "Join Ramp as IT Site Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "4147fbd0-e152-4e1a-8006-682e6ad8a807",
+      "verification": "creating"
     }
   ]
 }
