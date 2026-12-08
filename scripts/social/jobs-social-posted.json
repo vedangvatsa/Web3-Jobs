@@ -241662,7 +241662,8 @@
       },
       "account": "channel:founders",
       "attemptId": "8c33bef6-dcc0-46f7-996d-abc34e811912",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x12bbb39465ea10324065a924222b28410d2200b2"
     }
   ]
 }
