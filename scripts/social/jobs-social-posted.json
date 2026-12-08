@@ -247572,6 +247572,38 @@
       "attemptId": "9341adf3-a638-43f3-a0e5-d45ca3212d93",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 08-Dec-26 14:32:51 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aab0EYxnFwASXOtY61AIqtt\"}"
+    },
+    {
+      "slug": "sls520",
+      "company": "Ripple",
+      "title": "Account Executive",
+      "platform": "bluesky",
+      "postedAt": "2026-12-08T22:32:34.243Z",
+      "expectedText": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/bsky",
+      "snapshot": {
+        "id": "8304345",
+        "title": "Account Executive",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+        "date": "2026-11-11T11:47:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls520"
+      },
+      "payload": {
+        "text": "Ripple is hiring Account Executive: https://hashtagweb3.com/sls520/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls520/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls520.png?v=8",
+        "company": "Ripple",
+        "title": "Account Executive",
+        "description": "Join Ripple as Account Executive. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "9b5711a3-103a-491c-9910-eaf98f8a50df",
+      "verification": "creating"
     }
   ]
 }
