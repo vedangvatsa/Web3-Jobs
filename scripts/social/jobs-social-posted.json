@@ -239521,6 +239521,47 @@
       "attemptId": "8c23b2ee-eb88-429e-84f6-3a723c6cabed",
       "verification": "verified",
       "postId": "0x9092f57bf45bbd9c2d481f633f890de456dac91e"
+    },
+    {
+      "slug": "iss",
+      "company": "Ramp",
+      "title": "IT Site Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-08T00:40:41.595Z",
+      "expectedText": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/li",
+      "snapshot": {
+        "id": "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "title": "IT Site Specialist",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+        "date": "2026-11-19T16:43:34.003+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "New York, NY (HQ)",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "iss"
+      },
+      "payload": {
+        "text": "Ramp is hiring IT Site Specialist: https://hashtagweb3.com/iss/li",
+        "link": {
+          "url": "https://hashtagweb3.com/iss/li",
+          "title": "IT Site Specialist at Ramp | Hashtag Web3",
+          "description": "Join Ramp as IT Site Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/iss.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "270d713a-7afc-4750-8b91-471077e8e3da",
+      "verification": "creating"
     }
   ]
 }
