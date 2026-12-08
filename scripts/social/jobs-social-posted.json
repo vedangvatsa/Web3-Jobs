@@ -245890,7 +245890,8 @@
       },
       "account": "channel:product",
       "attemptId": "313bbdbe-d156-486a-9189-a8a70c8214cf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9b76586dd9380dbb877780a698e50c29bd73accb"
     }
   ]
 }
