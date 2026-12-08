@@ -242887,6 +242887,35 @@
       "attemptId": "3feeada6-40aa-4aff-9fb2-24adb812e5dc",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "asl",
+      "company": "TRM Labs",
+      "title": "AI Scientist (LATAM)",
+      "platform": "threads",
+      "postedAt": "2026-12-08T06:38:23.241Z",
+      "expectedText": "TRM Labs is hiring AI Scientist: https://hashtagweb3.com/asl/th",
+      "snapshot": {
+        "id": "e069ef89-1171-4242-afe7-ec662be7fd15",
+        "title": "AI Scientist (LATAM)",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+        "date": "2026-11-11T20:10:31.112+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "asl"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring AI Scientist: https://hashtagweb3.com/asl/th",
+        "link_attachment": "https://hashtagweb3.com/asl/th"
+      },
+      "attemptId": "12119569-4c47-49f3-b48a-4f6aa728a82a",
+      "verification": "creating"
     }
   ]
 }
