@@ -239483,7 +239483,8 @@
       },
       "account": "channel:design",
       "attemptId": "5165fbb4-6fd3-454b-b40f-41ce251526e7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf4badf7031142d78a2ca85d332ed25a5236ced09"
     }
   ]
 }
