@@ -241227,6 +241227,34 @@
       "attemptId": "faade217-9c64-49e5-a6f7-bf8afd7079e4",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr247",
+      "company": "StraitsX",
+      "title": "Strategic Finance Senior Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-08T04:16:02.170Z",
+      "expectedText": "StraitsX is hiring Strategic Finance Senior Manager: https://hashtagweb3.com/mgr247/fb",
+      "snapshot": {
+        "id": "5031536101",
+        "title": "Strategic Finance Senior Manager",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5031536101",
+        "date": "2026-11-09T23:15:14-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "Corporate - Strategic Finance ",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr247"
+      },
+      "payload": {
+        "message": "StraitsX is hiring Strategic Finance Senior Manager: https://hashtagweb3.com/mgr247/fb",
+        "link": "https://hashtagweb3.com/mgr247/fb"
+      },
+      "attemptId": "81930e3a-eeb4-4080-9076-b602d095bc46",
+      "verification": "creating"
     }
   ]
 }
