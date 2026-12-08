@@ -12,6 +12,7 @@ import nomadToolPaths from '../../content/nomads/tool-paths.json';
 import nomadLegacyRoutes from '../../content/nomads/legacy-routes.json';
 import { tombstoneSlugs } from '../../scripts/lib/event-retention.mjs';
 import investorsRuntimeJson from '../../content/investors-runtime.json';
+import kolsRuntimeJson from '../../content/kols-runtime.json';
 
 /** App Router paths that must never be used as job slugs. */
 export const RESERVED_APP_ROUTE_SLUGS: readonly string[] = [
@@ -21,6 +22,7 @@ export const RESERVED_APP_ROUTE_SLUGS: readonly string[] = [
   'glossary',
   'companies',
   'investors',
+  'kol',
   'community',
   'learn',
   'news',
@@ -202,6 +204,9 @@ export function loadReservedRootSlugsSync(): Set<string> {
   for (const route of learnRoutes) reserved.add(route.slug);
   for (const inv of investorsRuntimeJson as Array<{ slug?: string }>) {
     if (inv.slug) reserved.add(inv.slug.toLowerCase());
+  }
+  for (const kol of kolsRuntimeJson as Array<{ slug?: string }>) {
+    if (kol.slug) reserved.add(kol.slug.toLowerCase());
   }
 
   return reserved;

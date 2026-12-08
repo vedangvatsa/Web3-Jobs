@@ -3,6 +3,7 @@ import { getAllArticles } from '@/lib/articles';
 import { getAllTerms, getAllCategorySlugs } from '@/lib/glossary';
 import { getCompanies } from '@/lib/companies';
 import { getInvestors } from '@/lib/investors';
+import { getKols } from '@/lib/kol';
 import { getPopupSlugs } from '@/lib/popups';
 import { getAllResourcePages } from '@/lib/pseo/resources';
 import { getCategories, getLessons } from '@/lib/learn';
@@ -81,6 +82,12 @@ const staticRoutes: MetadataRoute.Sitemap = [
  },
  {
   url: `${siteUrl}/investors`,
+  lastModified: new Date(),
+  changeFrequency: 'weekly',
+  priority: 0.8,
+ },
+ {
+  url: `${siteUrl}/kol`,
   lastModified: new Date(),
   changeFrequency: 'weekly',
   priority: 0.8,
@@ -470,6 +477,16 @@ export async function buildSitemapRoutes(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }));
 
+  const kols = await getKols();
+  const kolRoutes: MetadataRoute.Sitemap = kols
+    .filter((kol) => kol.description.length >= 160)
+    .map((kol) => ({
+      url: `${siteUrl}/${kol.slug}`,
+      lastModified: CONTENT_FALLBACK_DATE,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
   return uniqueRoutes([
     { url: `${siteUrl}/citizenship`, lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.6 },
     ...nomadRoutes().map(route => ({ url: `${siteUrl}${route.path}`, lastModified: route.lastModified, changeFrequency: 'monthly' as const, priority: 0.6 })),
@@ -479,6 +496,7 @@ export async function buildSitemapRoutes(): Promise<MetadataRoute.Sitemap> {
     ...articleRoutes,
     ...companyRoutes,
     ...investorRoutes,
+    ...kolRoutes,
     ...jobRoutes,
     ...eventRoutes,
     ...resourceRoutes,

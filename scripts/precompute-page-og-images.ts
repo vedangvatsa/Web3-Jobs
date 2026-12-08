@@ -42,6 +42,7 @@ const PAGE_CARDS: Array<{ slug: string; heading: string }> = [
   { slug: 'interview-questions', heading: 'Interview Questions' },
   { slug: 'web3-hiring-report', heading: `Web3 Hiring Report ${hiringReportStats.year}` },
   { slug: 'top100', heading: 'Top 100 Web3 Employers' },
+  { slug: 'kol', heading: 'Top Web3 KOLs & Influencers' },
   { slug: 'learn', heading: 'Learn Web3' },
   ...nomadRoutes().map(({ path }) => ({ slug: path.slice(1), heading: nomadPageInfo(path)!.title })),
 ];

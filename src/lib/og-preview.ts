@@ -18,6 +18,7 @@ import { getEventBySlug, getEvents } from '@/lib/events-server';
 import { getEventSlug } from '@/lib/events';
 import { getCompanies, getCompanyBySlug, hasPublishedCompanyProfile } from '@/lib/companies';
 import { getInvestorBySlug } from '@/lib/investors';
+import { getKolBySlug } from '@/lib/kol';
 import { REJECTED_ATS_BOARDS } from '@/lib/job-source-policy';
 import { getCompanySlug } from '@/lib/job-slugs';
 import { fmtInt, hiringReportStats } from '@/lib/hiring-report-stats';
@@ -198,6 +199,11 @@ const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
     '/investors': {
       title: normalizePreviewTitle('Top Web3 Investors & VCs'),
       description: 'Explore top Web3, crypto, and blockchain venture capital firms, funds, and angel investors.',
+      ogImageUrl: STATIC_OG.companies,
+    },
+    '/kol': {
+      title: normalizePreviewTitle('Top Web3 KOLs & Crypto Influencers'),
+      description: 'Explore influential Web3 founders, researchers, traders, and journalists shaping crypto narratives on X.',
       ogImageUrl: STATIC_OG.companies,
     },
     '/glossary': {
@@ -390,6 +396,15 @@ export async function resolveKnownOgPreviewMeta(path: string): Promise<OgPreview
       return {
         title: normalizePreviewTitle(`${investor.name} - Web3 Investor`),
         description: investor.shortDescription || investor.description.slice(0, 160),
+        ogImageUrl: STATIC_OG.companies,
+        canonicalUrl,
+      };
+    }
+    const kol = await getKolBySlug(investorSlug);
+    if (kol) {
+      return {
+        title: normalizePreviewTitle(`${kol.name} - Web3 KOL`),
+        description: kol.shortDescription || kol.description.slice(0, 160),
         ogImageUrl: STATIC_OG.companies,
         canonicalUrl,
       };

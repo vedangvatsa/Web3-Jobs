@@ -10,6 +10,8 @@ import { getCompanyBySlug, getCompanies, hasPublishedCompanyProfile } from '@/li
 import { CompanyDetailView } from '@/components/company-detail-view';
 import { getInvestorBySlug } from '@/lib/investors';
 import { InvestorDetailView } from '@/components/investor-detail-view';
+import { getKolBySlug } from '@/lib/kol';
+import { KolDetailView } from '@/components/kol-detail-view';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Metadata } from 'next';
@@ -174,6 +176,33 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
         robots: isIndexable ? { index: true, follow: true } : { index: false, follow: true },
         openGraph: {
           type: 'website',
+          title: seoSocialTitle(titleSeg),
+          description,
+          url: canonicalUrl,
+        },
+        twitter: {
+          card: 'summary_large_image',
+          title: seoSocialTitle(titleSeg),
+          description,
+        },
+      };
+    }
+  }
+
+  if (slugType === 'kol') {
+    const kol = await getKolBySlug(slug);
+    if (kol) {
+      const titleSeg = `${kol.name} - Web3 KOL`;
+      const description = kol.shortDescription || kol.description.slice(0, 160);
+      const canonicalUrl = `https://hashtagweb3.com/${kol.slug}`;
+      const isIndexable = kol.description.length >= 160;
+      return {
+        title: seoTitleSegment(titleSeg),
+        description,
+        alternates: { canonical: canonicalUrl },
+        robots: isIndexable ? { index: true, follow: true } : { index: false, follow: true },
+        openGraph: {
+          type: 'profile',
           title: seoSocialTitle(titleSeg),
           description,
           url: canonicalUrl,
@@ -660,6 +689,16 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       permanentRedirect(`/${investor.slug}`);
     }
     return <InvestorDetailView slug={investor.slug} />;
+  }
+
+  // KOL page
+  if (slugType === 'kol') {
+    const kol = await getKolBySlug(slug);
+    if (!kol) notFound();
+    if (slug !== kol.slug) {
+      permanentRedirect(`/${kol.slug}`);
+    }
+    return <KolDetailView slug={kol.slug} />;
   }
 
   // Event page

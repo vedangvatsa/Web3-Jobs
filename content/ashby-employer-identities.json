@@ -1582,5 +1582,45 @@
     "organizationId": "14a6aa5b-2236-406c-9fd5-19306775865c",
     "owner": "Reserve",
     "website": "https://reserve.org"
+  },
+  "ashby:payrails": {
+    "companies": [
+      "Payrails"
+    ],
+    "organizationId": "e5cd4807-7013-4a7e-994e-eb3abb6b1b58",
+    "owner": "Payrails GmbH",
+    "website": "https://www.payrails.com/"
+  },
+  "ashby:reap": {
+    "companies": [
+      "Reap"
+    ],
+    "organizationId": "bb32c246-acc2-4463-a384-a507d9328eb4",
+    "owner": "Reap",
+    "website": "https://reap.global/"
+  },
+  "ashby:bitstack": {
+    "companies": [
+      "Bitstack"
+    ],
+    "organizationId": "21768e8a-f2a1-4359-8e5c-f8924cdacc76",
+    "owner": "Bitstack",
+    "website": "https://www.bitstack-app.com"
+  },
+  "ashby:ltv": {
+    "companies": [
+      "LTV.ai"
+    ],
+    "organizationId": "daa60cf1-ac16-41c5-8fe9-60a732ac6490",
+    "owner": "LTV",
+    "website": "https://ltv.ai"
+  },
+  "ashby:wealthsimple": {
+    "companies": [
+      "Wealthsimple"
+    ],
+    "organizationId": "07f483de-9b7d-4b91-accf-c8fe8cc03914",
+    "owner": "Wealthsimple Technologies",
+    "website": "https://www.wealthsimple.com/en-ca"
   }
 }

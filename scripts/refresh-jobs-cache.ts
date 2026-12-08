@@ -1103,10 +1103,7 @@ async function refreshJobsCache() {
     { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08
     { board: 'Payrails', company: 'Payrails' }, // crunchbase csv 2026-12-08
     { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
-    { board: 'PaveBank', company: 'Pave Bank' }, // crunchbase csv 2026-12-08
     { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
-    { board: 'pod-network', company: 'pod network' }, // crunchbase csv 2026-12-08
-    { board: 'mergemoney', company: 'Merge' }, // crunchbase csv 2026-12-08
     { board: 'ltv', company: 'LTV.ai' }, // crunchbase csv 2026-12-08
   ];
 
