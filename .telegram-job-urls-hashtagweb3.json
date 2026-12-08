@@ -591,6 +591,14 @@
     "lastUrl": "https://hashtagweb3.com/eng882",
     "updatedAt": "2026-12-06T03:37:23.890Z"
   },
+  "4010236201": {
+    "slugs": [
+      "pm505"
+    ],
+    "lastSlug": "pm505",
+    "lastUrl": "https://hashtagweb3.com/pm505",
+    "updatedAt": "2026-12-08T22:31:20.318Z"
+  },
   "altitude-development-partners-quant-researcher-strategy-developer": {
     "slugs": [
       "tr141"
@@ -2558,5 +2566,37 @@
     "lastSlug": "fmrd",
     "lastUrl": "https://hashtagweb3.com/fmrd",
     "updatedAt": "2026-12-08T14:51:33.849Z"
+  },
+  "5042463101": {
+    "slugs": [
+      "eng636"
+    ],
+    "lastSlug": "eng636",
+    "lastUrl": "https://hashtagweb3.com/eng636",
+    "updatedAt": "2026-12-08T22:31:20.318Z"
+  },
+  "e6393cca0c9e": {
+    "slugs": [
+      "pm494"
+    ],
+    "lastSlug": "pm494",
+    "lastUrl": "https://hashtagweb3.com/pm494",
+    "updatedAt": "2026-12-08T22:31:20.318Z"
+  },
+  "e484dfab-2bec-43a2-8883-56fbf0da7d14": {
+    "slugs": [
+      "lp"
+    ],
+    "lastSlug": "lp",
+    "lastUrl": "https://hashtagweb3.com/lp",
+    "updatedAt": "2026-12-08T22:31:20.318Z"
+  },
+  "6266835004": {
+    "slugs": [
+      "int62"
+    ],
+    "lastSlug": "int62",
+    "lastUrl": "https://hashtagweb3.com/int62",
+    "updatedAt": "2026-12-08T22:31:20.318Z"
   }
 }

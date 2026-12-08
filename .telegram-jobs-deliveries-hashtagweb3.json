@@ -7631,7 +7631,7 @@
     "sentAt": "2026-12-08T14:51:33.849Z"
   },
   "ebe02934-ea70-499e-a1f4-a342a6af9490": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T22:31:17.797Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7752,6 +7752,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/eng636?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">ICT Risk Management Engineer</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/pm494?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Designer</a>\n- Open Standard is hiring <a href=\"https://hashtagweb3.com/lp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Liquidity Partnerships Lead</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/int62?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">2027 Finance Intern</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm505?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>",
-    "slotKey": "2026-12-08:evening"
+    "slotKey": "2026-12-08:evening",
+    "messageId": 156694,
+    "sentAt": "2026-12-08T22:31:20.318Z"
   }
 }
