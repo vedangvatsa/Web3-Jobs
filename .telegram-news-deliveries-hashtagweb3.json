@@ -2044,7 +2044,7 @@
     "sentAt": "2026-12-07T20:40:51.032Z"
   },
   "36729c31-c890-4f71-a009-e6c97fcc1d9f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T06:36:32.542Z",
     "stories": [
       {
@@ -2073,6 +2073,8 @@
         "originalTitle": "NYSE parent ICE to allow USDC as collateral for crypto futures"
       }
     ],
-    "slotKey": "2026-12-08:morning"
+    "slotKey": "2026-12-08:morning",
+    "messageId": 156686,
+    "sentAt": "2026-12-08T06:36:42.263Z"
   }
 }

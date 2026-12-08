@@ -184,6 +184,9 @@
   "https://hashtagweb3.com/kalshimarketing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/starknetvault?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/satoshisweep?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/omsbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -554,6 +557,12 @@
   "Solana sets March 2027 date for post-quantum backup keys on mainnet",
   "StarkWare proposes quantum-secure Starknet settlement vault",
   "StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement",
+  "Early Bitcoin Miners Move 1,350 BTC to New Addresses",
+  "Owners move 1,350 BTC from 2009 mining rewards into new addresses",
+  "Polygon Launches Open Money Stack on Coinbase's Base Network",
+  "Polygon Open Money Stack goes live on Base for USDC payouts",
+  "Intercontinental Exchange to accept USDC as collateral for crypto futures",
+  "NYSE parent ICE to allow USDC as collateral for crypto futures",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -738,5 +747,8 @@
   "fp:000|about15|allocation|alter|btc|by2026|cancel|dec4|drops100|firm",
   "fp:aggressiv|ban|bonus|cftc|exchang|incentiv|promotion|propos|regulatory|requir",
   "fp:backup|bas|by2027|complet|consensus|dat|end|hash|mainnet|march2027",
-  "fp:2027|bas|handl|hash|independently|mainnet|propos|quantum|replac|saf"
+  "fp:2027|bas|handl|hash|independently|mainnet|propos|quantum|replac|saf",
+  "fp:350|address|arkham|block|btc|confirm|december|dormant2009|early|from2009",
+  "fp:allow|bas|border|business|coinbas|cross|currency|goe|integration|liv",
+  "fp:accept|allow|call|collateral|december21|enabl|exchang|futur|ice|intercontinental"
 ]
