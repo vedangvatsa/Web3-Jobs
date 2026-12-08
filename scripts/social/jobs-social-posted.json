@@ -242147,7 +242147,8 @@
         "description": "Join Hut 8 as Project Accounting, Partner. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "6369ec0d-d27d-444f-b2a8-b26aa6b60ed9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n45a5hzck62l"
     }
   ]
 }
