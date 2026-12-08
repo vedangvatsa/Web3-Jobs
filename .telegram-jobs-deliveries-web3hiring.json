@@ -13085,7 +13085,7 @@
     "sentAt": "2026-12-08T14:51:21.322Z"
   },
   "e0c77e71-ee36-419f-acd9-614fbb118aad": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T22:31:03.822Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -13206,6 +13206,8 @@
       }
     ],
     "message": "- Figure is hiring <a href=\"https://hashtagweb3.com/aspa?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Applied Scientist</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/rec69?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">University Talent Acquisition Analyst</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of US</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls290?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Commercial Hunter</a>\n- Zero Hash is hiring <a href=\"https://hashtagweb3.com/mgr179?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Services Manager</a>",
-    "slotKey": "2026-12-08:evening"
+    "slotKey": "2026-12-08:evening",
+    "messageId": 16720,
+    "sentAt": "2026-12-08T22:31:06.298Z"
   }
 }
