@@ -1,5 +1,13 @@
 [
   {
+    "slug": "nsaclearance",
+    "title": "NSA weighs security clearances for AI cryptography researchers",
+    "description": "The NSA is considering security clearances and a first look at AI code-breaking findings, while Google, OpenAI and Anthropic have already paused cryptography work at the agency's request.",
+    "category": "News",
+    "publishedDate": "2026-12-08",
+    "image": "/images/news/nsaclearance.jpg"
+  },
+  {
     "slug": "efbn254",
     "title": "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw",
     "description": "Ethereum Foundation researchers Justin Drake and Antonio Sanso wrote on Dec. 6 that the BN254 curve should be treated as insecure against classical attackers and advised Tornado Cash users to withdraw calmly over the coming weeks.",
@@ -30,13 +38,5 @@
     "category": "News",
     "publishedDate": "2026-12-06",
     "image": "/images/news/focildrop.jpg"
-  },
-  {
-    "slug": "kalshimarketing",
-    "title": "CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges",
-    "description": "The CFTC published a Dec. 3 proposal that would bar high-pressure marketing, hold exchanges responsible for third-party promoters, and put its review in front of trading incentive programs at Kalshi, Polymarket and other venues.",
-    "category": "News",
-    "publishedDate": "2026-12-06",
-    "image": "/images/news/kalshimarketing.jpg"
   }
 ]
