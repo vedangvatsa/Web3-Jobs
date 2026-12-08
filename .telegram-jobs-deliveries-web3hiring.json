@@ -12723,5 +12723,123 @@
     "slotKey": "2026-12-08:morning",
     "messageId": 16717,
     "sentAt": "2026-12-08T04:13:47.119Z"
+  },
+  "f6389a82-b840-4dbf-bd2a-30508bbe6599": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T04:14:00.635Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "170b6cbf-5f77-4c83-9243-82bb7dd86610",
+          "title": "Product Marketing Manager",
+          "company": "Matter Labs",
+          "link": "https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610",
+          "date": "2026-11-26T15:32:02.132+00:00",
+          "source": "Ashby: Matter Labs [matter-labs]",
+          "location": "Remote (United States)",
+          "department": "Go-To Market",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "applyUrl": "https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610/application",
+          "slug": "pm349",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "170b6cbf-5f77-4c83-9243-82bb7dd86610",
+        "slug": "pm349",
+        "url": "https://hashtagweb3.com/pm349?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Matter Labs",
+        "title": "Product Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8429801",
+          "title": "Integration Reliability Engineer, Payment Intelligence",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8429801",
+          "date": "2026-11-30T10:56:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Toronto",
+          "department": "8581 Global Payments Experiences",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng907"
+        },
+        "key": "8429801",
+        "slug": "eng907",
+        "url": "https://hashtagweb3.com/eng907?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Integration Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4010225201",
+          "title": "AI Agent Platform Engineer",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010225201",
+          "date": "2026-12-04T05:07:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "AI Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng916"
+        },
+        "key": "4010225201",
+        "slug": "eng916",
+        "url": "https://hashtagweb3.com/eng916?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "AI Agent Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8412340",
+          "title": "Associate, Global Trading Operations",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8412340",
+          "date": "2026-11-30T16:57:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "GTO Middle Office - Trade Floor Support",
+          "active": true,
+          "salary": "$70k – $90k/yr",
+          "dateVerified": true,
+          "slug": "ops214"
+        },
+        "key": "8412340",
+        "slug": "ops214",
+        "url": "https://hashtagweb3.com/ops214?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Associate, Global Trading Operations"
+      },
+      {
+        "snapshot": {
+          "id": "cfee7b88-324b-4244-8f06-f4d18d202f53",
+          "title": "Associate Product Manager - Compliance",
+          "company": "Fin",
+          "link": "https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53",
+          "date": "2026-11-24T18:14:33.499+00:00",
+          "source": "Ashby: Fin [fin]",
+          "location": "New York, NY",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm463"
+        },
+        "key": "cfee7b88-324b-4244-8f06-f4d18d202f53",
+        "slug": "pm463",
+        "url": "https://hashtagweb3.com/pm463?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fin",
+        "title": "Associate Product Manager"
+      }
+    ],
+    "message": "- Matter Labs is hiring <a href=\"https://hashtagweb3.com/pm349?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Marketing Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng907?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integration Reliability Engineer, Payment Intelligence</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/eng916?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Agent Platform Engineer</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/ops214?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate, Global Trading Operations</a>\n- Fin is hiring <a href=\"https://hashtagweb3.com/pm463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Product Manager - Compliance</a>",
+    "slotKey": "2026-12-08:morning"
   }
 }
