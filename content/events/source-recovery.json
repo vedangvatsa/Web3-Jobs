@@ -1,28 +1,6 @@
 {
   "repairs": [
     {
-      "id": "premier-ethmumbai-2026",
-      "kind": "reviewed",
-      "sourceUrl": "https://ethglobal.com/events/mumbai",
-      "variant": "reader",
-      "contains": [
-        "November 5 – 7, 2026",
-        "Jio World Convention Centre",
-        "$175,000",
-        "ETHGlobal hackathons enable you to experiment"
-      ],
-      "description": "ETHGlobal hackathons enable you to experiment with cutting edge web3 technologies and develop an idea you're passionate about. This is your opportunity to learn about crypto, expand your network, meet industry professionals, and find like-minded people who are collectively creating a new kind of web.\n\n## Mumbai 2026\n\nThe Mumbai hackathon runs 5–7 November 2026 at Jio World Convention Centre. The organizer lists $175,000 available in prizes.\n\n## Building formats\n\nProjects can start from scratch, extend an open-source repository, or ship a new open-source feature on an existing product during the event. The published rules specify teams of 1–5 members and up to three sponsor SDKs.\n\n## Themes\n\nThe published themes include zero knowledge proofs, AI x Crypto, DeFi, crypto consumer applications, Layer 2s, interoperability, public goods, privacy and security, TEEs, data availability, identity and developer tools.\n\n## Venue\n\nJio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India.",
-      "patch": {
-        "startDate": "2026-11-05",
-        "endDate": "2026-11-07",
-        "timezone": "Asia/Kolkata",
-        "venueName": "Jio World Convention Centre",
-        "location": "Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-        "postalCode": "400098"
-      },
-      "reason": "Recovered the organizer's complete event page and corrected the listing from 6–8 November to the published 5–7 November dates."
-    },
-    {
       "id": "premier-unbanked",
       "kind": "reviewed",
       "sourceUrl": "https://theunbanked.finance/london",

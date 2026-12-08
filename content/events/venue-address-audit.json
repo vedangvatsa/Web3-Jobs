@@ -29,96 +29,6 @@
       "applied": false
     },
     {
-      "id": "premier-ethmumbai-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "Jio World Convention Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400098",
-        "addressCountry": "IN",
-        "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T21:00:46.593Z",
-          "urls": [
-            "https://ethglobal.com/events",
-            "https://ethglobal.com/events/mumbai/info/start",
-            "https://ethglobal.com/events/mumbai/info/details",
-            "https://www.jioworldcentre.com/contact-us/",
-            "https://ethglobal.com/events/mumbai"
-          ],
-          "venueName": "Jio World Convention Centre",
-          "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-          "addressLocality": "Mumbai",
-          "addressCountry": "IN",
-          "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/events",
-          "fetchedAt": "2026-10-19T21:00:22.986Z",
-          "claim": "The current public directory's ordinary embedded React Server Component data identifies the exact Mumbai event record. The directory summary itself has no venue field.",
-          "excerpt": "id: 527; name: ETHGlobal Mumbai; slug: mumbai; startTime: 2026-11-05T00:00:00.000Z; endTime: 2026-11-07T00:00:00.000Z; status: future."
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai/info/start",
-          "fetchedAt": "2026-10-19T21:00:46.593Z",
-          "claim": "An unauthenticated HTTP 200 response contains the same published event 527 in its ordinary embedded page data, with its own explicit venueLocation. This directly confirms this event's venue and address.",
-          "excerpt": "id: 527; name: ETHGlobal Mumbai; slug: mumbai; published: true; venueLocation.name: Jio World Convention Centre; venueLocation.address: Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India."
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai/info/details",
-          "fetchedAt": "2026-10-19T21:00:25.101Z",
-          "claim": "The current public details page also embeds event 527, slug mumbai, with the same venueLocation; this is fresh same-event organizer evidence rather than the stored October 15 description.",
-          "excerpt": "venueLocation: {name: Jio World Convention Centre, address: Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India}."
-        },
-        {
-          "url": "https://www.jioworldcentre.com/contact-us/",
-          "fetchedAt": "2026-10-19T19:53:33.399Z",
-          "claim": "The already opened official venue contact page independently confirms the campus street, locality, state and postcode.",
-          "excerpt": "Jio World Centre — G Block, Bandra Kurla Complex, Mumbai 400 098, Maharashtra, India."
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai",
-          "fetchedAt": "2026-10-19T19:55:43.801Z",
-          "claim": "Earlier retrieval limitation: the main event URL returned HTTP 500 with the event title but no readable venue or public JSON-LD address.",
-          "excerpt": "ETHGlobal Mumbai"
-        }
-      ],
-      "note": "Follow-up resolves the venue using freshly fetched, publicly embedded same-event data. The /events directory establishes id 527 and slug mumbai; /info/start and /info/details contain that exact event's own venueLocation. The public RSC event object is marked published=true, with no hidden/private venue restriction found. Only ordinary unauthenticated page GETs and embedded JSON parsing were used; no API, authenticated page, map inference or CAPTCHA bypass. The earlier main-page HTTP 500 does not invalidate the independently accessible public event record. Preserve approvalRequired=true, dates and descriptions; no hall or entrance is inferred.",
-      "name": "ETHGlobal Mumbai 2026",
-      "applied": true
-    },
-    {
-      "id": "premier-ibt-goa-2026",
-      "status": "not-announced",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/goa",
-          "fetchedAt": "2026-10-19T19:52:00.045Z",
-          "claim": "The visible Goa-specific event body explicitly marks its location TBD.",
-          "excerpt": "India Blockchain & AI Tour — Goa. Date: 7th November 2026. Location: TBD."
-        },
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/goa/ticket",
-          "fetchedAt": "2026-10-19T19:57:33.900Z",
-          "claim": "The actual target ticket URL serves the Goa ticket page and embeds the matching Goa registration widget.",
-          "excerpt": "Buy Your Goa Ticket."
-        },
-        {
-          "url": "https://konfhub.com/india-blockchain-tour-2026-goa-node",
-          "fetchedAt": "2026-10-19T19:58:29.778Z",
-          "claim": "The organizer ticket listing gives only Goa as its public venue.",
-          "excerpt": "India Blockchain Tour 2026 - Goa Node. Venue: Goa, India. Nov 7th, 2026 3:00 PM to 8:00 PM (GMT+05:30). Hosted by Octaloop."
-        }
-      ],
-      "note": "No named venue or street address. Metadata identity inconsistency: the city page's HTML title says 'India Blockchain & AI Tour 2026 Bengaluru', but its visible heading, breadcrumb, date, ticket link and corresponding KonfHub listing all identify Goa. No Bengaluru venue was inferred.",
-      "name": "India Blockchain & AI Tour 2026 - Goa",
-      "applied": false
-    },
-    {
       "id": "premier-ibt-delhi-2026",
       "status": "not-announced",
       "evidence": [
@@ -1339,32 +1249,6 @@
       "note": "Anonymous source only names a city/area or has no venue address.",
       "evidence": [],
       "name": "Catalyst - Founder residency at Devcon",
-      "applied": false
-    },
-    {
-      "id": "india-luma-ib9j3xxe",
-      "url": "https://luma.com/ib9j3xxe",
-      "fetchedAt": "2026-10-19T20:14:47.332Z",
-      "status": "blocked",
-      "note": "HTTP 404",
-      "evidence": [],
-      "name": "Sidequest: Explore Mumbai",
-      "applied": false
-    },
-    {
-      "id": "india-luma-v0fimew1",
-      "url": "https://luma.com/v0fimew1",
-      "fetchedAt": "2026-10-19T20:15:03.728Z",
-      "sourceEventId": "evt-HkztBg5xy9mG8Ih",
-      "sourceName": "Mumbai Edition: Crypto Afterhours",
-      "sourceStartDate": "2026-11-07T14:30:00.000Z",
-      "sourceEndDate": "2026-11-07T18:30:00.000Z",
-      "sourceTimezone": "Asia/Kolkata",
-      "sha256": "755887b38f2211348b80008014fcc88ab4f6c2797cc917dd1d2798b8984962e1",
-      "status": "hidden",
-      "note": "Organizer withholds the address from anonymous visitors; no map or API inference attempted.",
-      "evidence": [],
-      "name": "Mumbai Edition: Crypto Afterhours",
       "applied": false
     },
     {

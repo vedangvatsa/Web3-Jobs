@@ -53,13 +53,6 @@
       "solana-hacker-house-london"
     ]
   },
-  "premier-ethmumbai-2026": {
-    "slug": "ethglobal1",
-    "aliases": [
-      "ethglobal-mumbai",
-      "ethglobalmumbai"
-    ]
-  },
   "luma-batch-KupO2QEcLws6KMf": {
     "slug": "8uhc300o",
     "aliases": [
@@ -68,10 +61,6 @@
   },
   "premier-bitcoin-korea-2026": {
     "slug": "bitcoin-korea",
-    "aliases": []
-  },
-  "premier-ibt-goa-2026": {
-    "slug": "ibt-goa",
     "aliases": []
   },
   "w3v-codecup-ai-x-solana-builder-arena-26-11-08": {
@@ -438,21 +427,6 @@
       "catalystmumbai"
     ]
   },
-  "india-luma-ib9j3xxe": {
-    "slug": "ib9j3xxe",
-    "aliases": [
-      "sidequest-explore-mumbai"
-    ]
-  },
-  "india-luma-v0fimew1": {
-    "slug": "v0fimew1",
-    "aliases": [
-      "crypto-afterhours-mumbai",
-      "mumbai-edition-crypto-afterhours",
-      "w3v-mumbai-edition-crypto-afterhours-26-11-07",
-      "afterhoursmumbai"
-    ]
-  },
   "india-luma-0ej7kbb0": {
     "slug": "ethwali",
     "aliases": [
@@ -471,26 +445,6 @@
   },
   "w3v-b-only-26-11-07": {
     "slug": "b-only",
-    "aliases": []
-  },
-  "discovery-evt-Nr9CNLkcyZkdgCa": {
-    "slug": "bitcoin-indonesia-community-meetup-tangerang-07-november",
-    "aliases": []
-  },
-  "discovery-evt-iuADCcH9Q16yvM0": {
-    "slug": "bitcoin-indonesia-community-meetup-bekasi-07-november",
-    "aliases": []
-  },
-  "discovery-evt-A7RyC6d7MsaBgEm": {
-    "slug": "bitcoin-indonesia-community-meetup-bogor-07-november",
-    "aliases": []
-  },
-  "discovery-evt-L7t2B9ipCCZ8g6Z": {
-    "slug": "bitcoin-indonesia-community-meetup-makassar-07-november",
-    "aliases": []
-  },
-  "mu-316925041": {
-    "slug": "crypto-coffee-hangout",
     "aliases": []
   },
   "discovery-evt-D20BjeUukzo2qyO": {
@@ -871,22 +825,6 @@
     "slug": "foundervc",
     "aliases": []
   },
-  "ibw-luma-evt-fi1E5JHRmTD6D6r": {
-    "slug": "onelastgm",
-    "aliases": []
-  },
-  "ibw-luma-evt-7bLYYfCCvXDasQt": {
-    "slug": "clearsigning",
-    "aliases": []
-  },
-  "ibw-luma-evt-T1kmYGfXl5QxzLA": {
-    "slug": "yachtrave",
-    "aliases": []
-  },
-  "ibw-luma-evt-QkWwyZht8EIQiUy": {
-    "slug": "dontghost",
-    "aliases": []
-  },
   "ibw-luma-evt-u4DFCi8nOPYqY7A": {
     "slug": "longstable",
     "aliases": []
@@ -1156,10 +1094,6 @@
   },
   "ibw-cu2jm5bn": {
     "slug": "smokingsummit",
-    "aliases": []
-  },
-  "ibw-mgxg6ko8": {
-    "slug": "polkadotmumbai",
     "aliases": []
   },
   "token2049-evt-C1gxjRKWyH9xmZe": {

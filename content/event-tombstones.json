@@ -13058,5 +13058,112 @@
       "skyline-coworking-2026-11-06",
       "discovery-evt-bn8fjaz0ukyetol"
     ]
+  },
+  "premier-ethmumbai-2026": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "ethglobal1",
+      "ethglobal-mumbai",
+      "ethglobalmumbai",
+      "premier-ethmumbai-2026",
+      "ethmumbai-2026"
+    ]
+  },
+  "premier-ibt-goa-2026": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "ibt-goa",
+      "premier-ibt-goa-2026",
+      "ibt-goa-2026"
+    ]
+  },
+  "india-luma-ib9j3xxe": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "ib9j3xxe",
+      "sidequest-explore-mumbai",
+      "india-luma-ib9j3xxe"
+    ]
+  },
+  "india-luma-v0fimew1": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "v0fimew1",
+      "crypto-afterhours-mumbai",
+      "mumbai-edition-crypto-afterhours",
+      "w3v-mumbai-edition-crypto-afterhours-26-11-07",
+      "afterhoursmumbai",
+      "india-luma-v0fimew1"
+    ]
+  },
+  "ibw-luma-evt-fi1E5JHRmTD6D6r": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "onelastgm",
+      "ibw-luma-evt-fi1e5jhrmtd6d6r"
+    ]
+  },
+  "ibw-luma-evt-7bLYYfCCvXDasQt": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "clearsigning",
+      "ibw-luma-evt-7blyyfccvxdasqt"
+    ]
+  },
+  "ibw-luma-evt-T1kmYGfXl5QxzLA": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "yachtrave",
+      "ibw-luma-evt-t1kmygfxl5qxzla"
+    ]
+  },
+  "ibw-luma-evt-QkWwyZht8EIQiUy": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "dontghost",
+      "ibw-luma-evt-qkwwyzht8eiqiuy"
+    ]
+  },
+  "ibw-mgxg6ko8": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "polkadotmumbai",
+      "ibw-mgxg6ko8"
+    ]
+  },
+  "mu-316925041": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "crypto-coffee-hangout",
+      "mu-316925041"
+    ]
+  },
+  "discovery-evt-Nr9CNLkcyZkdgCa": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-tangerang-07-november",
+      "discovery-evt-nr9cnlkcyzkdgca"
+    ]
+  },
+  "discovery-evt-iuADCcH9Q16yvM0": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-bekasi-07-november",
+      "discovery-evt-iuadcch9q16yvm0"
+    ]
+  },
+  "discovery-evt-A7RyC6d7MsaBgEm": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-bogor-07-november",
+      "discovery-evt-a7ryc6d7msabgem"
+    ]
+  },
+  "discovery-evt-L7t2B9ipCCZ8g6Z": {
+    "until": "2027-12-08T01:07:58.100Z",
+    "slugs": [
+      "bitcoin-indonesia-community-meetup-makassar-07-november",
+      "discovery-evt-l7t2b9ipccz8g6z"
+    ]
   }
 }

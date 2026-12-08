@@ -299,24 +299,6 @@
       "sha256": "ce150729d2f2c1f4120911b7ce8ec012fe9edc70cb1b4bb0dc14d5afcaaa0642"
     }
   },
-  "premier-ibt-goa-2026": {
-    "description": "India Blockchain & AI Tour includes a Goa stop in its fifth edition. Octaloop's tour focuses on connecting local builders and founders with Web3 and AI companies, investors and ecosystem teams.\n\nThe linked organizer page currently displays the national tour rather than a Goa-specific timetable. Confirm the Goa venue, session program and admission conditions with the organizer.",
-    "descriptionSource": {
-      "url": "https://indiablockchaintour.com/",
-      "fetchedAt": "2026-10-12T11:25:24.530Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "India Blockchain & AI Tour 2026 - Goa",
-      "sha256": "64b4b6db3a21f7a775f18d7eddd8f500138bc3b7e84b10e6455caa34adb61550",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/",
-          "fetchedAt": "2026-10-12T11:25:24.530Z",
-          "sha256": "93ac972b8925ea7b59a0ee13c1d7fc1d6a63bb192b125cc02d72f0b1841bd2c9",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "premier-ibt-delhi-2026": {
     "description": "Octaloop lists Delhi as a stop on India Blockchain & AI Tour 2026. The national series connects blockchain and AI builders, founders, protocol teams and investors across Indian cities. The Delhi ticket link currently returns general tour information. The page does not establish a city-specific speaker lineup or session timetable; check the organizer's\n\nregistration details for venue and admission updates.\n\n## About the tour\n\nIndia Blockchain & AI Tour 2026 is the fifth edition of the India Blockchain & AI Tour - Octaloop's most ambitious journey through the heart of the world's fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, the tour returns to 10 cities to bridge the gap between global innovation and local grassroots talent. It is the biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs - not just a set of events, but a distribution layer for the Indian ecosystem.\n\n## Why attend\nArchitect networking: with 65%+ decision-maker attendance, IBT is where global protocol founders meet India's institutional capital.\nMarket penetration: bridge the gap between global tech and India's 500M+ digital natives across 10 strategic cities.\nTalent integration: engage with the world's densest pool of Ethereum, Solana, and Polygon developers via curated talent showcases.\nElite VIP access: from private HNI dinners to exclusive Whale Lounges, experience the highest tier of Indian business hospitality.\n\n## Flagship event\n\nThe IBT26 flagship event is Metamorphosis Hyderabad. Metamorphosis is the crown jewel of the India Blockchain Tour: a high-impact convergence of global protocols and India's leading AI x Web3 innovators. Over two days in Hyderabad, the program moves beyond panels to outcomes - from curated investor roundtables to the Founder Demo Day, this is where the industry's next $100M ideas get mapped out.\n\n## Who should attend\nFounders & CXOs: connect with global protocols and local venture capital to turn an MVP into a market leader.\nInstitutional investors: access a high-density pool of vetted Web3 startups and the developers behind India's most successful dApps.\nGlobal ecosystems: deploy a GTM strategy across 10 strategic nodes and integrate with the world's largest Web3 workforce.\nPolicy & enterprise: engage with regulators and industry titans to lead the institutional adoption of blockchain in Bharat."
   },
@@ -420,24 +402,6 @@
       ]
     }
   },
-  "india-luma-ib9j3xxe": {
-    "description": "Interspace Studio organizes Sidequest: Explore Mumbai from Wednesday, November 4, through Saturday, November 7, 2026. The initiative offers curated walking tours and cultural excursions across historic Mumbai neighborhoods\n\nWhat to expect\n\nEach excursion is guided by knowledgeable local hosts passionate about Mumbai's heritage, architecture, and cuisine:\n- Guided walks through historic South Mumbai, exploring Victorian Gothic architecture, the Gateway of India, and art deco promenades along Marine Drive.\n- Heritage food walks sampling iconic street food specialties, authentic Irani cafes, and coastal Maharashtrian dishes.\n- Small group cohorts (10 to 15 people) designed to encourage friendly dialogue and cross-cultural friendship among global builders\n\nWho should attend\n\nThe tours are designed for international developers, researchers, founders, and traveling companions visiting India for Devcon who want to experience the city's rich culture beyond conference halls\n\nVenue and schedule\n\nTours depart daily at scheduled morning and afternoon times from designated meeting hubs across South Mumbai and Bandra. Detailed route maps and timings are provided upon sign-up\n\nRegistration and admission\n\nParticipation is free with voluntary community sign-ups. Capacity per walking group is capped to preserve a personal, immersive tour experience.",
-    "descriptionSource": {
-      "url": "https://luma.com/ib9j3xxe",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Sidequest: Explore Mumbai",
-      "sha256": "7dccd5ec30b6ba8beeb13631c2ec597330edcf4570fd2774916072540f3be210",
-      "evidence": [
-        {
-          "url": "https://luma.com/ib9j3xxe",
-          "fetchedAt": "2026-10-12T11:42:31.416Z",
-          "sha256": "95483408cab08ca8452e9956e573898e39144c51b9dff628c63842226513ad2f",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "india-luma-li3sv90r": {
     "description": "Shaktipith Network presents the Shaktipith Women Only Residency in Mumbai, running throughout Devcon and India Blockchain Week from Monday, November 2, through Sunday, November 8, 2026. The residency provides a secure, empowering co-living and collaborative space exclusively for women building in Web3\n\nWhat to expect\n\nThe week-long residency is designed to accelerate women founders and technical leaders in decentralized technology:\n- Safe, private co-living accommodations with high-speed internet, dedicated work desks, and quiet call areas.\n- Daily peer-led skill shares covering smart contract engineering, tokenomics, technical writing, and venture fundraising.\n- Private office hours with prominent women venture capitalists, startup executives, and protocol founders.\n- Wellness and mindfulness mornings featuring yoga, meditation, and healthy communal meals prepared by personal chefs.\n- Closed-door demo circles where residents pitch and receive constructive feedback on their projects\n\nWho should attend\n\nThe residency is reserved for women founders, software engineers, smart contract developers, researchers, and community leaders actively building decentralized technologies\n\nVenue and schedule\n\nThe residency operates 24/7 from November 2 to November 8 at a private luxury villa and hospitality property in Mumbai with full security and private amenities\n\nRegistration and admission\n\nApplications are reviewed through an application form. Accepted residents receive full check-in information, schedule details, and residency guidelines.",
     "descriptionSource": {
@@ -475,66 +439,6 @@
           "url": "https://luma.com/jb4zsel1",
           "fetchedAt": "2026-10-15T08:48:25.506Z",
           "sha256": "edd40caac78ba363367510917986272a74c049f8d3b50d0ef4c6f306d25a997c",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "india-luma-v0fimew1": {
-    "description": "Mandala Network and community lead Gurnaman host the Mumbai Edition of Crypto Afterhours on Wednesday, November 4, 2026, from 20:00 to 23:30 IST. The evening salon offers a laid-back environment for meaningful connection away from crowded convention halls\n\nWhat to expect\n\nCrypto Afterhours creates a relaxed living-room atmosphere where founders, operators, and developers can unwind and discuss the human side of building in Web3. The evening includes ambient lounge music, craft cocktails, mocktails, and finger foods. Conversations center around startup survival, scaling decentralized communities, product-market fit, and personal experiences navigating volatile market cycles\n\nWho should attend\n\nThis gathering is open to Web3 founders, technical leads, community builders, product managers, and international delegates seeking genuine peer connection and candid conversations in Mumbai\n\nVenue and schedule\n\nThe event takes place at a private boutique venue in Bandra West, Mumbai, on November 4, running from 20:00 to 23:30 IST\n\nRegistration and admission\n\nAdmission is free and approval-based via Luma. Capacity is capped to maintain a comfortable, non-crowded atmosphere. Approved guests receive the venue location prior to the event.",
-    "descriptionSource": {
-      "url": "https://luma.com/v0fimew1",
-      "fetchedAt": "2026-10-25T20:42:17.995Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Mumbai Edition: Crypto Afterhours",
-      "sha256": "aec93e63bcf65b7cbed54447a5b0e5a2e661cbffa7a39cc12f000a5a31c5e78d",
-      "evidence": [
-        {
-          "url": "https://luma.com/v0fimew1",
-          "fetchedAt": "2026-10-15T08:48:44.646Z",
-          "sha256": "c7f753e85c810ed385f250056b6fd6c6f7e840eb7b328fb491beaec21af00921",
-          "representation": "html"
-        }
-      ]
-    }
-  },
-  "premier-ethmumbai-2026": {
-    "description": "ETHGlobal Mumbai is an in-person hackathon from November 5 to 7, 2026, at Jio World Convention Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai.\nThe program combines project building with technical mentorship, workshops and feedback sessions\nParticipation and project tracks\nApplications are assessed individually.\nHackers may work solo or in teams of up to five, but every member must be accepted and confirm their own place.\nThe organizer's public registration data lists November 3 at 23:59 IST as the application deadline.\nAccepted hackers confirm attendance with an ETH commitment stake.\nFor an in-person event, its return requires official check-in, physical attendance and a project submission before the deadline; incomplete projects can still qualify for the stake return.\nETHGlobal says returns normally take up to four weeks after the event.\nApplicants unable to stake because of financial constraints can contact the organizer about alternatives.\nThere are three ways to build:\n- Classic / From Scratch: Project-specific code, designs and assets must begin during the hackathon.\nPublic libraries and starter kits are allowed.\n- Extend Open Source: Teams add substantive new work to an existing open-source codebase and identify what predates the event.\n- Ship a Feature: Teams add new functionality to an existing product, including a private or commercial product.\nNew parts submitted through the continuity tracks must remain open source, and partner-prize eligibility depends on the relevant track rules.\nTeams must disclose pre-existing work in writing to ETHGlobal, document it in their submission and maintain a meaningful version-control history.\nAI tools are allowed with attribution: submissions should identify AI-assisted code or assets, retain meaningful human contributions and include the specifications, prompts and planning files used in spec-driven workflows.\nEvent Discord channels support announcements, team formation and mentorship.\nDuring the hackathon, mentors help with technical problems and project feedback.\nParticipants under 18 need a separately submitted parent or guardian agreement.\nIn-person attendees must check in and wear their event wristband throughout the event\nSubmission and judging\nProjects are due through the Hacker Dashboard by November 7, 2026, at 09:00 IST; late submissions are not accepted.\nThe submission includes a title, description and repository or equivalent project files, with new work distinguished from reused material.\nAn optional demo video must be two to four minutes long and at least 720p.\nThe organizer's video rules prohibit sped-up recordings, mobile-phone recordings, AI voiceovers and music-and-text-only explanations.\nTeams can choose finalist judging plus partner prizes, or partner prizes only.\nThey may select up to three partner prize programs; multiple tracks from one partner count as one program.\nFinalist judging requires a live presentation with four minutes for the demo and three minutes for questions.\nJudges consider technical difficulty, originality, practical completeness, usability and the project's distinctive qualities.\nThe detailed judging guide says partners assess submitted materials and that booth presentations are optional for feedback.\nPartner winners are announced during the closing ceremony\nAnnounced partner awards\nThe prize page lists World at US$12,500; ENS at US$10,000; 1inch at US$7,000; Definitive and Chainlink at US$5,000 each; and 0G, Uniswap Foundation, Arc, Hedera, Arkiv, Whitechain and Ethereum Foundation at US$15,000 each.\nThese are announced partner prize allocations, with awards subject to each partner's requirements.\nMost partners have not yet published their detailed criteria.\n1inch has published an Aqua application challenge for a DeFi position demonstrated through test scripts or a user interface.\nIts main US$5,000 pool is split into US$2,500, US$1,500 and US$1,000 awards.\nA separate continuity-track pool offers US$1,500 and US$500.\nEntries must use official Aqua/SwapVM contracts, demonstrate onchain token transfers in the final demo and provide a proper Git history; local forks and modified SwapVM redeployments are allowed.\nProjects using SwapVM receive additional judging consideration.\nDefinitive offers US$2,500 for a social trading application using Flash advanced orders and a separate US$2,500 continuity-track award for a creative Flash integration.\nExamples include copy trading, shared signals, agent-operated products, multi-agent workflows and voice or chat trading interfaces.\nBoth challenges require a working trading flow through Flash API or Flash MCP advanced orders and onchain execution in the final demo.\nEntrants must also share a short product video on Discord and X, tagging @DefinitiveFi on X.\nThe continuity award considers originality, technical creativity and the quality of the demonstration.\nThe [Mumbai submission guide](https://ethglobal.com/events/mumbai/info/details), [partner prize requirements](https://ethglobal.com/events/mumbai/prizes) and [ETHGlobal rules](https://ethglobal.com/rules) give the participation and award conditions.",
-    "descriptionSource": {
-      "url": "https://ethglobal.com/events",
-      "fetchedAt": "2026-10-15T09:01:54.351Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "ETHGlobal Mumbai 2026",
-      "sha256": "cf88d5b792abc1763ff216afbdd129e5930fe53991a157f36bde6938a4db68ba",
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/events",
-          "fetchedAt": "2026-10-15T08:56:23.700Z",
-          "sha256": "f0fbca5c47600a8f7f2fbbda3003bbf966e489c2b2e878326164d856cfc27983",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai/info/start",
-          "fetchedAt": "2026-10-15T08:58:59.662Z",
-          "sha256": "0d3bfeca988641d2d1b8b03e8b17429e1ecf72829a70191bddb35274b51b3b3c",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai/info/details",
-          "fetchedAt": "2026-10-15T08:58:59.660Z",
-          "sha256": "612dbd202d8f554703e295ae8f4c26351faa6699adf3a97c2054e315e0504632",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/events/mumbai/prizes",
-          "fetchedAt": "2026-10-15T09:00:10.454Z",
-          "sha256": "57f442133a9faf6870c1e772f504f805b8b0a7cf1166e41403c979e100f38ab1",
-          "representation": "html"
-        },
-        {
-          "url": "https://ethglobal.com/rules",
-          "fetchedAt": "2026-10-15T09:01:54.351Z",
-          "sha256": "89bd7145ede1e341daa36817a2e45ace77d00658740f06b2542835e84e7ebd4d",
           "representation": "html"
         }
       ]
@@ -637,25 +541,6 @@
       "sha256": "1c4d69bb9845e334eaac4f3253a5a583b560a9fb47b0d1ed84a9476c8d6e55bc"
     }
   },
-  "discovery-evt-A7RyC6d7MsaBgEm": {
-    "description": "Bitcoin Indonesia's Bogor meetup compares centralized and decentralized exchanges. The discussion covers how CEXs and DEXs work, their trade-offs and the risks users should understand. Participants can bring questions and share experience. Admission is free, with food and drinks paid for individually.",
-    "descriptionSource": {
-      "url": "https://luma.com/q8584lzq",
-      "fetchedAt": "2026-10-20T09:30:58.574Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Bitcoin Indonesia Community Meetup Bogor 07 November 2026 · Luma",
-      "sha256": "6f0d3e707ebb2753668c03d1eb2ea63b723c40cc361d38f2946d1cc7b792ba5a",
-      "evidence": [
-        {
-          "url": "https://luma.com/q8584lzq",
-          "fetchedAt": "2026-10-20T09:30:58.574Z",
-          "sha256": "44e6aa84d924e46628bd2f507946ba1a13f6a58da5366264d97b7bed5e9aaf40",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
-    }
-  },
   "luma-batch-EB8O1EGWTmiaFIp": {
     "description": "Blockstories Horizon: London Summit - 09 November 2026\n\n120 seats. Invitation-only. Co-hosted with Aon. Horizon Summits are unlike most other conferences:\n\nEvery guest is vetted.\n\nWe only feature keynotes. Each capped at 7 minutes.\n\nNo panels. No sales booths.\n\nAfter the event, each guest leaves with a personalized strategy debrief.\n\nYou can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.\n\nLondon Summit\n\nCo-hosted with Aon, the London Summit will bring together 130 senior leaders responsible for digital asset strategies and products.\n\nAcross a series of seven-minute keynotes, the companies closest to the industry's most important shifts will explain what they see on the ground, what they are building and how institutions should prepare for the next 12 to 18 months. A preview of the program:\n\nBanking Circle: Where stablecoin settlement is already transforming cross-border payments today\n\nUtila: What it takes for a bank to become stablecoin ready\n\nDigital Asset: Real-time treasury management and the advent of tokenized MMFs.\n\nTalos: Tokenized Equities, perpetuals, prediction markets. Crypto is becoming more like TradFi and vice versa.\n\nSteakhouse Financial: Vaults already power fintechs. Traditional asset management is next.\n\nAon: Pricing risk in institutional DeFi and onchain markets\n\nZama: Onchain privacy has arrived on public blockchains. What comes next?\n\nThe Evening\n\n17:00-18:00 Welcome reception\n18:00-20:00 Seven-minute keynote presentations\n20:00-22:30 Networking over food and drinks\n\nAttendance\n\nAttendance is complimentary and limited to 120 approved guests.\n\nIf you received a personal invitation from Blockstories, Aon or one of our speakers, please select Invited Guest.\n\nIf you have not received a personal invitation but are responsible for digital asset strategy, products or infrastructure at a financial institution, you may Apply to Attend.\n\nAll applications are reviewed.\n\nFor questions, please contact: mail@blockstories.io",
     "descriptionSource": {
@@ -714,25 +599,6 @@
       "method": "reviewed-primary-sources",
       "pageTitle": "The Big Whale Geneva Summit 2026",
       "sha256": "1495347e3478a27b290a8c4e37e26ce37fe65c426f22ddde60ad4c8e9e339321"
-    }
-  },
-  "discovery-evt-Nr9CNLkcyZkdgCa": {
-    "description": "Bitcoin Indonesia's Tangerang meetup discusses managing business profits for the long term and Bitcoin's proposed role as a store of value. The organizer invites business owners to exchange experiences and questions. Admission is free, with food and drinks paid for individually. Attendees must also complete the confirmation form linked on the event page.",
-    "descriptionSource": {
-      "url": "https://luma.com/1s6rr12e",
-      "fetchedAt": "2026-10-20T09:30:57.774Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Bitcoin Indonesia Community Meetup Tangerang 07 November 2026 · Luma",
-      "sha256": "f7d01cd59c1aecc5d75b42b33b61c8b315a1e961d0c9b59b6a3f676ab43fdb2a",
-      "evidence": [
-        {
-          "url": "https://luma.com/1s6rr12e",
-          "fetchedAt": "2026-10-20T09:30:57.774Z",
-          "sha256": "d20831dd475d2ac36c428712ca24895f7c05915db2b3ebc73e70125b3b1f8f98",
-          "retrievedVia": "Public primary HTTP response",
-          "representation": "html"
-        }
-      ]
     }
   },
   "luma-batch-aTKfB4uWCos54nU": {

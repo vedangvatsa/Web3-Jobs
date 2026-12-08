@@ -698,33 +698,5 @@
         "location": "Javits Center, 429 11th Ave, New York, NY 10001, USA"
       }
     }
-  },
-  "premier-ethmumbai-2026": {
-    "expectedStartDate": "2026-11-05",
-    "checkedAt": "2026-10-19T21:00:46.593Z",
-    "patch": {
-      "venueName": "Jio World Convention Centre",
-      "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400098",
-      "addressCountry": "IN",
-      "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T21:00:46.593Z",
-        "urls": [
-          "https://ethglobal.com/events",
-          "https://ethglobal.com/events/mumbai/info/start",
-          "https://ethglobal.com/events/mumbai/info/details",
-          "https://www.jioworldcentre.com/contact-us/",
-          "https://ethglobal.com/events/mumbai"
-        ],
-        "venueName": "Jio World Convention Centre",
-        "streetAddress": "G Block, Bandra Kurla Complex, Bandra East",
-        "addressLocality": "Mumbai",
-        "addressCountry": "IN",
-        "location": "Jio World Convention Centre, Jio World Centre, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098, India"
-      }
-    }
   }
 }

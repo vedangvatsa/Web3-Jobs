@@ -197,53 +197,8 @@
       "url": "https://ethglobal.com/events/mumbai?utm_source=web3meetups",
       "status": "already-published",
       "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "slug": "ethglobalmumbai",
-          "name": "ETHGlobal Mumbai 2026",
-          "startDate": "2026-11-05",
-          "endDate": "2026-11-07"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "file": "curated-events.json"
-        }
-      ],
-      "candidates": []
-    },
-    {
-      "row": 81,
-      "date": "Nov-7 (Sat)",
-      "startTime": "20:00:00",
-      "endTime": "0:00:00",
-      "name": "Mumbai Edition: Crypto AfterhoursMandala Network",
-      "organizer": "",
-      "category": "Party",
-      "url": "https://luma.com/v0fimew1",
-      "status": "already-published",
-      "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "india-luma-v0fimew1",
-          "slug": "afterhoursmumbai",
-          "name": "Mumbai Edition: Crypto Afterhours",
-          "startDate": "2026-11-07T14:30:00.000Z",
-          "endDate": "2026-11-07T18:30:00.000Z"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "india-luma-v0fimew1",
-          "file": "ibw-side-events.json"
-        },
-        {
-          "id": "w3v-mumbai-edition-crypto-afterhours-26-11-07",
-          "file": "events-cache.json"
-        }
-      ],
+      "published": [],
+      "sourceMatches": [],
       "candidates": []
     },
     {
@@ -257,21 +212,8 @@
       "url": "https://ethglobal.com/events/mumbai?utm_source=web3meetups",
       "status": "already-published",
       "matchReason": "registration URL / previously verified identity",
-      "published": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "slug": "ethglobalmumbai",
-          "name": "ETHGlobal Mumbai 2026",
-          "startDate": "2026-11-05",
-          "endDate": "2026-11-07"
-        }
-      ],
-      "sourceMatches": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "file": "curated-events.json"
-        }
-      ],
+      "published": [],
+      "sourceMatches": [],
       "candidates": []
     },
     {

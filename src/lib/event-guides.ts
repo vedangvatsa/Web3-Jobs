@@ -4,38 +4,6 @@ import type { EventEditorialArticle } from "./events";
 // Facts sourced from each event's official website / organizer announcements.
 export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
 
-  ethmumbai: {
-    summaryLead:
-      "ETHGlobal Mumbai runs November 6 to 8, immediately following India Blockchain Week in the same city, applying the classic ETHGlobal hackathon format to one of the largest developer populations on Earth: team formation Friday night, weekend-long building with protocol mentors on the floor, and judged demos Sunday.",
-    sections: [
-      {
-        heading: "Where India builds",
-        content: [
-          "Indian hackathon turnouts routinely set records, and the talent pipeline feeding them runs through colleges, Devfolio-hosted fellowships, and a maturing grants ecosystem. Sponsor tracks tune to Indian use cases: payments that assume UPI competition, identity at population scale, and consumer products priced for rupee realities, with judges drawn from core protocol teams and Indian-founded protocols alike.",
-          "International teams benefit too. Recruiting engineers, sourcing outsourcing partners, and testing market-entry hypotheses all happen faster in a hackathon hall than through job boards and consulting engagements; the density of demonstrably skilled builders per square meter is the attraction.",
-        ],
-      },
-      {
-        heading: "Stacking the week",
-        content: [
-          "With Devcon finishing in Mumbai on November 6 and ETHGlobal beginning the same day, the city becomes the center of the Ethereum world for roughly ten days spanning India Blockchain Week. International visitors commonly chain Devcon, IBW side events, and the hackathon into one trip; accommodation near the venue sells through earliest, so reserve immediately upon registration.",
-          "Participation is free and capacity-limited via the official ETHGlobal page. Mumbai transit rewards patience; the Metro helps, and December-adjacent November weather is the city at its most workable.",
-        ],
-      },
-      {
-        heading: "Indian builder ecosystem",
-        content: [
-          "India produces millions of engineering graduates annually, and its Web3 subset has matured from outsourcing destination to origin market: Indian-founded protocols raise global rounds, Indian audit firms serve international clients, and Indian consumer apps ship to worldwide audiences. ETHGlobal Mumbai captures that inflection point, with judges increasingly drawn from successful Indian founding teams rather than visiting dignitaries alone.",
-          "Team formation Friday night follows ETHGlobal tradition, and Indian collegiate turnout creates energy few hackathons match. Devfolio's platform manages applications, and prior participants recommend forming partial teams beforehand while remaining open to local additions, since complementary skill-pairings emerge organically on site.",
-                  "Mumbai's hosting completes an extraordinary fortnight for Indian Ethereum: Devcon concludes November 6, ETHGlobal Mumbai begins the same day, and India Blockchain Week programming surrounds both. International visitors should plan visa validity covering the full window, book accommodation early given simultaneous demand, and budget recovery time for the city's intensity. Judging emphasizes shipped code with verifiable contracts over presentation polish, reflecting ETHGlobal's global rubrics applied consistently across locations. Prize categories typically span DeFi infrastructure, consumer applications, public goods funding mechanisms, and India-specific tracks addressing UPI integration patterns and rupee-denominated stablecoin use cases unique to the market.",
-                  "Applications open through ETHGlobal's platform with Indian collegiate applicants receiving dedicated review consideration, and team-formation channels activate weeks before doors. Mumbai local trains overwhelm newcomers; the Metro lines and app-based cabs cover venue approaches more manageably for international visitors.",
-                  "ETHGlobal Mumbai's venue capacity fills through rolling application review rather than first-come admission, rewarding early, thoughtful submissions describing building experience honestly over last-minute generic entries.",
-                  "Mumbai's Metro Line 3 expansions improved airport-to-BKC transit markedly, and participants flying internationally should confirm e-visa processing times early given India's variable approval windows.",
-        ],
-      },
-    ],
-  },
-
 
   binancebw: {
     summaryLead:

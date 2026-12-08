@@ -26,29 +26,6 @@
   "lumaPrimaryPages": 46,
   "records": [
     {
-      "url": "https://luma.com/ib9j3xxe",
-      "eventId": "evt-3RfkcjQcfrtCQtQ",
-      "status": "added",
-      "ids": [
-        "india-luma-ib9j3xxe"
-      ],
-      "before": [],
-      "startDate": "2026-11-03T23:00:00.000Z",
-      "endDate": "2026-11-07T03:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": false,
-      "approvalRequired": false,
-      "visibility": "public",
-      "reason": "Structured span is November 4 at 04:30 to November 7 at 08:30 IST; copy refers generally to Devcon week and afternoon walks. Preserve the source span without inventing daily sessions.",
-      "fetchedAt": "2026-10-11T18:38:42.222Z",
-      "published": [
-        {
-          "id": "india-luma-ib9j3xxe",
-          "slug": "ib9j3xxe"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/li3sv90r",
       "eventId": "evt-xDD0qoNkCRNAE8s",
       "status": "added",
@@ -93,28 +70,6 @@
       ]
     },
     {
-      "url": "https://luma.com/v0fimew1",
-      "eventId": "evt-HkztBg5xy9mG8Ih",
-      "status": "added",
-      "ids": [
-        "india-luma-v0fimew1"
-      ],
-      "before": [],
-      "startDate": "2026-11-07T14:30:00.000Z",
-      "endDate": "2026-11-07T18:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "locationHidden": true,
-      "approvalRequired": true,
-      "visibility": "public",
-      "fetchedAt": "2026-10-11T18:39:04.042Z",
-      "published": [
-        {
-          "id": "india-luma-v0fimew1",
-          "slug": "v0fimew1"
-        }
-      ]
-    },
-    {
       "url": "https://luma.com/0ej7kbb0",
       "eventId": "evt-8iVE1CPkAcmDV2H",
       "status": "added",
@@ -133,33 +88,6 @@
         {
           "id": "india-luma-0ej7kbb0",
           "slug": "0ej7kbb0"
-        }
-      ]
-    },
-    {
-      "url": "https://ethglobal.com/events/mumbai",
-      "status": "verified-updated",
-      "ids": [
-        "premier-ethmumbai-2026"
-      ],
-      "before": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "slug": "ethglobal1",
-          "startDate": "2026-11-05",
-          "endDate": "2026-11-07"
-        }
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-07",
-      "timezone": "Asia/Kolkata",
-      "clockTimesVerified": false,
-      "fetchedAt": "2026-10-11T18:39:08.597Z",
-      "retrievedVia": "https://r.jina.ai/https://ethglobal.com/events/mumbai",
-      "published": [
-        {
-          "id": "premier-ethmumbai-2026",
-          "slug": "ethglobal1"
         }
       ]
     },
@@ -209,14 +137,6 @@
         "slug": "jb4zsel1"
       },
       {
-        "id": "india-luma-ib9j3xxe",
-        "slug": "ib9j3xxe"
-      },
-      {
-        "id": "india-luma-v0fimew1",
-        "slug": "v0fimew1"
-      },
-      {
         "id": "india-luma-0ej7kbb0",
         "slug": "0ej7kbb0"
       }
@@ -231,21 +151,7 @@
       "catalogMatchesBefore": 10,
       "published": 17,
       "excluded": 2,
-      "members": [
-        {
-          "entryId": "calev-rK6wq4DtHACX0qI",
-          "url": "https://luma.com/ib9j3xxe",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-ib9j3xxe",
-              "slug": "ib9j3xxe"
-            }
-          ],
-          "existedBefore": false
-        }
-      ]
+      "members": []
     },
     {
       "source": "https://luma.com/ibw",
@@ -329,19 +235,6 @@
           "existedBefore": true
         },
         {
-          "entryId": "calev-yavU9iHHYVgYEmW",
-          "url": "https://luma.com/ib9j3xxe",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-ib9j3xxe",
-              "slug": "ib9j3xxe"
-            }
-          ],
-          "existedBefore": false
-        },
-        {
           "entryId": "calev-ziX5JIfo1RtzZpP",
           "url": "https://ethindia.co/?utm_source=web3meetups",
           "platform": "external",
@@ -370,12 +263,7 @@
           "url": "https://ethglobal.com/events/mumbai?utm_source=web3meetups",
           "platform": "external",
           "status": "verified-updated",
-          "published": [
-            {
-              "id": "premier-ethmumbai-2026",
-              "slug": "ethglobal1"
-            }
-          ],
+          "published": [],
           "existedBefore": true
         },
         {
@@ -385,19 +273,6 @@
           "status": "verified-updated",
           "published": [],
           "existedBefore": true
-        },
-        {
-          "entryId": "calev-SBuEoE3A2JMaB5s",
-          "url": "https://luma.com/v0fimew1",
-          "platform": "luma",
-          "status": "added",
-          "published": [
-            {
-              "id": "india-luma-v0fimew1",
-              "slug": "v0fimew1"
-            }
-          ],
-          "existedBefore": false
         },
         {
           "entryId": "calev-cViS5IhzwbsAePt",

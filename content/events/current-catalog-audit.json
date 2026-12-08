@@ -81,42 +81,6 @@
       }
     },
     {
-      "id": "india-luma-ib9j3xxe",
-      "oldSlug": "ib9j3xxe",
-      "slug": "sidequest-explore-mumbai",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 166,
-      "characters": 321,
-      "factChanges": {},
-      "source": {
-        "url": "https://luma.com/ib9j3xxe",
-        "fetchedAt": "2026-10-12T11:42:31.416Z",
-        "status": 200,
-        "sha256": "95483408cab08ca8452e9956e573898e39144c51b9dff628c63842226513ad2f"
-      }
-    },
-    {
-      "id": "premier-ethmumbai-2026",
-      "oldSlug": "ethglobal1",
-      "slug": "ethglobal-mumbai",
-      "candidate": true,
-      "outcome": "unavailable",
-      "descriptionChanged": false,
-      "previousCharacters": 262,
-      "characters": 262,
-      "latestAttempt": {
-        "status": 500,
-        "fetchedAt": "2026-10-12T11:43:07.398Z"
-      },
-      "source": {
-        "url": "https://ethglobal.com/events/mumbai",
-        "fetchedAt": "2026-10-12T11:43:07.398Z",
-        "status": 500
-      }
-    },
-    {
       "id": "premier-bitcoin-korea-2026",
       "oldSlug": "bitcoin-korea",
       "slug": "bitcoin-korea",
@@ -139,42 +103,6 @@
         "fetchedAt": "2026-10-12T11:25:24.465Z",
         "status": 200,
         "sha256": "bfe205e3813621306d731b1c2327778fd6f4fe5f7e8103d2226b6ef7108c0ff7"
-      }
-    },
-    {
-      "id": "premier-ibt-goa-2026",
-      "oldSlug": "ibt-goa",
-      "slug": "ibt-goa",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 2664,
-      "characters": 379,
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-10-12T11:25:24.530Z",
-        "status": 200,
-        "sha256": "93ac972b8925ea7b59a0ee13c1d7fc1d6a63bb192b125cc02d72f0b1841bd2c9"
-      },
-      "note": "City ticket URL returned tour-wide content; city-specific agenda and venue remain unverified."
-    },
-    {
-      "id": "india-luma-v0fimew1",
-      "oldSlug": "v0fimew1",
-      "slug": "crypto-afterhours-mumbai",
-      "candidate": true,
-      "outcome": "verified-expanded",
-      "descriptionChanged": true,
-      "previousCharacters": 132,
-      "characters": 269,
-      "factChanges": {
-        "location": "Location to be announced"
-      },
-      "source": {
-        "url": "https://luma.com/v0fimew1",
-        "fetchedAt": "2026-10-12T11:43:33.307Z",
-        "status": 200,
-        "sha256": "b5d9316babc69f1ebcea9e1de51e632aec0a3fae9dccda9f1c125987f6687b6b"
       }
     },
     {

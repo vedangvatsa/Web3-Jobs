@@ -183,48 +183,6 @@
     }
   },
   {
-    "id": "premier-ethmumbai-2026",
-    "slug": "ethglobalmumbai",
-    "name": "ETHGlobal Mumbai 2026",
-    "description": "ETHGlobal Mumbai is a hackathon at Jio World Convention Centre from November 5 to 7. Participants can start a new project, extend open-source software or build an open-source feature for an existing product.\n\nThe event includes technical mentorship and workshops.",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-07",
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Jio World Convention Centre, Mumbai, India",
-    "url": "https://ethglobal.com/events/mumbai",
-    "website": "https://ethglobal.com/events/mumbai",
-    "coverImage": "/events/ethglobal-mumbai.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "descriptionSource": {
-      "url": "https://ethglobal.com/events/mumbai",
-      "fetchedAt": "2026-10-11T18:39:08.597Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "ETHGlobal Mumbai 2026",
-      "sha256": "6fc962d994ace6b66abb5432e1f4c4a3470e942878346f175bad87dd465a4d60",
-      "evidence": [
-        {
-          "url": "https://ethglobal.com/events/mumbai",
-          "fetchedAt": "2026-10-11T18:39:08.597Z",
-          "sha256": "a45e0646ab65ca1ab59be9a39482f42e5988be7281b117a59b24597b22bbeb73",
-          "retrievedVia": "https://r.jina.ai/https://ethglobal.com/events/mumbai"
-        }
-      ]
-    },
-    "registrationUrl": "https://ethglobal.com/events/mumbai",
-    "timezone": "Asia/Kolkata",
-    "sideEventFor": [
-      "ibw",
-      "devcon"
-    ],
-    "attendanceMode": "offline",
-    "venueName": "Jio World Convention Centre",
-    "aliases": [
-      "ethglobal1"
-    ]
-  },
-  {
     "id": "premier-devconnect-2026",
     "slug": "devconnect",
     "name": "Devconnect 2026",
@@ -1276,33 +1234,6 @@
       "method": "official-section",
       "pageTitle": "India Blockchain & AI Tour 2026",
       "sha256": "cdbe0010ff12148fb181679c2fdf70f265ec218d03495cfa44a3ffcbf13fefbb"
-    }
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-ibt-tour-2026-4190c881.webp",
-    "id": "premier-ibt-goa-2026",
-    "slug": "ibt-goa",
-    "name": "India Blockchain & AI Tour 2026 — Goa",
-    "description": "## India Blockchain & AI Tour 202\n\nThe Heartbeat of India’s Web3 Revolution - Edition \n\nMM Hyderaba\n\nIBT Chenna\n\nIBT Bengalur\n\nIBT Mumba\n\nIBT Pun\n\nIBT Go\n\nIBT Delh\n\nIBT Jaipu\n\nIBT Luckno\n\n1\n\nIBT Chandigar\n\nWelcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just hosting events; we are building the definitive highway for the Indian ecosystem. Welcome to the distribution layer of the future. The road starts here\n\nWhy Attend IBT2\n\nArchitect Networking\n\nWith >65% decision-maker attendance, IBT is where global protocol founders meet India’s institutional capital\n\nMarket Penetration\n\nBridge the gap between global tech and India’s 500M+ digital natives across 10 strategic citie\n\nTalent Integration\n\nEngage with the world’s densest pool of Ethereum, Solana, and Polygon developers via curated talent showcases\n\nElite VIP Access\n\nFrom private HNI dinners to exclusive 'Whale Lounges,' experience the highest tier of Indian business hospitality\n\n1200\n\n65\n\n250\n\n100\n\n10\n\n50\n\nIBT26 Sponsors\n\nMeet the Sponsors making an impact for Web3 and AI around the globe\n\nPOWERED B\n\nGOL\n\nCO SPONSOR\n\nPARTNER\n\nCOMMUNIT\n\nMEDI\n\nPast Sponso\n\nOur IBT26 flagship event Metamorphosis Hyderabad\n\nMetamorphosis is the crown jewel of the India Blockchain Tour; a high-impact convergence of global protocols and Indias leading AI x Web3 innovators.\n\nOver two days in Hyderabad, we move beyond panels to outcomes. From curated investor roundtables to the Founder Demo Day, this is where the industrys next $100M is mapped out\n\nWho should attend\n\nFounders & CXOs\n\nConnect with global protocols and local venture capital to turn your MVP into a market leader\n\nInstitutional Investors\n\nAccess a high-density pool of vetted Web3 startups and the developers behind India’s most successful dApps\n\nGlobal Ecosystems\n\nDeploy your GTM strategy across 10 strategic nodes and integrate with the world’s largest Web3 workforce\n\nPolicy & Enterprise\n\nEngage with regulators and industry titans to lead the institutional adoption of blockchain in Bharat\n\nAs Seen On",
-    "startDate": "2026-11-07T10:00:00+05:30",
-    "endDate": "2026-11-07T17:00:00+05:30",
-    "city": "Goa",
-    "country": "India",
-    "location": "Goa, India",
-    "url": "https://indiablockchaintour.com/2026-nodes/goa",
-    "website": "https://indiablockchaintour.com/",
-    "registrationUrl": "https://indiablockchaintour.com/2026-nodes/goa/ticket",
-    "sideEventFor": [
-      "ibt"
-    ],
-    "descriptionSource": {
-      "url": "https://indiablockchaintour.com/",
-      "fetchedAt": "2026-09-20T00:20:52.308Z",
-      "method": "official-section",
-      "pageTitle": "India Blockchain & AI Tour 2026",
-      "sha256": "9040d8534d3122e1a9a795a93827a7d9ec4759204291c987fd897131d9ec8fb7"
     }
   },
   {

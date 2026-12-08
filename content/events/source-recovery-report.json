@@ -7,25 +7,6 @@
   "failures": [],
   "records": [
     {
-      "id": "premier-ethmumbai-2026",
-      "outcome": "recovered",
-      "sourceUrl": "https://ethglobal.com/events/mumbai",
-      "reason": "Recovered the organizer's complete event page and corrected the listing from 6–8 November to the published 5–7 November dates.",
-      "fetchedAt": "2026-09-20T08:54:26.824Z",
-      "characters": 1027,
-      "changes": [
-        "description",
-        "descriptionSource",
-        "registrationUrl",
-        "startDate",
-        "endDate",
-        "timezone",
-        "venueName",
-        "location",
-        "postalCode"
-      ]
-    },
-    {
       "id": "premier-unbanked",
       "outcome": "recovered",
       "sourceUrl": "https://theunbanked.finance/london",

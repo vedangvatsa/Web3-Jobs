@@ -2,17 +2,6 @@
   "applied": true,
   "records": [
     {
-      "id": "premier-ethmumbai-2026",
-      "words": 230,
-      "source": {
-        "url": "https://ethglobal.com/events/mumbai",
-        "fetchedAt": "2026-09-21T05:12:52.988Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "ETHGlobal Mumbai",
-        "sha256": "84611f3b7b78ec199437adb5464a317277b01216ca9a840f8c4f77d090425934"
-      }
-    },
-    {
       "id": "premier-unbanked",
       "words": 190,
       "source": {

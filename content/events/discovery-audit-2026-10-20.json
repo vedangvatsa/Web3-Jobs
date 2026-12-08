@@ -52,53 +52,12 @@
       "descriptionSha256": "ebba6efd59b519c3453bd3cc221fc34f6989904cc53acaac70afe76608954bf7"
     },
     {
-      "id": "india-luma-ib9j3xxe",
-      "slug": "sidequest-explore-mumbai",
-      "aliases": [
-        "ib9j3xxe"
-      ],
-      "startDate": "2026-11-03T23:00:00.000Z",
-      "endDate": "2026-11-07T03:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "28ec61f82e82ecd216ac6c2d8a1a37349b8326309927431c836aff8233ca402f"
-    },
-    {
-      "id": "premier-ethmumbai-2026",
-      "slug": "ethglobal-mumbai",
-      "aliases": [
-        "ethglobal1"
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-07",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "79d79b915e26dd63664332c4493bca6a3c3e53f01366ed7d18543ba5890b8884"
-    },
-    {
       "id": "premier-bitcoin-korea-2026",
       "slug": "bitcoin-korea",
       "aliases": [],
       "startDate": "2026-11-07T09:00:00+09:00",
       "endDate": "2026-11-08T18:00:00+09:00",
       "descriptionSha256": "e3b0e20335f3f067cc806cfe78f2432cc93ea7d2359eaa9b47dd4ea502ba4a14"
-    },
-    {
-      "id": "premier-ibt-goa-2026",
-      "slug": "ibt-goa",
-      "aliases": [],
-      "startDate": "2026-11-07T10:00:00+05:30",
-      "endDate": "2026-11-07T17:00:00+05:30",
-      "descriptionSha256": "64b4b6db3a21f7a775f18d7eddd8f500138bc3b7e84b10e6455caa34adb61550"
-    },
-    {
-      "id": "india-luma-v0fimew1",
-      "slug": "crypto-afterhours-mumbai",
-      "aliases": [
-        "v0fimew1"
-      ],
-      "startDate": "2026-11-07T14:30:00.000Z",
-      "endDate": "2026-11-07T18:30:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "descriptionSha256": "2d38c13378a1dc776bcf04da2107a6bdb3a1ea76526671ac282a8df8383127c1"
     },
     {
       "id": "w3v-codecup-ai-x-solana-builder-arena-26-11-08",
@@ -1953,42 +1912,6 @@
       }
     },
     {
-      "id": "mu-316925041",
-      "name": "Crypto Coffee Hangout",
-      "startDate": "2026-11-07T12:00:00Z",
-      "endDate": "2026-11-07T14:00:00Z",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/mcr_crypto/events/316925041/",
-      "lane": "europe",
-      "reason": "No matching ID, URL or name/date; distinct group and November date from Bitcoin Manchester Monthly.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/mcr_crypto/events/316925041/",
-          "fetchedAt": "2026-10-20T08:08:08.389Z",
-          "excerpt": "startDate: 2026-11-07T12:00:00Z; endDate: 2026-11-07T14:00:00Z. The Gallery Café, 81 Princess Street. This is an event for everyone, no matter the familiarity or expertise. Just join us for a coffee and a chat.",
-          "representation": "Public HTML and Event JSON-LD excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:38.241Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/1/e/4/d/600_500827757.jpeg",
-        "fetchedAt": "2026-10-20T09:49:43.312Z",
-        "status": 200,
-        "local": "/events/mu-316925041-b3907f85.webp",
-        "sourceSha256": "402f5dee1a9f39ec71cf0df4d346d3f0072c54bddf49f2b9b2928476eac8665e",
-        "sha256": "c3850ddefece022a25f3e982587837e66db4e124bbc1ac23762fab901d3505ef",
-        "originalWidth": 600,
-        "originalHeight": 337,
-        "width": 600,
-        "height": 337,
-        "bytes": 31600
-      }
-    },
-    {
       "id": "curated-bitfest-2026-11-19",
       "name": "Bitfest 2026",
       "startDate": "2026-11-19",
@@ -2068,158 +1991,6 @@
       "primaryCheck": {
         "fetchedAt": "2026-10-20T09:30:43.815Z",
         "status": 200
-      }
-    },
-    {
-      "id": "discovery-evt-Nr9CNLkcyZkdgCa",
-      "name": "Bitcoin Indonesia Community Meetup Tangerang 07 November 2026",
-      "startDate": "2026-11-07T10:00:00+07:00",
-      "endDate": "2026-11-07T12:00:00+07:00",
-      "timezone": "Asia/Jakarta",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-Nr9CNLkcyZkdgCa",
-      "url": "https://luma.com/1s6rr12e",
-      "lane": "asia-africa",
-      "reason": "No inventory match. Public physical community discussion; organizer supplies a separate attendance-confirmation form. No promises of investment returns carried into the description.",
-      "evidence": [
-        {
-          "url": "https://luma.com/1s6rr12e",
-          "fetchedAt": "2026-10-20T08:06:39.269Z",
-          "excerpt": "Bitcoin Indonesia Community Meetup Tangerang 07 November 2026. start_at=2026-11-07T03:00:00.000Z; end_at=2026-11-07T05:00:00.000Z; timezone=Asia/Jakarta; visibility=public. Konfirmasi kehadiranmu sekarang (wajib diisi). Cara Mengamankan Laba Bisnis Kita Buat Masa Depan. Mengelola laba bisnis untuk jangka panjang dan mengenal Bitcoin sebagai salah satu pilihan untuk menyimpan nilai. Public venue: Kuilo Coffee and Kitchen, Jl. Masjid Ciater No.16 A, Ciater, Serpong, Tangerang Selatan, Banten 15310.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:57.774Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/hg/467fd36e-7509-40b3-9608-a6bd127491fa.jpg",
-        "fetchedAt": "2026-10-20T09:49:57.121Z",
-        "status": 200,
-        "local": "/events/discovery-evt-nr9cnlkcyzkdgca-85117b64.webp",
-        "sourceSha256": "e4fe0c4b68c636028290f10bdb314c0d74348924053946311dbb21c4bf013213",
-        "sha256": "c324c00b66d34b5bdec8d23f1301e25a2bf1c96f6c839fd49267ef9eaadef616",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 114642
-      }
-    },
-    {
-      "id": "discovery-evt-iuADCcH9Q16yvM0",
-      "name": "Bitcoin Indonesia Community Meetup Bekasi 07 November 2026",
-      "startDate": "2026-11-07T13:00:00+07:00",
-      "endDate": "2026-11-07T15:00:00+07:00",
-      "timezone": "Asia/Jakarta",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-iuADCcH9Q16yvM0",
-      "url": "https://luma.com/ovna9s86",
-      "lane": "asia-africa",
-      "reason": "No identity match for 7 November. Existing Bekasi 27 September source record is a different occurrence; same community/city alone does not make this a duplicate.",
-      "evidence": [
-        {
-          "url": "https://luma.com/ovna9s86",
-          "fetchedAt": "2026-10-20T08:06:39.850Z",
-          "excerpt": "Bitcoin Indonesia Community Meetup Bekasi 07 November 2026. start_at=2026-11-07T06:00:00.000Z; end_at=2026-11-07T08:00:00.000Z; timezone=Asia/Jakarta; visibility=public. Zimbabwe dan Hiperinflasi: Mengapa Bitcoin Disebut Hard Money? Membahas kisah Zimbabwe dan mengenal konsep hard money. Gratis (beli makan/minum sendiri). Public venue: Kopi Nako Summarecon Bekasi, Jl. Boulevard BCBD Blok KB/008/10E Kav. D&E, Marga Mulya, Bekasi Utara, Jawa Barat 17143.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:57.963Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/4z/863e5aec-2bbc-464a-81f0-4b5888c9bdab.jpg",
-        "fetchedAt": "2026-10-20T09:49:57.592Z",
-        "status": 200,
-        "local": "/events/discovery-evt-iuadcch9q16yvm0-ecd579a9.webp",
-        "sourceSha256": "be95b562cfd4efcdc9d4cb8751673ea2ed5d90eecb5730ec4f50b1838664c81a",
-        "sha256": "4f6c8214def9cf7fd92d8bce26fc8578d09e63fea42fcf882b12d15b86b0629a",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 83506
-      }
-    },
-    {
-      "id": "discovery-evt-A7RyC6d7MsaBgEm",
-      "name": "Bitcoin Indonesia Community Meetup Bogor 07 November 2026",
-      "startDate": "2026-11-07T13:00:00+07:00",
-      "endDate": "2026-11-07T15:00:00+07:00",
-      "timezone": "Asia/Jakarta",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-A7RyC6d7MsaBgEm",
-      "url": "https://luma.com/q8584lzq",
-      "lane": "asia-africa",
-      "reason": "No identity match for this occurrence. Existing Bogor 3 October record has a different date and source ID. Used the event's public cafe location, not the separate study-space mentioned in the description.",
-      "evidence": [
-        {
-          "url": "https://luma.com/q8584lzq",
-          "fetchedAt": "2026-10-20T08:06:40.487Z",
-          "excerpt": "Bitcoin Indonesia Community Meetup Bogor 07 November 2026. start_at=2026-11-07T06:00:00.000Z; end_at=2026-11-07T08:00:00.000Z; timezone=Asia/Jakarta; visibility=public. Diskusi CEX dan DEX: Transaksi Mudah, Kendali di Tangan Siapa? Cara kerjanya, kelebihan dan kekurangannya, sampai risiko. Public venue: Background Coffee n munch, RT.03/RW.15, Kedung Waringin, Tanah Sareal, Kota Bogor, Jawa Barat 16164.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:58.574Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/uf/e675658e-5857-4ae6-8a4e-9663e817defd.jpg",
-        "fetchedAt": "2026-10-20T09:49:58.448Z",
-        "status": 200,
-        "local": "/events/discovery-evt-a7ryc6d7msabgem-b3b4db3c.webp",
-        "sourceSha256": "1077529997a00bde95dc3a13d2b68f75d5fe339778bf89abbdf3550029ca36be",
-        "sha256": "3200a8d1862de614c12ad4ec539aca5b5af9057109bd938bd249d142e2c60c30",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 96488
-      }
-    },
-    {
-      "id": "discovery-evt-L7t2B9ipCCZ8g6Z",
-      "name": "Bitcoin Indonesia Community Meetup Makassar 07 November 2026",
-      "startDate": "2026-11-07T15:00:00+08:00",
-      "endDate": "2026-11-07T20:00:00+08:00",
-      "timezone": "Asia/Makassar",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-L7t2B9ipCCZ8g6Z",
-      "url": "https://luma.com/kp77kvd3",
-      "lane": "asia-africa",
-      "reason": "No inventory match. Dated physical community discussion includes risks; promotional claims and price expectations removed from the description.",
-      "evidence": [
-        {
-          "url": "https://luma.com/kp77kvd3",
-          "fetchedAt": "2026-10-20T08:06:41.131Z",
-          "excerpt": "Bitcoin Indonesia Community Meetup Makassar 07 November 2026. start_at=2026-11-07T07:00:00.000Z; end_at=2026-11-07T12:00:00.000Z; timezone=Asia/Makassar; visibility=public. Kenapa Orang Memilih Menyimpan Bitcoin? Jumlahnya yang terbatas, aturan penerbitannya; risiko yang perlu dipertimbangkan. Public venue: Umbra Coffee & Roastery, Jl. Tupai No.4, Mamajang Luar, Kota Makassar, Sulawesi Selatan 90132.",
-          "representation": "Primary-page HTML: embedded event fields, public description_mirror and explicitly public address; selected excerpts"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:58.975Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/event-covers/zw/be9edfa4-1ee6-4eef-8197-4f6a260e26cb.jpg",
-        "fetchedAt": "2026-10-20T09:49:58.757Z",
-        "status": 200,
-        "local": "/events/discovery-evt-l7t2b9ipccz8g6z-9800fa9e.webp",
-        "sourceSha256": "692e912643962146210f7301496e1c57a2810218bf4abc1fd93633cdf4617bbe",
-        "sha256": "23c8b3fff9bc0a0a998457ba9bac985f2d8a799018f6fb045d9469aaec6a52ee",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 90308
       }
     },
     {
@@ -3204,21 +2975,6 @@
       ]
     },
     {
-      "url": "https://luma.com/3xweds1f",
-      "id": "luma-evt-CsOMOHKU1XlKEFj",
-      "reason": "Exact existing accommodation-coordination hold, also present as an unpublished cache source. No evidence that it has become a scheduled Web3 program; not relabeled as a new event.",
-      "lane": "india",
-      "evidence": [
-        {
-          "url": "https://luma.com/devcon8",
-          "fetchedAt": "2026-10-20T08:51:25.895Z",
-          "excerpt": "Codecrax Stay | Affordable Accommodation for Devcon 8 & IBW Mumbai, evt-CsOMOHKU1XlKEFj. Same identity as the inventory's not-an-event hold.",
-          "sha256": "467065363fa7179988e10f578996b67f26fde6fa966c37dbf33459be2f0c5896",
-          "representation": "Official calendar HTML, public upcoming data"
-        }
-      ]
-    },
-    {
       "url": "https://london2026.stablesummit.xyz/",
       "reason": "No matching London identity in the complete index. Capital Summit and Stable Summit use one combined ticketing event, not two independent registrations. Organizer homepages publicly announce November 13, but the primary Blocklive record serializes hidden:true and explorePage:false. Hold pending clarification of public/unlisted status under the requested privacy gate. Do not reuse Cannes/NYC archive programme, default calendar hours or protected ticket variants.",
       "lane": "breakpoint",
@@ -3391,12 +3147,6 @@
       "id": "premier-bitcoinhistorico",
       "reason": "Already active as premier-bitcoinhistorico. Organizer confirms the current November 11–12 dates; no second conference identity needed.",
       "lane": "americas"
-    },
-    {
-      "url": "https://ethglobal.com/events/mumbai",
-      "id": "premier-ethmumbai-2026",
-      "reason": "Active main hackathon identity exists. Official index currently says November 5-7; direct event page returned 500. No new identity or speculative clock times proposed.",
-      "lane": "india"
     },
     {
       "url": "https://luma.com/breakpoint2026",
@@ -3878,12 +3628,6 @@
       "url": "https://conference.bluechip.org/",
       "result": "verified",
       "note": "Bluechip26 header and two-day agenda confirm November 10-11, 2026. An old 2025 banner remains; current edition and agenda used.",
-      "lane": "global"
-    },
-    {
-      "url": "https://blockchainsummit.la/colombia2026/",
-      "result": "duplicate",
-      "note": "November 4-6, Bogotá, Universidad Externado. Already active despite another unpublished cache record.",
       "lane": "global"
     },
     {
@@ -4955,12 +4699,6 @@
       "lane": "europe"
     },
     {
-      "url": "https://www.meetup.com/mcr_crypto/events/316925041/",
-      "result": "verified-new",
-      "note": "November 7 Crypto Coffee Hangout at The Gallery Café; all experience levels welcome.",
-      "lane": "europe"
-    },
-    {
       "url": "https://bitfest.uk/",
       "result": "verified-new",
       "note": "Organizer text and JSON-LD confirm November 19-22 in Manchester, including Bitcoin/Nostr hackathon November 20-21. Festival recorded once.",
@@ -5267,30 +5005,6 @@
       "lane": "asia-africa"
     },
     {
-      "url": "https://luma.com/1s6rr12e",
-      "result": "verified-new",
-      "note": "7 November Tangerang community discussion; organizer also requires attendance confirmation through its linked form.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/ovna9s86",
-      "result": "verified-new",
-      "note": "7 November Bekasi discussion of Zimbabwe hyperinflation and Bitcoin supply rules; distinct from September source record.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/q8584lzq",
-      "result": "verified-new",
-      "note": "7 November Bogor CEX/DEX discussion; distinct from 3 October source record.",
-      "lane": "asia-africa"
-    },
-    {
-      "url": "https://luma.com/kp77kvd3",
-      "result": "verified-new",
-      "note": "7 November Makassar community discussion, including Bitcoin holding risks.",
-      "lane": "asia-africa"
-    },
-    {
       "url": "https://luma.com/cwcni6mx",
       "result": "verified-new",
       "note": "8 November Yogyakarta self-custody meetup. Address comes from explicit public organizer prose, not a map.",
@@ -5384,12 +5098,6 @@
       "url": "https://ethglobal.com/events",
       "result": "checked",
       "note": "India leads: Vadodara coworking, New Delhi happy hour, Mumbai hackathon and Pragma Mumbai. The website index says Vadodara October 21; the current registration page and ETHGlobal Luma calendar agree on October 22. Mumbai index says November 5-7 and Pragma November 6. Non-India events excluded.",
-      "lane": "india"
-    },
-    {
-      "url": "https://ethglobal.com/events/mumbai",
-      "result": "unavailable",
-      "note": "HTTP 500. Identity already published; no new record or inferred schedule.",
       "lane": "india"
     },
     {

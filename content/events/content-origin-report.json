@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "india-luma-ib9j3xxe",
-      "slug": "ib9j3xxe",
-      "name": "Sidequest: Explore Mumbai",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/ib9j3xxe",
-        "fetchedAt": "2026-10-11T18:38:42.222Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "premier-ethmumbai-2026",
-      "slug": "ethglobal1",
-      "name": "ETHGlobal Mumbai 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://ethglobal.com/events/mumbai",
-        "fetchedAt": "2026-10-11T18:39:08.597Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "premier-bitcoin-korea-2026",
       "slug": "bitcoin-korea",
       "name": "Bitcoin Korea Conference 2026",
@@ -96,42 +70,6 @@
         "About the event",
         "Program",
         "Venue"
-      ]
-    },
-    {
-      "id": "premier-ibt-goa-2026",
-      "slug": "ibt-goa",
-      "name": "India Blockchain & AI Tour 2026 - Goa",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z"
-      },
-      "sections": [
-        "Welcome to India Blockchain & AI Tour 2026",
-        "Architect Networking",
-        "Market Penetration",
-        "Talent Integration",
-        "Elite VIP Access",
-        "IBT26 Sponsors",
-        "Our IBT26 flagship event Metamorphosis Hyderabad",
-        "Founders & CXOs",
-        "Institutional Investors",
-        "Global Ecosystems",
-        "Policy & Enterprise"
-      ]
-    },
-    {
-      "id": "india-luma-v0fimew1",
-      "slug": "v0fimew1",
-      "name": "Mumbai Edition: Crypto Afterhours",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/v0fimew1",
-        "fetchedAt": "2026-10-11T18:39:04.042Z"
-      },
-      "sections": [
-        "About the event"
       ]
     },
     {

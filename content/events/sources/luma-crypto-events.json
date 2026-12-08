@@ -17099,6 +17099,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-oqqCcZuji87ECmH",
+    "slug": "whitepaper3",
+    "name": "{Whitepaper} Quantum Threats to Cryptography - Hardware Reality vs. Classical Catch-up",
+    "description": "{Whitepaper} Quantum Threats to Cryptography - Hardware Reality vs. Classical Catch-up. Web3 community event in Singapore.",
+    "startDate": "2026-12-09T10:00:00.000Z",
+    "endDate": "2026-12-09T12:00:00.000Z",
+    "city": "Singapore",
+    "country": "Singapore",
+    "location": "Singapore, Singapore",
+    "url": "https://luma.com/wprc-sg-261209-quantum-threats-to-cryptography-har",
+    "registrationUrl": "https://luma.com/wprc-sg-261209-quantum-threats-to-cryptography-har",
+    "coverImage": "/events/luma-crypto-oqqcczuji87ecmh-d7bb0970.webp",
+    "source": "luma-crypto"
+  },
+  {
     "name": "HSC Private Dinner",
     "startDate": "2026-12-09T14:00:00.000Z",
     "endDate": "2026-12-09T20:00:00.000Z",
@@ -18120,6 +18135,21 @@
     "source": "luma-crypto"
   },
   {
+    "id": "luma-crypto-vNIJZpKALYkvzA7",
+    "slug": "codex-commsmu",
+    "name": "Codex Community Meetup - Singapore",
+    "description": "Codex Community Meetup - Singapore. Web3 community event in Singapore.",
+    "startDate": "2026-12-11T11:00:00.000Z",
+    "endDate": "2026-12-11T14:00:00.000Z",
+    "city": "Singapore",
+    "country": "Singapore",
+    "location": "Singapore, Singapore",
+    "url": "https://luma.com/smu-x-codexsg",
+    "registrationUrl": "https://luma.com/smu-x-codexsg",
+    "coverImage": "/events/luma-crypto-vnijzpkalykvza7-3b09e641.webp",
+    "source": "luma-crypto"
+  },
+  {
     "id": "luma-crypto-JIrLEAmvAmEeGo8",
     "slug": "robot-hack",
     "name": "Robot Hackathon: Sim Jam",
@@ -18225,6 +18255,19 @@
     "url": "https://luma.com/woinor1c",
     "registrationUrl": "https://luma.com/woinor1c",
     "coverImage": "/events/luma-crypto-x6rpjwcu1lt00bs-c9998a1a.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-zMPu1FHsfF5BGvw",
+    "slug": "chainlink-",
+    "name": "Chainlink Community Pulse (English) – November Edition",
+    "description": "Chainlink Community Pulse (English) – November Edition. Web3 community event in TBA.",
+    "startDate": "2026-12-11T20:00:00.000Z",
+    "endDate": "2026-12-11T21:00:00.000Z",
+    "location": "TBA",
+    "url": "https://luma.com/ru1cuyow",
+    "registrationUrl": "https://luma.com/ru1cuyow",
+    "coverImage": "/events/luma-crypto-zmpu1fhsff5bgvw-4d08426a.webp",
     "source": "luma-crypto"
   },
   {
@@ -18883,6 +18926,21 @@
     "url": "https://luma.com/dfwf",
     "registrationUrl": "https://luma.com/dfwf",
     "coverImage": "/events/luma-crypto-jhi4nfa7b62k2kr-3d7a4ab7.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-fAafeEbyjYYJ6JI",
+    "slug": "sleigh-bac",
+    "name": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon",
+    "description": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon. Web3 community event in San Francisco, United States.",
+    "startDate": "2026-12-13T18:00:00.000Z",
+    "endDate": "2026-12-14T04:00:00.000Z",
+    "city": "San Francisco",
+    "country": "United States",
+    "location": "San Francisco, United States",
+    "url": "https://luma.com/sleigh",
+    "registrationUrl": "https://luma.com/sleigh",
+    "coverImage": "/events/luma-crypto-faafeebyjyyj6ji-a12ad458.webp",
     "source": "luma-crypto"
   },
   {
@@ -20038,6 +20096,21 @@
     "url": "https://luma.com/6ujwcwhe",
     "registrationUrl": "https://luma.com/6ujwcwhe",
     "coverImage": "/events/luma-crypto-k5fdzkse3jdrkey-46c29995.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-PcPoVNZmCjAFNNk",
+    "slug": "cryptomond4ly",
+    "name": "CryptoMondays NYC - The Quantum Threats & Solutions",
+    "description": "CryptoMondays NYC - The Quantum Threats & Solutions. Web3 community event in New York, United States.",
+    "startDate": "2026-12-28T22:30:00.000Z",
+    "endDate": "2026-12-29T01:30:00.000Z",
+    "city": "New York",
+    "country": "United States",
+    "location": "Pubkey, 85 W Washington Pl, New York, NY 10011, USA",
+    "url": "https://luma.com/4lyu4y38",
+    "registrationUrl": "https://luma.com/4lyu4y38",
+    "coverImage": "/events/luma-crypto-pcpovnzmcjafnnk-4caa18aa.webp",
     "source": "luma-crypto"
   },
   {

@@ -142,84 +142,6 @@
       "method": "luma-page"
     }
   },
-  "india-luma-ib9j3xxe": {
-    "name": "Sidequest: Explore Mumbai",
-    "startDate": "2026-11-03T23:00:00.000Z",
-    "endDate": "2026-11-07T03:00:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/ib9j3xxe",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Mumbai",
-    "country": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "venueName": "Mumbai",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "addressCountry": "IN",
-    "coordinates": {
-      "latitude": 18.9582347,
-      "longitude": 72.8319514
-    },
-    "hosts": [
-      "Interspace Studio"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Sidequest Mumbai",
-      "url": "https://sidequest.interspace.zone/"
-    },
-    "price": "Free",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/ib9j3xxe",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/ib9j3xxe",
-      "eventId": "evt-3RfkcjQcfrtCQtQ",
-      "fetchedAt": "2026-10-12T11:42:31.416Z",
-      "method": "luma-page"
-    }
-  },
-  "india-luma-v0fimew1": {
-    "name": "Mumbai Edition: Crypto Afterhours",
-    "startDate": "2026-11-07T14:30:00.000Z",
-    "endDate": "2026-11-07T18:30:00.000Z",
-    "timezone": "Asia/Kolkata",
-    "registrationUrl": "https://luma.com/v0fimew1",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true,
-    "location": "Location to be announced",
-    "hosts": [
-      "Gurnaman",
-      "Mandala Network"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/v0fimew1",
-        "price": 0,
-        "availability": "SoldOut"
-      }
-    ],
-    "registrationAvailability": "waitlist",
-    "sourceVerification": {
-      "url": "https://luma.com/v0fimew1",
-      "eventId": "evt-HkztBg5xy9mG8Ih",
-      "fetchedAt": "2026-10-12T11:43:33.307Z",
-      "method": "luma-page"
-    }
-  },
   "w3v-codecup-ai-x-solana-builder-arena-26-11-08": {
     "name": "CodeCup: AI x Solana Builder Arena — Breakpoint 2026",
     "startDate": "2026-11-08T10:00:00.000Z",
@@ -1425,8 +1347,5 @@
       "checkedAt": "2026-10-12T11:25:32.832Z",
       "reason": "Primary page body checked against catalog-fact-revisions.json."
     }
-  },
-  "premier-ethmumbai-2026": {
-    "approvalRequired": true
   }
 }

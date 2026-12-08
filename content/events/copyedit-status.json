@@ -49,11 +49,6 @@
     "method": "human-editorial-polish-conservative",
     "words": 233
   },
-  "premier-ethmumbai-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 720
-  },
   "premier-devconnect-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -203,11 +198,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
     "words": 107
-  },
-  "premier-ibt-goa-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 57
   },
   "premier-ibt-delhi-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -489,35 +479,10 @@
     "method": "human-editorial-polish-conservative",
     "words": 163
   },
-  "mu-316925041": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 22
-  },
   "curated-bitfest-2026-11-19": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
     "words": 2916
-  },
-  "discovery-evt-Nr9CNLkcyZkdgCa": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 53
-  },
-  "discovery-evt-iuADCcH9Q16yvM0": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 43
-  },
-  "discovery-evt-A7RyC6d7MsaBgEm": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 42
-  },
-  "discovery-evt-L7t2B9ipCCZ8g6Z": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 47
   },
   "discovery-evt-D20BjeUukzo2qyO": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -574,11 +539,6 @@
     "method": "human-editorial-polish-v2",
     "words": 91
   },
-  "india-luma-ib9j3xxe": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 186
-  },
   "india-luma-li3sv90r": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
@@ -589,40 +549,10 @@
     "method": "human-editorial-polish-conservative",
     "words": 197
   },
-  "india-luma-v0fimew1": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 175
-  },
   "india-luma-0ej7kbb0": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
     "words": 214
-  },
-  "ibw-luma-evt-fi1E5JHRmTD6D6r": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 301
-  },
-  "ibw-luma-evt-7bLYYfCCvXDasQt": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 182
-  },
-  "ibw-luma-evt-T1kmYGfXl5QxzLA": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 214
-  },
-  "ibw-luma-evt-QkWwyZht8EIQiUy": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 302
-  },
-  "ibw-mgxg6ko8": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 433
   },
   "luma-crypto-8dntupEO60aiWT5": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -2879,11 +2809,6 @@
     "method": "human-editorial-polish-v2",
     "words": 17
   },
-  "w3v-blockchain-summit-latam-colombia-26-11-04": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 15
-  },
   "w3v-bitcoin-korea-conference-coex-26-11-07": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3349,11 +3274,6 @@
     "method": "human-editorial-polish-v2",
     "words": 150
   },
-  "w3v-mumbai-edition-crypto-afterhours-26-11-07": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 175
-  },
   "w3v-ethwali-26-11-08": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3368,11 +3288,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 28
-  },
-  "luma-evt-CsOMOHKU1XlKEFj": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 1871
   },
   "w3v-near-hackathon": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -3479,11 +3394,6 @@
     "method": "human-editorial-polish-v2",
     "words": 31
   },
-  "mu-317076171": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 37
-  },
   "mu-317040834": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3589,16 +3499,6 @@
     "method": "human-editorial-polish-v2",
     "words": 31
   },
-  "w3v-monad-india-community-meetup-devcon-mumbai-26-11-07": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 22
-  },
-  "w3v-crypto-hours-penthouse-26-11-07": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 19
-  },
   "mu-317134635": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3698,16 +3598,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 32
-  },
-  "w3v-one-last-gm-mumbai-ethereum-farewell-26-11-07": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 20
-  },
-  "w3v-don-t-ghost-devcon-farewell-waterfront-26-11-07": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 22
   },
   "mu-317207775": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
