@@ -240653,7 +240653,8 @@
       },
       "account": "channel:web3",
       "attemptId": "f739eada-13a1-4136-82be-7a6a67c708f6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb6a902740d8994cd1933a75639fd00547863da9a"
     }
   ]
 }
