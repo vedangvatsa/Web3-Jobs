@@ -2111,7 +2111,7 @@
     "sentAt": "2026-12-08T14:53:39.936Z"
   },
   "58b37301-33d1-4de8-9042-71f3090a57c5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T22:34:32.443Z",
     "stories": [
       {
@@ -2139,6 +2139,8 @@
         "originalTitle": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho"
       }
     ],
-    "slotKey": "2026-12-08:evening"
+    "slotKey": "2026-12-08:evening",
+    "messageId": 156695,
+    "sentAt": "2026-12-08T22:34:40.889Z"
   }
 }

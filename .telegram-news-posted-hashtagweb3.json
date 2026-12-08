@@ -190,6 +190,9 @@
   "https://hashtagweb3.com/nsaclearance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftcframework?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/phpctf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -571,6 +574,12 @@
   "CFTC approves rule restricting certain prediction market contracts",
   "CFTC finalizes public-interest test for prediction market contracts",
   "SEC sues eight Colorado firms over $37 million crypto scam",
+  "White House Reviews SEC Draft Crypto Broker Rule",
+  "White House Starts Review of SEC Crypto Broker-Dealer Rule Draft",
+  "Researcher Claims Bitcoin Prize by Exploiting PHP Flaw",
+  "Researcher claims Steal My Bitcoin prize by exploiting patched PHP flaw",
+  "Bitcoin quantum security upgrade may take until mid-2027",
+  "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -761,5 +770,8 @@
   "fp:accept|allow|call|collateral|december21|enabl|exchang|futur|ice|intercontinental",
   "fp:agency|break|clearanc|cod|consider|cryptography|find|major|nsa|paus",
   "fp:activity|approv|bar|certain|cftc|contract|event|finaliz|interest|measur",
-  "fp:37m|advisory|alleg|august2024|caus|charg|colorado|eight|entity|fak"
+  "fp:37m|advisory|alleg|august2024|caus|charg|colorado|eight|entity|fak",
+  "fp:asset|broker|capital|custody|dealer|draft|hous|proposal|recordkeep|review",
+  "fp:020|claim|demonstrat|exploit|exploitabl|flaw|oct25|patch|php|priz",
+  "fp:agre|but|challeng|coin|dormant|fix|may|mid2027|migrat|mizuho"
 ]
