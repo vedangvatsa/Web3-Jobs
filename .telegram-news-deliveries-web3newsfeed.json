@@ -1839,5 +1839,36 @@
     "slotKey": "2026-12-07:evening",
     "messageId": 65882,
     "sentAt": "2026-12-07T20:39:46.405Z"
+  },
+  "63b8bfe8-3b39-47e4-92cf-4682dc0708b8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T04:14:48.900Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "NSA considers security clearances for AI cryptography researchers",
+        "summary": "Google, OpenAI, and Anthropic stopped cryptography projects while the agency reviews potential AI code-breaking discoveries.",
+        "link": "https://hashtagweb3.com/nsaclearance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA weighs security clearances for AI cryptography researchers"
+      },
+      {
+        "index": -1,
+        "headline": "1,350 bitcoin from 2009 mining rewards moved to new addresses",
+        "summary": "Holders transferred funds from 27 dormant wallets, though Arkham reports Satoshi Nakamoto was not involved in one specific transaction.",
+        "link": "https://hashtagweb3.com/satoshisweep?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Owners move 1,350 BTC from 2009 mining rewards into new addresses"
+      },
+      {
+        "index": -1,
+        "headline": "Polygon Open Money Stack launches on Base for payouts",
+        "summary": "This tool allows companies to process international payments in USDC or local currency using a single integration.",
+        "link": "https://hashtagweb3.com/omsbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Polygon Open Money Stack goes live on Base for USDC payouts"
+      }
+    ],
+    "slotKey": "2026-12-08:morning"
   }
 }
