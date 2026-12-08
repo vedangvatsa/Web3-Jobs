@@ -260873,11 +260873,33 @@
         "The Defiant"
       ],
       "id": "e37b2b48dc4149a3beb0",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-10T11:03:45.000Z",
-      "lastSeenAt": "2026-12-08T00:50:41.324Z"
+      "lastSeenAt": "2026-12-08T00:50:41.324Z",
+      "reason": "source-blocked",
+      "note": "Read the Decrypt report in full (805 BTC sold for about £27.5m to repay the Coinbase facility, 2,100 BTC left). The Block and The Defiant both returned HTTP 403, so only one independent site is readable so far.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-08T01:05:46.233Z",
+      "retrySearches": [
+        "Find a second readable independent report on The Smarter Web Company's sale of 805 BTC to repay its Coinbase credit facility, or the company's own RNS announcement with the figures"
+      ],
+      "lastReviewedDay": "2026-12-08",
+      "nextReviewDate": "2026-12-09"
     },
     "450b73a8dd9d352a80e8": {
       "source": "Cointelegraph",
@@ -513542,6 +513564,29 @@
           ],
           "reviewedAt": "2026-12-08T01:04:49.695Z",
           "articleSlug": "nsaclearance"
+        },
+        "e37b2b48dc4149a3beb0": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Decrypt report in full (805 BTC sold for about £27.5m to repay the Coinbase facility, 2,100 BTC left). The Block and The Defiant both returned HTTP 403, so only one independent site is readable so far.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-08T01:05:46.233Z",
+          "retrySearches": [
+            "Find a second readable independent report on The Smarter Web Company's sale of 805 BTC to repay its Coinbase credit facility, or the company's own RNS announcement with the figures"
+          ]
         }
       },
       "baselineSlugs": [
