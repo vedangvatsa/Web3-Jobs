@@ -1907,10 +1907,12 @@
         "articleSlugs": [
           "nsaclearance"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-08T01:07:46.118Z",
         "buildId": "daily-20261208-47955453133-1",
-        "rolloutId": "daily-20261208-47955453133-1"
+        "rolloutId": "daily-20261208-47955453133-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-08T01:38:58.351Z"
       }
     ]
   }
