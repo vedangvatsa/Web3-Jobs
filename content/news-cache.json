@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-08T04:13:30.192Z",
+  "generatedAt": "2026-12-08T06:32:07.496Z",
   "items": [
+    {
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 05:57:10 +0000",
+      "creator": "Adrian Zmudzinski",
+      "contentSnippet": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quant...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+      "pubDate": "Tue, 08 Dec 2026 05:40:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's q...",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "pubDate": "Tue, 08 Dec 2026 05:21:11 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+      "pubDate": "Tue, 08 Dec 2026 05:11:37 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 04:57:35 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be ...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
       "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
@@ -16,14 +56,6 @@
       "creator": "Felix Ng",
       "contentSnippet": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure s...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "pubDate": "Tue, 08 Dec 2026 01:27:08 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or...",
-      "source": "Coindesk"
     },
     {
       "title": "Strategy Buys $24,100,000 in Bitcoin Amid Massive Price Drop",
@@ -98,14 +130,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 19:56:18 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
       "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
       "pubDate": "Mon, 07 Dec 2026 19:33:43 +0000",
@@ -176,6 +200,14 @@
       "creator": "Blockchain.News",
       "contentSnippet": "The SEC has charged Viacheslav Slabenko for his role in a $40 million fraudulent scheme involving fake certificates of deposit targeting elderly inves...",
       "source": "Blockchain.News"
+    },
+    {
+      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+      "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+      "pubDate": "Mon, 07 Dec 2026 17:46:04 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open deve...",
+      "source": "Decrypt"
     },
     {
       "title": "SEC Charges Uncle Nearest Whiskey Founders with $136M Investor Fraud",
@@ -279,14 +311,6 @@
       "pubDate": "Mon, 07 Dec 2026 13:29:45 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybac...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 13:08:46 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
       "source": "Cointelegraph"
     },
     {
@@ -458,12 +482,12 @@
       "source": "The Block"
     },
     {
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto ",
-      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000",
-      "creator": "Nikhilesh De",
-      "contentSnippet": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How sh...",
-      "source": "Coindesk"
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "pubDate": "Sun, 06 Dec 2026 16:01:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade...",
+      "source": "Decrypt"
     },
     {
       "title": "France’s DeFi liability proposal could leave platforms paying",
@@ -498,20 +522,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sat, 05 Dec 2026 07:46:00 +0000",
-      "creator": "Michael Millard",
-      "contentSnippet": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin cal...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000",
-      "creator": "Adrian Zmudzinski",
-      "contentSnippet": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "source": "Cointelegraph"
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+      "source": "Decrypt"
     },
     {
       "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
@@ -592,14 +608,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential...",
       "source": "Decrypt"
-    },
-    {
-      "title": "NSA Pushes Urgent Post-Quantum Crypto Upgrade After AI Discoveries",
-      "link": "https://dailyhodl.com/2026/12/03/nsa-pushes-urgent-post-quantum-crypto-upgrade-after-ai-discoveries/",
-      "pubDate": "Thu, 03 Dec 2026 09:10:33 +0000",
-      "creator": "Agent",
-      "contentSnippet": "U.S. security officials are urging immediate acceleration of the shift to post-quantum cryptography for National Security Systems following disclosure...",
-      "source": "Daily Hodl"
     },
     {
       "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
