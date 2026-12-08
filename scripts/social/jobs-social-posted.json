@@ -243202,6 +243202,41 @@
       "attemptId": "4cc06554-ef7e-4692-8302-c63100ce221d",
       "verification": "verified",
       "postId": "0xf4327629e5cc196409955c146a92f75d23d3cba9"
+    },
+    {
+      "slug": "asl",
+      "company": "TRM Labs",
+      "title": "AI Scientist (LATAM)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T06:38:23.241Z",
+      "expectedText": "TRM Labs is hiring AI Scientist\n\nhttps://hashtagweb3.com/asl/fc",
+      "snapshot": {
+        "id": "e069ef89-1171-4242-afe7-ec662be7fd15",
+        "title": "AI Scientist (LATAM)",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+        "date": "2026-11-11T20:10:31.112+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "asl"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring AI Scientist\n\nhttps://hashtagweb3.com/asl/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/asl/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "8a79a3a1-c5bc-4912-aac5-a434241f4b30",
+      "verification": "creating"
     }
   ]
 }
