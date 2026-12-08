@@ -12,9 +12,9 @@ export const ENTRY_RULES: Record<EntryRule['t'], { label: string; color: string 
 };
 
 export const ENTRY_REVIEWS: Record<EntryReview, string> = {
-  checked: 'Checked · government-backed baseline',
-  historical: 'Historical official evidence',
-  unresolved: 'Unresolved official review',
+  checked: 'Verified',
+  historical: 'Verified',
+  unresolved: 'Non-Verified',
 };
 
 export const validDate = (value: unknown): value is string => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
