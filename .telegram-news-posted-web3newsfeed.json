@@ -163,6 +163,9 @@
   "https://hashtagweb3.com/upbitresign?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nairobimininglab?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/metaplanetpolicy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nsaclearance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/satoshisweep?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/omsbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -491,6 +494,12 @@
   "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
   "Metaplanet allows bitcoin sales and abandons 100,000 BTC goal",
   "Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target",
+  "NSA considers security clearances for AI cryptography researchers",
+  "NSA weighs security clearances for AI cryptography researchers",
+  "1,350 bitcoin from 2009 mining rewards moved to new addresses",
+  "Owners move 1,350 BTC from 2009 mining rewards into new addresses",
+  "Polygon Open Money Stack launches on Base for payouts",
+  "Polygon Open Money Stack goes live on Base for USDC payouts",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -654,5 +663,8 @@
   "fp:all|cloudflar|deadlin|due|early|full|government|mov|post|quantum",
   "fp:acquisition|chairman|dec3|delay|down|dunamu|financial|hyoung|kim|limit",
   "fp:block|btrust|equipment|grant|gridless|lab|locat|min|nairobi|nbo",
-  "fp:000|abandons100|about15|allow|btc|december4|drops100|goal|may|metaplanet"
+  "fp:000|abandons100|about15|allow|btc|december4|drops100|goal|may|metaplanet",
+  "fp:agency|anthropic|break|clearanc|cod|consider|cryptography|discovery|googl|nsa",
+  "fp:350|address|arkham|btc|dormant|from2009|from27|holder|involv|min",
+  "fp:allow|bas|currency|goe|integration|international|liv|local|money|open"
 ]

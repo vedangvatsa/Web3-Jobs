@@ -1841,7 +1841,7 @@
     "sentAt": "2026-12-07T20:39:46.405Z"
   },
   "63b8bfe8-3b39-47e4-92cf-4682dc0708b8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T04:14:48.900Z",
     "stories": [
       {
@@ -1869,6 +1869,8 @@
         "originalTitle": "Polygon Open Money Stack goes live on Base for USDC payouts"
       }
     ],
-    "slotKey": "2026-12-08:morning"
+    "slotKey": "2026-12-08:morning",
+    "messageId": 65883,
+    "sentAt": "2026-12-08T04:14:51.748Z"
   }
 }
