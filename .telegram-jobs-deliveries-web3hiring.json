@@ -12725,7 +12725,7 @@
     "sentAt": "2026-12-08T04:13:47.119Z"
   },
   "f6389a82-b840-4dbf-bd2a-30508bbe6599": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-08T04:14:00.635Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -12840,6 +12840,8 @@
       }
     ],
     "message": "- Matter Labs is hiring <a href=\"https://hashtagweb3.com/pm349?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Marketing Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng907?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integration Reliability Engineer, Payment Intelligence</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/eng916?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Agent Platform Engineer</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/ops214?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate, Global Trading Operations</a>\n- Fin is hiring <a href=\"https://hashtagweb3.com/pm463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Product Manager - Compliance</a>",
-    "slotKey": "2026-12-08:morning"
+    "slotKey": "2026-12-08:morning",
+    "messageId": 243,
+    "sentAt": "2026-12-08T04:14:03.300Z"
   }
 }
