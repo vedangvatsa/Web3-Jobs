@@ -7392,5 +7392,122 @@
     "slotKey": "2026-12-07:evening",
     "messageId": 156682,
     "sentAt": "2026-12-07T20:38:52.224Z"
+  },
+  "81ae7c78-79d4-4df9-8fd4-c5af2c7e673e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-08T04:14:08.333Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5457198008",
+          "title": "Principal, Controls SME",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5457198008",
+          "date": "2026-11-10T15:59:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "St. Francisville, LA",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cs15"
+        },
+        "key": "5457198008",
+        "slug": "cs15",
+        "url": "https://hashtagweb3.com/cs15?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Principal, Controls SME"
+      },
+      {
+        "snapshot": {
+          "id": "4534694009",
+          "title": "Senior Security Engineer",
+          "company": "Turnkey",
+          "link": "https://job-boards.greenhouse.io/turnkeycareers/jobs/4534694009",
+          "date": "2026-12-07T13:46:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Turnkey [turnkeycareers]",
+          "location": "United States (Remote)",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$200k – $250k/yr",
+          "slug": "sec215",
+          "dateVerified": true
+        },
+        "key": "4534694009",
+        "slug": "sec215",
+        "url": "https://hashtagweb3.com/sec215?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Turnkey",
+        "title": "Senior Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5c90c04d-e91e-4e1b-b008-2ce8723f11d4",
+          "title": "Senior Product Manager",
+          "company": "Merkle Science",
+          "link": "https://jobs.lever.co/merklescience/5c90c04d-e91e-4e1b-b008-2ce8723f11d4",
+          "date": "2026-11-14T14:00:53.590Z",
+          "source": "Lever: Merkle Science [merklescience]",
+          "location": "Remote (Virtual)",
+          "workplaceType": "remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm404"
+        },
+        "key": "5c90c04d-e91e-4e1b-b008-2ce8723f11d4",
+        "slug": "pm404",
+        "url": "https://hashtagweb3.com/pm404?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Merkle Science",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6effc9f0-068c-4cea-a255-35fcb801b10c",
+          "title": "Security Engineer",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/6effc9f0-068c-4cea-a255-35fcb801b10c",
+          "date": "2026-11-25T22:28:36.052+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec130"
+        },
+        "key": "6effc9f0-068c-4cea-a255-35fcb801b10c",
+        "slug": "sec130",
+        "url": "https://hashtagweb3.com/sec130?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+          "title": "U.S. Financial Controller",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+          "date": "2026-11-23T19:09:53.312Z",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Chicago,IL)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "salary": "USD 150,000 - USD 200,000 per year",
+          "active": true,
+          "dateVerified": true,
+          "slug": "usfc"
+        },
+        "key": "6fd7116b-ee7e-401c-9b22-4f0ddbc2747a",
+        "slug": "usfc",
+        "url": "https://hashtagweb3.com/usfc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "U.S. Financial Controller"
+      }
+    ],
+    "message": "- Hut 8 is hiring <a href=\"https://hashtagweb3.com/cs15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal, Controls SME</a>\n- Turnkey is hiring <a href=\"https://hashtagweb3.com/sec215?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Engineer</a>\n- Merkle Science is hiring <a href=\"https://hashtagweb3.com/pm404?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/sec130?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Engineer</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/usfc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">U.S. Financial Controller</a>",
+    "slotKey": "2026-12-08:morning"
   }
 }
