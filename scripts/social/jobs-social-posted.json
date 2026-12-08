@@ -247266,6 +247266,40 @@
       "attemptId": "8fd14935-333c-4241-9ef2-2e3bc08404e6",
       "verification": "verified",
       "postId": "0xd3a4b378ff9b34ce3d37b7f5264c308c726ca8e5"
+    },
+    {
+      "slug": "sls533",
+      "company": "Block",
+      "title": "Channel Sales Support Agent",
+      "platform": "farcaster",
+      "postedAt": "2026-12-08T19:26:49.650Z",
+      "expectedText": "Block is hiring Channel Sales Support Agent\n\nhttps://hashtagweb3.com/sls533/fc",
+      "snapshot": {
+        "id": "5485447008",
+        "title": "Channel Sales Support Agent",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5485447008?gh_jid=5485447008",
+        "date": "2026-11-17T13:00:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20258 Channel Sales Support",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls533"
+      },
+      "payload": {
+        "text": "Block is hiring Channel Sales Support Agent\n\nhttps://hashtagweb3.com/sls533/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls533/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "84f3b2bb-2e51-4d87-ba3c-d14221ff4268",
+      "verification": "creating"
     }
   ]
 }
