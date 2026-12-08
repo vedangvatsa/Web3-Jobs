@@ -243164,7 +243164,8 @@
       },
       "account": "channel:dev",
       "attemptId": "6d64acc2-6f24-4504-8832-29cc6396e620",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x05c1314c3b125b8c93d2982b94b71590e886deff"
     }
   ]
 }
