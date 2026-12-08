@@ -50,6 +50,13 @@ type ProgressDoc = {
 
 type SourcesDoc = Record<string, CsvPersonRow>;
 
+function lookupSourceRow(slug: string, kol: Kol, sources: SourcesDoc): CsvPersonRow | undefined {
+  if (sources[slug]) return sources[slug];
+  const cb = kol.socialLinks.crunchbase?.toLowerCase();
+  if (cb) return sources[`cb:${cb}`];
+  return undefined;
+}
+
 function arg(n: string, f?: string) {
   const eq = process.argv.find((a) => a.startsWith(`--${n}=`));
   if (eq) return eq.slice(n.length + 3);
@@ -186,7 +193,7 @@ async function main(): Promise<void> {
   let lowConfidence = 0;
 
   const results = await mapPool(batch, concurrency, async (kol) => {
-    const row = sources[kol.slug];
+    const row = lookupSourceRow(kol.slug, kol, sources);
     return enrichOne(kol, row, progress);
   });
 

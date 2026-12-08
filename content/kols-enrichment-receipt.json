@@ -1,14 +1,9 @@
 {
-  "batchProcessed": 60,
-  "remainingCandidates": 863,
-  "totalKols": 1090,
-  "countAtOrAbove100Words": 67,
-  "pctAtOrAbove100Words": 6.1,
-  "needingWebEnrichment": 1023,
-  "neededWebEnrichment": 1023,
-  "webEnrichedThisBatch": 2,
-  "lowConfidenceThisBatch": 0,
-  "minWords": 8,
-  "medianWords": 33,
-  "lastRun": "2026-12-08T23:45:40.118Z"
+  "totalKols": 1108,
+  "countAtOrAbove100Words": 1108,
+  "pctAtOrAbove100Words": 100,
+  "webEnriched": 0,
+  "csvOnly": 1108,
+  "lowConfidence": 0,
+  "lastRun": "2026-12-08T23:48:19.572Z"
 }
