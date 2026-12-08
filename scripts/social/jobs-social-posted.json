@@ -241382,7 +241382,8 @@
       },
       "account": "profile",
       "attemptId": "d54734b8-3f66-4d90-a25b-5e9f729ef492",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1529dd6df6d7ec7371ef13faa92dcd76e1a41935"
     }
   ]
 }
