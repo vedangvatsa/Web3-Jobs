@@ -104,7 +104,7 @@ const RETIRED_BAD_BOARD_KEYS = new Set([
   'greenhouse:worldcoin', 'greenhouse:berachain', 'greenhouse:gnosis',
   'greenhouse:wormhole', 'greenhouse:moralis', 'greenhouse:dydx',
   'greenhouse:pancakeswap', 'greenhouse:farcaster', 'greenhouse:etherscan',
-  'lever:zeta', 'lever:cleanspark', 'lever:starknet',
+  'lever:zeta', 'lever:cleanspark', 'lever:starknet', 'lever:serotonin',
   'lever:kraken', 'lever:bigtime', 'lever:neon',
   'lever:mantra',
   'ashby:jump', 'ashby:jane', 'ashby:electric', 'ashby:tokenterminal',
@@ -651,9 +651,9 @@ async function refreshJobsCache() {
     { board: 'future', company: 'Future Works', web3TitlesOnly: true },
     { board: 'disco', company: 'DISCO', web3TitlesOnly: true },
     { board: 'ideo', company: 'IDEO CoLab Ventures', web3TitlesOnly: true },
-    { board: 'icapitalnetwork', company: 'iCapital' }, // crunchbase csv 2026-12-08 — full board (TradFi + alts)
-    { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08 — full board (TradFi + crypto BaaS)
-    { board: 'monzo', company: 'Monzo' }, // competitor gap — full board (UK neobank + crypto)
+    { board: 'icapitalnetwork', company: 'iCapital', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
+    { board: 'crossriverbank', company: 'Cross River Bank', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
+    { board: 'monzo', company: 'Monzo', fullBoard: true }, // competitor gap — full board (UK neobank + crypto)
     { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
     { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
@@ -743,7 +743,6 @@ async function refreshJobsCache() {
     { board: 'crypto', company: 'Crypto.com' },
     { board: 'aavelabs', company: 'Aave Labs', apiHost: 'https://api.eu.lever.co' },
     { board: 'funxyz', company: 'Fun.xyz' },
-    { board: 'serotonin', company: 'Serotonin' },
     { board: 'renegade', company: 'Renegade' },
     { board: 'waterfall', company: 'Waterfall' },
 
@@ -809,7 +808,7 @@ async function refreshJobsCache() {
     // --- 2025+ funded CSV discovery (verified via official careers pages) ---
     { board: 'milocredit', company: 'Milo' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
-    { board: 'getmidas', company: 'Midas' }, // crunchbase csv 2026-12-08 — full board (TradFi broker + crypto)
+    { board: 'getmidas', company: 'Midas', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
   ];
 
@@ -1105,7 +1104,7 @@ async function refreshJobsCache() {
     { board: 'reserve', company: 'Reserve' },
     { board: 'meter', company: 'Meter', web3TitlesOnly: true },
     { board: 'toogeza', company: 'Toogeza', web3TitlesOnly: true },
-    { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08 — full board (TradFi brokerage + crypto)
+    { board: 'wealthsimple', company: 'Wealthsimple', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
     { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
   ];

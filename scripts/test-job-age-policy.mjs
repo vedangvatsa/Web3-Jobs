@@ -16,6 +16,17 @@ test('Harmony marketing4 remains excluded even when an ATS still lists it', () =
   const harmony = { id: 'e18deeab-40ef-4a00-b627-d20fae6cb410', title: 'Marketing Lead', company: 'Harmony', date: '2024-03-09T05:33:00.298Z', active: true };
   assert.equal(jobAgeExclusionReason(harmony, now), 'expired');
 });
+test('audited full-board employers keep ATS-listed roles beyond 30-day first_published', () => {
+  const stale = {
+    title: 'Associate',
+    company: 'iCapital',
+    date: '2024-03-09T05:33:00.298Z',
+    active: true,
+  };
+  assert.equal(jobAgeExclusionReason(stale, now), 'expired');
+  assert.equal(isJobAgeEligible(stale, now), true);
+  assert.equal(isJobAgeEligible({ ...stale, company: 'Harmony' }, now), false);
+});
 test('unknown source dates fail closed and discovery timestamps cannot supply a date', () => {
   for (const date of [undefined, null, '']) assert.equal(jobAgeExclusionReason({ date }, now), 'missing-date');
   assert.equal(jobAgeExclusionReason({ fetchedAt: new Date(now).toISOString(), updatedAt: new Date(now).toISOString() }, now), 'missing-date');

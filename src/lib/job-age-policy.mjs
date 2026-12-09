@@ -1,6 +1,20 @@
 export const MAX_JOB_AGE_DAYS = 30;
 const MAX_JOB_AGE_MS = MAX_JOB_AGE_DAYS * 24 * 60 * 60 * 1000;
 
+/** Audited full ATS boards (refresh-jobs-cache: no web3TitlesOnly). Keep open roles past first_published. */
+export const FULL_BOARD_EMPLOYER_COMPANIES = new Set([
+  'iCapital',
+  'Cross River Bank',
+  'Midas',
+  'Wealthsimple',
+  'Monzo',
+]);
+
+export function isFullBoardEmployer(company) {
+  if (typeof company !== 'string' || !company.trim()) return false;
+  return FULL_BOARD_EMPLOYER_COMPANIES.has(company.trim());
+}
+
 /** Parse source dates without local-time ambiguity or calendar rollover. */
 export function parseJobPostingDate(value) {
   if (typeof value !== 'string') return NaN;
@@ -30,5 +44,7 @@ export function jobAgeExclusionReason(job, now = Date.now()) {
 }
 
 export function isJobAgeEligible(job, now = Date.now()) {
-  return jobAgeExclusionReason(job, now) === null;
+  const reason = jobAgeExclusionReason(job, now);
+  if (reason === 'expired' && isFullBoardEmployer(job.company)) return true;
+  return reason === null;
 }
