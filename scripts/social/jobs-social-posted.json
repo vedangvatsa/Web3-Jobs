@@ -255365,6 +255365,46 @@
       "attemptId": "27076861-8da7-4a77-9e31-b9c4e961da4a",
       "verification": "verified",
       "postId": "0x64ca78e53189e31573f6b2fa97aba99bbd057545"
+    },
+    {
+      "slug": "ob22",
+      "company": "Block",
+      "title": "Seller Onboarding Expert",
+      "platform": "linkedin",
+      "postedAt": "2026-12-09T22:22:13.566Z",
+      "expectedText": "Block is hiring Seller Onboarding Expert: https://hashtagweb3.com/ob22/li",
+      "snapshot": {
+        "id": "5481774008",
+        "title": "Seller Onboarding Expert",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5481774008?gh_jid=5481774008",
+        "date": "2026-11-24T17:19:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20333 S&M - Sales - GSO",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ob22"
+      },
+      "payload": {
+        "text": "Block is hiring Seller Onboarding Expert: https://hashtagweb3.com/ob22/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ob22/li",
+          "title": "Seller Onboarding Expert at Block | Hashtag Web3",
+          "description": "Join Block as Seller Onboarding Expert. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ob22.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "ba3fad32-23f4-4aa8-8bca-a1803be4f251",
+      "verification": "creating"
     }
   ]
 }
