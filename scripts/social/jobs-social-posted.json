@@ -252299,6 +252299,34 @@
       "attemptId": "06ce0dd8-4c74-4670-8b85-af66ab2aed70",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "tr151",
+      "company": "OKX",
+      "title": "Structured Products Trader",
+      "platform": "facebook",
+      "postedAt": "2026-12-09T04:23:52.236Z",
+      "expectedText": "OKX is hiring Structured Products Trader: https://hashtagweb3.com/tr151/fb",
+      "snapshot": {
+        "id": "8213863003",
+        "title": "Structured Products Trader",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8213863003",
+        "date": "2026-11-23T04:30:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Product Management",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr151"
+      },
+      "payload": {
+        "message": "OKX is hiring Structured Products Trader: https://hashtagweb3.com/tr151/fb",
+        "link": "https://hashtagweb3.com/tr151/fb"
+      },
+      "attemptId": "3d40b9ad-c2cb-4e2e-b11c-161332efc78b",
+      "verification": "creating"
     }
   ]
 }
