@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import type { Job } from '../src/types';
-import { buildSynthesizedJobContent } from '../src/lib/job-guides';
+import { buildSynthesizedJobContent, headingEchoesJobTitle } from '../src/lib/job-guides';
 import { getJobContentKey } from '../src/lib/job-slugs';
 import { readJobDescriptionStore } from './lib/job-description-store';
 import { descriptionFormattingIssues } from './lib/description-format-checks';
@@ -183,4 +183,32 @@ for (const job of jobs.filter(job => job.active !== false)) {
   checked++;
 }
 assert.ok(checked > 0, 'Expected matching employer descriptions');
+
+assert.equal(
+  headingEchoesJobTitle(
+    'Systems Build Intern - Waterloo University year 4+ only',
+    'Build Systems Intern - Waterloo University year 4+ only',
+  ),
+  true,
+  'Reordered title tokens should still count as a title echo',
+);
+const braveInt67: Job = {
+  id: '8412598',
+  slug: 'int67',
+  title: 'Systems Build Intern - Waterloo University year 4+ only',
+  company: 'Brave',
+  source: 'Greenhouse: Brave [brave]',
+  date: '2026-11-23',
+  link: 'https://job-boards.greenhouse.io/brave/jobs/8412598',
+};
+const braveTitleEchoSource =
+  '<h3><strong>Build Systems Intern - Waterloo University year 4+ only</strong></h3>' +
+  '<h3><strong>Remote - Winter Session</strong></h3><p>About Brave</p>' +
+  '<p>Brave is on a mission to protect the human right to privacy online with a browser that blocks trackers by default and rewards attention fairly.</p>' +
+  '<p>You will work with build tooling and CI pipelines alongside experienced engineers during the winter session.</p>';
+const braveInt67Html = buildSynthesizedJobContent(braveInt67, braveTitleEchoSource);
+const $braveInt67 = cheerio.load(braveInt67Html);
+const braveHeadings = $braveInt67('h3').map((_, el) => $braveInt67(el).text()).get();
+assert.deepEqual(braveHeadings, ['Remote - Winter Session'], 'Title-echo h3 should not render under page H1');
+
 console.log(`Job formatting regression passed: fixtures and ${checked} matching published descriptions.`);

@@ -14,6 +14,8 @@ import {
   decodeEntityEscapedMarkup,
   sanitizeJobDescriptionHtml,
 } from './sanitize-html';
+import { headingEchoesJobTitle } from './strip-leading-job-title';
+export { headingEchoesJobTitle } from './strip-leading-job-title';
 import { COMPANY_RICH_ABOUT } from './company-profiles';
 import { stripThirdPartyCommunityUrls } from './community-link-sanitizer';
 import {
@@ -67,7 +69,7 @@ export function getCachedRawContent(job: Job, _shardsPath = JOB_DESCRIPTION_SHAR
   const contentKey = getJobContentKey(job);
   const runtime = contentKey ? runtimeRawContentByKey.get(contentKey) : undefined;
   if (runtime) {
-    return sanitizeJobDescriptionHtml(runtime, job.company);
+    return sanitizeJobDescriptionHtml(runtime, job.company, job.title);
   }
   const shard = loadDescriptionShard(job);
   const slugKey = job.slug;
@@ -77,7 +79,7 @@ export function getCachedRawContent(job: Job, _shardsPath = JOB_DESCRIPTION_SHAR
     .find((content) => typeof content === 'string')
     || job.description
     || '';
-  return sanitizeJobDescriptionHtml(raw, job.company);
+  return sanitizeJobDescriptionHtml(raw, job.company, job.title);
 }
 
 function plainTextFromHtml(value: string): string {
@@ -455,6 +457,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
   let isAboutSection = false;
   let pendingHeading: string | null = null;
   let pendingIntro: string | null = null;
+  let bodyStarted = false;
 
   const flushList = () => {
     if (currentListOpen) { html += '</ul>'; currentListOpen = false; }
@@ -493,6 +496,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
     if (text.trim()) {
       emitPendingHeading();
       html += `<p class="text-muted-foreground leading-relaxed">${text}</p>`;
+      bodyStarted = true;
     }
   };
 
@@ -502,6 +506,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
       dropTrailPendingHeading();
       emitPendingHeading();
       html += block.text;
+      bodyStarted = true;
       continue;
     }
     if (block.type === 'h3' || block.type === 'h4') {
@@ -522,10 +527,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
       if (!isH3) lastEmittedH3Norm = '';
       // Skip title-echo headings ("WEEX-Backend Engineer (Java)" as an <h3>):
       // the page H1 already carries the title, so echo headings only add noise.
-      if (isH3 && job?.title) {
-        const titleNorm = normHeading(job.title);
-        if (titleNorm.length >= 8 && norm.includes(titleNorm) && spunHeading.length < 120) continue;
-      }
+      if (isH3 && job?.title && headingEchoesJobTitle(job.title, spunHeading)) continue;
       // Greenhouse often stacks "Who we are" → About the Company, then "About {Company}".
       if (isH3 && job?.company) {
         const companyNorm = normHeading(job.company);
@@ -547,6 +549,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
       pendingIntro = intro || null;
       pendingIsTrailLabel = false;
       if (isH3 && norm) lastEmittedH3Norm = norm;
+      bodyStarted = true;
       continue;
     }
     if (block.type === 'li') {
@@ -581,6 +584,7 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
       emitPendingHeading();
       if (!currentListOpen) { html += '<ul class="list-disc pl-5 space-y-2 my-4">'; currentListOpen = true; }
       html += `<li>${text}</li>`;
+      bodyStarted = true;
       continue;
     }
 
@@ -608,10 +612,12 @@ export function buildSynthesizedJobContent(job: Job, rawContentOverride?: string
 
     flushList();
     const spunPara = spinJobPostingBlock(block.text, 'p', isAboutSection);
+    if (!bodyStarted && job?.title && headingEchoesJobTitle(job.title, spunPara)) continue;
     const text = renderInlineMd(escapeHtml(spunPara));
     if (text.trim()) {
       emitPendingHeading();
       html += `<p class="text-muted-foreground leading-relaxed">${text}</p>`;
+      bodyStarted = true;
     }
   }
   flushList();
@@ -1563,7 +1569,7 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
     if (/Feel free to send (?:your|you) CV to/i.test(cleanLine)) continue;
     if (/This role is remote and engaged through our [^.]*entity/i.test(cleanLine)) continue;
     if (/Apply now, and our Recruitment team will contact you/i.test(cleanLine)) continue;
-    if (job?.title && line.trim().toLowerCase() === job.title.trim().toLowerCase()) continue;
+    if (job?.title && headingEchoesJobTitle(job.title, line.trim())) continue;
     if (job?.department && typeof job.department === 'string' && line.trim().toLowerCase() === job.department.trim().toLowerCase()) continue;
 
     // Bullet item (exclude markdown bold `**` lines from matching single `*` bullet)
