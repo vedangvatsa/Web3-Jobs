@@ -26,12 +26,29 @@ const BASE = 'https://apply.deloitte.com';
 
 /** Public JobDetail paths (en_US/careers/JobDetail/...). */
 const JOB_PATHS = [
-  '/en_US/careers/JobDetail/Manager-Digital-Assets-Enterprise-Strategy-Risk-and-Operating-Model-Design-Enterprise-Operations-Risk/350535',
-  '/en_US/careers/JobDetail/Senior-Consultant-Digital-Assets-AML-KYC-BSA-Knowledge/354468',
   '/en_US/careers/JobDetail/Digital-Assets-Technical-Architect/353565',
-  '/en_US/careers/JobDetail/Transfer-Agency-and-Tokenization-Investment-Management-Senior-Consultant/371658',
   '/en_US/careers/JobDetail/Transfer-Agency-and-Tokenization-Investment-Management-Manager/371671',
 ];
+
+function parseDeloitteTitle(page: string, $: ReturnType<typeof load>): string {
+  const og = $('meta[property="og:title"]').attr('content')?.trim();
+  if (og) {
+    const fromOg = /Deloitte,\s*(.+)$/i.exec(og)?.[1]?.trim();
+    if (fromOg) return fromOg;
+  }
+  const h2 = $('h2').first().text().replace(/\s+/g, ' ').trim();
+  if (h2 && h2 !== 'Deloitte US') return h2;
+  const h1 = $('h1').first().text().replace(/\s+/g, ' ').trim();
+  if (h1 && h1 !== 'Deloitte US') return h1;
+  return '';
+}
+
+function parseDeloittePostedRaw(page: string, $: ReturnType<typeof load>): string | undefined {
+  return (
+    $('meta[itemprop="datePosted"]').attr('content')?.trim() ||
+    page.match(/"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1]
+  );
+}
 
 async function fetchJob(path: string): Promise<{
   title: string;
@@ -46,15 +63,12 @@ async function fetchJob(path: string): Promise<{
   if (!res.ok) return null;
   const page = await res.text();
   const $ = load(page);
-  const title =
-    $('h1').first().text().replace(/\s+/g, ' ').trim() ||
-    $('meta[property="og:title"]').attr('content')?.trim() ||
-    '';
+  const title = parseDeloitteTitle(page, $);
   const html =
     $('.job-posting, .jobdescription, [data-automation-id="jobPostingDescription"]').first().html() ||
     $('main').html() ||
     '';
-  const postedRaw = $('meta[itemprop="datePosted"]').attr('content') || undefined;
+  const postedRaw = parseDeloittePostedRaw(page, $);
   return { title, html, postedRaw };
 }
 
