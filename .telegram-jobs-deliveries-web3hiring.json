@@ -13453,5 +13453,121 @@
     "slotKey": "2026-12-09:morning",
     "messageId": 16721,
     "sentAt": "2026-12-09T04:16:24.877Z"
+  },
+  "5c348be8-b7c5-48c0-af6f-ff075b245a1b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T04:16:27.034Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5057753101",
+          "title": "Senior Software Engineer (Backend): Security",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5057753101",
+          "date": "2026-12-07T05:45:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Europe",
+          "department": "Technology",
+          "active": true,
+          "salary": "€70k – €85k/yr",
+          "slug": "be140",
+          "dateVerified": true
+        },
+        "key": "5057753101",
+        "slug": "be140",
+        "url": "https://hashtagweb3.com/be140?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "72616453-84fc-4d9d-9833-c3f169566b63",
+          "title": "Senior Compliance Officer - Trade Surveillance",
+          "company": "Wintermute",
+          "link": "https://jobs.lever.co/wintermute-trading/72616453-84fc-4d9d-9833-c3f169566b63",
+          "date": "2026-12-01T12:29:48.115Z",
+          "source": "Lever: Wintermute [wintermute-trading]",
+          "location": "Hybrid (London)",
+          "workplaceType": "hybrid",
+          "department": "Legal & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp221"
+        },
+        "key": "72616453-84fc-4d9d-9833-c3f169566b63",
+        "slug": "cmp221",
+        "url": "https://hashtagweb3.com/cmp221?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Wintermute",
+        "title": "Senior Compliance Officer"
+      },
+      {
+        "snapshot": {
+          "id": "dc7f3f21-1057-4f61-adb7-3cb34367c912",
+          "title": "Lead Product Manager",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/dc7f3f21-1057-4f61-adb7-3cb34367c912",
+          "date": "2026-11-25T17:15:01.618+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm332"
+        },
+        "key": "dc7f3f21-1057-4f61-adb7-3cb34367c912",
+        "slug": "pm332",
+        "url": "https://hashtagweb3.com/pm332?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Lead Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8402428",
+          "title": "Business Enablement Specialist - Cumberland",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8402428",
+          "date": "2026-12-07T11:14:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "London",
+          "department": "Cumberland Strategy & Execution",
+          "active": true,
+          "slug": "besc",
+          "dateVerified": true
+        },
+        "key": "8402428",
+        "slug": "besc",
+        "url": "https://hashtagweb3.com/besc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Business Enablement Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5055922101",
+          "title": "Intern, Engineering",
+          "company": "Bitpanda",
+          "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+          "date": "2026-12-01T07:23:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bitpanda [bitpanda]",
+          "location": "Vienna, Austria",
+          "department": "Engineering & Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng697"
+        },
+        "key": "5055922101",
+        "slug": "eng697",
+        "url": "https://hashtagweb3.com/eng697?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitpanda",
+        "title": "Intern, Engineering"
+      }
+    ],
+    "message": "- BVNK is hiring <a href=\"https://hashtagweb3.com/be140?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer : Security</a>\n- Wintermute is hiring <a href=\"https://hashtagweb3.com/cmp221?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Officer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/pm332?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Lead Product Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/besc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Enablement Specialist</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/eng697?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Engineering Intern</a>",
+    "slotKey": "2026-12-09:morning"
   }
 }
