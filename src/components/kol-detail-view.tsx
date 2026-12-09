@@ -17,6 +17,8 @@ export async function KolDetailView({ slug }: { slug: string }) {
   }
 
   const { logoSrc: avatarSrc, faviconUrl: avatarFallback } = kolAvatarSources(kol);
+  const absoluteAvatar =
+    avatarSrc && avatarSrc.startsWith('/') ? `https://hashtagweb3.com${avatarSrc}` : avatarSrc;
   const imageVariants = getImageVariants(avatarSrc);
   const social = kol.socialLinks;
   const xUrl = social?.twitter ?? (kol.xHandle ? `https://x.com/${kol.xHandle.replace(/^@/, '')}` : undefined);
@@ -31,7 +33,7 @@ export async function KolDetailView({ slug }: { slug: string }) {
     ...((social?.linkedin || social?.twitter || social?.crunchbase || xUrl) && {
       sameAs: [social?.linkedin, social?.twitter ?? xUrl, social?.crunchbase].filter(Boolean) as string[],
     }),
-    ...(avatarSrc && { image: avatarSrc }),
+    ...(absoluteAvatar && { image: absoluteAvatar }),
   };
 
   const breadcrumbSchema: WithContext<BreadcrumbList> = {
@@ -87,19 +89,9 @@ export async function KolDetailView({ slug }: { slug: string }) {
                       {kol.location}
                     </span>
                   )}
-                  {kol.xHandle && (
-                    <OutboundLink
-                      href={xUrl!}
-                      label={`${kol.name} on X`}
-                      className="flex min-w-0 max-w-full items-center gap-1.5 hover:text-foreground"
-                    >
-                      <XBrandIcon className="h-4 w-4 shrink-0" />
-                      <span className="truncate">@{kol.xHandle.replace(/^@/, '')}</span>
-                    </OutboundLink>
-                  )}
-                  {(social?.linkedin || social?.twitter || social?.crunchbase) && (
+                  {(social?.linkedin || xUrl || social?.crunchbase) && (
                     <span className="inline-flex shrink-0 items-center gap-1">
-                      {social.linkedin && (
+                      {social?.linkedin && (
                         <OutboundLink
                           href={social.linkedin}
                           label={`${kol.name} on LinkedIn`}
@@ -109,9 +101,9 @@ export async function KolDetailView({ slug }: { slug: string }) {
                           <span className="sr-only">{kol.name} on LinkedIn</span>
                         </OutboundLink>
                       )}
-                      {social.twitter && (
+                      {xUrl && (
                         <OutboundLink
-                          href={social.twitter}
+                          href={xUrl}
                           label={`${kol.name} on X`}
                           className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                         >
@@ -119,7 +111,7 @@ export async function KolDetailView({ slug }: { slug: string }) {
                           <span className="sr-only">{kol.name} on X</span>
                         </OutboundLink>
                       )}
-                      {social.crunchbase && (
+                      {social?.crunchbase && (
                         <OutboundLink
                           href={social.crunchbase}
                           label={`${kol.name} on Crunchbase`}
