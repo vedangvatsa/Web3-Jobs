@@ -2177,5 +2177,36 @@
     "slotKey": "2026-12-09:morning",
     "messageId": 156698,
     "sentAt": "2026-12-09T04:19:51.684Z"
+  },
+  "cd67d39c-03f6-4af2-8583-06859717567b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T17:20:40.117Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "AI models discover weakness in elliptic curve encryption",
+        "summary": "OpenAI and Anthropic systems identified a practical attack against an unnamed curve, according to New York Times sources.",
+        "link": "https://hashtagweb3.com/anthropicmath?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NYT report says AI-found encryption weakness lies in elliptic curves"
+      },
+      {
+        "index": -1,
+        "headline": "CoinDCX Restricts Futures Trading After Binance Disruption",
+        "summary": "The exchange limited new positions on October 30, reopening most markets later while keeping four tokens restricted.",
+        "link": "https://hashtagweb3.com/coindcxfutures?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption"
+      },
+      {
+        "index": -1,
+        "headline": "Liquid Network reserve deficit narrows to 600 BTC",
+        "summary": "Following a test transfer, Samson Mow confirmed the remaining Bitcoin shortfall will be filled within days.",
+        "link": "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Liquid reserve gap narrows to 600 BTC after test transfer"
+      }
+    ],
+    "slotKey": "2026-12-09:afternoon"
   }
 }
