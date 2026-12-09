@@ -8000,7 +8000,7 @@
     "sentAt": "2026-12-09T17:16:09.683Z"
   },
   "dc7d4c21-fa2f-49d7-a64f-51f905cdf04a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T22:13:28.683Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8119,6 +8119,8 @@
       }
     ],
     "message": "- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng968?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">EHS Engineer</a>\n- DFNS is hiring <a href=\"https://hashtagweb3.com/peo4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of People</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm507?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager - Financial &amp; Earn Products</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/eng957?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Actuarial Engineering Manager - Assistant Vice President</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/tr156?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr Product Manager</a>",
-    "slotKey": "2026-12-09:evening"
+    "slotKey": "2026-12-09:evening",
+    "messageId": 156704,
+    "sentAt": "2026-12-09T22:13:31.731Z"
   }
 }
