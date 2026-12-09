@@ -1,16 +1,17 @@
 /**
- * Revolut (Crypto)-titled roles from revolut.com/careers (custom CMS, not Greenhouse).
+ * All open Revolut roles from revolut.com/careers (custom CMS, not Greenhouse/Lever).
  * Playwright is required: plain fetch gets HTTP 403 from Revolut edge.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import type { Job } from '../../src/types';
-import { getJobIdentity, assignJobSlugsAndSyncLegacyArchive } from '../../src/lib/job-slugs';
+import { getJobContentKey, getJobIdentity, assignJobSlugsAndSyncLegacyArchive } from '../../src/lib/job-slugs';
 import { loadPublishedRootSlugsSync, loadReservedRootSlugsSync } from '../../src/lib/reserved-root-slugs';
 import { loadJobLegacyArchive, writeJobLegacyArchive } from './job-slug-assignment';
 import { eligibleIngestedJobs, readJobDateHistory, writeJobDateHistory } from './job-ingestion-policy';
 import { isConcreteJobOpening } from '../../src/lib/job-filters';
+import { sanitizeJobDescriptionHtml } from '../../src/lib/sanitize-html';
 import {
   buildJobDescriptionAliases,
   readJobDescriptionStore,
@@ -29,6 +30,7 @@ type RevolutPosition = {
   text: string;
   locations?: { name: string; type: string; country: string }[];
   team?: string;
+  description?: string;
 };
 
 function slugifyTitle(title: string): string {
@@ -53,10 +55,6 @@ function formatLocations(locations: RevolutPosition['locations']): string {
   return parts.join(' · ') || 'Remote / Hybrid';
 }
 
-function isCryptoRole(title: string): boolean {
-  return /\(Crypto\)/i.test(title) || /\bcrypto\b/i.test(title);
-}
-
 function parsePositionsFromNextData(html: string): RevolutPosition[] {
   const match = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
   if (!match) throw new Error('Revolut careers: missing __NEXT_DATA__');
@@ -64,6 +62,13 @@ function parsePositionsFromNextData(html: string): RevolutPosition[] {
     props?: { pageProps?: { positions?: RevolutPosition[] } };
   };
   return data.props?.pageProps?.positions ?? [];
+}
+
+function parsePositionDetail(html: string): RevolutPosition | null {
+  const match = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) return null;
+  const data = JSON.parse(match[1]) as { props?: { pageProps?: { position?: RevolutPosition } } };
+  return data.props?.pageProps?.position ?? null;
 }
 
 function listingDate(): string {
@@ -85,7 +90,7 @@ async function dismissCookieBanner(page: Page): Promise<void> {
   }
 }
 
-export async function ingestRevolutCryptoJobs(root = process.cwd()): Promise<number> {
+export async function ingestRevolutJobs(root = process.cwd()): Promise<number> {
   const cachePath = path.join(root, 'content/jobs-cache.json');
   const allJobs = JSON.parse(fs.readFileSync(cachePath, 'utf8')) as Job[];
   const previousRevolut = allJobs.filter(
@@ -101,20 +106,28 @@ export async function ingestRevolutCryptoJobs(root = process.cwd()): Promise<num
   await page.goto(CAREERS_URL, { waitUntil: 'load', timeout: 120_000 });
   await dismissCookieBanner(page);
   await page.waitForSelector('script#__NEXT_DATA__', { state: 'attached', timeout: 90_000 });
-  const positions = parsePositionsFromNextData(await page.content()).filter((p) =>
-    isCryptoRole(p.text || ''),
-  );
-  await browser.close();
-  console.log(`Revolut careers: ${positions.length} crypto-titled open positions`);
+  const positions = parsePositionsFromNextData(await page.content());
+  console.log(`Revolut careers: ${positions.length} open positions on index`);
 
   const store = readJobDescriptionStore(root);
+  const descriptions = { ...store.descriptions };
   const history = readJobDateHistory(root);
   const ingested: Job[] = [];
 
+  let done = 0;
   for (const summary of positions) {
-    const title = summary.text;
-    const link = revolutPositionUrl(title, summary.id);
+    const link = revolutPositionUrl(summary.text, summary.id);
+    await page.goto(link, { waitUntil: 'load', timeout: 120_000 });
+    await page
+      .waitForSelector('script#__NEXT_DATA__', { state: 'attached', timeout: 60_000 })
+      .catch(() => undefined);
+    const detail = parsePositionDetail(await page.content()) ?? summary;
+    const title = detail.text || summary.text;
     if (!title || !isConcreteJobOpening(title, link)) continue;
+
+    const cleanHtml = detail.description
+      ? sanitizeJobDescriptionHtml(detail.description, COMPANY)
+      : '';
 
     const job: Job = {
       id: summary.id,
@@ -126,16 +139,21 @@ export async function ingestRevolutCryptoJobs(root = process.cwd()): Promise<num
       dateVerified: true,
       dateSource: LISTING_DATE_SOURCE,
       source: SOURCE,
-      location: formatLocations(summary.locations),
-      department: summary.team || 'Crypto',
+      location: formatLocations(detail.locations ?? summary.locations),
+      department: detail.team || summary.team,
       active: true,
       ...(previousById.get(summary.id)?.slug && { slug: previousById.get(summary.id)!.slug }),
     };
 
     markOpenOnCareersSite(job, history);
     ingested.push(job);
+    if (cleanHtml) descriptions[getJobContentKey(job)] = cleanHtml;
+
+    done += 1;
+    if (done % 25 === 0) console.log(`  … fetched ${done}/${positions.length} Revolut role pages`);
   }
 
+  await browser.close();
   writeJobDateHistory(history, root);
 
   const merged = eligibleIngestedJobs([...withoutRevolut, ...ingested], root);
@@ -155,13 +173,16 @@ export async function ingestRevolutCryptoJobs(root = process.cwd()): Promise<num
   fs.writeFileSync(cachePath, `${JSON.stringify(merged, null, 2)}\n`);
   writeJobDescriptionStore(
     {
-      descriptions: store.descriptions,
-      aliases: { ...store.aliases, ...buildJobDescriptionAliases(merged, store.descriptions) },
+      descriptions,
+      aliases: { ...store.aliases, ...buildJobDescriptionAliases(merged, descriptions) },
     },
     root,
   );
 
   const count = merged.filter((j) => j.company === COMPANY && String(j.source || '').includes('[revolut]')).length;
-  console.log(`✓ Revolut crypto ingest: ${ingested.length} from careers site; ${count} eligible in cache.`);
+  console.log(`✓ Revolut careers ingest: ${ingested.length} from site; ${count} eligible in cache.`);
   return count;
 }
+
+/** @deprecated Use ingestRevolutJobs */
+export const ingestRevolutCryptoJobs = ingestRevolutJobs;

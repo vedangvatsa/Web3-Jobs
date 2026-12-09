@@ -651,6 +651,7 @@ async function refreshJobsCache() {
     { board: 'ideo', company: 'IDEO CoLab Ventures', web3TitlesOnly: true },
     { board: 'icapitalnetwork', company: 'iCapital' }, // crunchbase csv 2026-12-08 — full board (TradFi + alts)
     { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08 — full board (TradFi + crypto BaaS)
+    { board: 'monzo', company: 'Monzo' }, // competitor gap — full board (UK neobank + crypto)
     { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
     { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08

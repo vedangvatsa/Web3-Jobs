@@ -1,6 +1,6 @@
-import { ingestRevolutCryptoJobs } from './lib/ingest-revolut-crypto';
+import { ingestRevolutJobs } from './lib/ingest-revolut-crypto';
 
-ingestRevolutCryptoJobs().catch((err) => {
+ingestRevolutJobs().catch((err) => {
   console.error(err);
   process.exit(1);
 });

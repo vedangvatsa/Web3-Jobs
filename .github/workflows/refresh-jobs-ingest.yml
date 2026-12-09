@@ -229,7 +229,7 @@ jobs:
         run: npx tsx scripts/ingest-marketnode-xt-jobs.ts
         continue-on-error: true
 
-      - name: Ingest Revolut Crypto Jobs
+      - name: Ingest Revolut careers (full board)
         run: npx tsx scripts/ingest-revolut-crypto-job.ts
         continue-on-error: true
 
