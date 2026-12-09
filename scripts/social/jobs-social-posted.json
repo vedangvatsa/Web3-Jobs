@@ -249797,6 +249797,46 @@
       "attemptId": "64e9863e-62f6-4316-9b89-e6bdf4150613",
       "verification": "verified",
       "postId": "0xf9193db19b99efe8dbc8d022c07862b486c6f39a"
+    },
+    {
+      "slug": "rc5",
+      "company": "Ripple",
+      "title": "Senior Recruiting Coordinator",
+      "platform": "linkedin",
+      "postedAt": "2026-12-09T01:18:23.592Z",
+      "expectedText": "Ripple is hiring Senior Recruiting Coordinator: https://hashtagweb3.com/rc5/li",
+      "snapshot": {
+        "id": "8370740",
+        "title": "Senior Recruiting Coordinator",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8370740?gh_jid=8370740",
+        "date": "2026-11-10T06:00:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rc5"
+      },
+      "payload": {
+        "text": "Ripple is hiring Senior Recruiting Coordinator: https://hashtagweb3.com/rc5/li",
+        "link": {
+          "url": "https://hashtagweb3.com/rc5/li",
+          "title": "Senior Recruiting Coordinator at Ripple | Hashtag Web3",
+          "description": "Join Ripple as Senior Recruiting Coordinator. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/rc5.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "58942e83-47f2-42bb-ab4a-9a968a88afa9",
+      "verification": "creating"
     }
   ]
 }
