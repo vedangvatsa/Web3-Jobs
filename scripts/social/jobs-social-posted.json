@@ -252504,6 +252504,41 @@
       "attemptId": "ac4b3fee-4605-427f-a3be-8de2c35a7cfd",
       "verification": "verified",
       "postId": "0x4dbc31b3f39553165ea31a264447fbbfcbbe7e13"
+    },
+    {
+      "slug": "cdba",
+      "company": "Robinhood",
+      "title": "Creative Director, Brand (Art)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T07:17:29.853Z",
+      "expectedText": "Robinhood is hiring Creative Director, Brand\n\nhttps://hashtagweb3.com/cdba/fc",
+      "snapshot": {
+        "id": "8346570",
+        "title": "Creative Director, Brand (Art)",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570",
+        "date": "2026-11-24T20:31:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Creative",
+        "active": true,
+        "salary": "$200k – $235k/yr",
+        "dateVerified": true,
+        "slug": "cdba"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Creative Director, Brand\n\nhttps://hashtagweb3.com/cdba/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cdba/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "bb0d06f9-7742-41d2-9e80-acc69927f61c",
+      "verification": "creating"
     }
   ]
 }
