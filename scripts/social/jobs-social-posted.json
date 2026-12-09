@@ -252042,6 +252042,40 @@
       "attemptId": "7118ed8c-2081-403a-9a22-c85b5ed27479",
       "verification": "verified",
       "postId": "0xca0a522898f2abd6bfe01d3bd3bd80c9ce1e5e00"
+    },
+    {
+      "slug": "tr151",
+      "company": "OKX",
+      "title": "Structured Products Trader",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T04:23:52.236Z",
+      "expectedText": "OKX is hiring Structured Products Trader\n\nhttps://hashtagweb3.com/tr151/fc",
+      "snapshot": {
+        "id": "8213863003",
+        "title": "Structured Products Trader",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8213863003",
+        "date": "2026-11-23T04:30:21-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Product Management",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr151"
+      },
+      "payload": {
+        "text": "OKX is hiring Structured Products Trader\n\nhttps://hashtagweb3.com/tr151/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/tr151/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "af3481c7-c338-46ee-8f38-fd8e82ad2e80",
+      "verification": "creating"
     }
   ]
 }
