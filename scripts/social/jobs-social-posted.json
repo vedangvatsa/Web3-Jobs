@@ -254769,7 +254769,8 @@
         "description": "Join Block as Seller Onboarding Expert. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "02a26b11-0236-4be3-871c-28469a522072",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4bfnkezfn2r"
     }
   ]
 }
