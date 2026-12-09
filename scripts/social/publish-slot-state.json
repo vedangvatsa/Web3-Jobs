@@ -1934,6 +1934,21 @@
         "rolloutId": "daily-20261209-48203229799-1",
         "buildState": "FAILED",
         "observedAt": "2026-12-09T02:05:01.491Z"
+      },
+      {
+        "date": "2026-12-09",
+        "id": "48226991786-1",
+        "sourceCommit": "8210d298caa597adafd971f2ba98ac86c97ca5fd",
+        "jobsCheckedAt": "2026-12-09T01:27:14.517Z",
+        "newsCompletedAt": "2026-12-09T01:45:19.248Z",
+        "articleSlugs": [
+          "anthropicmath",
+          "kucoinrussia"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-09T04:16:03.668Z",
+        "buildId": "daily-20261209-48226991786-1",
+        "rolloutId": "daily-20261209-48226991786-1"
       }
     ]
   }
