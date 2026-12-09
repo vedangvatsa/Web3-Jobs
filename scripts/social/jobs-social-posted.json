@@ -251499,6 +251499,35 @@
       "attemptId": "b21a2f19-87f2-4f5b-81a1-b9b39f35e749",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sol3",
+      "company": "Ramp",
+      "title": "Solutions Lead",
+      "platform": "facebook",
+      "postedAt": "2026-12-09T04:18:13.004Z",
+      "expectedText": "Ramp is hiring Solutions Lead: https://hashtagweb3.com/sol3/fb",
+      "snapshot": {
+        "id": "f424733c-6dc9-4194-82a5-c658812a946e",
+        "title": "Solutions Lead",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f424733c-6dc9-4194-82a5-c658812a946e",
+        "date": "2026-11-17T00:07:46.502+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "London, UK",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sol3"
+      },
+      "payload": {
+        "message": "Ramp is hiring Solutions Lead: https://hashtagweb3.com/sol3/fb",
+        "link": "https://hashtagweb3.com/sol3/fb"
+      },
+      "attemptId": "15f22c90-749f-4295-aa10-b4d04d9b6aae",
+      "verification": "creating"
     }
   ]
 }
