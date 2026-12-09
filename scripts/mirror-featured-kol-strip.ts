@@ -1,14 +1,14 @@
 #!/usr/bin/env tsx
 /**
- * Mirror the six KOLs shown on `KolStrip` to public/logo/kols/{slug}.webp.
- * Uses X profile APIs (vxtwitter/fxtwitter); unavatar is not used by default.
+ * Mirror the six KOLs shown on `KolStrip` to public/logo/kols/{slug}.png.
+ * Uses X profile APIs (vxtwitter/fxtwitter); unavatar is not used.
  *
  *   npx tsx scripts/mirror-featured-kol-strip.ts
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { KOL_FEATURED_STRIP } from '../src/lib/kol-featured-strip';
-import { downloadImageBuffer, fetchXProfileImageUrl, saveKolAvatarWebp } from './lib/kol-avatar-mirror';
+import { downloadImageBuffer, fetchXProfileImageUrl, saveKolAvatarPng } from './lib/kol-avatar-mirror';
 
 const OUT_DIR = path.join(process.cwd(), 'public/logo/kols');
 
@@ -17,7 +17,7 @@ async function main() {
   const failures: string[] = [];
 
   for (const kol of KOL_FEATURED_STRIP) {
-    const out = path.join(OUT_DIR, `${kol.slug}.webp`);
+    const out = path.join(OUT_DIR, `${kol.slug}.png`);
     if (fs.existsSync(out) && fs.statSync(out).size > 200) {
       console.log(`skip\t${kol.slug}`);
       continue;
@@ -29,7 +29,7 @@ async function main() {
       continue;
     }
     const buf = await downloadImageBuffer(imgUrl);
-    if (!buf || !(await saveKolAvatarWebp(out, buf))) {
+    if (!buf || !(await saveKolAvatarPng(out, buf))) {
       failures.push(kol.slug);
       console.warn(`save-fail\t${kol.slug}`);
       continue;

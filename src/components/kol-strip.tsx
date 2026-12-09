@@ -4,7 +4,7 @@ import { KOL_FEATURED_STRIP, kolFeaturedStripLogoSrc } from '@/lib/kol-featured-
 export function KolStrip() {
   const logos = KOL_FEATURED_STRIP.map((kol) => ({
     name: kol.name,
-    src: kolFeaturedStripLogoSrc(kol.slug, kol.xHandle),
+    src: kolFeaturedStripLogoSrc(kol.slug),
     maxHeight: kol.maxHeight,
   }));
 
