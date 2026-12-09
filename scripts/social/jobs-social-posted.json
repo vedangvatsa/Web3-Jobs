@@ -251415,6 +251415,47 @@
       "attemptId": "3f6f4bbf-dde5-43ba-9965-fb0e31ed5e2b",
       "verification": "verified",
       "postId": "0x295544ceada08f66c56184b28dfaddc1edce7fa4"
+    },
+    {
+      "slug": "sol3",
+      "company": "Ramp",
+      "title": "Solutions Lead",
+      "platform": "linkedin",
+      "postedAt": "2026-12-09T04:18:13.004Z",
+      "expectedText": "Ramp is hiring Solutions Lead: https://hashtagweb3.com/sol3/li",
+      "snapshot": {
+        "id": "f424733c-6dc9-4194-82a5-c658812a946e",
+        "title": "Solutions Lead",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f424733c-6dc9-4194-82a5-c658812a946e",
+        "date": "2026-11-17T00:07:46.502+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "London, UK",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sol3"
+      },
+      "payload": {
+        "text": "Ramp is hiring Solutions Lead: https://hashtagweb3.com/sol3/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sol3/li",
+          "title": "Solutions Lead at Ramp | Hashtag Web3",
+          "description": "Join Ramp as Solutions Lead. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sol3.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "a6dbf588-d098-43af-9ed1-7350511bdd34",
+      "verification": "creating"
     }
   ]
 }
