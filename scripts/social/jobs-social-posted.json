@@ -251690,7 +251690,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "d45aad85-ea6c-4991-b008-d02dcf06773a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5860d64d5a5408baf73bacf34587fc900f67ed32"
     }
   ]
 }
