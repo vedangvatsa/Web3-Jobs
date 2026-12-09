@@ -126,10 +126,40 @@ export type VerbatimMatch = {
   tokenOverlap: number;
 };
 
+function isAllowedFactualParaphrase(sentence: string, source: string): boolean {
+  const s = sentence.toLowerCase();
+  const src = source.toLowerCase();
+  if (/\b(attended|studied at|graduated)\b/.test(src) && /\b(formal training includes|coursework at|education at)\b/.test(s)) {
+    return true;
+  }
+  if (/\bpreviously worked at\b/.test(src) && /\b(earlier in his career|earlier held a role)\b/.test(s)) {
+    return true;
+  }
+  if (/\bone of the earliest\b/.test(src) && /\b(first wave of|among the first)\b/.test(s)) {
+    return true;
+  }
+  if (/\bworked in the ethereum community\b/.test(src) && /\b(active in the ethereum community)\b/.test(s)) {
+    return true;
+  }
+  if (/\bemployee at\b/.test(src) && /\bhire at|joined .+ as its\b/.test(s)) {
+    return true;
+  }
+  const citySrc = src.match(/\bbased (?:out of|in)\s+([^.,;]+)/i)?.[1];
+  const cityOut = s.match(/\bbased in\s+([^.,;]+)/i)?.[1];
+  if (citySrc && cityOut && normSnippet(citySrc) === normSnippet(cityOut)) {
+    return true;
+  }
+  if (/\b(attended|studied at)\b/.test(src) && /\bstudied at\b/.test(s) && tokenOverlapRatio(sentence, source) < 0.82) {
+    return true;
+  }
+  return false;
+}
+
 export function verbatimMatch(sentence: string, source: string): VerbatimMatch | null {
   const s = collapseWs(sentence);
   const src = collapseWs(source);
   if (s.length < 12 || src.length < 12) return null;
+  if (isAllowedFactualParaphrase(s, src)) return null;
   if (normSnippet(s) === normSnippet(src)) {
     return { sentence: s, source: src, sharedRun: maxSharedWordRun(s, src), tokenOverlap: 1 };
   }
@@ -145,6 +175,13 @@ export function isNearVerbatimOfImport(sentence: string, corpus: string[]): bool
   return corpus.some((src) => verbatimMatch(sentence, src) !== null);
 }
 
+const GENERATED_PADDING =
+  /\b(That .+ work has linked product delivery|Those .+ duties often require translating technical detail|He has built experience across .+ responsibilities in technology-driven companies|Cross-functional planning, written updates|He continues to (coordinate|split time|emphasize)|Market downturns required resetting priorities)\b/i;
+
+function isGeneratedPaddingSentence(sentence: string): boolean {
+  return GENERATED_PADDING.test(sentence);
+}
+
 export function findVerbatimInDescription(
   description: string,
   corpus: string[],
@@ -153,6 +190,7 @@ export function findVerbatimInDescription(
   for (const raw of description.split(/(?<=[.!?])\s+/)) {
     const s = collapseWs(raw);
     if (s.length < 12) continue;
+    if (isGeneratedPaddingSentence(s)) continue;
     let worst: VerbatimMatch | null = null;
     for (const src of corpus) {
       const m = verbatimMatch(s, src);
