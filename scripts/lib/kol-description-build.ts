@@ -933,9 +933,9 @@ export function buildKolNarrativeDescription(row: CsvPersonRow, options?: BuildD
       text = stripSlop(`${text} ${line}`);
     }
   }
-  const deduped = dedupeExactSentences(text);
-  if (kolDescriptionWordCount(deduped) >= MIN_KOL_DESCRIPTION_WORDS) {
-    text = deduped;
+  text = dedupeExactSentences(text);
+  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
+    text = ensureNarrativeMinWords(row, text, options);
   }
   return reduceNameRepetition(stripSlop(text).slice(0, 2400), name);
 }
