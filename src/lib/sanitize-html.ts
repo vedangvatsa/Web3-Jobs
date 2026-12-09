@@ -89,14 +89,13 @@ export const JOB_DESCRIPTION_LEAK_PATTERNS: Array<{ name: string; re: RegExp }> 
   { name: 'raw-slack-highlight-class', re: /_kqswh2mm|_5pioz8co _189e1dm9/i },
 ];
 
+type SanitizeHtmlOptions = { company?: string; forJobDescription?: boolean; jobTitle?: string };
+
 export function sanitizeJobDescriptionHtml(html: string, company?: string, jobTitle?: string): string {
   return sanitizeHtml(html, { company, forJobDescription: true, jobTitle });
 }
 
-export function sanitizeHtml(
-  html: string,
-  options?: { company?: string; forJobDescription?: boolean; jobTitle?: string },
-): string {
+export function sanitizeHtml(html: string, options?: SanitizeHtmlOptions): string {
   if (!html || typeof html !== 'string') return '';
   if (options?.forJobDescription && hasVerbatimText(html)) {
     return transformOutsideVerbatim(html, part => sanitizeHtmlPart(part, options));
@@ -104,7 +103,7 @@ export function sanitizeHtml(
   return sanitizeHtmlPart(html, options);
 }
 
-function sanitizeHtmlPart(html: string, options?: { company?: string; forJobDescription?: boolean }): string {
+function sanitizeHtmlPart(html: string, options?: SanitizeHtmlOptions): string {
   const company = options?.company;
   let cleaned = decodeEntityEscapedMarkup(html);
   cleaned = stripAtsScreenReaderPromo(cleaned);

@@ -20,6 +20,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - run: npm ci
       - run: npm run check:lockfile
       - run: npm run audit:kols-plagiarism
       - run: npm run test:slug-types-sitemap-parity

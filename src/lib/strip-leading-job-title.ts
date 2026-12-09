@@ -3,6 +3,8 @@
  * (common ATS pattern: title as first <h1>/<h3> or plain-text line).
  */
 import * as cheerio from 'cheerio';
+import type { AnyNode, Element } from 'domhandler';
+import { isTag } from 'domhandler';
 
 export function normalizeComparableJobTitleText(value: string): string {
   return value
@@ -53,12 +55,12 @@ function stripTagsToPlain(html: string): string {
     .trim();
 }
 
-function blockText($: cheerio.CheerioAPI, el: cheerio.AnyNode): string {
+function blockText($: cheerio.CheerioAPI, el: AnyNode): string {
   return $(el).text().replace(/\s+/g, ' ').trim();
 }
 
-function isTitleEchoBlock($: cheerio.CheerioAPI, el: cheerio.AnyNode, title: string): boolean {
-  if (el.type !== 'tag') return false;
+function isTitleEchoBlock($: cheerio.CheerioAPI, el: AnyNode, title: string): boolean {
+  if (!isTag(el)) return false;
   const tag = el.tagName?.toLowerCase();
   if (!tag) return false;
 
@@ -74,11 +76,11 @@ function isTitleEchoBlock($: cheerio.CheerioAPI, el: cheerio.AnyNode, title: str
 
   if (tag === 'div') {
     const className = ($(el).attr('class') || '').toLowerCase();
-    const children = $(el).children().toArray().filter((child) => {
-      if (child.type !== 'tag') return false;
-      return child.tagName && !/^(br|hr)$/i.test(child.tagName);
+    const children = $(el).children().toArray().filter((child): child is Element => {
+      if (!isTag(child)) return false;
+      return Boolean(child.tagName && !/^(br|hr)$/i.test(child.tagName));
     });
-    if (children.length === 1 && children[0].type === 'tag' && /^h[1-6]$/.test(children[0].tagName)) {
+    if (children.length === 1 && /^h[1-6]$/.test(children[0].tagName)) {
       return headingEchoesJobTitle(title, blockText($, children[0]));
     }
     if (className.includes('content-intro') && children.length === 1) {
@@ -89,17 +91,17 @@ function isTitleEchoBlock($: cheerio.CheerioAPI, el: cheerio.AnyNode, title: str
   return false;
 }
 
-function contentRoot($: cheerio.CheerioAPI): cheerio.Cheerio<cheerio.AnyNode> {
+function contentRoot($: cheerio.CheerioAPI): cheerio.Cheerio<AnyNode> {
   const body = $('body');
   if (body.length) return body;
   return $.root();
 }
 
 function firstMeaningfulBlockText(html: string): string {
-  const $ = cheerio.load(html || '', { decodeEntities: false });
-  for (const el of contentRoot($).children().toArray()) {
+  const $ = cheerio.load(html || '');
+  for (const el of contentRoot($).contents().toArray()) {
     if (el.type === 'text' && !String(el.data || '').trim()) continue;
-    if (el.type !== 'tag') continue;
+    if (!isTag(el)) continue;
     const text = blockText($, el);
     if (text) return text;
   }
@@ -127,13 +129,13 @@ export function descriptionPlainStartsWithTitle(title: string, html: string): bo
 export function stripLeadingDuplicateJobTitleFromHtml(html: string, title: string): string {
   if (!html?.trim() || !title?.trim()) return html;
 
-  const $ = cheerio.load(html, { decodeEntities: false });
+  const $ = cheerio.load(html);
   const host = contentRoot($);
   let removed = true;
 
   while (removed) {
     removed = false;
-    const children = host.children().toArray();
+    const children = host.contents().toArray();
     if (children.length === 0) break;
 
     const first = children[0];
@@ -142,7 +144,7 @@ export function stripLeadingDuplicateJobTitleFromHtml(html: string, title: strin
       removed = true;
       continue;
     }
-    if (first.type !== 'tag') break;
+    if (!isTag(first)) break;
 
     if (isTitleEchoBlock($, first, title)) {
       $(first).remove();
