@@ -252718,7 +252718,8 @@
       },
       "account": "channel:base",
       "attemptId": "da1860cf-98be-4afb-a641-ded0175754bb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6e2eaeba97d5dddd1f7d6fa74713b570224a0e50"
     }
   ]
 }
