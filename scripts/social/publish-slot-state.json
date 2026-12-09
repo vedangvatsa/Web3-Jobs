@@ -1928,10 +1928,12 @@
           "anthropicmath",
           "kucoinrussia"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-09T01:46:35.694Z",
         "buildId": "daily-20261209-48203229799-1",
-        "rolloutId": "daily-20261209-48203229799-1"
+        "rolloutId": "daily-20261209-48203229799-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-09T02:05:01.491Z"
       }
     ]
   }
