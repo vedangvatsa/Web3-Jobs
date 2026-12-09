@@ -1971,5 +1971,36 @@
     "slotKey": "2026-12-09:morning",
     "messageId": 65886,
     "sentAt": "2026-12-09T04:17:48.280Z"
+  },
+  "4b177133-ba57-44de-851a-e89abd8982c7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T17:20:12.086Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "US Lawmaker Investigates Delaware Plan for AI-Managed Companies",
+        "summary": "Representative James Comer requested state documents over concerns the proposed rule shields AI firms from legal liability.",
+        "link": "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "House Oversight Chair Opens Investigation of Delaware Plan for AI-Run Companies"
+      },
+      {
+        "index": -1,
+        "headline": "Visa reports $25 billion annualized stablecoin settlement volume",
+        "summary": "Volume grew over 150% across 225 card programs during the fourth fiscal quarter.",
+        "link": "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Visa reports $25 billion annualized stablecoin settlement run rate in Q4"
+      },
+      {
+        "index": -1,
+        "headline": "Aave raises borrowing limits for wrapped Bitcoin collateral",
+        "summary": "Governance Proposal 536 increased loan-to-value ratios to 81% based on a LlamaRisk price data analysis.",
+        "link": "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aave raises Bitcoin and Ether borrowing limits across V3 and V4"
+      }
+    ],
+    "slotKey": "2026-12-09:afternoon"
   }
 }
