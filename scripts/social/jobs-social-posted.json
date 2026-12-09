@@ -253440,6 +253440,41 @@
       "attemptId": "807ff4d6-1319-4a1e-b8a3-80433ec3207b",
       "verification": "verified",
       "postId": "0xc2f3ce16afa961d975f23e34ca257d556af5a75e"
+    },
+    {
+      "slug": "mgr269",
+      "company": "Ramp",
+      "title": "Customer Success Manager, Strategic",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T07:21:00.685Z",
+      "expectedText": "Ramp is hiring Customer Success Manager, Strategic\n\nhttps://hashtagweb3.com/mgr269/fc",
+      "snapshot": {
+        "id": "f34619af-0475-4987-83b9-eb926b4bb07a",
+        "title": "Customer Success Manager, Strategic",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f34619af-0475-4987-83b9-eb926b4bb07a",
+        "date": "2026-11-16T22:38:33.564+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr269"
+      },
+      "payload": {
+        "text": "Ramp is hiring Customer Success Manager, Strategic\n\nhttps://hashtagweb3.com/mgr269/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr269/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "d69fd50f-97d5-495d-8e44-5febcd4bbce0",
+      "verification": "creating"
     }
   ]
 }
