@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T23:47:20.475Z",
-  "countBefore": 1108,
-  "countAfter": 1108,
+  "generatedAt": "2026-12-09T00:31:36.672Z",
+  "countBefore": 1072,
+  "countAfter": 1072,
   "removedCount": 0,
   "removedSlugs": [],
   "removed": [],
@@ -17,29 +17,8 @@
       ]
     },
     {
-      "slug": "ktmboyle",
-      "name": "Katherine Boyle",
-      "kolType": "Investor",
-      "score": 161,
-      "reasons": [
-        "KEEP:high_fame_score",
-        "KEEP:exec_at_known_web3_org",
-        "KEEP:fame_gate_pass"
-      ]
-    },
-    {
-      "slug": "ethosventures",
-      "name": "Ethan Kravitz",
-      "kolType": "Founder, Industry",
-      "score": 133,
-      "reasons": [
-        "KEEP:high_fame_score",
-        "KEEP:fame_gate_pass"
-      ]
-    },
-    {
-      "slug": "samthapaliya",
-      "name": "Sam Thapaliya",
+      "slug": "aryannava",
+      "name": "Aryan Nava",
       "kolType": "Founder, Industry",
       "score": 161,
       "reasons": [
@@ -49,38 +28,61 @@
       ]
     },
     {
-      "slug": "betashop",
-      "name": "Jason Goldberg",
+      "slug": "faisalaftab",
+      "name": "Faisal Aftab",
       "kolType": "Founder, Industry",
-      "score": 133,
+      "score": 161,
       "reasons": [
         "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
         "KEEP:fame_gate_pass"
       ]
     },
     {
-      "slug": "pet3rpan",
-      "name": "Peter Pan",
+      "slug": "marionawfal",
+      "name": "Mario Nawfal",
+      "kolType": "Founder, Industry",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "gabusch",
+      "name": "Gabby Dizon",
+      "kolType": "Founder, Industry",
+      "score": 161,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "emilybenn12",
+      "name": "Emily Bennett",
       "kolType": "Industry",
-      "score": 123,
+      "score": 135,
       "reasons": [
         "KEEP:high_fame_score",
         "KEEP:fame_gate_pass"
       ]
     },
     {
-      "slug": "onur",
-      "name": "Onur Boyman",
-      "kolType": "Founder, Industry",
-      "score": 103,
+      "slug": "shane",
+      "name": "Shane Kelly",
+      "kolType": "Industry",
+      "score": 109,
       "reasons": [
         "KEEP:high_fame_score",
         "KEEP:fame_gate_pass"
       ]
     },
     {
-      "slug": "mihailobjelic",
-      "name": "Mihailo Bjelic",
+      "slug": "ajcronk",
+      "name": "Andrew Cronk",
       "kolType": "Founder, Industry",
       "score": 161,
       "reasons": [
@@ -90,20 +92,10 @@
       ]
     },
     {
-      "slug": "dirkhh",
-      "name": "Dirk Hohndel",
+      "slug": "haider",
+      "name": "Haider Rafique",
       "kolType": "Founder, Industry",
-      "score": 123,
-      "reasons": [
-        "KEEP:high_fame_score",
-        "KEEP:fame_gate_pass"
-      ]
-    },
-    {
-      "slug": "rodrigo",
-      "name": "Rodrigo Rodriguez",
-      "kolType": "Founder, Industry",
-      "score": 133,
+      "score": 151,
       "reasons": [
         "KEEP:high_fame_score",
         "KEEP:exec_at_known_web3_org",
@@ -111,8 +103,8 @@
       ]
     },
     {
-      "slug": "carl",
-      "name": "Carl St. Bernard",
+      "slug": "gideon",
+      "name": "Gideon Kaempfer",
       "kolType": "Founder, Industry",
       "score": 105,
       "reasons": [
@@ -121,8 +113,8 @@
       ]
     },
     {
-      "slug": "chrisd",
-      "name": "Chris Dutta",
+      "slug": "paulo",
+      "name": "Paul O'Leary",
       "kolType": "Founder, Industry",
       "score": 143,
       "reasons": [
@@ -132,8 +124,8 @@
       ]
     },
     {
-      "slug": "bobby",
-      "name": "Bobby Singh",
+      "slug": "gregory",
+      "name": "Gregory Kushner",
       "kolType": "Founder, Industry",
       "score": 143,
       "reasons": [
@@ -143,60 +135,70 @@
       ]
     },
     {
-      "slug": "cristian",
-      "name": "Cristian Quiroz Borjes",
+      "slug": "wes",
+      "name": "Wes Davis",
       "kolType": "Founder, Industry",
-      "score": 115,
+      "score": 143,
       "reasons": [
         "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
         "KEEP:fame_gate_pass"
       ]
     },
     {
-      "slug": "labusharr",
-      "name": "Leila Abu-Sharr",
+      "slug": "gabe",
+      "name": "Gabe Fletcher",
+      "kolType": "Founder, Industry",
+      "score": 143,
+      "reasons": [
+        "KEEP:high_fame_score",
+        "KEEP:exec_at_known_web3_org",
+        "KEEP:fame_gate_pass"
+      ]
+    },
+    {
+      "slug": "bradikern",
+      "name": "Brad Kern",
       "kolType": "Industry",
       "score": 98,
       "reasons": []
     },
     {
-      "slug": "gizmothegizzer",
-      "name": "Anna Y.",
+      "slug": "zemariamacedo",
+      "name": "José Maria Macedo",
       "kolType": "Founder, Industry",
       "score": 100,
-      "reasons": [
-        "KEEP:exec_at_known_web3_org"
-      ]
+      "reasons": []
     },
     {
-      "slug": "gverdian",
-      "name": "Gilbert Verdian",
+      "slug": "gdmitry",
+      "name": "Dmitry Gunyashov",
       "kolType": "Founder, Industry",
       "score": 100,
-      "reasons": [
-        "KEEP:exec_at_known_web3_org"
-      ]
+      "reasons": []
     },
     {
-      "slug": "jamies",
-      "name": "Jamie Sullivan",
+      "slug": "meganh",
+      "name": "Megan Holston-Alexander",
       "kolType": "Industry",
       "score": 80,
       "reasons": []
     },
     {
-      "slug": "lee",
-      "name": "Lee Lefkowitz",
+      "slug": "nicole",
+      "name": "Nicole Stanners",
       "kolType": "Industry",
-      "score": 90,
+      "score": 80,
       "reasons": []
     },
     {
-      "slug": "harry",
-      "name": "Harry Satoshi",
+      "slug": "ng",
+      "name": "N.G. Zhang",
       "kolType": "Founder, Industry",
       "score": 100,
-      "reasons": []
+      "reasons": [
+        "KEEP:exec_at_known_web3_org"
+      ]
     }
   ]
 }

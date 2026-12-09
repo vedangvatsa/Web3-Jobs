@@ -47,8 +47,70 @@ MANUAL_NAME_ALLOWLIST = {
 
 # Single-token org keys that also appear in non-crypto company names — need a Web3 bio signal too.
 AMBIGUOUS_ORG_KEYS = frozenset(
-    {"base", "near", "ens", "curve", "ledger", "cosmos", "circle", "paradigm", "variant", "ripple", "gemini", "aave"}
+    {
+        "base",
+        "near",
+        "ens",
+        "curve",
+        "ledger",
+        "cosmos",
+        "circle",
+        "paradigm",
+        "variant",
+        "ripple",
+        "gemini",
+        "aave",
+        "kraken",
+        "jupiter",
+        "dragonfly",
+        "solana",
+        "compound",
+        "alchemy",
+        "dcg",
+        "nascent",
+        "pantera",
+    }
 )
+
+# Primary org substrings that match a crypto brand token but are a different company.
+ORG_HOMONYM_DENY_SUBSTRINGS = (
+    "dcg software",
+    "dragonfly therapeutic",
+    "dragonfly therapeutics",
+    "jupiter power",
+    "jupiter veterinary",
+    "jupiter research foundation",
+    "kraken robotic",
+    "kraken robotics",
+    "pantera silver",
+    "alchemy real estate",
+    "morganna",
+    "natural alchemy",
+    "new alchemy distilling",
+    "solana company",
+    "nascent biotech",
+    "nascent objects",
+    "compound photonics",
+)
+
+HOMONYM_ORG_KEYS = frozenset(
+    {"kraken", "jupiter", "dragonfly", "solana", "compound", "alchemy", "dcg", "nascent", "pantera"}
+)
+
+_HOMONYM_CANONICAL: dict[str, re.Pattern[str]] = {
+    "kraken": re.compile(
+        r"(^|\b)kraken(\s+(digital|exchange|bitcoin|crypto))?\s*$|payward",
+        re.I,
+    ),
+    "jupiter": re.compile(r"jupiter\s+(exchange|ag|dex)|jup\.ag|\bjupiter\b\s*$", re.I),
+    "dragonfly": re.compile(r"dragonfly\s+capital|\bdragonfly\s*$", re.I),
+    "solana": re.compile(r"solana\s+(labs|foundation)|\bsolana\s*$", re.I),
+    "compound": re.compile(r"compound\s+(labs|finance)", re.I),
+    "alchemy": re.compile(r"(^|\b)alchemy\s*$|alchemy\.com|alchemy platform", re.I),
+    "dcg": re.compile(r"digital currency group", re.I),
+    "nascent": re.compile(r"(^|\b)nascent\s*$|nascent\.xyz", re.I),
+    "pantera": re.compile(r"pantera\s+capital", re.I),
+}
 
 KNOWN_WEB3_ORGS = {
     "coinbase", "ethereum", "consensys", "binance", "kraken", "circle", "ripple", "blockchain.com", "chainlink", "aave",
@@ -142,21 +204,43 @@ def _org_key_matches(key: str, org_lower: str) -> bool:
     return bool(re.search(rf"\b{re.escape(key)}\b", org_lower))
 
 
+def org_homonym_denied(org: str) -> bool:
+    o = (org or "").lower()
+    return any(sub in o for sub in ORG_HOMONYM_DENY_SUBSTRINGS)
+
+
+def homonym_canonical(key: str, org: str) -> bool:
+    pat = _HOMONYM_CANONICAL.get(key)
+    if not pat:
+        return False
+    return bool(pat.search(org or ""))
+
+
 def org_known(org: str, pool: set[str]) -> bool:
     o = (org or "").lower().strip()
     if not o or o == "-":
+        return False
+    if org_homonym_denied(o):
         return False
     return any(_org_key_matches(k, o) for k in pool)
 
 
 def org_known_confident(org: str, pool: set[str], row: dict | None = None) -> bool:
-    """Known org match; ambiguous tokens (paradigm, base, …) also need Web3 in core bio."""
+    """Known org match; homonym / ambiguous tokens need canonical entity or Web3 in core bio."""
     o = (org or "").lower().strip()
     if not o or o == "-":
+        return False
+    if org_homonym_denied(o):
         return False
     matched = [k for k in pool if _org_key_matches(k, o)]
     if not matched:
         return False
+    homonym_hits = [k for k in matched if k in HOMONYM_ORG_KEYS]
+    if homonym_hits and not any(homonym_canonical(k, org) for k in homonym_hits):
+        if row is None:
+            return False
+        if strong_hits(core_bio(row)) < 2 and not STRONG_WEB3.search(org):
+            return False
     if not any(k in AMBIGUOUS_ORG_KEYS for k in matched):
         return True
     if row is None:
@@ -326,6 +410,8 @@ def passes_fame(row: dict, allowlist: set[str]) -> tuple[bool, int, list[str]]:
 
 def quality_row(row: dict) -> bool:
     if BLOCK_PROFESSION.search(blob(row)):
+        return False
+    if org_homonym_denied(row.get("Primary Organization") or ""):
         return False
     name = (row.get("Full Name") or "").strip()
     if not name:

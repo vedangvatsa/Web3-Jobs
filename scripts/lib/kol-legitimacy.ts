@@ -4,6 +4,7 @@
  */
 import type { CsvPersonRow } from './kol-description-build';
 import { descriptionWordCount as kolDescriptionWordCount } from './kol-description-words';
+import { primaryOrgHomonymReason } from './kol-org-homonyms';
 
 export type KolRecord = {
   slug: string;
@@ -200,6 +201,14 @@ export function scoreKolLegitimacy(kol: KolRecord, src?: CsvPersonRow): Legitima
     score -= 20;
   }
 
+  const homonymReason =
+    primaryOrgHomonymReason(src?.primaryOrganization) ??
+    primaryOrgHomonymReason(kol.shortDescription);
+  if (homonymReason) {
+    reasons.push(`REMOVE:wrong_org_homonym:${homonymReason}`);
+    score -= 50;
+  }
+
   if (src) {
     const fame = src.fameScore ?? 0;
     if (fame >= 88) {
@@ -227,6 +236,10 @@ export function scoreKolLegitimacy(kol: KolRecord, src?: CsvPersonRow): Legitima
   if (KNOWN_WEB3_ORG_SNIPPET.test(titleBlob)) score += 8;
   if (kol.kolType === 'Investor' || kol.kolType === 'Founder, Industry') score += 6;
   if (structuredCsvSignals(kol, src)) score += 10;
+
+  if (reasons.some((r) => r.startsWith('REMOVE:wrong_org_homonym'))) {
+    return { keep: false, score: Math.min(score, 25), reasons };
+  }
 
   if (fameKeep(src)) {
     return { keep: true, score: Math.max(score, 85), reasons: [...reasons, 'KEEP:fame_gate_pass'] };
