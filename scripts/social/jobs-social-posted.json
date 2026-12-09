@@ -251091,6 +251091,41 @@
       "attemptId": "89a53536-2c80-40b0-b909-98167f65f7a1",
       "verification": "verified",
       "postId": "0xc73fb6c2cbf644f0149756afc076dfe8946cf3bd"
+    },
+    {
+      "slug": "sol3",
+      "company": "Ramp",
+      "title": "Solutions Lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T04:18:13.004Z",
+      "expectedText": "Ramp is hiring Solutions Lead\n\nhttps://hashtagweb3.com/sol3/fc",
+      "snapshot": {
+        "id": "f424733c-6dc9-4194-82a5-c658812a946e",
+        "title": "Solutions Lead",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/f424733c-6dc9-4194-82a5-c658812a946e",
+        "date": "2026-11-17T00:07:46.502+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "London, UK",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sol3"
+      },
+      "payload": {
+        "text": "Ramp is hiring Solutions Lead\n\nhttps://hashtagweb3.com/sol3/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sol3/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "2b946de7-ca0e-47c1-9ca6-199ed7d91f0f",
+      "verification": "creating"
     }
   ]
 }
