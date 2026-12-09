@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T20:16:15.804Z",
+  "generatedAt": "2026-12-09T20:19:14.159Z",
   "totals": {
     "portfolioEntries": 4799,
     "linkedBeforeStoredSlugOnly": 178,
-    "linkedAfterResolver": 510,
-    "newlyLinkableCount": 332,
-    "unlinkedCount": 4289
+    "linkedAfterResolver": 513,
+    "newlyLinkableCount": 335,
+    "unlinkedCount": 4286
   },
   "newlyLinkable": [
     {
@@ -861,6 +861,18 @@
       "noSiteEmployer": false
     },
     {
+      "investorSlug": "falconx-vc",
+      "investorName": "FalconX",
+      "portfolioName": "Hut 8 Corp.",
+      "storedCompanySlug": null,
+      "storedLinkable": false,
+      "suggestedSlug": "hut-8",
+      "matchKind": "alias",
+      "uiWouldLinkBeforeFix": false,
+      "uiWouldLinkAfterFix": true,
+      "noSiteEmployer": false
+    },
+    {
       "investorSlug": "tether-vc",
       "investorName": "Tether",
       "portfolioName": "Kotani Pay",
@@ -1528,6 +1540,18 @@
       "storedLinkable": false,
       "suggestedSlug": "chainstack",
       "matchKind": "slugify",
+      "uiWouldLinkBeforeFix": false,
+      "uiWouldLinkAfterFix": true,
+      "noSiteEmployer": false
+    },
+    {
+      "investorSlug": "coinbase-vc-2",
+      "investorName": "Coinbase",
+      "portfolioName": "Hut 8 Corp.",
+      "storedCompanySlug": null,
+      "storedLinkable": false,
+      "suggestedSlug": "hut-8",
+      "matchKind": "alias",
       "uiWouldLinkBeforeFix": false,
       "uiWouldLinkAfterFix": true,
       "noSiteEmployer": false
@@ -3556,6 +3580,18 @@
       "storedLinkable": false,
       "suggestedSlug": "impossible-finance",
       "matchKind": "slugify",
+      "uiWouldLinkBeforeFix": false,
+      "uiWouldLinkAfterFix": true,
+      "noSiteEmployer": false
+    },
+    {
+      "investorSlug": "dg-lab",
+      "investorName": "DG Lab",
+      "portfolioName": "Sentient.io",
+      "storedCompanySlug": null,
+      "storedLinkable": false,
+      "suggestedSlug": "sentient",
+      "matchKind": "alias",
       "uiWouldLinkBeforeFix": false,
       "uiWouldLinkAfterFix": true,
       "noSiteEmployer": false
@@ -7561,18 +7597,6 @@
     {
       "investorSlug": "falconx-vc",
       "investorName": "FalconX",
-      "portfolioName": "Hut 8 Corp.",
-      "storedCompanySlug": null,
-      "storedLinkable": false,
-      "suggestedSlug": null,
-      "matchKind": "none",
-      "uiWouldLinkBeforeFix": false,
-      "uiWouldLinkAfterFix": false,
-      "noSiteEmployer": true
-    },
-    {
-      "investorSlug": "falconx-vc",
-      "investorName": "FalconX",
       "portfolioName": "Bitmine Immersion Technologies",
       "storedCompanySlug": null,
       "storedLinkable": false,
@@ -10742,18 +10766,6 @@
       "investorSlug": "sygnum",
       "investorName": "Sygnum",
       "portfolioName": "daura",
-      "storedCompanySlug": null,
-      "storedLinkable": false,
-      "suggestedSlug": null,
-      "matchKind": "none",
-      "uiWouldLinkBeforeFix": false,
-      "uiWouldLinkAfterFix": false,
-      "noSiteEmployer": true
-    },
-    {
-      "investorSlug": "coinbase-vc-2",
-      "investorName": "Coinbase",
-      "portfolioName": "Hut 8 Corp.",
       "storedCompanySlug": null,
       "storedLinkable": false,
       "suggestedSlug": null,
@@ -29666,18 +29678,6 @@
       "investorSlug": "dg-lab",
       "investorName": "DG Lab",
       "portfolioName": "Arwen",
-      "storedCompanySlug": null,
-      "storedLinkable": false,
-      "suggestedSlug": null,
-      "matchKind": "none",
-      "uiWouldLinkBeforeFix": false,
-      "uiWouldLinkAfterFix": false,
-      "noSiteEmployer": true
-    },
-    {
-      "investorSlug": "dg-lab",
-      "investorName": "DG Lab",
-      "portfolioName": "Sentient.io",
       "storedCompanySlug": null,
       "storedLinkable": false,
       "suggestedSlug": null,
