@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-12-09T20:15:00.000Z",
+  "before": {
+    "catalogCounts": { "kols": 1072, "investors": 989 },
+    "majorFigures": [
+      {
+        "label": "Balaji Srinivasan",
+        "expectedSlug": "balajis",
+        "inCatalog": true,
+        "gapReason": null,
+        "note": "Shipped in ae282c57ad / 8a6656166f after manual merge; Coin Center org missed web3_relevant until funnel fix + allowlist."
+      },
+      {
+        "label": "Changpeng Zhao (CZ)",
+        "expectedSlug": "cz",
+        "inCatalog": false,
+        "gapReason": "allowlist_passed_not_imported",
+        "csvEvidence": {
+          "crunchbaseUrl": "https://www.crunchbase.com/person/changpeng-zhao",
+          "personRank": "3871",
+          "fameReasons": ["allowlist", "cb_rank_top_10k", "twitter"],
+          "twitter": "https://x.com/cz_binance"
+        }
+      },
+      {
+        "label": "Michael Saylor",
+        "expectedSlug": "saylor",
+        "inCatalog": false,
+        "gapReason": "allowlist_passed_not_imported",
+        "csvEvidence": {
+          "crunchbaseUrl": "https://www.crunchbase.com/person/michael-saylor-f45f",
+          "personRank": "4247",
+          "primaryOrganization": "Strategy",
+          "fameReasons": ["allowlist", "cb_rank_top_10k", "twitter"]
+        }
+      },
+      {
+        "label": "Vitalik Buterin",
+        "expectedSlug": "vitalik",
+        "inCatalog": false,
+        "gapReason": "allowlist_passed_not_imported",
+        "csvEvidence": {
+          "crunchbaseUrl": "https://www.crunchbase.com/person/vitalik-buterin",
+          "personRank": "2909",
+          "fameReasons": ["allowlist", "cb_rank_top_10k", "twitter"]
+        }
+      },
+      {
+        "label": "Brian Armstrong",
+        "expectedSlug": "brian",
+        "inCatalog": true,
+        "actualSlug": "brian",
+        "gapReason": null
+      },
+      {
+        "label": "Jesse Powell",
+        "expectedSlug": "jespow",
+        "inCatalog": true,
+        "actualSlug": "jespow",
+        "gapReason": "web3_relevant_false_kraken_homonym",
+        "note": "Crunchbase bio sparse at Kraken; ambiguous kraken token needed canonical entity match without requiring crypto keywords in bio."
+      }
+    ],
+    "allowlistOnManualListButMissingFromCatalog": [
+      "changpeng zhao",
+      "cz",
+      "michael saylor",
+      "vitalik buterin"
+    ],
+    "investorsRuntime": "Organization catalog only; individuals appear on /kol not /investors."
+  },
+  "after": {
+    "catalogCounts": { "kols": 1075, "investors": 989 },
+    "majorFigures": [
+      {
+        "label": "Balaji Srinivasan",
+        "expectedSlug": "balajis",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/balajis",
+        "hasLocalPng": true
+      },
+      {
+        "label": "Changpeng Zhao (CZ)",
+        "expectedSlug": "cz",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/cz",
+        "hasLocalPng": true,
+        "addedVia": "merge-kol-from-emit + kol-enrichments czbinance"
+      },
+      {
+        "label": "Michael Saylor",
+        "expectedSlug": "saylor",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/saylor",
+        "hasLocalPng": true,
+        "addedVia": "merge-kol-from-emit + kol-enrichments michaelsaylor"
+      },
+      {
+        "label": "Vitalik Buterin",
+        "expectedSlug": "vitalik",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/vitalik",
+        "hasLocalPng": true,
+        "addedVia": "merge-kol-from-emit + kol-enrichments vitalikbuterin"
+      },
+      {
+        "label": "Brian Armstrong",
+        "expectedSlug": "brian",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/brian"
+      },
+      {
+        "label": "Jesse Powell",
+        "expectedSlug": "jespow",
+        "inCatalog": true,
+        "url": "https://hashtagweb3.com/jespow",
+        "streamFix": "org_known_confident returns true when Kraken homonym matches canonical exchange entity"
+      }
+    ],
+    "streamChanges": [
+      "org_known_confident: canonical homonym match skips ambiguous-org bio keyword requirement (Kraken executives)",
+      "KNOWN_WEB3_ORGS: added strategy (MicroStrategy rebrand) for treasury-context org matching"
+    ]
+  },
+  "commits": {
+    "balaji": ["ae282c57ad", "8a6656166f"],
+    "note": "User-referenced 6cf16b8c/be7d8396 are not in this repo; Balaji fixes landed as ae282c57ad and 8a6656166f."
+  }
+}

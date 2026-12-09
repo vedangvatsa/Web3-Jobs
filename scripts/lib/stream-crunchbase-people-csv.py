@@ -119,7 +119,7 @@ KNOWN_WEB3_ORGS = {
     "paradigm", "andreessen horowitz", "a16z", "polychain", "dragonfly", "pantera", "galaxy digital", "filecoin",
     "protocol labs", "near", "avalanche", "cardano", "polkadot", "starkware", "base", "ledger", "metamask", "flashbots",
     "offchain labs", "lido", "curve", "eigenlayer", "worldcoin", "dydx", "jupiter", "injective", "bybit", "okx",
-    "gemini", "microstrategy", "grayscale", "fireblocks", "anchorage", "chainalysis", "openzeppelin", "blockstream",
+    "gemini", "microstrategy", "strategy", "grayscale", "fireblocks", "anchorage", "chainalysis", "openzeppelin", "blockstream",
     "coin center", "coincenter", "starknet", "matter labs", "celestia", "cosmos", "ens", "uniswap labs", "op labs", "walletconnect",
     "bitmain", "figment", "polygon labs", "ripple labs", "sf blockchain", "hedera", "immutable", "wintermute",
 }
@@ -237,6 +237,8 @@ def org_known_confident(org: str, pool: set[str], row: dict | None = None) -> bo
     if not matched:
         return False
     homonym_hits = [k for k in matched if k in HOMONYM_ORG_KEYS]
+    if homonym_hits and any(homonym_canonical(k, org) for k in homonym_hits):
+        return True
     if homonym_hits and not any(homonym_canonical(k, org) for k in homonym_hits):
         if row is None:
             return False

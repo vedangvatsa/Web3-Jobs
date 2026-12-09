@@ -122,6 +122,9 @@ type Web3Kol = {
 
 const PREFERRED_SLUG_BY_HANDLE: Record<string, string> = {
   balajis: 'balajis',
+  czbinance: 'cz',
+  vitalikbuterin: 'vitalik',
+  michaelsaylor: 'saylor',
 };
 
 function rowToKol(row: CsvPersonRow & { profileImageUrl?: string }): Web3Kol {

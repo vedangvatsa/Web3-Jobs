@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-09T20:08:11.521Z",
+  "generatedAt": "2026-12-09T20:11:16.671Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 6731,
+  "count": 6734,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -8966,6 +8966,12 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
+    },
+    {
+      "url": "https://hashtagweb3.com/cz",
+      "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/czech-republic",
@@ -30748,6 +30754,12 @@
       "priority": 0.6
     },
     {
+      "url": "https://hashtagweb3.com/saylor",
+      "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/sberbank-crypto",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -37562,6 +37574,12 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
+    },
+    {
+      "url": "https://hashtagweb3.com/vitalik",
+      "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/vitalikquantum",
