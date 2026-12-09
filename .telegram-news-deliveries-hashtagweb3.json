@@ -2212,7 +2212,7 @@
     "sentAt": "2026-12-09T17:20:44.135Z"
   },
   "a2a4f993-02bb-48e3-83b2-0e841eb15eaf": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T22:15:48.663Z",
     "stories": [
       {
@@ -2240,6 +2240,8 @@
         "originalTitle": "Binance Files for Brazil License as Product Cuts Take Effect"
       }
     ],
-    "slotKey": "2026-12-09:evening"
+    "slotKey": "2026-12-09:evening",
+    "messageId": 156705,
+    "sentAt": "2026-12-09T22:15:54.529Z"
   }
 }

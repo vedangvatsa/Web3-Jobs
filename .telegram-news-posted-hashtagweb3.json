@@ -199,6 +199,9 @@
   "https://hashtagweb3.com/anthropicmath?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/coindcxfutures?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kucoinrussia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftchack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -598,6 +601,12 @@
   "CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption",
   "Liquid Network reserve deficit narrows to 600 BTC",
   "Liquid reserve gap narrows to 600 BTC after test transfer",
+  "EU proposes KuCoin transaction ban in latest Russia sanctions",
+  "EU proposes KuCoin transaction ban in 22nd Russia sanctions package",
+  "CFTC Chair Calls for US Regulation of Offshore Exchanges",
+  "CFTC Chair Says Binance Hack Proves Case for US Oversight of Offshore Exchanges",
+  "Binance Seeks Brazil License and Removes Local Trading Products",
+  "Binance Files for Brazil License as Product Cuts Take Effect",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -797,5 +806,8 @@
   "fp:200|328m|858|asset|btc|coin|digital|dur|empty|end",
   "fp:against|anthropic|attack|curv|discover|elliptic|encryption|found|identifi|nyt",
   "fp:binanc|coindcx|disruption|exchang|four|futur|keep|later|limit|mod",
-  "fp:btc|confirm|day|deficit|fill|follow|gap|liquid|mow|narrow"
+  "fp:btc|confirm|day|deficit|fill|follow|gap|liquid|mow|narrow",
+  "fp:22nd|austrian|ban|exchang|follow|kucoin|mov|operation|order|packag",
+  "fp:argu|binanc|call|cas|cftc|chair|cnbc|cybersecurity|exchang|hack",
+  "fp:and22|application|binanc|brazil|country|cut|discontinu|effect|eight|fil"
 ]
