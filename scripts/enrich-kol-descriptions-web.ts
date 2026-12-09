@@ -7,9 +7,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { CompanySocialLinks } from '../src/lib/company-socials';
 import {
-  buildKolDescription,
+  buildKolNarrativeDescription,
   buildKolShortDescription,
-  bestEffortCsvStub,
+  bestEffortNarrativeStub,
   kolDescriptionWordCount,
   meetsPageContentBar,
   type CsvPersonRow,
@@ -116,7 +116,7 @@ async function enrichOne(kol: Kol, row: CsvPersonRow | undefined, progress: Prog
   }
 
   if (!row) {
-    const stub = bestEffortCsvStub({
+    const stub = bestEffortNarrativeStub({
       fullName: kol.name,
       crunchbaseUrl: kol.socialLinks.crunchbase ?? '',
       jobTitle: '',
@@ -144,9 +144,9 @@ async function enrichOne(kol: Kol, row: CsvPersonRow | undefined, progress: Prog
     };
   }
 
-  let description = buildKolDescription(row, { supplementalTexts: supplemental });
+  let description = buildKolNarrativeDescription(row, { supplementalTexts: supplemental });
   if (!meetsPageContentBar(description, kol.shortDescription)) {
-    description = bestEffortCsvStub(row, description);
+    description = bestEffortNarrativeStub(row, description);
     confidence = sourceUrls.length ? 'web' : 'low-confidence';
   } else if (sourceUrls.length) {
     confidence = 'web';

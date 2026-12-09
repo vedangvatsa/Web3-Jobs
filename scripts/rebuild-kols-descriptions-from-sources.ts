@@ -19,10 +19,25 @@ const enrichments = fs.existsSync(ENRICHMENTS_PATH)
   ? (JSON.parse(fs.readFileSync(ENRICHMENTS_PATH, 'utf8')) as Record<string, string>)
   : {};
 
+function resolveEnrichment(slug: string, name: string): string | undefined {
+  const direct = enrichments[slug]?.trim();
+  if (direct) return direct;
+  const slugCompact = slug.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const nameCompact = name.toLowerCase().replace(/[^a-z]/g, '');
+  for (const [key, text] of Object.entries(enrichments)) {
+    const keyCompact = key.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (keyCompact === nameCompact) return text.trim();
+    if (slugCompact.length >= 6 && (keyCompact === slugCompact || keyCompact.startsWith(slugCompact))) {
+      return text.trim();
+    }
+  }
+  return undefined;
+}
+
 for (const kol of kols) {
   const row = sources[kol.slug];
   if (!row) continue;
-  const supplemental = enrichments[kol.slug]?.trim();
+  const supplemental = resolveEnrichment(kol.slug, kol.name as string);
   kol.description = buildKolNarrativeDescription(row, supplemental ? { supplementalTexts: [supplemental] } : undefined);
   kol.shortDescription = buildKolShortDescription(kol.description, row);
 }

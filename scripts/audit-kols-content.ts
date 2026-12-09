@@ -7,6 +7,8 @@ import { descriptionWordCount, MIN_KOL_DESCRIPTION_WORDS } from './lib/kol-descr
 const KOLS_PATH = path.join(process.cwd(), 'content/kols.json');
 const SLOP = /\b(delve|landscape|thought leader|passionate|exciting journey|spearhead|game.?changer|cutting.?edge|ecosystem builder|visionary|at the forefront|blockchain enthusiast|crypto enthusiast|web3 enthusiast)\b/i;
 const OLD_BOILER = /Founded organizations listed in Crunchbase include/i;
+const META_BOILER =
+  /\b(CSV|Crunchbase people export|structured fields|summarizes public|on record:|Location data points|Investment names in the|This page summarizes)\b/i;
 
 type Kol = {
   slug: string;
@@ -29,6 +31,7 @@ function main(): void {
   let liAndX = 0;
   let slop = 0;
   let oldBoiler = 0;
+  let metaBoiler = 0;
   let zeroIcons = 0;
   let thin = 0;
   let below100Words = 0;
@@ -55,6 +58,7 @@ function main(): void {
     if (icons === 0) zeroIcons++;
     if (SLOP.test(d + (k.shortDescription ?? ''))) slop++;
     if (OLD_BOILER.test(d)) oldBoiler++;
+    if (META_BOILER.test(d)) metaBoiler++;
   }
   const lens = kols.map((k) => (k.description ?? '').length).sort((a, b) => a - b);
   wordLens.sort((a, b) => a - b);
@@ -74,6 +78,7 @@ function main(): void {
         thinPages: thin,
         shortEqualsDescription: shortEqualsDesc,
         oldFoundedBoilerplate: oldBoiler,
+        metaDescriptionBoilerplate: metaBoiler,
         medianDescriptionLen: lens[Math.floor(n / 2)],
         p10DescriptionLen: lens[Math.floor(n / 10)],
         p90DescriptionLen: lens[Math.floor((9 * n) / 10)],

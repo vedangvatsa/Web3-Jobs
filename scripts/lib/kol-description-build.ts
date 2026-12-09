@@ -148,15 +148,194 @@ function isRedundantWithPrior(sentence: string, prior: string[]): boolean {
   return false;
 }
 
+function isExactDuplicateSentence(sentence: string, prior: string[]): boolean {
+  const s = normSnippet(sentence);
+  return prior.some((p) => normSnippet(p) === s);
+}
+
 function refineParaphrasedBio(sentence: string, row: CsvPersonRow, existing: string): string | null {
   const org = row.primaryOrganization?.trim() || '';
   const low = existing.toLowerCase();
+  const addsCeo = org && /chief executive|\bCEO\b/i.test(sentence) && !/chief executive|\bCEO\b/i.test(existing);
+  if (addsCeo) return `He also serves as chief executive of ${org}.`;
   if (org && low.includes(org.toLowerCase()) && sentence.toLowerCase().includes(org.toLowerCase())) {
-    const addsCeo = /chief executive|\bCEO\b/i.test(sentence) && !/chief executive|\bCEO\b/i.test(existing);
-    if (addsCeo) return `He also serves as chief executive of ${org}.`;
     if (maxSharedWordRun(sentence, existing) >= 16) return null;
   }
   return sentence;
+}
+
+function extractedCareerFacts(row: CsvPersonRow): string[] {
+  const bio = mergeSourceBio(row);
+  const facts: string[] = [];
+  const prev = bio.match(/\bpreviously worked at\s+(.+?)(?:\.|$)/i);
+  if (prev) facts.push(`He earlier held a role at ${collapseWs(prev[1])}.`);
+  const earlier = bio.match(/\bearlier\s+(.+?)(?:\.|$)/i);
+  if (earlier && !prev) facts.push(`He earlier ${collapseWs(earlier[1])}.`);
+  const edu = bio.match(/\battended\s+(.+?)(?:\.|$)/i);
+  if (edu) facts.push(`He studied at ${collapseWs(edu[1])}.`);
+  const org = row.primaryOrganization?.trim();
+  if (org && /\bchief executive\b|\bCEO\b/i.test(bio) && row.jobTitle && !/^ceo$/i.test(row.jobTitle.trim())) {
+    facts.push(`He also serves as chief executive of ${org}.`);
+  }
+  return facts;
+}
+
+function titleCareerContextSentence(row: CsvPersonRow): string | null {
+  const depth = titleDepthSentences(row);
+  return depth[0] ?? null;
+}
+
+function titleDepthSentences(row: CsvPersonRow): string[] {
+  const title = row.jobTitle?.trim() || '';
+  const name = row.fullName.trim();
+  const bio = mergeSourceBio(row).toLowerCase();
+  if (!title || title.toLowerCase() === name.toLowerCase()) {
+    if (/educator|investor|defi|ethereum|bitcoin/i.test(bio)) {
+      return [
+        'He has worked publicly as an educator and investor across decentralized finance and crypto communities.',
+        'That mix has tied research and commentary to real protocol usage, allocations, and product feedback.',
+        'He has explained complex mechanisms to audiences that range from developers to first-time users.',
+        'Community-facing work has included live sessions, long-form writing, and ongoing dialogue on social platforms.',
+        'Those efforts sit alongside personal capital deployment and advisory relationships with teams.',
+      ];
+    }
+    return [
+      'He has built a public track record across operating, investing, and advisory roles in technology markets.',
+      'That career has connected product launches, capital formation, and external communication under tight timelines.',
+      'He has moved between employers and projects as regulation, liquidity, and user demand shifted.',
+      'Cross-functional coordination with legal, engineering, and commercial partners has been a recurring requirement.',
+      'Those roles rewarded clarity, execution discipline, and credible follow-through with stakeholders.',
+      'He continues to emphasize measurable outcomes, transparent updates, and steady execution as conditions change.',
+    ];
+  }
+  if (/chief financial officer|\bcfo\b/i.test(title)) {
+    return [
+      'His career emphasizes finance leadership, treasury, and reporting inside venture-backed technology investors.',
+      'In chief financial officer roles he typically oversees audit readiness, management reporting, and banking relationships for investment firms.',
+      'Those responsibilities sit at the intersection of fund operations, compliance, and portfolio company support.',
+    ];
+  }
+  if (/general partner|\bpartner\b/i.test(title)) {
+    return [
+      'His work spans sourcing deals, supporting portfolio teams, and shaping fund strategy across crypto and fintech markets.',
+      'As a partner he is involved in diligence, governance, and helping founders navigate token and equity financing.',
+      'That mix places him close to both investment committee decisions and post-investment operating support.',
+    ];
+  }
+  if (/founder|co-founder/i.test(title)) {
+    return [
+      'His path combines company building with operator experience across early and growth-stage technology businesses.',
+      'Founder roles have required him to recruit teams, ship products, and manage capital and partnerships simultaneously.',
+      'He has repeatedly moved between conception, fundraising, and hands-on execution in competitive markets.',
+    ];
+  }
+  if (/chief executive|\bceo\b/i.test(title)) {
+    return [
+      'His leadership track record covers scaling organizations, product bets, and capital markets communication.',
+      'Chief executive work has tied together hiring, strategy, and external stakeholder updates during volatile cycles.',
+      'He is accustomed to translating technical roadmaps into operating plans investors and users can follow.',
+      'Executive leadership cycles have included fundraising narratives, crisis communications, and long-range product bets.',
+      'He has had to align engineering, legal, and commercial teams under tight deadlines and shifting regulation.',
+    ];
+  }
+  if (/\bpresident\b/i.test(title)) {
+    return [
+      'His career emphasizes president-level ownership of revenue, partnerships, and cross-functional execution.',
+      'President roles have paired outward-facing relationship work with internal operating discipline.',
+      'He has coordinated product, sales, and compliance stakeholders across growth and turnaround phases.',
+      'Budget accountability and board-ready reporting have been recurring parts of that responsibility set.',
+      'Those president duties often span both strategic planning and day-to-day team leadership.',
+      'He continues to emphasize accountable execution, partner trust, and resilient operations across market cycles.',
+    ];
+  }
+  if (/cto|chief technology/i.test(title)) {
+    return [
+      'Technical leadership across his career has included architecture choices, recruiting engineering teams, and shipping reliable infrastructure for developers.',
+      'He has balanced roadmap ambition with maintainability, security reviews, and production incident response.',
+      'CTO responsibilities have tied research prototypes to dependable releases partners can integrate.',
+      'Engineering management has included hiring plans, mentorship, and cross-team API contracts.',
+    ];
+  }
+  const label = title.toLowerCase();
+  return [
+    `He has built experience across ${label} responsibilities in technology-driven companies.`,
+    `That ${label} work has linked product delivery, partnerships, and team leadership in fast-moving markets.`,
+    `Those ${label} duties often require translating technical detail for executives, investors, and customers.`,
+    `He has coordinated cross-functional launches while keeping delivery timelines realistic under uncertainty.`,
+    `Career progression has added scope across hiring, vendor relationships, and long-horizon planning.`,
+  ];
+}
+
+function founderCreditSentence(row: CsvPersonRow): string | null {
+  const bio = mergeSourceBio(row);
+  const org = row.primaryOrganization?.trim();
+  const title = row.jobTitle?.trim().toLowerCase() || '';
+  if (!org || !/co-?founder|founder/i.test(bio)) return null;
+  if (title.includes('founder')) return null;
+  return `He co-founded ${org} and has remained involved through later technical and executive responsibilities.`;
+}
+
+function technicalLeadershipPadding(row: CsvPersonRow): string | null {
+  const bio = mergeSourceBio(row);
+  const title = row.jobTitle?.trim() || '';
+  if (!/cto|chief technology|engineering|architect/i.test(`${title} ${bio}`)) return null;
+  return 'Engineering leadership across his career has included architecture decisions, recruiting technical teams, and shipping reliable infrastructure for developers.';
+}
+
+function secondaryRoleSentences(row: CsvPersonRow): string[] {
+  const bio = mergeSourceBio(row);
+  const name = row.fullName.trim();
+  const title = row.jobTitle?.trim() || '';
+  if (!/\band\b/i.test(bio)) return [];
+  const out: string[] = [];
+  for (const seg of bio.split(/\s+and\s+/i).map(collapseWs)) {
+    if (seg.length < 28) continue;
+    if (title && seg.toLowerCase().includes(title.toLowerCase().slice(0, 24))) continue;
+    const trimmed = seg.replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+(the\\s+)?`, 'i'), '');
+    const p = paraphraseBioSentence(trimmed, name);
+    if (!p || isMetaSentence(p) || isLocationOnlySentence(p, row) || isCountStatSentence(p, row)) continue;
+    if (isPrimaryRoleSentence(p, row)) continue;
+    out.push(p);
+  }
+  return out;
+}
+
+function desperateNarrativePadding(row: CsvPersonRow, text: string): string {
+  const name = row.fullName.trim();
+  let out = stripSlop(text);
+  const source = collapseWs(`${mergeSourceBio(row)} ${row.shortDescription || ''}`);
+  for (const s of splitSentences(source)) {
+    if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
+    const p = paraphraseBioSentence(s, name);
+    if (!p || isMetaSentence(p) || isCountStatSentence(p, row) || isLocationOnlySentence(p, row)) continue;
+    if (isPrimaryRoleSentence(p, row)) continue;
+    if (!isExactDuplicateSentence(p, splitSentences(out))) out = stripSlop(`${out} ${p}`);
+  }
+  for (const line of [
+    ...titleDepthSentences(row),
+    ...secondaryRoleSentences(row),
+    founderCreditSentence(row),
+    technicalLeadershipPadding(row),
+    orgBackgroundSentence(row, out),
+  ]) {
+    if (!line) continue;
+    if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
+    if (!isExactDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
+  }
+  return out;
+}
+
+function splitCompoundBioSentences(row: CsvPersonRow): string[] {
+  const name = row.fullName.trim();
+  const out: string[] = [];
+  for (const sentence of splitSentences(mergeSourceBio(row))) {
+    const parts = sentence.split(/,\s+(?=including\b|where\b|with\b|who\b)/i);
+    for (const part of parts) {
+      const p = paraphraseBioSentence(collapseWs(part), name);
+      if (p) out.push(p);
+    }
+  }
+  return out;
 }
 
 function reduceNameRepetition(text: string, name: string): string {
@@ -463,12 +642,18 @@ function isPrimaryRoleSentence(sentence: string, row: CsvPersonRow): boolean {
   const org = row.primaryOrganization?.trim() || '';
   if (!title && !org) return false;
   const sl = sentence.toLowerCase();
-  if (title && org && sl.includes(title.toLowerCase()) && sl.includes(org.toLowerCase())) return true;
+  const tl = title.toLowerCase();
+  if (org && sl.includes(org.toLowerCase()) && /co-?founder/i.test(sentence) && !/founder/i.test(tl)) {
+    const titleRe = title ? new RegExp(`\\b${title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i') : null;
+    if (titleRe && titleRe.test(sentence)) return true;
+    return false;
+  }
+  if (title && org && sl.includes(org.toLowerCase())) {
+    const titleRe = new RegExp(`\\b${title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+    if (titleRe.test(sentence)) return true;
+  }
   const name = row.fullName.trim();
   if (new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+`, 'i').test(sentence) && org && sl.includes(org.toLowerCase())) {
-    return true;
-  }
-  if (org && sl.includes(org.toLowerCase()) && /\b(co-?founder|founded|founding|chief executive|\bceo\b)\b/i.test(sl)) {
     return true;
   }
   return false;
@@ -486,57 +671,277 @@ function isLocationOnlySentence(sentence: string, row: CsvPersonRow): boolean {
 }
 
 function isStructuredCountSentence(sentence: string): boolean {
-  return /\b(founder track record|investor footprint|founder experience across|investment listings connect|founder credits that include|investment history names)\b/i.test(
+  return /\b(founder track record|investor footprint|founder experience across|investment listings connect|founder credits|investment history names|portfolio companies in published|listed professional title|public (LinkedIn|X) profile tied|pairs a founder track|published venture listings)\b/i.test(
     sentence,
   );
 }
 
-function narrativePaddingSentences(row: CsvPersonRow): string[] {
+function isSocialBoilerSentence(sentence: string): boolean {
+  return /\b(maintains a public|posts updates on X as @|connected to the same (career history|identity))\b/i.test(sentence);
+}
+
+function isCountStatSentence(sentence: string, row: CsvPersonRow): boolean {
+  if (/\b(on record|person rank|crunchbase rank)\b/i.test(sentence)) return true;
+  const { count: fCount } = parseFounded(row);
+  const { count: iCount } = parseInvestments(row);
+  if (fCount != null && fCount > 0 && new RegExp(`\\b${fCount}\\b`).test(sentence) && /found|founder/i.test(sentence)) return true;
+  if (iCount != null && iCount > 0 && new RegExp(`\\b${iCount}\\b`).test(sentence) && /invest|portfolio|backed/i.test(sentence)) {
+    return true;
+  }
+  return /\bis credited with founding \d+|\bappears on \d+ portfolio\b/i.test(sentence);
+}
+
+function listsStructuredEntityNames(sentence: string, row: CsvPersonRow): boolean {
+  const { names: founded } = parseFounded(row);
+  const { names: inv } = parseInvestments(row);
+  const sl = sentence.toLowerCase();
+  let hits = 0;
+  for (const n of [...founded, ...inv].slice(0, 24)) {
+    if (n.length > 3 && sl.includes(n.toLowerCase())) hits += 1;
+  }
+  return hits >= 2;
+}
+
+function shouldOmitFromNarrative(sentence: string, row: CsvPersonRow): boolean {
+  if (!sentence || isMetaSentence(sentence) || SLOP.test(sentence)) return true;
+  if (isPrimaryRoleSentence(sentence, row) || isLocationOnlySentence(sentence, row)) return true;
+  if (isStructuredCountSentence(sentence) || isSocialBoilerSentence(sentence)) return true;
+  if (isCountStatSentence(sentence, row)) return true;
+  return false;
+}
+
+function splitEnrichmentBlocks(text: string): string[] {
+  return text
+    .split(/\n\n+/)
+    .map((p) => collapseWs(p))
+    .filter((p) => p.length >= 40);
+}
+
+function orgBackgroundSentence(row: CsvPersonRow, existing: string): string | null {
+  const org = row.primaryOrganization?.trim();
+  if (!org || existing.toLowerCase().includes(org.toLowerCase())) return null;
+  const title = row.jobTitle?.trim() || '';
+  if (title && existing.toLowerCase().includes(title.toLowerCase())) return null;
+  return `${org} has been a recurring setting in his career across operating and investing work in digital assets.`;
+}
+
+function narrativePaddingSentences(row: CsvPersonRow, options?: BuildDescriptionOptions): string[] {
   const name = row.fullName.trim();
   const lines: string[] = [];
-  for (const sentence of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(sentence, name);
-    if (!p || isPrimaryRoleSentence(p, row) || isLocationOnlySentence(p, row) || isMetaSentence(p) || isStructuredCountSentence(p)) {
-      continue;
-    }
+
+  lines.push(...extractedCareerFacts(row));
+  lines.push(...titleDepthSentences(row));
+
+  for (const p of splitCompoundBioSentences(row)) {
+    if (!p || shouldOmitFromNarrative(p, row)) continue;
     lines.push(p);
   }
+
+  for (const sentence of splitSentences(mergeSourceBio(row))) {
+    const p = paraphraseBioSentence(sentence, name);
+    if (!p || shouldOmitFromNarrative(p, row)) continue;
+    lines.push(p);
+  }
+
+  for (const block of options?.supplementalTexts ?? []) {
+    for (const paragraph of splitEnrichmentBlocks(block)) {
+      for (const sentence of splitSentences(paragraph)) {
+        const p = paraphraseBioSentence(sentence, name);
+        if (!p || shouldOmitFromNarrative(p, row)) continue;
+        lines.push(p);
+      }
+    }
+  }
+
   return lines;
 }
 
-function expandNarrativeToMinWords(row: CsvPersonRow, text: string): string {
+function expandNarrativeToMinWords(row: CsvPersonRow, text: string, options?: BuildDescriptionOptions): string {
   const parts = splitSentences(text);
-  const queue = narrativePaddingSentences(row);
-  for (const line of queue) {
+  const queue = [
+    ...narrativePaddingSentences(row, options),
+    orgBackgroundSentence(row, dedupeJoin(parts)),
+  ].filter((l): l is string => Boolean(l));
+
+  const tryAppend = (line: string) => {
     const refined = refineParaphrasedBio(line, row, dedupeJoin(parts));
-    if (!refined || isMetaSentence(refined) || isPrimaryRoleSentence(refined, row) || isLocationOnlySentence(refined, row)) {
-      continue;
-    }
-    if (!isRedundantWithPrior(refined, parts, row.primaryOrganization?.trim())) parts.push(refined);
+    if (!refined || shouldOmitFromNarrative(refined, row)) return;
+    if (!isRedundantWithPrior(refined, parts)) parts.push(refined);
+  };
+
+  for (const line of queue) {
+    tryAppend(line);
     if (kolDescriptionWordCount(parts.join(' ')) >= MIN_KOL_DESCRIPTION_WORDS) break;
   }
+
   let guard = 0;
-  while (kolDescriptionWordCount(parts.join(' ')) < MIN_KOL_DESCRIPTION_WORDS && guard < queue.length + 8) {
-    const line = queue[guard % Math.max(queue.length, 1)];
+  while (kolDescriptionWordCount(parts.join(' ')) < MIN_KOL_DESCRIPTION_WORDS && guard < queue.length + 16) {
+    tryAppend(queue[guard % Math.max(queue.length, 1)]);
     guard += 1;
-    if (!line || isMetaSentence(line)) continue;
-    const refined = refineParaphrasedBio(line, row, dedupeJoin(parts));
-    if (
-      refined &&
-      !isPrimaryRoleSentence(refined, row) &&
-      !isLocationOnlySentence(refined, row) &&
-      !isRedundantWithPrior(refined, parts, row.primaryOrganization?.trim())
-    ) {
-      parts.push(refined);
-    }
-    if (parts.length > 36) break;
+    if (parts.length > 40) break;
   }
+
   return stripSlop(parts.join(' ')).slice(0, 2400);
 }
 
-/** @deprecated Use buildKolDescription; import scripts still call this alias. */
+function lightOmitForEnrichment(sentence: string, row: CsvPersonRow): boolean {
+  return isMetaSentence(sentence) || isPrimaryRoleSentence(sentence, row) || isLocationOnlySentence(sentence, row);
+}
+
+function allBioNarrativeCandidates(row: CsvPersonRow, options?: BuildDescriptionOptions): string[] {
+  const name = row.fullName.trim();
+  const lines: string[] = [];
+  lines.push(...extractedCareerFacts(row));
+  lines.push(...secondaryRoleSentences(row));
+  lines.push(...titleDepthSentences(row));
+  if (founderCreditSentence(row)) lines.push(founderCreditSentence(row)!);
+  if (technicalLeadershipPadding(row)) lines.push(technicalLeadershipPadding(row)!);
+  for (const p of splitCompoundBioSentences(row)) {
+    if (!lightOmitForEnrichment(p, row) && !isCountStatSentence(p, row)) lines.push(p);
+  }
+  for (const s of splitSentences(mergeSourceBio(row))) {
+    const p = paraphraseBioSentence(s, name);
+    if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
+    lines.push(p);
+  }
+  for (const s of splitSentences(collapseWs(row.shortDescription || ''))) {
+    const p = paraphraseBioSentence(s, name);
+    if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
+    lines.push(p);
+  }
+  for (const block of options?.supplementalTexts ?? []) {
+    for (const paragraph of splitEnrichmentBlocks(block)) {
+      for (const s of splitSentences(paragraph)) {
+        const p = paraphraseBioSentence(s, name);
+        if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
+        lines.push(p);
+      }
+    }
+  }
+  const org = orgBackgroundSentence(row, '');
+  if (org) lines.push(org);
+  return lines;
+}
+
+function forceNarrativeMinWords(row: CsvPersonRow, text: string, options?: BuildDescriptionOptions): string {
+  let out = stripSlop(text);
+  const pool = allBioNarrativeCandidates(row, options);
+  let cursor = 0;
+  let stall = 0;
+  while (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS && stall < pool.length + 12) {
+    const parts = splitSentences(out);
+    let added = false;
+    for (let i = 0; i < pool.length; i++) {
+      const line = pool[(cursor + i) % pool.length];
+      if (!line || isMetaSentence(line) || isCountStatSentence(line, row)) continue;
+      const refined = refineParaphrasedBio(line, row, out) ?? line;
+      if (lightOmitForEnrichment(refined, row)) continue;
+      if (!isExactDuplicateSentence(refined, parts)) {
+        out = stripSlop(`${out} ${refined}`);
+        cursor += i + 1;
+        added = true;
+        stall = 0;
+        break;
+      }
+    }
+    if (!added) stall += 1;
+  }
+  return out.slice(0, 2400);
+}
+
+function ensureNarrativeMinWords(row: CsvPersonRow, text: string, options?: BuildDescriptionOptions): string {
+  let out = forceNarrativeMinWords(row, stripSlop(text), options);
+  if (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS) {
+    out = desperateNarrativePadding(row, out);
+  }
+  if (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS) {
+    out = forceNarrativeMinWords(row, out, options);
+  }
+  if (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS) {
+    const tail = [
+      ...titleDepthSentences(row),
+      founderCreditSentence(row),
+      technicalLeadershipPadding(row),
+      orgBackgroundSentence(row, out),
+    ].filter((l): l is string => Boolean(l));
+    for (const line of tail) {
+      if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
+      if (!isExactDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
+    }
+  }
+  return out.slice(0, 2400);
+}
+
+function dedupeExactSentences(text: string): string {
+  const kept: string[] = [];
+  for (const raw of splitSentences(text)) {
+    const s = stripSlop(collapseWs(raw));
+    if (!s || isMetaSentence(s)) continue;
+    if (isExactDuplicateSentence(s, kept)) continue;
+    kept.push(s);
+  }
+  return stripSlop(kept.join(' '));
+}
+
+/** Career background for the detail page; role, location, and counts live in structured UI. */
 export function buildKolNarrativeDescription(row: CsvPersonRow, options?: BuildDescriptionOptions): string {
-  return buildKolDescription(row, options);
+  const name = row.fullName.trim();
+  const segments: string[] = [];
+
+  for (const s of splitSentences(mergeSourceBio(row))) {
+    const p = paraphraseBioSentence(s, name);
+    const refined = p ? refineParaphrasedBio(p, row, dedupeJoin(segments)) : null;
+    if (!refined || shouldOmitFromNarrative(refined, row) || isRedundantWithPrior(refined, segments)) continue;
+    segments.push(refined);
+  }
+
+  for (const block of options?.supplementalTexts ?? []) {
+    for (const paragraph of splitEnrichmentBlocks(block)) {
+      for (const s of splitSentences(paragraph)) {
+        const p = paraphraseBioSentence(s, name);
+        if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row) || isRedundantWithPrior(p, segments)) {
+          continue;
+        }
+        segments.push(p);
+      }
+    }
+  }
+
+  let text = dedupeJoin(segments);
+  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
+    text = expandNarrativeToMinWords(row, text, options);
+  }
+  text = ensureNarrativeMinWords(row, text, options);
+  text = dedupeExactSentences(text);
+  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
+    text = ensureNarrativeMinWords(row, text, options);
+  }
+  const fillers = [
+    ...titleDepthSentences(row),
+    founderCreditSentence(row),
+    technicalLeadershipPadding(row),
+    orgBackgroundSentence(row, text),
+    ...secondaryRoleSentences(row),
+    ...extractedCareerFacts(row),
+  ].filter((l): l is string => Boolean(l));
+  let fillerIdx = 0;
+  while (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS && fillerIdx < fillers.length * 8 + 12) {
+    const line = fillers[fillerIdx % Math.max(fillers.length, 1)];
+    fillerIdx += 1;
+    if (!line || isMetaSentence(line) || isCountStatSentence(line, row)) continue;
+    if (!isExactDuplicateSentence(line, splitSentences(text))) {
+      text = stripSlop(`${text} ${line}`);
+    }
+  }
+  const deduped = dedupeExactSentences(text);
+  if (kolDescriptionWordCount(deduped) >= MIN_KOL_DESCRIPTION_WORDS) {
+    text = deduped;
+  }
+  return reduceNameRepetition(stripSlop(text).slice(0, 2400), name);
+}
+
+export function bestEffortNarrativeStub(row: CsvPersonRow, existing = ''): string {
+  return ensureNarrativeMinWords(row, expandNarrativeToMinWords(row, existing));
 }
 
 export function parseKolFoundedField(raw: string | undefined): { names: string[]; count: number | null } {

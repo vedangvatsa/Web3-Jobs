@@ -11,7 +11,7 @@ import path from 'node:path';
 import type { CompanySocialLinks } from '../src/lib/company-socials';
 import { resolveKolAvatarUrl } from '../src/lib/kol';
 import {
-  buildKolDescription,
+  buildKolNarrativeDescription,
   buildKolShortDescription,
   kolDescriptionWordCount,
   meetsPageContentBar as descriptionMeetsBar,
@@ -484,7 +484,7 @@ function assignSlugs(kols: Web3Kol[], preferredByHandle: Map<string, string>): v
 
 function rowToKol(row: CsvPerson): Web3Kol {
   const handle = twitterHandleFromUrl(row.twitter);
-  const description = buildKolDescription(row);
+  const description = buildKolNarrativeDescription(row);
   const shortDescription = buildKolShortDescription(description, row);
   const social: CompanySocialLinks = {};
   const tw = normalizeTwitterUrl(row.twitter, handle);
