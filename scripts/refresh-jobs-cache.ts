@@ -371,7 +371,7 @@ async function refreshJobsCache() {
 
   const rememberDescription = (job: CachedJob, content: string | undefined): void => {
     if (isUsableDescription(content)) {
-      refreshedDescriptions.set(getJobContentKey(job), sanitizeJobDescriptionHtml(content, job.company));
+      refreshedDescriptions.set(getJobContentKey(job), sanitizeJobDescriptionHtml(content, job.company, job.title));
     }
   };
 

@@ -7,6 +7,7 @@
 import { normalizeGoldmanSachsJobHtml } from './goldman-sachs-job-html';
 import { linkifyPlainCtaUrlsInHtml } from './linkify-cta-urls';
 import { hasVerbatimText, transformOutsideVerbatim } from './preserve-verbatim';
+import { stripLeadingDuplicateJobTitleFromHtml } from './strip-leading-job-title';
 
 /** Greenhouse/Coinbase accessibility promo leaked from ATS equal-opportunity footers. */
 export function stripAtsScreenReaderPromo(html: string): string {
@@ -88,13 +89,13 @@ export const JOB_DESCRIPTION_LEAK_PATTERNS: Array<{ name: string; re: RegExp }> 
   { name: 'raw-slack-highlight-class', re: /_kqswh2mm|_5pioz8co _189e1dm9/i },
 ];
 
-export function sanitizeJobDescriptionHtml(html: string, company?: string): string {
-  return sanitizeHtml(html, { company, forJobDescription: true });
+export function sanitizeJobDescriptionHtml(html: string, company?: string, jobTitle?: string): string {
+  return sanitizeHtml(html, { company, forJobDescription: true, jobTitle });
 }
 
 export function sanitizeHtml(
   html: string,
-  options?: { company?: string; forJobDescription?: boolean },
+  options?: { company?: string; forJobDescription?: boolean; jobTitle?: string },
 ): string {
   if (!html || typeof html !== 'string') return '';
   if (options?.forJobDescription && hasVerbatimText(html)) {
@@ -189,6 +190,9 @@ function sanitizeHtmlPart(html: string, options?: { company?: string; forJobDesc
     cleaned = normalizeGoldmanSachsJobHtml(cleaned, company);
     cleaned = repairCorruptedHighlightMarkup(cleaned, company);
     cleaned = linkifyPlainCtaUrlsInHtml(cleaned);
+    if (options.jobTitle) {
+      cleaned = stripLeadingDuplicateJobTitleFromHtml(cleaned, options.jobTitle);
+    }
   }
 
   // 11. Fix double spaces and clean up whitespace
