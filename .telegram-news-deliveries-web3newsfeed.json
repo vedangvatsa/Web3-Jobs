@@ -2004,5 +2004,36 @@
     "slotKey": "2026-12-09:afternoon",
     "messageId": 65888,
     "sentAt": "2026-12-09T17:20:15.670Z"
+  },
+  "e232fa20-8a22-46c7-8d49-75d846f529b8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T22:15:13.733Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "MoonPay Applies for OCC National Trust Bank Charter",
+        "summary": "The proposed Miami Beach non-depository bank plans to offer federally supervised stablecoin issuance and crypto custody.",
+        "link": "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "MoonPay applies for OCC national trust bank charter for custody, stablecoins"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC to Discuss 24/7 Derivatives Trading in December",
+        "summary": "The agency will review public feedback regarding potential continuous operations for U.S. derivatives markets.",
+        "link": "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading"
+      },
+      {
+        "index": -1,
+        "headline": "Solflare Staking Rewards Paused After Provider Security Incident",
+        "summary": "Approximately 1.56 million SOL stopped earning rewards following a security breach, while user principal remains unaffected.",
+        "link": "https://hashtagweb3.com/solflareincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solflare Says Staking Provider Key Incident Stopped Validator Rewards"
+      }
+    ],
+    "slotKey": "2026-12-09:evening"
   }
 }
