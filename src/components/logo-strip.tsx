@@ -1,5 +1,5 @@
-import { ResponsiveImage } from './responsive-image';
 import { getImageVariants } from '@/lib/responsive-images-server';
+import { LogoStripItem } from './logo-strip-item';
 import { cn } from '@/lib/utils';
 
 export interface LogoItem {
@@ -31,25 +31,9 @@ export function LogoStrip({
 
           <div className="flow-root">
             <div className="-my-1 flex flex-wrap items-center justify-center gap-x-3 gap-y-3 sm:gap-x-5 md:gap-x-5 lg:gap-x-8">
-              {logos.map((logo) => {
-                const maxHeight = logo.maxHeight ?? 24;
-                return (
-                  <div key={logo.name} className="flex items-center justify-center h-8 px-1">
-                    <ResponsiveImage
-                      src={logo.src}
-                      variants={getImageVariants(logo.src)}
-                      sizes="120px"
-                      alt={logo.alt ?? `Logo of ${logo.name}`}
-                      width={120}
-                      height={maxHeight}
-                      className="object-contain w-auto"
-                      style={{ maxHeight }}
-                      loading="lazy"
-                    />
-                    <span className="sr-only">{logo.name}</span>
-                  </div>
-                );
-              })}
+              {logos.map((logo) => (
+                <LogoStripItem key={logo.name} logo={logo} variants={getImageVariants(logo.src)} />
+              ))}
             </div>
           </div>
         </div>
