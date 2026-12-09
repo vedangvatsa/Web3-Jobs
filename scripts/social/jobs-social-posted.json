@@ -249235,7 +249235,8 @@
       },
       "account": "profile",
       "attemptId": "990c5061-7753-490b-8c26-65edb2f0f0c5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x561edd18a378c9334823299fd52b2b3517179b75"
     }
   ]
 }
