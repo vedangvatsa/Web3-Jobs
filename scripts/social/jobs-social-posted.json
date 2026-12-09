@@ -253910,6 +253910,34 @@
       "attemptId": "703fe36e-9317-41ef-8f08-c57fe5704440",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "mkt191",
+      "company": "OKX",
+      "title": "Senior Marketing Manager - OKX SG",
+      "platform": "threads",
+      "postedAt": "2026-12-09T22:15:45.693Z",
+      "expectedText": "OKX is hiring Senior Marketing Manager: https://hashtagweb3.com/mkt191/th",
+      "snapshot": {
+        "id": "8218149003",
+        "title": "Senior Marketing Manager - OKX SG",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8218149003",
+        "date": "2026-11-26T21:21:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Singapore",
+        "department": "Strategic Markets",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt191"
+      },
+      "payload": {
+        "text": "OKX is hiring Senior Marketing Manager: https://hashtagweb3.com/mkt191/th",
+        "link_attachment": "https://hashtagweb3.com/mkt191/th"
+      },
+      "attemptId": "d285c0ea-f1c0-4042-9195-3c05f2546f9b",
+      "verification": "creating"
     }
   ]
 }
