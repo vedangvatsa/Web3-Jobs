@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { buildKolNarrativeDescription, buildKolShortDescription, type CsvPersonRow } from './lib/kol-description-build';
+import { descriptionWordCount, MIN_KOL_DESCRIPTION_WORDS } from './lib/kol-description-words';
 
 const ROOT = process.cwd();
 const KOLS_PATH = path.join(ROOT, 'content/kols.json');
@@ -42,8 +43,18 @@ for (const kol of kols) {
   kol.shortDescription = buildKolShortDescription(kol.description, row);
 }
 
-console.log(JSON.stringify({ rebuilt: kols.length, apply }, null, 2));
+const failures: Array<{ slug: string; words: number }> = [];
+for (const kol of kols) {
+  const wc = descriptionWordCount(kol.description);
+  if (wc < MIN_KOL_DESCRIPTION_WORDS) failures.push({ slug: kol.slug, words: wc });
+}
+
+const report = { rebuilt: kols.length, apply, belowMinWords: failures.length, failures };
+console.log(JSON.stringify(report, null, 2));
+
+const FAIL_PATH = path.join(ROOT, 'content/kol-narrative-failures.json');
 if (apply) {
   fs.writeFileSync(KOLS_PATH, `${JSON.stringify(kols, null, 2)}\n`);
   fs.writeFileSync(RUNTIME_PATH, `${JSON.stringify(kols, null, 2)}\n`);
+  fs.writeFileSync(FAIL_PATH, `${JSON.stringify({ version: 1, generatedAt: new Date().toISOString(), ...report }, null, 2)}\n`);
 }
