@@ -255085,6 +255085,40 @@
       "attemptId": "ed0f481e-35da-4466-80cb-6a83f79d1e38",
       "verification": "verified",
       "postId": "0xe6f2bb548c017c834f7c8a7d485cc4ad03b53919"
+    },
+    {
+      "slug": "ob22",
+      "company": "Block",
+      "title": "Seller Onboarding Expert",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T22:22:13.566Z",
+      "expectedText": "Block is hiring Seller Onboarding Expert\n\nhttps://hashtagweb3.com/ob22/fc",
+      "snapshot": {
+        "id": "5481774008",
+        "title": "Seller Onboarding Expert",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5481774008?gh_jid=5481774008",
+        "date": "2026-11-24T17:19:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Sydney, Australia",
+        "department": "20333 S&M - Sales - GSO",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ob22"
+      },
+      "payload": {
+        "text": "Block is hiring Seller Onboarding Expert\n\nhttps://hashtagweb3.com/ob22/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ob22/fc"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "e663ce7e-faf7-4751-aaae-8d085e63cd8f",
+      "verification": "creating"
     }
   ]
 }
