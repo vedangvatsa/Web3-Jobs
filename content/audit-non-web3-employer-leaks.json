@@ -208,7 +208,7 @@
       "liveJobCount": 19,
       "web3JobCount": 2,
       "web3Pct": 11,
-      "cachedJobCount": 4,
+      "cachedJobCount": 19,
       "sectorHint": "Retail investing (Turkey)",
       "confidence": "mixed",
       "sampleNonWeb3Titles": [
@@ -243,8 +243,8 @@
           ]
         }
       ],
-      "decision": "web3TitlesOnly",
-      "rationale": "Turkey retail broker with dedicated blockchain engineering hires alongside mostly TradFi roles."
+      "decision": "KEEP",
+      "rationale": "Turkey retail broker; ingest full careers board (~19 roles). TradFi listings are intentional product scope, not leaks."
     },
     {
       "company": "iCapital",
@@ -256,7 +256,7 @@
       "liveJobCount": 231,
       "web3JobCount": 3,
       "web3Pct": 1,
-      "cachedJobCount": 66,
+      "cachedJobCount": 231,
       "sectorHint": "Wealth / alts platform",
       "confidence": "mixed",
       "sampleNonWeb3Titles": [
@@ -292,8 +292,8 @@
           ]
         }
       ],
-      "decision": "web3TitlesOnly strict",
-      "rationale": "Large alts wealth platform; only blockchain engineering titles are genuinely web3 (volume leak otherwise)."
+      "decision": "KEEP",
+      "rationale": "Wealth/alts platform; ingest full Greenhouse board (~93 cached). TradFi ops roles are in scope for fintech job seekers."
     },
     {
       "company": "VIA",
@@ -374,7 +374,7 @@
       "liveJobCount": 38,
       "web3JobCount": 15,
       "web3Pct": 39,
-      "cachedJobCount": 10,
+      "cachedJobCount": 38,
       "sectorHint": "Banking / BaaS",
       "confidence": "mixed",
       "sampleNonWeb3Titles": [
@@ -430,8 +430,8 @@
           ]
         }
       ],
-      "decision": "web3TitlesOnly strict",
-      "rationale": "Crypto/stablecoin banking partner but vast majority of GH roles are traditional bank ops."
+      "decision": "KEEP",
+      "rationale": "Crypto/stablecoin BaaS bank; ingest full board. Majority TradFi bank roles are intentional, not classifier leaks."
     },
     {
       "company": "Milo",
@@ -690,7 +690,7 @@
       "liveJobCount": 29,
       "web3JobCount": 29,
       "web3Pct": 100,
-      "cachedJobCount": 13,
+      "cachedJobCount": 29,
       "sectorHint": "Retail brokerage (some crypto product)",
       "confidence": "likely_legit",
       "sampleNonWeb3Titles": [],
@@ -736,10 +736,10 @@
           ]
         }
       ],
-      "decision": "web3TitlesOnly strict",
-      "rationale": "Offers crypto brokerage but boilerplate mentions inflate classifier; strict title filter only."
+      "decision": "KEEP",
+      "rationale": "Canadian retail brokerage with crypto product; ingest full Ashby board. Boilerplate crypto copy does not warrant title-only filter."
     }
   ],
-  "auditDecidedAt": "2026-12-09T20:29:36.539Z",
-  "decisionRule": "Slight web3 relevance → KEEP; zero real web3 tie → REMOVE (db1fd349)"
+  "auditDecidedAt": "2026-12-10T02:35:00.000Z",
+  "decisionRule": "Slight web3 relevance or TradFi+fintech employer → KEEP full board; zero real web3 tie → REMOVE (db1fd349). Reverted strict web3TitlesOnly for iCapital, Cross River, Midas, Wealthsimple per product decision."
 }

@@ -1,23 +1,26 @@
 #!/usr/bin/env tsx
 /**
- * One-off: pull live jobs for audit-tuned boards (web3TitlesOnly) into jobs-cache.
+ * One-off: re-pull live jobs for Crunchbase-audited TradFi+fintech boards into jobs-cache.
+ * Full board ingest (no web3TitlesOnly). Do not re-enable strict filters here without review.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { load } from 'cheerio';
-import { passesWeb3TitleFilter } from '../src/lib/web3-job-classifier';
 import { assertAtsSourceAllowed } from '../src/lib/job-source-policy';
 import { getJobContentKey } from '../src/lib/job-slugs';
 import { readJobDescriptionStore, writeJobDescriptionStore } from './lib/job-description-store';
 
 type BoardSpec =
-  | { provider: 'greenhouse'; board: string; company: string; web3TitlesOnly: boolean | 'strict' }
-  | { provider: 'lever'; board: string; company: string; web3TitlesOnly: boolean | 'strict' };
+  | { provider: 'greenhouse'; board: string; company: string }
+  | { provider: 'lever'; board: string; company: string }
+  | { provider: 'ashby'; board: string; company: string };
 
+/** Full-board employers kept after non-web3 leak audit (Dec 2026). */
 const BOARDS: BoardSpec[] = [
-  { provider: 'greenhouse', board: 'icapitalnetwork', company: 'iCapital', web3TitlesOnly: 'strict' },
-  { provider: 'greenhouse', board: 'crossriverbank', company: 'Cross River Bank', web3TitlesOnly: 'strict' },
-  { provider: 'lever', board: 'getmidas', company: 'Midas', web3TitlesOnly: true },
+  { provider: 'greenhouse', board: 'icapitalnetwork', company: 'iCapital' },
+  { provider: 'greenhouse', board: 'crossriverbank', company: 'Cross River Bank' },
+  { provider: 'lever', board: 'getmidas', company: 'Midas' },
+  { provider: 'ashby', board: 'wealthsimple', company: 'Wealthsimple' },
 ];
 
 const cachePath = path.join(process.cwd(), 'content/jobs-cache.json');
@@ -36,19 +39,18 @@ function upsert(candidate: Record<string, unknown>, content?: string): void {
   }
 }
 
-function removeSource(provider: string, board: string, company: string): void {
-  const label = `${provider}: ${company} [${board}]`.toLowerCase();
+function removeSource(board: string, company: string): void {
   for (let i = jobs.length - 1; i >= 0; i -= 1) {
-    const s = String(jobs[i].source || '').toLowerCase();
-    if (s === `greenhouse: ${company.toLowerCase()} [${board}]` || s.includes(`[${board}]`)) {
-      if (jobs[i].company === company) jobs.splice(i, 1);
+    const s = String(jobs[i].source || '');
+    if (jobs[i].company === company && s.toLowerCase().includes(`[${board.toLowerCase()}]`)) {
+      jobs.splice(i, 1);
     }
   }
 }
 
 async function ingestGreenhouse(spec: BoardSpec & { provider: 'greenhouse' }) {
   assertAtsSourceAllowed('greenhouse', spec.board);
-  removeSource('Greenhouse', spec.board, spec.company);
+  removeSource(spec.board, spec.company);
   const res = await fetch(`https://boards-api.greenhouse.io/v1/boards/${spec.board}/jobs?content=true`);
   if (!res.ok) throw new Error(`Greenhouse ${spec.board}: HTTP ${res.status}`);
   const data = (await res.json()) as {
@@ -68,8 +70,6 @@ async function ingestGreenhouse(spec: BoardSpec & { provider: 'greenhouse' }) {
     const dept = job.metadata?.find((m) => m.name === 'Careersite Department (for job postings)')?.value;
     if (dept === 'Do Not Post') continue;
     const title = job.title.trim();
-    const bodyText = job.content ? load(job.content).text() : '';
-    if (!passesWeb3TitleFilter(spec.web3TitlesOnly, title, bodyText)) continue;
     upsert(
       {
         id: String(job.id),
@@ -87,12 +87,12 @@ async function ingestGreenhouse(spec: BoardSpec & { provider: 'greenhouse' }) {
     );
     added += 1;
   }
-  console.log(`Greenhouse ${spec.company}: ${added} web3-filtered jobs`);
+  console.log(`Greenhouse ${spec.company}: ${added} jobs (full board)`);
 }
 
 async function ingestLever(spec: BoardSpec & { provider: 'lever' }) {
   assertAtsSourceAllowed('lever', spec.board);
-  removeSource('Lever', spec.board, spec.company);
+  removeSource(spec.board, spec.company);
   const res = await fetch(`https://api.lever.co/v0/postings/${spec.board}?mode=json`);
   if (!res.ok) throw new Error(`Lever ${spec.board}: HTTP ${res.status}`);
   const postings = (await res.json()) as Array<{
@@ -111,10 +111,8 @@ async function ingestLever(spec: BoardSpec & { provider: 'lever' }) {
     const parts = [p.description, p.descriptionBody, p.additional, ...(p.lists?.map((l) => l.content) ?? [])].filter(
       Boolean,
     );
-    const bodyText = load(parts.join('\n')).text();
-    const title = p.text.trim();
-    if (!passesWeb3TitleFilter(spec.web3TitlesOnly, title, bodyText)) continue;
     const html = parts.join('\n');
+    const title = p.text.trim();
     upsert(
       {
         id: p.id,
@@ -132,13 +130,64 @@ async function ingestLever(spec: BoardSpec & { provider: 'lever' }) {
     );
     added += 1;
   }
-  console.log(`Lever ${spec.company}: ${added} web3-filtered jobs`);
+  console.log(`Lever ${spec.company}: ${added} jobs (full board)`);
+}
+
+async function ingestAshby(spec: BoardSpec & { provider: 'ashby' }) {
+  assertAtsSourceAllowed('ashby', spec.board);
+  removeSource(spec.board, spec.company);
+  const res = await fetch(`https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(spec.board)}`);
+  if (!res.ok) throw new Error(`Ashby ${spec.board}: HTTP ${res.status}`);
+  const data = (await res.json()) as {
+    jobs: Array<{
+      title: string;
+      jobUrl: string;
+      id: string;
+      publishedAt: string;
+      location?: string;
+      department?: string;
+      team?: string;
+      descriptionHtml?: string;
+      isListed?: boolean;
+      isRemote?: boolean;
+      workplaceType?: string;
+    }>;
+  };
+  let added = 0;
+  for (const job of data.jobs) {
+    if (job.isListed === false) continue;
+    const title = job.title.trim();
+    upsert(
+      {
+        id: job.id,
+        title,
+        company: spec.company,
+        link: job.jobUrl,
+        date: job.publishedAt || '',
+        dateSource: 'Ashby.publishedAt',
+        source: `Ashby: ${spec.company} [${spec.board}]`,
+        location: job.location,
+        isRemote: job.isRemote,
+        workplaceType: job.workplaceType,
+        department: job.department || job.team,
+        active: true,
+      },
+      job.descriptionHtml,
+    );
+    added += 1;
+  }
+  console.log(`Ashby ${spec.company}: ${added} jobs (full board)`);
 }
 
 async function main() {
+  if (BOARDS.length === 0) {
+    console.log('No audit boards configured; skipping snapshot ingest.');
+    return;
+  }
   for (const spec of BOARDS) {
     if (spec.provider === 'greenhouse') await ingestGreenhouse(spec);
-    else await ingestLever(spec);
+    else if (spec.provider === 'lever') await ingestLever(spec);
+    else await ingestAshby(spec);
   }
   fs.writeFileSync(cachePath, `${JSON.stringify(jobs, null, 2)}\n`);
   writeJobDescriptionStore(store);

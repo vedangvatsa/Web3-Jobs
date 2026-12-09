@@ -649,8 +649,8 @@ async function refreshJobsCache() {
     { board: 'future', company: 'Future Works', web3TitlesOnly: true },
     { board: 'disco', company: 'DISCO', web3TitlesOnly: true },
     { board: 'ideo', company: 'IDEO CoLab Ventures', web3TitlesOnly: true },
-    { board: 'icapitalnetwork', company: 'iCapital', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
-    { board: 'crossriverbank', company: 'Cross River Bank', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
+    { board: 'icapitalnetwork', company: 'iCapital' }, // crunchbase csv 2026-12-08 — full board (TradFi + alts)
+    { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08 — full board (TradFi + crypto BaaS)
     { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
     { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
@@ -808,7 +808,7 @@ async function refreshJobsCache() {
     // --- 2025+ funded CSV discovery (verified via official careers pages) ---
     { board: 'milocredit', company: 'Milo' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
-    { board: 'getmidas', company: 'Midas', web3TitlesOnly: true }, // crunchbase csv 2026-12-08
+    { board: 'getmidas', company: 'Midas' }, // crunchbase csv 2026-12-08 — full board (TradFi broker + crypto)
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
   ];
 
@@ -1098,7 +1098,7 @@ async function refreshJobsCache() {
     { board: 'reserve', company: 'Reserve' },
     { board: 'meter', company: 'Meter', web3TitlesOnly: true },
     { board: 'toogeza', company: 'Toogeza', web3TitlesOnly: true },
-    { board: 'wealthsimple', company: 'Wealthsimple', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
+    { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08 — full board (TradFi brokerage + crypto)
     { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
     { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
   ];
