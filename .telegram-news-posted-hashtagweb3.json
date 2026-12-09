@@ -193,6 +193,9 @@
   "https://hashtagweb3.com/secdraft?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/phpctf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+  "https://hashtagweb3.com/dailydividends?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+  "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -580,6 +583,12 @@
   "Researcher claims Steal My Bitcoin prize by exploiting patched PHP flaw",
   "Bitcoin quantum security upgrade may take until mid-2027",
   "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+  "Shareholders approve daily dividends for four Strategy preferred stocks",
+  "Strategy shareholders approve daily dividends on four preferred stocks",
+  "US Department of Labor clears crypto for 401(k) retirement plans",
+  "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+  "GameStop liquidates entire Bitcoin treasury for $328 million",
+  "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -773,5 +782,8 @@
   "fp:37m|advisory|alleg|august2024|caus|charg|colorado|eight|entity|fak",
   "fp:asset|broker|capital|custody|dealer|draft|hous|proposal|recordkeep|review",
   "fp:020|claim|demonstrat|exploit|exploitabl|flaw|oct25|patch|php|priz",
-  "fp:agre|but|challeng|coin|dormant|fix|may|mid2027|migrat|mizuho"
+  "fp:agre|but|challeng|coin|dormant|fix|may|mid2027|migrat|mizuho",
+  "fp:accru|approv|beginn|business|daily|day|dividend|four|november|out",
+  "fp:account|asset|clear|concern|department|despit|digital|employer|federal|for401",
+  "fp:200|328m|858|asset|btc|coin|digital|dur|empty|end"
 ]

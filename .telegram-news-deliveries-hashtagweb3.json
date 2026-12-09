@@ -2144,7 +2144,7 @@
     "sentAt": "2026-12-08T22:34:40.889Z"
   },
   "3bccce12-ed93-445c-a322-1a85f5c093ff": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T04:19:43.180Z",
     "stories": [
       {
@@ -2174,6 +2174,8 @@
         "originalTitle": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin"
       }
     ],
-    "slotKey": "2026-12-09:morning"
+    "slotKey": "2026-12-09:morning",
+    "messageId": 156698,
+    "sentAt": "2026-12-09T04:19:51.684Z"
   }
 }
