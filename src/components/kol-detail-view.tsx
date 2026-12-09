@@ -17,6 +17,7 @@ import { OutboundLink } from '@/components/tracking/outbound-link';
 import { XBrandIcon } from '@/components/x-brand-icon';
 import { CrunchbaseBrandIcon } from '@/components/crunchbase-brand-icon';
 import { DetailPageHeader } from '@/components/detail-page-header';
+import { DetailMetricsGrid } from '@/components/detail-metrics-grid';
 import { getImageVariants } from '@/lib/responsive-images-server';
 
 async function resolveOrgSiteHref(orgName: string): Promise<string | null> {
@@ -228,19 +229,7 @@ export async function KolDetailView({ slug }: { slug: string }) {
             />
 
             <section className="mt-8 space-y-6">
-              {metrics.length > 0 && (
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-[repeat(auto-fit,minmax(140px,1fr))]">
-                  {metrics.map((m) => (
-                    <div key={m.label} className="rounded-lg border border-border/70 bg-card p-4">
-                      <p className="text-xs text-muted-foreground">{m.label}</p>
-                      <p className="mt-1 text-lg font-semibold text-foreground">{m.value}</p>
-                      {m.detail ? (
-                        <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.detail}</p>
-                      ) : null}
-                    </div>
-                  ))}
-                </div>
-              )}
+              <DetailMetricsGrid metrics={metrics} />
 
               {showCurrentRole && (
                 <div className="rounded-lg border border-border/70 bg-card p-5">
