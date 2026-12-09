@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-09T01:27:05.491Z",
+  "generatedAt": "2026-12-09T20:05:49.821Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 6782,
+  "count": 6781,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -19157,12 +19157,6 @@
     },
     {
       "url": "https://hashtagweb3.com/jim",
-      "lastmod": "2026-04-27",
-      "changefreq": "monthly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/jimx",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
