@@ -263335,11 +263335,34 @@
       ],
       "alsoCoveredBy": [],
       "id": "e0a7974f45c6fe869fe5",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-10T23:55:38.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "verified-event",
+      "note": "Read Decrypt, Unchained and Bankless in full; all three independently relay the NYT account. Verified the October/November discovery timeline, the joint statement wording, the unnamed-curve caveat, the NSA/NCSC details and the BTC drawdown figures. Quality and formatting audits show no issues for this file.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/report-ai-labs-found-a-non-quantum-weakness-in-elliptic-curve-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:43:00.388Z",
+      "articleSlug": "anthropicmath",
+      "lastReviewedDay": "2026-12-09"
     },
     "aaa594857f29c1d8cba0": {
       "source": "Crypto Briefing",
@@ -521106,6 +521129,31 @@
           ],
           "reviewedAt": "2026-12-09T01:40:33.725Z",
           "articleSlug": "kucoinrussia"
+        },
+        "e0a7974f45c6fe869fe5": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Decrypt, Unchained and Bankless in full; all three independently relay the NYT account. Verified the October/November discovery timeline, the joint statement wording, the unnamed-curve caveat, the NSA/NCSC details and the BTC drawdown figures. Quality and formatting audits show no issues for this file.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/news/report-ai-labs-found-a-non-quantum-weakness-in-elliptic-curve-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:43:00.388Z",
+          "articleSlug": "anthropicmath"
         }
       },
       "baselineSlugs": [
