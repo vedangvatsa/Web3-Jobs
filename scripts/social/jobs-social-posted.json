@@ -249550,7 +249550,8 @@
       },
       "account": "channel:base",
       "attemptId": "73f40986-ea4f-403d-83fc-f960f8039e6b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x631c735c08b7f2e8025bc7967582c2967f68de9f"
     }
   ]
 }
