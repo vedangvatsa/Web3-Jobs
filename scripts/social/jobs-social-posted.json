@@ -251413,7 +251413,8 @@
       },
       "account": "channel:growth",
       "attemptId": "3f6f4bbf-dde5-43ba-9965-fb0e31ed5e2b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x295544ceada08f66c56184b28dfaddc1edce7fa4"
     }
   ]
 }
