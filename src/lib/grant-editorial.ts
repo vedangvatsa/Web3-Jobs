@@ -19,6 +19,13 @@ export interface GrantEditorial {
 /** Minimum stored words (listing lead + fetched sections) required to publish a grant detail page. */
 export const GRANT_DETAIL_MIN_WORDS = 120;
 
+/** Minimum words on the grant card `description` field only (listing summary lead). */
+export const GRANT_DESCRIPTION_MIN_WORDS = 50;
+
+export function countGrantDescriptionWords(description: string): number {
+  return description.trim().split(/\s+/).filter(Boolean).length;
+}
+
 function normalizeText(text: string): string {
   return text.replace(/\s+/g, ' ').trim().toLowerCase();
 }
