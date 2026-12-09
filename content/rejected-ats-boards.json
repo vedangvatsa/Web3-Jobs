@@ -35,5 +35,9 @@
   "lever:mantra": { "employer": "Mantra (manga translation)", "website": "https://mantra.co.jp/ja/", "misattributedTo": "Mantra Chain" },
   "lever:vana": { "employer": "Vana (Guatemalan consumer lending)", "website": "https://www.vana.gt", "misattributedTo": "Vana" },
   "recruitee:saga": { "employer": "Saga (legal AI)", "website": "https://sagalegal.io", "misattributedTo": "Saga" },
-  "greenhouse:osmosis": { "employer": "Osmosis (medical education)", "website": "https://www.osmosis.org", "misattributedTo": "Osmosis Labs" }
+  "greenhouse:osmosis": { "employer": "Osmosis (medical education)", "website": "https://www.osmosis.org", "misattributedTo": "Osmosis Labs" },
+  "greenhouse:sidecarhealth": { "employer": "Sidecar Health (health insurance)", "website": "https://sidecar-health.com", "misattributedTo": "Web3 jobs catalog" },
+  "greenhouse:dealpath": { "employer": "Dealpath (commercial real estate software)", "website": "https://www.dealpath.com", "misattributedTo": "Web3 employer listings" },
+  "ashby:payrails": { "employer": "Payrails (payments orchestration)", "website": "https://www.payrails.com", "misattributedTo": "Web3 employer listings" },
+  "ashby:ltv": { "employer": "LTV.ai (e-commerce AI)", "website": "https://ltv.ai", "misattributedTo": "Web3 employer listings" }
 }

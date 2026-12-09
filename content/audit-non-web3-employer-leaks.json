@@ -1,0 +1,745 @@
+{
+  "generatedAt": "2026-12-09T20:23:26.006Z",
+  "scope": "crunchbase csv 2026-12-08 full-ingest boards (no web3TitlesOnly)",
+  "classifier": "src/lib/web3-job-classifier.ts isWeb3Job",
+  "employers": [
+    {
+      "company": "Public",
+      "slug": "public",
+      "provider": "greenhouse",
+      "boardId": "public",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 7,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 4,
+      "sectorHint": "Retail investing (TradFi)",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Accounting Manager",
+        "Counsel",
+        "Director, Business Development",
+        "Senior Brand Designer (Contract)",
+        "Social Video Producer & Editor (Contract)"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "KEEP",
+      "rationale": "Public.com brokerage offers crypto and event contracts; slight web3 product tie warrants full board."
+    },
+    {
+      "company": "Sidecar Health",
+      "slug": "sidecar-health",
+      "provider": "greenhouse",
+      "boardId": "sidecarhealth",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 11,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 0,
+      "sectorHint": "Healthcare / insurtech",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Group Underwriter",
+        "Lead Product Manager, Claims Automation",
+        "Lead Product Manager, Marketplace AdTech",
+        "People Operations & Employee Experience Coordinator",
+        "Regional Sales Manager, Broker Sales (Tampa)"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "REMOVE",
+      "rationale": "Health insurance carrier with zero web3 product or hiring signal (Sidecar-style leak)."
+    },
+    {
+      "company": "Azra Games",
+      "slug": "azra-games",
+      "provider": "greenhouse",
+      "boardId": "azragamesoa",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 2,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 1,
+      "sectorHint": "",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Open Applications",
+        "Social and Community Launch Coordinator"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "KEEP",
+      "rationale": "Blockchain collectible RPG studio; open roles are non-engineering but employer is web3-native."
+    },
+    {
+      "company": "Dealpath",
+      "slug": "dealpath",
+      "provider": "greenhouse",
+      "boardId": "dealpath",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 10,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 4,
+      "sectorHint": "CRE / real-estate software",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Customer Success Manager, Enterprise ",
+        "Director of Customer Success",
+        "Manager, Customer Support",
+        "Manager, Quality Engineering",
+        "Senior Field Marketing & ABM Manager"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "REMOVE",
+      "rationale": "CRE workflow SaaS; live postings have no crypto/blockchain context."
+    },
+    {
+      "company": "Virtu Financial",
+      "slug": "virtu-financial",
+      "provider": "greenhouse",
+      "boardId": "virtu",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 43,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 2,
+      "sectorHint": "Market making / HFT (TradFi)",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "2027 Internship – Core Operations Engineer ",
+        "2027 Internship - Frontend Engineer (UI)",
+        "2027 Internship- Hardware Engineer (FPGA)",
+        "2027 Internship - Quantitative Researcher (Master or PhD)",
+        "2027 Internship - Quantitative Researcher (PhD)"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "KEEP",
+      "rationale": "Electronic market maker that trades crypto among other asset classes."
+    },
+    {
+      "company": "Payrails",
+      "slug": "payrails",
+      "provider": "ashby",
+      "boardId": "Payrails",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 4,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 2,
+      "sectorHint": "Payments orchestration",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Senior Data Engineer",
+        "Senior Data Engineer",
+        " (Senior) Analytics Engineer",
+        "Accountant (Full-time / Part-time)"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "REMOVE",
+      "rationale": "Generic payments orchestration; no crypto/stablecoin roles or product language in postings."
+    },
+    {
+      "company": "LTV.ai",
+      "slug": "ltv-ai",
+      "provider": "ashby",
+      "boardId": "ltv",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 6,
+      "web3JobCount": 0,
+      "web3Pct": 0,
+      "cachedJobCount": 4,
+      "sectorHint": "E-commerce / retail AI",
+      "confidence": "high_leak",
+      "sampleNonWeb3Titles": [
+        "Staff Engineer",
+        "AI Content Lead",
+        "Founding BDR",
+        "Senior Engineer",
+        "Principal Engineer"
+      ],
+      "sampleWeb3Jobs": [],
+      "decision": "REMOVE",
+      "rationale": "E-commerce retail AI; zero web3 keywords across the Ashby board."
+    },
+    {
+      "company": "Courtyard",
+      "slug": "courtyard",
+      "provider": "greenhouse",
+      "boardId": "courtyardinc",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 4,
+      "web3JobCount": 1,
+      "web3Pct": 25,
+      "cachedJobCount": 1,
+      "sectorHint": "",
+      "confidence": "mixed",
+      "sampleNonWeb3Titles": [
+        "Influencer & Affiliate Marketing Manager",
+        "Marketing & Growth Staff Engineer",
+        "Staff Data Engineer, ML Platform"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Staff Software Engineer, Payments and Fraud",
+          "score": 3,
+          "terms": [
+            "defi",
+            "tokenization"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Physically backed NFT collectibles platform with tokenization in core product."
+    },
+    {
+      "company": "Midas",
+      "slug": "midas",
+      "provider": "lever",
+      "boardId": "getmidas",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 19,
+      "web3JobCount": 2,
+      "web3Pct": 11,
+      "cachedJobCount": 4,
+      "sectorHint": "Retail investing (Turkey)",
+      "confidence": "mixed",
+      "sampleNonWeb3Titles": [
+        "CEO Office",
+        "Content Marketing Manager",
+        "Data Analyst, Performance Marketing",
+        "Group IT Auditor",
+        "Join Midas - Talent & Culture"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Senior Blockchain Engineer",
+          "score": 24,
+          "terms": [
+            "blockchain",
+            "crypto",
+            "solana",
+            "defi",
+            "smart contract",
+            "solidity",
+            "on-chain",
+            "digital asset",
+            "dex"
+          ]
+        },
+        {
+          "title": "Uyum Operasyon Uzmanı",
+          "score": 5,
+          "terms": [
+            "blockchain",
+            "mev"
+          ]
+        }
+      ],
+      "decision": "web3TitlesOnly",
+      "rationale": "Turkey retail broker with dedicated blockchain engineering hires alongside mostly TradFi roles."
+    },
+    {
+      "company": "iCapital",
+      "slug": "icapital",
+      "provider": "greenhouse",
+      "boardId": "icapitalnetwork",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 231,
+      "web3JobCount": 3,
+      "web3Pct": 1,
+      "cachedJobCount": 66,
+      "sectorHint": "Wealth / alts platform",
+      "confidence": "mixed",
+      "sampleNonWeb3Titles": [
+        "Accounting Operations & Technical Accounting, Assistant Vice President",
+        "Accounting Operations & Technical Accounting, Assistant Vice President",
+        "Account Manager- Associate",
+        "Actuarial Engineering Manager - Assistant Vice President / Vice President",
+        "Actuarial Software Engineer II - Associate"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Backend Engineer, Blockchain - Assistant Vice President",
+          "score": 14,
+          "terms": [
+            "blockchain",
+            "solidity"
+          ]
+        },
+        {
+          "title": "Backend Engineer, Blockchain - Vice President",
+          "score": 14,
+          "terms": [
+            "blockchain",
+            "solidity"
+          ]
+        },
+        {
+          "title": "Brand and Communications - Summer 2027 Intern",
+          "score": 3,
+          "terms": [
+            "defi",
+            "digital asset"
+          ]
+        }
+      ],
+      "decision": "web3TitlesOnly strict",
+      "rationale": "Large alts wealth platform; only blockchain engineering titles are genuinely web3 (volume leak otherwise)."
+    },
+    {
+      "company": "VIA",
+      "slug": "via",
+      "provider": "greenhouse",
+      "boardId": "via99",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 17,
+      "web3JobCount": 7,
+      "web3Pct": 41,
+      "cachedJobCount": 3,
+      "sectorHint": "Verify identity — may be logistics or payments",
+      "confidence": "mixed",
+      "sampleNonWeb3Titles": [
+        "Data Analytics Engineer",
+        "Data Analytics Engineer",
+        "Financial Operations Specialist",
+        "Principal Product Designer",
+        "Product Marketing Lead, Digital Payments"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "2026 Future VIAneer: Join Our Talent Community",
+          "score": 4,
+          "terms": [
+            "web3",
+            "crypto"
+          ]
+        },
+        {
+          "title": "Senior Agentic Software Engineer",
+          "score": 4,
+          "terms": [
+            "web3",
+            "defi"
+          ]
+        },
+        {
+          "title": "Senior DevOps Specialist",
+          "score": 7,
+          "terms": [
+            "web3",
+            "blockchain",
+            "ethereum"
+          ]
+        },
+        {
+          "title": "Senior DevOps Specialist",
+          "score": 7,
+          "terms": [
+            "web3",
+            "blockchain",
+            "ethereum"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "score": 7,
+          "terms": [
+            "web3",
+            "blockchain",
+            "crypto",
+            "defi"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Boston secure-data/AI company ships Web3-branded cryptography stack in engineering roles."
+    },
+    {
+      "company": "Cross River Bank",
+      "slug": "cross-river-bank",
+      "provider": "greenhouse",
+      "boardId": "crossriverbank",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 38,
+      "web3JobCount": 15,
+      "web3Pct": 39,
+      "cachedJobCount": 10,
+      "sectorHint": "Banking / BaaS",
+      "confidence": "mixed",
+      "sampleNonWeb3Titles": [
+        "Analyst/Associate, Information Security",
+        "Analyst, Operations",
+        "Associate, Financial Crimes Risk Management, Customer Due Diligence",
+        "Associate, Fintech Onboarding",
+        "Associate, FP&A"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Associate, Asset Management",
+          "score": 3,
+          "terms": [
+            "defi",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "AVP, Business Service Management",
+          "score": 3,
+          "terms": [
+            "defi",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "AVP, Developer Marketing",
+          "score": 12,
+          "terms": [
+            "blockchain",
+            "crypto",
+            "defi",
+            "tokenization",
+            "digital asset",
+            "stablecoin"
+          ]
+        },
+        {
+          "title": "AVP, Product Manager, Payments",
+          "score": 3,
+          "terms": [
+            "defi",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "Senior QA Engineer",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "digital asset"
+          ]
+        }
+      ],
+      "decision": "web3TitlesOnly strict",
+      "rationale": "Crypto/stablecoin banking partner but vast majority of GH roles are traditional bank ops."
+    },
+    {
+      "company": "Milo",
+      "slug": "milo",
+      "provider": "lever",
+      "boardId": "milocredit",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 2,
+      "web3JobCount": 1,
+      "web3Pct": 50,
+      "cachedJobCount": 0,
+      "sectorHint": "Mortgage / home loans",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [
+        "Loan Operations, Loan Closer"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Senior Loan Officer, Sales Lead",
+          "score": 5,
+          "terms": [
+            "crypto",
+            "cryptocurrency",
+            "digital asset"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Crypto mortgage and digital-asset-backed lending is the core business."
+    },
+    {
+      "company": "Twenty One Capital",
+      "slug": "twenty-one-capital",
+      "provider": "greenhouse",
+      "boardId": "twentyonecapital",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 5,
+      "web3JobCount": 3,
+      "web3Pct": 60,
+      "cachedJobCount": 0,
+      "sectorHint": "",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [
+        "Get in touch",
+        "Senior Accounting Associate"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Corporate Development Analyst",
+          "score": 5,
+          "terms": [
+            "bitcoin",
+            "defi",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "Senior Director of Compliance",
+          "score": 4,
+          "terms": [
+            "bitcoin",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "Senior Legal Operations Manager",
+          "score": 6,
+          "terms": [
+            "web3",
+            "crypto",
+            "bitcoin"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Digital-asset treasury operating company; most postings reference bitcoin/digital assets."
+    },
+    {
+      "company": "Asset Reality",
+      "slug": "asset-reality",
+      "provider": "greenhouse",
+      "boardId": "assetreality",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 6,
+      "web3JobCount": 3,
+      "web3Pct": 50,
+      "cachedJobCount": 1,
+      "sectorHint": "",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [
+        "IT and Information Security Administrator (London)",
+        "Sales Account Executive – UK and EU Public Sector (London, Hybrid)",
+        "Sales Account Executive –    US Law Enforcement"
+      ],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Crypto Operations Specialist (London)",
+          "score": 10,
+          "terms": [
+            "crypto",
+            "defi",
+            "smart contract",
+            "onchain",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "Training Specialist (London)",
+          "score": 7,
+          "terms": [
+            "blockchain",
+            "crypto",
+            "digital asset"
+          ]
+        },
+        {
+          "title": "US Money Laundering Reporting Officer (MLRO)",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "digital asset"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Software for law enforcement to seize and manage criminal cryptocurrency."
+    },
+    {
+      "company": "Bitstack",
+      "slug": "bitstack",
+      "provider": "ashby",
+      "boardId": "bitstack",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 3,
+      "web3JobCount": 3,
+      "web3Pct": 100,
+      "cachedJobCount": 2,
+      "sectorHint": "",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Regulatory Compliance Officer",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "bitcoin"
+          ]
+        },
+        {
+          "title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "bitcoin"
+          ]
+        },
+        {
+          "title": "AML/CFT & Fraud Analyst",
+          "score": 9,
+          "terms": [
+            "blockchain",
+            "crypto",
+            "bitcoin",
+            "on-chain"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Bitcoin savings app; all active roles are crypto compliance/product."
+    },
+    {
+      "company": "Reap",
+      "slug": "reap",
+      "provider": "ashby",
+      "boardId": "reap",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 8,
+      "web3JobCount": 8,
+      "web3Pct": 100,
+      "cachedJobCount": 8,
+      "sectorHint": "Corporate cards / spend",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Compliance Analyst (AML / CFT)",
+          "score": 3,
+          "terms": [
+            "stablecoin",
+            "dex"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer, Treasury",
+          "score": 3,
+          "terms": [
+            "stablecoin",
+            "dex"
+          ]
+        },
+        {
+          "title": "Senior Director, New Business & Partnerships (APAC)",
+          "score": 10,
+          "terms": [
+            "web3",
+            "crypto",
+            "defi",
+            "digital asset",
+            "stablecoin",
+            "dex"
+          ]
+        },
+        {
+          "title": "New Business & Partnerships Manager (Spanish Speaker)",
+          "score": 11,
+          "terms": [
+            "web3",
+            "blockchain",
+            "crypto",
+            "digital asset",
+            "stablecoin",
+            "dex"
+          ]
+        },
+        {
+          "title": "Transaction Monitoring Lead (Card & Crypto Payments)",
+          "score": 16,
+          "terms": [
+            "crypto",
+            "web3",
+            "blockchain",
+            "defi",
+            "l2 ",
+            "digital asset",
+            "stablecoin",
+            "dex"
+          ]
+        }
+      ],
+      "decision": "KEEP",
+      "rationale": "Stablecoin and crypto treasury/card payments infrastructure."
+    },
+    {
+      "company": "Wealthsimple",
+      "slug": "wealthsimple",
+      "provider": "ashby",
+      "boardId": "wealthsimple",
+      "addedVia": "crunchbase csv 2026-12-08",
+      "web3TitlesOnly": false,
+      "liveJobCount": 29,
+      "web3JobCount": 29,
+      "web3Pct": 100,
+      "cachedJobCount": 13,
+      "sectorHint": "Retail brokerage (some crypto product)",
+      "confidence": "likely_legit",
+      "sampleNonWeb3Titles": [],
+      "sampleWeb3Jobs": [
+        {
+          "title": "Manager, Treasury Cash & Settlements",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "cryptocurrency"
+          ]
+        },
+        {
+          "title": "Future Opportunities - North Star: Calling all Canadians Abroad",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "cryptocurrency"
+          ]
+        },
+        {
+          "title": "(Bilingual) Senior Advisor / Lead Advisor, Wealth Management Service (Quebec Clients)",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "cryptocurrency"
+          ]
+        },
+        {
+          "title": "Agent(e), Opérations de l'expérience client – Télétravail (CDD)",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "cryptocurrency"
+          ]
+        },
+        {
+          "title": "Agent(e), Opérations de l'expérience client - Toronto - Hybride (Contrat à durée déterminée)",
+          "score": 3,
+          "terms": [
+            "crypto",
+            "cryptocurrency"
+          ]
+        }
+      ],
+      "decision": "web3TitlesOnly strict",
+      "rationale": "Offers crypto brokerage but boilerplate mentions inflate classifier; strict title filter only."
+    }
+  ],
+  "auditDecidedAt": "2026-12-09T20:29:36.539Z",
+  "decisionRule": "Slight web3 relevance → KEEP; zero real web3 tie → REMOVE (db1fd349)"
+}

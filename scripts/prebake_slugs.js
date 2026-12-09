@@ -18,6 +18,10 @@ const BLOCKED_COMPANIES = new Set([
   'greenhouse', 'lever', 'greenhouse io',
   '4dlabs',
   'torque',
+  'sidecar health',
+  'dealpath',
+  'payrails',
+  'ltv.ai',
 ]);
 
 function cleanText(text) { return (text || '').replace(/[\u200B-\u200D\uFEFF]/g, '').trim(); }

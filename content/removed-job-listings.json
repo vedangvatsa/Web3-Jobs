@@ -33806,5 +33806,35 @@
     "blockedSlugs": [
       "ssc2"
     ]
+  },
+  "greenhouse:6284394004": {
+    "slug": "eng969",
+    "link": "https://job-boards.greenhouse.io/sidecarhealth/jobs/6284394004",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /eng969 and Sidecar Health employer; non-web3 health insurance (Crunchbase CSV import 2026-12-08). Role: Staff Software Engineer - Money.",
+    "checkedAt": "2026-12-09T20:29:38.617Z",
+    "blockedSlugs": [
+      "eng969"
+    ]
+  },
+  "greenhouse:6281195004": {
+    "slug": "wr16",
+    "link": "https://job-boards.greenhouse.io/sidecarhealth/jobs/6281195004",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /wr16 and Sidecar Health employer; non-web3 health insurance (Crunchbase CSV import 2026-12-08). Role: Group Underwriter.",
+    "checkedAt": "2026-12-09T20:29:38.617Z",
+    "blockedSlugs": [
+      "wr16"
+    ]
+  },
+  "greenhouse:6255450004": {
+    "slug": "mgr342",
+    "link": "https://job-boards.greenhouse.io/sidecarhealth/jobs/6255450004",
+    "reason": "removed-by-owner",
+    "evidence": "Owner requested removal of /mgr342 and Sidecar Health employer; non-web3 health insurance (Crunchbase CSV import 2026-12-08). Role: Senior Manager, Public Policy & Government Affairs.",
+    "checkedAt": "2026-12-09T20:29:38.617Z",
+    "blockedSlugs": [
+      "mgr342"
+    ]
   }
 }
