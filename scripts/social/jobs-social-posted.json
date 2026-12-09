@@ -250837,7 +250837,8 @@
       },
       "account": "profile",
       "attemptId": "0802f898-f620-4d6b-a294-7cfcab7e7087",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x98a8fc0afb662b7fb3660acc2572e79924536cce"
     }
   ]
 }
