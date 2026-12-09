@@ -42,7 +42,8 @@ async function main() {
   let filtered = allJobs.filter((j) => {
     const id = String(j.id || '');
     const src = String(j.source || '');
-    if (j.company === 'Deloitte' && (id.startsWith('deloitte-') || src.includes('Workday [deloitte]'))) return false;
+    // SuccessFactors rows use deloitte-* IDs — only drop legacy Deloitte Workday ingest.
+    if (j.company === 'Deloitte' && src.includes('Workday [deloitte]')) return false;
     if (j.company === 'Accenture' && (id.startsWith('accenture-') || src.includes('Workday [accenture]'))) return false;
     return true;
   });
