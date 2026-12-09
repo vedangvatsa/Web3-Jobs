@@ -43,6 +43,7 @@ MANUAL_NAME_ALLOWLIST = {
     "farokh", "defi dad", "cygaar", "foobar", "dcbuilder", "banteg", "vitalik buterin", "brian armstrong",
     "changpeng zhao", "cz", "hayden adams", "stani kulechov", "sandeep nailwal", "gavin wood", "charles hoskinson",
     "barry silbert", "michael saylor", "cathie wood", "sam bankman-fried", "do kwon",
+    "balaji srinivasan",
 }
 
 # Single-token org keys that also appear in non-crypto company names — need a Web3 bio signal too.
@@ -119,7 +120,7 @@ KNOWN_WEB3_ORGS = {
     "protocol labs", "near", "avalanche", "cardano", "polkadot", "starkware", "base", "ledger", "metamask", "flashbots",
     "offchain labs", "lido", "curve", "eigenlayer", "worldcoin", "dydx", "jupiter", "injective", "bybit", "okx",
     "gemini", "microstrategy", "grayscale", "fireblocks", "anchorage", "chainalysis", "openzeppelin", "blockstream",
-    "coincenter", "starknet", "matter labs", "celestia", "cosmos", "ens", "uniswap labs", "op labs", "walletconnect",
+    "coin center", "coincenter", "starknet", "matter labs", "celestia", "cosmos", "ens", "uniswap labs", "op labs", "walletconnect",
     "bitmain", "figment", "polygon labs", "ripple labs", "sf blockchain", "hedera", "immutable", "wintermute",
 }
 KNOWN_VCS = {
@@ -282,7 +283,10 @@ def strong_hits(text: str) -> int:
     return len(STRONG_WEB3.findall(text or ""))
 
 
-def web3_relevant(row: dict) -> bool:
+def web3_relevant(row: dict, allowlist: set[str] | None = None) -> bool:
+    name = (row.get("Full Name") or "").strip().lower()
+    if name in (allowlist if allowlist is not None else load_allowlist()):
+        return True
     org = row.get("Primary Organization") or ""
     title = row.get("Job Title") or ""
     if org_known_confident(org, KNOWN_WEB3_ORGS, row) or org_known_confident(org, KNOWN_VCS, row):
@@ -452,7 +456,7 @@ def main() -> None:
     with open(path, newline="", encoding="utf-8", errors="replace") as f:
         for row in csv.DictReader(f):
             scanned += 1
-            if not quality_row(row) or not web3_relevant(row):
+            if not quality_row(row) or not web3_relevant(row, allowlist):
                 continue
             web3_count += 1
             cb = norm_cb(row.get("Crunchbase URL") or "")
