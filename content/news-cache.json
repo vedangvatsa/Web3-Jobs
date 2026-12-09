@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-09T04:16:17.249Z",
+  "generatedAt": "2026-12-09T07:17:21.747Z",
   "items": [
+    {
+      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+      "pubDate": "Wed, 09 Dec 2026 07:09:51 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 05:44:07 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+      "pubDate": "Wed, 09 Dec 2026 05:25:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; ...",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+      "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+      "pubDate": "Wed, 09 Dec 2026 05:16:10 +0000",
+      "creator": "Ian Allison",
+      "contentSnippet": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the ma...",
+      "source": "Coindesk"
+    },
     {
       "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
       "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
@@ -112,14 +144,6 @@
       "creator": "Blockchain.News",
       "contentSnippet": "Bitcoin drops 27% in three days after cryptography concerns, marking its largest dollar losses ever. Long-term holders see deep value below Realized P...",
       "source": "Blockchain.News"
-    },
-    {
-      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdi...",
-      "source": "Decrypt"
     },
     {
       "title": "UK Regulators Approve USDC, EURC for Digital Securities Sandbox",
@@ -362,14 +386,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-      "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "pubDate": "Tue, 08 Dec 2026 12:44:07 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
       "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 12:33:11 +0000",
@@ -458,28 +474,12 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-      "link": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
-      "pubDate": "Tue, 08 Dec 2026 09:54:03 +0000",
-      "creator": "Jamie Crawley",
-      "contentSnippet": "Aptos chose hash-based digital signatures over the lattice-based approach favored by much of the tech industry, though hash-based signatures take long...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
       "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 08:31:57 +0000",
       "creator": "Zoltan Vardai",
       "contentSnippet": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-      "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-      "pubDate": "Tue, 08 Dec 2026 07:38:25 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
-      "source": "The Block"
     },
     {
       "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -490,28 +490,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-      "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-      "pubDate": "Tue, 08 Dec 2026 05:21:11 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
       "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 04:57:35 +0000",
       "creator": "Felix Ng",
       "contentSnippet": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be ...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-      "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-      "pubDate": "Tue, 08 Dec 2026 04:02:52 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million a...",
-      "source": "Coindesk"
     },
     {
       "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
@@ -522,20 +506,20 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "pubDate": "Tue, 08 Dec 2026 01:27:08 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Strategy Buys $24,100,000 in Bitcoin Amid Massive Price Drop",
       "link": "https://dailyhodl.com/2026/12/07/strategy-buys-24100000-in-bitcoin-amid-massive-price-drop/",
       "pubDate": "Tue, 08 Dec 2026 01:06:52 +0000",
       "creator": "Agent",
       "contentSnippet": "Strategy Inc acquired 500 BTC for $24.1 million and repurchased $292.7 million of preferred stock, funded by common stock sales, boosting holdings to ...",
       "source": "Daily Hodl"
+    },
+    {
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 00:57:41 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
@@ -568,6 +552,14 @@
       "creator": "Jona Jaupi",
       "contentSnippet": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "pubDate": "Mon, 07 Dec 2026 20:33:41 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats f...",
+      "source": "Decrypt"
     },
     {
       "title": "Kalshi asks Supreme Court to hold off on sports betting case",
@@ -631,6 +623,14 @@
       "pubDate": "Mon, 07 Dec 2026 11:28:35 +0000",
       "creator": "Agent",
       "contentSnippet": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
       "source": "Decrypt"
     },
     {
