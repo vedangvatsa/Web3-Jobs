@@ -250561,6 +250561,40 @@
       "attemptId": "dc01036e-9572-4177-9f08-6d34b6204aa0",
       "verification": "verified",
       "postId": "0x2f09b8e23cddfad29c883145e42abe8947ebde1f"
+    },
+    {
+      "slug": "eng632",
+      "company": "Bybit",
+      "title": "Cloud Native Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T01:22:24.452Z",
+      "expectedText": "Bybit is hiring Cloud Native Engineer\n\nhttps://hashtagweb3.com/eng632/fc",
+      "snapshot": {
+        "id": "5021310101",
+        "title": "Cloud Native Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5021310101",
+        "date": "2026-11-19T01:16:31-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng632"
+      },
+      "payload": {
+        "text": "Bybit is hiring Cloud Native Engineer\n\nhttps://hashtagweb3.com/eng632/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng632/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "c19929de-ccaa-4ad8-b741-e6ddd2466f6f",
+      "verification": "creating"
     }
   ]
 }
