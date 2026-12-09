@@ -1,6 +1,6 @@
 /**
- * Web3 marketing agency careers (report 81521082): native careers pages + JazzHR + Lever.
- * Verified posting dates from JobPosting JSON-LD datePosted (30-day policy).
+ * Web3 marketing agency careers (report 81521082): Wachsman JazzHR only.
+ * Other agencies (Coinbound, AP Collective, Surgence, Lunar, ICODA, Serotonin) unwired — no eligible live postings.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,15 +32,7 @@ function pageHasApplicationForm(html: string): boolean {
 }
 
 const UA = 'Mozilla/5.0 (compatible; HashtagWeb3/1.0)';
-const MARKETING_AGENCY_COMPANIES = new Set([
-  'Coinbound',
-  'Wachsman',
-  'AP Collective',
-  'Surgence Labs',
-  'Lunar Strategy',
-  'ICODA',
-  'Serotonin',
-]);
+const MARKETING_AGENCY_COMPANIES = new Set(['Wachsman']);
 
 type DraftJob = Job & { descriptionHtml?: string };
 
@@ -95,38 +87,6 @@ function jobFromPosting(
   };
 }
 
-async function collectCoinbound(): Promise<DraftJob[]> {
-  const { html } = await fetchHtml('https://coinbound.io/jobs/');
-  const $ = load(html);
-  const list: Array<{ title: string; link: string; id: string }> = [];
-  $('.cb-jobs__row').each((_, row) => {
-    const title = $(row).find('.cb-jobs__title').first().text().trim();
-    const href = $(row).find('a').first().attr('href');
-    if (!title || !href) return;
-    const link = href.startsWith('http') ? href : new URL(href, 'https://coinbound.io').href;
-    list.push({
-      title,
-      link,
-      id: `coinbound-${link.replace(/\/$/, '').split('/').pop()}`,
-    });
-  });
-  const resolved: DraftJob[] = [];
-  for (const draft of list) {
-    if (!isConcreteJobOpening(draft.title, draft.link)) continue;
-    const { html: detailHtml } = await fetchHtml(draft.link);
-    const posting = primaryJobPosting(detailHtml);
-    const job = jobFromPosting(
-      'Coinbound',
-      'Coinbound Careers [coinbound]',
-      draft.link,
-      draft.id,
-      posting,
-    );
-    if (job && pageHasApplicationForm(detailHtml)) resolved.push(job);
-  }
-  return resolved;
-}
-
 async function collectWachsman(): Promise<DraftJob[]> {
   const { html } = await fetchHtml('https://wachsman.applytojob.com/apply/');
   const $ = load(html);
@@ -156,112 +116,6 @@ async function collectWachsman(): Promise<DraftJob[]> {
   return out;
 }
 
-async function collectSurgence(): Promise<DraftJob[]> {
-  const paths = ['marketing-coordinator', 'business-developer'];
-  const out: DraftJob[] = [];
-  for (const slug of paths) {
-    const link = `https://surgence.io/careers/${slug}`;
-    const { html, finalUrl } = await fetchHtml(link);
-    const posting = primaryJobPosting(html);
-    const job = jobFromPosting(
-      'Surgence Labs',
-      'Surgence Careers [surgence]',
-      finalUrl,
-      `surgence-${slug}`,
-      posting,
-      { location: 'Remote' },
-    );
-    if (job && pageHasApplicationForm(html)) out.push(job);
-  }
-  return out;
-}
-
-async function collectSerotoninLever(): Promise<DraftJob[]> {
-  const res = await fetch('https://api.lever.co/v0/postings/serotonin?mode=json', {
-    headers: { 'User-Agent': UA },
-    signal: AbortSignal.timeout(30_000),
-  });
-  if (!res.ok) throw new Error(`Lever serotonin HTTP ${res.status}`);
-  const rows = (await res.json()) as Array<{ id: string; text: string; hostedUrl: string }>;
-  const out: DraftJob[] = [];
-  for (const row of rows) {
-    const link = row.hostedUrl;
-    const title = row.text?.trim();
-    if (!title || !isConcreteJobOpening(title, link)) continue;
-    const { html, finalUrl } = await fetchHtml(link);
-    const posting = primaryJobPosting(html);
-    const job = jobFromPosting(
-      'Serotonin',
-      'Lever: Serotonin [serotonin]',
-      finalUrl,
-      row.id,
-      posting,
-      { title: posting?.title?.trim() || title },
-    );
-    if (job) out.push(job);
-  }
-  return out;
-}
-
-async function collectIcoda(): Promise<DraftJob[]> {
-  const { html } = await fetchHtml('https://icoda.io/careers/');
-  const slugs = [...new Set(
-    [...html.matchAll(/https:\/\/icoda\.io\/careers\/([a-z0-9-]+)\//g)].map((m) => m[1]),
-  )];
-  const out: DraftJob[] = [];
-  for (const slug of slugs) {
-    const link = `https://icoda.io/careers/${slug}/`;
-    const { html: page, finalUrl } = await fetchHtml(link);
-    const $ = load(page);
-    const title = $('h1').first().text().replace(/\s+Position at ICODA\s*$/i, '').trim()
-      || slug.replace(/-/g, ' ');
-    if (!isConcreteJobOpening(title, finalUrl)) continue;
-    const posting = primaryJobPosting(page);
-    const job = jobFromPosting(
-      'ICODA',
-      'ICODA Careers [icoda]',
-      finalUrl,
-      `icoda-${slug}`,
-      posting,
-      { title: posting?.title?.trim() || title },
-    );
-    if (job && $('form').length > 0) out.push(job);
-  }
-  return out;
-}
-
-/** AP Collective + Lunar list roles on one page without JSON-LD dates; keep wired for future dates. */
-async function collectStaticCareersPageRoles(
-  company: string,
-  boardKey: string,
-  careersUrl: string,
-  roles: Array<{ id: string; title: string; location?: string; hash: string }>,
-): Promise<DraftJob[]> {
-  const { html, finalUrl } = await fetchHtml(careersUrl);
-  if (!pageHasApplicationForm(html)) return [];
-  const posting = primaryJobPosting(html);
-  const sharedDate = normalizeSourcePostingDate(posting?.datePosted);
-  const careersBase = finalUrl.replace(/#.*$/, '').replace(/\/?$/, '');
-  return roles
-    .map((r) => ({
-      ...r,
-      link: `${careersBase}#${r.hash}`,
-    }))
-    .filter((r) => isConcreteJobOpening(r.title, r.link))
-    .map((r) => ({
-      id: r.id,
-      title: r.title,
-      company,
-      link: r.link,
-      date: sharedDate,
-      dateVerified: Boolean(sharedDate),
-      ...(sharedDate ? { dateSource: 'JobPosting.datePosted' as const } : {}),
-      source: `${company} Careers [${boardKey}]`,
-      location: r.location,
-      active: true,
-    }));
-}
-
 export async function ingestWeb3MarketingAgencies(root = process.cwd()): Promise<{
   added: Job[];
   reports: RoleReport[];
@@ -271,27 +125,7 @@ export async function ingestWeb3MarketingAgencies(root = process.cwd()): Promise
   const previousById = new Map(allJobs.map((j) => [String(j.id), j]));
   const filtered = allJobs.filter((job) => !MARKETING_AGENCY_COMPANIES.has(job.company));
 
-  const drafts: DraftJob[] = [
-    ...(await collectCoinbound()),
-    ...(await collectWachsman()),
-    ...(await collectSurgence()),
-    ...(await collectSerotoninLever()),
-    ...(await collectIcoda()),
-    ...(await collectStaticCareersPageRoles('AP Collective', 'apcollective', 'https://www.apcollective.io/careers', [
-      {
-        id: 'apcollective-affiliate-crypto-perps',
-        title: 'Affiliate Manager - Crypto Perps Trading',
-        location: 'Remote (global)',
-        hash: 'affiliate-manager-crypto-perps-trading',
-      },
-      {
-        id: 'apcollective-affiliate-sports-betting',
-        title: 'Affiliate Manager - Sports Betting',
-        location: 'Remote (global)',
-        hash: 'affiliate-manager-sports-betting',
-      },
-    ])),
-  ];
+  const drafts: DraftJob[] = [...(await collectWachsman())];
 
   const store = readJobDescriptionStore();
   const descriptions = { ...store.descriptions };
@@ -350,6 +184,14 @@ export async function ingestWeb3MarketingAgencies(root = process.cwd()): Promise
     countsByCompany: Object.fromEntries(
       [...MARKETING_AGENCY_COMPANIES].map((co) => [co, added.filter((j) => j.company === co).length]),
     ),
+    unwiredAgencies: [
+      'Coinbound',
+      'AP Collective',
+      'Surgence Labs',
+      'Lunar Strategy',
+      'ICODA',
+      'Serotonin',
+    ],
   };
   fs.mkdirSync(path.join(root, 'content/sources'), { recursive: true });
   fs.writeFileSync(

@@ -65290,5 +65290,20 @@
     "date": "2026-11-12",
     "dateVerified": true,
     "dateSource": "JobPosting.datePosted"
+  },
+  "greenhouse:8958792002": {
+    "date": "2026-12-09T16:42:14-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8967344002": {
+    "date": "2026-12-07T15:07:34-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "ashby:93453282-d95c-42a3-87e4-b13df7d9ec03": {
+    "date": "2026-02-14T17:27:16.004+00:00",
+    "dateVerified": true,
+    "dateSource": "Ashby.publishedAt"
   }
 }

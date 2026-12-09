@@ -6220,132 +6220,6 @@ Interested in sponsoring? Please reach out to events@solana.org
 
 See you in London!
 
-<a id="event-be46db2b9e560200"></a>
-
-## London Workshop: Vaults in Practice – How Financial Institutions Capture Onchain Yield
-
-- Record: `luma-crypto-futrlVtSKm5AC1e`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-09T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/cwufkzk1>
-
-### About the event
-
-This workshop provides a structured, case-study-driven deep dive into onchain vaults as the key primitive of DeFi and tokenized capital markets, led by Steakhouse Financial.
-
-Starting from familiar concepts such as funds and ETFs, the session explains how vaults represent the next step in the evolution of asset management. combining programmable execution, non-custodial design, and real-time risk management. Participants will gain a practical understanding of how vaults work, how they differ from traditional investment vehicles, and why they are increasingly adopted by institutions.
-
-The discussion then moves from fundamentals into live production environments, examining how vaults are deployed, operated, and integrated today. This includes institutional use cases such as platform integrations, as well as operational and compliance considerations when running vault strategies in regulated contexts.
-
-From there, the workshop explores where vault management is expanding next, using concrete production case studies curated and operated by Steakhouse Financial:
-
-- RWA as collateral (Fasanara mF-ONE)
-- Fixed-term lending and yield structuring via Pendle
-- Leveraged vault strategies (Steakhouse High Yield Turbo)
-
-By the end of the session, attendees will have a clear, example-driven understanding of how vaults are used in practice today, and how the frontier of vault management is shaping the next generation of institutional onchain products.
-
-About Steakhouse Financial Steakhouse Financial is the leading curator on DeFi Money Markets (Morpho, Kamino), building earn products for the future of the stablecoin economy. Steakhouse Financial operates at the intersection of real world assets, protocol design, and data-driven DeFi portfolio management. They aspire to empower the world with institutional-grade DeFi tools to raise, manage and distribute the capital they need to make a difference.
-
-For questions, please contact: mail@blockstories.io
-
-<a id="event-a82a0efde7b694dd"></a>
-
-## Riserva London \| Digital Assets under pressure: Sanctions, Enforcement and Economic Crime, Fireside with Fieldfisher.
-
-- Record: `luma-crypto-hEPVDHswwbLlwGV`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-09T17:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/g4w56vmw>
-
-### About the event
-
-Who carries the regulatory risk when money moves onchain? How are sanctions reshaping the digital assets landscape?
-
-The night before Digital Assets Summit London, Range and Fieldfisher are hosting an evening for those shaping how digital assets are transforming financial services.
-
-We're bringing together senior finance, treasury, compliance, risk and legal leaders working across stablecoins, digital assets and fiat for an exclusive event.
-
-Galiya Martirosova, a member of Fieldfisher's Sanctions Group, and Farheen Ishtiaq-Stansfeld, from Fieldfisher's Commercial Crime team, join Range for a fireside discussion on sanctions and financial crime risk as institutions start moving value on stablecoin rails, and the governance questions that come with it.
-
-After questions from the room, an evening drinks reception will follow. The conversation will respect the Chatham House Rule and will not be recorded. No slides, no pitches, no panels.
-
-Please bring photo ID. Fieldfisher's visitor procedure requires it for entry, and guests without it cannot be admitted.
-
-Spots are limited. Register now
-
-### About Fieldfisher
-
-Fieldfisher is an enterprising European law firm built around people. It has market-leading practices in four key sectors of energy and natural resources, technology, financial services and life sciences. Fieldfisher helps clients keep pace with an unpredictable and continually evolving world, with a sector-diverse team of specialist dispute resolution lawyers on hand to assist with conflicts, whatever the size or subject matter. The firm's network spans over 2,200 people across 28 international offices in 14 countries, all of which offer clients highly commercial, pragmatic advice.
-
-Fieldfisher advises businesses across the digital assets ecosystem on navigating an evolving regulatory landscape, managing risk and disputes, and capitalising on new opportunities in financial technology.
-
-For more information:
-
-### About Range
-
-Range is the leading stablecoin treasury and risk management platform for financial institutions, trusted by the Solana Foundation, Circle, Stellar, Squads, and more. We provide the compliance, risk, and routing systems required to manage and move digital assets safely across blockchains.
-
-Used by fintechs, asset issuers, and custodians, our platform acts as the system of record for digital asset treasuries, aggregating balances, transactions, and counterparties across wallets, custodians, exchanges, and blockchains.
-
-Whether you're building programmable treasuries or privacy flows, Range helps ensure they're safe, compliant, and ready for scale.
-
-Learn more at range.org.
-
-The address is only shown to approved guests.
-
-<a id="event-b1d4cc741201eff8"></a>
-
-## Binance University Tour @ UNIANDES
-
-- Record: `luma-crypto-oh0AOKJnVNaqZP3`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-09T19:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/h2adb3az>
-
-### EL FUTURO DE LAS FINANZAS LLEGA A LOS ANDES
-
-Del origen del dinero a la revolución blockchain.
-
-La evolución del sistema financiero está transformando la economía global. Comprenderla implica conocer la historia del dinero, los fundamentos de la tecnología blockchain y el surgimiento de los criptoactivos que están redefiniendo la manera en que intercambiamos valor.
-
-Llega a la Universidad de los Andes el Binance University Tour, una experiencia académica diseñada para explorar los fundamentos de esta transformación y profundizar en las tecnologías que están dando forma al futuro de las finanzas
-
-### ¿QUÉ VAS A APRENDER?
-
-A través de una experiencia formativa, podrás acercarte a los conceptos esenciales del nuevo ecosistema financiero:
-
-Historia y evolución del dinero: desde sus primeras formas de intercambio hasta las nuevas expresiones de valor digital.
-
-Fundamentos de blockchain: comprende cómo funciona esta tecnología, sus principios y sus aplicaciones en la economía digital.
-
-₿ Criptoactivos y criptomonedas: conoce sus conceptos fundamentales, cómo funciona este ecosistema y qué oportunidades y desafíos plantea.
-
-Innovación financiera y Web3: explora las nuevas posibilidades que surgen de la convergencia entre tecnología, economía y finanzas
-
-### APRENDE, EXPLORA Y CERTIFÍCATE
-
-Más que una aproximación al mundo cripto, esta es una oportunidad para fortalecer tus conocimientos, desarrollar una perspectiva crítica sobre la transformación financiera y comprender las tecnologías que están redefiniendo los mercados.
-
-Además, recibirás un certificado de participación para reconocer tu experiencia formativa.
-
-Lugar: Universidad de los Andes (Salón RDG 04)
-
-Experiencia: Binance University Tour
-
-El futuro financiero no solo está cambiando: también necesita profesionales que sepan comprenderlo.
-
-¿Estás listo para entender las tecnologías que están transformando la economía global?
-
-Nov 09, 2026
-
-CL. 19 Bis # 1 - 7, Bogotá
-
-¿No tienes cuenta de Binance? Registrate acá y obten 15% de descuento en fees de trading de por vida
-
 <a id="event-e6e0c524a5b05dc1"></a>
 
 ## Convergence: Onchain Finance Soirée at DAS London
@@ -23723,18 +23597,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-196ca7191bcd50ed"></a>
-
-## MakerMods Physical AI Hackathon
-
-- Record: `luma-evt-xAyCOgOD6FT9cON`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-07T16:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/pah>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e3df002d8dfd3938"></a>
 
 ## CodeCup: AI x Solana Builder Arena — Breakpoint 2026
@@ -23756,44 +23618,6 @@ Sunday, November 15, 2026, we're gathering at the iconic Olympia London for an e
 Dive into a dynamic schedule packed with engaging talks, hands-on workshops, and spirited competitions that will challenge and inspire. The arena will buzz with creativity as participants collaborate on groundbreaking projects, exchanging ideas with some of the brightest minds in the field. Don't miss out on this unique chance to elevate your skills and
 
 be part of the future of technology!
-
-<a id="event-acb5f3db181a977d"></a>
-
-## International Conference on Smart Contracts and Blockchain (ICSCB)
-
-- Record: `ci-https---conferenceindex-org-event-international-conference-on-smart-contracts-and-blockchain-icscb-2`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T00:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://conferenceindex.org/event/international-conference-on-smart-contracts-and-blockchain-icscb-2026-november-dubai-ae>
-- Original page: <https://waset.org/smart-contracts-and-blockchain-conference-in-november-2026-in-dubai?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-f050bb4e15db8711"></a>
-
-## International Conference on Smart Contracts, Blockchain and Cryptocurrencies (ICSCBC)
-
-- Record: `ci-https---conferenceindex-org-event-international-conference-on-smart-contracts-blockchain-and-cryptoc`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T00:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://conferenceindex.org/event/international-conference-on-smart-contracts-blockchain-and-cryptocurrencies-icscbc-2026-november-rome-it>
-- Original page: <https://waset.org/smart-contracts-blockchain-and-cryptocurrencies-conference-in-november-2026-in-rome?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7c91b3aad8055053"></a>
-
-## Model Mondays - Spotlight on NVIDIA models
-
-- Record: `mu-316423209`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T10:30:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/microsoft-reactor-redmond/events/316423209/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-d25b86780d1fa844"></a>
 
@@ -23819,78 +23643,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-33ef3609b848abb9"></a>
-
-## CryptoMondays Berlin — Edition #2
-
-- Record: `luma-evt-AvNFzDNPSKFXge2`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T17:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/bn9y6z5y>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-196382078d660792"></a>
-
-## Unicorn-Exit: Er hat sein Startup für 1 Milliarde Euro verkauft
-
-- Record: `luma-evt-la7BQ9540g9crWa`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T17:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/v7wbczxx>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-54a74c236afb9ca0"></a>
-
-## An Evening at the US Embassy, London — Hosted by Lukka
-
-- Record: `w3v-an-evening-at-the-us-embassy-london--hosted-by-lukka`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T17:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/8zpe32j0>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-27c4425997d50c41"></a>
-
-## Riserva London \| Digital Assets under pressure: Sanctions, Enforcement and Economic Crime, Fireside with Fieldfisher.
-
-- Record: `w3v-riserva-london-digital-assets-pressure-sanctions-26-11-09`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T17:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/g4w56vmw>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-c1d0fe21d616a618"></a>
-
-## CryptoMondays: Self-Custody in the Age of MiCA
-
-- Record: `luma-evt-XVSEFMLmAGXq9Jl`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T18:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/w3exw2ki>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-d284eaaa37a2c8e7"></a>
-
-## Spearpoint Annual C-Suite Gathering
-
-- Record: `w3v-spearpoint-annual-c-suite-gathering-das-26-11-09`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T18:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/ochqw6c3>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-9e157927afd2bd0c"></a>
 
 ## Web3 and AI networking at The Rose & Crown
@@ -23900,18 +23652,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-09T18:30:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/palo-alto-cryptomondays-meetup/events/317068147/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-e0d508faf7c2771d"></a>
-
-## AI in the Palace
-
-- Record: `w3v-ai-palace-26-11-09`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-09T19:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/ksw5fd00>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

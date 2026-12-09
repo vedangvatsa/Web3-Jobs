@@ -452,7 +452,6 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'ethereum-foundation': 'https://ethereum.org',
  'copper-co': 'https://copper.co',
  
- 'serotonin': 'https://serotonin.co',
  'io-global': 'https://iohk.io',
  'aztec': 'https://aztec.network',
  'goldsky': 'https://goldsky.com',

@@ -62,36 +62,6 @@
     ]
   },
   {
-    "id": "ci-https---conferenceindex-org-event-international-conference-on-smart-contracts-blockchain-and-cryptoc",
-    "name": "International Conference on Smart Contracts, Blockchain and Cryptocurrencies (ICSCBC)",
-    "description": "International Conference on Smart Contracts, Blockchain and Cryptocurrencies scheduled on November 09-10, 2026 at Rome, Italy is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-    "startDate": "2026-11-09T00:00:00.000Z",
-    "endDate": "2026-11-09T00:00:00.000Z",
-    "city": "Rome",
-    "country": "Italy",
-    "location": "Rome, Italy",
-    "url": "https://conferenceindex.org/event/international-conference-on-smart-contracts-blockchain-and-cryptocurrencies-icscbc-2026-november-rome-it",
-    "coverImage": null,
-    "source": "conferenceindex",
-    "month": "November 2026",
-    "website": "https://waset.org/smart-contracts-blockchain-and-cryptocurrencies-conference-in-november-2026-in-rome?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing"
-  },
-  {
-    "id": "ci-https---conferenceindex-org-event-international-conference-on-smart-contracts-and-blockchain-icscb-2",
-    "name": "International Conference on Smart Contracts and Blockchain (ICSCB)",
-    "description": "International Conference on Smart Contracts and Blockchain scheduled on November 09-10, 2026 at Dubai, United Arab Emirates is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-    "startDate": "2026-11-09T00:00:00.000Z",
-    "endDate": "2026-11-09T00:00:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://conferenceindex.org/event/international-conference-on-smart-contracts-and-blockchain-icscb-2026-november-dubai-ae",
-    "coverImage": null,
-    "source": "conferenceindex",
-    "month": "November 2026",
-    "website": "https://waset.org/smart-contracts-and-blockchain-conference-in-november-2026-in-dubai?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing"
-  },
-  {
     "id": "w3v-200ms-26-11-13",
     "name": "200ms",
     "description": "This event will focus on the Solana's microstructure and DeFi landscape: what's happening, how it impacts DeFi projects and what traders should know. Attendance will be free but selective. Priority is given for Solana builders, core developers, and on-chain traders. Thanks to all the sponsors: Anza, Ellipsis Labs, Firedancer, Helius, Jito Foundation, Multicoin Capital, Triton One, Temporal, and World\n\nTickets Standar\n\nEvent details\n\nDate: Nov 13, 2026, 09:00 (Europe/London)\nVenue: London, United Kingdom\nOrganised by: Jito Events\nTicket types: Standard\nTickets: Free\n\nRegistration: requires approval from the organiser\nEvent page:",
@@ -2771,20 +2741,6 @@
     "month": "August 2026"
   },
   {
-    "id": "mu-316423209",
-    "name": "Model Mondays - Spotlight on NVIDIA models",
-    "description": "NVIDIA models give developers options for building and deploying AI workloads that require strong reasoning, generation, and accelerated inference across a range of application scenarios.\n\nJoin us as",
-    "startDate": "2026-11-09T10:30:00-08:00",
-    "endDate": "2026-11-09T10:30:00-08:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/microsoft-reactor-redmond/events/316423209/",
-    "coverImage": "/events/mu-316423209-89018cfb.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-iV4WblWNPGc0h6z",
     "name": "Café da Manhã com o SíndicoNet - Oferecimento Souza Lima",
     "description": "",
@@ -3600,19 +3556,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-spearpoint-annual-c-suite-gathering-das-26-11-09",
-    "name": "Spearpoint Annual C-Suite Gathering ",
-    "description": "Spearpoint Annual C-Suite Gathering - DAS London: Free London side event on November 9 for leaders in digital assets and institutional finance.",
-    "startDate": "2026-11-09T18:00:00.000Z",
-    "endDate": "2026-11-09T21:00:00.000Z",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://luma.com/ochqw6c3",
-    "coverImage": "/events/w3v-spearpoint-annual-c-suite-gathering-das-26-11--a85b4fba.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-applied-blockchain-sessions-soho-house-26-11-10",
     "name": "Applied Blockchain Sessions 2026 | Soho House",
     "description": "Applied Blockchain Sessions 2026 | Soho House: Panel discussions on stablecoins and tokenised deposits at 180 House in London, November 10, 2026.",
@@ -3723,19 +3666,6 @@
       "Charles d'Haussy",
       "Dino Antzoulis"
     ]
-  },
-  {
-    "id": "w3v-an-evening-at-the-us-embassy-london--hosted-by-lukka",
-    "name": "An Evening at the US Embassy, London — Hosted by Lukka",
-    "description": "An Evening at the US Embassy, London: an invite-only DAS reception by Lukka for institutional digital asset leaders.",
-    "startDate": "2026-11-09T17:30:00.000Z",
-    "endDate": "2026-11-09T19:30:00.000Z",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://luma.com/8zpe32j0",
-    "coverImage": "/events/w3v-an-evening-at-the-us-embassy-london-hosted-by--701b6bea.webp",
-    "month": "November 2026"
   },
   {
     "id": "w3v-signal-evening-reception--das-london",
@@ -4744,48 +4674,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-AvNFzDNPSKFXge2",
-    "name": "CryptoMondays Berlin — Edition #2",
-    "description": "",
-    "startDate": "2026-11-09T17:30:00.000Z",
-    "endDate": "2026-11-09T20:30:00.000Z",
-    "city": "Berlin",
-    "country": "Germany",
-    "location": "Berlin, Germany",
-    "url": "https://lu.ma/bn9y6z5y",
-    "coverImage": "/events/luma-evt-avnfzdnpskfxge2-1c64c5e8.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-la7BQ9540g9crWa",
-    "name": "Unicorn-Exit: Er hat sein Startup für 1 Milliarde Euro verkauft",
-    "description": "",
-    "startDate": "2026-11-09T17:30:00.000Z",
-    "endDate": "2026-11-09T21:00:00.000Z",
-    "city": "Berlin",
-    "country": "Germany",
-    "location": "Berlin, Germany",
-    "url": "https://lu.ma/v7wbczxx",
-    "coverImage": "/events/luma-evt-la7bq9540g9crwa-a20f691f.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-XVSEFMLmAGXq9Jl",
-    "name": "CryptoMondays: Self-Custody in the Age of MiCA",
-    "description": "",
-    "startDate": "2026-11-09T18:00:00.000Z",
-    "endDate": "2026-11-09T21:00:00.000Z",
-    "city": "Paris",
-    "country": "France",
-    "location": "Paris, France",
-    "url": "https://lu.ma/w3exw2ki",
-    "coverImage": "/events/luma-evt-xvsefmlmagxq9jl-9c08122d.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-tuxcsAt7hBg6IgO",
     "name": "Patronne inspirante — Louise de « LOU BOOSTS YOU »",
     "description": "",
@@ -5318,20 +5206,6 @@
     "month": "February 2027"
   },
   {
-    "id": "luma-evt-xAyCOgOD6FT9cON",
-    "name": "MakerMods Physical AI Hackathon",
-    "description": "",
-    "startDate": "2026-11-07T16:00:00.000Z",
-    "endDate": "2026-11-09T03:00:00.000Z",
-    "city": "San Francisco",
-    "country": "United States",
-    "location": "San Francisco, United States",
-    "url": "https://lu.ma/pah",
-    "coverImage": "/events/luma-evt-xaycogod6ft9con-5b0961e1.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-316047401",
     "name": "Open Bitcoin Q&A chat!",
     "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.\n\nGuide\n* The",
@@ -5460,32 +5334,6 @@
     "location": "London, GB",
     "url": "https://luma.com/a9yvvi96",
     "coverImage": null,
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-riserva-london-digital-assets-pressure-sanctions-26-11-09",
-    "name": "Riserva London | Digital Assets under pressure: Sanctions, Enforcement and Economic Crime, Fireside with Fieldfisher.",
-    "description": "Riserva London | Digital Assets under pressure: Sanctions, Enforcement and Economic Crime, Fireside with Fieldfisher.: a fireside on sanctions",
-    "startDate": "2026-11-09T17:30:00.000Z",
-    "endDate": "2026-11-09T19:30:00.000Z",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://luma.com/g4w56vmw",
-    "coverImage": "/events/w3v-riserva-london-digital-assets-pressure-sanctio-2acddbeb.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-ai-palace-26-11-09",
-    "name": "AI in the Palace",
-    "description": "AI in the Palace: A free evening for investors, founders and operators in AI, deep tech and decentralised technologies in Lisbon on November 9.",
-    "startDate": "2026-11-09T19:00:00.000Z",
-    "endDate": "2026-11-09T21:00:00.000Z",
-    "city": "Lisboa",
-    "country": "PT",
-    "location": "Lisboa, PT",
-    "url": "https://luma.com/ksw5fd00",
-    "coverImage": "/events/w3v-ai-palace-26-11-09-f51b41da.webp",
     "month": "November 2026"
   },
   {
