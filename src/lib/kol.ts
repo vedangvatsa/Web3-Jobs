@@ -24,6 +24,16 @@ export interface KolSummary {
   location: string;
 }
 
+/** Human-readable focus tags for cards and detail headers (legacy "Industry" → Operator). */
+export function kolTypeDisplayParts(kolType: string | undefined): string[] {
+  if (!kolType?.trim()) return [];
+  return kolType
+    .split(',')
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t) => (t === 'Industry' ? 'Operator' : t));
+}
+
 /** Self-hosted KOL headshots (mirrored from X / Wikipedia — avoids unavatar.io rate limits). */
 export const KOL_LOCAL_AVATAR_DIR = '/logo/kols';
 
@@ -102,10 +112,21 @@ export function linkedInVanitySlug(linkedinUrl: string | undefined): string | nu
   }
 }
 
+/** Catalogued local path — safe on edge (no fs); static files are deployed under `public/`. */
+export function kolCataloguedAvatarPublicPath(kol: { slug?: string; faviconUrl?: string }): string | null {
+  if (!kol.slug) return null;
+  const expected = kolLocalAvatarPublicPath(kol.slug);
+  const stored = kol.faviconUrl?.trim();
+  if (stored === expected) return expected;
+  return null;
+}
+
 export function resolveKolAvatarUrl(kol: KolAvatarInput & { slug?: string }): string | null {
   if (kol.slug) {
     const local = resolveKolLocalAvatarPublicPath(kol.slug);
     if (local) return local;
+    const catalogued = kolCataloguedAvatarPublicPath(kol);
+    if (catalogued) return catalogued;
   }
   const stored = kol.faviconUrl?.trim();
   if (stored?.startsWith('/logo/') && publicLogoFileOk(stored)) return stored;
@@ -119,6 +140,8 @@ export function kolAvatarSources(kol: KolAvatarInput & { slug?: string }): { log
   if (kol.slug) {
     const local = resolveKolLocalAvatarPublicPath(kol.slug);
     if (local) return { logoSrc: local, faviconUrl: null };
+    const catalogued = kolCataloguedAvatarPublicPath(kol);
+    if (catalogued) return { logoSrc: catalogued, faviconUrl: null };
   }
 
   const stored = kol.faviconUrl?.trim();

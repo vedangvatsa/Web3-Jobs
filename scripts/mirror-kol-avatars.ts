@@ -13,6 +13,7 @@ import type { Web3Kol } from '../src/lib/kol';
 import { getKolImportSource, kolLocalAvatarPublicPath, resolveKolLocalAvatarPublicPath } from '../src/lib/kol';
 import {
   downloadImageBuffer,
+  isKnownBadKolAvatarBuffer,
   resolveMirrorImageUrl,
   saveKolAvatarPng,
   type MirrorSource,
@@ -30,6 +31,10 @@ const unavatarFirst = process.argv.includes('--unavatar-first');
 const limitArg = process.argv.find((a) => a.startsWith('--limit='));
 const limit = limitArg ? parseInt(limitArg.split('=')[1], 10) : undefined;
 const slugArg = process.argv.find((a) => a.startsWith('--slug='))?.split('=')[1];
+const slugsArg = process.argv.find((a) => a.startsWith('--slugs='))?.split('=')[1];
+const slugFilter = new Set(
+  [slugArg, ...(slugsArg ? slugsArg.split(/[,\s]+/).filter(Boolean) : [])].filter(Boolean) as string[],
+);
 const missingOnly = process.argv.includes('--missing-only');
 const xOnly = process.argv.includes('--x-only');
 const concurrencyArg = process.argv.find((a) => a.startsWith('--concurrency='));
@@ -61,7 +66,12 @@ async function mirrorOne(
   }
 
   const buf = await downloadImageBuffer(resolved.imageUrl);
-    if (!buf || !(await saveKolAvatarPng(outPath, buf))) {
+  if (!buf || isKnownBadKolAvatarBuffer(buf)) {
+    stats.failed += 1;
+    failures.push({ slug: kol.slug, name: kol.name });
+    return;
+  }
+  if (!(await saveKolAvatarPng(outPath, buf))) {
     stats.failed += 1;
     failures.push({ slug: kol.slug, name: kol.name });
     return;
@@ -86,7 +96,7 @@ async function runPool<T>(items: T[], worker: (item: T) => Promise<void>, poolSi
 async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const kols = JSON.parse(fs.readFileSync(KOLS_PATH, 'utf8')) as Web3Kol[];
-  let targets = slugArg ? kols.filter((k) => k.slug === slugArg) : kols;
+  let targets = slugFilter.size ? kols.filter((k) => slugFilter.has(k.slug)) : kols;
   if (missingOnly) {
     targets = targets.filter((k) => !resolveKolLocalAvatarPublicPath(k.slug));
   }

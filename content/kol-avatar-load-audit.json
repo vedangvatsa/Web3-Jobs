@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-09T20:03:11.236Z",
+  "total": 1071,
+  "localAvatarFiles": 1070,
+  "primaryLoadOk": 1070,
+  "failures": 1,
+  "sampleFailures": [
+    {
+      "slug": "lashit",
+      "name": "Lashit Sanghvi",
+      "faviconUrl": "/logo/kols/lashit.png",
+      "logoSrc": "/logo/kols/lashit.png",
+      "fallback": null,
+      "localFile": false,
+      "checks": {
+        "primary": "missing_local_file"
+      }
+    }
+  ]
+}

@@ -33,7 +33,7 @@ async function renderPlaceholder(slug: string, name: string, outPath: string): P
   <rect width="256" height="256" rx="48" fill="hsl(${hue} 62% 42%)"/>
   <text x="128" y="148" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="112" font-weight="700" fill="#ffffff">${initial}</text>
 </svg>`;
-  await sharp(Buffer.from(svg)).png().toFile(outPath);
+  await sharp(Buffer.from(svg)).png({ compressionLevel: 3, effort: 1 }).toFile(outPath);
 }
 
 async function main() {

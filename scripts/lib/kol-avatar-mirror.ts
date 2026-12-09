@@ -1,9 +1,21 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import sharp from 'sharp';
 import { fetchWikipediaPortraitUrl, fetchWikidataPortraitUrl, sleep } from './kol-wikipedia-portrait';
 import { linkedInVanitySlug, type Web3Kol } from '../../src/lib/kol';
 
 const UA = 'HashtagWeb3-KOL-Avatar-Mirror/1.0 (+https://hashtagweb3.com)';
+
+/** Shared unavatar / rate-limit error tiles — never persist as `{slug}.png`. */
+const KNOWN_BAD_AVATAR_SHA1 = new Set([
+  '6ea6b6a36c7f2ef31e98dede528b9951b9c75935',
+  '10e9895bcd182a952e71b248f0a8303532503660',
+]);
+
+export function isKnownBadKolAvatarBuffer(buf: Buffer): boolean {
+  const sha1 = crypto.createHash('sha1').update(buf).digest('hex');
+  return KNOWN_BAD_AVATAR_SHA1.has(sha1);
+}
 
 export function twitterProfileImageUrl(raw: string | undefined): string | null {
   if (!raw?.includes('pbs.twimg.com')) return null;

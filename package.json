@@ -197,9 +197,11 @@
     "normalize:kol-avatars-png": "tsx scripts/normalize-kol-avatars-to-png.ts --apply",
     "sync:investor-favicon-urls": "tsx scripts/sync-investor-favicon-urls.ts --apply",
     "audit:kol-avatar-load": "tsx scripts/audit-kol-avatar-load.ts",
+    "audit:kol-avatar-pngs": "tsx scripts/audit-kol-avatar-pngs.ts",
     "verify:kol-favicon-urls": "tsx scripts/verify-kol-favicon-urls.ts",
     "paraphrase:kols-from-csv": "tsx scripts/paraphrase-kols-from-csv.ts",
     "audit:kols-content": "tsx scripts/audit-kols-content.ts",
+    "audit:kols-plagiarism": "tsx scripts/audit-kols-plagiarism.ts",
     "audit:kol-legitimacy": "tsx scripts/audit-kol-legitimacy.ts",
     "enrich:kol-descriptions-web": "tsx scripts/enrich-kol-descriptions-web.ts"
   },
