@@ -252610,7 +252610,8 @@
       },
       "account": "channel:developers",
       "attemptId": "815044a3-a1b5-4e5c-9f5c-daf48b5b9d8b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeeb37017f4f9634ecf182467dafe8dca09190faa"
     }
   ]
 }
