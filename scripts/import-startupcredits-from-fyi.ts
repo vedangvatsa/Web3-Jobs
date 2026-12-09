@@ -13,6 +13,7 @@ import type { GrantProgram } from '../src/types';
 import { oneWordGrantSlug } from './shorten-grant-canonical-slugs';
 import { grantFetchUserAgent } from './lib/grant-page-extract';
 import { loadReservedRootSlugsSync } from '../src/lib/reserved-root-slugs';
+import { isFyiScrapeMetaLine, sanitizeFyiUserFacingText } from './lib/fyi-grant-rebuild';
 
 const GRANTS_PATH = path.join(process.cwd(), 'content', 'grants', 'grants.json');
 const LEGACY_PATH = path.join(process.cwd(), 'content', 'grants', 'legacy-slugs.json');
@@ -115,19 +116,19 @@ function parseDealMarkdown(md: string, fyiSlug: string): {
       .map((l) => l.trim())
       .find((l) => /^\$[\d,.]+[KMB]$/i.test(l)) ||
     'See official program page';
-  const blurb =
+  const blurbLine =
     md
       .split('\n')
       .map((l) => l.trim())
       .find(
         (l) =>
-          l.startsWith('Up to ') ||
-          (l.length > 40 &&
-            !l.startsWith('#') &&
-            !l.startsWith('[') &&
-            !/^Title:/i.test(l) &&
-            !/^URL Source:/i.test(l)),
+          (l.startsWith('Up to ') || l.length > 40) &&
+          !l.startsWith('#') &&
+          !l.startsWith('[') &&
+          !isFyiScrapeMetaLine(l) &&
+          !/startupcredits\.fyi/i.test(l),
       ) || amountLine;
+  const blurb = sanitizeFyiUserFacingText(blurbLine.replace(/\s+/g, ' ').slice(0, 500));
 
   const catLine = md.match(/^Category\s+(.+)$/m)?.[1]?.trim().toLowerCase() ?? '';
   const category = CATEGORY_MAP[catLine] ?? 'Cloud & AI Credits';
@@ -142,8 +143,8 @@ function parseDealMarkdown(md: string, fyiSlug: string): {
     name,
     provider: providerGuess,
     applyUrl,
-    description: blurb.replace(/\s+/g, ' ').slice(0, 500),
-    amount: amountLine.slice(0, 120),
+    description: blurb || name,
+    amount: sanitizeFyiUserFacingText(amountLine.slice(0, 120)) || 'See official program page',
     category,
     type,
   };

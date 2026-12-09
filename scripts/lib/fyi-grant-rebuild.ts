@@ -44,6 +44,39 @@ function stripTitle(s: string): string {
   return s.replace(/^Title:\s*/i, '').trim();
 }
 
+export function isFyiScrapeMetaLine(line: string): boolean {
+  const t = line.trim();
+  return (
+    /^URL Source:/i.test(t) ||
+    /^Markdown Content:/i.test(t) ||
+    /^Final URL:/i.test(t) ||
+    /^Title:\s*URL Source:/i.test(t)
+  );
+}
+
+/** Strip Jina/FYI scrape artifacts before persisting user-visible grant copy. */
+export function sanitizeFyiUserFacingText(text: string): string {
+  let t = text.replace(/^Title:\s*/i, '').trim();
+  if (!t || isFyiScrapeMetaLine(t)) return '';
+  if (/startupcredits\.fyi/i.test(t)) {
+    t = t
+      .replace(/^URL Source:\s*/i, '')
+      .replace(/https?:\/\/[^\s)\]]*startupcredits\.fyi[^\s)\]]*/gi, '')
+      .replace(/\[[^\]]*\]\([^)]*startupcredits\.fyi[^)]*\)/gi, '')
+      .trim();
+  }
+  if (!t || /startupcredits\.fyi/i.test(t)) return '';
+  return t;
+}
+
+function lineIsUserFacingFyiBlurb(line: string): boolean {
+  const t = line.trim();
+  if (t.length < 20 || t.startsWith('#') || t.startsWith('[') || t.includes('](')) return false;
+  if (isFyiScrapeMetaLine(t)) return false;
+  if (/startupcredits\.fyi/i.test(t)) return false;
+  return true;
+}
+
 export function rebuildGrantFromFyi(grant: GrantProgram, fyiSlug: string): GrantProgram {
   const md = fs.readFileSync(path.join(FYI_DEALS_DIR, `${fyiSlug}.md`), 'utf-8');
   const name = md.match(/^##\s+(.+)$/m)?.[1]?.trim() || grant.name;
@@ -51,21 +84,14 @@ export function rebuildGrantFromFyi(grant: GrantProgram, fyiSlug: string): Grant
   const provider =
     providerLine?.replace(/.*?\]\([^)]*\)/, '').trim().split(/\s+/)[0] || grant.provider;
 
-  const blurb =
-    md
-      .split('\n')
-      .map((l) => l.trim())
-      .find(
-        (l) =>
-          (l.startsWith('About ') || l.startsWith('Up to ') || l.startsWith('Free plan')) &&
-          l.length > 25 &&
-          !l.includes(']('),
-      ) ||
-    md
-      .split('\n')
-      .map((l) => l.trim())
-      .find((l) => l.length > 40 && !l.startsWith('[') && !l.startsWith('#') && !l.includes('](')) ||
-    grant.description;
+  const lines = md.split('\n').map((l) => l.trim());
+  const blurbRaw =
+    lines.find(
+      (l) =>
+        (l.startsWith('About ') || l.startsWith('Up to ') || l.startsWith('Free plan')) &&
+        lineIsUserFacingFyiBlurb(l),
+    ) || lines.find((l) => l.length > 40 && lineIsUserFacingFyiBlurb(l));
+  const blurb = sanitizeFyiUserFacingText(blurbRaw || grant.description || '') || grant.description;
 
   const what = extractFaqSection(md, 'What does');
   const who = extractFaqSection(md, 'Who can get it');
@@ -76,10 +102,10 @@ export function rebuildGrantFromFyi(grant: GrantProgram, fyiSlug: string): Grant
     ?.replace(/\s+/g, ' ')
     .trim();
 
-  const overviewParas = [blurb, what, who, investor, good].filter((p): p is string =>
-    Boolean(p && p.length > 20),
-  );
-  const applyParas = how ? [how] : [];
+  const overviewParas = [blurb, what, who, investor, good]
+    .map((p) => (p ? sanitizeFyiUserFacingText(p) : ''))
+    .filter((p): p is string => Boolean(p && p.length > 20));
+  const applyParas = how ? [sanitizeFyiUserFacingText(how)].filter(Boolean) : [];
 
   const amount =
     md.match(/^About [^\n]+/m)?.[0]?.trim() ||
@@ -90,8 +116,8 @@ export function rebuildGrantFromFyi(grant: GrantProgram, fyiSlug: string): Grant
     ...grant,
     name,
     provider: provider.length > 2 ? provider : grant.provider,
-    description: stripTitle(String(blurb)),
-    amount: String(amount).slice(0, 120),
+    description: sanitizeFyiUserFacingText(String(blurb)) || grant.description,
+    amount: sanitizeFyiUserFacingText(String(amount).slice(0, 120)) || grant.amount,
     sections: [
       {
         heading: 'Program overview',

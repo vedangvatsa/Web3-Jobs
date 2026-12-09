@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { GrantProgram } from '../src/types';
 import { countStoredGrantWords, GRANT_DETAIL_MIN_WORDS } from '../src/lib/grant-editorial';
+import { isFyiScrapeMetaLine, sanitizeFyiUserFacingText } from './lib/fyi-grant-rebuild';
 
 const GRANTS_PATH = path.join(process.cwd(), 'content/grants/grants.json');
 const LEGACY_PATH = path.join(process.cwd(), 'content/grants/legacy-slugs.json');
@@ -55,12 +56,12 @@ function inverseLegacy(legacy: Record<string, string>): Map<string, string[]> {
 }
 
 function cleanParagraph(p: string): string | null {
-  const t = p.trim();
+  const t = sanitizeFyiUserFacingText(p);
   if (!t) return null;
   for (const re of JUNK_PATTERNS) {
     if (re.test(t)) return null;
   }
-  if (t.includes('](https://startupcredits.fyi')) return null;
+  if (isFyiScrapeMetaLine(t)) return null;
   return t;
 }
 
@@ -78,7 +79,11 @@ function cleanGrant(g: GrantProgram, fyiSlugs: string[]): GrantProgram {
       changed = true;
     }
 
-    if (/^Title:/i.test(grant.description || '')) {
+    const cleanedDesc = sanitizeFyiUserFacingText(grant.description || '');
+    if (cleanedDesc && cleanedDesc !== grant.description) {
+      grant.description = cleanedDesc;
+      changed = true;
+    } else if (/^Title:/i.test(grant.description || '')) {
       grant.description = stripTitlePrefix(grant.description);
       changed = true;
     } else if (
@@ -153,6 +158,8 @@ const updated = grants.map((g) => {
   const needs =
     (g.amount || '').includes('startupcredits.fyi') ||
     (g.amount || '').includes('](') ||
+    /URL Source:/i.test(g.description || '') ||
+    /startupcredits\.fyi/i.test(JSON.stringify({ d: g.description, s: g.sections })) ||
     /^Title:/i.test(g.description || '') ||
     /^!\s*Image/i.test(g.description || '') ||
     JUNK_PATTERNS.some((p) => p.test(JSON.stringify(g.sections || []))) ||

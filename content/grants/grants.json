@@ -10021,7 +10021,7 @@
     "category": "Cloud & AI Credits",
     "type": "Credit / Perk",
     "amount": "Up to $1M+ in savings from partner deals (e",
-    "description": "!\n\nImage 1 Get 50% off QuickBooks Online for 3 months ## QuickBooks software is an accounting and billing platform.",
+    "description": "Get 50% off QuickBooks Online for 3 months ## QuickBooks software is an accounting and billing platform.",
     "url": "https://www.firstbase.io/rewards",
     "ecosystem": "Global",
     "tags": [
@@ -10063,7 +10063,8 @@
           "[![Image 19](https://cdn.prod.website-files.com/6094875660e7caf817a85eb9/69933f4d978178fcab4f761c_yj4380hr4rk3lwr9qoonbpoxs5l3.png) $20 off per user on the annual Workplace Pro plan ## Zoom Meetings As part of its development, your startup needs to implement high-performance communication solutions.](https://www.firstbase.io/rewards/zoom-meetings-promocode-180)",
           "[![Image 20](https://cdn.prod.website-files.com/6094875660e7caf817a85eb9/69933f2ff2b24f0ed1c70065_2e48swq9uy93hx1lo8ggf05shjwk.png) $20 off per user on the annual Workplace Pro plan ## Zoom Video Webinars In today’s interconnected world, effective communication is key, and Zoom Video Webinars stand out as a premier solution for reaching and engaging large audiences, no matter where they are located.](https://www.firstbase.io/rewards/zoom-video-webinars-promocode-180)",
           "[![Image 21](https://cdn.prod.website-files.com/6094875660e7caf817a85eb9/69933f3da7e137346efae1d2_xeq2823pp7ysuc3gavh98jchxlmm.jpeg) $3,000 in credits for 1 year ## Zoho To develop your business, you need to acquire and retain a customer base.](https://www.firstbase.io/rewards/zoho-promocode-3000)"
-        ]
+        ],
+        "bullets": []
       }
     ],
     "descriptionSource": {
@@ -10206,8 +10207,8 @@
     "provider": "Fly.io",
     "category": "Cloud & AI Credits",
     "type": "Credit / Perk",
-    "amount": "up to $15,000'",
-    "description": "URL Source: https://startupcredits.fyi/deals/fly-io-startups/",
+    "amount": "Up to $15,000",
+    "description": "Fly.io for Startups offers up to $15,000 in platform credits that stay active for one year after they are applied to your organization.",
     "url": "https://fly.io/startups/",
     "ecosystem": "Global",
     "tags": [
@@ -10219,7 +10220,7 @@
     "domain": "fly.io",
     "logo": "https://www.google.com/s2/favicons?domain=fly.io&sz=128",
     "urlLive": {
-      "checkedAt": "2026-12-04T12:46:32.494Z",
+      "checkedAt": "2026-12-09T21:59:13.081Z",
       "ok": true,
       "status": 200,
       "finalUrl": "https://fly.io/startups/"
@@ -10228,12 +10229,11 @@
       {
         "heading": "Program overview",
         "paragraphs": [
-          "URL Source: https://startupcredits.fyi/deals/fly-io-startups/",
-          "$15,000 in Fly.io credits. Credits expire one year after they are added to your organization.",
-          "Seed or Series A stage. Backed by a venture firm or an accelerator. Has not received Fly.io startup credits before. Bootstrapped or self-funded companies are not eligible.",
-          "For the full amount, yes: you need a referral from one of Fly.io's partner investors or accelerators. Without one: None. Bootstrapped/self-funded companies are not eligible.",
-          "No referral code needed, but VC or accelerator backing is required and may be verified. Credits cover Machines, Sprites, Managed Postgres, volumes and bandwidth; not support plans or Machine reservations. Fly.io's pricing page phrases it as 'up to $15,000'.",
-          "See the official program page for current eligibility, milestone templates, and reporting requirements published by the operator."
+          "Eligible companies can receive up to $15,000 in Fly.io credits. Once granted, those credits remain usable for twelve months on your Fly.io organization.",
+          "The program is aimed at seed- or Series A-stage startups that are backed by a venture firm or accelerator, have not taken Fly.io startup credits before, and are not purely bootstrapped.",
+          "Fly.io’s published terms tie the full credit amount to a referral from one of its partner investors or accelerators; teams without that backing are not eligible for the complete package.",
+          "You do not submit a separate referral code, but Fly.io may confirm your investor or accelerator relationship. Credits apply to core usage such as Machines, Sprites, Managed Postgres, volumes, and bandwidth, not premium support plans or reserved hardware.",
+          "Check Fly.io’s startups page for the latest eligibility checklist and how to open an application."
         ]
       }
     ],
@@ -11476,7 +11476,7 @@
   {
     "id": "helpscoustu",
     "name": "Help Scout for Startups",
-    "provider": "Help",
+    "provider": "Help Scout",
     "category": "Cloud & AI Credits",
     "type": "Credit / Perk",
     "amount": "See official program page",
@@ -11505,14 +11505,16 @@
           "Route conversations to the right people, leave private notes, and automate the in-between tasks that eat up your team's time.",
           "Deploy AI agents that can answer customers instantly and help your team move faster in the Inbox.",
           "Reports reveal patterns hidden in your conversations to keep you a step ahead of everything customers need."
-        ]
+        ],
+        "bullets": []
       },
       {
         "heading": "Program details",
         "paragraphs": [
           "You get everything you’ll need to deliver outstanding support at your startup, all for no charge for your first six months.",
           "The premiere plan with everything you need now and as you grow."
-        ]
+        ],
+        "bullets": []
       },
       {
         "heading": "What gets funded",
@@ -13904,60 +13906,53 @@
     "type": "Grant",
     "amount": "Milestone-based",
     "description": "MetaGammaDelta Grants provide micro-funding, mentorship, and community backing for women-led Web3 projects, DAO tooling, and decentralized public goods.",
-    "url": "https://www.lovetheamsterdam.com/",
+    "url": "https://github.com/metagammadelta",
     "ecosystem": "MetaGammaDelta",
     "tags": [
       "dApp"
     ],
     "deadline": "Rolling",
     "featured": false,
+    "domain": "github.com",
     "sections": [
       {
         "heading": "Program overview",
         "paragraphs": [
-          "MetaGammaDelta Grants is an ecosystem grant initiative powered by MetaGammaDelta, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across MetaGammaDelta.",
-          "The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
-          "Grant capital is focused on high-priority infrastructure and use cases spanning dApp, helping teams move rapidly from prototype to production with direct technical and distribution support from MetaGammaDelta.",
-          "Beyond capital, MetaGammaDelta Grants connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          "MetaGammaDelta is an inclusive, women-led DAO focused on supporting female and non-binary founders in Web3. The DAO distributes micro-grants to empower early-stage builders turning ideas into live prototypes.",
+          "Alongside capital, grantees receive hands-on mentoring from experienced Web3 operators, technical code reviews, community beta testing, and introductions to leading venture capital funds."
         ]
       },
       {
-        "heading": "Program details",
-        "paragraphs": [
-          "The technical steering committee for MetaGammaDelta Grants seeks proposals that deliver tangible utility and measurable onchain traction to MetaGammaDelta."
-        ]
-      },
-      {
-        "heading": "What gets funded",
-        "paragraphs": [
-          "Priority categories include:"
-        ],
+        "heading": "What reviewers look for",
         "bullets": [
-          "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to MetaGammaDelta.",
-          "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
-          "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
-          "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users.",
-          "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
-          "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on MetaGammaDelta.",
-          "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
-          "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          "Projects led or co-founded by women or non-binary entrepreneurs across sectors of Web3 and digital sovereignty.",
+          "Working prototypes, open-source code repositories, or clear MVP roadmaps ready for execution.",
+          "Collaborative community initiatives, educational programs, and public goods that expand diversity in tech.",
+          "Demonstrated commitment to open-source licensing (MIT or Apache 2.0) with clean repository documentation and automated test suites."
+        ]
+      },
+      {
+        "heading": "How to apply",
+        "paragraphs": [
+          "Follow application instructions published through MetaGammaDelta’s community channels and open repositories. DAO members review submissions, interview founders, and vote on grant allocations during periodic funding cycles.",
+          "Funding is milestone-based: disbursements are tied to verifiable checkpoints such as testnet deployment, security review, and mainnet launch."
         ]
       }
     ],
     "descriptionSource": {
-      "url": "https://www.lovetheamsterdam.com/",
-      "fetchedAt": "2026-12-04T13:30:02.778Z",
-      "wordCount": 334,
+      "url": "https://github.com/metagammadelta",
+      "fetchedAt": "2026-12-09T21:59:09.562Z",
+      "wordCount": 171,
       "method": "curated-official-summary",
       "pageTitle": "MetaGammaDelta Grants"
     },
+    "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
     "urlLive": {
-      "checkedAt": "2026-12-04T12:46:37.531Z",
+      "checkedAt": "2026-12-09T21:59:11.677Z",
       "ok": true,
       "status": 200,
-      "finalUrl": "https://slotid88bonus.pro/login"
-    },
-    "logo": "https://www.google.com/s2/favicons?domain=lovetheamsterdam.com&sz=128"
+      "finalUrl": "https://github.com/metagammadelta"
+    }
   },
   {
     "id": "micrstinnebe",
