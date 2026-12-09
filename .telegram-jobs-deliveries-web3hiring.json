@@ -13932,7 +13932,7 @@
     "sentAt": "2026-12-09T22:13:18.272Z"
   },
   "87bafed7-f5a0-4469-afdd-708381eece3d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T22:13:20.400Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -14046,6 +14046,8 @@
       }
     ],
     "message": "- PrimeXBT is hiring <a href=\"https://hashtagweb3.com/rec70?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HR BP</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/infra107?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Infrastructure</a>\n- Sei Labs is hiring <a href=\"https://hashtagweb3.com/ops169?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Operations &amp; Workplace Associate</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/pm429?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Custody</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp225?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Analyst, Special Investigations</a>",
-    "slotKey": "2026-12-09:evening"
+    "slotKey": "2026-12-09:evening",
+    "messageId": 248,
+    "sentAt": "2026-12-09T22:13:22.874Z"
   }
 }
