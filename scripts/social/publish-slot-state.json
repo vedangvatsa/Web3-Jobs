@@ -1962,10 +1962,12 @@
           "anthropicmath",
           "kucoinrussia"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-09T07:17:15.184Z",
         "buildId": "daily-20261209-48250507207-1",
-        "rolloutId": "daily-20261209-48250507207-1"
+        "rolloutId": "daily-20261209-48250507207-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-09T07:34:45.753Z"
       }
     ]
   }
