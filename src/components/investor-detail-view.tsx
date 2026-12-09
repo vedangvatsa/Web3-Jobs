@@ -1,4 +1,5 @@
 import { formatUsdCompact, getInvestorBySlug } from '@/lib/investors';
+import { resolvePortfolioCompanySlug } from '@/lib/portfolio-company-slug';
 import { getCompanyBySlug } from '@/lib/companies';
 import {
   FAVICON_FIRST_SLUGS,
@@ -50,7 +51,7 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
   const portfolioCompanySlugs = Array.from(
     new Set(
       (investor.portfolioCompanies ?? [])
-        .map((item) => item.companySlug)
+        .map((item) => resolvePortfolioCompanySlug(item))
         .filter((s): s is string => Boolean(s)),
     ),
   );
@@ -301,11 +302,12 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
                     Notable Web3 Portfolio Companies
                   </h2>
                   <div className="flex flex-wrap gap-2">
-                    {investor.portfolioCompanies.map((item) =>
-                      item.companySlug ? (
+                    {investor.portfolioCompanies.map((item) => {
+                      const portfolioSlug = resolvePortfolioCompanySlug(item);
+                      return portfolioSlug ? (
                         <Link
                           key={item.name}
-                          href={`/${item.companySlug}`}
+                          href={`/${portfolioSlug}`}
                           prefetch={false}
                           className="inline-flex items-center rounded-md border border-border/70 bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:border-foreground/40 transition-colors"
                         >
@@ -318,8 +320,8 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
                         >
                           {item.name}
                         </span>
-                      ),
-                    )}
+                      );
+                    })}
                   </div>
                 </div>
               )}

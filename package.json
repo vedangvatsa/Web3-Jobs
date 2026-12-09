@@ -45,6 +45,7 @@
     "test:site-catalog-integrity": "tsx scripts/test-site-catalog-integrity.ts",
     "fetch:startupcredits-deals": "tsx scripts/fetch-startupcredits-deals-cache.ts",
     "audit:startupcredits": "tsx scripts/audit-startupcredits-coverage.ts",
+    "audit:investor-portfolio-links": "tsx scripts/audit-investor-portfolio-links.ts",
     "import:startupcredits": "tsx scripts/import-startupcredits-from-fyi.ts",
     "import:crypto-companies-csv": "tsx scripts/import-crypto-companies-csv.ts",
     "verify:grants-liveness": "tsx scripts/verify-grant-liveness.ts",
