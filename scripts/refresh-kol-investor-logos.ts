@@ -36,8 +36,10 @@ function main() {
   ]);
   run('npx', ['tsx', 'scripts/bulk-fetch-kol-unavatar.ts', '--apply', '--concurrency=8']);
   run('npx', ['tsx', 'scripts/sync-kol-local-favicon-urls.ts', '--apply']);
+  run('npx', ['tsx', 'scripts/normalize-kol-avatars-to-png.ts', '--apply']);
   run('npx', ['tsx', 'scripts/ensure-investor-favicons.ts', '--apply', '--skip-existing']);
   run('npx', ['tsx', 'scripts/retry-missing-investor-favicons.ts']);
+  run('npx', ['tsx', 'scripts/sync-investor-favicon-urls.ts', '--apply']);
   run('npx', ['tsx', 'scripts/generate-kol-placeholder-avatars.ts', '--apply']);
   run('npx', ['tsx', 'scripts/audit-kol-investor-logos.ts']);
 }

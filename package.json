@@ -194,6 +194,8 @@
     "audit:kol-investor-logos": "tsx scripts/audit-kol-investor-logos.ts",
     "bulk-fetch:kol-unavatar": "tsx scripts/bulk-fetch-kol-unavatar.ts --apply --concurrency=8",
     "generate:kol-placeholder-avatars": "tsx scripts/generate-kol-placeholder-avatars.ts --apply",
+    "normalize:kol-avatars-png": "tsx scripts/normalize-kol-avatars-to-png.ts --apply",
+    "sync:investor-favicon-urls": "tsx scripts/sync-investor-favicon-urls.ts --apply",
     "audit:kol-avatar-load": "tsx scripts/audit-kol-avatar-load.ts",
     "verify:kol-favicon-urls": "tsx scripts/verify-kol-favicon-urls.ts",
     "paraphrase:kols-from-csv": "tsx scripts/paraphrase-kols-from-csv.ts",

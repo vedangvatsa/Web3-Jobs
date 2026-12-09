@@ -28,14 +28,15 @@ export interface KolSummary {
 export const KOL_LOCAL_AVATAR_DIR = '/logo/kols';
 
 export function kolLocalAvatarPublicPath(slug: string): string {
-  return `${KOL_LOCAL_AVATAR_DIR}/${slug}.webp`;
+  return `${KOL_LOCAL_AVATAR_DIR}/${slug}.png`;
 }
 
-export function kolLocalAvatarFilePath(slug: string, ext: 'webp' | 'png' = 'webp'): string {
+export function kolLocalAvatarFilePath(slug: string, ext: 'png' | 'webp' = 'png'): string {
   return path.join(process.cwd(), 'public', 'logo', 'kols', `${slug}.${ext}`);
 }
 
-const KOL_LOCAL_EXTS = ['webp', 'png'] as const;
+const KOL_LOCAL_EXTS = ['png', 'webp'] as const;
+const KOL_LOCAL_MIN_BYTES = 80;
 
 function publicLogoFileOk(publicPath: string, minBytes = 200): boolean {
   try {
@@ -47,11 +48,11 @@ function publicLogoFileOk(publicPath: string, minBytes = 200): boolean {
   }
 }
 
-/** On-disk KOL portrait under `/logo/kols/{slug}.webp` or `.png`, if present. */
+/** On-disk KOL portrait under `/logo/kols/{slug}.png` (legacy `.webp` accepted), if present. */
 export function resolveKolLocalAvatarPublicPath(slug: string): string | null {
   for (const ext of KOL_LOCAL_EXTS) {
     const file = kolLocalAvatarFilePath(slug, ext);
-    if (fs.existsSync(file) && fs.statSync(file).size > 200) {
+    if (fs.existsSync(file) && fs.statSync(file).size > KOL_LOCAL_MIN_BYTES) {
       return `${KOL_LOCAL_AVATAR_DIR}/${slug}.${ext}`;
     }
   }
@@ -68,7 +69,7 @@ let cachedKolBySlug: Map<string, Web3Kol> | null = null;
 /**
  * KOL avatar URL resolution (first match wins; UI falls back to initials when null).
  *
- * 1. Mirrored file at `/logo/kols/{slug}.webp` when present (see `scripts/mirror-kol-avatars.ts`)
+ * 1. Mirrored file at `/logo/kols/{slug}.png` when present (see `scripts/mirror-kol-avatars.ts`)
  * 2. `faviconUrl` on the record (should point at `/logo/kols/…` in production)
  * 3. X handle → https://unavatar.io/x/{handle} (fallback only; often rate-limited)
  * 4. LinkedIn profile → https://unavatar.io/linkedin/{vanity-slug}

@@ -12608,7 +12608,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/pantera-capital"
     },
     "companySlug": "pantera-capital",
-    "faviconUrl": "/logo/companies/pantera-capital.png",
+    "faviconUrl": "/logo/investors/pantera.png",
     "portfolioCompanies": [
       {
         "name": "Brave",
@@ -19401,7 +19401,7 @@
         "deals": 2
       }
     ],
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://polychain.capital&size=128"
+    "faviconUrl": "/logo/companies/polychain-capital.png"
   },
   {
     "slug": "middlegame-vc",
@@ -43413,7 +43413,7 @@
         "deals": 1
       }
     ],
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moonrockcapital.io&size=128"
+    "faviconUrl": "/logo/investors/moonrock.png"
   },
   {
     "slug": "arbitrum-vc-2",
@@ -57179,7 +57179,7 @@
         "deals": 1
       }
     ],
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://expeditions.dcg.co&size=128"
+    "faviconUrl": "/logo/companies/dcg.png"
   },
   {
     "slug": "arcane",
@@ -63002,7 +63002,7 @@
         "deals": 1
       }
     ],
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://polygonstudios.com&size=128"
+    "faviconUrl": "/logo/companies/polygon.png"
   },
   {
     "slug": "dna-fund",
@@ -63498,7 +63498,7 @@
       "twitter": "https://x.com/coinseeker_co",
       "crunchbase": "https://www.crunchbase.com/organization/coinseeker"
     },
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://coinseeker.co&size=128"
+    "faviconUrl": "/logo/investors/coinseeker.png"
   },
   {
     "slug": "d64-vc",
@@ -65501,7 +65501,7 @@
         "deals": 1
       }
     ],
-    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://7oclockcapital.com&size=128"
+    "faviconUrl": "/logo/investors/7-oclock-capital.png"
   },
   {
     "slug": "press-start-capital",

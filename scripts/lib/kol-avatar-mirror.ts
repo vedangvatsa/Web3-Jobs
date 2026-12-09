@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import sharp from 'sharp';
 import { fetchWikipediaPortraitUrl, fetchWikidataPortraitUrl, sleep } from './kol-wikipedia-portrait';
 import { linkedInVanitySlug, type Web3Kol } from '../../src/lib/kol';
@@ -131,6 +132,19 @@ export async function saveKolAvatarWebp(outPath: string, source: Buffer): Promis
       .webp({ quality: 82 })
       .toFile(outPath);
     return true;
+  } catch {
+    return false;
+  }
+}
+
+export async function saveKolAvatarPng(outPath: string, source: Buffer): Promise<boolean> {
+  try {
+    await sharp(source, { animated: false })
+      .rotate()
+      .resize(256, 256, { fit: 'cover', position: 'centre' })
+      .png()
+      .toFile(outPath);
+    return fs.statSync(outPath).size > 80;
   } catch {
     return false;
   }

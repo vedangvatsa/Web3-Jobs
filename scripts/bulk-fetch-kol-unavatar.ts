@@ -12,7 +12,7 @@ import {
   resolveKolLocalAvatarPublicPath,
   type Web3Kol,
 } from '../src/lib/kol';
-import { downloadImageBuffer, saveKolAvatarWebp } from './lib/kol-avatar-mirror';
+import { downloadImageBuffer, saveKolAvatarPng } from './lib/kol-avatar-mirror';
 
 const KOLS_PATH = path.join(process.cwd(), 'content/kols.json');
 const RUNTIME_PATH = path.join(process.cwd(), 'content/kols-runtime.json');
@@ -69,9 +69,9 @@ async function main() {
         fail += 1;
         return;
       }
-      const outPath = path.join(OUT_DIR, `${kol.slug}.webp`);
+      const outPath = path.join(OUT_DIR, `${kol.slug}.png`);
       const buf = await downloadImageBuffer(url);
-      if (!buf || !(await saveKolAvatarWebp(outPath, buf))) {
+      if (!buf || !(await saveKolAvatarPng(outPath, buf))) {
         fail += 1;
         return;
       }

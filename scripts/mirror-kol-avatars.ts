@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * Mirror KOL portraits to public/logo/kols/{slug}.webp and set faviconUrl to the local path.
+ * Mirror KOL portraits to public/logo/kols/{slug}.png and set faviconUrl to the local path.
  * Prefers X profile images (vxtwitter/fxtwitter → pbs.twimg.com), then Wikipedia/Wikidata.
  * Unavatar is only used when --allow-unavatar is passed (often rate-limited).
  *
@@ -14,7 +14,7 @@ import { getKolImportSource, kolLocalAvatarPublicPath, resolveKolLocalAvatarPubl
 import {
   downloadImageBuffer,
   resolveMirrorImageUrl,
-  saveKolAvatarWebp,
+  saveKolAvatarPng,
   type MirrorSource,
 } from './lib/kol-avatar-mirror';
 
@@ -40,7 +40,7 @@ async function mirrorOne(
   stats: Record<MirrorSource | 'failed', number>,
   failures: Array<{ slug: string; name: string }>,
 ): Promise<void> {
-  const outPath = path.join(OUT_DIR, `${kol.slug}.webp`);
+    const outPath = path.join(OUT_DIR, `${kol.slug}.png`);
   const publicPath = kolLocalAvatarPublicPath(kol.slug);
 
   if (skipExisting) {
@@ -61,7 +61,7 @@ async function mirrorOne(
   }
 
   const buf = await downloadImageBuffer(resolved.imageUrl);
-  if (!buf || !(await saveKolAvatarWebp(outPath, buf))) {
+    if (!buf || !(await saveKolAvatarPng(outPath, buf))) {
     stats.failed += 1;
     failures.push({ slug: kol.slug, name: kol.name });
     return;

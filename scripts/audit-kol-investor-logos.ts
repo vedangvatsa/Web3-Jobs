@@ -31,11 +31,11 @@ function auditKols(kols: Web3Kol[]) {
     const { logoSrc } = kolAvatarSources(kol);
     const local = kol.slug ? resolveKolLocalAvatarPublicPath(kol.slug) : null;
     const primary = local ?? logoSrc;
-    if (primary && localFileOk(primary, 200)) {
+    if (primary && localFileOk(primary, 80)) {
       localOk += 1;
       continue;
     }
-    if (primary?.startsWith('/logo/') && localFileOk(primary, 200)) {
+    if (primary?.startsWith('/logo/') && localFileOk(primary, 80)) {
       localOk += 1;
       continue;
     }

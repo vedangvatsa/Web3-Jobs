@@ -33,7 +33,7 @@ async function renderPlaceholder(slug: string, name: string, outPath: string): P
   <rect width="256" height="256" rx="48" fill="hsl(${hue} 62% 42%)"/>
   <text x="128" y="148" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="112" font-weight="700" fill="#ffffff">${initial}</text>
 </svg>`;
-  await sharp(Buffer.from(svg)).webp({ quality: 82 }).toFile(outPath);
+  await sharp(Buffer.from(svg)).png().toFile(outPath);
 }
 
 async function main() {
@@ -42,7 +42,7 @@ async function main() {
   const missing = kols.filter((k) => !resolveKolLocalAvatarPublicPath(k.slug));
   let created = 0;
   for (const kol of missing) {
-    const outPath = path.join(OUT_DIR, `${kol.slug}.webp`);
+    const outPath = path.join(OUT_DIR, `${kol.slug}.png`);
     await renderPlaceholder(kol.slug, kol.name, outPath);
     if (apply) kol.faviconUrl = kolLocalAvatarPublicPath(kol.slug);
     created += 1;
