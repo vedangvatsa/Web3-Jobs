@@ -515,7 +515,6 @@ export async function collectOgPreviewPaths(): Promise<string[]> {
     ...nomadRoutes().map(route => route.path),
     ...getPopupSlugs().map(getPopupPath),
     ...getRemediatedJobSlugs().map(slug => `/${slug}`),
-    ...[...REMEDIATED_COMPANY_SLUGS].map(slug => `/${slug}`),
     ...learnRoutes.map(route => `/${route.slug}`),
   ]);
 
