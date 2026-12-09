@@ -254004,7 +254004,8 @@
       },
       "account": "profile",
       "attemptId": "bee67d01-a2a9-4322-a534-b411854cb21b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xac65a14b60a49efc8ba88d90587b16c728b29e0b"
     }
   ]
 }
