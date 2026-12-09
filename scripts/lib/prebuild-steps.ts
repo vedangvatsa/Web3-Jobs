@@ -179,7 +179,7 @@ export const PREBUILD_DATA_STEPS: PrebuildStep[] = [
 
 export const SITEMAP_STEP: PrebuildStep = {
   id: 'sitemap',
-  inputs: ['content/slug-types.json', 'content/articles-index.json', 'content/companies-runtime.json', 'content/cbdc-catalog.json', 'src/lib/sitemap-build.ts', 'content/citizenship.json', 'src/lib/citizenship.ts', 'content/nomads/cities.json', 'content/nomads/sources.json', 'content/nomads/tool-paths.json', 'src/lib/nomads/types.ts', 'src/lib/nomads/routes.ts', 'src/lib/nomads/metadata.ts'],
+  inputs: ['content/slug-types.json', 'content/articles-index.json', 'content/companies-runtime.json', 'content/cbdc-catalog.json', 'content/investors-runtime.json', 'content/kols-runtime.json', 'src/lib/sitemap-build.ts', 'content/citizenship.json', 'src/lib/citizenship.ts', 'content/nomads/cities.json', 'content/nomads/sources.json', 'content/nomads/tool-paths.json', 'src/lib/nomads/types.ts', 'src/lib/nomads/routes.ts', 'src/lib/nomads/metadata.ts'],
   outputs: ['content/sitemap-routes.json', 'public/sitemap.xml', 'public/.well-known/sitemap.json'],
   command: 'npx tsx scripts/generate-sitemap-json.ts',
 };

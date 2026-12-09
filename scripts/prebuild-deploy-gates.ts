@@ -43,6 +43,7 @@ function fastGates(): void {
 }
 
 function main(): void {
+  run('npx tsx scripts/test-slug-types-sitemap-parity.ts');
   run('npx tsx scripts/test-static-route-sources.ts');
   if (fast) {
     fastGates();

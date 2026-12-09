@@ -1,5 +1,10 @@
+/**
+ * Builds content/slug-types.json from runtime catalogs. Root /<slug> collections
+ * must stay aligned with src/lib/sitemap-build.ts — see scripts/lib/root-slug-collections.ts.
+ */
 import * as fs from 'fs';
 import * as path from 'path';
+import { SLUG_TYPES_ROOT_KEYS } from './lib/root-slug-collections';
 import type { Web3Event } from '../src/lib/events';
 import type { ResourcePage } from '../src/types/pseo';
 import type { Job } from '../src/types';
@@ -173,6 +178,12 @@ async function main() {
     publicFiles: publicRootFiles().map(file => path.basename(file)),
     aliases: Array.from(rootAliases).sort(),
   };
+
+  for (const key of SLUG_TYPES_ROOT_KEYS) {
+    if (!(key in out) || !Array.isArray((out as Record<string, unknown>)[key])) {
+      throw new Error(`generate-slug-types: missing root collection "${key}" (update root-slug-collections.ts)`);
+    }
+  }
 
   fs.writeFileSync(OUT_FILE, JSON.stringify(out));
   console.log(`[generate-slug-types] Wrote slug index to ${OUT_FILE}`);

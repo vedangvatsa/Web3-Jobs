@@ -21,3 +21,4 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm run check:lockfile
+      - run: npm run test:slug-types-sitemap-parity

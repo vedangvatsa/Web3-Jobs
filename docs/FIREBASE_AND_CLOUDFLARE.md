@@ -56,6 +56,16 @@ If **`/`** regresses: test
 `https://web--hashtagweb3-97583.us-central1.hosted.app/` first, then **Domains**
 in Console (domain must stay on **`web`**).
 
+## Sitemap vs `slug-types.json` (Dec 2026 incident)
+
+Morning deploy **run 48203229799** failed in **FAH fast prebuild** on `check-sitemap-slugs`: about **2,061** investor and KOL profile URLs were in `content/sitemap-routes.json` but missing from `content/slug-types.json`, so the gate treated them as unroutable root slugs.
+
+**Cause:** `src/lib/sitemap-build.ts` already emitted `investorRoutes` and `kolRoutes`, but `scripts/generate-slug-types.ts` had not been updated to index `content/investors-runtime.json` and `content/kols-runtime.json`.
+
+**Fix:** Index those catalogs in `generate-slug-types` and regenerate `slug-types.json` (commit `3c1751ef1a`).
+
+**Prevention:** `scripts/lib/root-slug-collections.ts` lists every root `/<slug>` family that must appear in both the sitemap and slug-types. `npm run test:slug-types-sitemap-parity` runs on every PR (`check-lockfile` workflow) and in prebuild before `check-sitemap-slugs`. When you add a new root sitemap segment, extend that registry, wire `generate-slug-types.ts` and `sitemap-build.ts`, then run `npx tsx scripts/generate-slug-types.ts` and regenerate the sitemap if needed.
+
 ## Deploy flow
 
 1. Push to **`main`**. The normal daily workflow creates the build and rollout;
