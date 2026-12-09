@@ -2210,5 +2210,36 @@
     "slotKey": "2026-12-09:afternoon",
     "messageId": 156703,
     "sentAt": "2026-12-09T17:20:44.135Z"
+  },
+  "a2a4f993-02bb-48e3-83b2-0e841eb15eaf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T22:15:48.663Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "EU proposes KuCoin transaction ban in latest Russia sanctions",
+        "summary": "The move follows an Austrian regulatory order for the exchange to stop its regional operations.",
+        "link": "https://hashtagweb3.com/kucoinrussia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU proposes KuCoin transaction ban in 22nd Russia sanctions package"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Chair Calls for US Regulation of Offshore Exchanges",
+        "summary": "Michael Selig argued on CNBC that offshore exchanges should register with the CFTC to meet US cybersecurity standards.",
+        "link": "https://hashtagweb3.com/cftchack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Chair Says Binance Hack Proves Case for US Oversight of Offshore Exchanges"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Seeks Brazil License and Removes Local Trading Products",
+        "summary": "The company submitted its application on October 23 as it discontinued eight products and 22 tokens in the country.",
+        "link": "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Files for Brazil License as Product Cuts Take Effect"
+      }
+    ],
+    "slotKey": "2026-12-09:evening"
   }
 }
