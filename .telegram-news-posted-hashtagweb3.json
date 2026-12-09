@@ -196,6 +196,9 @@
   "https://hashtagweb3.com/dailydividends?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
   "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+  "https://hashtagweb3.com/anthropicmath?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coindcxfutures?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -589,6 +592,12 @@
   "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
   "GameStop liquidates entire Bitcoin treasury for $328 million",
   "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+  "AI models discover weakness in elliptic curve encryption",
+  "NYT report says AI-found encryption weakness lies in elliptic curves",
+  "CoinDCX Restricts Futures Trading After Binance Disruption",
+  "CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption",
+  "Liquid Network reserve deficit narrows to 600 BTC",
+  "Liquid reserve gap narrows to 600 BTC after test transfer",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -785,5 +794,8 @@
   "fp:agre|but|challeng|coin|dormant|fix|may|mid2027|migrat|mizuho",
   "fp:accru|approv|beginn|business|daily|day|dividend|four|november|out",
   "fp:account|asset|clear|concern|department|despit|digital|employer|federal|for401",
-  "fp:200|328m|858|asset|btc|coin|digital|dur|empty|end"
+  "fp:200|328m|858|asset|btc|coin|digital|dur|empty|end",
+  "fp:against|anthropic|attack|curv|discover|elliptic|encryption|found|identifi|nyt",
+  "fp:binanc|coindcx|disruption|exchang|four|futur|keep|later|limit|mod",
+  "fp:btc|confirm|day|deficit|fill|follow|gap|liquid|mow|narrow"
 ]

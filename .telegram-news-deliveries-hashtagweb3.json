@@ -2179,7 +2179,7 @@
     "sentAt": "2026-12-09T04:19:51.684Z"
   },
   "cd67d39c-03f6-4af2-8583-06859717567b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T17:20:40.117Z",
     "stories": [
       {
@@ -2207,6 +2207,8 @@
         "originalTitle": "Liquid reserve gap narrows to 600 BTC after test transfer"
       }
     ],
-    "slotKey": "2026-12-09:afternoon"
+    "slotKey": "2026-12-09:afternoon",
+    "messageId": 156703,
+    "sentAt": "2026-12-09T17:20:44.135Z"
   }
 }
