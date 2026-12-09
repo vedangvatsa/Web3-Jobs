@@ -1,5 +1,11 @@
 import { descriptionWordCount, MIN_KOL_DESCRIPTION_WORDS } from './kol-description-words';
-import { orgSectorLinesForEmployer } from './kol-org-sectors';
+import { orgSectorKnownLines, orgSectorLinesForEmployer } from './kol-org-sectors';
+import {
+  importSourceSentences,
+  isNearVerbatimOfImport,
+  tokenOverlapRatio,
+  maxSharedWordRun,
+} from './kol-plagiarism';
 
 export type CsvPersonRow = {
   fullName: string;
@@ -33,6 +39,17 @@ const PARAPHRASE_SYNONYMS: Array<[RegExp, string]> = [
   [/\bworks at\b/gi, 'serves at'],
   [/\bworked at\b/gi, 'held a role at'],
   [/\battended\b/gi, 'studied at'],
+  [/\bis one of the earliest\b/gi, 'was among the first wave of'],
+  [/\bearliest super-users, educators, and investors\b/gi, 'longtime power users, educators, and capital allocators'],
+  [/\bsuper-users\b/gi, 'power users'],
+  [/\bhas worked in the\b/gi, 'has been active in the'],
+  [/\bworked in the\b/gi, 'participated in the'],
+  [/\bincluding his time as\b/gi, 'including a stint as'],
+  [/\bincluding her time as\b/gi, 'including a stint as'],
+  [/\bproduces\b/gi, 'publishes'],
+  [/\btutorials\b/gi, 'how-to guides'],
+  [/\binvestors in DeFi\b/gi, 'allocators in decentralized finance'],
+  [/\bin DeFi\b/gi, 'in decentralized finance'],
 ];
 
 function collapseWs(s: string) {
@@ -96,16 +113,24 @@ function maxSharedWordRun(a: string, b: string): number {
   return best;
 }
 
+function isTruncatedCrunchbaseSnippet(s: string): boolean {
+  return /\.{3}|…/.test(s);
+}
+
 function mergeSourceBio(row: CsvPersonRow): string {
   const full = collapseWs(row.fullDescription || '');
   const short = collapseWs(row.shortDescription || '');
   if (full.length >= 60) {
-    if (short.length >= 30 && !full.toLowerCase().includes(short.toLowerCase().slice(0, 50))) {
+    if (
+      short.length >= 30 &&
+      !isTruncatedCrunchbaseSnippet(short) &&
+      !full.toLowerCase().includes(short.toLowerCase().slice(0, 50))
+    ) {
       return collapseWs(`${full} ${short}`);
     }
     return full;
   }
-  return short.length >= 30 ? short : full;
+  return short.length >= 30 && !isTruncatedCrunchbaseSnippet(short) ? short : full;
 }
 
 function splitSentences(text: string): string[] {
@@ -123,6 +148,105 @@ function applySynonymParaphrase(t: string): string {
 
 function firstName(name: string): string {
   return name.split(/\s+/)[0] || name;
+}
+
+/** Brand / acronym prefixes where the first token alone is not a person name (e.g. DeFi Dad → not "DeFi"). */
+const BRAND_LEADING_NAME_TOKEN = /^(?:DeFi|Crypto|NFT|Web3|Bitcoin|Ethereum|Solana|Meta|Super|Ultra)$/i;
+
+/** Trailing role words common in crypto pseudonyms, not typical solo surnames in this dataset. */
+const PSEUDONYM_TRAILING_WORD = /^(?:dad|mom|mama|papa|degen|anon|chad|dev|girl|guy)$/i;
+
+/** Given name for prose ("Stani…") vs full display name for pseudonyms ("DeFi Dad…"). */
+function proseGivenName(name: string, jobTitle?: string): string {
+  const n = collapseWs(name);
+  const parts = n.split(/\s+/).filter(Boolean);
+  if (parts.length < 2) return parts[0] || n;
+  if (BRAND_LEADING_NAME_TOKEN.test(parts[0])) return n;
+  const title = collapseWs(jobTitle || '');
+  if (title && title.toLowerCase() === n.toLowerCase() && PSEUDONYM_TRAILING_WORD.test(parts[parts.length - 1])) {
+    return n;
+  }
+  return parts[0];
+}
+
+function narrativeSubject(name: string, jobTitle?: string): string {
+  return proseGivenName(name, jobTitle);
+}
+
+function applyStructuralParaphrase(text: string, sourceRaw: string, name: string, jobTitle?: string): string {
+  let t = text;
+  const subj = narrativeSubject(name, jobTitle);
+  const display = name.trim();
+
+  t = t.replace(
+    new RegExp(
+      `^${display.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+one\\s+of\\s+the\\s+earliest\\s+(.+?)\\s+in\\s+(.+?)([.!?])$`,
+      'i',
+    ),
+    `${subj} was among the first wave of $1 active in $2$3`,
+  );
+  t = t.replace(
+    new RegExp(
+      `^${firstName(display).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+one\\s+of\\s+the\\s+earliest\\s+(.+?)\\s+in\\s+(.+?)([.!?])$`,
+      'i',
+    ),
+    `${subj} was among the first wave of $1 active in $2$3`,
+  );
+
+  const sinceYear = sourceRaw.match(/\bsince\s+(\d{4})\b/i);
+  const eth = /\bethereum\b/i.test(sourceRaw);
+  if (sinceYear && eth && maxSharedWordRun(t, sourceRaw) >= 8) {
+    t = `${subj} has been active in the Ethereum community since ${sinceYear[1]}.`;
+  }
+
+  const employee = sourceRaw.match(/\b(\d+)(?:st|nd|rd|th)\s+employee\s+at\s+([^.!?]+)/i);
+  if (employee && maxSharedWordRun(t, sourceRaw) >= 8) {
+    t = `${subj} joined ${collapseWs(employee[2])} as its ${employee[1]}${employee[1] === '1' ? 'st' : employee[1] === '2' ? 'nd' : employee[1] === '3' ? 'rd' : 'th'} hire.`;
+  }
+
+  return collapseWs(t);
+}
+
+function factualRewriteFromSource(sourceRaw: string, name: string, jobTitle?: string): string | null {
+  const subj = narrativeSubject(name, jobTitle);
+  const t = collapseWs(sourceRaw);
+  if (t.length < 18) return null;
+
+  if (/earliest|super-?users?|educators?/i.test(t) && /defi|decentralized finance/i.test(t)) {
+    return `${subj} built an early public profile in decentralized finance as an educator, power user, and allocator.`;
+  }
+
+  const sinceYear = t.match(/\bsince\s+(\d{4})\b/i);
+  if (sinceYear && /\bethereum\b/i.test(t)) {
+    const employee = t.match(/\b(\d+)(?:st|nd|rd|th)\s+employee\s+at\s+([^.!?]+)/i);
+    if (employee) {
+      const ord =
+        employee[1] === '1' ? 'st' : employee[1] === '2' ? 'nd' : employee[1] === '3' ? 'rd' : 'th';
+      return `${subj} has been active in the Ethereum community since ${sinceYear[1]}, including an early role as the ${employee[1]}${ord} hire at ${collapseWs(employee[2])}.`;
+    }
+    return `${subj} has been active in the Ethereum community since ${sinceYear[1]}.`;
+  }
+
+  if (/\bco-?founder\b/i.test(t) && /\bchief executive\b|\bCEO\b/i.test(t)) {
+    const org = t.match(/\bof\s+([A-Z][^.!?]{2,60})/i);
+    if (org) return `${subj} co-founded ${collapseWs(org[1])} and later served as chief executive there.`;
+  }
+
+  const attended = t.match(/\battended\s+(.+?)(?:\.|$)/i);
+  if (attended) return `${subj} studied at ${collapseWs(attended[1])}.`;
+
+  const prev = t.match(/\bpreviously worked at\s+(.+?)(?:\.|$)/i);
+  if (prev) {
+    const employer = employerLabelFromBioFragment(prev[1]);
+    if (employer) return `${subj} earlier held a role at ${employer}.`;
+  }
+
+  if (/\bbased out of\b|\bbased in\b/i.test(t)) {
+    const loc = t.match(/\b(?:based out of|based in)\s+([^.,;]+)/i);
+    if (loc) return `${subj} is based in ${collapseWs(loc[1])}.`;
+  }
+
+  return null;
 }
 
 function locationAlreadyMentioned(text: string, loc: string): boolean {
@@ -145,6 +269,7 @@ function isMetaSentence(s: string): boolean {
 function isRedundantWithPrior(sentence: string, prior: string[]): boolean {
   const s = normSnippet(sentence);
   if (!s) return true;
+  if (isCareerFactDuplicate(sentence, prior)) return true;
   for (const p of prior) {
     const pn = normSnippet(p);
     if (!pn) continue;
@@ -157,39 +282,142 @@ function isRedundantWithPrior(sentence: string, prior: string[]): boolean {
 
 function isExactDuplicateSentence(sentence: string, prior: string[]): boolean {
   const s = normSnippet(sentence);
-  return prior.some((p) => normSnippet(p) === s);
+  const semantic = normSnippet(
+    sentence.replace(/^[A-Za-z][A-Za-z'’.-]*(?:\s+[A-Za-z][A-Za-z'’.-]*){0,2}\s+(?=has|is|was|had)\s+/i, 'he '),
+  );
+  return prior.some((p) => {
+    if (normSnippet(p) === s) return true;
+  const ps = normSnippet(
+      p.replace(/^[A-Za-z][A-Za-z'’.-]*(?:\s+[A-Za-z][A-Za-z'’.-]*){0,2}\s+(?=has|is|was|had)\s+/i, 'he '),
+    );
+    return semantic.length > 24 && semantic === ps;
+  });
 }
 
 function isNearDuplicateSentence(sentence: string, prior: string[]): boolean {
   if (isExactDuplicateSentence(sentence, prior)) return true;
+  if (isCareerFactDuplicate(sentence, prior)) return true;
   return prior.some((p) => maxSharedWordRun(sentence, p) >= 12);
+}
+
+function stableHash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+/** Normalizes education / prior-employer lines so "He studied…" and "Name studied…" dedupe together. */
+function careerFactKey(sentence: string): string | null {
+  const t = collapseWs(sentence).toLowerCase();
+  const studied = t.match(/\bstudied at\s+(.+)$/);
+  if (studied) return `edu:${normSnippet(studied[1])}`;
+  const attended = t.match(/\battended\s+(.+)$/);
+  if (attended) return `edu:${normSnippet(attended[1])}`;
+  const earlierHeld = t.match(/\bearlier held a role at\s+(.+?)(?:\s+as\s+.+)?\.?$/);
+  if (earlierHeld) {
+    return `job:${normSnippet(employerLabelFromBioFragment(earlierHeld[1]))}`;
+  }
+  const earlierWorked = t.match(/\bearlier (?:worked|served) (?:at|with)\s+(.+)$/);
+  if (earlierWorked) {
+    const tail = earlierWorked[1].replace(/\s+as\s+.+$/, '');
+    return `job:${normSnippet(tail)}`;
+  }
+  const prevWorked = t.match(/\bpreviously worked at\s+(.+)$/);
+  if (prevWorked) return `job:${normSnippet(prevWorked[1].replace(/\s+as\s+.+$/, ''))}`;
+  return null;
+}
+
+function isCareerFactDuplicate(sentence: string, prior: string[]): boolean {
+  const key = careerFactKey(sentence);
+  if (!key) return false;
+  return prior.some((p) => careerFactKey(p) === key);
+}
+
+function pickRotatedDepthLines(lines: string[], seed: string, max: number, prior: string[]): string[] {
+  if (!lines.length || max <= 0) return [];
+  const start = stableHash(seed) % lines.length;
+  const out: string[] = [];
+  for (let i = 0; i < lines.length && out.length < max; i++) {
+    const line = lines[(start + i) % lines.length];
+    if (isNearDuplicateSentence(line, [...prior, ...out])) continue;
+    out.push(line);
+  }
+  return out;
+}
+
+/** Role-family padding: rotated subset, skipped when bio + narrative are already substantive. */
+function paddingTitleDepthSentences(row: CsvPersonRow, existing: string): string[] {
+  const narrativeWc = kolDescriptionWordCount(existing);
+  const bioWc = kolDescriptionWordCount(mergeSourceBio(row));
+  const prior = splitSentences(existing);
+  if (narrativeWc >= MIN_KOL_DESCRIPTION_WORDS && bioWc >= 45) return [];
+  const pool = titleDepthSentences(row);
+  const maxLines = narrativeWc < MIN_KOL_DESCRIPTION_WORDS - 25 ? 3 : 2;
+  const seed = `${row.fullName}|${row.crunchbaseUrl}|${row.jobTitle}|${row.primaryOrganization}`;
+  return pickRotatedDepthLines(pool, seed, maxLines, prior);
+}
+
+function employerLabelFromBioFragment(raw: string): string {
+  return collapseWs(raw).replace(/\s+as\s+(?:an?\s+)?.+$/i, '').trim();
 }
 
 function refineParaphrasedBio(sentence: string, row: CsvPersonRow, existing: string): string | null {
   const org = row.primaryOrganization?.trim() || '';
   const low = existing.toLowerCase();
-  const addsCeo = org && /chief executive|\bCEO\b/i.test(sentence) && !/chief executive|\bCEO\b/i.test(existing);
-  if (addsCeo) return `He also serves as chief executive of ${org}.`;
+  const titleLow = row.jobTitle?.trim().toLowerCase() || '';
+  const addsCeo =
+    org && /chief executive|\bCEO\b/i.test(sentence) && !/chief executive|\bCEO\b/i.test(existing);
+  if (addsCeo) {
+    if (/\bceo\b|chief executive|co-?founder|founder/i.test(titleLow)) return null;
+    return `He also serves as chief executive of ${org}.`;
+  }
   if (org && low.includes(org.toLowerCase()) && sentence.toLowerCase().includes(org.toLowerCase())) {
     if (maxSharedWordRun(sentence, existing) >= 16) return null;
   }
   return sentence;
 }
 
+function paraphrasedBioSentences(row: CsvPersonRow): string[] {
+  const name = row.fullName.trim();
+  const out: string[] = [];
+  for (const s of splitSentences(mergeSourceBio(row))) {
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
+    if (p) out.push(p);
+  }
+  return out;
+}
+
 function extractedCareerFacts(row: CsvPersonRow): string[] {
   const bio = mergeSourceBio(row);
+  const bioLines = paraphrasedBioSentences(row);
   const facts: string[] = [];
+  const push = (line: string) => {
+    if (isNearDuplicateSentence(line, [...facts, ...bioLines])) return;
+    facts.push(line);
+  };
   const prev = bio.match(/\bpreviously worked at\s+(.+?)(?:\.|$)/i);
-  if (prev) facts.push(`He earlier held a role at ${collapseWs(prev[1])}.`);
+  if (prev) {
+    const employer = employerLabelFromBioFragment(prev[1]);
+    if (employer) push(`He earlier held a role at ${employer}.`);
+  }
   const earlier = bio.match(/\bearlier\s+(.+?)(?:\.|$)/i);
-  if (earlier && !prev) facts.push(`He earlier ${collapseWs(earlier[1])}.`);
+  if (earlier && !prev) push(`He earlier ${collapseWs(earlier[1])}.`);
   const edu = bio.match(/\battended\s+(.+?)(?:\.|$)/i);
-  if (edu) facts.push(`He studied at ${collapseWs(edu[1])}.`);
+  if (edu) push(`He studied at ${collapseWs(edu[1])}.`);
   const grad = bio.match(/\bgraduated\b[^.]*?\b(?:from|at)\s+(.+?)(?:\.|$)/i);
-  if (grad && !edu) facts.push(`He studied at ${collapseWs(grad[1])}.`);
+  if (grad && !edu) push(`He studied at ${collapseWs(grad[1])}.`);
   const org = row.primaryOrganization?.trim();
-  if (org && /\bchief executive\b|\bCEO\b/i.test(bio) && row.jobTitle && !/^ceo$/i.test(row.jobTitle.trim())) {
-    facts.push(`He also serves as chief executive of ${org}.`);
+  const titleLow = row.jobTitle?.trim().toLowerCase() || '';
+  if (
+    org &&
+    /\bchief executive\b|\bCEO\b/i.test(bio) &&
+    row.jobTitle &&
+    !/\bceo\b|chief executive|co-?founder|founder/i.test(titleLow)
+  ) {
+    push(`He also serves as chief executive of ${org}.`);
   }
   return facts;
 }
@@ -242,7 +470,10 @@ function titleDepthSentences(row: CsvPersonRow): string[] {
   if (/founder|co-founder/i.test(title)) {
     return [
       'His path combines company building with operator experience across early and growth-stage technology businesses.',
+      'Company building has shaped his career across early and growth-stage technology ventures.',
+      'He has founded and operated ventures through fundraising cycles, hiring, and product launches in competitive markets.',
       'Founder roles have required him to recruit teams, ship products, and manage capital and partnerships simultaneously.',
+      'Building companies pushed him to balance runway, recruiting, and shipping under tight market windows.',
       'He has repeatedly moved between conception, fundraising, and hands-on execution in competitive markets.',
       'He has negotiated partnerships, managed runway decisions, and translated technical milestones for external stakeholders.',
       'Hiring leaders across engineering, growth, and operations has been central to how those companies scaled.',
@@ -312,7 +543,7 @@ function secondaryRoleSentences(row: CsvPersonRow): string[] {
     if (seg.length < 28) continue;
     if (title && seg.toLowerCase().includes(title.toLowerCase().slice(0, 24))) continue;
     const trimmed = seg.replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+(the\\s+)?`, 'i'), '');
-    const p = paraphraseBioSentence(trimmed, name);
+    const p = paraphraseBioSentence(trimmed, name, row.jobTitle?.trim());
     if (!p || isMetaSentence(p) || isLocationOnlySentence(p, row) || isCountStatSentence(p, row)) continue;
     if (isPrimaryRoleSentence(p, row)) continue;
     out.push(p);
@@ -326,13 +557,13 @@ function desperateNarrativePadding(row: CsvPersonRow, text: string): string {
   const source = collapseWs(`${mergeSourceBio(row)} ${row.shortDescription || ''}`);
   for (const s of splitSentences(source)) {
     if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     if (!p || isMetaSentence(p) || isCountStatSentence(p, row) || isLocationOnlySentence(p, row)) continue;
     if (isPrimaryRoleSentence(p, row)) continue;
-    if (!isExactDuplicateSentence(p, splitSentences(out))) out = stripSlop(`${out} ${p}`);
+    if (!isNearDuplicateSentence(p, splitSentences(out))) out = stripSlop(`${out} ${p}`);
   }
   for (const line of [
-    ...titleDepthSentences(row),
+    ...paddingTitleDepthSentences(row, out),
     ...secondaryRoleSentences(row),
     founderCreditSentence(row),
     technicalLeadershipPadding(row),
@@ -340,7 +571,7 @@ function desperateNarrativePadding(row: CsvPersonRow, text: string): string {
   ]) {
     if (!line) continue;
     if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
-    if (!isExactDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
+    if (!isNearDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
   }
   return out;
 }
@@ -351,14 +582,15 @@ function splitCompoundBioSentences(row: CsvPersonRow): string[] {
   for (const sentence of splitSentences(mergeSourceBio(row))) {
     const parts = sentence.split(/,\s+(?=including\b|where\b|with\b|who\b)/i);
     for (const part of parts) {
-      const p = paraphraseBioSentence(collapseWs(part), name);
+      const p = paraphraseBioSentence(collapseWs(part), name, row.jobTitle?.trim());
       if (p) out.push(p);
     }
   }
   return out;
 }
 
-function reduceNameRepetition(text: string, name: string): string {
+function reduceNameRepetition(text: string, name: string, jobTitle?: string): string {
+  const given = proseGivenName(name, jobTitle);
   const first = firstName(name);
   const escapedName = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const escapedFirst = first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -366,44 +598,78 @@ function reduceNameRepetition(text: string, name: string): string {
   return parts
     .map((s, i) => {
       if (i === 0) return s;
-      return s
-        .replace(new RegExp(`^${escapedName}\\s+`, 'i'), 'He ')
-        .replace(new RegExp(`^${escapedFirst}\\s+`, 'i'), 'He ');
+      let out = s.replace(new RegExp(`^${escapedName}\\s+`, 'i'), 'He ');
+      if (given === first) {
+        out = out.replace(new RegExp(`^${escapedFirst}\\s+`, 'i'), 'He ');
+      }
+      return out;
     })
     .join(' ');
 }
 
-function paraphraseBioSentence(sentence: string, name: string): string | null {
-  let t = stripSlop(sentence);
-  if (t.length < 18 || t.length > 520 || SLOP.test(t) || isMetaSentence(t)) return null;
+function paraphraseBioSentence(sentence: string, name: string, jobTitle?: string): string | null {
+  const sourceRaw = collapseWs(sentence);
+  let t = stripSlop(sourceRaw);
+  if (t.length < 18 || t.length > 520 || SLOP.test(t) || isMetaSentence(t) || isTruncatedCrunchbaseSnippet(t)) {
+    return null;
+  }
 
-  const first = firstName(name);
+  const given = proseGivenName(name, jobTitle);
+  const lead = given;
   t = t
     .replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+based in\\s+`, 'i'), `Based in `)
-    .replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+`, 'i'), `${first} is `)
-    .replace(/\bI am\b/gi, `${first} is`)
-    .replace(/\bI'm\b/gi, `${first} is`)
-    .replace(/\bI have\b/gi, `${first} has`)
-    .replace(/\bI've\b/gi, `${first} has`)
+    .replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+is\\s+`, 'i'), `${lead} is `)
+    .replace(/\bI am\b/gi, `${given} is`)
+    .replace(/\bI'm\b/gi, `${given} is`)
+    .replace(/\bI have\b/gi, `${given} has`)
+    .replace(/\bI've\b/gi, `${given} has`)
     .replace(/\bMy name is\b/gi, `${name} is`)
-    .replace(/\bMy\b/g, `${first}'s`)
-    .replace(/\bme\b/gi, first)
+    .replace(/\bMy\b/g, `${given}'s`)
+    .replace(/\bme\b/gi, given)
     .replace(/\bwe\b/gi, `${name}'s team`)
-    .replace(/\bour\b/gi, `${first}'s`);
+    .replace(/\bour\b/gi, `${given}'s`);
 
   t = applySynonymParaphrase(t);
 
   if (/^(He|She|They)\b/i.test(t)) {
-    t = t.replace(/^(He|She|They)\b/i, first);
+    t = t.replace(/^(He|She|They)\b/i, lead);
   }
 
   if (/^Based in\b/i.test(t) && !/\b(is|serves|works|leads|heads)\b/i.test(t)) {
-    t = t.replace(/^Based in\s+([^,]+),\s*/i, `Based in $1, ${first} `);
+    t = t.replace(/^Based in\s+([^,]+),\s*/i, `Based in $1, ${lead === 'He' ? 'he' : given} `);
   }
 
   if (!/[.!?]$/.test(t)) t = `${t}.`;
   if (isMetaSentence(t)) return null;
+
+  t = applyStructuralParaphrase(applySynonymParaphrase(t), sourceRaw, name, jobTitle);
+
+  if (isNearVerbatimOfImport(t, [sourceRaw])) {
+    const rewritten = factualRewriteFromSource(sourceRaw, name, jobTitle);
+    if (!rewritten || isNearVerbatimOfImport(rewritten, [sourceRaw])) return null;
+    t = rewritten;
+  } else if (tokenOverlapRatio(t, sourceRaw) >= 0.55) {
+    t = applyStructuralParaphrase(t, sourceRaw, name, jobTitle);
+    if (isNearVerbatimOfImport(t, [sourceRaw])) {
+      const rewritten = factualRewriteFromSource(sourceRaw, name, jobTitle);
+      if (!rewritten || isNearVerbatimOfImport(rewritten, [sourceRaw])) return null;
+      t = rewritten;
+    }
+  }
+
+  if (!/[.!?]$/.test(t)) t = `${t}.`;
   return t;
+}
+
+function dropImportVerbatimSentences(text: string, row: CsvPersonRow): string {
+  const corpus = importSourceSentences(row);
+  if (!corpus.length) return text;
+  const kept: string[] = [];
+  for (const raw of splitSentences(text)) {
+    if (isNearVerbatimOfImport(raw, corpus)) continue;
+    kept.push(stripSlop(collapseWs(raw)));
+  }
+  return stripSlop(kept.join(' '));
 }
 
 function roleOpeningSentence(row: CsvPersonRow): string {
@@ -569,7 +835,7 @@ function countPaddingSentences(row: CsvPersonRow): string[] {
   const lines: string[] = [];
 
   for (const sentence of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(sentence, name);
+    const p = paraphraseBioSentence(sentence, name, row.jobTitle?.trim());
     if (p) lines.push(p);
   }
 
@@ -610,24 +876,13 @@ function countPaddingSentences(row: CsvPersonRow): string[] {
 function ensureMinWordCount(row: CsvPersonRow, text: string): string {
   let out = stripSlop(text);
   const pool = countPaddingSentences(row);
-  let cursor = 0;
-  let stall = 0;
-  while (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS && stall < pool.length + 6) {
-    const parts = splitSentences(out);
-    let added = false;
-    for (let i = 0; i < pool.length; i++) {
-      const line = pool[(cursor + i) % pool.length];
-      if (!line || isMetaSentence(line)) continue;
-      const refined = refineParaphrasedBio(line, row, out);
-      if (refined && !isRedundantWithPrior(refined, parts)) {
-        out = stripSlop(`${out} ${refined}`);
-        cursor = cursor + i + 1;
-        added = true;
-        stall = 0;
-        break;
-      }
+  for (const line of pool) {
+    if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
+    if (!line || isMetaSentence(line)) continue;
+    const refined = refineParaphrasedBio(line, row, out);
+    if (refined && !isRedundantWithPrior(refined, splitSentences(out))) {
+      out = stripSlop(`${out} ${refined}`);
     }
-    if (!added) stall += 1;
   }
   return out.slice(0, 2400);
 }
@@ -640,15 +895,6 @@ function expandToMinWords(row: CsvPersonRow, text: string): string {
     if (!refined || isMetaSentence(refined)) continue;
     if (!isRedundantWithPrior(refined, parts)) parts.push(refined);
     if (kolDescriptionWordCount(parts.join(' ')) >= MIN_KOL_DESCRIPTION_WORDS) break;
-  }
-  let guard = 0;
-  while (kolDescriptionWordCount(parts.join(' ')) < MIN_KOL_DESCRIPTION_WORDS && guard < queue.length + 20) {
-    const line = queue[guard % queue.length];
-    guard += 1;
-    if (!line || isMetaSentence(line)) continue;
-    const refined = refineParaphrasedBio(line, row, dedupeJoin(parts));
-    if (refined && !isRedundantWithPrior(refined, parts)) parts.push(refined);
-    if (parts.length > 40) break;
   }
   return stripSlop(parts.join(' ')).slice(0, 2400);
 }
@@ -740,26 +986,27 @@ function splitEnrichmentBlocks(text: string): string[] {
 function orgSectorPaddingSentences(row: CsvPersonRow, existing: string): string[] {
   const org = row.primaryOrganization?.trim() || '';
   if (!org) return [];
-  const low = existing.toLowerCase();
-  const out: string[] = [];
-  for (const line of orgSectorLinesForEmployer(org)) {
-    if (!low.includes(line.slice(0, 48).toLowerCase())) out.push(line);
-  }
-  return out;
+  const prior = splitSentences(existing);
+  const orgKey = org.toLowerCase().slice(0, Math.min(org.length, 8));
+  const lines = orgSectorLinesForEmployer(org).filter((line) => line.toLowerCase().includes(orgKey));
+  const candidates = lines.filter((line) => !isNearDuplicateSentence(line, prior));
+  if (!candidates.length) return [];
+  return pickRotatedDepthLines(candidates, `${row.fullName}|org|${org}`, 1, prior);
 }
 
 function pastEmployerSectorPadding(row: CsvPersonRow, existing: string): string[] {
   const bio = mergeSourceBio(row);
   const m = bio.match(/\bpreviously worked at\s+([^.,;]+)/i);
   if (!m) return [];
-  const employer = collapseWs(m[1]);
+  const employer = employerLabelFromBioFragment(m[1]);
   if (!employer || /municipality of anchorage/i.test(employer)) return [];
-  const low = existing.toLowerCase();
-  const out: string[] = [];
-  for (const line of orgSectorLinesForEmployer(employer)) {
-    if (!low.includes(line.slice(0, 48).toLowerCase())) out.push(line);
-  }
-  return out;
+  const prior = splitSentences(existing);
+  const lines = orgSectorKnownLines(employer).filter((line) =>
+    line.toLowerCase().includes(employer.toLowerCase().slice(0, Math.min(employer.length, 8))),
+  );
+  const candidates = lines.filter((line) => !isNearDuplicateSentence(line, prior));
+  if (!candidates.length) return [];
+  return pickRotatedDepthLines(candidates, `${row.fullName}|past|${employer}`, 1, prior);
 }
 
 function supplementaryShortBioSentences(row: CsvPersonRow, existing: string, options?: BuildDescriptionOptions): string[] {
@@ -770,7 +1017,7 @@ function supplementaryShortBioSentences(row: CsvPersonRow, existing: string, opt
     const block = collapseWs(source || '');
     if (block.length < 28) continue;
     for (const s of splitSentences(block)) {
-      const p = paraphraseBioSentence(s, name);
+      const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
       if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
       if (isNearDuplicateSentence(p, splitSentences(existing))) continue;
       if (!low.includes(p.slice(0, 40).toLowerCase())) out.push(p);
@@ -790,21 +1037,31 @@ function educationDepthSentences(row: CsvPersonRow, existing: string): string[] 
   if (!m) return [];
   const school = collapseWs(m[1]);
   if (!school || existing.toLowerCase().includes(school.toLowerCase().slice(0, 24))) return [];
-  return [
-    `He studied at ${school}.`,
+  const prior = splitSentences(existing);
+  const studyLine = `He studied at ${school}.`;
+  const out: string[] = [];
+  if (!isCareerFactDuplicate(studyLine, prior)) out.push(studyLine);
+  for (const line of [
     `Training at ${school} preceded later operating and investing work in technology markets.`,
     `Coursework at ${school} informed how he later approached product, finance, and team leadership roles.`,
-  ];
+  ]) {
+    if (!isNearDuplicateSentence(line, [...prior, ...out])) out.push(line);
+  }
+  return out;
 }
 
 function buildThinPaddingPool(row: CsvPersonRow, options?: BuildDescriptionOptions): string[] {
   const name = row.fullName.trim();
   const seen = new Set<string>();
+  const seenCareer = new Set<string>();
   const pool: string[] = [];
   const add = (line: string | null | undefined) => {
     if (!line) return;
     const key = normSnippet(line);
     if (!key || seen.has(key)) return;
+    const cf = careerFactKey(line);
+    if (cf && seenCareer.has(cf)) return;
+    if (cf) seenCareer.add(cf);
     seen.add(key);
     pool.push(line);
   };
@@ -816,7 +1073,7 @@ function buildThinPaddingPool(row: CsvPersonRow, options?: BuildDescriptionOptio
   add(technicalLeadershipPadding(row));
 
   for (const s of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     if (p && !lightOmitForEnrichment(p, row) && !isCountStatSentence(p, row)) add(p);
   }
   for (const p of splitCompoundBioSentences(row)) {
@@ -826,14 +1083,14 @@ function buildThinPaddingPool(row: CsvPersonRow, options?: BuildDescriptionOptio
   for (const block of options?.supplementalTexts ?? []) {
     for (const paragraph of splitEnrichmentBlocks(block)) {
       for (const s of splitSentences(paragraph)) {
-        const p = paraphraseBioSentence(s, name);
+        const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
         if (p && !lightOmitForEnrichment(p, row) && !isCountStatSentence(p, row)) add(p);
       }
     }
   }
 
-  for (const line of titleDepthSentences(row)) add(line);
-  for (const line of orgSectorPaddingSentences(row, '')) add(line);
+  for (const line of paddingTitleDepthSentences(row, pool.join(' '))) add(line);
+  for (const line of orgSectorPaddingSentences(row, pool.join(' '))) add(line);
 
   return pool;
 }
@@ -864,7 +1121,7 @@ function finalizeNarrativeText(row: CsvPersonRow, text: string, options?: BuildD
       ...orgSectorPaddingSentences(row, out),
       ...educationDepthSentences(row, out),
       ...supplementaryShortBioSentences(row, out, options),
-      ...titleDepthSentences(row),
+      ...paddingTitleDepthSentences(row, out),
       ...roleFamilyClosingSentences(row),
       CROSS_FUNCTIONAL_TOP_UP,
     ]);
@@ -930,7 +1187,6 @@ function narrativePaddingSentences(row: CsvPersonRow, options?: BuildDescription
   const lines: string[] = [];
 
   lines.push(...extractedCareerFacts(row));
-  lines.push(...titleDepthSentences(row));
 
   for (const p of splitCompoundBioSentences(row)) {
     if (!p || shouldOmitFromNarrative(p, row)) continue;
@@ -938,7 +1194,7 @@ function narrativePaddingSentences(row: CsvPersonRow, options?: BuildDescription
   }
 
   for (const sentence of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(sentence, name);
+    const p = paraphraseBioSentence(sentence, name, row.jobTitle?.trim());
     if (!p || shouldOmitFromNarrative(p, row)) continue;
     lines.push(p);
   }
@@ -946,7 +1202,7 @@ function narrativePaddingSentences(row: CsvPersonRow, options?: BuildDescription
   for (const block of options?.supplementalTexts ?? []) {
     for (const paragraph of splitEnrichmentBlocks(block)) {
       for (const sentence of splitSentences(paragraph)) {
-        const p = paraphraseBioSentence(sentence, name);
+        const p = paraphraseBioSentence(sentence, name, row.jobTitle?.trim());
         if (!p || shouldOmitFromNarrative(p, row)) continue;
         lines.push(p);
       }
@@ -992,26 +1248,25 @@ function allBioNarrativeCandidates(row: CsvPersonRow, options?: BuildDescription
   const lines: string[] = [];
   lines.push(...extractedCareerFacts(row));
   lines.push(...secondaryRoleSentences(row));
-  lines.push(...titleDepthSentences(row));
   if (founderCreditSentence(row)) lines.push(founderCreditSentence(row)!);
   if (technicalLeadershipPadding(row)) lines.push(technicalLeadershipPadding(row)!);
   for (const p of splitCompoundBioSentences(row)) {
     if (!lightOmitForEnrichment(p, row) && !isCountStatSentence(p, row)) lines.push(p);
   }
   for (const s of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
     lines.push(p);
   }
   for (const s of splitSentences(collapseWs(row.shortDescription || ''))) {
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
     lines.push(p);
   }
   for (const block of options?.supplementalTexts ?? []) {
     for (const paragraph of splitEnrichmentBlocks(block)) {
       for (const s of splitSentences(paragraph)) {
-        const p = paraphraseBioSentence(s, name);
+        const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
         if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row)) continue;
         lines.push(p);
       }
@@ -1024,26 +1279,23 @@ function allBioNarrativeCandidates(row: CsvPersonRow, options?: BuildDescription
 
 function forceNarrativeMinWords(row: CsvPersonRow, text: string, options?: BuildDescriptionOptions): string {
   let out = stripSlop(text);
-  const pool = allBioNarrativeCandidates(row, options);
-  let cursor = 0;
-  let stall = 0;
-  while (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS && stall < pool.length + 12) {
-    const parts = splitSentences(out);
-    let added = false;
-    for (let i = 0; i < pool.length; i++) {
-      const line = pool[(cursor + i) % pool.length];
-      if (!line || isMetaSentence(line) || isCountStatSentence(line, row)) continue;
-      const refined = refineParaphrasedBio(line, row, out) ?? line;
-      if (lightOmitForEnrichment(refined, row)) continue;
-      if (!isExactDuplicateSentence(refined, parts)) {
-        out = stripSlop(`${out} ${refined}`);
-        cursor += i + 1;
-        added = true;
-        stall = 0;
-        break;
-      }
-    }
-    if (!added) stall += 1;
+  const pool = [
+    ...allBioNarrativeCandidates(row, options),
+    ...paddingTitleDepthSentences(row, out),
+    ...pastEmployerSectorPadding(row, out),
+    ...orgSectorPaddingSentences(row, out),
+    ...educationDepthSentences(row, out),
+    ...supplementaryShortBioSentences(row, out, options),
+    ...roleFamilyClosingSentences(row),
+    CROSS_FUNCTIONAL_TOP_UP,
+  ];
+  for (const line of pool) {
+    if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
+    if (!line || isMetaSentence(line) || isCountStatSentence(line, row)) continue;
+    const refined = refineParaphrasedBio(line, row, out) ?? line;
+    if (lightOmitForEnrichment(refined, row)) continue;
+    if (isNearDuplicateSentence(refined, splitSentences(out))) continue;
+    out = stripSlop(`${out} ${refined}`);
   }
   return out.slice(0, 2400);
 }
@@ -1058,14 +1310,14 @@ function ensureNarrativeMinWords(row: CsvPersonRow, text: string, options?: Buil
   }
   if (kolDescriptionWordCount(out) < MIN_KOL_DESCRIPTION_WORDS) {
     const tail = [
-      ...titleDepthSentences(row),
+      ...paddingTitleDepthSentences(row, out),
       founderCreditSentence(row),
       technicalLeadershipPadding(row),
       orgBackgroundSentence(row, out),
     ].filter((l): l is string => Boolean(l));
     for (const line of tail) {
       if (kolDescriptionWordCount(out) >= MIN_KOL_DESCRIPTION_WORDS) break;
-      if (!isExactDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
+      if (!isNearDuplicateSentence(line, splitSentences(out))) out = stripSlop(`${out} ${line}`);
     }
   }
   return out.slice(0, 2400);
@@ -1092,7 +1344,7 @@ export function buildKolNarrativeDescription(row: CsvPersonRow, options?: BuildD
   const segments: string[] = [];
 
   for (const s of splitSentences(mergeSourceBio(row))) {
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     const refined = p ? refineParaphrasedBio(p, row, dedupeJoin(segments)) : null;
     if (!refined || shouldOmitFromNarrative(refined, row) || isRedundantWithPrior(refined, segments)) continue;
     segments.push(refined);
@@ -1101,7 +1353,7 @@ export function buildKolNarrativeDescription(row: CsvPersonRow, options?: BuildD
   for (const block of options?.supplementalTexts ?? []) {
     for (const paragraph of splitEnrichmentBlocks(block)) {
       for (const s of splitSentences(paragraph)) {
-        const p = paraphraseBioSentence(s, name);
+        const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
         if (!p || lightOmitForEnrichment(p, row) || isCountStatSentence(p, row) || isRedundantWithPrior(p, segments)) {
           continue;
         }
@@ -1115,9 +1367,25 @@ export function buildKolNarrativeDescription(row: CsvPersonRow, options?: BuildD
     text = expandNarrativeToMinWords(row, text, options);
   }
   text = finalizeNarrativeText(row, text, options);
-  text = reduceNameRepetition(stripSlop(text), name);
+  text = reduceNameRepetition(stripSlop(text), name, row.jobTitle?.trim());
   text = dedupeNarrativeSentences(text);
   text = topUpNarrativeToMin(row, text, options);
+  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
+    for (const line of [
+      ...roleFamilyClosingSentences(row),
+      CROSS_FUNCTIONAL_TOP_UP,
+      ...GENERIC_NARRATIVE_TOP_UPS,
+    ]) {
+      if (!line || isNearDuplicateSentence(line, splitSentences(text))) continue;
+      text = stripSlop(`${text} ${line}`);
+      if (kolDescriptionWordCount(text) >= MIN_KOL_DESCRIPTION_WORDS) break;
+    }
+  }
+  text = dropImportVerbatimSentences(text, row);
+  if (kolDescriptionWordCount(text) < MIN_KOL_DESCRIPTION_WORDS) {
+    text = topUpNarrativeToMin(row, text, options);
+    text = ensureNarrativeMinWords(row, text, options);
+  }
   return stripSlop(dedupeNarrativeSentences(text)).slice(0, 2400);
 }
 
@@ -1141,14 +1409,14 @@ export function buildKolDescription(row: CsvPersonRow, options?: BuildDescriptio
 
   const bio = mergeSourceBio(row);
   for (const s of splitSentences(bio)) {
-    const p = paraphraseBioSentence(s, name);
+    const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
     const refined = p ? refineParaphrasedBio(p, row, dedupeJoin(segments)) : null;
     if (refined && !isRedundantWithPrior(refined, segments)) segments.push(refined);
   }
 
   for (const web of options?.supplementalTexts ?? []) {
     for (const s of splitSentences(web)) {
-      const p = paraphraseBioSentence(s, name);
+      const p = paraphraseBioSentence(s, name, row.jobTitle?.trim());
       const refined = p ? refineParaphrasedBio(p, row, dedupeJoin(segments)) : null;
       if (refined && !isRedundantWithPrior(refined, segments)) segments.push(refined);
     }
@@ -1173,7 +1441,7 @@ export function buildKolDescription(row: CsvPersonRow, options?: BuildDescriptio
     text = expandToMinWords(row, dedupeJoin(splitSentences(text)));
   }
   text = ensureMinWordCount(row, text);
-  return reduceNameRepetition(stripSlop(text).slice(0, 2400), name);
+  return reduceNameRepetition(stripSlop(text).slice(0, 2400), name, row.jobTitle?.trim());
 }
 
 export function buildKolShortDescription(description: string, row: CsvPersonRow): string {

@@ -1,8 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:29:50.666Z",
+  "generatedAt": "2026-12-09T20:04:14.828Z",
   "rebuilt": 1072,
   "apply": true,
-  "belowMinWords": 0,
-  "failures": []
+  "belowMinWords": 5,
+  "failures": [
+    {
+      "slug": "delence",
+      "words": 97
+    },
+    {
+      "slug": "jordanfried",
+      "words": 97
+    },
+    {
+      "slug": "n22kobhengu",
+      "words": 96
+    },
+    {
+      "slug": "trey",
+      "words": 94
+    },
+    {
+      "slug": "williamb",
+      "words": 97
+    }
+  ]
 }
