@@ -7876,7 +7876,7 @@
     "sentAt": "2026-12-09T04:16:42.884Z"
   },
   "65f1df27-913a-4b4d-80b7-c782a78144f4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T17:16:03.354Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7995,6 +7995,8 @@
       }
     ],
     "message": "- dtcpay is hiring <a href=\"https://hashtagweb3.com/qa111?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Penetration Testing Engineer</a>\n- Transak is hiring <a href=\"https://hashtagweb3.com/sls383?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Development Representative</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/infra107?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Infrastructure</a>\n- Cipher Mining is hiring <a href=\"https://hashtagweb3.com/pc5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Procurement Coordinator</a>\n- DV Trading is hiring <a href=\"https://hashtagweb3.com/aso136?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Office Assistant</a>",
-    "slotKey": "2026-12-09:afternoon"
+    "slotKey": "2026-12-09:afternoon",
+    "messageId": 156701,
+    "sentAt": "2026-12-09T17:16:09.683Z"
   }
 }
