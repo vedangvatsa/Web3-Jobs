@@ -13930,5 +13930,122 @@
     "slotKey": "2026-12-09:evening",
     "messageId": 16723,
     "sentAt": "2026-12-09T22:13:18.272Z"
+  },
+  "87bafed7-f5a0-4469-afdd-708381eece3d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T22:13:20.400Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5011288101",
+          "title": "HR BP",
+          "company": "PrimeXBT",
+          "link": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5011288101",
+          "date": "2026-11-17T04:35:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: PrimeXBT [primexbt]",
+          "location": "Moscow, Russia",
+          "department": "People Department",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec70"
+        },
+        "key": "5011288101",
+        "slug": "rec70",
+        "url": "https://hashtagweb3.com/rec70?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "PrimeXBT",
+        "title": "HR BP"
+      },
+      {
+        "snapshot": {
+          "id": "8958678002",
+          "title": "Platform Infrastructure - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+          "date": "2026-12-07T16:02:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Platform Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra107"
+        },
+        "key": "8958678002",
+        "slug": "infra107",
+        "url": "https://hashtagweb3.com/infra107?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Platform Infrastructure"
+      },
+      {
+        "snapshot": {
+          "id": "83a22c3b-57e8-4014-b3f1-3336ffc6dfa6",
+          "title": "Business Operations & Workplace Associate",
+          "company": "Sei Labs",
+          "link": "https://jobs.ashbyhq.com/sei-labs/83a22c3b-57e8-4014-b3f1-3336ffc6dfa6",
+          "date": "2026-11-10T19:26:12.575+00:00",
+          "source": "Ashby: Sei Labs [sei-labs]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops169"
+        },
+        "key": "83a22c3b-57e8-4014-b3f1-3336ffc6dfa6",
+        "slug": "ops169",
+        "url": "https://hashtagweb3.com/ops169?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sei Labs",
+        "title": "Business Operations & Workplace Associate"
+      },
+      {
+        "snapshot": {
+          "id": "501fcbfb-471f-4d03-ad95-0d66349ed750",
+          "title": "Senior Product Manager, Custody",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/501fcbfb-471f-4d03-ad95-0d66349ed750",
+          "date": "2026-11-19T21:40:24.840+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States (East Coast)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm429"
+        },
+        "key": "501fcbfb-471f-4d03-ad95-0d66349ed750",
+        "slug": "pm429",
+        "url": "https://hashtagweb3.com/pm429?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8221876003",
+          "title": "Senior Compliance Analyst, Special Investigations",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8221876003",
+          "date": "2026-12-01T18:45:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "New York, NY",
+          "department": "Audit-Risk-Compliance Center",
+          "active": true,
+          "salary": "$107k – $160k/yr",
+          "dateVerified": true,
+          "slug": "cmp225"
+        },
+        "key": "8221876003",
+        "slug": "cmp225",
+        "url": "https://hashtagweb3.com/cmp225?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Compliance Analyst"
+      }
+    ],
+    "message": "- PrimeXBT is hiring <a href=\"https://hashtagweb3.com/rec70?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HR BP</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/infra107?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Infrastructure</a>\n- Sei Labs is hiring <a href=\"https://hashtagweb3.com/ops169?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Operations &amp; Workplace Associate</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/pm429?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Custody</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp225?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Analyst, Special Investigations</a>",
+    "slotKey": "2026-12-09:evening"
   }
 }
