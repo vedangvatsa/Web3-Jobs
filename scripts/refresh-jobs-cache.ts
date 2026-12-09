@@ -560,6 +560,7 @@ async function refreshJobsCache() {
     { board: 'okx', company: 'OKX' },
     { board: 'bybit', company: 'Bybit' },
     { board: 'bitmex', company: 'BitMEX' },
+    { board: 'binance', company: 'Binance' },
     { board: 'luno', company: 'Luno' },
     // --- New Web3 companies ---
     { board: 'a16z', company: 'a16z' },
@@ -778,8 +779,6 @@ async function refreshJobsCache() {
     { board: 'harmony', company: 'Harmony' },
     { board: 'infstones', company: 'InfStones' },
     { board: 'aurora-dev', company: 'Aurora' },
-    // --- Apr 2026 expansion (wave 3) ---
-    { board: 'binance', company: 'Binance' },
     // --- Apr 2026 expansion (wave 4) ---
     { board: 'newton', company: 'Newton' },
     // --- Massive May 2026 expansion ---

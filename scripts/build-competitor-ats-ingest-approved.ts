@@ -77,7 +77,7 @@ const SLUG_REJECT: Record<string, string> = {
 };
 
 const DUPLICATE_COMPANY_SLUGS = new Set([
-  'binance', // lever:binance already configured
+  'binance', // greenhouse:binance already configured (canonical full board)
   'layerzero-labs', // greenhouse:layerzerolabs already configured
   'consensys-diligence',
   'consensys-mesh', // greenhouse:consensys has more jobs than Ashby

@@ -517,6 +517,20 @@
     "dateVerified": true
   },
   {
+    "id": "5073205101",
+    "title": "Binance Accelerator Program - Growth Operations (BigPay)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073205101",
+    "date": "2026-12-09T06:16:26-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+    "department": "Big Pay Business Ops",
+    "active": true,
+    "slug": "mkt247",
+    "dateVerified": true
+  },
+  {
     "id": "8405750",
     "title": "Engineering Manager - Risk Engineering",
     "company": "Stripe",
@@ -677,6 +691,34 @@
     ],
     "active": true,
     "slug": "ops245"
+  },
+  {
+    "id": "5072877101",
+    "title": "General Manager, Ukraine",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5072877101",
+    "date": "2026-12-09T01:30:34-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Ukraine",
+    "department": "Regional Teams - CIS & Africa",
+    "active": true,
+    "slug": "mgr419",
+    "dateVerified": true
+  },
+  {
+    "id": "5056749101",
+    "title": "Campaign Operation Specialist - Web3",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5056749101",
+    "date": "2026-12-09T00:45:11-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan; United Arab Emirates",
+    "department": "W3W BD",
+    "active": true,
+    "slug": "cosw",
+    "dateVerified": true
   },
   {
     "id": "8438502",
@@ -6266,6 +6308,34 @@
     "slug": "cmp239"
   },
   {
+    "id": "5041047101",
+    "title": "DevOps Engineer, Frontend (Fully Remote)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041047101",
+    "date": "2026-12-08T01:29:01-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "fe47",
+    "dateVerified": true
+  },
+  {
+    "id": "5059694101",
+    "title": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+    "date": "2026-12-08T01:27:25-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "rs34",
+    "dateVerified": true
+  },
+  {
     "id": "4761168005",
     "title": "Senior Software Engineer",
     "company": "FalconX",
@@ -6329,6 +6399,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "eng877"
+  },
+  {
+    "id": "5057157101",
+    "title": "User experience Product Manager（Earn）",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5057157101",
+    "date": "2026-12-07T23:06:53-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Product Management",
+    "active": true,
+    "slug": "pm586",
+    "dateVerified": true
   },
   {
     "id": "8397983",
@@ -6484,7 +6568,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "pses"
+    "slug": "pses",
+    "location": "Not specified"
   },
   {
     "id": "4761023005",
@@ -7293,6 +7378,20 @@
     "slug": "pm509"
   },
   {
+    "id": "5058728101",
+    "title": "Senior Affiliates & Referral Operations (APAC Based)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5058728101",
+    "date": "2026-12-07T05:01:29-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+    "department": "Referral & Affiliate Operations",
+    "active": true,
+    "slug": "ops276",
+    "dateVerified": true
+  },
+  {
     "id": "5044189101",
     "title": "Incident Management Specialist — TechOps",
     "company": "Bybit",
@@ -7362,6 +7461,34 @@
     "active": true,
     "dateVerified": true,
     "slug": "pcs2"
+  },
+  {
+    "id": "5025513101",
+    "title": "Algorithm Engineer",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025513101",
+    "date": "2026-12-07T02:23:07-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Japan; Singapore; Taiwan",
+    "department": "AI-Data Services",
+    "active": true,
+    "slug": "eng1000",
+    "dateVerified": true
+  },
+  {
+    "id": "5040880101",
+    "title": "AI Intrusion Detection Engineer",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040880101",
+    "date": "2026-12-07T02:22:51-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Japan; Singapore; Taiwan",
+    "department": "AI-Data Services",
+    "active": true,
+    "slug": "eng999",
+    "dateVerified": true
   },
   {
     "id": "4760780005",
@@ -9391,6 +9518,34 @@
     "slug": "an195"
   },
   {
+    "id": "5058149101",
+    "title": "Treasury & Clearing Specialist, Kazakhstan",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5058149101",
+    "date": "2026-12-03T09:53:32-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Kazakhstan",
+    "department": "Central Treasury",
+    "active": true,
+    "slug": "tcsk",
+    "dateVerified": true
+  },
+  {
+    "id": "5057004101",
+    "title": "Senior Internal Auditor – QA, Methodology and Reporting Lead",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5057004101",
+    "date": "2026-12-03T09:43:46-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Malaysia; Singapore",
+    "department": "Internal Audit",
+    "active": true,
+    "slug": "sec240",
+    "dateVerified": true
+  },
+  {
     "id": "5044403101",
     "title": "Transaction Monitoring Manager",
     "company": "Copper.co",
@@ -9620,6 +9775,34 @@
     "slug": "pm503"
   },
   {
+    "id": "5056195101",
+    "title": "AI Evaluation Product Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5056195101",
+    "date": "2026-12-03T02:32:58-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong",
+    "department": "Product Management",
+    "active": true,
+    "slug": "pm585",
+    "dateVerified": true
+  },
+  {
+    "id": "5049681101",
+    "title": "Senior Security Architect - SPIFFE / SPIRE",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5049681101",
+    "date": "2026-12-03T02:32:34-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Exchange Service & Collaboration Suite",
+    "active": true,
+    "slug": "sec239",
+    "dateVerified": true
+  },
+  {
     "id": "jpm-oracle-210813870",
     "title": "Payments – Liquidity & Account Solution Specialist - Executive Director",
     "company": "JPMorgan Chase",
@@ -9629,7 +9812,7 @@
     "dateVerified": true,
     "dateSource": "Oracle Recruiting",
     "source": "Oracle CE [jpm-cx1001]",
-    "location": "Singapore, Singapore",
+    "location": "Singapore",
     "type": "Full time",
     "department": "JPMorgan Chase",
     "skills": [
@@ -9686,6 +9869,20 @@
     "slug": "ops222"
   },
   {
+    "id": "5056744101",
+    "title": "Senior Operations Manager, Equities - APAC Remote",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5056744101",
+    "date": "2026-12-02T22:09:28-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Hong Kong; Singapore; Taiwan)",
+    "department": "EPB Margin & Spot Ops",
+    "active": true,
+    "slug": "ops275",
+    "dateVerified": true
+  },
+  {
     "id": "jpm-oracle-210812479",
     "title": "APAC Payments Transformation & Execution - Associate",
     "company": "JPMorgan Chase",
@@ -9695,7 +9892,7 @@
     "dateVerified": true,
     "dateSource": "Oracle Recruiting",
     "source": "Oracle CE [jpm-cx1001]",
-    "location": "Singapore, Singapore",
+    "location": "Singapore",
     "type": "Full time",
     "department": "JPMorgan Chase",
     "skills": [
@@ -10763,7 +10960,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "cdaf"
+    "slug": "cdaf",
+    "location": "Not specified"
   },
   {
     "id": "da43da6a-87ba-453a-8b36-74962bfc37db",
@@ -12088,6 +12286,20 @@
     "slug": "sls385"
   },
   {
+    "id": "5041039101",
+    "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
+    "date": "2026-12-01T03:23:20-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "pm584",
+    "dateVerified": true
+  },
+  {
     "id": "8417892",
     "title": "Capital Markets Intern (Summer 2027)",
     "company": "Robinhood",
@@ -12366,6 +12578,34 @@
     "slug": "awmp8"
   },
   {
+    "id": "5049663101",
+    "title": "Lifecycle Marketing Manager, North LATAM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5049663101",
+    "date": "2026-12-01T01:20:41-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Colombia; Mexico",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mkt246",
+    "dateVerified": true
+  },
+  {
+    "id": "5054550101",
+    "title": "Campaign Manager, LATAM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5054550101",
+    "date": "2026-12-01T01:20:10-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Argentina; Colombia; Mexico; Peru",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mgr418",
+    "dateVerified": true
+  },
+  {
     "id": "gs-oracle-189857",
     "title": "AWM Private- Credit Asset Management Americas- Analyst- Bengaluru",
     "company": "Goldman Sachs",
@@ -12447,6 +12687,20 @@
     "slug": "tse2"
   },
   {
+    "id": "5025840101",
+    "title": "AI Agent Product Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025840101",
+    "date": "2026-11-30T22:04:58-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore",
+    "department": "Technology",
+    "active": true,
+    "slug": "pm583",
+    "dateVerified": true
+  },
+  {
     "id": "16fba123-ff74-4fd0-b01d-2db1aa451fb7",
     "title": "Compliance Engineer",
     "company": "TRM Labs",
@@ -12474,6 +12728,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "papa"
+  },
+  {
+    "id": "5055543101",
+    "title": "Senior Software Engineer (Java)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5055543101",
+    "date": "2026-11-30T20:34:58-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Fiat Tech",
+    "active": true,
+    "slug": "eng998",
+    "dateVerified": true
   },
   {
     "id": "2a7e5cff-3db8-47d2-a09e-8c66d3af9ad0",
@@ -13074,6 +13342,20 @@
     "slug": "pm482"
   },
   {
+    "id": "5054554101",
+    "title": "Compliance EDD & High Risk Client Team Lead",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5054554101",
+    "date": "2026-11-30T11:38:06-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United Arab Emirates; United Kingdom",
+    "department": "Customer Due Diligence, High Risk Client & Enhanced DD",
+    "active": true,
+    "slug": "cmp283",
+    "dateVerified": true
+  },
+  {
     "id": "8219351003",
     "title": "Engineering Manager, Options",
     "company": "DriveWealth",
@@ -13258,6 +13540,34 @@
     "active": true,
     "dateVerified": true,
     "slug": "pm480"
+  },
+  {
+    "id": "5032336101",
+    "title": "Customer Service Representative (Spanish & English)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032336101",
+    "date": "2026-11-30T05:55:25-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Panama",
+    "department": "Spanish Line",
+    "active": true,
+    "slug": "csrs2",
+    "dateVerified": true
+  },
+  {
+    "id": "5045089101",
+    "title": "Customer Service Representative ( Spanish & English)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5045089101",
+    "date": "2026-11-30T05:50:15-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Chile; Uruguay",
+    "department": "Spanish Line",
+    "active": true,
+    "slug": "csrs",
+    "dateVerified": true
   },
   {
     "id": "32842da1-0d20-4897-8ebf-1cf804fb09f2",
@@ -13799,6 +14109,20 @@
     "slug": "is5"
   },
   {
+    "id": "5048967101",
+    "title": "Senior Software Engineer (Security) – Platform & Supply Chain Security (Fully Remote)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5048967101",
+    "date": "2026-11-27T06:15:55-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "sec238",
+    "dateVerified": true
+  },
+  {
     "id": "8411175",
     "title": "Product Controller",
     "company": "Flow Traders",
@@ -13883,6 +14207,20 @@
     "slug": "qa103"
   },
   {
+    "id": "5041410101",
+    "title": "Operational Risk Specialist",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+    "date": "2026-11-27T01:45:53-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+    "department": "Operational Risk",
+    "active": true,
+    "slug": "ors",
+    "dateVerified": true
+  },
+  {
     "id": "8218195003",
     "title": "Global VIP Growth Associate (VIP增长专员)",
     "company": "OKX",
@@ -13909,6 +14247,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "pm350"
+  },
+  {
+    "id": "5047657101",
+    "title": "Senior Product Manager, Trading & Data",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047657101",
+    "date": "2026-11-26T22:20:00-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan",
+    "department": "EPB Front Product",
+    "active": true,
+    "slug": "pm582",
+    "dateVerified": true
   },
   {
     "id": "8218149003",
@@ -13938,6 +14290,20 @@
     "slug": "pm531"
   },
   {
+    "id": "5025667101",
+    "title": "Lead of Monitorship Remediation ( 1 year contract)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025667101",
+    "date": "2026-11-26T15:36:22-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United States",
+    "department": "Compliance MLO",
+    "active": true,
+    "slug": "mr1y",
+    "dateVerified": true
+  },
+  {
     "id": "8419418",
     "title": "Sales Development Representative (Swedish Fluency)",
     "company": "Stripe",
@@ -13964,6 +14330,34 @@
     "active": true,
     "dateVerified": true,
     "slug": "sls571"
+  },
+  {
+    "id": "5040940101",
+    "title": "Binance Accelerator Program - Strategy Product Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040940101",
+    "date": "2026-11-26T11:02:43-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Product Management",
+    "active": true,
+    "slug": "pm581",
+    "dateVerified": true
+  },
+  {
+    "id": "5036521101",
+    "title": "Content Product Manager（12 months contractor）",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036521101",
+    "date": "2026-11-26T11:01:29-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Product Management",
+    "active": true,
+    "slug": "pm580",
+    "dateVerified": true
   },
   {
     "id": "170b6cbf-5f77-4c83-9243-82bb7dd86610",
@@ -14273,6 +14667,20 @@
     "slug": "an177"
   },
   {
+    "id": "5033097101",
+    "title": "P2P Growth Operations Manager (SEA)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5033097101",
+    "date": "2026-11-26T01:08:39-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Vietnam",
+    "department": "P2P",
+    "active": true,
+    "slug": "mkt245",
+    "dateVerified": true
+  },
+  {
     "id": "6271652004",
     "title": "Director of Engineering, Innovations",
     "company": "Localcoin",
@@ -14330,6 +14738,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "mgr127"
+  },
+  {
+    "id": "5047655101",
+    "title": "Trading Risk Analyst, Derivatives (US Hours)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047655101",
+    "date": "2026-11-25T21:02:23-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United States",
+    "department": "EPB Trading Risk",
+    "active": true,
+    "slug": "an227",
+    "dateVerified": true
   },
   {
     "id": "2A718EB994",
@@ -14977,6 +15399,20 @@
     "slug": "eccm2"
   },
   {
+    "id": "5032397101",
+    "title": "Market Surveillance Investigator - 12 months contract",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032397101",
+    "date": "2026-11-25T09:38:32-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "India; Malaysia; Philippines; Singapore; Thailand",
+    "department": "Market Surveillance",
+    "active": true,
+    "slug": "msi1",
+    "dateVerified": true
+  },
+  {
     "id": "gs-oracle-189474",
     "title": "Wealth Management-Birmingham-Associate-Software Engineering",
     "company": "Goldman Sachs",
@@ -15014,6 +15450,20 @@
     "slug": "arc55"
   },
   {
+    "id": "5034453101",
+    "title": "Compliance Head of Business Advisory",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5034453101",
+    "date": "2026-11-25T08:10:22-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore; United Arab Emirates",
+    "department": "Compliance",
+    "active": true,
+    "slug": "cmp282",
+    "dateVerified": true
+  },
+  {
     "id": "5048174101",
     "title": "IT - Senior DevSecOps Engineer - London",
     "company": "B2C2",
@@ -15026,6 +15476,48 @@
     "active": true,
     "dateVerified": true,
     "slug": "eng883"
+  },
+  {
+    "id": "5044352101",
+    "title": "Compliance Lead, Japan",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5044352101",
+    "date": "2026-11-25T07:05:15-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Japan",
+    "department": "Regional Teams - APAC & Greater China",
+    "active": true,
+    "slug": "cmp281",
+    "dateVerified": true
+  },
+  {
+    "id": "5047031101",
+    "title": "P2P Dispute Analyst (LATAM)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047031101",
+    "date": "2026-11-25T06:30:06-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Argentina; Chile; Colombia; El Salvador",
+    "department": "P2P",
+    "active": true,
+    "slug": "an226",
+    "dateVerified": true
+  },
+  {
+    "id": "5047033101",
+    "title": "P2P Dispute Analyst (Africa)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047033101",
+    "date": "2026-11-25T06:29:55-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Ghana; Kenya; South Africa",
+    "department": "P2P",
+    "active": true,
+    "slug": "an225",
+    "dateVerified": true
   },
   {
     "id": "4010002201",
@@ -15157,6 +15649,20 @@
     "slug": "infra99"
   },
   {
+    "id": "5045087101",
+    "title": "Customer Service Representative ( Polish & English)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5045087101",
+    "date": "2026-11-25T04:53:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Portugal",
+    "department": "Polish Line",
+    "active": true,
+    "slug": "csrp",
+    "dateVerified": true
+  },
+  {
     "id": "f88636e3-467e-4ea3-b16b-8179017e51bc",
     "title": "Accounts Payable Intern",
     "company": "SwissBorg",
@@ -15169,6 +15675,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "sls566"
+  },
+  {
+    "id": "5047354101",
+    "title": "Litigation Paralegal",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047354101",
+    "date": "2026-11-25T03:56:54-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
+    "department": "Litigation",
+    "active": true,
+    "slug": "cmp280",
+    "dateVerified": true
   },
   {
     "id": "9b5be1e5-1a94-4447-9ff2-b7bf5caffeaa",
@@ -15199,6 +15719,20 @@
     "slug": "eng876"
   },
   {
+    "id": "5025838101",
+    "title": "Community & Events Manager (SEA)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025838101",
+    "date": "2026-11-25T03:20:24-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Vietnam",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "cm21",
+    "dateVerified": true
+  },
+  {
     "id": "5044162101",
     "title": "Growth Strategy Expert",
     "company": "Bybit",
@@ -15211,6 +15745,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "mkt190"
+  },
+  {
+    "id": "5047704101",
+    "title": "Senior Internal Auditor – ANZ (12 months contract)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047704101",
+    "date": "2026-11-25T01:34:29-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia",
+    "department": "Internal Audit",
+    "active": true,
+    "slug": "sec237",
+    "dateVerified": true
   },
   {
     "id": "4948720101",
@@ -15239,6 +15787,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "sls565"
+  },
+  {
+    "id": "5021503101",
+    "title": "Senior Enterprise Risk Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5021503101",
+    "date": "2026-11-24T23:43:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+    "department": "Operational Risk",
+    "active": true,
+    "slug": "mgr417",
+    "dateVerified": true
   },
   {
     "id": "4ff326cd-3371-4e4b-8a01-e26fb65e4a8b",
@@ -15601,6 +16163,20 @@
     "salary": "$60k – $70k/yr",
     "dateVerified": true,
     "slug": "ob29"
+  },
+  {
+    "id": "5011790101",
+    "title": "Head of Compliance Programs, Training & External Assurance",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5011790101",
+    "date": "2026-11-24T15:13:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore; United Arab Emirates",
+    "department": "Compliance",
+    "active": true,
+    "slug": "cmp279",
+    "dateVerified": true
   },
   {
     "id": "4522593009",
@@ -15992,6 +16568,20 @@
     "slug": "cmp199"
   },
   {
+    "id": "5044155101",
+    "title": "PR & Communications Manager (Turkey)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5044155101",
+    "date": "2026-11-24T11:30:44-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Turkey",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mgr416",
+    "dateVerified": true
+  },
+  {
     "id": "4520365009",
     "title": "Data Scientist",
     "company": "Ondo Finance",
@@ -16019,6 +16609,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "sec200"
+  },
+  {
+    "id": "5021408101",
+    "title": "Recommendation Engine & Audio Backend Engineer (Golang) (APAC Remote)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5021408101",
+    "date": "2026-11-24T11:06:57-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan",
+    "department": "Experience & Connectivity Service",
+    "active": true,
+    "slug": "be148",
+    "dateVerified": true
   },
   {
     "id": "5016234101",
@@ -16309,6 +16913,20 @@
     "slug": "sls536"
   },
   {
+    "id": "5041060101",
+    "title": "AI Engineer （internal tool)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041060101",
+    "date": "2026-11-24T07:08:05-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "eng997",
+    "dateVerified": true
+  },
+  {
     "id": "2f32cf00-27fd-4e9e-ac77-6930f24f5439",
     "title": "Senior Legal Counsel (Technology & AI)",
     "company": "CoinsPaid",
@@ -16436,6 +17054,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "tbp"
+  },
+  {
+    "id": "5030531101",
+    "title": "AI Security Engineer (APAC Remote)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5030531101",
+    "date": "2026-11-24T01:22:00-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan",
+    "department": "Security",
+    "active": true,
+    "slug": "sec236",
+    "dateVerified": true
   },
   {
     "id": "gs-oracle-189731",
@@ -17184,6 +17816,20 @@
     "slug": "ga"
   },
   {
+    "id": "5029235101",
+    "title": "Control Monitoring & Testing (CMAT) Analyst - 1 Year Contractor",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5029235101",
+    "date": "2026-11-23T11:20:20-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+    "department": "Core Compliance",
+    "active": true,
+    "slug": "qa121",
+    "dateVerified": true
+  },
+  {
     "id": "4518862009",
     "title": "Social Media Manager",
     "company": "Securitize",
@@ -17351,6 +17997,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "vte12"
+  },
+  {
+    "id": "5033032101",
+    "title": "Case Investigation Specialist - 1yr contract",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5033032101",
+    "date": "2026-11-23T07:30:57-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United Arab Emirates",
+    "department": "GMLRO",
+    "active": true,
+    "slug": "cis1",
+    "dateVerified": true
   },
   {
     "id": "8411095",
@@ -17824,7 +18484,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "aso117"
+    "slug": "aso117",
+    "location": "Not specified"
   },
   {
     "id": "f2495eb1-ca1c-48ee-bdac-d50b0c8c0d16",
@@ -18649,6 +19310,20 @@
     "slug": "cmp191"
   },
   {
+    "id": "5041062101",
+    "title": "TechOps Engineer",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+    "date": "2026-11-20T02:33:49-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan",
+    "department": "TechOps & Governance",
+    "active": true,
+    "slug": "eng996",
+    "dateVerified": true
+  },
+  {
     "id": "5034315101",
     "title": "User Operations Lead",
     "company": "Bybit",
@@ -19384,6 +20059,20 @@
     "slug": "eng636"
   },
   {
+    "id": "5008234101",
+    "title": "Backend Engineer (Java) - KYB Tech",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5008234101",
+    "date": "2026-11-19T06:29:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; Taiwan",
+    "department": "KYBKYC & Compliance Tech",
+    "active": true,
+    "slug": "be147",
+    "dateVerified": true
+  },
+  {
     "id": "fe181111-3b38-479b-bc3f-c1dd181b7639",
     "title": "Director of Product & Growth Marketing",
     "company": "R3",
@@ -19483,6 +20172,20 @@
     "slug": "mgr193"
   },
   {
+    "id": "5042154101",
+    "title": "Growth & Campaign Manager - SEA",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5042154101",
+    "date": "2026-11-19T03:34:15-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Philippines",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mkt244",
+    "dateVerified": true
+  },
+  {
     "id": "5042108101",
     "title": "Fiat Treasury Management Lead - Turkey",
     "company": "Bybit",
@@ -19527,6 +20230,20 @@
     "slug": "cmp187"
   },
   {
+    "id": "5041041101",
+    "title": "Senior Infrastructure Security Engineer(DevSecOps) - APAC Remote",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041041101",
+    "date": "2026-11-19T02:19:00-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+    "department": "Infra Service",
+    "active": true,
+    "slug": "infra109",
+    "dateVerified": true
+  },
+  {
     "id": "8209040003",
     "title": "Senior Business Operations Manager, OKX SG",
     "company": "OKX",
@@ -19541,29 +20258,6 @@
     "slug": "ops116"
   },
   {
-    "id": "gs-oracle-187273",
-    "title": "Asset & Wealth Management-Private Bank Underwriting- Analyst- Bengaluru",
-    "company": "Goldman Sachs",
-    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/187273",
-    "applyUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/187273",
-    "date": "2026-11-19T06:19:38+00:00",
-    "dateVerified": true,
-    "dateSource": "Oracle Recruiting",
-    "source": "Oracle CE [goldman-lateral]",
-    "location": "Bengaluru, Karnataka, India",
-    "type": "Full-time",
-    "department": "Goldman Sachs",
-    "skills": [
-      "Institutional",
-      "Banking",
-      "Digital Assets",
-      "Blockchain",
-      "Web3"
-    ],
-    "active": true,
-    "slug": "an203"
-  },
-  {
     "id": "5021310101",
     "title": "Cloud Native Engineer",
     "company": "Bybit",
@@ -19576,6 +20270,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "eng632"
+  },
+  {
+    "id": "5036434101",
+    "title": "Incident Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036434101",
+    "date": "2026-11-19T00:59:54-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Finland; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+    "department": "TechOps & Governance",
+    "active": true,
+    "slug": "mgr415",
+    "dateVerified": true
   },
   {
     "id": "4755661005",
@@ -19668,7 +20376,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "fs41"
+    "slug": "fs41",
+    "location": "Not specified"
   },
   {
     "id": "8207800003",
@@ -20128,6 +20837,20 @@
     "slug": "int85"
   },
   {
+    "id": "5040761101",
+    "title": "Global Head of Sanctions",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040761101",
+    "date": "2026-11-18T14:05:47-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore; United Arab Emirates",
+    "department": "Compliance",
+    "active": true,
+    "slug": "san",
+    "dateVerified": true
+  },
+  {
     "id": "69295",
     "title": "Trading Desk Lead (Liquidity)",
     "company": "Relay",
@@ -20212,6 +20935,20 @@
     "department": "Financial Services & Web3",
     "active": true,
     "slug": "sls567"
+  },
+  {
+    "id": "5036865101",
+    "title": "Binance Accelerator Program - CIS Growth Marketing",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036865101",
+    "date": "2026-11-18T13:26:55-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Kazakhstan",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mkt243",
+    "dateVerified": true
   },
   {
     "id": "8311332",
@@ -20704,6 +21441,20 @@
     "slug": "an201"
   },
   {
+    "id": "5040021101",
+    "title": "Security Architect",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040021101",
+    "date": "2026-11-18T06:46:01-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Exchange Service & Collaboration Suite",
+    "active": true,
+    "slug": "sec235",
+    "dateVerified": true
+  },
+  {
     "id": "170538",
     "title": "🚀 Sales Development Representative (SDR)",
     "company": "Bit2Me",
@@ -20783,6 +21534,20 @@
     "location": "Not specified",
     "active": true,
     "slug": "job41"
+  },
+  {
+    "id": "5029134101",
+    "title": "Product Manager (marketplace - order flow)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5029134101",
+    "date": "2026-11-18T04:54:54-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore",
+    "department": "Product Management",
+    "active": true,
+    "slug": "pm579",
+    "dateVerified": true
   },
   {
     "id": "5934d4a2-14d7-4056-a336-b470b60df581",
@@ -20935,6 +21700,20 @@
     "slug": "pm315"
   },
   {
+    "id": "5032503101",
+    "title": "Marketing Manager (Thailand)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032503101",
+    "date": "2026-11-18T00:09:42-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Thailand",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mkt242",
+    "dateVerified": true
+  },
+  {
     "id": "gs-oracle-188893",
     "title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
     "company": "Goldman Sachs",
@@ -20982,7 +21761,7 @@
     "dateVerified": true,
     "dateSource": "Oracle Recruiting",
     "source": "Oracle CE [goldman-lateral]",
-    "location": "Hong Kong, Hong Kong",
+    "location": "Hong Kong",
     "type": "Full-time",
     "department": "Goldman Sachs",
     "skills": [
@@ -21006,7 +21785,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "mgr305"
+    "slug": "mgr305",
+    "location": "Not specified"
   },
   {
     "id": "ey-1449492133",
@@ -21019,7 +21799,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "ccmd"
+    "slug": "ccmd",
+    "location": "Not specified"
   },
   {
     "id": "4729075006",
@@ -21847,6 +22628,20 @@
     "slug": "sls528"
   },
   {
+    "id": "5028165101",
+    "title": "Marketing Manager – Events & Community (Tokyo based)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5028165101",
+    "date": "2026-11-17T09:26:19-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Japan",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mkt241",
+    "dateVerified": true
+  },
+  {
     "id": "e0230515-9bbe-4fbd-a183-9444bcd8c56f",
     "title": "Creative Strategist & Copywriter - Consumer",
     "company": "Kraken",
@@ -22070,6 +22865,20 @@
     "slug": "eng806"
   },
   {
+    "id": "5030535101",
+    "title": "Chief Information Security Officer - Japan",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5030535101",
+    "date": "2026-11-17T04:45:51-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Japan",
+    "department": "Security",
+    "active": true,
+    "slug": "sec234",
+    "dateVerified": true
+  },
+  {
     "id": "5011288101",
     "title": "HR BP",
     "company": "PrimeXBT",
@@ -22097,6 +22906,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "pm457"
+  },
+  {
+    "id": "5039791101",
+    "title": "Risk Analyst (SQL), KYC Fraud Prevention & Compliance Rule Analysis",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5039791101",
+    "date": "2026-11-17T03:29:29-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+    "department": "Risk - ROC",
+    "active": true,
+    "slug": "cmp278",
+    "dateVerified": true
   },
   {
     "id": "5482989008",
@@ -22289,6 +23112,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "be128"
+  },
+  {
+    "id": "5036519101",
+    "title": "Product Designer",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036519101",
+    "date": "2026-11-16T22:01:44-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Singapore",
+    "department": "Product Design",
+    "active": true,
+    "slug": "pm578",
+    "dateVerified": true
   },
   {
     "id": "60fffc28-e1ed-45f9-aca0-b38f6535df5b",
@@ -23471,6 +24308,20 @@
     "slug": "sls507"
   },
   {
+    "id": "5036391101",
+    "title": "Risk Operations Agent (AMER, US Timezone) - 8-months Contract",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036391101",
+    "date": "2026-11-16T04:38:38-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Argentina; Costa Rica; Mexico",
+    "department": "Risk Ops",
+    "active": true,
+    "slug": "ops274",
+    "dateVerified": true
+  },
+  {
     "id": "5027374101",
     "title": "Lead Backend Development Engineer",
     "company": "Bybit",
@@ -23670,6 +24521,34 @@
     "slug": "sec118"
   },
   {
+    "id": "5036439101",
+    "title": "Android Engineer (APAC Remote)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036439101",
+    "date": "2026-11-15T22:48:58-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong",
+    "department": "Experience & Connectivity Service",
+    "active": true,
+    "slug": "eng995",
+    "dateVerified": true
+  },
+  {
+    "id": "5016265101",
+    "title": "Community and Events Specialist",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5016265101",
+    "date": "2026-11-15T22:04:38-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Brazil",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "cm20",
+    "dateVerified": true
+  },
+  {
     "id": "jpm-oracle-210808745",
     "title": "Payments - Head of Product Solutions Specialists – Financial Institutions Group Asia Pacific - Executive Director",
     "company": "JPMorgan Chase",
@@ -23679,7 +24558,7 @@
     "dateVerified": true,
     "dateSource": "Oracle Recruiting",
     "source": "Oracle CE [jpm-cx1001]",
-    "location": "Singapore, Singapore",
+    "location": "Singapore",
     "type": "Full time",
     "department": "JPMorgan Chase",
     "skills": [
@@ -23859,7 +24738,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "eng879"
+    "slug": "eng879",
+    "location": "Not specified"
   },
   {
     "id": "8379461",
@@ -24061,6 +24941,20 @@
     "salary": "$25 – $29/hr",
     "dateVerified": true,
     "slug": "int58"
+  },
+  {
+    "id": "5035140101",
+    "title": "Customer Support Representative ( Arabic & English)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5035140101",
+    "date": "2026-11-13T15:56:45-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Jordan",
+    "department": "AR-MENA",
+    "active": true,
+    "slug": "csra2",
+    "dateVerified": true
   },
   {
     "id": "8382002",
@@ -24422,6 +25316,48 @@
     "slug": "sls490"
   },
   {
+    "id": "5002451101",
+    "title": "Lifecycle & CRM - LATAM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5002451101",
+    "date": "2026-11-13T06:16:56-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Brazil; Mexico",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "lcl",
+    "dateVerified": true
+  },
+  {
+    "id": "5002581101",
+    "title": "Product Marketing Manager - LATAM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5002581101",
+    "date": "2026-11-13T06:15:01-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Brazil; Mexico",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "pm577",
+    "dateVerified": true
+  },
+  {
+    "id": "5002493101",
+    "title": "Deputy Regulatory Compliance Officer - ADGM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5002493101",
+    "date": "2026-11-13T06:12:14-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United Arab Emirates",
+    "department": "Regional Teams - ADGM Compliance",
+    "active": true,
+    "slug": "cmp277",
+    "dateVerified": true
+  },
+  {
     "id": "8368656",
     "title": "Technical Solutions Engineer",
     "company": "Stripe",
@@ -24490,6 +25426,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "arc51"
+  },
+  {
+    "id": "5035563101",
+    "title": "Head of Finance — Kenya",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5035563101",
+    "date": "2026-11-13T04:38:26-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Kenya",
+    "department": "Finance Controllership",
+    "active": true,
+    "slug": "fk",
+    "dateVerified": true
   },
   {
     "id": "be7d76c0-ea18-4a54-a844-ea029c144b25",
@@ -24590,6 +25540,20 @@
     "slug": "cmp169"
   },
   {
+    "id": "5005781101",
+    "title": "Fullstack Engineer",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5005781101",
+    "date": "2026-11-13T01:10:13-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong",
+    "department": "W3W Tech",
+    "active": true,
+    "slug": "fs50",
+    "dateVerified": true
+  },
+  {
     "id": "8203042003",
     "title": "Senior Compliance Analyst, Financial Crime Compliance QA",
     "company": "OKX",
@@ -24642,7 +25606,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "arc54"
+    "slug": "arc54",
+    "location": "Not specified"
   },
   {
     "id": "ey-1416857733",
@@ -24655,7 +25620,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "infra100"
+    "slug": "infra100",
+    "location": "Not specified"
   },
   {
     "id": "8202977003",
@@ -24685,6 +25651,48 @@
     "active": true,
     "dateVerified": true,
     "slug": "arc22"
+  },
+  {
+    "id": "5029666101",
+    "title": "Mobile Security Engineer (Android / Web)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5029666101",
+    "date": "2026-11-12T20:22:12-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+    "department": "Risk",
+    "active": true,
+    "slug": "sec233",
+    "dateVerified": true
+  },
+  {
+    "id": "5034589101",
+    "title": "Legal Project Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5034589101",
+    "date": "2026-11-12T20:21:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong; Singapore; United Arab Emirates",
+    "department": "Company Secretary Office",
+    "active": true,
+    "slug": "cmp276",
+    "dateVerified": true
+  },
+  {
+    "id": "5028749101",
+    "title": "Card Fraud & Chargeback Risk Strategist (Issuing Risk)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5028749101",
+    "date": "2026-11-12T20:21:49-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+    "department": "Risk - ROC",
+    "active": true,
+    "slug": "cfcr",
+    "dateVerified": true
   },
   {
     "id": "b6ec8483-7ddb-4305-a68b-ba6df80c3a7a",
@@ -25718,6 +26726,20 @@
     "slug": "soc"
   },
   {
+    "id": "5010677101",
+    "title": "Binance Accelerator Program - Brand KOL",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5010677101",
+    "date": "2026-11-12T03:31:11-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "United Arab Emirates",
+    "department": "Content, User Comms & Research",
+    "active": true,
+    "slug": "abk",
+    "dateVerified": true
+  },
+  {
     "id": "b61ce97d-490a-413c-ad32-27703aa7fe6c",
     "title": "Senior Marketing Coordinator",
     "company": "Animoca Brands",
@@ -25786,6 +26808,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "mgr182"
+  },
+  {
+    "id": "5010207101",
+    "title": "Strategy and Operations - LATAM",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5010207101",
+    "date": "2026-11-11T23:30:55-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Brazil; Mexico",
+    "department": "Regional Teams - Americas",
+    "active": true,
+    "slug": "ops273",
+    "dateVerified": true
   },
   {
     "id": "58a6d423-10c2-4e14-8d0f-f99e990e1fa7",
@@ -26900,6 +27936,20 @@
     "slug": "mgr251"
   },
   {
+    "id": "5028253101",
+    "title": "VIP & Institutional Sales Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5028253101",
+    "date": "2026-11-11T03:34:22-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Brazil; Mexico; United Kingdom",
+    "department": "VIP",
+    "active": true,
+    "slug": "sls639",
+    "dateVerified": true
+  },
+  {
     "id": "5033059101",
     "title": "Treasury Strategy Senior Manager",
     "company": "StraitsX",
@@ -26912,6 +27962,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "mgr249"
+  },
+  {
+    "id": "5025499101",
+    "title": "VIP & Institutional Sales",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025499101",
+    "date": "2026-11-11T02:30:12-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia",
+    "department": "VIP",
+    "active": true,
+    "slug": "sls638",
+    "dateVerified": true
   },
   {
     "id": "5032978101",
@@ -26940,6 +28004,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "aso86"
+  },
+  {
+    "id": "5028192101",
+    "title": "iOS Engineer(Flutter)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5028192101",
+    "date": "2026-11-11T01:18:57-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Hong Kong",
+    "department": "Social & Content",
+    "active": true,
+    "slug": "eng994",
+    "dateVerified": true
   },
   {
     "id": "8352148",
@@ -27038,7 +28116,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "cdaw"
+    "slug": "cdaw",
+    "location": "Not specified"
   },
   {
     "id": "ey-1395970133",
@@ -27051,7 +28130,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "mgr304"
+    "slug": "mgr304",
+    "location": "Not specified"
   },
   {
     "id": "ey-1395968133",
@@ -27064,7 +28144,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "cdac"
+    "slug": "cdac",
+    "location": "Not specified"
   },
   {
     "id": "07263820-3c26-49b6-8e0b-5ed9f2a7f901",
@@ -28113,6 +29194,20 @@
     "slug": "dev56"
   },
   {
+    "id": "5032464101",
+    "title": "Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI)",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032464101",
+    "date": "2026-11-10T10:05:41-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+    "department": "Risk AI",
+    "active": true,
+    "slug": "dscv",
+    "dateVerified": true
+  },
+  {
     "id": "49734bb7-ca1f-40fe-a5cf-27ccb8f70c6e",
     "title": "Software Engineer, Marketing",
     "company": "Kalshi",
@@ -28367,6 +29462,34 @@
     "slug": "mgr248"
   },
   {
+    "id": "5026804101",
+    "title": "Binance Accelerator Program - Social & Content",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5026804101",
+    "date": "2026-11-10T00:20:51-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Philippines",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "asc",
+    "dateVerified": true
+  },
+  {
+    "id": "5018617101",
+    "title": "Social & Content Manager",
+    "company": "Binance",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5018617101",
+    "date": "2026-11-10T00:20:47-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Binance [binance]",
+    "location": "Philippines",
+    "department": "Regional Growth & Operations",
+    "active": true,
+    "slug": "mgr414",
+    "dateVerified": true
+  },
+  {
     "id": "8200136003",
     "title": "Technical Account Director",
     "company": "OKX",
@@ -28475,7 +29598,8 @@
     "dateSource": "EY Careers",
     "source": "EY Careers [ey]",
     "active": true,
-    "slug": "eng878"
+    "slug": "eng878",
+    "location": "Not specified"
   },
   {
     "id": "55496b07-a2e0-480f-9f8a-cfadf1f2755f",

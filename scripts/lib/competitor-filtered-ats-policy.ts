@@ -19,7 +19,6 @@ export const FILTERED_ATS_BLOCK_REASONS = [
 export const FILTERED_ATS_SKIP_SLUGS = new Set([
   'wealthsimple',
   'onhires',
-  'binance',
   'layerzero-labs',
   'consensys-diligence',
   'consensys-mesh',
