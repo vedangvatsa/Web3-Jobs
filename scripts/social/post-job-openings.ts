@@ -244,7 +244,12 @@ async function reconcilePendingXPosts(state: SocialState, save: () => Promise<vo
       console.log(`X post confirmed through Buffer: ${entry.permalink}`);
     } catch (error) {
       if (error instanceof SocialStateError) throw error;
-      console.warn(`X receipt remains pending for ${entry.slug}: ${(error as Error).message}`);
+      const message = (error as Error).message;
+      console.warn(`X receipt remains pending for ${entry.slug}: ${message}`);
+      if (/\b429\b/.test(message)) {
+        console.warn('Buffer rate limited during X reconciliation; skipping remaining X lookups this run so LinkedIn can use the quota.');
+        break;
+      }
     }
   }
 }

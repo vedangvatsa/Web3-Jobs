@@ -1,4 +1,32 @@
-# Easton Augustine: direct LinkedIn posting
+# LinkedIn job posting (hashtagweb3)
+
+## Buffer-only (default for company Pages)
+
+Scheduled job openings post to **#Web3** and **CVin.Bio** through Buffer, not
+the LinkedIn REST API. The publisher uses one shared Buffer token plus channel
+IDs (`scripts/social/linkedin-targets.ts`, `post-job-openings.ts`).
+
+Required GitHub configuration:
+
+- Secret `BUFFER_ACCESS_TOKEN` (Buffer → Account → Developers → Access token)
+- Optional secret `BUFFER_LINKEDIN_CHANNEL_ID` (defaults to the #Web3 channel)
+- Optional variable `BUFFER_CVINBIO_CHANNEL_ID` (defaults to the CVin.Bio channel)
+
+Keep **`LINKEDIN_PERSONAL_ENABLED=false`** (or unset) if you do not use Easton's
+personal profile. An expired personal token is skipped automatically and does
+**not** block Buffer Page posts; setting the variable to `false` only removes
+the reauthorization warning in logs.
+
+If logs show `Buffer channel check failed: HTTP 429`, Buffer's GraphQL rate
+limit was exceeded (often after many pending X receipt lookups in the same run).
+Wait for the limit to reset, then re-run **Publish Jobs, Events & Social** or
+dispatch **Post Job Openings to X, Threads, Bluesky, Farcaster, LinkedIn &
+Facebook**. Use **Diagnose Buffer API** to confirm token and channel lookups
+without posting.
+
+---
+
+# Easton Augustine: optional direct LinkedIn posting
 
 Destination: https://www.linkedin.com/in/easton-augustine-7a45aa102/
 

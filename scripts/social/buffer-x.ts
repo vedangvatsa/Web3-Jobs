@@ -21,14 +21,19 @@ export class BufferXClient {
     if (!token) throw new Error('BUFFER_ACCESS_TOKEN is required for X posting');
   }
 
-  private async query<T>(query: string, variables: Record<string, unknown>): Promise<T> {
-    const response = await this.request('https://api.buffer.com/graphql', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${this.token}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ query, variables }),
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!response.ok) throw new Error(`Buffer X request failed: HTTP ${response.status}`);
+  private async query<T>(query: string, variables: Record<string, unknown>, attempts = 6): Promise<T> {
+    let response: Response | undefined;
+    for (let attempt = 0; attempt < attempts; attempt++) {
+      response = await this.request('https://api.buffer.com/graphql', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${this.token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, variables }),
+        signal: AbortSignal.timeout(30000),
+      });
+      if (response.ok || (response.status !== 429 && response.status !== 503)) break;
+      if (attempt + 1 < attempts) await this.sleep(5000);
+    }
+    if (!response!.ok) throw new Error(`Buffer X request failed: HTTP ${response!.status}`);
     const result = await response.json() as { data?: T; errors?: { message: string }[] };
     if (result.errors?.length) throw new Error(`Buffer X: ${result.errors.map((error) => error.message).join('; ')}`);
     if (!result.data) throw new Error('Buffer X response missing data');
