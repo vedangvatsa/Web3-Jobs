@@ -254214,7 +254214,8 @@
       },
       "account": "channel:developers",
       "attemptId": "edf349b8-54fa-42d9-8e24-b43319146606",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfa0d0e3868061ecc1b171443d9d9b57e5dc7ef11"
     }
   ]
 }
