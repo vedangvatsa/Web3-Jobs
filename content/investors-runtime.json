@@ -149,7 +149,7 @@
       "linkedin": "https://www.linkedin.com/company/franklin-templeton",
       "crunchbase": "https://www.crunchbase.com/organization/franklin-templeton-investments"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/franklintempleton.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://careers.franklintempleton.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Galaxy Digital",
@@ -303,7 +303,8 @@
         "name": "Tether",
         "deals": 1
       }
-    ]
+    ],
+    "companySlug": "franklin-templeton"
   },
   {
     "slug": "gemini-vc",
@@ -12857,7 +12858,7 @@
       "linkedin": "https://www.linkedin.com/company/htxglobalofficial",
       "crunchbase": "https://www.crunchbase.com/organization/huobi"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/huobi.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://huobi.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Bluefin",
@@ -15568,7 +15569,7 @@
       "linkedin": "https://www.linkedin.com/company/blockchange-ventures/",
       "crunchbase": "https://www.crunchbase.com/organization/blockchange-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/blockchange.vc.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockchange.vc&size=128",
     "portfolioCompanies": [
       {
         "name": "Balcony"
@@ -22425,7 +22426,7 @@
       "linkedin": "https://www.linkedin.com/company/pharsalus-capital/",
       "crunchbase": "https://www.crunchbase.com/organization/pharsalus-capital"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/pharsalus.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pharsalus.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Zodia Markets"
@@ -29134,7 +29135,7 @@
       "linkedin": "https://www.linkedin.com/company/rw3ventures",
       "crunchbase": "https://www.crunchbase.com/organization/rw3-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/rw3ventures.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rw3ventures.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Nirvana Labs"
@@ -37964,7 +37965,7 @@
       "linkedin": "https://www.linkedin.com/company/ausum-ventures/",
       "crunchbase": "https://www.crunchbase.com/organization/ausum-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/ausum.vc.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ausum.vc&size=128",
     "portfolioCompanies": [
       {
         "name": "MyCrypto"
@@ -40525,7 +40526,7 @@
       "linkedin": "https://www.linkedin.com/company/poolzfinance/",
       "crunchbase": "https://www.crunchbase.com/organization/poolz"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/poolz.finance.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://poolz.finance&size=128",
     "portfolioCompanies": [
       {
         "name": "Libera Global AI"
@@ -40723,7 +40724,7 @@
       "linkedin": "https://www.linkedin.com/company/iterative-instinct",
       "crunchbase": "https://www.crunchbase.com/organization/iterative-instinct"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/iterativeinstinct.com.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://iterativeinstinct.com&size=128"
   },
   {
     "slug": "launch-code-capital",
@@ -44312,7 +44313,7 @@
       "linkedin": "https://www.linkedin.com/company/csquaredvc",
       "crunchbase": "https://www.crunchbase.com/organization/c2-ventures-b56d"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/csquared.vc.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://csquared.vc&size=128",
     "portfolioCompanies": [
       {
         "name": "Breakout Trading Group"
@@ -47049,7 +47050,7 @@
       "linkedin": "https://www.linkedin.com/company/funfair-ventures",
       "crunchbase": "https://www.crunchbase.com/organization/funfair-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/funfair.ventures.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://funfair.ventures&size=128",
     "portfolioCompanies": [
       {
         "name": "NORTHSTAKE"
@@ -50448,7 +50449,7 @@
       "linkedin": "https://www.linkedin.com/company/72362997",
       "crunchbase": "https://www.crunchbase.com/organization/mindfulness-capital-3e03"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/mindfulnesscap.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mindfulnesscap.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Label AI"
@@ -52817,7 +52818,7 @@
       "linkedin": "https://www.linkedin.com/company/serafund/",
       "crunchbase": "https://www.crunchbase.com/organization/serafund"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/serafund.co.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://serafund.co&size=128",
     "portfolioCompanies": [
       {
         "name": "pieverse"
@@ -53222,7 +53223,7 @@
       "twitter": "https://x.com/Faculty__Group",
       "crunchbase": "https://www.crunchbase.com/organization/faculty-group"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/faculty.group.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://faculty.group&size=128",
     "portfolioCompanies": [
       {
         "name": "Savage"
@@ -54901,7 +54902,7 @@
       "linkedin": "https://www.linkedin.com/company/nirvanacapital",
       "crunchbase": "https://www.crunchbase.com/organization/nirvana-capital"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/nirvana.capital.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nirvana.capital&size=128",
     "portfolioCompanies": [
       {
         "name": "Chainlink Labs",
@@ -56674,7 +56675,7 @@
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/protocol-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/protocolventures.com.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://protocolventures.com&size=128"
   },
   {
     "slug": "everstake-capital",
@@ -62073,7 +62074,7 @@
       "linkedin": "https://www.linkedin.com/company/chromia",
       "crunchbase": "https://www.crunchbase.com/organization/chromia-innovation-lab"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/innovationlab.chromia.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://innovationlab.chromia.com&size=128",
     "portfolioCompanies": [
       {
         "name": "StableBattle"
@@ -62440,7 +62441,7 @@
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/vendetta-capital"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/vendetta.capital.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vendetta.capital&size=128",
     "portfolioCompanies": [
       {
         "name": "Lewk.com"
@@ -63358,7 +63359,7 @@
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/cfund"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/cfund.vc.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cfund.vc&size=128"
   },
   {
     "slug": "mstate-not-making-new-vc",
@@ -64593,7 +64594,7 @@
       "twitter": "https://x.com/SMOCapital",
       "crunchbase": "https://www.crunchbase.com/organization/smo-capital"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/smocapital.net.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://smocapital.net&size=128"
   },
   {
     "slug": "credit-scend",
@@ -65304,7 +65305,7 @@
       "twitter": "https://x.com/kryptonvc",
       "crunchbase": "https://www.crunchbase.com/organization/krypton-venture-capital"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/kryptonvc.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kryptonvc.com&size=128",
     "portfolioCompanies": [
       {
         "name": "FDCTech"
@@ -67296,7 +67297,7 @@
       "twitter": "https://x.com/3TreeVentures",
       "crunchbase": "https://www.crunchbase.com/organization/three-tree-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/threetreeventures.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://threetreeventures.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Clocr"
@@ -67590,7 +67591,7 @@
       "linkedin": "https://www.linkedin.com/company/avigo-capital-partners",
       "crunchbase": "https://www.crunchbase.com/organization/avigo-capital-partners"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/avigocapital.com.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://avigocapital.com&size=128"
   },
   {
     "slug": "solidity-vc",
@@ -67611,7 +67612,7 @@
     "socialLinks": {
       "crunchbase": "https://www.crunchbase.com/organization/solidity-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/solidity.ventures.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://solidity.ventures&size=128"
   },
   {
     "slug": "ybb",
@@ -68469,7 +68470,7 @@
       "linkedin": "https://www.linkedin.com/company/kernelventures/",
       "crunchbase": "https://www.crunchbase.com/organization/kernel-ventures"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/kernel-ventures.com.ico",
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kernel-ventures.com&size=128",
     "portfolioCompanies": [
       {
         "name": "Tracknme"
@@ -70460,7 +70461,7 @@
       "linkedin": "https://www.linkedin.com/company/limitless-crypto-investments/",
       "crunchbase": "https://www.crunchbase.com/organization/limitless-crypto-investments"
     },
-    "faviconUrl": "https://icons.duckduckgo.com/ip3/limitlesscryptos.com.ico"
+    "faviconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://limitlesscryptos.com&size=128"
   },
   {
     "slug": "jdac",
