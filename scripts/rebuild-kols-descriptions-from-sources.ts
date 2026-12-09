@@ -20,9 +20,15 @@ const enrichments = fs.existsSync(ENRICHMENTS_PATH)
   ? (JSON.parse(fs.readFileSync(ENRICHMENTS_PATH, 'utf8')) as Record<string, string>)
   : {};
 
-function resolveEnrichment(slug: string, name: string): string | undefined {
+function normHandle(h: string): string {
+  return (h || '').replace(/^@/, '').trim().toLowerCase().replace(/_/g, '');
+}
+
+function resolveEnrichment(slug: string, name: string, xHandle?: string): string | undefined {
   const direct = enrichments[slug]?.trim();
   if (direct) return direct;
+  const handleKey = normHandle(xHandle || '');
+  if (handleKey && enrichments[handleKey]?.trim()) return enrichments[handleKey].trim();
   const slugCompact = slug.toLowerCase().replace(/[^a-z0-9]/g, '');
   const nameCompact = name.toLowerCase().replace(/[^a-z]/g, '');
   for (const [key, text] of Object.entries(enrichments)) {
@@ -35,11 +41,27 @@ function resolveEnrichment(slug: string, name: string): string | undefined {
   return undefined;
 }
 
+const ENRICHMENT_ONLY_SLUGS = new Set(['cz', 'saylor', 'vitalik']);
+
+function applyEnrichmentDescription(kol: Kol, enrichment: string): void {
+  const text = enrichment.trim();
+  kol.description = text;
+  const first = text.split(/\n\n+/)[0]?.trim() || text;
+  kol.shortDescription = first.length > 200 ? `${first.slice(0, 197)}...` : first;
+}
+
 for (const kol of kols) {
   const row = sources[kol.slug];
   if (!row) continue;
-  const supplemental = resolveEnrichment(kol.slug, kol.name as string);
-  kol.description = buildKolNarrativeDescription(row, supplemental ? { supplementalTexts: [supplemental] } : undefined);
+  const enrichment = resolveEnrichment(kol.slug, kol.name as string, kol.xHandle as string | undefined);
+  if (ENRICHMENT_ONLY_SLUGS.has(kol.slug) && enrichment) {
+    applyEnrichmentDescription(kol, enrichment);
+    continue;
+  }
+  kol.description = buildKolNarrativeDescription(
+    row,
+    enrichment ? { supplementalTexts: [enrichment] } : undefined,
+  );
   kol.shortDescription = buildKolShortDescription(kol.description, row);
 }
 

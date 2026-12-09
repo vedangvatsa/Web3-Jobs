@@ -220,8 +220,8 @@ def main() -> None:
 
     kols = json.loads(kols_path.read_text())
     enrichments = json.loads(enrich_path.read_text())
-    if len(enrichments) != 110:
-        raise SystemExit(f"Expected 110 enrichments, got {len(enrichments)}")
+    if len(enrichments) != 112:
+        raise SystemExit(f"Expected 112 enrichments, got {len(enrichments)}")
 
     shorten_slugs(kols)  # canonical short slugs only; no legacy redirect map
 
