@@ -251377,7 +251377,8 @@
       },
       "account": "channel:design",
       "attemptId": "961e0e8f-ef95-406d-bbb0-0aaa0188ba27",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd3a98065f113ca5a4e4a176dbf278092cd8b70c4"
     }
   ]
 }
