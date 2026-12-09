@@ -7755,5 +7755,122 @@
     "slotKey": "2026-12-08:evening",
     "messageId": 156694,
     "sentAt": "2026-12-08T22:31:20.318Z"
+  },
+  "29ef31c3-ecac-4448-9d63-5e7badfe0d78": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T04:16:35.751Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5058927101",
+          "title": "Account Manager",
+          "company": "BCB Group",
+          "link": "https://job-boards.eu.greenhouse.io/bcbgroup/jobs/5058927101",
+          "date": "2026-12-04T05:19:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BCB Group [bcbgroup]",
+          "location": "London",
+          "department": "Account Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls403"
+        },
+        "key": "5058927101",
+        "slug": "sls403",
+        "url": "https://hashtagweb3.com/sls403?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BCB Group",
+        "title": "Account Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4732733006",
+          "title": "Strategic Customer Success Manager",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4732733006",
+          "date": "2026-11-30T13:14:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "New York",
+          "department": "Customer Operations",
+          "active": true,
+          "salary": "$150k – $190k/yr",
+          "dateVerified": true,
+          "slug": "mgr316"
+        },
+        "key": "4732733006",
+        "slug": "mgr316",
+        "url": "https://hashtagweb3.com/mgr316?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Strategic Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+          "title": "Member of Technical Staff - Product Engineering",
+          "company": "Prime Intellect",
+          "link": "https://jobs.ashbyhq.com/PrimeIntellect/c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+          "date": "2026-11-30T18:12:38.992+00:00",
+          "source": "Ashby: Prime Intellect [primeintellect]",
+          "location": "San Francisco",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm484"
+        },
+        "key": "c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+        "slug": "pm484",
+        "url": "https://hashtagweb3.com/pm484?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Prime Intellect",
+        "title": "Member of Technical Staff"
+      },
+      {
+        "snapshot": {
+          "id": "8420859",
+          "title": "Compliance Officer",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8420859",
+          "date": "2026-11-27T10:33:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "Malta",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp211"
+        },
+        "key": "8420859",
+        "slug": "cmp211",
+        "url": "https://hashtagweb3.com/cmp211?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Compliance Officer"
+      },
+      {
+        "snapshot": {
+          "id": "5ed7dee9-4477-4045-87d5-14f0dbf6c5d9",
+          "title": "Customer Experience Specialist",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/5ed7dee9-4477-4045-87d5-14f0dbf6c5d9",
+          "date": "2026-12-02T00:27:17.276+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ces2"
+        },
+        "key": "5ed7dee9-4477-4045-87d5-14f0dbf6c5d9",
+        "slug": "ces2",
+        "url": "https://hashtagweb3.com/ces2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Customer Experience Specialist"
+      }
+    ],
+    "message": "- BCB Group is hiring <a href=\"https://hashtagweb3.com/sls403?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Manager</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/mgr316?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Customer Success Manager</a>\n- Prime Intellect is hiring <a href=\"https://hashtagweb3.com/pm484?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineering</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp211?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Officer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ces2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Specialist</a>",
+    "slotKey": "2026-12-09:morning"
   }
 }
