@@ -158,6 +158,8 @@ export const PREBUILD_DATA_STEPS: PrebuildStep[] = [
       'content/articles/legacy-slugs.json',
       'content/crypto-apis/listings.json',
       'content/cbdc-catalog.json',
+      'content/investors-runtime.json',
+      'content/kols-runtime.json',
     ],
     outputs: ['content/slug-types.json'],
     command: 'npx tsx scripts/generate-slug-types.ts',

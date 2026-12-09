@@ -123,6 +123,28 @@ async function main() {
   ]);
   const rootAliases = new Set((await nextConfig.redirects()).map(redirect => redirect.source.replace(/\/:suffix\*$/, ''))
     .filter(source => /^\/[^/:*()]+$/.test(source)).map(source => source.slice(1).toLowerCase()));
+  const investorsRuntimeFile = path.join(process.cwd(), 'content', 'investors-runtime.json');
+  const investorSlugs = new Set<string>();
+  if (fs.existsSync(investorsRuntimeFile)) {
+    const investors = JSON.parse(fs.readFileSync(investorsRuntimeFile, 'utf8')) as { slug?: string }[];
+    if (Array.isArray(investors)) {
+      for (const investor of investors) {
+        if (investor.slug) investorSlugs.add(investor.slug.toLowerCase().trim());
+      }
+    }
+  }
+
+  const kolsRuntimeFile = path.join(process.cwd(), 'content', 'kols-runtime.json');
+  const kolSlugs = new Set<string>();
+  if (fs.existsSync(kolsRuntimeFile)) {
+    const kols = JSON.parse(fs.readFileSync(kolsRuntimeFile, 'utf8')) as { slug?: string }[];
+    if (Array.isArray(kols)) {
+      for (const kol of kols) {
+        if (kol.slug) kolSlugs.add(kol.slug.toLowerCase().trim());
+      }
+    }
+  }
+
   const jobs: Job[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/jobs-runtime.json'), 'utf8'));
   const legacyJobs: Record<string, unknown> = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/legacy-slugs-archive.json'), 'utf8'));
   const legacyJobSlugs = new Set(Object.keys(legacyJobs).map((slug) => slug.toLowerCase().trim()));
@@ -130,7 +152,7 @@ async function main() {
     ...jobs.map((job) => job.slug?.toLowerCase().trim()).filter((slug): slug is string => Boolean(slug)),
     ...legacyJobSlugs,
   ].filter((slug) => !staticPageSlugs.has(slug) && !eventSlugs.has(slug)
-    && !companySlugs.has(slug) && !popupSlugs.has(slug)
+    && !companySlugs.has(slug) && !popupSlugs.has(slug) && !investorSlugs.has(slug) && !kolSlugs.has(slug)
     && (legacyJobSlugs.has(slug) || (!glossarySlugs.has(slug) && !resourceSlugs.has(slug) && !articleSlugs.has(slug)))));
 
   const out = {
@@ -143,6 +165,8 @@ async function main() {
     grants: Array.from(grantSlugs).sort(),
     apis: Array.from(apiSlugs).sort(),
     cbdcs: Array.from(cbdcSlugs).sort(),
+    investors: Array.from(investorSlugs).sort(),
+    kols: Array.from(kolSlugs).sort(),
     jobs: Array.from(jobSlugs).sort(),
     staticPages: Array.from(staticPageSlugs).sort(),
     pages: Array.from(pageSlugs).sort(),
