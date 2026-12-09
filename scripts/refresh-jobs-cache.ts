@@ -649,12 +649,11 @@ async function refreshJobsCache() {
     { board: 'future', company: 'Future Works', web3TitlesOnly: true },
     { board: 'disco', company: 'DISCO', web3TitlesOnly: true },
     { board: 'ideo', company: 'IDEO CoLab Ventures', web3TitlesOnly: true },
-    { board: 'icapitalnetwork', company: 'iCapital' }, // crunchbase csv 2026-12-08
-    { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08
+    { board: 'icapitalnetwork', company: 'iCapital', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
+    { board: 'crossriverbank', company: 'Cross River Bank', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
     { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
     { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
-    { board: 'dealpath', company: 'Dealpath' }, // crunchbase csv 2026-12-08
     { board: 'via99', company: 'VIA' }, // crunchbase csv 2026-12-08
     { board: 'courtyardinc', company: 'Courtyard' }, // crunchbase csv 2026-12-08
     { board: 'assetreality', company: 'Asset Reality' }, // crunchbase csv 2026-12-08
@@ -809,7 +808,7 @@ async function refreshJobsCache() {
     // --- 2025+ funded CSV discovery (verified via official careers pages) ---
     { board: 'milocredit', company: 'Milo' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
-    { board: 'getmidas', company: 'Midas' }, // crunchbase csv 2026-12-08
+    { board: 'getmidas', company: 'Midas', web3TitlesOnly: true }, // crunchbase csv 2026-12-08
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
   ];
 
@@ -1099,11 +1098,9 @@ async function refreshJobsCache() {
     { board: 'reserve', company: 'Reserve' },
     { board: 'meter', company: 'Meter', web3TitlesOnly: true },
     { board: 'toogeza', company: 'Toogeza', web3TitlesOnly: true },
-    { board: 'wealthsimple', company: 'Wealthsimple' }, // crunchbase csv 2026-12-08
-    { board: 'Payrails', company: 'Payrails' }, // crunchbase csv 2026-12-08
+    { board: 'wealthsimple', company: 'Wealthsimple', web3TitlesOnly: 'strict' }, // crunchbase csv 2026-12-08
     { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
     { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
-    { board: 'ltv', company: 'LTV.ai' }, // crunchbase csv 2026-12-08
   ];
 
   for (const ab of ASHBY_BOARDS) {
@@ -2488,6 +2485,9 @@ async function refreshJobsCache() {
     'katana',          // Restaurant chain, not web3
     'fuse energy',     // Energy company, not web3
     'sidecar health',  // Health insurance, not web3
+    'dealpath',        // CRE software, not web3
+    'payrails',        // Payments orchestration, not web3
+    'ltv.ai',          // E-commerce AI, not web3
     'ashby',           // ATS software, not web3 (leaks through VC feeds)
     '4dlabs',
     'torque',
