@@ -252180,7 +252180,8 @@
       },
       "account": "channel:design",
       "attemptId": "87b2638a-77af-4fef-869c-cf20765d7ab5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe88704861cdb2f2f3da31e66a85b1ddd1d779e90"
     }
   ]
 }
