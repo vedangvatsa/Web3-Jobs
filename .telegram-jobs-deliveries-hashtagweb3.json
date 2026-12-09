@@ -7757,7 +7757,7 @@
     "sentAt": "2026-12-08T22:31:20.318Z"
   },
   "29ef31c3-ecac-4448-9d63-5e7badfe0d78": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T04:16:35.751Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -7871,6 +7871,8 @@
       }
     ],
     "message": "- BCB Group is hiring <a href=\"https://hashtagweb3.com/sls403?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Manager</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/mgr316?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Customer Success Manager</a>\n- Prime Intellect is hiring <a href=\"https://hashtagweb3.com/pm484?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineering</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp211?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Officer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ces2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Specialist</a>",
-    "slotKey": "2026-12-09:morning"
+    "slotKey": "2026-12-09:morning",
+    "messageId": 156697,
+    "sentAt": "2026-12-09T04:16:42.884Z"
   }
 }
