@@ -3,12 +3,12 @@
  * Backfill `faviconUrl` on content/kols.json without a full Crunchbase reimport.
  * Uses CSV profile image columns (via kols-import-sources + optional stream) and resolveKolAvatarUrl.
  *
- *   npx tsx scripts/backfill-kol-favicon-url.ts [--apply] [--refresh-csv-images] [--csv=path]
+ *   npx tsx scripts/backfill-kol-favicon-url.ts [--apply] [--refresh-csv-images] [--replace-unavatar] [--csv=path]
  */
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { resolveKolAvatarUrl, type Web3Kol } from '../src/lib/kol';
+import { resolveKolAvatarUrl, resolveKolLocalAvatarPublicPath, type Web3Kol } from '../src/lib/kol';
 import type { CsvPersonRow } from './lib/kol-description-build';
 
 const ROOT = process.cwd();
@@ -27,6 +27,7 @@ function arg(n: string, f?: string) {
 
 const apply = process.argv.includes('--apply');
 const refreshCsv = process.argv.includes('--refresh-csv-images');
+const replaceUnavatar = process.argv.includes('--replace-unavatar');
 const csvPath = arg('csv', `${process.env.HOME}/Downloads/crunchbase_people_global.csv`);
 
 function normalizeProfileImageUrl(raw: string | undefined): string | undefined {
@@ -80,7 +81,12 @@ function main() {
   let unchanged = 0;
 
   const next = kols.map((kol) => {
-    if (kol.faviconUrl?.trim()) {
+    if (resolveKolLocalAvatarPublicPath(kol.slug)) {
+      unchanged += 1;
+      return kol;
+    }
+    const current = kol.faviconUrl?.trim();
+    if (current && !(replaceUnavatar && current.includes('unavatar.io'))) {
       unchanged += 1;
       return kol;
     }

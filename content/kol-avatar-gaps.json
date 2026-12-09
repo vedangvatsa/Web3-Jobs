@@ -1,7 +1,58 @@
 {
-  "generatedAt": "2026-12-09T00:39:19.046Z",
+  "generatedAt": "2026-12-09T11:30:43.920Z",
   "totalKols": 1072,
-  "gapsCount": 0,
-  "kolAvatarUrlNonNull": 1072,
-  "gaps": []
+  "gapsCount": 2,
+  "kolAvatarUrlNonNull": 1070,
+  "enrichRun": {
+    "attempted": 2,
+    "resolvedThisRun": 2,
+    "resolutions": {
+      "mingxing": {
+        "status": "resolved",
+        "faviconUrl": "https://unavatar.io/x/star_okx",
+        "method": "manual_verified",
+        "evidence": "https://x.com/star_okx — same OKX founder as slug starokx (Mingxing Xu / Star Xu per Crunchbase bios)"
+      },
+      "marc": {
+        "status": "resolved",
+        "faviconUrl": "https://unavatar.io/x/pmarca",
+        "method": "manual_verified",
+        "evidence": "https://x.com/pmarca — Marc Andreessen public X account (matches Crunchbase person marc-andreessen-7178)"
+      }
+    }
+  },
+  "gaps": [
+    {
+      "slug": "mingxing",
+      "name": "Mingxing Xu",
+      "xHandle": "",
+      "faviconUrl": "https://unavatar.io/x/star_okx",
+      "socialLinks": {
+        "crunchbase": "https://www.crunchbase.com/person/xu-mingxing"
+      },
+      "linkedInVanitySlug": null,
+      "resolution": {
+        "status": "resolved",
+        "faviconUrl": "https://unavatar.io/x/star_okx",
+        "method": "manual_verified",
+        "evidence": "https://x.com/star_okx — same OKX founder as slug starokx (Mingxing Xu / Star Xu per Crunchbase bios)"
+      }
+    },
+    {
+      "slug": "marc",
+      "name": "Marc Andreessen",
+      "xHandle": "",
+      "faviconUrl": "https://unavatar.io/x/pmarca",
+      "socialLinks": {
+        "crunchbase": "https://www.crunchbase.com/person/marc-andreessen-7178"
+      },
+      "linkedInVanitySlug": null,
+      "resolution": {
+        "status": "resolved",
+        "faviconUrl": "https://unavatar.io/x/pmarca",
+        "method": "manual_verified",
+        "evidence": "https://x.com/pmarca — Marc Andreessen public X account (matches Crunchbase person marc-andreessen-7178)"
+      }
+    }
+  ]
 }

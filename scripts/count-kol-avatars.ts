@@ -1,7 +1,7 @@
 #!/usr/bin/env tsx
 import fs from 'node:fs';
 import path from 'node:path';
-import { kolAvatarSources, kolAvatarUrl } from '../src/lib/kol';
+import { kolAvatarSources, kolAvatarUrl, resolveKolLocalAvatarPublicPath } from '../src/lib/kol';
 import type { Web3Kol } from '../src/lib/kol';
 
 const KOLS_PATH = path.join(process.cwd(), 'content/kols.json');
@@ -13,6 +13,8 @@ function main() {
   let withFallback = 0;
   let withX = 0;
   let withLinkedInOnly = 0;
+  let localOnDisk = 0;
+  let localInJson = 0;
 
   for (const kol of kols) {
     const handle = kol.xHandle.replace(/^@/, '').trim();
@@ -23,6 +25,8 @@ function main() {
     if (faviconUrl) withFallback += 1;
     if (logoSrc?.includes('unavatar.io/x/')) withX += 1;
     if (logoSrc?.includes('unavatar.io/linkedin/') && !handle) withLinkedInOnly += 1;
+    if (resolveKolLocalAvatarPublicPath(kol.slug)) localOnDisk += 1;
+    if (kol.faviconUrl?.trim().startsWith('/logo/kols/')) localInJson += 1;
   }
 
   console.log(
@@ -35,6 +39,8 @@ function main() {
         primaryUnavatarX: withX,
         primaryLinkedInOnly: withLinkedInOnly,
         initialsExpected: kols.length - nonNull,
+        localAvatarOnDisk: localOnDisk,
+        faviconUrlLocalPath: localInJson,
       },
       null,
       2,

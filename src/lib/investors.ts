@@ -1,6 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import type { CompanySocialLinks } from './company-socials';
+import { resolveCompanyLogo } from './company-logo';
 
 export interface InvestorPortfolioCompany {
   name: string;
@@ -46,6 +47,71 @@ export interface InvestorSummary {
   shortDescription: string;
   location: string;
   investmentCount: number;
+}
+
+/** Self-hosted investor favicons under `/logo/investors/{slug}.png`. */
+export const INVESTOR_LOCAL_FAVICON_DIR = '/logo/investors';
+
+/** Investor slug → company catalog slug when the VC shares a job-board employer logo. */
+const INVESTOR_COMPANY_SLUG_OVERRIDES: Record<string, string> = {
+  polychain: 'polychain-capital',
+  'polygon-studios': 'polygon',
+  'dcg-expeditions': 'dcg',
+  htx: 'htx',
+  'blockchange-vc': 'blockchange',
+};
+
+function investorLogoKey(investor: Pick<Web3Investor, 'slug' | 'companySlug'>): string {
+  return (
+    investor.companySlug ||
+    INVESTOR_COMPANY_SLUG_OVERRIDES[investor.slug] ||
+    investor.slug
+  );
+}
+
+export function investorLocalFaviconPublicPath(slug: string): string {
+  return `${INVESTOR_LOCAL_FAVICON_DIR}/${slug}.png`;
+}
+
+export function investorLocalFaviconFilePath(slug: string): string {
+  return path.join(process.cwd(), 'public', 'logo', 'investors', `${slug}.png`);
+}
+
+function investorHasLocalFaviconFile(slug: string): boolean {
+  try {
+    const file = investorLocalFaviconFilePath(slug);
+    return fs.existsSync(file) && fs.statSync(file).size > 80;
+  } catch {
+    return false;
+  }
+}
+
+function investorPublicLogoFileOk(publicPath: string): boolean {
+  try {
+    if (!publicPath.startsWith('/logo/')) return false;
+    const file = path.join(process.cwd(), 'public', publicPath.replace(/^\//, ''));
+    return fs.existsSync(file) && fs.statSync(file).size > 80;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Investor card image: local investor PNG, shared company logo, committed `/logo/*` path,
+ * then stored remote favicon (migration fallback only).
+ */
+export function resolveInvestorFaviconUrl(
+  investor: Pick<Web3Investor, 'slug' | 'faviconUrl' | 'companySlug'>,
+): string | null {
+  if (investorHasLocalFaviconFile(investor.slug)) {
+    return investorLocalFaviconPublicPath(investor.slug);
+  }
+  const logoKey = investorLogoKey(investor);
+  const companyLogo = resolveCompanyLogo(logoKey);
+  if (companyLogo) return companyLogo;
+  const stored = investor.faviconUrl?.trim();
+  if (stored?.startsWith('/logo/') && investorPublicLogoFileOk(stored)) return stored;
+  return stored || null;
 }
 
 let cachedInvestors: Web3Investor[] | null = null;

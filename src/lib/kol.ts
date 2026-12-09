@@ -108,14 +108,8 @@ export function resolveKolAvatarUrl(kol: KolAvatarInput & { slug?: string }): st
   }
   const stored = kol.faviconUrl?.trim();
   if (stored?.startsWith('/logo/') && publicLogoFileOk(stored)) return stored;
-  if (stored && !stored.includes('unavatar.io')) return stored;
-
-  const handle = kol.xHandle.replace(/^@/, '').trim();
-  if (handle) return unavatarX(handle);
-
-  const liSlug = linkedInVanitySlug(kol.socialLinks?.linkedin);
-  if (liSlug) return unavatarLinkedIn(liSlug);
-
+  if (stored && !stored.includes('unavatar.io') && !stored.startsWith('/logo/')) return stored;
+  // Do not resolve unavatar.io at runtime (429 rate limits → broken grid). Use mirrored `/logo/kols/*`.
   return null;
 }
 
@@ -133,29 +127,6 @@ export function kolAvatarSources(kol: KolAvatarInput & { slug?: string }): { log
 
   const primary = resolveKolAvatarUrl(kol);
   if (!primary) return { logoSrc: null, faviconUrl: null };
-
-  const handle = kol.xHandle.replace(/^@/, '').trim();
-  const xUrl = handle ? unavatarX(handle) : null;
-  const liSlug = linkedInVanitySlug(kol.socialLinks?.linkedin);
-  const liUrl = liSlug ? unavatarLinkedIn(liSlug) : null;
-
-  if (stored) {
-    const isUnavatar = stored.includes('unavatar.io');
-    const fallback = isUnavatar
-      ? xUrl && xUrl !== stored
-        ? xUrl
-        : liUrl && liUrl !== stored
-          ? liUrl
-          : null
-      : null;
-    return { logoSrc: stored, faviconUrl: fallback };
-  }
-  if (xUrl && primary === xUrl) {
-    return { logoSrc: xUrl, faviconUrl: liUrl && liUrl !== xUrl ? liUrl : null };
-  }
-  if (liUrl && primary === liUrl) {
-    return { logoSrc: liUrl, faviconUrl: null };
-  }
   return { logoSrc: primary, faviconUrl: null };
 }
 

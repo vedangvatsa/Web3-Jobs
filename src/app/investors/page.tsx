@@ -1,4 +1,4 @@
-import { getInvestors } from '@/lib/investors';
+import { getInvestors, resolveInvestorFaviconUrl } from '@/lib/investors';
 import type { Metadata } from 'next';
 import { PageHeader } from '@/components/page-header';
 import { PageShell } from '@/components/page-shell';
@@ -42,11 +42,18 @@ export default async function InvestorsPage() {
   for (const inv of investors) {
     const logoKey = inv.companySlug || inv.slug;
     const rawLogo = resolveCompanyLogo(logoKey);
-    const rawFavicon = inv.faviconUrl ?? null;
+    const rawFavicon = resolveInvestorFaviconUrl(inv);
     const preferFavicon = FAVICON_FIRST_SLUGS.has(logoKey) && !!rawFavicon;
+    const primary = preferFavicon ? rawFavicon : (rawLogo ?? rawFavicon);
+    const secondary =
+      primary && rawFavicon && rawLogo && rawFavicon !== rawLogo
+        ? preferFavicon
+          ? rawLogo
+          : rawFavicon
+        : null;
     investorLogos[inv.slug] = {
-      logo: preferFavicon ? rawFavicon : rawLogo,
-      favicon: preferFavicon ? rawLogo : rawFavicon,
+      logo: primary,
+      favicon: secondary,
     };
   }
 

@@ -1,4 +1,4 @@
-import { getKols, kolAvatarSources } from '@/lib/kol';
+import { getKols, kolAvatarSources, type Web3Kol } from '@/lib/kol';
 import type { Metadata } from 'next';
 import { PageHeader } from '@/components/page-header';
 import { PageShell } from '@/components/page-shell';
@@ -40,7 +40,7 @@ export default async function KolPage() {
 
   const kolLogos: Record<string, { logo: string | null; favicon: string | null }> = {};
   for (const kol of kols) {
-    const { logoSrc, faviconUrl } = kolAvatarSources(kol);
+    const { logoSrc, faviconUrl } = kolAvatarSources(kol as Web3Kol);
     kolLogos[kol.slug] = {
       logo: logoSrc,
       favicon: faviconUrl,

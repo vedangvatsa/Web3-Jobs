@@ -1,0 +1,317 @@
+{
+  "generatedAt": "2026-12-09T11:04:17.465Z",
+  "kols": {
+    "total": 1072,
+    "localOk": 171,
+    "missing": 901,
+    "sampleMissing": [
+      {
+        "slug": "sam",
+        "name": "Sam Englebardt",
+        "logoSrc": "https://unavatar.io/linkedin/samenglebardt"
+      },
+      {
+        "slug": "dazzla75",
+        "name": "Darren Patterson",
+        "logoSrc": "https://unavatar.io/x/dazzla75"
+      },
+      {
+        "slug": "lashit",
+        "name": "Lashit Sanghvi",
+        "logoSrc": "https://unavatar.io/linkedin/lashit-sanghvi"
+      },
+      {
+        "slug": "moshaikhs",
+        "name": "Mo Shaikh",
+        "logoSrc": "https://unavatar.io/x/moshaikhs"
+      },
+      {
+        "slug": "steve",
+        "name": "Steve Slovick",
+        "logoSrc": "https://unavatar.io/linkedin/steve-slovick-7b8b161"
+      },
+      {
+        "slug": "ciara",
+        "name": "Ciara Sun",
+        "logoSrc": "https://unavatar.io/linkedin/ciara-sun-165361232"
+      },
+      {
+        "slug": "tusharjain",
+        "name": "Tushar Jain",
+        "logoSrc": "https://unavatar.io/x/tusharjain_"
+      },
+      {
+        "slug": "flexthought",
+        "name": "Alex Felix",
+        "logoSrc": "https://unavatar.io/x/flexthought"
+      },
+      {
+        "slug": "jubos",
+        "name": "Curtis Spencer",
+        "logoSrc": "https://unavatar.io/x/jubos"
+      },
+      {
+        "slug": "christopher",
+        "name": "Christopher Burniske",
+        "logoSrc": "https://unavatar.io/linkedin/burniske"
+      },
+      {
+        "slug": "caroline",
+        "name": "Caroline Jaquiss",
+        "logoSrc": "https://unavatar.io/linkedin/caroline-jaquiss-a8b98253"
+      },
+      {
+        "slug": "anil",
+        "name": "Anil Malik",
+        "logoSrc": "https://unavatar.io/linkedin/anil-malik-89452b22"
+      },
+      {
+        "slug": "edmond",
+        "name": "Edmond F. St. Geme",
+        "logoSrc": "https://unavatar.io/linkedin/edmond-f-st-geme-ab439910b"
+      },
+      {
+        "slug": "bryan",
+        "name": "Bryan Whang",
+        "logoSrc": "https://unavatar.io/linkedin/bryan-whang-66709949"
+      },
+      {
+        "slug": "bo",
+        "name": "Bo Feng",
+        "logoSrc": "https://unavatar.io/linkedin/bo-feng-b8011490"
+      },
+      {
+        "slug": "peter",
+        "name": "Peter Levine",
+        "logoSrc": "https://unavatar.io/linkedin/peter-levine-681386172"
+      },
+      {
+        "slug": "jdkanani",
+        "name": "Jaynti Kanani",
+        "logoSrc": "https://unavatar.io/x/_jdkanani"
+      },
+      {
+        "slug": "fittechinsider",
+        "name": "Jonathan Miller",
+        "logoSrc": "https://unavatar.io/x/FitTech_Insider"
+      },
+      {
+        "slug": "joseph",
+        "name": "Joseph Lau",
+        "logoSrc": "https://unavatar.io/linkedin/josephlau"
+      },
+      {
+        "slug": "andreea",
+        "name": "Andreea Danila",
+        "logoSrc": "https://unavatar.io/linkedin/andreea-danila-4a241a40"
+      },
+      {
+        "slug": "zalia",
+        "name": "Zalia Aliriza",
+        "logoSrc": "https://unavatar.io/linkedin/zalia-aliriza-8666b013"
+      },
+      {
+        "slug": "tony",
+        "name": "Tony Schmidt",
+        "logoSrc": "https://unavatar.io/linkedin/tony-schmidt-99b39610"
+      },
+      {
+        "slug": "marat",
+        "name": "Marat Kichikov",
+        "logoSrc": "https://unavatar.io/linkedin/marat-kichikov-45a379133"
+      },
+      {
+        "slug": "benjamin",
+        "name": "Benjamin Reeves",
+        "logoSrc": "https://unavatar.io/linkedin/benjreeves"
+      },
+      {
+        "slug": "mingxing",
+        "name": "Mingxing Xu",
+        "logoSrc": null
+      },
+      {
+        "slug": "evgeny",
+        "name": "Evgeny Gaevoy",
+        "logoSrc": "https://unavatar.io/linkedin/evgeny-gaevoy-3148a61"
+      },
+      {
+        "slug": "will",
+        "name": "Will Yin",
+        "logoSrc": "https://unavatar.io/linkedin/wiyin"
+      },
+      {
+        "slug": "david",
+        "name": "David Ripley",
+        "logoSrc": "https://unavatar.io/linkedin/davidripley"
+      },
+      {
+        "slug": "shawn",
+        "name": "Shawn Shi",
+        "logoSrc": "https://unavatar.io/linkedin/shawn-shi-b6b16aa7"
+      },
+      {
+        "slug": "madan",
+        "name": "Madan Gadde",
+        "logoSrc": "https://unavatar.io/linkedin/madangadde"
+      }
+    ]
+  },
+  "investors": {
+    "total": 989,
+    "localOk": 833,
+    "missing": 156,
+    "sampleMissing": [
+      {
+        "slug": "script",
+        "name": "Script Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://script.capital&size=128"
+      },
+      {
+        "slug": "htx",
+        "name": "HTX",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://huobi.com&size=128"
+      },
+      {
+        "slug": "blockchange-vc",
+        "name": "Blockchange Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blockchange.vc&size=128"
+      },
+      {
+        "slug": "polychain",
+        "name": "Polychain",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://polychain.capital&size=128"
+      },
+      {
+        "slug": "a100x-vc",
+        "name": "A100x Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://a100x.vc&size=128"
+      },
+      {
+        "slug": "pharsalus",
+        "name": "Pharsalus Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pharsalus.com&size=128"
+      },
+      {
+        "slug": "ld-capital",
+        "name": "LD Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ldcap.com&size=128"
+      },
+      {
+        "slug": "terra",
+        "name": "Terra",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://terra.money&size=128"
+      },
+      {
+        "slug": "crowd-vc",
+        "name": "Crowd Venture Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://crowdvcs.com&size=128"
+      },
+      {
+        "slug": "ascendex",
+        "name": "AscendEX",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ascendex.com&size=128"
+      },
+      {
+        "slug": "altonomy-vc",
+        "name": "Altonomy",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://altonomy.com&size=128"
+      },
+      {
+        "slug": "ledgerprime",
+        "name": "LedgerPrime",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ledgerprime.com&size=128"
+      },
+      {
+        "slug": "rw3-vc",
+        "name": "RW3 Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rw3ventures.com&size=128"
+      },
+      {
+        "slug": "apollo-crypto",
+        "name": "Apollo Crypto",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://apollocap.io&size=128"
+      },
+      {
+        "slug": "jsquare",
+        "name": "Jsquare",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jsquare.co&size=128"
+      },
+      {
+        "slug": "gam3girl-vc",
+        "name": "Gam3Girl Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gam3girl.ventures&size=128"
+      },
+      {
+        "slug": "lunex-vc",
+        "name": "LuneX Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lunex.vc&size=128"
+      },
+      {
+        "slug": "evernew",
+        "name": "Evernew Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://evernewcap.com&size=128"
+      },
+      {
+        "slug": "enjinstarter",
+        "name": "Enjinstarter",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://enjinstarter.com&size=128"
+      },
+      {
+        "slug": "cubes-vc",
+        "name": "Cubes Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cubes.ventures&size=128"
+      },
+      {
+        "slug": "good-games-guild",
+        "name": "Good Games Guild",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://goodgamesguild.com&size=128"
+      },
+      {
+        "slug": "upside",
+        "name": "Upside",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://upsidedao.com.au&size=128"
+      },
+      {
+        "slug": "pangea-blockchain-fund",
+        "name": "Pangea Blockchain Fund",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pangeablockchain.ch&size=128"
+      },
+      {
+        "slug": "reflective-vc",
+        "name": "Reflective Venture Partners",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://reflectiveventures.io&size=128"
+      },
+      {
+        "slug": "embarca-vc",
+        "name": "Embarca Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://embarca.tech&size=128"
+      },
+      {
+        "slug": "newman",
+        "name": "Newman Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://newmancapital.com&size=128"
+      },
+      {
+        "slug": "ausum-vc",
+        "name": "Ausum Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ausum.vc&size=128"
+      },
+      {
+        "slug": "finlab",
+        "name": "FinLab",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://finlab.de&size=128"
+      },
+      {
+        "slug": "legion-vc",
+        "name": "Legion Ventures",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://legion.ventures&size=128"
+      },
+      {
+        "slug": "outpost",
+        "name": "Outpost Capital",
+        "resolved": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://outpostvc.com&size=128"
+      }
+    ]
+  }
+}
