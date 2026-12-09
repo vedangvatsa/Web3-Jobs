@@ -259086,7 +259086,7 @@
       "id": "f029fec2a88571970a0c",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T20:00:00.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -259097,17 +259097,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.385Z"
+          "checkedAt": "2026-12-09T01:29:08.650Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.968Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
         "Find independent reporting confirming the event in: Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "f5c8ceefb96105ff6bda": {
       "source": "CryptoSlate",
@@ -259187,11 +259187,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "2fe6178aaa29a9d76511",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-10T00:52:52.000Z",
-      "lastSeenAt": "2026-12-08T00:50:41.324Z"
+      "lastSeenAt": "2026-12-08T00:50:41.324Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"DOJ Probes Alice Huang Over Foreign Agent Laws: CBS\": https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.083Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+        "Find independent reporting confirming the event in: DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "2aa248d24ea756713ca1": {
       "source": "The Defiant",
@@ -259208,11 +259227,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "2aa248d24ea756713ca1",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T23:27:25.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"US Ether ETF Net Outflows Hit $957 Million in 14 Sessions\": https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.114Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+        "Find independent reporting confirming the event in: US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "a8b4a3441b19ff252642": {
       "source": "BeInCrypto",
@@ -259231,7 +259269,7 @@
       "id": "a8b4a3441b19ff252642",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T22:19:28.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -259242,17 +259280,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.426Z"
+          "checkedAt": "2026-12-09T01:29:08.728Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.968Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund",
         "Find independent reporting confirming the event in: How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "dcd4676214575eff3a51": {
       "source": "CryptoSlate",
@@ -259295,11 +259333,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "771e3acd46f02343db2d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T15:50:54.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes\": https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.203Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+        "Find independent reporting confirming the event in: Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "a9d05d55f22e13eeb85c": {
       "source": "Cointelegraph",
@@ -259358,11 +259415,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "285685fa2fe7353a184c",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T09:53:31.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"ZODL Says Zcash Security Shouldn’t Be Put to a Vote\": https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.235Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+        "Find independent reporting confirming the event in: ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "33013cd057e0d12c10c3": {
       "source": "Crypto Briefing",
@@ -259402,7 +259478,7 @@
       "id": "dbab37329cdd4f2223d1",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T23:37:00.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -259413,17 +259489,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.504Z"
+          "checkedAt": "2026-12-09T01:29:08.760Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.968Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: 23/5 Trading Arrives at Nasdaq and NYSE Arca But Overnight Liquidity Fears Remain",
         "Find independent reporting confirming the event in: 23/5 Trading Arrives at Nasdaq and NYSE Arca But Overnight Liquidity Fears Remain",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "49f5df7acaf94c33c990": {
       "source": "The Defiant",
@@ -259440,11 +259516,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "49f5df7acaf94c33c990",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T21:29:09.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bebop Says $5.24 Million Frozen After Dec. 5 Exploit\": https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.266Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+        "Find independent reporting confirming the event in: Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "a94ef939f905b0c78b93": {
       "source": "CryptoSlate",
@@ -259482,11 +259577,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "c7fb823852fcc082715d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T20:09:24.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Sui Testnet Patch Prepares Post-Quantum Mainnet Signing\": https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.298Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+        "Find independent reporting confirming the event in: Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "9924c49ce1f841b58cda": {
       "source": "The Defiant",
@@ -259503,11 +259617,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "9924c49ce1f841b58cda",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T12:07:12.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million\": https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.338Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+        "Find independent reporting confirming the event in: Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "3e44a3a1b7c0c17e9012": {
       "source": "The Defiant",
@@ -259524,11 +259657,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3e44a3a1b7c0c17e9012",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T10:16:06.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade\": https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.393Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+        "Find independent reporting confirming the event in: Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "9d4b2924babd8f0482d1": {
       "source": "Crypto Briefing",
@@ -259574,11 +259726,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "6efc73a99dd0b4fc56aa",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-10T00:43:19.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run\": https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.437Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+        "Find independent reporting confirming the event in: Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "06419b6e68b63b071a8e": {
       "source": "The Block",
@@ -259625,7 +259796,7 @@
       "id": "983d08516b5c440a30e4",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T22:00:00.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -259636,17 +259807,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.552Z"
+          "checkedAt": "2026-12-09T01:29:08.801Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
         "Find independent reporting confirming the event in: Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "4a5d261219847aaa2575": {
       "source": "The Defiant",
@@ -259663,11 +259834,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "4a5d261219847aaa2575",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T21:06:04.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin Rebounds After 30.5% Slide in Less Than Three Days\": https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.490Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+        "Find independent reporting confirming the event in: Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "918a7902fb619e96da9d": {
       "source": "Crypto Briefing",
@@ -259707,7 +259897,7 @@
       "id": "1785c74ec67ac93b2400",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T20:06:00.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -259718,17 +259908,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.657Z"
+          "checkedAt": "2026-12-09T01:29:08.878Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
         "Find independent reporting confirming the event in: Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "4cd921202e4728a0cbf2": {
       "source": "The Defiant",
@@ -259849,11 +260039,37 @@
       ],
       "alsoCoveredBy": [],
       "id": "a917b252e4c415bdb565",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T17:12:43.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"TON Core Targets Two Weeks for Post-Quantum Wallet Keys\": https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys -> HTTP 403; https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.658Z"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:16.073Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+        "Find independent reporting confirming the event in: TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "fe12101cef6ed3aaf082": {
       "source": "CoinDesk",
@@ -259919,11 +260135,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "cad6bcf83d52fa48e3b3",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T07:26:05.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says\": https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.710Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+        "Find independent reporting confirming the event in: Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "7db77f809730743f7ae2": {
       "source": "Crypto Briefing",
@@ -259982,11 +260217,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "98b299ba4b3bbad9bf87",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-10T00:54:48.000Z",
-      "lastSeenAt": "2026-12-08T00:50:41.324Z"
+      "lastSeenAt": "2026-12-08T00:50:41.324Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Kairos Traces 9.7% of Reactivated BTC to Exchanges\": https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.756Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+        "Find independent reporting confirming the event in: Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "f31ecbe2231d44318967": {
       "source": "Crypto Briefing",
@@ -260155,7 +260409,7 @@
       "id": "884e7eb4fd62efb28d70",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T23:00:00.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -260166,24 +260420,24 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.780Z"
+          "checkedAt": "2026-12-09T01:29:08.993Z"
         },
         {
           "url": "https://beincrypto.com/nvidia-stock-down-trump-huang-back/",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.815Z"
+          "checkedAt": "2026-12-09T01:29:09.028Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
         "Find independent reporting confirming the event in: Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "f786a2e615a1ae1375dc": {
       "source": "Crypto Briefing",
@@ -260580,11 +260834,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "13648af5e24dddde7ff8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T17:19:21.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15\": https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.875Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+        "Find independent reporting confirming the event in: Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "f6cf0e43182ad6b27493": {
       "source": "The Defiant",
@@ -260601,11 +260874,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "f6cf0e43182ad6b27493",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-09T17:18:09.000Z",
-      "lastSeenAt": "2026-12-07T01:36:33.640Z"
+      "lastSeenAt": "2026-12-07T01:36:33.640Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize\": https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.917Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+        "Find independent reporting confirming the event in: Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "bc715cc50674323026b0": {
       "source": "The Defiant",
@@ -260792,7 +261084,7 @@
       "id": "c4d9c657f0d03e2b3a2d",
       "status": "deferred",
       "firstSeenAt": "2026-12-07T01:36:33.640Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-09T15:20:44.000Z",
       "lastSeenAt": "2026-12-07T01:36:33.640Z",
       "reason": "source-blocked",
@@ -260803,17 +261095,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.930Z"
+          "checkedAt": "2026-12-09T01:29:09.061Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
         "Find independent reporting confirming the event in: SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "b43544dc7e95d4dbf1bb": {
       "source": "The Defiant",
@@ -260921,7 +261213,7 @@
       "id": "2a566b36ee6e84698c0e",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T15:59:35.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -260932,17 +261224,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:00.971Z"
+          "checkedAt": "2026-12-09T01:29:09.092Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack",
         "Find independent reporting confirming the event in: Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "0ed438670df7bf236e1d": {
       "source": "SEC Press Releases",
@@ -261020,7 +261312,7 @@
       "id": "34e9455df4d4bd8d4b65",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T21:22:24.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -261031,17 +261323,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.045Z"
+          "checkedAt": "2026-12-09T01:29:09.124Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Binance's Old UK Arm Has Just £1 Left as FCA License Deadline Nears",
         "Find independent reporting confirming the event in: Binance's Old UK Arm Has Just £1 Left as FCA License Deadline Nears",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "0d35d01dd9760d71badd": {
       "source": "Cointelegraph",
@@ -261353,7 +261645,7 @@
       "id": "ca13e4e006d41bab4192",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T21:01:03.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -261364,17 +261656,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.652Z"
+          "checkedAt": "2026-12-09T01:29:14.187Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
         "Find independent reporting confirming the event in: Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "8c77badac5c173d74701": {
       "source": "The Block",
@@ -261393,7 +261685,7 @@
       "id": "8c77badac5c173d74701",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T20:41:02.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -261404,17 +261696,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.686Z"
+          "checkedAt": "2026-12-09T01:29:14.218Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
         "Find independent reporting confirming the event in: TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "4c63559dcc2bd88b619d": {
       "source": "Cointelegraph",
@@ -261762,7 +262054,7 @@
       "id": "8646d0eadd8d3a900f3c",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T10:32:16.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -261773,17 +262065,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.771Z"
+          "checkedAt": "2026-12-09T01:29:14.279Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
         "Find independent reporting confirming the event in: Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "97a912099eaedeae6c55": {
       "source": "The Block",
@@ -261953,7 +262245,7 @@
       "id": "c6b5e4ebff19cf28db66",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T22:56:58.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -261964,17 +262256,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.120Z"
+          "checkedAt": "2026-12-09T01:29:09.258Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
         "Find independent reporting confirming the event in: Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "375c78c9bc9a23576562": {
       "source": "Crypto Briefing",
@@ -262119,7 +262411,7 @@
       "id": "f3f759b9c44e05d856b3",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T18:40:03.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -262130,17 +262422,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.840Z"
+          "checkedAt": "2026-12-09T01:29:14.336Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
         "Find independent reporting confirming the event in: DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "118efbcebb63c07e3aed": {
       "source": "Bitcoin Magazine",
@@ -262180,7 +262472,7 @@
       "id": "392d0e8db5696496c392",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T18:26:40.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -262191,17 +262483,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.158Z"
+          "checkedAt": "2026-12-09T01:29:09.334Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
         "Find independent reporting confirming the event in: How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "3251821654de684ec60e": {
       "source": "CryptoSlate",
@@ -262369,7 +262661,7 @@
       "id": "62f3e736e6d52d2bd19b",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T16:53:22.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -262380,17 +262672,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.226Z"
+          "checkedAt": "2026-12-09T01:29:09.369Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
         "Find independent reporting confirming the event in: What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "f0e2ee56f3ceba744d65": {
       "source": "The Defiant",
@@ -262430,7 +262722,7 @@
       "id": "2f788bf32046692b0b65",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T16:30:15.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -262441,17 +262733,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.876Z"
+          "checkedAt": "2026-12-09T01:29:14.363Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
         "Find independent reporting confirming the event in: Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "bb237d6cf249f2ef1e1c": {
       "source": "The Block",
@@ -262779,7 +263071,7 @@
       "id": "353b7c0d5b976dc1ca32",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T06:11:51.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -262790,17 +263082,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:50:59.986Z"
+          "checkedAt": "2026-12-09T01:29:14.448Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
         "Find independent reporting confirming the event in: Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "2df163f803dc869babc9": {
       "source": "CoinDesk",
@@ -263108,7 +263400,7 @@
       "id": "c402137e1825ec82962f",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T23:40:49.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -263119,17 +263411,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.264Z"
+          "checkedAt": "2026-12-09T01:29:09.399Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
         "Find independent reporting confirming the event in: JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "ea8e78157be5c10550a3": {
       "source": "Crypto Briefing",
@@ -263305,7 +263597,7 @@
       "id": "ef31338a757036b848b9",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T22:29:22.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -263316,17 +263608,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.305Z"
+          "checkedAt": "2026-12-09T01:29:09.502Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic",
         "Find independent reporting confirming the event in: Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "c76a7549984db28bbd4e": {
       "source": "BeInCrypto",
@@ -263345,7 +263637,7 @@
       "id": "c76a7549984db28bbd4e",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T22:14:56.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -263356,17 +263648,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.375Z"
+          "checkedAt": "2026-12-09T01:29:09.538Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil",
         "Find independent reporting confirming the event in: Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "29dfb29482b988e8f0d2": {
       "source": "Bankless",
@@ -263827,7 +264119,7 @@
       "id": "9dc56f823fb80523652b",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T16:59:27.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -263838,17 +264130,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.419Z"
+          "checkedAt": "2026-12-09T01:29:09.569Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.480Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
         "Find independent reporting confirming the event in: AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "57ae9969161cfcbccde7": {
       "source": "The Defiant",
@@ -263930,7 +264222,7 @@
       "id": "97f5d6d440de1d8fb803",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T15:21:29.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -263941,17 +264233,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.466Z"
+          "checkedAt": "2026-12-09T01:29:09.602Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
         "Find independent reporting confirming the event in: The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "349af9545a71ff031ba8": {
       "source": "The Defiant",
@@ -264109,7 +264401,7 @@
       "id": "3bd80f76ae3cb42da226",
       "status": "deferred",
       "firstSeenAt": "2026-12-08T00:50:41.324Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-10T14:08:38.000Z",
       "lastSeenAt": "2026-12-08T00:50:41.324Z",
       "reason": "source-blocked",
@@ -264120,17 +264412,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-08T00:51:01.514Z"
+          "checkedAt": "2026-12-09T01:29:09.630Z"
         }
       ],
-      "reviewedAt": "2026-12-08T00:51:11.969Z",
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Best AI Trading Bots for 2027: What Traders Should Know",
         "Find independent reporting confirming the event in: Best AI Trading Bots for 2027: What Traders Should Know",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-08",
-      "nextReviewDate": "2026-12-09"
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "bfc70eb57aae6d127489": {
       "source": "The Defiant",
@@ -264712,11 +265004,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "1951abcf433f9baae53b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T10:31:52.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion\": https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.626Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+        "Find independent reporting confirming the event in: Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "89fe6dd2d236338027b2": {
       "source": "Crypto Briefing",
@@ -264872,11 +265183,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "f31f9f3c2072891ffe6f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T18:09:18.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage\": https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.682Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+        "Find independent reporting confirming the event in: Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "477adb94ceb4c1f6b857": {
       "source": "Unchained",
@@ -264914,11 +265244,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "22f583a3b223ebb5af32",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T17:21:09.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds\": https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.711Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+        "Find independent reporting confirming the event in: SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "6ee1fb46bc238abdd1ac": {
       "source": "The Defiant",
@@ -265005,11 +265354,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "81feb13d357129a1d3cf",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T16:00:00.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?\": https://beincrypto.com/morgan-stanley-wilson-new-bull-market-fed/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/morgan-stanley-wilson-new-bull-market-fed/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.765Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?",
+        "Find independent reporting confirming the event in: Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "6217940ef95ec124d8fc": {
       "source": "CoinDesk",
@@ -265085,11 +265453,26 @@
         "Unchained"
       ],
       "id": "8cec7efc7349c324541b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T13:15:42.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "verified-event",
+      "note": "Read Decrypt's report of the Reuters draft document and Cointelegraph's separate account; verified the 17-firm list, the FMA emergency order dates, KuCoin's response quotes and the prior HTX listing. Audits clean for this file.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:40:33.725Z",
+      "articleSlug": "kucoinrussia",
+      "lastReviewedDay": "2026-12-09"
     },
     "c49ed317778c43f177df": {
       "source": "SEC Press Releases",
@@ -265426,11 +265809,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "59bba571fce4f15c57b4",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T20:15:05.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests\": https://beincrypto.com/bank-of-england-usdc-securities-settlement/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/bank-of-england-usdc-securities-settlement/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.792Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+        "Find independent reporting confirming the event in: Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "0b6e0ce07aa40db50eb0": {
       "source": "The Defiant",
@@ -265489,11 +265891,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "2a55063720d4869bfdc8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T13:45:05.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody\": https://beincrypto.com/the-vault-finery-markets-launch-liquidity-marketplace/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/the-vault-finery-markets-launch-liquidity-marketplace/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.824Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody",
+        "Find independent reporting confirming the event in: The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "003bcab17cb529f66516": {
       "source": "The Block",
@@ -265510,11 +265931,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "003bcab17cb529f66516",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T13:31:02.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bluprynt opens Explorer registry to show what sits behind tokenized products\": https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.797Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bluprynt opens Explorer registry to show what sits behind tokenized products",
+        "Find independent reporting confirming the event in: Bluprynt opens Explorer registry to show what sits behind tokenized products",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "67b8e70a5756e1620b4d": {
       "source": "Cointelegraph",
@@ -265573,11 +266013,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "09148a48f1724600042c",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T00:49:42.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns\": https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.860Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+        "Find independent reporting confirming the event in: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "8815350cdb9022e80530": {
       "source": "BeInCrypto",
@@ -265594,11 +266053,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "8815350cdb9022e80530",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T23:51:42.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019\": https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.887Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+        "Find independent reporting confirming the event in: Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "0a634de8ed55e4df8694": {
       "source": "Cointelegraph",
@@ -265727,11 +266205,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "bcbf2980344c18698406",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T22:04:15.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo\": https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.826Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+        "Find independent reporting confirming the event in: Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "b3971c0518bef23f103f": {
       "source": "Decrypt",
@@ -265900,11 +266397,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "6f7fecc06b92c01b04c8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T18:53:51.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell\": https://beincrypto.com/kiyosaki-crypto-return-conditions-bitcoin/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/kiyosaki-crypto-return-conditions-bitcoin/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.916Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
+        "Find independent reporting confirming the event in: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "19d2178aefbf55943c09": {
       "source": "The Defiant",
@@ -266033,11 +266549,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "897121d2a2d067177082",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T14:36:22.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees\": https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.945Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+        "Find independent reporting confirming the event in: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "1be50ed867d7028f031e": {
       "source": "Cointelegraph",
@@ -266130,11 +266665,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "15e21514e2b6cd304463",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T13:10:21.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses\": https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.881Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+        "Find independent reporting confirming the event in: Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "17a770fbbdfe33ca5805": {
       "source": "CoinDesk",
@@ -266340,11 +266894,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "b9953b466458e69eed1f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T07:38:25.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts\": https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:14.915Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+        "Find independent reporting confirming the event in: Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "cd922a4f599544382db0": {
       "source": "CoinDesk",
@@ -266508,11 +267081,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "9801d527947c8726f7bd",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T00:54:30.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Trump Demands No Rate Hike as Odds Hit 100% on Decision Day\": https://beincrypto.com/trump-no-rate-hike-fed-odds/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/trump-no-rate-hike-fed-odds/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:09.978Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+        "Find independent reporting confirming the event in: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "bee3af4baf2ab84b8d61": {
       "source": "CryptoSlate",
@@ -267364,11 +267956,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "89833013b61c5736f524",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T16:04:45.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait\": https://beincrypto.com/401k-crypto-private-equity-labor-rule/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/401k-crypto-private-equity-labor-rule/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.010Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait",
+        "Find independent reporting confirming the event in: Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "546f568593be729692c5": {
       "source": "The Defiant",
@@ -267448,11 +268059,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "d21ee16a1287ca89a131",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-09T01:28:47.397Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-11T15:08:16.000Z",
-      "lastSeenAt": "2026-12-09T01:28:47.397Z"
+      "lastSeenAt": "2026-12-09T01:28:47.397Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why\": https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-09T01:29:10.036Z"
+        }
+      ],
+      "reviewedAt": "2026-12-09T01:29:22.481Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+        "Find independent reporting confirming the event in: Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-09",
+      "nextReviewDate": "2026-12-10"
     },
     "61464087016e5fc38fbe": {
       "source": "The Defiant",
@@ -519325,6 +519955,1157 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-09T01:28:47.397Z",
           "automatic": true
+        },
+        "f029fec2a88571970a0c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?\": https://beincrypto.com/trump-giant-rate-cut-fed-hike/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.650Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+            "Find independent reporting confirming the event in: Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2fe6178aaa29a9d76511": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"DOJ Probes Alice Huang Over Foreign Agent Laws: CBS\": https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.083Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+            "Find independent reporting confirming the event in: DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2aa248d24ea756713ca1": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"US Ether ETF Net Outflows Hit $957 Million in 14 Sessions\": https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.114Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+            "Find independent reporting confirming the event in: US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "a8b4a3441b19ff252642": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund\": https://beincrypto.com/french-spiko-fund-overtakes-blackrock-buidl/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/french-spiko-fund-overtakes-blackrock-buidl/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.728Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund",
+            "Find independent reporting confirming the event in: How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "771e3acd46f02343db2d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes\": https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.203Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+            "Find independent reporting confirming the event in: Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "285685fa2fe7353a184c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"ZODL Says Zcash Security Shouldn’t Be Put to a Vote\": https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.235Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+            "Find independent reporting confirming the event in: ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "dbab37329cdd4f2223d1": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"23/5 Trading Arrives at Nasdaq and NYSE Arca But Overnight Liquidity Fears Remain\": https://beincrypto.com/nasdaq-nyse-arca-23-5-trading/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/nasdaq-nyse-arca-23-5-trading/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.760Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 23/5 Trading Arrives at Nasdaq and NYSE Arca But Overnight Liquidity Fears Remain",
+            "Find independent reporting confirming the event in: 23/5 Trading Arrives at Nasdaq and NYSE Arca But Overnight Liquidity Fears Remain",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "49f5df7acaf94c33c990": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bebop Says $5.24 Million Frozen After Dec. 5 Exploit\": https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.266Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+            "Find independent reporting confirming the event in: Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c7fb823852fcc082715d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Sui Testnet Patch Prepares Post-Quantum Mainnet Signing\": https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.298Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+            "Find independent reporting confirming the event in: Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "9924c49ce1f841b58cda": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million\": https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.338Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+            "Find independent reporting confirming the event in: Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3e44a3a1b7c0c17e9012": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade\": https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.393Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+            "Find independent reporting confirming the event in: Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6efc73a99dd0b4fc56aa": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run\": https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.437Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+            "Find independent reporting confirming the event in: Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "983d08516b5c440a30e4": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins\": https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.801Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
+            "Find independent reporting confirming the event in: Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "4a5d261219847aaa2575": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Rebounds After 30.5% Slide in Less Than Three Days\": https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.490Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+            "Find independent reporting confirming the event in: Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1785c74ec67ac93b2400": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?\": https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.878Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
+            "Find independent reporting confirming the event in: Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "a917b252e4c415bdb565": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"TON Core Targets Two Weeks for Post-Quantum Wallet Keys\": https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys -> HTTP 403; https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.658Z"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:16.073Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+            "Find independent reporting confirming the event in: TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "cad6bcf83d52fa48e3b3": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says\": https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.710Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+            "Find independent reporting confirming the event in: Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "98b299ba4b3bbad9bf87": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Kairos Traces 9.7% of Reactivated BTC to Exchanges\": https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.756Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+            "Find independent reporting confirming the event in: Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "884e7eb4fd62efb28d70": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia\": https://beincrypto.com/cramer-jensen-huang-trump-pardon/ -> HTTP 403; https://beincrypto.com/nvidia-stock-down-trump-huang-back/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:08.993Z"
+            },
+            {
+              "url": "https://beincrypto.com/nvidia-stock-down-trump-huang-back/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.028Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
+            "Find independent reporting confirming the event in: Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "13648af5e24dddde7ff8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15\": https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.875Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+            "Find independent reporting confirming the event in: Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f6cf0e43182ad6b27493": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize\": https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.917Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+            "Find independent reporting confirming the event in: Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c4d9c657f0d03e2b3a2d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink\": https://beincrypto.com/jpmorgan-dimon-starlink-undersea-cables-spacex-stock/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/jpmorgan-dimon-starlink-undersea-cables-spacex-stock/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.061Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
+            "Find independent reporting confirming the event in: SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2a566b36ee6e84698c0e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack\": https://beincrypto.com/binance-regulator-pressure-after-hack/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/binance-regulator-pressure-after-hack/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.092Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack",
+            "Find independent reporting confirming the event in: Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "34e9455df4d4bd8d4b65": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Binance's Old UK Arm Has Just £1 Left as FCA License Deadline Nears\": https://beincrypto.com/binance-uk-arm-1-pound-fca-deadline/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/binance-uk-arm-1-pound-fca-deadline/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.124Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Binance's Old UK Arm Has Just £1 Left as FCA License Deadline Nears",
+            "Find independent reporting confirming the event in: Binance's Old UK Arm Has Just £1 Left as FCA License Deadline Nears",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "ca13e4e006d41bab4192": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge\": https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.187Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+            "Find independent reporting confirming the event in: Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "8c77badac5c173d74701": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act\": https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.218Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+            "Find independent reporting confirming the event in: TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "8646d0eadd8d3a900f3c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion\": https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.279Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+            "Find independent reporting confirming the event in: Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c6b5e4ebff19cf28db66": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors\": https://beincrypto.com/binance-richard-teng-bitcoin-quantum-rumors/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/binance-richard-teng-bitcoin-quantum-rumors/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.258Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
+            "Find independent reporting confirming the event in: Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f3f759b9c44e05d856b3": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall\": https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.336Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+            "Find independent reporting confirming the event in: DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "392d0e8db5696496c392": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits\": https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.334Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+            "Find independent reporting confirming the event in: How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "62f3e736e6d52d2bd19b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance\": https://beincrypto.com/future-of-defi-on-chain-finance/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/future-of-defi-on-chain-finance/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.369Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
+            "Find independent reporting confirming the event in: What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2f788bf32046692b0b65": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy\": https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.363Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+            "Find independent reporting confirming the event in: Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "353b7c0d5b976dc1ca32": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record\": https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.448Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+            "Find independent reporting confirming the event in: Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c402137e1825ec82962f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume\": https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.399Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+            "Find independent reporting confirming the event in: JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "ef31338a757036b848b9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic\": https://beincrypto.com/altcoins-gaining-despite-quantum-fears/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/altcoins-gaining-despite-quantum-fears/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.502Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic",
+            "Find independent reporting confirming the event in: Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c76a7549984db28bbd4e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil\": https://beincrypto.com/robert-kiyosaki-crypto-sale-espresso-protection/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/robert-kiyosaki-crypto-sale-espresso-protection/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.538Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil",
+            "Find independent reporting confirming the event in: Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "9dc56f823fb80523652b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did\": https://beincrypto.com/ai-unwind-consumer-staples-dot-com/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/ai-unwind-consumer-staples-dot-com/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.569Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.480Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
+            "Find independent reporting confirming the event in: AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "97f5d6d440de1d8fb803": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk\": https://beincrypto.com/warsh-fed-hike-guidance-year-end-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/warsh-fed-hike-guidance-year-end-rally/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.602Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
+            "Find independent reporting confirming the event in: The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3bd80f76ae3cb42da226": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Best AI Trading Bots for 2027: What Traders Should Know\": https://beincrypto.com/best-ai-trading-bots-2027/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/best-ai-trading-bots-2027/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.630Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Best AI Trading Bots for 2027: What Traders Should Know",
+            "Find independent reporting confirming the event in: Best AI Trading Bots for 2027: What Traders Should Know",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1951abcf433f9baae53b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion\": https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.626Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+            "Find independent reporting confirming the event in: Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f31f9f3c2072891ffe6f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage\": https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.682Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+            "Find independent reporting confirming the event in: Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "22f583a3b223ebb5af32": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds\": https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.711Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+            "Find independent reporting confirming the event in: SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "81feb13d357129a1d3cf": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?\": https://beincrypto.com/morgan-stanley-wilson-new-bull-market-fed/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/morgan-stanley-wilson-new-bull-market-fed/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.765Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?",
+            "Find independent reporting confirming the event in: Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "59bba571fce4f15c57b4": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests\": https://beincrypto.com/bank-of-england-usdc-securities-settlement/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/bank-of-england-usdc-securities-settlement/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.792Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+            "Find independent reporting confirming the event in: Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "2a55063720d4869bfdc8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody\": https://beincrypto.com/the-vault-finery-markets-launch-liquidity-marketplace/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/the-vault-finery-markets-launch-liquidity-marketplace/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.824Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody",
+            "Find independent reporting confirming the event in: The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "003bcab17cb529f66516": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bluprynt opens Explorer registry to show what sits behind tokenized products\": https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.797Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bluprynt opens Explorer registry to show what sits behind tokenized products",
+            "Find independent reporting confirming the event in: Bluprynt opens Explorer registry to show what sits behind tokenized products",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "09148a48f1724600042c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns\": https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.860Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+            "Find independent reporting confirming the event in: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "8815350cdb9022e80530": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019\": https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.887Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+            "Find independent reporting confirming the event in: Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "bcbf2980344c18698406": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo\": https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.826Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+            "Find independent reporting confirming the event in: Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6f7fecc06b92c01b04c8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell\": https://beincrypto.com/kiyosaki-crypto-return-conditions-bitcoin/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/kiyosaki-crypto-return-conditions-bitcoin/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.916Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
+            "Find independent reporting confirming the event in: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "897121d2a2d067177082": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees\": https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.945Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+            "Find independent reporting confirming the event in: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "15e21514e2b6cd304463": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses\": https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.881Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+            "Find independent reporting confirming the event in: Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "b9953b466458e69eed1f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts\": https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:14.915Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+            "Find independent reporting confirming the event in: Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "9801d527947c8726f7bd": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Trump Demands No Rate Hike as Odds Hit 100% on Decision Day\": https://beincrypto.com/trump-no-rate-hike-fed-odds/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/trump-no-rate-hike-fed-odds/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:09.978Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+            "Find independent reporting confirming the event in: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "89833013b61c5736f524": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait\": https://beincrypto.com/401k-crypto-private-equity-labor-rule/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/401k-crypto-private-equity-labor-rule/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.010Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait",
+            "Find independent reporting confirming the event in: Trump's 401(k) Crypto Rule Is Final, But Savers Will Have to Wait",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "d21ee16a1287ca89a131": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why\": https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-09T01:29:10.036Z"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:29:22.481Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+            "Find independent reporting confirming the event in: Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "8cec7efc7349c324541b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Decrypt's report of the Reuters draft document and Cointelegraph's separate account; verified the 17-firm list, the FMA emergency order dates, KuCoin's response quotes and the prior HTX listing. Audits clean for this file.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-09T01:40:33.725Z",
+          "articleSlug": "kucoinrussia"
         }
       },
       "baselineSlugs": [
