@@ -249270,7 +249270,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "e63cf68d-c5b6-4c82-b941-3d87ab9355e7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x908fba332f4dfc9dc3cb050a55371384b9eb537d"
     }
   ]
 }
