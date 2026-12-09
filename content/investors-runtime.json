@@ -70675,5 +70675,34 @@
     "investmentStages": [
       "M&A"
     ]
+  },
+  {
+    "slug": "balaji-s-srinivasan",
+    "name": "Balaji Srinivasan",
+    "website": "https://balajis.com/",
+    "investorType": "Angel",
+    "shortDescription": "Balaji Srinivasan is an angel investor based in Singapore. Crunchbase lists 246 recorded investments, 234 portfolio organizations, 8 lead rounds, and 12 exits.",
+    "description": "Balaji Srinivasan is an angel investor based in Singapore with a long record of backing technology and crypto teams. Crunchbase lists 246 recorded investments, 234 portfolio organizations, 8 lead rounds, and 12 exits. He co-founded Counsyl, Earn.com, and Teleport, served as chief technology officer at Coinbase, and is co-founder and board member at Coin Center, a nonprofit focused on U.S. cryptocurrency policy research. He holds electrical engineering and chemical engineering degrees from Stanford University. On this site, his commentary and public-writing profile is catalogued separately at /balajis.",
+    "location": "Singapore",
+    "foundedDate": "",
+    "investmentCount": 246,
+    "leadInvestmentCount": 8,
+    "portfolioCount": 234,
+    "exitsCount": 12,
+    "fundsCount": 0,
+    "totalFundingUsd": 0,
+    "investorRank": 15466,
+    "socialLinks": {
+      "linkedin": "https://www.linkedin.com/in/balajissrinivasan",
+      "twitter": "https://x.com/balajis",
+      "crunchbase": "https://www.crunchbase.com/organization/balaji-s-srinivasan"
+    },
+    "faviconUrl": "/logo/investors/balaji-s-srinivasan.png",
+    "focusSectors": [
+      "Blockchain",
+      "Cryptocurrency",
+      "FinTech",
+      "Software"
+    ]
   }
 ]
