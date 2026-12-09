@@ -251900,7 +251900,8 @@
       },
       "account": "channel:build",
       "attemptId": "a90bd4ca-aecb-4c4f-956a-658410921aec",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xebdbafd1ddb54ac0e6a1de4cc1ef999afd39d5ff"
     }
   ]
 }
