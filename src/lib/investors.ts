@@ -61,12 +61,15 @@ const INVESTOR_COMPANY_SLUG_OVERRIDES: Record<string, string> = {
   'blockchange-vc': 'blockchange',
 };
 
+/** Job-board employer slug when this investor hires under a mapped company profile. */
+export function resolveInvestorEmployerSlug(
+  investor: Pick<Web3Investor, 'slug' | 'companySlug'>,
+): string | undefined {
+  return investor.companySlug || INVESTOR_COMPANY_SLUG_OVERRIDES[investor.slug];
+}
+
 function investorLogoKey(investor: Pick<Web3Investor, 'slug' | 'companySlug'>): string {
-  return (
-    investor.companySlug ||
-    INVESTOR_COMPANY_SLUG_OVERRIDES[investor.slug] ||
-    investor.slug
-  );
+  return resolveInvestorEmployerSlug(investor) || investor.slug;
 }
 
 export function investorLocalFaviconPublicPath(slug: string): string {

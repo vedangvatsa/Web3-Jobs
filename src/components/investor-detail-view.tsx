@@ -1,4 +1,4 @@
-import { formatUsdCompact, getInvestorBySlug } from '@/lib/investors';
+import { formatUsdCompact, getInvestorBySlug, resolveInvestorEmployerSlug } from '@/lib/investors';
 import { resolvePortfolioCompanySlug } from '@/lib/portfolio-company-slug';
 import { getCompanyBySlug } from '@/lib/companies';
 import {
@@ -10,7 +10,7 @@ import {
 import { CompanyLogo } from '@/components/company-logo';
 import { JobCard } from '@/components/job-card';
 import { getJobSlug } from '@/lib/job-slugs';
-import { Briefcase, Building2, Calendar, ExternalLink, Linkedin, MapPin } from 'lucide-react';
+import { Building2, Calendar, ExternalLink, Linkedin, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Organization, BreadcrumbList, WithContext } from 'schema-dts';
@@ -47,7 +47,8 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
   const social = investor.socialLinks;
   const totalDeployedLabel = formatUsdCompact(investor.totalFundingUsd);
   const foundedYear = investor.foundedDate ? investor.foundedDate.slice(0, 4) : null;
-  const hiringCompany = investor.companySlug ? await getCompanyBySlug(investor.companySlug) : undefined;
+  const employerSlug = resolveInvestorEmployerSlug(investor);
+  const hiringCompany = employerSlug ? await getCompanyBySlug(employerSlug) : undefined;
 
   const portfolioCompanySlugs = Array.from(
     new Set(
@@ -92,6 +93,9 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
   portfolioJobsWithMedia.sort((a, b) => (b.job.date || '').localeCompare(a.job.date || ''));
   const totalPortfolioJobs = portfolioJobsWithMedia.length;
   const displayedPortfolioJobs = portfolioJobsWithMedia.slice(0, 24);
+
+  const directEmployerJobs =
+    hiringCompany?.jobs.filter((job) => !seenJobSlugs.has(getJobSlug(job))) ?? [];
 
   const organizationSchema: WithContext<Organization> = {
     '@context': 'https://schema.org',
@@ -319,6 +323,42 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
                 </div>
               )}
 
+              {directEmployerJobs.length > 0 && (
+                <section className="pt-2 min-w-0">
+                  <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+                    <h2 className="text-lg font-bold tracking-tight">
+                      Open roles at {investor.name} ({directEmployerJobs.length})
+                    </h2>
+                    {hiringCompany && (
+                      <Link
+                        href={`/${hiringCompany.slug}`}
+                        prefetch={false}
+                        className="text-sm font-medium text-primary hover:underline shrink-0"
+                      >
+                        {hiringCompany.name} profile &rarr;
+                      </Link>
+                    )}
+                  </div>
+                  <div
+                    className={
+                      directEmployerJobs.length === 1
+                        ? 'grid min-w-0 grid-cols-1 gap-4 [&>*]:min-w-0'
+                        : 'grid min-w-0 grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 [&>*]:min-w-0'
+                    }
+                  >
+                    {directEmployerJobs.map((job) => (
+                      <JobCard
+                        key={getJobSlug(job)}
+                        job={job}
+                        logoUrl={logoSrc}
+                        faviconUrl={faviconUrl}
+                        imageVariants={imageVariants}
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
+
               {displayedPortfolioJobs.length > 0 && (
                 <section className="pt-2 min-w-0">
                   <div className="mb-4 flex items-center justify-between gap-4">
@@ -349,24 +389,6 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
                 </section>
               )}
 
-              {hiringCompany && hiringCompany.jobCount > 0 && (
-                <div className="rounded-lg border border-border/70 bg-card p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                  <div>
-                    <p className="font-semibold text-foreground">{investor.name} is hiring on Hashtag Web3</p>
-                    <p className="text-sm text-muted-foreground">
-                      {hiringCompany.jobCount} open {hiringCompany.jobCount === 1 ? 'role' : 'roles'} currently listed
-                    </p>
-                  </div>
-                  <Link
-                    href={`/${hiringCompany.slug}`}
-                    prefetch={false}
-                    className="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors shrink-0"
-                  >
-                    <Briefcase className="h-4 w-4" aria-hidden="true" />
-                    View Open Roles
-                  </Link>
-                </div>
-              )}
             </section>
           </article>
         </main>
