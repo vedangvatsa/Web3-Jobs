@@ -175,6 +175,9 @@
   "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -527,6 +530,12 @@
   "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g",
   "CFTC Forum Discusses Liability for AI Trading Rule Violations",
   "CFTC Frontier Forum presses who is liable when AI agents trade",
+  "US Lawmaker Investigates Delaware Plan for AI-Managed Companies",
+  "House Oversight Chair Opens Investigation of Delaware Plan for AI-Run Companies",
+  "Visa reports $25 billion annualized stablecoin settlement volume",
+  "Visa reports $25 billion annualized stablecoin settlement run rate in Q4",
+  "Aave raises borrowing limits for wrapped Bitcoin collateral",
+  "Aave raises Bitcoin and Ether borrowing limits across V3 and V4",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -702,5 +711,8 @@
   "fp:106m|account|asset|coin|drain|entity|european|exchang|instant|investigator",
   "fp:000|264|add|arab|citizenship|disclosur|emirat|fee|fil|founder",
   "fp:147m|97m|allow|attacker|b14g|cod|cor|drain|error|hacker",
-  "fp:are|autonomous|cftc|customer|debat|discuss|forum|frontier|liability|liabl"
+  "fp:are|autonomous|cftc|customer|debat|discuss|forum|frontier|liability|liabl",
+  "fp:chair|comer|concern|delawar|document|firm|hous|investigat|investigation|jam",
+  "fp:25b|across225|annualiz|card|dur|fiscal|fourth|grew|over150|program",
+  "fp:aav|analysis|bas|borrow|collateral|ether|governanc|increas|limit|llamarisk"
 ]

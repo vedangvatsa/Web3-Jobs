@@ -1973,7 +1973,7 @@
     "sentAt": "2026-12-09T04:17:48.280Z"
   },
   "4b177133-ba57-44de-851a-e89abd8982c7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T17:20:12.086Z",
     "stories": [
       {
@@ -2001,6 +2001,8 @@
         "originalTitle": "Aave raises Bitcoin and Ether borrowing limits across V3 and V4"
       }
     ],
-    "slotKey": "2026-12-09:afternoon"
+    "slotKey": "2026-12-09:afternoon",
+    "messageId": 65888,
+    "sentAt": "2026-12-09T17:20:15.670Z"
   }
 }
