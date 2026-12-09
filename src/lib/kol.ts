@@ -1,6 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import type { CompanySocialLinks } from './company-socials';
+import { getCompanySlug } from './job-slugs';
 
 export interface Web3Kol {
   slug: string;
@@ -189,4 +190,105 @@ export async function getKolBySlug(slug: string): Promise<Web3Kol | undefined> {
 
 export function kolAvatarUrl(kol: KolAvatarInput): string | null {
   return resolveKolAvatarUrl(kol);
+}
+
+/** Crunchbase people export fields keyed by KOL slug (see `content/kols-import-sources.json`). */
+export type KolImportSource = {
+  fullName: string;
+  crunchbaseUrl: string;
+  jobTitle: string;
+  primaryOrganization: string;
+  primaryOrgUrl?: string;
+  linkedin: string;
+  twitter: string;
+  location: string;
+  shortDescription: string;
+  fullDescription: string;
+  foundedOrgs: string;
+  investments: string;
+  exits?: string;
+  personRank?: string;
+  fameScore?: number;
+  fameReasons?: string[];
+};
+
+let cachedImportSources: Record<string, KolImportSource> | null = null;
+
+function loadKolImportSourcesSync(): Record<string, KolImportSource> {
+  if (cachedImportSources) return cachedImportSources;
+  const filePath = path.join(process.cwd(), 'content', 'kols-import-sources.json');
+  if (!fs.existsSync(filePath)) {
+    cachedImportSources = {};
+    return cachedImportSources;
+  }
+  cachedImportSources = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Record<string, KolImportSource>;
+  return cachedImportSources;
+}
+
+export function getKolImportSource(slug: string): KolImportSource | undefined {
+  return loadKolImportSourcesSync()[slug.toLowerCase()];
+}
+
+/** Crunchbase exports store a plain count in Founded Orgs / Investments when names are not inlined. */
+export function parseKolCrunchbaseCount(raw: string | undefined): number | null {
+  const t = (raw ?? '').trim();
+  if (!t || t === '-') return null;
+  if (/^\d+$/.test(t)) return Number.parseInt(t, 10);
+  return null;
+}
+
+export function parseKolCrunchbaseNameList(raw: string | undefined): string[] {
+  const t = (raw ?? '').trim();
+  if (!t || t === '-' || /^\d+$/.test(t)) return [];
+  return t
+    .split(/[,;|]/)
+    .map((p) => p.trim())
+    .filter((p) => p && p !== '-' && !/^\d{1,4}$/.test(p));
+}
+
+const KOL_PRIMARY_ORG_SLUG_ALIASES: Record<string, string> = {
+  polygon: 'polygon-labs',
+  aave: 'aave-labs',
+  'input output': 'iohk',
+  polkadot: 'polkadot',
+};
+
+/** Best-effort site slug for a Crunchbase primary-organization label. */
+export function resolveKolPrimaryOrgSiteSlug(orgName: string): string | null {
+  const name = orgName.trim();
+  if (!name) return null;
+  const aliasKey = name.toLowerCase();
+  if (KOL_PRIMARY_ORG_SLUG_ALIASES[aliasKey]) return KOL_PRIMARY_ORG_SLUG_ALIASES[aliasKey];
+  const direct = getCompanySlug(name);
+  return direct || null;
+}
+
+export async function getRelatedKolSummaries(slug: string, limit = 8): Promise<KolSummary[]> {
+  const current = await getKolBySlug(slug);
+  if (!current) return [];
+  const sources = loadKolImportSourcesSync();
+  const currentSrc = sources[slug.toLowerCase()];
+  const peers = loadKolsSync()
+    .filter((k) => k.slug !== current.slug)
+    .map((k) => {
+      const src = sources[k.slug];
+      let score = 0;
+      const org = currentSrc?.primaryOrganization?.trim();
+      if (org && src?.primaryOrganization?.trim() === org) score += 100;
+      if (k.kolType === current.kolType) score += 15;
+      score += (src?.fameScore ?? 0) / 200;
+      return { kol: k, score };
+    })
+    .filter((p) => p.score >= 20)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit);
+
+  return peers.map(({ kol }) => ({
+    slug: kol.slug,
+    name: kol.name,
+    xHandle: kol.xHandle,
+    kolType: kol.kolType,
+    shortDescription: kol.shortDescription,
+    location: kol.location,
+  }));
 }
