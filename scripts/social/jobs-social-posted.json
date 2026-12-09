@@ -250802,7 +250802,8 @@
         "description": "Join Ramp as Solutions Lead. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "32b6b533-fce6-4014-afa6-d65e8e6819f0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n47j2kwqgg2l"
     }
   ]
 }
