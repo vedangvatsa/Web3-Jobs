@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-09T01:16:39.136Z",
+  "generatedAt": "2026-12-09T04:16:17.249Z",
   "items": [
+    {
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+      "pubDate": "Wed, 09 Dec 2026 04:14:28 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
+      "source": "The Block"
+    },
+    {
+      "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+      "link": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+      "pubDate": "Wed, 09 Dec 2026 04:14:03 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later remove...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+      "pubDate": "Wed, 09 Dec 2026 03:29:33 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
+      "source": "The Block"
+    },
+    {
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 03:20:41 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "pubDate": "Wed, 09 Dec 2026 02:17:02 +0000",
+      "creator": "Nikhilesh De",
+      "contentSnippet": "CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a dev...",
+      "source": "Coindesk"
+    },
     {
       "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
       "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
@@ -58,7 +98,7 @@
       "source": "Decrypt"
     },
     {
-      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
       "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 21:19:13 +0000",
       "creator": "Nate Kostar",
@@ -496,14 +536,6 @@
       "creator": "Agent",
       "contentSnippet": "Strategy Inc acquired 500 BTC for $24.1 million and repurchased $292.7 million of preferred stock, funded by common stock sales, boosting holdings to ...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "pubDate": "Mon, 07 Dec 2026 23:21:40 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and predict...",
-      "source": "Coindesk"
     },
     {
       "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
