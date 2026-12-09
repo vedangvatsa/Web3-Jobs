@@ -653,7 +653,6 @@ async function refreshJobsCache() {
     { board: 'crossriverbank', company: 'Cross River Bank' }, // crunchbase csv 2026-12-08
     { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
-    { board: 'sidecarhealth', company: 'Sidecar Health' }, // crunchbase csv 2026-12-08
     { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
     { board: 'dealpath', company: 'Dealpath' }, // crunchbase csv 2026-12-08
     { board: 'via99', company: 'VIA' }, // crunchbase csv 2026-12-08
@@ -2488,6 +2487,7 @@ async function refreshJobsCache() {
     'crusoe', 'florida street', 'wyoming stable token commission',
     'katana',          // Restaurant chain, not web3
     'fuse energy',     // Energy company, not web3
+    'sidecar health',  // Health insurance, not web3
     'ashby',           // ATS software, not web3 (leaks through VC feeds)
     '4dlabs',
     'torque',
