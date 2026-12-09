@@ -7998,5 +7998,127 @@
     "slotKey": "2026-12-09:afternoon",
     "messageId": 156701,
     "sentAt": "2026-12-09T17:16:09.683Z"
+  },
+  "dc7d4c21-fa2f-49d7-a64f-51f905cdf04a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T22:13:28.683Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6284304004",
+          "title": "EHS Engineer (Data Centers)",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6284304004",
+          "date": "2026-12-08T17:31:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Afton, TX",
+          "department": "Data Centers",
+          "active": true,
+          "slug": "eng968",
+          "dateVerified": true
+        },
+        "key": "6284304004",
+        "slug": "eng968",
+        "url": "https://hashtagweb3.com/eng968?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "EHS Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "deel-dfns-7a9144c5-6729-4194-b037-caf04593b17d",
+          "title": "Head of People",
+          "company": "DFNS",
+          "link": "https://jobs.deel.com/dfns/job-details/7a9144c5-6729-4194-b037-caf04593b17d/overview",
+          "date": "2026-11-10T20:14:46.988Z",
+          "dateVerified": true,
+          "dateSource": "DFNS Careers on Deel",
+          "source": "Deel: DFNS [dfns]",
+          "location": "Remote",
+          "department": "Administration",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "active": true,
+          "salary": "$150k – $250k/yr",
+          "minSalary": 150000,
+          "maxSalary": 250000,
+          "currency": "USD",
+          "slug": "peo4"
+        },
+        "key": "deel-dfns-7a9144c5-6729-4194-b037-caf04593b17d",
+        "slug": "peo4",
+        "url": "https://hashtagweb3.com/peo4?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DFNS",
+        "title": "Head of People"
+      },
+      {
+        "snapshot": {
+          "id": "8226395003",
+          "title": "Principal/Senior Product Manager - Financial & Earn Products",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8226395003",
+          "date": "2026-12-07T01:00:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong; Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm507"
+        },
+        "key": "8226395003",
+        "slug": "pm507",
+        "url": "https://hashtagweb3.com/pm507?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Principal/Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8939709002",
+          "title": "Actuarial Engineering Manager - Assistant Vice President / Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939709002",
+          "date": "2026-12-07T14:53:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "Annuities Platform",
+          "active": true,
+          "salary": "$130k – $160k/yr",
+          "dateVerified": true,
+          "slug": "eng957"
+        },
+        "key": "8939709002",
+        "slug": "eng957",
+        "url": "https://hashtagweb3.com/eng957?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Actuarial Engineering Manager"
+      },
+      {
+        "snapshot": {
+          "id": "2153d50f-f1f4-4c0e-9a9d-ebb4755302ee",
+          "title": "Sr Product Manager - Quantitative Growth",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/2153d50f-f1f4-4c0e-9a9d-ebb4755302ee",
+          "date": "2026-11-26T13:53:20.444+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr156"
+        },
+        "key": "2153d50f-f1f4-4c0e-9a9d-ebb4755302ee",
+        "slug": "tr156",
+        "url": "https://hashtagweb3.com/tr156?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Sr Product Manager"
+      }
+    ],
+    "message": "- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng968?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">EHS Engineer</a>\n- DFNS is hiring <a href=\"https://hashtagweb3.com/peo4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of People</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm507?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager - Financial &amp; Earn Products</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/eng957?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Actuarial Engineering Manager - Assistant Vice President</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/tr156?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr Product Manager</a>",
+    "slotKey": "2026-12-09:evening"
   }
 }
