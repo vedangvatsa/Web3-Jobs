@@ -250034,7 +250034,8 @@
       },
       "account": "profile",
       "attemptId": "e36e8825-25c9-4185-bf53-2b5e2714913e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xacb12136a85c4e8b0f50cc8697e8c64bf9c478e4"
     }
   ]
 }
