@@ -250637,6 +250637,46 @@
       "attemptId": "0c88fc67-55d1-4570-a1d7-2070487f5107",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng632",
+      "company": "Bybit",
+      "title": "Cloud Native Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-09T01:22:24.452Z",
+      "expectedText": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/li",
+      "snapshot": {
+        "id": "5021310101",
+        "title": "Cloud Native Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5021310101",
+        "date": "2026-11-19T01:16:31-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng632"
+      },
+      "payload": {
+        "text": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng632/li",
+          "title": "Cloud Native Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Cloud Native Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng632.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "3bd10a18-2d18-4b05-9c7d-ce991f7d5c5a",
+      "verification": "creating"
     }
   ]
 }
