@@ -250678,6 +250678,34 @@
       "attemptId": "3bd10a18-2d18-4b05-9c7d-ce991f7d5c5a",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng632",
+      "company": "Bybit",
+      "title": "Cloud Native Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-09T01:22:24.452Z",
+      "expectedText": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/fb",
+      "snapshot": {
+        "id": "5021310101",
+        "title": "Cloud Native Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5021310101",
+        "date": "2026-11-19T01:16:31-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng632"
+      },
+      "payload": {
+        "message": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/fb",
+        "link": "https://hashtagweb3.com/eng632/fb"
+      },
+      "attemptId": "455716c8-8ee7-4584-b759-854e9f1e97dd",
+      "verification": "creating"
     }
   ]
 }
