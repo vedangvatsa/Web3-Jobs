@@ -249762,6 +249762,40 @@
       "attemptId": "974e0d17-7e99-46ba-a348-1c9564bcfe9f",
       "verification": "verified",
       "postId": "0x08b21f51e7a4721d33b4b9751588b71f4eb857b1"
+    },
+    {
+      "slug": "rc5",
+      "company": "Ripple",
+      "title": "Senior Recruiting Coordinator",
+      "platform": "farcaster",
+      "postedAt": "2026-12-09T01:18:23.592Z",
+      "expectedText": "Ripple is hiring Senior Recruiting Coordinator\n\nhttps://hashtagweb3.com/rc5/fc",
+      "snapshot": {
+        "id": "8370740",
+        "title": "Senior Recruiting Coordinator",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8370740?gh_jid=8370740",
+        "date": "2026-11-10T06:00:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rc5"
+      },
+      "payload": {
+        "text": "Ripple is hiring Senior Recruiting Coordinator\n\nhttps://hashtagweb3.com/rc5/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rc5/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "64e9863e-62f6-4316-9b89-e6bdf4150613",
+      "verification": "creating"
     }
   ]
 }
