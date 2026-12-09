@@ -178,6 +178,9 @@
   "https://hashtagweb3.com/comer?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/visastablecoins?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aavebtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/solflareincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -536,6 +539,12 @@
   "Visa reports $25 billion annualized stablecoin settlement run rate in Q4",
   "Aave raises borrowing limits for wrapped Bitcoin collateral",
   "Aave raises Bitcoin and Ether borrowing limits across V3 and V4",
+  "MoonPay Applies for OCC National Trust Bank Charter",
+  "MoonPay applies for OCC national trust bank charter for custody, stablecoins",
+  "CFTC to Discuss 24/7 Derivatives Trading in December",
+  "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading",
+  "Solflare Staking Rewards Paused After Provider Security Incident",
+  "Solflare Says Staking Provider Key Incident Stopped Validator Rewards",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -714,5 +723,8 @@
   "fp:are|autonomous|cftc|customer|debat|discuss|forum|frontier|liability|liabl",
   "fp:chair|comer|concern|delawar|document|firm|hous|investigat|investigation|jam",
   "fp:25b|across225|annualiz|card|dur|fiscal|fourth|grew|over150|program",
-  "fp:aav|analysis|bas|borrow|collateral|ether|governanc|increas|limit|llamarisk"
+  "fp:aav|analysis|bas|borrow|collateral|ether|governanc|increas|limit|llamarisk",
+  "fp:apply|bank|beach|charter|custody|depository|federally|issuanc|miami|moonpay",
+  "fp:agency|cftc|continuous|dec15|december|derivativ|discuss24|feedback|on24|operation",
+  "fp:156m|approximately|breach|earn|follow|incident|paus|principal|provider|remain"
 ]

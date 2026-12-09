@@ -2006,7 +2006,7 @@
     "sentAt": "2026-12-09T17:20:15.670Z"
   },
   "e232fa20-8a22-46c7-8d49-75d846f529b8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T22:15:13.733Z",
     "stories": [
       {
@@ -2034,6 +2034,8 @@
         "originalTitle": "Solflare Says Staking Provider Key Incident Stopped Validator Rewards"
       }
     ],
-    "slotKey": "2026-12-09:evening"
+    "slotKey": "2026-12-09:evening",
+    "messageId": 65889,
+    "sentAt": "2026-12-09T22:15:17.421Z"
   }
 }
