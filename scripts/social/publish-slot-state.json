@@ -1945,10 +1945,12 @@
           "anthropicmath",
           "kucoinrussia"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-09T04:16:03.668Z",
         "buildId": "daily-20261209-48226991786-1",
-        "rolloutId": "daily-20261209-48226991786-1"
+        "rolloutId": "daily-20261209-48226991786-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-09T04:33:23.970Z"
       }
     ]
   }
