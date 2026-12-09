@@ -172,6 +172,9 @@
   "https://hashtagweb3.com/solanaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ensemble?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/eustolen?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -518,6 +521,12 @@
   "HKMA and Swift explore tokenized deposits for cross-border payments",
   "European Entity Loses $106 Million in Exchange Account Theft",
   "Mystery $106 million theft drains EU entity exchange accounts",
+  "Justin Sun Seeks $264,000 Sanctions Over Late UAE Disclosure",
+  "Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure",
+  "b14g staking platform loses $1.47 million in CORE tokens",
+  "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g",
+  "CFTC Forum Discusses Liability for AI Trading Rule Violations",
+  "CFTC Frontier Forum presses who is liable when AI agents trade",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -690,5 +699,8 @@
   "fp:asset|bank|central|cmu|currency|debt|digital|enable24|hkma|hong",
   "fp:also|backup|bas|complet|consensus|dat|hash|late2027|mainnet|march2027",
   "fp:between|border|charter|cross|deposit|ensembl|explor|hkma|hsbc|international",
-  "fp:106m|account|asset|coin|drain|entity|european|exchang|instant|investigator"
+  "fp:106m|account|asset|coin|drain|entity|european|exchang|instant|investigator",
+  "fp:000|264|add|arab|citizenship|disclosur|emirat|fee|fil|founder",
+  "fp:147m|97m|allow|attacker|b14g|cod|cor|drain|error|hacker",
+  "fp:are|autonomous|cftc|customer|debat|discuss|forum|frontier|liability|liabl"
 ]

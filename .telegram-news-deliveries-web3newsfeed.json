@@ -1940,7 +1940,7 @@
     "sentAt": "2026-12-08T22:31:59.933Z"
   },
   "ab695e02-cb88-41c3-b800-a237a246d18b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-09T04:17:45.984Z",
     "stories": [
       {
@@ -1968,6 +1968,8 @@
         "originalTitle": "CFTC Frontier Forum presses who is liable when AI agents trade"
       }
     ],
-    "slotKey": "2026-12-09:morning"
+    "slotKey": "2026-12-09:morning",
+    "messageId": 65886,
+    "sentAt": "2026-12-09T04:17:48.280Z"
   }
 }
