@@ -226,6 +226,23 @@ test('publication receipts must match the exact published IDs, slugs, dates and 
   }
 });
 
+test('preparation queues manual tips and fresh discovery ahead of stale carryover', () => {
+  const carry = { ...candidate, title: 'Deferred acquisition story', link: 'https://outlet.example/carry' };
+  const { ledger, id: carryId } = fixture([carry]);
+  reviewCandidate(ledger, day, deferred(carryId), { articles: [], now });
+  finalizeResearch(ledger, day, { now });
+  const next = '2026-10-05';
+  const fresh = { ...candidate, title: 'New bridge exploit disclosed', link: 'https://outlet.example/bridge' };
+  prepareResearch({ ledger, day: next, now: now + 86400000, articles: [], discovery: discovery([fresh]),
+    tips: readTips('- https://primary.example/tip - Manual tip to prioritize') });
+  const ids = ledger.runs[next].candidateIds;
+  const manualId = ids.find(id => ledger.candidates[id].manual);
+  const freshId = ids.find(id => ledger.candidates[id].link === fresh.link);
+  assert.ok(manualId);
+  assert.equal(ids.indexOf(manualId), 0);
+  assert.ok(ids.indexOf(freshId) < ids.indexOf(carryId));
+});
+
 test('resolved manual tips left in the input are not automatically resubmitted on the next day', () => {
   const tips = readTips(`- ${candidate.link} - This fresh governance proposal needs a review`);
   const ledger = { version: 1, candidates: {}, runs: {} };

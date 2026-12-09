@@ -445,6 +445,8 @@ jobs:
       NEWS_DATE: ${{ needs.gate.outputs.date }}
       NEWS_OPENCODE_VERSION: v1.19.2
       NEWS_VALIDATE_RESTORED_ONLY: ${{ inputs.validate_saved_news && 'true' || 'false' }}
+      NEWS_RESEARCH_BUDGET_MINUTES: '90'
+      NEWS_RESEARCH_BATCH_SIZE: '16'
     steps:
       - uses: actions/checkout@v4
         with:

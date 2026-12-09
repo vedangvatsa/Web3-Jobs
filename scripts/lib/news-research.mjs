@@ -46,6 +46,7 @@ export function prepareResearch({ ledger, discovery, articles, tips = [], day, n
   if (!preserveDiscovery) run.discovery = { feeds: discovery.feeds, total: discovery.total, checkedAt: iso(now) };
   else if (!run.discovery?.feeds?.some(feed => feed.ok)) throw new Error('Only a healthy existing daily discovery can be resumed');
   const assign = item => { if (!run.candidateIds.includes(item.id)) run.candidateIds.push(item.id); };
+  const freshIds = new Set();
   for (const incoming of [...tips, ...discovery.candidates]) {
     const key = canonicalNewsUrl(incoming.link);
     if (!key) throw new Error('Candidate has an invalid URL');
@@ -63,6 +64,7 @@ export function prepareResearch({ ledger, discovery, articles, tips = [], day, n
       }
     }
     item.lastSeenAt = iso(now);
+    freshIds.add(item.id);
     for (const source of incoming.sources || []) if (!item.sources.some(existing => canonicalNewsUrl(existing.url) === canonicalNewsUrl(source.url))) item.sources.push(source);
   }
   for (const item of Object.values(ledger.candidates)) {
@@ -81,6 +83,8 @@ export function prepareResearch({ ledger, discovery, articles, tips = [], day, n
       run.outcomes[item.id] = outcome; Object.assign(item, outcome, { lastReviewedDay: day });
     }
   }
+  const queueRank = id => (ledger.candidates[id].manual ? 0 : freshIds.has(id) ? 1 : 2);
+  run.candidateIds.sort((a, b) => queueRank(a) - queueRank(b));
   return researchReport(ledger, day);
 }
 

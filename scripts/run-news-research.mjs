@@ -17,6 +17,21 @@ export function newsResearchBudget({ env = process.env, now = Date.now } = {}) {
   return { researchMs: minutes * 60_000, deadline: now() + minutes * 60_000, writerTimeoutMs: 15 * 60_000, repairTimeoutMs: 10 * 60_000, maxRepairRounds: 3 };
 }
 
+export function newsResearchBatchSize({ env = process.env } = {}) {
+  const batchSize = Number(env.NEWS_RESEARCH_BATCH_SIZE ?? 8);
+  if (!Number.isInteger(batchSize) || batchSize < 1 || batchSize > 32) throw new Error('NEWS_RESEARCH_BATCH_SIZE must be an integer between 1 and 32');
+  return batchSize;
+}
+
+export function newsPartialEarlyStop(feedback, { env = process.env, budgetExhausted = false } = {}) {
+  if (!feedback?.partialPublicationEligible) return false;
+  if (env.NEWS_PARTIAL_PUBLISH_EARLY === 'false') return false;
+  const minReady = Number(env.MIN_READY_ARTICLES ?? 5);
+  if (!Number.isInteger(minReady) || minReady < 0 || minReady > 50) throw new Error('MIN_READY_ARTICLES must be an integer between 0 and 50');
+  const readyCount = Array.isArray(feedback.readySlugs) ? feedback.readySlugs.length : 0;
+  return budgetExhausted || readyCount >= minReady;
+}
+
 function auditedReadyBatch(feedback) {
   const hasReady = Array.isArray(feedback.readySlugs) && feedback.readySlugs.length > 0;
   return feedback.draftsValid === true && hasReady && feedback.validationErrors.length === 0;
@@ -56,7 +71,9 @@ export function researchAssignment(ledger, day, { round, idle = 0, batchSize = 8
   if (restored && (restored.day !== day || !Array.isArray(restored.drafts))) throw new Error('Restored drafts must match the assignment date');
   const drafts = new Map((restored?.drafts || []).map(draft => [draft.id, draft]));
   const pending = run.candidateIds.filter(id => !run.outcomes[id]).map(id => ledger.candidates[id]);
+  const freshToday = item => item.manual || (item.firstSeenAt || '').slice(0, 10) === day;
   pending.sort((a, b) => Number(Boolean(b.manual)) - Number(Boolean(a.manual))
+     || Number(freshToday(b)) - Number(freshToday(a))
      || Number(drafts.has(b.id)) - Number(drafts.has(a.id))
      || Number(b.draftProgress?.day === day) - Number(a.draftProgress?.day === day)
     || (b.sources?.length || 0) - (a.sources?.length || 0) || (b.score || 0) - (a.score || 0));
@@ -175,8 +192,9 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
     if (fs.existsSync(markerPath) && JSON.parse(fs.readFileSync(markerPath, 'utf8')).state === 'running') return false;
     const roundFeedback = await validate({ cwd, persist: true, publishReadyBatch: true });
     if (roundFeedback.fatalErrors.length || !roundFeedback.discoveryHealthy) return false;
-    return roundFeedback.partialPublicationEligible === true;
+    return newsPartialEarlyStop(roundFeedback, { env, budgetExhausted: now() >= budget.deadline });
   };
+  const batchSize = newsResearchBatchSize({ env });
   return runValidatedResearch({
     allowBacklogPublication: true, publicationComplete, shouldContinue: () => !validationOnly, deadline: budget.deadline, now, log, maxRepairRounds: budget.maxRepairRounds,
     afterRound: validationOnly ? undefined : partialBatchPublishable,
@@ -188,7 +206,7 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
       if (timeoutMs <= 0) return;
       const restoredFile = path.join(cwd, RESEARCH_DIR, 'restored.json');
       const restored = fs.existsSync(restoredFile) ? JSON.parse(fs.readFileSync(restoredFile, 'utf8')) : null;
-      const assignment = researchAssignment(loadResearch(cwd), day, { round, idle, restored });
+      const assignment = researchAssignment(loadResearch(cwd), day, { round, idle, restored, batchSize });
       fs.writeFileSync(path.join(cwd, RESEARCH_DIR, 'assignment.json'), JSON.stringify(assignment, null, 2) + '\n');
       const prompt = `This is research round ${round} of the single daily batch. This invocation has at most ${Math.ceil(timeoutMs / 60_000)} minutes. Your assigned ${assignment.candidates.length} candidates are in .cache/news-research/assignment.json. Use node scripts/news-research.mjs queue --assigned for their current state. Review these candidates one at a time and checkpoint each outcome immediately; stop when this assignment is covered or time runs out. The coordinator assigns the remaining ${assignment.totalPending} pending candidates as the research budget permits, so this is not an article-count cap. At the deadline leave unfinished reviews genuinely pending; never blanket-defer them or invent outcomes. ${idle ? 'The previous invocation made no persisted progress. This retry assigns one candidate: finish its source checks and record its actual outcome before doing anything else. ' : ''}Do not reopen completed reviews. Reuse restored drafts when available and recheck their sources. Do not invent URLs or mark sources read from headlines alone. Apply the no-slop rules during writing. Do not ask interactive questions: record specific source blockers for retry. Do not launch the site, background or detach commands, signal processes, edit existing articles, commit or push. CI owns publication.\n\n${brief}`;
       return write(`${prompt}\n\nAssignment completion boundary: record real outcomes for reviewed IDs in assignment.json, then return. Do not run the whole-batch validator during research. Restored drafts outside this assignment are awaiting their own reviews; leave them intact. The coordinator stops writer tools before validating and repairing the ready batch when research ends, including at the time budget.`, timeoutMs);

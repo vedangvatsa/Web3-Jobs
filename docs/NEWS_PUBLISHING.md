@@ -12,8 +12,13 @@ drafts qualifying stories within the research budget. Articles require source ve
 two independent external sites, 600+ words, credited local images and the existing
 editorial checks. A quiet day can finish with zero articles when all candidates
 have explained outcomes and discovery actually succeeded.
-Research defaults to 75 minutes, with individual invocations capped at 15 minutes.
-`NEWS_RESEARCH_BUDGET_MINUTES` can configure 1 through 90 minutes. At the deadline,
+Research defaults to 75 minutes locally; live CI sets `NEWS_RESEARCH_BUDGET_MINUTES=90`.
+Individual invocations stay capped at 15 minutes. `NEWS_RESEARCH_BATCH_SIZE` (default 8,
+typically 16–24 in CI) controls how many pending candidates each research round assigns.
+`NEWS_RESEARCH_BUDGET_MINUTES` can configure 1 through 90 minutes. Partial early stop waits
+for at least `MIN_READY_ARTICLES` audited ready drafts (default 5) before ending research
+with pending coverage, unless the budget is exhausted; set `NEWS_PARTIAL_PUBLISH_EARLY=false`
+to keep researching until the deadline. At the deadline,
 or after repeated lack of progress, the controller stops its owned writer tools
 and validates the saved ready batch. Unfinished reviews remain genuinely pending.
 The 135-minute writing step leaves time for audits and up to three 10-minute repair

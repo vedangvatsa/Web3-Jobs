@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { EventEmitter } from 'node:events';
-import { runResearchRounds, runValidatedResearch, researchAssignment, newsWriterRuntime, newsResearchBudget, runNewsResearch } from './run-news-research.mjs';
+import { runResearchRounds, runValidatedResearch, researchAssignment, newsWriterRuntime, newsResearchBudget, newsResearchBatchSize, newsPartialEarlyStop, runNewsResearch } from './run-news-research.mjs';
 import { runNewsWriterProcess } from './news-writer-process.mjs';
 import { assignedResearchQueue, prepareDailyResearch, loadResearch, writeResearch } from './news-research.mjs';
 import { checkpointDraft, finalizeResearch, researchReport } from './lib/news-research.mjs';
@@ -111,6 +111,23 @@ test('assigned queue reads current ledger state and refuses foreign, duplicate o
     assert.throws(() => assignedResearchQueue(ledger, day, value));
   }
   for (const batchSize of [0, -1, 33, 1.5]) assert.throws(() => researchAssignment(ledger, day, { batchSize }));
+  assert.equal(researchAssignment(ledger, day, { batchSize: 16 }).candidates.length, 16);
+});
+
+test('partial early stop waits for MIN_READY_ARTICLES unless the budget is exhausted or disabled', () => {
+  const partial = { partialPublicationEligible: true, readySlugs: ['a', 'b', 'c', 'd'] };
+  assert.equal(newsPartialEarlyStop(partial, { env: {} }), false);
+  assert.equal(newsPartialEarlyStop({ ...partial, readySlugs: ['a', 'b', 'c', 'd', 'e'] }, { env: {} }), true);
+  assert.equal(newsPartialEarlyStop(partial, { env: {}, budgetExhausted: true }), true);
+  assert.equal(newsPartialEarlyStop(partial, { env: { NEWS_PARTIAL_PUBLISH_EARLY: 'false' } }), false);
+  assert.equal(newsPartialEarlyStop(partial, { env: { MIN_READY_ARTICLES: '1' } }), true);
+  assert.throws(() => newsPartialEarlyStop(partial, { env: { MIN_READY_ARTICLES: 'bad' } }), /MIN_READY_ARTICLES/);
+});
+
+test('NEWS_RESEARCH_BATCH_SIZE configures assignment batch size with validation', () => {
+  assert.equal(newsResearchBatchSize({ env: {} }), 8);
+  assert.equal(newsResearchBatchSize({ env: { NEWS_RESEARCH_BATCH_SIZE: '24' } }), 24);
+  assert.throws(() => newsResearchBatchSize({ env: { NEWS_RESEARCH_BATCH_SIZE: '0' } }), /NEWS_RESEARCH_BATCH_SIZE/);
 });
 
 test('writer subprocesses keep root cwd and workspace-owned temp paths without broad permission overrides', () => {
@@ -508,7 +525,7 @@ test('the real runner reuses restored work, clips the last invocation, and reque
   try {
     const permission = { external_directory: 'ask', read: { '*.env': 'deny' }, bash: { 'git push *': 'deny' } };
     const result = await runNewsResearch({ cwd: root, now: () => time, log: () => {},
-      env: { NEWS_RESEARCH_BUDGET_MINUTES: '1', NEWS_MODEL: 'opencode/mimo-v2.6-flash-free', OPENCODE_CONFIG_CONTENT: JSON.stringify({ permission }) },
+      env: { NEWS_RESEARCH_BUDGET_MINUTES: '1', MIN_READY_ARTICLES: '1', NEWS_MODEL: 'opencode/mimo-v2.6-flash-free', OPENCODE_CONFIG_CONTENT: JSON.stringify({ permission }) },
       invoke: (_binary, args, options) => {
         calls++;
         assert.equal(options.timeoutMs, 60_000);
