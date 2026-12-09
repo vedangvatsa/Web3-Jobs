@@ -5,6 +5,7 @@
  *
  *   npx tsx scripts/generate-kol-placeholder-avatars.ts [--apply]
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -19,18 +20,21 @@ const RUNTIME_PATH = path.join(process.cwd(), 'content/kols-runtime.json');
 const OUT_DIR = path.join(process.cwd(), 'public/logo/kols');
 const apply = process.argv.includes('--apply');
 
-function hueFromSlug(slug: string): number {
-  let h = 0;
-  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) % 360;
-  return h;
+function placeholderColorsFromSlug(slug: string): { hue: number; sat: number; light: number } {
+  const digest = crypto.createHash('sha1').update(slug).digest();
+  return {
+    hue: (digest[0] * 256 + digest[1]) % 360,
+    sat: 48 + (digest[2] % 28),
+    light: 34 + (digest[3] % 18),
+  };
 }
 
 async function renderPlaceholder(slug: string, name: string, outPath: string): Promise<void> {
   const initial = (name || slug).trim().charAt(0).toUpperCase() || '?';
-  const hue = hueFromSlug(slug);
+  const { hue, sat, light } = placeholderColorsFromSlug(slug);
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <rect width="256" height="256" rx="48" fill="hsl(${hue} 62% 42%)"/>
+  <rect width="256" height="256" rx="48" fill="hsl(${hue} ${sat}% ${light}%)"/>
   <text x="128" y="148" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="112" font-weight="700" fill="#ffffff">${initial}</text>
 </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 3, effort: 1 }).toFile(outPath);

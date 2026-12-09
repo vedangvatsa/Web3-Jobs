@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T20:04:40.053Z",
-  "totalKols": 1071,
+  "generatedAt": "2026-12-09T20:07:12.466Z",
+  "totalKols": 1072,
   "pngOnDisk": 1076,
   "flagged": [
     {
@@ -14,33 +14,13 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "zalia",
-      "name": "Zalia Aliriza",
+      "slug": "delence",
+      "name": "Delence A Sheares Sr.",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "tony",
-      "name": "Tony Schmidt",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "dror",
-      "name": "Dror Avieli",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14661,
-      "sha1": "fba8696e6378000f05def27d003593b5b9641077",
+      "bytes": 14951,
+      "sha1": "ee72951da3f58086292b2104172c879f722de602",
       "dupGroupSize": 2
     },
     {
@@ -54,24 +34,44 @@
       "dupGroupSize": 2
     },
     {
-      "slug": "jamie",
-      "name": "Jamie Nicolson",
+      "slug": "drras",
+      "name": "Dr. Amit Rastogi",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 10513,
-      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "bytes": 14951,
+      "sha1": "ee72951da3f58086292b2104172c879f722de602",
       "dupGroupSize": 2
     },
     {
-      "slug": "niraj",
-      "name": "Niraj Pant",
+      "slug": "dror",
+      "name": "Dror Avieli",
       "issues": [
-        "tiny_bytes"
+        "duplicate_hash"
       ],
-      "bytes": 1411,
-      "sha1": "b233527045f9bd49f0434f630fc059e5734e6d8b",
-      "dupGroupSize": 1
+      "bytes": 14661,
+      "sha1": "fba8696e6378000f05def27d003593b5b9641077",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "eran",
+      "name": "Eran Haggiag",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 13008,
+      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "efkrasicki",
+      "name": "Eugene Krasicki",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 13008,
+      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "dupGroupSize": 2
     },
     {
       "slug": "fabio",
@@ -84,6 +84,26 @@
       "dupGroupSize": 2
     },
     {
+      "slug": "frankg",
+      "name": "Frank Gerardi",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 11997,
+      "sha1": "8e1b4e2fba6bb87d6ed2b50460732a5cee6777dc",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "gerd",
+      "name": "Gerd Behrmann",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
+    },
+    {
       "slug": "kreuzuquer",
       "name": "Ismail Khoffi",
       "issues": [
@@ -94,8 +114,28 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "gerd",
-      "name": "Gerd Behrmann",
+      "slug": "jamie",
+      "name": "Jamie Nicolson",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 10513,
+      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "jared",
+      "name": "Jared Shaw",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 10513,
+      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "jasong",
+      "name": "Jason Gursky",
       "issues": [
         "duplicate_hash"
       ],
@@ -114,43 +154,13 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "rich",
-      "name": "Rich Sorkin",
+      "slug": "remym",
+      "name": "Remy Mock",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "frankg",
-      "name": "Frank Gerardi",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 11997,
-      "sha1": "8e1b4e2fba6bb87d6ed2b50460732a5cee6777dc",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "drras",
-      "name": "Dr. Amit Rastogi",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14951,
-      "sha1": "ee72951da3f58086292b2104172c879f722de602",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "efkrasicki",
-      "name": "Eugene Krasicki",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 13008,
-      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "bytes": 15844,
+      "sha1": "c63d03f213ec740c4fc0a2f52b33a452c8e77e42",
       "dupGroupSize": 2
     },
     {
@@ -164,38 +174,8 @@
       "dupGroupSize": 2
     },
     {
-      "slug": "remym",
-      "name": "Remy Mock",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 15844,
-      "sha1": "c63d03f213ec740c4fc0a2f52b33a452c8e77e42",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "eran",
-      "name": "Eran Haggiag",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 13008,
-      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "delence",
-      "name": "Delence A Sheares Sr.",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14951,
-      "sha1": "ee72951da3f58086292b2104172c879f722de602",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "jasong",
-      "name": "Jason Gursky",
+      "slug": "rich",
+      "name": "Rich Sorkin",
       "issues": [
         "duplicate_hash"
       ],
@@ -204,14 +184,24 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "jared",
-      "name": "Jared Shaw",
+      "slug": "tony",
+      "name": "Tony Schmidt",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 10513,
-      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
-      "dupGroupSize": 2
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
+    },
+    {
+      "slug": "zalia",
+      "name": "Zalia Aliriza",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
     }
   ],
   "slugsToRefresh": [
@@ -230,7 +220,6 @@
     "jasong",
     "kreuzuquer",
     "marcush",
-    "niraj",
     "remym",
     "ren1",
     "rich",
@@ -249,33 +238,13 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "zalia",
-      "name": "Zalia Aliriza",
+      "slug": "delence",
+      "name": "Delence A Sheares Sr.",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "tony",
-      "name": "Tony Schmidt",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "dror",
-      "name": "Dror Avieli",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14661,
-      "sha1": "fba8696e6378000f05def27d003593b5b9641077",
+      "bytes": 14951,
+      "sha1": "ee72951da3f58086292b2104172c879f722de602",
       "dupGroupSize": 2
     },
     {
@@ -289,24 +258,44 @@
       "dupGroupSize": 2
     },
     {
-      "slug": "jamie",
-      "name": "Jamie Nicolson",
+      "slug": "drras",
+      "name": "Dr. Amit Rastogi",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 10513,
-      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "bytes": 14951,
+      "sha1": "ee72951da3f58086292b2104172c879f722de602",
       "dupGroupSize": 2
     },
     {
-      "slug": "niraj",
-      "name": "Niraj Pant",
+      "slug": "dror",
+      "name": "Dror Avieli",
       "issues": [
-        "tiny_bytes"
+        "duplicate_hash"
       ],
-      "bytes": 1411,
-      "sha1": "b233527045f9bd49f0434f630fc059e5734e6d8b",
-      "dupGroupSize": 1
+      "bytes": 14661,
+      "sha1": "fba8696e6378000f05def27d003593b5b9641077",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "eran",
+      "name": "Eran Haggiag",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 13008,
+      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "efkrasicki",
+      "name": "Eugene Krasicki",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 13008,
+      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "dupGroupSize": 2
     },
     {
       "slug": "fabio",
@@ -319,6 +308,26 @@
       "dupGroupSize": 2
     },
     {
+      "slug": "frankg",
+      "name": "Frank Gerardi",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 11997,
+      "sha1": "8e1b4e2fba6bb87d6ed2b50460732a5cee6777dc",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "gerd",
+      "name": "Gerd Behrmann",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
+    },
+    {
       "slug": "kreuzuquer",
       "name": "Ismail Khoffi",
       "issues": [
@@ -329,8 +338,28 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "gerd",
-      "name": "Gerd Behrmann",
+      "slug": "jamie",
+      "name": "Jamie Nicolson",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 10513,
+      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "jared",
+      "name": "Jared Shaw",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 10513,
+      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
+      "dupGroupSize": 2
+    },
+    {
+      "slug": "jasong",
+      "name": "Jason Gursky",
       "issues": [
         "duplicate_hash"
       ],
@@ -349,43 +378,13 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "rich",
-      "name": "Rich Sorkin",
+      "slug": "remym",
+      "name": "Remy Mock",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 5365,
-      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
-      "dupGroupSize": 8
-    },
-    {
-      "slug": "frankg",
-      "name": "Frank Gerardi",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 11997,
-      "sha1": "8e1b4e2fba6bb87d6ed2b50460732a5cee6777dc",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "drras",
-      "name": "Dr. Amit Rastogi",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14951,
-      "sha1": "ee72951da3f58086292b2104172c879f722de602",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "efkrasicki",
-      "name": "Eugene Krasicki",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 13008,
-      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
+      "bytes": 15844,
+      "sha1": "c63d03f213ec740c4fc0a2f52b33a452c8e77e42",
       "dupGroupSize": 2
     },
     {
@@ -399,38 +398,8 @@
       "dupGroupSize": 2
     },
     {
-      "slug": "remym",
-      "name": "Remy Mock",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 15844,
-      "sha1": "c63d03f213ec740c4fc0a2f52b33a452c8e77e42",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "eran",
-      "name": "Eran Haggiag",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 13008,
-      "sha1": "d2a341cbbc5390a3ccfc72ba39d767340acf0457",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "delence",
-      "name": "Delence A Sheares Sr.",
-      "issues": [
-        "duplicate_hash"
-      ],
-      "bytes": 14951,
-      "sha1": "ee72951da3f58086292b2104172c879f722de602",
-      "dupGroupSize": 2
-    },
-    {
-      "slug": "jasong",
-      "name": "Jason Gursky",
+      "slug": "rich",
+      "name": "Rich Sorkin",
       "issues": [
         "duplicate_hash"
       ],
@@ -439,14 +408,24 @@
       "dupGroupSize": 8
     },
     {
-      "slug": "jared",
-      "name": "Jared Shaw",
+      "slug": "tony",
+      "name": "Tony Schmidt",
       "issues": [
         "duplicate_hash"
       ],
-      "bytes": 10513,
-      "sha1": "e0575fe764a99cd8af34964cae7d81d18aed418f",
-      "dupGroupSize": 2
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
+    },
+    {
+      "slug": "zalia",
+      "name": "Zalia Aliriza",
+      "issues": [
+        "duplicate_hash"
+      ],
+      "bytes": 5365,
+      "sha1": "f2d4d6b12beff96376a46a6113726e88b6396cc7",
+      "dupGroupSize": 8
     }
   ]
 }
