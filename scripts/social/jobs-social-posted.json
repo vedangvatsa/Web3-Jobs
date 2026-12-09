@@ -255293,7 +255293,8 @@
       },
       "account": "channel:product",
       "attemptId": "7a0e180b-b68b-4bef-9d6c-126b54ad6b5a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x744343e99dbaf66c61f55731452e07475cb9e1b0"
     }
   ]
 }
