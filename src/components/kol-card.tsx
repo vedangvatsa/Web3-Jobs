@@ -6,6 +6,26 @@ import { CompanyLogo } from '@/components/company-logo';
 import type { KolSummary } from '@/lib/kol';
 import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
+const SHORT_DESC_MAX = 72;
+
+function kolCardSubtitle(kol: KolSummary): string {
+  const primaryType = kol.kolType ? kol.kolType.split(',')[0].trim() : '';
+  if (primaryType) return primaryType;
+
+  let excerpt = kol.shortDescription.trim().replace(/@[\w_]+/g, '').replace(/\s+/g, ' ').trim();
+  if (!excerpt) return '';
+
+  const colonIdx = excerpt.indexOf(': ');
+  if (colonIdx !== -1) {
+    excerpt = excerpt.slice(colonIdx + 2).trim();
+  }
+  excerpt = excerpt.replace(/[.!?]+$/, '').trim();
+  if (excerpt.length > SHORT_DESC_MAX) {
+    excerpt = `${excerpt.slice(0, SHORT_DESC_MAX - 1).trimEnd()}…`;
+  }
+  return excerpt;
+}
+
 export function KolCard({
   kol,
   logoUrl,
@@ -17,9 +37,7 @@ export function KolCard({
   faviconUrl?: string | null;
   imageVariants?: ResponsiveImagePlan;
 }) {
-  const handleLabel = kol.xHandle ? `@${kol.xHandle.replace(/^@/, '')}` : '';
-  const primaryType = kol.kolType ? kol.kolType.split(',')[0].trim() : '';
-  const subtitle = handleLabel && primaryType ? `${handleLabel} · ${primaryType}` : handleLabel || primaryType;
+  const subtitle = kolCardSubtitle(kol);
 
   return (
     <Link href={`/${kol.slug}`} prefetch={false} className="block h-full min-w-0">
