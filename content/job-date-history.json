@@ -65275,5 +65275,20 @@
     "date": "2026-10-27T02:10:03-04:00",
     "dateVerified": true,
     "dateSource": "Greenhouse.first_published"
+  },
+  "https://wachsman.applytojob.com/apply/Kr1SaYfWWj/Director-Of-Communications-And-Public-Relations": {
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted"
+  },
+  "https://wachsman.applytojob.com/apply/MatXQtIcSp/Public-Relations-Account-Director": {
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted"
+  },
+  "https://wachsman.applytojob.com/apply/MYBA7wfO1a/Public-Relations-Account-Manager": {
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted"
   }
 }

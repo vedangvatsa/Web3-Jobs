@@ -233,6 +233,10 @@ jobs:
         run: npx tsx scripts/ingest-revolut-crypto-job.ts
         continue-on-error: true
 
+      - name: Ingest Web3 marketing agency careers (81521082 report)
+        run: npx tsx scripts/ingest-web3-marketing-agencies.ts
+        continue-on-error: true
+
       - name: Retire jobs with incorrect employer sources
         run: npx tsx scripts/retire-rejected-job-sources.ts
 

@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-12-09T21:48:41.746Z",
+  "before": 2030,
+  "after": 2030,
+  "added": [
+    {
+      "id": "wachsman-Kr1SaYfWWj",
+      "title": "Director of Communications and Public Relations",
+      "company": "Wachsman",
+      "link": "https://wachsman.applytojob.com/apply/Kr1SaYfWWj/Director-Of-Communications-And-Public-Relations",
+      "date": "2026-11-12",
+      "slug": "dcpr"
+    },
+    {
+      "id": "wachsman-MatXQtIcSp",
+      "title": "Public Relations Account Director",
+      "company": "Wachsman",
+      "link": "https://wachsman.applytojob.com/apply/MatXQtIcSp/Public-Relations-Account-Director",
+      "date": "2026-11-12",
+      "slug": "sls640"
+    },
+    {
+      "id": "wachsman-MYBA7wfO1a",
+      "title": "Public Relations Account Manager",
+      "company": "Wachsman",
+      "link": "https://wachsman.applytojob.com/apply/MYBA7wfO1a/Public-Relations-Account-Manager",
+      "date": "2026-11-12",
+      "slug": "sls641"
+    }
+  ],
+  "reports": [
+    {
+      "company": "Coinbound",
+      "title": "Director of Earned Media",
+      "link": "https://coinbound.io/jobs/director-of-earned-media/",
+      "date": "2026-10-03",
+      "outcome": "expired"
+    },
+    {
+      "company": "Coinbound",
+      "title": "Account Executive",
+      "link": "https://coinbound.io/jobs/account-executive/",
+      "date": "2026-09-27",
+      "outcome": "expired"
+    },
+    {
+      "company": "Coinbound",
+      "title": "Podcast Producer & Host",
+      "link": "https://coinbound.io/jobs/podcast-producer-host/",
+      "date": "2026-09-27",
+      "outcome": "expired"
+    },
+    {
+      "company": "Coinbound",
+      "title": "Web3 PPC Manager",
+      "link": "https://coinbound.io/jobs/web3-ppc-manager/",
+      "date": "2026-09-27",
+      "outcome": "expired"
+    },
+    {
+      "company": "Coinbound",
+      "title": "Web3 Social Media Manager",
+      "link": "https://coinbound.io/jobs/web3-social-media-manager/",
+      "date": "2026-09-27",
+      "outcome": "expired"
+    },
+    {
+      "company": "Wachsman",
+      "title": "Director of Communications and Public Relations",
+      "link": "https://wachsman.applytojob.com/apply/Kr1SaYfWWj/Director-Of-Communications-And-Public-Relations",
+      "date": "2026-11-12",
+      "outcome": "candidate"
+    },
+    {
+      "company": "Wachsman",
+      "title": "Public Relations Account Director",
+      "link": "https://wachsman.applytojob.com/apply/MatXQtIcSp/Public-Relations-Account-Director",
+      "date": "2026-11-12",
+      "outcome": "candidate"
+    },
+    {
+      "company": "Wachsman",
+      "title": "Public Relations Account Manager",
+      "link": "https://wachsman.applytojob.com/apply/MYBA7wfO1a/Public-Relations-Account-Manager",
+      "date": "2026-11-12",
+      "outcome": "candidate"
+    },
+    {
+      "company": "Surgence Labs",
+      "title": "Marketing Coordinator",
+      "link": "https://surgence.io/careers/marketing-coordinator",
+      "date": "2026-10-20",
+      "outcome": "expired"
+    },
+    {
+      "company": "Surgence Labs",
+      "title": "Business Developer",
+      "link": "https://surgence.io/careers/business-developer",
+      "date": "2026-10-20",
+      "outcome": "expired"
+    },
+    {
+      "company": "Serotonin",
+      "title": "Pitch Yourself",
+      "link": "https://jobs.lever.co/serotonin/95fe516c-2686-4b69-9c97-a060f63afe6e",
+      "date": "2025-06-04",
+      "outcome": "expired"
+    },
+    {
+      "company": "AP Collective",
+      "title": "Affiliate Manager - Crypto Perps Trading",
+      "link": "https://www.apcollective.io/careers#affiliate-manager-crypto-perps-trading",
+      "date": "",
+      "outcome": "unverified-date"
+    },
+    {
+      "company": "AP Collective",
+      "title": "Affiliate Manager - Sports Betting",
+      "link": "https://www.apcollective.io/careers#affiliate-manager-sports-betting",
+      "date": "",
+      "outcome": "unverified-date"
+    }
+  ],
+  "countsByCompany": {
+    "Coinbound": 0,
+    "Wachsman": 3,
+    "AP Collective": 0,
+    "Surgence Labs": 0,
+    "Lunar Strategy": 0,
+    "ICODA": 0,
+    "Serotonin": 0
+  }
+}

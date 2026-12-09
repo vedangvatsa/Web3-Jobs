@@ -29923,5 +29923,41 @@
     "active": true,
     "dateVerified": true,
     "slug": "sec156"
+  },
+  {
+    "id": "wachsman-Kr1SaYfWWj",
+    "title": "Director of Communications and Public Relations",
+    "company": "Wachsman",
+    "link": "https://wachsman.applytojob.com/apply/Kr1SaYfWWj/Director-Of-Communications-And-Public-Relations",
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted",
+    "source": "JazzHR: Wachsman [wachsman]",
+    "active": true,
+    "slug": "dcpr"
+  },
+  {
+    "id": "wachsman-MatXQtIcSp",
+    "title": "Public Relations Account Director",
+    "company": "Wachsman",
+    "link": "https://wachsman.applytojob.com/apply/MatXQtIcSp/Public-Relations-Account-Director",
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted",
+    "source": "JazzHR: Wachsman [wachsman]",
+    "active": true,
+    "slug": "sls640"
+  },
+  {
+    "id": "wachsman-MYBA7wfO1a",
+    "title": "Public Relations Account Manager",
+    "company": "Wachsman",
+    "link": "https://wachsman.applytojob.com/apply/MYBA7wfO1a/Public-Relations-Account-Manager",
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "JobPosting.datePosted",
+    "source": "JazzHR: Wachsman [wachsman]",
+    "active": true,
+    "slug": "sls641"
   }
 ]

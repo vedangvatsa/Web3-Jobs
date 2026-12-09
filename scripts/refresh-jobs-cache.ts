@@ -32,6 +32,7 @@ import { isJobAgeEligible } from '../src/lib/job-age-policy.mjs';
 import { preserveOriginalJobDate, normalizeSourcePostingDate } from '../src/lib/job-source-date';
 import { readJobDateHistory, writeJobDateHistory } from './lib/job-ingestion-policy';
 import { fetchBreezyPrimaryDate } from './lib/breezy-primary-date';
+import { leverPrimaryDatePosted } from './lib/lever-primary-date';
 import { passesWeb3TitleFilter } from '../src/lib/web3-job-classifier';
 
 interface GetroBoard {
@@ -837,11 +838,16 @@ async function refreshJobsCache() {
       removeAggregatorCopiesForCompany(lv.company);
 
       let added = 0;
-        for (const posting of postings) {
+      const primaryDates = await Promise.all(
+        postings.map((posting) => leverPrimaryDatePosted(posting.hostedUrl).catch(() => '')),
+      );
+        for (const [index, posting] of postings.entries()) {
         const title = cleanTitle(posting.text);
         const company = normalizeCompany(lv.company);
         const link = posting.hostedUrl;
-        const date = posting.createdAt ? new Date(posting.createdAt).toISOString() : '';
+        const primaryDate = primaryDates[index];
+        const apiDate = posting.createdAt ? new Date(posting.createdAt).toISOString() : '';
+        const date = primaryDate || apiDate;
           const content = combineLeverContent(posting);
           const salary = formatLeverSalaryRange(posting.salaryRange);
 
@@ -862,6 +868,7 @@ async function refreshJobsCache() {
               company,
               link,
               date,
+              ...(primaryDate ? { dateVerified: true, dateSource: 'Lever.JobPosting.datePosted' } : {}),
               source: sourceLabel('Lever', lv.board, lv.company),
               location: posting.categories?.location,
               workplaceType: posting.workplaceType,
