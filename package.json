@@ -184,6 +184,8 @@
     "test:production-detail-cache": "tsx scripts/test-production-detail-cache.ts",
     "ingest:enterprise": "npx tsx scripts/ingest-enterprise-jobs.ts",
     "import:crunchbase-people-kols": "tsx scripts/import-crunchbase-people-kols.ts",
+    "backfill:kol-favicon-url": "tsx scripts/backfill-kol-favicon-url.ts",
+    "count:kol-avatars": "tsx scripts/count-kol-avatars.ts",
     "paraphrase:kols-from-csv": "tsx scripts/paraphrase-kols-from-csv.ts",
     "audit:kols-content": "tsx scripts/audit-kols-content.ts",
     "audit:kol-legitimacy": "tsx scripts/audit-kol-legitimacy.ts",

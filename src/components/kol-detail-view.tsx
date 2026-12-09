@@ -1,4 +1,4 @@
-import { getKolBySlug, kolAvatarUrl } from '@/lib/kol';
+import { getKolBySlug, kolAvatarSources } from '@/lib/kol';
 import { CompanyLogo } from '@/components/company-logo';
 import { Linkedin, MapPin, Mic2 } from 'lucide-react';
 import { notFound } from 'next/navigation';
@@ -16,7 +16,7 @@ export async function KolDetailView({ slug }: { slug: string }) {
     notFound();
   }
 
-  const avatarSrc = kolAvatarUrl(kol);
+  const { logoSrc: avatarSrc, faviconUrl: avatarFallback } = kolAvatarSources(kol);
   const imageVariants = getImageVariants(avatarSrc);
   const social = kol.socialLinks;
   const xUrl = social?.twitter ?? (kol.xHandle ? `https://x.com/${kol.xHandle.replace(/^@/, '')}` : undefined);
@@ -66,7 +66,7 @@ export async function KolDetailView({ slug }: { slug: string }) {
               icon={
                 <CompanyLogo
                   logoSrc={avatarSrc}
-                  faviconUrl={null}
+                  faviconUrl={avatarFallback}
                   imageVariants={imageVariants}
                   name={kol.name}
                   size="h-full w-full rounded-full object-cover"

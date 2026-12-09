@@ -114,6 +114,7 @@ def pick_profile_image(row: dict) -> str:
         "Profile Image",
         "Profile Image URL",
         "Image URL",
+        "image_url",
         "Avatar URL",
         "Photo URL",
         "profile_image_url",
