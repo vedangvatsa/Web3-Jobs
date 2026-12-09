@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-08T22:31:05.386Z",
+  "generatedAt": "2026-12-09T01:16:39.136Z",
   "items": [
+    {
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "pubDate": "Tue, 08 Dec 2026 23:40:16 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future pl...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 23:35:03 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Holders Confront Record $177,000,000,000 Paper Losses as Average Holder Goes Underwater",
+      "link": "https://dailyhodl.com/2026/12/08/bitcoin-holders-confront-record-177000000000-paper-losses-as-average-holder-goes-underwater/",
+      "pubDate": "Tue, 08 Dec 2026 23:01:22 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Bitcoin native holders are sitting on a record $177 billion in unrealized paper losses, the largest ever recorded, with the average holder now at a lo...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "pubDate": "Tue, 08 Dec 2026 22:50:56 +0000",
+      "creator": "Aoyon Ashraf",
+      "contentSnippet": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment...",
+      "source": "Coindesk"
+    },
     {
       "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
       "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
@@ -18,6 +50,14 @@
       "source": "The Block"
     },
     {
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompti...",
+      "source": "Decrypt"
+    },
+    {
       "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
       "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 21:19:13 +0000",
@@ -32,6 +72,14 @@
       "creator": "Blockchain.News",
       "contentSnippet": "Bitcoin drops 27% in three days after cryptography concerns, marking its largest dollar losses ever. Long-term holders see deep value below Realized P...",
       "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdi...",
+      "source": "Decrypt"
     },
     {
       "title": "UK Regulators Approve USDC, EURC for Digital Securities Sandbox",
@@ -56,6 +104,14 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+      "pubDate": "Tue, 08 Dec 2026 19:16:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger c...",
+      "source": "Decrypt"
     },
     {
       "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
@@ -88,6 +144,14 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
       "source": "The Block"
+    },
+    {
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "pubDate": "Tue, 08 Dec 2026 17:54:43 +0000",
+      "creator": "Ryan Gladwin",
+      "contentSnippet": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "source": "Decrypt"
     },
     {
       "title": "Circle's CCTP and Gateway Enable Seamless Crosschain USDC Operations",
@@ -186,6 +250,14 @@
       "source": "Coindesk"
     },
     {
+      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+      "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+      "pubDate": "Tue, 08 Dec 2026 14:01:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-b...",
+      "source": "Decrypt"
+    },
+    {
       "title": "SEC Charges 26 Individuals, 8 Entities in Cross-Border Fraud Crackdown",
       "link": "https://blockchain.news/news/sec-charges-26-individuals-8-entities-cross-border-fraud",
       "pubDate": "Tue, 08 Dec 2026 13:41:32 GMT",
@@ -208,6 +280,14 @@
       "creator": "Yohan Yun",
       "contentSnippet": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+      "pubDate": "Tue, 08 Dec 2026 13:18:00 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
+      "source": "Decrypt"
     },
     {
       "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
@@ -288,6 +368,14 @@
       "creator": "James Van Straten",
       "contentSnippet": "The European Banking Authority found that half of surveyed banks are still at the planning concept stage or have no roadmap.",
       "source": "Coindesk"
+    },
+    {
+      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+      "pubDate": "Tue, 08 Dec 2026 10:52:16 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+      "source": "Decrypt"
     },
     {
       "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
@@ -418,6 +506,14 @@
       "source": "Coindesk"
     },
     {
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "pubDate": "Mon, 07 Dec 2026 22:31:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant c...",
+      "source": "Decrypt"
+    },
+    {
       "title": "Bitcoin treasury firms split on strategy amid market downturn",
       "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 07 Dec 2026 22:18:21 +0000",
@@ -450,28 +546,116 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-      "pubDate": "Mon, 07 Dec 2026 18:23:11 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any o...",
-      "source": "Coindesk"
+      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+      "pubDate": "Mon, 07 Dec 2026 19:33:43 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group b...",
+      "source": "Decrypt"
     },
     {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 17:17:35 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-      "source": "Cointelegraph"
+      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+      "pubDate": "Mon, 07 Dec 2026 18:16:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market st...",
+      "source": "Decrypt"
     },
     {
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 16:52:29 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventuall...",
-      "source": "Cointelegraph"
+      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+      "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "pubDate": "Mon, 07 Dec 2026 16:46:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rat...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+      "pubDate": "Mon, 07 Dec 2026 16:25:06 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that the...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "pubDate": "Mon, 07 Dec 2026 14:37:02 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+      "pubDate": "Mon, 07 Dec 2026 13:51:41 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+      "pubDate": "Mon, 07 Dec 2026 11:28:35 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "pubDate": "Sun, 06 Dec 2026 11:37:58 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "pubDate": "Sat, 05 Dec 2026 17:01:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "pubDate": "Sat, 05 Dec 2026 14:01:04 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "pubDate": "Fri, 04 Dec 2026 21:05:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "pubDate": "Fri, 04 Dec 2026 20:06:06 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "pubDate": "Fri, 04 Dec 2026 18:44:59 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen...",
+      "source": "Decrypt"
     },
     {
       "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
@@ -479,14 +663,6 @@
       "pubDate": "Wed, 02 Dec 2026 09:28:43 +0000",
       "creator": "Agent",
       "contentSnippet": "CoinShares projects Bitcoin will trade between $60,000 and $90,000 in 2027 unless inflation clearly falls or whales ramp up buying.\nThe post CoinShare...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "Trump Media Completes Bitcoin-Secured Repurchase of All Outstanding Notes",
-      "link": "https://dailyhodl.com/2026/12/01/trump-media-completes-bitcoin-secured-repurchase-of-all-outstanding-notes/",
-      "pubDate": "Tue, 01 Dec 2026 08:22:52 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Trump Media & Technology Group has fully repaid its $883.5 million in convertible notes using new bitcoin-backed financing and cash reserves, leaving ...",
       "source": "Daily Hodl"
     }
   ]
