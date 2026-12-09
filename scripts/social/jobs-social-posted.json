@@ -249170,6 +249170,38 @@
       "attemptId": "a04adcd4-bcfc-451e-acea-dbed59ee2552",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 08-Dec-26 17:18:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aen3AgyKF7AhBJ2wx9pCTti\"}"
+    },
+    {
+      "slug": "rc5",
+      "company": "Ripple",
+      "title": "Senior Recruiting Coordinator",
+      "platform": "bluesky",
+      "postedAt": "2026-12-09T01:18:23.592Z",
+      "expectedText": "Ripple is hiring Senior Recruiting Coordinator: https://hashtagweb3.com/rc5/bsky",
+      "snapshot": {
+        "id": "8370740",
+        "title": "Senior Recruiting Coordinator",
+        "company": "Ripple",
+        "link": "https://ripple.com/careers/all-jobs/job/8370740?gh_jid=8370740",
+        "date": "2026-11-10T06:00:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Ripple [ripple]",
+        "location": "London, UK",
+        "department": "Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rc5"
+      },
+      "payload": {
+        "text": "Ripple is hiring Senior Recruiting Coordinator: https://hashtagweb3.com/rc5/bsky",
+        "linkUrl": "https://hashtagweb3.com/rc5/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/rc5.png?v=8",
+        "company": "Ripple",
+        "title": "Senior Recruiting Coordinator",
+        "description": "Join Ripple as Senior Recruiting Coordinator. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "d21d4916-baa9-4885-afba-786930c9e799",
+      "verification": "creating"
     }
   ]
 }
