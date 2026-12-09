@@ -53932,8 +53932,9 @@
     "dateVerified": true
   },
   "https://www.revolut.com/careers/position/strategy-operations-manager-crypto-1f673184-3fe0-4a7b-9593-d7ecbe0fcc09": {
-    "date": "2026-09-02",
-    "dateVerified": true
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
   },
   "https://www.revolut.com/careers/position/information-security-specialist-crypto-b195b9c7-b517-4068-b9a4-f816f1c8b1f9": {
     "date": "2026-09-02",
@@ -61329,5 +61330,405 @@
     "date": "2026-12-09T08:20:40+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
+  },
+  "greenhouse:8143930": {
+    "date": "2026-08-24T09:04:42-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7343996": {
+    "date": "2025-10-21T08:12:57-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6635595": {
+    "date": "2025-02-17T04:44:43-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8433229": {
+    "date": "2026-12-01T11:51:56-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8355095": {
+    "date": "2026-11-05T12:20:56-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8468515": {
+    "date": "2026-12-09T08:27:15-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8468562": {
+    "date": "2026-12-09T09:20:03-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8023162": {
+    "date": "2026-06-23T10:40:39-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8264501": {
+    "date": "2026-10-08T10:03:55-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8258208": {
+    "date": "2026-10-07T04:48:42-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8336726": {
+    "date": "2026-11-05T11:20:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8146871": {
+    "date": "2026-08-21T08:27:34-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8411167": {
+    "date": "2026-12-03T12:22:52-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7825424": {
+    "date": "2026-05-27T09:45:58-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8025854": {
+    "date": "2026-06-24T12:01:40-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5018066": {
+    "date": "2023-04-28T07:57:31-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7904675": {
+    "date": "2026-05-08T12:26:29-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8446471": {
+    "date": "2026-12-04T11:25:17-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8188282": {
+    "date": "2026-11-16T04:36:46-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8419136": {
+    "date": "2026-11-26T09:26:59-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8336434": {
+    "date": "2026-11-02T04:42:47-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8385203": {
+    "date": "2026-11-13T08:12:21-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6369658": {
+    "date": "2024-11-04T09:29:27-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8121191": {
+    "date": "2026-08-11T05:08:48-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8103509": {
+    "date": "2026-08-03T12:55:03-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8050756": {
+    "date": "2026-07-08T08:04:26-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8041029": {
+    "date": "2026-07-08T04:32:45-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6758088": {
+    "date": "2025-04-04T11:37:24-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8185694": {
+    "date": "2026-09-09T05:05:09-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8288562": {
+    "date": "2026-10-16T05:54:45-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8468621": {
+    "date": "2026-12-09T09:23:04-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8468465": {
+    "date": "2026-12-09T08:16:23-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7775842": {
+    "date": "2026-04-02T13:47:39-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8419431": {
+    "date": "2026-11-26T12:28:18-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7966820": {
+    "date": "2026-05-29T11:19:46-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8392439": {
+    "date": "2026-11-16T05:13:12-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6674282": {
+    "date": "2025-03-06T06:36:47-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8392368": {
+    "date": "2026-11-25T05:51:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8098960": {
+    "date": "2026-08-04T05:23:33-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8437963": {
+    "date": "2026-12-02T10:16:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6180814": {
+    "date": "2024-08-15T05:12:59-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8213285": {
+    "date": "2026-11-30T06:44:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8330467": {
+    "date": "2026-10-28T11:50:30-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6394676": {
+    "date": "2024-11-15T05:09:33-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8378844": {
+    "date": "2026-11-11T11:03:29-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8463866": {
+    "date": "2026-12-09T09:37:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8331241": {
+    "date": "2026-10-29T04:56:48-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7996955": {
+    "date": "2026-06-24T10:29:27-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8365388": {
+    "date": "2026-11-09T13:32:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7732437": {
+    "date": "2026-03-18T12:07:28-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7861991": {
+    "date": "2026-04-29T08:33:47-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8121253": {
+    "date": "2026-08-12T03:54:42-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8385865": {
+    "date": "2026-11-18T04:25:34-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8392754": {
+    "date": "2026-11-25T07:05:03-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6036797": {
+    "date": "2024-06-12T09:48:53-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8083280": {
+    "date": "2026-07-24T09:44:43-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8195253": {
+    "date": "2026-11-20T13:01:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8379323": {
+    "date": "2026-11-11T11:50:56-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8398665": {
+    "date": "2026-11-19T05:00:42-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6758449": {
+    "date": "2025-04-04T05:28:10-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6656228": {
+    "date": "2025-02-25T03:53:57-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8392560": {
+    "date": "2026-11-25T05:51:35-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8396136": {
+    "date": "2026-11-18T08:08:57-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8232732": {
+    "date": "2026-09-30T06:11:35-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8222576": {
+    "date": "2026-09-22T07:16:56-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8438007": {
+    "date": "2026-12-02T10:01:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8411444": {
+    "date": "2026-11-23T10:46:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8438006": {
+    "date": "2026-12-02T10:01:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8260843": {
+    "date": "2026-11-30T06:26:21-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "https://www.revolut.com/careers/position/strategy-operations-manager-crypto-1f673184-3fe0-4a7b-9593-d7ecbe0fcc09/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/business-risk-manager-crypto-a59e6e53-1eec-4eb9-aa76-1541802c677f": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/business-risk-manager-crypto-a59e6e53-1eec-4eb9-aa76-1541802c677f/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-counsel-crypto-cf87b0ca-0166-46ef-a858-23e2abf2d3d6": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-counsel-crypto-cf87b0ca-0166-46ef-a858-23e2abf2d3d6/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-counsel-crypto-1f418ce6-39d5-4539-9a32-f6a112e2684d": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-counsel-crypto-1f418ce6-39d5-4539-9a32-f6a112e2684d/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-compliance-manager-crypto-ab857fc4-c080-4200-9230-e4d7ce2e5c1f": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/regulatory-compliance-manager-crypto-ab857fc4-c080-4200-9230-e4d7ce2e5c1f/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/deputy-money-laundering-reporting-officer-crypto-f1d53b8f-fc7c-4bfa-bc27-22c3f3d65c64": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
+  },
+  "https://www.revolut.com/careers/position/deputy-money-laundering-reporting-officer-crypto-f1d53b8f-fc7c-4bfa-bc27-22c3f3d65c64/": {
+    "date": "2026-12-09",
+    "dateVerified": true,
+    "dateSource": "Revolut Careers open listing"
   }
 }

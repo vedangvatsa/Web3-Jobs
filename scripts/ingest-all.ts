@@ -498,14 +498,7 @@ const STATIC_JOBS_PwC: any[] = [
   { id: 'pwc-technology-consulting-associate-digital-assets', title: 'Technology Consulting Associate (Digital Assets & Payments)',  company: 'PwC', date: '2026-09-04', source: 'PwC Careers [pwc]', location: 'New York, NY / San Francisco, CA / Hybrid',     department: 'Digital Assets Consulting',            active: true, slug: 'associatepwc10', link: 'https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Digital-Assets-Crypto-BlockChain-Senior-Associate_758286WD?source=US_EXP_Careers' },
 ];
 
-const STATIC_JOBS_REVOLUT: any[] = [
-  { id: 'b195b9c7-b517-4068-b9a4-f816f1c8b1f9', title: 'Information Security Specialist (Crypto)',       company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Remote: Cyprus',                                            department: 'Crypto Security & Engineering', active: true, slug: 'securityb195b',   link: 'https://www.revolut.com/careers/position/information-security-specialist-crypto-b195b9c7-b517-4068-b9a4-f816f1c8b1f9/' },
-  { id: '1f673184-3fe0-4a7b-9593-d7ecbe0fcc09', title: 'Strategy & Operations Manager (Crypto)',          company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Bangalore, Barcelona, Dubai, London (Remote / Hybrid)',       department: 'Crypto & Digital Assets',       active: true, slug: 'operations1f673', link: 'https://www.revolut.com/careers/position/strategy-operations-manager-crypto-1f673184-3fe0-4a7b-9593-d7ecbe0fcc09/' },
-  { id: 'c7078b70-e10b-4f47-b983-bbe6d08d098a', title: 'Product Owner (Crypto)',                          company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Barcelona, Dublin, London, Madrid (Remote)',                  department: 'Crypto Product',                active: true, slug: 'productc7078',    link: 'https://www.revolut.com/careers/position/product-owner-crypto-c7078b70-e10b-4f47-b983-bbe6d08d098a/' },
-  { id: '7c9aa5ba-25c6-48bf-a06e-be2957f4818f', title: 'Head of Finance (Crypto)',                        company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Remote: Luxembourg',                                        department: 'Crypto Finance',                active: true, slug: 'manager7c9aa',    link: 'https://www.revolut.com/careers/position/head-of-finance-crypto-7c9aa5ba-25c6-48bf-a06e-be2957f4818f/' },
-  { id: 'ef7bd853-526b-47ec-b506-d25ca9298dcc', title: 'Product Marketing Manager (Crypto)',               company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Barcelona, Dubai, London, Madrid (Remote: Portugal/Spain/UAE/UK)', department: 'Crypto Marketing',           active: true, slug: 'marketingef7bd',  link: 'https://www.revolut.com/careers/position/product-marketing-manager-crypto-ef7bd853-526b-47ec-b506-d25ca9298dcc/' },
-  { id: 'e9df3602-32ec-4d89-a7cf-d5c811f961db', title: 'Head Financial Crime Compliance (Crypto)',         company: 'Revolut', date: '2026-09-02', source: 'Revolut Careers [revolut]', location: 'Remote: Poland, Portugal, Spain, UAE',                       department: 'Crypto Compliance',             active: true, slug: 'compliancee9df3', link: 'https://www.revolut.com/careers/position/head-financial-crime-compliance-crypto-e9df3602-32ec-4d89-a7cf-d5c811f961db/' },
-];
+// Revolut full careers board: scripts/ingest-revolut-crypto-job.ts (Playwright; not Greenhouse).
 
 const STATIC_JOBS_KAPPALAB: any[] = [
   { id: 'kappa-lab-quant-trader-297472',   title: 'Quant Trader',                           company: 'Kappa Lab Ltd', date: '2026-09-04', source: 'GoHire [gohire]', location: 'London, United Kingdom (Hybrid)', department: 'Quantitative Trading',  active: true, slug: 'trader', type: 'Full-time', skills: ['Quant Trading','Python','Rust','DeFi','Market Making'], link: 'https://jobs.gohire.io/kappa-lab-ltd-8jxmdnnt/quant-trader-297472/', applyUrl: 'https://jobs.gohire.io/kappa-lab-ltd-8jxmdnnt/quant-trader-297472/' },
@@ -718,7 +711,6 @@ async function main() {
   // Static job arrays
   console.log('\n--- Static job arrays ---');
   ingestStaticJobs('PwC',              STATIC_JOBS_PwC,      cacheData, descData);
-  ingestStaticJobs('Revolut',          STATIC_JOBS_REVOLUT,  cacheData, descData);
   ingestStaticJobs('KappaLab',         STATIC_JOBS_KAPPALAB, cacheData, descData);
   ingestStaticJobs('Mudrex',           STATIC_JOBS_MUDREX,   cacheData, descData);
   ingestStaticJobs('Franklin Templeton', STATIC_JOBS_FRANKLIN, cacheData, descData);
