@@ -249969,6 +249969,38 @@
       "attemptId": "ca727e2d-5107-4708-bb05-0954083d3c18",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 08-Dec-26 17:22:40 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6Vsa2gRbAEv1zzqs3HTq7T\"}"
+    },
+    {
+      "slug": "eng632",
+      "company": "Bybit",
+      "title": "Cloud Native Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-09T01:22:24.452Z",
+      "expectedText": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/bsky",
+      "snapshot": {
+        "id": "5021310101",
+        "title": "Cloud Native Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5021310101",
+        "date": "2026-11-19T01:16:31-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng632"
+      },
+      "payload": {
+        "text": "Bybit is hiring Cloud Native Engineer: https://hashtagweb3.com/eng632/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng632/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng632.png?v=8",
+        "company": "Bybit",
+        "title": "Cloud Native Engineer",
+        "description": "Join Bybit as Cloud Native Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "8eb52f5a-75f7-48a2-8a12-e0c13557b28d",
+      "verification": "creating"
     }
   ]
 }
