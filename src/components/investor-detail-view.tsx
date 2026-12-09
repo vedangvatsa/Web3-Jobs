@@ -113,14 +113,22 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
     ],
   };
 
-  const metrics = [
+  const metrics: Array<{ label: string; value: string; detail?: string }> = [
     { label: 'Investments', value: investor.investmentCount.toLocaleString('en-US') },
     ...(investor.leadInvestmentCount > 0 ? [{ label: 'Lead Investments', value: investor.leadInvestmentCount.toLocaleString('en-US') }] : []),
     ...(investor.portfolioCount > 0 ? [{ label: 'Portfolio Companies', value: investor.portfolioCount.toLocaleString('en-US') }] : []),
     ...(investor.exitsCount > 0 ? [{ label: 'Exits', value: investor.exitsCount.toLocaleString('en-US') }] : []),
     ...(investor.fundsCount > 0 ? [{ label: 'Funds', value: investor.fundsCount.toLocaleString('en-US') }] : []),
     ...(totalDeployedLabel ? [{ label: 'Total Funding Deployed', value: totalDeployedLabel }] : []),
-    ...(investor.investorRank > 0 && investor.investorRank < 9999999 ? [{ label: 'Investor Rank', value: `#${investor.investorRank.toLocaleString('en-US')}` }] : []),
+    ...(investor.investorRank > 0 && investor.investorRank < 9999999
+      ? [
+          {
+            label: 'Crunchbase investor rank',
+            value: `#${investor.investorRank.toLocaleString('en-US')}`,
+            detail: 'Among investors on Crunchbase',
+          },
+        ]
+      : []),
   ];
 
   return (
@@ -227,6 +235,7 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
                   <div key={m.label} className="rounded-lg border border-border/70 bg-card p-4">
                     <p className="text-xs text-muted-foreground">{m.label}</p>
                     <p className="mt-1 text-lg font-semibold text-foreground">{m.value}</p>
+                    {m.detail ? <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.detail}</p> : null}
                   </div>
                 ))}
               </div>

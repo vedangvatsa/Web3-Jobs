@@ -28,6 +28,7 @@ export interface Web3Investor {
   exitsCount: number;
   fundsCount: number;
   totalFundingUsd: number;
+  /** Crunchbase bulk export column "Investor Rank" (global investor prominence; lower is higher). */
   investorRank: number;
   faviconUrl?: string;
   socialLinks: CompanySocialLinks;
