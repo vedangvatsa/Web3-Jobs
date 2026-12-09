@@ -3078,5 +3078,49 @@
     "slotKey": "2026-12-08:evening",
     "messageId": 156693,
     "sentAt": "2026-12-08T22:30:52.932Z"
+  },
+  "2ab6471f-ea96-4a47-810f-3e6e99286a8e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T04:16:33.102Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-finai-banking-summit",
+        "slug": "finai-banking-summit-denver",
+        "name": "FinAi Banking Summit",
+        "startDate": "2027-03-01T09:00:00.000Z",
+        "keys": [
+          "premier-finai-banking-summit",
+          "page:finai-banking-summit-denver:2027-03-01",
+          "url:finai.events/banking:2027-03-01",
+          "event:finaibankingsummit:2027-03-01:denver"
+        ]
+      },
+      {
+        "id": "premier-enclave-presented-tie",
+        "slug": "enclave-presented-tie-punta-cana",
+        "name": "The Enclave Presented by The Tie 2027",
+        "startDate": "2027-03-01T10:00:00.000Z",
+        "keys": [
+          "premier-enclave-presented-tie",
+          "page:enclave-presented-tie-punta-cana:2027-03-01",
+          "event:theenclavepresentedbythetie2027:2027-03-01:punta cana"
+        ]
+      },
+      {
+        "id": "premier-moneylive-summit",
+        "slug": "moneylive-summit-2027",
+        "name": "MoneyLIVE Summit 2027",
+        "startDate": "2027-03-02T08:00:00.000Z",
+        "keys": [
+          "premier-moneylive-summit",
+          "page:moneylive-summit-2027:2027-03-02",
+          "url:marketforcelive.com/insurance-innovators/events/munich:2027-03-02",
+          "event:moneylivesummit2027:2027-03-02:"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-09:morning"
   }
 }
