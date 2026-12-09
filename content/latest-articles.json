@@ -1,5 +1,21 @@
 [
   {
+    "slug": "anthropicmath",
+    "title": "NYT report says AI-found encryption weakness lies in elliptic curves",
+    "description": "The New York Times reported that the weakness Anthropic and OpenAI models found sits in elliptic curve cryptography, with sources calling the attack practical and no curve named publicly.",
+    "category": "News",
+    "publishedDate": "2026-12-09",
+    "image": "/images/news/anthropicmath.jpg"
+  },
+  {
+    "slug": "kucoinrussia",
+    "title": "EU proposes KuCoin transaction ban in 22nd Russia sanctions package",
+    "description": "The European Commission proposed banning transactions with KuCoin in its 22nd Russia sanctions package, a day after Austria's regulator ordered the exchange's EU entity to halt operations.",
+    "category": "News",
+    "publishedDate": "2026-12-09",
+    "image": "/images/news/kucoinrussia.jpg"
+  },
+  {
     "slug": "nsaclearance",
     "title": "NSA weighs security clearances for AI cryptography researchers",
     "description": "The NSA is considering security clearances and a first look at AI code-breaking findings, while Google, OpenAI and Anthropic have already paused cryptography work at the agency's request.",
@@ -22,21 +38,5 @@
     "category": "News",
     "publishedDate": "2026-12-06",
     "image": "/images/news/cloudflarepq.jpg"
-  },
-  {
-    "slug": "corepqc",
-    "title": "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
-    "description": "Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, called post-quantum signatures their top priority in a Dec. 3 statement and said they plan to draft the proposals by the end of January 2027.",
-    "category": "News",
-    "publishedDate": "2026-12-06",
-    "image": "/images/news/corepqc.jpg"
-  },
-  {
-    "slug": "focildrop",
-    "title": "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority",
-    "description": "All six execution-client teams backed removing the censorship-resistance feature from the Hegotá upgrade on the Dec. 3 core developers call, with formal sign-off deferred to the consensus layer on Dec. 17.",
-    "category": "News",
-    "publishedDate": "2026-12-06",
-    "image": "/images/news/focildrop.jpg"
   }
 ]
