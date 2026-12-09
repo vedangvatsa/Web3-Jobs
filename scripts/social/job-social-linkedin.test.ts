@@ -150,6 +150,31 @@ test('HTTP, GraphQL, malformed and lost readbacks remain pending with distinct r
 const empty = (): SocialState => ({ lastIndex: 0, postedSlugs: [], pendingSlugs: [], history: [] });
 const entry = () => ({ slug: 'engineer1', company: 'Example', title: 'Engineer', platform: 'linkedin', postedAt: '2026-10-22T00:00:00Z', provider: 'buffer', account: web3.channelId, expectedText: text });
 
+test('LinkedIn Buffer channel check retries HTTP 429 before giving up', async () => {
+  process.env.BUFFER_ACCESS_TOKEN = 'offline-token';
+  let channelAttempts = 0;
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (_url, init) => {
+    const body = JSON.parse(String(init?.body));
+    if (body.query.includes('LinkedInChannel')) {
+      channelAttempts++;
+      if (channelAttempts < 2) return new Response('Slow down', { status: 429 });
+      return Response.json({ data: { channel: { id: web3.channelId, name: web3.name, service: 'linkedin' } } });
+    }
+    if (body.query.includes('mutation')) {
+      return Response.json({ data: { createPost: { post: { id: sent.id } } } });
+    }
+    throw new Error(`unexpected query: ${body.query}`);
+  };
+  try {
+    const id = await postToLinkedInBuffer(web3, text, { url: 'https://hashtagweb3.com/engineer1/li?og=7' }, async () => {});
+    assert.equal(id, sent.id);
+    assert.equal(channelAttempts, 2);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test('the accepted company post ID is saved as pending before polling; timeout cannot create a duplicate', async t => {
   const env = { ...process.env };
   t.after(() => { process.env = env; });

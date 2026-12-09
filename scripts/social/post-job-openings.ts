@@ -673,6 +673,29 @@ export async function postToFarcaster(
 
 // ── LinkedIn / Buffer ──
 
+const BUFFER_GRAPHQL_URL = 'https://api.buffer.com/graphql';
+
+async function bufferGraphqlRequest(
+  token: string,
+  body: Record<string, unknown>,
+  attempts = 6,
+  sleepMs = 5000,
+): Promise<Response> {
+  let last: Response | undefined;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    const res = await fetch(BUFFER_GRAPHQL_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(30000),
+    });
+    if (res.ok || (res.status !== 429 && res.status !== 503)) return res;
+    last = res;
+    if (attempt + 1 < attempts) await new Promise((resolve) => setTimeout(resolve, sleepMs));
+  }
+  return last!;
+}
+
 export async function postToLinkedInBuffer(
   target: LinkedInTarget,
   text: string,
@@ -689,14 +712,9 @@ export async function postToLinkedInBuffer(
     throw new Error('Buffer LinkedIn Channel ID missing (BUFFER_LINKEDIN_CHANNEL_ID)');
   }
 
-  const channelResponse = await fetch('https://api.buffer.com/graphql', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-    body: JSON.stringify({
-      query: 'query LinkedInChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
-      variables: { id: channelId },
-    }),
-    signal: AbortSignal.timeout(30000),
+  const channelResponse = await bufferGraphqlRequest(token, {
+    query: 'query LinkedInChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
+    variables: { id: channelId },
   });
   if (!channelResponse.ok) throw new Error(`Buffer channel check failed: HTTP ${channelResponse.status}`);
   const channelData = await channelResponse.json();
@@ -745,15 +763,7 @@ export async function postToLinkedInBuffer(
   `;
 
   await beforeSend();
-  const res = await fetch('https://api.buffer.com/graphql', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${token}`,
-    },
-    body: JSON.stringify({ query, variables: { input } }),
-    signal: AbortSignal.timeout(30000),
-  });
+  const res = await bufferGraphqlRequest(token, { query, variables: { input } });
 
   if (!res.ok) throw new Error(`Buffer LinkedIn ${target.label} request failed: HTTP ${res.status}`);
   const data = await res.json();
