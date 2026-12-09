@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-09T20:30:20.736Z",
+  "generatedAt": "2026-12-09T21:19:07.515Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 6716,
+  "count": 6713,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -610,12 +610,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/adfwsoiree",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/adobe",
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
@@ -826,12 +820,6 @@
       "priority": 0.7
     },
     {
-      "url": "https://hashtagweb3.com/ai-business-fintech-summit-dubai-2026",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/ai-career-opportunities-and-salaries",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -896,12 +884,6 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/ai-web3-healthcare-forum-2026",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/aiarcade",
@@ -971,7 +953,7 @@
     },
     {
       "url": "https://hashtagweb3.com/ajaib-crypto",
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -1480,12 +1462,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/an139",
-      "lastmod": "2026-12-01",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/an140",
       "lastmod": "2026-11-11",
       "changefreq": "daily",
@@ -1613,7 +1589,7 @@
     },
     {
       "url": "https://hashtagweb3.com/an179",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-25",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -1727,7 +1703,7 @@
     },
     {
       "url": "https://hashtagweb3.com/an202",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-12-01",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -1739,7 +1715,7 @@
     },
     {
       "url": "https://hashtagweb3.com/an204",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-08",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -1758,6 +1734,18 @@
     {
       "url": "https://hashtagweb3.com/an207",
       "lastmod": "2026-12-08",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/an208",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/an210",
+      "lastmod": "2026-12-07",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -2746,12 +2734,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/aso126",
-      "lastmod": "2026-11-30",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/aso128",
       "lastmod": "2026-12-01",
       "changefreq": "daily",
@@ -2896,6 +2878,18 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/aso153",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/aso154",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/aso60",
       "lastmod": "2026-11-14",
       "changefreq": "daily",
@@ -2951,7 +2945,7 @@
     },
     {
       "url": "https://hashtagweb3.com/aso91",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -3050,12 +3044,6 @@
       "lastmod": "2026-11-12",
       "changefreq": "weekly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/associate00465",
-      "lastmod": "2026-12-04",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/astar-network",
@@ -3512,12 +3500,6 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/backend-2a271",
-      "lastmod": "2026-11-24",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/backflamx",
@@ -4594,12 +4576,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/bitso",
-      "lastmod": "2026-11-25",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/bitso-vc",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -4769,7 +4745,7 @@
     },
     {
       "url": "https://hashtagweb3.com/blockchain-com",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -4990,6 +4966,12 @@
       "priority": 0.6
     },
     {
+      "url": "https://hashtagweb3.com/blockworks",
+      "lastmod": "2026-12-09",
+      "changefreq": "weekly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/blockworksapi",
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
@@ -5048,12 +5030,6 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/bnb-chain",
-      "lastmod": "2026-11-12",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/bnktothefuture",
@@ -5705,7 +5681,7 @@
     },
     {
       "url": "https://hashtagweb3.com/bybit",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -6419,7 +6395,7 @@
     },
     {
       "url": "https://hashtagweb3.com/chainalysis",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -6455,7 +6431,7 @@
     },
     {
       "url": "https://hashtagweb3.com/chainlink-labs",
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -7030,12 +7006,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/cmp158",
-      "lastmod": "2026-11-09",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/cmp160",
       "lastmod": "2026-11-17",
       "changefreq": "daily",
@@ -7103,12 +7073,6 @@
     },
     {
       "url": "https://hashtagweb3.com/cmp177",
-      "lastmod": "2026-11-16",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/cmp178",
       "lastmod": "2026-11-16",
       "changefreq": "daily",
       "priority": 0.8
@@ -7385,7 +7349,7 @@
     },
     {
       "url": "https://hashtagweb3.com/cmp228",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -7529,7 +7493,7 @@
     },
     {
       "url": "https://hashtagweb3.com/cmp254",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -7601,7 +7565,7 @@
     },
     {
       "url": "https://hashtagweb3.com/coinbase",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -7829,7 +7793,7 @@
     },
     {
       "url": "https://hashtagweb3.com/coins-ph",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-08",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -8060,18 +8024,6 @@
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/compliance-62676",
-      "lastmod": "2026-12-04",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/compliance00460",
-      "lastmod": "2026-11-25",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/complyadvantage",
@@ -8758,12 +8710,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/cs14",
-      "lastmod": "2026-11-25",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/cs15",
       "lastmod": "2026-11-10",
       "changefreq": "daily",
@@ -9298,12 +9244,6 @@
       "priority": 0.7
     },
     {
-      "url": "https://hashtagweb3.com/dawn",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/daxos",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -9320,6 +9260,12 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/db",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/dbcustody",
@@ -10060,12 +10006,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/devops-60d60",
-      "lastmod": "2026-11-18",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/dewhales",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -10189,6 +10129,12 @@
       "url": "https://hashtagweb3.com/digihatcx",
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/digital-asset",
+      "lastmod": "2026-12-09",
+      "changefreq": "weekly",
       "priority": 0.6
     },
     {
@@ -10564,6 +10510,18 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/do31",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/do32",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/dockpesmbu",
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
@@ -10829,7 +10787,7 @@
     },
     {
       "url": "https://hashtagweb3.com/drivewealth",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -10859,7 +10817,7 @@
     },
     {
       "url": "https://hashtagweb3.com/drw",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -12113,7 +12071,7 @@
     },
     {
       "url": "https://hashtagweb3.com/eng783",
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-11-19",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -12197,7 +12155,7 @@
     },
     {
       "url": "https://hashtagweb3.com/eng804",
-      "lastmod": "2026-11-17",
+      "lastmod": "2026-12-04",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -12995,7 +12953,7 @@
     },
     {
       "url": "https://hashtagweb3.com/eng966",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -13012,20 +12970,32 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/eng969",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/eng970",
       "lastmod": "2026-11-25",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/engineer-37a6e",
-      "lastmod": "2026-11-18",
+      "url": "https://hashtagweb3.com/eng971",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/engineer-de47a",
-      "lastmod": "2026-11-22",
+      "url": "https://hashtagweb3.com/eng972",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/eng973",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -13703,7 +13673,7 @@
     },
     {
       "url": "https://hashtagweb3.com/ey",
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -13787,7 +13757,7 @@
     },
     {
       "url": "https://hashtagweb3.com/falconx",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -14189,7 +14159,7 @@
     },
     {
       "url": "https://hashtagweb3.com/fireblocks",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -14740,6 +14710,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/fs49",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/fst",
       "lastmod": "2026-11-20",
       "changefreq": "daily",
@@ -14756,12 +14732,6 @@
       "lastmod": "2026-11-19",
       "changefreq": "daily",
       "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/ftt-fintech-festival-clarksville",
-      "lastmod": "2026-12-08",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/ftt-lending-london-2027",
@@ -15203,7 +15173,7 @@
     },
     {
       "url": "https://hashtagweb3.com/gemini",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -15412,12 +15382,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/gl",
-      "lastmod": "2026-11-30",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/glamsterdam",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -15581,7 +15545,7 @@
     },
     {
       "url": "https://hashtagweb3.com/goldman-sachs",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -17344,12 +17308,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/hscdinner",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/hsmvault",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -17489,7 +17447,7 @@
     },
     {
       "url": "https://hashtagweb3.com/icapital",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -17782,6 +17740,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/infra108",
+      "lastmod": "2026-11-10",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/infra59",
       "lastmod": "2026-12-02",
       "changefreq": "daily",
@@ -17968,6 +17932,18 @@
       "priority": 0.6
     },
     {
+      "url": "https://hashtagweb3.com/int100",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/int101",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/int47",
       "lastmod": "2026-11-19",
       "changefreq": "daily",
@@ -18017,7 +17993,7 @@
     },
     {
       "url": "https://hashtagweb3.com/int61",
-      "lastmod": "2026-11-18",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -18304,12 +18280,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/international-conference-regtech-compliance-financial-technology-las-vegas",
-      "lastmod": "2026-12-08",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/intersection-growth-partners",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -18518,6 +18488,12 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/it16",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/itana",
@@ -19030,26 +19006,8 @@
       "priority": 0.7
     },
     {
-      "url": "https://hashtagweb3.com/job00462",
-      "lastmod": "2026-11-26",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/job41",
       "lastmod": "2026-11-18",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/job440",
-      "lastmod": "2026-11-28",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/job442",
-      "lastmod": "2026-11-28",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -19301,7 +19259,7 @@
     },
     {
       "url": "https://hashtagweb3.com/jpmorgan-chase",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -19379,7 +19337,7 @@
     },
     {
       "url": "https://hashtagweb3.com/jump-trading",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -19481,7 +19439,7 @@
     },
     {
       "url": "https://hashtagweb3.com/kalshi",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -21095,7 +21053,7 @@
     },
     {
       "url": "https://hashtagweb3.com/magic-eden",
-      "lastmod": "2026-11-11",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -21139,12 +21097,6 @@
       "url": "https://hashtagweb3.com/majinx",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/majlis",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
       "priority": 0.6
     },
     {
@@ -21870,12 +21822,6 @@
     {
       "url": "https://hashtagweb3.com/merchant-payment-ecosystem-marne",
       "lastmod": "2027-03-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/mercuryo",
-      "lastmod": "2026-12-04",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -22714,6 +22660,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/mgr342",
+      "lastmod": "2026-11-17",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/mgr343",
       "lastmod": "2026-12-08",
       "changefreq": "daily",
@@ -22757,19 +22709,55 @@
     },
     {
       "url": "https://hashtagweb3.com/mgr350",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/mgr351",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/mgr352",
-      "lastmod": "2026-11-12",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr353",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr354",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr355",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr356",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr357",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mgr358",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -23520,6 +23508,42 @@
     {
       "url": "https://hashtagweb3.com/mkt227",
       "lastmod": "2026-12-02",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt228",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt229",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt230",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt231",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt232",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/mkt233",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -24988,6 +25012,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/ob31",
+      "lastmod": "2026-11-19",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/obes00",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -25085,7 +25115,7 @@
     },
     {
       "url": "https://hashtagweb3.com/okx",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -25268,12 +25298,6 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/ooc",
-      "lastmod": "2026-11-16",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/open-campus",
@@ -25846,14 +25870,56 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/ops237",
+      "url": "https://hashtagweb3.com/ops238",
+      "lastmod": "2026-12-08",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops239",
+      "lastmod": "2026-12-08",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops240",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops241",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops242",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops243",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops244",
       "lastmod": "2026-12-07",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/ops238",
-      "lastmod": "2026-12-08",
+      "url": "https://hashtagweb3.com/ops245",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/ops246",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -26448,12 +26514,6 @@
     {
       "url": "https://hashtagweb3.com/pc7",
       "lastmod": "2026-12-08",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/pch",
-      "lastmod": "2026-11-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -27190,12 +27250,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/pm407",
-      "lastmod": "2026-11-09",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/pm408",
       "lastmod": "2026-11-16",
       "changefreq": "daily",
@@ -27796,12 +27850,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/pm522",
-      "lastmod": "2026-11-09",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/pm523",
       "lastmod": "2026-11-16",
       "changefreq": "daily",
@@ -27852,6 +27900,42 @@
     {
       "url": "https://hashtagweb3.com/pm534",
       "lastmod": "2026-12-08",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm536",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm537",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm538",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm539",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm540",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/pm541",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -28360,18 +28444,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/product-c167a",
-      "lastmod": "2026-12-03",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/product-d8b6a",
-      "lastmod": "2026-11-18",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/product-management-career-guide",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -28570,6 +28642,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/pses",
+      "lastmod": "2026-12-08",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/psm",
       "lastmod": "2026-11-25",
       "changefreq": "daily",
@@ -28682,12 +28760,6 @@
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/qa-f447b",
-      "lastmod": "2026-11-22",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/qa102",
@@ -29206,12 +29278,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/rec36",
-      "lastmod": "2026-11-09",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/rec42",
       "lastmod": "2026-11-16",
       "changefreq": "daily",
@@ -29244,18 +29310,6 @@
     {
       "url": "https://hashtagweb3.com/rec58",
       "lastmod": "2026-12-04",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/rec60",
-      "lastmod": "2026-11-10",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/rec61",
-      "lastmod": "2026-11-10",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -29776,12 +29830,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/ripio",
-      "lastmod": "2026-12-02",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/ripple",
       "lastmod": "2026-12-07",
       "changefreq": "weekly",
@@ -29852,6 +29900,12 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/rms",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/rns",
@@ -29951,7 +30005,7 @@
     },
     {
       "url": "https://hashtagweb3.com/robinhood",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -30388,12 +30442,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/sales-2c172",
-      "lastmod": "2026-11-22",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/sales-career-progression-path",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -30584,18 +30632,6 @@
       "lastmod": "2026-11-23",
       "changefreq": "weekly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/sas2",
-      "lastmod": "2026-11-24",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/sas3",
-      "lastmod": "2026-11-24",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/sasha",
@@ -31001,7 +31037,7 @@
     },
     {
       "url": "https://hashtagweb3.com/sec160",
-      "lastmod": "2026-11-10",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -31342,12 +31378,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/sec224",
-      "lastmod": "2026-12-08",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/secdraft",
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
@@ -31543,12 +31573,6 @@
       "url": "https://hashtagweb3.com/seemaamble",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/seg3-los-angeles-2026",
-      "lastmod": "2026-12-08",
-      "changefreq": "weekly",
       "priority": 0.6
     },
     {
@@ -31964,6 +31988,12 @@
       "lastmod": "2026-10-02",
       "changefreq": "monthly",
       "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/sic",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/sidechain",
@@ -32524,12 +32554,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/sls454",
-      "lastmod": "2026-11-09",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/sls457",
       "lastmod": "2026-11-09",
       "changefreq": "daily",
@@ -32914,12 +32938,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/sls545",
-      "lastmod": "2026-11-30",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/sls546",
       "lastmod": "2026-11-20",
       "changefreq": "daily",
@@ -33269,19 +33287,13 @@
     },
     {
       "url": "https://hashtagweb3.com/sls612",
-      "lastmod": "2026-11-25",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/sls614",
-      "lastmod": "2026-11-10",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/sls615",
-      "lastmod": "2026-11-10",
+      "url": "https://hashtagweb3.com/sls613",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -34385,7 +34397,7 @@
     },
     {
       "url": "https://hashtagweb3.com/stripe",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -36202,6 +36214,12 @@
       "priority": 0.8
     },
     {
+      "url": "https://hashtagweb3.com/tr162",
+      "lastmod": "2026-12-09",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
       "url": "https://hashtagweb3.com/tradecraft",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -36341,7 +36359,7 @@
     },
     {
       "url": "https://hashtagweb3.com/trm-labs",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -36389,7 +36407,7 @@
     },
     {
       "url": "https://hashtagweb3.com/trust-wallet",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -36402,6 +36420,12 @@
     {
       "url": "https://hashtagweb3.com/tsbc",
       "lastmod": "2026-11-19",
+      "changefreq": "daily",
+      "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/tsda",
+      "lastmod": "2026-12-09",
       "changefreq": "daily",
       "priority": 0.8
     },
@@ -36542,12 +36566,6 @@
       "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/uaeai",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/ubin",
@@ -36940,12 +36958,6 @@
       "priority": 0.7
     },
     {
-      "url": "https://hashtagweb3.com/us-banktech-summit-oak-brook",
-      "lastmod": "2026-12-07",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/us3",
       "lastmod": "2026-12-01",
       "changefreq": "daily",
@@ -37004,12 +37016,6 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/utila",
-      "lastmod": "2026-12-04",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/utxo-management",
@@ -37294,6 +37300,12 @@
       "priority": 0.6
     },
     {
+      "url": "https://hashtagweb3.com/very",
+      "lastmod": "2026-12-09",
+      "changefreq": "weekly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/very-early-vc",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -37501,12 +37513,6 @@
       "url": "https://hashtagweb3.com/vkurylovych",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/vntrdubai",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
       "priority": 0.6
     },
     {
@@ -38584,12 +38590,6 @@
       "priority": 0.6
     },
     {
-      "url": "https://hashtagweb3.com/web3undergr",
-      "lastmod": "2026-12-09",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
       "url": "https://hashtagweb3.com/webacyapi",
       "lastmod": "2026-12-09",
       "changefreq": "monthly",
@@ -38598,12 +38598,6 @@
     {
       "url": "https://hashtagweb3.com/webflea",
       "lastmod": "2027-06-13",
-      "changefreq": "weekly",
-      "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/webrazzi-fintech-2026",
-      "lastmod": "2026-12-09",
       "changefreq": "weekly",
       "priority": 0.6
     },
@@ -39448,12 +39442,6 @@
       "priority": 0.8
     },
     {
-      "url": "https://hashtagweb3.com/wr14",
-      "lastmod": "2026-11-23",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
       "url": "https://hashtagweb3.com/wr15",
       "lastmod": "2026-12-03",
       "changefreq": "daily",
@@ -39734,12 +39722,6 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/yellow-card",
-      "lastmod": "2026-11-28",
-      "changefreq": "weekly",
-      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/yellowhatcoder",
