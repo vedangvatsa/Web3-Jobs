@@ -1938,5 +1938,36 @@
     "slotKey": "2026-12-08:evening",
     "messageId": 65885,
     "sentAt": "2026-12-08T22:31:59.933Z"
+  },
+  "ab695e02-cb88-41c3-b800-a237a246d18b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-09T04:17:45.984Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Justin Sun Seeks $264,000 Sanctions Over Late UAE Disclosure",
+        "summary": "The Tron founder requested legal fees after the company added United Arab Emirates citizenship to its ownership filings.",
+        "link": "https://hashtagweb3.com/sunsanction?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure"
+      },
+      {
+        "index": -1,
+        "headline": "b14g staking platform loses $1.47 million in CORE tokens",
+        "summary": "A code error misinterpreted zero-value withdrawal requests, allowing an attacker to steal 97 million CORE tokens on October 31.",
+        "link": "https://hashtagweb3.com/b14gcore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Forum Discusses Liability for AI Trading Rule Violations",
+        "summary": "Panelists debated whether developers, operators, or customers are responsible for market rule violations by autonomous trading software.",
+        "link": "https://hashtagweb3.com/selig?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC Frontier Forum presses who is liable when AI agents trade"
+      }
+    ],
+    "slotKey": "2026-12-09:morning"
   }
 }
