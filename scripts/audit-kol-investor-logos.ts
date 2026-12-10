@@ -47,15 +47,21 @@ function auditKols(kols: Web3Kol[]) {
 function auditInvestors(investors: Web3Investor[]) {
   const missing: Array<{ slug: string; name: string; resolved: string | null }> = [];
   let localOk = 0;
+  let displayOk = 0;
   for (const inv of investors) {
     const resolved = resolveInvestorFaviconUrl(inv);
     if (resolved?.startsWith('/logo/') && localFileOk(resolved)) {
       localOk += 1;
+      displayOk += 1;
+      continue;
+    }
+    if (resolved?.startsWith('http')) {
+      displayOk += 1;
       continue;
     }
     missing.push({ slug: inv.slug, name: inv.name, resolved });
   }
-  return { total: investors.length, localOk, missing };
+  return { total: investors.length, localOk, displayOk, missing };
 }
 
 function main() {
@@ -75,6 +81,7 @@ function main() {
     investors: {
       total: investorReport.total,
       localOk: investorReport.localOk,
+      displayOk: investorReport.displayOk,
       missing: investorReport.missing.length,
       sampleMissing: investorReport.missing.slice(0, 30),
     },

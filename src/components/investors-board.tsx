@@ -105,7 +105,6 @@ export function InvestorsBoard({ initialInvestors, investorLogos = {} }: Investo
               investor={investor}
               logoUrl={logo?.logo}
               faviconUrl={logo?.favicon}
-              imageVariants={logo?.imageVariants}
             />
           );
         })}

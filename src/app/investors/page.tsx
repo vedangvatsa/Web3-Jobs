@@ -1,9 +1,8 @@
-import { getInvestors, resolveInvestorFaviconUrl } from '@/lib/investors';
+import { buildInvestorLogoEntry, getInvestors } from '@/lib/investors';
 import type { Metadata } from 'next';
 import { PageHeader } from '@/components/page-header';
 import { PageShell } from '@/components/page-shell';
 import { InvestorsBoard } from '@/components/investors-board';
-import { FAVICON_FIRST_SLUGS, resolveCompanyLogo } from '@/lib/company-logo';
 import { InvestorsStrip } from '@/components/investors-strip';
 import { CommunityFeedBanner } from '@/components/community-feed-banner';
 import { withLogoImageVariants } from '@/lib/responsive-images-server';
@@ -40,21 +39,7 @@ export default async function InvestorsPage() {
 
   const investorLogos: Record<string, { logo: string | null; favicon: string | null }> = {};
   for (const inv of investors) {
-    const logoKey = inv.companySlug || inv.slug;
-    const rawLogo = resolveCompanyLogo(logoKey);
-    const rawFavicon = resolveInvestorFaviconUrl(inv);
-    const preferFavicon = FAVICON_FIRST_SLUGS.has(logoKey) && !!rawFavicon;
-    const primary = preferFavicon ? rawFavicon : (rawLogo ?? rawFavicon);
-    const secondary =
-      primary && rawFavicon && rawLogo && rawFavicon !== rawLogo
-        ? preferFavicon
-          ? rawLogo
-          : rawFavicon
-        : null;
-    investorLogos[inv.slug] = {
-      logo: primary,
-      favicon: secondary,
-    };
+    investorLogos[inv.slug] = buildInvestorLogoEntry(inv);
   }
 
   const boardInvestors = investors.map((inv) => ({

@@ -1,7 +1,8 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import type { CompanySocialLinks } from './company-socials';
-import { resolveCompanyLogo } from './company-logo';
+import { FAVICON_FIRST_SLUGS, resolveCompanyLogo } from './company-logo';
+import { isKnownBadInvestorFaviconFile } from './investor-favicon-quality';
 
 export interface InvestorPortfolioCompany {
   name: string;
@@ -68,7 +69,7 @@ export function resolveInvestorEmployerSlug(
   return investor.companySlug || INVESTOR_COMPANY_SLUG_OVERRIDES[investor.slug];
 }
 
-function investorLogoKey(investor: Pick<Web3Investor, 'slug' | 'companySlug'>): string {
+export function resolveInvestorLogoKey(investor: Pick<Web3Investor, 'slug' | 'companySlug'>): string {
   return resolveInvestorEmployerSlug(investor) || investor.slug;
 }
 
@@ -80,10 +81,11 @@ export function investorLocalFaviconFilePath(slug: string): string {
   return path.join(process.cwd(), 'public', 'logo', 'investors', `${slug}.png`);
 }
 
-function investorHasLocalFaviconFile(slug: string): boolean {
+function investorLocalFaviconFileOk(slug: string): boolean {
   try {
     const file = investorLocalFaviconFilePath(slug);
-    return fs.existsSync(file) && fs.statSync(file).size > 80;
+    if (!fs.existsSync(file) || fs.statSync(file).size <= 80) return false;
+    return !isKnownBadInvestorFaviconFile(file);
   } catch {
     return false;
   }
@@ -93,7 +95,11 @@ function investorPublicLogoFileOk(publicPath: string): boolean {
   try {
     if (!publicPath.startsWith('/logo/')) return false;
     const file = path.join(process.cwd(), 'public', publicPath.replace(/^\//, ''));
-    return fs.existsSync(file) && fs.statSync(file).size > 80;
+    if (!fs.existsSync(file) || fs.statSync(file).size <= 80) return false;
+    if (publicPath.startsWith(`${INVESTOR_LOCAL_FAVICON_DIR}/`) && isKnownBadInvestorFaviconFile(file)) {
+      return false;
+    }
+    return true;
   } catch {
     return false;
   }
@@ -103,18 +109,47 @@ function investorPublicLogoFileOk(publicPath: string): boolean {
  * Investor card image: local investor PNG, shared company logo, committed `/logo/*` path,
  * then stored remote favicon (migration fallback only).
  */
+function remoteFaviconForWebsite(website: string): string | null {
+  try {
+    const host = new URL(website.startsWith('http') ? website : `https://${website}`)
+      .hostname.replace(/^www\./i, '');
+    return `https://icons.duckduckgo.com/ip3/${host}.ico`;
+  } catch {
+    return null;
+  }
+}
+
 export function resolveInvestorFaviconUrl(
-  investor: Pick<Web3Investor, 'slug' | 'faviconUrl' | 'companySlug'>,
+  investor: Pick<Web3Investor, 'slug' | 'faviconUrl' | 'companySlug'> & Partial<Pick<Web3Investor, 'website'>>,
 ): string | null {
-  if (investorHasLocalFaviconFile(investor.slug)) {
+  if (investorLocalFaviconFileOk(investor.slug)) {
     return investorLocalFaviconPublicPath(investor.slug);
   }
-  const logoKey = investorLogoKey(investor);
+  const logoKey = resolveInvestorLogoKey(investor);
   const companyLogo = resolveCompanyLogo(logoKey);
-  if (companyLogo) return companyLogo;
+  if (companyLogo && investorPublicLogoFileOk(companyLogo)) return companyLogo;
   const stored = investor.faviconUrl?.trim();
   if (stored?.startsWith('/logo/') && investorPublicLogoFileOk(stored)) return stored;
-  return stored || null;
+  if (stored?.startsWith('http')) return stored;
+  if (investor.website) return remoteFaviconForWebsite(investor.website);
+  return null;
+}
+
+export function buildInvestorLogoEntry(
+  investor: Pick<Web3Investor, 'slug' | 'faviconUrl' | 'companySlug'> & Partial<Pick<Web3Investor, 'website'>>,
+): { logo: string | null; favicon: string | null } {
+  const logoKey = resolveInvestorLogoKey(investor);
+  const rawLogo = resolveCompanyLogo(logoKey);
+  const rawFavicon = resolveInvestorFaviconUrl(investor);
+  const preferFavicon = FAVICON_FIRST_SLUGS.has(logoKey) && !!rawFavicon;
+  const primary = preferFavicon ? rawFavicon : (rawLogo ?? rawFavicon);
+  const secondary =
+    primary && rawFavicon && rawLogo && rawFavicon !== rawLogo
+      ? preferFavicon
+        ? rawLogo
+        : rawFavicon
+      : null;
+  return { logo: primary, favicon: secondary };
 }
 
 let cachedInvestors: Web3Investor[] | null = null;

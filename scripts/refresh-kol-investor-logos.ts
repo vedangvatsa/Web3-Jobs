@@ -38,7 +38,8 @@ function main() {
   run('npx', ['tsx', 'scripts/bulk-fetch-kol-unavatar.ts', '--apply', '--concurrency=8']);
   run('npx', ['tsx', 'scripts/sync-kol-local-favicon-urls.ts', '--apply']);
   run('npx', ['tsx', 'scripts/normalize-kol-avatars-to-png.ts', '--apply']);
-  run('npx', ['tsx', 'scripts/ensure-investor-favicons.ts', '--apply', '--skip-existing']);
+  run('npx', ['tsx', 'scripts/ensure-investor-favicons.ts', '--apply', '--skip-existing', '--replace-known-bad']);
+  run('npx', ['tsx', 'scripts/refetch-bad-investor-favicons.ts', '--apply']);
   run('npx', ['tsx', 'scripts/retry-missing-investor-favicons.ts']);
   run('npx', ['tsx', 'scripts/sync-investor-favicon-urls.ts', '--apply']);
   run('npx', ['tsx', 'scripts/generate-kol-placeholder-avatars.ts', '--apply']);

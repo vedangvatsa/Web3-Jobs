@@ -1,11 +1,16 @@
-import { formatUsdCompact, getInvestorBySlug, resolveInvestorEmployerSlug } from '@/lib/investors';
+import {
+  buildInvestorLogoEntry,
+  formatUsdCompact,
+  getInvestorBySlug,
+  resolveInvestorEmployerSlug,
+} from '@/lib/investors';
 import { resolvePortfolioCompanySlug } from '@/lib/portfolio-company-slug';
 import { getCompanyBySlug } from '@/lib/companies';
 import {
   FAVICON_FIRST_SLUGS,
-  resolveCompanyLogo,
   getCompanyFaviconUrl,
   getCompanyFaviconUrlBySlug,
+  resolveCompanyLogo,
 } from '@/lib/company-logo';
 import { CompanyLogo } from '@/components/company-logo';
 import { JobCard } from '@/components/job-card';
@@ -37,12 +42,7 @@ export async function InvestorDetailView({ slug }: { slug: string }) {
     }
   })();
 
-  const logoKey = investor.companySlug || investor.slug;
-  const rawLogo = resolveCompanyLogo(logoKey);
-  const rawFavicon = investor.faviconUrl ?? null;
-  const preferFavicon = FAVICON_FIRST_SLUGS.has(logoKey) && !!rawFavicon;
-  const logoSrc = preferFavicon ? rawFavicon : rawLogo;
-  const faviconUrl = preferFavicon ? rawLogo : rawFavicon;
+  const { logo: logoSrc, favicon: faviconUrl } = buildInvestorLogoEntry(investor);
   const imageVariants = getImageVariants(logoSrc);
   const social = investor.socialLinks;
   const totalDeployedLabel = formatUsdCompact(investor.totalFundingUsd);

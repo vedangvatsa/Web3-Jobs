@@ -2,20 +2,17 @@
 
 import { Card, CardHeader, CardTitle } from '@/components/ui/card';
 import Link from 'next/link';
-import { CompanyLogo } from '@/components/company-logo';
+import { InvestorAvatar } from '@/components/investor-avatar';
 import type { InvestorSummary } from '@/lib/investors';
-import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
 export function InvestorCard({
   investor,
   logoUrl,
   faviconUrl,
-  imageVariants,
 }: {
   investor: InvestorSummary;
   logoUrl?: string | null;
   faviconUrl?: string | null;
-  imageVariants?: ResponsiveImagePlan;
 }) {
   const investmentLabel = `${investor.investmentCount} ${investor.investmentCount === 1 ? 'investment' : 'investments'}`;
   const primaryType = investor.investorType ? investor.investorType.split(',')[0].trim() : '';
@@ -27,13 +24,13 @@ export function InvestorCard({
         <CardHeader className="px-4 pb-3 pt-4 min-w-0">
           <div className="flex min-w-0 items-center gap-3">
             <div className="h-10 w-10 shrink-0 flex items-center justify-center bg-transparent overflow-hidden">
-              <CompanyLogo
-                logoSrc={logoUrl ?? null}
-                faviconUrl={faviconUrl ?? null}
-                imageVariants={imageVariants}
-                imageSize={40}
+              <InvestorAvatar
+                slug={investor.slug}
                 name={investor.name}
-                size="max-h-full max-w-full object-contain"
+                src={logoUrl ?? null}
+                faviconUrl={faviconUrl ?? null}
+                size={40}
+                className="h-10 w-10"
               />
             </div>
             <div className="min-w-0">

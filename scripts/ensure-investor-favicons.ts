@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { resolveCompanyLogo } from '../src/lib/company-logo';
 import { investorLocalFaviconPublicPath } from '../src/lib/investors';
+import { isKnownBadInvestorFaviconFile } from '../src/lib/investor-favicon-quality';
 
 const ROOT = process.cwd();
 const INVESTORS_PATH = path.join(ROOT, 'content/investors-runtime.json');
@@ -17,6 +18,7 @@ const OUT_DIR = path.join(ROOT, 'public/logo/investors');
 const DRY_RUN = process.argv.includes('--dry-run');
 const APPLY_JSON = process.argv.includes('--apply');
 const SKIP_EXISTING = process.argv.includes('--skip-existing');
+const REPLACE_KNOWN_BAD = process.argv.includes('--replace-known-bad');
 const limitArg = process.argv.find((a) => a.startsWith('--limit='));
 const limit = limitArg ? parseInt(limitArg.split('=')[1], 10) : undefined;
 
@@ -54,17 +56,19 @@ function faviconCandidates(inv: Investor): string[] {
   };
   push(inv.faviconUrl?.trim().startsWith('http') ? inv.faviconUrl.trim() : null);
   if (inv.website) {
-    push(remoteFaviconForWebsite(inv.website));
     try {
       const host = new URL(inv.website.startsWith('http') ? inv.website : `https://${inv.website}`)
         .hostname.replace(/^www\./i, '');
-      push(`https://www.google.com/s2/favicons?domain=${host}&sz=128`);
-      push(`https://icons.duckduckgo.com/ip3/${host}.ico`);
-      push(`https://${host}/favicon.ico`);
+      push(`https://${host}/apple-touch-icon.png`);
       push(`https://${host}/favicon.png`);
+      push(`https://${host}/favicon.ico`);
+      push(`https://icons.duckduckgo.com/ip3/${host}.ico`);
+      push(`https://www.google.com/s2/favicons?domain=${host}&sz=128`);
+      push(`https://logo.clearbit.com/${host}`);
     } catch {
       /* ignore */
     }
+    push(remoteFaviconForWebsite(inv.website));
   }
   return out;
 }
@@ -86,7 +90,12 @@ async function downloadToPng128(url: string, dest: string): Promise<boolean> {
       .resize(128, 128, { fit: 'contain', background: { r: 255, g: 255, b: 255, alpha: 0 } })
       .png()
       .toFile(dest);
-    return fs.statSync(dest).size >= MIN_BYTES;
+    if (fs.statSync(dest).size < MIN_BYTES) return false;
+    if (isKnownBadInvestorFaviconFile(dest)) {
+      fs.unlinkSync(dest);
+      return false;
+    }
+    return true;
   } catch {
     return false;
   } finally {
@@ -127,7 +136,17 @@ async function main() {
 
     const dest = path.join(OUT_DIR, `${inv.slug}.png`);
     const publicPath = investorLocalFaviconPublicPath(inv.slug);
-    if (SKIP_EXISTING && fs.existsSync(dest) && fs.statSync(dest).size > MIN_BYTES) {
+    const destNeedsReplace =
+      fs.existsSync(dest) &&
+      (fs.statSync(dest).size <= MIN_BYTES || (REPLACE_KNOWN_BAD && isKnownBadInvestorFaviconFile(dest)));
+    if (destNeedsReplace && !DRY_RUN) {
+      try {
+        fs.unlinkSync(dest);
+      } catch {
+        /* ignore */
+      }
+    }
+    if (SKIP_EXISTING && fs.existsSync(dest) && fs.statSync(dest).size > MIN_BYTES && !isKnownBadInvestorFaviconFile(dest)) {
       skipped += 1;
       if (APPLY_JSON && inv.faviconUrl !== publicPath) {
         if (!DRY_RUN) inv.faviconUrl = publicPath;

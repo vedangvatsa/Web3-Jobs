@@ -7,6 +7,7 @@ import {
   resolveInvestorFaviconUrl,
   type Web3Investor,
 } from '../src/lib/investors';
+import { isKnownBadInvestorFaviconFile } from '../src/lib/investor-favicon-quality';
 
 const MIN = 80;
 const OUT = path.join(process.cwd(), 'public/logo/investors');
@@ -27,11 +28,13 @@ function candidates(inv: Web3Investor): string[] {
       /* ignore */
     }
     if (host) {
+      push(`https://${host}/favicon.png`);
+      push(`https://${host}/favicon.ico`);
+      push(`https://www.google.com/s2/favicons?domain=${host}&sz=128`);
+      push(`https://icons.duckduckgo.com/ip3/${host}.ico`);
       push(
         `https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://${host}&size=128`,
       );
-      push(`https://www.google.com/s2/favicons?domain=${host}&sz=128`);
-      push(`https://${host}/favicon.ico`);
     }
   }
   return out;
@@ -50,7 +53,12 @@ async function download(url: string, dest: string): Promise<boolean> {
       .resize(128, 128, { fit: 'contain', background: { r: 255, g: 255, b: 255, alpha: 0 } })
       .png()
       .toFile(dest);
-    return fs.statSync(dest).size >= MIN;
+    if (fs.statSync(dest).size < MIN) return false;
+    if (isKnownBadInvestorFaviconFile(dest)) {
+      fs.unlinkSync(dest);
+      return false;
+    }
+    return true;
   } catch {
     return false;
   }
@@ -60,7 +68,9 @@ function isMissing(inv: Web3Investor): boolean {
   const r = resolveInvestorFaviconUrl(inv);
   if (!r?.startsWith('/logo/')) return true;
   const file = path.join(process.cwd(), 'public', r.replace(/^\//, ''));
-  return !fs.existsSync(file) || fs.statSync(file).size < MIN;
+  if (!fs.existsSync(file) || fs.statSync(file).size < MIN) return true;
+  if (r.startsWith('/logo/investors/') && isKnownBadInvestorFaviconFile(file)) return true;
+  return false;
 }
 
 async function main() {
