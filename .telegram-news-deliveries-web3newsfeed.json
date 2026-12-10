@@ -2070,5 +2070,36 @@
     "slotKey": "2026-12-10:morning",
     "messageId": 65890,
     "sentAt": "2026-12-10T05:40:10.192Z"
+  },
+  "5a4adcbc-467f-4708-bb88-e473e307b7d4": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T18:53:26.578Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Senate defense bill bans insider trading on prediction markets",
+        "summary": "The proposal restricts defense personnel from using insider information and extends a Federal Reserve CBDC ban to 2031.",
+        "link": "https://hashtagweb3.com/milpred?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Senate defense bill would bar military and intel staff from trading on prediction markets"
+      },
+      {
+        "index": -1,
+        "headline": "Anza Advises Solana Validators to Address Linux Kernel Bug",
+        "summary": "Ubuntu-based nodes should block inbound traffic and disable select networking features pending an official kernel patch.",
+        "link": "https://hashtagweb3.com/anzalinux?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anza Tells Solana Validators to Mitigate Critical Linux Kernel Flaw"
+      },
+      {
+        "index": -1,
+        "headline": "Liquid Network BTC reserve gap narrows to 600 coins",
+        "summary": "JAN3 CEO Samson Mow stated the remaining deficit will be covered within several days following a test transfer.",
+        "link": "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Liquid reserve gap narrows to 600 BTC after test transfer"
+      }
+    ],
+    "slotKey": "2026-12-10:afternoon"
   }
 }
