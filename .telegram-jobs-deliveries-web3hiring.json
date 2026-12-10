@@ -14285,7 +14285,7 @@
     "sentAt": "2026-12-10T05:40:33.660Z"
   },
   "083e9534-333b-4520-b8ef-10968c6afdd4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-10T18:50:03.232Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -14401,6 +14401,8 @@
       }
     ],
     "message": "- DV Trading is hiring <a href=\"https://hashtagweb3.com/ops208?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Trading Operations Analyst</a>\n- Ledger is hiring <a href=\"https://hashtagweb3.com/mgr291?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Line Manager</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr336?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager, Public Sector</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/eng868?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Mobile SDK Engineer</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/ds21?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Scientist</a>",
-    "slotKey": "2026-12-10:afternoon"
+    "slotKey": "2026-12-10:afternoon",
+    "messageId": 16726,
+    "sentAt": "2026-12-10T18:50:07.408Z"
   }
 }
