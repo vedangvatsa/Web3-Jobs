@@ -270411,7 +270411,31 @@
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
       "attempts": 0,
       "expiresAt": "2026-12-12T10:01:29.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "articleSlug": "cboetoken",
+      "draftProgress": {
+        "id": "4c3638253011e6e2ac8e",
+        "day": "2026-12-10",
+        "articleSlug": "cboetoken",
+        "note": "Read Cointelegraph and Unchained; The Block 403. Press release and draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/cboe-and-ondo-finance-agree-to-study-tokenized-versions-of-cboe-listed-etfs-and-stocks/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-10T02:17:19.302Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "104801102e8406d3df4c": {
       "source": "CryptoSlate",
