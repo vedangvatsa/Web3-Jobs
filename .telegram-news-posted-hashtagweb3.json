@@ -202,6 +202,9 @@
   "https://hashtagweb3.com/kucoinrussia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftchack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cboetoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/frenchprivacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/quantumattack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -607,6 +610,12 @@
   "CFTC Chair Says Binance Hack Proves Case for US Oversight of Offshore Exchanges",
   "Binance Seeks Brazil License and Removes Local Trading Products",
   "Binance Files for Brazil License as Product Cuts Take Effect",
+  "Cboe and Ondo explore tokenized stocks and US trading venue",
+  "Cboe and Ondo sign MOU to study tokenized stocks and a US venue",
+  "French lawmakers propose jail for privacy coins and mixers",
+  "French lawmakers propose five-year jail terms for privacy coin and mixer use",
+  "Study Models Theoretical Quantum Attack on Bitcoin Keys",
+  "Google researchers model 21-second quantum attack on Bitcoin keys",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -809,5 +818,8 @@
   "fp:btc|confirm|day|deficit|fill|follow|gap|liquid|mow|narrow",
   "fp:22nd|austrian|ban|exchang|follow|kucoin|mov|operation|order|packag",
   "fp:argu|binanc|call|cas|cftc|chair|cnbc|cybersecurity|exchang|hack",
-  "fp:and22|application|binanc|brazil|country|cut|discontinu|effect|eight|fil"
+  "fp:and22|application|binanc|brazil|country|cut|discontinu|effect|eight|fil",
+  "fp:bas|both|cbo|evaluat|explor|firm|foreign|investor|mou|onchain",
+  "fp:between|coin|fiv|french|jail|larg|lawmaker|legislation|mandat|mixer",
+  "fp:attack|break|calculat|computer|googl|hypothetical|in21|model21|paper|privat"
 ]

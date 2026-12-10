@@ -2245,7 +2245,7 @@
     "sentAt": "2026-12-09T22:15:54.529Z"
   },
   "6bb3d374-a7f2-45b2-b4c3-4374bf2e8a58": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-10T05:40:08.666Z",
     "stories": [
       {
@@ -2273,6 +2273,8 @@
         "originalTitle": "Google researchers model 21-second quantum attack on Bitcoin keys"
       }
     ],
-    "slotKey": "2026-12-10:morning"
+    "slotKey": "2026-12-10:morning",
+    "messageId": 156707,
+    "sentAt": "2026-12-10T05:40:11.507Z"
   }
 }
