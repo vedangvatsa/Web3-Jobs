@@ -68,7 +68,8 @@ Only if you run `./scripts/ses-setup-aws.sh --with-sns-events` and later add a s
 
 | Variable | Default | Purpose |
 |----------|---------|---------|
-| `SES_FROM_EMAIL` | `alex@hi.hashtagweb3.com` | From address |
+| `EMAIL_FROM` | `Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>` | RFC 5322 From (Resend + SES) |
+| `SES_FROM_EMAIL` | (falls back to `EMAIL_FROM` default) | Optional override; bare or full RFC 5322 |
 | `SES_CONFIGURATION_SET` | `hashtag-transactional-10k` | Isolation + event routing |
 | `SES_DAILY_CAP` | `10000` | UTC-day counter in `.ses-daily-send-count.json` |
 | `SES_DAILY_CAP_STATE_FILE` | (repo-local file) | Override path for multi-instance deployments |
