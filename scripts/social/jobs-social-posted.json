@@ -258756,6 +258756,38 @@
       "attemptId": "494ae772-1ca7-4918-a2fb-5eefc745f8a8",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 10-Dec-26 02:58:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AjyjgRxIHD_FWKfHGpyAQaw\"}"
+    },
+    {
+      "slug": "an224",
+      "company": "Monzo",
+      "title": "Senior Regulatory Reporting Analyst",
+      "platform": "bluesky",
+      "postedAt": "2026-12-10T10:57:58.476Z",
+      "expectedText": "Monzo is hiring Senior Regulatory Reporting Analyst: https://hashtagweb3.com/an224/bsky",
+      "snapshot": {
+        "id": "8385865",
+        "title": "Senior Regulatory Reporting Analyst",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
+        "date": "2026-11-18T04:25:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "London",
+        "department": "Finance",
+        "active": true,
+        "slug": "an224",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Senior Regulatory Reporting Analyst: https://hashtagweb3.com/an224/bsky",
+        "linkUrl": "https://hashtagweb3.com/an224/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/an224.png?v=8",
+        "company": "Monzo",
+        "title": "Senior Regulatory Reporting Analyst",
+        "description": "Join Monzo as Senior Regulatory Reporting Analyst. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "81cae4ec-9035-4cfe-972a-a2434a9918db",
+      "verification": "creating"
     }
   ]
 }
