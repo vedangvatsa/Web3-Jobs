@@ -260264,6 +260264,34 @@
       "attemptId": "77c62eb6-49c6-4915-a61b-9f6f0de832ff",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm350",
+      "company": "Bybit",
+      "title": "Head of Financial Cloud Product",
+      "platform": "facebook",
+      "postedAt": "2026-12-10T11:04:34.954Z",
+      "expectedText": "Bybit is hiring Head of Financial Cloud Product: https://hashtagweb3.com/pm350/fb",
+      "snapshot": {
+        "id": "5048919101",
+        "title": "Head of Financial Cloud Product",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
+        "date": "2026-11-26T23:34:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia",
+        "department": "Financial Cloud",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm350"
+      },
+      "payload": {
+        "message": "Bybit is hiring Head of Financial Cloud Product: https://hashtagweb3.com/pm350/fb",
+        "link": "https://hashtagweb3.com/pm350/fb"
+      },
+      "attemptId": "bb097f18-93ee-4e0c-b1b7-4f3e31007589",
+      "verification": "creating"
     }
   ]
 }
