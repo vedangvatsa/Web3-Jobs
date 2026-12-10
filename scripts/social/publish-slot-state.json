@@ -1988,6 +1988,26 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-09T17:54:12.654Z"
       }
+    ],
+    "2026-12-10": [
+      {
+        "date": "2026-12-10",
+        "id": "48449820944-1",
+        "sourceCommit": "604a55a758d3d6f7039c551ec644a0d68c30406a",
+        "jobsCheckedAt": "2026-12-10T01:49:40.971Z",
+        "newsCompletedAt": "2026-12-10T02:32:52.101Z",
+        "articleSlugs": [
+          "milpred",
+          "cboetoken",
+          "quantumattack",
+          "efwarmode",
+          "frenchprivacy"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-10T02:33:53.355Z",
+        "buildId": "daily-20261210-48449820944-1",
+        "rolloutId": "daily-20261210-48449820944-1"
+      }
     ]
   }
 }
