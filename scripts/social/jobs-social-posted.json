@@ -257826,6 +257826,46 @@
       "attemptId": "28c9bdad-2be4-4b14-bb28-c87853345ca7",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp209",
+      "company": "Bybit",
+      "title": "Legal Counsel",
+      "platform": "linkedin",
+      "postedAt": "2026-12-10T08:31:06.771Z",
+      "expectedText": "Bybit is hiring Legal Counsel: https://hashtagweb3.com/cmp209/li",
+      "snapshot": {
+        "id": "5047776101",
+        "title": "Legal Counsel",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047776101",
+        "date": "2026-11-27T02:54:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp209"
+      },
+      "payload": {
+        "text": "Bybit is hiring Legal Counsel: https://hashtagweb3.com/cmp209/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp209/li",
+          "title": "Legal Counsel at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Legal Counsel. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp209.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "3eaf2de8-d27f-4678-931b-107633c641e6",
+      "verification": "creating"
     }
   ]
 }
