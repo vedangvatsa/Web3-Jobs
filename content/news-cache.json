@@ -1,12 +1,36 @@
 {
-  "generatedAt": "2026-12-10T08:30:31.158Z",
+  "generatedAt": "2026-12-10T10:56:36.568Z",
   "items": [
     {
-      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+      "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+      "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+      "pubDate": "Thu, 10 Dec 2026 10:51:39 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.",
+      "source": "The Block"
+    },
+    {
+      "title": "Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike",
+      "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+      "pubDate": "Thu, 10 Dec 2026 09:52:39 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Bitcoin gave back a Wednesday push above $50,000 after the Federal Reserve raised rates and signaled more hikes for 2027. Options traders on Derive cu...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+      "pubDate": "Thu, 10 Dec 2026 09:37:13 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
+      "source": "The Block"
+    },
+    {
+      "title": "EU announces digital euro deal, lays groundwork for future offline payments",
       "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
       "pubDate": "Thu, 10 Dec 2026 06:15:57 +0000",
       "creator": "Omkar Godbole",
-      "contentSnippet": "European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting...",
+      "contentSnippet": "European Union lawmakers struck a political agreement to build an official digital wallet that works without an internet connection, while enacting ne...",
       "source": "Coindesk"
     },
     {
@@ -34,28 +58,12 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-      "pubDate": "Thu, 10 Dec 2026 04:48:57 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkis...",
-      "source": "Coindesk"
-    },
-    {
       "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
       "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
       "pubDate": "Thu, 10 Dec 2026 03:17:20 +0000",
       "creator": "Danny Park",
       "contentSnippet": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
       "source": "The Block"
-    },
-    {
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 03:03:46 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-      "source": "Cointelegraph"
     },
     {
       "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
@@ -74,22 +82,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
-      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
-      "pubDate": "Wed, 09 Dec 2026 23:21:35 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs alongside crypto, enabling multi-asset trading with stablecoin settlement. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "Ethereum Foundation Launches Ethereum Kernel for Core Infrastructure Funding",
-      "link": "https://blockchain.news/news/ethereum-kernel-core-funding",
-      "pubDate": "Wed, 09 Dec 2026 22:47:33 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The Ethereum Kernel maps critical functions, estimates costs, and prioritizes funding to ensure the network's resilience and neutrality. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
       "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 22:23:37 +0000",
@@ -104,14 +96,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "TradFi Perps Trade $1.1 Trillion on Crypto Exchanges in November",
-      "link": "https://blockchain.news/news/tradfi-perps-november-2026",
-      "pubDate": "Wed, 09 Dec 2026 21:18:00 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Perpetual futures on traditional assets reached $1.1 trillion in trading volume in November, with open interest matching Ether's, according to Glassno...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
@@ -426,22 +410,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-      "pubDate": "Wed, 09 Dec 2026 09:16:31 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
-      "source": "The Block"
-    },
-    {
-      "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
-      "pubDate": "Wed, 09 Dec 2026 09:01:05 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
       "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 08:20:00 +0000",
@@ -464,14 +432,6 @@
       "creator": "Felix Ng",
       "contentSnippet": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-      "pubDate": "Wed, 09 Dec 2026 05:25:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; ...",
-      "source": "The Block"
     },
     {
       "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
@@ -514,6 +474,14 @@
       "source": "Cointelegraph"
     },
     {
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdi...",
+      "source": "Decrypt"
+    },
+    {
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
       "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 08 Dec 2026 19:36:24 +0000",
@@ -536,14 +504,6 @@
       "creator": "Ryan Gladwin",
       "contentSnippet": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 08 Dec 2026 17:01:59 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
-      "source": "Cointelegraph"
     },
     {
       "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
@@ -594,14 +554,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "pubDate": "Mon, 07 Dec 2026 20:33:41 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats f...",
-      "source": "Decrypt"
-    },
-    {
       "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
       "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
       "pubDate": "Mon, 07 Dec 2026 19:33:43 +0000",
@@ -639,14 +591,6 @@
       "pubDate": "Mon, 07 Dec 2026 14:37:02 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "pubDate": "Mon, 07 Dec 2026 13:51:41 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
       "source": "Decrypt"
     },
     {
