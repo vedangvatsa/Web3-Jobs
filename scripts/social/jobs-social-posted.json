@@ -260110,7 +260110,8 @@
       },
       "account": "channel:product",
       "attemptId": "7f82ec1f-24cc-4f04-9b66-bef44f6c43e4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x577d52d55827e7662043e66aa00b37d15b78d709"
     }
   ]
 }
