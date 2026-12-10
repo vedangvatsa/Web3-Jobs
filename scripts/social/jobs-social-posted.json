@@ -257433,7 +257433,8 @@
       },
       "account": "channel:developers",
       "attemptId": "1f021917-71d2-43e4-bd07-08d2a7e7127b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1407a0f83e1579dbd8ecab722623050d3b7c5d22"
     }
   ]
 }
