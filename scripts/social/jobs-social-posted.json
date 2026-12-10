@@ -256338,6 +256338,39 @@
       "attemptId": "a39dd7f6-84c3-41aa-a03f-1216019a8ac2",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 09-Dec-26 17:45:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AlXYkbxhyRuhDxaLBLPw0-r\"}"
+    },
+    {
+      "slug": "infra81",
+      "company": "TRM Labs",
+      "title": "Senior Infrastructure Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-10T01:45:12.307Z",
+      "expectedText": "TRM Labs is hiring Senior Infrastructure Engineer: https://hashtagweb3.com/infra81/bsky",
+      "snapshot": {
+        "id": "223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "title": "Senior Infrastructure Engineer",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "date": "2026-11-13T17:22:56.661+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "San Francisco, CA",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "infra81"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Senior Infrastructure Engineer: https://hashtagweb3.com/infra81/bsky",
+        "linkUrl": "https://hashtagweb3.com/infra81/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/infra81.png?v=8",
+        "company": "TRM Labs",
+        "title": "Senior Infrastructure Engineer",
+        "description": "Join TRM Labs as Senior Infrastructure Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "42d33aa2-5db7-4790-a6ee-b8669441654c",
+      "verification": "creating"
     }
   ]
 }
