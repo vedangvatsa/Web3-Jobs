@@ -2003,10 +2003,12 @@
           "efwarmode",
           "frenchprivacy"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-10T02:33:53.355Z",
         "buildId": "daily-20261210-48449820944-1",
-        "rolloutId": "daily-20261210-48449820944-1"
+        "rolloutId": "daily-20261210-48449820944-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-10T03:12:45.190Z"
       }
     ]
   }
