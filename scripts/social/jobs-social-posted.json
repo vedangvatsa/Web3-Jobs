@@ -260771,6 +260771,40 @@
       "attemptId": "1321fa40-1a2a-4d60-b432-2cf8a7340791",
       "verification": "verified",
       "postId": "0xade967b9c51b6573ddae78222cae79e6e8a67577"
+    },
+    {
+      "slug": "pm574",
+      "company": "Monzo",
+      "title": "Product Operations Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T18:51:24.713Z",
+      "expectedText": "Monzo is hiring Product Operations Manager\n\nhttps://hashtagweb3.com/pm574/fc",
+      "snapshot": {
+        "id": "8392439",
+        "title": "Product Operations Manager",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8392439",
+        "date": "2026-11-16T05:13:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "London",
+        "department": "Operations",
+        "active": true,
+        "slug": "pm574",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Product Operations Manager\n\nhttps://hashtagweb3.com/pm574/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm574/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "e812a8fb-525c-4f62-b59b-6e4046d8830c",
+      "verification": "creating"
     }
   ]
 }
