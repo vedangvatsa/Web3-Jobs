@@ -256695,6 +256695,41 @@
       "attemptId": "44f67bdc-280c-4cdf-9e61-b33ea3df177c",
       "verification": "verified",
       "postId": "0x504a6b28c37e775d3630a80b0b697177d0a529e9"
+    },
+    {
+      "slug": "infra81",
+      "company": "TRM Labs",
+      "title": "Senior Infrastructure Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T01:45:12.307Z",
+      "expectedText": "TRM Labs is hiring Senior Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra81/fc",
+      "snapshot": {
+        "id": "223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "title": "Senior Infrastructure Engineer",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "date": "2026-11-13T17:22:56.661+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "San Francisco, CA",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "infra81"
+      },
+      "payload": {
+        "text": "TRM Labs is hiring Senior Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra81/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/infra81/fc"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "27c90772-3d60-4662-98c9-04656177a4b9",
+      "verification": "creating"
     }
   ]
 }
