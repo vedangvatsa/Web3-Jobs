@@ -257191,6 +257191,39 @@
       "attemptId": "647e06af-337b-4422-b74b-01586c9bcb8c",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4chobhhj62x"
+    },
+    {
+      "slug": "cmp209",
+      "company": "Bybit",
+      "title": "Legal Counsel",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T08:31:06.771Z",
+      "expectedText": "Bybit is hiring Legal Counsel\n\nhttps://hashtagweb3.com/cmp209/fc",
+      "snapshot": {
+        "id": "5047776101",
+        "title": "Legal Counsel",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047776101",
+        "date": "2026-11-27T02:54:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp209"
+      },
+      "payload": {
+        "text": "Bybit is hiring Legal Counsel\n\nhttps://hashtagweb3.com/cmp209/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp209/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "45d7d128-2a69-4c62-a9a1-309b152fe153",
+      "verification": "creating"
     }
   ]
 }
