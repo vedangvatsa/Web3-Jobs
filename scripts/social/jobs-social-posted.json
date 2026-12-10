@@ -260180,7 +260180,8 @@
       },
       "account": "channel:growth",
       "attemptId": "6829e868-2a55-46f9-a932-eb06899f8c40",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3026e0029919d61b657a9b15f87c703fb3e57c2e"
     }
   ]
 }
