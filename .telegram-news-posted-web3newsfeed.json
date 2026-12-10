@@ -184,6 +184,9 @@
   "https://hashtagweb3.com/cboetoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/frenchprivacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/quantumattack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/milpred?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/anzalinux?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -554,6 +557,12 @@
   "French lawmakers propose five-year jail terms for privacy coin and mixer use",
   "Study models theoretical 21-second quantum attack on Bitcoin keys",
   "Google researchers model 21-second quantum attack on Bitcoin keys",
+  "Senate defense bill bans insider trading on prediction markets",
+  "Senate defense bill would bar military and intel staff from trading on prediction markets",
+  "Anza Advises Solana Validators to Address Linux Kernel Bug",
+  "Anza Tells Solana Validators to Mitigate Critical Linux Kernel Flaw",
+  "Liquid Network BTC reserve gap narrows to 600 coins",
+  "Liquid reserve gap narrows to 600 BTC after test transfer",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -738,5 +747,8 @@
   "fp:156m|approximately|breach|earn|follow|incident|paus|principal|provider|remain",
   "fp:asset|both|cbo|domestic|equity|etf|explor|firm|international|investor",
   "fp:bill|coin|fiv|french|jail|larg|lawmaker|legislation|mixer|prison",
-  "fp:attack|crack|currently|doe|exist|googl|hardwar|machin|model21|network"
+  "fp:attack|crack|currently|doe|exist|googl|hardwar|machin|model21|network",
+  "fp:ban|bar|bill|cbdc|defens|extend|federal|information|insider|intel",
+  "fp:address|advis|anza|bas|block|bug|critical|disabl|flaw|inbound",
+  "fp:btc|ceo|coin|cover|day|deficit|follow|gap|jan3|liquid"
 ]
