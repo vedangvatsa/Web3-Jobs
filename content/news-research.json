@@ -271070,9 +271070,9 @@
         "Unchained"
       ],
       "id": "786f9fdf6bc772eaa701",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T07:22:00.000Z",
       "lastSeenAt": "2026-12-10T01:51:41.195Z",
       "articleSlug": "efwarmode",
@@ -271102,7 +271102,29 @@
         "updatedAt": "2026-12-10T02:04:02.892Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the EF blog post and matched the Q1 2027 Hegotá target, war-mode language and signature-freeze details across Cointelegraph, Decrypt and Unchained; audits clean and links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/ethereum-foundation-puts-all-hands-on-quantum-and-ai-security-eyes-q1-2027-upgrade/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:04:26.879Z",
+      "lastReviewedDay": "2026-12-10"
     },
     "cff86df22256a37daeba": {
       "source": "CoinDesk",
@@ -529189,6 +529211,31 @@
           "note": "Magic leaving the frontier AI race to focus on alignment is an AI-lab corporate story with no Web3 or crypto connection.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-10T01:59:48.868Z"
+        },
+        "786f9fdf6bc772eaa701": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the EF blog post and matched the Q1 2027 Hegotá target, war-mode language and signature-freeze details across Cointelegraph, Decrypt and Unchained; audits clean and links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/ethereum-foundation-puts-all-hands-on-quantum-and-ai-security-eyes-q1-2027-upgrade/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:04:26.879Z",
+          "articleSlug": "efwarmode"
         }
       },
       "baselineSlugs": [
