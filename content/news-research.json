@@ -270816,7 +270816,31 @@
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
       "attempts": 0,
       "expiresAt": "2026-12-12T13:13:39.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "articleSlug": "quantumattack",
+      "draftProgress": {
+        "id": "ff019dc3dd2bdc10313c",
+        "day": "2026-12-10",
+        "articleSlug": "quantumattack",
+        "note": "Read Decrypt, Unchained and the arXiv primary paper. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.13694",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-10T02:09:36.984Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "6ebd312cb8b91b8e1f17": {
       "source": "CoinDesk",
@@ -529847,7 +529871,8 @@
         ],
         "total": 195,
         "checkedAt": "2026-12-10T01:51:41.195Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
