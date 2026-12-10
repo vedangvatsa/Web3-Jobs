@@ -1,6 +1,12 @@
 name: Daily Job Alerts (Resend Broadcast)
 
+# Primary schedule: morning `job-alerts` in refresh-jobs-cache.yml (after ingest + deploy).
+# Backup crons below only run when that caller was skipped; per-UTC-day send locks prevent duplicates.
+
 on:
+  schedule:
+    - cron: '30 3 * * *'
+    - cron: '0 5 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -67,13 +73,22 @@ jobs:
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           RESEND_MIN_SEGMENT_CONTACTS: ${{ vars.RESEND_MIN_SEGMENT_CONTACTS || '500' }}
           RESEND_MAX_SEGMENT_CONTACTS: ${{ vars.RESEND_MAX_SEGMENT_CONTACTS || '1000' }}
-          EMAIL_FROM: Alex <alex@hi.hashtagweb3.com>
+          EMAIL_FROM: Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
+          # Parallel SES list (comma-separated); omit to send Resend only.
+          SES_JOB_ALERTS_RECIPIENTS: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS }}
+          # SES uses EMAIL_FROM when set; SES_FROM_EMAIL is optional override / legacy bare address.
+          SES_CONFIGURATION_SET: hashtag-transactional-10k
+          SES_DAILY_CAP: '10000'
+          AWS_REGION: ap-southeast-2
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
 
       - name: Commit back sent-job state
         if: ${{ inputs.dry_run != true }}
         run: |
-          git add .resend-broadcast-sent.json .resend-broadcast-last.json 2>/dev/null || true
+          git add .resend-broadcast-sent.json .resend-broadcast-last.json .ses-job-alerts-last.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No state changes"
           else

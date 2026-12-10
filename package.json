@@ -156,6 +156,7 @@
     "lint": "next lint",
     "cli": "node packages/cli/bin/hashtagweb3.js",
     "send-alerts": "npx tsx scripts/send-resend-broadcast.ts",
+    "ses:send-test": "node --import tsx scripts/ses-send-test.mjs",
     "linkedin:post-jobs": "npx tsx scripts/linkedin-auto-post.ts",
     "linkedin:authorize": "echo 'Visit the LinkedIn OAuth URL to authorize'",
     "check:slop": "node scripts/check-slop.js",
@@ -227,6 +228,7 @@
     "core-js": false
   },
   "dependencies": {
+    "@aws-sdk/client-sesv2": "^3.1189.0",
     "@hookform/resolvers": "^5.2.2",
     "@maplibre/maplibre-gl-leaflet": "0.1.4",
     "@microsoft/clarity": "^1.0.2",

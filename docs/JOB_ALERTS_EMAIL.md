@@ -1,11 +1,33 @@
 # Job Alert Email System Setup
 
 ## Overview
-Daily job alerts go out as a **Resend broadcast** to a segment (not per-subscriber Firestore sends).
+Daily job alerts go out as a **Resend broadcast** to the **Daily1000** segment, and **in parallel** as individual **AWS SES** messages to a **separate recipient list** (same HTML/text, different audience).
 
 **Production path:** `.github/workflows/daily-job-alerts.yml` → `npx tsx scripts/send-resend-broadcast.ts`  
 **Local / manual:** `npm run send-alerts` (same script)  
-**Unsubscribe:** `/api/email/unsubscribe?token=...` (links in the email)
+**Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend broadcasts use Resend’s merge tag; SES copies use signed site URLs per recipient)
+
+### Parallel SES list
+
+| Channel | Audience |
+|---------|----------|
+| Resend | `RESEND_SEGMENT_ID` → Daily1000 only |
+| SES | `SES_JOB_ALERTS_RECIPIENTS` and/or `config/ses-job-alerts-recipients.txt` (gitignored) |
+
+Copy `config/ses-job-alerts-recipients.example.txt` → `config/ses-job-alerts-recipients.txt`, or set:
+
+```bash
+SES_JOB_ALERTS_RECIPIENTS=vatsvedang@gmail.com,other@example.com
+EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>"
+# Optional; ignored when EMAIL_FROM is set:
+# SES_FROM_EMAIL=alex@hi.hashtagweb3.com
+SES_CONFIGURATION_SET=hashtag-transactional-10k
+AWS_REGION=ap-southeast-2
+```
+
+If no SES list is configured, the script logs **Resend-only** and exits successfully.
+
+GitHub Actions also needs `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` (SES send IAM) and `CRON_SECRET` (unsubscribe link signing). See `docs/ses-daily-10k.md`.
 
 ## Quick Start
 
@@ -20,7 +42,7 @@ Add to your `.env.local`:
 ```bash
 RESEND_API_KEY=re_xxxxxxxxxxxxx
 RESEND_SEGMENT_ID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-EMAIL_FROM="Alex <alex@hi.hashtagweb3.com>"
+EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>"
 NEXT_PUBLIC_SITE_URL=https://hashtagweb3.com
 UNSUBSCRIBE_SECRET=your-random-secret
 ```

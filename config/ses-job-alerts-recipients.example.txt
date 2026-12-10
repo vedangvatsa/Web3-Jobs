@@ -1,0 +1,5 @@
+# SES parallel daily job alerts (NOT Resend Daily1000).
+# Copy to ses-job-alerts-recipients.txt (gitignored) or set SES_JOB_ALERTS_RECIPIENTS.
+# One address per line; lines starting with # are ignored.
+
+vatsvedang@gmail.com
