@@ -2243,5 +2243,36 @@
     "slotKey": "2026-12-09:evening",
     "messageId": 156705,
     "sentAt": "2026-12-09T22:15:54.529Z"
+  },
+  "6bb3d374-a7f2-45b2-b4c3-4374bf2e8a58": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T05:40:08.666Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Cboe and Ondo explore tokenized stocks and US trading venue",
+        "summary": "Both firms will evaluate onchain securities for foreign investors and a potential US-based tokenized trading venue.",
+        "link": "https://hashtagweb3.com/cboetoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cboe and Ondo sign MOU to study tokenized stocks and a US venue"
+      },
+      {
+        "index": -1,
+        "headline": "French lawmakers propose jail for privacy coins and mixers",
+        "summary": "The legislation mandates reporting large private wallets and taxes swaps between stablecoins.",
+        "link": "https://hashtagweb3.com/frenchprivacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "French lawmakers propose five-year jail terms for privacy coin and mixer use"
+      },
+      {
+        "index": -1,
+        "headline": "Study Models Theoretical Quantum Attack on Bitcoin Keys",
+        "summary": "A paper calculated that 13 hypothetical quantum computers could break a Bitcoin private key in 21 seconds.",
+        "link": "https://hashtagweb3.com/quantumattack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Google researchers model 21-second quantum attack on Bitcoin keys"
+      }
+    ],
+    "slotKey": "2026-12-10:morning"
   }
 }
