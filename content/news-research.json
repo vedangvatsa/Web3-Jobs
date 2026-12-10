@@ -269443,11 +269443,29 @@
         "Bankless"
       ],
       "id": "be26a95dc32f1bf34eb2",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T23:29:01.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "reason": "source-blocked",
+      "note": "Read the Crypto Briefing piece, which is an AI-assisted prediction-market analysis attributing the claim to CFO Alesia Haas without a primary link; the Bankless source covers Bitcoin's post-quantum signature design split and does not mention the CFO statement, so the claim lacks an independent corroboration.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/coinbase-cfo-says-most-stored-bitcoin-can-resist-quantum-attacks/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/bitcoin-splits-its-quantum-problem",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:30:52.604Z",
+      "retrySearches": [
+        "Find independent reporting or a Coinbase primary source for CFO Alesia Haas saying most stored bitcoin already resists quantum attacks"
+      ],
+      "lastReviewedDay": "2026-12-10",
+      "nextReviewDate": "2026-12-11"
     },
     "83aaf7413cc83b1c32cd": {
       "source": "BeInCrypto",
@@ -270331,11 +270349,25 @@
         "Crypto Briefing"
       ],
       "id": "b3fd376ae81b1a7aee2e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T16:42:24.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "reason": "source-blocked",
+      "note": "The Block article returned HTTP 403 to both WebFetch and a direct GET with the readiness user agent, so it was not read; the paired Crypto Briefing URL covers a different entity (Figure and Provenance) and was not read as corroboration for the Starknet code release.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:30:52.604Z",
+      "retrySearches": [
+        "Find accessible coverage of Starknet open-sourcing its post-quantum Layer 1 code with an early 2027 launch plan, including a StarkWare primary announcement"
+      ],
+      "lastReviewedDay": "2026-12-10",
+      "nextReviewDate": "2026-12-11"
     },
     "0aaa0d7e2bb939076faf": {
       "source": "Chainwire",
@@ -272849,11 +272881,26 @@
         "Bitcoin Magazine"
       ],
       "id": "8270deaf11a6f7839c13",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T15:56:52.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "reason": "verified-event",
+      "note": "Read the Decrypt and Bitcoin Magazine reports in full; the bill text details, sponsor list, penalties and legislative status match across both sources.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:30:52.604Z",
+      "articleSlug": "frenchprivacy",
+      "lastReviewedDay": "2026-12-10"
     },
     "43b6e70106808bfcda6a": {
       "source": "The Defiant",
@@ -529469,6 +529516,57 @@
           ],
           "reviewedAt": "2026-12-10T02:20:52.277Z",
           "articleSlug": "cboetoken"
+        },
+        "8270deaf11a6f7839c13": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Decrypt and Bitcoin Magazine reports in full; the bill text details, sponsor list, penalties and legislative status match across both sources.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:30:52.604Z",
+          "articleSlug": "frenchprivacy"
+        },
+        "be26a95dc32f1bf34eb2": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read the Crypto Briefing piece, which is an AI-assisted prediction-market analysis attributing the claim to CFO Alesia Haas without a primary link; the Bankless source covers Bitcoin's post-quantum signature design split and does not mention the CFO statement, so the claim lacks an independent corroboration.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/coinbase-cfo-says-most-stored-bitcoin-can-resist-quantum-attacks/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/bitcoin-splits-its-quantum-problem",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:30:52.604Z",
+          "retrySearches": [
+            "Find independent reporting or a Coinbase primary source for CFO Alesia Haas saying most stored bitcoin already resists quantum attacks"
+          ]
+        },
+        "b3fd376ae81b1a7aee2e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The Block article returned HTTP 403 to both WebFetch and a direct GET with the readiness user agent, so it was not read; the paired Crypto Briefing URL covers a different entity (Figure and Provenance) and was not read as corroboration for the Starknet code release.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:30:52.604Z",
+          "retrySearches": [
+            "Find accessible coverage of Starknet open-sourcing its post-quantum Layer 1 code with an early 2027 launch plan, including a StarkWare primary announcement"
+          ]
         }
       },
       "baselineSlugs": [
