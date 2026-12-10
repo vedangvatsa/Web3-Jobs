@@ -20,6 +20,7 @@ import {
 } from '@/lib/job-alert-email';
 import { resolveEmailFrom } from '@/lib/email-from';
 import { isJobAgeEligible } from './job-age-policy.mjs';
+import { isWorldwideRemoteJob } from '@/lib/job-location';
 import { assertPublishableJobs, loadPublishedJobs, verifyEmployerApplication } from '../../scripts/lib/job-publish-guard.mjs';
 import {
   countSegmentContacts,
@@ -84,7 +85,11 @@ export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, l
   const counts = new Map<string, number>();
   return allJobs.filter(job => isJobAgeEligible(job, now)
     && Date.parse(job.date) >= now - 7 * 86400000 && !sentIds.has(String(job.id)))
-    .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+    .sort((a, b) => {
+      const tier = Number(isWorldwideRemoteJob(b)) - Number(isWorldwideRemoteJob(a));
+      if (tier !== 0) return tier;
+      return Date.parse(b.date) - Date.parse(a.date);
+    })
     .filter(job => {
       const key = job.company.toLowerCase();
       const count = counts.get(key) || 0;

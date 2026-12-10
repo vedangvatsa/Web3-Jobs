@@ -1,3 +1,5 @@
+import { catalogFieldForDisplay, isCatalogPlaceholder } from './catalog-placeholder';
+
 /**
  * Utilities for cleaning and normalizing messy ATS job locations.
  *
@@ -147,6 +149,7 @@ export function cleanSingleLocationPart(part: string): string {
  * - "Menlo Park, CA; New York, NY" -> "Menlo Park, CA; New York, NY"
  */
 export function cleanJobLocation(rawLocation?: string | null): string {
+  if (isCatalogPlaceholder(rawLocation)) return '';
   if (!rawLocation || !rawLocation.trim()) return 'Remote';
   const loc = rawLocation.trim();
 
@@ -206,8 +209,10 @@ export function getPrimaryJobLocation(rawLocation?: string | null): string {
 
 /** Preserve the employer's work arrangement alongside its geographic location. */
 export function resolveJobLocation(job: { title?: string; company?: string; location?: string | null; isRemote?: boolean; workplaceType?: string }): string {
-  const raw = job.location?.trim();
-  const location = raw && raw.toLowerCase() !== job.company?.trim().toLowerCase() ? cleanJobLocation(raw) : 'Not specified';
+  const rawField = job.location?.trim();
+  const raw = isCatalogPlaceholder(rawField) ? undefined : rawField;
+  const location =
+    raw && raw.toLowerCase() !== job.company?.trim().toLowerCase() ? cleanJobLocation(raw) : 'Not specified';
   const mode = (job.workplaceType || '').toLowerCase().replace(/[\s_-]/g, '');
   if (mode === 'onsite') return location;
   if (mode === 'hybrid') return location === 'Not specified' ? 'Hybrid' : /\bhybrid\b/i.test(location) ? location : `Hybrid (${location})`;
@@ -217,7 +222,13 @@ export function resolveJobLocation(job: { title?: string; company?: string; loca
   if (job.isRemote === true || mode === 'remote' || remoteTitle || /\bremote\b/i.test(job.location || '')) {
     return location === 'Not specified' ? 'Remote' : /\bremote\b/i.test(location) ? location : `Remote (${location})`;
   }
-  return location;
+  const display = catalogFieldForDisplay(location);
+  return display ?? '';
+}
+
+export function jobLocationForDisplay(job: Parameters<typeof resolveJobLocation>[0]): string | undefined {
+  const resolved = resolveJobLocation(job);
+  return catalogFieldForDisplay(resolved);
 }
 
 export function isRemoteJob(job: Parameters<typeof resolveJobLocation>[0]): boolean {
@@ -226,4 +237,9 @@ export function isRemoteJob(job: Parameters<typeof resolveJobLocation>[0]): bool
   const location = resolveJobLocation(job);
   if (/\bhybrid\b/i.test(location)) return false;
   return job.isRemote === true || mode === 'remote' || /\bremote\b/i.test(location) || /^(?:worldwide|anywhere|global|virtual)$/i.test(location);
+}
+
+/** Title-driven worldwide remote only; other remote tiers (US, region, generic) are excluded. */
+export function isWorldwideRemoteJob(job: Parameters<typeof resolveJobLocation>[0]): boolean {
+  return resolveJobLocation(job) === 'Remote (Worldwide)';
 }
