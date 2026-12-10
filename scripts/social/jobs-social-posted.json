@@ -260145,7 +260145,8 @@
       },
       "account": "channel:design",
       "attemptId": "2a8ba075-4361-488e-aa57-a2b5c4406d9c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd911a7e207008f6c2b8c6c8e2046baf1083dc0b3"
     }
   ]
 }
