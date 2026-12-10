@@ -255814,6 +255814,40 @@
       "attemptId": "1fcd41fc-fb77-45f9-be66-d16f83d74b81",
       "verification": "verified",
       "postId": "0x1f1fb997fbf1c60265b299798567f786ff1217de"
+    },
+    {
+      "slug": "mgr322",
+      "company": "Stripe",
+      "title": "Partner Events Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T01:39:01.990Z",
+      "expectedText": "Stripe is hiring Partner Events Manager\n\nhttps://hashtagweb3.com/mgr322/fc",
+      "snapshot": {
+        "id": "8407184",
+        "title": "Partner Events Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8407184",
+        "date": "2026-12-03T16:10:50-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "San Francisco",
+        "department": "2316 Marketing - Partner",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr322"
+      },
+      "payload": {
+        "text": "Stripe is hiring Partner Events Manager\n\nhttps://hashtagweb3.com/mgr322/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr322/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "05a49fcc-dd1b-4114-9825-5dd9344524b3",
+      "verification": "creating"
     }
   ]
 }
