@@ -270014,7 +270014,43 @@
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
       "attempts": 0,
       "expiresAt": "2026-12-12T06:53:45.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "articleSlug": "milpred",
+      "draftProgress": {
+        "id": "fb6bd1fef579751387c1",
+        "day": "2026-12-10",
+        "articleSlug": "milpred",
+        "note": "Read Cointelegraph, OnchainBeat, SASC press release and verified Sec. 1053/6608 in the bill PDF. CoinDesk 429 and The Block 403. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+            "outcome": "read"
+          },
+          {
+            "url": "https://onchainbeat.com/news/2026/12/senate-ndaa-text-curbs-insider-prediction-market-trades-extends-cbdc-ban/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-10T02:15:02.508Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a834df249b5570d4bc0a": {
       "source": "CoinDesk",
