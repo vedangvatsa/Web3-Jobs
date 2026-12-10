@@ -260524,7 +260524,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "07bd6276-180e-4c24-a883-93606573acfb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe87d9575d3833d0653097cebd545828ea613c612"
     }
   ]
 }
