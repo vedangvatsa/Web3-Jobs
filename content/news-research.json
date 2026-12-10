@@ -269211,11 +269211,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a3c36a9f113b32146715",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T13:40:05.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "reason": "price-chatter",
+      "note": "Read the Decrypt article; it reports two days of spot bitcoin ETF inflows totaling about $632 million alongside Glassnode price analysis and analyst commentary, with no concrete event such as a filing, vote, launch or ruling.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:31:44.111Z",
+      "lastReviewedDay": "2026-12-10"
     },
     "e6c29c086b5901d9fa91": {
       "source": "CoinDesk",
@@ -269373,11 +269383,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "358853f5bf6aeca3f73f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T00:40:53.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the CryptoSlate piece; it is an analysis of forfeiture policy and price exposure on the October 2025 Prince Group seizure, explaining why the 127,271 BTC cannot simply be sold, rather than a new concrete development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:31:44.111Z",
+      "lastReviewedDay": "2026-12-10"
     },
     "c3db6503cb2afa2ec3b6": {
       "source": "Crypto Briefing",
@@ -529587,6 +529607,30 @@
           "retrySearches": [
             "Find accessible coverage of Starknet open-sourcing its post-quantum Layer 1 code with an early 2027 launch plan, including a StarkWare primary announcement"
           ]
+        },
+        "a3c36a9f113b32146715": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Decrypt article; it reports two days of spot bitcoin ETF inflows totaling about $632 million alongside Glassnode price analysis and analyst commentary, with no concrete event such as a filing, vote, launch or ruling.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:31:44.111Z"
+        },
+        "358853f5bf6aeca3f73f": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the CryptoSlate piece; it is an analysis of forfeiture policy and price exposure on the October 2025 Prince Group seizure, explaining why the 127,271 BTC cannot simply be sold, rather than a new concrete development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:31:44.111Z"
         }
       },
       "baselineSlugs": [
