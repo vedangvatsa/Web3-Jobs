@@ -258584,6 +258584,46 @@
       "attemptId": "6230dfec-01dc-4175-84e3-47f72342ed97",
       "verification": "verified",
       "postId": "0x2a4fac606f1a6cfbd69e6a283b3545b3f87ac0e4"
+    },
+    {
+      "slug": "sls575",
+      "company": "Block",
+      "title": "Territory Account Executive, Chicago",
+      "platform": "linkedin",
+      "postedAt": "2026-12-10T08:37:21.176Z",
+      "expectedText": "Block is hiring Territory Account Executive, Chicago: https://hashtagweb3.com/sls575/li",
+      "snapshot": {
+        "id": "5496645008",
+        "title": "Territory Account Executive, Chicago",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5496645008?gh_jid=5496645008",
+        "date": "2026-11-30T12:55:04-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Chicago, IL, United States of America",
+        "department": "20249 S&M - Sales - Square Field Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls575"
+      },
+      "payload": {
+        "text": "Block is hiring Territory Account Executive, Chicago: https://hashtagweb3.com/sls575/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls575/li",
+          "title": "Territory Account Executive, Chicago at Block | Hashtag Web3",
+          "description": "Join Block as Territory Account Executive, Chicago. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls575.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "dfbefb19-497c-4439-b5af-d45eb7d56260",
+      "verification": "creating"
     }
   ]
 }
