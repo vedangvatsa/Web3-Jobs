@@ -257067,6 +257067,35 @@
       "attemptId": "6a9a98e7-846c-4654-bb05-f0896dbe167c",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "infra81",
+      "company": "TRM Labs",
+      "title": "Senior Infrastructure Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-10T01:45:12.307Z",
+      "expectedText": "TRM Labs is hiring Senior Infrastructure Engineer: https://hashtagweb3.com/infra81/fb",
+      "snapshot": {
+        "id": "223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "title": "Senior Infrastructure Engineer",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+        "date": "2026-11-13T17:22:56.661+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "San Francisco, CA",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "R&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "infra81"
+      },
+      "payload": {
+        "message": "TRM Labs is hiring Senior Infrastructure Engineer: https://hashtagweb3.com/infra81/fb",
+        "link": "https://hashtagweb3.com/infra81/fb"
+      },
+      "attemptId": "042c76f8-b0b2-4411-b4e6-ece8cf08a701",
+      "verification": "creating"
     }
   ]
 }
