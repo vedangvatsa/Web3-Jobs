@@ -255917,7 +255917,8 @@
       },
       "account": "channel:base",
       "attemptId": "eab2c7bd-e6ef-443a-b941-91a85e01e65a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd606aa68ee169d935e9af3d602e6d88509cb51ae"
     }
   ]
 }
