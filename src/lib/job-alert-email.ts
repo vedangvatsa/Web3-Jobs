@@ -64,7 +64,7 @@ export function buildJobAlertHtml(jobs: JobAlertListing[]): string {
        <div style="margin-top: 18px;">
         <a href="${browse}?${UTM}&utm_content=browse-all"
           style="display: inline-block; color: #111827; text-decoration: underline; font-weight: 600;">
-         View all jobs at hashtagweb3.com →
+         View more jobs at hashtagweb3.com →
         </a>
        </div>
        <div style="margin-top: 22px; padding: 18px; background-color: #f8fafc; border-radius: 10px; text-align: center;">
@@ -76,7 +76,7 @@ export function buildJobAlertHtml(jobs: JobAlertListing[]): string {
          </a>
         </div>
        </div>
-       <div style="margin-top: 18px; font-size: 12px; color: #9ca3af; border-top: 1px solid #e5e7eb; padding-top: 12px;">
+       <div style="margin-top: 18px; font-size: 12px; color: #9ca3af; border-top: 1px solid #e5e7eb; padding-top: 12px; text-align: center;">
         <p style="margin: 8px 0; font-size: 11px;">
          <a href="${RESEND_UNSUBSCRIBE_PLACEHOLDER}" style="color: #9ca3af; text-decoration: underline;">Unsubscribe</a>
         </p>
@@ -97,7 +97,7 @@ export function buildJobAlertText(jobs: JobAlertListing[]): string {
     })
     .join('\n\n');
   const browse = siteUrl();
-  return `HASHTAG WEB3 DAILY JOB ALERTS\n\n${jobs.length} new roles today:\n\n${lines}\n\n---\n60,000+ get instant job alerts: https://t.me/web3hiring\nView all jobs at: ${browse}?${UTM}&utm_content=browse-all\nUnsubscribe: ${RESEND_UNSUBSCRIBE_PLACEHOLDER}`;
+  return `HASHTAG WEB3 DAILY JOB ALERTS\n\n${jobs.length} new roles today:\n\n${lines}\n\n---\n60,000+ get instant job alerts: https://t.me/web3hiring\nView more jobs at: ${browse}?${UTM}&utm_content=browse-all\nUnsubscribe: ${RESEND_UNSUBSCRIBE_PLACEHOLDER}`;
 }
 
 export function personalizeJobAlertBodies(
