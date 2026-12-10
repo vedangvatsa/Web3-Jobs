@@ -2276,5 +2276,36 @@
     "slotKey": "2026-12-10:morning",
     "messageId": 156707,
     "sentAt": "2026-12-10T05:40:11.507Z"
+  },
+  "7313f887-d68e-44fd-8228-1a43cf98d042": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T18:51:44.186Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Senate Bill Prohibits Defense Personnel From Prediction Market Trading",
+        "summary": "The FY27 defense text restricts personnel from using nonpublic information on prediction markets and extends the CBDC ban.",
+        "link": "https://hashtagweb3.com/milpred?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Senate defense bill would bar military and intel staff from trading on prediction markets"
+      },
+      {
+        "index": -1,
+        "headline": "Cloudflare Moves Post-Quantum Encryption Deadline to 2027",
+        "summary": "The company moved its target forward from 2029 due to AI research progress and government agency guidance.",
+        "link": "https://hashtagweb3.com/cloudflarepq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cloudflare Moves Full Post-Quantum Deadline Up to 2027"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Allows Bitcoin and Ether for Derivatives Financial Resources",
+        "summary": "Registered derivatives firms may use Bitcoin and Ether to meet capital requirements under specific regulatory conditions.",
+        "link": "https://hashtagweb3.com/cftccryptoopex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC staff advisory allows crypto assets toward derivatives financial resources"
+      }
+    ],
+    "slotKey": "2026-12-10:afternoon"
   }
 }
