@@ -256513,7 +256513,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "73cbb99b-ac8e-4737-a0f0-b97900d84a5c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfb73b01ec15a9acb76469aee0adba599fe9fb73d"
     }
   ]
 }
