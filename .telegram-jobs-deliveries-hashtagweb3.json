@@ -8242,7 +8242,7 @@
     "sentAt": "2026-12-10T05:40:46.163Z"
   },
   "46cb05d3-4480-48ed-9ffd-2716e477c3dd": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-10T18:50:17.618Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8356,6 +8356,8 @@
       }
     ],
     "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/cmp179?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Lead</a>\n- Arbitrum is hiring <a href=\"https://hashtagweb3.com/ops226?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Operations Manager</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mkt147?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Marketing Coordinator</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/sls671?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Sales</a>\n- Elwood Technologies is hiring <a href=\"https://hashtagweb3.com/sls398?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director</a>",
-    "slotKey": "2026-12-10:afternoon"
+    "slotKey": "2026-12-10:afternoon",
+    "messageId": 156710,
+    "sentAt": "2026-12-10T18:50:20.937Z"
   }
 }
