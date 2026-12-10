@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-10T18:49:37.499Z",
+  "generatedAt": "2026-12-10T23:51:27.978Z",
   "items": [
+    {
+      "title": "CausalViT: AI Vision Encoder Scales to Million-Token Contexts",
+      "link": "https://blockchain.news/news/causalvit-ai-vision-encoder",
+      "pubDate": "Thu, 10 Dec 2026 23:20:24 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "CausalViT introduces a scalable causal vision encoder with hybrid spatiotemporal architecture, outperforming mainstream models in image and video benc...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 21:29:16 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 21:14:54 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outloo...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 20:52:35 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+      "pubDate": "Thu, 10 Dec 2026 20:40:56 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
+      "source": "The Block"
+    },
+    {
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap ",
+      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "pubDate": "Thu, 10 Dec 2026 20:05:47 +0000",
+      "creator": "Jesse Hamilton",
+      "contentSnippet": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "pubDate": "Thu, 10 Dec 2026 19:55:57 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to ge...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 19:01:26 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest w...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+      "pubDate": "Thu, 10 Dec 2026 18:57:02 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+      "source": "The Block"
+    },
     {
       "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
@@ -234,14 +306,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps",
-      "link": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps",
-      "pubDate": "Thu, 10 Dec 2026 10:56:46 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "The Blockchain Association's joint letter supports published cryptographic standards and collaborative open research.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
       "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
       "pubDate": "Thu, 10 Dec 2026 10:51:39 +0000",
@@ -250,11 +314,11 @@
       "source": "The Block"
     },
     {
-      "title": "Live updates: Bitcoin adds to losses following in line CPI report",
+      "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
       "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
       "pubDate": "Thu, 10 Dec 2026 09:52:39 +0000",
       "creator": "Shaurya Malwa",
-      "contentSnippet": "Spot bitcoin ETFs are seeing renewed demand. Bitcoin gave back a Wednesday push above $50,000 after the Federal Reserve raised rates and signaled more...",
+      "contentSnippet": "\"I wouldn’t describe myself as terribly focused on the equity markets per se,\" said Fed Chair Kevin Warsh yesterday.",
       "source": "Coindesk"
     },
     {
@@ -330,14 +394,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-      "pubDate": "Wed, 09 Dec 2026 20:23:39 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-      "source": "The Block"
-    },
-    {
       "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
       "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
       "pubDate": "Wed, 09 Dec 2026 19:46:03 +0000",
@@ -346,12 +402,20 @@
       "source": "Decrypt"
     },
     {
-      "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-      "pubDate": "Wed, 09 Dec 2026 19:41:09 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-      "source": "The Block"
+      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+      "pubDate": "Wed, 09 Dec 2026 19:28:03 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "pubDate": "Wed, 09 Dec 2026 19:10:07 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation ...",
+      "source": "Decrypt"
     },
     {
       "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
@@ -362,28 +426,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-      "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
-      "pubDate": "Wed, 09 Dec 2026 18:35:33 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges...",
-      "source": "Coindesk"
-    },
-    {
       "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
       "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
       "pubDate": "Wed, 09 Dec 2026 18:15:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
-      "link": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
-      "pubDate": "Wed, 09 Dec 2026 17:40:23 +0000",
-      "creator": "Olivier Acuna",
-      "contentSnippet": "Crypto exchanges are betting on super apps to attract millions of new users in 2027, but executives disagree on what will convince people to make the ...",
-      "source": "Coindesk"
     },
     {
       "title": "Wall Street already has the customers crypto wants",
@@ -450,22 +498,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
-      "creator": "Andrew Fenton",
-      "contentSnippet": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will b...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
       "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
       "pubDate": "Wed, 09 Dec 2026 13:23:41 +0000",
@@ -490,22 +522,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 11:05:16 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 10:51:03 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% ...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
       "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
       "pubDate": "Wed, 09 Dec 2026 09:49:02 +0000",
@@ -527,14 +543,6 @@
       "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompti...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-      "pubDate": "Tue, 08 Dec 2026 19:16:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger c...",
       "source": "Decrypt"
     },
     {
