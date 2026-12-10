@@ -14404,5 +14404,124 @@
     "slotKey": "2026-12-10:afternoon",
     "messageId": 16726,
     "sentAt": "2026-12-10T18:50:07.408Z"
+  },
+  "c573736b-e64b-47b0-856c-498732f9ece0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T18:50:10.638Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4758258005",
+          "title": "Junior Trading Operations Analyst",
+          "company": "DV Trading",
+          "link": "https://job-boards.greenhouse.io/dvtrading/jobs/4758258005",
+          "date": "2026-11-24T09:37:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DV Trading [dvtrading]",
+          "location": "Chicago",
+          "department": "Operations",
+          "active": true,
+          "salary": "$80k – $100k/yr",
+          "dateVerified": true,
+          "slug": "ops208"
+        },
+        "key": "4758258005",
+        "slug": "ops208",
+        "url": "https://hashtagweb3.com/ops208?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DV Trading",
+        "title": "Junior Trading Operations Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "c3ab5e09-de6d-4b6c-8805-9945e0487f39",
+          "title": "Business Line Manager - Money Flows",
+          "company": "Ledger",
+          "link": "https://jobs.ashbyhq.com/ledger/c3ab5e09-de6d-4b6c-8805-9945e0487f39",
+          "date": "2026-11-13T13:17:50.467+00:00",
+          "source": "Ashby: Ledger [ledger]",
+          "location": "Hybrid (Paris, France)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Go-to-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr291"
+        },
+        "key": "c3ab5e09-de6d-4b6c-8805-9945e0487f39",
+        "slug": "mgr291",
+        "url": "https://hashtagweb3.com/mgr291?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ledger",
+        "title": "Business Line Manager"
+      },
+      {
+        "snapshot": {
+          "id": "a1dbc99f-a29b-46f5-b01e-452665b0130b",
+          "title": "Customer Success Manager, Public Sector (German Speaking)",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/a1dbc99f-a29b-46f5-b01e-452665b0130b",
+          "date": "2026-12-08T11:02:26.765+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (EMEA)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr336"
+        },
+        "key": "a1dbc99f-a29b-46f5-b01e-452665b0130b",
+        "slug": "mgr336",
+        "url": "https://hashtagweb3.com/mgr336?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "608df249-9777-4149-8fd2-5e3130c760a4",
+          "title": "Mobile SDK Engineer",
+          "company": "Sardine",
+          "link": "https://jobs.ashbyhq.com/sardine/608df249-9777-4149-8fd2-5e3130c760a4",
+          "date": "2026-11-23T16:51:13.847+00:00",
+          "source": "Ashby: Sardine [Sardine]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng868"
+        },
+        "key": "608df249-9777-4149-8fd2-5e3130c760a4",
+        "slug": "eng868",
+        "url": "https://hashtagweb3.com/eng868?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sardine",
+        "title": "Mobile SDK Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8934097002",
+          "title": "Senior Data Scientist",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8934097002",
+          "date": "2026-11-12T18:18:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Remote",
+          "department": "Data Engineering",
+          "active": true,
+          "salary": "$132k – $198k/yr",
+          "dateVerified": true,
+          "slug": "ds21"
+        },
+        "key": "8934097002",
+        "slug": "ds21",
+        "url": "https://hashtagweb3.com/ds21?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Senior Data Scientist"
+      }
+    ],
+    "message": "- DV Trading is hiring <a href=\"https://hashtagweb3.com/ops208?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Trading Operations Analyst</a>\n- Ledger is hiring <a href=\"https://hashtagweb3.com/mgr291?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Line Manager</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr336?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager, Public Sector</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/eng868?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Mobile SDK Engineer</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/ds21?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Scientist</a>",
+    "slotKey": "2026-12-10:afternoon"
   }
 }
