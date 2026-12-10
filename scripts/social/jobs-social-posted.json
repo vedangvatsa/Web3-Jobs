@@ -258926,7 +258926,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "d1ea99b6-2fe6-4e61-9ca7-3aaa3ab2280d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa4f1612da7a8b77658d49bf8b39e017ebca26e4a"
     }
   ]
 }
