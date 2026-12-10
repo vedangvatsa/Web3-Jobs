@@ -8124,7 +8124,7 @@
     "sentAt": "2026-12-09T22:13:31.731Z"
   },
   "14bd0db2-712b-4ec5-8465-f22720302ca1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-10T05:40:42.931Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8237,6 +8237,8 @@
       }
     ],
     "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/besc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Enablement Specialist</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm537?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Product Designer, Risk</a>\n- BNB Chain is hiring <a href=\"https://hashtagweb3.com/sls676?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payments Business Development Lead</a>\n- Catena is hiring <a href=\"https://hashtagweb3.com/rs32?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trust Operations Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/eng902?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>",
-    "slotKey": "2026-12-10:morning"
+    "slotKey": "2026-12-10:morning",
+    "messageId": 156708,
+    "sentAt": "2026-12-10T05:40:46.163Z"
   }
 }
