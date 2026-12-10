@@ -270812,9 +270812,9 @@
         "Unchained"
       ],
       "id": "ff019dc3dd2bdc10313c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-12T13:13:39.000Z",
       "lastSeenAt": "2026-12-10T01:51:41.195Z",
       "articleSlug": "quantumattack",
@@ -270840,7 +270840,25 @@
         "updatedAt": "2026-12-10T02:09:36.984Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the arXiv paper primary source and matched the 13-machine/21-second and 61-to-96 percent figures across Decrypt and Unchained; consortium statement read on X.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.13694",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-10T02:12:51.988Z",
+      "lastReviewedDay": "2026-12-10"
     },
     "6ebd312cb8b91b8e1f17": {
       "source": "CoinDesk",
@@ -529260,6 +529278,27 @@
           ],
           "reviewedAt": "2026-12-10T02:04:26.879Z",
           "articleSlug": "efwarmode"
+        },
+        "ff019dc3dd2bdc10313c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the arXiv paper primary source and matched the 13-machine/21-second and 61-to-96 percent figures across Decrypt and Unchained; consortium statement read on X.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13694",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-10T02:12:51.988Z",
+          "articleSlug": "quantumattack"
         }
       },
       "baselineSlugs": [
