@@ -2103,5 +2103,36 @@
     "slotKey": "2026-12-10:afternoon",
     "messageId": 65891,
     "sentAt": "2026-12-10T18:53:33.178Z"
+  },
+  "220ffbc1-29b1-4317-9d0e-5413d2c6e7ee": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T23:54:40.201Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "SEC Sues Eight Colorado Firms Over $37 Million Crypto Scam",
+        "summary": "Regulators allege these companies defrauded investors through fake cryptocurrency trading platforms starting in August 2024.",
+        "link": "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC charges eight Colorado firms in $37 million fake crypto platform scam"
+      },
+      {
+        "index": -1,
+        "headline": "Amplitude Security Breach Exposes Some Coinbase Customer Contact Data",
+        "summary": "A security incident at the analytics provider affected limited user information without impacting internal systems or customer funds.",
+        "link": "https://hashtagweb3.com/amplitude?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data"
+      },
+      {
+        "index": -1,
+        "headline": "South Korean regulators inspect Bithumb following employee data leak",
+        "summary": "Officials began on-site reviews on October 28 after the exchange reported unauthorized access to internal staff information.",
+        "link": "https://hashtagweb3.com/bithumbraid?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bithumb staff data leak prompts on-site inspections by Korean regulators"
+      }
+    ],
+    "slotKey": "2026-12-10:evening"
   }
 }
