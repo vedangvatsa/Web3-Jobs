@@ -259657,6 +259657,40 @@
       "attemptId": "bcd14abe-a318-4d54-8a24-2e817de5ae26",
       "verification": "verified",
       "postId": "0x6a1a669ab79b0132fb892bd89da011c99ce94ef0"
+    },
+    {
+      "slug": "pm350",
+      "company": "Bybit",
+      "title": "Head of Financial Cloud Product",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T11:04:34.954Z",
+      "expectedText": "Bybit is hiring Head of Financial Cloud Product\n\nhttps://hashtagweb3.com/pm350/fc",
+      "snapshot": {
+        "id": "5048919101",
+        "title": "Head of Financial Cloud Product",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
+        "date": "2026-11-26T23:34:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia",
+        "department": "Financial Cloud",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm350"
+      },
+      "payload": {
+        "text": "Bybit is hiring Head of Financial Cloud Product\n\nhttps://hashtagweb3.com/pm350/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm350/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "2a2a5e88-7a84-4c38-a12e-53a1f5c0ed64",
+      "verification": "creating"
     }
   ]
 }
