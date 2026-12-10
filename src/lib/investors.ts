@@ -3,6 +3,12 @@ import * as path from 'path';
 import type { CompanySocialLinks } from './company-socials';
 import { FAVICON_FIRST_SLUGS, resolveCompanyLogo } from './company-logo';
 import { isKnownBadInvestorFaviconFile } from './investor-favicon-quality';
+import {
+  INVESTOR_LOCAL_FAVICON_DIR,
+  investorLocalFaviconPublicPath,
+} from './investor-public-paths';
+
+export { INVESTOR_LOCAL_FAVICON_DIR, investorLocalFaviconPublicPath } from './investor-public-paths';
 
 export interface InvestorPortfolioCompany {
   name: string;
@@ -50,9 +56,6 @@ export interface InvestorSummary {
   investmentCount: number;
 }
 
-/** Self-hosted investor favicons under `/logo/investors/{slug}.png`. */
-export const INVESTOR_LOCAL_FAVICON_DIR = '/logo/investors';
-
 /** Investor slug → company catalog slug when the VC shares a job-board employer logo. */
 const INVESTOR_COMPANY_SLUG_OVERRIDES: Record<string, string> = {
   polychain: 'polychain-capital',
@@ -71,10 +74,6 @@ export function resolveInvestorEmployerSlug(
 
 export function resolveInvestorLogoKey(investor: Pick<Web3Investor, 'slug' | 'companySlug'>): string {
   return resolveInvestorEmployerSlug(investor) || investor.slug;
-}
-
-export function investorLocalFaviconPublicPath(slug: string): string {
-  return `${INVESTOR_LOCAL_FAVICON_DIR}/${slug}.png`;
 }
 
 export function investorLocalFaviconFilePath(slug: string): string {

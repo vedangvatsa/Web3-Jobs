@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { kolLocalAvatarPublicPath } from '@/lib/kol';
+import { kolLocalAvatarPublicPath } from '@/lib/kol-public-paths';
 
 /**
  * Small circular KOL headshot for directory cards.

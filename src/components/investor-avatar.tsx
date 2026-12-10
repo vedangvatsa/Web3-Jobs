@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { investorLocalFaviconPublicPath } from '@/lib/investors';
+import { investorLocalFaviconPublicPath } from '@/lib/investor-public-paths';
 
 /**
  * Small investor logo for directory cards.

@@ -2,6 +2,9 @@ import * as fs from 'fs';
 import * as path from 'path';
 import type { CompanySocialLinks } from './company-socials';
 import { getCompanySlug } from './job-slugs';
+import { KOL_LOCAL_AVATAR_DIR, kolLocalAvatarPublicPath } from './kol-public-paths';
+
+export { KOL_LOCAL_AVATAR_DIR, kolLocalAvatarPublicPath } from './kol-public-paths';
 
 export interface Web3Kol {
   slug: string;
@@ -35,12 +38,6 @@ export function kolTypeDisplayParts(kolType: string | undefined): string[] {
 }
 
 /** Self-hosted KOL headshots (mirrored from X / Wikipedia — avoids unavatar.io rate limits). */
-export const KOL_LOCAL_AVATAR_DIR = '/logo/kols';
-
-export function kolLocalAvatarPublicPath(slug: string): string {
-  return `${KOL_LOCAL_AVATAR_DIR}/${slug}.png`;
-}
-
 export function kolLocalAvatarFilePath(slug: string, ext: 'png' | 'webp' = 'png'): string {
   return path.join(process.cwd(), 'public', 'logo', 'kols', `${slug}.${ext}`);
 }
