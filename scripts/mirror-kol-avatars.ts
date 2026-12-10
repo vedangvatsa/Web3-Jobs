@@ -18,6 +18,7 @@ import {
   saveKolAvatarPng,
   type MirrorSource,
 } from './lib/kol-avatar-mirror';
+import { isKolGeneratedLetterPlaceholder } from './lib/kol-avatar-quality';
 
 const ROOT = process.cwd();
 const KOLS_PATH = path.join(ROOT, 'content/kols.json');
@@ -36,6 +37,7 @@ const slugFilter = new Set(
   [slugArg, ...(slugsArg ? slugsArg.split(/[,\s]+/).filter(Boolean) : [])].filter(Boolean) as string[],
 );
 const missingOnly = process.argv.includes('--missing-only');
+const replacePlaceholders = process.argv.includes('--replace-placeholders');
 const xOnly = process.argv.includes('--x-only');
 const concurrencyArg = process.argv.find((a) => a.startsWith('--concurrency='));
 const concurrency = Math.max(1, Math.min(12, concurrencyArg ? parseInt(concurrencyArg.split('=')[1], 10) : 4));
@@ -51,9 +53,14 @@ async function mirrorOne(
   if (skipExisting) {
     const existing = resolveKolLocalAvatarPublicPath(kol.slug);
     if (existing) {
-      kol.faviconUrl = existing;
-      stats.existing_file += 1;
-      return;
+      const file = path.join(OUT_DIR, `${kol.slug}.png`);
+      const isPlaceholder =
+        replacePlaceholders && (await isKolGeneratedLetterPlaceholder(kol.slug, kol.name, file));
+      if (!isPlaceholder) {
+        kol.faviconUrl = existing;
+        stats.existing_file += 1;
+        return;
+      }
     }
   }
 

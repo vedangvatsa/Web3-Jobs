@@ -199,6 +199,7 @@
     "sync:investor-favicon-urls": "tsx scripts/sync-investor-favicon-urls.ts --apply",
     "audit:kol-avatar-load": "tsx scripts/audit-kol-avatar-load.ts",
     "audit:kol-avatar-pngs": "tsx scripts/audit-kol-avatar-pngs.ts",
+    "test:kol-avatars": "tsx scripts/test-kol-avatar-integrity.ts",
     "verify:kol-favicon-urls": "tsx scripts/verify-kol-favicon-urls.ts",
     "paraphrase:kols-from-csv": "tsx scripts/paraphrase-kols-from-csv.ts",
     "audit:kols-content": "tsx scripts/audit-kols-content.ts",

@@ -5,7 +5,6 @@ import { PageShell } from '@/components/page-shell';
 import { KolBoard } from '@/components/kol-board';
 import { KolStrip } from '@/components/kol-strip';
 import { CommunityFeedBanner } from '@/components/community-feed-banner';
-import { withLogoImageVariants } from '@/lib/responsive-images-server';
 import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 
 const kolTitleSegment = 'Top Web3 KOLs & Crypto Influencers';
@@ -77,7 +76,7 @@ export default async function KolPage() {
             <PageHeader title="Web3 KOLs" />
             <KolStrip />
             <CommunityFeedBanner variant="investors" />
-            <KolBoard initialKols={boardKols} kolLogos={withLogoImageVariants(kolLogos)} />
+            <KolBoard initialKols={boardKols} kolLogos={kolLogos} />
           </PageShell>
         </main>
       </div>

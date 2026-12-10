@@ -22,6 +22,7 @@ function main() {
     'scripts/mirror-kol-avatars.ts',
     '--apply',
     '--skip-existing',
+    '--replace-placeholders',
     '--allow-unavatar',
     '--unavatar-first',
     '--concurrency=6',

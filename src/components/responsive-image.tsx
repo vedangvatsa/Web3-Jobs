@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState, type ImgHTMLAttributes } from 'react';
+import { useEffect, useRef, useState, type ImgHTMLAttributes, type SyntheticEvent } from 'react';
 import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
 type Props = ImgHTMLAttributes<HTMLImageElement> & { src: string; variants?: ResponsiveImagePlan };
@@ -11,9 +11,25 @@ export function ResponsiveImage({ src, variants, onError, width, height, ...prop
   const plan = failedVariantFor === src ? undefined : variants;
   useEffect(() => {
     const image = imageRef.current;
-    if (!image?.complete || image.naturalWidth > 0) return;
-    if (plan) setFailedVariantFor(src);
-    else if (onError) image.dispatchEvent(new Event('error'));
+    if (!image) return;
+
+    const handleMissingPixels = () => {
+      if (image.naturalWidth > 0) return;
+      if (plan) setFailedVariantFor(src);
+      else onError?.(new Event('error') as unknown as SyntheticEvent<HTMLImageElement, Event>);
+    };
+
+    if (image.complete) {
+      handleMissingPixels();
+      return;
+    }
+
+    image.addEventListener('load', handleMissingPixels);
+    image.addEventListener('error', handleMissingPixels);
+    return () => {
+      image.removeEventListener('load', handleMissingPixels);
+      image.removeEventListener('error', handleMissingPixels);
+    };
   }, [src, plan, onError]);
   return (
     <picture className="contents">

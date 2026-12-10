@@ -2,9 +2,8 @@
 
 import { Card, CardHeader, CardTitle } from '@/components/ui/card';
 import Link from 'next/link';
-import { CompanyLogo } from '@/components/company-logo';
+import { KolAvatar } from '@/components/kol-avatar';
 import type { KolSummary } from '@/lib/kol';
-import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
 const SHORT_DESC_MAX = 72;
 
@@ -29,13 +28,10 @@ function kolCardSubtitle(kol: KolSummary): string {
 export function KolCard({
   kol,
   logoUrl,
-  faviconUrl,
-  imageVariants,
 }: {
   kol: KolSummary;
+  /** Optional; cards always fall back to `/logo/kols/{slug}.png` on the client. */
   logoUrl?: string | null;
-  faviconUrl?: string | null;
-  imageVariants?: ResponsiveImagePlan;
 }) {
   const subtitle = kolCardSubtitle(kol);
 
@@ -44,15 +40,8 @@ export function KolCard({
       <Card className="flex h-full min-w-0 flex-col border-border/70 bg-card shadow-none hover:border-foreground/25 transition-colors">
         <CardHeader className="px-4 pb-3 pt-4 min-w-0">
           <div className="flex min-w-0 items-center gap-3">
-            <div className="h-10 w-10 shrink-0 flex items-center justify-center bg-transparent overflow-hidden rounded-full">
-              <CompanyLogo
-                logoSrc={logoUrl ?? null}
-                faviconUrl={faviconUrl ?? null}
-                imageVariants={imageVariants}
-                imageSize={40}
-                name={kol.name}
-                size="max-h-full max-w-full object-cover rounded-full"
-              />
+            <div className="h-10 w-10 shrink-0 flex items-center justify-center overflow-hidden">
+              <KolAvatar slug={kol.slug} name={kol.name} src={logoUrl ?? null} size={40} className="h-10 w-10" />
             </div>
             <div className="min-w-0">
               <CardTitle className="text-base leading-snug font-semibold line-clamp-2" title={kol.name}>

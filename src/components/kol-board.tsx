@@ -106,13 +106,7 @@ export function KolBoard({ initialKols, kolLogos = {} }: KolBoardProps) {
         {visibleKols.map((kol) => {
           const logo = kolLogos[kol.slug];
           return (
-            <KolCard
-              key={kol.slug}
-              kol={kol}
-              logoUrl={logo?.logo}
-              faviconUrl={logo?.favicon}
-              imageVariants={logo?.imageVariants}
-            />
+            <KolCard key={kol.slug} kol={kol} logoUrl={logo?.logo} />
           );
         })}
       </div>
