@@ -187,6 +187,9 @@
   "https://hashtagweb3.com/milpred?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/anzalinux?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/liquidgap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/amplitude?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bithumbraid?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -563,6 +566,11 @@
   "Anza Tells Solana Validators to Mitigate Critical Linux Kernel Flaw",
   "Liquid Network BTC reserve gap narrows to 600 coins",
   "Liquid reserve gap narrows to 600 BTC after test transfer",
+  "SEC Sues Eight Colorado Firms Over $37 Million Crypto Scam",
+  "Amplitude Security Breach Exposes Some Coinbase Customer Contact Data",
+  "Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data",
+  "South Korean regulators inspect Bithumb following employee data leak",
+  "Bithumb staff data leak prompts on-site inspections by Korean regulators",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -750,5 +758,8 @@
   "fp:attack|crack|currently|doe|exist|googl|hardwar|machin|model21|network",
   "fp:ban|bar|bill|cbdc|defens|extend|federal|information|insider|intel",
   "fp:address|advis|anza|bas|block|bug|critical|disabl|flaw|inbound",
-  "fp:btc|ceo|coin|cover|day|deficit|follow|gap|jan3|liquid"
+  "fp:btc|ceo|coin|cover|day|deficit|follow|gap|jan3|liquid",
+  "fp:37m|alleg|august2024|charg|colorado|cryptocurrency|defraud|eight|fak|firm",
+  "fp:affect|amplitud|analytic|breach|coinbas|contact|customer|expos|impact|incident",
+  "fp:access|began|bithumb|employe|exchang|follow|information|inspect|inspection|internal"
 ]
