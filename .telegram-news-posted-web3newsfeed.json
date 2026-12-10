@@ -181,6 +181,9 @@
   "https://hashtagweb3.com/moonpaycharter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftc247?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/solflareincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cboetoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/frenchprivacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/quantumattack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -545,6 +548,12 @@
   "CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading",
   "Solflare Staking Rewards Paused After Provider Security Incident",
   "Solflare Says Staking Provider Key Incident Stopped Validator Rewards",
+  "Cboe and Ondo explore tokenized ETFs and US trading venue",
+  "Cboe and Ondo sign MOU to study tokenized stocks and a US venue",
+  "French bill proposes prison for using crypto privacy tools",
+  "French lawmakers propose five-year jail terms for privacy coin and mixer use",
+  "Study models theoretical 21-second quantum attack on Bitcoin keys",
+  "Google researchers model 21-second quantum attack on Bitcoin keys",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -726,5 +735,8 @@
   "fp:aav|analysis|bas|borrow|collateral|ether|governanc|increas|limit|llamarisk",
   "fp:apply|bank|beach|charter|custody|depository|federally|issuanc|miami|moonpay",
   "fp:agency|cftc|continuous|dec15|december|derivativ|discuss24|feedback|on24|operation",
-  "fp:156m|approximately|breach|earn|follow|incident|paus|principal|provider|remain"
+  "fp:156m|approximately|breach|earn|follow|incident|paus|principal|provider|remain",
+  "fp:asset|both|cbo|domestic|equity|etf|explor|firm|international|investor",
+  "fp:bill|coin|fiv|french|jail|larg|lawmaker|legislation|mixer|prison",
+  "fp:attack|crack|currently|doe|exist|googl|hardwar|machin|model21|network"
 ]
