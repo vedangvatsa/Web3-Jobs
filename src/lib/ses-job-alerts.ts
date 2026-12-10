@@ -107,6 +107,7 @@ export async function runSesJobAlertBroadcast(
       subject,
       html: bodies.html,
       text: bodies.text,
+      listUnsubscribeUrl: unsub,
     });
     sent += 1;
   }

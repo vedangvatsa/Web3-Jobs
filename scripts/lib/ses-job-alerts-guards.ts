@@ -4,6 +4,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { loadSesJobAlertSuppressions } from '../../src/lib/ses-job-alerts-suppression';
 import { utcDateKey } from '../resend-broadcast-guards';
 
 const dataFile = (name: string) => path.join(process.cwd(), name);
@@ -78,7 +79,8 @@ export function loadSesJobAlertsRecipients(env: NodeJS.ProcessEnv = process.env)
       `SES job-alerts recipient list has ${unique.length} addresses (max ${max}). Trim the list or raise SES_JOB_ALERTS_MAX_RECIPIENTS.`,
     );
   }
-  return unique;
+  const suppressed = loadSesJobAlertSuppressions(env);
+  return unique.filter((e) => !suppressed.has(e));
 }
 
 export function sesJobAlertsListConfigured(env: NodeJS.ProcessEnv = process.env): boolean {

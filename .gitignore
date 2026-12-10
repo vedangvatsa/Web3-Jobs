@@ -164,7 +164,11 @@ public/responsive/
 # external OG assets ship in git (FAH builds have no actions cache).
 public/og/source/
 
-# Runtime state files (Telegram, Resend, social media)
+# Runtime state files (Telegram, Resend, SES, social media)
+.ses-daily-send-count.json
+.ses-job-alerts-last.json
+.ses-job-alerts-suppressions.json
+config/ses-job-alerts-recipients.txt
 .resend-*.json
 .telegram-*.json
 .telegram-*-deliveries-*.json

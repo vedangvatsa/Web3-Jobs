@@ -5,7 +5,7 @@ Daily job alerts go out as a **Resend broadcast** to the **Daily1000** segment, 
 
 **Production path:** `.github/workflows/daily-job-alerts.yml` → `npx tsx scripts/send-resend-broadcast.ts`  
 **Local / manual:** `npm run send-alerts` (same script)  
-**Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend broadcasts use Resend’s merge tag; SES copies use signed site URLs per recipient)
+**Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend merge tag on broadcasts; SES uses signed URLs in the body plus `List-Unsubscribe` / one-click headers). Opt-outs are recorded for the **SES parallel list** in `.ses-job-alerts-suppressions.json` even when the address is not a Resend contact.
 
 ### Parallel SES list
 

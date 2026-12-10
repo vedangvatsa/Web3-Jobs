@@ -227,9 +227,13 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
     return { status: 'dry-run', jobs: jobs.length, subject };
   }
 
+  const replyTo = process.env.JOB_ALERT_REPLY_TO?.trim() || process.env.EMAIL_REPLY_TO?.trim() || 'alex@hi.hashtagweb3.com';
+  const previewText = `${jobs.length} new Web3 roles - open for today's listings`;
   const sent = await publishJobAlertBatch(selected, () => resend.broadcasts.create({
     segmentId: target.segmentId,
     from,
+    replyTo,
+    previewText,
     subject,
     html,
     text,

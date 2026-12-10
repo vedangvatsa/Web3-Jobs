@@ -33,6 +33,8 @@ export type SesSendPayload = {
   html?: string;
   text?: string;
   replyTo?: string | string[];
+  /** Signed one-click unsubscribe URL (List-Unsubscribe / RFC 8058). */
+  listUnsubscribeUrl?: string;
 };
 
 export type SesSendOptions = {
@@ -90,6 +92,14 @@ function buildSendInput(payload: SesSendPayload, env: NodeJS.ProcessEnv): SendEm
     content.Simple!.Body!.Text = { Data: payload.text, Charset: 'UTF-8' };
   }
 
+  const unsub = payload.listUnsubscribeUrl?.trim();
+  if (unsub) {
+    content.Simple!.Headers = [
+      { Name: 'List-Unsubscribe', Value: `<${unsub}>` },
+      { Name: 'List-Unsubscribe-Post', Value: 'List-Unsubscribe=One-Click' },
+    ];
+  }
+
   const input: SendEmailCommandInput = {
     FromEmailAddress: from,
     Destination: { ToAddresses: to },
@@ -100,7 +110,13 @@ function buildSendInput(payload: SesSendPayload, env: NodeJS.ProcessEnv): SendEm
     input.ConfigurationSetName = configurationSetName;
   }
 
-  const replyTo = payload.replyTo ? normalizeAddresses(payload.replyTo) : undefined;
+  const defaultReply =
+    env.JOB_ALERT_REPLY_TO?.trim() || env.EMAIL_REPLY_TO?.trim() || DEFAULT_EMAIL_FROM_ADDRESS;
+  const replyTo = payload.replyTo
+    ? normalizeAddresses(payload.replyTo)
+    : defaultReply
+      ? [defaultReply]
+      : undefined;
   if (replyTo?.length) {
     input.ReplyToAddresses = replyTo;
   }
