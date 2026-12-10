@@ -260981,6 +260981,46 @@
       "attemptId": "4ab5d2b0-ea8a-41cc-9c49-9a11e2d9df3c",
       "verification": "verified",
       "postId": "0x85819cce79b0353174c89739385e32c44288c36c"
+    },
+    {
+      "slug": "pm574",
+      "company": "Monzo",
+      "title": "Product Operations Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-10T18:51:24.713Z",
+      "expectedText": "Monzo is hiring Product Operations Manager: https://hashtagweb3.com/pm574/li",
+      "snapshot": {
+        "id": "8392439",
+        "title": "Product Operations Manager",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8392439",
+        "date": "2026-11-16T05:13:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "London",
+        "department": "Operations",
+        "active": true,
+        "slug": "pm574",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Product Operations Manager: https://hashtagweb3.com/pm574/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm574/li",
+          "title": "Product Operations Manager at Monzo | Hashtag Web3",
+          "description": "Join Monzo as Product Operations Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm574.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "f5bb9140-fecb-48f6-b210-4e29c167e5ed",
+      "verification": "creating"
     }
   ]
 }
