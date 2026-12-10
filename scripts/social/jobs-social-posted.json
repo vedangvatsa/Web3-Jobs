@@ -259830,7 +259830,8 @@
       },
       "account": "channel:developers",
       "attemptId": "94047464-f730-481b-ba21-a1050b6dfe6b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x82ed20abf710eca50a526b275310e9cd8af420d7"
     }
   ]
 }
