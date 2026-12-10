@@ -259865,7 +259865,8 @@
       },
       "account": "channel:build",
       "attemptId": "abeba289-32c1-493e-8c08-9bc11fa2d1f7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x307c53276f89586b3995718c96f527f4d9e9e0cb"
     }
   ]
 }
