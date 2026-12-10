@@ -259138,6 +259138,40 @@
       "attemptId": "ebb24799-7d31-4bf9-9ac2-691a5aec3033",
       "verification": "verified",
       "postId": "0x73a0e05ee5a3509f957f8ac9dc6d06795098fbc9"
+    },
+    {
+      "slug": "an224",
+      "company": "Monzo",
+      "title": "Senior Regulatory Reporting Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T10:57:58.476Z",
+      "expectedText": "Monzo is hiring Senior Regulatory Reporting Analyst\n\nhttps://hashtagweb3.com/an224/fc",
+      "snapshot": {
+        "id": "8385865",
+        "title": "Senior Regulatory Reporting Analyst",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
+        "date": "2026-11-18T04:25:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "London",
+        "department": "Finance",
+        "active": true,
+        "slug": "an224",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Senior Regulatory Reporting Analyst\n\nhttps://hashtagweb3.com/an224/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an224/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "67ffd106-de3e-4303-b722-301f825f6978",
+      "verification": "creating"
     }
   ]
 }
