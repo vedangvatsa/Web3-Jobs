@@ -47,7 +47,7 @@ jobs:
       - name: Test job-age and employer-application guards
         run: |
           node --test scripts/lib/resend-broadcast-policy.test.mjs scripts/test-job-age-policy.mjs scripts/lib/job-publish-guard.test.mjs
-          npx tsx --test scripts/job-alert-publish.test.ts
+          npx tsx --test scripts/job-alert-publish.test.ts scripts/resend-broadcast-target.test.ts
 
       - name: Send job alerts broadcast
         run: |
@@ -62,12 +62,11 @@ jobs:
         env:
           RESEND_BROADCASTS_PAUSED: ${{ vars.RESEND_BROADCASTS_PAUSED }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          # Broadcasts require RESEND_SEGMENT_ID (Daily1000 = capped keep-set).
-          # RESEND_AUDIENCE_ID is a legacy alias. The min-contacts guard default
-          # is 50000, which exceeds the downgraded plan's 1000-contact cap.
-          RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID || secrets.RESEND_AUDIENCE_ID }}
+          # Daily1000 only — workflow default UUID so a missing secret cannot hit General.
+          RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID || secrets.RESEND_AUDIENCE_ID || 'd707e197-265c-4029-9f94-304b6534857b' }}
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           RESEND_MIN_SEGMENT_CONTACTS: ${{ vars.RESEND_MIN_SEGMENT_CONTACTS || '500' }}
+          RESEND_MAX_SEGMENT_CONTACTS: ${{ vars.RESEND_MAX_SEGMENT_CONTACTS || '1000' }}
           EMAIL_FROM: Alex <alex@hi.hashtagweb3.com>
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
 

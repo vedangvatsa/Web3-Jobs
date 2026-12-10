@@ -131,6 +131,10 @@ test('both workflow entry points gate only the broadcast job and pass the variab
   assert.equal(steps.find(step => step.uses === 'actions/checkout@v4').with.ref, 'main');
   assert.equal(steps.find(step => step.name === 'Send job alerts broadcast').env.RESEND_BROADCASTS_PAUSED,
     '${{ vars.RESEND_BROADCASTS_PAUSED }}');
+  const sendEnv = steps.find(step => step.name === 'Send job alerts broadcast').env;
+  assert.match(sendEnv.RESEND_SEGMENT_ID, /d707e197-265c-4029-9f94-304b6534857b/);
+  assert.equal(sendEnv.RESEND_MAX_SEGMENT_CONTACTS, '${{ vars.RESEND_MAX_SEGMENT_CONTACTS || \'1000\' }}');
+  assert.equal(sendEnv.RESEND_MIN_SEGMENT_CONTACTS, '${{ vars.RESEND_MIN_SEGMENT_CONTACTS || \'500\' }}');
   const audit = publisher.jobs['record-slot'].steps.find(step => step.env?.ALERTS);
   assert.match(audit.run, /\[ "\$RESEND_BROADCASTS_PAUSED" != "true" \]/);
 });

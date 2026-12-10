@@ -47,6 +47,34 @@ suppression cleanup, and subscription deletion remain available.
 The pause checks do not change provider quotas or bypass the existing delivery,
 job-validation, contact-count, and duplicate-send checks.
 
+## Resend Marketing Free plan (1,000 account contacts)
+
+Daily job alerts use **Resend Broadcasts only** (`resend.broadcasts.create` with
+`send: true` and `segmentId`). They never use transactional `/emails`.
+
+| Item | Value |
+|------|--------|
+| Broadcast segment | **Daily1000** `d707e197-265c-4029-9f94-304b6534857b` (~1,000 subscribed) |
+| Legacy General segment | `2db4b31c-7b5b-46b9-b2b1-98ae142d289b` (~5k+) — **blocked in code** |
+| `RESEND_SEGMENT_ID` | GitHub secret and/or workflow default Daily1000 UUID (missing secret cannot route to General) |
+| `RESEND_MIN_SEGMENT_CONTACTS` | Default **500** (workflow var; tune 500–900) |
+| `RESEND_MAX_SEGMENT_CONTACTS` | Default **1000** — send aborts if subscribed count in the segment exceeds this |
+
+**Account-level contact overage:** Marketing Free allows **1,000 contacts on the
+account**, not per segment. If the Resend dashboard shows contacts far above that
+(for example **148,709 / 1,000**), the account is over plan limits. Code still
+targets only Daily1000 and refuses segment sizes above 1,000, but Resend may
+**reject broadcasts or other marketing actions at the account level** until
+**account** contact count is at or under 1,000 (trim/archive with
+`scripts/resend-audience-trim.mjs` and operator review — **no mass delete without
+explicit user approval**) or the plan is upgraded. Segment membership alone does
+not reduce total account contacts; removing contacts from the audience does.
+
+Resend’s public API/docs emphasize segment-scoped broadcasts; plan enforcement
+for total audience size is primarily a **billing/dashboard** constraint. Treat
+provider `4xx` errors mentioning contact limits as an account trim or upgrade
+issue, not something `RESEND_SEGMENT_ID` alone can fix.
+
 ## Provider scheduling and verification
 
 Code inspection on 2026-10-15 found one production broadcast entry point:

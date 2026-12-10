@@ -19,8 +19,9 @@ import {
   findActiveJobAlertsBroadcasts,
   jobAlertsBroadcastName,
   loadLastBroadcastSend,
+  maxSegmentContactsThreshold,
   minSegmentContactsThreshold,
-  RESEND_GENERAL_SEGMENT_ID,
+  resolveBroadcastTarget,
   saveLastBroadcastSend,
   utcDateKey,
 } from '../../scripts/resend-broadcast-guards';
@@ -41,43 +42,6 @@ const UTM = 'utm_source=newsletter&utm_medium=email&utm_campaign=daily-job-alert
 // sent-ids file is best-effort dedup there, while the per-day send lock
 // additionally checks Resend server-side, so double-sends stay impossible.)
 const STATE_FILE = path.join(process.cwd(), '.resend-broadcast-sent.json');
-
-type BroadcastTarget = { segmentId: string; label: string };
-
-async function resolveBroadcastTarget(resendKey: string): Promise<BroadcastTarget> {
-  const envSegment = process.env.RESEND_SEGMENT_ID?.trim() || process.env.RESEND_AUDIENCE_ID?.trim();
-  if (envSegment) {
-    return { segmentId: envSegment, label: `segment ${envSegment}` };
-  }
-
-  try {
-    const res = await fetch('https://api.resend.com/segments', {
-      headers: { Authorization: `Bearer ${resendKey}` },
-    });
-    if (res.ok) {
-      const json = (await res.json()) as { data?: Array<{ id: string; name: string }> };
-      const general = json.data?.find((a) => a.name === 'General');
-      if (general?.id) {
-        return { segmentId: general.id, label: `segment General (${general.id})` };
-      }
-      const daily = json.data?.find((a) => a.name === 'Daily');
-      if (daily?.id) {
-        return { segmentId: daily.id, label: `segment Daily (${daily.id})` };
-      }
-      const first = json.data?.[0];
-      if (first?.id) {
-        return { segmentId: first.id, label: `segment ${first.name} (${first.id})` };
-      }
-    }
-  } catch {
-    /* use default */
-  }
-
-  return {
-    segmentId: RESEND_GENERAL_SEGMENT_ID,
-    label: `segment General (${RESEND_GENERAL_SEGMENT_ID})`,
-  };
-}
 
 function jobUrl(job: Job): string {
   return `${getJobPublicUrl(job, siteUrl)}?${UTM}`;
@@ -276,23 +240,32 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
   console.log(`Selected ${jobs.length} jobs (newest unsent from 7-day pool, 0 repeats).`);
 
   const resend = new Resend(apiKey);
-  const target = await resolveBroadcastTarget(apiKey);
-  console.log(`Broadcast target: ${target.label}`);
+  const target = resolveBroadcastTarget();
+  console.log(`Broadcast target: ${target.label} (${target.segmentId})`);
 
   const minContacts = minSegmentContactsThreshold();
+  const maxContacts = maxSegmentContactsThreshold();
+  const countStopAt = Math.max(minContacts, maxContacts + 1);
   let segmentCount: number;
   try {
-    segmentCount = await countSegmentContacts(apiKey, target.segmentId, 3000, minContacts);
+    segmentCount = await countSegmentContacts(apiKey, target.segmentId, 3000, countStopAt);
   } catch (err) {
     throw new Error(`Could not verify Resend contacts: ${err}`);
   }
-  console.log(`Segment subscribers (subscribed): ${segmentCount.toLocaleString()} (min ${minContacts.toLocaleString()})`);
+  console.log(
+    `Segment subscribers (subscribed): ${segmentCount.toLocaleString()} (min ${minContacts.toLocaleString()}, max ${maxContacts.toLocaleString()})`,
+  );
   if (segmentCount === 0) {
     throw new Error(`Resend ${target.label} has no segment members. Run sync-resend-broadcast-segment.ts.`);
   }
   if (segmentCount < minContacts) {
     throw new Error(
       `Segment ${target.segmentId} has only ${segmentCount} subscribed contacts (expected at least ${minContacts}).`,
+    );
+  }
+  if (segmentCount > maxContacts) {
+    throw new Error(
+      `Refusing broadcast: segment ${target.segmentId} has more than ${maxContacts} subscribed contacts (counted at least ${segmentCount}). Trim the segment or raise RESEND_MAX_SEGMENT_CONTACTS only after upgrading the Resend plan.`,
     );
   }
 

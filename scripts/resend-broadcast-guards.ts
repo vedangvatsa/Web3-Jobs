@@ -9,7 +9,36 @@ import path from 'path';
 // unreliable once Next bundles server code, so never derive paths from it).
 const dataFile = (name: string) => path.join(process.cwd(), name);
 
+/** ~5k+ subscribers — never use for daily job-alert broadcasts on the Free plan. */
 export const RESEND_GENERAL_SEGMENT_ID = '2db4b31c-7b5b-46b9-b2b1-98ae142d289b';
+
+/** Daily1000 keep-set (~1000 subscribed). Default broadcast target when env is unset. */
+export const RESEND_DAILY1000_SEGMENT_ID = 'd707e197-265c-4029-9f94-304b6534857b';
+
+export type BroadcastTarget = { segmentId: string; label: string };
+
+/**
+ * Resolve the sole Resend segment for job-alert broadcasts. No API discovery and no
+ * General / first-segment fallback — env or Daily1000 default only.
+ */
+export function resolveBroadcastTarget(env: NodeJS.ProcessEnv = process.env): BroadcastTarget {
+  const segmentId =
+    env.RESEND_SEGMENT_ID?.trim() ||
+    env.RESEND_AUDIENCE_ID?.trim() ||
+    RESEND_DAILY1000_SEGMENT_ID;
+
+  if (segmentId === RESEND_GENERAL_SEGMENT_ID) {
+    throw new Error(
+      `Refusing General segment (${RESEND_GENERAL_SEGMENT_ID}) for job alerts. Set RESEND_SEGMENT_ID to Daily1000 (${RESEND_DAILY1000_SEGMENT_ID}).`,
+    );
+  }
+
+  const label =
+    segmentId === RESEND_DAILY1000_SEGMENT_ID
+      ? 'segment Daily1000'
+      : `segment ${segmentId}`;
+  return { segmentId, label };
+}
 
 export type ResendBroadcastRow = {
   id: string;
@@ -130,11 +159,20 @@ export async function countSegmentContacts(
   return total;
 }
 
-export function minSegmentContactsThreshold(): number {
-  const raw = process.env.RESEND_MIN_SEGMENT_CONTACTS?.trim();
+export function minSegmentContactsThreshold(env: NodeJS.ProcessEnv = process.env): number {
+  const raw = env.RESEND_MIN_SEGMENT_CONTACTS?.trim();
   if (raw) {
     const n = Number(raw);
     if (Number.isFinite(n) && n > 0) return Math.floor(n);
   }
-  return 50_000;
+  return 500;
+}
+
+export function maxSegmentContactsThreshold(env: NodeJS.ProcessEnv = process.env): number {
+  const raw = env.RESEND_MAX_SEGMENT_CONTACTS?.trim();
+  if (raw) {
+    const n = Number(raw);
+    if (Number.isFinite(n) && n > 0) return Math.floor(n);
+  }
+  return 1000;
 }

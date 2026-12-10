@@ -2,11 +2,12 @@
  * send-resend-broadcast.ts: daily job alerts via Resend Broadcasts.
  *
  * Builds the new-jobs email from recent listings and sends it as a
- * Resend broadcast to a segment (default: General). Unsubscribed contacts
+ * Resend broadcast to segment Daily1000 only (never General). Unsubscribed contacts
  * are excluded by Resend automatically.
  *
  * Usage: npx tsx scripts/send-resend-broadcast.ts [--limit 10] [--dry-run] [--preview] [--force]
- * Env: RESEND_API_KEY (required), RESEND_SEGMENT_ID (default General),
+ * Env: RESEND_API_KEY (required), RESEND_SEGMENT_ID (default Daily1000 UUID),
+ *      RESEND_MAX_SEGMENT_CONTACTS (default 1000), RESEND_MIN_SEGMENT_CONTACTS (default 500),
  *      EMAIL_FROM (default "Hashtag Web3 <hi@hashtagweb3.com>"),
  *      RESEND_BROADCASTS_PAUSED=true (additional pause; false cannot override policy)
  *
