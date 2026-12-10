@@ -85,7 +85,7 @@ AWS credentials: standard SDK chain (e.g. `aws login`, IAM role on CI/host). **N
 | DMARC | `_dmarc.hi` | `v=DMARC1; p=quarantine; pct=100; rua=mailto:alerts@hashtagweb3.com;` |
 | BIMI | `default._bimi.hi` | `v=BIMI1; l=https://hashtagweb3.com/logo-bimi.svg; a=<PEM URL>;` |
 
-Gmail needs **enforced DMARC on the From domain** (`hi.hashtagweb3.com`) and a **CA-issued CMC or VMC** in the BIMI `a=` tag. Logo SVG must use absolute `width`/`height` (see `public/logo/logo-bimi.svg`).
+Gmail needs **enforced DMARC on the From domain** (`hi.hashtagweb3.com`) and a **CA-issued CMC or VMC** in the BIMI `a=` tag. Logo SVG must be SVG Tiny PS (`version="1.2"`, `baseProfile="tiny-ps"`, `<title>`, fixed `width`/`height` 512) — see `public/logo/logo-bimi.svg`.
 
 DNS lives on **Namecheap** (`hashtagweb3.com` zone). Automated update:
 
