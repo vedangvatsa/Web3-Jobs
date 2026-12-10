@@ -258197,7 +258197,8 @@
       },
       "account": "channel:dev",
       "attemptId": "18320ea7-5a38-484c-b446-74988e61fd67",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x91ab4ccbeb825c5895f007adea731db5a2e332f9"
     }
   ]
 }
