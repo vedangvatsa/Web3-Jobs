@@ -256127,7 +256127,8 @@
       },
       "account": "channel:design",
       "attemptId": "537bde48-af47-442e-83a3-4e25b5702a34",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x81415c4d15156884df7105f02baf3a5d2eb8e18e"
     }
   ]
 }
