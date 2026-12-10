@@ -256246,6 +256246,34 @@
       "attemptId": "ce8ff835-77c9-4afa-8c5a-f6f44f378d7f",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr322",
+      "company": "Stripe",
+      "title": "Partner Events Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-10T01:39:01.990Z",
+      "expectedText": "Stripe is hiring Partner Events Manager: https://hashtagweb3.com/mgr322/fb",
+      "snapshot": {
+        "id": "8407184",
+        "title": "Partner Events Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8407184",
+        "date": "2026-12-03T16:10:50-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "San Francisco",
+        "department": "2316 Marketing - Partner",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr322"
+      },
+      "payload": {
+        "message": "Stripe is hiring Partner Events Manager: https://hashtagweb3.com/mgr322/fb",
+        "link": "https://hashtagweb3.com/mgr322/fb"
+      },
+      "attemptId": "b53d353e-c27c-470d-94ee-1660b4a46e2f",
+      "verification": "creating"
     }
   ]
 }
