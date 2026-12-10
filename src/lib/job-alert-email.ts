@@ -55,8 +55,7 @@ export function buildJobAlertHtml(jobs: JobAlertListing[]): string {
     <body style="font-family: ${JOB_ALERT_FONT_STACK}; line-height: 1.5; color: #111827; background-color: #ffffff; margin: 0; padding: 0;">
      <div style="max-width: 640px; margin: 0 auto; padding: 24px;">
       <div style="padding: 8px 0 18px 0; border-bottom: 2px solid #111827;">
-       <div style="font-size: 18px; font-weight: 700; letter-spacing: 0.2px;">Hashtag Web3</div>
-       <div style="font-size: 13px; color: #6b7280; margin-top: 4px;">Daily Job Alerts</div>
+       <div style="font-size: 20px; font-weight: 700; letter-spacing: 0.2px; color: #111827;">Daily Job Alerts by Hashtag Web3</div>
       </div>
       <div style="padding: 18px 0;">
        <div style="font-size: 20px; font-weight: 700; margin-bottom: 14px;">${jobs.length} new roles today</div>
@@ -97,7 +96,7 @@ export function buildJobAlertText(jobs: JobAlertListing[]): string {
     })
     .join('\n\n');
   const browse = siteUrl();
-  return `HASHTAG WEB3 DAILY JOB ALERTS\n\n${jobs.length} new roles today:\n\n${lines}\n\n---\n60,000+ get instant job alerts: https://t.me/web3hiring\nView more jobs at: ${browse}?${UTM}&utm_content=browse-all\nUnsubscribe: ${RESEND_UNSUBSCRIBE_PLACEHOLDER}`;
+  return `Daily Job Alerts by Hashtag Web3\n\n${jobs.length} new roles today:\n\n${lines}\n\n---\n60,000+ get instant job alerts: https://t.me/web3hiring\nView more jobs at hashtagweb3.com: ${browse}?${UTM}&utm_content=browse-all\nUnsubscribe: ${RESEND_UNSUBSCRIBE_PLACEHOLDER}`;
 }
 
 export function personalizeJobAlertBodies(
