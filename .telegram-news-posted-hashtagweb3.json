@@ -205,6 +205,9 @@
   "https://hashtagweb3.com/cboetoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/frenchprivacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/quantumattack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/milpred?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cloudflarepq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftccryptoopex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -616,6 +619,12 @@
   "French lawmakers propose five-year jail terms for privacy coin and mixer use",
   "Study Models Theoretical Quantum Attack on Bitcoin Keys",
   "Google researchers model 21-second quantum attack on Bitcoin keys",
+  "Senate Bill Prohibits Defense Personnel From Prediction Market Trading",
+  "Senate defense bill would bar military and intel staff from trading on prediction markets",
+  "Cloudflare Moves Post-Quantum Encryption Deadline to 2027",
+  "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
+  "CFTC Allows Bitcoin and Ether for Derivatives Financial Resources",
+  "CFTC staff advisory allows crypto assets toward derivatives financial resources",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -821,5 +830,8 @@
   "fp:and22|application|binanc|brazil|country|cut|discontinu|effect|eight|fil",
   "fp:bas|both|cbo|evaluat|explor|firm|foreign|investor|mou|onchain",
   "fp:between|coin|fiv|french|jail|larg|lawmaker|legislation|mandat|mixer",
-  "fp:attack|break|calculat|computer|googl|hypothetical|in21|model21|paper|privat"
+  "fp:attack|break|calculat|computer|googl|hypothetical|in21|model21|paper|privat",
+  "fp:ban|bar|bill|cbdc|defens|extend|fy27|information|intel|military",
+  "fp:agency|cloudflar|deadlin|due|encryption|forward|from2029|full|government|guidanc",
+  "fp:advisory|allow|asset|capital|cftc|condition|derivativ|ether|financial|firm"
 ]

@@ -2278,7 +2278,7 @@
     "sentAt": "2026-12-10T05:40:11.507Z"
   },
   "7313f887-d68e-44fd-8228-1a43cf98d042": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-10T18:51:44.186Z",
     "stories": [
       {
@@ -2306,6 +2306,8 @@
         "originalTitle": "CFTC staff advisory allows crypto assets toward derivatives financial resources"
       }
     ],
-    "slotKey": "2026-12-10:afternoon"
+    "slotKey": "2026-12-10:afternoon",
+    "messageId": 156711,
+    "sentAt": "2026-12-10T18:51:47.855Z"
   }
 }
