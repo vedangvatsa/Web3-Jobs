@@ -504,6 +504,9 @@ async function main() {
   fs.mkdirSync(outDir, { recursive: true });
   const rps = Math.min(30, Math.max(1, Number(args['rps']) || 8));
   const throttleMs = Math.ceil(1000 / rps);
+  const deleteLimitRaw = args['delete-limit'] ?? args['limit'] ?? '';
+  const deleteLimit = deleteLimitRaw === '' ? null : Math.max(1, Number(deleteLimitRaw) || 0);
+  if (deleteLimit !== null && !Number.isFinite(deleteLimit)) throw new Error('delete-limit must be a positive number');
 
   const keepIds = new Set();
   const keepRows = [];
@@ -533,40 +536,65 @@ async function main() {
     const unique = new Map(audience.filter(c => c?.id).map(c => [c.id, c]));
     audience = [...unique.values()];
     console.error(`[trim] audience from file: ${audience.length}`);
+  } else if (deleteLimit !== null) {
+    audience = [];
+    console.error(`[trim] skipping full audience walk (delete-limit=${deleteLimit})`);
   } else {
     audience = [];
     for await (const contact of paginateContacts(focusId)) audience.push(contact);
     console.error(`[trim] audience walked live: ${audience.length}`);
   }
 
+  const deleteContact = async contactId => {
+    const path = `/contacts/${encodeURIComponent(contactId)}`;
+    await api(path, { method: 'DELETE' });
+    return path;
+  };
+
   const deletions = [];
-  for (const contact of audience) {
-    if (!contact?.id || keepIds.has(contact.id)) continue;
-    deletions.push({ id: contact.id, email: String(contact.email || '').toLowerCase(), created_at: contact.created_at ?? null, unsubscribed: Boolean(contact.unsubscribed) });
-    if (deletions.length % 10000 === 0) console.error(`[trim] deletion plan: ${deletions.length}...`);
+  const started = Date.now();
+
+  // Capped run: walk only until the plan reaches deleteLimit (proof / partial trim).
+  if (deleteLimit !== null && !contactsFile) {
+    for await (const contact of paginateContacts(focusId)) {
+      if (!contact?.id || keepIds.has(contact.id)) continue;
+      deletions.push({ id: contact.id, email: String(contact.email || '').toLowerCase(), created_at: contact.created_at ?? null, unsubscribed: Boolean(contact.unsubscribed) });
+      if (deletions.length >= deleteLimit) break;
+    }
+    console.error(`[trim] capped plan: keep=${keepIds.size} delete=${deletions.length} (limit=${deleteLimit})`);
+  } else {
+    for (const contact of audience) {
+      if (!contact?.id || keepIds.has(contact.id)) continue;
+      deletions.push({ id: contact.id, email: String(contact.email || '').toLowerCase(), created_at: contact.created_at ?? null, unsubscribed: Boolean(contact.unsubscribed) });
+      if (deletions.length % 10000 === 0) console.error(`[trim] deletion plan: ${deletions.length}...`);
+      if (deleteLimit !== null && deletions.length >= deleteLimit) break;
+    }
+    console.error(`[trim] plan: keep=${keepIds.size} delete=${deletions.length}${deleteLimit !== null ? ` (limit=${deleteLimit})` : ''}`);
   }
-  console.error(`[trim] plan: keep=${keepIds.size} delete=${deletions.length}`);
 
   // Suppression record BEFORE deleting anything (full emails, local file only).
   fs.writeFileSync(`${outDir}/keep.json`, JSON.stringify(keepRows));
   fs.writeFileSync(`${outDir}/deleted.json`, JSON.stringify(deletions));
 
   if (dry) {
-    console.log(JSON.stringify({ mode, dry: true, audience: focusId, segmentId, keep: keepIds.size, deletePlanned: deletions.length, unsubscribedInDelete: deletions.filter(c => c.unsubscribed).length, outDir }));
+    console.log(JSON.stringify({ mode, dry: true, audience: focusId, segmentId, keep: keepIds.size, deletePlanned: deletions.length, deleteLimit, unsubscribedInDelete: deletions.filter(c => c.unsubscribed).length, outDir }));
     return;
   }
 
-  const started = Date.now();
   let deleted = 0, alreadyGone = 0, errors = 0;
   const errorSample = [];
+  const deleteStatuses = [];
   for (const contact of deletions) {
     try {
-      await api(`/audiences/${focusId}/contacts/${contact.id}`, { method: 'DELETE' });
+      const path = await deleteContact(contact.id);
       deleted++;
+      if (deleteStatuses.length < 3) deleteStatuses.push({ id: contact.id, http: 200, path });
     } catch (error) {
       const message = String(error.message || '');
-      if (message.includes(' 404 ')) { alreadyGone++; }
-      else { errors++; if (errorSample.length < 5) errorSample.push({ id: contact.id, error: message.slice(0, 200) }); }
+      const statusMatch = message.match(/Resend API (\d{3})/);
+      const http = statusMatch ? Number(statusMatch[1]) : null;
+      if (message.includes(' 404 ')) { alreadyGone++; if (deleteStatuses.length < 3) deleteStatuses.push({ id: contact.id, http: 404, path: `/contacts/${contact.id}` }); }
+      else { errors++; if (errorSample.length < 5) errorSample.push({ id: contact.id, http, error: message.slice(0, 200) }); }
     }
     if ((deleted + alreadyGone + errors) % 1000 === 0) {
       const rate = (deleted + alreadyGone) / ((Date.now() - started) / 1000);
@@ -575,10 +603,45 @@ async function main() {
     await new Promise(resolve => setTimeout(resolve, throttleMs));
   }
 
-  const remaining = [];
-  for await (const contact of paginateContacts(focusId)) remaining.push(contact.id);
-  fs.writeFileSync(`${outDir}/remaining-ids.json`, JSON.stringify(remaining));
-  console.log(JSON.stringify({ mode, dry: false, audience: focusId, segmentId, keep: keepIds.size, deletePlanned: deletions.length, deleted, alreadyGone, errors, errorSample, remaining: remaining.length, durationSec: Math.round((Date.now() - started) / 1000), outDir }));
+  const verifyMissing = [];
+  const verifyStillThere = [];
+  const sampleIds = deletions.slice(0, Math.min(10, deletions.length)).map(c => c.id);
+  for (const id of sampleIds) {
+    try {
+      await api(`/contacts/${encodeURIComponent(id)}`);
+      verifyStillThere.push(id);
+    } catch (error) {
+      if (String(error.message).includes(' 404 ')) verifyMissing.push(id);
+      else verifyStillThere.push(id);
+    }
+    await new Promise(resolve => setTimeout(resolve, 50));
+  }
+
+  let remainingCount = null;
+  if (deleteLimit !== null) {
+    let counted = 0;
+    for await (const contact of paginateContacts(focusId)) {
+      counted++;
+      if (counted % 5000 === 0) console.error(`[trim] recount: ${counted}...`);
+    }
+    remainingCount = counted;
+    fs.writeFileSync(`${outDir}/remaining-count.json`, JSON.stringify({ audience: focusId, remaining: remainingCount }));
+  } else {
+    const remaining = [];
+    for await (const contact of paginateContacts(focusId)) remaining.push(contact.id);
+    fs.writeFileSync(`${outDir}/remaining-ids.json`, JSON.stringify(remaining));
+    remainingCount = remaining.length;
+  }
+
+  console.log(JSON.stringify({
+    mode, dry: false, audience: focusId, segmentId, keep: keepIds.size, deleteLimit,
+    deletePlanned: deletions.length, deleted, alreadyGone, errors, errorSample,
+    deleteEndpoint: 'DELETE /contacts/{id}',
+    deleteStatusSample: deleteStatuses,
+    verifySample: { checked: sampleIds.length, missing: verifyMissing.length, stillPresent: verifyStillThere.length },
+    remaining: remainingCount,
+    durationSec: Math.round((Date.now() - started) / 1000), outDir,
+  }));
 }
 
 main().catch(error => { console.error(error.message || error); process.exitCode = 1; });

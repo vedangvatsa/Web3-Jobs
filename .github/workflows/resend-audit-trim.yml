@@ -41,6 +41,10 @@ on:
         description: 'trim only: plan + export deletion list without DELETE (true/false)'
         required: false
         default: 'false'
+      delete_limit:
+        description: 'trim only: max contacts to delete (e.g. 100 for proof); empty = full trim'
+        required: false
+        default: ''
 
 concurrency:
   group: resend-audit-trim
@@ -62,6 +66,9 @@ jobs:
           ARGS=(--mode "${{ inputs.mode }}" --keep-count "${{ inputs.keep_count }}" --strategy "${{ inputs.keep_strategy }}" --segment-id "${{ inputs.segment_id }}" --confirm "${{ inputs.confirm }}" --out-dir resend-rank-out)
           if [ "${{ inputs.mode }}" = "trim" ] && [ "${{ inputs.dry }}" = "true" ]; then
             ARGS+=(--dry true)
+          fi
+          if [ "${{ inputs.mode }}" = "trim" ] && [ -n "${{ inputs.delete_limit }}" ]; then
+            ARGS+=(--delete-limit "${{ inputs.delete_limit }}")
           fi
           node scripts/resend-audience-trim.mjs "${ARGS[@]}"
       - name: Upload masked artifacts
