@@ -2309,5 +2309,36 @@
     "slotKey": "2026-12-10:afternoon",
     "messageId": 156711,
     "sentAt": "2026-12-10T18:51:47.855Z"
+  },
+  "4b5ef2a5-ca4d-4461-853c-3af0922ab1ce": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T23:53:23.947Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "South Korean regulators inspect Bithumb following employee data leak",
+        "summary": "Officials began checking the exchange on Oct. 28 after unauthorized external access compromised staff information.",
+        "link": "https://hashtagweb3.com/bithumbraid?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bithumb staff data leak prompts on-site inspections by Korean regulators"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC Sues Utah to Block Local Gambling Law Enforcement",
+        "summary": "Federal agencies sued the state on Oct. 27 to protect registered prediction markets, their tenth such lawsuit.",
+        "link": "https://hashtagweb3.com/cftcutah?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC sues Utah to block enforcement against Kalshi prediction markets"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Developers Fix Staking Deposit Bug for Glamsterdam Upgrade",
+        "summary": "An Oct. 26 update prevents block builders from capturing Ether intended for new validators.",
+        "link": "https://hashtagweb3.com/depositbug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Merges Fix for Glamsterdam Staking Deposit Bug"
+      }
+    ],
+    "slotKey": "2026-12-10:evening"
   }
 }
