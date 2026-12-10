@@ -68,5 +68,19 @@
     "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.eran-haggiag.jpeg",
     "linkedin": "https://www.linkedin.com/in/eran-haggiag-7a81b7",
     "evidence": "https://app.icebreaker.xyz/profiles/linkedin-eran-haggiag (ClearX / Glide Identity founder per Crunchbase eran-haggiag)"
+  },
+  "efkrasicki": {
+    "faviconUrl": "https://news.crunchbase.com/wp-content/uploads/Eugene-Krasicki-e1714766796804.jpg",
+    "evidence": "https://news.crunchbase.com/clean-tech-and-energy/vc-funding-impact-focused-startups-krasicki (Keytom founder; matches Crunchbase eugene-krasicki)"
+  },
+  "remym": {
+    "faviconUrl": "https://assets.clay.earth/api/images/avatars/active/NTI0MDQ1OC05ODgwNjg3NDg=",
+    "linkedin": "https://www.linkedin.com/in/remy-mock-2b0a467a",
+    "evidence": "https://me.sh/profile/remy-mock (Kensui founder; matches Crunchbase remy-mock)"
+  },
+  "tony": {
+    "faviconUrl": "https://cdn.prod.website-files.com/646f3aca43cb308828caa9f2/69fe228848d6eac10c76e902_tony_schmidt.jpeg",
+    "linkedin": "https://www.linkedin.com/in/tony-schmidt-99b39610",
+    "evidence": "https://www.blockchaincapital.com/team (Blockchain Capital COO; matches Crunchbase tony-schmidt-8d99)"
   }
 }
