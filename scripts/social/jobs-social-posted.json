@@ -258477,7 +258477,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a74b3659-6069-4000-9cec-bbe90924ee2c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x77d57294762f2efce5bd33dd24d157dc7f1be6ef"
     }
   ]
 }
