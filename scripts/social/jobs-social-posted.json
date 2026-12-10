@@ -259900,7 +259900,8 @@
       },
       "account": "channel:founders",
       "attemptId": "bbca173a-ab1e-41c9-a129-9906dfa509f4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x504a6539ac2242afa9d6dc22a6a5ea49c9019e08"
     }
   ]
 }
