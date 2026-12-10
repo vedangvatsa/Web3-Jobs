@@ -256164,6 +256164,46 @@
       "attemptId": "b3540aa2-8f0f-46db-813d-e745672321bb",
       "verification": "verified",
       "postId": "0xcbefc209fcefe6b1f60cf1e44d3bbe58941ab90e"
+    },
+    {
+      "slug": "mgr322",
+      "company": "Stripe",
+      "title": "Partner Events Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-10T01:39:01.990Z",
+      "expectedText": "Stripe is hiring Partner Events Manager: https://hashtagweb3.com/mgr322/li",
+      "snapshot": {
+        "id": "8407184",
+        "title": "Partner Events Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8407184",
+        "date": "2026-12-03T16:10:50-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "San Francisco",
+        "department": "2316 Marketing - Partner",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr322"
+      },
+      "payload": {
+        "text": "Stripe is hiring Partner Events Manager: https://hashtagweb3.com/mgr322/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mgr322/li",
+          "title": "Partner Events Manager at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Partner Events Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mgr322.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "e35e622e-187a-4e2d-b9a9-d9647acdd866",
+      "verification": "creating"
     }
   ]
 }
