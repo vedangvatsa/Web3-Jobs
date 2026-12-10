@@ -273442,7 +273442,27 @@
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
       "attempts": 0,
       "expiresAt": "2026-12-12T03:20:41.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "articleSlug": "megaportbreach",
+      "draftProgress": {
+        "id": "7bb31672095afb1b4d52",
+        "day": "2026-12-10",
+        "articleSlug": "megaportbreach",
+        "note": "Read the Cointelegraph and Unchained reports in full; both confirm the five compromised Latitude.sh servers from the ASX filing. The story qualifies; only the draft, image and second-pass fact check remain.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/megaport-discloses-latitude-sh-breach-a-day-after-a-user-said-wallets-were-drained/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-10T02:31:05.107Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c9a617d51813c071677b": {
       "source": "The Defiant",
