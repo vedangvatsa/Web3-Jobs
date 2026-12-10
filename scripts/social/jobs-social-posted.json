@@ -255568,7 +255568,8 @@
         "description": "Join Stripe as Partner Events Manager. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "e6a52d56-06a5-4c2c-a7b2-d7ae8d564f11",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4bqnkxmrp2r"
     }
   ]
 }
