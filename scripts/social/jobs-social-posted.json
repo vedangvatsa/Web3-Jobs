@@ -258129,6 +258129,40 @@
       "attemptId": "6a9c2384-847a-4527-b8d1-eb571f202c7b",
       "verification": "verified",
       "postId": "0x1ac87631cb94c7b5b6526f423e33cb0e59a7c484"
+    },
+    {
+      "slug": "sls575",
+      "company": "Block",
+      "title": "Territory Account Executive, Chicago",
+      "platform": "farcaster",
+      "postedAt": "2026-12-10T08:37:21.176Z",
+      "expectedText": "Block is hiring Territory Account Executive, Chicago\n\nhttps://hashtagweb3.com/sls575/fc",
+      "snapshot": {
+        "id": "5496645008",
+        "title": "Territory Account Executive, Chicago",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5496645008?gh_jid=5496645008",
+        "date": "2026-11-30T12:55:04-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Chicago, IL, United States of America",
+        "department": "20249 S&M - Sales - Square Field Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls575"
+      },
+      "payload": {
+        "text": "Block is hiring Territory Account Executive, Chicago\n\nhttps://hashtagweb3.com/sls575/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls575/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "c8cff3be-5635-41cf-bf4d-5e6a69922d18",
+      "verification": "creating"
     }
   ]
 }
