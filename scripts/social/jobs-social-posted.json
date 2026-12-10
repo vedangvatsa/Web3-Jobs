@@ -256477,7 +256477,8 @@
       },
       "account": "channel:web3",
       "attemptId": "68486a0d-00c8-4e2e-98f2-569625ea8c22",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x42f24ac2aebac6e23d64106d0fa0cd5de436f1c0"
     }
   ]
 }
