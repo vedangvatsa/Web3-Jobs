@@ -14049,5 +14049,120 @@
     "slotKey": "2026-12-09:evening",
     "messageId": 248,
     "sentAt": "2026-12-09T22:13:22.874Z"
+  },
+  "fea5e68c-2538-4c97-aaf3-f53e7cfdf627": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T05:39:59.736Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "88fa5fae-9333-49b1-93b5-a18a440bef4d",
+          "title": "Security Operations Engineer",
+          "company": "Trust Wallet",
+          "link": "https://jobs.ashbyhq.com/trust-wallet/88fa5fae-9333-49b1-93b5-a18a440bef4d",
+          "date": "2026-12-08T07:27:12.682+00:00",
+          "source": "Ashby: Trust Wallet [trust-wallet]",
+          "location": "Remote - Global",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec173"
+        },
+        "key": "88fa5fae-9333-49b1-93b5-a18a440bef4d",
+        "slug": "sec173",
+        "url": "https://hashtagweb3.com/sec173?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Trust Wallet",
+        "title": "Security Operations Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5497221008",
+          "title": "SMB Account Manager, Services",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5497221008?gh_jid=5497221008",
+          "date": "2026-12-08T12:09:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "San Francisco, CA, United States of America",
+          "department": "20405 S&M - Sales - Square Account Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls594"
+        },
+        "key": "5497221008",
+        "slug": "sls594",
+        "url": "https://hashtagweb3.com/sls594?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "SMB Account Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8228205003",
+          "title": "Assistant VIP Relationship Manager - Western Europe",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8228205003",
+          "date": "2026-12-08T05:15:00-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Netherlands (Remote)",
+          "department": "Global Commercial Center",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso137"
+        },
+        "key": "8228205003",
+        "slug": "aso137",
+        "url": "https://hashtagweb3.com/aso137?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Assistant VIP Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "ey-1416857733",
+          "title": "Senior Manager - Blockchain Security & Digital Asset Infrastructure",
+          "company": "EY",
+          "link": "https://careers.ey.com/ey/job/New-York-Senior-Manager-Blockchain-Security-&-Digital-Asset-Infrastructure-NY-10001-8604/1416857733/",
+          "applyUrl": "https://careers.ey.com/ey/job/New-York-Senior-Manager-Blockchain-Security-&-Digital-Asset-Infrastructure-NY-10001-8604/1416857733/",
+          "date": "2026-11-13T02:00:00.000Z",
+          "dateVerified": true,
+          "dateSource": "EY Careers",
+          "source": "EY Careers [ey]",
+          "active": true,
+          "slug": "infra100",
+          "location": "Not specified"
+        },
+        "key": "ey-1416857733",
+        "slug": "infra100",
+        "url": "https://hashtagweb3.com/infra100?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "EY",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5047895101",
+          "title": "Principal Architect",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047895101",
+          "date": "2026-12-08T07:25:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+          "department": "Architecture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc58"
+        },
+        "key": "5047895101",
+        "slug": "arc58",
+        "url": "https://hashtagweb3.com/arc58?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Principal Architect"
+      }
+    ],
+    "message": "- Trust Wallet is hiring <a href=\"https://hashtagweb3.com/sec173?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Operations Engineer</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls594?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SMB Account Manager, Services</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/aso137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant VIP Relationship Manager</a>\n- EY is hiring <a href=\"https://hashtagweb3.com/infra100?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/arc58?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Architect</a>",
+    "slotKey": "2026-12-10:morning"
   }
 }
