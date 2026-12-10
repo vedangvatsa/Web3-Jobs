@@ -8240,5 +8240,122 @@
     "slotKey": "2026-12-10:morning",
     "messageId": 156708,
     "sentAt": "2026-12-10T05:40:46.163Z"
+  },
+  "46cb05d3-4480-48ed-9ffd-2716e477c3dd": {
+    "status": "reserved",
+    "reservedAt": "2026-12-10T18:50:17.618Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8206155003",
+          "title": "Senior Compliance Lead, Compliance & Ethics",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8206155003",
+          "date": "2026-11-16T19:13:41-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "United States (US)",
+          "department": "Audit-Risk-Compliance Center",
+          "active": true,
+          "salary": "$143k – $214k/yr",
+          "dateVerified": true,
+          "slug": "cmp179"
+        },
+        "key": "8206155003",
+        "slug": "cmp179",
+        "url": "https://hashtagweb3.com/cmp179?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Compliance Lead"
+      },
+      {
+        "snapshot": {
+          "id": "d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+          "title": "IT Operations Manager",
+          "company": "Arbitrum",
+          "link": "https://jobs.lever.co/offchainlabs/d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+          "date": "2026-12-07",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Offchain Labs [offchainlabs]",
+          "location": "Nashville, TN",
+          "workplaceType": "onsite",
+          "department": "Engineering",
+          "active": true,
+          "slug": "ops226"
+        },
+        "key": "d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+        "slug": "ops226",
+        "url": "https://hashtagweb3.com/ops226?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Arbitrum",
+        "title": "IT Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "b61ce97d-490a-413c-ad32-27703aa7fe6c",
+          "title": "Senior Marketing Coordinator",
+          "company": "Animoca Brands",
+          "link": "https://jobs.lever.co/animocabrands/b61ce97d-490a-413c-ad32-27703aa7fe6c",
+          "date": "2026-11-12",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Animoca Brands [animocabrands]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Animoca Brands Limited",
+          "active": true,
+          "slug": "mkt147"
+        },
+        "key": "b61ce97d-490a-413c-ad32-27703aa7fe6c",
+        "slug": "mkt147",
+        "url": "https://hashtagweb3.com/mkt147?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Animoca Brands",
+        "title": "Senior Marketing Coordinator"
+      },
+      {
+        "snapshot": {
+          "id": "5372095008",
+          "title": "Director of Sales",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5372095008",
+          "date": "2026-12-10",
+          "dateVerified": true,
+          "dateSource": "Greenhouse board open listing",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "LATAM - Remote",
+          "department": "Sales",
+          "active": true,
+          "slug": "sls671"
+        },
+        "key": "5372095008",
+        "slug": "sls671",
+        "url": "https://hashtagweb3.com/sls671?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Director of Sales"
+      },
+      {
+        "snapshot": {
+          "id": "6279387004",
+          "title": "Sales Director (London)",
+          "company": "Elwood Technologies",
+          "link": "https://job-boards.greenhouse.io/elwoodtechnologies/jobs/6279387004",
+          "date": "2026-12-03T06:27:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Elwood Technologies [elwoodtechnologies]",
+          "location": "London",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls398"
+        },
+        "key": "6279387004",
+        "slug": "sls398",
+        "url": "https://hashtagweb3.com/sls398?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elwood Technologies",
+        "title": "Sales Director"
+      }
+    ],
+    "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/cmp179?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Lead</a>\n- Arbitrum is hiring <a href=\"https://hashtagweb3.com/ops226?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Operations Manager</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/mkt147?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Marketing Coordinator</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/sls671?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Sales</a>\n- Elwood Technologies is hiring <a href=\"https://hashtagweb3.com/sls398?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director</a>",
+    "slotKey": "2026-12-10:afternoon"
   }
 }
