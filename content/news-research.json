@@ -271074,7 +271074,35 @@
       "firstSeenAt": "2026-12-10T01:51:41.195Z",
       "attempts": 0,
       "expiresAt": "2026-12-12T07:22:00.000Z",
-      "lastSeenAt": "2026-12-10T01:51:41.195Z"
+      "lastSeenAt": "2026-12-10T01:51:41.195Z",
+      "articleSlug": "efwarmode",
+      "draftProgress": {
+        "id": "786f9fdf6bc772eaa701",
+        "day": "2026-12-10",
+        "articleSlug": "efwarmode",
+        "note": "Drafted efwarmode.md; quality and formatting audits clean; recording ready.",
+        "sourceChecks": [
+          {
+            "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/ethereum-foundation-puts-all-hands-on-quantum-and-ai-security-eyes-q1-2027-upgrade/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-10T02:04:02.892Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "cff86df22256a37daeba": {
       "source": "CoinDesk",
