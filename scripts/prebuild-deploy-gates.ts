@@ -25,6 +25,7 @@ function fullGates(): void {
   run('npx tsx scripts/test-job-slug-resolution.ts');
   run('npx tsx scripts/test-site-catalog-integrity.ts');
   run('npm run test:kol-avatars');
+  run('npm run test:investor-favicons');
   run('npx tsx scripts/check-slug-collisions.ts');
   run('npx tsx scripts/check-sitemap-slugs.ts');
   run('npm run test:maps');
@@ -40,6 +41,7 @@ function fastGates(): void {
   run('npx tsx scripts/test-job-slug-resolution.ts');
   run('npx tsx scripts/test-site-catalog-integrity.ts');
   run('npm run test:kol-avatars');
+  run('npm run test:investor-favicons');
   run('npx tsx scripts/check-slug-collisions.ts');
   run('npx tsx scripts/check-sitemap-slugs.ts');
 }

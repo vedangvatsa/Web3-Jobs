@@ -2,21 +2,18 @@
 
 import { Card, CardHeader, CardTitle } from '@/components/ui/card';
 import Link from 'next/link';
-import { CompanyLogo } from '@/components/company-logo';
+import { CompanyListLogo } from '@/components/company-list-logo';
 import type { CompanySummary } from '@/types';
-import type { ResponsiveImagePlan } from '@/lib/responsive-images';
 
 export function CompanyCard({
   company,
   logoUrl,
   faviconUrl,
-  imageVariants,
   subtitle,
 }: {
   company: CompanySummary;
   logoUrl?: string | null;
   faviconUrl?: string | null;
-  imageVariants?: ResponsiveImagePlan;
   subtitle?: string;
 }) {
   return (
@@ -25,7 +22,14 @@ export function CompanyCard({
         <CardHeader className="px-4 pb-3 pt-4 min-w-0">
           <div className="flex min-w-0 items-center gap-3">
             <div className="h-10 w-10 shrink-0 flex items-center justify-center bg-transparent overflow-hidden">
-              <CompanyLogo logoSrc={logoUrl ?? null} faviconUrl={faviconUrl ?? null} imageVariants={imageVariants} imageSize={40} name={company.name} size="max-h-full max-w-full object-contain" />
+              <CompanyListLogo
+                slug={company.slug}
+                name={company.name}
+                src={logoUrl ?? null}
+                faviconUrl={faviconUrl ?? null}
+                size={40}
+                className="h-10 w-10"
+              />
             </div>
             <div className="min-w-0">
               <CardTitle className="text-base leading-snug font-semibold line-clamp-2" title={company.name}>

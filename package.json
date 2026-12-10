@@ -189,6 +189,8 @@
     "backfill:kol-favicon-url": "tsx scripts/backfill-kol-favicon-url.ts",
     "count:kol-avatars": "tsx scripts/count-kol-avatars.ts",
     "mirror:kol-avatars": "tsx scripts/mirror-kol-avatars.ts",
+    "mirror:kol-linkedin-gaps": "tsx scripts/mirror-kol-linkedin-gaps.ts --apply",
+    "fetch:investor-slug-logos": "tsx scripts/fetch-investor-slug-logos.ts",
     "sync:kol-local-favicons": "tsx scripts/sync-kol-local-favicon-urls.ts --apply",
     "ensure:investor-favicons": "tsx scripts/ensure-investor-favicons.ts --apply --skip-existing --replace-known-bad",
     "refresh:kol-investor-logos": "tsx scripts/refresh-kol-investor-logos.ts",
