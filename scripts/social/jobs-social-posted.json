@@ -260182,6 +260182,46 @@
       "attemptId": "6829e868-2a55-46f9-a932-eb06899f8c40",
       "verification": "verified",
       "postId": "0x3026e0029919d61b657a9b15f87c703fb3e57c2e"
+    },
+    {
+      "slug": "pm350",
+      "company": "Bybit",
+      "title": "Head of Financial Cloud Product",
+      "platform": "linkedin",
+      "postedAt": "2026-12-10T11:04:34.954Z",
+      "expectedText": "Bybit is hiring Head of Financial Cloud Product: https://hashtagweb3.com/pm350/li",
+      "snapshot": {
+        "id": "5048919101",
+        "title": "Head of Financial Cloud Product",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
+        "date": "2026-11-26T23:34:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia",
+        "department": "Financial Cloud",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm350"
+      },
+      "payload": {
+        "text": "Bybit is hiring Head of Financial Cloud Product: https://hashtagweb3.com/pm350/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm350/li",
+          "title": "Head of Financial Cloud Product at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Head of Financial Cloud Product. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm350.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "b1ee2035-bd36-495b-91b5-b017e2ee46b3",
+      "verification": "creating"
     }
   ]
 }
