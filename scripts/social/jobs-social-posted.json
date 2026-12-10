@@ -259465,6 +259465,34 @@
       "attemptId": "190341a2-2639-4621-841e-6d628cfd5208",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "an224",
+      "company": "Monzo",
+      "title": "Senior Regulatory Reporting Analyst",
+      "platform": "facebook",
+      "postedAt": "2026-12-10T10:57:58.476Z",
+      "expectedText": "Monzo is hiring Senior Regulatory Reporting Analyst: https://hashtagweb3.com/an224/fb",
+      "snapshot": {
+        "id": "8385865",
+        "title": "Senior Regulatory Reporting Analyst",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
+        "date": "2026-11-18T04:25:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "London",
+        "department": "Finance",
+        "active": true,
+        "slug": "an224",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Monzo is hiring Senior Regulatory Reporting Analyst: https://hashtagweb3.com/an224/fb",
+        "link": "https://hashtagweb3.com/an224/fb"
+      },
+      "attemptId": "e9fadc67-3a12-494f-8508-ea3051beb79f",
+      "verification": "creating"
     }
   ]
 }
