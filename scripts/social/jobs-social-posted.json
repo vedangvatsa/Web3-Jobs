@@ -257713,7 +257713,8 @@
       },
       "account": "channel:product",
       "attemptId": "055c726b-4483-47ff-9e3f-fc2427ef7afe",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf45fcffdf4db1a05116f362db61adee6eee14ccf"
     }
   ]
 }
