@@ -8,5 +8,65 @@
     "faviconUrl": "https://unavatar.io/linkedin/le-yu-3982",
     "linkedin": "https://www.linkedin.com/in/le-yu-3982",
     "evidence": "https://www.crunchbase.com/person/le-yu-3982 (imported person identity slug)"
+  },
+  "bo": {
+    "faviconUrl": "https://cdn.prod.website-files.com/62f543f81cd426262b783c80/64027330029e7a6ab668f388_Dragongly-Team-Bo-Feng.jpeg",
+    "evidence": "https://www.vcsheet.com/who/bo-feng (Dragonfly managing partner headshot on VC Sheet)"
+  },
+  "gerd": {
+    "faviconUrl": "https://avatars.githubusercontent.com/u/1125766?s=400&v=4",
+    "evidence": "https://github.com/gbehrmann (Chainalysis; GitHub profile lists @chainalysis)"
+  },
+  "kreuzuquer": {
+    "faviconUrl": "https://s3.amazonaws.com/keybase_processed_uploads/63c514d4a593cc9c320e89bd1dd32905_360_360_square_360.jpeg",
+    "evidence": "https://keybase.io/ismailk (Celestia co-founder; matches Crunchbase Ismail Khoffi)"
+  },
+  "rich": {
+    "faviconUrl": "https://avatars.githubusercontent.com/RichSorkin?s=400",
+    "evidence": "https://github.com/RichSorkin (Jupiter Intelligence CEO per Crunchbase rich-sorkin)"
+  },
+  "jasong": {
+    "faviconUrl": "https://avatars.githubusercontent.com/jgursky?s=400",
+    "evidence": "https://github.com/jgursky (LinkedIn vanity jgursky per kols.json)"
+  },
+  "jamie": {
+    "faviconUrl": "https://media.licdn.com/dms/image/v2/C5603AQFHiQqnK2ZnNA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1604144480249",
+    "linkedin": "https://www.linkedin.com/in/jamie-nicolson-851a8317",
+    "evidence": "LinkedIn profile photo URL via Jina reader on jamie-nicolson-851a8317"
+  },
+  "drras": {
+    "faviconUrl": "https://humantic-users-profile-picture.s3.amazonaws.com/linkedin_79da4500876753db8538.png",
+    "linkedin": "https://www.linkedin.com/in/dr-amit-rastogi",
+    "evidence": "https://humantic.ai/public-profile/amit-rastogi-md-mhcm-e607194c9a2ead38 (Jupiter Medical Center CEO; matches Crunchbase dr-amit-rastogi)"
+  },
+  "dror": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.dror-avieli-33839.jpeg",
+    "linkedin": "https://www.linkedin.com/in/dror-avieli-33839",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-dror-avieli-33839"
+  },
+  "jared": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.jared-shaw-ba21071b.jpeg",
+    "linkedin": "https://www.linkedin.com/in/jared-shaw-ba21071b",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-jared-shaw-ba21071b"
+  },
+  "marcush": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.marcus-hughes-7b3876.jpeg",
+    "linkedin": "https://www.linkedin.com/in/marcus-hughes-7b3876",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-marcus-hughes-7b3876"
+  },
+  "ren1": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.ren-c-30b696253.jpeg",
+    "linkedin": "https://www.linkedin.com/in/ren-c-30b696253",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-ren-c-30b696253"
+  },
+  "zalia": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.zalia-aliriza-8666b013.jpeg",
+    "linkedin": "https://www.linkedin.com/in/zalia-aliriza-8666b013",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-zalia-aliriza-8666b013"
+  },
+  "eran": {
+    "faviconUrl": "https://icebreaker-nft-images.s3.amazonaws.com/social_contact.pfp.linkedin.eran-haggiag.jpeg",
+    "linkedin": "https://www.linkedin.com/in/eran-haggiag-7a81b7",
+    "evidence": "https://app.icebreaker.xyz/profiles/linkedin-eran-haggiag (ClearX / Glide Identity founder per Crunchbase eran-haggiag)"
   }
 }
