@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-10T05:38:52.351Z",
+  "generatedAt": "2026-12-10T08:30:31.158Z",
   "items": [
+    {
+      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+      "pubDate": "Thu, 10 Dec 2026 06:15:57 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
+      "pubDate": "Thu, 10 Dec 2026 06:03:54 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin ...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+      "pubDate": "Thu, 10 Dec 2026 05:55:04 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the ...",
+      "source": "Coindesk"
+    },
     {
       "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
@@ -74,14 +98,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-      "pubDate": "Wed, 09 Dec 2026 22:20:42 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in  crypto ETFs",
-      "source": "The Block"
-    },
-    {
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
       "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 21:19:34 +0000",
@@ -98,28 +114,12 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Harvey Introduces Custom Fields, Cross-Vault Search, and File Versioning",
-      "link": "https://blockchain.news/news/harvey-vault-updates-custom-fields-search-versioning",
-      "pubDate": "Wed, 09 Dec 2026 21:04:15 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Harvey updates Vault with custom fields, cross-vault search, and file versioning to enhance document organization and accessibility for legal teams. (...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 20:54:53 +0000",
       "creator": "Nate Kostar",
       "contentSnippet": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classificat...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Spain Trains 120 Public Agents to Combat Crypto Crime",
-      "link": "https://blockchain.news/news/spain-crypto-crime-training",
-      "pubDate": "Wed, 09 Dec 2026 20:32:49 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Spain's CITCO, Telefónica, and Chainalysis trained 120 public agents in crypto crime investigation, equipping them with blockchain tracing tools. (Rea...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
@@ -274,14 +274,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "JD Technology Partners with Avalanche for Blockchain Supply Chain Applications",
-      "link": "https://blockchain.news/news/jd-technology-avalanche-supply-chain",
-      "pubDate": "Wed, 09 Dec 2026 16:24:15 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "JD Technology, part of JD.com, will use Avalanche to develop blockchain-based supply chain applications focusing on verifiable records and secure data...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
       "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
       "pubDate": "Wed, 09 Dec 2026 16:16:03 +0000",
@@ -298,28 +290,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Tether's VisionPsy2 AI Model Outperforms Larger Rivals in Benchmarks",
-      "link": "https://blockchain.news/news/tether-visionpsy2-ai-outperforms-larger-models",
-      "pubDate": "Wed, 09 Dec 2026 15:13:04 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Tether's VisionPsy2 AI models, including an 850M-parameter version, outperformed larger models from Google and Liquid AI across 26 benchmarks. (Read M...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Polymarket says secured funds and pledges top fundraising target",
       "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 14:41:15 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "BNB Chain Introduces CAS20 Token Standard for Stablecoins and RWAs",
-      "link": "https://blockchain.news/news/bnb-chain-cas20-token-standard",
-      "pubDate": "Wed, 09 Dec 2026 14:17:13 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "BNB Chain launches CAS20, a token standard integrating compliance, payment memos, and daily revaluation for stablecoins and tokenized real-world asset...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
@@ -482,14 +458,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
-      "link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
-      "pubDate": "Wed, 09 Dec 2026 07:09:51 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 05:44:07 +0000",
@@ -504,14 +472,6 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; ...",
       "source": "The Block"
-    },
-    {
-      "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
-      "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
-      "pubDate": "Wed, 09 Dec 2026 05:16:10 +0000",
-      "creator": "Ian Allison",
-      "contentSnippet": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the ma...",
-      "source": "Coindesk"
     },
     {
       "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
