@@ -1,105 +1,14 @@
 {
-  "generatedAt": "2026-12-10T14:22:18.900Z",
+  "generatedAt": "2026-12-10T19:56:46.476Z",
   "kols": {
-    "total": 1075,
-    "localOk": 1057,
-    "missing": 18,
-    "sampleMissing": [
-      {
-        "slug": "delence",
-        "name": "Delence A Sheares Sr.",
-        "logoSrc": "/logo/kols/delence.png"
-      },
-      {
-        "slug": "dominic",
-        "name": "Dominic Cabrera",
-        "logoSrc": "/logo/kols/dominic.png"
-      },
-      {
-        "slug": "drras",
-        "name": "Dr. Amit Rastogi",
-        "logoSrc": "/logo/kols/drras.png"
-      },
-      {
-        "slug": "dror",
-        "name": "Dror Avieli",
-        "logoSrc": "/logo/kols/dror.png"
-      },
-      {
-        "slug": "eran",
-        "name": "Eran Haggiag",
-        "logoSrc": "/logo/kols/eran.png"
-      },
-      {
-        "slug": "efkrasicki",
-        "name": "Eugene Krasicki",
-        "logoSrc": "/logo/kols/efkrasicki.png"
-      },
-      {
-        "slug": "fabio",
-        "name": "Fabio Teti",
-        "logoSrc": "/logo/kols/fabio.png"
-      },
-      {
-        "slug": "frankg",
-        "name": "Frank Gerardi",
-        "logoSrc": "/logo/kols/frankg.png"
-      },
-      {
-        "slug": "kreuzuquer",
-        "name": "Ismail Khoffi",
-        "logoSrc": "/logo/kols/kreuzuquer.png"
-      },
-      {
-        "slug": "jamie",
-        "name": "Jamie Nicolson",
-        "logoSrc": "/logo/kols/jamie.png"
-      },
-      {
-        "slug": "jared",
-        "name": "Jared Shaw",
-        "logoSrc": "/logo/kols/jared.png"
-      },
-      {
-        "slug": "jasong",
-        "name": "Jason Gursky",
-        "logoSrc": "/logo/kols/jasong.png"
-      },
-      {
-        "slug": "marcush",
-        "name": "Marcus Hughes",
-        "logoSrc": "/logo/kols/marcush.png"
-      },
-      {
-        "slug": "remym",
-        "name": "Remy Mock",
-        "logoSrc": "/logo/kols/remym.png"
-      },
-      {
-        "slug": "ren1",
-        "name": "Ren ‏‏‎ ‎‏‏‎ ‎ ‎‏‏‎ ‎",
-        "logoSrc": "/logo/kols/ren1.png"
-      },
-      {
-        "slug": "rich",
-        "name": "Rich Sorkin",
-        "logoSrc": "/logo/kols/rich.png"
-      },
-      {
-        "slug": "tony",
-        "name": "Tony Schmidt",
-        "logoSrc": "/logo/kols/tony.png"
-      },
-      {
-        "slug": "zalia",
-        "name": "Zalia Aliriza",
-        "logoSrc": "/logo/kols/zalia.png"
-      }
-    ]
+    "total": 1071,
+    "localOk": 1071,
+    "missing": 0,
+    "sampleMissing": []
   },
   "investors": {
     "total": 990,
-    "localOk": 865,
+    "localOk": 867,
     "displayOk": 990,
     "missing": 0,
     "sampleMissing": []

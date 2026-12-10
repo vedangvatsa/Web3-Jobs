@@ -1,30 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:30:00.000Z",
-  "note": "Slugs still showing generic duplicate PNG (sha1 f2d4d6…, 5365 bytes) or unavatar error tile (1502 bytes) after gap portrait pass. LinkedIn og/Jina and unavatar.io returned auth walls or SVG rate-limit tiles during this run.",
-  "unresolved": [
-    {
-      "slug": "delence",
-      "name": "Delence A Sheares Sr.",
-      "linkedin": "https://www.linkedin.com/in/delence-a-sheares-sr",
-      "reason": "No public headshot on Clay/me.sh, Humantic, Icebreaker S3, or press pages found; unavatar.io/linkedin returns 451-byte SVG error tile."
-    },
-    {
-      "slug": "dominic",
-      "name": "Dominic Cabrera",
-      "linkedin": "https://www.linkedin.com/in/mark-dominic-cabrera-176b45104",
-      "reason": "Figment Games (PNG) has no crawlable team page; LinkedIn and third-party mirrors blocked or 403; no Clay/Humantic profile."
-    },
-    {
-      "slug": "fabio",
-      "name": "Fabio Teti",
-      "linkedin": "https://www.linkedin.com/in/fabioteti",
-      "reason": "NASCENT Technology corporate site not resolved on public DNS; LinkedIn/unavatar blocked; no Crunchbase News or Fintech Times portrait located."
-    },
-    {
-      "slug": "frankg",
-      "name": "Frank Gerardi",
-      "linkedin": "https://www.linkedin.com/in/frank-gerardi-a249411a5",
-      "reason": "Jupiter Biomedical Research has no public team imagery; Icebreaker/Humantic/LinkedIn mirrors unavailable (403/999)."
-    }
-  ]
+  "generatedAt": "2026-12-10T19:56:18.347Z",
+  "note": "Removed delence, dominic, fabio, frankg from catalog (no verified public headshots).",
+  "unresolved": []
 }

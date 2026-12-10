@@ -22073,10 +22073,6 @@
       "sha256": "a8a8afe57abccde00ddde5b9f3b1f74cebdb971b0d6dd8b4f4fb048ba5f33280",
       "status": "retained"
     },
-    "/logo/kols/delence.png": {
-      "sha256": "c1428d9cc46f2d8120fcb0c40043b282fb9c926ef886e9897db412ca84e9ebe6",
-      "status": "retained"
-    },
     "/logo/kols/den.png": {
       "sha256": "d26ff6c3366257b4d0d6df357884e53c11eb946929bef24abf5be3c8a03bfecd",
       "status": "retained"
@@ -22107,10 +22103,6 @@
     },
     "/logo/kols/dmitry.png": {
       "sha256": "9a341b6ec42cdf52ac18989aeaaad23c7a69860ba28269fc97379e549471e5aa",
-      "status": "retained"
-    },
-    "/logo/kols/dominic.png": {
-      "sha256": "0b45cc27f4e4733c649e109be0f460fd44f2946da513d15b173ed174f4ffd9b2",
       "status": "retained"
     },
     "/logo/kols/dominics.png": {
@@ -22221,10 +22213,6 @@
       "sha256": "ae51fd25052b9eba4ddb93f3921fd97ca4fc56a3b009ffb51b65917552752177",
       "status": "retained"
     },
-    "/logo/kols/fabio.png": {
-      "sha256": "a48c72ff9115d0e2e307a65b2e32fa65fe6a1b4df39d3b14aec2180a5f05cd20",
-      "status": "retained"
-    },
     "/logo/kols/faisalorakzai1.png": {
       "sha256": "6346c5f756b762fbd6ce4fae69710d1ca128e21c90efe35cb50a6b463dd219ed",
       "status": "retained"
@@ -22243,10 +22231,6 @@
     },
     "/logo/kols/frankf.png": {
       "sha256": "5897284955268e49fcd52842fa18180195700b4e42e4fb4dae38545c3613436f",
-      "status": "retained"
-    },
-    "/logo/kols/frankg.png": {
-      "sha256": "ffe648cf0a8ae22c67fe5d7002b840a26221d6ef615fc4ec682a1b1c1d474527",
       "status": "retained"
     },
     "/logo/kols/frederik.png": {

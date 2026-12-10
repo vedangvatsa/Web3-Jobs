@@ -10,6 +10,10 @@ const UA = 'HashtagWeb3-KOL-Avatar-Mirror/1.0 (+https://hashtagweb3.com)';
 const KNOWN_BAD_AVATAR_SHA1 = new Set([
   '6ea6b6a36c7f2ef31e98dede528b9951b9c75935',
   '10e9895bcd182a952e71b248f0a8303532503660',
+  /** Shared unavatar.io generic silhouette (5365 bytes). */
+  'f2d4d6b12beff96376a46a6113726e88b6396cc7',
+  /** unavatar.io linkedin error tile (~1502 bytes). */
+  '114532984dff1140a73c32555b1c00ef50647636',
 ]);
 
 export function isKnownBadKolAvatarBuffer(buf: Buffer): boolean {
