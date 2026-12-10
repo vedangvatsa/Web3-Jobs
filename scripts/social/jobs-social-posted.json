@@ -260874,7 +260874,8 @@
       },
       "account": "channel:ai",
       "attemptId": "4e458970-6db6-4d7a-bf54-e15a1f77dad9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9fa7fffd3666fc943abe9ebf38f16c6878497324"
     }
   ]
 }
