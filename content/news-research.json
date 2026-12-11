@@ -274488,11 +274488,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f21cc8dc235d602743f5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T16:45:07.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "price-chatter",
+      "note": "Read the Cointelegraph markets piece; it is price coverage of BTC sliding to $47,170 after CPI data and the Fed hike, not a concrete Web3 event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T04:57:22.065Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "221e8f254cdf6ec54975": {
       "source": "Cointelegraph",
@@ -274509,11 +274519,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "221e8f254cdf6ec54975",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T11:34:16.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "price-chatter",
+      "note": "Read the Cointelegraph markets piece; it tracks BTC falling below $50,000 after the hawkish FOMC with weekly-candle commentary, not a concrete Web3 event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T04:57:22.065Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "40489afe6c9343a6caca": {
       "source": "CoinDesk",
@@ -275440,11 +275460,33 @@
         "The Defiant"
       ],
       "id": "e076c5086aab5ef64f19",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T15:20:32.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "source-blocked",
+      "note": "All three listed outlets denied the GET: CoinDesk returned a Vercel security checkpoint (429), The Block and The Defiant returned Cloudflare challenges (403). No readable copy obtained yet.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/tradfi-and-fintech/clear-street-to-clear-trades-for-nyse-tokenized-stock-venue",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-11T04:57:22.065Z",
+      "retrySearches": [
+        "Find independent reporting on NYSE selecting Clear Street as clearing broker for its tokenized stock platform, with confirmed details from a readable outlet or the ICE/NYSE announcement"
+      ],
+      "lastReviewedDay": "2026-12-11",
+      "nextReviewDate": "2026-12-12"
     },
     "f692b103db478c12c8a0": {
       "source": "The Defiant",
@@ -275874,11 +275916,29 @@
         "The Defiant"
       ],
       "id": "ee3bd763a3fa5eeb2671",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T18:41:19.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "source-blocked",
+      "note": "Both listed outlets denied the GET with HTTP 403 (The Block and The Defiant Cloudflare challenges). No readable copy obtained yet.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/buterin-ethereum-to-trim-hegot-for-post-quantum-push",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-11T04:57:22.065Z",
+      "retrySearches": [
+        "Find readable coverage of Vitalik Buterin saying Ethereum will shelf non-critical upgrades to focus on quantum-safe consensus, ideally with a primary source (Buterin post, EF call notes)"
+      ],
+      "lastReviewedDay": "2026-12-11",
+      "nextReviewDate": "2026-12-12"
     },
     "b2ef043586c3328ec3d7": {
       "source": "CryptoSlate",
@@ -538606,6 +538666,72 @@
             "Find a readable primary announcement or filing for: Broadridge tokenizes its own shares, claiming S&P 500 first",
             "Find independent reporting confirming the event in: Broadridge tokenizes its own shares, claiming S&P 500 first",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f21cc8dc235d602743f5": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Cointelegraph markets piece; it is price coverage of BTC sliding to $47,170 after CPI data and the Fed hike, not a concrete Web3 event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T04:57:22.065Z"
+        },
+        "221e8f254cdf6ec54975": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Cointelegraph markets piece; it tracks BTC falling below $50,000 after the hawkish FOMC with weekly-candle commentary, not a concrete Web3 event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T04:57:22.065Z"
+        },
+        "e076c5086aab5ef64f19": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "All three listed outlets denied the GET: CoinDesk returned a Vercel security checkpoint (429), The Block and The Defiant returned Cloudflare challenges (403). No readable copy obtained yet.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/tradfi-and-fintech/clear-street-to-clear-trades-for-nyse-tokenized-stock-venue",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-11T04:57:22.065Z",
+          "retrySearches": [
+            "Find independent reporting on NYSE selecting Clear Street as clearing broker for its tokenized stock platform, with confirmed details from a readable outlet or the ICE/NYSE announcement"
+          ]
+        },
+        "ee3bd763a3fa5eeb2671": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Both listed outlets denied the GET with HTTP 403 (The Block and The Defiant Cloudflare challenges). No readable copy obtained yet.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/buterin-ethereum-to-trim-hegot-for-post-quantum-push",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-11T04:57:22.065Z",
+          "retrySearches": [
+            "Find readable coverage of Vitalik Buterin saying Ethereum will shelf non-critical upgrades to focus on quantum-safe consensus, ideally with a primary source (Buterin post, EF call notes)"
           ]
         }
       },
