@@ -1,0 +1,31 @@
+name: Morning Job Alerts (standalone)
+
+# Lightweight morning path: email only, no ingest/deploy/FAH. Use when refresh-jobs-cache
+# is slow, fails, or skips alerts. Same reusable workflow as the coupled job-alerts call.
+# GitHub may pause schedule triggers after ~60 days without a scheduled run; any push that
+# touches this workflow or daily-job-alerts.yml re-enables schedules.
+
+on:
+  schedule:
+    # After refresh-jobs-cache job-alerts (~03:30–06:00 UTC when deploy is slow); locks skip if already sent.
+    - cron: '15 6 * * *'
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Read-only validation without creating or sending a broadcast'
+        type: boolean
+        default: false
+      force_send:
+        description: 'Send even if a broadcast was already sent today (UTC)'
+        type: boolean
+        default: false
+
+jobs:
+  send-job-alerts:
+    if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true' }}
+    uses: ./.github/workflows/daily-job-alerts.yml
+    with:
+      dry_run: ${{ inputs.dry_run == true }}
+      force_send: ${{ inputs.force_send == true }}
+    secrets: inherit

@@ -1,8 +1,12 @@
 name: Daily Job Alerts (Resend + SES)
 
-# Primary schedule: morning `job-alerts` in refresh-jobs-cache.yml (after ingest + deploy).
-# Backup crons below only run when that caller was skipped; per-UTC-day send locks prevent duplicates.
-# When Resend is paused, set repository variable SES_JOB_ALERTS_ONLY=true to send the SES list only.
+# Primary: `job-alerts` in refresh-jobs-cache.yml (parallel with ingest; does not wait on deploy).
+# Standalone backup: morning-job-alerts.yml (same send path, no ingest/deploy).
+# Schedule crons below are a second backup; per-UTC-day locks prevent duplicate sends.
+# GitHub disables scheduled workflows after ~60 days with no schedule events; pushing a change
+# to this file (or morning-job-alerts.yml) re-enables them.
+# Parallel Resend + SES: RESEND_BROADCASTS_PAUSED=false, SES_JOB_ALERTS_ONLY=false, policy unpaused.
+# SES list only: SES_JOB_ALERTS_ONLY=true (or RESEND_BROADCASTS_PAUSED=true with SES-only var).
 
 on:
   schedule:
@@ -91,7 +95,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_send }}" = "true" ]; then
             ARGS="$ARGS --force"
           fi
-          if [ "${{ vars.RESEND_BROADCASTS_PAUSED }}" = "true" ] || [ "${{ vars.SES_JOB_ALERTS_ONLY }}" = "true" ]; then
+          if [ "${{ vars.SES_JOB_ALERTS_ONLY }}" = "true" ]; then
             npx tsx scripts/send-ses-job-alerts.ts $ARGS
           else
             npx tsx scripts/send-resend-broadcast.ts $ARGS

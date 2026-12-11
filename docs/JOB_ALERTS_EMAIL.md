@@ -138,6 +138,20 @@ npm run send-alerts -- --dry-run   # Resend + SES when Resend unpaused
 
 ## Automation
 
-Use [`.github/workflows/daily-job-alerts.yml`](../.github/workflows/daily-job-alerts.yml) (scheduled twice daily UTC as primary + backup). Manual runs: Actions → Daily Job Alerts → workflow_dispatch.
+Morning sends are **not blocked** by ingest, Firebase deploy, or other publish-slot jobs.
+
+| Path | When |
+|------|------|
+| [`refresh-jobs-cache.yml`](../.github/workflows/refresh-jobs-cache.yml) → `job-alerts` | Morning slot after `gate` only (runs in parallel with ingest/deploy) |
+| [`morning-job-alerts.yml`](../.github/workflows/morning-job-alerts.yml) | Standalone backup crons `06:15` and `07:00` UTC + manual dispatch |
+| [`daily-job-alerts.yml`](../.github/workflows/daily-job-alerts.yml) | Reusable send job; also `03:30` and `05:00` UTC schedule backup |
+
+All paths call the same reusable workflow. Per-UTC-day locks in `.resend-broadcast-last.json` / `.ses-job-alerts-last.json` prevent duplicate sends when multiple crons fire.
+
+**Job catalog:** selection reads repo checkout; live publication checks use `https://hashtagweb3.com/data/jobs-runtime.json` (last successful deploy). A failed morning ingest does not block email as long as the live JSON is reachable.
+
+**CI time:** `send-job-alerts` timeout is **120 minutes** (~8.5k sequential SES sends). Repository variables `RESEND_BROADCASTS_PAUSED=false` and `SES_JOB_ALERTS_ONLY=false` with `scripts/lib/resend-broadcast-policy.json` unpaused run `send-resend-broadcast.ts` (Resend Daily1000 + SES list in parallel).
+
+Manual runs: Actions → **Morning Job Alerts (standalone)** or **Daily Job Alerts (Resend + SES)** → workflow_dispatch.
 
 Legacy `POST /api/send-job-alerts` and `GET /api/cron/daily-alerts` were removed — do not point external cron at those URLs.

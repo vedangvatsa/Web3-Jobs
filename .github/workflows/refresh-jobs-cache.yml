@@ -242,9 +242,11 @@ jobs:
       date: ${{ needs.gate.outputs.date }}
     secrets: inherit
 
+  # Email is independent of ingest/deploy/FAH: starts after gate only (parallel with ingest).
+  # Job bodies are verified against https://hashtagweb3.com/data/jobs-runtime.json (last live deploy).
   job-alerts:
-    needs: [gate, ingest, deploy]
-    if: ${{ always() && (vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true') && github.event.inputs.website_recovery != 'true' && needs.gate.outputs.slot != 'recovery' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.morning == 'true' && needs.ingest.result == 'success' && needs.deploy.result != 'cancelled' }}
+    needs: [gate]
+    if: ${{ needs.gate.result == 'success' && (vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true') && github.event.inputs.website_recovery != 'true' && needs.gate.outputs.slot != 'recovery' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.morning == 'true' }}
     permissions:
       contents: write
     uses: ./.github/workflows/daily-job-alerts.yml
