@@ -264659,7 +264659,8 @@
       },
       "account": "channel:build",
       "attemptId": "63f7105d-ce6a-460c-ba8c-c4dedd66d1b3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x04570cbb2c88f9cfee03bf6616a9a1b4134e481a"
     }
   ]
 }
