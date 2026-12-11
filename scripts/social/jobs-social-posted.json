@@ -267373,6 +267373,46 @@
       "attemptId": "a742cc26-004e-4d8b-8983-c31fd9548b98",
       "verification": "verified",
       "postId": "0x21e2f34896685ad11bac51a36f55a1a1abe411d0"
+    },
+    {
+      "slug": "sls593",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-11T20:10:10.156Z",
+      "expectedText": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/li",
+      "snapshot": {
+        "id": "8324988",
+        "title": "Technical Account Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8324988",
+        "date": "2026-12-08T10:22:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Ireland",
+        "department": "4147 Technical Account Management, Support & Services - EMEA",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls593"
+      },
+      "payload": {
+        "text": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls593/li",
+          "title": "Technical Account Manager at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Technical Account Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls593.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "e8f5c18d-0f67-41ce-ba6d-cdd4a4badf1a",
+      "verification": "creating"
     }
   ]
 }
