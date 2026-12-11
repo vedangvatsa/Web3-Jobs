@@ -264259,6 +264259,34 @@
       "attemptId": "2dc5d039-b5ca-4503-9105-f056c52c9fdc",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp210",
+      "company": "Bybit",
+      "title": "Compliance Officer",
+      "platform": "facebook",
+      "postedAt": "2026-12-11T07:40:31.840Z",
+      "expectedText": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/fb",
+      "snapshot": {
+        "id": "5052422101",
+        "title": "Compliance Officer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5052422101",
+        "date": "2026-11-27T09:50:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp210"
+      },
+      "payload": {
+        "message": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/fb",
+        "link": "https://hashtagweb3.com/cmp210/fb"
+      },
+      "attemptId": "3a347b65-4856-4d81-9310-0c6c4c33d7cf",
+      "verification": "creating"
     }
   ]
 }
