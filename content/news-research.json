@@ -275527,9 +275527,9 @@
         "Bitcoin Magazine"
       ],
       "id": "0c586446392255e71d7e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T17:56:41.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "latitudeats",
@@ -275551,7 +275551,21 @@
         "updatedAt": "2026-12-11T04:58:00.140Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Bitcoin Magazine and Cointelegraph; verified the Dec 10 Latitude ATS announcement, Q2 2027 target, BNY/Payward settlement roles, quotes, and 67-company opt-out context across both sources.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:14:46.340Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "e076c5086aab5ef64f19": {
       "source": "CoinDesk",
@@ -275777,9 +275791,9 @@
         "The Defiant"
       ],
       "id": "d1944ba67a5b2001c7a6",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T03:10:15.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "coinbasequantumdates",
@@ -275801,7 +275815,21 @@
         "updatedAt": "2026-12-11T04:58:04.569Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read CryptoSlate and Unchained; verified the Dec 10 roadmap dates (Dec 16, Jan 19, Feb 28, end 2027), single-use key mechanism, Prime Vault sweeps, and large-transfer warning across both sources.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:14:58.301Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "41f76e2d4f8843c508eb": {
       "source": "Crypto Briefing",
@@ -538973,6 +539001,40 @@
           ],
           "reviewedAt": "2026-12-11T05:14:43.101Z",
           "articleSlug": "hktaxbreak"
+        },
+        "0c586446392255e71d7e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine and Cointelegraph; verified the Dec 10 Latitude ATS announcement, Q2 2027 target, BNY/Payward settlement roles, quotes, and 67-company opt-out context across both sources.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:14:46.340Z",
+          "articleSlug": "latitudeats"
+        },
+        "d1944ba67a5b2001c7a6": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CryptoSlate and Unchained; verified the Dec 10 roadmap dates (Dec 16, Jan 19, Feb 28, end 2027), single-use key mechanism, Prime Vault sweeps, and large-transfer warning across both sources.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:14:58.301Z",
+          "articleSlug": "coinbasequantumdates"
         }
       },
       "baselineSlugs": [
