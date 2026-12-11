@@ -263548,7 +263548,8 @@
         "link_attachment": "https://hashtagweb3.com/cmp210/th"
       },
       "attemptId": "7289af85-4998-4b72-a92c-50071700e48a",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 10-Dec-26 23:41:10 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A_zclv9SC56xsle_TzVsAUU\"}"
     }
   ]
 }
