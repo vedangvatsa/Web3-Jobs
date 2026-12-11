@@ -267198,6 +267198,40 @@
       "attemptId": "d4ba9d96-baeb-4383-a424-74b51fd9a4d7",
       "verification": "verified",
       "postId": "0xc4dbbff7e7ded7e9ef4770785baf446589698b3e"
+    },
+    {
+      "slug": "sls593",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T20:10:10.156Z",
+      "expectedText": "Stripe is hiring Technical Account Manager\n\nhttps://hashtagweb3.com/sls593/fc",
+      "snapshot": {
+        "id": "8324988",
+        "title": "Technical Account Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8324988",
+        "date": "2026-12-08T10:22:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Ireland",
+        "department": "4147 Technical Account Management, Support & Services - EMEA",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls593"
+      },
+      "payload": {
+        "text": "Stripe is hiring Technical Account Manager\n\nhttps://hashtagweb3.com/sls593/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls593/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "3b96ad04-e43e-4699-a1c9-41d3c0bd2209",
+      "verification": "creating"
     }
   ]
 }
