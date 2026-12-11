@@ -1,7 +1,10 @@
 {
-  "paused": true,
+  "paused": false,
   "requestedAtUtc": "2026-10-15T10:11:52Z",
   "requestedBy": "user",
   "reason": "pause resend broadcasts untill i say further.",
-  "resumeRequires": "Explicit user instruction to resume Resend broadcasts. No automatic expiry."
+  "resumeRequires": "Explicit user instruction to resume Resend broadcasts. No automatic expiry.",
+  "resumedAtUtc": "2026-12-11T06:10:00Z",
+  "resumedBy": "user",
+  "resumeReason": "~999 contacts in Resend Daily1000 segment; resume daily broadcasts in parallel with SES morning alerts."
 }

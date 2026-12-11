@@ -7,7 +7,7 @@ Daily job alerts go out as a **Resend broadcast** to the **Daily1000** segment, 
 **Local / manual:** `npm run send-alerts` (same script)  
 **Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend merge tag on broadcasts; SES uses signed URLs in the body plus `List-Unsubscribe` / one-click headers). Opt-outs are recorded for the **SES parallel list** in `.ses-job-alerts-suppressions.json` (gitignored) and on the **SES account suppression list** so CI and production never send again, even when the address is not a Resend contact.
 
-**Bounces / complaints:** SES publishes events on configuration set `hashtag-transactional-10k` (optional SNS). Webhook `POST /api/webhooks/ses-sns` permanently suppresses hard bounces and complaints the same way. Before each send, `sync-ses-account-suppressions.ts` / runtime sync merges the SES account list into the local file; `ses-job-alerts-guards.ts` filters that set before every recipient send.
+**Bounces / complaints:** SES publishes events on configuration set `hashtag-transactional-10k` (optional SNS). Webhook `POST /api/email/ses-sns` permanently suppresses hard bounces and complaints the same way. Before each send, `sync-ses-account-suppressions.ts` / runtime sync merges the SES account list into the local file; `ses-job-alerts-guards.ts` filters that set before every recipient send.
 
 ### Parallel SES list
 
@@ -28,6 +28,8 @@ AWS_REGION=ap-southeast-2
 
 **Resend paused, SES only:** `npm run send-ses-alerts -- --dry-run` or set `SES_JOB_ALERTS_ONLY=true` / repository variable `SES_JOB_ALERTS_ONLY=true` so morning CI uses `send-ses-job-alerts.ts` without Resend.
 
+**Resend + SES (default when unpaused):** `RESEND_BROADCASTS_PAUSED=false`, `SES_JOB_ALERTS_ONLY=false`, and `scripts/lib/resend-broadcast-policy.json` with `"paused": false`. Morning CI runs `send-resend-broadcast.ts`, which sends one Resend broadcast to Daily1000 and the same body via SES to the parallel list (~8k).
+
 If no SES list is configured, parallel SES is skipped (Resend-only run still works when unpaused).
 
 ### GitHub Actions secrets / variables
@@ -38,7 +40,9 @@ If no SES list is configured, parallel SES is skipped (Resend-only run still wor
 | `CRON_SECRET` | Yes | Unsubscribe URL signing (same value as production / Firebase `CRON_SECRET` if used) |
 | `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | **Yes (CI)** | `s3://hashtagweb3-ses-private/ses-job-alerts/recipients.txt.gz` — private bucket `ap-southeast-2` |
 | `SES_JOB_ALERTS_RECIPIENTS` | Optional | Local/small tests only — never the full 8k list in Actions |
-| `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
+| `RESEND_BROADCASTS_PAUSED` (variable) | Yes (gating) | `true` skips Resend; must be `false` to allow broadcasts (policy file must also be unpaused) |
+| `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES-only path; `false` with Resend unpaused runs **parallel** Resend + SES |
+| `RESEND_MIN_SEGMENT_CONTACTS` / `RESEND_MAX_SEGMENT_CONTACTS` (variables) | Resend | Defaults `500` / `1000`; abort if Daily1000 count is outside range |
 | `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
 
 `daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which downloads the gzip object from `SES_JOB_ALERTS_RECIPIENTS_S3_URI` into gitignored `config/ses-job-alerts-recipients.txt`. `ses-job-alerts-guards.ts` can pull the same object when the file is missing locally.
@@ -97,7 +101,7 @@ IAM user **`github-actions-web3-jobs-ses`** — access keys in GitHub secrets `A
 
 If AWS keys are not on disk locally, create the user in IAM console, paste the two keys into **Settings → Secrets and variables → Actions** for `vedangvatsa/Web3-Jobs`, and set `CRON_SECRET` from Firebase App Hosting / your production unsubscribe signing secret (or generate a new 32+ byte value and mirror it everywhere that verifies tokens).
 
-Workflow restores `.ses-job-alerts-suppressions.json` from Actions cache and runs `sync-ses-account-suppressions.ts` before send. Subscribe SNS HTTPS to `https://hashtagweb3.com/api/webhooks/ses-sns` after `./scripts/ses-setup-aws.sh --with-sns-events` (see `docs/ses-daily-10k.md`).
+Workflow restores `.ses-job-alerts-suppressions.json` from Actions cache and runs `sync-ses-account-suppressions.ts` before send. Subscribe SNS HTTPS to `https://hashtagweb3.com/api/email/ses-sns` after `./scripts/ses-setup-aws.sh --with-sns-events` (see `docs/ses-daily-10k.md`).
 
 ## Quick Start
 

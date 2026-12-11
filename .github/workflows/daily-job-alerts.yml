@@ -32,7 +32,8 @@ jobs:
   send-job-alerts:
     if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # ~8.5k sequential SendEmail calls need well over 20 minutes (see SES SentLast24Hours vs list size).
+    timeout-minutes: 120
     permissions:
       contents: write
 

@@ -1,7 +1,11 @@
 # Resend broadcast pause
 
+**Status (2026-12-11 UTC):** Resumed. Tracked policy `paused: false`; set GitHub
+variable `RESEND_BROADCASTS_PAUSED=false` and `SES_JOB_ALERTS_ONLY=false` so CI
+runs `send-resend-broadcast.ts` (Resend Daily1000 + parallel SES list).
+
 The user requested "pause resend broadcasts untill i say further." on
-2026-10-15 UTC. The pause has no expiry. Only an explicit user instruction to
+2026-10-15 UTC. That pause had no expiry. Only an explicit user instruction to
 resume authorizes changing it; a successful build, quota reset, retry, new day,
 or scheduled run does not.
 
@@ -15,9 +19,9 @@ or scheduled run does not.
   `job-alerts` caller in `refresh-jobs-cache.yml` and the `send-job-alerts` job
   in `daily-job-alerts.yml`. The latter passes the variable to the CLI and checks
   out current `main` so reruns use its current policy.
-- `daily-job-alerts.yml` is also manually disabled in GitHub. Keep it disabled
-  until the user explicitly resumes. Disabling it alone does not protect the
-  reusable caller; publish the workflow gates and tracked policy to `main`.
+- `daily-job-alerts.yml` may be disabled in GitHub as an extra guard during a
+  pause. The primary morning path is still `job-alerts` inside
+  `refresh-jobs-cache.yml`; publish workflow gates and tracked policy to `main`.
 
 Either the tracked pause or the environment pause blocks the CLI. Setting the
 environment variable to `false` cannot override `paused: true`. `--force`,
