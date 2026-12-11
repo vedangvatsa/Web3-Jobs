@@ -264140,7 +264140,8 @@
       },
       "account": "channel:design",
       "attemptId": "0bdf967f-7874-413c-9a03-7827d0429d92",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc759959e48fa901f51fa91147b8870c4f412a86d"
     }
   ]
 }
