@@ -8359,5 +8359,124 @@
     "slotKey": "2026-12-10:afternoon",
     "messageId": 156710,
     "sentAt": "2026-12-10T18:50:20.937Z"
+  },
+  "d146b5fa-2fe6-42be-9227-c11b761dc714": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T04:33:50.780Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "076703f0-d899-43bb-8db9-4c00c355e6c4",
+          "title": "Staff Product Manager, Institutional Credit",
+          "company": "Morpho",
+          "link": "https://jobs.ashbyhq.com/morpho/076703f0-d899-43bb-8db9-4c00c355e6c4",
+          "date": "2026-11-12T09:58:32.126+00:00",
+          "source": "Ashby: Morpho [Morpho]",
+          "location": "Remote (US (EST))",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm301"
+        },
+        "key": "076703f0-d899-43bb-8db9-4c00c355e6c4",
+        "slug": "pm301",
+        "url": "https://hashtagweb3.com/pm301?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Morpho",
+        "title": "Staff Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+          "title": "BRAIINS FORGE: Software Engineer",
+          "company": "Braiins",
+          "link": "https://jobs.ashbyhq.com/Braiins/2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+          "date": "2026-11-24T10:11:08.132+00:00",
+          "source": "Ashby: Braiins [braiins]",
+          "location": "Hybrid",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Braiins Forge",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng870"
+        },
+        "key": "2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+        "slug": "eng870",
+        "url": "https://hashtagweb3.com/eng870?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Braiins",
+        "title": "BRAIINS FORGE: Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+          "title": "Senior Legal Counsel (Technology & AI)",
+          "company": "CoinsPaid",
+          "link": "https://jobs.eu.lever.co/coinspaid/2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+          "date": "2026-11-24",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: CoinsPaid [coinspaid]",
+          "location": "Hybrid (Remote - European Region)",
+          "workplaceType": "hybrid",
+          "department": "Finance and Accounting",
+          "active": true,
+          "slug": "cmp198"
+        },
+        "key": "2f32cf00-27fd-4e9e-ac77-6930f24f5439",
+        "slug": "cmp198",
+        "url": "https://hashtagweb3.com/cmp198?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinsPaid",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "6277074004",
+          "title": "Global Customer Marketing Manager, New York",
+          "company": "TaxBit",
+          "link": "https://job-boards.greenhouse.io/taxbit/jobs/6277074004",
+          "date": "2026-12-01T20:33:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: TaxBit [taxbit]",
+          "location": "New York, NY",
+          "department": "Marketing",
+          "active": true,
+          "salary": "$115k – $150k/yr",
+          "dateVerified": true,
+          "slug": "mkt198"
+        },
+        "key": "6277074004",
+        "slug": "mkt198",
+        "url": "https://hashtagweb3.com/mkt198?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TaxBit",
+        "title": "Global Customer Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "f424733c-6dc9-4194-82a5-c658812a946e",
+          "title": "Solutions Lead",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/f424733c-6dc9-4194-82a5-c658812a946e",
+          "date": "2026-11-17T00:07:46.502+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "London, UK",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sol3"
+        },
+        "key": "f424733c-6dc9-4194-82a5-c658812a946e",
+        "slug": "sol3",
+        "url": "https://hashtagweb3.com/sol3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Solutions Lead"
+      }
+    ],
+    "message": "- Morpho is hiring <a href=\"https://hashtagweb3.com/pm301?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Institutional Credit</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/eng870?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">BRAIINS FORGE: Software Engineer</a>\n- CoinsPaid is hiring <a href=\"https://hashtagweb3.com/cmp198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- TaxBit is hiring <a href=\"https://hashtagweb3.com/mkt198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global Customer Marketing Manager, New York</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sol3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Lead</a>",
+    "slotKey": "2026-12-11:morning"
   }
 }
