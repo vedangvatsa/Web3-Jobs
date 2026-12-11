@@ -274626,11 +274626,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "f47c58e60024d82db0fc",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T03:11:43.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "source-blocked",
+      "note": "Read Crypto Briefing on the Dec 10 sanctions order against World Liberty Financial; only one outlet covers the ruling so far and corroboration is still missing.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/world-liberty-financial-justin-sun-legal-costs/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:15:51.819Z",
+      "retrySearches": [
+        "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
+      ],
+      "lastReviewedDay": "2026-12-11",
+      "nextReviewDate": "2026-12-12"
     },
     "47caa592e2f77cbdf403": {
       "source": "Crypto Briefing",
@@ -539035,6 +539049,21 @@
           ],
           "reviewedAt": "2026-12-11T05:14:58.301Z",
           "articleSlug": "coinbasequantumdates"
+        },
+        "f47c58e60024d82db0fc": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Crypto Briefing on the Dec 10 sanctions order against World Liberty Financial; only one outlet covers the ruling so far and corroboration is still missing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/world-liberty-financial-justin-sun-legal-costs/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:15:51.819Z",
+          "retrySearches": [
+            "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
+          ]
         }
       },
       "baselineSlugs": [
