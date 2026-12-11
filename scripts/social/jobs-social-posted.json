@@ -265773,7 +265773,8 @@
       },
       "account": "channel:growth",
       "attemptId": "19eeb3ad-a8b7-4aef-a346-cd6c345ee5c6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe765e940f0c89c3584b5918a6e156ee084805668"
     }
   ]
 }
