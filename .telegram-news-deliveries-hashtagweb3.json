@@ -2377,7 +2377,7 @@
     "sentAt": "2026-12-11T04:35:52.945Z"
   },
   "6c5f4070-bce3-4ed9-a839-74c8ef9bac9b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T11:53:12.016Z",
     "stories": [
       {
@@ -2405,6 +2405,8 @@
         "originalTitle": "Hong Kong adds digital assets to fund and family office tax breaks"
       }
     ],
-    "slotKey": "2026-12-11:afternoon"
+    "slotKey": "2026-12-11:afternoon",
+    "messageId": 156717,
+    "sentAt": "2026-12-11T11:53:18.349Z"
   }
 }

@@ -214,6 +214,9 @@
   "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasequantumdates?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/eurodeal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hktaxbreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -643,6 +646,12 @@
   "Luxor Raises $16 Million to Expand AI Compute Business",
   "NBA names Kalshi and Polymarket preferred prediction market exchanges",
   "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges",
+  "Coinbase to Shift Stored Bitcoin to Single-Use Keys",
+  "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys",
+  "EU Reaches Provisional Deal on Digital Euro Regulations",
+  "EU negotiators reach provisional deal on digital euro rules",
+  "Hong Kong Expands Tax Breaks to Include Digital Assets",
+  "Hong Kong adds digital assets to fund and family office tax breaks",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -857,5 +866,8 @@
   "fp:block|bug|builder|captur|deposit|ether|fix|glamsterdam|intend|merg",
   "fp:28b|64b|asset|binanc|chainalysis|frozen|group|hack|identifi|investigator",
   "fp:16m|brokerag|business|cloud|cmt|comput|digital|expansion|grow|hardwar",
-  "fp:agreement|bett|cftc|declin|establish|exchang|integrity|kalshi|leagu|nam"
+  "fp:agreement|bett|cftc|declin|establish|exchang|integrity|kalshi|leagu|nam",
+  "fp:aim|asset|coinbas|dat|exchang|february|jan19|larg|migrate85|mov",
+  "fp:agreement|approval|await|cover|dat|digital|ecb|euro|fee|formal",
+  "fp:add|asset|break|cover|dec9|digital|extend|hong|includ|investment"
 ]
