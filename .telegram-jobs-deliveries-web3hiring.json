@@ -14647,7 +14647,7 @@
     "sentAt": "2026-12-11T04:33:41.627Z"
   },
   "5df48e37-f978-4240-ba23-be11abd0e0c8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T04:33:43.574Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -14762,6 +14762,8 @@
       }
     ],
     "message": "- Midas is hiring <a href=\"https://hashtagweb3.com/sss15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Segment Strategy Specialist</a>\n- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/sls419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Banks &amp; FIS</a>\n- Fun​.xyz is hiring <a href=\"https://hashtagweb3.com/be123?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Backend Engineer, San Francisco</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/fc5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Financial Controller</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/qa108?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">QA Automation Engineer</a>",
-    "slotKey": "2026-12-11:morning"
+    "slotKey": "2026-12-11:morning",
+    "messageId": 251,
+    "sentAt": "2026-12-11T04:33:46.157Z"
   }
 }
