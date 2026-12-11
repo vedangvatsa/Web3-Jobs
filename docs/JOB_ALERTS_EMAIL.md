@@ -37,8 +37,8 @@ If no SES list is configured, parallel SES is skipped (Resend-only run still wor
 | `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send, suppression sync, optional S3 recipient fetch |
 | `CRON_SECRET` | Yes | Unsubscribe URL signing (same value as production / Firebase `CRON_SECRET` if used) |
 | `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | Recommended | `s3://…/recipients.txt.gz` — preferred CI source (~205 KiB plain, fits one private object) |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | Fallback | Gzip+base64 split under 48 KiB per secret (2 chunks for the current ~8.4k list) |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `2` when using gzip chunk secrets |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | Fallback | Gzip+base64 split under 40 KiB per secret (3 chunks for the current ~8.4k list) |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `3` when using gzip chunk secrets |
 | `SES_JOB_ALERTS_RECIPIENTS` | Optional | Small test lists only |
 | `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
 | `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
@@ -69,7 +69,7 @@ gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
 
 # Optional: apply chunk secrets without S3 (run the gh secret set lines printed above, or):
 node scripts/publish-ses-job-alerts-recipients.mjs --file config/ses-job-alerts-recipients.txt --apply-gh-chunks
-gh variable set SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS --body "2"
+gh variable set SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS --body "3"
 ```
 
 Local dry-run of assembly logic:

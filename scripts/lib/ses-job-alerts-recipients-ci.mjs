@@ -3,8 +3,8 @@
  */
 import { gunzipSync, gzipSync } from 'node:zlib';
 
-/** Safe per-secret payload size (GitHub limit ~64 KiB). */
-export const GITHUB_SECRET_CHUNK_CHARS = 48_000;
+/** Per-secret payload size (GitHub returns 422 for 48k-char gzip-b64 chunks). */
+export const GITHUB_SECRET_CHUNK_CHARS = 40_000;
 
 export const MAX_GZIP_B64_CHUNKS = 8;
 
