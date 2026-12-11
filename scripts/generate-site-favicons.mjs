@@ -20,6 +20,24 @@ function hashSvg(size, { background = null, padding = 0.2 } = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">${bg}<g transform="translate(${pad} ${pad}) scale(${scale})" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><line x1="35" y1="18" x2="35" y2="82"/><line x1="65" y1="18" x2="65" y2="82"/><line x1="18" y1="36" x2="82" y2="36"/><line x1="18" y1="64" x2="82" y2="64"/></g></svg>`;
 }
 
+/** BIMI / SVG Tiny PS — same upright # geometry as favicon PNGs. */
+export function bimiLogoSvg(size = 512) {
+  const padding = 0.1;
+  const pad = size * padding;
+  const inner = size - pad * 2;
+  const scale = inner / 100;
+  return `<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+  <title>Hashtag Web3</title>
+  <g transform="translate(${pad} ${pad}) scale(${scale})" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="35" y1="18" x2="35" y2="82"/>
+    <line x1="65" y1="18" x2="65" y2="82"/>
+    <line x1="18" y1="36" x2="82" y2="36"/>
+    <line x1="18" y1="64" x2="82" y2="64"/>
+  </g>
+</svg>
+`;
+}
+
 function renderPng(svg, size) {
   const resvg = new Resvg(svg, {
     fitTo: { mode: 'width', value: size },
@@ -104,5 +122,13 @@ const outputs = [
 for (const { file, build } of outputs) {
   const abs = path.join(root, file);
   fs.writeFileSync(abs, build());
+  console.log('wrote', file);
+}
+
+const bimiSvg = bimiLogoSvg(512);
+for (const file of ['public/logo/logo-bimi.svg', 'public/logo/bimi.svg', 'public/logo-bimi.svg']) {
+  const abs = path.join(root, file);
+  fs.mkdirSync(path.dirname(abs), { recursive: true });
+  fs.writeFileSync(abs, bimiSvg);
   console.log('wrote', file);
 }
