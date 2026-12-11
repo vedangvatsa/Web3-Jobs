@@ -263615,7 +263615,8 @@
       },
       "account": "profile",
       "attemptId": "1381f727-edfc-479e-9fa3-831dff6ef1cf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0bb71ea60899da1296c79a55a6aec9ceb6236e53"
     }
   ]
 }
