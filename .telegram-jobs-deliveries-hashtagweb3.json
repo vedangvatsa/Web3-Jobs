@@ -8598,5 +8598,128 @@
     "slotKey": "2026-12-11:afternoon",
     "messageId": 156716,
     "sentAt": "2026-12-11T11:53:11.445Z"
+  },
+  "2789afb6-1e74-46ef-a227-3789f3e19907": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T20:01:39.268Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8938112002",
+          "title": "Fund Origination - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938112002",
+          "date": "2026-11-18T14:26:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Fund Origination",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int87"
+        },
+        "key": "8938112002",
+        "slug": "int87",
+        "url": "https://hashtagweb3.com/int87?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Fund Origination"
+      },
+      {
+        "snapshot": {
+          "id": "361dde8c12df",
+          "title": "Senior Solutions Engineer",
+          "company": "Zero Hash",
+          "link": "https://zero-hash.breezy.hr/p/361dde8c12df-senior-solutions-engineer",
+          "date": "2026-11-19",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Zero Hash [zero-hash]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "department": "Revenue",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://zero-hash.breezy.hr/p/361dde8c12df-senior-solutions-engineer",
+            "checkedAt": "2026-11-20T01:24:51.948Z",
+            "bodySha256": "73dc911435baf72dfd578ccca4a2b7404f68f46d903da2676381fe2e730ea6b8",
+            "provider": "breezy",
+            "datePosted": "2026-11-19"
+          },
+          "slug": "eng629"
+        },
+        "key": "361dde8c12df",
+        "slug": "eng629",
+        "url": "https://hashtagweb3.com/eng629?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Zero Hash",
+        "title": "Senior Solutions Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "95c9e8d7-493b-4dcf-91b5-02e47732a626",
+          "title": "Trading Systems Analyst",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626",
+          "date": "2026-11-12T17:58:33.905+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Kalshi Trading",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an137"
+        },
+        "key": "95c9e8d7-493b-4dcf-91b5-02e47732a626",
+        "slug": "an137",
+        "url": "https://hashtagweb3.com/an137?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Trading Systems Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "838cdda9-e051-467a-b4d8-5c6d352fe778",
+          "title": "Inventory Assistant Supervisor",
+          "company": "Riot Platforms",
+          "link": "https://ats.rippling.com/riot-platforms-careers/jobs/838cdda9-e051-467a-b4d8-5c6d352fe778",
+          "date": "2026-11-13T09:41:28.575000-08:00",
+          "source": "Rippling: Riot Platforms [riot-platforms-careers]",
+          "location": "Rockdale, TX",
+          "department": "Inventory",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sup10"
+        },
+        "key": "838cdda9-e051-467a-b4d8-5c6d352fe778",
+        "slug": "sup10",
+        "url": "https://hashtagweb3.com/sup10?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Riot Platforms",
+        "title": "Inventory Assistant Supervisor"
+      },
+      {
+        "snapshot": {
+          "id": "2e757d9e-0ecc-4720-a505-c632360fe54f",
+          "title": "Senior Smart Contract Engineer",
+          "company": "0x",
+          "link": "https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f",
+          "date": "2026-12-10T13:47:42.342+00:00",
+          "source": "Ashby: 0x [0x]",
+          "location": "Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng1090",
+          "dateVerified": true
+        },
+        "key": "2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "slug": "eng1090",
+        "url": "https://hashtagweb3.com/eng1090?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "0x",
+        "title": "Senior Smart Contract Engineer"
+      }
+    ],
+    "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/int87?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fund Origination</a>\n- Zero Hash is hiring <a href=\"https://hashtagweb3.com/eng629?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Solutions Engineer</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/an137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trading Systems Analyst</a>\n- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/sup10?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Inventory Assistant Supervisor</a>\n- 0x is hiring <a href=\"https://hashtagweb3.com/eng1090?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Smart Contract Engineer</a>",
+    "slotKey": "2026-12-11:evening"
   }
 }
