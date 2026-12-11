@@ -278388,9 +278388,9 @@
         "Unchained"
       ],
       "id": "c3be39f2772b538b606e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T06:15:57.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "eurodeal",
@@ -278412,7 +278412,25 @@
         "updatedAt": "2026-12-11T04:56:08.383Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the provisional Council-Parliament digital euro agreement across Cointelegraph and Unchained, with the Council press release linked; drafted article with image.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/eu-digital-euro-deal-lets-the-european-central-bank-set-holding-limits-under-a-council-ceiling/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T04:59:17.871Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "eb158b003ca0986b7616": {
       "source": "The Block",
@@ -538833,6 +538851,27 @@
           "retrySearches": [
             "Find readable coverage of Vitalik Buterin saying Ethereum will shelf non-critical upgrades to focus on quantum-safe consensus, ideally with a primary source (Buterin post, EF call notes)"
           ]
+        },
+        "c3be39f2772b538b606e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the provisional Council-Parliament digital euro agreement across Cointelegraph and Unchained, with the Council press release linked; drafted article with image.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/eu-digital-euro-deal-lets-the-european-central-bank-set-holding-limits-under-a-council-ceiling/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T04:59:17.871Z",
+          "articleSlug": "eurodeal"
         }
       },
       "baselineSlugs": [
