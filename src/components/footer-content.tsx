@@ -60,8 +60,6 @@ export function FooterContent() {
        <span className="font-medium text-foreground">RSS Feeds:</span>
        <a href="/jobs/feed.xml" className="hover:text-primary transition-colors">Jobs</a>
        <span aria-hidden="true">·</span>
-       <a href="/jobs/feed.json" className="hover:text-primary transition-colors">Jobs JSON</a>
-       <span aria-hidden="true">·</span>
        <a href="/events/feed.xml" className="hover:text-primary transition-colors">Events</a>
        <span aria-hidden="true">·</span>
        <a href="/news/feed.xml" className="hover:text-primary transition-colors">News</a>
