@@ -264554,7 +264554,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "d9905f86-5f80-475a-bf81-6441921997c9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7917df25a575d0d18b60004566c7b3c84c14a75f"
     }
   ]
 }
