@@ -190,6 +190,9 @@
   "https://hashtagweb3.com/secfirms?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/amplitude?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bithumbraid?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftcprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/phpctf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dailydividends?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -571,6 +574,12 @@
   "Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data",
   "South Korean regulators inspect Bithumb following employee data leak",
   "Bithumb staff data leak prompts on-site inspections by Korean regulators",
+  "CFTC resumes investigation into Polymarket compliance",
+  "CFTC reopens probe into whether Polymarket broke its 2022 US-user settlement",
+  "Researcher exploits PHP flaw to win bitcoin prize",
+  "Researcher claims Steal My Bitcoin prize by exploiting patched PHP flaw",
+  "Strategy shareholders approve daily dividends for four preferred stocks",
+  "Strategy shareholders approve daily dividends on four preferred stocks",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -761,5 +770,8 @@
   "fp:btc|ceo|coin|cover|day|deficit|follow|gap|jan3|liquid",
   "fp:37m|alleg|august2024|charg|colorado|cryptocurrency|defraud|eight|fak|firm",
   "fp:affect|amplitud|analytic|breach|coinbas|contact|customer|expos|impact|incident",
-  "fp:access|began|bithumb|employe|exchang|follow|information|inspect|inspection|internal"
+  "fp:access|began|bithumb|employe|exchang|follow|information|inspect|inspection|internal",
+  "fp:access|allow|are|bett|brok|cftc|check|complianc|continu|investigation",
+  "fp:020|claim|day|event|expert|exploit|flaw|four|october25|patch",
+  "fp:accru|approv|business|daily|day|dividend|four|november|pay|preferr"
 ]

@@ -2138,7 +2138,7 @@
     "sentAt": "2026-12-10T23:54:43.109Z"
   },
   "62a6a4db-8ebe-40bd-a69b-0116d9a39cec": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T04:36:11.077Z",
     "stories": [
       {
@@ -2166,6 +2166,8 @@
         "originalTitle": "Strategy shareholders approve daily dividends on four preferred stocks"
       }
     ],
-    "slotKey": "2026-12-11:morning"
+    "slotKey": "2026-12-11:morning",
+    "messageId": 65893,
+    "sentAt": "2026-12-11T04:36:33.942Z"
   }
 }
