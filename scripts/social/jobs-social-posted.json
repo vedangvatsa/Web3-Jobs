@@ -263550,6 +263550,38 @@
       "attemptId": "7289af85-4998-4b72-a92c-50071700e48a",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 10-Dec-26 23:41:10 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A_zclv9SC56xsle_TzVsAUU\"}"
+    },
+    {
+      "slug": "cmp210",
+      "company": "Bybit",
+      "title": "Compliance Officer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-11T07:40:31.840Z",
+      "expectedText": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/bsky",
+      "snapshot": {
+        "id": "5052422101",
+        "title": "Compliance Officer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5052422101",
+        "date": "2026-11-27T09:50:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp210"
+      },
+      "payload": {
+        "text": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/bsky",
+        "linkUrl": "https://hashtagweb3.com/cmp210/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cmp210.png?v=8",
+        "company": "Bybit",
+        "title": "Compliance Officer",
+        "description": "Join Bybit as Compliance Officer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "5adbad26-9359-4412-9dcc-424746542d10",
+      "verification": "creating"
     }
   ]
 }
