@@ -1,6 +1,174 @@
 {
-  "generatedAt": "2026-12-11T11:52:36.554Z",
+  "generatedAt": "2026-12-11T20:01:13.215Z",
   "items": [
+    {
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "pubDate": "Fri, 11 Dec 2026 19:29:53 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ledger App Flaw Exposes Bitcoin Taproot Keys, Triggering Urgent Updates and Fund Moves",
+      "link": "https://dailyhodl.com/2026/12/11/ledger-app-flaw-exposes-bitcoin-taproot-keys-triggering-urgent-updates-and-fund-moves/",
+      "pubDate": "Fri, 11 Dec 2026 19:22:06 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Researchers have identified a vulnerability in older Ledger Bitcoin app versions that risks exposing private keys on heavily reused Taproot addresses,...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+      "pubDate": "Fri, 11 Dec 2026 18:39:21 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+      "source": "The Block"
+    },
+    {
+      "title": "Operation Disruption Week Targets Myanmar Scam Centers",
+      "link": "https://blockchain.news/news/operation-disruption-week-myanmar-scam-centers",
+      "pubDate": "Fri, 11 Dec 2026 18:11:40 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "A global operation led by Thai police, FBI, and Chainalysis disrupted Myanmar scam centers, arresting 50 and freezing $4.5M in crypto. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "UAE Expands Blockchain Use with Avalanche for Identity, Courts, and Payments",
+      "link": "https://blockchain.news/news/uae-expands-blockchain-avalanche-identity-courts-payments",
+      "pubDate": "Fri, 11 Dec 2026 18:06:23 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The UAE integrates Avalanche blockchain for national ID, court records, and cross-border payments, enhancing trust and efficiency in key sectors. (Rea...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "pubDate": "Fri, 11 Dec 2026 17:51:22 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 17:43:44 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "SEC Seeks Applicants for Investor Advisory Committee Membership",
+      "link": "https://blockchain.news/news/sec-seeks-investor-advisory-committee-members",
+      "pubDate": "Fri, 11 Dec 2026 17:43:24 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The SEC is inviting applications for its Investor Advisory Committee to advise on regulatory priorities and investor protection. Deadline: January 15,...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+      "pubDate": "Fri, 11 Dec 2026 17:00:11 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
+      "source": "The Block"
+    },
+    {
+      "title": "SEC Reappoints Steven D. Laughton to PCAOB Board for Second Term",
+      "link": "https://blockchain.news/news/sec-reappoints-steven-laughton-pcaob-second-term",
+      "pubDate": "Fri, 11 Dec 2026 16:30:09 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Steven D. Laughton has been reappointed by the SEC to a second term on the PCAOB Board, extending his tenure until October 24, 2031. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+      "pubDate": "Fri, 11 Dec 2026 16:03:00 +0000",
+      "creator": "Will Canny",
+      "contentSnippet": "Sources say the crypto prime broker balked at Payward’s offer.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "pubDate": "Fri, 11 Dec 2026 15:54:34 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and ...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "SEC Releases 2026 Report on Small Business Capital Formation",
+      "link": "https://blockchain.news/news/sec-2026-small-business-capital-formation-report",
+      "pubDate": "Fri, 11 Dec 2026 15:44:50 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The SEC's 2026 report highlights capital-raising dynamics across small business lifecycle stages, providing data and insights for entrepreneurs and in...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+      "pubDate": "Fri, 11 Dec 2026 15:39:24 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
+      "source": "The Block"
+    },
+    {
+      "title": " Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "pubDate": "Fri, 11 Dec 2026 15:24:33 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Perps are changing how markets work, and their adoption is accelerating.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Glassnode and NOWPayments Report: Tron, BNB Chain Dominate Crypto Payouts",
+      "link": "https://blockchain.news/news/glassnode-nowpayments-crypto-payouts",
+      "pubDate": "Fri, 11 Dec 2026 14:39:55 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Glassnode and NOWPayments reveal Tron, BNB Chain, and Ethereum handled 95% of stablecoin payouts, despite cheaper alternatives like Solana capturing o...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "BNB Chain Demonstrates Post-Quantum Wallet with ERC-4337",
+      "link": "https://blockchain.news/news/bnb-chain-post-quantum-wallet-demo",
+      "pubDate": "Fri, 11 Dec 2026 13:41:05 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "BNB Chain's demo showcases a post-quantum smart-contract wallet using ML-DSA-44 and SLH-DSA-SHA-128s for secure BNB transfers on BSC. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "pubDate": "Fri, 11 Dec 2026 13:33:44 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 13:15:00 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market h...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "pubDate": "Fri, 11 Dec 2026 12:15:38 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Your day-ahead look for Dec. 11, 2026",
+      "source": "Coindesk"
+    },
     {
       "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
       "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
@@ -34,11 +202,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "Live news: Oil slides 4% as bitcoin trades around $48,000",
+      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
       "link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
       "pubDate": "Fri, 11 Dec 2026 10:27:34 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "WTI fell to around $78 a barrel and the dollar index slipped back to just above 105, while Bitcoin traded below $48,000 and Nasdaq 100 futures edged h...",
+      "contentSnippet": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
       "source": "Coindesk"
     },
     {
@@ -48,14 +216,6 @@
       "creator": "Zoltan Vardai",
       "contentSnippet": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-      "pubDate": "Fri, 11 Dec 2026 10:01:56 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.",
-      "source": "Decrypt"
     },
     {
       "title": "Washington state judge rules Coinbase staking is not a security",
@@ -90,11 +250,11 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "pubDate": "Fri, 11 Dec 2026 06:06:46 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "pubDate": "Fri, 11 Dec 2026 05:08:46 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has n...",
       "source": "Coindesk"
     },
     {
@@ -322,36 +482,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Crypto Regulation Explained",
-      "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
-      "pubDate": "Thu, 10 Dec 2026 13:26:20 +0000",
-      "creator": "Research",
-      "contentSnippet": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchang...",
-      "source": "The Block"
-    },
-    {
       "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
       "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
       "creator": "Zoltan Vardai",
       "contentSnippet": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
-      "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-      "pubDate": "Thu, 10 Dec 2026 13:01:19 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers.",
-      "source": "The Block"
-    },
-    {
-      "title": "Bitcoin traders still have their seat belts on",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on",
-      "pubDate": "Thu, 10 Dec 2026 12:22:25 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Your day-ahead look for Dec. 10, 2026",
-      "source": "Coindesk"
     },
     {
       "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
@@ -362,35 +498,11 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
-      "link": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
-      "pubDate": "Thu, 10 Dec 2026 11:30:16 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "OP Labs laid off half its staff in its second round of cuts this year amid customer departures and cryptography security concerns.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
       "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 11:11:15 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 03:03:46 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 21:19:34 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
       "source": "Cointelegraph"
     },
     {
@@ -503,30 +615,6 @@
       "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompti...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-      "pubDate": "Tue, 08 Dec 2026 17:54:43 +0000",
-      "creator": "Ryan Gladwin",
-      "contentSnippet": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
-      "source": "Decrypt"
-    },
-    {
-      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-      "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-      "pubDate": "Tue, 08 Dec 2026 14:01:02 +0000",
-      "creator": "Staff",
-      "contentSnippet": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-b...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-      "pubDate": "Tue, 08 Dec 2026 13:18:00 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
       "source": "Decrypt"
     },
     {
