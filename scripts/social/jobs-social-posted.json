@@ -261923,6 +261923,34 @@
       "attemptId": "adb8c60a-9563-4ccb-b0ab-ecf9f097e53e",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "mgr329",
+      "company": "Stripe",
+      "title": "Support Process Program Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-11T04:40:51.006Z",
+      "expectedText": "Stripe is hiring Support Process Program Manager: https://hashtagweb3.com/mgr329/th",
+      "snapshot": {
+        "id": "8439330",
+        "title": "Support Process Program Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8439330",
+        "date": "2026-12-07T11:33:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Mexico City",
+        "department": "4143 Support Programs, Process, and L&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr329"
+      },
+      "payload": {
+        "text": "Stripe is hiring Support Process Program Manager: https://hashtagweb3.com/mgr329/th",
+        "link_attachment": "https://hashtagweb3.com/mgr329/th"
+      },
+      "attemptId": "d57505d6-e489-421e-9fc2-6189849a3616",
+      "verification": "creating"
     }
   ]
 }
