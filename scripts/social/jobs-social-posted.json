@@ -266777,7 +266777,8 @@
         "description": "Join Stripe as Technical Account Manager. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "dbdfefec-bcd0-49c4-9c5b-21f3d8f7e622",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4g77fzmjv2r"
     }
   ]
 }
