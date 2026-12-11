@@ -15122,7 +15122,7 @@
     "sentAt": "2026-12-11T20:01:29.436Z"
   },
   "c5b804ec-93d1-40dd-914d-8ac04a61078f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T20:01:31.595Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -15234,6 +15234,8 @@
       }
     ],
     "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/int92?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">iCapital Marketplace</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cmp177?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Counsel</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm641?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Product</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/fs57?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer</a>\n- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/rs33?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Rust Engineer</a>",
-    "slotKey": "2026-12-11:evening"
+    "slotKey": "2026-12-11:evening",
+    "messageId": 253,
+    "sentAt": "2026-12-11T20:01:34.067Z"
   }
 }
