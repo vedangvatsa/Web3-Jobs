@@ -14884,5 +14884,122 @@
     "slotKey": "2026-12-11:afternoon",
     "messageId": 16729,
     "sentAt": "2026-12-11T11:53:00.187Z"
+  },
+  "d3814dd4-977a-435e-bce1-562ed56d7ff8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T11:53:01.953Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8420875",
+          "title": "Compliance Associate",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8420875",
+          "date": "2026-11-27T10:36:48-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "Malta",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp212"
+        },
+        "key": "8420875",
+        "slug": "cmp212",
+        "url": "https://hashtagweb3.com/cmp212?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Compliance Associate"
+      },
+      {
+        "snapshot": {
+          "id": "4999807101",
+          "title": "Institutional Sales - VP / Director",
+          "company": "GSR Markets",
+          "link": "https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/4999807101",
+          "date": "2026-11-13T10:45:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: GSR Markets [gsrmarkets]",
+          "location": "New York",
+          "department": "Business Development",
+          "active": true,
+          "salary": "$200k – $300k/yr",
+          "dateVerified": true,
+          "slug": "sls498"
+        },
+        "key": "4999807101",
+        "slug": "sls498",
+        "url": "https://hashtagweb3.com/sls498?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "GSR Markets",
+        "title": "Institutional Sales"
+      },
+      {
+        "snapshot": {
+          "id": "c108bbc6-5487-486b-8491-7132a22fe54b",
+          "title": "Protocol Engineer, San Francisco",
+          "company": "Fun.xyz",
+          "link": "https://jobs.lever.co/funxyz/c108bbc6-5487-486b-8491-7132a22fe54b",
+          "date": "2026-11-12",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Fun.xyz [funxyz]",
+          "location": "Hybrid (San Francisco)",
+          "workplaceType": "hybrid",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng775"
+        },
+        "key": "c108bbc6-5487-486b-8491-7132a22fe54b",
+        "slug": "eng775",
+        "url": "https://hashtagweb3.com/eng775?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fun.xyz",
+        "title": "Protocol Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "7f967f2e-b1c3-42b3-844b-3eb0022fcfe5",
+          "title": "Finance Associate",
+          "company": "Pave Bank",
+          "link": "https://jobs.ashbyhq.com/PaveBank/7f967f2e-b1c3-42b3-844b-3eb0022fcfe5",
+          "date": "2026-11-25T02:50:34.082+00:00",
+          "source": "Ashby: Pave Bank [PaveBank]",
+          "location": "Hybrid (Kuala Lumpur, Malaysia)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso94"
+        },
+        "key": "7f967f2e-b1c3-42b3-844b-3eb0022fcfe5",
+        "slug": "aso94",
+        "url": "https://hashtagweb3.com/aso94?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Pave Bank",
+        "title": "Finance Associate"
+      },
+      {
+        "snapshot": {
+          "id": "8328114",
+          "title": "Product Lead, Payments",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8328114",
+          "date": "2026-11-17T02:58:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Singapore",
+          "department": "8547 Cards Online - PM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm413"
+        },
+        "key": "8328114",
+        "slug": "pm413",
+        "url": "https://hashtagweb3.com/pm413?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Product Lead"
+      }
+    ],
+    "message": "- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp212?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Associate</a>\n- GSR Markets is hiring <a href=\"https://hashtagweb3.com/sls498?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Sales - VP</a>\n- Fun​.xyz is hiring <a href=\"https://hashtagweb3.com/eng775?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Protocol Engineer, San Francisco</a>\n- Pave Bank is hiring <a href=\"https://hashtagweb3.com/aso94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance Associate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm413?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Lead</a>",
+    "slotKey": "2026-12-11:afternoon"
   }
 }
