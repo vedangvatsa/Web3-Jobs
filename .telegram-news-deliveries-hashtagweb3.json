@@ -2408,5 +2408,36 @@
     "slotKey": "2026-12-11:afternoon",
     "messageId": 156717,
     "sentAt": "2026-12-11T11:53:18.349Z"
+  },
+  "3f6c327d-3246-4d73-8111-1fec1638e315": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T20:01:51.961Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Maxine Waters Elected to Lead House Financial Services Committee",
+        "summary": "The crypto skeptic defeated Representative Sean Casten in a 153-107 vote on December 10.",
+        "link": "https://hashtagweb3.com/watersgavel?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Waters wins House Financial Services gavel over Casten, 153-107"
+      },
+      {
+        "index": -1,
+        "headline": "Thai SEC Files Complaint Against Bitget Operator",
+        "summary": "BG Limited faces legal action for unlicensed operations, with regulators requesting the platform be blocked starting Dec. 5.",
+        "link": "https://hashtagweb3.com/bitgetsec?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Thailand SEC Files Criminal Complaint Against Bitget Operator"
+      },
+      {
+        "index": -1,
+        "headline": "VanEck Launches Wealth Builder ETF With Bitcoin Allocation",
+        "summary": "Traded under ticker WBMO, the actively managed fund blends stocks, bonds, and gold with a 2% bitcoin allocation.",
+        "link": "https://hashtagweb3.com/vaneckbuilder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "VanEck Lists Wealth Builder ETF With Bitcoin Exposure"
+      }
+    ],
+    "slotKey": "2026-12-11:evening"
   }
 }
