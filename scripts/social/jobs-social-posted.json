@@ -263419,6 +263419,46 @@
       "attemptId": "c93ee246-1132-482d-b3e6-e5987562953d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm520",
+      "company": "Stripe",
+      "title": "Product Designer, Revenue",
+      "platform": "linkedin",
+      "postedAt": "2026-12-11T07:35:33.657Z",
+      "expectedText": "Stripe is hiring Product Designer, Revenue: https://hashtagweb3.com/pm520/li",
+      "snapshot": {
+        "id": "8448104",
+        "title": "Product Designer, Revenue",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8448104",
+        "date": "2026-12-08T14:43:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "US / Canada",
+        "department": "8811 Product Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm520"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Designer, Revenue: https://hashtagweb3.com/pm520/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm520/li",
+          "title": "Product Designer, Revenue at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Product Designer, Revenue. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm520.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "6c9f8916-3259-45e8-918a-c0c59aa662e7",
+      "verification": "creating"
     }
   ]
 }
