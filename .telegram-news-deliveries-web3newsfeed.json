@@ -2202,5 +2202,36 @@
     "slotKey": "2026-12-11:afternoon",
     "messageId": 65894,
     "sentAt": "2026-12-11T11:54:05.449Z"
+  },
+  "6c5502ab-f016-400f-beeb-a27c3de4e5d8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T20:01:56.646Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Maxine Waters Elected to Lead House Financial Services Committee",
+        "summary": "The crypto skeptic defeated Representative Sean Casten 153-107 in the House Democratic vote on December 10.",
+        "link": "https://hashtagweb3.com/watersgavel?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Waters wins House Financial Services gavel over Casten, 153-107"
+      },
+      {
+        "index": -1,
+        "headline": "EU Proposes KuCoin Ban in Russia Sanctions Package",
+        "summary": "The proposal follows an Austrian regulatory order forcing the exchange's European unit to halt operations.",
+        "link": "https://hashtagweb3.com/kucoinrussia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU proposes KuCoin transaction ban in 22nd Russia sanctions package"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Developers Drop FOCIL From Hegota Upgrade",
+        "summary": "Six execution-client teams voted to delay the censorship-resistance feature, pending a final consensus layer vote on Dec. 17.",
+        "link": "https://hashtagweb3.com/focildrop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority"
+      }
+    ],
+    "slotKey": "2026-12-11:evening"
   }
 }
