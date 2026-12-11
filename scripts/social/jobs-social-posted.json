@@ -263490,6 +263490,36 @@
       "attemptId": "17ea7773-c9ba-4bac-96bf-b9f7f09ec8df",
       "verification": "verified",
       "postId": "691827047618629_1173674541906446"
+    },
+    {
+      "slug": "cmp210",
+      "company": "Bybit",
+      "title": "Compliance Officer",
+      "platform": "x",
+      "postedAt": "2026-12-11T07:40:31.840Z",
+      "expectedText": "Bybit is hiring Compliance Officer\n\nhttps://hashtagweb3.com/cmp210/x",
+      "snapshot": {
+        "id": "5052422101",
+        "title": "Compliance Officer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5052422101",
+        "date": "2026-11-27T09:50:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp210"
+      },
+      "payload": {
+        "text": "Bybit is hiring Compliance Officer\n\nhttps://hashtagweb3.com/cmp210/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "c9715471-e4ac-45ff-9575-d8a65a299c95",
+      "verification": "creating"
     }
   ]
 }
