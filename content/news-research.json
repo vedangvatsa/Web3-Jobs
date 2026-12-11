@@ -274446,9 +274446,9 @@
         "The Defiant"
       ],
       "id": "84d3299e75ed8b38c53d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T03:04:14.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "wastakingorder",
@@ -274470,7 +274470,21 @@
         "updatedAt": "2026-12-11T04:58:08.901Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Crypto Briefing and OnchainBeat coverage of the Dec 10 Washington order; verified summary judgment, M fine set aside, 20-day DFI review window, and Abraham quotes across both sources.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/washington-state-rules-coinbase-staking-not-securities-ends-35-year-dispute/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/washington-judge-rules-coinbase-staking-is-not-a-security/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:13:44.914Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "e5cc28422d95c9f5efc6": {
       "source": "Cointelegraph",
@@ -538872,6 +538886,23 @@
           ],
           "reviewedAt": "2026-12-11T04:59:17.871Z",
           "articleSlug": "eurodeal"
+        },
+        "84d3299e75ed8b38c53d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Crypto Briefing and OnchainBeat coverage of the Dec 10 Washington order; verified summary judgment, M fine set aside, 20-day DFI review window, and Abraham quotes across both sources.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/washington-state-rules-coinbase-staking-not-securities-ends-35-year-dispute/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/washington-judge-rules-coinbase-staking-is-not-a-security/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:13:44.914Z",
+          "articleSlug": "wastakingorder"
         }
       },
       "baselineSlugs": [
@@ -539489,7 +539520,8 @@
         ],
         "total": 184,
         "checkedAt": "2026-12-11T04:47:20.474Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
