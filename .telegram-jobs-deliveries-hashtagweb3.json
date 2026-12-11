@@ -8480,5 +8480,121 @@
     "slotKey": "2026-12-11:morning",
     "messageId": 156714,
     "sentAt": "2026-12-11T04:33:53.843Z"
+  },
+  "3aa26018-d165-45cf-8275-46023f426498": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T11:53:08.646Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5028767101",
+          "title": "Software Engineer, Payment Rails",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5028767101",
+          "date": "2026-12-04T00:22:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia",
+          "department": "STX - Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng905"
+        },
+        "key": "5028767101",
+        "slug": "eng905",
+        "url": "https://hashtagweb3.com/eng905?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8411175",
+          "title": "Product Controller",
+          "company": "Flow Traders",
+          "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8411175",
+          "date": "2026-11-27T06:05:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Flow Traders [flowtraders]",
+          "location": "Amsterdam",
+          "department": "Operations and Middle Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm476"
+        },
+        "key": "8411175",
+        "slug": "pm476",
+        "url": "https://hashtagweb3.com/pm476?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Flow Traders",
+        "title": "Product Controller"
+      },
+      {
+        "snapshot": {
+          "id": "8412547",
+          "title": "Internal Audit Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
+          "date": "2026-12-01T03:00:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Chicago, IL; Menlo Park, CA",
+          "department": "Internal Audit",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "sec143"
+        },
+        "key": "8412547",
+        "slug": "sec143",
+        "url": "https://hashtagweb3.com/sec143?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Internal Audit Intern"
+      },
+      {
+        "snapshot": {
+          "id": "8226440003",
+          "title": "VIP Relationship Manager, Northeast Asia",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8226440003",
+          "date": "2026-12-07T06:17:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Northeast Asia (Remote)",
+          "department": "Strategic Markets",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr326"
+        },
+        "key": "8226440003",
+        "slug": "mgr326",
+        "url": "https://hashtagweb3.com/mgr326?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "VIP Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "30bec507-721a-42d5-9de2-b0026334151c",
+          "title": "Sales Director APAC (Singapore-based)",
+          "company": "Kaiko",
+          "link": "https://jobs.eu.lever.co/kaiko/30bec507-721a-42d5-9de2-b0026334151c",
+          "date": "2026-11-17",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Kaiko [kaiko]",
+          "location": "Singapore",
+          "workplaceType": "onsite",
+          "department": "Revenue",
+          "active": true,
+          "slug": "sls525"
+        },
+        "key": "30bec507-721a-42d5-9de2-b0026334151c",
+        "slug": "sls525",
+        "url": "https://hashtagweb3.com/sls525?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kaiko",
+        "title": "Sales Director APAC"
+      }
+    ],
+    "message": "- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng905?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Payment Rails</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/pm476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Controller</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/sec143?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Internal Audit Intern</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Northeast Asia</a>\n- Kaiko is hiring <a href=\"https://hashtagweb3.com/sls525?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director APAC</a>",
+    "slotKey": "2026-12-11:afternoon"
   }
 }
