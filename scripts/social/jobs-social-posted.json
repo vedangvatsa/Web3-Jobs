@@ -261253,7 +261253,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "c72941b8-363a-41b9-8029-6facd92591ef",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa8d39f5f9dccdca3db4dc714a2869d0f705ada6a"
     }
   ]
 }
