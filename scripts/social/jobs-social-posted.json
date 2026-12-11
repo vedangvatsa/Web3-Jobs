@@ -261950,7 +261950,8 @@
         "link_attachment": "https://hashtagweb3.com/mgr329/th"
       },
       "attemptId": "d57505d6-e489-421e-9fc2-6189849a3616",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 10-Dec-26 20:41:32 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AxfJxb7jti8SEgZpqo6Q5NK\"}"
     }
   ]
 }
