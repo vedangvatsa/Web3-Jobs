@@ -266811,7 +266811,8 @@
       },
       "account": "profile",
       "attemptId": "460afe71-8db1-4625-ac1e-4052746b8249",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x33c1b3631e121600143fe6a6c69bd796887d9b57"
     }
   ]
 }
