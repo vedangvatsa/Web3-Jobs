@@ -261218,7 +261218,8 @@
       },
       "account": "profile",
       "attemptId": "bdfd50bb-aadb-433c-b698-3f0c06e61d1e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x495922501a89a29e86b754bef9668dea8daf42c7"
     }
   ]
 }
