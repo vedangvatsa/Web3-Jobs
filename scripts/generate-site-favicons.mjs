@@ -103,10 +103,34 @@ const outputs = [
     },
   },
   {
+    file: 'public/favicon-16x16.png',
+    build: () => {
+      const buf = renderPng(hashSvg(16, { padding: 0.1 }), 16);
+      assertHasInk(buf, 'favicon 16 png');
+      return buf;
+    },
+  },
+  {
+    file: 'public/favicon-32x32.png',
+    build: () => {
+      const buf = renderPng(hashSvg(32, { padding: 0.1 }), 32);
+      assertHasInk(buf, 'favicon 32 png');
+      return buf;
+    },
+  },
+  {
     file: 'public/icon.png',
     build: () => {
       const buf = renderPng(hashSvg(192, { padding: 0.1 }), 192);
       assertHasInk(buf, 'icon 192');
+      return buf;
+    },
+  },
+  {
+    file: 'public/icon-512.png',
+    build: () => {
+      const buf = renderPng(hashSvg(512, { padding: 0.1 }), 512);
+      assertHasInk(buf, 'icon 512');
       return buf;
     },
   },

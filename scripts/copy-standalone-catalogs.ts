@@ -44,8 +44,12 @@ const FILES = [
   'content/latest-articles.json',
   'content/sitemap-routes.json',
   'public/favicon.ico',
+  'public/favicon-16x16.png',
+  'public/favicon-32x32.png',
   'public/icon.png',
+  'public/icon-512.png',
   'public/apple-icon.png',
+  'public/logo-bimi.svg',
   'public/logo/HashtagWeb3.png',
 ];
 

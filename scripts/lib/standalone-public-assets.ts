@@ -6,8 +6,12 @@ export function requiredPublicAssets(root: string): string[] {
   const assets = new Set([
     'public/logo/HashtagWeb3.png',
     'public/favicon.ico',
+    'public/favicon-16x16.png',
+    'public/favicon-32x32.png',
     'public/icon.png',
+    'public/icon-512.png',
     'public/apple-icon.png',
+    'public/logo-bimi.svg',
     'public/og-image.png',
     'public/data/citizenship.json',
     'public/preview/citizenship.html',

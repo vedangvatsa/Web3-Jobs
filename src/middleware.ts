@@ -408,12 +408,12 @@ export const config = {
      * Match all request paths except:
      * - _next/static (static files)
      * - _next/image (image optimization files)
-     * - favicon.ico / icon.png
+     * - favicon.ico / icon*.png / apple-icon.png / logo-bimi.svg
      * - Binary static assets (images, fonts, etc.)
      * - Catalog files and /events: keep these outside middleware so App Hosting can cache them.
      * Note: /api routes ARE included so social crawler / UTM logic can run;
      * ?mode=agent rewrites to static /agent-view.json and skips /api/*.
      */
-     '/((?!_next/static|_next/image|favicon.ico|favicon-preview.html|icon.png|logo-bimi.svg|events$|(?:jobs/(?:feed\\.(?:json|xml)|adzuna\\.xml|jora\\.xml|feed-aggregator-us\\.xml)|events/feed\\.xml|(?:adzuna|jooble|myjobhelper|sitemap)\\.xml)$|(?:sitemap|\\.well-known/sitemap)\\.json$|job-catalog(?:/|$)|data(?:/|$)|articles-data(?:/|$)|job-shards(?:/|$)|job-description-shards(?:/|$)|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|pdf|pem|woff2?)$).*)',
+     '/((?!_next/static|_next/image|favicon.ico|favicon-preview.html|favicon-16x16.png|favicon-32x32.png|icon.png|icon-512.png|apple-icon.png|logo-bimi.svg|events$|(?:jobs/(?:feed\\.(?:json|xml)|adzuna\\.xml|jora\\.xml|feed-aggregator-us\\.xml)|events/feed\\.xml|(?:adzuna|jooble|myjobhelper|sitemap)\\.xml)$|(?:sitemap|\\.well-known/sitemap)\\.json$|job-catalog(?:/|$)|data(?:/|$)|articles-data(?:/|$)|job-shards(?:/|$)|job-description-shards(?:/|$)|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|pdf|pem|woff2?)$).*)',
   ],
 };
