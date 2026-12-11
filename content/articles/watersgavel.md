@@ -1,0 +1,24 @@
+---
+title: Waters wins House Financial Services gavel over Casten, 153-107
+ogTitle: "WATERS WINS HOUSE FINANCIAL SERVICES GAVEL 153-107"
+description: House Democrats elected Maxine Waters to lead the House Financial Services Committee on Dec. 10, putting a longtime crypto skeptic in charge of the panel in the 120th Congress.
+image: /images/news/watersgavel.jpg
+imageCaption: "Rep. Maxine Waters at the U.S. Capitol. Photo: Gage Skidmore via Wikimedia Commons (CC BY-SA 2.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Maxine%20Waters%20(48010686342).jpg
+category: News
+data-ai-hint: congress member portrait
+publishedDate: '2026-12-11'
+lastUpdated: '2026-12-11'
+---
+
+House Democrats on Thursday elected California Rep. Maxine Waters to chair the House Financial Services Committee in the next Congress, defeating Illinois Rep. Sean Casten 153-107 in a contest over the direction of the panel with jurisdiction over digital assets. [Roll Call reported](https://rollcall.com/2026/12/10/house-democrats-elect-waters-to-chair-financial-services) that Waters, currently the committee's ranking member, prevailed in the full caucus vote after the House Democratic Steering and Policy Committee recommended her 47-17 on Wednesday. The House Democrats account on X announced the result at 10:15 a.m. ET, according to [Bitcoin Magazine](https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service).
+
+Waters, 88, has served as chair or ranking member of the panel since 2013 and led it from 2019 to 2023. She is the first woman and first Black representative to helm the committee. She promised before the vote to keep the chairmanship for only one more term, writing in a Dec. 1 letter to colleagues that she plans to remain in Congress when the 120th Congress ends but "will not seek to lead Democrats on this Committee again." Her stated legislative priority is housing: the same letter says she intends to introduce "a massive housing investment package within the first 100 days of the new Congress."
+
+The result puts a longtime critic of the industry in charge of the committee at a moment when Democrats hold both chambers of Congress. "Not only will we advance affordability solutions while we investigate Trump's sham memecoin and other crypto ventures, but the first crypto bill our Committee must pass is to stop Trump's crypto corruption," Waters said in a Nov. 25 statement quoted by Bitcoin Magazine. She was referring to the Stop TRUMP in Crypto Act, a bill she introduced in May 2025. In her Dec. 1 letter, Waters listed "crypto and AI" among the areas where she plans to pursue legislation and wrote that she would "exercise the committee's investigative and subpoena powers" and "investigate conflicts of interest and the use of public office for private financial gain."
+
+Waters has opposed the industry's two biggest legislative wins of the Trump era. House Clerk records show she voted no on the CLARITY Act, which passed the House 294-134 on July 17, 2025, and on the GENIUS Act stablecoin law, which passed 308-122 the same day. "There is nothing intelligent about the GENIUS Act," Waters said in June 2025, arguing that the bill lacks essential protections and would "legitimize Trump's stablecoin grift." On the House floor during the CLARITY vote, she called the bill Republicans' "CALAMITY Act." Her own alternative, the Crypto Investor and Consumer Bill of Rights, was blocked in the Rules Committee 4-8 along party lines.
+
+Casten ran on generational change and had enough support to stay alive after the steering committee vote. "Maxine Waters is an icon," Casten told reporters after the result. "I have nothing but respect for her. I was running because we have different ideas about how to manage the committee, not because we have different values or different goals." Rep. Susie Lee, who helped Casten round up votes, said Waters' promise to serve only one more term mattered. "I think that that could have swayed some people in supporting her," Lee said. Waters told reporters that age came up in the race: "There's been a lot of talk about ageism here," she said. "I just have to let them know that because you're 88 doesn't mean you can't do anything."
+
+The full House votes to ratify committee chairs when the new Congress convenes in January. The crypto industry's top legislative priority, meanwhile, is running out of time: the Senate blocked the CLARITY Act 49-50 on a procedural vote on Sept. 15, and the bill expires when the current Congress ends on Jan. 3 unless the lame-duck session revives it. House Democrats have discussed turning Waters' bill of rights into their own market structure bill, with a bigger role for the SEC and a smaller one for the CFTC, and a bill to write the U.S. Strategic Bitcoin Reserve into law is waiting for a House vote after the committee reported it in November.

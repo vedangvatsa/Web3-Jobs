@@ -1,0 +1,24 @@
+---
+title: Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys
+ogTitle: "COINBASE SETS JAN. 19 QUANTUM TARGET FOR STORED BITCOIN"
+description: Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to expect large wallet transfers.
+image: /images/news/coinbasequantumdates.jpg
+imageCaption: "Tim Draper, Coinbase chief executive Brian Armstrong and Jason Calacanis at a 2017 panel. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%20(38552330941).jpg
+category: News
+data-ai-hint: conference panel speakers
+publishedDate: '2026-12-11'
+lastUpdated: '2026-12-11'
+---
+
+Coinbase published a dated custody roadmap on Dec. 10 that aims to finish moving all the bitcoin it stores for customers onto single-use keys around Jan. 19, 2027, and tells anyone watching its wallets to expect large onchain transfers while the work proceeds. The plan sets three targets: all bitcoin stored on Coinbase by Jan. 19, 85% of assets by the end of February, and as close to every asset as possible by the end of 2027. [Unchained reported](https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/) the schedule, and [CryptoSlate](https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/) reported that the change is designed to reduce how long funds remain tied to public keys that have already been revealed.
+
+The roadmap says Bitcoin wallet upgrades began on Dec. 4 and that more bitcoin wallets start rotating on Dec. 16, including those of clients of Prime Vault, the company's institutional custody service. Work on bitcoin-style coins that cannot be staked, including bitcoin cash, dash, dogecoin, litecoin and zcash, starts Dec. 14. On Jan. 6 the schedule moves to non-staked ETH, USDC and other tokens on Ethereum, Base, XRP, Avalanche, Polygon and Arbitrum. The Jan. 19 date is both a target finish for the cold-storage migration and a scheduled start: automatic sweeps of selected Prime Vault balances at addresses previously used for withdrawals begin that day, a detail CryptoSlate had reported on Dec. 8. The Jan. 6 and Dec. 14 groups carry a Feb. 28 target, and staked assets plus the remaining networks follow each protocol's own roadmap toward the end of 2027.
+
+Coinbase said customers who store bitcoin with the exchange need take no action, and that the bitcoin target depends on Prime and institutional client opt-outs. Chief Security Officer Jeff Lunglhofer wrote on X that the work begins with "rotating Bitcoin cold wallets to single-use keys." The company wrote that "there is no immediate threat, but it is time to update" so the industry stays ahead of theoretical future threats, and it called the movements "normal" and "part of executing upgrades."
+
+The mechanics explain why the transfers will be visible. Many blockchain addresses show only a hash of a public key, and the key is revealed only when coins leave that address. With single-use keys, each address is spent from once and then dropped, so coins never sit behind an exposed key that a quantum computer would need to attack. Coinbase describes the result as "resistant" rather than fully post-quantum cryptography, Unchained noted. A withdrawal can still reveal a public key while the transaction waits for confirmation, CryptoSlate added, and the authors of draft Bitcoin Improvement Proposal 360 distinguish prolonged exposure from that shorter window, saying protecting a key visible during it may require post-quantum signatures. CryptoSlate also noted that the public roadmap does not say how the selected Prime Vault sweeps fit the broader completion target.
+
+The roadmap follows a week of public commitments. Coinbase signed an 83-organization letter on post-quantum plans, backed a signature plan from Bitcoin developers, and joined a Solana working group on quantum-safe cryptography, Unchained reported.
+
+For traders who track exchange wallets, a large transfer out of a known Coinbase address between now and the end of February may be the company moving coins to fresh addresses it controls rather than customer withdrawals, and the two can look alike onchain. Coinbase aims to extend protections to 85% of assets on its platform by the end of February and plans to get as close to full coverage as possible by the end of 2027, a goal the exchange said depends on how quickly blockchain teams upgrade their networks and whether Prime and Institutional clients opt out. The company is also preparing its vaults to use post-quantum signatures as blockchains adopt them and is working with network teams on when it can move its staking operations.

@@ -1,42 +1,42 @@
 [
   {
-    "slug": "cboetoken",
-    "title": "Cboe and Ondo sign MOU to study tokenized stocks and a US venue",
-    "description": "Cboe Global Markets and Ondo Finance signed a memorandum of understanding on Dec. 9 to explore onchain Cboe-listed ETFs and stocks for investors outside the United States and a possible onshore tokenized equities venue.",
+    "slug": "coinbasequantumdates",
+    "title": "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys",
+    "description": "Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to expect large wallet transfers.",
     "category": "News",
-    "publishedDate": "2026-12-10",
-    "image": "/images/news/cboetoken.jpg"
+    "publishedDate": "2026-12-11",
+    "image": "/images/news/coinbasequantumdates.jpg"
   },
   {
-    "slug": "efwarmode",
-    "title": "Ethereum Foundation puts every team on quantum defense",
-    "description": "The foundation called post-quantum and post-AI security its top priority for all staff and said it favors a first-quarter 2027 mainnet release of the Hegotá upgrade.",
+    "slug": "eurodeal",
+    "title": "EU negotiators reach provisional deal on digital euro rules",
+    "description": "The Council and Parliament agreed on holding limits, merchant fees and cash safeguards for the digital euro, with formal votes still pending before the ECB can set a launch date.",
     "category": "News",
-    "publishedDate": "2026-12-10",
-    "image": "/images/news/efwarmode.jpg"
+    "publishedDate": "2026-12-11",
+    "image": "/images/news/eurodeal.jpg"
   },
   {
-    "slug": "frenchprivacy",
-    "title": "French lawmakers propose five-year jail terms for privacy coin and mixer use",
-    "description": "A bill filed in the National Assembly on Dec. 8 would criminalize anonymized crypto transactions, force declarations on self-custody wallets over 50,000 euros and tax stablecoin swaps.",
+    "slug": "hktaxbreak",
+    "title": "Hong Kong adds digital assets to fund and family office tax breaks",
+    "description": "Lawmakers passed a bill on Dec. 9 widening profits tax exemptions for private funds and single family offices, with digital assets among the newly covered investments.",
     "category": "News",
-    "publishedDate": "2026-12-10",
-    "image": "/images/news/frenchprivacy.jpg"
+    "publishedDate": "2026-12-11",
+    "image": "/images/news/hktaxbreak.jpg"
   },
   {
-    "slug": "milpred",
-    "title": "Senate defense bill would bar military and intel staff from trading on prediction markets",
-    "description": "The FY27 NDAA text released Dec. 8 bars service members, Pentagon staff and cleared intelligence personnel from trading on prediction markets using nonpublic information, and extends the Fed CBDC ban to June 12, 2031.",
+    "slug": "latitudeats",
+    "title": "Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027",
+    "description": "Nasdaq said on Dec. 10 it will launch Latitude ATS in the second quarter of 2027, subject to regulatory approval, with BNY and Payward as initial settlement counterparties.",
     "category": "News",
-    "publishedDate": "2026-12-10",
-    "image": "/images/news/milpred.jpg"
+    "publishedDate": "2026-12-11",
+    "image": "/images/news/latitudeats.jpg"
   },
   {
-    "slug": "quantumattack",
-    "title": "Google researchers model 21-second quantum attack on Bitcoin keys",
-    "description": "A Google Quantum AI and KTH paper posted Dec. 8 estimates that 13 networked quantum computers could recover a Bitcoin private key in about 21 seconds, though the required machines do not exist.",
+    "slug": "wastakingorder",
+    "title": "Washington judge clears Coinbase staking of state securities charges",
+    "description": "An administrative law judge granted Coinbase summary judgment on Dec. 10, setting aside Washington's 2023 charges and a proposed $4 million fine over custodial staking.",
     "category": "News",
-    "publishedDate": "2026-12-10",
-    "image": "/images/news/quantumattack.jpg"
+    "publishedDate": "2026-12-11",
+    "image": "/images/news/wastakingorder.jpg"
   }
 ]

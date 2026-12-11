@@ -1,0 +1,24 @@
+---
+title: Hong Kong adds digital assets to fund and family office tax breaks
+ogTitle: "HONG KONG ADDS DIGITAL ASSETS TO FUND TAX BREAKS"
+description: Lawmakers passed a bill on Dec. 9 widening profits tax exemptions for private funds and single family offices, with digital assets among the newly covered investments.
+image: /images/news/hktaxbreak.jpg
+imageCaption: "The Hong Kong Legislative Council Complex. Photo: 17jiangz1 via Wikimedia Commons (CC BY-SA 4.0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hong%20Kong%20Legislative%20Council%20Complex.jpg
+category: News
+data-ai-hint: government building waterfront
+publishedDate: '2026-12-11'
+lastUpdated: '2026-12-11'
+---
+
+Hong Kong's Legislative Council passed a bill on Wednesday, Dec. 9 that widens the city's profits tax exemptions for privately offered funds and single family offices, and digital assets are among the investments it brings under those breaks. The [Inland Revenue Department announced the passage](https://www.ird.gov.hk/eng/ppr/archives/26120905.htm) the same day and said the measures take effect from the year of assessment 2025/26. The Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest Bill 2026 was reported by both [Unchained](https://unchainedcrypto.com/hong-kong-lawmakers-add-digital-assets-to-tax-breaks-for-funds-and-family-offices/) and [Cointelegraph](https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices).
+
+The crypto piece sits in the bill's text rather than the government's statement, which lists five areas of change without naming digital assets. As gazetted in June, the bill adds "Digital assets" as item 14 to Schedule 16C of the Inland Revenue Ordinance, the list of qualifying investments whose gains eligible funds and family-owned investment holding vehicles already avoid profits tax on. By Unchained's count of the text, the bill adds 10 items to the list in all, among them loans, carbon credits, precious metals and property outside Hong Kong. Committee-stage amendments the government filed for the Dec. 9 vote left those additions unchanged.
+
+The bill ties its definition of a digital asset to the virtual asset definition in Hong Kong's anti-money laundering law and also covers digital value issued by a central bank or a government. It leaves out tokens that give holders a claim on any underlying asset other than the Hong Kong dollar or another qualifying investment. The government's brief to lawmakers said "examples of digital assets include Hong Kong dollar-referenced stablecoins." Bitcoin and Ether appear to qualify under the definition, since Hong Kong's securities regulator already treats both as virtual assets, Cointelegraph reported. The Inland Revenue Department will publish administrative guidance on how the changes work at a later date, the government said.
+
+The law also loosens the tax break on carried interest, the profit share paid to fund managers, including by dropping a Hong Kong Monetary Authority certification requirement for funds and the reference to a hurdle rate, the minimum return a fund must deliver before its managers earn that share. The department's statement lists the changes as expanding the definition of "fund," expanding the scope of qualifying investments, removing the 5 per cent threshold requirement for incidental transactions, relaxing the tax exemption treatment for special purpose entities and family-owned special purpose entities, and the carried interest enhancements. Funds under the city's unified tax regime for funds pick up new reporting and economic substance requirements, and that substance test starts later than the other measures, from the 2027/28 year of assessment. From then, a fund qualifies only if, on average, at least two qualified full-time employees in Hong Kong carry out its investment management work and at least HK$2 million a year is spent in Hong Kong on that work, both minimums the tax commissioner must also consider adequate.
+
+Christopher Hui, Secretary for Financial Services and the Treasury, said the changes "can benefit a broader spectrum of funds and give funds and SFOs greater agility to execute more diverse and bespoke investment strategies." The government has been courting that business for two years: Hong Kong had an estimated 3,384 single-family offices at the end of 2025, up 25% from two years earlier, according to a Deloitte study commissioned by InvestHK that Cointelegraph cited. The proposal first appeared in the government's Feb. 25 budget, was outlined in March and formally introduced in June.
+
+Related legislation is moving alongside the tax changes. In November the government published a separate bill to extend licensing to crypto dealers, advisers, asset managers and custodians, Cointelegraph reported. The Inland Revenue Department's guidance will determine how the new digital asset line applies in practice.
