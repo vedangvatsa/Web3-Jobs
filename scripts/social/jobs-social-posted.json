@@ -262194,6 +262194,40 @@
       "attemptId": "ec66e3ef-70fa-4c88-88b9-5e3bfc51cf08",
       "verification": "verified",
       "postId": "0x0f39cefae14572c77e4741267ba3368d089fda68"
+    },
+    {
+      "slug": "mgr329",
+      "company": "Stripe",
+      "title": "Support Process Program Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T04:40:51.006Z",
+      "expectedText": "Stripe is hiring Support Process Program Manager\n\nhttps://hashtagweb3.com/mgr329/fc",
+      "snapshot": {
+        "id": "8439330",
+        "title": "Support Process Program Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8439330",
+        "date": "2026-12-07T11:33:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Mexico City",
+        "department": "4143 Support Programs, Process, and L&D",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr329"
+      },
+      "payload": {
+        "text": "Stripe is hiring Support Process Program Manager\n\nhttps://hashtagweb3.com/mgr329/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr329/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "f37272cd-547e-4fcb-8702-988dc03e1649",
+      "verification": "creating"
     }
   ]
 }
