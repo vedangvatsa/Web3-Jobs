@@ -263930,7 +263930,8 @@
       },
       "account": "channel:base",
       "attemptId": "69fbb947-733f-4c89-a3b4-40ded4bfd560",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeb8ead0dadd460ff2f129e9a6ee2cab7134ee03f"
     }
   ]
 }
