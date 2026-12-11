@@ -264070,7 +264070,8 @@
       },
       "account": "channel:ai",
       "attemptId": "bcdc8385-9511-4d52-b323-e2677eb80f07",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7a8d3979d6b983cdb2969d7f09fc929cf5bd53d5"
     }
   ]
 }
