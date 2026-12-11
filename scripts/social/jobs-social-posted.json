@@ -266986,7 +266986,8 @@
       },
       "account": "channel:dev",
       "attemptId": "72be9479-4ce6-4d79-b760-3e382ce0d7a7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf7e04b65ac3f9176eb967b9dbbfbe47924d49b91"
     }
   ]
 }
