@@ -265213,7 +265213,8 @@
       },
       "account": "profile",
       "attemptId": "6e2f24db-ea6a-460a-a8c8-2be5c09be164",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x69d409270173ad82b50f0f5240bb8c4e8969bb71"
     }
   ]
 }
