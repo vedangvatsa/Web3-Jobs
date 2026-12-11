@@ -14886,7 +14886,7 @@
     "sentAt": "2026-12-11T11:53:00.187Z"
   },
   "d3814dd4-977a-435e-bce1-562ed56d7ff8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T11:53:01.953Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -15000,6 +15000,8 @@
       }
     ],
     "message": "- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/cmp212?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Associate</a>\n- GSR Markets is hiring <a href=\"https://hashtagweb3.com/sls498?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Sales - VP</a>\n- Fun​.xyz is hiring <a href=\"https://hashtagweb3.com/eng775?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Protocol Engineer, San Francisco</a>\n- Pave Bank is hiring <a href=\"https://hashtagweb3.com/aso94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance Associate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm413?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Lead</a>",
-    "slotKey": "2026-12-11:afternoon"
+    "slotKey": "2026-12-11:afternoon",
+    "messageId": 252,
+    "sentAt": "2026-12-11T11:53:04.244Z"
   }
 }
