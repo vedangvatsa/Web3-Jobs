@@ -61,23 +61,28 @@ jobs:
 
       - name: Write SES job-alerts recipient list
         env:
-          RECIP_B64: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64 }}
-        run: |
-          if [ -n "$RECIP_B64" ]; then
-            mkdir -p config
-            printf '%s' "$RECIP_B64" | base64 -d > config/ses-job-alerts-recipients.txt
-            echo "Wrote config/ses-job-alerts-recipients.txt from secret (not committed)."
-          elif [ -f config/ses-job-alerts-recipients.txt ]; then
-            echo "Using committed/checked-out config/ses-job-alerts-recipients.txt"
-          else
-            echo "No SES recipient file in repo; relying on SES_JOB_ALERTS_RECIPIENTS secret if set."
-          fi
+          AWS_REGION: ap-southeast-2
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          SES_JOB_ALERTS_RECIPIENTS_S3_URI: ${{ vars.SES_JOB_ALERTS_RECIPIENTS_S3_URI }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS: ${{ vars.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS || '8' }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_2: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_2 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_3: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_3 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_4: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_4 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_5: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_5 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_6: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_6 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_7: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_7 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_8: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_8 }}
+          SES_JOB_ALERTS_RECIPIENTS_B64: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64 }}
+        run: node scripts/assemble-ses-job-alerts-recipients.mjs
 
       - name: Test job-age and employer-application guards
         run: |
           node --test scripts/lib/resend-broadcast-policy.test.mjs scripts/test-job-age-policy.mjs scripts/lib/job-publish-guard.test.mjs
           npx tsx --test scripts/job-alert-publish.test.ts scripts/resend-broadcast-target.test.ts
           npx tsx --test scripts/ses-sns-events.test.ts scripts/test-ses-job-alerts-guards.mjs
+          node --test scripts/test-ses-job-alerts-recipients-ci.mjs
 
       - name: Sync SES account suppressions into local file
         run: npx tsx scripts/sync-ses-account-suppressions.ts

@@ -34,19 +34,84 @@ If no SES list is configured, parallel SES is skipped (Resend-only run still wor
 
 | Name | Required for SES | Notes |
 |------|------------------|--------|
-| `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send + suppression sync |
-| `CRON_SECRET` | Yes | Unsubscribe URL signing |
-| `SES_JOB_ALERTS_RECIPIENTS_B64` | Recommended | Base64 of `config/ses-job-alerts-recipients.txt` (~8k lines; too large for inline `SES_JOB_ALERTS_RECIPIENTS`) |
+| `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send, suppression sync, optional S3 recipient fetch |
+| `CRON_SECRET` | Yes | Unsubscribe URL signing (same value as production / Firebase `CRON_SECRET` if used) |
+| `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | Recommended | `s3://…/recipients.txt.gz` — preferred CI source (~205 KiB plain, fits one private object) |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | Fallback | Gzip+base64 split under 48 KiB per secret (2 chunks for the current ~8.4k list) |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `2` when using gzip chunk secrets |
 | `SES_JOB_ALERTS_RECIPIENTS` | Optional | Small test lists only |
 | `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
 | `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
 
-Create the base64 secret locally (do not commit output):
+**Do not** store the full list in a single `SES_JOB_ALERTS_RECIPIENTS_B64` secret (~273 KiB base64 exceeds GitHub’s ~64 KiB limit).
+
+`daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which restores `config/ses-job-alerts-recipients.txt` from (in order): S3 gzip object → chunked gzip-b64 secrets → legacy plain b64 (small lists only).
+
+#### One-time: publish recipient list
+
+From repo root with AWS CLI logged in (`export AWS_REGION=ap-southeast-2`):
 
 ```bash
-base64 < config/ses-job-alerts-recipients.txt | tr -d '\n' | pbcopy
-# Paste into GitHub → Settings → Secrets → SES_JOB_ALERTS_RECIPIENTS_B64
+# Create a private bucket once (example name; pick your own).
+aws s3 mb s3://hashtagweb3-github-ci --region ap-southeast-2
+aws s3api put-public-access-block --bucket hashtagweb3-github-ci \
+  --public-access-block-configuration BlockPublicAcls=true,IgnorePublicAcls=true,BlockPublicPolicy=true,RestrictPublicBuckets=true
+
+# Upload gzip list + print GitHub chunk commands
+node scripts/publish-ses-job-alerts-recipients.mjs \
+  --file config/ses-job-alerts-recipients.txt \
+  --s3-uri s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz \
+  --print-gh-chunks
+
+# Set S3 URI on the repo (Settings → Variables)
+gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
+  --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
+
+# Optional: apply chunk secrets without S3 (run the gh secret set lines printed above, or):
+node scripts/publish-ses-job-alerts-recipients.mjs --file config/ses-job-alerts-recipients.txt --apply-gh-chunks
+gh variable set SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS --body "2"
 ```
+
+Local dry-run of assembly logic:
+
+```bash
+node --test scripts/test-ses-job-alerts-recipients-ci.mjs
+node scripts/assemble-ses-job-alerts-recipients.mjs --dry-run
+```
+
+#### IAM policy for GitHub Actions (CI user)
+
+Create an IAM user (e.g. `github-actions-ses`), attach access keys to GitHub secrets `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY`. Minimal policy (adjust bucket ARN if you use a different name):
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SesJobAlerts",
+      "Effect": "Allow",
+      "Action": [
+        "ses:SendEmail",
+        "ses:SendRawEmail",
+        "sesv2:SendEmail",
+        "sesv2:GetAccount",
+        "sesv2:ListSuppressedDestinations",
+        "sesv2:PutSuppressedDestination",
+        "sesv2:DeleteSuppressedDestination"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ReadRecipientList",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject"],
+      "Resource": "arn:aws:s3:::hashtagweb3-github-ci/ses-job-alerts/*"
+    }
+  ]
+}
+```
+
+If AWS keys are not on disk locally, create the user in IAM console, paste the two keys into **Settings → Secrets and variables → Actions** for `vedangvatsa/Web3-Jobs`, and set `CRON_SECRET` from Firebase App Hosting / your production unsubscribe signing secret (or generate a new 32+ byte value and mirror it everywhere that verifies tokens).
 
 Workflow restores `.ses-job-alerts-suppressions.json` from Actions cache and runs `sync-ses-account-suppressions.ts` before send. Subscribe SNS HTTPS to `https://hashtagweb3.com/api/webhooks/ses-sns` after `./scripts/ses-setup-aws.sh --with-sns-events` (see `docs/ses-daily-10k.md`).
 

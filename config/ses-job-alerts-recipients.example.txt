@@ -1,7 +1,7 @@
 # SES parallel daily job alerts (NOT Resend Daily1000).
 # Copy to ses-job-alerts-recipients.txt (gitignored) or set SES_JOB_ALERTS_RECIPIENTS.
 # Production list: ~8458 cleaned addresses; SES_JOB_ALERTS_MAX_RECIPIENTS defaults to 8500.
-# CI: store base64 in GitHub secret SES_JOB_ALERTS_RECIPIENTS_B64 (see docs/JOB_ALERTS_EMAIL.md).
+# CI: upload gzip to S3 or chunked GitHub secrets (see docs/JOB_ALERTS_EMAIL.md).
 # One address per line; lines starting with # are ignored.
 
 vatsvedang@gmail.com

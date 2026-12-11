@@ -88,6 +88,21 @@ Only if you run `./scripts/ses-setup-aws.sh --with-sns-events` and later add a s
 
 AWS credentials: standard SDK chain (e.g. `aws login`, IAM role on CI/host). **No secrets in git.**
 
+### CI recipient list (8k+ addresses)
+
+GitHub Actions cannot store the full Gravatar list in one secret. CI pulls `config/ses-job-alerts-recipients.txt` via `scripts/assemble-ses-job-alerts-recipients.mjs` from a **private S3 gzip object** (`SES_JOB_ALERTS_RECIPIENTS_S3_URI`) or **gzip-b64 chunk secrets**. One-time upload:
+
+```bash
+export AWS_REGION=ap-southeast-2
+node scripts/publish-ses-job-alerts-recipients.mjs \
+  --file config/ses-job-alerts-recipients.txt \
+  --s3-uri s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz
+gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
+  --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
+```
+
+GitHub `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` must allow SES APIs plus `s3:GetObject` on that prefix (see IAM snippet in `docs/JOB_ALERTS_EMAIL.md`).
+
 ## Gmail sender logo (BIMI + DMARC on `hi.hashtagweb3.com`)
 
 | Record | Host (Namecheap) | Target value |
