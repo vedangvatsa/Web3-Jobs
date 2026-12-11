@@ -56,6 +56,16 @@ export function FooterContent() {
         <span className="sr-only">Email</span>
        </a>
       </div>
+      <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+       <span className="font-medium text-foreground">RSS Feeds:</span>
+       <a href="/jobs/feed.xml" className="hover:text-primary transition-colors">Jobs</a>
+       <span aria-hidden="true">·</span>
+       <a href="/jobs/feed.json" className="hover:text-primary transition-colors">Jobs JSON</a>
+       <span aria-hidden="true">·</span>
+       <a href="/events/feed.xml" className="hover:text-primary transition-colors">Events</a>
+       <span aria-hidden="true">·</span>
+       <a href="/news/feed.xml" className="hover:text-primary transition-colors">News</a>
+      </div>
      </div>
      
      <div className="lg:col-span-1">
