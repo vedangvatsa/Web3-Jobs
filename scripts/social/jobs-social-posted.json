@@ -265283,7 +265283,8 @@
       },
       "account": "channel:web3",
       "attemptId": "24bf7833-eab5-4454-a281-45649496e36d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0f344d5e5c12a63c1b4c7adea0611dcf6cb27490"
     }
   ]
 }
