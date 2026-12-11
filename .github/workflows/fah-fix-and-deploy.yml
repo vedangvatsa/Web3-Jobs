@@ -141,14 +141,15 @@ jobs:
         run: |
           set -euo pipefail
           TOKEN=$(gcloud auth print-access-token)
+          SOURCE_COMMIT=$(git rev-parse HEAD)
           BUILD_ID="manual-$(date +%s)"
           echo "DEPLOY_STARTED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
-          echo "Creating build $BUILD_ID"
+          echo "Creating build $BUILD_ID for commit ${SOURCE_COMMIT}"
           RESP=$(curl -s -X POST \
             -H "Authorization: Bearer $TOKEN" \
             -H 'Content-Type: application/json' \
             "https://firebaseapphosting.googleapis.com/v1beta/projects/hashtagweb3-97583/locations/us-central1/backends/web/builds?buildId=${BUILD_ID}" \
-            -d '{"source":{"codebase":{"branch":"main"}}}')
+            -d "{\"source\":{\"codebase\":{\"commit\":\"${SOURCE_COMMIT}\"}}}")
           echo "$RESP"
           if ! echo "$RESP" | python3 -c 'import sys,json; d=json.load(sys.stdin); sys.exit(0 if d.get("name") and not d.get("error") else 1)'; then
             if echo "$RESP" | grep -q 'unable to queue the operation'; then
