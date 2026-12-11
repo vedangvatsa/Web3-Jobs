@@ -265058,6 +265058,34 @@
       "attemptId": "fe1078b1-a9d7-43bd-9aa3-7e1604252dbe",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ors",
+      "company": "Binance",
+      "title": "Operational Risk Specialist",
+      "platform": "facebook",
+      "postedAt": "2026-12-11T11:54:57.638Z",
+      "expectedText": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/fb",
+      "snapshot": {
+        "id": "5041410101",
+        "title": "Operational Risk Specialist",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+        "date": "2026-11-27T01:45:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ors"
+      },
+      "payload": {
+        "message": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/fb",
+        "link": "https://hashtagweb3.com/ors/fb"
+      },
+      "attemptId": "4547002b-acb7-4b3f-96ac-c95b9a133b76",
+      "verification": "creating"
     }
   ]
 }
