@@ -30,6 +30,14 @@ export function FooterContent() {
       <p className="mt-2 text-sm text-muted-foreground">
        The best place for top talent to discover exclusive opportunities at leading Web3 companies.
       </p>
+      <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+       <span className="font-medium text-foreground">RSS Feeds:</span>
+       <a href="/jobs/feed.xml" className="hover:text-primary transition-colors">Jobs</a>
+       <span aria-hidden="true">·</span>
+       <a href="/events/feed.xml" className="hover:text-primary transition-colors">Events</a>
+       <span aria-hidden="true">·</span>
+       <a href="/news/feed.xml" className="hover:text-primary transition-colors">News</a>
+      </div>
        <div className="flex flex-wrap gap-5 mt-4">
        <a href="https://linkedin.com/company/hashtagweb3" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-foreground" aria-label="Follow us on LinkedIn">
         <Linkedin size={20} />
@@ -55,14 +63,6 @@ export function FooterContent() {
         <Mail size={20} />
         <span className="sr-only">Email</span>
        </a>
-      </div>
-      <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
-       <span className="font-medium text-foreground">RSS Feeds:</span>
-       <a href="/jobs/feed.xml" className="hover:text-primary transition-colors">Jobs</a>
-       <span aria-hidden="true">·</span>
-       <a href="/events/feed.xml" className="hover:text-primary transition-colors">Events</a>
-       <span aria-hidden="true">·</span>
-       <a href="/news/feed.xml" className="hover:text-primary transition-colors">News</a>
       </div>
      </div>
      
