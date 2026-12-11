@@ -266047,7 +266047,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "c326d76f-33c9-4de4-b74a-cee8162e613a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1b83feae9248a33147b67ad472a1698544727d60"
     }
   ]
 }
