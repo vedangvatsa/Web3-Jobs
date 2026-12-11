@@ -15003,5 +15003,120 @@
     "slotKey": "2026-12-11:afternoon",
     "messageId": 252,
     "sentAt": "2026-12-11T11:53:04.244Z"
+  },
+  "3622b7c7-986e-4294-a782-46ce7ae28a27": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T20:01:26.654Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8950295002",
+          "title": "iCapital Marketplace - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8950295002",
+          "date": "2026-11-18T16:19:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "iCapital Marketplace",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int92"
+        },
+        "key": "8950295002",
+        "slug": "int92",
+        "url": "https://hashtagweb3.com/int92?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "iCapital Marketplace"
+      },
+      {
+        "snapshot": {
+          "id": "4508819009",
+          "title": "Legal Counsel",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4508819009",
+          "date": "2026-11-16T12:26:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "Remote, US",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp177"
+        },
+        "key": "4508819009",
+        "slug": "cmp177",
+        "url": "https://hashtagweb3.com/cmp177?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "8413289",
+          "title": "Account Executive, Product - Issuing & Treasury (Hunter)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8413289",
+          "date": "2026-12-10T09:30:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "San Francisco, NYC",
+          "department": "1642 Product Sales - MaaS",
+          "active": true,
+          "slug": "pm641",
+          "dateVerified": true
+        },
+        "key": "8413289",
+        "slug": "pm641",
+        "url": "https://hashtagweb3.com/pm641?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5073128101",
+          "title": "Full Stack Engineer - Recommendation Engine",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073128101",
+          "date": "2026-12-09T20:45:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore; Taiwan",
+          "department": "Experience & Connectivity Service",
+          "active": true,
+          "slug": "fs57",
+          "dateVerified": true
+        },
+        "key": "5073128101",
+        "slug": "fs57",
+        "url": "https://hashtagweb3.com/fs57?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Full Stack Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "b07d2908-84a7-45b6-87d6-0b96f2f258d9",
+          "title": "Senior Rust Engineer",
+          "company": "Polygon Labs",
+          "link": "https://jobs.ashbyhq.com/polygon-labs/b07d2908-84a7-45b6-87d6-0b96f2f258d9",
+          "date": "2026-11-27T19:06:27.270+00:00",
+          "source": "Ashby: Polygon Labs [polygon-labs]",
+          "location": "EMEA - Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rs33"
+        },
+        "key": "b07d2908-84a7-45b6-87d6-0b96f2f258d9",
+        "slug": "rs33",
+        "url": "https://hashtagweb3.com/rs33?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Polygon Labs",
+        "title": "Senior Rust Engineer"
+      }
+    ],
+    "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/int92?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">iCapital Marketplace</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cmp177?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Counsel</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm641?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Product</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/fs57?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer</a>\n- Polygon Labs is hiring <a href=\"https://hashtagweb3.com/rs33?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Rust Engineer</a>",
+    "slotKey": "2026-12-11:evening"
   }
 }
