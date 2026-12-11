@@ -2012,6 +2012,27 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-10T03:13:19.881Z"
       }
+    ],
+    "2026-12-11": [
+      {
+        "date": "2026-12-11",
+        "id": "48713952918-1",
+        "sourceCommit": "70d0f9fa9fd24aca88d20c93ee3eb713f1ed697d",
+        "jobsCheckedAt": "2026-12-11T04:45:39.987Z",
+        "newsCompletedAt": "2026-12-11T05:17:06.604Z",
+        "articleSlugs": [
+          "wastakingorder",
+          "watersgavel",
+          "hktaxbreak",
+          "latitudeats",
+          "coinbasequantumdates",
+          "eurodeal"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-11T05:18:09.050Z",
+        "buildId": "daily-20261211-48713952918-1",
+        "rolloutId": "daily-20261211-48713952918-1"
+      }
     ]
   }
 }
