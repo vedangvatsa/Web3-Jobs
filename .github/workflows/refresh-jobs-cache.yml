@@ -843,6 +843,7 @@ jobs:
           SLOT: ${{ needs.gate.outputs.slot }}
           ALERTS: ${{ needs.job-alerts.result }}
           RESEND_BROADCASTS_PAUSED: ${{ vars.RESEND_BROADCASTS_PAUSED }}
+          SES_JOB_ALERTS_ONLY: ${{ vars.SES_JOB_ALERTS_ONLY }}
           POSTS: ${{ needs.post-openings.result }}
           VIDEOS: ${{ needs.post-videos.result }}
           TELEGRAM: ${{ needs.refresh-and-post.result }}
@@ -870,7 +871,11 @@ jobs:
             echo "::warning::publish-news was $NEWS; news remains due independently."
             fail=1
           fi
-          if [ "$MORNING" = "true" ] && [ "$SLOT" != "recovery" ] && [ "$WEBSITE_RECOVERY" != "true" ] && [ "$RESEND_BROADCASTS_PAUSED" != "true" ] && [ "$ALERTS" != "success" ]; then
+          alerts_due=false
+          if [ "$RESEND_BROADCASTS_PAUSED" != "true" ] || [ "$SES_JOB_ALERTS_ONLY" = "true" ]; then
+            alerts_due=true
+          fi
+          if [ "$MORNING" = "true" ] && [ "$SLOT" != "recovery" ] && [ "$WEBSITE_RECOVERY" != "true" ] && [ "$alerts_due" = "true" ] && [ "$ALERTS" != "success" ] && [ "$ALERTS" != "skipped" ]; then
             echo "::warning::job-alerts was $ALERTS."
             fail=1
           fi

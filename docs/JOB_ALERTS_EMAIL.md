@@ -77,6 +77,7 @@ IAM user **`github-actions-web3-jobs-ses`** — access keys in GitHub secrets `A
         "ses:SendEmail",
         "ses:SendRawEmail",
         "sesv2:SendEmail",
+        "ses:ListSuppressedDestinations",
         "sesv2:GetAccount",
         "sesv2:ListSuppressedDestinations",
         "sesv2:PutSuppressedDestination",
