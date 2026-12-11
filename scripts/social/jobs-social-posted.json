@@ -266656,6 +266656,34 @@
       "attemptId": "f9107dd3-2707-4142-9746-901ffad00932",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm482",
+      "company": "OKX",
+      "title": "Senior Product Designer, Growth",
+      "platform": "facebook",
+      "postedAt": "2026-12-11T20:03:19.865Z",
+      "expectedText": "OKX is hiring Senior Product Designer, Growth: https://hashtagweb3.com/pm482/fb",
+      "snapshot": {
+        "id": "8219479003",
+        "title": "Senior Product Designer, Growth",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
+        "date": "2026-11-30T11:42:25-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Product Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm482"
+      },
+      "payload": {
+        "message": "OKX is hiring Senior Product Designer, Growth: https://hashtagweb3.com/pm482/fb",
+        "link": "https://hashtagweb3.com/pm482/fb"
+      },
+      "attemptId": "9647a974-8762-473d-9f4a-8531ddb40e2c",
+      "verification": "creating"
     }
   ]
 }
