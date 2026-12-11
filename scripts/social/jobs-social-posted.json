@@ -267163,6 +267163,40 @@
       "attemptId": "26d04007-9d7e-4d15-ab86-cbb5ef909cf1",
       "verification": "verified",
       "postId": "0xb59375e16a9ffb79ba900c12daac6ee6d8d5d906"
+    },
+    {
+      "slug": "sls593",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T20:10:10.156Z",
+      "expectedText": "Stripe is hiring Technical Account Manager\n\nhttps://hashtagweb3.com/sls593/fc",
+      "snapshot": {
+        "id": "8324988",
+        "title": "Technical Account Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8324988",
+        "date": "2026-12-08T10:22:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Ireland",
+        "department": "4147 Technical Account Management, Support & Services - EMEA",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls593"
+      },
+      "payload": {
+        "text": "Stripe is hiring Technical Account Manager\n\nhttps://hashtagweb3.com/sls593/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls593/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "d4ba9d96-baeb-4383-a424-74b51fd9a4d7",
+      "verification": "creating"
     }
   ]
 }
