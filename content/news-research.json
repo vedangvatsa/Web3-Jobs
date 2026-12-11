@@ -275445,7 +275445,27 @@
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
       "attempts": 0,
       "expiresAt": "2026-12-13T17:56:41.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "articleSlug": "latitudeats",
+      "draftProgress": {
+        "id": "0c586446392255e71d7e",
+        "day": "2026-12-11",
+        "articleSlug": "latitudeats",
+        "note": "Read Bitcoin Magazine and Cointelegraph coverage of Nasdaq Latitude ATS Q2 2027 plan; drafting remains.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-11T04:58:00.140Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e076c5086aab5ef64f19": {
       "source": "CoinDesk",
