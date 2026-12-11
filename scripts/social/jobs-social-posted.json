@@ -266746,6 +266746,38 @@
       "attemptId": "cf8eb52c-fdda-4c85-830f-bde1d7e890ee",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 11-Dec-26 12:10:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3uAk70l3kg9pYjO-LJrwFB\"}"
+    },
+    {
+      "slug": "sls593",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-11T20:10:10.156Z",
+      "expectedText": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/bsky",
+      "snapshot": {
+        "id": "8324988",
+        "title": "Technical Account Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8324988",
+        "date": "2026-12-08T10:22:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Ireland",
+        "department": "4147 Technical Account Management, Support & Services - EMEA",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls593"
+      },
+      "payload": {
+        "text": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls593/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls593.png?v=8",
+        "company": "Stripe",
+        "title": "Technical Account Manager",
+        "description": "Join Stripe as Technical Account Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "dbdfefec-bcd0-49c4-9c5b-21f3d8f7e622",
+      "verification": "creating"
     }
   ]
 }
