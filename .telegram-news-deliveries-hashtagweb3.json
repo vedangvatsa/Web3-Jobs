@@ -2342,5 +2342,36 @@
     "slotKey": "2026-12-10:evening",
     "messageId": 156713,
     "sentAt": "2026-12-10T23:53:27.193Z"
+  },
+  "365ef232-267a-4ddb-96f4-189e73b5c609": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T04:35:44.911Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Chainalysis Links $6.4 Billion Binance Hack to North Korea",
+        "summary": "Investigators identified the TraderTraitor group as responsible and reported that $2.8 billion in stolen assets were frozen.",
+        "link": "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Chainalysis Ties $6.4 Billion Binance Hack to North Korea"
+      },
+      {
+        "index": -1,
+        "headline": "Luxor Raises $16 Million for AI Computing Expansion",
+        "summary": "The Bitcoin mining company secured funding from CMT Digital to grow its cloud platform and hardware brokerage services.",
+        "link": "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Luxor Raises $16 Million to Expand AI Compute Business"
+      },
+      {
+        "index": -1,
+        "headline": "NBA names Kalshi and Polymarket preferred prediction market exchanges",
+        "summary": "The league established an integrity agreement with regulators while the NFL declined to participate in similar betting deals.",
+        "link": "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges"
+      }
+    ],
+    "slotKey": "2026-12-11:morning"
   }
 }
