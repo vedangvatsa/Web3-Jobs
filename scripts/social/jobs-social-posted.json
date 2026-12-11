@@ -266222,7 +266222,8 @@
       },
       "account": "channel:developers",
       "attemptId": "313c4017-8cb4-424f-99b8-a731079dee76",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3024e94924b8b20801d18c25be2e975cceef81ec"
     }
   ]
 }
