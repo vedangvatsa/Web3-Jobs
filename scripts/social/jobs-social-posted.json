@@ -264976,6 +264976,46 @@
       "attemptId": "63cf1e51-a68c-41ec-a0d4-ba5ab70d3f82",
       "verification": "verified",
       "postId": "0xd8c7962e8dccfe9eacfab719c3eeb16b166d3808"
+    },
+    {
+      "slug": "ors",
+      "company": "Binance",
+      "title": "Operational Risk Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-11T11:54:57.638Z",
+      "expectedText": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/li",
+      "snapshot": {
+        "id": "5041410101",
+        "title": "Operational Risk Specialist",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+        "date": "2026-11-27T01:45:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ors"
+      },
+      "payload": {
+        "text": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ors/li",
+          "title": "Operational Risk Specialist at Binance | Hashtag Web3",
+          "description": "Join Binance as Operational Risk Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ors.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "a08548c9-741e-48fc-affa-6cfcc177872f",
+      "verification": "creating"
     }
   ]
 }
