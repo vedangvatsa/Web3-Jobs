@@ -263650,7 +263650,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "0b1b8f8b-da11-4c26-a7c1-50b37f3826ca",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4756bb4870171e6f4a59b8e32bfc69762b24bd0f"
     }
   ]
 }
