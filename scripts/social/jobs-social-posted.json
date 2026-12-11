@@ -261743,7 +261743,8 @@
       },
       "account": "channel:design",
       "attemptId": "bb7a2601-0ba7-4b12-a34d-aa0962bc6bfb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x487276cdd0bef47b5abd04066e7f60b1e158a5e0"
     }
   ]
 }
