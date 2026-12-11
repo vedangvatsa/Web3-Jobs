@@ -266717,6 +266717,34 @@
       "attemptId": "5c48c1f1-c355-4b10-9dc3-2e706d540473",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "sls593",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-11T20:10:10.156Z",
+      "expectedText": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/th",
+      "snapshot": {
+        "id": "8324988",
+        "title": "Technical Account Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8324988",
+        "date": "2026-12-08T10:22:58-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Ireland",
+        "department": "4147 Technical Account Management, Support & Services - EMEA",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls593"
+      },
+      "payload": {
+        "text": "Stripe is hiring Technical Account Manager: https://hashtagweb3.com/sls593/th",
+        "link_attachment": "https://hashtagweb3.com/sls593/th"
+      },
+      "attemptId": "cf8eb52c-fdda-4c85-830f-bde1d7e890ee",
+      "verification": "creating"
     }
   ]
 }
