@@ -8482,7 +8482,7 @@
     "sentAt": "2026-12-11T04:33:53.843Z"
   },
   "3aa26018-d165-45cf-8275-46023f426498": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T11:53:08.646Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8595,6 +8595,8 @@
       }
     ],
     "message": "- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng905?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Payment Rails</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/pm476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Controller</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/sec143?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Internal Audit Intern</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Northeast Asia</a>\n- Kaiko is hiring <a href=\"https://hashtagweb3.com/sls525?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director APAC</a>",
-    "slotKey": "2026-12-11:afternoon"
+    "slotKey": "2026-12-11:afternoon",
+    "messageId": 156716,
+    "sentAt": "2026-12-11T11:53:11.445Z"
   }
 }
