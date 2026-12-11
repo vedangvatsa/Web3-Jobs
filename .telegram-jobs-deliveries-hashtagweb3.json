@@ -8361,7 +8361,7 @@
     "sentAt": "2026-12-10T18:50:20.937Z"
   },
   "d146b5fa-2fe6-42be-9227-c11b761dc714": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T04:33:50.780Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8477,6 +8477,8 @@
       }
     ],
     "message": "- Morpho is hiring <a href=\"https://hashtagweb3.com/pm301?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Product Manager, Institutional Credit</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/eng870?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">BRAIINS FORGE: Software Engineer</a>\n- CoinsPaid is hiring <a href=\"https://hashtagweb3.com/cmp198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- TaxBit is hiring <a href=\"https://hashtagweb3.com/mkt198?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global Customer Marketing Manager, New York</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sol3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Lead</a>",
-    "slotKey": "2026-12-11:morning"
+    "slotKey": "2026-12-11:morning",
+    "messageId": 156714,
+    "sentAt": "2026-12-11T04:33:53.843Z"
   }
 }
