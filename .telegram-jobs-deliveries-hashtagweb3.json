@@ -8600,7 +8600,7 @@
     "sentAt": "2026-12-11T11:53:11.445Z"
   },
   "2789afb6-1e74-46ef-a227-3789f3e19907": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T20:01:39.268Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -8720,6 +8720,8 @@
       }
     ],
     "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/int87?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fund Origination</a>\n- Zero Hash is hiring <a href=\"https://hashtagweb3.com/eng629?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Solutions Engineer</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/an137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Trading Systems Analyst</a>\n- Riot Platforms is hiring <a href=\"https://hashtagweb3.com/sup10?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Inventory Assistant Supervisor</a>\n- 0x is hiring <a href=\"https://hashtagweb3.com/eng1090?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Smart Contract Engineer</a>",
-    "slotKey": "2026-12-11:evening"
+    "slotKey": "2026-12-11:evening",
+    "messageId": 156718,
+    "sentAt": "2026-12-11T20:01:42.055Z"
   }
 }
