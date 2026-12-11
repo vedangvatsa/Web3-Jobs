@@ -2169,5 +2169,36 @@
     "slotKey": "2026-12-11:morning",
     "messageId": 65893,
     "sentAt": "2026-12-11T04:36:33.942Z"
+  },
+  "0a035da9-493a-4f2c-a7f3-8a7fa35eaa15": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T11:54:02.965Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase shifts stored bitcoin to single-use keys by Jan. 19",
+        "summary": "Large wallet transfers are expected as the exchange moves 85% of platform assets to new keys by February.",
+        "link": "https://hashtagweb3.com/coinbasequantumdates?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys"
+      },
+      {
+        "index": -1,
+        "headline": "EU Reaches Provisional Agreement on Digital Euro Rules",
+        "summary": "The agreement covers holding limits, merchant fees, and cash safeguards, pending formal votes by EU institutions.",
+        "link": "https://hashtagweb3.com/eurodeal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU negotiators reach provisional deal on digital euro rules"
+      },
+      {
+        "index": -1,
+        "headline": "Washington Judge Dismisses Securities Charges Against Coinbase Staking",
+        "summary": "An administrative judge set aside the state's 2023 enforcement action and a proposed $4 million fine.",
+        "link": "https://hashtagweb3.com/wastakingorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Washington judge clears Coinbase staking of state securities charges"
+      }
+    ],
+    "slotKey": "2026-12-11:afternoon"
   }
 }
