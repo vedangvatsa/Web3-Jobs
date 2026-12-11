@@ -36,16 +36,12 @@ If no SES list is configured, parallel SES is skipped (Resend-only run still wor
 |------|------------------|--------|
 | `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send, suppression sync, optional S3 recipient fetch |
 | `CRON_SECRET` | Yes | Unsubscribe URL signing (same value as production / Firebase `CRON_SECRET` if used) |
-| `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | Optional | `s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz` — preferred when set |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | CI fallback | Gzip+base64 under 40 KiB per secret (3 chunks for the current ~8.4k list) |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `3` |
+| `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | **Yes (CI)** | `s3://hashtagweb3-ses-private/ses-job-alerts/recipients.txt.gz` — private bucket `ap-southeast-2` |
 | `SES_JOB_ALERTS_RECIPIENTS` | Optional | Local/small tests only — never the full 8k list in Actions |
 | `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
 | `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
 
-**Deprecated:** single `SES_JOB_ALERTS_RECIPIENTS_B64` (~273 KiB base64 exceeds GitHub’s ~64 KiB limit).
-
-`daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which restores `config/ses-job-alerts-recipients.txt` from (in order): S3 gzip object → chunked gzip-b64 secrets → legacy plain b64 (small lists only). `ses-job-alerts-guards.ts` can materialize the same file from `SES_JOB_ALERTS_RECIPIENTS_S3_URI` when it is missing locally.
+`daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which downloads the gzip object from `SES_JOB_ALERTS_RECIPIENTS_S3_URI` into gitignored `config/ses-job-alerts-recipients.txt`. `ses-job-alerts-guards.ts` can pull the same object when the file is missing locally.
 
 #### One-time: upload recipient list to S3
 
@@ -54,10 +50,10 @@ From repo root with AWS CLI credentials (`export AWS_REGION=ap-southeast-2`):
 ```bash
 node scripts/upload-ses-job-alerts-recipients-s3.mjs
 gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
-  --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
+  --body "s3://hashtagweb3-ses-private/ses-job-alerts/recipients.txt.gz"
 ```
 
-Re-run the upload script whenever you refresh `config/ses-job-alerts-recipients.txt` locally. Emergency-only chunk encoder: `scripts/publish-ses-job-alerts-recipients.mjs` (not wired in CI).
+Re-run the upload script whenever you refresh `config/ses-job-alerts-recipients.txt` locally.
 
 Local dry-run of assembly logic:
 
@@ -68,7 +64,7 @@ node scripts/assemble-ses-job-alerts-recipients.mjs --dry-run
 
 #### IAM policy for GitHub Actions (CI user)
 
-Create an IAM user (e.g. `github-actions-ses`), attach access keys to GitHub secrets `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY`. Minimal policy (adjust bucket ARN if you use a different name):
+IAM user **`github-actions-web3-jobs-ses`** — access keys in GitHub secrets `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY`. Minimal policy:
 
 ```json
 {
@@ -92,7 +88,7 @@ Create an IAM user (e.g. `github-actions-ses`), attach access keys to GitHub sec
       "Sid": "ReadRecipientList",
       "Effect": "Allow",
       "Action": ["s3:GetObject"],
-      "Resource": "arn:aws:s3:::hashtagweb3-github-ci/ses-job-alerts/*"
+      "Resource": "arn:aws:s3:::hashtagweb3-ses-private/*"
     }
   ]
 }

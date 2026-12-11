@@ -3,16 +3,10 @@
  * Restore config/ses-job-alerts-recipients.txt in CI (or locally with --dry-run).
  *
  * Source of truth: private S3 gzip object (SES_JOB_ALERTS_RECIPIENTS_S3_URI).
- * Chunked GitHub secrets are deprecated fallbacks for emergencies only.
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {
-  base64GzipToUtf8,
-  countNonEmptyLines,
-  joinChunks,
-  readChunkEnv,
-} from './lib/ses-job-alerts-recipients-ci.mjs';
+import { countNonEmptyLines } from './lib/ses-job-alerts-recipients-ci.mjs';
 import { fetchS3GzipUtf8 } from './lib/ses-job-alerts-recipients-s3.mjs';
 
 const ROOT = process.cwd();
@@ -21,10 +15,6 @@ const dryRun = process.argv.includes('--dry-run');
 
 function log(msg) {
   console.log(msg);
-}
-
-function decodePlainB64(b64) {
-  return Buffer.from(b64.replace(/\s/g, ''), 'base64').toString('utf8');
 }
 
 function writeRecipients(utf8, source) {
@@ -52,32 +42,14 @@ function main() {
   }
 
   const s3Uri = process.env.SES_JOB_ALERTS_RECIPIENTS_S3_URI?.trim();
-  if (s3Uri) {
-    const utf8 = fetchS3GzipUtf8(s3Uri);
-    writeRecipients(utf8, `S3 ${s3Uri}`);
-    return;
+  if (!s3Uri) {
+    throw new Error(
+      'SES_JOB_ALERTS_RECIPIENTS_S3_URI is required. Upload with node scripts/upload-ses-job-alerts-recipients-s3.mjs and set the repository variable.',
+    );
   }
 
-  const chunks = readChunkEnv(process.env);
-  if (chunks.length > 0) {
-    const b64 = joinChunks(chunks);
-    const utf8 = base64GzipToUtf8(b64);
-    writeRecipients(utf8, `${chunks.length} GitHub gzip-b64 chunk(s)`);
-    return;
-  }
-
-  const legacy = process.env.SES_JOB_ALERTS_RECIPIENTS_B64?.trim();
-  if (legacy) {
-    console.warn('WARN: SES_JOB_ALERTS_RECIPIENTS_B64 is deprecated; use S3 (scripts/upload-ses-job-alerts-recipients-s3.mjs).');
-    const utf8 = decodePlainB64(legacy);
-    writeRecipients(utf8, 'legacy SES_JOB_ALERTS_RECIPIENTS_B64');
-    return;
-  }
-
-  throw new Error(
-    'No SES job-alerts recipients source. Set SES_JOB_ALERTS_RECIPIENTS_S3_URI (node scripts/upload-ses-job-alerts-recipients-s3.mjs) ' +
-      'or chunked gzip-b64 secrets SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1…N with SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS.',
-  );
+  const utf8 = fetchS3GzipUtf8(s3Uri);
+  writeRecipients(utf8, `S3 ${s3Uri}`);
 }
 
 main();

@@ -31,35 +31,26 @@ test('readChunkEnv respects count', () => {
   assert.deepEqual(readChunkEnv(env), ['aaa', 'bbb']);
 });
 
-test('assemble script dry-run restores full list from gzip chunks', () => {
+test('assemble script requires SES_JOB_ALERTS_RECIPIENTS_S3_URI when list file missing', () => {
   const prod = path.join(process.cwd(), 'config', 'ses-job-alerts-recipients.txt');
-  if (!fs.existsSync(prod)) {
-    return;
-  }
-  const plain = fs.readFileSync(prod, 'utf8');
-  const b64 = gzipThenBase64(plain);
-  const chunks = splitIntoChunks(b64);
   const repoRoot = process.cwd();
-  const backup = `${prod}.test-bak`;
-  fs.renameSync(prod, backup);
+  let backup = '';
+  if (fs.existsSync(prod)) {
+    backup = `${prod}.test-bak`;
+    fs.renameSync(prod, backup);
+  }
   try {
     const env = { ...process.env };
     delete env.SES_JOB_ALERTS_RECIPIENTS_S3_URI;
-    delete env.SES_JOB_ALERTS_RECIPIENTS_B64;
-    env.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS = String(chunks.length);
-    chunks.forEach((c, i) => {
-      env[`SES_JOB_ALERTS_RECIPIENTS_B64_GZ_${i + 1}`] = c;
-    });
     const r = spawnSync('node', ['scripts/assemble-ses-job-alerts-recipients.mjs'], {
       cwd: repoRoot,
       env,
       encoding: 'utf8',
     });
-    assert.equal(r.status, 0, r.stderr || r.stdout);
-    const restored = fs.readFileSync(prod, 'utf8');
-    assert.equal(restored, plain);
+    assert.notEqual(r.status, 0);
+    assert.match(r.stderr + r.stdout, /SES_JOB_ALERTS_RECIPIENTS_S3_URI is required/);
   } finally {
     fs.rmSync(prod, { force: true });
-    fs.renameSync(backup, prod);
+    if (backup) fs.renameSync(backup, prod);
   }
 });

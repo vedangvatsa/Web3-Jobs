@@ -9,7 +9,7 @@
  *     --file config/ses-job-alerts-recipients.txt
  *
  * Then set repo variable (no emails in GitHub secrets):
- *   gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
+ *   gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI --body "s3://hashtagweb3-ses-private/ses-job-alerts/recipients.txt.gz"
  */
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';

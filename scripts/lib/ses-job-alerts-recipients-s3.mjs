@@ -7,7 +7,7 @@ import path from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { countNonEmptyLines } from './ses-job-alerts-recipients-ci.mjs';
 
-export const SES_RECIPIENTS_BUCKET = process.env.SES_JOB_ALERTS_S3_BUCKET || 'hashtagweb3-github-ci';
+export const SES_RECIPIENTS_BUCKET = process.env.SES_JOB_ALERTS_S3_BUCKET || 'hashtagweb3-ses-private';
 export const SES_RECIPIENTS_KEY = process.env.SES_JOB_ALERTS_S3_KEY || 'ses-job-alerts/recipients.txt.gz';
 export const SES_RECIPIENTS_REGION = process.env.AWS_REGION || 'ap-southeast-2';
 
