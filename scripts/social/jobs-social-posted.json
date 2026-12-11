@@ -264414,7 +264414,8 @@
       },
       "account": "profile",
       "attemptId": "ffa94aa6-aff0-4658-a8b8-7f6187e9c553",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xddb70839d11a08c1eb03eccd35c9a2f8bb9db114"
     }
   ]
 }
