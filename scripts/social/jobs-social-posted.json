@@ -266397,7 +266397,8 @@
       },
       "account": "channel:solana",
       "attemptId": "8e4d4004-526e-48a2-a68b-f0a5477bd615",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfde0e62e4b9a89548b06fa34ebd0ec10558aadfd"
     }
   ]
 }
