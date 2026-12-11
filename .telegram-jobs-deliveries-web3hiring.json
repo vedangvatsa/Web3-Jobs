@@ -14645,5 +14645,123 @@
     "slotKey": "2026-12-11:morning",
     "messageId": 16727,
     "sentAt": "2026-12-11T04:33:41.627Z"
+  },
+  "5df48e37-f978-4240-ba23-be11abd0e0c8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T04:33:43.574Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "ac1e3001-4fe5-401f-8d13-793591c1e21c",
+          "title": "Senior Segment Strategy Specialist",
+          "company": "Midas",
+          "link": "https://jobs.lever.co/getmidas/ac1e3001-4fe5-401f-8d13-793591c1e21c",
+          "date": "2026-11-18",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Midas [getmidas]",
+          "location": "İstanbul, Turkey",
+          "workplaceType": "onsite",
+          "department": "Growth",
+          "active": true,
+          "slug": "sss15"
+        },
+        "key": "ac1e3001-4fe5-401f-8d13-793591c1e21c",
+        "slug": "sss15",
+        "url": "https://hashtagweb3.com/sss15?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Midas",
+        "title": "Senior Segment Strategy Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "16f84f8c-512f-4632-bc44-a9484fff7a33",
+          "title": "Account Executive, Banks & FIS (LATAM)",
+          "company": "Chainlink Labs",
+          "link": "https://jobs.ashbyhq.com/chainlink-labs/16f84f8c-512f-4632-bc44-a9484fff7a33",
+          "date": "2026-12-05",
+          "dateVerified": true,
+          "source": "Ashby: Chainlink Labs [chainlink-labs]",
+          "location": "Remote (United States)",
+          "workplaceType": "Remote",
+          "department": "Capital Markets",
+          "active": true,
+          "slug": "sls419"
+        },
+        "key": "16f84f8c-512f-4632-bc44-a9484fff7a33",
+        "slug": "sls419",
+        "url": "https://hashtagweb3.com/sls419?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainlink Labs",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "885f9d6b-9c9d-4720-97e4-14739e1660e9",
+          "title": "Backend Engineer, San Francisco",
+          "company": "Fun.xyz",
+          "link": "https://jobs.lever.co/funxyz/885f9d6b-9c9d-4720-97e4-14739e1660e9",
+          "date": "2026-11-12",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Fun.xyz [funxyz]",
+          "location": "Hybrid (San Francisco)",
+          "workplaceType": "hybrid",
+          "department": "Engineering",
+          "salary": "USD 150,000 - USD 300,000 per year",
+          "active": true,
+          "slug": "be123"
+        },
+        "key": "885f9d6b-9c9d-4720-97e4-14739e1660e9",
+        "slug": "be123",
+        "url": "https://hashtagweb3.com/be123?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fun.xyz",
+        "title": "Backend Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5044596101",
+          "title": "Senior Financial Controller",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5044596101",
+          "date": "2026-11-23T09:07:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "London",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fc5"
+        },
+        "key": "5044596101",
+        "slug": "fc5",
+        "url": "https://hashtagweb3.com/fc5?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Financial Controller"
+      },
+      {
+        "snapshot": {
+          "id": "4237a126-68f1-495a-b8fc-39f9f59054f1",
+          "title": "QA Automation Engineer",
+          "company": "Sardine",
+          "link": "https://jobs.ashbyhq.com/sardine/4237a126-68f1-495a-b8fc-39f9f59054f1",
+          "date": "2026-11-18T18:11:29.936+00:00",
+          "source": "Ashby: Sardine [Sardine]",
+          "location": "Remote (Japan)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "qa108"
+        },
+        "key": "4237a126-68f1-495a-b8fc-39f9f59054f1",
+        "slug": "qa108",
+        "url": "https://hashtagweb3.com/qa108?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sardine",
+        "title": "QA Automation Engineer"
+      }
+    ],
+    "message": "- Midas is hiring <a href=\"https://hashtagweb3.com/sss15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Segment Strategy Specialist</a>\n- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/sls419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Banks &amp; FIS</a>\n- Fun​.xyz is hiring <a href=\"https://hashtagweb3.com/be123?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Backend Engineer, San Francisco</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/fc5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Financial Controller</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/qa108?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">QA Automation Engineer</a>",
+    "slotKey": "2026-12-11:morning"
   }
 }
