@@ -266084,6 +266084,40 @@
       "attemptId": "4382e306-e2ba-4e79-98a4-f9fd6c4a4a40",
       "verification": "verified",
       "postId": "0x9c884d28318d689bac23171583630de799cc0a43"
+    },
+    {
+      "slug": "pm482",
+      "company": "OKX",
+      "title": "Senior Product Designer, Growth",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T20:03:19.865Z",
+      "expectedText": "OKX is hiring Senior Product Designer, Growth\n\nhttps://hashtagweb3.com/pm482/fc",
+      "snapshot": {
+        "id": "8219479003",
+        "title": "Senior Product Designer, Growth",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
+        "date": "2026-11-30T11:42:25-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "Hong Kong",
+        "department": "Product Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm482"
+      },
+      "payload": {
+        "text": "OKX is hiring Senior Product Designer, Growth\n\nhttps://hashtagweb3.com/pm482/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm482/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "4fac0809-19b2-4f93-9e58-8422f2a1bf22",
+      "verification": "creating"
     }
   ]
 }
