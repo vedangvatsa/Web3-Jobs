@@ -1,13 +1,53 @@
 {
-  "generatedAt": "2026-12-11T04:33:55.024Z",
+  "generatedAt": "2026-12-11T07:34:33.549Z",
   "items": [
     {
-      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-      "pubDate": "Fri, 11 Dec 2026 03:06:42 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+      "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+      "pubDate": "Fri, 11 Dec 2026 06:06:46 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+      "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+      "pubDate": "Fri, 11 Dec 2026 06:00:20 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
       "source": "The Block"
+    },
+    {
+      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+      "pubDate": "Fri, 11 Dec 2026 05:50:37 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and th...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+      "pubDate": "Fri, 11 Dec 2026 05:35:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+      "source": "The Block"
+    },
+    {
+      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+      "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+      "pubDate": "Fri, 11 Dec 2026 05:31:40 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "pubDate": "Fri, 11 Dec 2026 05:08:46 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has n...",
+      "source": "Coindesk"
     },
     {
       "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -23,6 +63,14 @@
       "pubDate": "Fri, 11 Dec 2026 00:55:47 +0000",
       "creator": "Nate Kostar",
       "contentSnippet": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 00:11:47 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
       "source": "Cointelegraph"
     },
     {
@@ -88,14 +136,6 @@
       "creator": "Jona Jaupi",
       "contentSnippet": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest w...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-      "pubDate": "Thu, 10 Dec 2026 18:57:02 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-      "source": "The Block"
     },
     {
       "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
@@ -258,14 +298,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-      "pubDate": "Thu, 10 Dec 2026 13:34:20 +0000",
-      "creator": "Agent",
-      "contentSnippet": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-      "source": "Decrypt"
-    },
-    {
       "title": "Crypto Regulation Explained",
       "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
       "pubDate": "Thu, 10 Dec 2026 13:26:20 +0000",
@@ -287,14 +319,6 @@
       "pubDate": "Thu, 10 Dec 2026 13:01:19 +0000",
       "creator": "James Hunt",
       "contentSnippet": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers.",
-      "source": "The Block"
-    },
-    {
-      "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-      "pubDate": "Thu, 10 Dec 2026 12:31:57 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.",
       "source": "The Block"
     },
     {
@@ -352,46 +376,6 @@
       "creator": "Timmy Shen",
       "contentSnippet": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
       "source": "The Block"
-    },
-    {
-      "title": "EU announces digital euro deal, lays groundwork for future offline payments",
-      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
-      "pubDate": "Thu, 10 Dec 2026 06:15:57 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "European Union lawmakers struck a political agreement to build an official digital wallet that works without an internet connection, while enacting ne...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-      "pubDate": "Thu, 10 Dec 2026 06:03:54 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin ...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-      "pubDate": "Thu, 10 Dec 2026 03:17:20 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
-      "source": "The Block"
-    },
-    {
-      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-      "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
-      "pubDate": "Thu, 10 Dec 2026 02:23:51 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-      "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "pubDate": "Wed, 09 Dec 2026 23:37:07 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "Several crypto-supportive Democrats suggest a way forward, especially among younger members and if it addresses government ethics.",
-      "source": "Coindesk"
     },
     {
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
