@@ -262507,7 +262507,8 @@
       },
       "account": "channel:product",
       "attemptId": "8f94baad-b497-4881-8f44-2c0e3a628177",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb7faee7a0a58a1394cdea2dd97b67b51702eb3bf"
     }
   ]
 }
