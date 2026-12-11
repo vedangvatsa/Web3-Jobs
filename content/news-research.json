@@ -275062,9 +275062,9 @@
         "Bitcoin Magazine"
       ],
       "id": "c66a9fa09eee57362354",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T17:28:01.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "watersgavel",
@@ -275086,7 +275086,21 @@
         "updatedAt": "2026-12-11T04:58:13.902Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Bitcoin Magazine and Roll Call; verified the 153-107 caucus vote, 47-17 steering vote, Waters statements, and CLARITY/GENIUS record across both sources.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+          "outcome": "read"
+        },
+        {
+          "url": "https://rollcall.com/2026/12/10/house-democrats-elect-waters-to-chair-financial-services",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:13:47.930Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "c95b72163573308780a6": {
       "source": "CoinDesk",
@@ -275234,9 +275248,9 @@
         "Unchained"
       ],
       "id": "0cdadbc66090523e3a51",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-13T09:37:13.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "articleSlug": "hktaxbreak",
@@ -275258,7 +275272,25 @@
         "updatedAt": "2026-12-11T04:57:55.630Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the IRD passage statement, Unchained and Cointelegraph; verified Dec 9 LegCo passage, item 14 digital assets, 2025/26 effective date, substance test from 2027/28, and Hui quote across sources.",
+      "sourceChecks": [
+        {
+          "url": "https://www.ird.gov.hk/eng/ppr/archives/26120905.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/hong-kong-lawmakers-add-digital-assets-to-tax-breaks-for-funds-and-family-offices/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:14:43.101Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "447ade634847ffa94417": {
       "source": "Cointelegraph",
@@ -538903,6 +538935,44 @@
           ],
           "reviewedAt": "2026-12-11T05:13:44.914Z",
           "articleSlug": "wastakingorder"
+        },
+        "c66a9fa09eee57362354": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Bitcoin Magazine and Roll Call; verified the 153-107 caucus vote, 47-17 steering vote, Waters statements, and CLARITY/GENIUS record across both sources.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+              "outcome": "read"
+            },
+            {
+              "url": "https://rollcall.com/2026/12/10/house-democrats-elect-waters-to-chair-financial-services",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:13:47.930Z",
+          "articleSlug": "watersgavel"
+        },
+        "0cdadbc66090523e3a51": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the IRD passage statement, Unchained and Cointelegraph; verified Dec 9 LegCo passage, item 14 digital assets, 2025/26 effective date, substance test from 2027/28, and Hui quote across sources.",
+          "sourceChecks": [
+            {
+              "url": "https://www.ird.gov.hk/eng/ppr/archives/26120905.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/hong-kong-lawmakers-add-digital-assets-to-tax-breaks-for-funds-and-family-offices/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:14:43.101Z",
+          "articleSlug": "hktaxbreak"
         }
       },
       "baselineSlugs": [
