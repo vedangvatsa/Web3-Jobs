@@ -264349,6 +264349,38 @@
       "attemptId": "9e846a71-1635-4a26-a6b3-7fe2ccea0f43",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 11-Dec-26 03:55:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGvy39NUz5jertAS1OTuRT4\"}"
+    },
+    {
+      "slug": "ors",
+      "company": "Binance",
+      "title": "Operational Risk Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-12-11T11:54:57.638Z",
+      "expectedText": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/bsky",
+      "snapshot": {
+        "id": "5041410101",
+        "title": "Operational Risk Specialist",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+        "date": "2026-11-27T01:45:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ors"
+      },
+      "payload": {
+        "text": "Binance is hiring Operational Risk Specialist: https://hashtagweb3.com/ors/bsky",
+        "linkUrl": "https://hashtagweb3.com/ors/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/ors.png?v=8",
+        "company": "Binance",
+        "title": "Operational Risk Specialist",
+        "description": "Join Binance as Operational Risk Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6ad22107-f46b-454d-9f98-712c18b5d911",
+      "verification": "creating"
     }
   ]
 }
