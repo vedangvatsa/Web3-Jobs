@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-10T23:51:27.978Z",
+  "generatedAt": "2026-12-11T04:33:55.024Z",
   "items": [
+    {
+      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+      "pubDate": "Fri, 11 Dec 2026 03:06:42 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+      "source": "The Block"
+    },
+    {
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 02:43:27 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 00:55:47 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "CausalViT: AI Vision Encoder Scales to Million-Token Contexts",
       "link": "https://blockchain.news/news/causalvit-ai-vision-encoder",
@@ -370,14 +394,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-      "pubDate": "Wed, 09 Dec 2026 22:20:42 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in  crypto ETFs",
-      "source": "The Block"
-    },
-    {
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
       "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 21:19:34 +0000",
@@ -434,28 +450,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Wall Street already has the customers crypto wants",
-      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 17:21:03 +0000",
-      "creator": "Adrian Zmudzinski",
-      "contentSnippet": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
       "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
       "pubDate": "Wed, 09 Dec 2026 17:19:04 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% b...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 16:27:50 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
@@ -472,22 +472,6 @@
       "creator": "Agent",
       "contentSnippet": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 14:41:15 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 14:16:46 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
