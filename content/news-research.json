@@ -274661,11 +274661,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "47caa592e2f77cbdf403",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T03:02:31.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing piece: it covers an oil price move after a US House resolution on Iran and an Israeli prime minister change, with no Web3 event involved.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/oil-prices-fall-as-us-house-curbs-iran-war-eisenkot-replaces-netanyahu/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-11T05:16:05.051Z",
+      "lastReviewedDay": "2026-12-11"
     },
     "1c0e07c7e4bec544d80f": {
       "source": "Crypto Briefing",
@@ -539064,6 +539074,18 @@
           "retrySearches": [
             "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
           ]
+        },
+        "47caa592e2f77cbdf403": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing piece: it covers an oil price move after a US House resolution on Iran and an Israeli prime minister change, with no Web3 event involved.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/oil-prices-fall-as-us-house-curbs-iran-war-eisenkot-replaces-netanyahu/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-11T05:16:05.051Z"
         }
       },
       "baselineSlugs": [
