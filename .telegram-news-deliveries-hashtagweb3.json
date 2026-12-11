@@ -2375,5 +2375,36 @@
     "slotKey": "2026-12-11:morning",
     "messageId": 156715,
     "sentAt": "2026-12-11T04:35:52.945Z"
+  },
+  "6c5f4070-bce3-4ed9-a839-74c8ef9bac9b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-11T11:53:12.016Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase to Shift Stored Bitcoin to Single-Use Keys",
+        "summary": "The exchange warned of upcoming large wallet transfers while aiming to migrate 85% of platform assets by February.",
+        "link": "https://hashtagweb3.com/coinbasequantumdates?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys"
+      },
+      {
+        "index": -1,
+        "headline": "EU Reaches Provisional Deal on Digital Euro Regulations",
+        "summary": "The agreement covers holding limits and merchant fees, awaiting formal approval before the ECB sets a launch date.",
+        "link": "https://hashtagweb3.com/eurodeal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU negotiators reach provisional deal on digital euro rules"
+      },
+      {
+        "index": -1,
+        "headline": "Hong Kong Expands Tax Breaks to Include Digital Assets",
+        "summary": "Dec. 9 legislation extends profits tax relief for private funds and family offices to cover crypto investments.",
+        "link": "https://hashtagweb3.com/hktaxbreak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong adds digital assets to fund and family office tax breaks"
+      }
+    ],
+    "slotKey": "2026-12-11:afternoon"
   }
 }
