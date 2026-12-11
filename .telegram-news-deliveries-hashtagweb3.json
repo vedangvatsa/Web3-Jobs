@@ -2410,7 +2410,7 @@
     "sentAt": "2026-12-11T11:53:18.349Z"
   },
   "3f6c327d-3246-4d73-8111-1fec1638e315": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T20:01:51.961Z",
     "stories": [
       {
@@ -2438,6 +2438,8 @@
         "originalTitle": "VanEck Lists Wealth Builder ETF With Bitcoin Exposure"
       }
     ],
-    "slotKey": "2026-12-11:evening"
+    "slotKey": "2026-12-11:evening",
+    "messageId": 156719,
+    "sentAt": "2026-12-11T20:01:55.065Z"
   }
 }
