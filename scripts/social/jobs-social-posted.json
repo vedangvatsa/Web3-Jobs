@@ -262227,7 +262227,8 @@
       },
       "account": "channel:developers",
       "attemptId": "f37272cd-547e-4fcb-8702-988dc03e1649",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd8ddd80e295c87ca62bbb2f8e2356699afd1ba91"
     }
   ]
 }
