@@ -261290,6 +261290,40 @@
       "attemptId": "2c2b58db-8626-42ec-970e-d9eee1b6b925",
       "verification": "verified",
       "postId": "0xbc985de1a93f048efa158dd1d0849015fd900e15"
+    },
+    {
+      "slug": "mgr411",
+      "company": "Monzo",
+      "title": "Senior Treasury Capital Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T04:34:28.556Z",
+      "expectedText": "Monzo is hiring Senior Treasury Capital Manager\n\nhttps://hashtagweb3.com/mgr411/fc",
+      "snapshot": {
+        "id": "8379323",
+        "title": "Senior Treasury Capital Manager",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8379323",
+        "date": "2026-11-11T11:50:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "Dublin",
+        "department": "Finance",
+        "active": true,
+        "slug": "mgr411",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Senior Treasury Capital Manager\n\nhttps://hashtagweb3.com/mgr411/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr411/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "398caa56-2add-4ab7-8699-79176cd4791c",
+      "verification": "creating"
     }
   ]
 }
