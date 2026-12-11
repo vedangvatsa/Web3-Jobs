@@ -262851,7 +262851,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "3860b65a-a610-4e7f-8d33-b25e2ee3f67a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xefc8612fb277ac2b0c3ce71a9d3f91e3d9e87e13"
     }
   ]
 }
