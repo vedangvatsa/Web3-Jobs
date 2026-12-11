@@ -30,8 +30,9 @@ export async function putSesAccountSuppression(
 ): Promise<void> {
   const normalized = email.trim().toLowerCase();
   if (!normalized) return;
-  const sesReason: SuppressionListReason =
-    reason === 'COMPLAINT' ? 'COMPLAINT' : reason === 'UNSUBSCRIBE' ? 'UNSUBSCRIBE' : 'BOUNCE';
+  const sesReason: SuppressionListReason | null =
+    reason === 'COMPLAINT' ? 'COMPLAINT' : reason === 'BOUNCE' ? 'BOUNCE' : null;
+  if (!sesReason) return;
   try {
     await clientFor(env).send(
       new PutSuppressedDestinationCommand({

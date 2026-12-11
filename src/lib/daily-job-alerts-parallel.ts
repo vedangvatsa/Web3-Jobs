@@ -95,7 +95,7 @@ export async function prepareDailyJobAlerts(
   const apiKey = process.env.RESEND_API_KEY;
   if (!sesOnly && !apiKey) throw new Error('Missing RESEND_API_KEY');
 
-  if (!sesOnly && !dryRun && !preview) {
+  if (!sesOnly && apiKey && !dryRun && !preview) {
     try {
       await assertSafeToSendLive(apiKey, forceSend);
     } catch (e: unknown) {
