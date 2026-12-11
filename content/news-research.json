@@ -275184,7 +275184,27 @@
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
       "attempts": 0,
       "expiresAt": "2026-12-13T09:37:13.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "articleSlug": "hktaxbreak",
+      "draftProgress": {
+        "id": "0cdadbc66090523e3a51",
+        "day": "2026-12-11",
+        "articleSlug": "hktaxbreak",
+        "note": "Read Unchained and Cointelegraph coverage of the Dec 9 LegCo bill adding digital assets to fund tax breaks; drafting remains.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/hong-kong-lawmakers-add-digital-assets-to-tax-breaks-for-funds-and-family-offices/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-11T04:57:55.630Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "447ade634847ffa94417": {
       "source": "Cointelegraph",
