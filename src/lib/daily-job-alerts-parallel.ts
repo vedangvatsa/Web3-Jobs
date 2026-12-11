@@ -88,12 +88,14 @@ async function assertSafeToSendLive(resendKey: string, forceSend: boolean): Prom
   throw new Error(`SKIP: Resend already has an active broadcast for ${today}: ${primary.id} (${primary.status}).`);
 }
 
-export async function prepareDailyJobAlerts(opts: DailyBroadcastOptions = {}): Promise<PrepareResult> {
-  const { jobLimit = 10, dryRun = false, forceSend = false, preview = false } = opts;
+export async function prepareDailyJobAlerts(
+  opts: DailyBroadcastOptions & { sesOnly?: boolean } = {},
+): Promise<PrepareResult> {
+  const { jobLimit = 10, dryRun = false, forceSend = false, preview = false, sesOnly = false } = opts;
   const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) throw new Error('Missing RESEND_API_KEY');
+  if (!sesOnly && !apiKey) throw new Error('Missing RESEND_API_KEY');
 
-  if (!dryRun && !preview) {
+  if (!sesOnly && !dryRun && !preview) {
     try {
       await assertSafeToSendLive(apiKey, forceSend);
     } catch (e: unknown) {
@@ -249,4 +251,32 @@ export async function runDailyJobAlertsParallel(opts: DailyBroadcastOptions = {}
   }
 
   return { resend, ses };
+}
+
+/** Job selection + SES send only (Resend pause / missing API key does not block). */
+export async function runSesOnlyDailyJobAlerts(opts: DailyBroadcastOptions = {}) {
+  const { jobLimit = 10, dryRun = false, forceSend = false, preview = false } = opts;
+  console.log(`Daily job alerts (SES only) — ${dryRun ? 'DRY RUN' : preview ? 'PREVIEW' : 'LIVE'}, limit ${jobLimit}`);
+
+  const prepared = await prepareDailyJobAlerts({ ...opts, sesOnly: true });
+  if (prepared.status === 'skipped') {
+    console.log(prepared.message.slice(5).trim() || 'Skipped.');
+    return { ses: { status: 'skipped' as const, message: prepared.message } };
+  }
+  if (prepared.status === 'empty') {
+    console.log('No unsent jobs in pool — nothing to send.');
+    return { ses: { status: 'skipped' as const, message: 'No jobs to send' } };
+  }
+
+  console.log(`Selected ${prepared.listings.length} jobs (newest unsent from 7-day pool, 0 repeats).`);
+  const ses = await runSesJobAlertBroadcast(
+    {
+      jobs: prepared.listings,
+      subject: prepared.subject,
+      html: prepared.html,
+      text: prepared.text,
+    },
+    opts,
+  );
+  return { ses };
 }

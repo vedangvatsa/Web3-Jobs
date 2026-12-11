@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyUnsubscribeToken } from '@/lib/email-unsubscribe';
-import { addSesJobAlertSuppression } from '@/lib/ses-job-alerts-suppression';
+import { recordSesJobAlertPermanentSuppression } from '@/lib/ses-account-suppression';
 import { unsubscribeEmailInResend } from '@/lib/resend-unsubscribe';
 
 export const dynamic = 'force-dynamic';
@@ -16,7 +16,7 @@ async function unsubscribe(token: string | null) {
   const email = token ? verifyUnsubscribeToken(token) : null;
   if (!email) return result('Invalid unsubscribe link.', 400);
 
-  addSesJobAlertSuppression(email);
+  await recordSesJobAlertPermanentSuppression(email, 'UNSUBSCRIBE');
 
   if (process.env.RESEND_API_KEY) {
     try {

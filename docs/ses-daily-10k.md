@@ -34,7 +34,13 @@ Isolation goals:
 - **TLS required** on delivery options
 - **Reputation metrics** enabled (SES / CloudWatch at low volume, no extra service required)
 
-**Cost-minimal default:** do **not** subscribe to SNS for bounce/complaint alerts unless you explicitly want automated notifications. SES already maintains an **account suppression list** for bounces and complaints (`SuppressedReasons: BOUNCE, COMPLAINT` on the account).
+**Account suppression:** SES maintains an **account suppression list** for bounces and complaints. Job-alert sends sync that list into `.ses-job-alerts-suppressions.json` before each run and filter recipients in `ses-job-alerts-guards.ts`.
+
+**SNS (recommended for 8k list):** run `./scripts/ses-setup-aws.sh --with-sns-events`, then subscribe HTTPS to:
+
+`https://hashtagweb3.com/api/webhooks/ses-sns`
+
+Hard bounces and complaints are written to the local suppression file and `PutSuppressedDestination` on the account. Transient bounces are not re-added locally (SES may retry once); permanent bounces never get another job alert.
 
 Create/update with:
 
@@ -75,6 +81,10 @@ Only if you run `./scripts/ses-setup-aws.sh --with-sns-events` and later add a s
 | `SES_DAILY_CAP_STATE_FILE` | (repo-local file) | Override path for multi-instance deployments |
 | `SES_REGION` / `AWS_REGION` | `ap-southeast-2` | SES API region |
 | `SES_TEST_TO` | — | Recipient for `ses-send-test.mjs --send` |
+| `SES_JOB_ALERTS_RECIPIENTS_FILE` | `config/ses-job-alerts-recipients.txt` | Gitignored recipient list |
+| `SES_JOB_ALERTS_MAX_RECIPIENTS` | `8500` | Cap below `SES_DAILY_CAP` |
+| `SES_JOB_ALERTS_ONLY` | — | `true` → SES-only CLI / CI (Resend pause OK) |
+| `SES_JOB_ALERTS_SYNC_ACCOUNT_SUPPRESSIONS` | sync on | Set `false` to skip pre-send account sync |
 
 AWS credentials: standard SDK chain (e.g. `aws login`, IAM role on CI/host). **No secrets in git.**
 

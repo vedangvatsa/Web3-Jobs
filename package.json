@@ -156,6 +156,7 @@
     "lint": "next lint",
     "cli": "node packages/cli/bin/hashtagweb3.js",
     "send-alerts": "npx tsx scripts/send-resend-broadcast.ts",
+    "send-ses-alerts": "npx tsx scripts/send-ses-job-alerts.ts",
     "ses:send-test": "node --import tsx scripts/ses-send-test.mjs",
     "linkedin:post-jobs": "npx tsx scripts/linkedin-auto-post.ts",
     "linkedin:authorize": "echo 'Visit the LinkedIn OAuth URL to authorize'",

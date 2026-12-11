@@ -1,7 +1,8 @@
-name: Daily Job Alerts (Resend Broadcast)
+name: Daily Job Alerts (Resend + SES)
 
 # Primary schedule: morning `job-alerts` in refresh-jobs-cache.yml (after ingest + deploy).
 # Backup crons below only run when that caller was skipped; per-UTC-day send locks prevent duplicates.
+# When Resend is paused, set repository variable SES_JOB_ALERTS_ONLY=true to send the SES list only.
 
 on:
   schedule:
@@ -29,7 +30,7 @@ on:
         default: false
 jobs:
   send-job-alerts:
-    if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' }}
+    if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -50,10 +51,40 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Restore SES suppression cache
+        uses: actions/cache@v4
+        with:
+          path: .ses-job-alerts-suppressions.json
+          key: ses-job-alerts-suppressions-v1-${{ hashFiles('.github/workflows/daily-job-alerts.yml') }}
+          restore-keys: |
+            ses-job-alerts-suppressions-v1-
+
+      - name: Write SES job-alerts recipient list
+        env:
+          RECIP_B64: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64 }}
+        run: |
+          if [ -n "$RECIP_B64" ]; then
+            mkdir -p config
+            printf '%s' "$RECIP_B64" | base64 -d > config/ses-job-alerts-recipients.txt
+            echo "Wrote config/ses-job-alerts-recipients.txt from secret (not committed)."
+          elif [ -f config/ses-job-alerts-recipients.txt ]; then
+            echo "Using committed/checked-out config/ses-job-alerts-recipients.txt"
+          else
+            echo "No SES recipient file in repo; relying on SES_JOB_ALERTS_RECIPIENTS secret if set."
+          fi
+
       - name: Test job-age and employer-application guards
         run: |
           node --test scripts/lib/resend-broadcast-policy.test.mjs scripts/test-job-age-policy.mjs scripts/lib/job-publish-guard.test.mjs
           npx tsx --test scripts/job-alert-publish.test.ts scripts/resend-broadcast-target.test.ts
+          npx tsx --test scripts/ses-sns-events.test.ts scripts/test-ses-job-alerts-guards.mjs
+
+      - name: Sync SES account suppressions into local file
+        run: npx tsx scripts/sync-ses-account-suppressions.ts
+        env:
+          AWS_REGION: ap-southeast-2
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
 
       - name: Send job alerts broadcast
         run: |
@@ -64,9 +95,14 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_send }}" = "true" ]; then
             ARGS="$ARGS --force"
           fi
-          npx tsx scripts/send-resend-broadcast.ts $ARGS
+          if [ "${{ vars.RESEND_BROADCASTS_PAUSED }}" = "true" ] || [ "${{ vars.SES_JOB_ALERTS_ONLY }}" = "true" ]; then
+            npx tsx scripts/send-ses-job-alerts.ts $ARGS
+          else
+            npx tsx scripts/send-resend-broadcast.ts $ARGS
+          fi
         env:
           RESEND_BROADCASTS_PAUSED: ${{ vars.RESEND_BROADCASTS_PAUSED }}
+          SES_JOB_ALERTS_ONLY: ${{ vars.SES_JOB_ALERTS_ONLY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           # Daily1000 only — workflow default UUID so a missing secret cannot hit General.
           RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID || secrets.RESEND_AUDIENCE_ID || 'd707e197-265c-4029-9f94-304b6534857b' }}
@@ -77,6 +113,8 @@ jobs:
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
           # Parallel SES list (comma-separated); omit to send Resend only.
           SES_JOB_ALERTS_RECIPIENTS: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS }}
+          SES_JOB_ALERTS_RECIPIENTS_FILE: config/ses-job-alerts-recipients.txt
+          SES_JOB_ALERTS_MAX_RECIPIENTS: ${{ vars.SES_JOB_ALERTS_MAX_RECIPIENTS || '8500' }}
           # SES uses EMAIL_FROM when set; SES_FROM_EMAIL is optional override / legacy bare address.
           SES_CONFIGURATION_SET: hashtag-transactional-10k
           SES_DAILY_CAP: '10000'

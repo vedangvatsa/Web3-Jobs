@@ -5,29 +5,50 @@ Daily job alerts go out as a **Resend broadcast** to the **Daily1000** segment, 
 
 **Production path:** `.github/workflows/daily-job-alerts.yml` → `npx tsx scripts/send-resend-broadcast.ts`  
 **Local / manual:** `npm run send-alerts` (same script)  
-**Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend merge tag on broadcasts; SES uses signed URLs in the body plus `List-Unsubscribe` / one-click headers). Opt-outs are recorded for the **SES parallel list** in `.ses-job-alerts-suppressions.json` even when the address is not a Resend contact.
+**Unsubscribe:** `/api/email/unsubscribe?token=...` (Resend merge tag on broadcasts; SES uses signed URLs in the body plus `List-Unsubscribe` / one-click headers). Opt-outs are recorded for the **SES parallel list** in `.ses-job-alerts-suppressions.json` (gitignored) and on the **SES account suppression list** so CI and production never send again, even when the address is not a Resend contact.
+
+**Bounces / complaints:** SES publishes events on configuration set `hashtag-transactional-10k` (optional SNS). Webhook `POST /api/webhooks/ses-sns` permanently suppresses hard bounces and complaints the same way. Before each send, `sync-ses-account-suppressions.ts` / runtime sync merges the SES account list into the local file; `ses-job-alerts-guards.ts` filters that set before every recipient send.
 
 ### Parallel SES list
 
 | Channel | Audience |
 |---------|----------|
 | Resend | `RESEND_SEGMENT_ID` → Daily1000 only |
-| SES | `SES_JOB_ALERTS_RECIPIENTS` and/or `config/ses-job-alerts-recipients.txt` (gitignored) |
+| SES | `config/ses-job-alerts-recipients.txt` (gitignored, one email per line) and/or `SES_JOB_ALERTS_RECIPIENTS` |
 
-Copy `config/ses-job-alerts-recipients.example.txt` → `config/ses-job-alerts-recipients.txt`, or set:
+Copy `config/ses-job-alerts-recipients.example.txt` → `config/ses-job-alerts-recipients.txt`. The cleaned Gravatar list is **8,458** addresses; default `SES_JOB_ALERTS_MAX_RECIPIENTS` is **8500** (under `SES_DAILY_CAP` 10k). Never commit the real list to git.
 
 ```bash
-SES_JOB_ALERTS_RECIPIENTS=vatsvedang@gmail.com,other@example.com
+SES_JOB_ALERTS_MAX_RECIPIENTS=8500
+SES_JOB_ALERTS_RECIPIENTS_FILE=config/ses-job-alerts-recipients.txt
 EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>"
-# Optional; ignored when EMAIL_FROM is set:
-# SES_FROM_EMAIL=alex@hi.hashtagweb3.com
 SES_CONFIGURATION_SET=hashtag-transactional-10k
 AWS_REGION=ap-southeast-2
 ```
 
-If no SES list is configured, the script logs **Resend-only** and exits successfully.
+**Resend paused, SES only:** `npm run send-ses-alerts -- --dry-run` or set `SES_JOB_ALERTS_ONLY=true` / repository variable `SES_JOB_ALERTS_ONLY=true` so morning CI uses `send-ses-job-alerts.ts` without Resend.
 
-GitHub Actions also needs `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` (SES send IAM) and `CRON_SECRET` (unsubscribe link signing). See `docs/ses-daily-10k.md`.
+If no SES list is configured, parallel SES is skipped (Resend-only run still works when unpaused).
+
+### GitHub Actions secrets / variables
+
+| Name | Required for SES | Notes |
+|------|------------------|--------|
+| `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send + suppression sync |
+| `CRON_SECRET` | Yes | Unsubscribe URL signing |
+| `SES_JOB_ALERTS_RECIPIENTS_B64` | Recommended | Base64 of `config/ses-job-alerts-recipients.txt` (~8k lines; too large for inline `SES_JOB_ALERTS_RECIPIENTS`) |
+| `SES_JOB_ALERTS_RECIPIENTS` | Optional | Small test lists only |
+| `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
+| `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
+
+Create the base64 secret locally (do not commit output):
+
+```bash
+base64 < config/ses-job-alerts-recipients.txt | tr -d '\n' | pbcopy
+# Paste into GitHub → Settings → Secrets → SES_JOB_ALERTS_RECIPIENTS_B64
+```
+
+Workflow restores `.ses-job-alerts-suppressions.json` from Actions cache and runs `sync-ses-account-suppressions.ts` before send. Subscribe SNS HTTPS to `https://hashtagweb3.com/api/webhooks/ses-sns` after `./scripts/ses-setup-aws.sh --with-sns-events` (see `docs/ses-daily-10k.md`).
 
 ## Quick Start
 
@@ -50,9 +71,9 @@ UNSUBSCRIBE_SECRET=your-random-secret
 ### 3. Test the System
 
 ```bash
-npm run send-alerts -- --dry-run
-npm run send-alerts -- --limit 5
-npm run send-alerts
+npm run send-ses-alerts -- --dry-run
+npm run send-ses-alerts -- --limit 5
+npm run send-alerts -- --dry-run   # Resend + SES when Resend unpaused
 ```
 
 ## How It Works

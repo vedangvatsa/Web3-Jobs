@@ -244,7 +244,7 @@ jobs:
 
   job-alerts:
     needs: [gate, ingest, deploy]
-    if: ${{ always() && vars.RESEND_BROADCASTS_PAUSED != 'true' && github.event.inputs.website_recovery != 'true' && needs.gate.outputs.slot != 'recovery' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.morning == 'true' && needs.ingest.result == 'success' && needs.deploy.result != 'cancelled' }}
+    if: ${{ always() && (vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true') && github.event.inputs.website_recovery != 'true' && needs.gate.outputs.slot != 'recovery' && needs.gate.outputs.skip != 'true' && needs.gate.outputs.morning == 'true' && needs.ingest.result == 'success' && needs.deploy.result != 'cancelled' }}
     permissions:
       contents: write
     uses: ./.github/workflows/daily-job-alerts.yml

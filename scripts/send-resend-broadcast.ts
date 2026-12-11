@@ -19,7 +19,28 @@
 
 import { getResendBroadcastPause } from './lib/resend-broadcast-policy.mjs';
 
+function sesOnlyMode(): boolean {
+  const env = String(process.env.SES_JOB_ALERTS_ONLY || '').trim().toLowerCase();
+  if (env === 'true' || env === '1') return true;
+  return process.argv.includes('--ses-only');
+}
+
 async function cli() {
+  const onlySes = sesOnlyMode();
+  if (onlySes) {
+    const { runSesOnlyDailyJobAlerts } = await import('@/lib/daily-job-alerts-parallel');
+    const args = process.argv.slice(2);
+    const limitIdx = args.indexOf('--limit');
+    const opts = {
+      jobLimit: limitIdx > -1 ? Math.max(1, Number(args[limitIdx + 1]) || 10) : 10,
+      dryRun: args.includes('--dry-run'),
+      forceSend: args.includes('--force'),
+      preview: args.includes('--preview'),
+    };
+    await runSesOnlyDailyJobAlerts(opts);
+    return;
+  }
+
   const pause = getResendBroadcastPause();
   if (pause.paused) {
     console.log(`Resend broadcasts PAUSED: skipped. ${pause.reason} Resume requires explicit user instruction; no automatic expiry.`);

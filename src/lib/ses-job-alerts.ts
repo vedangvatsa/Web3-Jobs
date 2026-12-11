@@ -17,6 +17,7 @@ import {
   saveLastSesJobAlertSend,
   sesJobAlertsListConfigured,
 } from '../../scripts/lib/ses-job-alerts-guards';
+import { syncSesAccountSuppressionsToLocalFile } from '@/lib/ses-account-suppression';
 import { utcDateKey } from '../../scripts/resend-broadcast-guards';
 
 export type SesJobAlertPrepared = {
@@ -60,6 +61,20 @@ export async function runSesJobAlertBroadcast(
   if (!sesJobAlertsListConfigured()) {
     console.log('SES job alerts: no recipient list (SES_JOB_ALERTS_RECIPIENTS or config/ses-job-alerts-recipients.txt) — skipped.');
     return { status: 'not-configured' };
+  }
+
+  if (process.env.SES_JOB_ALERTS_SYNC_ACCOUNT_SUPPRESSIONS !== 'false') {
+    try {
+      const merged = await syncSesAccountSuppressionsToLocalFile();
+      if (merged > 0) {
+        console.log(`SES job alerts: merged ${merged} account suppression(s) before send.`);
+      }
+    } catch (err) {
+      console.warn(
+        'SES job alerts: could not sync account suppression list:',
+        (err as Error)?.message || err,
+      );
+    }
   }
 
   const recipients = loadSesJobAlertsRecipients();
