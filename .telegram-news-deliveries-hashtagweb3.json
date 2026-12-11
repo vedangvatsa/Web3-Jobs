@@ -2344,7 +2344,7 @@
     "sentAt": "2026-12-10T23:53:27.193Z"
   },
   "365ef232-267a-4ddb-96f4-189e73b5c609": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T04:35:44.911Z",
     "stories": [
       {
@@ -2372,6 +2372,8 @@
         "originalTitle": "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges"
       }
     ],
-    "slotKey": "2026-12-11:morning"
+    "slotKey": "2026-12-11:morning",
+    "messageId": 156715,
+    "sentAt": "2026-12-11T04:35:52.945Z"
   }
 }

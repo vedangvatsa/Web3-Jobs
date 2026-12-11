@@ -211,6 +211,9 @@
   "https://hashtagweb3.com/bithumbraid?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftcutah?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/depositbug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -634,6 +637,12 @@
   "CFTC sues Utah to block enforcement against Kalshi prediction markets",
   "Ethereum Developers Fix Staking Deposit Bug for Glamsterdam Upgrade",
   "Ethereum Merges Fix for Glamsterdam Staking Deposit Bug",
+  "Chainalysis Links $6.4 Billion Binance Hack to North Korea",
+  "Chainalysis Ties $6.4 Billion Binance Hack to North Korea",
+  "Luxor Raises $16 Million for AI Computing Expansion",
+  "Luxor Raises $16 Million to Expand AI Compute Business",
+  "NBA names Kalshi and Polymarket preferred prediction market exchanges",
+  "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -845,5 +854,8 @@
   "fp:advisory|allow|asset|capital|cftc|condition|derivativ|ether|financial|firm",
   "fp:access|began|bithumb|check|compromis|employe|exchang|external|follow|information",
   "fp:against|agency|block|cftc|enforcement|federal|gambl|kalshi|law|lawsuit",
-  "fp:block|bug|builder|captur|deposit|ether|fix|glamsterdam|intend|merg"
+  "fp:block|bug|builder|captur|deposit|ether|fix|glamsterdam|intend|merg",
+  "fp:28b|64b|asset|binanc|chainalysis|frozen|group|hack|identifi|investigator",
+  "fp:16m|brokerag|business|cloud|cmt|comput|digital|expansion|grow|hardwar",
+  "fp:agreement|bett|cftc|declin|establish|exchang|integrity|kalshi|leagu|nam"
 ]
