@@ -275695,7 +275695,27 @@
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
       "attempts": 0,
       "expiresAt": "2026-12-14T03:10:15.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "articleSlug": "coinbasequantumdates",
+      "draftProgress": {
+        "id": "d1944ba67a5b2001c7a6",
+        "day": "2026-12-11",
+        "articleSlug": "coinbasequantumdates",
+        "note": "Read CryptoSlate and Unchained coverage of Coinbase post-quantum roadmap dates; drafting remains.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-11T04:58:04.569Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "41f76e2d4f8843c508eb": {
       "source": "Crypto Briefing",
