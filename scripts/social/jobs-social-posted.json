@@ -263343,6 +263343,40 @@
       "attemptId": "69bd8fdd-69cd-4a65-b9f8-e6a4d77f8f1a",
       "verification": "verified",
       "postId": "0x089386cf9ed8355a884fa9e8f00f5c33a61d1914"
+    },
+    {
+      "slug": "pm520",
+      "company": "Stripe",
+      "title": "Product Designer, Revenue",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T07:35:33.657Z",
+      "expectedText": "Stripe is hiring Product Designer, Revenue\n\nhttps://hashtagweb3.com/pm520/fc",
+      "snapshot": {
+        "id": "8448104",
+        "title": "Product Designer, Revenue",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8448104",
+        "date": "2026-12-08T14:43:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "US / Canada",
+        "department": "8811 Product Design",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm520"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Designer, Revenue\n\nhttps://hashtagweb3.com/pm520/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm520/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "4cd82994-9901-47c2-bc30-91e227632563",
+      "verification": "creating"
     }
   ]
 }
