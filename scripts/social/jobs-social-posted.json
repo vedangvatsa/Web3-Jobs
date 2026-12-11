@@ -261533,7 +261533,8 @@
       },
       "account": "channel:base",
       "attemptId": "61cb0be4-8b88-4318-9943-7ffa8032bb2e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc94617caae8197e10a6a37d71055130c4465f38d"
     }
   ]
 }
