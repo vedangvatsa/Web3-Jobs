@@ -263790,7 +263790,8 @@
       },
       "account": "channel:dev",
       "attemptId": "c71e7da9-70c1-4fdc-9d92-a5208e974027",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0226d9ec6a4862eb3e6fc397e94c914ab5c8116c"
     }
   ]
 }
