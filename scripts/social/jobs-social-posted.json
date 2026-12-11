@@ -265493,7 +265493,8 @@
       },
       "account": "channel:founders",
       "attemptId": "5e7bdf5d-cdd6-4c78-8d92-035987eef628",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x97ab545834893d0d14c0e436b1a13db0c92317f3"
     }
   ]
 }
