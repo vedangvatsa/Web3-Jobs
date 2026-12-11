@@ -2,18 +2,18 @@
 /**
  * Restore config/ses-job-alerts-recipients.txt in CI (or locally with --dry-run).
  *
- * Priority: S3 (gzip) → chunked GitHub secrets (gzip+b64) → legacy plain b64 → existing file.
+ * Source of truth: private S3 gzip object (SES_JOB_ALERTS_RECIPIENTS_S3_URI).
+ * Chunked GitHub secrets are deprecated fallbacks for emergencies only.
  */
-import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { gunzipSync } from 'node:zlib';
 import {
   base64GzipToUtf8,
   countNonEmptyLines,
   joinChunks,
   readChunkEnv,
 } from './lib/ses-job-alerts-recipients-ci.mjs';
+import { fetchS3GzipUtf8 } from './lib/ses-job-alerts-recipients-s3.mjs';
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'config', 'ses-job-alerts-recipients.txt');
@@ -25,18 +25,6 @@ function log(msg) {
 
 function decodePlainB64(b64) {
   return Buffer.from(b64.replace(/\s/g, ''), 'base64').toString('utf8');
-}
-
-function fetchS3Gzip(uri) {
-  const r = spawnSync('aws', ['s3', 'cp', uri, '-', '--only-show-errors'], {
-    encoding: 'buffer',
-    env: process.env,
-  });
-  if (r.status !== 0) {
-    const err = (r.stderr || Buffer.alloc(0)).toString('utf8').trim();
-    throw new Error(`aws s3 cp failed for ${uri}: ${err || `exit ${r.status}`}`);
-  }
-  return r.stdout;
 }
 
 function writeRecipients(utf8, source) {
@@ -65,8 +53,7 @@ function main() {
 
   const s3Uri = process.env.SES_JOB_ALERTS_RECIPIENTS_S3_URI?.trim();
   if (s3Uri) {
-    const gz = fetchS3Gzip(s3Uri);
-    const utf8 = gunzipSync(gz).toString('utf8');
+    const utf8 = fetchS3GzipUtf8(s3Uri);
     writeRecipients(utf8, `S3 ${s3Uri}`);
     return;
   }
@@ -81,14 +68,15 @@ function main() {
 
   const legacy = process.env.SES_JOB_ALERTS_RECIPIENTS_B64?.trim();
   if (legacy) {
+    console.warn('WARN: SES_JOB_ALERTS_RECIPIENTS_B64 is deprecated; use S3 (scripts/upload-ses-job-alerts-recipients-s3.mjs).');
     const utf8 = decodePlainB64(legacy);
     writeRecipients(utf8, 'legacy SES_JOB_ALERTS_RECIPIENTS_B64');
     return;
   }
 
   throw new Error(
-    'No SES job-alerts recipients source. Set SES_JOB_ALERTS_RECIPIENTS_S3_URI, chunked secrets ' +
-      '(SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1…N), or upload via scripts/publish-ses-job-alerts-recipients.mjs',
+    'No SES job-alerts recipients source. Set SES_JOB_ALERTS_RECIPIENTS_S3_URI (node scripts/upload-ses-job-alerts-recipients-s3.mjs) ' +
+      'or chunked gzip-b64 secrets SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1…N with SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS.',
   );
 }
 

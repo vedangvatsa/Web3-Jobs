@@ -90,18 +90,25 @@ AWS credentials: standard SDK chain (e.g. `aws login`, IAM role on CI/host). **N
 
 ### CI recipient list (8k+ addresses)
 
-GitHub Actions cannot store the full Gravatar list in one secret. CI pulls `config/ses-job-alerts-recipients.txt` via `scripts/assemble-ses-job-alerts-recipients.mjs` from a **private S3 gzip object** (`SES_JOB_ALERTS_RECIPIENTS_S3_URI`) or **gzip-b64 chunk secrets**. One-time upload:
+**Do not** commit the list or store it in one GitHub secret (~64 KiB limit). Use a **private S3 gzip object** and/or **gzip-b64 chunk secrets** (40 KiB each; three chunks for the current list). **SES Contact Lists** are for subscription/marketing templates, not one-off personalized job-alert HTML per recipient.
+
+| Store | Role |
+|-------|------|
+| **S3** (`hashtagweb3-github-ci/…/recipients.txt.gz`) | Preferred CI source when `SES_JOB_ALERTS_RECIPIENTS_S3_URI` is set |
+| **Chunk secrets** `_B64_GZ_1`…`N` + `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` | Current production fallback (e.g. `3`) |
+| `config/ses-job-alerts-recipients.txt` | Ephemeral on the runner after assemble |
+| SES account suppression + `.ses-job-alerts-suppressions.json` | Opt-outs / bounces |
+
+One-time S3 upload (creates private bucket if missing):
 
 ```bash
 export AWS_REGION=ap-southeast-2
-node scripts/publish-ses-job-alerts-recipients.mjs \
-  --file config/ses-job-alerts-recipients.txt \
-  --s3-uri s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz
+node scripts/upload-ses-job-alerts-recipients-s3.mjs
 gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
   --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
 ```
 
-GitHub `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` must allow SES APIs plus `s3:GetObject` on that prefix (see IAM snippet in `docs/JOB_ALERTS_EMAIL.md`).
+Morning CI runs `scripts/assemble-ses-job-alerts-recipients.mjs` before send. GitHub `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` need SES APIs plus `s3:GetObject` on that prefix (`docs/JOB_ALERTS_EMAIL.md`).
 
 ## Gmail sender logo (BIMI + DMARC on `hi.hashtagweb3.com`)
 

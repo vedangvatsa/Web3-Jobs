@@ -65,7 +65,7 @@ jobs:
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           SES_JOB_ALERTS_RECIPIENTS_S3_URI: ${{ vars.SES_JOB_ALERTS_RECIPIENTS_S3_URI }}
-          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS: ${{ vars.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS || '8' }}
+          SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS: ${{ vars.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS || '3' }}
           SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1 }}
           SES_JOB_ALERTS_RECIPIENTS_B64_GZ_2: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_2 }}
           SES_JOB_ALERTS_RECIPIENTS_B64_GZ_3: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS_B64_GZ_3 }}
@@ -116,8 +116,6 @@ jobs:
           RESEND_MAX_SEGMENT_CONTACTS: ${{ vars.RESEND_MAX_SEGMENT_CONTACTS || '1000' }}
           EMAIL_FROM: Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
-          # Parallel SES list (comma-separated); omit to send Resend only.
-          SES_JOB_ALERTS_RECIPIENTS: ${{ secrets.SES_JOB_ALERTS_RECIPIENTS }}
           SES_JOB_ALERTS_RECIPIENTS_FILE: config/ses-job-alerts-recipients.txt
           SES_JOB_ALERTS_MAX_RECIPIENTS: ${{ vars.SES_JOB_ALERTS_MAX_RECIPIENTS || '8500' }}
           # SES uses EMAIL_FROM when set; SES_FROM_EMAIL is optional override / legacy bare address.

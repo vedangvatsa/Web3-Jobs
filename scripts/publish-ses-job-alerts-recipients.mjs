@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * One-time publish of gitignored recipient list to S3 and/or print gh secret chunk commands.
+ * DEPRECATED for CI: prefer scripts/upload-ses-job-alerts-recipients-s3.mjs (S3 only, no GitHub secrets).
+ * Legacy: print gh secret chunk commands for emergency fallback.
  *
  * Usage:
  *   node scripts/publish-ses-job-alerts-recipients.mjs \

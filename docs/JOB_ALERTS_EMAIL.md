@@ -36,41 +36,28 @@ If no SES list is configured, parallel SES is skipped (Resend-only run still wor
 |------|------------------|--------|
 | `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | Yes | SES send, suppression sync, optional S3 recipient fetch |
 | `CRON_SECRET` | Yes | Unsubscribe URL signing (same value as production / Firebase `CRON_SECRET` if used) |
-| `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | Recommended | `s3://…/recipients.txt.gz` — preferred CI source (~205 KiB plain, fits one private object) |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | Fallback | Gzip+base64 split under 40 KiB per secret (3 chunks for the current ~8.4k list) |
-| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `3` when using gzip chunk secrets |
-| `SES_JOB_ALERTS_RECIPIENTS` | Optional | Small test lists only |
+| `SES_JOB_ALERTS_RECIPIENTS_S3_URI` (variable) | Optional | `s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz` — preferred when set |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_1` … `_8` | CI fallback | Gzip+base64 under 40 KiB per secret (3 chunks for the current ~8.4k list) |
+| `SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS` (variable) | With chunks | e.g. `3` |
+| `SES_JOB_ALERTS_RECIPIENTS` | Optional | Local/small tests only — never the full 8k list in Actions |
 | `SES_JOB_ALERTS_ONLY` (variable) | When Resend paused | `true` runs SES path from `daily-job-alerts.yml` |
 | `SES_JOB_ALERTS_MAX_RECIPIENTS` (variable) | Optional | Default `8500` |
 
-**Do not** store the full list in a single `SES_JOB_ALERTS_RECIPIENTS_B64` secret (~273 KiB base64 exceeds GitHub’s ~64 KiB limit).
+**Deprecated:** single `SES_JOB_ALERTS_RECIPIENTS_B64` (~273 KiB base64 exceeds GitHub’s ~64 KiB limit).
 
-`daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which restores `config/ses-job-alerts-recipients.txt` from (in order): S3 gzip object → chunked gzip-b64 secrets → legacy plain b64 (small lists only).
+`daily-job-alerts.yml` runs `node scripts/assemble-ses-job-alerts-recipients.mjs`, which restores `config/ses-job-alerts-recipients.txt` from (in order): S3 gzip object → chunked gzip-b64 secrets → legacy plain b64 (small lists only). `ses-job-alerts-guards.ts` can materialize the same file from `SES_JOB_ALERTS_RECIPIENTS_S3_URI` when it is missing locally.
 
-#### One-time: publish recipient list
+#### One-time: upload recipient list to S3
 
-From repo root with AWS CLI logged in (`export AWS_REGION=ap-southeast-2`):
+From repo root with AWS CLI credentials (`export AWS_REGION=ap-southeast-2`):
 
 ```bash
-# Create a private bucket once (example name; pick your own).
-aws s3 mb s3://hashtagweb3-github-ci --region ap-southeast-2
-aws s3api put-public-access-block --bucket hashtagweb3-github-ci \
-  --public-access-block-configuration BlockPublicAcls=true,IgnorePublicAcls=true,BlockPublicPolicy=true,RestrictPublicBuckets=true
-
-# Upload gzip list + print GitHub chunk commands
-node scripts/publish-ses-job-alerts-recipients.mjs \
-  --file config/ses-job-alerts-recipients.txt \
-  --s3-uri s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz \
-  --print-gh-chunks
-
-# Set S3 URI on the repo (Settings → Variables)
+node scripts/upload-ses-job-alerts-recipients-s3.mjs
 gh variable set SES_JOB_ALERTS_RECIPIENTS_S3_URI \
   --body "s3://hashtagweb3-github-ci/ses-job-alerts/recipients.txt.gz"
-
-# Optional: apply chunk secrets without S3 (run the gh secret set lines printed above, or):
-node scripts/publish-ses-job-alerts-recipients.mjs --file config/ses-job-alerts-recipients.txt --apply-gh-chunks
-gh variable set SES_JOB_ALERTS_RECIPIENTS_B64_GZ_CHUNKS --body "3"
 ```
+
+Re-run the upload script whenever you refresh `config/ses-job-alerts-recipients.txt` locally. Emergency-only chunk encoder: `scripts/publish-ses-job-alerts-recipients.mjs` (not wired in CI).
 
 Local dry-run of assembly logic:
 

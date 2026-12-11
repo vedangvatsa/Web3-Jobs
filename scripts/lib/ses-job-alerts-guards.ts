@@ -50,7 +50,28 @@ export function resolveSesJobAlertsRecipientsFile(env: NodeJS.ProcessEnv = proce
   return null;
 }
 
+function ensureSesJobAlertsRecipientListFile(env: NodeJS.ProcessEnv): void {
+  const filePath = resolveSesJobAlertsRecipientsFile(env);
+  if (filePath && fs.existsSync(filePath)) {
+    const lines = fs.readFileSync(filePath, 'utf8').split(/\r?\n/);
+    let count = 0;
+    for (const line of lines) {
+      if (parseEmailLine(line)) count += 1;
+    }
+    if (count > 0) return;
+  }
+  if (!env.SES_JOB_ALERTS_RECIPIENTS_S3_URI?.trim()) return;
+  // Deferred require keeps unit tests fast when S3 is unset.
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const { materializeRecipientsFile } = require('./ses-job-alerts-recipients-s3.mjs') as {
+    materializeRecipientsFile: (e: NodeJS.ProcessEnv, out?: string) => boolean;
+  };
+  materializeRecipientsFile(env, filePath ?? undefined);
+}
+
 export function loadSesJobAlertsRecipients(env: NodeJS.ProcessEnv = process.env): string[] {
+  ensureSesJobAlertsRecipientListFile(env);
+
   const inline = env.SES_JOB_ALERTS_RECIPIENTS?.trim();
   const fromEnv = inline
     ? inline.split(/[,;\s]+/).map((s) => s.trim()).filter(Boolean)
