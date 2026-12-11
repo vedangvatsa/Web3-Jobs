@@ -264177,6 +264177,46 @@
       "attemptId": "a861fd2a-0381-4968-a8ae-ef3cf169de31",
       "verification": "verified",
       "postId": "0xdf2f4ac31e7c8d9951a4701de334061a726031d8"
+    },
+    {
+      "slug": "cmp210",
+      "company": "Bybit",
+      "title": "Compliance Officer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-11T07:40:31.840Z",
+      "expectedText": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/li",
+      "snapshot": {
+        "id": "5052422101",
+        "title": "Compliance Officer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5052422101",
+        "date": "2026-11-27T09:50:12-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp210"
+      },
+      "payload": {
+        "text": "Bybit is hiring Compliance Officer: https://hashtagweb3.com/cmp210/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp210/li",
+          "title": "Compliance Officer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Compliance Officer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp210.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "bab7073e-3e2f-42ee-b500-61a078d21edc",
+      "verification": "creating"
     }
   ]
 }
