@@ -266327,7 +266327,8 @@
       },
       "account": "channel:base",
       "attemptId": "6e8fa331-2ab3-46a1-977a-07d9ca025617",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdbfb71c2652bd01eaf281a74507a0c5611fd0f92"
     }
   ]
 }
