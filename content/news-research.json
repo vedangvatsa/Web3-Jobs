@@ -274450,7 +274450,27 @@
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
       "attempts": 0,
       "expiresAt": "2026-12-14T03:04:14.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "articleSlug": "wastakingorder",
+      "draftProgress": {
+        "id": "84d3299e75ed8b38c53d",
+        "day": "2026-12-11",
+        "articleSlug": "wastakingorder",
+        "note": "Read Crypto Briefing and OnchainBeat coverage of the Dec 10 Washington order; drafting remains.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptobriefing.com/washington-state-rules-coinbase-staking-not-securities-ends-35-year-dispute/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://onchainbeat.com/news/2026/12/washington-judge-rules-coinbase-staking-is-not-a-security/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-11T04:58:08.901Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e5cc28422d95c9f5efc6": {
       "source": "Cointelegraph",
