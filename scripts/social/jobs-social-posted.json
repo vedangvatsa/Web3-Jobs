@@ -264906,6 +264906,40 @@
       "attemptId": "d836ee78-b23c-4542-973f-bf4137fc8280",
       "verification": "verified",
       "postId": "0xd2c695d0850df41593fe79b6d268b61ce9563676"
+    },
+    {
+      "slug": "ors",
+      "company": "Binance",
+      "title": "Operational Risk Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-11T11:54:57.638Z",
+      "expectedText": "Binance is hiring Operational Risk Specialist\n\nhttps://hashtagweb3.com/ors/fc",
+      "snapshot": {
+        "id": "5041410101",
+        "title": "Operational Risk Specialist",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+        "date": "2026-11-27T01:45:53-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ors"
+      },
+      "payload": {
+        "text": "Binance is hiring Operational Risk Specialist\n\nhttps://hashtagweb3.com/ors/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ors/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "b8fc8961-b356-409e-bd86-0e5dd5e102bf",
+      "verification": "creating"
     }
   ]
 }
