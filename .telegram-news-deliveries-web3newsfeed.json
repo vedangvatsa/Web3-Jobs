@@ -2204,7 +2204,7 @@
     "sentAt": "2026-12-11T11:54:05.449Z"
   },
   "6c5502ab-f016-400f-beeb-a27c3de4e5d8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T20:01:56.646Z",
     "stories": [
       {
@@ -2232,6 +2232,8 @@
         "originalTitle": "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority"
       }
     ],
-    "slotKey": "2026-12-11:evening"
+    "slotKey": "2026-12-11:evening",
+    "messageId": 65895,
+    "sentAt": "2026-12-11T20:02:01.299Z"
   }
 }

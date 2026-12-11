@@ -196,6 +196,9 @@
   "https://hashtagweb3.com/coinbasequantumdates?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/eurodeal?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/wastakingorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/watersgavel?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kucoinrussia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/focildrop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -589,6 +592,12 @@
   "EU negotiators reach provisional deal on digital euro rules",
   "Washington Judge Dismisses Securities Charges Against Coinbase Staking",
   "Washington judge clears Coinbase staking of state securities charges",
+  "Maxine Waters Elected to Lead House Financial Services Committee",
+  "Waters wins House Financial Services gavel over Casten, 153-107",
+  "EU Proposes KuCoin Ban in Russia Sanctions Package",
+  "EU proposes KuCoin transaction ban in 22nd Russia sanctions package",
+  "Ethereum Developers Drop FOCIL From Hegota Upgrade",
+  "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -785,5 +794,8 @@
   "fp:accru|approv|business|daily|day|dividend|four|november|pay|preferr",
   "fp:are|asset|coinbas|dat|exchang|expect|february|jan19|larg|mov",
   "fp:agreement|cash|cover|digital|euro|fee|formal|institution|limit|merchant",
-  "fp:2023|action|administrativ|against|asid|charg|clear|coinbas|dismiss|enforcement"
+  "fp:2023|action|administrativ|against|asid|charg|clear|coinbas|dismiss|enforcement",
+  "fp:107|153|casten|casten153|committe|december10|defeat|democratic|elect|financial",
+  "fp:22nd|austrian|ban|european|exchang|follow|forc|halt|kucoin|operation",
+  "fp:censorship|client|consensus|dec17|delay|drop|execution|final|focil|hegot"
 ]
