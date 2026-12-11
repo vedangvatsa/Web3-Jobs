@@ -2171,7 +2171,7 @@
     "sentAt": "2026-12-11T04:36:33.942Z"
   },
   "0a035da9-493a-4f2c-a7f3-8a7fa35eaa15": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-11T11:54:02.965Z",
     "stories": [
       {
@@ -2199,6 +2199,8 @@
         "originalTitle": "Washington judge clears Coinbase staking of state securities charges"
       }
     ],
-    "slotKey": "2026-12-11:afternoon"
+    "slotKey": "2026-12-11:afternoon",
+    "messageId": 65894,
+    "sentAt": "2026-12-11T11:54:05.449Z"
   }
 }
