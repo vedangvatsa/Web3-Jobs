@@ -266502,7 +266502,8 @@
       },
       "account": "channel:product",
       "attemptId": "00d6d72b-b9d7-49cd-9294-eddacf6c3f5f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x043882ca3246942a622b695b32924f2570ade94c"
     }
   ]
 }
