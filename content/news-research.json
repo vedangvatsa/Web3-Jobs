@@ -275052,7 +275052,27 @@
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
       "attempts": 0,
       "expiresAt": "2026-12-13T17:28:01.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "articleSlug": "watersgavel",
+      "draftProgress": {
+        "id": "c66a9fa09eee57362354",
+        "day": "2026-12-11",
+        "articleSlug": "watersgavel",
+        "note": "Read Bitcoin Magazine and Roll Call coverage of the 153-107 caucus vote; drafting remains.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+            "outcome": "read"
+          },
+          {
+            "url": "https://rollcall.com/2026/12/10/house-democrats-elect-waters-to-chair-financial-services",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-11T04:58:13.902Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c95b72163573308780a6": {
       "source": "CoinDesk",
