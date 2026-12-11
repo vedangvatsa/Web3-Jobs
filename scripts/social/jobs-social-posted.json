@@ -261153,6 +261153,38 @@
       "attemptId": "66e6e94a-f8fa-4bd3-929e-f0100002fdc8",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 10-Dec-26 20:35:07 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AymAVFz_09EFRHU1faoF096\"}"
+    },
+    {
+      "slug": "mgr411",
+      "company": "Monzo",
+      "title": "Senior Treasury Capital Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-11T04:34:28.556Z",
+      "expectedText": "Monzo is hiring Senior Treasury Capital Manager: https://hashtagweb3.com/mgr411/bsky",
+      "snapshot": {
+        "id": "8379323",
+        "title": "Senior Treasury Capital Manager",
+        "company": "Monzo",
+        "link": "https://job-boards.greenhouse.io/monzo/jobs/8379323",
+        "date": "2026-11-11T11:50:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Monzo [monzo]",
+        "location": "Dublin",
+        "department": "Finance",
+        "active": true,
+        "slug": "mgr411",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Monzo is hiring Senior Treasury Capital Manager: https://hashtagweb3.com/mgr411/bsky",
+        "linkUrl": "https://hashtagweb3.com/mgr411/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mgr411.png?v=8",
+        "company": "Monzo",
+        "title": "Senior Treasury Capital Manager",
+        "description": "Join Monzo as Senior Treasury Capital Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "32ca3a19-4679-460d-b444-f7691a431a8c",
+      "verification": "creating"
     }
   ]
 }
