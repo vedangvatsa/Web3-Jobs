@@ -267056,7 +267056,8 @@
       },
       "account": "channel:build",
       "attemptId": "c018c306-a42c-4cf3-bd02-f93a926d7e4e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfc546a7d40d943a91caaa93522664da9a223173d"
     }
   ]
 }
