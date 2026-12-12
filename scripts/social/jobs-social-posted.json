@@ -272284,6 +272284,34 @@
       "attemptId": "1bec58ac-3e99-40fa-b055-a9885534c160",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "an226",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (LATAM)",
+      "platform": "threads",
+      "postedAt": "2026-12-12T12:09:34.845Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/th",
+      "snapshot": {
+        "id": "5047031101",
+        "title": "P2P Dispute Analyst (LATAM)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047031101",
+        "date": "2026-11-25T06:30:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Argentina; Chile; Colombia; El Salvador",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an226"
+      },
+      "payload": {
+        "text": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/th",
+        "link_attachment": "https://hashtagweb3.com/an226/th"
+      },
+      "attemptId": "038c9b4a-6e3e-48bf-bc32-a689e2ed4230",
+      "verification": "creating"
     }
   ]
 }
