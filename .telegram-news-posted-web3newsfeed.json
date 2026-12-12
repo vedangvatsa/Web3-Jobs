@@ -205,6 +205,9 @@
   "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/depositbug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/vaneckbuilder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -615,6 +618,12 @@
   "Ethereum Merges Fix for Glamsterdam Staking Deposit Bug",
   "Luxor Secures $16 Million to Expand AI Compute Business",
   "Luxor Raises $16 Million to Expand AI Compute Business",
+  "NBA designates Kalshi and Polymarket as preferred prediction exchanges",
+  "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges",
+  "VanEck Launches Wealth Builder ETF With Bitcoin Allocation",
+  "VanEck Lists Wealth Builder ETF With Bitcoin Exposure",
+  "Zcash Proposal Suggests Halting Community Grant Funding",
+  "Zcash Co-Founder Proposes Ending Grants Funding Stream",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -820,5 +829,8 @@
   "fp:643m|64b|attacker|binanc|day|dollar|eras|etf|exchang|four",
   "fp:ahead|and22|appli|binanc|brazil|brazilian|cut|deadlin|discontinu|effect",
   "fp:ahead|block|bug|builder|chang|cod|deposit|ether|fix|glamsterdam",
-  "fp:16m|brokerag|business|cloud|cmt|comput|derivativ|desk|digital|hardwar"
+  "fp:16m|brokerag|business|cloud|cmt|comput|derivativ|desk|digital|hardwar",
+  "fp:agreement|basketball|cftc|designat|exchang|integrity|kalshi|leagu|nam|nba",
+  "fp:allocation|bond|builder|combin|etf|exposur|gold|list|nys|percent",
+  "fp:125m|an8|becaus|block|community|draft|end|founder|grant|halt"
 ]
