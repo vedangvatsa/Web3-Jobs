@@ -9,7 +9,7 @@ import { PageShell } from '@/components/page-shell';
 import { breadcrumbSchema, faqSchema, serviceSchema } from '@/lib/site-schema';
 import type { Metadata } from 'next';
 import { withLogoImageVariants } from '@/lib/responsive-images-server';
-import { getFreshJobCountLabel } from '@/lib/seo-freshness';
+import { getFreshJobCountLabel, getJobsIndexMetaDescription } from '@/lib/seo-freshness';
 import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 
 export const dynamic = 'force-static';
@@ -17,7 +17,7 @@ export const revalidate = 3600;
 
 const homeTitleSegment = `Remote Web3 Jobs (${getFreshJobCountLabel()})`;
 const homeSocialTitle = seoSocialTitle(homeTitleSegment);
-const pageDesc = `Find verified remote Web3 jobs, crypto careers, salary data, and blockchain roles. ${getFreshJobCountLabel()}. Updated daily for builders, engineers, and operators.`;
+const pageDesc = getJobsIndexMetaDescription();
 
 export const metadata: Metadata = {
   title: seoTitleSegment(homeTitleSegment),

@@ -5,10 +5,12 @@ import {
   applyTitleTemplate,
   isTitleLengthCompliant,
   seoSocialTitle,
+  SEO_DESCRIPTION_MAX,
+  SEO_DESCRIPTION_MIN,
   SEO_TITLE_MAX,
   seoTitleSegment,
 } from '../src/lib/seo-title';
-import { getFreshJobCountLabel } from '../src/lib/seo-freshness';
+import { getFreshJobCountLabel, getJobsIndexMetaDescription } from '../src/lib/seo-freshness';
 import grants from '../content/grants/grants.json';
 import events from '../content/events-runtime.json';
 
@@ -75,6 +77,23 @@ assert.ok(
     'Web3 Events Calendar 2026 | Crypto Conferences & Meetups',
   ),
   'events listing page must not stack keywords before the layout brand suffix',
+);
+
+for (const label of [getFreshJobCountLabel(), '99,999 Open in Dec 2026', '1,500 Open in May 2026']) {
+  const desc = getJobsIndexMetaDescription(label);
+  assert.ok(
+    desc.length >= SEO_DESCRIPTION_MIN && desc.length <= SEO_DESCRIPTION_MAX,
+    `jobs index description is ${desc.length} chars for "${label}" (want ${SEO_DESCRIPTION_MIN}–${SEO_DESCRIPTION_MAX}): ${desc}`,
+  );
+}
+assert.ok(
+  fs.readFileSync('src/app/jobs/page.tsx', 'utf8').includes('getJobsIndexMetaDescription()'),
+  '/jobs must use getJobsIndexMetaDescription so search snippets stay in range',
+);
+assert.doesNotMatch(
+  fs.readFileSync('src/app/jobs/page.tsx', 'utf8'),
+  /top Web3 startups/,
+  '/jobs must not keep the 191-character keyword-stuffed description',
 );
 
 assert.equal(seoSocialTitle('Learn Web3'), applyTitleTemplate('Learn Web3'));

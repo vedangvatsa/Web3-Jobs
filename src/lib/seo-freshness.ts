@@ -27,3 +27,8 @@ export function getFreshJobCountLabel(): string {
   const { monthYear } = getFreshnessDate();
   return `${count.toLocaleString('en-US')} Open in ${monthYear}`;
 }
+
+/** Meta description for `/` and `/jobs` (home currently redirects to `/jobs`). Keep 120–160 characters. */
+export function getJobsIndexMetaDescription(countLabel = getFreshJobCountLabel()): string {
+  return `Find verified remote Web3 jobs and crypto careers. ${countLabel}. Updated daily for engineers, operators, and marketers.`;
+}

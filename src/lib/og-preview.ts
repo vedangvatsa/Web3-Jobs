@@ -33,7 +33,7 @@ import { isRemovedJobPath } from '@/lib/removed-job-path';
 import { isExpiredJobPath } from '@/lib/job-age-path';
 import { canonicalSocialPagePath } from '@/lib/social-share';
 import { getGrantsOgDiscoverDescription } from '@/lib/grant-count';
-import { getFreshJobCountLabel } from '@/lib/seo-freshness';
+import { getFreshJobCountLabel, getJobsIndexMetaDescription } from '@/lib/seo-freshness';
 import { seoSocialTitle, stripTrailingBrand } from '@/lib/seo-title';
 import slugTypes from '../../content/slug-types.json';
 
@@ -142,12 +142,12 @@ function resolveCbdcPreviewMeta(cbdc: NonNullable<ReturnType<typeof getCbdcBySlu
 const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
     '/': {
       title: normalizePreviewTitle(`Remote Web3 Jobs (${getFreshJobCountLabel()})`),
-      description: `Find verified remote Web3 jobs, crypto careers, salary data, and blockchain roles. ${getFreshJobCountLabel()}. Updated daily for builders, engineers, and operators.`,
+      description: getJobsIndexMetaDescription(),
       ogImageUrl: STATIC_OG.default,
     },
     '/jobs': {
       title: normalizePreviewTitle(`Remote Web3 Jobs (${getFreshJobCountLabel()})`),
-      description: `Find verified remote Web3 jobs and crypto careers. Discover ${getFreshJobCountLabel()} in Solidity, blockchain development, smart contracts, DeFi, DAOs, and crypto marketing at top Web3 startups.`,
+      description: getJobsIndexMetaDescription(),
       ogImageUrl: STATIC_OG.jobs,
     },
     '/grants': {

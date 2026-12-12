@@ -2,6 +2,9 @@
 
 export const SEO_SITE_NAME = 'Hashtag Web3';
 export const SEO_TITLE_MAX = 60;
+/** Typical Google SERP snippet. Descriptions longer than this get truncated in results. */
+export const SEO_DESCRIPTION_MAX = 160;
+export const SEO_DESCRIPTION_MIN = 120;
 
 export const SEO_TITLE_BRAND_SUFFIX = ` | ${SEO_SITE_NAME}`;
 

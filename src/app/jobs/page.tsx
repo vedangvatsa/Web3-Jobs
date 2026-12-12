@@ -8,7 +8,7 @@ import { PageHeader } from "@/components/page-header";
 import { PageShell } from '@/components/page-shell';
 import { CommunityFeedBanner } from '@/components/community-feed-banner';
 import { withLogoImageVariants } from '@/lib/responsive-images-server';
-import { getFreshJobCountLabel } from '@/lib/seo-freshness';
+import { getFreshJobCountLabel, getJobsIndexMetaDescription } from '@/lib/seo-freshness';
 import { seoSocialTitle, seoTitleSegment } from '@/lib/seo-title';
 
 export const dynamic = 'force-static';
@@ -16,7 +16,7 @@ export const revalidate = 3600;
 
 const jobsTitleSegment = `Remote Web3 Jobs (${getFreshJobCountLabel()})`;
 const jobsSocialTitle = seoSocialTitle(jobsTitleSegment);
-const jobsDesc = `Find verified remote Web3 jobs and crypto careers. Discover ${getFreshJobCountLabel()} in Solidity, blockchain development, smart contracts, DeFi, DAOs, and crypto marketing at top Web3 startups.`;
+const jobsDesc = getJobsIndexMetaDescription();
 
 export const metadata: Metadata = {
   title: seoTitleSegment(jobsTitleSegment),
