@@ -268295,6 +268295,38 @@
       "attemptId": "1f42de51-a437-4855-beee-2459e66df351",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 11-Dec-26 16:27:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMl8eRsHDyYNDVzfrFDX_14\"}"
+    },
+    {
+      "slug": "mkt216",
+      "company": "Stripe",
+      "title": "Growth Marketing Manager, Lifecycle",
+      "platform": "bluesky",
+      "postedAt": "2026-12-12T00:26:47.914Z",
+      "expectedText": "Stripe is hiring Growth Marketing Manager, Lifecycle: https://hashtagweb3.com/mkt216/bsky",
+      "snapshot": {
+        "id": "8257502",
+        "title": "Growth Marketing Manager, Lifecycle",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8257502",
+        "date": "2026-12-07T22:08:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Remote, US",
+        "department": "2315 Marketing - Marketing Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt216"
+      },
+      "payload": {
+        "text": "Stripe is hiring Growth Marketing Manager, Lifecycle: https://hashtagweb3.com/mkt216/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt216/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt216.png?v=8",
+        "company": "Stripe",
+        "title": "Growth Marketing Manager, Lifecycle",
+        "description": "Join Stripe as Growth Marketing Manager, Lifecycle. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "93862fc4-3c70-40cc-b9f5-648e307fdb2a",
+      "verification": "creating"
     }
   ]
 }
