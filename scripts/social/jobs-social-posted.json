@@ -270250,7 +270250,8 @@
       },
       "account": "channel:founders",
       "attemptId": "2d2746a4-a755-4c3a-8e57-27c0b47a5336",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0c9fe446fce168ff94b073fbfa67ee28d71e8fd"
     }
   ]
 }
