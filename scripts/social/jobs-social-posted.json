@@ -268046,7 +268046,8 @@
       },
       "account": "channel:ai",
       "attemptId": "dbcba2c8-abf4-4fa8-8d88-ad923db82cc2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x70b36812db7e23991fa0da3f90254d31989ad5e6"
     }
   ]
 }
