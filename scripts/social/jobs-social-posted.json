@@ -273613,7 +273613,8 @@
       },
       "account": "channel:defi",
       "attemptId": "9b57347a-fa48-4551-aac1-f3e9ffde0838",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xce206ad7f82a4cc5df05a90a3d20804d47114c6f"
     }
   ]
 }
