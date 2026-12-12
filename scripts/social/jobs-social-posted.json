@@ -270715,6 +270715,38 @@
       "attemptId": "0bd594f0-df89-47ef-b6ca-a44ef1735e37",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 11-Dec-26 23:37:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aj0zSKrxJKZLl4tmLmIv9R0\"}"
+    },
+    {
+      "slug": "mkt190",
+      "company": "Bybit",
+      "title": "Growth Strategy Expert",
+      "platform": "bluesky",
+      "postedAt": "2026-12-12T07:36:53.660Z",
+      "expectedText": "Bybit is hiring Growth Strategy Expert: https://hashtagweb3.com/mkt190/bsky",
+      "snapshot": {
+        "id": "5044162101",
+        "title": "Growth Strategy Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044162101",
+        "date": "2026-11-25T02:35:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Centralised Operations Team",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt190"
+      },
+      "payload": {
+        "text": "Bybit is hiring Growth Strategy Expert: https://hashtagweb3.com/mkt190/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt190/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt190.png?v=8",
+        "company": "Bybit",
+        "title": "Growth Strategy Expert",
+        "description": "Join Bybit as Growth Strategy Expert. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "80d357be-c227-4706-af00-7a34da7fbc91",
+      "verification": "creating"
     }
   ]
 }
