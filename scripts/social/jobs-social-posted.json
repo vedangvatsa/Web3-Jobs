@@ -276179,6 +276179,47 @@
       "attemptId": "feab44f1-6df1-4a21-a38d-c64a62ee32de",
       "verification": "verified",
       "postId": "0x27d2f5a673c632d197299a6c3a824412c34259e5"
+    },
+    {
+      "slug": "cel",
+      "company": "Ramp",
+      "title": "Customer Success Manager | Enterprise",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T23:06:40.601Z",
+      "expectedText": "Ramp is hiring Customer Success Manager: https://hashtagweb3.com/cel/li",
+      "snapshot": {
+        "id": "4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "title": "Customer Success Manager | Enterprise",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "date": "2026-11-13T00:09:36.315+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cel"
+      },
+      "payload": {
+        "text": "Ramp is hiring Customer Success Manager: https://hashtagweb3.com/cel/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cel/li",
+          "title": "Customer Success Manager | Enterprise at Ramp | Hashtag Web3",
+          "description": "Join Ramp as Customer Success Manager | Enterpr. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cel.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "20876053-b56f-48b7-806c-e78064dca88a",
+      "verification": "creating"
     }
   ]
 }
