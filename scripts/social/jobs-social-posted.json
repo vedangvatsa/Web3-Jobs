@@ -275080,6 +275080,40 @@
       "attemptId": "da35661e-1a54-424b-819a-e201406eb178",
       "verification": "verified",
       "postId": "0xe50dcbb6478a2cbb59fdef52072fad0fd9033c8d"
+    },
+    {
+      "slug": "pm366",
+      "company": "Stripe",
+      "title": "Product Lead, Authorization Boost",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T23:00:13.449Z",
+      "expectedText": "Stripe is hiring Product Lead\n\nhttps://hashtagweb3.com/pm366/fc",
+      "snapshot": {
+        "id": "8447249",
+        "title": "Product Lead, Authorization Boost",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8447249",
+        "date": "2026-12-04T14:44:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "New York, Seattle, San Francisco, US - Remote",
+        "department": "8552 PayIntel - PM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm366"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Lead\n\nhttps://hashtagweb3.com/pm366/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm366/fc"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "6db5e74d-c172-44d3-a99d-34b7abe81b36",
+      "verification": "creating"
     }
   ]
 }
