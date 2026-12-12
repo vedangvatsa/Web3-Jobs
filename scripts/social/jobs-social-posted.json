@@ -269803,6 +269803,34 @@
       "attemptId": "c1926d3f-7fe6-42c6-a2b4-6077356506ac",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng876",
+      "company": "Bybit",
+      "title": "Senior Agent Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T04:26:12.385Z",
+      "expectedText": "Bybit is hiring Senior Agent Engineer: https://hashtagweb3.com/eng876/fb",
+      "snapshot": {
+        "id": "5045227101",
+        "title": "Senior Agent Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5045227101",
+        "date": "2026-11-25T03:23:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "AI Platform",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng876"
+      },
+      "payload": {
+        "message": "Bybit is hiring Senior Agent Engineer: https://hashtagweb3.com/eng876/fb",
+        "link": "https://hashtagweb3.com/eng876/fb"
+      },
+      "attemptId": "7835894f-a61e-438f-b002-58f71621a3b9",
+      "verification": "creating"
     }
   ]
 }
