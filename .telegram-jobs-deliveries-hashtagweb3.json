@@ -8723,5 +8723,121 @@
     "slotKey": "2026-12-11:evening",
     "messageId": 156718,
     "sentAt": "2026-12-11T20:01:42.055Z"
+  },
+  "20ad622a-c0af-415b-8196-dfd09ce999d0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T04:24:50.960Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+          "title": "Senior Platform Engineer, Infrastructure",
+          "company": "Helius",
+          "link": "https://jobs.ashbyhq.com/helius/ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+          "date": "2026-11-24T23:07:42.778+00:00",
+          "source": "Ashby: Helius [Helius]",
+          "location": "Remote (North America)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra98"
+        },
+        "key": "ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+        "slug": "infra98",
+        "url": "https://hashtagweb3.com/infra98?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Senior Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8969329002",
+          "title": "OIPM International Business Manager - Associate / Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8969329002",
+          "date": "2026-12-10T17:17:48-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "OIPM Business Excellence",
+          "active": true,
+          "salary": "C$85k – C$110k/yr",
+          "slug": "int107",
+          "dateVerified": true
+        },
+        "key": "8969329002",
+        "slug": "int107",
+        "url": "https://hashtagweb3.com/int107?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "OIPM International Business Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6264915004",
+          "title": "Software Engineer - RUST (London based)",
+          "company": "Elwood Technologies",
+          "link": "https://job-boards.greenhouse.io/elwoodtechnologies/jobs/6264915004",
+          "date": "2026-11-18T07:28:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Elwood Technologies [elwoodtechnologies]",
+          "location": "London, UK",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rs15"
+        },
+        "key": "6264915004",
+        "slug": "rs15",
+        "url": "https://hashtagweb3.com/rs15?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elwood Technologies",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5073090101",
+          "title": "KYC Analyst, Japanese Speaker (12 months contract)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073090101",
+          "date": "2026-12-10T21:11:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Indonesia; Malaysia; Philippines; Vietnam",
+          "department": "CS Japan (Insourced)",
+          "active": true,
+          "slug": "an243",
+          "dateVerified": true
+        },
+        "key": "5073090101",
+        "slug": "an243",
+        "url": "https://hashtagweb3.com/an243?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "KYC Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "ey-1417434433",
+          "title": "FSO, Tech Consulting - FinTech - Blockchain and AI Engineering - Manager",
+          "company": "EY",
+          "link": "https://careers.ey.com/ey/job/New-York-FSO%2C-Tech-Consulting-FinTech-Blockchain-and-AI-Engineering-Manager-NY-10001-8604/1417434433/",
+          "applyUrl": "https://careers.ey.com/ey/job/New-York-FSO%2C-Tech-Consulting-FinTech-Blockchain-and-AI-Engineering-Manager-NY-10001-8604/1417434433/",
+          "date": "2026-11-14T02:00:00.000Z",
+          "dateVerified": true,
+          "dateSource": "EY Careers",
+          "source": "EY Careers [ey]",
+          "active": true,
+          "slug": "eng879",
+          "location": ""
+        },
+        "key": "ey-1417434433",
+        "slug": "eng879",
+        "url": "https://hashtagweb3.com/eng879?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "EY",
+        "title": "FSO, Tech Consulting"
+      }
+    ],
+    "message": "- Helius is hiring <a href=\"https://hashtagweb3.com/infra98?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Platform Engineer, Infrastructure</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int107?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">OIPM International Business Manager - Associate</a>\n- Elwood Technologies is hiring <a href=\"https://hashtagweb3.com/rs15?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/an243?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYC Analyst, Japanese Speaker</a>\n- EY is hiring <a href=\"https://hashtagweb3.com/eng879?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager</a>",
+    "slotKey": "2026-12-12:morning"
   }
 }
