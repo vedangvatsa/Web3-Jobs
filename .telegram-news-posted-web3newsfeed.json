@@ -202,6 +202,9 @@
   "https://hashtagweb3.com/latitudeats?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ofac41?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/etfoutflows?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/depositbug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -606,6 +609,12 @@
   "US Treasury Sanctions 41 Entities Tied to Prince Group",
   "US Bitcoin ETFs see $643 million outflows after Binance hack",
   "Bitcoin ETFs Shed 643 Million Dollars in First Session After Binance Hack",
+  "Binance Seeks License in Brazil Ahead of Deadline",
+  "Binance Files for Brazil License as Product Cuts Take Effect",
+  "Ethereum Developers Patch Deposit Bug Ahead of Glamsterdam Upgrade",
+  "Ethereum Merges Fix for Glamsterdam Staking Deposit Bug",
+  "Luxor Secures $16 Million to Expand AI Compute Business",
+  "Luxor Raises $16 Million to Expand AI Compute Business",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -808,5 +817,8 @@
   "fp:censorship|client|consensus|dec17|delay|drop|execution|final|focil|hegot",
   "fp:2027|approval|bny|counterparty|equity|initial|latitud|nasdaq|payward|regulatory",
   "fp:entity|four|group|individual|maintain|network|ofac|offshor|ongo|operation",
-  "fp:643m|64b|attacker|binanc|day|dollar|eras|etf|exchang|four"
+  "fp:643m|64b|attacker|binanc|day|dollar|eras|etf|exchang|four",
+  "fp:ahead|and22|appli|binanc|brazil|brazilian|cut|deadlin|discontinu|effect",
+  "fp:ahead|block|bug|builder|chang|cod|deposit|ether|fix|glamsterdam",
+  "fp:16m|brokerag|business|cloud|cmt|comput|derivativ|desk|digital|hardwar"
 ]

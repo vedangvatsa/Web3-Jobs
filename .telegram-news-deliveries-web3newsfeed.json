@@ -2270,7 +2270,7 @@
     "sentAt": "2026-12-12T04:25:18.194Z"
   },
   "ce08a36a-1cdc-4532-a3e9-327ce1e775a5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T12:03:25.851Z",
     "stories": [
       {
@@ -2298,6 +2298,8 @@
         "originalTitle": "Luxor Raises $16 Million to Expand AI Compute Business"
       }
     ],
-    "slotKey": "2026-12-12:afternoon"
+    "slotKey": "2026-12-12:afternoon",
+    "messageId": 65897,
+    "sentAt": "2026-12-12T12:03:29.044Z"
   }
 }
