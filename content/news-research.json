@@ -543290,7 +543290,7 @@
     "2026-12-12": {
       "day": "2026-12-12",
       "startedAt": "2026-12-12T18:50:46.130Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "39c17e40536d1caf827d",
         "9801d527947c8726f7bd",
@@ -546251,7 +546251,8 @@
         ],
         "total": 117,
         "checkedAt": "2026-12-12T18:50:46.130Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
