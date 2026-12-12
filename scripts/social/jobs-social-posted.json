@@ -272450,6 +272450,40 @@
       "attemptId": "0e6aa6ae-7ac6-45a4-95da-2dae5d49a907",
       "verification": "verified",
       "postId": "0xc89ed6e82b36be9e36f0ba86afb0b700a58ad0d1"
+    },
+    {
+      "slug": "an226",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (LATAM)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T12:09:34.845Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst\n\nhttps://hashtagweb3.com/an226/fc",
+      "snapshot": {
+        "id": "5047031101",
+        "title": "P2P Dispute Analyst (LATAM)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047031101",
+        "date": "2026-11-25T06:30:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Argentina; Chile; Colombia; El Salvador",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an226"
+      },
+      "payload": {
+        "text": "Binance is hiring P2P Dispute Analyst\n\nhttps://hashtagweb3.com/an226/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an226/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "bbc9d106-8102-47cc-ad3a-23d9d128c88a",
+      "verification": "creating"
     }
   ]
 }
