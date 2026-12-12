@@ -274351,6 +274351,40 @@
       "attemptId": "4ece03f5-55fe-4616-9e8a-9dc097f3dbb2",
       "verification": "verified",
       "postId": "0x5c9949cd3863f77830277c515fb0e80f59df936b"
+    },
+    {
+      "slug": "cmp280",
+      "company": "Binance",
+      "title": "Litigation Paralegal",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T18:56:14.638Z",
+      "expectedText": "Binance is hiring Litigation Paralegal\n\nhttps://hashtagweb3.com/cmp280/fc",
+      "snapshot": {
+        "id": "5047354101",
+        "title": "Litigation Paralegal",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047354101",
+        "date": "2026-11-25T03:56:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
+        "department": "Litigation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp280"
+      },
+      "payload": {
+        "text": "Binance is hiring Litigation Paralegal\n\nhttps://hashtagweb3.com/cmp280/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp280/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "eaa9ae46-230e-465b-aaef-70f6d7ba0fd4",
+      "verification": "creating"
     }
   ]
 }
