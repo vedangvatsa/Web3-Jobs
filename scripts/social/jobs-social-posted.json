@@ -273435,6 +273435,41 @@
       "attemptId": "291631a6-edf6-451a-8e85-01f8d7808043",
       "verification": "verified",
       "postId": "0xe13f6a28607017e6c08078255223f60d5e015fb5"
+    },
+    {
+      "slug": "int57",
+      "company": "Ramp",
+      "title": "Risk Strategy Intern",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T18:51:07.070Z",
+      "expectedText": "Ramp is hiring Risk Strategy Intern\n\nhttps://hashtagweb3.com/int57/fc",
+      "snapshot": {
+        "id": "b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "title": "Risk Strategy Intern",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "date": "2026-11-13T17:31:05.947+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "int57"
+      },
+      "payload": {
+        "text": "Ramp is hiring Risk Strategy Intern\n\nhttps://hashtagweb3.com/int57/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/int57/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "5ea9481d-2252-4785-8581-f0c591ed0db2",
+      "verification": "creating"
     }
   ]
 }
