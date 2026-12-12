@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-11T20:01:13.215Z",
+  "generatedAt": "2026-12-12T00:18:46.548Z",
   "items": [
+    {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning ",
+      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "pubDate": "Fri, 11 Dec 2026 23:38:01 +0000",
+      "creator": "Jamie Crawley",
+      "contentSnippet": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 21:52:25 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betti...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 21:32:38 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "SEC Proposes Amendments to Simplify Securities Loan and Short Position Reporting",
+      "link": "https://blockchain.news/news/sec-amendments-simplify-securities-loan-short-position-reporting",
+      "pubDate": "Fri, 11 Dec 2026 21:25:35 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The SEC has proposed amendments to Rules 10c-1a and 13f-2 to streamline reporting of securities loans and short positions, reducing compliance burdens...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "pubDate": "Fri, 11 Dec 2026 20:16:59 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+      "source": "The Block"
+    },
+    {
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 19:59:39 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerabi...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
       "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
@@ -450,22 +498,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-      "pubDate": "Thu, 10 Dec 2026 15:01:13 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses.",
-      "source": "The Block"
-    },
-    {
-      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-      "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
-      "pubDate": "Thu, 10 Dec 2026 14:54:14 +0000",
-      "creator": "Jamie Crawley",
-      "contentSnippet": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to intr...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
       "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
       "pubDate": "Thu, 10 Dec 2026 14:02:20 +0000",
@@ -498,12 +530,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-      "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 11:11:15 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
-      "source": "Cointelegraph"
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "pubDate": "Wed, 09 Dec 2026 20:46:04 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while de...",
+      "source": "Decrypt"
     },
     {
       "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -615,6 +647,14 @@
       "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompti...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdi...",
       "source": "Decrypt"
     },
     {
