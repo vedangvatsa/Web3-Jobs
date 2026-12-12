@@ -90,8 +90,8 @@ export function loadSesJobAlertsRecipients(env: NodeJS.ProcessEnv = process.env)
   const merged = [...fromEnv.map((e) => parseEmailLine(e)!), ...fromFile];
   const unique = [...new Set(merged)];
 
-  // Default fits cleaned Gravatar list (~8458) under SES_DAILY_CAP (10k).
-  const maxRaw = env.SES_JOB_ALERTS_MAX_RECIPIENTS?.trim() || '8500';
+  // Default matches Gravatar core + supplement from remaining Resend CSV (~20k).
+  const maxRaw = env.SES_JOB_ALERTS_MAX_RECIPIENTS?.trim() || '20000';
   const max = Number.parseInt(maxRaw, 10);
   if (!Number.isFinite(max) || max < 1) {
     throw new Error(`SES_JOB_ALERTS_MAX_RECIPIENTS must be a positive integer (got ${JSON.stringify(maxRaw)})`);

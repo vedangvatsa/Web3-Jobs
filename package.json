@@ -158,6 +158,7 @@
     "send-alerts": "npx tsx scripts/send-resend-broadcast.ts",
     "send-ses-alerts": "npx tsx scripts/send-ses-job-alerts.ts",
     "upload-ses-recipients-s3": "node scripts/upload-ses-job-alerts-recipients-s3.mjs",
+    "build:ses-recipients": "node scripts/build-ses-job-alerts-recipients.mjs",
     "ses:send-test": "node --import tsx scripts/ses-send-test.mjs",
     "linkedin:post-jobs": "npx tsx scripts/linkedin-auto-post.ts",
     "linkedin:authorize": "echo 'Visit the LinkedIn OAuth URL to authorize'",

@@ -1,12 +1,12 @@
 /**
  * App-side daily send cap for AWS SES (UTC calendar day).
- * Complements account quota (e.g. 50k/day) with a lower product limit (default 10k).
+ * Complements account quota (e.g. 50k/day) with a lower product limit (default 20k).
  */
 
 import fs from 'fs';
 import path from 'path';
 
-export const DEFAULT_SES_DAILY_CAP = 10_000;
+export const DEFAULT_SES_DAILY_CAP = 20_000;
 
 const DEFAULT_STATE_FILE = '.ses-daily-send-count.json';
 

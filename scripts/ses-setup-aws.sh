@@ -75,7 +75,7 @@ Bounce/complaint handling without SNS:
 - Reputation metrics on this configuration set (CloudWatch, within free-tier for low volume).
 - Optional manual check: SES console → Account dashboard.
 
-App env: EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>", SES_CONFIGURATION_SET=${CONFIG_SET}, SES_DAILY_CAP=10000
+App env: EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>", SES_CONFIGURATION_SET=${CONFIG_SET}, SES_DAILY_CAP=20000
 Dry-run send: node --import tsx scripts/ses-send-test.mjs
 
 NOTE
@@ -149,6 +149,6 @@ only matter if you want email/webhook/Lambda alerts (skip them to avoid extra no
 
 Optional: aws sns subscribe (email or https) to ${topic_arn}
 
-App env: EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>", SES_CONFIGURATION_SET=${CONFIG_SET}, SES_DAILY_CAP=10000
+App env: EMAIL_FROM="Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>", SES_CONFIGURATION_SET=${CONFIG_SET}, SES_DAILY_CAP=20000
 
 NOTE
