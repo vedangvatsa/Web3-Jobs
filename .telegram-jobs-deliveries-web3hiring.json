@@ -15475,7 +15475,7 @@
     "sentAt": "2026-12-12T04:24:43.225Z"
   },
   "eafd2d8e-e7b3-4a2b-bbb6-60abbb716bf6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T12:02:12.398Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -15590,6 +15590,8 @@
       }
     ],
     "message": "- Block is hiring <a href=\"https://hashtagweb3.com/dga?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Government Affairs</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/infra98?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Platform Engineer, Infrastructure</a>\n- Arbitrum is hiring <a href=\"https://hashtagweb3.com/sls453?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Accountant</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/pm465?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP Product Marketing</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/eng701?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>",
-    "slotKey": "2026-12-12:afternoon"
+    "slotKey": "2026-12-12:afternoon",
+    "messageId": 16732,
+    "sentAt": "2026-12-12T12:02:14.899Z"
   }
 }
