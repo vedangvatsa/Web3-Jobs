@@ -15357,7 +15357,7 @@
     "sentAt": "2026-12-12T04:24:39.133Z"
   },
   "9abdaaac-0351-4718-b508-aa18b7aae482": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T04:24:40.743Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -15470,6 +15470,8 @@
       }
     ],
     "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/pm586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">User experience Product Manager</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/mgr126?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Customer Success Manager</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/cst3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Settlement Team Lead</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/sls386?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr352?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Manager, Brokerage Services</a>",
-    "slotKey": "2026-12-12:morning"
+    "slotKey": "2026-12-12:morning",
+    "messageId": 254,
+    "sentAt": "2026-12-12T04:24:43.225Z"
   }
 }
