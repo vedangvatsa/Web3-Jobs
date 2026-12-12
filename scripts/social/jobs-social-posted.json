@@ -275504,6 +275504,35 @@
       "attemptId": "c170913d-b155-4191-b7fc-216a7b07bcfe",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "cel",
+      "company": "Ramp",
+      "title": "Customer Success Manager | Enterprise",
+      "platform": "threads",
+      "postedAt": "2026-12-12T23:06:40.601Z",
+      "expectedText": "Ramp is hiring Customer Success Manager: https://hashtagweb3.com/cel/th",
+      "snapshot": {
+        "id": "4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "title": "Customer Success Manager | Enterprise",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "date": "2026-11-13T00:09:36.315+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cel"
+      },
+      "payload": {
+        "text": "Ramp is hiring Customer Success Manager: https://hashtagweb3.com/cel/th",
+        "link_attachment": "https://hashtagweb3.com/cel/th"
+      },
+      "attemptId": "a84fabbc-4df7-477b-a544-0a8079f9d598",
+      "verification": "creating"
     }
   ]
 }
