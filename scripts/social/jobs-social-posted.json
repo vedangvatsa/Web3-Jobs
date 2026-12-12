@@ -268920,7 +268920,8 @@
       },
       "account": "channel:growth",
       "attemptId": "b88d21cf-a5e7-40bb-8352-156ca55e4ec2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4a725fcbfef6870618eae26cf02f285a8d8713a9"
     }
   ]
 }
