@@ -274764,7 +274764,8 @@
         "description": "Join Stripe as Product Lead, Authorization Boost. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "5f236fe6-00aa-4581-87ef-d09d4ba0bfb8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4iz6c3bdm2r"
     }
   ]
 }
