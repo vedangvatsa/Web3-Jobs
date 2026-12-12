@@ -267974,7 +267974,8 @@
       },
       "account": "channel:solana",
       "attemptId": "efb15e33-0c69-4e1b-83c2-c00bf0ab4a7c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb57734b68e0d9817bfe1ba9cdea5a062b3f02c50"
     }
   ]
 }
