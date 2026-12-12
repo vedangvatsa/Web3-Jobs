@@ -17,7 +17,7 @@ async function fetchRecentLinkedInPosts(accessToken: string, organizationId: str
       method: 'GET',
       headers: {
         'Authorization': `Bearer ${accessToken}`,
-        'LinkedIn-Version': '202405',
+        'LinkedIn-Version': process.env.LINKEDIN_API_VERSION || '202609',
       },
     });
 

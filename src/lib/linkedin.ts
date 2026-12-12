@@ -32,8 +32,9 @@ export async function postToLinkedIn(options: LinkedInPostOptions, beforeSend?: 
    imageUrn = await registerLinkedInImage(options.imageUrl, accessToken, organizationId);
   }
 
-  // Create post content
-  const postContent: any = {
+  const apiVersion = process.env.LINKEDIN_API_VERSION || '202609';
+  const body: Record<string, any> = {
+   author: `urn:li:organization:${organizationId}`,
    commentary: options.content,
    visibility: 'PUBLIC',
    distribution: {
@@ -41,29 +42,24 @@ export async function postToLinkedIn(options: LinkedInPostOptions, beforeSend?: 
     targetEntities: [],
     thirdPartyDistributionChannels: [],
    },
+   lifecycleState: 'PUBLISHED',
+   isReshareDisabledByAuthor: false,
   };
 
-  // Add image if available
   if (imageUrn) {
-   postContent.media = [
-    {
-     status: 'READY',
-     media: imageUrn,
+   body.content = {
+    media: {
+     id: imageUrn,
+     ...(options.linkTitle ? { title: options.linkTitle } : {}),
     },
-   ];
-  }
-
-  // Add article link if provided
-  if (options.linkUrl) {
-   postContent.content = {
-    contentEntities: [
-     {
-      entityLocation: options.linkUrl,
-      thumbnails: [],
-     },
-    ],
-    title: options.linkTitle || 'View Job',
-    description: options.linkDescription,
+   };
+  } else if (options.linkUrl) {
+   body.content = {
+    article: {
+     source: options.linkUrl,
+     title: options.linkTitle || 'View Job',
+     ...(options.linkDescription ? { description: options.linkDescription } : {}),
+    },
    };
   }
 
@@ -73,15 +69,10 @@ export async function postToLinkedIn(options: LinkedInPostOptions, beforeSend?: 
    headers: {
     'Authorization': `Bearer ${accessToken}`,
     'Content-Type': 'application/json',
-    'LinkedIn-Version': '202405',
+    'X-Restli-Protocol-Version': '2.0.0',
+    'LinkedIn-Version': apiVersion,
    },
-   body: JSON.stringify({
-    author: `urn:li:organization:${organizationId}`,
-    lifecycleState: 'PUBLISHED',
-    specificContent: {
-     'com.linkedin.ugc.ShareContent': postContent,
-    },
-   }),
+   body: JSON.stringify(body),
   });
 
   if (!response.ok) {
