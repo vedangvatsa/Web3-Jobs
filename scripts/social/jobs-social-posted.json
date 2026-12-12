@@ -273801,6 +273801,47 @@
       "attemptId": "45e61c3c-96f6-4a30-a084-880e12212e02",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "int57",
+      "company": "Ramp",
+      "title": "Risk Strategy Intern",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T18:51:07.070Z",
+      "expectedText": "Ramp is hiring Risk Strategy Intern: https://hashtagweb3.com/int57/li",
+      "snapshot": {
+        "id": "b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "title": "Risk Strategy Intern",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "date": "2026-11-13T17:31:05.947+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "int57"
+      },
+      "payload": {
+        "text": "Ramp is hiring Risk Strategy Intern: https://hashtagweb3.com/int57/li",
+        "link": {
+          "url": "https://hashtagweb3.com/int57/li",
+          "title": "Risk Strategy Intern at Ramp | Hashtag Web3",
+          "description": "Join Ramp as Risk Strategy Intern. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/int57.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "1e475bbb-a1bb-4b74-b458-468e42909f02",
+      "verification": "creating"
     }
   ]
 }
