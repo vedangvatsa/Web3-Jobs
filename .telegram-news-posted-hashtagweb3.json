@@ -220,6 +220,9 @@
   "https://hashtagweb3.com/watersgavel?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgetsec?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/vaneckbuilder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/akash?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/canadastablecoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -661,6 +664,12 @@
   "Thailand SEC Files Criminal Complaint Against Bitget Operator",
   "VanEck Launches Wealth Builder ETF With Bitcoin Allocation",
   "VanEck Lists Wealth Builder ETF With Bitcoin Exposure",
+  "Zcash Co-Founder Proposes Halting Block Subsidy Grants",
+  "Zcash Co-Founder Proposes Ending Grants Funding Stream",
+  "Akash Network votes on migrating from Cosmos to Solana",
+  "Akash Opens Vote to Move Its Network From Cosmos to Solana",
+  "Canada proposes new rules for stablecoin reserves and redemptions",
+  "Canada Opens 60-Day Consultation on Draft Stablecoin Rules",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -881,5 +890,8 @@
   "fp:add|asset|break|cover|dec9|digital|extend|hong|includ|investment",
   "fp:107|153|casten|committe|december10|defeat|elect|financial|gavel|hous",
   "fp:action|against|bitget|block|complaint|criminal|dec5|fac|fil|legal",
-  "fp:actively|allocation|blend|bond|builder|etf|exposur|gold|list|manag"
+  "fp:actively|allocation|blend|bond|builder|etf|exposur|gold|list|manag",
+  "fp:125m|block|cit|draft|eight|end|founder|grant|halt|mechanism",
+  "fp:akash|cosmo|decision|governanc|introduc|marketplac|migrat|migration|mov|network",
+  "fp:ban|canada|consultation|day|draft|interest|local|maintain|mandat|one"
 ]

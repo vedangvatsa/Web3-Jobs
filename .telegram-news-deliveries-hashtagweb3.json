@@ -2443,7 +2443,7 @@
     "sentAt": "2026-12-11T20:01:55.065Z"
   },
   "e2ff0e11-9b14-4062-8ebd-7db508f1e32b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T04:26:01.051Z",
     "stories": [
       {
@@ -2471,6 +2471,8 @@
         "originalTitle": "Canada Opens 60-Day Consultation on Draft Stablecoin Rules"
       }
     ],
-    "slotKey": "2026-12-12:morning"
+    "slotKey": "2026-12-12:morning",
+    "messageId": 156721,
+    "sentAt": "2026-12-12T04:26:03.785Z"
   }
 }
