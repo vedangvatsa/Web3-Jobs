@@ -270504,6 +270504,41 @@
       "attemptId": "5084dec2-9739-4042-8aed-2ac24a5f8854",
       "verification": "verified",
       "postId": "0x9d356bb38bc972a09fd49002c3f9c3fdac8a1999"
+    },
+    {
+      "slug": "mkt151",
+      "company": "Crypto.com",
+      "title": "Senior Manager, Growth",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T04:31:36.521Z",
+      "expectedText": "Crypto​.com is hiring Senior Manager, Growth\n\nhttps://hashtagweb3.com/mkt151/fc",
+      "snapshot": {
+        "id": "b6ec8483-7ddb-4305-a68b-ba6df80c3a7a",
+        "title": "Senior Manager, Growth",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/b6ec8483-7ddb-4305-a68b-ba6df80c3a7a",
+        "date": "2026-11-13",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (London)",
+        "workplaceType": "hybrid",
+        "department": "Growth & Marketing",
+        "active": true,
+        "slug": "mkt151"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring Senior Manager, Growth\n\nhttps://hashtagweb3.com/mkt151/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt151/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "704694fd-4af4-4fef-8fee-71b5a2fc0f83",
+      "verification": "creating"
     }
   ]
 }
