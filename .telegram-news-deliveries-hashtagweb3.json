@@ -2507,5 +2507,36 @@
     "slotKey": "2026-12-12:afternoon",
     "messageId": 156724,
     "sentAt": "2026-12-12T12:03:50.417Z"
+  },
+  "1329fa33-71e0-444b-960b-7af43820a5a1": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T23:01:07.069Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Osmosis passes proposal to stop OSMO token minting",
+        "summary": "Staking rewards will now rely entirely on protocol revenue following the approval of Proposal 1053 with 91.07% support.",
+        "link": "https://hashtagweb3.com/osmosis?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue"
+      },
+      {
+        "index": -1,
+        "headline": "Bybit Obtains Dubai VARA License for Exchange Services",
+        "summary": "The company must complete final regulatory steps before offering spot trading to customers.",
+        "link": "https://hashtagweb3.com/bybitvara?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bybit secures full VARA license for spot trading in Dubai"
+      },
+      {
+        "index": -1,
+        "headline": "Dogecoin Foundation ends House of Doge trademark license",
+        "summary": "Both organizations will rename by December 31, and the subsidiary will pay a $400,000 fee.",
+        "link": "https://hashtagweb3.com/dogebrandlicense?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Dogecoin Foundation ends exclusive House of Doge trademark license"
+      }
+    ],
+    "slotKey": "2026-12-12:evening"
   }
 }
