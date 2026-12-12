@@ -275853,7 +275853,8 @@
       },
       "account": "channel:build",
       "attemptId": "a6329848-c785-42ca-8ac2-00063deb5325",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x427fb76f97cc8aa1a177f9bd8104c752d72568d8"
     }
   ]
 }
