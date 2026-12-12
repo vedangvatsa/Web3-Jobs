@@ -2268,5 +2268,36 @@
     "slotKey": "2026-12-12:morning",
     "messageId": 65896,
     "sentAt": "2026-12-12T04:25:18.194Z"
+  },
+  "ce08a36a-1cdc-4532-a3e9-327ce1e775a5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T12:03:25.851Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Binance Seeks License in Brazil Ahead of Deadline",
+        "summary": "The exchange's local entity applied on October 23 while discontinuing eight products and 22 tokens for Brazilian users.",
+        "link": "https://hashtagweb3.com/binancebr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Files for Brazil License as Product Cuts Take Effect"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Developers Patch Deposit Bug Ahead of Glamsterdam Upgrade",
+        "summary": "A code change prevents block builders from taking ether intended for new validator deposits.",
+        "link": "https://hashtagweb3.com/depositbug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Merges Fix for Glamsterdam Staking Deposit Bug"
+      },
+      {
+        "index": -1,
+        "headline": "Luxor Secures $16 Million to Expand AI Compute Business",
+        "summary": "CMT Digital led the funding round to help scale Luxor's cloud platform, hardware brokerage, and derivatives desk.",
+        "link": "https://hashtagweb3.com/luxorai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Luxor Raises $16 Million to Expand AI Compute Business"
+      }
+    ],
+    "slotKey": "2026-12-12:afternoon"
   }
 }
