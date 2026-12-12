@@ -268204,6 +268204,35 @@
       "attemptId": "ba0828fd-3fb5-4f04-9cbb-adf228c66be6",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mkt149",
+      "company": "Crypto.com",
+      "title": "Senior Manager, Growth",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T00:19:44.151Z",
+      "expectedText": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt149/fb",
+      "snapshot": {
+        "id": "22c26886-13cf-4d53-a73a-0e3a62d57356",
+        "title": "Senior Manager, Growth",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/22c26886-13cf-4d53-a73a-0e3a62d57356",
+        "date": "2026-11-13",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Hong Kong)",
+        "workplaceType": "hybrid",
+        "department": "Growth & Marketing",
+        "active": true,
+        "slug": "mkt149"
+      },
+      "payload": {
+        "message": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt149/fb",
+        "link": "https://hashtagweb3.com/mkt149/fb"
+      },
+      "attemptId": "87f72f53-e37a-425f-bfb2-4c596f398447",
+      "verification": "creating"
     }
   ]
 }
