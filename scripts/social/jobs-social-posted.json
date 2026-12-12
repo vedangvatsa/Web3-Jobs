@@ -271966,6 +271966,40 @@
       "attemptId": "7e3e7389-34f1-4322-9f0a-33bf4eb3fc79",
       "verification": "verified",
       "postId": "0xc697cb29326913506b8435e20b834990d08c6f81"
+    },
+    {
+      "slug": "cmp281",
+      "company": "Binance",
+      "title": "Compliance Lead, Japan",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T12:02:57.022Z",
+      "expectedText": "Binance is hiring Compliance Lead\n\nhttps://hashtagweb3.com/cmp281/fc",
+      "snapshot": {
+        "id": "5044352101",
+        "title": "Compliance Lead, Japan",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5044352101",
+        "date": "2026-11-25T07:05:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Japan",
+        "department": "Regional Teams - APAC & Greater China",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp281"
+      },
+      "payload": {
+        "text": "Binance is hiring Compliance Lead\n\nhttps://hashtagweb3.com/cmp281/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp281/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "7108095f-db20-4d0c-938d-cde688508ed9",
+      "verification": "creating"
     }
   ]
 }
