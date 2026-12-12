@@ -272413,7 +272413,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "76ff1843-8664-48f2-b96b-e6abaeb42a56",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb09d7e68b675b05466f29766713c0af454da22ce"
     }
   ]
 }
