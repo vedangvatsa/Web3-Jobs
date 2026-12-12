@@ -270850,7 +270850,8 @@
       },
       "account": "channel:web3",
       "attemptId": "a3c6b045-615f-454b-a6b9-75ab7f99978f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9d1b03b2857900050ed83e555396eb2b156e7ed6"
     }
   ]
 }
