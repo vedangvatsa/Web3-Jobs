@@ -38,7 +38,7 @@ test('on-time social fan-out retains one daily rollout after ingestion and news'
   assert.deepEqual(workflow.jobs['refresh-and-post'].needs, ['gate']);
   assert.deepEqual(workflow.jobs.ingest.needs, ['gate']);
   assert.deepEqual(workflow.jobs.deploy.needs, ['gate', 'ingest', 'publish-news']);
-  assert.deepEqual(workflow.jobs['job-alerts'].needs, ['gate', 'ingest', 'deploy']);
+  assert.deepEqual(workflow.jobs['job-alerts'].needs, ['gate']);
   const rollouts = Object.entries(workflow.jobs).filter(([, job]) => job.uses === './.github/workflows/fah-fix-and-deploy.yml');
   assert.deepEqual(rollouts.map(([name]) => name), ['deploy']);
   assert.match(workflow.jobs.deploy.if, /needs\.ingest\.result == 'success'/);
