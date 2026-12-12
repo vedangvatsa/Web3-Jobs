@@ -272763,7 +272763,8 @@
       },
       "account": "channel:solana",
       "attemptId": "72f361cf-0fdd-4c59-9b86-04aba751415c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x279507a3b7849b7c42cd4f11539e29810b8bc16f"
     }
   ]
 }
