@@ -275961,7 +275961,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "7b67994d-252c-4082-b820-3ff5af455c48",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x20b6a86cd02d06ce486394557f999336cdb23d6b"
     }
   ]
 }
