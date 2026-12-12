@@ -272693,7 +272693,8 @@
       },
       "account": "channel:base",
       "attemptId": "12660c6e-56aa-4b8c-811e-a2fd3ab7f201",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1a9c72473174f6bdcdc05ef8638c8a0683f8ce71"
     }
   ]
 }
