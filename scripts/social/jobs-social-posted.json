@@ -272034,7 +272034,8 @@
       },
       "account": "channel:ai",
       "attemptId": "b25ee721-b24b-4988-862f-8f63cdf9aaf2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x46b443554cad481983d838493c7c14fdfda6d1f6"
     }
   ]
 }
