@@ -268360,7 +268360,8 @@
       },
       "account": "profile",
       "attemptId": "a7367906-6105-4220-b1d4-87e8a2452ece",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x057b0cb2d6b60e5fb0e2760f87f7532481e3fe10"
     }
   ]
 }
