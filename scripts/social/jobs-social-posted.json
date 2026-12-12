@@ -273843,6 +273843,35 @@
       "attemptId": "1e475bbb-a1bb-4b74-b458-468e42909f02",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "int57",
+      "company": "Ramp",
+      "title": "Risk Strategy Intern",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T18:51:07.070Z",
+      "expectedText": "Ramp is hiring Risk Strategy Intern: https://hashtagweb3.com/int57/fb",
+      "snapshot": {
+        "id": "b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "title": "Risk Strategy Intern",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+        "date": "2026-11-13T17:31:05.947+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "int57"
+      },
+      "payload": {
+        "message": "Ramp is hiring Risk Strategy Intern: https://hashtagweb3.com/int57/fb",
+        "link": "https://hashtagweb3.com/int57/fb"
+      },
+      "attemptId": "599252d9-51e7-4428-817a-b2dc6606ca9a",
+      "verification": "creating"
     }
   ]
 }
