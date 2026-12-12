@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-12T04:24:05.891Z",
+  "generatedAt": "2026-12-12T07:36:08.478Z",
   "items": [
+    {
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+      "pubDate": "Sat, 12 Dec 2026 05:40:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+      "source": "The Block"
+    },
     {
       "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning ",
       "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
@@ -56,22 +64,6 @@
       "creator": "Francisco Rodrigues",
       "contentSnippet": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Ledger App Flaw Exposes Bitcoin Taproot Keys, Triggering Urgent Updates and Fund Moves",
-      "link": "https://dailyhodl.com/2026/12/11/ledger-app-flaw-exposes-bitcoin-taproot-keys-triggering-urgent-updates-and-fund-moves/",
-      "pubDate": "Fri, 11 Dec 2026 19:22:06 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Researchers have identified a vulnerability in older Ledger Bitcoin app versions that risks exposing private keys on heavily reused Taproot addresses,...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-      "pubDate": "Fri, 11 Dec 2026 18:39:21 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
-      "source": "The Block"
     },
     {
       "title": "Operation Disruption Week Targets Myanmar Scam Centers",
@@ -216,6 +208,14 @@
       "creator": "Omkar Godbole",
       "contentSnippet": "Your day-ahead look for Dec. 11, 2026",
       "source": "Coindesk"
+    },
+    {
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 11:52:08 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen fund...",
+      "source": "Cointelegraph"
     },
     {
       "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
@@ -466,14 +466,6 @@
       "source": "The Block"
     },
     {
-      "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-      "pubDate": "Thu, 10 Dec 2026 16:58:31 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 16:45:07 +0000",
@@ -519,14 +511,6 @@
       "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
       "creator": "Zoltan Vardai",
       "contentSnippet": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 11:34:16 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
       "source": "Cointelegraph"
     },
     {
