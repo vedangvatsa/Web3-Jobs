@@ -269863,7 +269863,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "0fb5d6e6-3182-4ddc-8d34-b3bfed244019",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Buffer X request failed: HTTP 429"
     }
   ]
 }
