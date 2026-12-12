@@ -275113,7 +275113,8 @@
       },
       "account": "channel:base",
       "attemptId": "6db5e74d-c172-44d3-a99d-34b7abe81b36",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3a6343a16a1683b3dac2efeb3aecd2c11efffadf"
     }
   ]
 }
