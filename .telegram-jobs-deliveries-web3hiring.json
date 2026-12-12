@@ -15715,7 +15715,7 @@
     "sentAt": "2026-12-12T12:02:19.024Z"
   },
   "86186df1-6ce7-464f-970c-486d5195ca80": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T22:59:25.076Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -15829,6 +15829,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/aso121?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Associate</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/pmid?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Private Markets</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/be79?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer : Fiat</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrs2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm482?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Growth</a>",
-    "slotKey": "2026-12-12:evening"
+    "slotKey": "2026-12-12:evening",
+    "messageId": 16734,
+    "sentAt": "2026-12-12T22:59:27.525Z"
   }
 }
