@@ -272104,7 +272104,8 @@
       },
       "account": "channel:design",
       "attemptId": "b02a10be-2441-4558-a358-28e2ae651502",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1f1b3dad09f3ec11386de172c4ea36110d1b0c63"
     }
   ]
 }
