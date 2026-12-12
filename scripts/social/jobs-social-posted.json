@@ -270748,6 +270748,39 @@
       "attemptId": "80d357be-c227-4706-af00-7a34da7fbc91",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4hfl7bxdz25"
+    },
+    {
+      "slug": "mkt190",
+      "company": "Bybit",
+      "title": "Growth Strategy Expert",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T07:36:53.660Z",
+      "expectedText": "Bybit is hiring Growth Strategy Expert\n\nhttps://hashtagweb3.com/mkt190/fc",
+      "snapshot": {
+        "id": "5044162101",
+        "title": "Growth Strategy Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044162101",
+        "date": "2026-11-25T02:35:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Centralised Operations Team",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt190"
+      },
+      "payload": {
+        "text": "Bybit is hiring Growth Strategy Expert\n\nhttps://hashtagweb3.com/mkt190/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt190/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "66712659-80cd-435c-99c9-7d709af90351",
+      "verification": "creating"
     }
   ]
 }
