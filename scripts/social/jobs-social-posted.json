@@ -275472,6 +275472,37 @@
       "attemptId": "e7670d2c-8b8e-41b5-9872-27b6aa6d1afb",
       "verification": "verified",
       "postId": "691827047618629_1175507495056484"
+    },
+    {
+      "slug": "cel",
+      "company": "Ramp",
+      "title": "Customer Success Manager | Enterprise",
+      "platform": "x",
+      "postedAt": "2026-12-12T23:06:40.601Z",
+      "expectedText": "Ramp is hiring Customer Success Manager\n\nhttps://hashtagweb3.com/cel/x",
+      "snapshot": {
+        "id": "4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "title": "Customer Success Manager | Enterprise",
+        "company": "Ramp",
+        "link": "https://jobs.ashbyhq.com/ramp/4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+        "date": "2026-11-13T00:09:36.315+00:00",
+        "source": "Ashby: Ramp [ramp]",
+        "location": "Hybrid (New York, NY (HQ))",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cel"
+      },
+      "payload": {
+        "text": "Ramp is hiring Customer Success Manager\n\nhttps://hashtagweb3.com/cel/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "c170913d-b155-4191-b7fc-216a7b07bcfe",
+      "verification": "creating"
     }
   ]
 }
