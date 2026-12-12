@@ -226,6 +226,9 @@
   "https://hashtagweb3.com/latitudeats?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/zecetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/osmosis?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bybitvara?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dogebrandlicense?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -679,6 +682,12 @@
   "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
   "Bitwise Files for Spot Zcash ETF in Texas",
   "Bitwise Files for Zcash ETF on Texas Stock Exchange",
+  "Osmosis passes proposal to stop OSMO token minting",
+  "Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue",
+  "Bybit Obtains Dubai VARA License for Exchange Services",
+  "Bybit secures full VARA license for spot trading in Dubai",
+  "Dogecoin Foundation ends House of Doge trademark license",
+  "Dogecoin Foundation ends exclusive House of Doge trademark license",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -905,5 +914,8 @@
   "fp:ban|canada|consultation|day|draft|interest|local|maintain|mandat|one",
   "fp:2027|act|approval|bny|counterparty|equity|initial|latitud|nasdaq|payward",
   "fp:contributor|corallo|december3|draft|end|includ|january|january2027|matt|nin",
-  "fp:bitwis|coinbas|custody|etf|exchang|fil|not|privacy|shield|spot"
+  "fp:bitwis|coinbas|custody|etf|exchang|fil|not|privacy|shield|spot",
+  "fp:approval|end|entirely|follow|inflation|mint|now|osmo|osmosis|pass",
+  "fp:bybit|complet|customer|dubai|exchang|final|full|licens|must|obtain",
+  "fp:000|400|both|december31|dog|dogecoin|end|exclusiv|fee|foundation"
 ]
