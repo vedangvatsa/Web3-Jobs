@@ -272833,7 +272833,8 @@
       },
       "account": "channel:ai",
       "attemptId": "e56bb4ce-0682-48c3-ab16-159fa523dd13",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbacebfa3c19e99c196856e8ed61d380f1acbca46"
     }
   ]
 }
