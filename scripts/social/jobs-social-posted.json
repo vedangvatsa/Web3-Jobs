@@ -273757,7 +273757,8 @@
       },
       "account": "channel:growth",
       "attemptId": "3ddcc560-0113-4189-b383-1fde4ce120bb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbfdd67e7a906abf667159acbf1cdf790bae8f748"
     }
   ]
 }
