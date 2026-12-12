@@ -270430,7 +270430,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a86ba4f1-2963-47b3-a2c6-4c2b06b57ea0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5f737f04a2c635c2aa4677a46a666671c498c85f"
     }
   ]
 }
