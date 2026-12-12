@@ -15713,5 +15713,122 @@
     "slotKey": "2026-12-12:afternoon",
     "messageId": 255,
     "sentAt": "2026-12-12T12:02:19.024Z"
+  },
+  "86186df1-6ce7-464f-970c-486d5195ca80": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T22:59:25.076Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "da5b0ef2-5812-45f7-baf5-916f538e03a4",
+          "title": "Senior Treasury Associate",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/da5b0ef2-5812-45f7-baf5-916f538e03a4",
+          "date": "2026-11-30",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "slug": "aso121"
+        },
+        "key": "da5b0ef2-5812-45f7-baf5-916f538e03a4",
+        "slug": "aso121",
+        "url": "https://hashtagweb3.com/aso121?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Senior Treasury Associate"
+      },
+      {
+        "snapshot": {
+          "id": "8950801002",
+          "title": "Private Markets, Investment Due Diligence - Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8950801002",
+          "date": "2026-11-18T17:44:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Greenwich, CT; New York, NY",
+          "department": "Research and Education",
+          "active": true,
+          "salary": "$165k – $190k/yr",
+          "dateVerified": true,
+          "slug": "pmid"
+        },
+        "key": "8950801002",
+        "slug": "pmid",
+        "url": "https://hashtagweb3.com/pmid?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Private Markets"
+      },
+      {
+        "snapshot": {
+          "id": "5035964101",
+          "title": "Senior Software Engineer (Backend): Fiat - Collections",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5035964101",
+          "date": "2026-11-16T03:42:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Bulgaria, South Africa, Poland, Spain",
+          "department": "Technology",
+          "active": true,
+          "salary": "€70k – €110k/yr",
+          "dateVerified": true,
+          "slug": "be79"
+        },
+        "key": "5035964101",
+        "slug": "be79",
+        "url": "https://hashtagweb3.com/be79?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5032336101",
+          "title": "Customer Service Representative (Spanish & English)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032336101",
+          "date": "2026-11-30T05:55:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Panama",
+          "department": "Spanish Line",
+          "active": true,
+          "dateVerified": true,
+          "slug": "csrs2"
+        },
+        "key": "5032336101",
+        "slug": "csrs2",
+        "url": "https://hashtagweb3.com/csrs2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Customer Service Representative"
+      },
+      {
+        "snapshot": {
+          "id": "8219479003",
+          "title": "Senior Product Designer, Growth",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
+          "date": "2026-11-30T11:42:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm482"
+        },
+        "key": "8219479003",
+        "slug": "pm482",
+        "url": "https://hashtagweb3.com/pm482?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Product Designer"
+      }
+    ],
+    "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/aso121?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Associate</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/pmid?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Private Markets</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/be79?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer : Fiat</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrs2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm482?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Growth</a>",
+    "slotKey": "2026-12-12:evening"
   }
 }
