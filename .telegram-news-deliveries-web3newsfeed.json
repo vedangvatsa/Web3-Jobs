@@ -2237,7 +2237,7 @@
     "sentAt": "2026-12-11T20:02:01.299Z"
   },
   "9fa0be83-d040-41c2-8e9b-49984fe5b133": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T04:25:15.176Z",
     "stories": [
       {
@@ -2265,6 +2265,8 @@
         "originalTitle": "Bitcoin ETFs Shed 643 Million Dollars in First Session After Binance Hack"
       }
     ],
-    "slotKey": "2026-12-12:morning"
+    "slotKey": "2026-12-12:morning",
+    "messageId": 65896,
+    "sentAt": "2026-12-12T04:25:18.194Z"
   }
 }
