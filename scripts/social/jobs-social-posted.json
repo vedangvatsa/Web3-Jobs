@@ -275360,6 +275360,46 @@
       "attemptId": "a5de518b-a0a8-4fa6-904a-7da7cb9062c1",
       "verification": "verified",
       "postId": "0xe5b58e75e90ea5eef52b9f787a7d660049ec2752"
+    },
+    {
+      "slug": "pm366",
+      "company": "Stripe",
+      "title": "Product Lead, Authorization Boost",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T23:00:13.449Z",
+      "expectedText": "Stripe is hiring Product Lead: https://hashtagweb3.com/pm366/li",
+      "snapshot": {
+        "id": "8447249",
+        "title": "Product Lead, Authorization Boost",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8447249",
+        "date": "2026-12-04T14:44:20-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "New York, Seattle, San Francisco, US - Remote",
+        "department": "8552 PayIntel - PM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm366"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Lead: https://hashtagweb3.com/pm366/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm366/li",
+          "title": "Product Lead, Authorization Boost at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Product Lead, Authorization Boost. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm366.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "ae8de931-9293-4eee-bc3e-ffcf6b95f3ff",
+      "verification": "creating"
     }
   ]
 }
