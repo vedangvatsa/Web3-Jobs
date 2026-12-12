@@ -267830,7 +267830,8 @@
       },
       "account": "channel:developers",
       "attemptId": "49185460-5fe6-4953-9ae8-235b7ff345e8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdaf54c97c46557cb2162d48085b0ecfe8a55ec92"
     }
   ]
 }
