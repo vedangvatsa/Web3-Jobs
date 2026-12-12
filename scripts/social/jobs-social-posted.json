@@ -273433,7 +273433,8 @@
       },
       "account": "channel:build",
       "attemptId": "291631a6-edf6-451a-8e85-01f8d7808043",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe13f6a28607017e6c08078255223f60d5e015fb5"
     }
   ]
 }
