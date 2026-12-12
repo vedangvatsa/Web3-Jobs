@@ -268922,6 +268922,46 @@
       "attemptId": "b88d21cf-a5e7-40bb-8352-156ca55e4ec2",
       "verification": "verified",
       "postId": "0x4a725fcbfef6870618eae26cf02f285a8d8713a9"
+    },
+    {
+      "slug": "mkt216",
+      "company": "Stripe",
+      "title": "Growth Marketing Manager, Lifecycle",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T00:26:47.914Z",
+      "expectedText": "Stripe is hiring Growth Marketing Manager, Lifecycle: https://hashtagweb3.com/mkt216/li",
+      "snapshot": {
+        "id": "8257502",
+        "title": "Growth Marketing Manager, Lifecycle",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8257502",
+        "date": "2026-12-07T22:08:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Remote, US",
+        "department": "2315 Marketing - Marketing Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt216"
+      },
+      "payload": {
+        "text": "Stripe is hiring Growth Marketing Manager, Lifecycle: https://hashtagweb3.com/mkt216/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt216/li",
+          "title": "Growth Marketing Manager, Lifecycle at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Growth Marketing Manager, Lifecycle. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt216.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "0e6a244b-0cd8-4f22-8cb1-5b2792279917",
+      "verification": "creating"
     }
   ]
 }
