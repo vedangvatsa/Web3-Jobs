@@ -8841,5 +8841,120 @@
     "slotKey": "2026-12-12:morning",
     "messageId": 156720,
     "sentAt": "2026-12-12T04:24:54.491Z"
+  },
+  "ed0f235e-5ed7-4ca4-9ce4-71b049037e27": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T12:02:22.870Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8447243",
+          "title": "People Support Associate (Recruitment Coordination)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8447243",
+          "date": "2026-12-10T01:29:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Bengaluru",
+          "department": "6514 People Operations SDC",
+          "active": true,
+          "slug": "aso280",
+          "dateVerified": true
+        },
+        "key": "8447243",
+        "slug": "aso280",
+        "url": "https://hashtagweb3.com/aso280?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "People Support Associate"
+      },
+      {
+        "snapshot": {
+          "id": "5055480101",
+          "title": "Junior Customer Success Manager - EU",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5055480101",
+          "date": "2026-12-01T10:08:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Cape Town / London",
+          "department": "Commercial",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr126"
+        },
+        "key": "5055480101",
+        "slug": "mgr126",
+        "url": "https://hashtagweb3.com/mgr126?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Junior Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8461535",
+          "title": "Software Engineer (Commodities Data Engineering)",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8461535",
+          "date": "2026-12-08T00:02:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Singapore",
+          "department": "Campus",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng922"
+        },
+        "key": "8461535",
+        "slug": "eng922",
+        "url": "https://hashtagweb3.com/eng922?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4544418009",
+          "title": "People Operations Coordinator",
+          "company": "Digital Asset",
+          "link": "https://job-boards.greenhouse.io/digitalassetcorp/jobs/4544418009",
+          "date": "2026-12-09T10:34:08-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Digital Asset [digitalassetcorp]",
+          "location": "London, UK",
+          "department": "People & Workplaces",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops242"
+        },
+        "key": "4544418009",
+        "slug": "ops242",
+        "url": "https://hashtagweb3.com/ops242?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Digital Asset",
+        "title": "People Operations Coordinator"
+      },
+      {
+        "snapshot": {
+          "id": "822faa12-5483-4b4a-8b93-786a5733dbcf",
+          "title": "Associate Channel Partner Manager | Accounting",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+          "date": "2026-12-08T22:50:10.223+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls610"
+        },
+        "key": "822faa12-5483-4b4a-8b93-786a5733dbcf",
+        "slug": "sls610",
+        "url": "https://hashtagweb3.com/sls610?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Associate Channel Partner Manager | Accounting"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/aso280?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Support Associate</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/mgr126?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Customer Success Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng922?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer</a>\n- Digital Asset is hiring <a href=\"https://hashtagweb3.com/ops242?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Operations Coordinator</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls610?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Channel Partner Manager</a>",
+    "slotKey": "2026-12-12:afternoon"
   }
 }
