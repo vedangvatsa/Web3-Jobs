@@ -268430,7 +268430,8 @@
       },
       "account": "channel:web3",
       "attemptId": "47770187-084d-4d22-a835-09f928015e5d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2a12bfe25a5a668aeab789b46a65ed951d6e7a8e"
     }
   ]
 }
