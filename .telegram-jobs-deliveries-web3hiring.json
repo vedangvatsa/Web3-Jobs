@@ -15473,5 +15473,123 @@
     "slotKey": "2026-12-12:morning",
     "messageId": 254,
     "sentAt": "2026-12-12T04:24:43.225Z"
+  },
+  "eafd2d8e-e7b3-4a2b-bbb6-60abbb716bf6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T12:02:12.398Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5498000008",
+          "title": "Director, Government Affairs",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5498000008?gh_jid=5498000008",
+          "date": "2026-12-08T09:44:13-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Washington, DC, United States of America",
+          "department": "20114 Foundational - Counsel - Policy & Gov Relations",
+          "active": true,
+          "salary": "$217.8k – $326.8k/yr",
+          "dateVerified": true,
+          "slug": "dga"
+        },
+        "key": "5498000008",
+        "slug": "dga",
+        "url": "https://hashtagweb3.com/dga?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Director, Government Affairs"
+      },
+      {
+        "snapshot": {
+          "id": "ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+          "title": "Senior Platform Engineer, Infrastructure",
+          "company": "Helius",
+          "link": "https://jobs.ashbyhq.com/helius/ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+          "date": "2026-11-24T23:07:42.778+00:00",
+          "source": "Ashby: Helius [Helius]",
+          "location": "Remote (North America)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra98"
+        },
+        "key": "ef6939bf-2f91-44fb-ae32-df9ba9272dc3",
+        "slug": "infra98",
+        "url": "https://hashtagweb3.com/infra98?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Senior Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "7b0410e8-1372-4f22-a15d-fbac6552c208",
+          "title": "Staff Accountant",
+          "company": "Arbitrum",
+          "link": "https://jobs.lever.co/offchainlabs/7b0410e8-1372-4f22-a15d-fbac6552c208",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Offchain Labs [offchainlabs]",
+          "location": "New York City, NY",
+          "workplaceType": "onsite",
+          "department": "Finance",
+          "active": true,
+          "slug": "sls453"
+        },
+        "key": "7b0410e8-1372-4f22-a15d-fbac6552c208",
+        "slug": "sls453",
+        "url": "https://hashtagweb3.com/sls453?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Arbitrum",
+        "title": "Staff Accountant"
+      },
+      {
+        "snapshot": {
+          "id": "4730676006",
+          "title": "VP Product Marketing",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4730676006",
+          "date": "2026-11-24T13:34:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm465"
+        },
+        "key": "4730676006",
+        "slug": "pm465",
+        "url": "https://hashtagweb3.com/pm465?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "VP Product Marketing"
+      },
+      {
+        "snapshot": {
+          "id": "8430432",
+          "title": "Staff Software Engineer",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8430432?gh_jid=8430432",
+          "date": "2026-12-01T11:27:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "New York, NY, United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$208k – $260k/yr",
+          "dateVerified": true,
+          "slug": "eng701"
+        },
+        "key": "8430432",
+        "slug": "eng701",
+        "url": "https://hashtagweb3.com/eng701?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Staff Software Engineer"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/dga?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Government Affairs</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/infra98?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Platform Engineer, Infrastructure</a>\n- Arbitrum is hiring <a href=\"https://hashtagweb3.com/sls453?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Accountant</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/pm465?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP Product Marketing</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/eng701?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>",
+    "slotKey": "2026-12-12:afternoon"
   }
 }
