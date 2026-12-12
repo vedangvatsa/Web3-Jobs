@@ -268570,7 +268570,8 @@
       },
       "account": "channel:developers",
       "attemptId": "3fdd6bbd-6afd-4446-86cf-27ba1dc72b4f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5f0508c5835ba2585eb48d8bc6aabb2c39adf54d"
     }
   ]
 }
