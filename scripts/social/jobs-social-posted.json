@@ -268432,6 +268432,40 @@
       "attemptId": "47770187-084d-4d22-a835-09f928015e5d",
       "verification": "verified",
       "postId": "0x2a12bfe25a5a668aeab789b46a65ed951d6e7a8e"
+    },
+    {
+      "slug": "mkt216",
+      "company": "Stripe",
+      "title": "Growth Marketing Manager, Lifecycle",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T00:26:47.914Z",
+      "expectedText": "Stripe is hiring Growth Marketing Manager, Lifecycle\n\nhttps://hashtagweb3.com/mkt216/fc",
+      "snapshot": {
+        "id": "8257502",
+        "title": "Growth Marketing Manager, Lifecycle",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8257502",
+        "date": "2026-12-07T22:08:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Remote, US",
+        "department": "2315 Marketing - Marketing Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt216"
+      },
+      "payload": {
+        "text": "Stripe is hiring Growth Marketing Manager, Lifecycle\n\nhttps://hashtagweb3.com/mkt216/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt216/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "154a7918-b567-4633-b6ba-abfd064ae3d6",
+      "verification": "creating"
     }
   ]
 }
