@@ -268120,6 +268120,47 @@
       "attemptId": "dbf14128-e8e1-4fc7-b863-f1c07320b050",
       "verification": "verified",
       "postId": "0x726d0a0dad9b2e20317bfb71215e4714c30f657e"
+    },
+    {
+      "slug": "mkt149",
+      "company": "Crypto.com",
+      "title": "Senior Manager, Growth",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T00:19:44.151Z",
+      "expectedText": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt149/li",
+      "snapshot": {
+        "id": "22c26886-13cf-4d53-a73a-0e3a62d57356",
+        "title": "Senior Manager, Growth",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/22c26886-13cf-4d53-a73a-0e3a62d57356",
+        "date": "2026-11-13",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Hong Kong)",
+        "workplaceType": "hybrid",
+        "department": "Growth & Marketing",
+        "active": true,
+        "slug": "mkt149"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt149/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt149/li",
+          "title": "Senior Manager, Growth at Crypto.com | Hashtag Web3",
+          "description": "Join Crypto.com as Senior Manager, Growth. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt149.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "115d86d9-b7d6-47c3-994e-ddf6a169c445",
+      "verification": "creating"
     }
   ]
 }
