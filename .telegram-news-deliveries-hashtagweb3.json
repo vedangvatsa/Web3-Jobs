@@ -2476,7 +2476,7 @@
     "sentAt": "2026-12-12T04:26:03.785Z"
   },
   "e9a30197-d1b8-4248-a952-185269c4ba67": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T12:03:45.992Z",
     "stories": [
       {
@@ -2504,6 +2504,8 @@
         "originalTitle": "Bitwise Files for Zcash ETF on Texas Stock Exchange"
       }
     ],
-    "slotKey": "2026-12-12:afternoon"
+    "slotKey": "2026-12-12:afternoon",
+    "messageId": 156724,
+    "sentAt": "2026-12-12T12:03:50.417Z"
   }
 }

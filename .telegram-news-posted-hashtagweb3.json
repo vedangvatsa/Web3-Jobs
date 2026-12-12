@@ -223,6 +223,9 @@
   "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/akash?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/canadastablecoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/latitudeats?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zecetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -670,6 +673,12 @@
   "Akash Opens Vote to Move Its Network From Cosmos to Solana",
   "Canada proposes new rules for stablecoin reserves and redemptions",
   "Canada Opens 60-Day Consultation on Draft Stablecoin Rules",
+  "Nasdaq plans tokenized equity venue for Q2 2027",
+  "Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027",
+  "Bitcoin Developers Target January 2027 for Post-Quantum Drafts",
+  "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals",
+  "Bitwise Files for Spot Zcash ETF in Texas",
+  "Bitwise Files for Zcash ETF on Texas Stock Exchange",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -893,5 +902,8 @@
   "fp:actively|allocation|blend|bond|builder|etf|exposur|gold|list|manag",
   "fp:125m|block|cit|draft|eight|end|founder|grant|halt|mechanism",
   "fp:akash|cosmo|decision|governanc|introduc|marketplac|migrat|migration|mov|network",
-  "fp:ban|canada|consultation|day|draft|interest|local|maintain|mandat|one"
+  "fp:ban|canada|consultation|day|draft|interest|local|maintain|mandat|one",
+  "fp:2027|act|approval|bny|counterparty|equity|initial|latitud|nasdaq|payward",
+  "fp:contributor|corallo|december3|draft|end|includ|january|january2027|matt|nin",
+  "fp:bitwis|coinbas|custody|etf|exchang|fil|not|privacy|shield|spot"
 ]
