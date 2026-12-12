@@ -274314,7 +274314,8 @@
       },
       "account": "channel:base",
       "attemptId": "4651874d-460a-4f9e-b7ce-16c5c4ee2217",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2171707962cc18daed69a5db475da0a75f196883"
     }
   ]
 }
