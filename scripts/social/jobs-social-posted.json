@@ -270815,7 +270815,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "6ba4bd27-32f4-469b-98a1-4de615dec31e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2064c3a659da25732f7490b69e8acdf52ff90eac"
     }
   ]
 }
