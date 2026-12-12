@@ -2441,5 +2441,36 @@
     "slotKey": "2026-12-11:evening",
     "messageId": 156719,
     "sentAt": "2026-12-11T20:01:55.065Z"
+  },
+  "e2ff0e11-9b14-4062-8ebd-7db508f1e32b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T04:26:01.051Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Zcash Co-Founder Proposes Halting Block Subsidy Grants",
+        "summary": "A draft proposal redirects Zcash's eight percent grant share to its Network Sustainability Mechanism, citing a $125 million treasury.",
+        "link": "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zcash Co-Founder Proposes Ending Grants Funding Stream"
+      },
+      {
+        "index": -1,
+        "headline": "Akash Network votes on migrating from Cosmos to Solana",
+        "summary": "Proposal 346 introduces a one-way token migration portal, with marketplace relocation requiring a subsequent governance decision.",
+        "link": "https://hashtagweb3.com/akash?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Akash Opens Vote to Move Its Network From Cosmos to Solana"
+      },
+      {
+        "index": -1,
+        "headline": "Canada proposes new rules for stablecoin reserves and redemptions",
+        "summary": "New standards mandate local one-to-one reserves and three-day redemptions while maintaining a ban on interest payments.",
+        "link": "https://hashtagweb3.com/canadastablecoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Canada Opens 60-Day Consultation on Draft Stablecoin Rules"
+      }
+    ],
+    "slotKey": "2026-12-12:morning"
   }
 }
