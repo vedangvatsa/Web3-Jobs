@@ -271999,7 +271999,8 @@
       },
       "account": "channel:defi",
       "attemptId": "7108095f-db20-4d0c-938d-cde688508ed9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x330d6ef18729f149aa588caf3c55d75901571566"
     }
   ]
 }
