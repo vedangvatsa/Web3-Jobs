@@ -273022,6 +273022,34 @@
       "attemptId": "271babf1-ff67-4709-9ea6-3d70bc4a7f00",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "an226",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (LATAM)",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T12:09:34.845Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/fb",
+      "snapshot": {
+        "id": "5047031101",
+        "title": "P2P Dispute Analyst (LATAM)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047031101",
+        "date": "2026-11-25T06:30:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Argentina; Chile; Colombia; El Salvador",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an226"
+      },
+      "payload": {
+        "message": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/fb",
+        "link": "https://hashtagweb3.com/an226/fb"
+      },
+      "attemptId": "23b4d482-4178-4b8a-9c9a-5e4966842bd6",
+      "verification": "creating"
     }
   ]
 }
