@@ -2474,5 +2474,36 @@
     "slotKey": "2026-12-12:morning",
     "messageId": 156721,
     "sentAt": "2026-12-12T04:26:03.785Z"
+  },
+  "e9a30197-d1b8-4248-a952-185269c4ba67": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T12:03:45.992Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Nasdaq plans tokenized equity venue for Q2 2027",
+        "summary": "BNY and Payward will act as initial settlement counterparties, pending regulatory approval.",
+        "link": "https://hashtagweb3.com/latitudeats?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027"
+      },
+      {
+        "index": -1,
+        "headline": "Bitcoin Developers Target January 2027 for Post-Quantum Drafts",
+        "summary": "Nine contributors, including Matt Corallo and Pieter Wuille, prioritized post-quantum signatures in a December 3 statement.",
+        "link": "https://hashtagweb3.com/corepqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nine Bitcoin developers set end-of-January target for post-quantum signature proposals"
+      },
+      {
+        "index": -1,
+        "headline": "Bitwise Files for Spot Zcash ETF in Texas",
+        "summary": "Trading under ticker ZEC, the fund uses Coinbase Custody and will not support shielded privacy transactions.",
+        "link": "https://hashtagweb3.com/zecetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitwise Files for Zcash ETF on Texas Stock Exchange"
+      }
+    ],
+    "slotKey": "2026-12-12:afternoon"
   }
 }
