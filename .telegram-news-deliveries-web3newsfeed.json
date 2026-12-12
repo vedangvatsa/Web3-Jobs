@@ -2235,5 +2235,36 @@
     "slotKey": "2026-12-11:evening",
     "messageId": 65895,
     "sentAt": "2026-12-11T20:02:01.299Z"
+  },
+  "9fa0be83-d040-41c2-8e9b-49984fe5b133": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T04:25:15.176Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Nasdaq to Launch Tokenized Equity Venue in Q2 2027",
+        "summary": "The Latitude ATS platform requires regulatory approval and will use BNY and Payward as initial settlement counterparties.",
+        "link": "https://hashtagweb3.com/latitudeats?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027"
+      },
+      {
+        "index": -1,
+        "headline": "US Treasury Sanctions 41 Entities Tied to Prince Group",
+        "summary": "Four individuals and offshore shell companies were targeted for maintaining the network's ongoing scam operations.",
+        "link": "https://hashtagweb3.com/ofac41?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OFAC sanctions 41 companies tied to Prince Group scam network"
+      },
+      {
+        "index": -1,
+        "headline": "US Bitcoin ETFs see $643 million outflows after Binance hack",
+        "summary": "Friday's withdrawals erased four days of inflows after attackers stole $6.4 billion from the Binance exchange.",
+        "link": "https://hashtagweb3.com/etfoutflows?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin ETFs Shed 643 Million Dollars in First Session After Binance Hack"
+      }
+    ],
+    "slotKey": "2026-12-12:morning"
   }
 }
