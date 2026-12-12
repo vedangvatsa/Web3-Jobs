@@ -269616,6 +269616,40 @@
       "attemptId": "c5cb8f05-5f22-4555-b11c-c7f75c85c1ca",
       "verification": "verified",
       "postId": "0x83c578d8c56c79768edb917068f0fcb640fa61a8"
+    },
+    {
+      "slug": "eng876",
+      "company": "Bybit",
+      "title": "Senior Agent Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-12T04:26:12.385Z",
+      "expectedText": "Bybit is hiring Senior Agent Engineer\n\nhttps://hashtagweb3.com/eng876/fc",
+      "snapshot": {
+        "id": "5045227101",
+        "title": "Senior Agent Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5045227101",
+        "date": "2026-11-25T03:23:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "AI Platform",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng876"
+      },
+      "payload": {
+        "text": "Bybit is hiring Senior Agent Engineer\n\nhttps://hashtagweb3.com/eng876/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng876/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "bd98efa5-744f-42c1-b696-d125bcc95d8c",
+      "verification": "creating"
     }
   ]
 }
