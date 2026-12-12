@@ -269895,6 +269895,39 @@
       "attemptId": "79e816cb-5de3-4f2e-a60c-8335eae300ee",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 11-Dec-26 20:32:19 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ARvs9T5rM0-XvsSPaQv3pxj\"}"
+    },
+    {
+      "slug": "mkt151",
+      "company": "Crypto.com",
+      "title": "Senior Manager, Growth",
+      "platform": "bluesky",
+      "postedAt": "2026-12-12T04:31:36.521Z",
+      "expectedText": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt151/bsky",
+      "snapshot": {
+        "id": "b6ec8483-7ddb-4305-a68b-ba6df80c3a7a",
+        "title": "Senior Manager, Growth",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/b6ec8483-7ddb-4305-a68b-ba6df80c3a7a",
+        "date": "2026-11-13",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (London)",
+        "workplaceType": "hybrid",
+        "department": "Growth & Marketing",
+        "active": true,
+        "slug": "mkt151"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring Senior Manager, Growth: https://hashtagweb3.com/mkt151/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt151/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt151.png?v=8",
+        "company": "Crypto.com",
+        "title": "Senior Manager, Growth",
+        "description": "Join Crypto.com as Senior Manager, Growth. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "bf44df63-85d2-4b3f-ac25-b995d07b237d",
+      "verification": "creating"
     }
   ]
 }
