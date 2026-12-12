@@ -270034,7 +270034,8 @@
       },
       "account": "channel:web3",
       "attemptId": "4fa0399d-b474-4fd6-b621-d0ae8aa61181",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xebb857b2f398b5ce56a81e1aa1a51de1f9105801"
     }
   ]
 }
