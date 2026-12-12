@@ -273577,7 +273577,8 @@
       },
       "account": "channel:solana",
       "attemptId": "94f3e7ce-aadc-4483-88ef-2d8a73099bba",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6b9268072435caa7596864afd722792e1fd86602"
     }
   ]
 }
