@@ -274833,7 +274833,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "973006d1-8cee-4687-ad40-d3e38de98d83",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe4a7146fddeec37ab1e3ed2775631daffc5323d9"
     }
   ]
 }
