@@ -274561,6 +274561,46 @@
       "attemptId": "67cbcea7-d495-498a-b549-1dfa87374a65",
       "verification": "verified",
       "postId": "0x83075a141e0d55980be7be57d4110ffb35bf9dc1"
+    },
+    {
+      "slug": "cmp280",
+      "company": "Binance",
+      "title": "Litigation Paralegal",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T18:56:14.638Z",
+      "expectedText": "Binance is hiring Litigation Paralegal: https://hashtagweb3.com/cmp280/li",
+      "snapshot": {
+        "id": "5047354101",
+        "title": "Litigation Paralegal",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047354101",
+        "date": "2026-11-25T03:56:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
+        "department": "Litigation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp280"
+      },
+      "payload": {
+        "text": "Binance is hiring Litigation Paralegal: https://hashtagweb3.com/cmp280/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp280/li",
+          "title": "Litigation Paralegal at Binance | Hashtag Web3",
+          "description": "Join Binance as Litigation Paralegal. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp280.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "1e9b7ebf-e114-4b4a-abba-97cb23723867",
+      "verification": "creating"
     }
   ]
 }
