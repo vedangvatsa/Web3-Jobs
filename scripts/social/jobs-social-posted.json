@@ -269159,7 +269159,8 @@
       },
       "account": "profile",
       "attemptId": "9c211945-bb53-4b4b-831b-8f01b38d224a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x35e82868231831cb0b10f44a3de300ca3bc12c87"
     }
   ]
 }
