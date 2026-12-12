@@ -272223,6 +272223,34 @@
       "attemptId": "1b806eb6-8c4a-4a63-9108-700f1b68c878",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp281",
+      "company": "Binance",
+      "title": "Compliance Lead, Japan",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T12:02:57.022Z",
+      "expectedText": "Binance is hiring Compliance Lead: https://hashtagweb3.com/cmp281/fb",
+      "snapshot": {
+        "id": "5044352101",
+        "title": "Compliance Lead, Japan",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5044352101",
+        "date": "2026-11-25T07:05:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Japan",
+        "department": "Regional Teams - APAC & Greater China",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp281"
+      },
+      "payload": {
+        "message": "Binance is hiring Compliance Lead: https://hashtagweb3.com/cmp281/fb",
+        "link": "https://hashtagweb3.com/cmp281/fb"
+      },
+      "attemptId": "e8e06384-efdf-4665-80f0-ec6140a3469c",
+      "verification": "creating"
     }
   ]
 }
