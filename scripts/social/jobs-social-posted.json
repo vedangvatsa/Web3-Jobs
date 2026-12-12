@@ -273253,7 +273253,8 @@
       },
       "account": "channel:web3",
       "attemptId": "8f853fe2-e2fe-4466-aca3-1291950c4dfe",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd2b324e9c98b59f06ce64589a0ae7402140e7a73"
     }
   ]
 }
