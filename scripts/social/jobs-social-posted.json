@@ -274643,6 +274643,34 @@
       "attemptId": "d5660c57-d4a0-4109-9dcf-f7e08f7e8df4",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp280",
+      "company": "Binance",
+      "title": "Litigation Paralegal",
+      "platform": "facebook",
+      "postedAt": "2026-12-12T18:56:14.638Z",
+      "expectedText": "Binance is hiring Litigation Paralegal: https://hashtagweb3.com/cmp280/fb",
+      "snapshot": {
+        "id": "5047354101",
+        "title": "Litigation Paralegal",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047354101",
+        "date": "2026-11-25T03:56:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
+        "department": "Litigation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp280"
+      },
+      "payload": {
+        "message": "Binance is hiring Litigation Paralegal: https://hashtagweb3.com/cmp280/fb",
+        "link": "https://hashtagweb3.com/cmp280/fb"
+      },
+      "attemptId": "02f96842-7b7e-433d-82ba-3ce72f0c3d6f",
+      "verification": "creating"
     }
   ]
 }
