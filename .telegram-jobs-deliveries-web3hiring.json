@@ -15355,5 +15355,121 @@
     "slotKey": "2026-12-12:morning",
     "messageId": 16731,
     "sentAt": "2026-12-12T04:24:39.133Z"
+  },
+  "9abdaaac-0351-4718-b508-aa18b7aae482": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T04:24:40.743Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5057157101",
+          "title": "User experience Product Manager（Earn）",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5057157101",
+          "date": "2026-12-07T23:06:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm586"
+        },
+        "key": "5057157101",
+        "slug": "pm586",
+        "url": "https://hashtagweb3.com/pm586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "User experience Product Manager（Earn）"
+      },
+      {
+        "snapshot": {
+          "id": "5055480101",
+          "title": "Junior Customer Success Manager - EU",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5055480101",
+          "date": "2026-12-01T10:08:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Cape Town / London",
+          "department": "Commercial",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr126"
+        },
+        "key": "5055480101",
+        "slug": "mgr126",
+        "url": "https://hashtagweb3.com/mgr126?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Junior Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "9b5be1e5-1a94-4447-9ff2-b7bf5caffeaa",
+          "title": "Crypto Settlement Team Lead",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/9b5be1e5-1a94-4447-9ff2-b7bf5caffeaa",
+          "date": "2026-11-25",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Wallet Ops",
+          "active": true,
+          "slug": "cst3"
+        },
+        "key": "9b5be1e5-1a94-4447-9ff2-b7bf5caffeaa",
+        "slug": "cst3",
+        "url": "https://hashtagweb3.com/cst3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Crypto Settlement Team Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8432688",
+          "title": "Business Development Manager - Cumberland",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8432688",
+          "date": "2026-12-01T04:00:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "London",
+          "department": "Cumberland Relationship Management & Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls386"
+        },
+        "key": "8432688",
+        "slug": "sls386",
+        "url": "https://hashtagweb3.com/sls386?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Business Development Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8374634",
+          "title": "Customer Experience Manager, Brokerage Services",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
+          "date": "2026-12-09T11:29:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Denver, CO",
+          "department": "Customer Care",
+          "active": true,
+          "salary": "$110.5k – $130k/yr",
+          "dateVerified": true,
+          "slug": "mgr352"
+        },
+        "key": "8374634",
+        "slug": "mgr352",
+        "url": "https://hashtagweb3.com/mgr352?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Customer Experience Manager"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/pm586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">User experience Product Manager</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/mgr126?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Junior Customer Success Manager</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/cst3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Settlement Team Lead</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/sls386?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr352?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Manager, Brokerage Services</a>",
+    "slotKey": "2026-12-12:morning"
   }
 }
