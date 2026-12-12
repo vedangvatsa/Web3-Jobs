@@ -275323,7 +275323,8 @@
       },
       "account": "channel:design",
       "attemptId": "dc2b1ddf-085c-4959-aab4-50ddcaf3084f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4894cbbba4e4bb87502ce434a3228efe9eba0fd6"
     }
   ]
 }
