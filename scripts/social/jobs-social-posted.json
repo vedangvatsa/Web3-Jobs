@@ -275673,7 +275673,8 @@
       },
       "account": "channel:web3",
       "attemptId": "11426d4d-542a-4270-92ed-793e5c243380",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1426ed1ac67807cf1286de37c20539c3826690eb"
     }
   ]
 }
