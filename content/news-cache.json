@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-12T12:01:45.391Z",
+  "generatedAt": "2026-12-12T18:50:13.240Z",
   "items": [
+    {
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "pubDate": "Sat, 12 Dec 2026 17:43:48 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "pubDate": "Sat, 12 Dec 2026 16:55:48 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "pubDate": "Sat, 12 Dec 2026 15:01:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -458,22 +506,6 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-      "pubDate": "Thu, 10 Dec 2026 17:02:39 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "creator": "Ian Devendorf",
-      "contentSnippet": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024...",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 16:45:07 +0000",
@@ -488,14 +520,6 @@
       "creator": "Felix Ng",
       "contentSnippet": "The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-      "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "pubDate": "Thu, 10 Dec 2026 15:20:32 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "Clear Street will settle trades on an Avalanche-based ledger as the Wall Street exchange is building out its planned onchain stock trading venue.",
-      "source": "Coindesk"
     },
     {
       "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
