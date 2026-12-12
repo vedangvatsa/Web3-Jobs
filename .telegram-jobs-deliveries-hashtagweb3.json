@@ -8960,7 +8960,7 @@
     "sentAt": "2026-12-12T12:02:29.509Z"
   },
   "4a86bc5a-d607-49cf-82a8-ab6606034f02": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-12T22:59:36.357Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9073,6 +9073,8 @@
       }
     ],
     "message": "- Ledger is hiring <a href=\"https://hashtagweb3.com/sec195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manufacturing Security Lead</a>\n- Magic Eden is hiring <a href=\"https://hashtagweb3.com/ops240?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Operations Advisor</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr318?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Development Manager, Global Networks</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int102?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Post-Investments Technology</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/cp8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Change Partner</a>",
-    "slotKey": "2026-12-12:evening"
+    "slotKey": "2026-12-12:evening",
+    "messageId": 156728,
+    "sentAt": "2026-12-12T22:59:41.718Z"
   }
 }
