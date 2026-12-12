@@ -269649,7 +269649,8 @@
       },
       "account": "channel:product",
       "attemptId": "bd98efa5-744f-42c1-b696-d125bcc95d8c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x01df826c96c42ed1618e5e48f10f4b226f9fe28d"
     }
   ]
 }
