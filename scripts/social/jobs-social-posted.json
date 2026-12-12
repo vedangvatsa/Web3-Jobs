@@ -272940,6 +272940,46 @@
       "attemptId": "b239b9e5-d4b5-4bd5-ac1b-d5f3efd321d3",
       "verification": "verified",
       "postId": "0x15959bf92bcb6fc34f184cfc59b628c98b476cde"
+    },
+    {
+      "slug": "an226",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (LATAM)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-12T12:09:34.845Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/li",
+      "snapshot": {
+        "id": "5047031101",
+        "title": "P2P Dispute Analyst (LATAM)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047031101",
+        "date": "2026-11-25T06:30:06-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Argentina; Chile; Colombia; El Salvador",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an226"
+      },
+      "payload": {
+        "text": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an226/li",
+        "link": {
+          "url": "https://hashtagweb3.com/an226/li",
+          "title": "P2P Dispute Analyst (LATAM) at Binance | Hashtag Web3",
+          "description": "Join Binance as P2P Dispute Analyst. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/an226.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "0647ee5a-efe8-47a5-9f3c-6ee3a04100ea",
+      "verification": "creating"
     }
   ]
 }
