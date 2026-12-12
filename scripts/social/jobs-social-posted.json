@@ -270780,7 +270780,8 @@
       },
       "account": "profile",
       "attemptId": "66712659-80cd-435c-99c9-7d709af90351",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x407e9cc3a96e889d70992e78c3d0cceb63be2adc"
     }
   ]
 }
