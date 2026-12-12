@@ -2301,5 +2301,36 @@
     "slotKey": "2026-12-12:afternoon",
     "messageId": 65897,
     "sentAt": "2026-12-12T12:03:29.044Z"
+  },
+  "5001b250-c920-434c-bc49-40987691129c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T23:01:07.964Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "NBA designates Kalshi and Polymarket as preferred prediction exchanges",
+        "summary": "The basketball league signed a CFTC integrity agreement on Oct. 26, while the NFL refused similar deals.",
+        "link": "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges"
+      },
+      {
+        "index": -1,
+        "headline": "VanEck Launches Wealth Builder ETF With Bitcoin Allocation",
+        "summary": "This NYSE-listed fund combines stocks, bonds, and gold with a target two percent allocation to bitcoin.",
+        "link": "https://hashtagweb3.com/vaneckbuilder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "VanEck Lists Wealth Builder ETF With Bitcoin Exposure"
+      },
+      {
+        "index": -1,
+        "headline": "Zcash Proposal Suggests Halting Community Grant Funding",
+        "summary": "The draft ZIP redirects an 8% block subsidy to the Network Sustainability Mechanism because the treasury holds $125 million.",
+        "link": "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zcash Co-Founder Proposes Ending Grants Funding Stream"
+      }
+    ],
+    "slotKey": "2026-12-12:evening"
   }
 }
