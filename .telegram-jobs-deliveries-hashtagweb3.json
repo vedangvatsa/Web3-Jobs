@@ -8958,5 +8958,121 @@
     "slotKey": "2026-12-12:afternoon",
     "messageId": 156723,
     "sentAt": "2026-12-12T12:02:29.509Z"
+  },
+  "4a86bc5a-d607-49cf-82a8-ab6606034f02": {
+    "status": "reserved",
+    "reservedAt": "2026-12-12T22:59:36.357Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "b1e3029f-162a-4854-a6db-85da4b26c353",
+          "title": "Manufacturing Security Lead",
+          "company": "Ledger",
+          "link": "https://jobs.ashbyhq.com/ledger/b1e3029f-162a-4854-a6db-85da4b26c353",
+          "date": "2026-11-23T16:25:53.154+00:00",
+          "source": "Ashby: Ledger [ledger]",
+          "location": "Hybrid (Paris, France)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Tech",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec195"
+        },
+        "key": "b1e3029f-162a-4854-a6db-85da4b26c353",
+        "slug": "sec195",
+        "url": "https://hashtagweb3.com/sec195?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ledger",
+        "title": "Manufacturing Security Lead"
+      },
+      {
+        "snapshot": {
+          "id": "15a380c4-4ffc-413c-82bc-d0f44f15a309",
+          "title": "People Operations Advisor",
+          "company": "Magic Eden",
+          "link": "https://jobs.ashbyhq.com/magiceden/15a380c4-4ffc-413c-82bc-d0f44f15a309",
+          "date": "2026-12-09T07:43:39.930+00:00",
+          "source": "Ashby: Magic Eden [MagicEden]",
+          "location": "Remote, Australia",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Central Functions",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops240"
+        },
+        "key": "15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "slug": "ops240",
+        "url": "https://hashtagweb3.com/ops240?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Magic Eden",
+        "title": "People Operations Advisor"
+      },
+      {
+        "snapshot": {
+          "id": "8415849",
+          "title": "Partner Development Manager, Global Networks",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8415849",
+          "date": "2026-11-30T16:28:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Remote (US); US- Chicago; Atlanta, GA; Seattle, WA; Canada-Toronto; Canada-Remote",
+          "department": "3511 Payments Financial Partnerships",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr318"
+        },
+        "key": "8415849",
+        "slug": "mgr318",
+        "url": "https://hashtagweb3.com/mgr318?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Partner Development Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8958702002",
+          "title": "Post-Investments Technology - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+          "date": "2026-12-09T09:20:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Post-Investments Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int102"
+        },
+        "key": "8958702002",
+        "slug": "int102",
+        "url": "https://hashtagweb3.com/int102?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Post-Investments Technology"
+      },
+      {
+        "snapshot": {
+          "id": "8468515",
+          "title": "Change Partner, FTC",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8468515",
+          "date": "2026-12-09",
+          "dateSource": "Greenhouse board open listing",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "Remote (UK)",
+          "department": "Customer Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cp8"
+        },
+        "key": "8468515",
+        "slug": "cp8",
+        "url": "https://hashtagweb3.com/cp8?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Change Partner"
+      }
+    ],
+    "message": "- Ledger is hiring <a href=\"https://hashtagweb3.com/sec195?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manufacturing Security Lead</a>\n- Magic Eden is hiring <a href=\"https://hashtagweb3.com/ops240?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Operations Advisor</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr318?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Development Manager, Global Networks</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int102?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Post-Investments Technology</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/cp8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Change Partner</a>",
+    "slotKey": "2026-12-12:evening"
   }
 }
