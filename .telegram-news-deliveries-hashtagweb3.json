@@ -2608,7 +2608,7 @@
     "sentAt": "2026-12-13T18:23:37.746Z"
   },
   "616b37b9-7f3b-4f99-82cc-a9766edc611c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T22:44:59.835Z",
     "stories": [
       {
@@ -2636,6 +2636,8 @@
         "originalTitle": "SEC Exam Priorities Name Tokenization a High-Risk Area at Clearing Agencies"
       }
     ],
-    "slotKey": "2026-12-13:evening"
+    "slotKey": "2026-12-13:evening",
+    "messageId": 156736,
+    "sentAt": "2026-12-13T22:45:09.712Z"
   }
 }
