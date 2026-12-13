@@ -281995,6 +281995,39 @@
       "attemptId": "880ad83a-5571-4215-9221-7c0b2925d1ab",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 13-Dec-26 10:29:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AQR-hB6mM-ZO04DbGG1g2Gg\"}"
+    },
+    {
+      "slug": "sls561",
+      "company": "Robinhood",
+      "title": "Manager of Crypto Accounting",
+      "platform": "bluesky",
+      "postedAt": "2026-12-13T18:28:20.477Z",
+      "expectedText": "Robinhood is hiring Manager of Crypto Accounting: https://hashtagweb3.com/sls561/bsky",
+      "snapshot": {
+        "id": "8402660",
+        "title": "Manager of Crypto Accounting",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660",
+        "date": "2026-11-24T18:57:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+        "department": "Accounting",
+        "active": true,
+        "salary": "$123k – $145k/yr",
+        "dateVerified": true,
+        "slug": "sls561"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Manager of Crypto Accounting: https://hashtagweb3.com/sls561/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls561/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls561.png?v=8",
+        "company": "Robinhood",
+        "title": "Manager of Crypto Accounting",
+        "description": "Join Robinhood as Manager of Crypto Accounting. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "87dcd43e-aec8-4452-bde0-dc6801f18de4",
+      "verification": "creating"
     }
   ]
 }
