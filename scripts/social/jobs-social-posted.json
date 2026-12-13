@@ -277288,7 +277288,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ddc293ef-4dee-4961-8b49-bb87e7e8369c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x084033b5acd005f398fe7fbc21b8e0fcfaefac0e"
     }
   ]
 }
