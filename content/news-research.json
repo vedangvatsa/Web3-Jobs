@@ -282836,7 +282836,31 @@
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 0,
       "expiresAt": "2026-12-15T19:01:02.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "articleSlug": "etfweekinflow",
+      "draftProgress": {
+        "id": "bab6e3e4d3e427e71cae",
+        "day": "2026-12-13",
+        "articleSlug": "etfweekinflow",
+        "note": "Read CryptoSlate weekly flow report and Farside primary table (Dec 7-11: 214.0, 418.2, 177.1, -40.8, -197.2 = 571.3M; FBTC 606.1M). The Block returned 403. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://farside.co.uk/btc/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-13T03:52:32.525Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2fb3fded733f3d269f80": {
       "source": "Crypto Briefing",
