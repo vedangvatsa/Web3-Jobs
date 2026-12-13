@@ -279095,7 +279095,8 @@
       },
       "account": "channel:build",
       "attemptId": "ee0b5474-7548-4911-ad5e-007a4f53d516",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe8571d10220dbad665a761742494bf31916f57ae"
     }
   ]
 }
