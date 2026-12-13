@@ -16072,5 +16072,124 @@
     "slotKey": "2026-12-13:morning",
     "messageId": 16736,
     "sentAt": "2026-12-13T06:23:46.622Z"
+  },
+  "570ee12f-a3f7-44cb-85b5-10ccaa591e92": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T06:23:48.177Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "880bf269-1131-488a-9758-33cf681e9ce8",
+          "title": "Senior Counsel",
+          "company": "Nous Research",
+          "link": "https://jobs.ashbyhq.com/nousresearch/880bf269-1131-488a-9758-33cf681e9ce8",
+          "date": "2026-12-02T22:47:05.443+00:00",
+          "source": "Ashby: Nous Research [nousresearch]",
+          "location": "Remote (Americas (US time zones))",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cou3"
+        },
+        "key": "880bf269-1131-488a-9758-33cf681e9ce8",
+        "slug": "cou3",
+        "url": "https://hashtagweb3.com/cou3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Nous Research",
+        "title": "Senior Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "81a13891-b019-4369-89e1-52ec801a1dcc",
+          "title": "Solution Consulting Manager",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/81a13891-b019-4369-89e1-52ec801a1dcc",
+          "date": "2026-11-18T14:26:34.436+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (New York, NY)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Solutions Consulting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr275"
+        },
+        "key": "81a13891-b019-4369-89e1-52ec801a1dcc",
+        "slug": "mgr275",
+        "url": "https://hashtagweb3.com/mgr275?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Solution Consulting Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5058664101",
+          "title": "Talent Acquisition Specialist",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5058664101",
+          "date": "2026-12-03T21:45:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Vienna, Austria",
+          "department": "Europe",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec53"
+        },
+        "key": "5058664101",
+        "slug": "rec53",
+        "url": "https://hashtagweb3.com/rec53?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Talent Acquisition Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8417238",
+          "title": "Senior Software Engineer, Global Trading Operations (Clojure)",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8417238",
+          "date": "2026-11-25T12:00:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "UP - Trade Operations",
+          "active": true,
+          "salary": "$175k – $250k/yr",
+          "dateVerified": true,
+          "slug": "eng887"
+        },
+        "key": "8417238",
+        "slug": "eng887",
+        "url": "https://hashtagweb3.com/eng887?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "a780f600-5720-4025-9bf1-711f724b2730",
+          "title": "Senior Director, Enterprise Products & Solutions EMEA",
+          "company": "Blockstream",
+          "link": "https://jobs.ashbyhq.com/blockstream/a780f600-5720-4025-9bf1-711f724b2730",
+          "date": "2026-12-11T12:45:01.436+00:00",
+          "source": "Ashby: Blockstream [blockstream]",
+          "location": "Zurich",
+          "department": "Enterprise Products",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/blockstream/a780f600-5720-4025-9bf1-711f724b2730/application",
+          "slug": "pm666",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "a780f600-5720-4025-9bf1-711f724b2730",
+        "slug": "pm666",
+        "url": "https://hashtagweb3.com/pm666?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockstream",
+        "title": "Senior Director"
+      }
+    ],
+    "message": "- Nous Research is hiring <a href=\"https://hashtagweb3.com/cou3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/mgr275?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solution Consulting Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/rec53?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Talent Acquisition Specialist</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng887?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Global Trading Operations</a>\n- Blockstream is hiring <a href=\"https://hashtagweb3.com/pm666?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director, Enterprise Products &amp; Solutions EMEA</a>",
+    "slotKey": "2026-12-13:morning"
   }
 }
