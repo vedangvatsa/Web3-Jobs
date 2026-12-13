@@ -16193,5 +16193,122 @@
     "slotKey": "2026-12-13:morning",
     "messageId": 257,
     "sentAt": "2026-12-13T06:23:50.462Z"
+  },
+  "ba38b4f9-baa8-44e7-bd48-761f6d43ac00": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T18:19:53.297Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8938218002",
+          "title": "Associate, Customer Success Manager",
+          "company": "BitGo",
+          "link": "https://job-boards.greenhouse.io/bitgo/jobs/8938218002",
+          "date": "2026-11-16T14:12:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BitGo [bitgo]",
+          "location": "New York, NY",
+          "department": "CSM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso88"
+        },
+        "key": "8938218002",
+        "slug": "aso88",
+        "url": "https://hashtagweb3.com/aso88?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BitGo",
+        "title": "Associate, Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "0f820e50-5036-4f16-afb3-e944e524242d",
+          "title": "Staff Web Designer",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/0f820e50-5036-4f16-afb3-e944e524242d",
+          "date": "2026-12-04T22:39:25.614+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des20"
+        },
+        "key": "0f820e50-5036-4f16-afb3-e944e524242d",
+        "slug": "des20",
+        "url": "https://hashtagweb3.com/des20?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Staff Web Designer"
+      },
+      {
+        "snapshot": {
+          "id": "5039570101",
+          "title": "Risk Control Product Lead",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5039570101",
+          "date": "2026-12-09T14:40:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+          "department": "Fiat Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm540"
+        },
+        "key": "5039570101",
+        "slug": "pm540",
+        "url": "https://hashtagweb3.com/pm540?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Risk Control Product Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8967070002",
+          "title": "Head of Technology Delivery - Senior Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967070002",
+          "date": "2026-12-08T15:48:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Core Operations Technology",
+          "active": true,
+          "salary": "$200k – $250k/yr",
+          "dateVerified": true,
+          "slug": "tdvp"
+        },
+        "key": "8967070002",
+        "slug": "tdvp",
+        "url": "https://hashtagweb3.com/tdvp?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Head of Technology Delivery"
+      },
+      {
+        "snapshot": {
+          "id": "5425730008",
+          "title": "Founding Product Manager, Agentic Commerce",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5425730008",
+          "date": "2026-12-13",
+          "dateVerified": true,
+          "dateSource": "Greenhouse board open listing",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "San Francisco, California or New York, New York",
+          "department": "Product",
+          "active": true,
+          "salary": "$230k – $300k/yr",
+          "slug": "pm619"
+        },
+        "key": "5425730008",
+        "slug": "pm619",
+        "url": "https://hashtagweb3.com/pm619?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Founding Product Manager"
+      }
+    ],
+    "message": "- BitGo is hiring <a href=\"https://hashtagweb3.com/aso88?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate, Customer Success Manager</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/des20?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Web Designer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm540?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Risk Control Product Lead</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/tdvp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Technology Delivery</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/pm619?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Founding Product Manager, Agentic Commerce</a>",
+    "slotKey": "2026-12-13:afternoon"
   }
 }
