@@ -278845,6 +278845,41 @@
       "attemptId": "af965d8c-569b-4fda-97b0-2e7297d16bd5",
       "verification": "verified",
       "postId": "0x6f5149e66b81c35e9e9952efcc54511f15fe3b8f"
+    },
+    {
+      "slug": "eng639",
+      "company": "OKX",
+      "title": "Sr Software Engineer, Card",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T08:08:43.716Z",
+      "expectedText": "OKX is hiring Sr Software Engineer, Card\n\nhttps://hashtagweb3.com/eng639/fc",
+      "snapshot": {
+        "id": "8209722003",
+        "title": "Sr Software Engineer, Card",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
+        "date": "2026-11-19T17:00:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "San Jose, CA",
+        "department": "AI-Native Product & Engineering Center",
+        "active": true,
+        "salary": "$178.9k – $268.3k/yr",
+        "dateVerified": true,
+        "slug": "eng639"
+      },
+      "payload": {
+        "text": "OKX is hiring Sr Software Engineer, Card\n\nhttps://hashtagweb3.com/eng639/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng639/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "8f908871-878b-4f29-af1d-364a7b50668d",
+      "verification": "creating"
     }
   ]
 }
