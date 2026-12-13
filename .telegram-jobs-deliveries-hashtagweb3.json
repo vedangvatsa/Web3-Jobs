@@ -9078,7 +9078,7 @@
     "sentAt": "2026-12-12T22:59:41.718Z"
   },
   "6f693914-be5a-4b5a-b3a2-7293a2fff101": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T06:23:56.061Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9194,6 +9194,8 @@
       }
     ],
     "message": "- Ledger is hiring <a href=\"https://hashtagweb3.com/sec196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Architect</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/ops219?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Creative Operations Manager</a>\n- VIA is hiring <a href=\"https://hashtagweb3.com/eng943?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Agentic Software Engineer</a>\n- Liminal is hiring <a href=\"https://hashtagweb3.com/aso128?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Manager</a>\n- Midas is hiring <a href=\"https://hashtagweb3.com/cmp297?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Intern</a>",
-    "slotKey": "2026-12-13:morning"
+    "slotKey": "2026-12-13:morning",
+    "messageId": 156730,
+    "sentAt": "2026-12-13T06:23:59.261Z"
   }
 }
