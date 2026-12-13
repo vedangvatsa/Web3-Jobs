@@ -282653,11 +282653,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "f1bac8f0a8a913de2add",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T02:11:44.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "stale",
+      "note": "Read the Crypto Briefing piece and Bitcoin Magazine's report of the same consortium statement. The Bitcoin Security Consortium post backing the developers' post-quantum plan is dated Dec. 7, 2026 (Bitcoin Magazine), six days before this run; the 5M pledge dates to the July 23 launch. Crypto Briefing frames it as a fresh partnership announcement, but the underlying event is not within the fresh-news window.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/blackrock-fidelity-to-defend-bitcoin-against-ai-quantum-threats-wsj/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:00:25.714Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "039c0a695434c2f6a945": {
       "source": "Crypto Briefing",
@@ -550101,6 +550115,22 @@
           ],
           "reviewedAt": "2026-12-13T04:00:09.407Z",
           "articleSlug": "etfweekinflow"
+        },
+        "f1bac8f0a8a913de2add": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Read the Crypto Briefing piece and Bitcoin Magazine's report of the same consortium statement. The Bitcoin Security Consortium post backing the developers' post-quantum plan is dated Dec. 7, 2026 (Bitcoin Magazine), six days before this run; the 5M pledge dates to the July 23 launch. Crypto Briefing frames it as a fresh partnership announcement, but the underlying event is not within the fresh-news window.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/blackrock-fidelity-to-defend-bitcoin-against-ai-quantum-threats-wsj/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:00:25.714Z"
         }
       },
       "baselineSlugs": [
