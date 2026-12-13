@@ -280393,7 +280393,8 @@
         "link_attachment": "https://hashtagweb3.com/an225/th"
       },
       "attemptId": "a9f9450e-fbff-4640-9256-32061626eac4",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 13-Dec-26 01:53:23 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"At-MQjT5wnZZpEGeHBtvtuX\"}"
     }
   ]
 }
