@@ -282384,7 +282384,7 @@
         "id": "50f766f43796701bb1ee",
         "day": "2026-12-13",
         "articleSlug": "pqorbit",
-        "note": "Read CryptoSlate report on the Dec 11 EIP-8558 revision (PQ Orbit: 6,144 core + 2,048 orbit seats) and the primary GitHub PR #12904 opened Dec 11 by terencechain, under editor review. Draft and image still needed.",
+        "note": "Rechecked CryptoSlate report and GitHub PR #12904 on Dec 13; both read. Image downloaded and compressed to public/images/news/pqorbit.jpg. Writing draft.",
         "sourceChecks": [
           {
             "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
@@ -282395,7 +282395,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-13T03:54:46.376Z",
+        "updatedAt": "2026-12-13T04:05:08.090Z",
         "approved": false,
         "mustReview": true
       }
@@ -550755,7 +550755,9 @@
         "total": 74,
         "checkedAt": "2026-12-13T03:19:00.266Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://farside.co.uk/btc/"
+      ]
     }
   }
 }
