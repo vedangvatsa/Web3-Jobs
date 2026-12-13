@@ -278525,7 +278525,8 @@
       },
       "account": "channel:product",
       "attemptId": "b2f80552-1906-418f-a2a9-6d19b4b10a58",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x71c015e90803946fe78bf5c97acda8bc553e420b"
     }
   ]
 }
