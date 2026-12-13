@@ -276526,6 +276526,40 @@
       "attemptId": "49948e43-cf5a-42d0-af21-7c087bb52349",
       "verification": "verified",
       "postId": "0x50d20e2469fe705c106d8097232578447f6e62a7"
+    },
+    {
+      "slug": "mgr417",
+      "company": "Binance",
+      "title": "Senior Enterprise Risk Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T03:06:29.306Z",
+      "expectedText": "Binance is hiring Senior Enterprise Risk Manager\n\nhttps://hashtagweb3.com/mgr417/fc",
+      "snapshot": {
+        "id": "5021503101",
+        "title": "Senior Enterprise Risk Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5021503101",
+        "date": "2026-11-24T23:43:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr417"
+      },
+      "payload": {
+        "text": "Binance is hiring Senior Enterprise Risk Manager\n\nhttps://hashtagweb3.com/mgr417/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr417/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "95c0e513-ac0c-44a6-a978-a6210d66a112",
+      "verification": "creating"
     }
   ]
 }
