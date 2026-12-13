@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-13T09:52:03.200Z",
+  "generatedAt": "2026-12-13T18:19:46.265Z",
   "items": [
+    {
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "pubDate": "Sun, 13 Dec 2026 17:56:09 +0000",
+      "creator": "Will Canny",
+      "contentSnippet": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "pubDate": "Sun, 13 Dec 2026 17:32:11 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financ...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "pubDate": "Sun, 13 Dec 2026 17:01:42 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+      "source": "The Block"
+    },
+    {
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "pubDate": "Sun, 13 Dec 2026 15:31:17 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to prote...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "pubDate": "Sun, 13 Dec 2026 15:29:42 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ether...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 13 Dec 2026 10:11:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -386,12 +442,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-      "pubDate": "Fri, 11 Dec 2026 05:08:46 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has n...",
-      "source": "Coindesk"
+      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+      "pubDate": "Fri, 11 Dec 2026 03:06:42 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+      "source": "The Block"
     },
     {
       "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -442,22 +498,6 @@
       "source": "The Block"
     },
     {
-      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap ",
-      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
-      "pubDate": "Thu, 10 Dec 2026 20:05:47 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
-      "pubDate": "Thu, 10 Dec 2026 19:55:57 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to ge...",
-      "source": "Coindesk"
-    },
-    {
       "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
       "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 19:01:26 +0000",
@@ -498,35 +538,11 @@
       "source": "Decrypt"
     },
     {
-      "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
-      "link": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
-      "pubDate": "Thu, 10 Dec 2026 17:40:03 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "An asset manager and a family office used Navra  to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
-      "source": "The Block"
-    },
-    {
       "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
       "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 10 Dec 2026 17:30:39 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 16:45:07 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Aptos Labs names new CTO to lead post-quantum push",
-      "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 16:30:00 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.",
       "source": "Cointelegraph"
     },
     {
