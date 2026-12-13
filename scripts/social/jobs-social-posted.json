@@ -281294,7 +281294,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "01b8416a-1a4b-429b-99b2-168d98d58d8a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb8d34d96e88e46448f41b57cef278fdb93747681"
     }
   ]
 }
