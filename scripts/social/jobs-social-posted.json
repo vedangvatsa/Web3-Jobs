@@ -278987,7 +278987,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "474981a7-7ca2-4981-aaaf-22328d264c66",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x14f57887eaed4e562300ca710a916d094a0cf132"
     }
   ]
 }
