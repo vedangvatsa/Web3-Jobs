@@ -282386,7 +282386,8 @@
       },
       "account": "channel:base",
       "attemptId": "0b0833fa-b63c-4d45-945c-9fc556abd987",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
