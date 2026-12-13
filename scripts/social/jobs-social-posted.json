@@ -278641,6 +278641,47 @@
       "attemptId": "5b5a308f-0168-4a58-ba7a-c7787854b70e",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp208",
+      "company": "Robinhood",
+      "title": "Crypto Compliance Lead, DeFi",
+      "platform": "linkedin",
+      "postedAt": "2026-12-13T06:25:12.795Z",
+      "expectedText": "Robinhood is hiring Crypto Compliance Lead: https://hashtagweb3.com/cmp208/li",
+      "snapshot": {
+        "id": "8331424",
+        "title": "Crypto Compliance Lead, DeFi",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
+        "date": "2026-11-25T22:06:16-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "[INACTIVE] Crypto Compliance",
+        "active": true,
+        "salary": "$140k – $165k/yr",
+        "dateVerified": true,
+        "slug": "cmp208"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Crypto Compliance Lead: https://hashtagweb3.com/cmp208/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp208/li",
+          "title": "Crypto Compliance Lead, DeFi at Robinhood | Hashtag Web3",
+          "description": "Join Robinhood as Crypto Compliance Lead, DeFi. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp208.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "345961a0-e02e-487d-8795-a1dee2f9c993",
+      "verification": "creating"
     }
   ]
 }
