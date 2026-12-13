@@ -282880,7 +282880,8 @@
       },
       "account": "profile",
       "attemptId": "60e1b886-ffe3-492b-b60e-8a31b7929e2d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x79f43f80e298adecc48956267bead3c4b81cf9cf"
     }
   ]
 }
