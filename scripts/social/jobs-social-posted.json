@@ -277675,6 +277675,40 @@
       "attemptId": "9368004a-4642-4dcc-ae6b-05fcbe6a2535",
       "verification": "verified",
       "postId": "0xe91c0816048955ece579ef6426d3be50e679d4d5"
+    },
+    {
+      "slug": "fe30",
+      "company": "Stripe",
+      "title": "Frontend Engineer, Payments & Risk",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T03:13:13.383Z",
+      "expectedText": "Stripe is hiring Frontend Engineer, Payments & Risk\n\nhttps://hashtagweb3.com/fe30/fc",
+      "snapshot": {
+        "id": "8289422",
+        "title": "Frontend Engineer, Payments & Risk",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8289422",
+        "date": "2026-12-04T11:33:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "",
+        "department": "8582 Optimized Checkout - Eng",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe30"
+      },
+      "payload": {
+        "text": "Stripe is hiring Frontend Engineer, Payments & Risk\n\nhttps://hashtagweb3.com/fe30/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/fe30/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "6ee46689-65e1-4e40-a7f9-484fe30f5561",
+      "verification": "creating"
     }
   ]
 }
