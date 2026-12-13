@@ -280600,7 +280600,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "8b305791-8496-4655-9887-c16cac234fcb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x432ede65b74d9119ec2259e69522645682c68d31"
     }
   ]
 }
