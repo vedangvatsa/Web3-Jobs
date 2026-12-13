@@ -283370,7 +283370,8 @@
       },
       "account": "channel:product",
       "attemptId": "c91f9609-af3d-4c0e-b2f6-66585a022e5f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1af9f126cd742169d8052ef38d0d92dec1a907b3"
     }
   ]
 }
