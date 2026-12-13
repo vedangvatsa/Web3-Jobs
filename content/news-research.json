@@ -283053,11 +283053,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2fb3fded733f3d269f80",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T02:14:16.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: it covers UK Prime Minister Andy Burnham's push for frontier AI safety standards at the G20 summit in Miami, citing Reuters, with no Web3 or crypto event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/burnham-human-control-ai-g20-miami/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:01.263Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "8f40824010e5d28d7a96": {
       "source": "Crypto Briefing",
@@ -283095,11 +283105,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "e6d8ed863855a49db41b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T01:17:44.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: it covers Tesla's reported Optimus humanoid robot production ramp at Fremont, sourced from a Kalshi post, with no Web3, crypto, or blockchain event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/tesla-reportedly-producing-1000-optimus-robots-week/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:01.263Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "f7876bf61c92d5e1a26d": {
       "source": "Crypto Briefing",
@@ -550162,6 +550182,30 @@
           ],
           "reviewedAt": "2026-12-13T04:08:19.527Z",
           "articleSlug": "pqorbit"
+        },
+        "e6d8ed863855a49db41b": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: it covers Tesla's reported Optimus humanoid robot production ramp at Fremont, sourced from a Kalshi post, with no Web3, crypto, or blockchain event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/tesla-reportedly-producing-1000-optimus-robots-week/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:01.263Z"
+        },
+        "2fb3fded733f3d269f80": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: it covers UK Prime Minister Andy Burnham's push for frontier AI safety standards at the G20 summit in Miami, citing Reuters, with no Web3 or crypto event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/burnham-human-control-ai-g20-miami/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:01.263Z"
         }
       },
       "baselineSlugs": [
