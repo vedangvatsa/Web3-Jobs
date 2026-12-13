@@ -281644,7 +281644,8 @@
       },
       "account": "channel:solana",
       "attemptId": "8e02c6c8-51fc-412b-a171-49e2ac7a3090",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5cfde94c4661d10cea30233743f2efe1fe6c21aa"
     }
   ]
 }
