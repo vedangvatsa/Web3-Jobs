@@ -277253,7 +277253,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "81765831-80e2-4d13-894e-7491bf58eb14",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5812eb73d50f8d1001725aaa989a18cffea4ab62"
     }
   ]
 }
