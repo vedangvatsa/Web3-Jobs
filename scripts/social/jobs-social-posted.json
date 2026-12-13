@@ -283714,7 +283714,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "b5ea5b06-e163-42c5-992e-66c5834e75ae",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbd0f2f0baa5dc22ca6d22175ad7e08c856ad63ba"
     }
   ]
 }
