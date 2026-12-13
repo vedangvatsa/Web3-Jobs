@@ -229,6 +229,9 @@
   "https://hashtagweb3.com/osmosis?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bybitvara?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dogebrandlicense?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/difficultycut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/pqorbit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -688,6 +691,12 @@
   "Bybit secures full VARA license for spot trading in Dubai",
   "Dogecoin Foundation ends House of Doge trademark license",
   "Dogecoin Foundation ends exclusive House of Doge trademark license",
+  "Bitcoin mining difficulty dropped 7.18% to 134.68 trillion",
+  "Bitcoin Mining Difficulty Falls 7.18% at December Retarget",
+  "Bitcoin Staked on Babylon Drops 90% After Kraken Service Ends",
+  "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
+  "Ethereum EIP-8558 limits finality votes to 6,144 validators",
+  "Ethereum quantum proposal would limit finality votes to 6,144 validators",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -917,5 +926,8 @@
   "fp:bitwis|coinbas|custody|etf|exchang|fil|not|privacy|shield|spot",
   "fp:approval|end|entirely|follow|inflation|mint|now|osmo|osmosis|pass",
   "fp:bybit|complet|customer|dubai|exchang|final|full|licens|must|obtain",
-  "fp:000|400|both|december31|dog|dogecoin|end|exclusiv|fee|foundation"
+  "fp:000|400|both|december31|dog|dogecoin|end|exclusiv|fee|foundation",
+  "fp:776|adjustment|block979|december|difficulty|dropped718|falls718|gain|low|min",
+  "fp:150|babylon|btc|december10|decreas|drops90|end|falls90|follow|kraken",
+  "fp:144|attestation|block|eip8558|finality|high|limit|manag|participant|proposal"
 ]

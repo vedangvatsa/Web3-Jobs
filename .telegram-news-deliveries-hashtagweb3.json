@@ -2542,7 +2542,7 @@
     "sentAt": "2026-12-12T23:01:13.602Z"
   },
   "5ba3002c-1ae7-44bc-8b5f-8b0c1f34125c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T06:24:48.462Z",
     "stories": [
       {
@@ -2570,6 +2570,8 @@
         "originalTitle": "Ethereum quantum proposal would limit finality votes to 6,144 validators"
       }
     ],
-    "slotKey": "2026-12-13:morning"
+    "slotKey": "2026-12-13:morning",
+    "messageId": 156731,
+    "sentAt": "2026-12-13T06:24:51.581Z"
   }
 }
