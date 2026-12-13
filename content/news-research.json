@@ -282416,11 +282416,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "dc6c8dce16b334e9c5a6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T00:48:24.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing piece on Waller and the 25bp hike to 4.00%-4.25%. Federal Reserve monetary policy with no Web3-specific event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/feds-waller-warns-more-rate-hikes-may-be-needed/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.181Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "9cabb1028e744a54040b": {
       "source": "Crypto Briefing",
@@ -282437,11 +282447,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "9cabb1028e744a54040b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T00:39:26.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing write-up of the national security memorandum on AI for federal cyber defense (30-day inventories, 90-day risk assessments). Government AI policy, not a Web3 event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/trump-orders-government-ai-cybersecurity-defense/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "1ffbd2a1a6afcaa442a7": {
       "source": "Crypto Briefing",
@@ -282458,11 +282478,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "1ffbd2a1a6afcaa442a7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:22:30.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the article: a Token Terminal snapshot dated Dec. 12 putting Solana plus BNB Chain at about 67% of tokenized stock market cap ($5.7B total, excluding ETFs). Data analysis of market composition, not a launch, vote, filing or other discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/solana-bnb-chain-tokenized-stock-market-cap/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "3266c9a316809f292703": {
       "source": "Crypto Briefing",
@@ -282479,11 +282509,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "3266c9a316809f292703",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T22:38:57.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece (summarising MarketWatch): Iran conflict raising US gas and grocery costs and November CPI detail. Geopolitics and consumer prices, outside the Web3 beat.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/iran-war-raises-costs-for-americans-at-gas-stations-and-grocery-stores/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "74a06dbdc714c431c768": {
       "source": "Crypto Briefing",
@@ -282500,11 +282540,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "74a06dbdc714c431c768",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:59:57.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the article: Token Terminal breakdown showing third-party issuance at $2.9B, issuer-sponsored at $1.5B, synthetics under 1%. Market composition analysis, not a discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "b1d9292d6c60227ce2d7": {
       "source": "Crypto Briefing",
@@ -282521,11 +282571,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b1d9292d6c60227ce2d7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T03:14:30.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the article: summarises Laura Shin podcast clips where Jesse Pollak discusses Coinbase AI-agent controls, Base forking cadence and Q1 2027 post-quantum plans. Commentary and interview remarks, not a concrete event with fresh reporting.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/jesse-pollak-coinbase-ai-agent-controls/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "48f96d888d95b2d21e3a": {
       "source": "Crypto Briefing",
@@ -282542,11 +282602,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "48f96d888d95b2d21e3a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T02:34:08.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "price-chatter",
+      "note": "Read the article: multi-month XRP ETF flow tally (Nov -$21.53M, Dec -$31.12M so far, 21% of months negative). Flow analysis of fund performance, not a discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/spot-xrp-etfs-21-percent-months-outflows/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "f1bac8f0a8a913de2add": {
       "source": "Crypto Briefing",
@@ -282584,11 +282654,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "039c0a695434c2f6a945",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T00:31:00.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "price-chatter",
+      "note": "Read the article: USDT share at 60.9% of a ~$278-282B stablecoin market on Dec. 12 per Stablecoin Beat. Market-share data, no discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/tether-usdt-holds-61-stablecoin-market/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "d0f8f7301a6ec871dcdb": {
       "source": "Crypto Briefing",
@@ -282605,11 +282685,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "d0f8f7301a6ec871dcdb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T21:56:21.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "price-chatter",
+      "note": "Read the article: Bitcoin market cap up $26B in 24 hours to about $962B on general trading sentiment, with the piece itself stating no company, protocol or regulatory news drove the move.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-market-cap-adds-26-billion/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "e20875d14ce58b8f5465": {
       "source": "Crypto Briefing",
@@ -282626,11 +282716,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "e20875d14ce58b8f5465",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T21:49:14.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "price-chatter",
+      "note": "Read the article: year-to-date performance recap, Bitcoin down about 45-48% in 2026 and gold down about 14-16%, framed around rates and ETF outflows. Price performance analysis, not an event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-down-45-percent-2026-gold-14/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "9992926305b2be4d3820": {
       "source": "The Block",
@@ -282804,11 +282904,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "73b78736bb02e498f149",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:38:55.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "price-chatter",
+      "note": "Read the article: valuation piece (853,000 BTC about 37% below $64.32B cost, ~$24B unrealized loss) sourced to Motley Fool, reacting to Bitcoin near $47,000. No new filing or purchase announcement.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/strategy-bitcoin-holdings-37-percent-below-cost/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:53:50.182Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "bab6e3e4d3e427e71cae": {
       "source": "The Block",
@@ -549800,6 +549910,138 @@
           ],
           "reviewedAt": "2026-12-13T03:48:57.766Z",
           "articleSlug": "difficultycut"
+        },
+        "dc6c8dce16b334e9c5a6": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing piece on Waller and the 25bp hike to 4.00%-4.25%. Federal Reserve monetary policy with no Web3-specific event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/feds-waller-warns-more-rate-hikes-may-be-needed/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.181Z"
+        },
+        "9cabb1028e744a54040b": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing write-up of the national security memorandum on AI for federal cyber defense (30-day inventories, 90-day risk assessments). Government AI policy, not a Web3 event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/trump-orders-government-ai-cybersecurity-defense/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "1ffbd2a1a6afcaa442a7": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the article: a Token Terminal snapshot dated Dec. 12 putting Solana plus BNB Chain at about 67% of tokenized stock market cap ($5.7B total, excluding ETFs). Data analysis of market composition, not a launch, vote, filing or other discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/solana-bnb-chain-tokenized-stock-market-cap/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "74a06dbdc714c431c768": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the article: Token Terminal breakdown showing third-party issuance at $2.9B, issuer-sponsored at $1.5B, synthetics under 1%. Market composition analysis, not a discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "b1d9292d6c60227ce2d7": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the article: summarises Laura Shin podcast clips where Jesse Pollak discusses Coinbase AI-agent controls, Base forking cadence and Q1 2027 post-quantum plans. Commentary and interview remarks, not a concrete event with fresh reporting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/jesse-pollak-coinbase-ai-agent-controls/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "48f96d888d95b2d21e3a": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: multi-month XRP ETF flow tally (Nov -$21.53M, Dec -$31.12M so far, 21% of months negative). Flow analysis of fund performance, not a discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/spot-xrp-etfs-21-percent-months-outflows/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "039c0a695434c2f6a945": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: USDT share at 60.9% of a ~$278-282B stablecoin market on Dec. 12 per Stablecoin Beat. Market-share data, no discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/tether-usdt-holds-61-stablecoin-market/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "d0f8f7301a6ec871dcdb": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: Bitcoin market cap up $26B in 24 hours to about $962B on general trading sentiment, with the piece itself stating no company, protocol or regulatory news drove the move.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-market-cap-adds-26-billion/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "e20875d14ce58b8f5465": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: year-to-date performance recap, Bitcoin down about 45-48% in 2026 and gold down about 14-16%, framed around rates and ETF outflows. Price performance analysis, not an event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-down-45-percent-2026-gold-14/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "73b78736bb02e498f149": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: valuation piece (853,000 BTC about 37% below $64.32B cost, ~$24B unrealized loss) sourced to Motley Fool, reacting to Bitcoin near $47,000. No new filing or purchase announcement.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/strategy-bitcoin-holdings-37-percent-below-cost/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "3266c9a316809f292703": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece (summarising MarketWatch): Iran conflict raising US gas and grocery costs and November CPI detail. Geopolitics and consumer prices, outside the Web3 beat.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/iran-war-raises-costs-for-americans-at-gas-stations-and-grocery-stores/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:53:50.182Z"
         }
       },
       "baselineSlugs": [
