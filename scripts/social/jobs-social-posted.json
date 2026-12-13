@@ -282815,6 +282815,38 @@
       "attemptId": "c9c5e084-03dd-4f30-bc92-6002a36fc3e9",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 13-Dec-26 14:44:13 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AKnT7MzakMv2fVnyIFeUFpo\"}"
+    },
+    {
+      "slug": "eng801",
+      "company": "Block",
+      "title": "Solutions Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-13T22:43:29.032Z",
+      "expectedText": "Block is hiring Solutions Engineer: https://hashtagweb3.com/eng801/bsky",
+      "snapshot": {
+        "id": "5456605008",
+        "title": "Solutions Engineer",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5456605008?gh_jid=5456605008",
+        "date": "2026-11-16T19:39:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "20230 S&M - Sales - Commerce Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng801"
+      },
+      "payload": {
+        "text": "Block is hiring Solutions Engineer: https://hashtagweb3.com/eng801/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng801/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng801.png?v=8",
+        "company": "Block",
+        "title": "Solutions Engineer",
+        "description": "Join Block as Solutions Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "9b7b0ac4-75e4-421d-a6ae-099a9779de00",
+      "verification": "creating"
     }
   ]
 }
