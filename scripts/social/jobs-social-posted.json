@@ -281104,6 +281104,34 @@
       "attemptId": "7f2038c3-91e6-4488-b100-3908e436958e",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "an225",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (Africa)",
+      "platform": "facebook",
+      "postedAt": "2026-12-13T09:52:44.705Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an225/fb",
+      "snapshot": {
+        "id": "5047033101",
+        "title": "P2P Dispute Analyst (Africa)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047033101",
+        "date": "2026-11-25T06:29:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Ghana; Kenya; South Africa",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an225"
+      },
+      "payload": {
+        "message": "Binance is hiring P2P Dispute Analyst: https://hashtagweb3.com/an225/fb",
+        "link": "https://hashtagweb3.com/an225/fb"
+      },
+      "attemptId": "29f9dcd6-1912-40c9-badb-cef57ff52d5c",
+      "verification": "creating"
     }
   ]
 }
