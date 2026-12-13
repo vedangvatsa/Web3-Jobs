@@ -278201,7 +278201,8 @@
       },
       "account": "channel:dev",
       "attemptId": "14ee7e06-8997-4cf9-af5a-33c3988fad39",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd2fce60e648f14aa4fc7675751b2e9fd7a0a4d49"
     }
   ]
 }
