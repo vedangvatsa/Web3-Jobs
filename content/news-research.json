@@ -283084,11 +283084,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "8f40824010e5d28d7a96",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T01:25:56.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "verified-event",
+      "note": "Verified the Upbit and Bithumb suspension notices as reported by three independent outlets; read Crypto Briefing, OnchainBeat and Wu Blockchain in full and reconciled the conflicting notice times and block heights in the copy. All three source links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/upbit-bithumb-suspend-cfx-conflux-block-issues/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/upbit-and-bithumb-suspend-conflux-cfx-deposits-as-block-production-halts/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.wublockchain.xyz/news/upbit-bithumb-suspend-cfx-deposits-withdrawals-conflux-issues-22005",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:18:51.746Z",
+      "articleSlug": "cfxhalt",
+      "lastReviewedDay": "2026-12-13"
     },
     "e6d8ed863855a49db41b": {
       "source": "Crypto Briefing",
@@ -550294,6 +550313,27 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:09:59.317Z"
+        },
+        "8f40824010e5d28d7a96": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Upbit and Bithumb suspension notices as reported by three independent outlets; read Crypto Briefing, OnchainBeat and Wu Blockchain in full and reconciled the conflicting notice times and block heights in the copy. All three source links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/upbit-bithumb-suspend-cfx-conflux-block-issues/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/upbit-and-bithumb-suspend-conflux-cfx-deposits-as-block-production-halts/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.wublockchain.xyz/news/upbit-bithumb-suspend-cfx-deposits-withdrawals-conflux-issues-22005",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:18:51.746Z",
+          "articleSlug": "cfxhalt"
         }
       },
       "baselineSlugs": [
