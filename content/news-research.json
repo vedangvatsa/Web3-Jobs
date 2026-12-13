@@ -283236,11 +283236,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "dc0a44d870f3ae235e09",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T23:36:00.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing report. The story covers a weekend test equity trade in HOOD shares on the Bruce Markets ATS and a January 2027 target for 24/7 stock and ETF trading. Filed under Technology by the outlet, with no crypto or Web3 development reported.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/robinhood-first-weekend-trade-24-7/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:19:55.383Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "b3f25a89dfb73461ef49": {
       "source": "Crypto Briefing",
@@ -550418,6 +550428,18 @@
           "note": "Story is about Anthropic raising its own misalignment risk rating and moving automated AI use. AI safety policy from a non-crypto company, no blockchain development reported.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "dc0a44d870f3ae235e09": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing report. The story covers a weekend test equity trade in HOOD shares on the Bruce Markets ATS and a January 2027 target for 24/7 stock and ETF trading. Filed under Technology by the outlet, with no crypto or Web3 development reported.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/robinhood-first-weekend-trade-24-7/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:19:55.383Z"
         }
       },
       "baselineSlugs": [
