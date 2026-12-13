@@ -282721,9 +282721,9 @@
         "The Defiant"
       ],
       "id": "696ca673882d466afb2e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:52:17.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
       "articleSlug": "difficultycut",
@@ -282753,7 +282753,41 @@
         "updatedAt": "2026-12-13T03:36:29.911Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 12 retarget (block 979,776, 7.18% cut to 134.68T, +7.61% Nov 27, -9.13% Nov 14, 7.73% revenue ratio, 155.97T peak on 2025-10-29) against the mempool.space difficulty-adjustments APIs and read Crypto Briefing, Bitcoin.com News and OnchainBeat in full. BeInCrypto and The Defiant returned Cloudflare 403 challenges to WebFetch and direct GET with the readiness UA. Draft difficultycut.md (652 words) and hero image pass quality, formatting and typecheck gates; all six outbound links returned HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-mining-difficulty-falls-hashprice-low/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/bitcoin-mining-difficulty-drops-7-2-second-big-cut-in-four-weeks/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/1y",
+          "outcome": "read"
+        },
+        {
+          "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/all",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-13T03:48:57.766Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "73b78736bb02e498f149": {
       "source": "Crypto Briefing",
@@ -549705,6 +549739,43 @@
             "Find independent reporting confirming the event in: Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "696ca673882d466afb2e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 12 retarget (block 979,776, 7.18% cut to 134.68T, +7.61% Nov 27, -9.13% Nov 14, 7.73% revenue ratio, 155.97T peak on 2025-10-29) against the mempool.space difficulty-adjustments APIs and read Crypto Briefing, Bitcoin.com News and OnchainBeat in full. BeInCrypto and The Defiant returned Cloudflare 403 challenges to WebFetch and direct GET with the readiness UA. Draft difficultycut.md (652 words) and hero image pass quality, formatting and typecheck gates; all six outbound links returned HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-mining-difficulty-falls-hashprice-low/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/bitcoin-mining-difficulty-drops-7-2-second-big-cut-in-four-weeks/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/1y",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/all",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-13T03:48:57.766Z",
+          "articleSlug": "difficultycut"
         }
       },
       "baselineSlugs": [
