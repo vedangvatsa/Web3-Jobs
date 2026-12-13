@@ -9315,5 +9315,122 @@
     "slotKey": "2026-12-13:afternoon",
     "messageId": 156733,
     "sentAt": "2026-12-13T18:20:09.354Z"
+  },
+  "6dd6e3db-3440-4c38-91ff-a24cbfcf5939": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T22:43:17.383Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8146604",
+          "title": "Specialist Solutions Architect, Billing",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8146604",
+          "date": "2026-12-07T16:53:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "AMER",
+          "department": "1154 Specialized Solutions Architecture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc52"
+        },
+        "key": "8146604",
+        "slug": "arc52",
+        "url": "https://hashtagweb3.com/arc52?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Specialist Solutions Architect"
+      },
+      {
+        "snapshot": {
+          "id": "cf9d2789-c9e6-4c23-9e2a-e7ed8795e8ad",
+          "title": "Head of Regulatory Compliance - Brazil",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/cf9d2789-c9e6-4c23-9e2a-e7ed8795e8ad",
+          "date": "2026-11-18",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Sao Paolo",
+          "workplaceType": "onsite",
+          "department": "Compliance",
+          "active": true,
+          "slug": "cmp185"
+        },
+        "key": "cf9d2789-c9e6-4c23-9e2a-e7ed8795e8ad",
+        "slug": "cmp185",
+        "url": "https://hashtagweb3.com/cmp185?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Head of Regulatory Compliance"
+      },
+      {
+        "snapshot": {
+          "id": "df3b7383-2900-4e72-acb0-eb3c1667573c",
+          "title": "Senior Application Security Engineer",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/df3b7383-2900-4e72-acb0-eb3c1667573c",
+          "date": "2026-11-18T22:57:29.458+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec182"
+        },
+        "key": "df3b7383-2900-4e72-acb0-eb3c1667573c",
+        "slug": "sec182",
+        "url": "https://hashtagweb3.com/sec182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Senior Application Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5498345008",
+          "title": "Growth Lead Argentina",
+          "company": "OpenFX",
+          "link": "https://job-boards.greenhouse.io/openfx/jobs/5498345008",
+          "date": "2026-12-01T16:47:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OpenFX [openfx]",
+          "location": "Miami, FL",
+          "department": "GTM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt196"
+        },
+        "key": "5498345008",
+        "slug": "mkt196",
+        "url": "https://hashtagweb3.com/mkt196?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OpenFX",
+        "title": "Growth Lead Argentina"
+      },
+      {
+        "snapshot": {
+          "id": "8414528",
+          "title": "Research Engineer (Options)",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8414528",
+          "date": "2026-11-24T12:23:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "FICC Options Execution Software Engineering",
+          "active": true,
+          "salary": "$175k – $225k/yr",
+          "dateVerified": true,
+          "slug": "eng873"
+        },
+        "key": "8414528",
+        "slug": "eng873",
+        "url": "https://hashtagweb3.com/eng873?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Research Engineer"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc52?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Billing</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/cmp185?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Regulatory Compliance</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/sec182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Application Security Engineer</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Argentina</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng873?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Research Engineer</a>",
+    "slotKey": "2026-12-13:evening"
   }
 }
