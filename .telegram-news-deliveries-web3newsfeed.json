@@ -2334,5 +2334,36 @@
     "slotKey": "2026-12-12:evening",
     "messageId": 65898,
     "sentAt": "2026-12-12T23:01:17.696Z"
+  },
+  "70bfdaa2-f392-4f61-a572-7bf1c8cbfdaa": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T06:26:07.377Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bitcoin mining difficulty fell 7.18 percent on December 12",
+        "summary": "The adjustment to 134.68 trillion occurred at block 979,776 while miner revenue reached record lows.",
+        "link": "https://hashtagweb3.com/difficultycut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin Mining Difficulty Falls 7.18% at December Retarget"
+      },
+      {
+        "index": -1,
+        "headline": "Bitcoin staked on Babylon drops 90% after Kraken exit",
+        "summary": "Total deposits fell to 4,150 BTC after the exchange discontinued its staking program on December 10.",
+        "link": "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum EIP-8558 limits finality votes to 6,144 validators",
+        "summary": "The revision restricts finality voting to top-staked nodes while smaller validators continue proposing blocks and providing attestations.",
+        "link": "https://hashtagweb3.com/pqorbit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum quantum proposal would limit finality votes to 6,144 validators"
+      }
+    ],
+    "slotKey": "2026-12-13:morning"
   }
 }
