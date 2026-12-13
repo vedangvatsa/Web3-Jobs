@@ -282724,6 +282724,35 @@
       "attemptId": "d85f5104-dcb3-47de-928f-3b5d625f3a13",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sls561",
+      "company": "Robinhood",
+      "title": "Manager of Crypto Accounting",
+      "platform": "facebook",
+      "postedAt": "2026-12-13T18:28:20.477Z",
+      "expectedText": "Robinhood is hiring Manager of Crypto Accounting: https://hashtagweb3.com/sls561/fb",
+      "snapshot": {
+        "id": "8402660",
+        "title": "Manager of Crypto Accounting",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660",
+        "date": "2026-11-24T18:57:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+        "department": "Accounting",
+        "active": true,
+        "salary": "$123k – $145k/yr",
+        "dateVerified": true,
+        "slug": "sls561"
+      },
+      "payload": {
+        "message": "Robinhood is hiring Manager of Crypto Accounting: https://hashtagweb3.com/sls561/fb",
+        "link": "https://hashtagweb3.com/sls561/fb"
+      },
+      "attemptId": "8624b7e1-bc52-48b0-8107-372d5d79a65a",
+      "verification": "creating"
     }
   ]
 }
