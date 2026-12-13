@@ -279941,7 +279941,8 @@
       },
       "account": "channel:founders",
       "attemptId": "6901cb4c-8d09-486a-befc-ac352922bf38",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x33e365c19032df431889ca16f0c597f22c0ad88b"
     }
   ]
 }
