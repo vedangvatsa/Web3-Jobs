@@ -282244,6 +282244,41 @@
       "attemptId": "6f07f26d-344f-4166-a1a7-d6906ce498c3",
       "verification": "verified",
       "postId": "0xa691ac1d2e303f4529051239f65e4b5c06e25660"
+    },
+    {
+      "slug": "sls561",
+      "company": "Robinhood",
+      "title": "Manager of Crypto Accounting",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T18:28:20.477Z",
+      "expectedText": "Robinhood is hiring Manager of Crypto Accounting\n\nhttps://hashtagweb3.com/sls561/fc",
+      "snapshot": {
+        "id": "8402660",
+        "title": "Manager of Crypto Accounting",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660",
+        "date": "2026-11-24T18:57:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+        "department": "Accounting",
+        "active": true,
+        "salary": "$123k – $145k/yr",
+        "dateVerified": true,
+        "slug": "sls561"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Manager of Crypto Accounting\n\nhttps://hashtagweb3.com/sls561/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls561/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "41def9cf-e1a5-45f4-bcc9-0395fd65ef1d",
+      "verification": "creating"
     }
   ]
 }
