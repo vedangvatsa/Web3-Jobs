@@ -280151,7 +280151,8 @@
       },
       "account": "channel:product",
       "attemptId": "2bf02d59-81be-43b8-bb50-e733108955ff",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5fe9a34876e9b58179c90393706d62655b12e6b3"
     }
   ]
 }
