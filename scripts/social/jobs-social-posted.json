@@ -282170,7 +282170,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "efcb8535-8d87-4809-95dd-a660e4ce73e3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb5a9199cf746906f0fb2d51a4136a5028ae8a4b1"
     }
   ]
 }
