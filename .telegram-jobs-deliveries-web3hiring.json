@@ -16314,7 +16314,7 @@
     "sentAt": "2026-12-13T18:19:57.497Z"
   },
   "0c58c869-526b-4cfc-b310-00a7c90665fd": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T18:19:59.212Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -16428,6 +16428,8 @@
       }
     ],
     "message": "- BitGo is hiring <a href=\"https://hashtagweb3.com/aso88?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate, Customer Success Manager</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/des20?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Web Designer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm540?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Risk Control Product Lead</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/tdvp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Technology Delivery</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/pm619?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Founding Product Manager, Agentic Commerce</a>",
-    "slotKey": "2026-12-13:afternoon"
+    "slotKey": "2026-12-13:afternoon",
+    "messageId": 258,
+    "sentAt": "2026-12-13T18:20:01.472Z"
   }
 }
