@@ -16433,7 +16433,7 @@
     "sentAt": "2026-12-13T18:20:01.472Z"
   },
   "69986cb0-4915-4e4b-918a-586d839cb0dc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T22:43:06.617Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -16543,6 +16543,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc56?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Architect, Enterprise, UK</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ops182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, GTM Strategy &amp; Operations, Square</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/fs42?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Full Stack Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/pm339?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Operations Specialist</a>\n- Bit2Me is hiring <a href=\"https://hashtagweb3.com/agro?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analista GRC-Resiliencia Operativa Digital</a>",
-    "slotKey": "2026-12-13:evening"
+    "slotKey": "2026-12-13:evening",
+    "messageId": 16739,
+    "sentAt": "2026-12-13T22:43:09.150Z"
   }
 }
