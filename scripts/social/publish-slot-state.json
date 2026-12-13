@@ -2051,10 +2051,12 @@
           "difficultycut",
           "cfxhalt"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-13T05:22:04.508Z",
         "buildId": "daily-20261213-49059575584-1",
-        "rolloutId": "daily-20261213-49059575584-1"
+        "rolloutId": "daily-20261213-49059575584-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-13T05:49:10.245Z"
       }
     ]
   }
