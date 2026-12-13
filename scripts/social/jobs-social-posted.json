@@ -282566,7 +282566,8 @@
       },
       "account": "channel:product",
       "attemptId": "5e8b3c64-bf2b-41c4-b85f-ccb7b26a1524",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8ba1028d90a8eb2cf632e091229a57fb76d3ca67"
     }
   ]
 }
