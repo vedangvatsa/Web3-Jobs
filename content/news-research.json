@@ -282378,7 +282378,27 @@
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 0,
       "expiresAt": "2026-12-15T22:10:42.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "articleSlug": "pqorbit",
+      "draftProgress": {
+        "id": "50f766f43796701bb1ee",
+        "day": "2026-12-13",
+        "articleSlug": "pqorbit",
+        "note": "Read CryptoSlate report on the Dec 11 EIP-8558 revision (PQ Orbit: 6,144 core + 2,048 orbit seats) and the primary GitHub PR #12904 opened Dec 11 by terencechain, under editor review. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/ethereum/EIPs/pull/12904",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-13T03:54:46.376Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "5913959b5042fd4f901b": {
       "source": "CoinDesk",
