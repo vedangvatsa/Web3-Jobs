@@ -16431,5 +16431,118 @@
     "slotKey": "2026-12-13:afternoon",
     "messageId": 258,
     "sentAt": "2026-12-13T18:20:01.472Z"
+  },
+  "69986cb0-4915-4e4b-918a-586d839cb0dc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T22:43:06.617Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8336697",
+          "title": "Solutions Architect, Enterprise, UK",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8336697",
+          "date": "2026-11-25T10:44:22-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "",
+          "department": "1152 Solutions Architecture (EMEA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc56"
+        },
+        "key": "8336697",
+        "slug": "arc56",
+        "url": "https://hashtagweb3.com/arc56?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Solutions Architect"
+      },
+      {
+        "snapshot": {
+          "id": "5483435008",
+          "title": "Senior Manager, GTM Strategy & Operations, Square",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5483435008?gh_jid=5483435008",
+          "date": "2026-11-16T13:19:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "20254 GTM Strat and Ops",
+          "active": true,
+          "salary": "$180k – $270k/yr",
+          "dateVerified": true,
+          "slug": "ops182"
+        },
+        "key": "5483435008",
+        "slug": "ops182",
+        "url": "https://hashtagweb3.com/ops182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6277564004",
+          "title": "Senior Full Stack Engineer",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6277564004",
+          "date": "2026-12-02T13:29:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - EMEA",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fs42"
+        },
+        "key": "6277564004",
+        "slug": "fs42",
+        "url": "https://hashtagweb3.com/fs42?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Senior Full Stack Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8393086",
+          "title": "Product Operations Specialist",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8393086?gh_jid=8393086",
+          "date": "2026-11-23T01:37:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "Singapore",
+          "department": "Financial Services",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm339"
+        },
+        "key": "8393086",
+        "slug": "pm339",
+        "url": "https://hashtagweb3.com/pm339?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Product Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "170538",
+          "title": "Analista GRC-Resiliencia Operativa Digital (DORA)",
+          "company": "Bit2Me",
+          "link": "https://empleo.bit2me.com/jobs/analista-grc-resiliencia-operativa-digital-dora",
+          "date": "2026-11-27T12:50:14+01:00",
+          "dateVerified": true,
+          "source": "Bizneo: Bit2Me [empleo.bit2me.com]",
+          "dateSource": "Bizneo.JobPosting.datePosted",
+          "location": "Castelló de la Plana, ES",
+          "slug": "agro"
+        },
+        "key": "170538",
+        "slug": "agro",
+        "url": "https://hashtagweb3.com/agro?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bit2Me",
+        "title": "Analista GRC-Resiliencia Operativa Digital"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc56?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Architect, Enterprise, UK</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ops182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, GTM Strategy &amp; Operations, Square</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/fs42?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Full Stack Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/pm339?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Operations Specialist</a>\n- Bit2Me is hiring <a href=\"https://hashtagweb3.com/agro?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Analista GRC-Resiliencia Operativa Digital</a>",
+    "slotKey": "2026-12-13:evening"
   }
 }
