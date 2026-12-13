@@ -283383,11 +283383,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5f1b9cd362400d101a38",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:36:02.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing prediction-market analysis: it covers a Bloomberg Intelligence cut to neocloud capex forecasts and GPU rental-price markets, with no Web3 or crypto event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/neocloud-spending-cut-by-40-spacex-alphabet-amazon-seen-as-winners/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:59.317Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "f592bf815d8ce795d286": {
       "source": "Crypto Briefing",
@@ -283404,11 +283414,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f592bf815d8ce795d286",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:14:01.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: it covers Google rolling Gemini 4 into Notebook for AI subscribers, citing TestingCatalog, with no Web3 or crypto event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/google-gemini-4-notebook-rollout/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:59.316Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "4220c2239e5c3afd18b0": {
       "source": "CryptoSlate",
@@ -550250,6 +550270,30 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:09:39.714Z"
+        },
+        "f592bf815d8ce795d286": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: it covers Google rolling Gemini 4 into Notebook for AI subscribers, citing TestingCatalog, with no Web3 or crypto event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/google-gemini-4-notebook-rollout/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:59.316Z"
+        },
+        "5f1b9cd362400d101a38": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing prediction-market analysis: it covers a Bloomberg Intelligence cut to neocloud capex forecasts and GPU rental-price markets, with no Web3 or crypto event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/neocloud-spending-cut-by-40-spacex-alphabet-amazon-seen-as-winners/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:59.317Z"
         }
       },
       "baselineSlugs": [
