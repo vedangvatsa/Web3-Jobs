@@ -277463,7 +277463,8 @@
       },
       "account": "channel:build",
       "attemptId": "208f5338-80b8-4730-a81c-769596640449",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0446375da8e670ac419af271950c92e2500218e0"
     }
   ]
 }
