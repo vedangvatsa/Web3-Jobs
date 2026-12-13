@@ -283232,6 +283232,40 @@
       "attemptId": "565282a9-60a5-43ed-b81f-7ce71dabaf2b",
       "verification": "verified",
       "postId": "0x95ab5aa8f0ddc3d7f2d93eb27b6907c3397ce627"
+    },
+    {
+      "slug": "eng801",
+      "company": "Block",
+      "title": "Solutions Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T22:43:29.032Z",
+      "expectedText": "Block is hiring Solutions Engineer\n\nhttps://hashtagweb3.com/eng801/fc",
+      "snapshot": {
+        "id": "5456605008",
+        "title": "Solutions Engineer",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5456605008?gh_jid=5456605008",
+        "date": "2026-11-16T19:39:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "20230 S&M - Sales - Commerce Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng801"
+      },
+      "payload": {
+        "text": "Block is hiring Solutions Engineer\n\nhttps://hashtagweb3.com/eng801/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng801/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "fb0eb7ff-d306-4f9d-a834-67d2a335736b",
+      "verification": "creating"
     }
   ]
 }
