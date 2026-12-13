@@ -282062,7 +282062,8 @@
       },
       "account": "profile",
       "attemptId": "beca3c47-5593-48b9-8638-ef1a67fa9086",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
