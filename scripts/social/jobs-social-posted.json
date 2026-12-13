@@ -283647,6 +283647,39 @@
       "attemptId": "237a5bba-76bf-4ec7-b316-e69e0958b227",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4lizsgx6a2a"
+    },
+    {
+      "slug": "cmp160",
+      "company": "Bybit",
+      "title": "Compliance Officer/MLRO",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T22:49:25.584Z",
+      "expectedText": "Bybit is hiring Compliance Officer\n\nhttps://hashtagweb3.com/cmp160/fc",
+      "snapshot": {
+        "id": "5039766101",
+        "title": "Compliance Officer/MLRO",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5039766101",
+        "date": "2026-11-17T07:19:13-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Pakistan - Remote",
+        "department": "Legal & Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp160"
+      },
+      "payload": {
+        "text": "Bybit is hiring Compliance Officer\n\nhttps://hashtagweb3.com/cmp160/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp160/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "44c15c9d-6338-4291-b7c5-6bd603d1da83",
+      "verification": "creating"
     }
   ]
 }
