@@ -281504,7 +281504,8 @@
       },
       "account": "channel:build",
       "attemptId": "681a5a39-73a5-4c5c-8250-36a56ee6a44c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb814ca2d66c65895785ed7756a3e4b95cbede9e6"
     }
   ]
 }
