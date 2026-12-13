@@ -283405,7 +283405,8 @@
       },
       "account": "channel:design",
       "attemptId": "717a26a3-5334-44da-aa0b-36b492ab5dad",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5e71a363ded874df89c320f2a865131c713ba1e2"
     }
   ]
 }
