@@ -282439,11 +282439,49 @@
       ],
       "alsoCoveredBy": [],
       "id": "5913959b5042fd4f901b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T18:55:27.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "articleSlug": "babylonstake",
+      "draftProgress": {
+        "id": "5913959b5042fd4f901b",
+        "day": "2026-12-13",
+        "articleSlug": "babylon",
+        "note": "Read OnchainBeat's Dec. 13 update in full. CoinDesk original returned HTTP 429 twice; a second independent readable source and the draft still need work.",
+        "sourceChecks": [
+          {
+            "url": "https://onchainbeat.com/news/2026/12/bitcoin-staked-on-babylon-drops-87-as-kraken-exits/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-13T04:19:58.409Z",
+        "approved": false,
+        "mustReview": true
+      },
+      "reason": "verified-event",
+      "note": "Read OnchainBeat's Dec. 13 update and TokenPost's Dec. 12 report in full; both return 200 and agree on the DefiLlama series and the 33,000 BTC estimate. CoinDesk original was unreachable (HTTP 429) and was not cited. Article audits and link checks pass.",
+      "sourceChecks": [
+        {
+          "url": "https://onchainbeat.com/news/2026/12/bitcoin-staked-on-babylon-drops-87-as-kraken-exits/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/investing/73916",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:23:13.754Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "dc6c8dce16b334e9c5a6": {
       "source": "Crypto Briefing",
@@ -550440,6 +550478,27 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:19:55.383Z"
+        },
+        "5913959b5042fd4f901b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read OnchainBeat's Dec. 13 update and TokenPost's Dec. 12 report in full; both return 200 and agree on the DefiLlama series and the 33,000 BTC estimate. CoinDesk original was unreachable (HTTP 429) and was not cited. Article audits and link checks pass.",
+          "sourceChecks": [
+            {
+              "url": "https://onchainbeat.com/news/2026/12/bitcoin-staked-on-babylon-drops-87-as-kraken-exits/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/investing/73916",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:23:13.754Z",
+          "articleSlug": "babylonstake"
         }
       },
       "baselineSlugs": [
