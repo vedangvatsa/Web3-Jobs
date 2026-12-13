@@ -279311,7 +279311,8 @@
       },
       "account": "channel:ai",
       "attemptId": "dd86e340-2796-477e-9b56-e367d3eb7c51",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7afe18ec8674cbad98859a9b70fbbb9920f72370"
     }
   ]
 }
