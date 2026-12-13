@@ -163,7 +163,7 @@ const PAGE_META: Record<string, Omit<OgPreviewMeta, 'canonicalUrl'>> = {
     },
     '/cbdcs': {
       title: normalizePreviewTitle('CBDC Tracker 2026: Global Central Bank Digital Currencies'),
-      description: 'Explore active, pilot, and research central bank digital currency projects worldwide. Track retail and wholesale CBDC developments across 130+ nations.',
+      description: '181 CBDC programmes in 120 jurisdictions. Live wallets, pilots, research files, and programmes that never issued.',
       ogImageUrl: `${SITE_URL}/og/pages/cbdcs.png`,
     },
     '/dashboard': {

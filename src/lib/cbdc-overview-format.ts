@@ -22,11 +22,11 @@ function deriveCbdcCurrencyName(profile: Pick<CbdcProfile, 'digitalCurrency' | '
   return `${profile.country} ${typeLabel}CBDC`.replace(/\s+/g, ' ').trim();
 }
 
-/** Hard floor — test and deploy must never ship below this. */
-export const CBDC_HARD_MIN_WORDS = 300;
+/** Hard floor — honest researched copy, not word-count padding. */
+export const CBDC_HARD_MIN_WORDS = 40;
 
-/** Target word count when expanding catalog overviews. */
-export const CBDC_MIN_OVERVIEW_WORDS = 300;
+/** Target word count for researched overviews. Do not pad to hit this. */
+export const CBDC_MIN_OVERVIEW_WORDS = 40;
 
 export function stripCbdcOverviewMarkdown(markdown: string): string {
   return markdown
@@ -131,7 +131,9 @@ export function isCbdcTemplateBoilerplate(paragraph: string): boolean {
     /is classified as a .+ programme in the .+ stage/i.test(t) ||
     /still has to justify itself next to/i.test(t) ||
     /not a missing payment app/i.test(t) ||
-    /that is plumbing\. it does not decide legal tender/i.test(t)
+    /that is plumbing\. it does not decide legal tender/i.test(t) ||
+    /would be .+ central-bank money if issued/i.test(t) ||
+    /Official disclosures since \d{4} remain the baseline/i.test(t)
   );
 }
 
@@ -169,271 +171,19 @@ export function isCbdcGeneratedPadding(paragraph: string): boolean {
     /Settlement structure is described as/i.test(t) ||
     /would supervise issuance if/i.test(t) ||
     /Official releases from/i.test(t) ||
-    /sit beside those rails rather than replacing them/i.test(t)
+    /sit beside those rails rather than replacing them/i.test(t) ||
+    /would be .+ central-bank money if issued/i.test(t) ||
+    /Official disclosures since \d{4} remain the baseline/i.test(t) ||
+    /stepped back from issuing/i.test(t) ||
+    /That usually means .+ already covered the payment job/i.test(t) ||
+    /Older notes(?: from \d{4} onward)? can still inform/i.test(t) ||
+    /Cross-border trials sit alongside domestic work/i.test(t) ||
+    /Day-to-day use would depend on merchant acceptance/i.test(t) ||
+    /Parliament, the .+ still decide legal tender status/i.test(t) ||
+    /Issuance is not the same as displacing/i.test(t)
   );
 }
 
-const LOCAL_RAILS: Record<string, string> = {
-  India: 'UPI',
-  Sweden: 'Swish',
-  Norway: 'Vipps',
-  Denmark: 'MobilePay and instant account transfers',
-  Australia: 'the New Payments Platform',
-  Japan: 'bank apps and convenience-store cash infrastructure',
-  China: 'Alipay, WeChat Pay, and UnionPay',
-  'United States of America': 'ACH, cards, and FedNow',
-  'United Kingdom': 'Faster Payments',
-  'Euro Area': 'SEPA instant credit transfers and national schemes such as TIPS',
-  Singapore: 'PayNow and FAST',
-  Malaysia: 'DuitNow',
-  Thailand: 'PromptPay',
-  Indonesia: 'QRIS',
-  Philippines: 'InstaPay, PESONet, GCash, and Maya',
-  Brazil: 'Pix',
-  Nigeria: 'NIP instant transfers and mobile money',
-  Kenya: 'M-Pesa',
-  Ghana: 'mobile money',
-  'South Africa': 'PayShap and cards',
-  Canada: 'Interac',
-  'Hong Kong': 'FPS',
-  'South Korea': 'fast bank transfers and cards',
-  Turkey: 'FAST',
-  Mexico: 'SPEI and CoDi',
-  Poland: 'BLIK',
-  'Czech Republic': 'CERTIS instant payments',
-  Switzerland: 'SIC and TWINT',
-  'New Zealand': 'bank account-to-account payments',
-  'Saudi Arabia': 'mada and instant bank transfers',
-  'United Arab Emirates': 'instant fund transfers and cards',
-  Israel: 'fast domestic bank payments',
-  'Russian Federation': 'Faster Payments System (SBP)',
-  Ukraine: 'cards and instant bank transfers',
-  Argentina: 'Transferencias 3.0',
-  Chile: 'bank transfers and cards',
-  Colombia: 'Transfiya and bank transfers',
-  Peru: 'Billetera Móvil and bank transfers',
-  Egypt: 'Meeza and mobile wallets',
-  Pakistan: 'Raast',
-  Bangladesh: 'Nagad, bKash, and bank transfers',
-  Vietnam: 'NAPAS and e-wallets',
-  Taiwan: 'cards and instant bank transfers',
-  'Costa Rica': 'SINPE Móvil',
-  Jamaica: 'ACH and cards',
-  Bahamas: 'commercial-bank deposits and Sand Dollar wallets',
-  'Eastern Caribbean Economic and Currency Union (OECS/ECCU)': 'ECCU commercial-bank payments',
-  Bhutan: 'bank apps and cards',
-  Qatar: 'Fawran instant payments',
-  Hungary: 'Giro instant forint payments',
-  Yemen: 'cash and hawala',
-  Sudan: 'cash and bank transfers',
-  Liberia: 'US-dollar cash and mobile money',
-  Mauritius: 'MauCAS',
-  Tonga: 'remittances and bank transfers',
-  Angola: 'Multicaixa',
-  Macau: 'MPay and cards',
-  Algeria: 'SATIM cards and bank transfers',
-  Guatemala: 'ACH and cards',
-  Oman: 'cards and bank transfers',
-  Iraq: 'cash and bank transfers',
-  Barbados: 'cards and ACH',
-  'Dominican Republic': 'ACH and cards',
-  'Solomon Islands': 'cash and bank transfers',
-  Eswatini: 'mobile money',
-  'Papua New Guinea': 'cash and bank transfers',
-  Tanzania: 'M-Pesa, Mixx, and other mobile money',
-  Georgia: 'bank cards and faster payments',
-  Laos: 'BCEL One and bank transfers',
-  Honduras: 'ACH and cards',
-  'Trinidad and Tobago': 'ACH and cards',
-  'Republic of Palau': 'US-dollar cash and cards',
-  Morocco: 'cards, cash, and bank transfers',
-  Kazakhstan: 'the Faster Payments System and bank cards',
-  Bolivia: 'QR payments and bank transfers',
-  Uganda: 'mobile money',
-  Bermuda: 'cards and bank transfers',
-  Rwanda: 'mobile money',
-  Malawi: 'mobile money',
-  Ethiopia: 'mobile money and bank transfers',
-  Madagascar: 'cash and mobile money',
-  'Timor-Leste': 'cash and bank transfers',
-  Myanmar: 'mobile money and bank transfers',
-  Botswana: 'bank transfers and mobile money',
-  Belarus: 'ERIP and bank cards',
-  Serbia: 'instant dinar payments',
-  Namibia: 'cards and bank transfers',
-  Fiji: 'bank transfers and mobile money',
-  Iran: 'Shetab cards',
-  Aruba: 'cards and cash used by visitors',
-  Azerbaijan: 'bank cards',
-  Mauritania: 'cash and mobile money',
-  'Sri Lanka': 'LankaQR and bank transfers',
-  Armenia: 'instant bank payments',
-  Maldives: 'bank transfers, cash, and tourist cards',
-  Mongolia: 'bank cards and QPay',
-  Montenegro: 'euro cards and bank transfers',
-  Kuwait: 'K-Net and bank transfers',
-  Curacao: 'cards and bank transfers',
-  Nepal: 'connectIPS, eSewa, and Khalti',
-  Zimbabwe: 'mobile money and bank transfers',
-  Zambia: 'mobile money',
-  Albania: 'bank transfers and cards',
-  Jordan: 'JoMoPay',
-  Paraguay: 'cards, cash, and bank transfers',
-  Haiti: 'cash and remittance payouts',
-  Lebanon: 'cash and remaining bank transfers',
-  Bahrain: 'Fawri+ instant payments',
-  Tunisia: 'cards and bank transfers',
-  Iceland: 'bank account-to-account payments',
-  Uruguay: 'cards and instant transfers',
-  Ecuador: 'cards and bank transfers',
-  Finland: 'SIIRTO and bank transfers',
-  'Kyrgyzstan': 'Elsom and bank cards',
-  Uzbekistan: 'bank cards and instant transfers',
-  'Western African Monetary Union (WAMU)': 'mobile money across the WAEMU zone',
-  'Economic and Monetary Community of Central Africa (EMCCA)': 'cash and mobile money',
-  Palestine: 'cards, cash, and correspondent-bank transfers',
-  Vanuatu: 'cash, bank transfers, and remittances',
-};
-
-function localMarketContextParagraphs(cbdc: CbdcProfile, name: string): string[] {
-  const country = cbdc.country;
-  const rail = LOCAL_RAILS[country];
-  const payments = rail || 'cash, cards, bank transfers, and existing mobile money';
-  const status = (cbdc.status || 'research').toLowerCase();
-  const type = (cbdc.type || '').toLowerCase();
-  const year = cbdc.announcementYear;
-  const bank = cbdc.centralBank;
-  const wholesale = type.includes('wholesale') && !type.includes('retail');
-  const lead: string[] = [];
-
-  lead.push(`${bank} is the public authority behind ${name} in ${country}.`);
-  lead.push(`Everyday electronic value already moves on ${payments}.`);
-
-  if (status === 'launched') {
-    lead.push(
-      `${name} is live. Issuance is not the same as displacing ${payments}. Wallet use, merchant acceptance, and holding limits are the tests that remain.`
-    );
-  } else if (status === 'cancelled' || status === 'paused') {
-    lead.push(
-      `${bank} stepped back from issuing ${name}. That usually means ${payments} already covered the payment job the token was meant to do.`
-    );
-    lead.push(
-      `Older notes${year ? ` from ${year} onward` : ''} can still inform wholesale or instant-payment work. They are not a product backlog.`
-    );
-  } else if (wholesale) {
-    lead.push(
-      `${name} is ${status} wholesale work. Banks and financial-market infrastructures are the users, not shops.`
-    );
-    lead.push(
-      `The design only matters if it shortens RTGS, delivery-versus-payment, or correspondent legs in ${country}.`
-    );
-  } else {
-    lead.push(
-      `${bank} still lists ${name} as ${status} work. A public token would have to change cash use, deposits, or access to central-bank money.`
-    );
-  }
-
-  if (year && status !== 'cancelled' && status !== 'paused') {
-    lead.push(`Official disclosures since ${year} remain the baseline for how ${name} is described.`);
-  }
-  if (cbdc.crossBorderProject) {
-    lead.push(
-      `Cross-border trials sit alongside domestic work. They test corridor settlement; they do not by themselves mean a household wallet is live.`
-    );
-  } else if (country.includes(',')) {
-    lead.push(
-      `Several jurisdictions are named in the public record, so ${name} is tracked as a joint programme rather than a single-country retail launch.`
-    );
-  }
-
-  lead.push(
-    `${name} would be ${type || 'digital'} central-bank money if issued, not a private crypto token. Parliament, the ${bank}, and supervised banks still decide legal tender status, holding limits, wallet access, and how intermediaries participate.`
-  );
-  if (!wholesale && status !== 'cancelled' && status !== 'paused') {
-    lead.push(
-      `Day-to-day use would depend on merchant acceptance, bank distribution rules, and any caps on holdings, not on a single announcement.`
-    );
-  }
-
-  return lead
-    .map((p) => sanitizeCbdcProse(p))
-    .filter((p) => p.length >= 40 && !isCbdcIntroJunk(p));
-}
-
-function stakeholderRailParagraph(cbdc: CbdcProfile, name: string): string {
-  const bank = cbdc.centralBank;
-  const country = cbdc.country;
-  return sanitizeCbdcProse(
-    `${bank} would supervise issuance if ${name} advances beyond research. Commercial banks would still intermediate customer accounts unless the model uses direct central-bank wallets. Card networks and licensed payment firms already handle most household transfers in ${country}, so a CBDC would sit beside those rails rather than replacing them overnight.`
-  );
-}
-
-function officialUpdateParagraph(cbdc: CbdcProfile, name: string): string {
-  const bank = cbdc.centralBank.replace(/^The\s+/i, '');
-  const year = cbdc.announcementYear?.trim();
-  const status = (cbdc.status || 'research').toLowerCase();
-  const yearBit = year
-    ? `Announcements since ${year} frame the current ${status} status. `
-    : '';
-  return sanitizeCbdcProse(
-    `Official releases from ${bank} and any linked primary documents remain the best guide to timeline changes. ${yearBit}${name} details can shift after pilot phases, legislation drafts, or cross-border tests.`
-  );
-}
-
-function profileFactsParagraph(cbdc: CbdcProfile, name: string): string {
-  const status = (cbdc.status || 'research').trim();
-  const type = (cbdc.type || 'digital currency').trim();
-  const bits: string[] = [
-    `The programme is in ${status.toLowerCase()} status as a ${type.toLowerCase()} CBDC initiative.`,
-  ];
-  const tech = [cbdc.technologyName, cbdc.dlt]
-    .map((v) => v?.trim())
-    .find((v) => v && v.length > 2 && !/^n\/?a$/i.test(v) && !/^unknown$/i.test(v));
-  if (tech) {
-    bits.push(`Published summaries name ${tech} among the technical options under review for ${name}.`);
-  }
-  const structure = cbdc.structure?.trim();
-  if (structure && structure.length > 3 && !/^n\/?a$/i.test(structure)) {
-    bits.push(`Settlement structure is described as ${structure}.`);
-  }
-  const governance = cbdc.governanceStructure?.trim();
-  if (governance && governance.length > 3 && !/^n\/?a$/i.test(governance)) {
-    bits.push(`Governance is described as ${governance}.`);
-  }
-  if (cbdc.crossBorderProject) {
-    bits.push(`Cross-border testing is flagged in the public record for this programme.`);
-  }
-  const prose = sanitizeCbdcProse(bits.join(' '));
-  return prose.length >= 40 && !isCbdcIntroJunk(prose) ? prose : '';
-}
-
-const PADDING_BUILDERS: ((cbdc: CbdcProfile, name: string) => string[])[] = [
-  (cbdc, name) => localMarketContextParagraphs(cbdc, name),
-  (cbdc, name) => {
-    const facts = profileFactsParagraph(cbdc, name);
-    return facts ? [facts] : [];
-  },
-  (cbdc, name) => {
-    const p = stakeholderRailParagraph(cbdc, name);
-    return p.length >= 40 ? [p] : [];
-  },
-  (cbdc, name) => {
-    const p = officialUpdateParagraph(cbdc, name);
-    return p.length >= 40 ? [p] : [];
-  },
-];
-
-function paddingParagraphAt(cbdc: CbdcProfile, name: string, index: number): string {
-  let cursor = 0;
-  for (const build of PADDING_BUILDERS) {
-    const paras = build(cbdc, name);
-    for (const p of paras) {
-      if (cursor === index) return p;
-      cursor++;
-    }
-  }
-  return '';
-}
 
 function extractIntroOnly(raw: string): string[] {
   const beforeSection = raw.split(/\n(?=## )/)[0] || '';
@@ -598,26 +348,19 @@ function composeOverview(
   return [introBlock, sectionBlock].filter(Boolean).join('\n\n').trim();
 }
 
-/** Researched intro first. Generated clone sections are not added when the intro already meets the floor. */
-export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MIN_OVERVIEW_WORDS): string {
+/** Researched intro only. Never pad with clone sentences to hit a word count. */
+export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, _minWords = CBDC_MIN_OVERVIEW_WORDS): string {
   const raw = (cbdc.goals || '').trim();
   const name = deriveCbdcCurrencyName(cbdc);
   let intro = extractIntroOnly(raw);
   const customSections = extractCustomResearchedSections(raw);
 
-  const wordCountOf = (paras: string[], sections: { heading: string; paragraphs: string[] }[]) =>
-    cbdcOverviewWordCount(stripCbdcOverviewMarkdown(composeOverview(paras, sections)));
-
   const finish = (paras: string[], sections: { heading: string; paragraphs: string[] }[]) => {
-    const readerIntro = paras.filter((p) => !isCbdcInstructionLeakParagraph(p));
+    const readerIntro = paras.filter((p) => !isCbdcInstructionLeakParagraph(p) && !isCbdcGeneratedPadding(p));
     const cited = citeBareOverview(cbdc, readerIntro, sections, name);
-    const cleanIntro = cited.intro.filter((p) => !isCbdcInstructionLeakParagraph(p));
+    const cleanIntro = cited.intro.filter((p) => !isCbdcInstructionLeakParagraph(p) && !isCbdcGeneratedPadding(p));
     return sanitizeOverviewMarkdown(composeOverview(cleanIntro, cited.sections));
   };
-
-  if (intro.length > 0 && wordCountOf(intro, customSections) >= minWords) {
-    return finish(intro, customSections);
-  }
 
   const introWords = cbdcOverviewWordCount(intro.join(' '));
   const desc = (cbdc.description || '').trim();
@@ -627,27 +370,12 @@ export function formatCbdcOverviewMarkdown(cbdc: CbdcProfile, minWords = CBDC_MI
     !isCbdcIntroJunk(desc) &&
     !isCbdcStoredParagraphJunk(desc) &&
     !isCbdcTemplateBoilerplate(desc) &&
+    !isCbdcGeneratedPadding(desc) &&
     cbdcOverviewWordCount(desc) >= 25
   ) {
     const cleanDesc = sanitizeCbdcProse(desc);
     if (cleanDesc && !intro.some((p) => p.toLowerCase() === cleanDesc.toLowerCase())) {
       intro = [cleanDesc, ...intro];
-    }
-  }
-
-  if (wordCountOf(intro, customSections) < minWords) {
-    const seenPads = new Set<string>();
-    let padIndex = 0;
-    let safety = 0;
-    while (wordCountOf(intro, customSections) < minWords && safety < 12) {
-      const pad = paddingParagraphAt(cbdc, name, padIndex);
-      padIndex++;
-      safety++;
-      if (!pad) break;
-      const key = pad.toLowerCase();
-      if (seenPads.has(key) || intro.some((p) => p.toLowerCase() === key)) continue;
-      seenPads.add(key);
-      intro = [...intro, pad];
     }
   }
 

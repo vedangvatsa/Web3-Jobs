@@ -28,7 +28,9 @@ function programmeLines(): string[] {
       const desc = (cbdc.description || '').trim();
       const summary = desc.length >= 40
         ? oneLine(desc)
-        : `${name} is ${(cbdc.status || 'research').toLowerCase()} ${(cbdc.type || 'digital').toLowerCase()} CBDC work in ${cbdc.country}.`;
+        : oneLine(
+            `${name} (${cbdc.status}) is led by ${cbdc.centralBank}. ${cbdc.type} programme in ${cbdc.country}.`
+          );
       return `- [${name}](${SITE}/${cbdc.slug}): ${cbdc.country}. ${cbdc.status}. ${cbdc.type}. ${summary}`;
     });
 }

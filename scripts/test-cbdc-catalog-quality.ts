@@ -60,9 +60,9 @@ for (const row of catalog) {
       .filter((p) => !isCbdcTemplateBoilerplate(p) && !isCbdcGeneratedPadding(p))
       .join(' ')
   );
-  if (researchIntroWords < 80) {
+  if (researchIntroWords < 40) {
     assert.fail(
-      `${row.slug}: intro has ${researchIntroWords} researched words (need 80+ of non-template analysis).`
+      `${row.slug}: intro has ${researchIntroWords} researched words (need 40+ of non-template analysis).`
     );
   }
   assert.ok(
@@ -71,6 +71,9 @@ for (const row of catalog) {
   );
 
   const leftoverClone = [
+    [/would be .+ central-bank money if issued/i, 'if-issued-clone'],
+    [/Official disclosures since \d{4} remain the baseline/i, 'official-disclosures-baseline-clone'],
+    [/That usually means .+ already covered the payment job/i, 'usually-means-clone'],
     [/is classified as a .+ programme in the .+ stage/i, 'classified-as-programme'],
     [/still has to justify itself next to/i, 'justify-itself-clone'],
     [/not a missing payment app/i, 'missing-payment-app-clone'],
@@ -118,6 +121,8 @@ for (const row of catalog) {
   for (const [re, label] of leftoverClone) {
     assert.ok(!re.test(markdown), `${row.slug}: leftover boilerplate (${label})`);
     re.lastIndex = 0;
+    assert.ok(!re.test(row.goals || ''), `${row.slug}: leftover boilerplate in stored goals (${label})`);
+    re.lastIndex = 0;
   }
   assert.ok(
     introParagraphs.every((p) => !isCbdcTemplateBoilerplate(p)),
@@ -148,6 +153,22 @@ for (const row of catalog) {
     assert.ok(
       !section.paragraphs.some((p) => CBDC_META_LEAK_PATTERN.test(p)),
       `${row.slug}: meta leak in section ${section.heading}`
+    );
+  }
+
+  const description = (row.description || '').replace(/\s+/g, ' ').trim();
+  assert.ok(description.length >= 40, `${row.slug}: missing specific description`);
+  assert.ok(
+    !new RegExp(
+      `^${row.digitalCurrency.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} is ${row.status.toLowerCase()} .+ CBDC work in ${row.country.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`,
+      'i'
+    ).test(description),
+    `${row.slug}: Mad Libs description restates country and status`
+  );
+  if (row.status === 'Launched') {
+    assert.ok(
+      !/\bif issued\b/i.test(markdown),
+      `${row.slug}: live programme still uses hypothetical if-issued copy`
     );
   }
 

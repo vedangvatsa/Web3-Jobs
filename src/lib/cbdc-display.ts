@@ -67,16 +67,30 @@ export function isPollutedCbdcOverview(text: string): boolean {
 
 function cbdcFallbackParagraph(cbdc: CbdcProfile): string {
   const name = deriveCbdcCurrencyName(cbdc);
-  const type = cbdc.type?.trim() || 'digital';
-  const status = cbdc.status?.trim() || 'in development';
-  const crossBorder = cbdc.crossBorderProject
-    ? 'The programme includes cross-border or multi-central-bank settlement work.'
-    : `Domestic clearing and payment rails in ${cbdc.country} are the primary focus.`;
+  const type = (cbdc.type?.trim() || 'digital').toLowerCase();
+  const status = (cbdc.status?.trim() || 'research').toLowerCase();
+  const bank = cbdc.centralBank;
+  const country = cbdc.country;
 
-  return `${name} is a ${type.toLowerCase()} CBDC led by ${cbdc.centralBank} in ${cbdc.country}. Official disclosures describe the programme as ${status}. ${crossBorder}`;
+  if (status === 'launched') {
+    return `${name} is live ${type} money from ${bank} in ${country}. It is already issued, not a research sketch.`;
+  }
+  if (status === 'cancelled') {
+    return `${name} was ${type} work by ${bank} in ${country}. The programme is cancelled. There is no wallet to download.`;
+  }
+  if (status === 'paused') {
+    return `${name} is paused ${type} work at ${bank} in ${country}. Older papers are the public record, not a current timetable.`;
+  }
+  if (status === 'pilot') {
+    return `${name} is a ${type} pilot at ${bank} in ${country}. A pilot is not a national launch.`;
+  }
+  if (status === 'proof of concept') {
+    return `${name} is a ${type} proof of concept at ${bank} in ${country}. Lab results are not circulation.`;
+  }
+  return `${name} is ${type} research at ${bank} in ${country}. The last public word is study, not issuance.`;
 }
 
-/** Formatted markdown for detail pages (≥300 words when expanded). */
+/** Formatted markdown for detail pages. Researched copy only. Do not pad to a word count. */
 export function buildCbdcOverviewMarkdown(cbdc: CbdcProfile): string {
   return formatCbdcOverviewMarkdown(cbdc);
 }

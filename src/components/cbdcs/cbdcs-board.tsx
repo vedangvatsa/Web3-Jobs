@@ -182,11 +182,11 @@ export function CbdcsBoard({
         </div>
       ) : (
         <ListingEmptyState
-          title="No CBDC projects found"
+          title="No programmes match"
           description={
             isFiltered
-              ? 'Try clearing your search query or changing filters to see more results.'
-              : 'There are currently no central bank digital currencies matching this view.'
+              ? 'Clear the search or change the stage filter.'
+              : 'No central-bank digital currency programmes in this view.'
           }
           onClear={
             isFiltered
@@ -203,7 +203,7 @@ export function CbdcsBoard({
 
       {viewMode === 'grid' && hasMore && (
         <div ref={sentinelRef} className="py-6 text-center text-sm text-muted-foreground">
-          Loading more central bank digital currencies...
+          Loading more programmes...
         </div>
       )}
     </div>

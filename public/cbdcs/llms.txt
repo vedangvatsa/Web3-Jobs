@@ -11,69 +11,69 @@
 ## Programme pages
 
 - [Aber](https://hashtagweb3.com/aber): Saudi Arabia, United Arab Emirates. Cancelled. Wholesale. Finished 2019-2020 Saudi-UAE wholesale CBDC pilot. Results paper closed the experiment.
-- [Agila](https://hashtagweb3.com/agila): Philippines. Proof of concept. Wholesale. Agila is proof of concept wholesale CBDC work in Philippines.
-- [Agila 2.0](https://hashtagweb3.com/agila-2): Philippines. Proof of concept. Wholesale. Agila 2.0 is proof of concept wholesale CBDC work in Philippines.
-- [Algerian Digital Dinar](https://hashtagweb3.com/algerian-dinar): Algeria. Research. Retail. Algerian Digital Dinar is research retail CBDC work in Algeria.
+- [Agila](https://hashtagweb3.com/agila): Philippines. Proof of concept. Wholesale. Project Agila is the Bangko Sentral ng Pilipinas wholesale CBDC proof of concept.
+- [Agila 2.0](https://hashtagweb3.com/agila-2): Philippines. Proof of concept. Wholesale. Project Agila is the Bangko Sentral ng Pilipinas (BSP) wholesale CBDC proof-of-concept programme built to test DLT-based interbank fund.
+- [Algerian Digital Dinar](https://hashtagweb3.com/algerian-dinar): Algeria. Research. Retail. Bank of Algeria announced plans to study an Algerian Digital Dinar aimed at accelerating formal payment digitisation, enhancing transaction.
 - [Appia](https://hashtagweb3.com/appia): Euro Area. Research. Wholesale. Eurosystem long-term wholesale DLT blueprint track, aimed at 2028. Pontes is the 2026 live bridge.
-- [Armenia CBDC](https://hashtagweb3.com/armenia): Armenia. Research. Retail. Armenia CBDC is research retail CBDC work in Armenia.
+- [Armenia CBDC](https://hashtagweb3.com/armenia): Armenia. Research. Retail. The Central Bank of Armenia is studying CBDC concepts as part of broader financial-sector digitalisation and retail payment-efficiency.
 - [Avant](https://hashtagweb3.com/avant): Finland. Cancelled. Retail. The Avant smart card system created by the Bank of Finland in the 1990's can be considered the world's first CBDC and the only one so far.
-- [Azerbaijan CBDC](https://hashtagweb3.com/azerbaijan): Azerbaijan. Research. Retail. Azerbaijan CBDC is research retail CBDC work in Azerbaijan.
-- [Bangladesh CBDC](https://hashtagweb3.com/bangladesh): Bangladesh. Research. Retail. Bangladesh CBDC is research retail CBDC work in Bangladesh.
-- [Bokolo Cash](https://hashtagweb3.com/bokolo-cash): Solomon Islands. Proof of concept. Retail. Bokolo Cash is proof of concept retail CBDC work in Solomon Islands.
-- [Bolivia CBDC](https://hashtagweb3.com/bolivia): Bolivia. Research. Wholesale. Bolivia CBDC is research wholesale CBDC work in Bolivia.
-- [Border Project](https://hashtagweb3.com/cross-border): Eswatini, Hong Kong, Namibia, South Africa, Lesotho. Research. Wholesale. Border Project is research wholesale CBDC work in Eswatini, Hong Kong, Namibia, South Africa, Lesotho.
-- [Botswana CBDC](https://hashtagweb3.com/botswana): Botswana. Research. Retail. Botswana CBDC is research retail CBDC work in Botswana.
-- [Chile CBDC](https://hashtagweb3.com/chile): Chile. Research. Retail. In his remarks at an OECD Forum on Block in September 2019, Mario Marcel, Governor of the Central Bank of Chile, described the two.
-- [Chile WCBDC](https://hashtagweb3.com/chile-wcbdc): Chile. Research. Wholesale. Chile WCBDC is research wholesale CBDC work in Chile.
-- [Colombia CBDC](https://hashtagweb3.com/colombia): Colombia. Research. Retail, Wholesale. Colombia CBDC is research retail, wholesale CBDC work in Colombia.
-- [Costa Rica CBDC](https://hashtagweb3.com/costa-rica): Costa Rica. Research. Retail. Costa Rica CBDC is research retail CBDC work in Costa Rica.
-- [Curacao CBDC](https://hashtagweb3.com/curacao): Curacao. Cancelled. Retail. Curacao CBDC is cancelled retail CBDC work in Curacao.
-- [Czech Republic CBDC](https://hashtagweb3.com/czech-republic): Czech Republic. Research. Retail. Czech Republic CBDC is research retail CBDC work in Czech Republic.
+- [Azerbaijan CBDC](https://hashtagweb3.com/azerbaijan): Azerbaijan. Research. Retail. The Central Bank of Azerbaijan has researched a retail CBDC as part of payment-system modernisation.
+- [Bangladesh CBDC](https://hashtagweb3.com/bangladesh): Bangladesh. Research. Retail. Bangladesh Bank has researched a retail digital taka next to bKash and Nagad. Prototype and research, not a public wallet.
+- [Bokolo Cash](https://hashtagweb3.com/bokolo-cash): Solomon Islands. Proof of concept. Retail. Bokolo Cash is the Central Bank of the Solomon Islands' retail CBDC proof of concept, using Hyperledger Iroha 2 according to technical.
+- [Bolivia CBDC](https://hashtagweb3.com/bolivia): Bolivia. Research. Wholesale. The Central Bank of Bolivia published research on wholesale digital settlement to strengthen domestic interbank clearing and to test.
+- [Border Project](https://hashtagweb3.com/cross-border): Eswatini, Hong Kong, Namibia, South Africa, Lesotho. Research. Wholesale. Project Sunbird (formerly tracked alongside regional cross-border CBDC work) brings together the Common Monetary Area central banks of.
+- [Botswana CBDC](https://hashtagweb3.com/botswana): Botswana. Research. Retail. In its 2024 Annual Report and payment-oversight updates, the Bank of Botswana confirmed ongoing exploratory research into central-bank.
+- [Chile CBDC](https://hashtagweb3.com/chile): Chile. Research. Retail. The Central Bank of Chile researched a retail CBDC from about 2019. Domestic payments are already electronic, so later work put more weight.
+- [Chile WCBDC](https://hashtagweb3.com/chile-wcbdc): Chile. Research. Wholesale. Following full 2022 and 2024 CBDC assessment reports, the Central Bank of Chile initiated practical technical experiments in wholesale.
+- [Colombia CBDC](https://hashtagweb3.com/colombia): Colombia. Research. Retail, Wholesale. Banco de la República has researched retail and wholesale CBDC designs, including work associated with the XRP Ledger in some technical.
+- [Costa Rica CBDC](https://hashtagweb3.com/costa-rica): Costa Rica. Research. Retail. Banco Central de Costa Rica issued a 2021 paper on digital currencies and crypto-assets and has stayed in retail CBDC research.
+- [Curacao CBDC](https://hashtagweb3.com/curacao): Curacao. Research. Retail. The monetary authority of Curacao and Sint Maarten has studied a digital Caribbean guilder. Status is research. Nothing was issued.
+- [Czech Republic CBDC](https://hashtagweb3.com/czech-republic): Czech Republic. Research. Retail. The Czech National Bank (CNB) conducts ongoing economic and technical research into central-bank digital currencies through its internal.
 - [DCash](https://hashtagweb3.com/dcash): Eastern Caribbean Economic and Currency Union (OECS/ECCU). Cancelled. Retail. ECCB ended DCash on 12 January 2024 after an outage and weak use.
 - [DELPHI](https://hashtagweb3.com/delphi): Euro Area. Research. Wholesale. OeNB will provide a wholesale central bank digital currency (CBDC), which will be pegged directly to the euro, to ensure that the title to.
-- [Denmark CBDC](https://hashtagweb3.com/denmark): Denmark. Research. Wholesale. Denmark CBDC is research wholesale CBDC work in Denmark.
-- [Digital Barbados Dollar](https://hashtagweb3.com/barbados-dollar): Barbados. Research. Retail, Wholesale. Digital Barbados Dollar is research retail, wholesale CBDC work in Barbados.
-- [Digital Bermuda Dollar](https://hashtagweb3.com/bermuda-dollar): Bermuda. Research. Retail. Digital Bermuda Dollar is research retail CBDC work in Bermuda.
-- [Digital Birr](https://hashtagweb3.com/digital-birr): Ethiopia. Research. Retail. Digital Birr is research retail CBDC work in Ethiopia.
-- [Digital Boliviano](https://hashtagweb3.com/digital-boliviano): Bolivia. Cancelled. Retail. Digital Boliviano is cancelled retail CBDC work in Bolivia.
-- [Digital Dinar](https://hashtagweb3.com/serbian-dinar): Serbia. Research. Retail, Wholesale. Digital Dinar is research retail, wholesale CBDC work in Serbia.
-- [Digital Dinar](https://hashtagweb3.com/bahrain-dinar): Bahrain. Research. Retail. The Bank of Bahrain is in the early stages of researching a CBDC, along with innovative solutions for digital payment. In 2018, the.
+- [Denmark CBDC](https://hashtagweb3.com/denmark): Denmark. Research. Wholesale. Danmarks Nationalbank maintains a sceptical, research-led posture toward issuing a retail e-krone while monitoring European wholesale.
+- [Digital Barbados Dollar](https://hashtagweb3.com/barbados-dollar): Barbados. Research. Retail, Wholesale. The Central Bank of Barbados has conducted ongoing research into retail and wholesale digital Barbados dollar options aimed at modernising.
+- [Digital Bermuda Dollar](https://hashtagweb3.com/bermuda-dollar): Bermuda. Research. Retail. Bermuda's government and the Bermuda Monetary Authority have discussed a digitally native Bermuda dollar as part of a 2026s.
+- [Digital Birr](https://hashtagweb3.com/digital-birr): Ethiopia. Research. Retail. Under Ethiopia's National Digital Payments Strategy (NDPS 2.0), the National Bank of Ethiopia highlights exploratory digital-birr research.
+- [Digital Boliviano](https://hashtagweb3.com/digital-boliviano): Bolivia. Research. Retail. The Central Bank of Bolivia still lists Digital Boliviano as research. It has not been issued and is not a cancelled coin.
+- [Digital Dinar](https://hashtagweb3.com/serbian-dinar): Serbia. Research. Retail, Wholesale. The National Bank of Serbia's legal and research publications have begun to treat a digital dinar as a topic for the mid-2020s, covering.
+- [Digital Dinar](https://hashtagweb3.com/bahrain-dinar): Bahrain. Research. Retail. The Central Bank of Bahrain has studied a digital dinar since about 2018. Public materials still describe early research, not a live.
 - [Digital Dirham](https://hashtagweb3.com/dirham): United Arab Emirates. Pilot. Wholesale. UAE Digital Dirham is legal tender in statute and used in government and corridor pilots. No general public retail launch as of late 2026.
-- [Digital Dollar](https://hashtagweb3.com/digital-dollar): United States of America. Cancelled. Retail. US retail CBDC is barred for federal agencies by Executive Order 14178 (23 January 2025). Hamilton was research code only.
+- [Digital Dollar](https://hashtagweb3.com/digital-dollar): United States of America. Cancelled. Retail. US retail CBDC is barred for federal agencies by Executive Order 14178 (23 January 2025). Hamilton was research code only. FedNow is not a.
 - [Digital Euro](https://hashtagweb3.com/digital-euro): Euro Area. Research. Retail. ECB preparation continues. A beta pilot with Eurosystem staff and 36 payment firms is planned for the second half of 2027. Possible.
-- [Digital Florin](https://hashtagweb3.com/digital-florin): Aruba. Research. Retail. Digital Florin is research retail CBDC work in Aruba.
-- [Digital Kwanza](https://hashtagweb3.com/digital-kwanza): Angola. Research. Retail, Wholesale. Digital Kwanza is research retail, wholesale CBDC work in Angola.
-- [Digital Lari](https://hashtagweb3.com/digital-lari): Georgia. Proof of concept. Retail. Digital Lari is proof of concept retail CBDC work in Georgia.
-- [Digital Lek](https://hashtagweb3.com/digital-lek): Albania. Research. Retail. Digital Lek is research retail CBDC work in Albania.
-- [Digital Liberian Dollar](https://hashtagweb3.com/liberian-dollar): Liberia. Research. Retail, Wholesale. Digital Liberian Dollar is research retail, wholesale CBDC work in Liberia.
+- [Digital Florin](https://hashtagweb3.com/digital-florin): Aruba. Research. Retail. Under its 2040 strategic outlook, the Central Bank of Aruba examines a Digital Florin as a possible complement to cash on a small tourism.
+- [Digital Kwanza](https://hashtagweb3.com/digital-kwanza): Angola. Research. Retail, Wholesale. Banco Nacional de Angola is studying a Digital Kwanza for inclusion and cash-logistics costs. Still exploratory. No launch.
+- [Digital Lari](https://hashtagweb3.com/digital-lari): Georgia. Proof of concept. Retail. The National Bank of Georgia (NBG) is developing the Digital Lari as a retail CBDC pilot project aimed at boosting payment competition.
+- [Digital Lek](https://hashtagweb3.com/digital-lek): Albania. Research. Retail. The Bank of Albania has published research-newsletter material on a digital lek (an earlier 'Diigital Lek' spelling was a source typo).
+- [Digital Liberian Dollar](https://hashtagweb3.com/liberian-dollar): Liberia. Research. Retail, Wholesale. Under its 2025 to 2029 Strategic Plan, the Central Bank of Liberia (CBL) outlines CBDC research as part of a medium-term push to digitalise.
 - [digital lilangeni](https://hashtagweb3.com/digital-lilangeni): Eswatini. Research. Retail. The findings of the first phase of the study indicate that there are at least three potential use cases that motivate further exploration.
 - [Digital Lira](https://hashtagweb3.com/digital-lira): Turkey. Pilot. Retail. CBRT Digital Turkish Lira remains in sandbox development. 23 bank and payment-firm projects reached stage three in August 2026. No.
-- [Digital Loonie](https://hashtagweb3.com/digital-loonie): Canada. Cancelled. Retail. Bank of Canada closed retail issuance. Wholesale research continues under other project names.
+- [Digital Loonie](https://hashtagweb3.com/digital-loonie): Canada. Cancelled. Retail. Bank of Canada scaled down retail issuance. That is not a legal ban. Wholesale research continues under other project names.
 - [digital Ngultrum](https://hashtagweb3.com/digital-ngultrum): Bhutan. Research. Retail, Wholesale. Bhutan's Digital Ngultrum remains research. The 85 percent inclusion figure was a 2023 target cited in 2021, not a current CBDC usage.
-- [Digital Peso](https://hashtagweb3.com/argentina-peso): Argentina. Research. Retail. Digital Peso is research retail CBDC work in Argentina.
+- [Digital Peso](https://hashtagweb3.com/argentina-peso): Argentina. Research. Retail. Monetary policymakers in Argentina periodically proposed creating a Digital Peso (Peso Digital) administered by the Central Bank of.
 - [Digital Pound](https://hashtagweb3.com/digital-pound): United Kingdom. Research. Retail. The Bank of England and HM Treasury were still in the 2026 design phase and had not decided whether to build a digital pound.
 - [Digital Rial](https://hashtagweb3.com/digital-rial): Iran. Pilot. Retail. Iran Digital Rial public pilot on Kish Island from June 2024. Nationwide household use is not independently documented for 2026.
 - [Digital Ruble](https://hashtagweb3.com/digital-ruble): Russian Federation. Launched. Retail. Bank of Russia opened the nationwide digital ruble stage on 1 September 2026. Individuals open a central-bank platform wallet through.
-- [Digital Ruble](https://hashtagweb3.com/digital-ruble-belarus): Belarus. Research. Retail. Digital Ruble is research retail CBDC work in Belarus.
+- [Digital Ruble](https://hashtagweb3.com/digital-ruble-belarus): Belarus. Research. Retail. The National Bank of Belarus has researched a digital ruble on permissioned Hyperledger Fabric concepts. Research, not a launched token.
 - [Digital Rupee](https://hashtagweb3.com/digital-rupee): India. Pilot. Retail. RBI still pilots wholesale e₹-W and retail e₹-R. As of April 2026 the retail pilot had about 10 million users and about ₹34,000 crore in.
 - [Digital Rupee](https://hashtagweb3.com/mauritius-rupee): Mauritius. Proof of concept. Retail. The Bank of Mauritius is still considering CBDC issuance and contemplating a non-interest-bearing retail Digital Rupee.
 - [Digital Rupiah](https://hashtagweb3.com/digital-rupiah): Indonesia. Proof of concept. Wholesale. Same Garuda programme. Wholesale-first Digital Rupiah. QRIS remains the retail rail.
-- [Digital Som](https://hashtagweb3.com/digital-som): Kyrgyzstan. Proof of concept. Retail. Digital Som is proof of concept retail CBDC work in Kyrgyzstan.
-- [Digital Sum](https://hashtagweb3.com/digital-sum): Uzbekistan. Research. Retail, Wholesale. Digital Sum is research retail, wholesale CBDC work in Uzbekistan.
+- [Digital Som](https://hashtagweb3.com/digital-som): Kyrgyzstan. Proof of concept. Retail. The National Bank of the Kyrgyz Republic is piloting the Digital Som as a two-tier sovereign digital currency intended to operate alongside.
+- [Digital Sum](https://hashtagweb3.com/digital-sum): Uzbekistan. Research. Retail, Wholesale. The Central Bank of Uzbekistan has researched a Digital Sum covering both retail wallets and wholesale interbank settlement.
 - [Digital Tenge](https://hashtagweb3.com/digital-tenge): Kazakhstan. Launched. Retail. Kazakhstan's Digital Tenge is in full-scale circulation on the National Payment Corporation platform, with 2026 NBK rules on issuance and.
-- [Digital Tenge](https://hashtagweb3.com/tenge): Kazakhstan. Proof of concept. Wholesale. Digital Tenge is proof of concept wholesale CBDC work in Kazakhstan.
-- [Digital Won](https://hashtagweb3.com/digital-won): South Korea. Cancelled. Retail. The Bank of Korea completed the second phase of its retail central bank digital currency (CBDC) simulations in late June and today shared.
+- [Digital Tenge](https://hashtagweb3.com/tenge): Kazakhstan. Proof of concept. Wholesale. Kazakhstan's wholesale Digital Tenge track sits beside the launched retail Digital Tenge.
+- [Digital Won](https://hashtagweb3.com/digital-won): South Korea. Cancelled. Retail. BOK said in October 2026 it has no plan to issue a retail digital won. 2020-22 simulations are closed. Live work sits on Project Hangang.
 - [Digital Yen](https://hashtagweb3.com/digital-yen): Japan. Research. Retail. BOJ runs a technical pilot since 2023 but has no retail issuance plan. June 2026 tests; design work toward spring 2027.
 - [Digital zloty](https://hashtagweb3.com/digital-zloty): Poland. Research. Retail. In May 2021 the NBP published a special CBDC report
 - [Dinero electronico](https://hashtagweb3.com/dinero-electronico): Ecuador. Cancelled. Retail. Ecuador was the first country to issue a digital currency (the so-called dinero electronico, or DE) in 2014. Widely mistrusted by citizens.
-- [Dominican Republic CBDC](https://hashtagweb3.com/dominican-republic): Dominican Republic. Research. Retail. Dominican Republic CBDC is research retail CBDC work in Dominican Republic.
+- [Dominican Republic CBDC](https://hashtagweb3.com/dominican-republic): Dominican Republic. Research. Retail. With IMF technical assistance, the Central Bank of the Dominican Republic published feasibility assessments weighing the implications of a.
 - [DREX (Phase 1)](https://hashtagweb3.com/drex): Brazil. Proof of concept. Wholesale. Brazil's Drex phases 1 and 2 are closed. BCB said the tested DLT stack did not meet privacy and performance needs. Near-term work shifted.
-- [DREX (Phase 2)](https://hashtagweb3.com/drex-phase-2): Brazil. Proof of concept. Retail. The Central Bank of Brazil (BCB) plans to start a pilot program of a digital currency next year.
-- [DREX (Phase 3)](https://hashtagweb3.com/drex-phase-3): Brazil. Proof of concept. Wholesale. DREX (Phase 3) is proof of concept wholesale CBDC work in Brazil.
-- [e-Ariary](https://hashtagweb3.com/e-ariary): Madagascar. Research. Retail. e-Ariary is research retail CBDC work in Madagascar.
+- [DREX (Phase 2)](https://hashtagweb3.com/drex-phase-2): Brazil. Proof of concept. Retail. Drex Phase 2 closed in late 2025. It was wholesale tokenisation on Hyperledger Besu, not a household digital real, and not a pilot starting.
+- [DREX (Phase 3)](https://hashtagweb3.com/drex-phase-3): Brazil. Proof of concept. Wholesale. Subsequent iterations of Brazil's Drex programme saw the Central Bank of Brazil re-evaluate privacy tooling and distributed-ledger.
+- [e-Ariary](https://hashtagweb3.com/e-ariary): Madagascar. Research. Retail. Banky Foiben'i Madagasikara (Central Bank of Madagascar) launched technical exploration of a retail CBDC known as e-Ariary, partnering with.
 - [E-cedi](https://hashtagweb3.com/e-cedi): Ghana. Pilot. Retail. Ghana e-Cedi 2022 sandbox is complete. 2026 work emphasises cross-border design and more testing. Not legal tender.
-- [e-CNY](https://hashtagweb3.com/e-cny): China. Launched. Retail. China's e-CNY remains a live retail programme. From 1 January 2026 bank-wallet balances are commercial-bank deposit liabilities. Cumulative.
-- [e-Dinar](https://hashtagweb3.com/e-dinar): Tunisia. Research. Retail. e-Dinar is research retail CBDC work in Tunisia.
+- [e-CNY](https://hashtagweb3.com/e-cny): China. Launched. Retail. e-CNY is a large public retail programme in designated cities and regions. Cumulative turnover reached about 31 trillion yuan and 4.3.
+- [e-Dinar](https://hashtagweb3.com/e-dinar): Tunisia. Research. Retail. The Central Bank of Tunisia explored early retail digital-currency concepts (often dubbed e-Dinar) alongside regional Arab Monetary Fund.
 - [e-franc](https://hashtagweb3.com/e-franc): Switzerland. Research. Retail. Switzerland. In December 2019, the Federal Council published a report on the benefits and risks of a central bank digital currency e-franc.
 - [e-Franc Rwandais](https://hashtagweb3.com/e-franc-rwanda): Rwanda. Pilot. Retail. Rwanda e-FRW 12-month retail pilot announced 27 February 2026 after a 2025 proof of concept. No issuance decision.
 - [e-HKD](https://hashtagweb3.com/e-hkd-crossborder): Hong Kong. Pilot. Wholesale. Hong Kong cross-border wholesale tests. Live dated facts sit on Ensemble TX and mBridge, not on a retail e-HKD.
@@ -81,113 +81,113 @@
 - [e-hryvnia](https://hashtagweb3.com/e-hryvnia): Ukraine. Research. Retail. NBU keeps e-hryvnia in research. Governor said in 2026 that implementation waits until martial law ends.
 - [e-krona](https://hashtagweb3.com/e-krona): Sweden. Research. Retail. Riksbank asked parliament in October 2026 to keep a digital krona legally possible. No issuance decision.
 - [E-kroner](https://hashtagweb3.com/e-kroner): Denmark. Cancelled. Retail. The Central Bank of Denmark explored the viability for a national digital currency (E-kroner) in 2016 and 2017. The critical question.
-- [e-MOP](https://hashtagweb3.com/e-mop): Macau. Proof of concept. Retail. e-MOP is proof of concept retail CBDC work in Macau.
-- [e-Naira](https://hashtagweb3.com/e-naira): Nigeria. Research. Retail, Wholesale. Nigeria's eNaira has been live since October 2021. CBN's 2026 payments plan says adoption is still slow and wants to reuse it for.
+- [e-MOP](https://hashtagweb3.com/e-mop): Macau. Proof of concept. Retail. The Monetary Authority of Macao (AMCM) developed the e-MOP retail CBDC prototype as a sovereign digital complement to pataca banknotes.
+- [e-Naira](https://hashtagweb3.com/e-naira): Nigeria. Launched. Retail, Wholesale. Nigeria's eNaira has been live since 25 October 2021. CBN's 2026 payments plan says adoption is still slow and wants to reuse it for.
 - [e-Peso](https://hashtagweb3.com/e-peso): Uruguay. Cancelled. Retail. Uruguay's 2017-2018 e-Peso retail pilot was completed and redeemed. It is not a circulating CBDC.
-- [E-ringgit](https://hashtagweb3.com/e-ringgit): Malaysia. Research. Retail. Research Paper (2017) and Commitment to Acceleeate (Work (2021)
+- [E-ringgit](https://hashtagweb3.com/e-ringgit): Malaysia. Research. Retail. Bank Negara Malaysia published CBDC research as early as 2017 and later joined wholesale experiments such as Project Dunbar.
 - [e-shekel](https://hashtagweb3.com/e-shekel): Israel. Pilot. Wholesale. Bank of Israel deferred a retail digital shekel on 24 November 2026 and plans a wholesale CBDC pilot within two years.
 - [eAUD](https://hashtagweb3.com/eaud): Australia. Cancelled. Retail. RBA and Treasury restated in September 2026 that there is no public-interest case for a retail eAUD.
-- [eCentavos](https://hashtagweb3.com/ecentavos): Timor-Leste. Research. Retail, Wholesale. eCentavos is research retail, wholesale CBDC work in Timor-Leste.
+- [eCentavos](https://hashtagweb3.com/ecentavos): Timor-Leste. Research. Retail, Wholesale. Banco Central de Timor-Leste has worked with payment-infrastructure vendors, including Montran, on a national digital-payments and CBDC.
 - [Egypt CBDC](https://hashtagweb3.com/egypt): Egypt. Research. Retail. Egypt's e-pound remains research. A 2024-2030 government strategy named 2030. CBE has finished a feasibility study and talked about a later.
-- [EMCCA CBDC](https://hashtagweb3.com/emcca): Economic and Monetary Community of Central Africa (EMCCA). Research. Retail. EMCCA CBDC is research retail CBDC work in Economic and Monetary Community of Central Africa (EMCCA).
+- [EMCCA CBDC](https://hashtagweb3.com/emcca): Economic and Monetary Community of Central Africa (EMCCA). Research. Retail. The Bank of Central African States (BEAC), serving the Economic and Monetary Community of Central Africa (EMCCA / CEMAC), established an.
 - [EnsembleTX](https://hashtagweb3.com/ensembletx): Hong Kong, Thailand. Pilot. Wholesale. Ensemble TX is Hong Kong's real-value wholesale pilot for tokenised deposits, upgraded in November 2026 to 24/7 tokenised central-bank.
 - [Euro Area CBDC](https://hashtagweb3.com/euro-area): Euro Area. Proof of concept. Wholesale. This was the third experiment conducted as part of the CBDC for interbank settlement work program launched by Banque de France in mid-2020
-- [Fiji CBDC](https://hashtagweb3.com/fiji): Fiji. Cancelled. Retail. Fiji CBDC is cancelled retail CBDC work in Fiji.
-- [Gourde Digitale](https://hashtagweb3.com/gourde-digitale): Haiti. Research. Retail. Gourde Digitale is research retail CBDC work in Haiti.
+- [Fiji CBDC](https://hashtagweb3.com/fiji): Fiji. Cancelled. Retail. The Reserve Bank of Fiji publicly declined a digital Fiji dollar after studying the idea.
+- [Gourde Digitale](https://hashtagweb3.com/gourde-digitale): Haiti. Research. Retail. La Banque de la Republique d'Haiti has studied a retail digital gourde, known as Gourde Digitale, as part of long-term.
 - [Hangang River](https://hashtagweb3.com/hangang): South Korea. Pilot. Wholesale. Bank of Korea Hangang Phase I (Apr-Jun 2025) ran about 81,000 wallets and 114,880 live payments. Phase II public testing slipped into 2027.
 - [Helvetia](https://hashtagweb3.com/helvetia): Switzerland. Pilot. Wholesale. SNB wholesale franc CBDC on SIX Digital Asset Platform, extended to at least June 2028. Not a commitment to issue permanently.
 - [Honduras CBDC](https://hashtagweb3.com/honduras): Honduras. Research. Retail. Honduras CBDC work is still research. A November 2026 Cosmos Labs and Peersyst memorandum is academic, with no issuance commitment.
 - [Hungary CBDC](https://hashtagweb3.com/hungary): Hungary. Paused. Retail. MNB Student Safe retail pilot ended 3 February 2025. Hungary has not committed to a general digital forint.
 - [Inthanon](https://hashtagweb3.com/inthanon): Thailand. Proof of concept. Wholesale. Finished Bank of Thailand wholesale DLT series that fed LionRock and mBridge.
-- [Inthanon-LionRock](https://hashtagweb3.com/inthanon-lionrock): Hong Kong, Thailand. Proof of concept. Wholesale. The two authorities - The Hong Kong Monetary Authority (HKMA) and the Bank of Thailand (BOT) -- agreed to proceed with further joint.
+- [Inthanon-LionRock](https://hashtagweb3.com/inthanon-lionrock): Hong Kong, Thailand. Proof of concept. Wholesale. Finished 2019 HKMA and Bank of Thailand wholesale corridor that tested HKD/THB payment-versus-payment. Direct predecessor to mBridge.
 - [iQuetzal](https://hashtagweb3.com/iquetzal): Guatemala. Research. Retail. The central banks of Honduras and Guatemala are eying digital currencies, officials said on September, following El Salvador's adoption of.
-- [Iraq CBDC](https://hashtagweb3.com/iraq): Iraq. Research. Retail. Iraq CBDC is research retail CBDC work in Iraq.
+- [Iraq CBDC](https://hashtagweb3.com/iraq): Iraq. Research. Retail. The Central Bank of Iraq is studying a digital dinar as part of banking reform and cash-dollar use. Research only. No issuance.
 - [JAM-DEX](https://hashtagweb3.com/jam-dex): Jamaica. Launched. Retail. Jamaica's JAM-DEX is live. About 310,000 wallets could transact by March 2026. Transaction value rose in 2026 but point-of-sale coverage is.
 - [Jasper](https://hashtagweb3.com/jasper): Canada. Proof of concept. Wholesale. Finished Bank of Canada wholesale DLT series. Not a digital loonie.
-- [Jasper-Ubin](https://hashtagweb3.com/jasper-ubin): Canada, Singapore. Proof of concept. Wholesale. Jasper-Ubin is proof of concept wholesale CBDC work in Canada, Singapore.
+- [Jasper-Ubin](https://hashtagweb3.com/jasper-ubin): Canada, Singapore. Proof of concept. Wholesale. Project Jasper-Ubin connected Canada's domestic wholesale DLT experiment (Project Jasper) with Singapore's Project Ubin in one of the.
 - [Jordan CBDC](https://hashtagweb3.com/jordan): Jordan. Research. Retail. A study is underway to develop a legal digital currency linked to Jordanian dinar.
 - [Jura](https://hashtagweb3.com/jura): Switzerland, Euro Area. Research. Wholesale. Project Jura explored settlement of tokenised euro commercial paper and foreign exchange transactions. Tests were conducted in a near.
 - [Kenya CBDC](https://hashtagweb3.com/kenya): Kenya. Paused. Retail. CBK paused a retail CBDC after the 2022 paper. M-Pesa already covers most household payments.
 - [Khokha](https://hashtagweb3.com/khokha): South Africa. Research. Wholesale. In March 2019, before the feasibility project Khokha was announced, SARB invited bids from private companies to develop CBDC.
-- [Kuwait CBDC](https://hashtagweb3.com/kuwait): Kuwait. Research. Retail. Kuwait CBDC is research retail CBDC work in Kuwait.
+- [Kuwait CBDC](https://hashtagweb3.com/kuwait): Kuwait. Research. Retail. The Central Bank of Kuwait has researched a retail CBDC, with Hyperledger Fabric appearing in technical descriptions of possible.
 - [Laos CBDC](https://hashtagweb3.com/laos): Laos. Proof of concept. Retail. Soramitsu will undertake the Laos study, which will asses the role of banks and other intermediaries and the country's needs for financial.
 - [Lebanon CBDC](https://hashtagweb3.com/lebanon): Lebanon. Research. Retail. The Governor of the central bank of Lebanon Riad Salamed, in October 2017, announced the central bank plan to eventually issue its own.
 - [LionRock](https://hashtagweb3.com/lionrock): Hong Kong. Research. Wholesale. The Bank of Thailand and the Hong Kong Monetary Authority (HKMA) announced the joint Inthanon-LionRock project in May 2019 to collaborate.
-- [Malawi CBDC](https://hashtagweb3.com/malawi): Malawi. Research. Retail. Malawi CBDC is research retail CBDC work in Malawi.
-- [Malaysia CBDC](https://hashtagweb3.com/malaysia): Malaysia. Research. Wholesale. Malaysia CBDC is research wholesale CBDC work in Malaysia.
-- [Maldives CBDC](https://hashtagweb3.com/maldives): Maldives. Research. Retail. Maldives CBDC is research retail CBDC work in Maldives.
-- [Mauritania CBDC](https://hashtagweb3.com/mauritania): Mauritania. Research. Retail. Mauritania CBDC is research retail CBDC work in Mauritania.
-- [mBridge](https://hashtagweb3.com/mbridge): Saudi Arabia, Hong Kong, China, Macau, United Arab Emirates, Thailand. Pilot. Wholesale. Multi-CBDC wholesale corridor among China, Hong Kong, Thailand, the UAE and Macao. Saudi Arabia finished its PoC and left in 2025. BIS.
+- [Malawi CBDC](https://hashtagweb3.com/malawi): Malawi. Research. Retail. The Reserve Bank of Malawi (RBM) selected eCurrency through a competitive request-for-proposal process to build and test a retail CBDC.
+- [Malaysia CBDC](https://hashtagweb3.com/malaysia): Malaysia. Research. Wholesale. Bank Negara Malaysia participates actively in international wholesale CBDC collaborations including Project Dunbar (alongside Australia.
+- [Maldives CBDC](https://hashtagweb3.com/maldives): Maldives. Research. Retail. The Maldives Monetary Authority has researched a retail CBDC for an island tourism economy where cards and foreign cash already dominate.
+- [Mauritania CBDC](https://hashtagweb3.com/mauritania): Mauritania. Research. Retail. The Central Bank of Mauritania has researched a retail CBDC in a market where cash and limited formal banking still matter.
+- [mBridge](https://hashtagweb3.com/mbridge): Hong Kong, China, Macau, United Arab Emirates, Thailand. Pilot. Wholesale. Wholesale multi-CBDC corridor among China, Hong Kong, Thailand, the UAE, and Macao (AMCM live June 2026). Saudi Central Bank left in May.
 - [Moneda digital del banco central (MDBC)](https://hashtagweb3.com/mexico-mdbc): Mexico. Research. Retail. Banco de México will start analyzing incorporation the digital alternative of currency
-- [Mongolia CBDC](https://hashtagweb3.com/mongolia): Mongolia. Research. Retail. Mongolia CBDC is research retail CBDC work in Mongolia.
-- [Montenegro CBDC](https://hashtagweb3.com/montenegro): Montenegro. Research. Retail. We remark that there is controversy on the definition of this project. We have decided to categorize this initiative as a retail CBDC, as.
-- [Morocco CBDC](https://hashtagweb3.com/morocco-crossborder): Morocco. Research. Retail, Wholesale. Morocco CBDC is research retail, wholesale CBDC work in Morocco.
+- [Mongolia CBDC](https://hashtagweb3.com/mongolia): Mongolia. Research. Retail. The Bank of Mongolia has researched a retail CBDC as part of payment modernisation in a large, sparsely populated country.
+- [Montenegro CBDC](https://hashtagweb3.com/montenegro): Montenegro. Research. Retail. The Central Bank of Montenegro partnered with Ripple on an exploratory CBDC and national stablecoin sandbox project built on private XRP.
+- [Morocco CBDC](https://hashtagweb3.com/morocco-crossborder): Morocco. Research. Retail, Wholesale. Bank Al-Maghrib (Central Bank of Morocco) is studying both retail and cross-border wholesale CBDC applications through formal working.
 - [Morocco CBDC](https://hashtagweb3.com/morocco): Morocco. Research. Retail. Morocco's central bank Bank-Al-Maghrib (BAM) has announced is investigating the benefits of launching a central bank digital currency (CBDCs
-- [Myanmar CBDC](https://hashtagweb3.com/myanmar): Myanmar. Research. Retail. Myanmar CBDC is research retail CBDC work in Myanmar.
+- [Myanmar CBDC](https://hashtagweb3.com/myanmar): Myanmar. Research. Retail. The Central Bank of Myanmar, under the military authorities, has announced work toward a digital currency.
 - [Namibia CBDC](https://hashtagweb3.com/namibia): Namibia. Research. Retail. According to its 2022-24 Strategic Plan, the Bank of Namibia will be assessing the viability of central bank digital currency (CBDC). This.
 - [Nepal CBDC](https://hashtagweb3.com/nepal): Nepal. Research. Retail. Nepal initiated study on central bank digital currency
 - [New Zealand CBDC](https://hashtagweb3.com/new-zealand): New Zealand. Paused. Retail. RBNZ paused retail Digital Cash. Payments modernisation and real-time rails are the near-term work.
 - [Norway CBDC](https://hashtagweb3.com/norway): Norway. Paused. Retail. Norges Bank said in December 2025 and March 2026 that a CBDC is not warranted now. Tokenisation research continues.
-- [Oman CBDC](https://hashtagweb3.com/oman): Oman. Research. Retail. Oman CBDC is research retail CBDC work in Oman.
+- [Oman CBDC](https://hashtagweb3.com/oman): Oman. Research. Retail. The Central Bank of Oman participates in regional and IMF consultations evaluating retail CBDC feasibility as part of Oman's broader Vision.
 - [Pakistan CBDC](https://hashtagweb3.com/pakistan): Pakistan. Research. Retail. In April 2019 the State Bank of Pakistan declared it was working on concept to issue a digital currency by 2025. The stated goals for.
-- [Palau Stablecoin](https://hashtagweb3.com/palau-stablecoin): Republic of Palau. Proof of concept. Others. ** This is a GovCoin and not a CBDC as Palau doesn't have a Central Bank** Focus on developing strategies for cross-border payments and a.
+- [Palau Stablecoin](https://hashtagweb3.com/palau-stablecoin): Republic of Palau. Paused. Others. Palau has no central bank. The Ministry of Finance paused a USD-linked government stablecoin trial. The 2022 national-coin launch did not.
 - [Palestine CBDC](https://hashtagweb3.com/palestine): Palestine. Research. Retail. West Bank-based Palestine's Monetary Authority (PMA) has indicated that leaders are mulling plans to issue a Palestinian digital currency.
-- [Papua New Guinea CBDC](https://hashtagweb3.com/papua-new-guinea): Papua New Guinea. Proof of concept. Retail. Papua New Guinea CBDC is proof of concept retail CBDC work in Papua New Guinea.
-- [Paraguay CBDC](https://hashtagweb3.com/paraguay): Paraguay. Research. Retail. Paraguay CBDC is research retail CBDC work in Paraguay.
+- [Papua New Guinea CBDC](https://hashtagweb3.com/papua-new-guinea): Papua New Guinea. Proof of concept. Retail. The Bank of Papua New Guinea has run a CBDC proof of concept aimed at a retail instrument for a country with difficult geography, costly.
+- [Paraguay CBDC](https://hashtagweb3.com/paraguay): Paraguay. Research. Retail. The Central Bank of Paraguay has published explainers on private crypto versus central-bank digital currency and keeps a retail CBDC in.
 - [Peru CBDC](https://hashtagweb3.com/peru): Peru. Research. Retail. The Central Reserve Bank of Peru (BCRP) is developing a central bank digital currency (CBDC),
-- [Philippines CBDC](https://hashtagweb3.com/philippines): Philippines. Cancelled. Retail. BSP eyeing central bank digital currency use in 'near future'
+- [Philippines CBDC](https://hashtagweb3.com/philippines): Philippines. Cancelled. Retail. BSP deprioritised a retail CBDC. Wholesale Project Agila remains. Older "near future" headlines are not 2026 policy.
 - [Pontes](https://hashtagweb3.com/pontes): Euro Area. Pilot. Wholesale. Eurosystem wholesale DLT settlement service launched 21 September 2026 with a dual cash-token or T2 model. Not the retail digital euro.
 - [Project Acacia](https://hashtagweb3.com/acacia): Australia. Research. Wholesale. The research project is expected to take around a year, after which a report on the findings will be published. These findings will.
 - [Project Agorá](https://hashtagweb3.com/project-agora): Euro Area. Pilot. Wholesale. BIS Agorá real-value tests in July 2026 moved about CHF 800,000 across 28 institutions. Still a prototype.
-- [Project Atom](https://hashtagweb3.com/atom-cbdc): Australia. Proof of concept. Wholesale. Australia. The Reserve Bank of Australia (RBA) is actively exploring the use of a wholesale eAUD (Digital Currency). To that end, the RBA.
-- [Project Aurum](https://hashtagweb3.com/aurum): Hong Kong. Research. Retail. Project Aurum is research retail CBDC work in Hong Kong.
+- [Project Atom](https://hashtagweb3.com/atom-cbdc): Australia. Proof of concept. Wholesale. Finished RBA wholesale eAUD proof of concept with Australian banks on a permissioned Ethereum ledger. Informed later Acacia work. Not a.
+- [Project Aurum](https://hashtagweb3.com/aurum): Hong Kong. Research. Retail. Project Aurum is a Hong Kong Monetary Authority and BIS Innovation Hub retail CBDC prototype.
 - [Project Cedar Phase II x Project Ubin+](https://hashtagweb3.com/cedar-ubin): Singapore, United States of America. Proof of concept. Wholesale. Finished NY Fed and MAS wholesale experiment. Simulated payments settled in under 30 seconds on average. Not a live CBDC.
 - [Project Ensemble](https://hashtagweb3.com/project-ensemble): Hong Kong. Pilot. Wholesale. HKMA Ensemble TX moved in November 2026 to 24/7 tokenised central-bank money with 12 banks.
 - [Project Garuda](https://hashtagweb3.com/garuda): Indonesia. Proof of concept. Wholesale. Bank Indonesia wholesale Digital Rupiah cash-ledger PoC finished December 2024. 2027 work is a securities ledger and rules.
-- [Project Guardian](https://hashtagweb3.com/guardian): Singapore. Research. Wholesale. Project Guardian is research wholesale CBDC work in Singapore.
+- [Project Guardian](https://hashtagweb3.com/guardian): Singapore. Research. Wholesale. Project Guardian is a collaborative institutional initiative led by the Monetary Authority of Singapore alongside global policymakers and.
 - [Project Hamilton](https://hashtagweb3.com/hamilton): United States of America. Proof of concept. Retail. Finished Boston Fed and MIT research engine. Not a US CBDC.
-- [Project Icebreaker](https://hashtagweb3.com/icebreaker): Sweden, Norway, Israel. Research. Retail. Project Icebreaker is research retail CBDC work in Sweden, Norway, Israel.
-- [Project Mariana](https://hashtagweb3.com/mariana): Singapore, Switzerland, Euro Area. Research. Wholesale. Project Mariana is research wholesale CBDC work in Singapore, Switzerland, Euro Area.
+- [Project Icebreaker](https://hashtagweb3.com/icebreaker): Sweden, Norway, Israel. Research. Retail. Project Icebreaker, hosted by the BIS Innovation Hub, linked the Riksbank, Norges Bank, and the Bank of Israel to test a hub-and-spoke.
+- [Project Mariana](https://hashtagweb3.com/mariana): Singapore, Switzerland, Euro Area. Research. Wholesale. Project Mariana is a BIS Innovation Hub experiment with the Monetary Authority of Singapore, the Swiss National Bank, and the Eurosystem.
 - [Project Orchid](https://hashtagweb3.com/orchid): Singapore. Cancelled. Retail. MAS closed near-term retail CBDC. Purpose-Bound Money research remains. Live work is wholesale.
 - [Project Prosperus](https://hashtagweb3.com/prosperus): Tunisia, Euro Area. Proof of concept. Wholesale. Finished Banque de France-Tunisia wholesale corridor experiment. Not a 2026 live CBDC.
-- [Project Samara](https://hashtagweb3.com/samara): Canada. Proof of concept. Wholesale. Project Samara is proof of concept wholesale CBDC work in Canada.
+- [Project Samara](https://hashtagweb3.com/samara): Canada. Proof of concept. Wholesale. Project Samara is a Bank of Canada wholesale experiment described in 2026 staff analytical work, using Hyperledger Fabric to explore.
 - [Project Ubin+](https://hashtagweb3.com/ubin): Singapore. Proof of concept. Wholesale. Finished MAS wholesale DLT series (2016-2020). Live 2026 issuance is on the Singapore Dollar Test Network, not Ubin.
 - [Project Venus](https://hashtagweb3.com/venus): Euro Area. Proof of concept. Wholesale. Finished Banque de France wholesale DLT trial in the 2024 Eurosystem tests. Pontes is the live service.
-- [Qatar CBDC](https://hashtagweb3.com/qatar): Qatar. Research. Retail. Qatar CBDC is research retail CBDC work in Qatar.
-- [Qatar Wholesale CBDC](https://hashtagweb3.com/qatar-wholesale): Qatar. Proof of concept. Wholesale. Qatar Wholesale CBDC is proof of concept wholesale CBDC work in Qatar.
+- [Qatar CBDC](https://hashtagweb3.com/qatar): Qatar. Research. Retail. Complementing Qatar Central Bank's wholesale CBDC pilot, QCB conducts domestic fintech and digital-currency policy research examining.
+- [Qatar Wholesale CBDC](https://hashtagweb3.com/qatar-wholesale): Qatar. Proof of concept. Wholesale. Qatar Central Bank (QCB) completed core infrastructure build-out for its wholesale CBDC pilot to test high-value interbank payment.
 - [Rafkrona](https://hashtagweb3.com/rafkrona): Iceland. Research. Retail. When a pseudonymous founder released Auroracoin as the "unofficial national digital currency of Iceland" in 2014, the Central Bank of.
 - [RSCoin](https://hashtagweb3.com/rscoin): United Kingdom. Research. Retail. The BoE was one of the first central banks to initiate research into CBDCs with its February 2015 "One Bank Research Agenda" discussion.
 - [Sand Dollar](https://hashtagweb3.com/sand-dollar): Bahamas. Launched. Retail. The Bahamas Sand Dollar is live but still under 1 percent of retail transactions as of the Central Bank's 2026 Q3 briefing, with about.
-- [Saudi Arabia Retail CBDC](https://hashtagweb3.com/saudi-retail): Saudi Arabia. Research. Retail. Saudi Arabia Retail CBDC is research retail CBDC work in Saudi Arabia.
-- [Saudi Arabia Wholesale CBDC](https://hashtagweb3.com/saudi-wholesale): Saudi Arabia. Research. Wholesale. Saudi Arabia Wholesale CBDC is research wholesale CBDC work in Saudi Arabia.
-- [Sela](https://hashtagweb3.com/sela): Israel. Research. Retail. Sela is research retail CBDC work in Israel.
-- [Sela](https://hashtagweb3.com/sela-hk): Hong Kong. Research. Retail. Sela is research retail CBDC work in Hong Kong.
+- [Saudi Arabia Retail CBDC](https://hashtagweb3.com/saudi-retail): Saudi Arabia. Research. Retail. In parallel with institutional settlement work and Project Aber, the Saudi Central Bank (SAMA) monitors retail CBDC policy developments.
+- [Saudi Arabia Wholesale CBDC](https://hashtagweb3.com/saudi-wholesale): Saudi Arabia. Research. Wholesale. The Saudi Central Bank (SAMA) launched wholesale CBDC research alongside its cross-border Project Aber proof of concept with the Central.
+- [Sela](https://hashtagweb3.com/sela): Israel. Research. Retail. Project Sela is a Bank of Israel retail CBDC experiment, run with the BIS Innovation Hub and the Hong Kong Monetary Authority, that tried.
+- [Sela](https://hashtagweb3.com/sela-hk): Hong Kong. Research. Retail. The Hong Kong side of Project Sela is the HKMA's participation in the BIS retail CBDC experiment that also involved the Bank of Israel.
 - [Singapore Wholesale CBDC](https://hashtagweb3.com/singapore-cbdc): Singapore. Pilot. Wholesale. MAS issued S$100 million of tokenised bills on 6 November 2026, settled in wholesale CBDC on the Singapore Dollar Test Network.
-- [Solomon Islands CBDC](https://hashtagweb3.com/solomon-islands): Solomon Islands. Research. Retail. Solomon Islands CBDC is research retail CBDC work in Solomon Islands.
-- [South Africa CBDC](https://hashtagweb3.com/south-africa): South Africa. Research. Retail. South Africa CBDC is research retail CBDC work in South Africa.
+- [Solomon Islands CBDC](https://hashtagweb3.com/solomon-islands): Solomon Islands. Research. Retail. The Central Bank of Solomon Islands joined regional Pacific digital-currency infrastructure assessments alongside Fiji, Tonga, and Vanuatu.
+- [South Africa CBDC](https://hashtagweb3.com/south-africa): South Africa. Research. Retail. Beyond participating in multi-CBDC wholesale trials like Project Khokha and Project Dunbar, the South African Reserve Bank (SARB) maintains.
 - [South Korea CBDC](https://hashtagweb3.com/south-korea): South Korea. Pilot. Wholesale. Korea's live CBDC work is Hangang. Wholesale CBDC plus bank deposit tokens. Public Phase II delayed from late 2026 into 2027.
 - [South Korea CBDC](https://hashtagweb3.com/south-korea-cbdc): South Korea. Proof of concept. Retail. Finished 2020-22 Bank of Korea retail CBDC simulation. Current live work is Hangang.
-- [South Korea Wholesale CBDC](https://hashtagweb3.com/south-korea-wholesale): South Korea. Research. Wholesale. South Korea Wholesale CBDC is research wholesale CBDC work in South Korea.
-- [Spanish Wholesale CBDC](https://hashtagweb3.com/spanish-wholesale): Euro Area. Research. Wholesale. Spanish Wholesale CBDC is research wholesale CBDC work in Euro Area.
-- [Sri Lanka CBDC](https://hashtagweb3.com/sri-lanka): Sri Lanka. Research. Retail. Sri Lanka CBDC is research retail CBDC work in Sri Lanka.
+- [South Korea Wholesale CBDC](https://hashtagweb3.com/south-korea-wholesale): South Korea. Research. Wholesale. Complementing retail voucher trials under Project Hangang, the Bank of Korea partnered with Korea Exchange and commercial institutions to.
+- [Spanish Wholesale CBDC](https://hashtagweb3.com/spanish-wholesale): Euro Area. Research. Wholesale. Banco de Espana conducted wholesale CBDC experimentation under Spain's financial-market sandbox, testing interbank wholesale fund transfers.
+- [Sri Lanka CBDC](https://hashtagweb3.com/sri-lanka): Sri Lanka. Research. Retail. The Central Bank of Sri Lanka began exploratory research and parliamentary briefings on CBDC concepts, assessing whether sovereign digital.
 - [Stella](https://hashtagweb3.com/stella): Japan. Research. Others. Project Stella is a joint research project conducted by the European Central Bank and Bank of Japan to explore the opportunity for DLT to.
 - [Stella](https://hashtagweb3.com/stella-eu): Euro Area. Research. Others. Project Stella is a joint research project conducted by the European Central Bank and Bank of Japan to explore the opportunity for DLT to.
-- [Sudan CBDC](https://hashtagweb3.com/sudan): Sudan. Research. Retail. Sudan CBDC is research retail CBDC work in Sudan.
-- [SWIFT Connector](https://hashtagweb3.com/swift-connector): Hong Kong. Research. Wholesale. SWIFT Connector is research wholesale CBDC work in Hong Kong.
+- [Sudan CBDC](https://hashtagweb3.com/sudan): Sudan. Research. Retail. Tracked within Arab Monetary Fund regional CBDC trend studies, the Central Bank of Sudan engaged in early exploratory policy reviews.
+- [SWIFT Connector](https://hashtagweb3.com/swift-connector): Hong Kong. Research. Wholesale. The SWIFT Connector work associated with the Hong Kong Monetary Authority looks at how wholesale CBDC or tokenised central-bank money could.
 - [Taiwan CBDC](https://hashtagweb3.com/taiwan): Taiwan. Research. Retail, Wholesale. Taiwan. In a press release in June 2020 following the Board of Governors meeting, the Central Bank of Taiwan noted that the focus for CBDC.
 - [Tanzania CBDC](https://hashtagweb3.com/tanzania): Tanzania. Research. Retail, Wholesale. Tanzania plans to introduce its own digital money, following similar decisions in several emerging markets including Nigeria, which was the.
 - [Thailand CBDC](https://hashtagweb3.com/thailand): Thailand. Proof of concept. Retail. BOT retail CBDC pilot is finished. Official page says no plan to issue a public retail CBDC. PromptPay is the live rail.
 - [TIPS Hash-Link](https://hashtagweb3.com/tips-hash-link): Euro Area. Proof of concept. Wholesale. Finished 2024 Banca d'Italia TIPS-DLT experiment. Hash-Link now sits inside Pontes.
-- [Tonga CBDC](https://hashtagweb3.com/tonga): Tonga. Research. Retail. Tonga CBDC is research retail CBDC work in Tonga.
+- [Tonga CBDC](https://hashtagweb3.com/tonga): Tonga. Research. Retail. The National Reserve Bank of Tonga participated in regional Pacific Island CBDC feasibility studies supported by the IMF and technology.
 - [Trigger Solution](https://hashtagweb3.com/trigger-solution): Euro Area. Proof of concept. Wholesale. Finished 2024 Bundesbank TARGET-DLT bridge. Live follow-on is Pontes.
 - [Trinidad and Tobago CBDC](https://hashtagweb3.com/trinidad-tobago): Trinidad and Tobago. Research. Retail. While the Central Bank of Trinidad and Tobago welcomes financial technology developments and believes that they can improve financial.
 - [Uganda CBDC](https://hashtagweb3.com/uganda): Uganda. Research. Retail. Uganda is considering a Central Bank Digital Currency (CBDC) in a move that has drawn policy attention to the large investments required.
-- [United Arab Emirates CBDC](https://hashtagweb3.com/uae-cbdc): United Arab Emirates. Research. Retail. United Arab Emirates CBDC is research retail CBDC work in United Arab Emirates.
-- [Vanuatu CBDC](https://hashtagweb3.com/vanuatu): Vanuatu. Research. Retail. Vanuatu CBDC is research retail CBDC work in Vanuatu.
-- [Vietnam CBDC](https://hashtagweb3.com/vietnam): Vietnam. Research. Retail. Vietnam CBDC is research retail CBDC work in Vietnam.
-- [WAMU CBDC](https://hashtagweb3.com/wamu): Western African Monetary Union (WAMU). Research. Retail. WAMU CBDC is research retail CBDC work in Western African Monetary Union (WAMU).
-- [Wholesale Digital Dollar](https://hashtagweb3.com/wholesale-dollar): United States of America. Research. Wholesale. Wholesale Digital Dollar is research wholesale CBDC work in United States of America.
+- [United Arab Emirates CBDC](https://hashtagweb3.com/uae-cbdc): United Arab Emirates. Research. Retail. Under the Central Bank of the UAE's Financial Infrastructure Transformation (FIT) programme, domestic retail CBDC research complements.
+- [Vanuatu CBDC](https://hashtagweb3.com/vanuatu): Vanuatu. Research. Retail. The Reserve Bank of Vanuatu joined Pacific digital-currency studies with Fiji, Tonga, and the Solomon Islands, often with IMF or vendor.
+- [Vietnam CBDC](https://hashtagweb3.com/vietnam): Vietnam. Research. Retail. Vietnam's digital-currency work stems from State Bank of Vietnam (SBV) research mandates and national digital-transformation strategies.
+- [WAMU CBDC](https://hashtagweb3.com/wamu): Western African Monetary Union (WAMU). Research. Retail. The Central Bank of West African States (BCEAO), serving the eight-country West African Monetary Union (WAMU), researches digital payment.
+- [Wholesale Digital Dollar](https://hashtagweb3.com/wholesale-dollar): United States of America. Research. Wholesale. Wholesale digital-dollar research at the Federal Reserve is about institutional settlement, not a household Fed account.
 - [Wholesale Digital Euro](https://hashtagweb3.com/wholesale-euro): Euro Area. Proof of concept. Wholesale. Finished 2024 Eurosystem wholesale DLT exploratory programme. Pontes launched as the short-term offering in September 2026.
-- [Yemen CBDC](https://hashtagweb3.com/yemen): Yemen. Research. Retail. Yemen CBDC is research retail CBDC work in Yemen.
+- [Yemen CBDC](https://hashtagweb3.com/yemen): Yemen. Research. Retail. Referenced in Arab Monetary Fund regional assessments, the Central Bank of Yemen conducted preliminary policy monitoring on central-bank.
 - [Zambia CBDC](https://hashtagweb3.com/zambia): Zambia. Research. Retail. Expected to complete research on forming a digital currency by the fourth quarter 2022.
-- [Zimbabwe CBDC](https://hashtagweb3.com/zimbabwe): Zimbabwe. Research. Retail. Zimbabwe's central bank is exploring the use of a digital currency
+- [Zimbabwe CBDC](https://hashtagweb3.com/zimbabwe): Zimbabwe. Research. Retail. The Reserve Bank of Zimbabwe has discussed a retail CBDC while also running gold-backed digital-token experiments. Status is research. No.

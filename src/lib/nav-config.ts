@@ -60,7 +60,7 @@ export const SITELINK_NAVIGATION_ITEMS: { label: string; href: string; descripti
     href: '/cryptoapis',
     description: 'Compare free tiers for RPC, market data, and swap APIs for builders.',
   },
-  { label: 'CBDCs', href: '/cbdcs', description: 'Central Bank Digital Currency tracker across 180+ global economies.' },
+  { label: 'CBDCs', href: '/cbdcs', description: '181 CBDC programmes in 120 jurisdictions, from live wallets to research files.' },
   { label: 'Dashboard', href: '/dashboard', description: 'On-chain ecosystem analytics, stablecoins, DeFi TVL, and metrics.' },
   { label: 'Web3 Companies', href: '/companies', description: 'Directory of top Web3 companies, protocols, and crypto startups.' },
   { label: 'Web3 Investors', href: '/investors', description: 'Directory of Web3, crypto, and blockchain venture capital firms and funds.' },
@@ -75,7 +75,7 @@ export const SITELINK_NAVIGATION_ITEMS: { label: string; href: string; descripti
 
 export const RESOURCE_LINKS: NavLinkItem[] = [
   { href: '/resources', label: 'All Resources', icon: ListChecks },
-  { href: '/cbdcs', label: 'CBDCs', icon: Landmark, description: 'Track 180+ global Central Bank Digital Currency developments.' },
+  { href: '/cbdcs', label: 'CBDCs', icon: Landmark, description: '181 CBDC programmes in 120 jurisdictions, with official sources.' },
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard, description: 'Live ecosystem metrics, stablecoins, L1/L2 activity, and TVL.' },
   { href: '/grants', label: 'Grants & Perks', icon: DollarSign },
   { href: '/cryptoapis', label: 'Crypto APIs', icon: Code2, description: 'Compare free tiers for RPC, market data, and execution APIs.' },

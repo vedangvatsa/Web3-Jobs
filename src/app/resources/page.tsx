@@ -142,7 +142,7 @@ export default function ResourcesPage() {
                 </div>
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
-                <ToolCard href="/cbdcs" label="CBDC Tracker" description="Track 180+ global Central Bank Digital Currency projects, pilot stages, architecture, and central banks." />
+                <ToolCard href="/cbdcs" label="CBDC Tracker" description="181 CBDC programmes in 120 jurisdictions. Live wallets, pilots, and research files with official sources." />
                 <ToolCard href="/dashboard" label="Web3 Ecosystem Dashboard" description="Live on-chain metrics, stablecoins volume, DeFi TVL, Layer 1 & Layer 2 performance data." />
               </div>
             </section>

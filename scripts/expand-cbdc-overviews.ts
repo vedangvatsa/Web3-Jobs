@@ -1,5 +1,5 @@
 /**
- * Persist formatted overviews (≥300 words) into content/cbdc-catalog.json.
+ * Persist formatted overviews into content/cbdc-catalog.json. Do not pad to a word count.
  *
  *   npx tsx scripts/expand-cbdc-overviews.ts [--apply]
  */

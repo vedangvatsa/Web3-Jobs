@@ -19,7 +19,7 @@ export const revalidate = 3600;
 const cbdcsTitleSegment = 'CBDC Tracker 2026';
 const cbdcsSocialTitle = seoSocialTitle(cbdcsTitleSegment);
 const cbdcsDesc =
-  'Track 180+ Central Bank Digital Currency (CBDC) projects worldwide. Monitor status, retail vs wholesale pilots, DLT technology, and central bank initiatives.';
+  '181 central-bank digital currency programmes in 120 jurisdictions. Live wallets, pilots, research files, and programmes that never issued.';
 
 export const metadata: Metadata = {
   title: seoTitleSegment(cbdcsTitleSegment),
@@ -117,7 +117,7 @@ export default function CbdcsPage() {
           <PageShell>
             <PageHeader title="CBDC Tracker" />
             <LogoStrip
-              title="Tracking Central Bank Digital Currency Projects from Countries Like:"
+              title="Programmes from countries such as"
               logos={majorCountryFlags}
             />
             <CommunityFeedBanner variant="community" />
