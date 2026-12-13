@@ -280223,6 +280223,46 @@
       "attemptId": "1fc1b566-198d-4aee-b3da-95527906b68c",
       "verification": "verified",
       "postId": "0x0f56d7be8b4dd111a6359efda9587a54977e0f13"
+    },
+    {
+      "slug": "eng636",
+      "company": "Bybit",
+      "title": "[EU] ICT Risk Management Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-13T08:15:04.708Z",
+      "expectedText": "Bybit is hiring ICT Risk Management Engineer: https://hashtagweb3.com/eng636/li",
+      "snapshot": {
+        "id": "5042463101",
+        "title": "[EU] ICT Risk Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042463101",
+        "date": "2026-11-19T07:10:13-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Europe",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng636"
+      },
+      "payload": {
+        "text": "Bybit is hiring ICT Risk Management Engineer: https://hashtagweb3.com/eng636/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng636/li",
+          "title": "[EU] ICT Risk Management Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as ICT Risk Management Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng636.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "cceed080-bd1f-42a4-a5e0-e2c7289f53f5",
+      "verification": "creating"
     }
   ]
 }
