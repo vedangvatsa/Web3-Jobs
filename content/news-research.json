@@ -282962,9 +282962,9 @@
         "CryptoSlate"
       ],
       "id": "bab6e3e4d3e427e71cae",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T19:01:02.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
       "articleSlug": "etfweekinflow",
@@ -282990,7 +282990,25 @@
         "updatedAt": "2026-12-13T03:52:32.525Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://farside.co.uk/btc/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:00:09.407Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "2fb3fded733f3d269f80": {
       "source": "Crypto Briefing",
@@ -550062,6 +550080,27 @@
             }
           ],
           "reviewedAt": "2026-12-13T03:53:50.182Z"
+        },
+        "bab6e3e4d3e427e71cae": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://farside.co.uk/btc/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:00:09.407Z",
+          "articleSlug": "etfweekinflow"
         }
       },
       "baselineSlugs": [
