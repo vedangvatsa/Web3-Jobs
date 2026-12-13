@@ -282374,9 +282374,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "50f766f43796701bb1ee",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T22:10:42.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
       "articleSlug": "pqorbit",
@@ -282398,7 +282398,21 @@
         "updatedAt": "2026-12-13T04:05:08.090Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Rechecked both sources on Dec 13: CryptoSlate report and the primary GitHub PR #12904 both read in full. Draft pqorbit.md written (600+ words), hero image public/images/news/pqorbit.jpg compressed to 179KB, quality and formatting audits clean for this file, all outbound links HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/ethereum/EIPs/pull/12904",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:08:19.527Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "5913959b5042fd4f901b": {
       "source": "CoinDesk",
@@ -550131,6 +550145,23 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:00:25.714Z"
+        },
+        "50f766f43796701bb1ee": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Rechecked both sources on Dec 13: CryptoSlate report and the primary GitHub PR #12904 both read in full. Draft pqorbit.md written (600+ words), hero image public/images/news/pqorbit.jpg compressed to 179KB, quality and formatting audits clean for this file, all outbound links HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/ethereum/EIPs/pull/12904",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:08:19.527Z",
+          "articleSlug": "pqorbit"
         }
       },
       "baselineSlugs": [
