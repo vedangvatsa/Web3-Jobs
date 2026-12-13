@@ -280046,7 +280046,8 @@
       },
       "account": "channel:solana",
       "attemptId": "f6ecb246-a501-4c6d-baac-8bc02a1e543b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6fbfb2bd13400888856c71ea10eb5b63c5e2bccb"
     }
   ]
 }
