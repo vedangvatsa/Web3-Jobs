@@ -279733,6 +279733,40 @@
       "attemptId": "949e075b-35b7-4546-8c55-186ad92f7194",
       "verification": "verified",
       "postId": "0x63ff8865968f228542a111b37edaf93bd9b93bd9"
+    },
+    {
+      "slug": "eng636",
+      "company": "Bybit",
+      "title": "[EU] ICT Risk Management Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T08:15:04.708Z",
+      "expectedText": "Bybit is hiring ICT Risk Management Engineer\n\nhttps://hashtagweb3.com/eng636/fc",
+      "snapshot": {
+        "id": "5042463101",
+        "title": "[EU] ICT Risk Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042463101",
+        "date": "2026-11-19T07:10:13-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Europe",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng636"
+      },
+      "payload": {
+        "text": "Bybit is hiring ICT Risk Management Engineer\n\nhttps://hashtagweb3.com/eng636/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng636/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "ff643127-75fb-43b5-b4d0-227ce0dc3bd7",
+      "verification": "creating"
     }
   ]
 }
