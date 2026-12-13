@@ -280460,7 +280460,8 @@
       },
       "account": "profile",
       "attemptId": "0fc4d833-6bee-41ef-8142-49076eea177f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0bd0800ceed3db2dd2e93b5fdf2a31ace8f6b5d7"
     }
   ]
 }
