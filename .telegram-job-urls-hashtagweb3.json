@@ -607,6 +607,14 @@
     "lastUrl": "https://hashtagweb3.com/eng922",
     "updatedAt": "2026-12-12T12:02:29.509Z"
   },
+  "8467493": {
+    "slugs": [
+      "sic"
+    ],
+    "lastSlug": "sic",
+    "lastUrl": "https://hashtagweb3.com/sic",
+    "updatedAt": "2026-12-13T18:20:09.354Z"
+  },
   "8468515": {
     "slugs": [
       "cp8"
@@ -3078,5 +3086,37 @@
     "lastSlug": "cmp297",
     "lastUrl": "https://hashtagweb3.com/cmp297",
     "updatedAt": "2026-12-13T06:23:59.261Z"
+  },
+  "4944123101": {
+    "slugs": [
+      "pme"
+    ],
+    "lastSlug": "pme",
+    "lastUrl": "https://hashtagweb3.com/pme",
+    "updatedAt": "2026-12-13T18:20:09.354Z"
+  },
+  "5025513101": {
+    "slugs": [
+      "eng1000"
+    ],
+    "lastSlug": "eng1000",
+    "lastUrl": "https://hashtagweb3.com/eng1000",
+    "updatedAt": "2026-12-13T18:20:09.354Z"
+  },
+  "5502150008": {
+    "slugs": [
+      "pm647"
+    ],
+    "lastSlug": "pm647",
+    "lastUrl": "https://hashtagweb3.com/pm647",
+    "updatedAt": "2026-12-13T18:20:09.354Z"
+  },
+  "be7b0a9e-44b0-4c0f-b947-563c83f5ca10": {
+    "slugs": [
+      "sls321"
+    ],
+    "lastSlug": "sls321",
+    "lastUrl": "https://hashtagweb3.com/sls321",
+    "updatedAt": "2026-12-13T18:20:09.354Z"
   }
 }

@@ -9199,7 +9199,7 @@
     "sentAt": "2026-12-13T06:23:59.261Z"
   },
   "2f08b987-8e24-43d8-b5a2-042d73715ee5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T18:20:06.795Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9312,6 +9312,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/pme?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project Management Expert</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng1000?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Algorithm Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sic?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SOX IT Controls Lead</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/pm647?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Specialist</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls321?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Consultant</a>",
-    "slotKey": "2026-12-13:afternoon"
+    "slotKey": "2026-12-13:afternoon",
+    "messageId": 156733,
+    "sentAt": "2026-12-13T18:20:09.354Z"
   }
 }
