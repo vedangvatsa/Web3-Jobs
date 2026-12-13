@@ -281574,7 +281574,8 @@
       },
       "account": "channel:base",
       "attemptId": "14144928-b44d-49eb-8e59-df16dc97db32",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe4e1f3deb3f120d73d42ecfa12a6987d80a9180b"
     }
   ]
 }
