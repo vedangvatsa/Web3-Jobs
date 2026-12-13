@@ -16074,7 +16074,7 @@
     "sentAt": "2026-12-13T06:23:46.622Z"
   },
   "570ee12f-a3f7-44cb-85b5-10ccaa591e92": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T06:23:48.177Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -16190,6 +16190,8 @@
       }
     ],
     "message": "- Nous Research is hiring <a href=\"https://hashtagweb3.com/cou3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/mgr275?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solution Consulting Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/rec53?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Talent Acquisition Specialist</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng887?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Global Trading Operations</a>\n- Blockstream is hiring <a href=\"https://hashtagweb3.com/pm666?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director, Enterprise Products &amp; Solutions EMEA</a>",
-    "slotKey": "2026-12-13:morning"
+    "slotKey": "2026-12-13:morning",
+    "messageId": 257,
+    "sentAt": "2026-12-13T06:23:50.462Z"
   }
 }
