@@ -280530,7 +280530,8 @@
       },
       "account": "channel:web3",
       "attemptId": "dc5e6f32-a9aa-4cd0-a675-f5748ed261ae",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x54521e54b61c5a60b4d044beea441a8b1df2335a"
     }
   ]
 }
