@@ -2573,5 +2573,36 @@
     "slotKey": "2026-12-13:morning",
     "messageId": 156731,
     "sentAt": "2026-12-13T06:24:51.581Z"
+  },
+  "77f44527-42ee-4e33-890b-5eec7d6ca3a5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T18:23:26.910Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Upbit and Bithumb Halt CFX Transfers Following Conflux Outage",
+        "summary": "On Dec. 13, both exchanges paused deposits and withdrawals due to block production issues, but spot trading continued.",
+        "link": "https://hashtagweb3.com/cfxhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls"
+      },
+      {
+        "index": -1,
+        "headline": "Evernorth Secures $80.7M Equity Facility to Buy XRP",
+        "summary": "The firm agreed on Oct. 23 to sell 5.2 million shares to a Cantor Fitzgerald affiliate.",
+        "link": "https://hashtagweb3.com/evernorthcantor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Evernorth signs Cantor equity facility to fund XRP purchases"
+      },
+      {
+        "index": -1,
+        "headline": "Initia exploit drains bridge funds and halts user withdrawals",
+        "summary": "Attackers minted $7.48 million in unbacked tokens on October 23, leaving the USDC reserve with $63.",
+        "link": "https://hashtagweb3.com/initiareserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Initia hack drove its USDC bridge reserve down to $63 as withdrawals failed"
+      }
+    ],
+    "slotKey": "2026-12-13:afternoon"
   }
 }
