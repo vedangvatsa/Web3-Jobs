@@ -277778,7 +277778,8 @@
       },
       "account": "channel:growth",
       "attemptId": "d64d54a5-13a8-433f-a661-ca9f1d4422cc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x169dc2cd96ec9fc8233411a7d6a6402210d0f388"
     }
   ]
 }
