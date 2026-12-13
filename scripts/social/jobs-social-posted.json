@@ -282134,7 +282134,8 @@
       },
       "account": "channel:web3",
       "attemptId": "b1d5aea7-d122-4c7e-bf02-54ea78ec5dbf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x976d95c400df4b80c6d08bb1a252b98f278114e9"
     }
   ]
 }
