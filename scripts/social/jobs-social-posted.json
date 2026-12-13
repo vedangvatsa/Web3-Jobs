@@ -282755,6 +282755,36 @@
       "attemptId": "8624b7e1-bc52-48b0-8107-372d5d79a65a",
       "verification": "verified",
       "postId": "691827047618629_1176423928298174"
+    },
+    {
+      "slug": "eng801",
+      "company": "Block",
+      "title": "Solutions Engineer",
+      "platform": "x",
+      "postedAt": "2026-12-13T22:43:29.032Z",
+      "expectedText": "Block is hiring Solutions Engineer\n\nhttps://hashtagweb3.com/eng801/x",
+      "snapshot": {
+        "id": "5456605008",
+        "title": "Solutions Engineer",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5456605008?gh_jid=5456605008",
+        "date": "2026-11-16T19:39:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "20230 S&M - Sales - Commerce Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng801"
+      },
+      "payload": {
+        "text": "Block is hiring Solutions Engineer\n\nhttps://hashtagweb3.com/eng801/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "50129efd-5187-433d-8e4a-9f17fcdc0a2d",
+      "verification": "creating"
     }
   ]
 }
