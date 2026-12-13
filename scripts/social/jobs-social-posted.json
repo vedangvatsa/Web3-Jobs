@@ -281020,7 +281020,8 @@
       },
       "account": "channel:growth",
       "attemptId": "1b3d9d9b-03c5-41ae-9a49-7160c11d5e31",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x28792e776865cd7e710e1cff2f5d5010fa5e657f"
     }
   ]
 }
