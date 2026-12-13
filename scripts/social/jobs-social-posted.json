@@ -282602,7 +282602,8 @@
       },
       "account": "channel:design",
       "attemptId": "f7d755cc-37be-44ef-85e1-fc02faf69ef9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3b5e5c5e28fcd719c8257b6210ec34860ab4416e"
     }
   ]
 }
