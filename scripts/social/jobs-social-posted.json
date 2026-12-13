@@ -280812,6 +280812,40 @@
       "attemptId": "85e3f372-0358-470a-bb8e-0f94348d1026",
       "verification": "verified",
       "postId": "0xdf30ad562d0c48b1e23454a050651ede00e4d7e3"
+    },
+    {
+      "slug": "an225",
+      "company": "Binance",
+      "title": "P2P Dispute Analyst (Africa)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T09:52:44.705Z",
+      "expectedText": "Binance is hiring P2P Dispute Analyst\n\nhttps://hashtagweb3.com/an225/fc",
+      "snapshot": {
+        "id": "5047033101",
+        "title": "P2P Dispute Analyst (Africa)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047033101",
+        "date": "2026-11-25T06:29:55-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Ghana; Kenya; South Africa",
+        "department": "P2P",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an225"
+      },
+      "payload": {
+        "text": "Binance is hiring P2P Dispute Analyst\n\nhttps://hashtagweb3.com/an225/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an225/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "d9226be9-8bb6-438f-a22a-7649bd2c41f5",
+      "verification": "creating"
     }
   ]
 }
