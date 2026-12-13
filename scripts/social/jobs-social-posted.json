@@ -280670,7 +280670,8 @@
       },
       "account": "channel:developers",
       "attemptId": "dbd6063e-90e1-4eb3-b30a-a12fcad891e3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb9f9763664e574047b3ec790a6b51ab58dd69067"
     }
   ]
 }
