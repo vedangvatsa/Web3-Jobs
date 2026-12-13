@@ -277063,6 +277063,34 @@
       "attemptId": "705f11a5-5a3f-42b6-824b-6e741372268d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr417",
+      "company": "Binance",
+      "title": "Senior Enterprise Risk Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-13T03:06:29.306Z",
+      "expectedText": "Binance is hiring Senior Enterprise Risk Manager: https://hashtagweb3.com/mgr417/fb",
+      "snapshot": {
+        "id": "5021503101",
+        "title": "Senior Enterprise Risk Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5021503101",
+        "date": "2026-11-24T23:43:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr417"
+      },
+      "payload": {
+        "message": "Binance is hiring Senior Enterprise Risk Manager: https://hashtagweb3.com/mgr417/fb",
+        "link": "https://hashtagweb3.com/mgr417/fb"
+      },
+      "attemptId": "8b328128-dc63-408f-b0d1-c1be6aee532b",
+      "verification": "creating"
     }
   ]
 }
