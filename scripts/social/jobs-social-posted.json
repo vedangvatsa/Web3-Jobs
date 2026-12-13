@@ -277780,6 +277780,46 @@
       "attemptId": "d64d54a5-13a8-433f-a661-ca9f1d4422cc",
       "verification": "verified",
       "postId": "0x169dc2cd96ec9fc8233411a7d6a6402210d0f388"
+    },
+    {
+      "slug": "fe30",
+      "company": "Stripe",
+      "title": "Frontend Engineer, Payments & Risk",
+      "platform": "linkedin",
+      "postedAt": "2026-12-13T03:13:13.383Z",
+      "expectedText": "Stripe is hiring Frontend Engineer, Payments & Risk: https://hashtagweb3.com/fe30/li",
+      "snapshot": {
+        "id": "8289422",
+        "title": "Frontend Engineer, Payments & Risk",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8289422",
+        "date": "2026-12-04T11:33:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "",
+        "department": "8582 Optimized Checkout - Eng",
+        "active": true,
+        "dateVerified": true,
+        "slug": "fe30"
+      },
+      "payload": {
+        "text": "Stripe is hiring Frontend Engineer, Payments & Risk: https://hashtagweb3.com/fe30/li",
+        "link": {
+          "url": "https://hashtagweb3.com/fe30/li",
+          "title": "Frontend Engineer, Payments & Risk at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Frontend Engineer, Payments & Risk. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/fe30.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "8486d49f-3da6-4c13-b6aa-1d82736a4830",
+      "verification": "creating"
     }
   ]
 }
