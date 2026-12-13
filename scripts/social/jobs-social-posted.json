@@ -279596,6 +279596,38 @@
       "attemptId": "7b29c460-adb9-468c-9fe0-f0e1805cb48e",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 13-Dec-26 00:15:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Acz5PPrGNQF-3807Y-vWpI-\"}"
+    },
+    {
+      "slug": "eng636",
+      "company": "Bybit",
+      "title": "[EU] ICT Risk Management Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-13T08:15:04.708Z",
+      "expectedText": "Bybit is hiring ICT Risk Management Engineer: https://hashtagweb3.com/eng636/bsky",
+      "snapshot": {
+        "id": "5042463101",
+        "title": "[EU] ICT Risk Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042463101",
+        "date": "2026-11-19T07:10:13-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Vienna, Austria",
+        "department": "Europe",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng636"
+      },
+      "payload": {
+        "text": "Bybit is hiring ICT Risk Management Engineer: https://hashtagweb3.com/eng636/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng636/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng636.png?v=8",
+        "company": "Bybit",
+        "title": "[EU] ICT Risk Management Engineer",
+        "description": "Join Bybit as ICT Risk Management Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "c14adad4-5a11-4717-9e40-e97c1ee349f4",
+      "verification": "creating"
     }
   ]
 }
