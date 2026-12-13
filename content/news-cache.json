@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-13T06:23:33.870Z",
+  "generatedAt": "2026-12-13T08:07:57.287Z",
   "items": [
+    {
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 13 Dec 2026 07:07:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
@@ -536,14 +544,6 @@
       "creator": "Agent",
       "contentSnippet": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
