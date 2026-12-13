@@ -281401,6 +281401,40 @@
       "attemptId": "0b38f717-156c-47a7-b7b8-4e7f69256500",
       "verification": "verified",
       "postId": "0x4c42c367096841d7b9d04367f638df48830d620f"
+    },
+    {
+      "slug": "cm21",
+      "company": "Binance",
+      "title": "Community & Events Manager (SEA)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-13T18:21:36.799Z",
+      "expectedText": "Binance is hiring Community & Events Manager\n\nhttps://hashtagweb3.com/cm21/fc",
+      "snapshot": {
+        "id": "5025838101",
+        "title": "Community & Events Manager (SEA)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025838101",
+        "date": "2026-11-25T03:20:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Vietnam",
+        "department": "Regional Growth & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm21"
+      },
+      "payload": {
+        "text": "Binance is hiring Community & Events Manager\n\nhttps://hashtagweb3.com/cm21/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cm21/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "cf6bb9b3-029b-4031-85cb-baf42a7b9b18",
+      "verification": "creating"
     }
   ]
 }
