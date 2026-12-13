@@ -279383,7 +279383,8 @@
       },
       "account": "channel:design",
       "attemptId": "82ebaa7d-afaa-46f2-871f-28d11b2af723",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1b4e1d1e1a5b91c79e09e5f3962b6807a540c118"
     }
   ]
 }
