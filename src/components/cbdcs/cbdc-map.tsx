@@ -171,7 +171,7 @@ export function CbdcMap({ cbdcs }: { cbdcs: CbdcProfile[] }) {
             <div>
               <h2 className="font-semibold text-foreground text-sm">CBDC Countries</h2>
               <p className="text-xs text-muted-foreground">
-                {groups.length} countries tracked on map
+                {groups.length} jurisdictions tracked on map
               </p>
             </div>
             <div className="flex-1 space-y-1 overflow-y-auto pr-1">
