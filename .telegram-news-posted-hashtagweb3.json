@@ -232,6 +232,9 @@
   "https://hashtagweb3.com/difficultycut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/pqorbit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cfxhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/evernorthcantor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/initiareserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -697,6 +700,12 @@
   "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
   "Ethereum EIP-8558 limits finality votes to 6,144 validators",
   "Ethereum quantum proposal would limit finality votes to 6,144 validators",
+  "Upbit and Bithumb Halt CFX Transfers Following Conflux Outage",
+  "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls",
+  "Evernorth Secures $80.7M Equity Facility to Buy XRP",
+  "Evernorth signs Cantor equity facility to fund XRP purchases",
+  "Initia exploit drains bridge funds and halts user withdrawals",
+  "Initia hack drove its USDC bridge reserve down to $63 as withdrawals failed",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -929,5 +938,8 @@
   "fp:000|400|both|december31|dog|dogecoin|end|exclusiv|fee|foundation",
   "fp:776|adjustment|block979|december|difficulty|dropped718|falls718|gain|low|min",
   "fp:150|babylon|btc|december10|decreas|drops90|end|falls90|follow|kraken",
-  "fp:144|attestation|block|eip8558|finality|high|limit|manag|participant|proposal"
+  "fp:144|attestation|block|eip8558|finality|high|limit|manag|participant|proposal",
+  "fp:bithumb|block|both|but|cfx|conflux|continu|dec13|deposit|due",
+  "fp:52m|807m|affiliat|agr|buy|cantor|equity|evernorth|facility|firm",
+  "fp:748m|attacker|bridg|down|drain|drov|exploit|fail|hack|halt"
 ]

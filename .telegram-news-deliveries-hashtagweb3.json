@@ -2575,7 +2575,7 @@
     "sentAt": "2026-12-13T06:24:51.581Z"
   },
   "77f44527-42ee-4e33-890b-5eec7d6ca3a5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T18:23:26.910Z",
     "stories": [
       {
@@ -2603,6 +2603,8 @@
         "originalTitle": "Initia hack drove its USDC bridge reserve down to $63 as withdrawals failed"
       }
     ],
-    "slotKey": "2026-12-13:afternoon"
+    "slotKey": "2026-12-13:afternoon",
+    "messageId": 156734,
+    "sentAt": "2026-12-13T18:23:37.746Z"
   }
 }
