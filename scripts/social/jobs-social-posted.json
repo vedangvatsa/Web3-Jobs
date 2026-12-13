@@ -276354,6 +276354,38 @@
       "attemptId": "4bb8e447-b4f0-45ce-9026-42f347abe10a",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 12-Dec-26 19:07:10 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AbCLTF8fHo5djV2mYfnDqMk\"}"
+    },
+    {
+      "slug": "mgr417",
+      "company": "Binance",
+      "title": "Senior Enterprise Risk Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-13T03:06:29.306Z",
+      "expectedText": "Binance is hiring Senior Enterprise Risk Manager: https://hashtagweb3.com/mgr417/bsky",
+      "snapshot": {
+        "id": "5021503101",
+        "title": "Senior Enterprise Risk Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5021503101",
+        "date": "2026-11-24T23:43:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
+        "department": "Operational Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr417"
+      },
+      "payload": {
+        "text": "Binance is hiring Senior Enterprise Risk Manager: https://hashtagweb3.com/mgr417/bsky",
+        "linkUrl": "https://hashtagweb3.com/mgr417/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mgr417.png?v=8",
+        "company": "Binance",
+        "title": "Senior Enterprise Risk Manager",
+        "description": "Join Binance as Senior Enterprise Risk Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "b70cb123-595d-44d2-a6aa-0acd18313e15",
+      "verification": "creating"
     }
   ]
 }
