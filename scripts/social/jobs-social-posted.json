@@ -283524,6 +283524,34 @@
       "attemptId": "32e37f8d-8138-403e-a9ca-5cd16d820238",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng801",
+      "company": "Block",
+      "title": "Solutions Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-13T22:43:29.032Z",
+      "expectedText": "Block is hiring Solutions Engineer: https://hashtagweb3.com/eng801/fb",
+      "snapshot": {
+        "id": "5456605008",
+        "title": "Solutions Engineer",
+        "company": "Block",
+        "link": "http://block.xyz/careers/jobs/5456605008?gh_jid=5456605008",
+        "date": "2026-11-16T19:39:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Block [block]",
+        "location": "Bay Area, CA, United States of America",
+        "department": "20230 S&M - Sales - Commerce Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng801"
+      },
+      "payload": {
+        "message": "Block is hiring Solutions Engineer: https://hashtagweb3.com/eng801/fb",
+        "link": "https://hashtagweb3.com/eng801/fb"
+      },
+      "attemptId": "e4e83f0a-2a30-415e-979e-3280b71f166f",
+      "verification": "creating"
     }
   ]
 }
