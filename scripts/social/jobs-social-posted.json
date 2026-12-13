@@ -277673,7 +277673,8 @@
       },
       "account": "channel:ai",
       "attemptId": "9368004a-4642-4dcc-ae6b-05fcbe6a2535",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe91c0816048955ece579ef6426d3be50e679d4d5"
     }
   ]
 }
