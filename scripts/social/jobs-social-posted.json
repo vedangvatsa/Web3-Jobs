@@ -277743,7 +277743,8 @@
       },
       "account": "channel:design",
       "attemptId": "765a5155-cf48-4a6d-8a9e-9bf1f8f91bcd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x55e2362bf8b4a9ef7a2d4d8da7e4e7d754962f5d"
     }
   ]
 }
