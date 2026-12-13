@@ -1,42 +1,42 @@
 [
   {
+    "slug": "babylonstake",
+    "title": "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
+    "description": "Bitcoin staked on Babylon has dropped to about 4,150 BTC from 41,604 BTC on Nov. 25 after Kraken ended its Babylon-powered staking service on Dec. 10, DefiLlama data shows.",
+    "category": "News",
+    "publishedDate": "2026-12-13",
+    "image": "/images/news/babylonstake.jpg"
+  },
+  {
+    "slug": "cfxhalt",
+    "title": "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls",
+    "description": "South Korea's two largest exchanges paused CFX deposits and withdrawals on Dec. 13 after the Conflux network went hours without a new block, while spot trading continued on both venues.",
+    "category": "News",
+    "publishedDate": "2026-12-13",
+    "image": "/images/news/cfxhalt.jpg"
+  },
+  {
+    "slug": "difficultycut",
+    "title": "Bitcoin Mining Difficulty Falls 7.18% at December Retarget",
+    "description": "Bitcoin's mining difficulty dropped 7.18% to 134.68 trillion at block 979,776 on December 12, 2026, reversing November's increase while hashprice hovered at record lows for miners.",
+    "category": "News",
+    "publishedDate": "2026-12-13",
+    "image": "/images/news/difficultycut.jpg"
+  },
+  {
+    "slug": "pqorbit",
+    "title": "Ethereum quantum proposal would limit finality votes to 6,144 validators",
+    "description": "A Dec. 11 revision of EIP-8558 would confine finality votes to a stake-ranked core of up to 6,144 validators while smaller validators keep block proposals and orbit attestation duties.",
+    "category": "News",
+    "publishedDate": "2026-12-13",
+    "image": "/images/news/pqorbit.jpg"
+  },
+  {
     "slug": "coinbasequantumdates",
     "title": "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys",
     "description": "Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to expect large wallet transfers.",
     "category": "News",
     "publishedDate": "2026-12-11",
     "image": "/images/news/coinbasequantumdates.jpg"
-  },
-  {
-    "slug": "eurodeal",
-    "title": "EU negotiators reach provisional deal on digital euro rules",
-    "description": "The Council and Parliament agreed on holding limits, merchant fees and cash safeguards for the digital euro, with formal votes still pending before the ECB can set a launch date.",
-    "category": "News",
-    "publishedDate": "2026-12-11",
-    "image": "/images/news/eurodeal.jpg"
-  },
-  {
-    "slug": "hktaxbreak",
-    "title": "Hong Kong adds digital assets to fund and family office tax breaks",
-    "description": "Lawmakers passed a bill on Dec. 9 widening profits tax exemptions for private funds and single family offices, with digital assets among the newly covered investments.",
-    "category": "News",
-    "publishedDate": "2026-12-11",
-    "image": "/images/news/hktaxbreak.jpg"
-  },
-  {
-    "slug": "latitudeats",
-    "title": "Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027",
-    "description": "Nasdaq said on Dec. 10 it will launch Latitude ATS in the second quarter of 2027, subject to regulatory approval, with BNY and Payward as initial settlement counterparties.",
-    "category": "News",
-    "publishedDate": "2026-12-11",
-    "image": "/images/news/latitudeats.jpg"
-  },
-  {
-    "slug": "wastakingorder",
-    "title": "Washington judge clears Coinbase staking of state securities charges",
-    "description": "An administrative law judge granted Coinbase summary judgment on Dec. 10, setting aside Washington's 2023 charges and a proposed $4 million fine over custodial staking.",
-    "category": "News",
-    "publishedDate": "2026-12-11",
-    "image": "/images/news/wastakingorder.jpg"
   }
 ]

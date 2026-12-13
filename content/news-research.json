@@ -282384,7 +282384,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "50f766f43796701bb1ee",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T22:10:42.000Z",
@@ -282422,7 +282422,8 @@
         }
       ],
       "reviewedAt": "2026-12-13T04:08:19.527Z",
-      "lastReviewedDay": "2026-12-13"
+      "lastReviewedDay": "2026-12-13",
+      "publishedAt": "2026-12-13T05:21:01.773Z"
     },
     "5913959b5042fd4f901b": {
       "source": "CoinDesk",
@@ -282439,7 +282440,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "5913959b5042fd4f901b",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T18:55:27.000Z",
@@ -282481,7 +282482,8 @@
         }
       ],
       "reviewedAt": "2026-12-13T04:23:13.754Z",
-      "lastReviewedDay": "2026-12-13"
+      "lastReviewedDay": "2026-12-13",
+      "publishedAt": "2026-12-13T05:21:01.773Z"
     },
     "dc6c8dce16b334e9c5a6": {
       "source": "Crypto Briefing",
@@ -282917,7 +282919,7 @@
         "The Defiant"
       ],
       "id": "696ca673882d466afb2e",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T20:52:17.000Z",
@@ -282983,7 +282985,8 @@
         }
       ],
       "reviewedAt": "2026-12-13T03:48:57.766Z",
-      "lastReviewedDay": "2026-12-13"
+      "lastReviewedDay": "2026-12-13",
+      "publishedAt": "2026-12-13T05:21:01.773Z"
     },
     "73b78736bb02e498f149": {
       "source": "Crypto Briefing",
@@ -283038,7 +283041,7 @@
         "CryptoSlate"
       ],
       "id": "bab6e3e4d3e427e71cae",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T19:01:02.000Z",
@@ -283067,8 +283070,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
@@ -283083,8 +283086,39 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-13T04:00:09.407Z",
-      "lastReviewedDay": "2026-12-13"
+      "reviewedAt": "2026-12-13T05:20:41.705Z",
+      "lastReviewedDay": "2026-12-13",
+      "retrySearches": [
+        "Repair and revalidate the preserved etfweekinflow draft against its original sources: Source link HTTP 403: https://farside.co.uk/btc/"
+      ],
+      "nextReviewDate": "2026-12-14",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://farside.co.uk/btc/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:00:09.407Z",
+          "articleSlug": "etfweekinflow"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://farside.co.uk/btc/"
+        ],
+        "isolatedAt": "2026-12-13T05:20:41.705Z"
+      }
     },
     "2fb3fded733f3d269f80": {
       "source": "Crypto Briefing",
@@ -283132,7 +283166,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "8f40824010e5d28d7a96",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
       "attempts": 1,
       "expiresAt": "2026-12-16T01:25:56.000Z",
@@ -283155,7 +283189,8 @@
       ],
       "reviewedAt": "2026-12-13T04:18:51.746Z",
       "articleSlug": "cfxhalt",
-      "lastReviewedDay": "2026-12-13"
+      "lastReviewedDay": "2026-12-13",
+      "publishedAt": "2026-12-13T05:21:01.773Z"
     },
     "e6d8ed863855a49db41b": {
       "source": "Crypto Briefing",
@@ -548148,7 +548183,7 @@
     "2026-12-13": {
       "day": "2026-12-13",
       "startedAt": "2026-12-13T03:19:00.266Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "5d7ea10ace140322cbbc",
         "b2ef043586c3328ec3d7",
@@ -550103,7 +550138,7 @@
           ]
         },
         "696ca673882d466afb2e": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 12 retarget (block 979,776, 7.18% cut to 134.68T, +7.61% Nov 27, -9.13% Nov 14, 7.73% revenue ratio, 155.97T peak on 2025-10-29) against the mempool.space difficulty-adjustments APIs and read Crypto Briefing, Bitcoin.com News and OnchainBeat in full. BeInCrypto and The Defiant returned Cloudflare 403 challenges to WebFetch and direct GET with the readiness UA. Draft difficultycut.md (652 words) and hero image pass quality, formatting and typecheck gates; all six outbound links returned HTTP 200.",
           "sourceChecks": [
@@ -550137,7 +550172,8 @@
             }
           ],
           "reviewedAt": "2026-12-13T03:48:57.766Z",
-          "articleSlug": "difficultycut"
+          "articleSlug": "difficultycut",
+          "publishedAt": "2026-12-13T05:21:01.773Z"
         },
         "dc6c8dce16b334e9c5a6": {
           "status": "rejected",
@@ -550272,9 +550308,9 @@
           "reviewedAt": "2026-12-13T03:53:50.182Z"
         },
         "bab6e3e4d3e427e71cae": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
@@ -550289,8 +550325,38 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-13T04:00:09.407Z",
-          "articleSlug": "etfweekinflow"
+          "reviewedAt": "2026-12-13T05:20:41.705Z",
+          "articleSlug": "etfweekinflow",
+          "retrySearches": [
+            "Repair and revalidate the preserved etfweekinflow draft against its original sources: Source link HTTP 403: https://farside.co.uk/btc/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the 571M weekly total by summing Farside's Dec 7-11 daily rows (214.0+418.2+177.1-40.8-197.2=571.3) and FBTC's 606.1M; CryptoSlate's report matches. The Block URL returned 403 and was not cited. Article drafted at content/articles/etfweekinflow.md with self-hosted Frankfurt Stock Exchange photo; quality and formatting audits clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://farside.co.uk/btc/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-13T04:00:09.407Z",
+              "articleSlug": "etfweekinflow"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://farside.co.uk/btc/"
+            ],
+            "isolatedAt": "2026-12-13T05:20:41.705Z"
+          }
         },
         "f1bac8f0a8a913de2add": {
           "status": "rejected",
@@ -550309,7 +550375,7 @@
           "reviewedAt": "2026-12-13T04:00:25.714Z"
         },
         "50f766f43796701bb1ee": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Rechecked both sources on Dec 13: CryptoSlate report and the primary GitHub PR #12904 both read in full. Draft pqorbit.md written (600+ words), hero image public/images/news/pqorbit.jpg compressed to 179KB, quality and formatting audits clean for this file, all outbound links HTTP 200.",
           "sourceChecks": [
@@ -550323,7 +550389,8 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:08:19.527Z",
-          "articleSlug": "pqorbit"
+          "articleSlug": "pqorbit",
+          "publishedAt": "2026-12-13T05:21:01.773Z"
         },
         "e6d8ed863855a49db41b": {
           "status": "rejected",
@@ -550398,7 +550465,7 @@
           "reviewedAt": "2026-12-13T04:09:59.317Z"
         },
         "8f40824010e5d28d7a96": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Upbit and Bithumb suspension notices as reported by three independent outlets; read Crypto Briefing, OnchainBeat and Wu Blockchain in full and reconciled the conflicting notice times and block heights in the copy. All three source links return 200.",
           "sourceChecks": [
@@ -550416,7 +550483,8 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:18:51.746Z",
-          "articleSlug": "cfxhalt"
+          "articleSlug": "cfxhalt",
+          "publishedAt": "2026-12-13T05:21:01.773Z"
         },
         "b3f25a89dfb73461ef49": {
           "status": "rejected",
@@ -550480,7 +550548,7 @@
           "reviewedAt": "2026-12-13T04:19:55.383Z"
         },
         "5913959b5042fd4f901b": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read OnchainBeat's Dec. 13 update and TokenPost's Dec. 12 report in full; both return 200 and agree on the DefiLlama series and the 33,000 BTC estimate. CoinDesk original was unreachable (HTTP 429) and was not cited. Article audits and link checks pass.",
           "sourceChecks": [
@@ -550498,7 +550566,8 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:23:13.754Z",
-          "articleSlug": "babylonstake"
+          "articleSlug": "babylonstake",
+          "publishedAt": "2026-12-13T05:21:01.773Z"
         }
       },
       "baselineSlugs": [
@@ -551123,9 +551192,270 @@
         "total": 74,
         "checkedAt": "2026-12-13T03:19:00.266Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://farside.co.uk/btc/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-13T05:21:01.773Z",
+        "publishedIds": [
+          "50f766f43796701bb1ee",
+          "5913959b5042fd4f901b",
+          "696ca673882d466afb2e",
+          "8f40824010e5d28d7a96"
+        ],
+        "articleSlugs": [
+          "pqorbit",
+          "babylonstake",
+          "difficultycut",
+          "cfxhalt"
+        ],
+        "pendingIds": [
+          "5d7ea10ace140322cbbc",
+          "b2ef043586c3328ec3d7",
+          "a1e62485f7ca415ac759",
+          "e5880e6ab5649d0e5dc7",
+          "1278b2ae3fbbb14c1bfa",
+          "d70d095f602b082c2e3f",
+          "00af3588177cd6932132",
+          "400f313f9c096b4a18cf",
+          "0b021a507c1f16d909d8",
+          "14994fc5d96bbce88117",
+          "69d9679f2750346fcbdf",
+          "cbc33160274cdccf60c8",
+          "2c8a83bf69536c55b700",
+          "e105dcc780169e30ead1",
+          "27b888693fc79c2a9d8d",
+          "1e0fd8b0ecd5d96a5b56",
+          "d3a3bda05c4e5cb42de8",
+          "03a2f8c603c6c1eeab4d",
+          "b3f80c9ffd686ca6bd87",
+          "d5adbf90635b7df57f28",
+          "158b6bae648342d99b49",
+          "cf92d805441455a25d1d",
+          "14bf7876f93706dc4bef",
+          "dcb5afae76f4a503d7bd",
+          "553a547d84eb5d121c2c",
+          "0519c952426ab61e109f",
+          "bd117274f921dbb324fd",
+          "861d6bc90f8489aef868",
+          "8f6c72e6d98cf24a531f",
+          "5551a19fb520b1508191",
+          "a236c2e3286b15b1ffdf",
+          "203e55530ad8f75d6758",
+          "8fca99f4d5e4f9537eef",
+          "a318507ffceca83f26e5",
+          "b85a4642b7fdb6e20570",
+          "035672d5b17d23aa8ea9",
+          "9992926305b2be4d3820",
+          "d4eaeec19379c69a8c85",
+          "bab6e3e4d3e427e71cae",
+          "2faf02345452d352aead",
+          "c0b2322abdb56b578e92",
+          "4220c2239e5c3afd18b0",
+          "ba9ef482b72cf6929ebf",
+          "2f9a2cb1f380cf4e4036",
+          "e5cc28422d95c9f5efc6",
+          "40489afe6c9343a6caca",
+          "c419ab2026f21d324337",
+          "f47c58e60024d82db0fc",
+          "1c0e07c7e4bec544d80f",
+          "99f37ae4b9c481321453",
+          "a317b023d513810de6a9",
+          "441fd797b99e558dc132",
+          "a02478f9e861799b4e91",
+          "efa38f1a96159bdae365",
+          "2c7ca850e16a7550aaa5",
+          "50cad36d3b66858a4273",
+          "9c910ac46062a5ea5aa1",
+          "bc7c2b4ddc00488ee13a",
+          "67b1a49c221832f9bb71",
+          "9f04133037ba15ee2e87",
+          "af5448f9cd49a3682e5c",
+          "c95b72163573308780a6",
+          "27236198cb5dd242225d",
+          "986f243e0e8fd1523d11",
+          "4de9d7528e90ab94ee2d",
+          "7f508da3ae67b2a5d862",
+          "447ade634847ffa94417",
+          "43d7b45324dddf324a9d",
+          "713812728cbe5958c0dd",
+          "1eba87b71f237539b4de",
+          "87a1bc7987f22a7e130f",
+          "0d51382995773bc79abd",
+          "207673d769b6c9ab99a4",
+          "e076c5086aab5ef64f19",
+          "f692b103db478c12c8a0",
+          "36cd813e6480d4e423a4",
+          "330cdaa4ad4eec775b39",
+          "d8535c5de5d00423d2a5",
+          "41f76e2d4f8843c508eb",
+          "76db3ec39f17252365e0",
+          "79757c38cabe229f41f2",
+          "34f57cf38e5a3961ca91",
+          "d55e7f00bcf6da1d2326",
+          "b34f4bab8570d55149a1",
+          "cd5f60a59ea99c160437",
+          "09882c60b3fc3dd5b30b",
+          "ee3bd763a3fa5eeb2671",
+          "2461d8e863be7cddedae",
+          "d38baea72e5e87a6aaf7",
+          "64e9b7f234db8d780c21",
+          "b1339bbc9050dcc9b586",
+          "f678c8c2def07abf6ea2",
+          "f2c3bb53a3581987113b",
+          "7ffd337b128fbb8a89cd",
+          "e702d841abfc3c2eb8f4",
+          "21200bb5cba335d8dd10",
+          "805d4835d0bb209e6ab5",
+          "6f948d460e71e854407b",
+          "fec7fa5e3fe7c10cbf03",
+          "d2917362fbe439ea29bd",
+          "5534a11232d335712609",
+          "ccfbed73477cf68846b7",
+          "e748b5d21bc40ab888c0",
+          "481317326cf452d089ea",
+          "cbaf599d10fb30f04c7a",
+          "528d2c3c9c75f31085a6",
+          "e792cb1996c0cf2738a1",
+          "61403fd239057e8b1cf6",
+          "6aeb60bacff47a1dbd09",
+          "ab70072c836aa6d05d05",
+          "9e5b9a3a4e5bff1fa99b",
+          "84e2908329493e526e63",
+          "351f3af8b7670baf479b",
+          "6aa51fc34c636914712c",
+          "0cc5ba121a557d419071",
+          "2d6193ec65256186f254",
+          "4f42c4fed2a357bfe57b",
+          "c32ed9d13b115d9faaff",
+          "19fd0ee045d584561c20",
+          "695bdeaddcbdd7c5ceac",
+          "0e906ae90095deeb0370",
+          "cdee0676d52fff797eb4",
+          "456650dcedde70fd1db2",
+          "022e475f8d55f0b9bfcb",
+          "cb18207ca216be671400",
+          "da2fb6addcf61793ce4d",
+          "dfdd1d436452a27c5b6c",
+          "9c91f10a78dc8f110991",
+          "a81ae088735f6adf372d",
+          "2bd0e9fc6883fdba9599",
+          "3594eeeb9b70c6496db2",
+          "b3d5daaebfe630672e24",
+          "dec11deccb9c2e0f8c75",
+          "11f16bdee47bebf20f5e",
+          "049a96e34a00b7cfb579",
+          "a375dd91a101ad34caba",
+          "b5326e2477fead124244",
+          "8f8295c8657aca0aaec3",
+          "609344b6290778c6f843",
+          "f58a6a037525c44433fb",
+          "58a92d5b051a1e2e5323",
+          "1d84b3034607047ec067",
+          "b2b76cbc8cc162c3447b",
+          "f2fd7a5f4c656c1dc572",
+          "4cb90e59a000a0ba7a5d",
+          "97f98f45547fa78a04a1",
+          "b444106805f822c64218",
+          "40938d4bb2485241322e",
+          "a5f110710a0dd89ae8d2",
+          "e56deeeff18051c11546",
+          "9fd3de7d69b7338480b0",
+          "3481667f92bd14a935bc",
+          "000536365804c385053e",
+          "192b4dbb7070d86ba8a9",
+          "638482d67cf759b47723",
+          "4ef6b24aa8db3cf91277",
+          "af4ad51cf789f4583ddc",
+          "09c2b5a36006ce834374",
+          "4b6234238a4938451c5c",
+          "354b725fcc0bf42256a5",
+          "547008496aad3f44478f",
+          "553cab33c5d5316b334e",
+          "cb5fa5a92221c04b7ace",
+          "35f7b540d6a48f6e8074",
+          "517c8a6bc07badd1742f",
+          "5cfe2dff0694f6d0078d",
+          "fe12a0975664900f7632",
+          "29474f33767d3d51d4d4",
+          "b99cd629b409555e698f",
+          "ed36f794adbd714e3456",
+          "c9a309ee616b6aea1d03",
+          "2dbdada163ed1428179f",
+          "3a6b6d0fea9744b62d98",
+          "a34f150b5ecb91e8d2c3",
+          "337cdd9eff225b32780c",
+          "feeab69e569caade6132",
+          "eb158b003ca0986b7616",
+          "d1299d907a2f5a8a392d",
+          "bacfd4e3a6a010d0923b",
+          "f6274beba439bdd97522",
+          "cf475363e4bbc484fe6e",
+          "b406836b8ea0c4944296",
+          "688dd232636f98121557",
+          "5a1a53cce4009833e909",
+          "d8cd2e3d7ccc67b27185",
+          "f702994625910bc95b2c",
+          "a4f9a85686f9b454ff84",
+          "b459a1403f42f8daba03",
+          "1277a2f0243194b6afaf",
+          "4c8385937ff7301099c2",
+          "ddeb1adcdbaee971f1b1",
+          "01f7f32fc1d39fcf8ebe",
+          "0f1c73f86a5ccc894be8",
+          "b60857788178539b64ca",
+          "5af2cafdf41604aed48a",
+          "4b6a261380a2cf08d207",
+          "fadeeb5ac718c33fc89d",
+          "7882bcd0f18b592ddf5a",
+          "f946d247749f1c160a1b",
+          "c27ee8258c90c3983eb6",
+          "90d9b3e26514c7947fed",
+          "9fc528797ac3056ad134",
+          "cef5c4e46e674d80dc82",
+          "62171fb978ed31e1eb9b",
+          "5ecd552e68751a554111",
+          "73668e44d1dad59f4493",
+          "9c599992a7cfc4fb88fc",
+          "0faa19a55fc44a325757",
+          "6dfb63ef10e6e74cbd95",
+          "e1b6e57ff1a07b12e45a",
+          "f0e391e37a1d19596c0f",
+          "da122525d665f786d690",
+          "033b1cd113d1e42a2bfd",
+          "e9b089c7974e5a6773aa",
+          "33e77e3d9f6691bd02e3",
+          "4ba8b76bab00e5bfcc15",
+          "16f943d56ee76c455c40",
+          "78f507601e7f3bb84e22",
+          "2e3b17502ddd082861c3",
+          "305083c98977605a1d97",
+          "d71ded4097e44703141a",
+          "a7725b0d42a54a109efc",
+          "97d5f64ab2054de2153e",
+          "13072c4b42aea0b0882a",
+          "6de3cb69987bacbc40de",
+          "1f36153dab801a5ac37b",
+          "942fb517acf1149142c4",
+          "306b39d746ef189ee2a6",
+          "3cbbf133802860d9cc08",
+          "cf0e4ba6dd05493b41b4",
+          "40c5d2f28bdc0a1dd9c8",
+          "448d16640e2d31534641",
+          "015c91e934bb5eeec401",
+          "69a68b16eae74ad98b1a",
+          "07c6d9eb19ec49419d56",
+          "2914322a924f8be26428",
+          "4162adc17ab19ef44abf",
+          "5d78ad99cb15f8afcd7a",
+          "245095a70beaff246521",
+          "4662a790e81eae42856b",
+          "438208826c16caf0eca3",
+          "159a18280f0f2e670cfb",
+          "aae213b6e4c308643171",
+          "3a623499bb5c9fc2e279",
+          "fb3a06c22a35ecf7db8c"
+        ]
+      }
     }
   }
 }
