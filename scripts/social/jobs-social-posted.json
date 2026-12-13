@@ -278417,7 +278417,8 @@
       },
       "account": "channel:solana",
       "attemptId": "0dd37b6b-a268-481c-b5a4-c8de91f8cc03",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
