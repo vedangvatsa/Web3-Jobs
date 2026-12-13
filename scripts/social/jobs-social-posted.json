@@ -280011,7 +280011,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "a3a74c07-7000-460f-a960-dadff2d84a65",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe1514288eed12e692630e2e2a67e8037605e0cd7"
     }
   ]
 }
