@@ -277954,6 +277954,39 @@
       "attemptId": "405044a1-6202-4846-925a-dd0e96b759da",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 12-Dec-26 22:25:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AixMOCgU4ARmHHmEwweLtFJ\"}"
+    },
+    {
+      "slug": "cmp208",
+      "company": "Robinhood",
+      "title": "Crypto Compliance Lead, DeFi",
+      "platform": "bluesky",
+      "postedAt": "2026-12-13T06:25:12.795Z",
+      "expectedText": "Robinhood is hiring Crypto Compliance Lead: https://hashtagweb3.com/cmp208/bsky",
+      "snapshot": {
+        "id": "8331424",
+        "title": "Crypto Compliance Lead, DeFi",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
+        "date": "2026-11-25T22:06:16-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "[INACTIVE] Crypto Compliance",
+        "active": true,
+        "salary": "$140k – $165k/yr",
+        "dateVerified": true,
+        "slug": "cmp208"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Crypto Compliance Lead: https://hashtagweb3.com/cmp208/bsky",
+        "linkUrl": "https://hashtagweb3.com/cmp208/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cmp208.png?v=8",
+        "company": "Robinhood",
+        "title": "Crypto Compliance Lead, DeFi",
+        "description": "Join Robinhood as Crypto Compliance Lead, DeFi. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "06a0951b-c6c8-46c4-977e-e62544fac31e",
+      "verification": "creating"
     }
   ]
 }
