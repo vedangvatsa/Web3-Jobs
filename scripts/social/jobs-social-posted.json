@@ -278843,7 +278843,8 @@
       },
       "account": "profile",
       "attemptId": "af965d8c-569b-4fda-97b0-2e7297d16bd5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6f5149e66b81c35e9e9952efcc54511f15fe3b8f"
     }
   ]
 }
