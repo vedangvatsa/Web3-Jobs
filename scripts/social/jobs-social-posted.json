@@ -282530,7 +282530,8 @@
       },
       "account": "channel:ai",
       "attemptId": "314149e0-4a1f-451a-849b-e15e3dc5a746",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd91c14bf1ae50a8421d74633b12a218080841692"
     }
   ]
 }
