@@ -9197,5 +9197,121 @@
     "slotKey": "2026-12-13:morning",
     "messageId": 156730,
     "sentAt": "2026-12-13T06:23:59.261Z"
+  },
+  "2f08b987-8e24-43d8-b5a2-042d73715ee5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T18:20:06.795Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4944123101",
+          "title": "Project Management Expert",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+          "date": "2026-11-16T04:29:47-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "CTO Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pme"
+        },
+        "key": "4944123101",
+        "slug": "pme",
+        "url": "https://hashtagweb3.com/pme?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Project Management Expert"
+      },
+      {
+        "snapshot": {
+          "id": "5025513101",
+          "title": "Algorithm Engineer",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5025513101",
+          "date": "2026-12-07T02:23:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Japan; Singapore; Taiwan",
+          "department": "AI-Data Services",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1000"
+        },
+        "key": "5025513101",
+        "slug": "eng1000",
+        "url": "https://hashtagweb3.com/eng1000?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Algorithm Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8467493",
+          "title": "SOX IT Controls Lead",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8467493",
+          "date": "2026-12-09T11:27:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "SEA, SF",
+          "department": "6482 SOX",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sic"
+        },
+        "key": "8467493",
+        "slug": "sic",
+        "url": "https://hashtagweb3.com/sic?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "SOX IT Controls Lead"
+      },
+      {
+        "snapshot": {
+          "id": "5502150008",
+          "title": "Product Specialist, Card & Issuing",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5502150008",
+          "date": "2026-12-13",
+          "dateVerified": true,
+          "dateSource": "Greenhouse board open listing",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "New York",
+          "department": "Sales",
+          "active": true,
+          "salary": "$175k – $200k/yr",
+          "slug": "pm647"
+        },
+        "key": "5502150008",
+        "slug": "pm647",
+        "url": "https://hashtagweb3.com/pm647?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Product Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+          "title": "Solutions Consultant, Post Sales | Strategic",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+          "date": "2026-11-19T19:09:55.904+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Remote (US)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls321"
+        },
+        "key": "be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+        "slug": "sls321",
+        "url": "https://hashtagweb3.com/sls321?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Solutions Consultant"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/pme?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project Management Expert</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng1000?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Algorithm Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sic?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SOX IT Controls Lead</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/pm647?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Specialist</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls321?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Consultant</a>",
+    "slotKey": "2026-12-13:afternoon"
   }
 }
