@@ -282098,7 +282098,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "c4a1ae87-abe0-44e8-a473-351252fa443b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa8fd66a75a6e8b29e95b752c232dce6422ff23a6"
     }
   ]
 }
