@@ -277708,7 +277708,8 @@
       },
       "account": "channel:product",
       "attemptId": "6ee46689-65e1-4e40-a7f9-484fe30f5561",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x090a88b9be90425b78ff61180700c38befee0d1b"
     }
   ]
 }
