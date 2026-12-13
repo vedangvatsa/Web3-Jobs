@@ -9317,7 +9317,7 @@
     "sentAt": "2026-12-13T18:20:09.354Z"
   },
   "6dd6e3db-3440-4c38-91ff-a24cbfcf5939": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-13T22:43:17.383Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9431,6 +9431,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc52?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Billing</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/cmp185?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Regulatory Compliance</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/sec182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Application Security Engineer</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/mkt196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Lead Argentina</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng873?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Research Engineer</a>",
-    "slotKey": "2026-12-13:evening"
+    "slotKey": "2026-12-13:evening",
+    "messageId": 156735,
+    "sentAt": "2026-12-13T22:43:20.381Z"
   }
 }
