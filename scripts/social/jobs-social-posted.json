@@ -280950,7 +280950,8 @@
       },
       "account": "channel:product",
       "attemptId": "88209a8e-a516-42ab-87c8-47a4107eba62",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x508144ba1b66dd0e3723ff42aca9d0d807c5de40"
     }
   ]
 }
