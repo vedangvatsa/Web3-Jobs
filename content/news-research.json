@@ -276569,11 +276569,16 @@
         "The Defiant"
       ],
       "id": "8f1d3c53a92123736a6c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T00:55:49.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "out-of-scope",
+      "note": "Story is about Anthropic raising its own misalignment risk rating and moving automated AI use. AI safety policy from a non-crypto company, no blockchain development reported.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "713812728cbe5958c0dd": {
       "source": "Crypto Briefing",
@@ -281131,11 +281136,16 @@
         "The Defiant"
       ],
       "id": "0f356065d09db03fcd1c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T18:00:50.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "out-of-scope",
+      "note": "Story is about a model benchmark claim amplified by Greg Brockman on radiology tasks. AI model performance chatter, no concrete Web3 or crypto event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "553a547d84eb5d121c2c": {
       "source": "The Defiant",
@@ -283247,11 +283257,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3f25a89dfb73461ef49",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T23:26:08.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Story is about Nvidia Blackwell GPU shipments inside China and US export controls. No blockchain, crypto or Web3 development is reported in it; it belongs to AI and chip policy coverage.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "b9f54fadfa51aad8e7b3": {
       "source": "Crypto Briefing",
@@ -283268,11 +283283,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "b9f54fadfa51aad8e7b3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T22:55:03.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Story is about Tesla raising Optimus humanoid robot output. Manufacturing plans for a non-crypto product with no reported blockchain or Web3 connection.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "c0b2322abdb56b578e92": {
       "source": "The Defiant",
@@ -283329,11 +283349,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "f03ef229f704ef87e5b5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T21:25:59.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Story is about Google pausing work with AI data startup Mercor. Corporate AI sourcing dispute with no reported crypto or Web3 element.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "569c0899aa9743f100fd": {
       "source": "Crypto Briefing",
@@ -283350,11 +283375,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "569c0899aa9743f100fd",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T21:16:08.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Story is about the Social Security Administration cutting state unemployment data connections amid cyberattacks. US government IT incident, no blockchain or crypto development reported.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "802d0e823386af6ddc46": {
       "source": "Crypto Briefing",
@@ -283485,11 +283515,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "23a8c419264ba8cc781b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T18:50:35.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Story is about Utah letting AI send prescription renewals in a doctor name. State health regulation with no crypto or Web3 angle.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-13T04:19:24.630Z",
+      "lastReviewedDay": "2026-12-13"
     }
   },
   "runs": {
@@ -550334,6 +550369,55 @@
           ],
           "reviewedAt": "2026-12-13T04:18:51.746Z",
           "articleSlug": "cfxhalt"
+        },
+        "b3f25a89dfb73461ef49": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about Nvidia Blackwell GPU shipments inside China and US export controls. No blockchain, crypto or Web3 development is reported in it; it belongs to AI and chip policy coverage.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "b9f54fadfa51aad8e7b3": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about Tesla raising Optimus humanoid robot output. Manufacturing plans for a non-crypto product with no reported blockchain or Web3 connection.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "f03ef229f704ef87e5b5": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about Google pausing work with AI data startup Mercor. Corporate AI sourcing dispute with no reported crypto or Web3 element.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "569c0899aa9743f100fd": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about the Social Security Administration cutting state unemployment data connections amid cyberattacks. US government IT incident, no blockchain or crypto development reported.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "23a8c419264ba8cc781b": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about Utah letting AI send prescription renewals in a doctor name. State health regulation with no crypto or Web3 angle.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "0f356065d09db03fcd1c": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about a model benchmark claim amplified by Greg Brockman on radiology tasks. AI model performance chatter, no concrete Web3 or crypto event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
+        },
+        "8f1d3c53a92123736a6c": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Story is about Anthropic raising its own misalignment risk rating and moving automated AI use. AI safety policy from a non-crypto company, no blockchain development reported.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-13T04:19:24.630Z"
         }
       },
       "baselineSlugs": [
