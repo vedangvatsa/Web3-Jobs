@@ -283136,11 +283136,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f7876bf61c92d5e1a26d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T00:11:39.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: it covers an arXiv paper by Janelle Knox-Hayes on LLM training compute versus honesty on the MASK benchmark, with no Web3 or crypto event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/training-compute-llm-accuracy-not-honesty/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:39.714Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "2faf02345452d352aead": {
       "source": "The Defiant",
@@ -283342,11 +283352,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "802d0e823386af6ddc46",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-13T03:19:00.266Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T20:54:00.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: it covers Micron Technology's $35.16 billion share buyback authorization ahead of its Dec. 17 earnings, citing The Motley Fool, with no Web3 or crypto event. Out of scope for this site.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/micron-35-billion-share-buyback-earnings/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-13T04:09:39.714Z",
+      "lastReviewedDay": "2026-12-13"
     },
     "5f1b9cd362400d101a38": {
       "source": "Crypto Briefing",
@@ -550206,6 +550226,30 @@
             }
           ],
           "reviewedAt": "2026-12-13T04:09:01.263Z"
+        },
+        "f7876bf61c92d5e1a26d": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: it covers an arXiv paper by Janelle Knox-Hayes on LLM training compute versus honesty on the MASK benchmark, with no Web3 or crypto event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/training-compute-llm-accuracy-not-honesty/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:39.714Z"
+        },
+        "802d0e823386af6ddc46": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: it covers Micron Technology's $35.16 billion share buyback authorization ahead of its Dec. 17 earnings, citing The Motley Fool, with no Web3 or crypto event. Out of scope for this site.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/micron-35-billion-share-buyback-earnings/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-13T04:09:39.714Z"
         }
       },
       "baselineSlugs": [
