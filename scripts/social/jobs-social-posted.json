@@ -279505,6 +279505,35 @@
       "attemptId": "3070af1c-95c2-440c-9696-73147effbd74",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng639",
+      "company": "OKX",
+      "title": "Sr Software Engineer, Card",
+      "platform": "facebook",
+      "postedAt": "2026-12-13T08:08:43.716Z",
+      "expectedText": "OKX is hiring Sr Software Engineer, Card: https://hashtagweb3.com/eng639/fb",
+      "snapshot": {
+        "id": "8209722003",
+        "title": "Sr Software Engineer, Card",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
+        "date": "2026-11-19T17:00:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "San Jose, CA",
+        "department": "AI-Native Product & Engineering Center",
+        "active": true,
+        "salary": "$178.9k – $268.3k/yr",
+        "dateVerified": true,
+        "slug": "eng639"
+      },
+      "payload": {
+        "message": "OKX is hiring Sr Software Engineer, Card: https://hashtagweb3.com/eng639/fb",
+        "link": "https://hashtagweb3.com/eng639/fb"
+      },
+      "attemptId": "a1ad56c8-180a-4d83-90ee-5e4349c2c86a",
+      "verification": "creating"
     }
   ]
 }
