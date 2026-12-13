@@ -278273,7 +278273,8 @@
       },
       "account": "channel:build",
       "attemptId": "359522e8-87a1-4e35-b3f3-b016cc68bb36",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe655092a08c676aed87981c0936188735d6fa883"
     }
   ]
 }
