@@ -282314,7 +282314,8 @@
       },
       "account": "channel:build",
       "attemptId": "b0147a66-da44-4c80-af0d-007738a32b1e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0100832eab2d3a862422eac4e4bd122b66c75917"
     }
   ]
 }
