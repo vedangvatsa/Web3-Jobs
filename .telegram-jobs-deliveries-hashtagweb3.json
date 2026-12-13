@@ -9076,5 +9076,124 @@
     "slotKey": "2026-12-12:evening",
     "messageId": 156728,
     "sentAt": "2026-12-12T22:59:41.718Z"
+  },
+  "6f693914-be5a-4b5a-b3a2-7293a2fff101": {
+    "status": "reserved",
+    "reservedAt": "2026-12-13T06:23:56.061Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4e640d7c-0e93-4a67-a607-52889be85003",
+          "title": "Senior Security Architect - Enterprise & SaaS",
+          "company": "Ledger",
+          "link": "https://jobs.ashbyhq.com/ledger/4e640d7c-0e93-4a67-a607-52889be85003",
+          "date": "2026-11-23T16:26:17.353+00:00",
+          "source": "Ashby: Ledger [ledger]",
+          "location": "Hybrid (Paris, France)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Tech",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec196"
+        },
+        "key": "4e640d7c-0e93-4a67-a607-52889be85003",
+        "slug": "sec196",
+        "url": "https://hashtagweb3.com/sec196?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ledger",
+        "title": "Senior Security Architect"
+      },
+      {
+        "snapshot": {
+          "id": "d64dd80a-8745-482e-9da3-797cf51b003b",
+          "title": "Creative Operations Manager",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/d64dd80a-8745-482e-9da3-797cf51b003b",
+          "date": "2026-12-01T21:19:15.113+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote-US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops219"
+        },
+        "key": "d64dd80a-8745-482e-9da3-797cf51b003b",
+        "slug": "ops219",
+        "url": "https://hashtagweb3.com/ops219?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Creative Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4526006009",
+          "title": "Senior Agentic Software Engineer",
+          "company": "VIA",
+          "link": "https://job-boards.greenhouse.io/via99/jobs/4526006009",
+          "date": "2026-11-30T12:45:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: VIA [via99]",
+          "location": "Somerville, Massachusetts, United States, Washington, DC, United States",
+          "department": "Engineering & IT",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng943"
+        },
+        "key": "4526006009",
+        "slug": "eng943",
+        "url": "https://hashtagweb3.com/eng943?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "VIA",
+        "title": "Senior Agentic Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "keka-liminal-172257",
+          "title": "Associate Manager - Human Resources & Admin",
+          "company": "Liminal",
+          "link": "https://liminal.keka.com/careers/jobdetails/172257",
+          "location": "Taipei, Taiwan",
+          "department": "Human Resources and Admin",
+          "type": "Full-time",
+          "date": "2026-12-01T04:35:32.613Z",
+          "dateVerified": true,
+          "dateSource": "Keka.JobPosting.publishedOn",
+          "source": "Keka: Liminal [liminal]",
+          "applyUrl": "https://liminal.keka.com/careers/jobdetails/172257",
+          "active": true,
+          "slug": "aso128"
+        },
+        "key": "keka-liminal-172257",
+        "slug": "aso128",
+        "url": "https://hashtagweb3.com/aso128?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Liminal",
+        "title": "Associate Manager"
+      },
+      {
+        "snapshot": {
+          "id": "cd140d31-c956-4de9-836c-ba1540567df2",
+          "title": "Legal Intern",
+          "company": "Midas",
+          "link": "https://jobs.lever.co/getmidas/cd140d31-c956-4de9-836c-ba1540567df2",
+          "date": "2026-11-30",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Midas [getmidas]",
+          "location": "Hybrid (İstanbul, Turkey)",
+          "workplaceType": "hybrid",
+          "department": "Legal & Compliance",
+          "active": true,
+          "slug": "cmp297"
+        },
+        "key": "cd140d31-c956-4de9-836c-ba1540567df2",
+        "slug": "cmp297",
+        "url": "https://hashtagweb3.com/cmp297?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Midas",
+        "title": "Legal Intern"
+      }
+    ],
+    "message": "- Ledger is hiring <a href=\"https://hashtagweb3.com/sec196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Architect</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/ops219?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Creative Operations Manager</a>\n- VIA is hiring <a href=\"https://hashtagweb3.com/eng943?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Agentic Software Engineer</a>\n- Liminal is hiring <a href=\"https://hashtagweb3.com/aso128?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Manager</a>\n- Midas is hiring <a href=\"https://hashtagweb3.com/cmp297?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Intern</a>",
+    "slotKey": "2026-12-13:morning"
   }
 }
