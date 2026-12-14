@@ -285183,6 +285183,34 @@
       "attemptId": "fec5ccd7-2756-4ba6-9b1e-51ef36e28869",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng997",
+      "company": "Binance",
+      "title": "AI Engineer （internal tool)",
+      "platform": "threads",
+      "postedAt": "2026-12-14T08:43:48.663Z",
+      "expectedText": "Binance is hiring AI Engineer: https://hashtagweb3.com/eng997/th",
+      "snapshot": {
+        "id": "5041060101",
+        "title": "AI Engineer （internal tool)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041060101",
+        "date": "2026-11-24T07:08:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore",
+        "department": "Infra Service",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng997"
+      },
+      "payload": {
+        "text": "Binance is hiring AI Engineer: https://hashtagweb3.com/eng997/th",
+        "link_attachment": "https://hashtagweb3.com/eng997/th"
+      },
+      "attemptId": "be37db3c-361d-4828-aa7a-f3f811e12295",
+      "verification": "creating"
     }
   ]
 }
