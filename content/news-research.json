@@ -280239,11 +280239,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "400f313f9c096b4a18cf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T13:00:26.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "price-chatter",
+      "note": "Read the analysis of BTCI November NAV performance after Goldman acquired NEOS. Fund return commentary, price-driven, and the second listed source is the same outlet, so no independent corroboration.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "0b021a507c1f16d909d8": {
       "source": "BeInCrypto",
@@ -285347,11 +285357,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "dc7d6530f92c1069a606",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T00:09:51.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: it analyzes Ramp card data on AI model token spending at Citadel Securities, a traditional market maker, with no digital-asset event. Outside the Web3 beat.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/citadel-ai-token-usage-up-prices-down/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "c70c72c83872978ec6ec": {
       "source": "Crypto Briefing",
@@ -285368,11 +285388,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c70c72c83872978ec6ec",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T00:07:17.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: a Reuters-derived analysis of Asian memory-maker capex and data center spending. No crypto or Web3 development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/data-center-spending-samsung-sk-hynix-ai/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "a890bdf81668a2fa0027": {
       "source": "Crypto Briefing",
@@ -285389,11 +285419,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a890bdf81668a2fa0027",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T00:02:40.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: a former OpenAI researcher says Sora 3 is complete and aimed at robotics. AI product rumor, unrelated to Web3 and single-source.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "e0642c6a4115bf8ea12e": {
       "source": "The Defiant",
@@ -285450,11 +285490,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3a721262ef7c583f0a7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:43:42.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: US trade official Greer on semiconductor export controls and stalled US-China AI talks. Trade policy, not Web3.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/greer-chip-controls-china-ai-talks-stall/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "079e455080ee15b9aed8": {
       "source": "Crypto Briefing",
@@ -285471,11 +285521,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "079e455080ee15b9aed8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:40:27.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: DigiTimes-sourced analysis of Nvidia orders across Taiwan suppliers. Hardware supply chain analysis, not a Web3 event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/nvidia-reportedly-impacts-taiwan-supply-chain-excluding-tsmc-digitimes/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "01c29ef95c49aa066d49": {
       "source": "Crypto Briefing",
@@ -285523,11 +285583,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c2e24eed4a8e7a78abc1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:20:03.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: Meta research on token use in long AI agent sessions. AI research, no digital-asset event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/meta-agents-fewer-tokens-long-sessions/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "1c8f71c053f1c1b3d0fb": {
       "source": "Crypto Briefing",
@@ -285544,11 +285614,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "1c8f71c053f1c1b3d0fb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:04:50.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: a study on AI coding agents following process rules. Developer-tooling research, not Web3 news.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/coding-agents-ignore-process-rules-study/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "b911671fd36353b2e26e": {
       "source": "BeInCrypto",
@@ -285645,11 +285725,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5d3ea46c5087a7ed51fa",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:43:03.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: building-trades union leaders on 2028 Democratic candidates and data center construction. US labor politics, unrelated to Web3.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/unions-warn-democrats-data-centers-2028/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "f2337222cd00dc84659c": {
       "source": "Crypto Briefing",
@@ -285666,11 +285756,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f2337222cd00dc84659c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:09:21.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: breaches halting LG Energy Solution plants and scrapping a Tokyo IPO. Corporate cyber incidents outside the digital-asset sector.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/asia-pacific-cyberattacks-lg-energy-solution-ipo/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "e1ba7617459c4cfa4f55": {
       "source": "Crypto Briefing",
@@ -285957,11 +286057,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "aaf6c6565f6533ef2881",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T17:30:03.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the analyst essay on how the early-December liquidation wave is distributed. It is commentary on market structure with no discrete filed event, and no second independent outlet covers it.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "55284a5f0399d0c64ac4": {
       "source": "BeInCrypto",
@@ -286018,11 +286128,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "90d080a31dcc170028b8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T15:01:03.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the Decrypt resource explainer on hash-based signatures. It is a background guide, not a reported event.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "10b16b8623398fcb7d9d": {
       "source": "CryptoSlate",
@@ -286039,11 +286159,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "10b16b8623398fcb7d9d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T14:15:14.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: a Stanford robotics training result on pouring and cutting tasks. AI research with no Web3 connection.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "acbf3eaf44510295e36e": {
       "source": "BeInCrypto",
@@ -286140,11 +286270,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "29b0b33f5ac752eef680",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T12:15:00.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: a JP Morgan report via Futurism correlating US sports betting legalization with bankruptcy and suicide rates. Social-policy analysis outside the digital-asset beat.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "5b0f08e50b420c92019c": {
       "source": "Cointelegraph",
@@ -286161,11 +286301,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5b0f08e50b420c92019c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T10:11:00.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the piece: PM Albanese taking cyberattacks to AI chief meetings at the G-20. Government cybersecurity diplomacy, not a crypto event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:28:46.013Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "a5cfaa2124556c879bc6": {
       "source": "The Defiant",
@@ -556700,6 +556850,186 @@
           ],
           "reviewedAt": "2026-12-14T03:27:22.184Z",
           "articleSlug": "kalshiholdoff"
+        },
+        "dc7d6530f92c1069a606": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: it analyzes Ramp card data on AI model token spending at Citadel Securities, a traditional market maker, with no digital-asset event. Outside the Web3 beat.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/citadel-ai-token-usage-up-prices-down/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "c70c72c83872978ec6ec": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: a Reuters-derived analysis of Asian memory-maker capex and data center spending. No crypto or Web3 development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/data-center-spending-samsung-sk-hynix-ai/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "a890bdf81668a2fa0027": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: a former OpenAI researcher says Sora 3 is complete and aimed at robotics. AI product rumor, unrelated to Web3 and single-source.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "b3a721262ef7c583f0a7": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: US trade official Greer on semiconductor export controls and stalled US-China AI talks. Trade policy, not Web3.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/greer-chip-controls-china-ai-talks-stall/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "079e455080ee15b9aed8": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: DigiTimes-sourced analysis of Nvidia orders across Taiwan suppliers. Hardware supply chain analysis, not a Web3 event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/nvidia-reportedly-impacts-taiwan-supply-chain-excluding-tsmc-digitimes/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "c2e24eed4a8e7a78abc1": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: Meta research on token use in long AI agent sessions. AI research, no digital-asset event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/meta-agents-fewer-tokens-long-sessions/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "1c8f71c053f1c1b3d0fb": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: a study on AI coding agents following process rules. Developer-tooling research, not Web3 news.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/coding-agents-ignore-process-rules-study/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "5d3ea46c5087a7ed51fa": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: building-trades union leaders on 2028 Democratic candidates and data center construction. US labor politics, unrelated to Web3.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/unions-warn-democrats-data-centers-2028/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "f2337222cd00dc84659c": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: breaches halting LG Energy Solution plants and scrapping a Tokyo IPO. Corporate cyber incidents outside the digital-asset sector.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/asia-pacific-cyberattacks-lg-energy-solution-ipo/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "aaf6c6565f6533ef2881": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the analyst essay on how the early-December liquidation wave is distributed. It is commentary on market structure with no discrete filed event, and no second independent outlet covers it.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "90d080a31dcc170028b8": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the Decrypt resource explainer on hash-based signatures. It is a background guide, not a reported event.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "10b16b8623398fcb7d9d": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: a Stanford robotics training result on pouring and cutting tasks. AI research with no Web3 connection.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "29b0b33f5ac752eef680": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: a JP Morgan report via Futurism correlating US sports betting legalization with bankruptcy and suicide rates. Social-policy analysis outside the digital-asset beat.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "5b0f08e50b420c92019c": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the piece: PM Albanese taking cyberattacks to AI chief meetings at the G-20. Government cybersecurity diplomacy, not a crypto event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "400f313f9c096b4a18cf": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the analysis of BTCI November NAV performance after Goldman acquired NEOS. Fund return commentary, price-driven, and the second listed source is the same outlet, so no independent corroboration.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:28:46.013Z"
         }
       },
       "baselineSlugs": [
