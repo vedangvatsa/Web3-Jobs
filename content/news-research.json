@@ -285878,9 +285878,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "37dadd639d2f4cc698c6",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T19:30:00.000Z",
       "lastSeenAt": "2026-12-14T02:45:07.893Z",
       "articleSlug": "kalshiholdoff",
@@ -285914,7 +285914,33 @@
         "updatedAt": "2026-12-14T03:24:53.879Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+      "sourceChecks": [
+        {
+          "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/74323",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:27:22.184Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "aaf6c6565f6533ef2881": {
       "source": "CryptoSlate",
@@ -556645,6 +556671,35 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:20:56.199Z"
+        },
+        "37dadd639d2f4cc698c6": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+          "sourceChecks": [
+            {
+              "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/74323",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:27:22.184Z",
+          "articleSlug": "kalshiholdoff"
         }
       },
       "baselineSlugs": [
