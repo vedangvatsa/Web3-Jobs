@@ -287997,6 +287997,40 @@
       "attemptId": "794eb9f9-bfa8-46de-af94-5b0ea701455f",
       "verification": "verified",
       "postId": "0xa32fd5e661762312984bd08db47275b376e3a54f"
+    },
+    {
+      "slug": "eng788",
+      "company": "Bybit",
+      "title": "Principal SRE Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T19:59:30.021Z",
+      "expectedText": "Bybit is hiring Principal SRE Engineer\n\nhttps://hashtagweb3.com/eng788/fc",
+      "snapshot": {
+        "id": "4948669101",
+        "title": "Principal SRE Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948669101",
+        "date": "2026-11-16T07:58:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng788"
+      },
+      "payload": {
+        "text": "Bybit is hiring Principal SRE Engineer\n\nhttps://hashtagweb3.com/eng788/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng788/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "a6453161-da99-4cda-8bed-1babd249570e",
+      "verification": "creating"
     }
   ]
 }
