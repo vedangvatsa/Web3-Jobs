@@ -4,8 +4,8 @@ import { eligibleIngestedJobs } from './lib/job-ingestion-policy';
 import path from 'path';
 import { isConcreteJobOpening } from '../src/lib/job-filters';
 import { assertAtsSourceAllowed, getJobSourceIssue } from '../src/lib/job-source-policy';
-import { assignJobSlugsAndSyncLegacyArchive, getJobContentKey, getJobIdentity } from '../src/lib/job-slugs';
-import { readJobDateHistory, writeJobDateHistory } from './lib/job-ingestion-policy';
+import { assignJobSlugsAndSyncLegacyArchive, getJobContentKey } from '../src/lib/job-slugs';
+import { greenhouseBoardPostingDate } from '../src/lib/job-source-date';
 import { extractSalaryLabelFromContent } from '../src/lib/job-salary';
 import { loadReservedRootSlugsSync } from '../src/lib/reserved-root-slugs';
 import { loadJobLegacyArchive, writeJobLegacyArchive } from './lib/job-slug-assignment';
@@ -23,22 +23,8 @@ if (!board || !company) {
 }
 
 const source = `Greenhouse: ${company} [${board}]`;
-const LISTING_DATE_SOURCE = 'Greenhouse board open listing';
 assertAtsSourceAllowed('greenhouse', board);
 
-function listingDate(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
-function markOpenOnBoard(
-  job: Record<string, unknown>,
-  history: ReturnType<typeof readJobDateHistory>,
-): void {
-  const date = listingDate();
-  const record = { date, dateVerified: true as const, dateSource: LISTING_DATE_SOURCE };
-  history[getJobIdentity(job as never)] = record;
-  if (job.link) history[String(job.link)] = record;
-}
 const cachePath = path.join(process.cwd(), 'content/jobs-cache.json');
 const allJobs = JSON.parse(fs.readFileSync(cachePath, 'utf8')) as Array<Record<string, unknown>>;
 
@@ -78,7 +64,6 @@ async function main() {
 
   const store = readJobDescriptionStore();
   const descriptions = { ...store.descriptions };
-  const history = readJobDateHistory();
   const added: Array<Record<string, unknown>> = [];
 
   for (const job of data.jobs) {
@@ -90,28 +75,27 @@ async function main() {
     if (!isConcreteJobOpening(title, link)) continue;
 
     const salary = job.content ? extractSalaryLabelFromContent(job.content) : undefined;
+    const posting = greenhouseBoardPostingDate(job.first_published);
     const row: Record<string, unknown> = {
       id: String(job.id),
       title,
       company,
       link,
-      date: listingDate(),
-      dateVerified: true,
-      dateSource: LISTING_DATE_SOURCE,
+      date: posting.date,
+      dateVerified: posting.dateVerified,
+      ...(posting.dateSource ? { dateSource: posting.dateSource } : {}),
       source,
       location: job.location?.name,
       department: job.departments?.[0]?.name || dept,
       active: true,
       ...(salary ? { salary } : {}),
     };
-    markOpenOnBoard(row, history);
     added.push(row);
     if (job.content?.trim()) {
       descriptions[getJobContentKey(row as never)] = job.content;
     }
   }
 
-  writeJobDateHistory(history);
   const merged = eligibleIngestedJobs([...filtered, ...added] as never[]);
   const legacyArchive = loadJobLegacyArchive();
   assignJobSlugsAndSyncLegacyArchive(merged, legacyArchive, loadReservedRootSlugsSync());

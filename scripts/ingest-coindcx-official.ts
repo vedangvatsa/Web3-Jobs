@@ -41,6 +41,7 @@ with open(cache_path, 'r') as f:
     cache_data = json.load(f)
 
 non_coindcx = [j for j in cache_data if j.get('company', '').lower() != 'coindcx']
+previous_by_id = {j.get('id'): j for j in cache_data if str(j.get('company', '')).lower() == 'coindcx' and j.get('id')}
 ingested = []
 
 for j in raw_jobs:
@@ -55,23 +56,28 @@ for j in raw_jobs:
     if re.search(r'general application|spontaneous application|open application|future opportunities|talent pool|talent network|expression of interest', title, re.I):
         continue
     
-    role_word = title.lower().replace('senior', '').replace('lead', '').replace('manager', '').strip().split()[0] if title else 'job'
-    slug = f'coindcx{req_id}'
-    
-    ingested.append({
-        'id': f'coindcx-{req_id}',
+    job_id = f'coindcx-{req_id}'
+    prev = previous_by_id.get(job_id) or {}
+    slug = prev.get('slug') or f'coindcx{req_id}'
+    row = {
+        'id': job_id,
         'title': title,
         'company': 'CoinDCX',
         'location': loc_str,
         'type': 'Full-time',
-        'date': '${TODAY}',
+        'date': prev.get('date') or '${TODAY}',
         'source': 'CoinDCX Official Portal [coindcx]',
         'link': job_link,
         'applyUrl': job_link,
         'department': dept,
         'skills': ['Web3', 'Crypto', 'Exchange', 'Fintech', 'Trading'],
         'slug': slug
-    })
+    }
+    if prev.get('dateSource'):
+        row['dateSource'] = prev['dateSource']
+    if prev.get('dateVerified') is True:
+        row['dateVerified'] = True
+    ingested.append(row)
 
 updated = ingested + non_coindcx
 with open(cache_path, 'w') as f:

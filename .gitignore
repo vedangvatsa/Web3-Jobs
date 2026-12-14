@@ -170,6 +170,8 @@ public/og/source/
 .ses-job-alerts-suppressions.json
 config/ses-job-alerts-recipients.txt
 .resend-*.json
+!.resend-broadcast-sent.json
+!.resend-broadcast-last.json
 .telegram-*.json
 .telegram-*-deliveries-*.json
 .telegram-*-last-*.json

@@ -20,6 +20,7 @@ import {
 } from '@/lib/job-alert-email';
 import { resolveEmailFrom } from '@/lib/email-from';
 import { isJobAgeEligible } from './job-age-policy.mjs';
+import { GREENHOUSE_BOARD_FETCH_DATE_SOURCE } from './job-source-date';
 import { isWorldwideRemoteJob } from '@/lib/job-location';
 import { assertPublishableJobs, loadPublishedJobs, verifyEmployerApplication } from '../../scripts/lib/job-publish-guard.mjs';
 import {
@@ -83,10 +84,24 @@ export interface DailyBroadcastResult {
   delivery?: { jobs: JobListing[]; subject: string; html: string; text: string };
 }
 
+export function jobAlertSentKeys(job: { id?: string; slug?: string }): string[] {
+  const keys: string[] = [];
+  const id = job.id == null ? '' : String(job.id).trim();
+  const slug = typeof job.slug === 'string' ? job.slug.trim() : '';
+  if (id) keys.push(id);
+  if (slug) keys.push(`slug:${slug}`);
+  return keys;
+}
+
+export function wasJobAlertSent(job: { id?: string; slug?: string }, sentIds: Set<string>): boolean {
+  return jobAlertSentKeys(job).some((key) => sentIds.has(key));
+}
+
 export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, limit: number, now = Date.now()): Job[] {
   const counts = new Map<string, number>();
   return allJobs.filter(job => isJobAgeEligible(job, now)
-    && Date.parse(job.date) >= now - 7 * 86400000 && !sentIds.has(String(job.id)))
+    && job.dateSource !== GREENHOUSE_BOARD_FETCH_DATE_SOURCE
+    && Date.parse(job.date) >= now - 7 * 86400000 && !wasJobAlertSent(job, sentIds))
     .sort((a, b) => {
       const tier = Number(isWorldwideRemoteJob(b)) - Number(isWorldwideRemoteJob(a));
       if (tier !== 0) return tier;
@@ -299,7 +314,7 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
       const broadcastId = (sent.data as { id?: string })?.id;
       console.log(`Broadcast sent: ${broadcastId} (${delivery.jobs.length} jobs).`);
       if (broadcastId) saveLastBroadcastSend(broadcastId);
-      for (const id of verified.map((job) => String(job.id))) sentIds.add(id);
+      for (const key of verified.flatMap((job) => jobAlertSentKeys(job))) sentIds.add(key);
       saveSentIds(sentIds);
       return { status: 'sent' as const, broadcastId, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
     });

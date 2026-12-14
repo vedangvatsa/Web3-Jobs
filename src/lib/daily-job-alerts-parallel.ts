@@ -28,7 +28,7 @@ import {
   utcDateKey,
 } from '../../scripts/resend-broadcast-guards';
 import type { DailyBroadcastOptions, DailyBroadcastResult } from '@/lib/resend-daily';
-import { composeJobAlertDelivery, publishJobAlertBatch, selectJobAlertCandidates } from '@/lib/resend-daily';
+import { composeJobAlertDelivery, jobAlertSentKeys, publishJobAlertBatch, selectJobAlertCandidates } from '@/lib/resend-daily';
 
 const STATE_FILE = path.join(process.cwd(), '.resend-broadcast-sent.json');
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hashtagweb3.com';
@@ -47,9 +47,15 @@ function loadSentIds(): Set<string> {
   }
 }
 
-export function commitDailyJobAlertSentIds(jobIds: string[]): void {
+export function commitDailyJobAlertSentIds(jobsOrIds: Array<string | { id?: string; slug?: string }>): void {
   const sentIds = loadSentIds();
-  for (const id of jobIds) sentIds.add(id);
+  for (const item of jobsOrIds) {
+    if (typeof item === 'string') {
+      if (item) sentIds.add(item);
+      continue;
+    }
+    for (const key of jobAlertSentKeys(item)) sentIds.add(key);
+  }
   fs.writeFileSync(STATE_FILE, JSON.stringify([...sentIds].slice(-3000)));
 }
 
@@ -202,7 +208,7 @@ export async function runResendFromPrepared(
       if (sent.error) throw new Error(`Broadcast failed: ${JSON.stringify(sent.error)}`);
       const broadcastId = (sent.data as { id?: string })?.id;
       if (broadcastId) saveLastBroadcastSend(broadcastId);
-      commitDailyJobAlertSentIds(verified.map((job) => String(job.id)));
+      commitDailyJobAlertSentIds(verified);
       console.log(`Broadcast sent: ${broadcastId} (${delivery.jobs.length} jobs).`);
       return { status: 'sent' as const, broadcastId, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
     });
@@ -286,8 +292,12 @@ export async function runSesOnlyDailyJobAlerts(opts: DailyBroadcastOptions = {})
 
   console.log(`Selected ${prepared.listings.length} jobs (newest unsent from 7-day pool, 0 repeats).`);
   let delivery;
+  let verifiedJobs: Job[] = [];
   try {
-    delivery = await publishJobAlertBatch(prepared.selected, async (verified) => composeJobAlertDelivery(verified));
+    delivery = await publishJobAlertBatch(prepared.selected, async (verified) => {
+      verifiedJobs = verified;
+      return composeJobAlertDelivery(verified);
+    });
   } catch (error) {
     const message = String((error as Error)?.message || error);
     if (message.startsWith('SKIP:')) {
@@ -297,5 +307,6 @@ export async function runSesOnlyDailyJobAlerts(opts: DailyBroadcastOptions = {})
     throw error;
   }
   const ses = await runSesJobAlertBroadcast(delivery, opts);
+  if (ses.status === 'sent') commitDailyJobAlertSentIds(verifiedJobs);
   return { ses };
 }

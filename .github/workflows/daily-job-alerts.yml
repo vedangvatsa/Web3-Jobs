@@ -75,7 +75,7 @@ jobs:
       - name: Test job-age and employer-application guards
         run: |
           node --test scripts/lib/resend-broadcast-policy.test.mjs scripts/test-job-age-policy.mjs scripts/lib/job-publish-guard.test.mjs
-          npx tsx --test scripts/job-alert-publish.test.ts scripts/resend-broadcast-target.test.ts
+          npx tsx --test scripts/job-alert-publish.test.ts scripts/resend-broadcast-target.test.ts scripts/test-select-job-alert-candidates.ts
           npx tsx --test scripts/ses-sns-events.test.ts scripts/test-ses-job-alerts-guards.mjs
           node --test scripts/test-ses-job-alerts-recipients-ci.mjs scripts/test-build-ses-job-alerts-recipients.mjs
 
@@ -124,7 +124,9 @@ jobs:
       - name: Commit back sent-job state
         if: ${{ inputs.dry_run != true }}
         run: |
-          git add .resend-broadcast-sent.json .resend-broadcast-last.json .ses-job-alerts-last.json 2>/dev/null || true
+          if [ -f .resend-broadcast-sent.json ]; then git add -f .resend-broadcast-sent.json; fi
+          if [ -f .resend-broadcast-last.json ]; then git add -f .resend-broadcast-last.json; fi
+          git add .ses-job-alerts-last.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No state changes"
           else

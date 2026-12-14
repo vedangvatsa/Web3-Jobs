@@ -6,7 +6,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import type { Job } from '../../src/types';
-import { getJobContentKey, getJobIdentity, assignJobSlugsAndSyncLegacyArchive } from '../../src/lib/job-slugs';
+import { getJobContentKey, assignJobSlugsAndSyncLegacyArchive } from '../../src/lib/job-slugs';
+import { freezeFirstSeenListingDate } from '../../src/lib/job-source-date';
 import { loadPublishedRootSlugsSync, loadReservedRootSlugsSync } from '../../src/lib/reserved-root-slugs';
 import { loadJobLegacyArchive, writeJobLegacyArchive } from './job-slug-assignment';
 import { eligibleIngestedJobs, readJobDateHistory, writeJobDateHistory } from './job-ingestion-policy';
@@ -71,17 +72,6 @@ function parsePositionDetail(html: string): RevolutPosition | null {
   return data.props?.pageProps?.position ?? null;
 }
 
-function listingDate(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
-function markOpenOnCareersSite(job: Job, history: ReturnType<typeof readJobDateHistory>): void {
-  const date = listingDate();
-  const record = { date, dateVerified: true as const, dateSource: LISTING_DATE_SOURCE };
-  history[getJobIdentity(job)] = record;
-  if (job.link) history[job.link] = record;
-}
-
 async function dismissCookieBanner(page: Page): Promise<void> {
   try {
     await page.getByRole('button', { name: /accept all/i }).click({ timeout: 8_000 });
@@ -129,23 +119,21 @@ export async function ingestRevolutJobs(root = process.cwd()): Promise<number> {
       ? sanitizeJobDescriptionHtml(detail.description, COMPANY)
       : '';
 
-    const job: Job = {
+    const previous = previousById.get(summary.id);
+    const job: Job = freezeFirstSeenListingDate({
       id: summary.id,
       title,
       company: COMPANY,
       link,
       applyUrl: `https://www.revolut.com/careers/apply/${summary.id}/`,
-      date: listingDate(),
-      dateVerified: true,
-      dateSource: LISTING_DATE_SOURCE,
+      date: '',
+      dateVerified: false,
       source: SOURCE,
       location: formatLocations(detail.locations ?? summary.locations),
       department: detail.team || summary.team,
       active: true,
-      ...(previousById.get(summary.id)?.slug && { slug: previousById.get(summary.id)!.slug }),
-    };
-
-    markOpenOnCareersSite(job, history);
+      ...(previous?.slug && { slug: previous.slug }),
+    }, [previous], history, LISTING_DATE_SOURCE);
     ingested.push(job);
     if (cleanHtml) descriptions[getJobContentKey(job)] = cleanHtml;
 
