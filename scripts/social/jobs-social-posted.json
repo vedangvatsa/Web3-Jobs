@@ -288170,7 +288170,8 @@
       },
       "account": "channel:design",
       "attemptId": "bc2ef52c-6c9a-42c5-9953-9693285fa6dd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xad3a2edab45ce0720e11d699a52bcbefd61b08d9"
     }
   ]
 }
