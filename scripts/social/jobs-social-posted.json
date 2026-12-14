@@ -285417,7 +285417,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "6b9a9e21-581a-429a-bd6c-dccb965e4ccb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x00c823870f6ce45166d3d0aac3b198a47fe31c87"
     }
   ]
 }
