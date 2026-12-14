@@ -287490,6 +287490,34 @@
       "attemptId": "58d234cc-2a07-4581-89aa-285afa84465b",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec236",
+      "company": "Binance",
+      "title": "AI Security Engineer (APAC Remote)",
+      "platform": "facebook",
+      "postedAt": "2026-12-14T10:28:20.377Z",
+      "expectedText": "Binance is hiring AI Security Engineer: https://hashtagweb3.com/sec236/fb",
+      "snapshot": {
+        "id": "5030531101",
+        "title": "AI Security Engineer (APAC Remote)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5030531101",
+        "date": "2026-11-24T01:22:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec236"
+      },
+      "payload": {
+        "message": "Binance is hiring AI Security Engineer: https://hashtagweb3.com/sec236/fb",
+        "link": "https://hashtagweb3.com/sec236/fb"
+      },
+      "attemptId": "4cb79021-37db-48cb-99fa-e5254b96834e",
+      "verification": "creating"
     }
   ]
 }
