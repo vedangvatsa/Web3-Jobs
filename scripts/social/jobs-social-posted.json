@@ -285699,6 +285699,40 @@
       "attemptId": "77dc76d4-9187-483a-b3a9-03459173d012",
       "verification": "verified",
       "postId": "0x29ffc01894c70529315ef2b3e26f037fd52b756c"
+    },
+    {
+      "slug": "eng997",
+      "company": "Binance",
+      "title": "AI Engineer （internal tool)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T08:43:48.663Z",
+      "expectedText": "Binance is hiring AI Engineer\n\nhttps://hashtagweb3.com/eng997/fc",
+      "snapshot": {
+        "id": "5041060101",
+        "title": "AI Engineer （internal tool)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041060101",
+        "date": "2026-11-24T07:08:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore",
+        "department": "Infra Service",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng997"
+      },
+      "payload": {
+        "text": "Binance is hiring AI Engineer\n\nhttps://hashtagweb3.com/eng997/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng997/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "7d6c0023-4440-49fb-8ab4-5516edb88b60",
+      "verification": "creating"
     }
   ]
 }
