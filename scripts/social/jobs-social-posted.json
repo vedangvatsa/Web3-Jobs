@@ -285038,7 +285038,8 @@
       },
       "account": "channel:growth",
       "attemptId": "e4417d32-1ce4-44ef-94af-5dc2b4cc19e8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2ba370d99029a4177109d2e1671bdc5e4015553d"
     }
   ]
 }
