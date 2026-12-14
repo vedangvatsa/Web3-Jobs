@@ -285487,7 +285487,8 @@
       },
       "account": "channel:developers",
       "attemptId": "5669add7-dd07-4b72-9edb-a2f818155692",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbe07256cd8c840b369ae1191c39742442badcdc3"
     }
   ]
 }
