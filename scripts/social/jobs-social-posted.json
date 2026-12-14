@@ -287021,7 +287021,8 @@
       },
       "account": "channel:dev",
       "attemptId": "1ce4bc8b-89c2-44fd-baa3-f196ba281242",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3e7b179d83933735f539ccb3b9c8c0a15760d9e5"
     }
   ]
 }
