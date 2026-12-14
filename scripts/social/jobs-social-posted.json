@@ -287855,7 +287855,8 @@
       },
       "account": "channel:developers",
       "attemptId": "161dc4c8-c7c1-472a-9378-ee0e67f80e5a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6956900983e2d566792c391cc1be37b4bc7bed1e"
     }
   ]
 }
