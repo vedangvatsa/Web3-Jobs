@@ -288381,6 +288381,39 @@
       "attemptId": "6b56d072-26b0-4e6e-8739-63b63c3d4e5f",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 14-Dec-26 12:06:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5c3rrarlxZaNI46k4ymQBx\"}"
+    },
+    {
+      "slug": "edu",
+      "company": "Robinhood",
+      "title": "Education Lead",
+      "platform": "bluesky",
+      "postedAt": "2026-12-14T20:05:34.642Z",
+      "expectedText": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/bsky",
+      "snapshot": {
+        "id": "8404475",
+        "title": "Education Lead",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
+        "date": "2026-11-20T12:39:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Brokerage Product",
+        "active": true,
+        "salary": "$145k – $170k/yr",
+        "dateVerified": true,
+        "slug": "edu"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/bsky",
+        "linkUrl": "https://hashtagweb3.com/edu/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/edu.png?v=8",
+        "company": "Robinhood",
+        "title": "Education Lead",
+        "description": "Join Robinhood as Education Lead. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "0f729aa2-6d14-45db-906b-5f74048cfea4",
+      "verification": "creating"
     }
   ]
 }
