@@ -285767,7 +285767,8 @@
       },
       "account": "channel:product",
       "attemptId": "10620462-5375-42ca-b799-31aa8d3e3585",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x853e93cdb023942971915896a92c2d9ed0fb0d55"
     }
   ]
 }
