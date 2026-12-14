@@ -284302,11 +284302,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "dabc329f52d87e4d3915",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T17:56:09.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "source-blocked",
+      "note": "The CoinDesk article on N3XT and full-reserve banking returned HTTP 429 to WebFetch on Dec. 14, so the text has not been read. No second source has been opened yet either.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "retrySearches": [
+        "Read the CoinDesk N3XT full-reserve banking article after the rate limit clears and find independent coverage of the N3XT bank launch or charter"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "69d9b680ad75d856c9db": {
       "source": "CoinDesk",
@@ -284559,11 +284573,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "38b9da005b9960a1df60",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:51:08.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "needs-corroboration",
+      "note": "Read the Crypto Briefing article: Lubin said Consensys gnark optimizations on Montgomery multiplication are being folded into roasbeef's Bitcoin proposal pairing P-521 with SHRINCS via a GitHub pull request. Single outlet opened so far; the primary Lubin post, the GitHub pull request, and independent coverage still need to be opened and verified.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/consensys-p521-bitcoin-post-quantum/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "retrySearches": [
+        "Find the primary Joseph Lubin post, the Olaoluwa Osuntokun GitHub pull request pairing P-521 with SHRINCS, and any independent reporting on Consensys gnark optimizations for Bitcoin post-quantum work"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "cf4f801e7cdf85897223": {
       "source": "Crypto Briefing",
@@ -284611,11 +284639,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "50cdc71aa02c19554ec3",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:03:33.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "needs-corroboration",
+      "note": "Read the Crypto Briefing article: Chaum posted the Q-Proof shadow key scheme for Bitcoin on his X account on Dec. 13, linking committed holdings to a post-quantum shadow key without a protocol change. Single outlet opened so far; the primary Chaum post and independent coverage still need to be opened and verified.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/david-chaum-q-proof-quantum-bitcoin/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "retrySearches": [
+        "Find the primary David Chaum Q-Proof post on X and any independent reporting on the quantum-resistant shadow key proposal for Bitcoin"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "a712418890f7c6072b4b": {
       "source": "Cointelegraph",
@@ -284681,11 +284723,25 @@
         "Crypto Briefing"
       ],
       "id": "1f00cfb3e209fe71b7af",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:16:27.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full Cointelegraph Hodler's Digest and the related Crypto Briefing piece. The item is Cointelegraph's weekly digest roundup covering many separate stories (Vitalik's post, Ethereum's upgrade plan, Bitcoin fork calls, a Ledger flaw, price moves), not a single concrete event. The Crypto Briefing article derives its fork coverage from Cointelegraph and adds no independent reporting.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/bitcoin-developers-urge-urgent-fork-for-post-quantum-signatures-p-521-curve/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.219Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "b55fd6f13dd7eafcf111": {
       "source": "The Block",
@@ -284893,11 +284949,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "07638508a1d29def38fa",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T15:15:58.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "needs-corroboration",
+      "note": "Read the CryptoSlate analysis of Loopscale pausing the Hylo USDC Vault and hyUSD Vault on Dec. 11 after the Hylo attack burned 9.86 million hyUSD. Only one outlet has been opened; independent reporting or primary Loopscale/Hylo announcements still need verification before drafting.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "retrySearches": [
+        "Find independent reporting and primary Loopscale or Hylo announcements on the Dec. 11 Hylo attack and Loopscale pausing the Hylo USDC and hyUSD vaults"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "8bdb114c2f8fa9194b6e": {
       "source": "CryptoSlate",
@@ -284914,11 +284984,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "8bdb114c2f8fa9194b6e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T11:30:00.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "needs-corroboration",
+      "note": "Read the CryptoSlate report that XRP Ledger lending and vault activation was pulled days before Dec. 11 after audits found bugs, with validator support falling from 30 of 35 to 9. A second independent source or the primary XRP Ledger Operations disclosure still needs to be opened and verified before drafting.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "retrySearches": [
+        "Find independent reporting or the primary XRP Ledger Operations announcement on the halted XRPL lending activation, the formal verification defects, and the fixLendingProtocolV1_2 fix"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "83657cd6102b50f67bdb": {
       "source": "CryptoSlate",
@@ -556246,6 +556330,97 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "1f00cfb3e209fe71b7af": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full Cointelegraph Hodler's Digest and the related Crypto Briefing piece. The item is Cointelegraph's weekly digest roundup covering many separate stories (Vitalik's post, Ethereum's upgrade plan, Bitcoin fork calls, a Ledger flaw, price moves), not a single concrete event. The Crypto Briefing article derives its fork coverage from Cointelegraph and adds no independent reporting.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/bitcoin-developers-urge-urgent-fork-for-post-quantum-signatures-p-521-curve/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.219Z"
+        },
+        "07638508a1d29def38fa": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the CryptoSlate analysis of Loopscale pausing the Hylo USDC Vault and hyUSD Vault on Dec. 11 after the Hylo attack burned 9.86 million hyUSD. Only one outlet has been opened; independent reporting or primary Loopscale/Hylo announcements still need verification before drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.220Z",
+          "retrySearches": [
+            "Find independent reporting and primary Loopscale or Hylo announcements on the Dec. 11 Hylo attack and Loopscale pausing the Hylo USDC and hyUSD vaults"
+          ]
+        },
+        "8bdb114c2f8fa9194b6e": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the CryptoSlate report that XRP Ledger lending and vault activation was pulled days before Dec. 11 after audits found bugs, with validator support falling from 30 of 35 to 9. A second independent source or the primary XRP Ledger Operations disclosure still needs to be opened and verified before drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.220Z",
+          "retrySearches": [
+            "Find independent reporting or the primary XRP Ledger Operations announcement on the halted XRPL lending activation, the formal verification defects, and the fixLendingProtocolV1_2 fix"
+          ]
+        },
+        "38b9da005b9960a1df60": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the Crypto Briefing article: Lubin said Consensys gnark optimizations on Montgomery multiplication are being folded into roasbeef's Bitcoin proposal pairing P-521 with SHRINCS via a GitHub pull request. Single outlet opened so far; the primary Lubin post, the GitHub pull request, and independent coverage still need to be opened and verified.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/consensys-p521-bitcoin-post-quantum/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.220Z",
+          "retrySearches": [
+            "Find the primary Joseph Lubin post, the Olaoluwa Osuntokun GitHub pull request pairing P-521 with SHRINCS, and any independent reporting on Consensys gnark optimizations for Bitcoin post-quantum work"
+          ]
+        },
+        "50cdc71aa02c19554ec3": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the Crypto Briefing article: Chaum posted the Q-Proof shadow key scheme for Bitcoin on his X account on Dec. 13, linking committed holdings to a post-quantum shadow key without a protocol change. Single outlet opened so far; the primary Chaum post and independent coverage still need to be opened and verified.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/david-chaum-q-proof-quantum-bitcoin/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.220Z",
+          "retrySearches": [
+            "Find the primary David Chaum Q-Proof post on X and any independent reporting on the quantum-resistant shadow key proposal for Bitcoin"
+          ]
+        },
+        "dabc329f52d87e4d3915": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The CoinDesk article on N3XT and full-reserve banking returned HTTP 429 to WebFetch on Dec. 14, so the text has not been read. No second source has been opened yet either.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:11:06.220Z",
+          "retrySearches": [
+            "Read the CoinDesk N3XT full-reserve banking article after the rate limit clears and find independent coverage of the N3XT bank launch or charter"
+          ]
         }
       },
       "baselineSlugs": [
