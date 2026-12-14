@@ -286502,7 +286502,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a794fb55-86da-4dcf-93a9-7e8e165896d7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe3be2d295b2252b6d2b49d2ace2d11e06133909a"
     }
   ]
 }
