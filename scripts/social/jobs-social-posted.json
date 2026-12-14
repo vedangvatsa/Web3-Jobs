@@ -288413,7 +288413,8 @@
         "description": "Join Robinhood as Education Lead. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "0f729aa2-6d14-45db-906b-5f74048cfea4",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
