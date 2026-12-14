@@ -284672,7 +284672,31 @@
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 0,
       "expiresAt": "2026-12-16T18:30:58.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "articleSlug": "bolt12receive",
+      "draftProgress": {
+        "id": "3fff79e80cecd006c48d",
+        "day": "2026-12-14",
+        "articleSlug": "bolt12receive",
+        "note": "Read CryptoSlate and Bitcoin Optech 435 plus GitHub PR 11713; merge verified. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/lightningnetwork/lnd/pull/11713",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-14T02:53:36.193Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a97d57f92230b69f8ea4": {
       "source": "The Block",
