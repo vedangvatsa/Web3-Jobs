@@ -284402,11 +284402,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "3db5d2a1cdf2ed1edc24",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:17:03.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the article; it covers Marvell chipmaker earnings and guidance under the Technology section, not a Web3 or crypto event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/marvell-record-revenue-raises-fiscal-outlook/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:53:26.454Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "cae3776ef76223a09759": {
       "source": "Crypto Briefing",
@@ -555890,6 +555900,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:52:43.317Z"
+        },
+        "3db5d2a1cdf2ed1edc24": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the article; it covers Marvell chipmaker earnings and guidance under the Technology section, not a Web3 or crypto event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/marvell-record-revenue-raises-fiscal-outlook/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:53:26.454Z"
         }
       },
       "baselineSlugs": [
