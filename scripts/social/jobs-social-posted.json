@@ -286327,7 +286327,8 @@
       },
       "account": "channel:founders",
       "attemptId": "65d8c1b7-481a-4255-ae73-bd7a1f3f791b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x33ab1c7fa7e7a88fe070e8897a6318c53ea9add6"
     }
   ]
 }
