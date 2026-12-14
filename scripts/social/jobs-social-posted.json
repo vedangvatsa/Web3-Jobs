@@ -285277,7 +285277,8 @@
       },
       "account": "profile",
       "attemptId": "191ed22b-472d-4483-8faf-785fc211ea67",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc76ecafc72a5c3e6f46cc0b0f658bcff85c2536f"
     }
   ]
 }
