@@ -9552,5 +9552,121 @@
     "slotKey": "2026-12-14:morning",
     "messageId": 156737,
     "sentAt": "2026-12-14T05:34:45.298Z"
+  },
+  "548d6f7c-4a9f-444f-8ead-6049bed2cee8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T19:58:08.688Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8959722002",
+          "title": "Recruiter - Europe",
+          "company": "Virtu Financial",
+          "link": "https://job-boards.greenhouse.io/virtu/jobs/8959722002",
+          "date": "2026-12-02T09:11:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Virtu Financial [virtu]",
+          "location": "Dublin, Ireland",
+          "department": "Human Resources",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec97"
+        },
+        "key": "8959722002",
+        "slug": "rec97",
+        "url": "https://hashtagweb3.com/rec97?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Virtu Financial",
+        "title": "Recruiter - Europe"
+      },
+      {
+        "snapshot": {
+          "id": "8473947",
+          "title": "Next Generation Technology Fellowship (PhD)",
+          "company": "Capco",
+          "link": "https://job-boards.greenhouse.io/capco/jobs/8473947",
+          "date": "2026-12-10T14:06:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Capco [capco]",
+          "location": "UK - London",
+          "department": "Tech & Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ngtf"
+        },
+        "key": "8473947",
+        "slug": "ngtf",
+        "url": "https://hashtagweb3.com/ngtf?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Capco",
+        "title": "Next Generation Technology Fellowship"
+      },
+      {
+        "snapshot": {
+          "id": "8332341",
+          "title": "Product Lead, Support Experience",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8332341",
+          "date": "2026-11-23T10:48:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US - East Coast, New York, US - Remote",
+          "department": "4900 Support Eng & PM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm450"
+        },
+        "key": "8332341",
+        "slug": "pm450",
+        "url": "https://hashtagweb3.com/pm450?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Product Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8458813",
+          "title": "Network Engineer",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813",
+          "date": "2026-12-09T14:35:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA",
+          "department": "Enterprise Technology Division",
+          "active": true,
+          "salary": "$132k – $155k/yr",
+          "dateVerified": true,
+          "slug": "eng973"
+        },
+        "key": "8458813",
+        "slug": "eng973",
+        "url": "https://hashtagweb3.com/eng973?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Network Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "be75224c-854c-4a55-9da5-62ca2dcc09df",
+          "title": "Software Engineer, International",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df",
+          "date": "2026-12-10T00:28:12.042+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1063"
+        },
+        "key": "be75224c-854c-4a55-9da5-62ca2dcc09df",
+        "slug": "eng1063",
+        "url": "https://hashtagweb3.com/eng1063?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Software Engineer"
+      }
+    ],
+    "message": "- Virtu Financial is hiring <a href=\"https://hashtagweb3.com/rec97?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recruiter</a>\n- Capco is hiring <a href=\"https://hashtagweb3.com/ngtf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Next Generation Technology Fellowship</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm450?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Lead</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng973?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Network Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/eng1063?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, International</a>",
+    "slotKey": "2026-12-14:evening"
   }
 }
