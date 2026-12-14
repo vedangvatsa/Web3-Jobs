@@ -285081,6 +285081,46 @@
       "attemptId": "1897b84f-1ce1-4e34-8320-e50e81213292",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec176",
+      "company": "Bybit",
+      "title": "Security Management Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-14T05:35:18.810Z",
+      "expectedText": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/li",
+      "snapshot": {
+        "id": "5019129101",
+        "title": "Security Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101",
+        "date": "2026-11-16T10:25:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec176"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec176/li",
+          "title": "Security Management Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Security Management Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec176.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "681d4974-1798-41ce-a4dc-5857330d7ebb",
+      "verification": "creating"
     }
   ]
 }
