@@ -286467,7 +286467,8 @@
       },
       "account": "channel:defi",
       "attemptId": "5c008a03-b4ee-4ef8-b322-d0fe7c4f5893",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4d8aa8401773cf92281154e11c65239b1c84efcb"
     }
   ]
 }
