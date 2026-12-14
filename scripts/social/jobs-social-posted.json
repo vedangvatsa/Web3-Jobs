@@ -288448,7 +288448,8 @@
       },
       "account": "profile",
       "attemptId": "de55774e-719c-4768-a0fa-3ead1cca4f1f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf16e59aad8a415ded1f33da268b4db4b69d1d087"
     }
   ]
 }
