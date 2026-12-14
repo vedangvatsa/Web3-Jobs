@@ -288100,7 +288100,8 @@
       },
       "account": "channel:ai",
       "attemptId": "2c79a949-d809-41d6-9716-61d865541939",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x315774ff8c5247815284eb7cbaa1ff846ebe9843"
     }
   ]
 }
