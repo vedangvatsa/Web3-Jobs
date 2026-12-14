@@ -2639,5 +2639,36 @@
     "slotKey": "2026-12-13:evening",
     "messageId": 156736,
     "sentAt": "2026-12-13T22:45:09.712Z"
+  },
+  "511730f9-dc12-408a-b1fc-a1163b411c1c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T05:35:26.237Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Administrators freeze withdrawals for 10,579 Australian Bamboo customers",
+        "summary": "FTI Consulting took control following service provider issues, with creditors meeting by December 22 regarding A$28.3 million.",
+        "link": "https://hashtagweb3.com/bambooadmin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bamboo administrators freeze withdrawals for 10,579 Australian customers"
+      },
+      {
+        "index": -1,
+        "headline": "Bitcoin Users Move $30 Billion From Quantum-Vulnerable Addresses",
+        "summary": "Vulnerable holdings fell to 33% after users transferred funds following a security warning from the NSA.",
+        "link": "https://hashtagweb3.com/quantummove?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses"
+      },
+      {
+        "index": -1,
+        "headline": "Hylo offers 10% bounty following $9.86 million Solana exploit",
+        "summary": "A flash-loan attack removed nearly 10 million hyUSD from the protocol's earn pool on December 11.",
+        "link": "https://hashtagweb3.com/hyloexploit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hylo offers 10% bounty after $9.86 million Solana exploit"
+      }
+    ],
+    "slotKey": "2026-12-14:morning"
   }
 }
