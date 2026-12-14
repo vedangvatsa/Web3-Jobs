@@ -288522,6 +288522,41 @@
       "attemptId": "ee9a317a-a6f8-42e5-ada1-5af5301ce633",
       "verification": "verified",
       "postId": "0x1ce424ba7503e470927b05e0c9fac3ce69e1a065"
+    },
+    {
+      "slug": "edu",
+      "company": "Robinhood",
+      "title": "Education Lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T20:05:34.642Z",
+      "expectedText": "Robinhood is hiring Education Lead\n\nhttps://hashtagweb3.com/edu/fc",
+      "snapshot": {
+        "id": "8404475",
+        "title": "Education Lead",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
+        "date": "2026-11-20T12:39:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Brokerage Product",
+        "active": true,
+        "salary": "$145k – $170k/yr",
+        "dateVerified": true,
+        "slug": "edu"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Education Lead\n\nhttps://hashtagweb3.com/edu/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/edu/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "23cfa7d9-c2d7-4bcd-b4fd-2b03899eaa8c",
+      "verification": "creating"
     }
   ]
 }
