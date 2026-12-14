@@ -1,42 +1,42 @@
 [
   {
-    "slug": "babylonstake",
-    "title": "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
-    "description": "Bitcoin staked on Babylon has dropped to about 4,150 BTC from 41,604 BTC on Nov. 25 after Kraken ended its Babylon-powered staking service on Dec. 10, DefiLlama data shows.",
+    "slug": "bambooadmin",
+    "title": "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
+    "description": "FTI Consulting took control of Bamboo 61 on Dec. 11 after a service provider failed and crypto prices fell; about A$28.3 million sits in customer accounts and creditors meet by Dec. 22.",
     "category": "News",
-    "publishedDate": "2026-12-13",
-    "image": "/images/news/babylonstake.jpg"
+    "publishedDate": "2026-12-14",
+    "image": "/images/news/bambooadmin.jpg"
   },
   {
-    "slug": "cfxhalt",
-    "title": "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls",
-    "description": "South Korea's two largest exchanges paused CFX deposits and withdrawals on Dec. 13 after the Conflux network went hours without a new block, while spot trading continued on both venues.",
+    "slug": "bolt12receive",
+    "title": "LND merge brings reusable Lightning payment codes closer to release",
+    "description": "LND developers merged BOLT 12 receiving into the main branch on Dec. 9, 2026, letting one reusable offer generate fresh invoices at checkout, though no release ships the change yet.",
     "category": "News",
-    "publishedDate": "2026-12-13",
-    "image": "/images/news/cfxhalt.jpg"
+    "publishedDate": "2026-12-14",
+    "image": "/images/news/bolt12receive.jpg"
   },
   {
-    "slug": "difficultycut",
-    "title": "Bitcoin Mining Difficulty Falls 7.18% at December Retarget",
-    "description": "Bitcoin's mining difficulty dropped 7.18% to 134.68 trillion at block 979,776 on December 12, 2026, reversing November's increase while hashprice hovered at record lows for miners.",
+    "slug": "hyloexploit",
+    "title": "Hylo offers 10% bounty after $9.86 million Solana exploit",
+    "description": "A flash-loan attack burned 9,863,670 hyUSD from Hylo's earn pool in 12 seconds on Dec. 11, and the protocol is offering the attacker 10% to return the rest.",
     "category": "News",
-    "publishedDate": "2026-12-13",
-    "image": "/images/news/difficultycut.jpg"
+    "publishedDate": "2026-12-14",
+    "image": "/images/news/hyloexploit.jpg"
   },
   {
-    "slug": "pqorbit",
-    "title": "Ethereum quantum proposal would limit finality votes to 6,144 validators",
-    "description": "A Dec. 11 revision of EIP-8558 would confine finality votes to a stake-ranked core of up to 6,144 validators while smaller validators keep block proposals and orbit attestation duties.",
+    "slug": "quantummove",
+    "title": "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses",
+    "description": "Chainalysis counted more than $30 billion in bitcoin leaving addresses with exposed public keys in the week after the NSA's Dec. 2 post-quantum warning, cutting the vulnerable share from 35.9% to 33%.",
     "category": "News",
-    "publishedDate": "2026-12-13",
-    "image": "/images/news/pqorbit.jpg"
+    "publishedDate": "2026-12-14",
+    "image": "/images/news/quantummove.jpg"
   },
   {
-    "slug": "coinbasequantumdates",
-    "title": "Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys",
-    "description": "Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to expect large wallet transfers.",
+    "slug": "suipostquantum",
+    "title": "Sui says stablecoin transfers signed with post-quantum keys cost no gas",
+    "description": "Sui said supported stablecoin transfers can be sent with zero gas fees when they are signed with an ML-DSA-65 post-quantum key, extending the network's gasless payments feature to quantum-resistant signatures.",
     "category": "News",
-    "publishedDate": "2026-12-11",
-    "image": "/images/news/coinbasequantumdates.jpg"
+    "publishedDate": "2026-12-14",
+    "image": "/images/news/suipostquantum.jpg"
   }
 ]

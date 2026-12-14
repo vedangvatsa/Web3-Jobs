@@ -281216,7 +281216,7 @@
         "Crypto Briefing"
       ],
       "id": "03a2f8c603c6c1eeab4d",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T16:12:33.000Z",
@@ -281239,7 +281239,8 @@
       ],
       "reviewedAt": "2026-12-14T03:41:47.922Z",
       "articleSlug": "hyloexploit",
-      "lastReviewedDay": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "publishedAt": "2026-12-14T04:46:53.122Z"
     },
     "b3f80c9ffd686ca6bd87": {
       "source": "The Defiant",
@@ -282073,7 +282074,7 @@
         "The Defiant"
       ],
       "id": "861d6bc90f8489aef868",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 1,
       "expiresAt": "2026-12-15T16:55:48.000Z",
@@ -282119,7 +282120,8 @@
         }
       ],
       "reviewedAt": "2026-12-14T03:56:49.810Z",
-      "lastReviewedDay": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "publishedAt": "2026-12-14T04:46:53.122Z"
     },
     "e9b089c7974e5a6773aa": {
       "source": "Crypto Briefing",
@@ -284772,7 +284774,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "8d852c2214b29a2652c1",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T02:25:13.000Z",
@@ -284810,7 +284812,8 @@
         }
       ],
       "reviewedAt": "2026-12-14T03:00:01.672Z",
-      "lastReviewedDay": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "publishedAt": "2026-12-14T04:46:53.122Z"
     },
     "38b9da005b9960a1df60": {
       "source": "Crypto Briefing",
@@ -285052,7 +285055,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "3fff79e80cecd006c48d",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 1,
       "expiresAt": "2026-12-16T18:30:58.000Z",
@@ -285098,7 +285101,8 @@
         }
       ],
       "reviewedAt": "2026-12-14T02:59:56.396Z",
-      "lastReviewedDay": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "publishedAt": "2026-12-14T04:46:53.122Z"
     },
     "a97d57f92230b69f8ea4": {
       "source": "The Block",
@@ -286017,7 +286021,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e1ba7617459c4cfa4f55",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 1,
       "expiresAt": "2026-12-16T21:39:46.000Z",
@@ -286071,7 +286075,8 @@
         }
       ],
       "reviewedAt": "2026-12-14T03:19:25.186Z",
-      "lastReviewedDay": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "publishedAt": "2026-12-14T04:46:53.122Z"
     },
     "2efb9cd3fb49d29cfea1": {
       "source": "BeInCrypto",
@@ -286208,7 +286213,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "37dadd639d2f4cc698c6",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 1,
       "expiresAt": "2026-12-16T19:30:00.000Z",
@@ -286245,8 +286250,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules; Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
@@ -286269,8 +286274,48 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-14T03:27:22.184Z",
-      "lastReviewedDay": "2026-12-14"
+      "reviewedAt": "2026-12-14T04:46:38.703Z",
+      "lastReviewedDay": "2026-12-14",
+      "retrySearches": [
+        "Repair and revalidate the preserved kalshiholdoff draft against its original sources: Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules; Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
+      ],
+      "nextReviewDate": "2026-12-15",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+          "sourceChecks": [
+            {
+              "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/74323",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:27:22.184Z",
+          "articleSlug": "kalshiholdoff"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+          "Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
+        ],
+        "isolatedAt": "2026-12-14T04:46:38.703Z"
+      }
     },
     "aaf6c6565f6533ef2881": {
       "source": "CryptoSlate",
@@ -554438,7 +554483,7 @@
     "2026-12-14": {
       "day": "2026-12-14",
       "startedAt": "2026-12-14T02:45:07.893Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "400f313f9c096b4a18cf",
         "1e0fd8b0ecd5d96a5b56",
@@ -556752,7 +556797,7 @@
           "reviewedAt": "2026-12-14T02:54:46.975Z"
         },
         "3fff79e80cecd006c48d": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 9 merge via GitHub PR 11713, CryptoSlate, and Bitcoin Optech 435; audits pass and hero image is local.",
           "sourceChecks": [
@@ -556770,10 +556815,11 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:59:56.396Z",
-          "articleSlug": "bolt12receive"
+          "articleSlug": "bolt12receive",
+          "publishedAt": "2026-12-14T04:46:53.122Z"
         },
         "8d852c2214b29a2652c1": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Chainalysis 0B report against the Chainalysis blog and Cointelegraph; figures match and audits pass.",
           "sourceChecks": [
@@ -556787,7 +556833,8 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:00:01.672Z",
-          "articleSlug": "quantummove"
+          "articleSlug": "quantummove",
+          "publishedAt": "2026-12-14T04:46:53.122Z"
         },
         "b4fcd0403483778d2464": {
           "status": "rejected",
@@ -557004,7 +557051,7 @@
           "reviewedAt": "2026-12-14T03:11:59.176Z"
         },
         "e1ba7617459c4cfa4f55": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 13 zero-gas announcement in the Sui X post and matched protocol version 145, epoch 1336 and signature sizes across Crypto Briefing, TokenPost and the Sui Foundation blog; audits pass and the hero image is on disk.",
           "sourceChecks": [
@@ -557026,7 +557073,8 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:19:25.186Z",
-          "articleSlug": "suipostquantum"
+          "articleSlug": "suipostquantum",
+          "publishedAt": "2026-12-14T04:46:53.122Z"
         },
         "7d06d5536c571160160a": {
           "status": "rejected",
@@ -557053,9 +557101,9 @@
           "reviewedAt": "2026-12-14T03:20:56.199Z"
         },
         "37dadd639d2f4cc698c6": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules; Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
@@ -557078,8 +557126,47 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-14T03:27:22.184Z",
-          "articleSlug": "kalshiholdoff"
+          "reviewedAt": "2026-12-14T04:46:38.703Z",
+          "articleSlug": "kalshiholdoff",
+          "retrySearches": [
+            "Repair and revalidate the preserved kalshiholdoff draft against its original sources: Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules; Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read the Dec. 7 SCOTUS brief in opposition plus CNBC, RG.org, TokenPost and Legal Sports Report; audits clean, hero image on disk.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tokenpost.com/news/regulation/74323",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-14T03:27:22.184Z",
+              "articleSlug": "kalshiholdoff"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+              "Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
+            ],
+            "isolatedAt": "2026-12-14T04:46:38.703Z"
+          }
         },
         "dc7d6530f92c1069a606": {
           "status": "rejected",
@@ -557262,7 +557349,7 @@
           "reviewedAt": "2026-12-14T03:28:46.013Z"
         },
         "03a2f8c603c6c1eeab4d": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 11 Hylo exploit (9,863,670 hyUSD burned, 11 flash-loan txs in 12 seconds, 13% rate gap) and the 10% white-hat bounty across Crypto Briefing and Cointelegraph, both opened and read. The Block URL returned 403 and was not cited. Drafted content/articles/hyloexploit.md with self-hosted data-center photo; quality and formatting audits clean, all cited links HTTP 200.",
           "sourceChecks": [
@@ -557280,7 +557367,8 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:41:47.922Z",
-          "articleSlug": "hyloexploit"
+          "articleSlug": "hyloexploit",
+          "publishedAt": "2026-12-14T04:46:53.122Z"
         },
         "1e0fd8b0ecd5d96a5b56": {
           "status": "rejected",
@@ -557509,7 +557597,7 @@
           ]
         },
         "861d6bc90f8489aef868": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the FTI Consulting administrator media release (Dec 11 appointment of Hayden White and Antonetta Carroll over Bamboo 61; 10,579 customers at avg A$2,677; all instructions suspended; unsecured creditors; creditors meeting by Dec 22) and Crypto Briefing's Dec 12 report (A$28.3M / $18.5M total, causes, founding history, April 2027 rules). The 10,579 x A$2,677 arithmetic matches the A$28.3M total. Drafted content/articles/bambooadmin.md with self-hosted Perth photo; quality and formatting audits clean, tsc clean, all cited links HTTP 200.",
           "sourceChecks": [
@@ -557523,7 +557611,8 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:56:49.810Z",
-          "articleSlug": "bambooadmin"
+          "articleSlug": "bambooadmin",
+          "publishedAt": "2026-12-14T04:46:53.122Z"
         }
       },
       "baselineSlugs": [
@@ -558151,10 +558240,150 @@
         "total": 65,
         "checkedAt": "2026-12-14T02:45:07.893Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
-        "Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-14T04:46:53.122Z",
+        "publishedIds": [
+          "8d852c2214b29a2652c1",
+          "3fff79e80cecd006c48d",
+          "e1ba7617459c4cfa4f55",
+          "03a2f8c603c6c1eeab4d",
+          "861d6bc90f8489aef868"
+        ],
+        "articleSlugs": [
+          "quantummove",
+          "bolt12receive",
+          "suipostquantum",
+          "hyloexploit",
+          "bambooadmin"
+        ],
+        "pendingIds": [
+          "8fca99f4d5e4f9537eef",
+          "245095a70beaff246521",
+          "fda4e289bbb511086a5f",
+          "75d139e237cb016f0096",
+          "4ba24eed04b5f7e9514b",
+          "dabc329f52d87e4d3915",
+          "69d9b680ad75d856c9db",
+          "38b9da005b9960a1df60",
+          "50cdc71aa02c19554ec3",
+          "b55fd6f13dd7eafcf111",
+          "a97d57f92230b69f8ea4",
+          "07638508a1d29def38fa",
+          "8bdb114c2f8fa9194b6e",
+          "dc6d877ae9a74f4a7009",
+          "0df3b8d434f832546a9b",
+          "e0642c6a4115bf8ea12e",
+          "b911671fd36353b2e26e",
+          "13aa83dc4d56e9f2fe5d",
+          "2efb9cd3fb49d29cfea1",
+          "b9f06f583afe7aa04050",
+          "4a500fd9f01247c8e765",
+          "37dadd639d2f4cc698c6",
+          "55284a5f0399d0c64ac4",
+          "acbf3eaf44510295e36e",
+          "e9cece290c0065368547",
+          "a5cfaa2124556c879bc6",
+          "c419ab2026f21d324337",
+          "f47c58e60024d82db0fc",
+          "41f76e2d4f8843c508eb",
+          "481317326cf452d089ea",
+          "cbaf599d10fb30f04c7a",
+          "00af3588177cd6932132",
+          "0b021a507c1f16d909d8",
+          "d1299d907a2f5a8a392d",
+          "bacfd4e3a6a010d0923b",
+          "69d9679f2750346fcbdf",
+          "cbc33160274cdccf60c8",
+          "2c8a83bf69536c55b700",
+          "e105dcc780169e30ead1",
+          "b406836b8ea0c4944296",
+          "688dd232636f98121557",
+          "5a1a53cce4009833e909",
+          "f702994625910bc95b2c",
+          "a4f9a85686f9b454ff84",
+          "b459a1403f42f8daba03",
+          "1277a2f0243194b6afaf",
+          "27b888693fc79c2a9d8d",
+          "4c8385937ff7301099c2",
+          "01f7f32fc1d39fcf8ebe",
+          "0f1c73f86a5ccc894be8",
+          "b60857788178539b64ca",
+          "d3a3bda05c4e5cb42de8",
+          "5af2cafdf41604aed48a",
+          "4b6a261380a2cf08d207",
+          "b3f80c9ffd686ca6bd87",
+          "d5adbf90635b7df57f28",
+          "fadeeb5ac718c33fc89d",
+          "7882bcd0f18b592ddf5a",
+          "cf92d805441455a25d1d",
+          "f946d247749f1c160a1b",
+          "c27ee8258c90c3983eb6",
+          "90d9b3e26514c7947fed",
+          "9fc528797ac3056ad134",
+          "cef5c4e46e674d80dc82",
+          "62171fb978ed31e1eb9b",
+          "5ecd552e68751a554111",
+          "14bf7876f93706dc4bef",
+          "73668e44d1dad59f4493",
+          "9c599992a7cfc4fb88fc",
+          "dcb5afae76f4a503d7bd",
+          "0faa19a55fc44a325757",
+          "553a547d84eb5d121c2c",
+          "0519c952426ab61e109f",
+          "6dfb63ef10e6e74cbd95",
+          "e1b6e57ff1a07b12e45a",
+          "f0e391e37a1d19596c0f",
+          "bd117274f921dbb324fd",
+          "da122525d665f786d690",
+          "033b1cd113d1e42a2bfd",
+          "e9b089c7974e5a6773aa",
+          "8f6c72e6d98cf24a531f",
+          "33e77e3d9f6691bd02e3",
+          "4ba8b76bab00e5bfcc15",
+          "5551a19fb520b1508191",
+          "16f943d56ee76c455c40",
+          "78f507601e7f3bb84e22",
+          "2e3b17502ddd082861c3",
+          "a236c2e3286b15b1ffdf",
+          "305083c98977605a1d97",
+          "203e55530ad8f75d6758",
+          "a318507ffceca83f26e5",
+          "b85a4642b7fdb6e20570",
+          "035672d5b17d23aa8ea9",
+          "d71ded4097e44703141a",
+          "a7725b0d42a54a109efc",
+          "97d5f64ab2054de2153e",
+          "13072c4b42aea0b0882a",
+          "6de3cb69987bacbc40de",
+          "1f36153dab801a5ac37b",
+          "942fb517acf1149142c4",
+          "306b39d746ef189ee2a6",
+          "3cbbf133802860d9cc08",
+          "cf0e4ba6dd05493b41b4",
+          "40c5d2f28bdc0a1dd9c8",
+          "448d16640e2d31534641",
+          "015c91e934bb5eeec401",
+          "69a68b16eae74ad98b1a",
+          "07c6d9eb19ec49419d56",
+          "2914322a924f8be26428",
+          "4162adc17ab19ef44abf",
+          "5d78ad99cb15f8afcd7a",
+          "4662a790e81eae42856b",
+          "438208826c16caf0eca3",
+          "159a18280f0f2e670cfb",
+          "aae213b6e4c308643171",
+          "3a623499bb5c9fc2e279",
+          "fb3a06c22a35ecf7db8c",
+          "9992926305b2be4d3820",
+          "d4eaeec19379c69a8c85",
+          "bab6e3e4d3e427e71cae",
+          "2faf02345452d352aead",
+          "c0b2322abdb56b578e92",
+          "4220c2239e5c3afd18b0"
+        ]
+      }
     }
   }
 }
