@@ -285667,9 +285667,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e1ba7617459c4cfa4f55",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T21:39:46.000Z",
       "lastSeenAt": "2026-12-14T02:45:07.893Z",
       "articleSlug": "suipostquantum",
@@ -285699,7 +285699,29 @@
         "updatedAt": "2026-12-14T03:16:04.294Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 13 zero-gas announcement in the Sui X post and matched protocol version 145, epoch 1336 and signature sizes across Crypto Briefing, TokenPost and the Sui Foundation blog; audits pass and the hero image is on disk.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/sui-zero-gas-stablecoin-post-quantum-keys/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/74305",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+          "outcome": "read"
+        },
+        {
+          "url": "https://x.com/SuiNetwork/status/2132228124222083441",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:19:25.186Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "2efb9cd3fb49d29cfea1": {
       "source": "BeInCrypto",
@@ -556522,6 +556544,31 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:11:59.176Z"
+        },
+        "e1ba7617459c4cfa4f55": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 13 zero-gas announcement in the Sui X post and matched protocol version 145, epoch 1336 and signature sizes across Crypto Briefing, TokenPost and the Sui Foundation blog; audits pass and the hero image is on disk.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/sui-zero-gas-stablecoin-post-quantum-keys/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/74305",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+              "outcome": "read"
+            },
+            {
+              "url": "https://x.com/SuiNetwork/status/2132228124222083441",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:19:25.186Z",
+          "articleSlug": "suipostquantum"
         }
       },
       "baselineSlugs": [
