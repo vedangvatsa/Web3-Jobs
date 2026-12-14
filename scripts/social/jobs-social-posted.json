@@ -289026,6 +289026,47 @@
       "attemptId": "ddacd55b-f2c5-4a91-bdca-a984ea885161",
       "verification": "verified",
       "postId": "0xac77bcfab915c89a86ffabc3a18612e485727519"
+    },
+    {
+      "slug": "edu",
+      "company": "Robinhood",
+      "title": "Education Lead",
+      "platform": "linkedin",
+      "postedAt": "2026-12-14T20:05:34.642Z",
+      "expectedText": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/li",
+      "snapshot": {
+        "id": "8404475",
+        "title": "Education Lead",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
+        "date": "2026-11-20T12:39:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Brokerage Product",
+        "active": true,
+        "salary": "$145k – $170k/yr",
+        "dateVerified": true,
+        "slug": "edu"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/li",
+        "link": {
+          "url": "https://hashtagweb3.com/edu/li",
+          "title": "Education Lead at Robinhood | Hashtag Web3",
+          "description": "Join Robinhood as Education Lead. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/edu.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "a89e6c53-5930-4360-8ede-6dcb9cba0a41",
+      "verification": "creating"
     }
   ]
 }
