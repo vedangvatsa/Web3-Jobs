@@ -285492,11 +285492,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "01c29ef95c49aa066d49",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:28:54.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "opinion",
+      "note": "Read the article: it reports President Lee's CNBC interview remarks that Korean stocks are undervalued, an opinion pitch with no concrete event, decision or filing.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/south-korea-president-lee-stocks-cheap/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:20:56.199Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "c2e24eed4a8e7a78abc1": {
       "source": "Crypto Briefing",
@@ -285878,7 +285888,7 @@
         "id": "37dadd639d2f4cc698c6",
         "day": "2026-12-14",
         "articleSlug": "kalshiholdoff",
-        "note": "Read TokenPost and Legal Sports Report on the Dec 7 Kalshi brief; CoinDesk is rate-limited. Draft, third source and image still pending.",
+        "note": "Read TokenPost, Legal Sports Report (cached), CNBC, RG.org and the SCOTUS brief in opposition PDF; writing draft, image pending.",
         "sourceChecks": [
           {
             "url": "https://www.tokenpost.com/news/regulation/74323",
@@ -285889,11 +285899,19 @@
             "outcome": "read"
           },
           {
-            "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-            "outcome": "blocked"
+            "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-14T03:20:38.628Z",
+        "updatedAt": "2026-12-14T03:24:53.879Z",
         "approved": false,
         "mustReview": true
       }
@@ -556615,6 +556633,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:20:53.991Z"
+        },
+        "01c29ef95c49aa066d49": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the article: it reports President Lee's CNBC interview remarks that Korean stocks are undervalued, an opinion pitch with no concrete event, decision or filing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/south-korea-president-lee-stocks-cheap/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:20:56.199Z"
         }
       },
       "baselineSlugs": [
