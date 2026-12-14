@@ -280742,7 +280742,27 @@
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 0,
       "expiresAt": "2026-12-14T21:52:25.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "articleSlug": "titusresolution",
+      "draftProgress": {
+        "id": "5a1a53cce4009833e909",
+        "day": "2026-12-14",
+        "articleSlug": "titusresolution",
+        "note": "Read Cointelegraph's Dec 11 report and the primary Titus press release (titus.house.gov DocumentID=5944) introducing the CRA joint resolution against the CFTC event-contracts rule; CFTC final rule Dec 4, Federal Register Dec 9, effective Feb 8 2027, AGA's Bill Miller backing. rg.org, cryptobriefing and altcoinbuzz coverage found via search but not opened. Draft, image and audits still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
+            "outcome": "read"
+          },
+          {
+            "url": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:57:22.381Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "d8cd2e3d7ccc67b27185": {
       "source": "Bitcoin Magazine",
