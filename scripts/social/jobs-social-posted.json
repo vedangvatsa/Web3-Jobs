@@ -288351,6 +288351,35 @@
       "attemptId": "07d91ccc-0186-4f93-b987-361885d247db",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "edu",
+      "company": "Robinhood",
+      "title": "Education Lead",
+      "platform": "threads",
+      "postedAt": "2026-12-14T20:05:34.642Z",
+      "expectedText": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/th",
+      "snapshot": {
+        "id": "8404475",
+        "title": "Education Lead",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
+        "date": "2026-11-20T12:39:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Brokerage Product",
+        "active": true,
+        "salary": "$145k – $170k/yr",
+        "dateVerified": true,
+        "slug": "edu"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Education Lead: https://hashtagweb3.com/edu/th",
+        "link_attachment": "https://hashtagweb3.com/edu/th"
+      },
+      "attemptId": "6b56d072-26b0-4e6e-8739-63b63c3d4e5f",
+      "verification": "creating"
     }
   ]
 }
