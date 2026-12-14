@@ -286082,7 +286082,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "c792f7b3-6d0b-48f6-a14a-0efc0eae470c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfdd6660ae1d233f6b44704c1a4a4f2a7a945d955"
     }
   ]
 }
