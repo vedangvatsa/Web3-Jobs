@@ -286047,7 +286047,8 @@
       },
       "account": "profile",
       "attemptId": "bc247d99-c23f-4947-acb4-24c09a9ae4d6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb01dacedc13e2f4b7603189c2c390e7b8ab6c8ab"
     }
   ]
 }
