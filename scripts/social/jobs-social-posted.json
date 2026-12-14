@@ -286916,7 +286916,8 @@
       },
       "account": "channel:web3",
       "attemptId": "3fbe58ea-f564-4acc-80df-c2da0ca6c776",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbb8c42314140971a09c0a186d7f87be5e46ca548"
     }
   ]
 }
