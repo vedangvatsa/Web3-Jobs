@@ -287890,7 +287890,8 @@
       },
       "account": "channel:build",
       "attemptId": "d0352bc4-4346-4eda-8f25-702cd732f207",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x59ee86087b8e9a86efffc266e55bcb4f546b7f13"
     }
   ]
 }
