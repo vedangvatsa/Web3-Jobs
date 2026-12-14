@@ -238,6 +238,9 @@
   "https://hashtagweb3.com/efwarmode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/pumpbridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/sectokenization?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bambooadmin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/quantummove?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hyloexploit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -715,6 +718,12 @@
   "Pump.fun makes its own Pump Bridge the default crosschain route",
   "SEC labels tokenization a high-risk area for clearing agencies",
   "SEC Exam Priorities Name Tokenization a High-Risk Area at Clearing Agencies",
+  "Administrators freeze withdrawals for 10,579 Australian Bamboo customers",
+  "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
+  "Bitcoin Users Move $30 Billion From Quantum-Vulnerable Addresses",
+  "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses",
+  "Hylo offers 10% bounty following $9.86 million Solana exploit",
+  "Hylo offers 10% bounty after $9.86 million Solana exploit",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -953,5 +962,8 @@
   "fp:748m|attacker|bridg|down|drain|drov|exploit|fail|hack|halt",
   "fp:2027|advanc|ahead|all|defens|every|focus|foundation|hegot|of2027",
   "fp:bridg|buy|crosschain|default|error|fell|fun|improv|internal|own",
-  "fp:add|agency|area|clear|exam|high|its2027|label|nam|oversight"
+  "fp:add|agency|area|clear|exam|high|its2027|label|nam|oversight",
+  "fp:283m|579|administrator|australian|bamboo|consult|control|creditor|customer|december22",
+  "fp:30b|address|chainalysis|fell|follow|mov|nsa|out|quantum|to33",
+  "fp:10m|986m|attack|bounty|december11|earn|exploit|flash|follow|hylo"
 ]

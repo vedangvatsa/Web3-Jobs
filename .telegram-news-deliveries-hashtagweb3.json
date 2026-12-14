@@ -2641,7 +2641,7 @@
     "sentAt": "2026-12-13T22:45:09.712Z"
   },
   "511730f9-dc12-408a-b1fc-a1163b411c1c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-14T05:35:26.237Z",
     "stories": [
       {
@@ -2669,6 +2669,8 @@
         "originalTitle": "Hylo offers 10% bounty after $9.86 million Solana exploit"
       }
     ],
-    "slotKey": "2026-12-14:morning"
+    "slotKey": "2026-12-14:morning",
+    "messageId": 156738,
+    "sentAt": "2026-12-14T05:35:30.123Z"
   }
 }
