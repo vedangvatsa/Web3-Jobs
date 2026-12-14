@@ -285671,7 +285671,35 @@
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 0,
       "expiresAt": "2026-12-16T21:39:46.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "articleSlug": "suipostquantum",
+      "draftProgress": {
+        "id": "e1ba7617459c4cfa4f55",
+        "day": "2026-12-14",
+        "articleSlug": "suipostquantum",
+        "note": "Read Crypto Briefing, TokenPost, Sui Foundation blog and the Sui X post; draft and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptobriefing.com/sui-zero-gas-stablecoin-post-quantum-keys/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/74305",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+            "outcome": "read"
+          },
+          {
+            "url": "https://x.com/SuiNetwork/status/2132228124222083441",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:16:04.294Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2efb9cd3fb49d29cfea1": {
       "source": "BeInCrypto",
