@@ -284370,11 +284370,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2dd1f37bf9e5849c10b4",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:48:47.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "opinion",
+      "note": "Read the article; it relays Masad's interview argument about AI training payback periods with no concrete event, filed under AI commentary.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/replit-ceo-frontier-labs-model-costs/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:54:42.141Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "5498955b0beafcea62fb": {
       "source": "Crypto Briefing",
@@ -555958,6 +555968,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:53:31.346Z"
+        },
+        "2dd1f37bf9e5849c10b4": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the article; it relays Masad's interview argument about AI training payback periods with no concrete event, filed under AI commentary.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/replit-ceo-frontier-labs-model-costs/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:54:42.141Z"
         }
       },
       "baselineSlugs": [
