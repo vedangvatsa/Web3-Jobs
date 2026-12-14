@@ -284486,11 +284486,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "cf4f801e7cdf85897223",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:36:31.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "price-chatter",
+      "note": "Read the article; it restates Kalshi's one-year market-cap decline and ETF outflow figures, price data only.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:52:43.317Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "50cdc71aa02c19554ec3": {
       "source": "Crypto Briefing",
@@ -555868,6 +555878,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:52:38.544Z"
+        },
+        "cf4f801e7cdf85897223": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article; it restates Kalshi's one-year market-cap decline and ETF outflow figures, price data only.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:52:43.317Z"
         }
       },
       "baselineSlugs": [
