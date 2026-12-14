@@ -284708,9 +284708,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "3fff79e80cecd006c48d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T18:30:58.000Z",
       "lastSeenAt": "2026-12-14T02:45:07.893Z",
       "articleSlug": "bolt12receive",
@@ -284736,7 +284736,25 @@
         "updatedAt": "2026-12-14T02:53:36.193Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 9 merge via GitHub PR 11713, CryptoSlate, and Bitcoin Optech 435; audits pass and hero image is local.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/lightningnetwork/lnd/pull/11713",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:59:56.396Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "a97d57f92230b69f8ea4": {
       "source": "The Block",
@@ -556022,6 +556040,27 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:54:46.975Z"
+        },
+        "3fff79e80cecd006c48d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 9 merge via GitHub PR 11713, CryptoSlate, and Bitcoin Optech 435; audits pass and hero image is local.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/lightningnetwork/lnd/pull/11713",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:59:56.396Z",
+          "articleSlug": "bolt12receive"
         }
       },
       "baselineSlugs": [
