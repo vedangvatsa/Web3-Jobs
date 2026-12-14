@@ -285862,7 +285862,31 @@
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 0,
       "expiresAt": "2026-12-16T19:30:00.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "articleSlug": "kalshiholdoff",
+      "draftProgress": {
+        "id": "37dadd639d2f4cc698c6",
+        "day": "2026-12-14",
+        "articleSlug": "kalshiholdoff",
+        "note": "Read TokenPost and Legal Sports Report on the Dec 7 Kalshi brief; CoinDesk is rate-limited. Draft, third source and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.tokenpost.com/news/regulation/74323",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:20:38.628Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "aaf6c6565f6533ef2881": {
       "source": "CryptoSlate",
