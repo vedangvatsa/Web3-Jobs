@@ -281939,7 +281939,35 @@
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 0,
       "expiresAt": "2026-12-15T16:55:48.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "articleSlug": "bambooadmin",
+      "draftProgress": {
+        "id": "861d6bc90f8489aef868",
+        "day": "2026-12-14",
+        "articleSlug": "bambooadmin",
+        "note": "Read the FTI/Bamboo primary administrator media release (PDF text extracted) and Crypto Briefing's administration report. CoinDesk returned 429 and The Defiant/BeInCrypto 403 this run. Draft, image and a possible third source still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/bamboo-crypto-app-administration-withdrawals-frozen/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-14T03:43:03.090Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e9b089c7974e5a6773aa": {
       "source": "Crypto Briefing",
@@ -283625,24 +283653,16 @@
       "articleSlug": "etfweekinflow",
       "draftProgress": {
         "id": "bab6e3e4d3e427e71cae",
-        "day": "2026-12-13",
+        "day": "2026-12-14",
         "articleSlug": "etfweekinflow",
-        "note": "Read CryptoSlate weekly flow report and Farside primary table (Dec 7-11: 214.0, 418.2, 177.1, -40.8, -197.2 = 571.3M; FBTC 606.1M). The Block returned 403. Draft and image still needed.",
+        "note": "Re-verified Farside BTC table this run (HTTP 200; Dec 7-11 rows 214.0, 418.2, 177.1, -40.8, -197.2 sum to 571.3; FBTC 606.1), so the prior 403 quality-gate failure no longer reproduces. No draft file exists in content/articles; full draft, image, CryptoSlate recheck and audits still needed.",
         "sourceChecks": [
-          {
-            "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-            "outcome": "read"
-          },
           {
             "url": "https://farside.co.uk/btc/",
             "outcome": "read"
-          },
-          {
-            "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-13T03:52:32.525Z",
+        "updatedAt": "2026-12-14T03:43:07.377Z",
         "approved": false,
         "mustReview": true
       },
