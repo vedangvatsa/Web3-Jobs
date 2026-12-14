@@ -285953,6 +285953,34 @@
       "attemptId": "ec24824d-8846-4892-9e44-05019d952ef2",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "sec175",
+      "company": "Bybit",
+      "title": "Security Compliance Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-14T10:21:30.143Z",
+      "expectedText": "Bybit is hiring Security Compliance Engineer: https://hashtagweb3.com/sec175/th",
+      "snapshot": {
+        "id": "5019120101",
+        "title": "Security Compliance Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019120101",
+        "date": "2026-11-16T10:24:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec175"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Compliance Engineer: https://hashtagweb3.com/sec175/th",
+        "link_attachment": "https://hashtagweb3.com/sec175/th"
+      },
+      "attemptId": "8cf40c21-2cf1-471e-8b30-453598398f87",
+      "verification": "creating"
     }
   ]
 }
