@@ -282053,9 +282053,9 @@
         "The Defiant"
       ],
       "id": "861d6bc90f8489aef868",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T16:55:48.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
       "articleSlug": "bambooadmin",
@@ -282085,7 +282085,21 @@
         "updatedAt": "2026-12-14T03:43:03.090Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the FTI Consulting administrator media release (Dec 11 appointment of Hayden White and Antonetta Carroll over Bamboo 61; 10,579 customers at avg A$2,677; all instructions suspended; unsecured creditors; creditors meeting by Dec 22) and Crypto Briefing's Dec 12 report (A$28.3M / $18.5M total, causes, founding history, April 2027 rules). The 10,579 x A$2,677 arithmetic matches the A$28.3M total. Drafted content/articles/bambooadmin.md with self-hosted Perth photo; quality and formatting audits clean, tsc clean, all cited links HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/bamboo-crypto-app-administration-withdrawals-frozen/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:56:49.810Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "e9b089c7974e5a6773aa": {
       "source": "Crypto Briefing",
@@ -557473,6 +557487,23 @@
           "retrySearches": [
             "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
           ]
+        },
+        "861d6bc90f8489aef868": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the FTI Consulting administrator media release (Dec 11 appointment of Hayden White and Antonetta Carroll over Bamboo 61; 10,579 customers at avg A$2,677; all instructions suspended; unsecured creditors; creditors meeting by Dec 22) and Crypto Briefing's Dec 12 report (A$28.3M / $18.5M total, causes, founding history, April 2027 rules). The 10,579 x A$2,677 arithmetic matches the A$28.3M total. Drafted content/articles/bambooadmin.md with self-hosted Perth photo; quality and formatting audits clean, tsc clean, all cited links HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/bamboo-crypto-app-administration-withdrawals-frozen/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:56:49.810Z",
+          "articleSlug": "bambooadmin"
         }
       },
       "baselineSlugs": [
