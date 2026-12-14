@@ -285003,7 +285003,8 @@
       },
       "account": "channel:design",
       "attemptId": "37c868c3-1e16-404b-8136-1b2115046ce7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x200ec4c722dcfef7e0791ceb6d2a572773bf919a"
     }
   ]
 }
