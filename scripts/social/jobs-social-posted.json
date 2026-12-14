@@ -284900,6 +284900,40 @@
       "attemptId": "8794d849-2bcf-4683-9104-55851eef1a1b",
       "verification": "verified",
       "postId": "0x1c1bd39416c5b96a53fa59e3fc0bc04d337acc01"
+    },
+    {
+      "slug": "sec176",
+      "company": "Bybit",
+      "title": "Security Management Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T05:35:18.810Z",
+      "expectedText": "Bybit is hiring Security Management Engineer\n\nhttps://hashtagweb3.com/sec176/fc",
+      "snapshot": {
+        "id": "5019129101",
+        "title": "Security Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101",
+        "date": "2026-11-16T10:25:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec176"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Management Engineer\n\nhttps://hashtagweb3.com/sec176/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec176/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "46424854-4b26-4ad0-8c2a-3da20e7b7725",
+      "verification": "creating"
     }
   ]
 }
