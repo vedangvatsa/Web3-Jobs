@@ -287750,7 +287750,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "38addb50-c266-4dfe-b820-17211381b9b4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe6528f1665c06e22ba2ace7f2c3f97dd7f7440c5"
     }
   ]
 }
