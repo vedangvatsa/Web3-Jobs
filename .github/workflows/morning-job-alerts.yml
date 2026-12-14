@@ -26,6 +26,7 @@ jobs:
     if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true' }}
     uses: ./.github/workflows/daily-job-alerts.yml
     with:
-      dry_run: ${{ inputs.dry_run == true }}
-      force_send: ${{ inputs.force_send == true }}
+      # `inputs` does not exist on schedule and fails the run before any job starts.
+      dry_run: ${{ github.event.inputs.dry_run == true || github.event.inputs.dry_run == 'true' }}
+      force_send: ${{ github.event.inputs.force_send == true || github.event.inputs.force_send == 'true' }}
     secrets: inherit

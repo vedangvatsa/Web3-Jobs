@@ -139,6 +139,13 @@ test('both workflow entry points gate only the broadcast job and pass the variab
   assert.match(audit.run, /\[ "\$RESEND_BROADCASTS_PAUSED" != "true" \]/);
 });
 
+test('scheduled morning alerts do not read the inputs context', () => {
+  const morning = fs.readFileSync(new URL('.github/workflows/morning-job-alerts.yml', root), 'utf8');
+  assert.doesNotMatch(morning, /\$\{\{\s*inputs\./);
+  assert.match(morning, /github\.event\.inputs\.dry_run/);
+  assert.match(morning, /github\.event\.inputs\.force_send/);
+});
+
 test('catalog publication cannot overwrite the broadcast policy', () => {
   const file = 'scripts/lib/resend-broadcast-policy.json';
   for (const paths of Object.values(CATALOG_PATHS)) {
