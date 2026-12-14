@@ -280866,30 +280866,32 @@
       ],
       "alsoCoveredBy": [],
       "id": "1e0fd8b0ecd5d96a5b56",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-15T06:32:20.000Z",
       "lastSeenAt": "2026-12-14T02:45:07.893Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Hylo Offers 10% Bounty to Recover Funds From Exploit\": https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "duplicate",
+      "note": "Same event as the ready hyloexploit article: the Defiant/Cointelegraph bounty story covers the same Dec 11 exploit and 10% on-chain bounty already reported there. Cointelegraph source read directly; The Defiant URL returns 403.",
       "sourceChecks": [
         {
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+          "outcome": "read"
+        },
+        {
           "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-13T03:19:14.763Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-13T03:19:24.967Z",
+      "reviewedAt": "2026-12-14T03:41:47.922Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Hylo Offers 10% Bounty to Recover Funds From Exploit",
         "Find independent reporting confirming the event in: Hylo Offers 10% Bounty to Recover Funds From Exploit",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-13",
-      "nextReviewDate": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "duplicateOf": "hyloexploit",
+      "mergedInto": "03a2f8c603c6c1eeab4d"
     },
     "ddeb1adcdbaee971f1b1": {
       "source": "CoinDesk",
@@ -281086,11 +281088,30 @@
         "Crypto Briefing"
       ],
       "id": "03a2f8c603c6c1eeab4d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T16:12:33.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "verified-event",
+      "note": "Verified the Dec 11 Hylo exploit (9,863,670 hyUSD burned, 11 flash-loan txs in 12 seconds, 13% rate gap) and the 10% white-hat bounty across Crypto Briefing and Cointelegraph, both opened and read. The Block URL returned 403 and was not cited. Drafted content/articles/hyloexploit.md with self-hosted data-center photo; quality and formatting audits clean, all cited links HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/hylo-solana-flash-loan-exploit-hyusd/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:41:47.922Z",
+      "articleSlug": "hyloexploit",
+      "lastReviewedDay": "2026-12-14"
     },
     "b3f80c9ffd686ca6bd87": {
       "source": "The Defiant",
@@ -557030,6 +557051,45 @@
             }
           ],
           "reviewedAt": "2026-12-14T03:28:46.013Z"
+        },
+        "03a2f8c603c6c1eeab4d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 11 Hylo exploit (9,863,670 hyUSD burned, 11 flash-loan txs in 12 seconds, 13% rate gap) and the 10% white-hat bounty across Crypto Briefing and Cointelegraph, both opened and read. The Block URL returned 403 and was not cited. Drafted content/articles/hyloexploit.md with self-hosted data-center photo; quality and formatting audits clean, all cited links HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/hylo-solana-flash-loan-exploit-hyusd/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:41:47.922Z",
+          "articleSlug": "hyloexploit"
+        },
+        "1e0fd8b0ecd5d96a5b56": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same event as the ready hyloexploit article: the Defiant/Cointelegraph bounty story covers the same Dec 11 exploit and 10% on-chain bounty already reported there. Cointelegraph source read directly; The Defiant URL returns 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:41:47.922Z",
+          "duplicateOf": "hyloexploit",
+          "mergedInto": "03a2f8c603c6c1eeab4d"
         }
       },
       "baselineSlugs": [
@@ -557657,7 +557717,10 @@
         "total": 65,
         "checkedAt": "2026-12-14T02:45:07.893Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://rg.org/news/prediction-markets/kalshi-supreme-court-brief-opposition-new-jersey-flaherty-cftc-rules",
+        "Source link HTTP 403: https://www.legalsportsreport.com/290487/kalshi-asks-supreme-court-to-delay-hearing-case-after-new-cftc-rules/"
+      ]
     }
   }
 }
