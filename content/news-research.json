@@ -284231,11 +284231,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c194152f6cb79ca36789",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T23:03:45.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "opinion",
+      "note": "Read the piece; it is a prediction-market analysis of Kashkari's remark with no concrete event, and it carries an AI-assisted interpretation disclaimer.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/minneapolis-fed-president-neel-kashkari-if-theres-a-bubble-its-crypto-there-is/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:53:31.346Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "4ba24eed04b5f7e9514b": {
       "source": "BeInCrypto",
@@ -555912,6 +555922,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:53:26.454Z"
+        },
+        "c194152f6cb79ca36789": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the piece; it is a prediction-market analysis of Kashkari's remark with no concrete event, and it carries an AI-assisted interpretation disclaimer.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/minneapolis-fed-president-neel-kashkari-if-theres-a-bubble-its-crypto-there-is/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:53:31.346Z"
         }
       },
       "baselineSlugs": [
