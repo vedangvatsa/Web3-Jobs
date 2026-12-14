@@ -282795,11 +282795,29 @@
       ],
       "alsoCoveredBy": [],
       "id": "245095a70beaff246521",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T19:59:52.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "source-blocked",
+      "note": "Read Crypto Briefing on US chip curbs and China's quantum focus, but that piece is labeled analysis and does not report the Dec 11 export-control expansion itself. The Defiant original was blocked with HTTP 403 in this run. Concrete reporting on the actual control change still needs a readable source.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/us-chip-curbs-push-china-toward-self-reliance-quantum-computing-focus/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:42:58.877Z",
+      "retrySearches": [
+        "Find readable concrete reporting on the US expansion of export controls on quantum computing gear announced around Dec 11 2026, including government releases or Reuters/Bloomberg coverage"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "4662a790e81eae42856b": {
       "source": "Cointelegraph",
@@ -557090,6 +557108,25 @@
           "reviewedAt": "2026-12-14T03:41:47.922Z",
           "duplicateOf": "hyloexploit",
           "mergedInto": "03a2f8c603c6c1eeab4d"
+        },
+        "245095a70beaff246521": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Crypto Briefing on US chip curbs and China's quantum focus, but that piece is labeled analysis and does not report the Dec 11 export-control expansion itself. The Defiant original was blocked with HTTP 403 in this run. Concrete reporting on the actual control change still needs a readable source.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/us-chip-curbs-push-china-toward-self-reliance-quantum-computing-focus/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:42:58.877Z",
+          "retrySearches": [
+            "Find readable concrete reporting on the US expansion of export controls on quantum computing gear announced around Dec 11 2026, including government releases or Reuters/Bloomberg coverage"
+          ]
         }
       },
       "baselineSlugs": [
