@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-14T02:35:15.593Z",
+  "generatedAt": "2026-12-14T05:34:04.335Z",
   "items": [
+    {
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "pubDate": "Mon, 14 Dec 2026 05:16:13 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly trackin...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+      "pubDate": "Mon, 14 Dec 2026 04:34:37 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+      "source": "The Block"
+    },
     {
       "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
       "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -530,14 +546,6 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-      "pubDate": "Thu, 10 Dec 2026 18:57:02 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-      "source": "The Block"
-    },
-    {
       "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
       "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
       "pubDate": "Thu, 10 Dec 2026 18:36:04 +0000",
@@ -687,14 +695,6 @@
       "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompti...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdi...",
       "source": "Decrypt"
     },
     {
