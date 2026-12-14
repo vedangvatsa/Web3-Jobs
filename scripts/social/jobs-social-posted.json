@@ -288289,6 +288289,34 @@
       "attemptId": "2a8139fe-a623-4bab-8cf1-4b99b4500a66",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng788",
+      "company": "Bybit",
+      "title": "Principal SRE Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-14T19:59:30.021Z",
+      "expectedText": "Bybit is hiring Principal SRE Engineer: https://hashtagweb3.com/eng788/fb",
+      "snapshot": {
+        "id": "4948669101",
+        "title": "Principal SRE Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948669101",
+        "date": "2026-11-16T07:58:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng788"
+      },
+      "payload": {
+        "message": "Bybit is hiring Principal SRE Engineer: https://hashtagweb3.com/eng788/fb",
+        "link": "https://hashtagweb3.com/eng788/fb"
+      },
+      "attemptId": "e8d5f702-5b58-491d-b964-8bacea911b46",
+      "verification": "creating"
     }
   ]
 }
