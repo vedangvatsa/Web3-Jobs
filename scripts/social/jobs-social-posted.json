@@ -286848,6 +286848,40 @@
       "attemptId": "3ff001a2-910e-45d4-86a5-6e66eb9f130b",
       "verification": "verified",
       "postId": "0xf109eecc39a681b4d22586276ea723bd8c88a254"
+    },
+    {
+      "slug": "sec236",
+      "company": "Binance",
+      "title": "AI Security Engineer (APAC Remote)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T10:28:20.377Z",
+      "expectedText": "Binance is hiring AI Security Engineer\n\nhttps://hashtagweb3.com/sec236/fc",
+      "snapshot": {
+        "id": "5030531101",
+        "title": "AI Security Engineer (APAC Remote)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5030531101",
+        "date": "2026-11-24T01:22:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec236"
+      },
+      "payload": {
+        "text": "Binance is hiring AI Security Engineer\n\nhttps://hashtagweb3.com/sec236/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec236/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "78d7d19e-7c4d-48fb-adba-23462c8ffd54",
+      "verification": "creating"
     }
   ]
 }
