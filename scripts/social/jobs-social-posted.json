@@ -288988,7 +288988,8 @@
       },
       "account": "channel:design",
       "attemptId": "4ef45f34-52f1-48d9-921e-92ab1264c2ed",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb7194278e2cb53e28d7bc6fadfccc20ac4b15681"
     }
   ]
 }
