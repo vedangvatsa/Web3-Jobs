@@ -16789,7 +16789,7 @@
     "sentAt": "2026-12-14T05:34:29.477Z"
   },
   "86d47d53-bc2e-440f-9018-8a127029dbe3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-14T05:34:31.361Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -16910,6 +16910,8 @@
       }
     ],
     "message": "- Bitdeer is hiring <a href=\"https://hashtagweb3.com/cmp182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Tools for Humanity is hiring <a href=\"https://hashtagweb3.com/ops205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Operations Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr319?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project Manager</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/mgr344?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Electrical Construction Project Manager</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/dsci3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Deployment Strategist</a>",
-    "slotKey": "2026-12-14:morning"
+    "slotKey": "2026-12-14:morning",
+    "messageId": 260,
+    "sentAt": "2026-12-14T05:34:33.812Z"
   }
 }
