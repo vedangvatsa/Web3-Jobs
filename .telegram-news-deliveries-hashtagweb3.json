@@ -2672,5 +2672,36 @@
     "slotKey": "2026-12-14:morning",
     "messageId": 156738,
     "sentAt": "2026-12-14T05:35:30.123Z"
+  },
+  "04f6da19-b860-47cb-8013-2e5945ed8306": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T20:03:11.607Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "LND Developers Merge BOLT 12 Receiving into Main Branch",
+        "summary": "The change lets reusable offers create new invoices at checkout, but has not yet shipped in a public release.",
+        "link": "https://hashtagweb3.com/bolt12receive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "LND merge brings reusable Lightning payment codes closer to release"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Researchers Advise Tornado Cash Withdrawals After Security Warning",
+        "summary": "Justin Drake and Antonio Sanso reported that the BN254 cryptographic curve is vulnerable to classical attacks.",
+        "link": "https://hashtagweb3.com/efbn254?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw"
+      },
+      {
+        "index": -1,
+        "headline": "Tether's Bitcoin mining software gains support from 15 companies.",
+        "summary": "Mining operators and manufacturers will integrate the open-source tool to enable automated and AI-driven fleet management.",
+        "link": "https://hashtagweb3.com/tethermdk?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether says 15 mining firms back its MDK automation layer for Bitcoin mines"
+      }
+    ],
+    "slotKey": "2026-12-14:evening"
   }
 }
