@@ -286846,7 +286846,8 @@
       },
       "account": "profile",
       "attemptId": "3ff001a2-910e-45d4-86a5-6e66eb9f130b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf109eecc39a681b4d22586276ea723bd8c88a254"
     }
   ]
 }
