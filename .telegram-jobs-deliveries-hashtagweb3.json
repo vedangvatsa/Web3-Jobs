@@ -9434,5 +9434,121 @@
     "slotKey": "2026-12-13:evening",
     "messageId": 156735,
     "sentAt": "2026-12-13T22:43:20.381Z"
+  },
+  "3f92a781-b7d8-4359-a3ba-a02a52e9bc53": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T05:34:39.510Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8229095003",
+          "title": "Senior Risk Product Designer, Risk",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
+          "date": "2026-12-08T23:28:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm536"
+        },
+        "key": "8229095003",
+        "slug": "pm536",
+        "url": "https://hashtagweb3.com/pm536?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Risk Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "8430432",
+          "title": "Staff Software Engineer",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8430432?gh_jid=8430432",
+          "date": "2026-12-01T11:27:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "New York, NY, United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$208k – $260k/yr",
+          "dateVerified": true,
+          "slug": "eng701"
+        },
+        "key": "8430432",
+        "slug": "eng701",
+        "url": "https://hashtagweb3.com/eng701?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5039557101",
+          "title": "Customer Success Manager - UK & EMEA",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5039557101",
+          "date": "2026-11-17T08:20:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Cape Town / London",
+          "department": "Commercial",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr272"
+        },
+        "key": "5039557101",
+        "slug": "mgr272",
+        "url": "https://hashtagweb3.com/mgr272?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5042010101",
+          "title": "Manager of Regional Total Rewards",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5042010101",
+          "date": "2026-11-23T02:45:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia",
+          "department": "STX - People & GA",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr281"
+        },
+        "key": "5042010101",
+        "slug": "mgr281",
+        "url": "https://hashtagweb3.com/mgr281?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Manager of Regional Total Rewards"
+      },
+      {
+        "snapshot": {
+          "id": "e7db32ca-8c42-4919-9217-8795e13d7ffc",
+          "title": "Technical Consultant, Business Central | Mid-Market",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc",
+          "date": "2026-12-03T22:41:03.960+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Remote (US)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tcbc"
+        },
+        "key": "e7db32ca-8c42-4919-9217-8795e13d7ffc",
+        "slug": "tcbc",
+        "url": "https://hashtagweb3.com/tcbc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Technical Consultant"
+      }
+    ],
+    "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/pm536?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Product Designer, Risk</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/eng701?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/mgr272?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/mgr281?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager of Regional Total Rewards</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/tcbc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Consultant</a>",
+    "slotKey": "2026-12-14:morning"
   }
 }
