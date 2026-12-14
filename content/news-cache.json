@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-14T05:34:04.335Z",
+  "generatedAt": "2026-12-14T08:43:04.830Z",
   "items": [
+    {
+      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+      "pubDate": "Mon, 14 Dec 2026 08:18:02 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+      "source": "The Block"
+    },
+    {
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 08:13:59 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+      "pubDate": "Mon, 14 Dec 2026 07:54:15 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 07:36:02 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+      "pubDate": "Mon, 14 Dec 2026 07:26:27 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "pubDate": "Mon, 14 Dec 2026 06:29:54 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
+      "source": "Coindesk"
+    },
     {
       "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
       "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
@@ -130,14 +178,6 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "pubDate": "Sat, 12 Dec 2026 19:01:02 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combin...",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
       "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
       "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000",
@@ -159,14 +199,6 @@
       "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000",
       "creator": "Francisco Rodrigues",
       "contentSnippet": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "pubDate": "Sat, 12 Dec 2026 16:55:48 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
       "source": "Coindesk"
     },
     {
@@ -234,14 +266,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "SEC Proposes Amendments to Simplify Securities Loan and Short Position Reporting",
-      "link": "https://blockchain.news/news/sec-amendments-simplify-securities-loan-short-position-reporting",
-      "pubDate": "Fri, 11 Dec 2026 21:25:35 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC has proposed amendments to Rules 10c-1a and 13f-2 to streamline reporting of securities loans and short positions, reducing compliance burdens...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
       "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
       "pubDate": "Fri, 11 Dec 2026 20:16:59 +0000",
@@ -266,22 +290,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Operation Disruption Week Targets Myanmar Scam Centers",
-      "link": "https://blockchain.news/news/operation-disruption-week-myanmar-scam-centers",
-      "pubDate": "Fri, 11 Dec 2026 18:11:40 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "A global operation led by Thai police, FBI, and Chainalysis disrupted Myanmar scam centers, arresting 50 and freezing $4.5M in crypto. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "UAE Expands Blockchain Use with Avalanche for Identity, Courts, and Payments",
-      "link": "https://blockchain.news/news/uae-expands-blockchain-avalanche-identity-courts-payments",
-      "pubDate": "Fri, 11 Dec 2026 18:06:23 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The UAE integrates Avalanche blockchain for national ID, court records, and cross-border payments, enhancing trust and efficiency in key sectors. (Rea...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
       "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
       "pubDate": "Fri, 11 Dec 2026 17:51:22 +0000",
@@ -298,14 +306,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "SEC Seeks Applicants for Investor Advisory Committee Membership",
-      "link": "https://blockchain.news/news/sec-seeks-investor-advisory-committee-members",
-      "pubDate": "Fri, 11 Dec 2026 17:43:24 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC is inviting applications for its Investor Advisory Committee to advise on regulatory priorities and investor protection. Deadline: January 15,...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
       "pubDate": "Fri, 11 Dec 2026 17:00:11 +0000",
@@ -314,28 +314,12 @@
       "source": "The Block"
     },
     {
-      "title": "SEC Reappoints Steven D. Laughton to PCAOB Board for Second Term",
-      "link": "https://blockchain.news/news/sec-reappoints-steven-laughton-pcaob-second-term",
-      "pubDate": "Fri, 11 Dec 2026 16:30:09 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Steven D. Laughton has been reappointed by the SEC to a second term on the PCAOB Board, extending his tenure until October 24, 2031. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
       "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
       "pubDate": "Fri, 11 Dec 2026 15:54:34 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and ...",
       "source": "Coindesk"
-    },
-    {
-      "title": "SEC Releases 2026 Report on Small Business Capital Formation",
-      "link": "https://blockchain.news/news/sec-2026-small-business-capital-formation-report",
-      "pubDate": "Fri, 11 Dec 2026 15:44:50 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC's 2026 report highlights capital-raising dynamics across small business lifecycle stages, providing data and insights for entrepreneurs and in...",
-      "source": "Blockchain.News"
     },
     {
       "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
@@ -360,22 +344,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Glassnode and NOWPayments Report: Tron, BNB Chain Dominate Crypto Payouts",
-      "link": "https://blockchain.news/news/glassnode-nowpayments-crypto-payouts",
-      "pubDate": "Fri, 11 Dec 2026 14:39:55 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Glassnode and NOWPayments reveal Tron, BNB Chain, and Ethereum handled 95% of stablecoin payouts, despite cheaper alternatives like Solana capturing o...",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "BNB Chain Demonstrates Post-Quantum Wallet with ERC-4337",
-      "link": "https://blockchain.news/news/bnb-chain-post-quantum-wallet-demo",
-      "pubDate": "Fri, 11 Dec 2026 13:41:05 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "BNB Chain's demo showcases a post-quantum smart-contract wallet using ML-DSA-44 and SLH-DSA-SHA-128s for secure BNB transfers on BSC. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
@@ -490,14 +458,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-      "pubDate": "Fri, 11 Dec 2026 03:06:42 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
-      "source": "The Block"
-    },
-    {
       "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
       "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 11 Dec 2026 02:43:27 +0000",
@@ -520,30 +480,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 21:14:54 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outloo...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 10 Dec 2026 20:52:35 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-      "pubDate": "Thu, 10 Dec 2026 20:40:56 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
-      "source": "The Block"
     },
     {
       "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
