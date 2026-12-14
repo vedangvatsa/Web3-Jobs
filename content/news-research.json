@@ -284349,11 +284349,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "68a8e3542a7ed929f50c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:53:52.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "opinion",
+      "note": "Read the article; it covers Amodei's probability estimate and critique of single-number risk framing from a 60 Minutes interview, opinion remarks relayed from Cointelegraph, no concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/anthropic-amodei-ai-extinction-risk-below-10/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T02:54:46.975Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "2dd1f37bf9e5849c10b4": {
       "source": "Crypto Briefing",
@@ -555980,6 +555990,18 @@
             }
           ],
           "reviewedAt": "2026-12-14T02:54:42.141Z"
+        },
+        "68a8e3542a7ed929f50c": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the article; it covers Amodei's probability estimate and critique of single-number risk framing from a 60 Minutes interview, opinion remarks relayed from Cointelegraph, no concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/anthropic-amodei-ai-extinction-risk-below-10/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T02:54:46.975Z"
         }
       },
       "baselineSlugs": [
