@@ -284793,7 +284793,8 @@
       },
       "account": "channel:base",
       "attemptId": "0ef2fd65-3afa-440d-a8e2-5c30f63673e8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x081419e4432fa94b5c535617c6ae0c08ed2e23b8"
     }
   ]
 }
