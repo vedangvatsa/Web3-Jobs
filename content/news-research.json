@@ -275780,11 +275780,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "c419ab2026f21d324337",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T04:10:35.000Z",
-      "lastSeenAt": "2026-12-11T04:47:20.474Z"
+      "lastSeenAt": "2026-12-11T04:47:20.474Z",
+      "reason": "source-blocked",
+      "note": "Read Crypto Briefing's prediction-market analysis piece reporting that Rowan Digital Infrastructure halted its 400MW Temple, Texas data center project and filed a PUC complaint. It is the only readable source found; no independent outlet or PUC filing has been opened yet.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/rowan-halts-400mw-texas-data-center-amid-abbotts-grid-audit-scrutiny/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "retrySearches": [
+        "Find independent reporting or the PUC of Texas complaint on Rowan Digital Infrastructure pausing its 400MW Temple data center after Abbott's ERCOT grid audit directive, including CEO Charley Daitch statements"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "f47c58e60024d82db0fc": {
       "source": "Crypto Briefing",
@@ -275803,23 +275817,23 @@
       "id": "f47c58e60024d82db0fc",
       "status": "deferred",
       "firstSeenAt": "2026-12-11T04:47:20.474Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-14T03:11:43.000Z",
       "lastSeenAt": "2026-12-11T04:47:20.474Z",
       "reason": "source-blocked",
-      "note": "Read Crypto Briefing on the Dec 10 sanctions order against World Liberty Financial; only one outlet covers the ruling so far and corroboration is still missing.",
+      "note": "Re-checked Crypto Briefing's report on the Dec. 10 order requiring World Liberty Financial and its lawyers to cover part of Justin Sun's legal costs; it is still the only readable source after the prior search, so corroboration remains missing.",
       "sourceChecks": [
         {
           "url": "https://cryptobriefing.com/world-liberty-financial-justin-sun-legal-costs/",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-11T05:15:51.819Z",
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
       "retrySearches": [
         "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
       ],
-      "lastReviewedDay": "2026-12-11",
-      "nextReviewDate": "2026-12-12"
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "47caa592e2f77cbdf403": {
       "source": "Crypto Briefing",
@@ -280213,11 +280227,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "00af3588177cd6932132",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T16:00:32.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "source-blocked",
+      "note": "Read CryptoSlate's explainer that Volatility Shares' 3x bitcoin ETF BITH began trading Dec. 10 on Cboe BZX and treats the Friday-to-Monday span as one valuation day. Single source only; no Cboe or Volatility Shares announcement or second outlet has been opened.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "retrySearches": [
+        "Find a Cboe or Volatility Shares launch announcement or independent report confirming BITH, the 3x bitcoin ETF, began trading on Cboe BZX on Dec. 10 2026"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "400f313f9c096b4a18cf": {
       "source": "CryptoSlate",
@@ -280310,11 +280338,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "d1299d907a2f5a8a392d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T03:30:58.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "source-blocked",
+      "note": "Read CryptoSlate's analysis built on the New York Fed's schedule of about 10 billion dollars in reserve-management bill purchases between Dec. 14 and Jan. 14. The primary Fed schedule and an independent report have not been opened, so corroboration is missing.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "retrySearches": [
+        "Find the New York Fed's open market operations schedule announcing roughly 10 billion dollars of reserve-management Treasury bill purchases from Dec. 14 2026 to Jan. 14 2027 and independent coverage of it"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "bacfd4e3a6a010d0923b": {
       "source": "CryptoSlate",
@@ -280331,11 +280373,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "bacfd4e3a6a010d0923b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T01:50:03.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "source-blocked",
+      "note": "Read CryptoSlate on The Smarter Web Company selling 250 MORE preferred shares for 21,548 pounds net to buy 0.59 bitcoin after selling 805 BTC for about 27.5 million pounds to repay its Coinbase loan. Only one outlet covers the Dec. 10-11 disclosures; the company's own RNS or a second report has not been opened.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "retrySearches": [
+        "Find the Smarter Web Company's Dec. 7 and Dec. 11 2026 RNS or investor announcement confirming the 805 BTC Coinbase loan repayment and the 250 MORE preferred share resale, plus independent coverage"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "14994fc5d96bbce88117": {
       "source": "CryptoSlate",
@@ -280352,11 +280408,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "14994fc5d96bbce88117",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T17:30:15.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the CryptoSlate analysis of early 24-hour blockchain stock trading data on Canton and OKXICE. It is commentary on liquidity and SEC experiment design with no filing, vote or ruling.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "69d9679f2750346fcbdf": {
       "source": "CoinDesk",
@@ -280375,28 +280441,25 @@
       "id": "69d9679f2750346fcbdf",
       "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-15T15:00:00.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"A 'Darwinian market' is coming, and Fed is the reason\": https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Retried the CoinDesk opinion URL after the prior 429; it returned HTTP 429 again this run, so the text still cannot be read. No alternative readable copy found.",
       "sourceChecks": [
         {
           "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
           "outcome": "blocked",
-          "status": 429,
-          "method": "GET",
-          "checkedAt": "2026-12-13T03:19:19.671Z"
+          "status": 429
         }
       ],
-      "reviewedAt": "2026-12-13T03:19:24.967Z",
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: A 'Darwinian market' is coming, and Fed is the reason",
-        "Find independent reporting confirming the event in: A 'Darwinian market' is coming, and Fed is the reason",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Find a readable copy of the CoinDesk opinion piece A Darwinian market is coming and Fed is the reason, or independent coverage of its claims",
+        "Retry the CoinDesk URL after any Retry-After time within the verification window"
       ],
-      "lastReviewedDay": "2026-12-13",
-      "nextReviewDate": "2026-12-14"
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "f6274beba439bdd97522": {
       "source": "Crypto Briefing",
@@ -280413,11 +280476,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f6274beba439bdd97522",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T14:51:29.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read Crypto Briefing. Ardoino's claim is an X post predicting Bitcoin will soon support post-quantum cryptography and rejecting freezing Satoshi-era coins; no upgrade, release or decision occurred, so it is a statement rather than a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/tether-ardoino-bitcoin-post-quantum-cryptography/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "cf475363e4bbc484fe6e": {
       "source": "Crypto Briefing",
@@ -280434,11 +280507,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "cf475363e4bbc484fe6e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T14:24:47.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "price-chatter",
+      "note": "Read the Crypto Briefing prediction-market analysis on the 10-year Treasury yield. It interprets yield levels and market pricing with no concrete event, only rate commentary.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/10-year-treasury-yield-falls-below-september-level-suggesting-potential-peak/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "cbc33160274cdccf60c8": {
       "source": "BeInCrypto",
@@ -280676,11 +280759,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "d8cd2e3d7ccc67b27185",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T21:19:38.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "opinion",
+      "note": "Read the Bitcoin Magazine video page. It is an opinion video in which Keith McCullough calls the Fed hike a policy mistake and discusses his own market views; no concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "f702994625910bc95b2c": {
       "source": "The Block",
@@ -280915,11 +281008,26 @@
         "Crypto Briefing"
       ],
       "id": "ddeb1adcdbaee971f1b1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-14T23:38:01.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read Crypto Briefing's account of the Goldman podcast episode with Ashok Varadhan calling the AI selloff a 2027 opportunity; CoinDesk's own page returned 429. The piece is a forecast and interview reaction with no concrete event to report.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/goldman-varadhan-ai-selloff-opportunity-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+          "outcome": "blocked",
+          "status": 429
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "01f7f32fc1d39fcf8ebe": {
       "source": "Unchained",
@@ -281217,11 +281325,21 @@
         "BeInCrypto"
       ],
       "id": "158b6bae648342d99b49",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T12:02:00.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the Cointelegraph report. The story is Armstrong's Saturday post on X predicting crypto will become AI's preferred currency; no launch, vote, ruling, filing or other concrete event occurred. Coinbase's separate cold-storage upgrade was covered by an existing article.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.991Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "7882bcd0f18b592ddf5a": {
       "source": "CryptoSlate",
@@ -282247,11 +282365,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "203e55530ad8f75d6758",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-15T14:41:56.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "source-blocked",
+      "note": "Read Crypto Briefing's write-up of the Reuters investigation linking Alice Huang and her family to at least 45 Chinese firms. The Defiant's version returned HTTP 403 and the Reuters original was not opened, so a second independent readable site is still missing.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/reuters-alice-huang-45-chinese-firms/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
+          "outcome": "blocked",
+          "status": 403
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:49:45.992Z",
+      "retrySearches": [
+        "Find a readable second independent report of the Reuters investigation into Alice Huang, Megaspeed and the 45 linked Chinese firms, including the Reuters original or coverage citing the Aug. 30 2025 exit and the $270 million server financing"
+      ],
+      "lastReviewedDay": "2026-12-14",
+      "nextReviewDate": "2026-12-15"
     },
     "8fca99f4d5e4f9537eef": {
       "source": "BeInCrypto",
@@ -557146,6 +557283,195 @@
           "reviewedAt": "2026-12-14T03:42:58.877Z",
           "retrySearches": [
             "Find readable concrete reporting on the US expansion of export controls on quantum computing gear announced around Dec 11 2026, including government releases or Reuters/Bloomberg coverage"
+          ]
+        },
+        "158b6bae648342d99b49": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the Cointelegraph report. The story is Armstrong's Saturday post on X predicting crypto will become AI's preferred currency; no launch, vote, ruling, filing or other concrete event occurred. Coinbase's separate cold-storage upgrade was covered by an existing article.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.991Z"
+        },
+        "f6274beba439bdd97522": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read Crypto Briefing. Ardoino's claim is an X post predicting Bitcoin will soon support post-quantum cryptography and rejecting freezing Satoshi-era coins; no upgrade, release or decision occurred, so it is a statement rather than a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/tether-ardoino-bitcoin-post-quantum-cryptography/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z"
+        },
+        "ddeb1adcdbaee971f1b1": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read Crypto Briefing's account of the Goldman podcast episode with Ashok Varadhan calling the AI selloff a 2027 opportunity; CoinDesk's own page returned 429. The piece is a forecast and interview reaction with no concrete event to report.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/goldman-varadhan-ai-selloff-opportunity-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+              "outcome": "blocked",
+              "status": 429
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z"
+        },
+        "cf475363e4bbc484fe6e": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the Crypto Briefing prediction-market analysis on the 10-year Treasury yield. It interprets yield levels and market pricing with no concrete event, only rate commentary.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/10-year-treasury-yield-falls-below-september-level-suggesting-potential-peak/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z"
+        },
+        "d8cd2e3d7ccc67b27185": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the Bitcoin Magazine video page. It is an opinion video in which Keith McCullough calls the Fed hike a policy mistake and discusses his own market views; no concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z"
+        },
+        "14994fc5d96bbce88117": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the CryptoSlate analysis of early 24-hour blockchain stock trading data on Canton and OKXICE. It is commentary on liquidity and SEC experiment design with no filing, vote or ruling.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z"
+        },
+        "203e55530ad8f75d6758": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Crypto Briefing's write-up of the Reuters investigation linking Alice Huang and her family to at least 45 Chinese firms. The Defiant's version returned HTTP 403 and the Reuters original was not opened, so a second independent readable site is still missing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/reuters-alice-huang-45-chinese-firms/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
+              "outcome": "blocked",
+              "status": 403
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find a readable second independent report of the Reuters investigation into Alice Huang, Megaspeed and the 45 linked Chinese firms, including the Reuters original or coverage citing the Aug. 30 2025 exit and the $270 million server financing"
+          ]
+        },
+        "c419ab2026f21d324337": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Crypto Briefing's prediction-market analysis piece reporting that Rowan Digital Infrastructure halted its 400MW Temple, Texas data center project and filed a PUC complaint. It is the only readable source found; no independent outlet or PUC filing has been opened yet.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/rowan-halts-400mw-texas-data-center-amid-abbotts-grid-audit-scrutiny/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find independent reporting or the PUC of Texas complaint on Rowan Digital Infrastructure pausing its 400MW Temple data center after Abbott's ERCOT grid audit directive, including CEO Charley Daitch statements"
+          ]
+        },
+        "bacfd4e3a6a010d0923b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read CryptoSlate on The Smarter Web Company selling 250 MORE preferred shares for 21,548 pounds net to buy 0.59 bitcoin after selling 805 BTC for about 27.5 million pounds to repay its Coinbase loan. Only one outlet covers the Dec. 10-11 disclosures; the company's own RNS or a second report has not been opened.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find the Smarter Web Company's Dec. 7 and Dec. 11 2026 RNS or investor announcement confirming the 805 BTC Coinbase loan repayment and the 250 MORE preferred share resale, plus independent coverage"
+          ]
+        },
+        "00af3588177cd6932132": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read CryptoSlate's explainer that Volatility Shares' 3x bitcoin ETF BITH began trading Dec. 10 on Cboe BZX and treats the Friday-to-Monday span as one valuation day. Single source only; no Cboe or Volatility Shares announcement or second outlet has been opened.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find a Cboe or Volatility Shares launch announcement or independent report confirming BITH, the 3x bitcoin ETF, began trading on Cboe BZX on Dec. 10 2026"
+          ]
+        },
+        "d1299d907a2f5a8a392d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read CryptoSlate's analysis built on the New York Fed's schedule of about 10 billion dollars in reserve-management bill purchases between Dec. 14 and Jan. 14. The primary Fed schedule and an independent report have not been opened, so corroboration is missing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find the New York Fed's open market operations schedule announcing roughly 10 billion dollars of reserve-management Treasury bill purchases from Dec. 14 2026 to Jan. 14 2027 and independent coverage of it"
+          ]
+        },
+        "69d9679f2750346fcbdf": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Retried the CoinDesk opinion URL after the prior 429; it returned HTTP 429 again this run, so the text still cannot be read. No alternative readable copy found.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+              "outcome": "blocked",
+              "status": 429
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find a readable copy of the CoinDesk opinion piece A Darwinian market is coming and Fed is the reason, or independent coverage of its claims",
+            "Retry the CoinDesk URL after any Retry-After time within the verification window"
+          ]
+        },
+        "f47c58e60024d82db0fc": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Re-checked Crypto Briefing's report on the Dec. 10 order requiring World Liberty Financial and its lawyers to cover part of Justin Sun's legal costs; it is still the only readable source after the prior search, so corroboration remains missing.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/world-liberty-financial-justin-sun-legal-costs/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:49:45.992Z",
+          "retrySearches": [
+            "Find independent reporting on the Dec 10 federal court order requiring World Liberty Financial and its lawyers to pay part of Justin Sun's legal costs, including any coverage citing Eleanor Terrett or the Northern District of California filing"
           ]
         }
       },
