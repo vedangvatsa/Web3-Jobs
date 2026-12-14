@@ -287820,7 +287820,8 @@
       },
       "account": "channel:dev",
       "attemptId": "66c47a4e-80aa-46a1-83cb-07e215815fea",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x737415cb60a65241e438d3917397966685d5bae9"
     }
   ]
 }
