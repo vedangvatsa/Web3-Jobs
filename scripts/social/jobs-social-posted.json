@@ -285837,7 +285837,8 @@
       },
       "account": "channel:growth",
       "attemptId": "c43ff11e-e09d-46e3-81af-e03a9586b8a5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2d45b0ca4ad08ef9baa1ab1a6ad2201f0bf16372"
     }
   ]
 }
