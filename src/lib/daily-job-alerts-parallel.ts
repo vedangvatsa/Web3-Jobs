@@ -15,7 +15,7 @@ import {
 } from '@/lib/job-alert-email';
 import { resolveEmailFrom } from '@/lib/email-from';
 import { runSesJobAlertBroadcast } from '@/lib/ses-job-alerts';
-import { assertPublishableJobs, loadPublishedJobs, verifyEmployerApplication } from '../../scripts/lib/job-publish-guard.mjs';
+import { loadPublishedJobs, verifyEmployerApplication } from '../../scripts/lib/job-publish-guard.mjs';
 import {
   countSegmentContacts,
   findActiveJobAlertsBroadcasts,
@@ -28,7 +28,7 @@ import {
   utcDateKey,
 } from '../../scripts/resend-broadcast-guards';
 import type { DailyBroadcastOptions, DailyBroadcastResult } from '@/lib/resend-daily';
-import { publishJobAlertBatch, selectJobAlertCandidates } from '@/lib/resend-daily';
+import { composeJobAlertDelivery, publishJobAlertBatch, selectJobAlertCandidates } from '@/lib/resend-daily';
 
 const STATE_FILE = path.join(process.cwd(), '.resend-broadcast-sent.json');
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hashtagweb3.com';
@@ -171,38 +171,49 @@ export async function runResendFromPrepared(
     );
   }
 
-  const { subject, html, text, selected, jobIds, listings } = prepared;
+  const { subject, html, text, selected, listings } = prepared;
 
   if (preview) {
     console.log('--- SUBJECT ---\n' + subject + '\n--- TEXT BODY ---\n' + text);
     return { status: 'preview', jobs: listings.length, subject };
   }
-  if (dryRun) {
-    await assertPublishableJobs(selected);
-    return { status: 'dry-run', jobs: listings.length, subject };
-  }
 
   const replyTo = process.env.JOB_ALERT_REPLY_TO?.trim() || process.env.EMAIL_REPLY_TO?.trim() || 'alex@hi.hashtagweb3.com';
-  const previewText = `${listings.length} new Web3 roles - open for today's listings`;
   const resend = new Resend(apiKey);
-  const sent = await publishJobAlertBatch(selected, () =>
-    resend.broadcasts.create({
-      segmentId: target.segmentId,
-      from,
-      replyTo,
-      previewText,
-      subject,
-      html,
-      text,
-      name: jobAlertsBroadcastName(),
-      send: true,
-    }),
-  );
-  if (sent.error) throw new Error(`Broadcast failed: ${JSON.stringify(sent.error)}`);
-  const broadcastId = (sent.data as { id?: string })?.id;
-  if (broadcastId) saveLastBroadcastSend(broadcastId);
-  commitDailyJobAlertSentIds(jobIds);
-  return { status: 'sent', broadcastId, jobs: listings.length, subject };
+  try {
+    return await publishJobAlertBatch(selected, async (verified) => {
+      const delivery = composeJobAlertDelivery(verified);
+      if (dryRun) {
+        console.log(`Dry run OK: ${delivery.jobs.length} jobs, subject ready, ${target.label} reachable.`);
+        return { status: 'dry-run' as const, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
+      }
+      const previewText = `${delivery.jobs.length} new Web3 roles - open for today's listings`;
+      const sent = await resend.broadcasts.create({
+        segmentId: target.segmentId,
+        from,
+        replyTo,
+        previewText,
+        subject: delivery.subject,
+        html: delivery.html,
+        text: delivery.text,
+        name: jobAlertsBroadcastName(),
+        send: true,
+      });
+      if (sent.error) throw new Error(`Broadcast failed: ${JSON.stringify(sent.error)}`);
+      const broadcastId = (sent.data as { id?: string })?.id;
+      if (broadcastId) saveLastBroadcastSend(broadcastId);
+      commitDailyJobAlertSentIds(verified.map((job) => String(job.id)));
+      console.log(`Broadcast sent: ${broadcastId} (${delivery.jobs.length} jobs).`);
+      return { status: 'sent' as const, broadcastId, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
+    });
+  } catch (error) {
+    const message = String((error as Error)?.message || error);
+    if (message.startsWith('SKIP:')) {
+      console.log(message.slice(5).trim() || 'Skipped.');
+      return { status: 'empty', message };
+    }
+    throw error;
+  }
 }
 
 export async function runDailyJobAlertsParallel(opts: DailyBroadcastOptions = {}) {
@@ -227,17 +238,22 @@ export async function runDailyJobAlertsParallel(opts: DailyBroadcastOptions = {}
   console.log(`Resend broadcast target: ${target.label} (${target.segmentId})`);
 
   const resend = await runResendFromPrepared(prepared, opts);
+  if (resend.status === 'empty' || resend.status === 'skipped') {
+    if (resend.status === 'empty') console.log('No publishable jobs left after employer verification.');
+    return {
+      resend,
+      ses: { status: 'skipped' as const, message: resend.message || 'No jobs to send' },
+    };
+  }
+  const delivery = resend.delivery ?? {
+    jobs: prepared.listings,
+    subject: prepared.subject,
+    html: prepared.html,
+    text: prepared.text,
+  };
   let ses;
   try {
-    ses = await runSesJobAlertBroadcast(
-      {
-        jobs: prepared.listings,
-        subject: prepared.subject,
-        html: prepared.html,
-        text: prepared.text,
-      },
-      opts,
-    );
+    ses = await runSesJobAlertBroadcast(delivery, opts);
   } catch (err) {
     console.error('SES parallel job alerts failed:', (err as Error)?.message || err);
     if (resend.status === 'sent') {
@@ -269,14 +285,17 @@ export async function runSesOnlyDailyJobAlerts(opts: DailyBroadcastOptions = {})
   }
 
   console.log(`Selected ${prepared.listings.length} jobs (newest unsent from 7-day pool, 0 repeats).`);
-  const ses = await runSesJobAlertBroadcast(
-    {
-      jobs: prepared.listings,
-      subject: prepared.subject,
-      html: prepared.html,
-      text: prepared.text,
-    },
-    opts,
-  );
+  let delivery;
+  try {
+    delivery = await publishJobAlertBatch(prepared.selected, async (verified) => composeJobAlertDelivery(verified));
+  } catch (error) {
+    const message = String((error as Error)?.message || error);
+    if (message.startsWith('SKIP:')) {
+      console.log(message.slice(5).trim() || 'Skipped.');
+      return { ses: { status: 'skipped' as const, message } };
+    }
+    throw error;
+  }
+  const ses = await runSesJobAlertBroadcast(delivery, opts);
   return { ses };
 }

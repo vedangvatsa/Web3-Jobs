@@ -79,6 +79,8 @@ export interface DailyBroadcastResult {
   jobs?: number;
   subject?: string;
   message?: string;
+  /** Bodies actually cleared for delivery. Later employer failures are omitted. */
+  delivery?: { jobs: JobListing[]; subject: string; html: string; text: string };
 }
 
 export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, limit: number, now = Date.now()): Job[] {
@@ -99,9 +101,49 @@ export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, l
     }).slice(0, Math.min(20, Math.max(1, limit)));
 }
 
-export async function publishJobAlertBatch<T>(jobs: Job[], send: () => Promise<T>, options = {}): Promise<T> {
-  await assertPublishableJobs(jobs, options);
-  return send();
+export function composeJobAlertDelivery(jobs: Job[]): { jobs: JobListing[]; subject: string; html: string; text: string } {
+  const listings = jobs.map((job) => ({
+    title: job.title,
+    company: job.company,
+    location: job.location || 'Remote',
+    salary: job.salary,
+    url: jobUrl(job),
+    tags: [] as string[],
+  }));
+  const subject = jobAlertSubject(listings.length);
+  return { jobs: listings, subject, html: buildHtml(listings), text: buildText(listings) };
+}
+
+function isEmployerApplicationError(error: unknown): boolean {
+  return String((error as Error)?.message || error).startsWith('Employer application ');
+}
+
+/**
+ * Final employer recheck. A closed, blocked, or unreachable apply URL is dropped.
+ * Catalog, age, and identity failures still abort the batch.
+ */
+export async function publishJobAlertBatch<T>(
+  jobs: Job[],
+  send: (verified: Job[]) => Promise<T>,
+  options = {},
+): Promise<T> {
+  const verified: Job[] = [];
+  for (const job of jobs) {
+    try {
+      await assertPublishableJobs([job], options);
+      verified.push(job);
+    } catch (error) {
+      if (!isEmployerApplicationError(error)) throw error;
+      console.warn(`Skipped ${job.slug || job.id}: ${String(error)}`);
+    }
+  }
+  if (!verified.length) {
+    throw new Error('SKIP: no publishable jobs left after employer verification');
+  }
+  if (verified.length !== jobs.length) {
+    console.warn(`Continuing digest with ${verified.length} of ${jobs.length} jobs after employer verification failures.`);
+  }
+  return send(verified);
 }
 
 async function assertSafeToSendLive(resendKey: string, forceSend: boolean): Promise<void> {
@@ -155,7 +197,6 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
   const allJobs: Job[] = await loadPublishedJobs();
   const sentIds = loadSentIds();
   const jobs: JobListing[] = [];
-  const jobIds: string[] = [];
   const selected: Job[] = [];
   const pool = selectJobAlertCandidates(allJobs, sentIds, jobLimit);
 
@@ -172,7 +213,6 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
       url: jobUrl(job as Job),
       tags: [],
     });
-    jobIds.push(String(job.id));
     selected.push(job);
   }
 
@@ -221,46 +261,56 @@ export async function runDailyBroadcast(opts: DailyBroadcastOptions = {}): Promi
     return { status: 'preview', jobs: jobs.length, subject };
   }
 
-  if (dryRun) {
-    await assertPublishableJobs(selected);
-    console.log(`Dry run OK: ${jobs.length} jobs, subject ready, ${target.label} reachable.`);
-    return { status: 'dry-run', jobs: jobs.length, subject };
-  }
-
   const replyTo = process.env.JOB_ALERT_REPLY_TO?.trim() || process.env.EMAIL_REPLY_TO?.trim() || 'alex@hi.hashtagweb3.com';
-  const previewText = `${jobs.length} new Web3 roles - open for today's listings`;
-  const sent = await publishJobAlertBatch(selected, () => resend.broadcasts.create({
-    segmentId: target.segmentId,
-    from,
-    replyTo,
-    previewText,
-    subject,
-    html,
-    text,
-    name: jobAlertsBroadcastName(),
-    send: true,
-  }));
-  if (sent.error) {
-    const detail = JSON.stringify(sent.error);
-    const lower = detail.toLowerCase();
-    const accountCap =
-      lower.includes('403') ||
-      (lower.includes('contact') &&
-        (lower.includes('limit') || lower.includes('quota') || lower.includes('plan')));
-    if (accountCap) {
-      console.error(
-        'Resend may have rejected this broadcast because the Marketing account is over the Free-plan contact cap (~1,000 total audience contacts). ' +
-          'Code still targets segment Daily1000 only; trim account contacts (scripts/resend-audience-trim.mjs) or upgrade the plan, then retry.',
-      );
+  try {
+    return await publishJobAlertBatch(selected, async (verified) => {
+      const delivery = composeJobAlertDelivery(verified);
+      if (dryRun) {
+        console.log(`Dry run OK: ${delivery.jobs.length} jobs, subject ready, ${target.label} reachable.`);
+        return { status: 'dry-run' as const, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
+      }
+      const previewText = `${delivery.jobs.length} new Web3 roles - open for today's listings`;
+      const sent = await resend.broadcasts.create({
+        segmentId: target.segmentId,
+        from,
+        replyTo,
+        previewText,
+        subject: delivery.subject,
+        html: delivery.html,
+        text: delivery.text,
+        name: jobAlertsBroadcastName(),
+        send: true,
+      });
+      if (sent.error) {
+        const detail = JSON.stringify(sent.error);
+        const lower = detail.toLowerCase();
+        const accountCap =
+          lower.includes('403') ||
+          (lower.includes('contact') &&
+            (lower.includes('limit') || lower.includes('quota') || lower.includes('plan')));
+        if (accountCap) {
+          console.error(
+            'Resend may have rejected this broadcast because the Marketing account is over the Free-plan contact cap (~1,000 total audience contacts). ' +
+              'Code still targets segment Daily1000 only; trim account contacts (scripts/resend-audience-trim.mjs) or upgrade the plan, then retry.',
+          );
+        }
+        throw new Error(`Broadcast failed: ${detail}`);
+      }
+      const broadcastId = (sent.data as { id?: string })?.id;
+      console.log(`Broadcast sent: ${broadcastId} (${delivery.jobs.length} jobs).`);
+      if (broadcastId) saveLastBroadcastSend(broadcastId);
+      for (const id of verified.map((job) => String(job.id))) sentIds.add(id);
+      saveSentIds(sentIds);
+      return { status: 'sent' as const, broadcastId, jobs: delivery.jobs.length, subject: delivery.subject, delivery };
+    });
+  } catch (error) {
+    const message = String((error as Error)?.message || error);
+    if (message.startsWith('SKIP:')) {
+      console.log(message.slice(5).trim() || 'Skipped.');
+      return { status: 'empty', message };
     }
-    throw new Error(`Broadcast failed: ${detail}`);
+    throw error;
   }
-  const broadcastId = (sent.data as { id?: string })?.id;
-  console.log(`Broadcast sent: ${broadcastId} (${jobs.length} jobs).`);
-  if (broadcastId) saveLastBroadcastSend(broadcastId);
-  for (const id of jobIds) sentIds.add(id);
-  saveSentIds(sentIds);
-  return { status: 'sent', broadcastId, jobs: jobs.length, subject };
 }
 
 export { FONT_STACK };
