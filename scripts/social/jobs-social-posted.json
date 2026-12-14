@@ -287408,6 +287408,46 @@
       "attemptId": "b67991a7-c02f-4b97-bbac-b030b6da2cf9",
       "verification": "verified",
       "postId": "0xec18a3a3210422f0c2f4368a7ebfeeafb3e88d65"
+    },
+    {
+      "slug": "sec236",
+      "company": "Binance",
+      "title": "AI Security Engineer (APAC Remote)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-14T10:28:20.377Z",
+      "expectedText": "Binance is hiring AI Security Engineer: https://hashtagweb3.com/sec236/li",
+      "snapshot": {
+        "id": "5030531101",
+        "title": "AI Security Engineer (APAC Remote)",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5030531101",
+        "date": "2026-11-24T01:22:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec236"
+      },
+      "payload": {
+        "text": "Binance is hiring AI Security Engineer: https://hashtagweb3.com/sec236/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec236/li",
+          "title": "AI Security Engineer (APAC Remote) at Binance | Hashtag Web3",
+          "description": "Join Binance as AI Security Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec236.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "040e9628-80bb-4907-93b1-72c90c580c67",
+      "verification": "creating"
     }
   ]
 }
