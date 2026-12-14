@@ -285040,6 +285040,46 @@
       "attemptId": "e4417d32-1ce4-44ef-94af-5dc2b4cc19e8",
       "verification": "verified",
       "postId": "0x2ba370d99029a4177109d2e1671bdc5e4015553d"
+    },
+    {
+      "slug": "sec176",
+      "company": "Bybit",
+      "title": "Security Management Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-14T05:35:18.810Z",
+      "expectedText": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/li",
+      "snapshot": {
+        "id": "5019129101",
+        "title": "Security Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101",
+        "date": "2026-11-16T10:25:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec176"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec176/li",
+          "title": "Security Management Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Security Management Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec176.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "1897b84f-1ce1-4e34-8320-e50e81213292",
+      "verification": "creating"
     }
   ]
 }
