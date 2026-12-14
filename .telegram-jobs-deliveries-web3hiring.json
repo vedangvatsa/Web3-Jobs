@@ -16661,5 +16661,129 @@
     "slotKey": "2026-12-13:evening",
     "messageId": 259,
     "sentAt": "2026-12-13T22:43:13.210Z"
+  },
+  "200ecfa9-234a-43aa-af1b-34fc15790493": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T05:34:26.543Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "a6dc4c1ae1fa",
+          "title": "Senior Legal Counsel - Power and Land",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/a6dc4c1ae1fa-senior-legal-counsel-power-and-land",
+          "date": "2026-11-18",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "San Jose, CA",
+          "isRemote": false,
+          "department": "",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/a6dc4c1ae1fa-senior-legal-counsel-power-and-land",
+            "checkedAt": "2026-11-19T01:22:19.886Z",
+            "bodySha256": "05533c53c449f374a39dcc2422af4ce7549efc27bc1fbdc62f8d57db37a458dc",
+            "provider": "breezy",
+            "datePosted": "2026-11-18"
+          },
+          "slug": "cmp182"
+        },
+        "key": "a6dc4c1ae1fa",
+        "slug": "cmp182",
+        "url": "https://hashtagweb3.com/cmp182?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "f5f82811-a5ac-4f9d-9120-dee38ccc41b1",
+          "title": "People Operations Manager",
+          "company": "Tools for Humanity",
+          "link": "https://jobs.ashbyhq.com/Tools%20for%20Humanity/f5f82811-a5ac-4f9d-9120-dee38ccc41b1",
+          "date": "2026-11-23T22:23:08.877+00:00",
+          "source": "Ashby: Tools for Humanity [Tools for Humanity]",
+          "location": "San Francisco",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "People",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops205"
+        },
+        "key": "f5f82811-a5ac-4f9d-9120-dee38ccc41b1",
+        "slug": "ops205",
+        "url": "https://hashtagweb3.com/ops205?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Tools for Humanity",
+        "title": "People Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6277380004",
+          "title": "Project Manager - India",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6277380004",
+          "date": "2026-12-02T13:39:47-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - India",
+          "department": "Client Services",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr319"
+        },
+        "key": "6277380004",
+        "slug": "mgr319",
+        "url": "https://hashtagweb3.com/mgr319?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Project Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6284263004",
+          "title": "Senior Electrical Construction Project Manager (Data Centers)",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6284263004",
+          "date": "2026-12-08T17:07:30-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Afton, TX",
+          "department": "Data Centers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr344"
+        },
+        "key": "6284263004",
+        "slug": "mgr344",
+        "url": "https://hashtagweb3.com/mgr344?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "Senior Electrical Construction Project Manager"
+      },
+      {
+        "snapshot": {
+          "id": "e50067a4-5cf8-4c87-a698-85914c00a5f8",
+          "title": "Deployment Strategist - Crypto Investigations",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/e50067a4-5cf8-4c87-a698-85914c00a5f8",
+          "date": "2026-12-04T09:55:19.808+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote (Israel)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dsci3"
+        },
+        "key": "e50067a4-5cf8-4c87-a698-85914c00a5f8",
+        "slug": "dsci3",
+        "url": "https://hashtagweb3.com/dsci3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Deployment Strategist"
+      }
+    ],
+    "message": "- Bitdeer is hiring <a href=\"https://hashtagweb3.com/cmp182?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Tools for Humanity is hiring <a href=\"https://hashtagweb3.com/ops205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Operations Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr319?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Project Manager</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/mgr344?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Electrical Construction Project Manager</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/dsci3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Deployment Strategist</a>",
+    "slotKey": "2026-12-14:morning"
   }
 }
