@@ -9554,7 +9554,7 @@
     "sentAt": "2026-12-14T05:34:45.298Z"
   },
   "548d6f7c-4a9f-444f-8ead-6049bed2cee8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-14T19:58:08.688Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9667,6 +9667,8 @@
       }
     ],
     "message": "- Virtu Financial is hiring <a href=\"https://hashtagweb3.com/rec97?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recruiter</a>\n- Capco is hiring <a href=\"https://hashtagweb3.com/ngtf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Next Generation Technology Fellowship</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm450?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Lead</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng973?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Network Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/eng1063?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, International</a>",
-    "slotKey": "2026-12-14:evening"
+    "slotKey": "2026-12-14:evening",
+    "messageId": 156751,
+    "sentAt": "2026-12-14T19:58:11.617Z"
   }
 }
