@@ -285122,6 +285122,34 @@
       "attemptId": "681d4974-1798-41ce-a4dc-5857330d7ebb",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec176",
+      "company": "Bybit",
+      "title": "Security Management Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-14T05:35:18.810Z",
+      "expectedText": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/fb",
+      "snapshot": {
+        "id": "5019129101",
+        "title": "Security Management Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101",
+        "date": "2026-11-16T10:25:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec176"
+      },
+      "payload": {
+        "message": "Bybit is hiring Security Management Engineer: https://hashtagweb3.com/sec176/fb",
+        "link": "https://hashtagweb3.com/sec176/fb"
+      },
+      "attemptId": "0feffeef-cce4-4fef-95ef-0f5d401843ca",
+      "verification": "creating"
     }
   ]
 }
