@@ -16913,5 +16913,120 @@
     "slotKey": "2026-12-14:morning",
     "messageId": 260,
     "sentAt": "2026-12-14T05:34:33.812Z"
+  },
+  "6055b508-35eb-44a8-a3f5-c2720554b9b5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-14T19:57:58.164Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4009921201",
+          "title": "Senior Treasury Specialist (Transaction Checker)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009921201",
+          "date": "2026-11-23T05:42:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Support",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tstc"
+        },
+        "key": "4009921201",
+        "slug": "tstc",
+        "url": "https://hashtagweb3.com/tstc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Treasury Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5039100101",
+          "title": "Senior Software Engineer, Java",
+          "company": "Bitpanda",
+          "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5039100101",
+          "date": "2026-11-17T04:50:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bitpanda [bitpanda]",
+          "location": "Vienna, Austria",
+          "department": "Engineering & Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng806"
+        },
+        "key": "5039100101",
+        "slug": "eng806",
+        "url": "https://hashtagweb3.com/eng806?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitpanda",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "91d7c6cf-c119-462a-b4a6-d153fe9c26e3",
+          "title": "Product Marketing Lead, Public Sector",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/91d7c6cf-c119-462a-b4a6-d153fe9c26e3",
+          "date": "2026-12-10T21:42:00.097+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm645"
+        },
+        "key": "91d7c6cf-c119-462a-b4a6-d153fe9c26e3",
+        "slug": "pm645",
+        "url": "https://hashtagweb3.com/pm645?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Product Marketing Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8959817002",
+          "title": "Employee Compliance Analyst",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8959817002?gh_jid=8959817002",
+          "date": "2026-12-03T04:44:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "London, England, United Kingdom",
+          "department": "Legal and Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp230"
+        },
+        "key": "8959817002",
+        "slug": "cmp230",
+        "url": "https://hashtagweb3.com/cmp230?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Employee Compliance Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "5457318008",
+          "title": "Superintendent - Electrical, Principal",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5457318008",
+          "date": "2026-11-16T11:36:31-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Project Based | Various U.S. Locations (Travel Required)",
+          "department": "Engineering, Procurement, and Construction",
+          "active": true,
+          "dateVerified": true,
+          "slug": "se"
+        },
+        "key": "5457318008",
+        "slug": "se",
+        "url": "https://hashtagweb3.com/se?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Superintendent - Electrical"
+      }
+    ],
+    "message": "- dtcpay is hiring <a href=\"https://hashtagweb3.com/tstc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Specialist</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/eng806?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Java</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/pm645?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Marketing Lead</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/cmp230?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Employee Compliance Analyst</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/se?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Electrical, Principal</a>",
+    "slotKey": "2026-12-14:evening"
   }
 }
