@@ -286537,7 +286537,8 @@
       },
       "account": "channel:product",
       "attemptId": "a3794a85-40b0-4410-8033-286b8caddafc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8a41e2177701abc81ec9606f5a9128c768128c3d"
     }
   ]
 }
