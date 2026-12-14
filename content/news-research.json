@@ -284411,11 +284411,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5498955b0beafcea62fb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:24:19.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing report: Replit CEO Amjad Masad criticized Anthropic's terms of service in a Semafor interview. An AI vendor terms dispute with no Web3 or crypto angle.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/replit-ceo-anthropic-terms-of-service/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "3db5d2a1cdf2ed1edc24": {
       "source": "Crypto Briefing",
@@ -284463,11 +284473,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "cae3776ef76223a09759",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-16T22:04:13.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "promotional",
+      "note": "Read the Crypto Briefing article: the story rests solely on a TRON DAO post on X claiming USDT on TRON now supports institutional settlement, treasury management and cross-border payments. The post named no institutional partners and explained no infrastructure change, and the article states outside outlets have not independently confirmed the claim. It is the network's own pitch rather than a verifiable event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/tron-dao-usdt-institutional-settlement/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "8d852c2214b29a2652c1": {
       "source": "Cointelegraph",
@@ -284936,11 +284956,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a29a3584521eb79598c6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T02:25:22.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: Altman said OpenAI found no evidence its models were used in Australian cyberattacks, ahead of G20 talks with Albanese. A cybersecurity and AI-policy story with no Web3 or crypto angle.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/altman-openai-no-evidence-australian-cyberattacks/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "9871df39a443e622c333": {
       "source": "Crypto Briefing",
@@ -284957,11 +284987,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "9871df39a443e622c333",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T02:24:56.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: rumored OpenAI 2027 phone specs attributed to an industry watcher's post, with OpenAI not confirming the device. Unconfirmed AI hardware rumor with no Web3 or crypto angle.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/openai-rumored-device-specs-china-supply-chain/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "b4fcd0403483778d2464": {
       "source": "Crypto Briefing",
@@ -284985,11 +285025,21 @@
         "The Defiant"
       ],
       "id": "b4fcd0403483778d2464",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T02:12:36.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing report: HappyWan is an Alibaba AI video model topping Artificial Analysis video leaderboards. Pure AI benchmark news with no Web3, crypto or blockchain angle; the site's news scope is Web3 industry events.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "dc6d877ae9a74f4a7009": {
       "source": "BeInCrypto",
@@ -285046,11 +285096,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c595178eae366000312a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:22:52.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: Amodei told 60 Minutes Anthropic may have found potential gene editing and repair mechanisms, unvalidated in a lab. Biology research commentary with no Web3 or crypto angle.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/anthropic-amodei-gene-editing-repair-mechanisms/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "0df3b8d434f832546a9b": {
       "source": "BeInCrypto",
@@ -285107,11 +285167,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "513beb02bfa2b2e99637",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T01:02:08.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing article: Musk posted on X that Cybercab V1 optimizes fully loaded cost per mile and AI4 cars can serve as robotaxis. Tesla product strategy with no Web3 or crypto angle.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/musk-cybercab-v1-robotaxi-cost-per-mile/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:08:06.230Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "7d06d5536c571160160a": {
       "source": "Crypto Briefing",
@@ -556092,6 +556162,90 @@
           ],
           "reviewedAt": "2026-12-14T03:00:01.672Z",
           "articleSlug": "quantummove"
+        },
+        "b4fcd0403483778d2464": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing report: HappyWan is an Alibaba AI video model topping Artificial Analysis video leaderboards. Pure AI benchmark news with no Web3, crypto or blockchain angle; the site's news scope is Web3 industry events.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "5498955b0beafcea62fb": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing report: Replit CEO Amjad Masad criticized Anthropic's terms of service in a Semafor interview. An AI vendor terms dispute with no Web3 or crypto angle.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/replit-ceo-anthropic-terms-of-service/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "cae3776ef76223a09759": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "Read the Crypto Briefing article: the story rests solely on a TRON DAO post on X claiming USDT on TRON now supports institutional settlement, treasury management and cross-border payments. The post named no institutional partners and explained no infrastructure change, and the article states outside outlets have not independently confirmed the claim. It is the network's own pitch rather than a verifiable event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/tron-dao-usdt-institutional-settlement/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "a29a3584521eb79598c6": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: Altman said OpenAI found no evidence its models were used in Australian cyberattacks, ahead of G20 talks with Albanese. A cybersecurity and AI-policy story with no Web3 or crypto angle.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/altman-openai-no-evidence-australian-cyberattacks/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "9871df39a443e622c333": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: rumored OpenAI 2027 phone specs attributed to an industry watcher's post, with OpenAI not confirming the device. Unconfirmed AI hardware rumor with no Web3 or crypto angle.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/openai-rumored-device-specs-china-supply-chain/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "c595178eae366000312a": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: Amodei told 60 Minutes Anthropic may have found potential gene editing and repair mechanisms, unvalidated in a lab. Biology research commentary with no Web3 or crypto angle.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/anthropic-amodei-gene-editing-repair-mechanisms/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
+        },
+        "513beb02bfa2b2e99637": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing article: Musk posted on X that Cybercab V1 optimizes fully loaded cost per mile and AI4 cars can serve as robotaxis. Tesla product strategy with no Web3 or crypto angle.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/musk-cybercab-v1-robotaxi-cost-per-mile/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:08:06.230Z"
         }
       },
       "baselineSlugs": [
@@ -556718,7 +556872,8 @@
         ],
         "total": 65,
         "checkedAt": "2026-12-14T02:45:07.893Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
