@@ -286986,7 +286986,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "854015ac-2dee-465b-aa6d-e21c2b12d485",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc3801beeaeb4289b0bde7e5fbc9f1859b77147d1"
     }
   ]
 }
