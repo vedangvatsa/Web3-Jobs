@@ -286397,7 +286397,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "ef9ce316-b2a5-427e-ac68-bea84d0d84d8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd49486b55f897a0bdfa460bdb4b8a05adbbc66ee"
     }
   ]
 }
