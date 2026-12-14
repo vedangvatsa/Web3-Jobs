@@ -285347,7 +285347,8 @@
       },
       "account": "channel:web3",
       "attemptId": "76a394ac-130e-4d5f-aed2-129c3c98493d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa84abbe2826218b2a026904533b7f19426f010d1"
     }
   ]
 }
