@@ -284548,7 +284548,8 @@
       },
       "account": "channel:web3",
       "attemptId": "151cc96f-dff9-4b76-84bd-ea98bde46e18",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdf19dd4fa4af2a5cbadc695d7b95e4b88e266f6e"
     }
   ]
 }
