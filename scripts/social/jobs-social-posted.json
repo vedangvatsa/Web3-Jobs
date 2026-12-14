@@ -284513,7 +284513,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "3b1fa595-7e88-4a44-beb8-302b55767b9f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x96c88c30c61dd72df35a4c9fbff58596b9f4acb6"
     }
   ]
 }
