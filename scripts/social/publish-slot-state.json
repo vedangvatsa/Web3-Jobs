@@ -2075,10 +2075,12 @@
           "hyloexploit",
           "bambooadmin"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-14T04:47:48.665Z",
         "buildId": "daily-20261214-49199270309-1",
-        "rolloutId": "daily-20261214-49199270309-1"
+        "rolloutId": "daily-20261214-49199270309-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-14T05:16:50.308Z"
       }
     ]
   }
