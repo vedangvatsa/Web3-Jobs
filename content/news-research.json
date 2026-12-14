@@ -285316,11 +285316,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7d06d5536c571160160a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T00:31:40.000Z",
-      "lastSeenAt": "2026-12-14T02:45:07.893Z"
+      "lastSeenAt": "2026-12-14T02:45:07.893Z",
+      "reason": "price-chatter",
+      "note": "Read the piece: it is a gold price round-up with prediction-market odds and Fed commentary, no concrete event or launch to report.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptobriefing.com/gold-stays-below-4000-on-track-for-worst-annual-performance-since-2013/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-14T03:20:53.991Z",
+      "lastReviewedDay": "2026-12-14"
     },
     "dc7d6530f92c1069a606": {
       "source": "Crypto Briefing",
@@ -556593,6 +556603,18 @@
           ],
           "reviewedAt": "2026-12-14T03:19:25.186Z",
           "articleSlug": "suipostquantum"
+        },
+        "7d06d5536c571160160a": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the piece: it is a gold price round-up with prediction-market odds and Fed commentary, no concrete event or launch to report.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptobriefing.com/gold-stays-below-4000-on-track-for-worst-annual-performance-since-2013/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-14T03:20:53.991Z"
         }
       },
       "baselineSlugs": [
