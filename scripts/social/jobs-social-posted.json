@@ -286574,6 +286574,40 @@
       "attemptId": "c00481b3-8881-42ee-8ea6-7e6c367409f4",
       "verification": "verified",
       "postId": "0xba61367866036b381cffe44ecf4c4a550d39a930"
+    },
+    {
+      "slug": "sec175",
+      "company": "Bybit",
+      "title": "Security Compliance Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-14T10:21:30.143Z",
+      "expectedText": "Bybit is hiring Security Compliance Engineer\n\nhttps://hashtagweb3.com/sec175/fc",
+      "snapshot": {
+        "id": "5019120101",
+        "title": "Security Compliance Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019120101",
+        "date": "2026-11-16T10:24:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec175"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Compliance Engineer\n\nhttps://hashtagweb3.com/sec175/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec175/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "5cba0e73-d584-4b48-a9fc-027cfe99b492",
+      "verification": "creating"
     }
   ]
 }
