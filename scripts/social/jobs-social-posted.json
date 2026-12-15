@@ -291943,7 +291943,8 @@
       },
       "account": "channel:web3",
       "attemptId": "8b027461-19d2-48ce-b092-e212bee044c2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3b210f8b03e04c76b081b585630dc2dd5ca81726"
     }
   ]
 }
