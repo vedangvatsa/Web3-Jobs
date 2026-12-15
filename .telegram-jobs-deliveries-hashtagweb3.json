@@ -9907,5 +9907,124 @@
     "slotKey": "2026-12-15:afternoon",
     "messageId": 156765,
     "sentAt": "2026-12-15T11:58:22.035Z"
+  },
+  "2db46e67-8442-4cf9-82d7-630339b074e4": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T23:44:37.320Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "2e442808-c9b6-416b-901a-2578873fe45f",
+          "title": "Associate Trader - LATAM",
+          "company": "Codex",
+          "link": "https://jobs.ashbyhq.com/codex/2e442808-c9b6-416b-901a-2578873fe45f",
+          "date": "2026-12-03T20:49:22.629+00:00",
+          "source": "Ashby: Codex [codex]",
+          "location": "Latin America",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Treasury, Trading & Account Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr158"
+        },
+        "key": "2e442808-c9b6-416b-901a-2578873fe45f",
+        "slug": "tr158",
+        "url": "https://hashtagweb3.com/tr158?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Codex",
+        "title": "Associate Trader"
+      },
+      {
+        "snapshot": {
+          "id": "8934107002",
+          "title": "Borrower Advocate",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8934107002",
+          "date": "2026-11-19T16:16:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Remote",
+          "department": "Servicing",
+          "active": true,
+          "salary": "$22 – $33/hr",
+          "dateVerified": true,
+          "slug": "ba"
+        },
+        "key": "8934107002",
+        "slug": "ba",
+        "url": "https://hashtagweb3.com/ba?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Borrower Advocate"
+      },
+      {
+        "snapshot": {
+          "id": "8376773",
+          "title": "Briefing Content Strategist",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8376773",
+          "date": "2026-11-17T18:29:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Remote in the US",
+          "department": "2325 Exec Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "bcs3"
+        },
+        "key": "8376773",
+        "slug": "bcs3",
+        "url": "https://hashtagweb3.com/bcs3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Briefing Content Strategist"
+      },
+      {
+        "snapshot": {
+          "id": "5d21c255-0f9a-43b3-b980-e93fa0812fd5",
+          "title": "Office Manager - San Francisco",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/5d21c255-0f9a-43b3-b980-e93fa0812fd5",
+          "date": "2026-12-10T13:47:41.276+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Business Expansion",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr439"
+        },
+        "key": "5d21c255-0f9a-43b3-b980-e93fa0812fd5",
+        "slug": "mgr439",
+        "url": "https://hashtagweb3.com/mgr439?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Office Manager"
+      },
+      {
+        "snapshot": {
+          "id": "868c960e-0763-4f68-85ff-fa0c4d853c25",
+          "title": "Recruiter",
+          "company": "Tempo",
+          "link": "https://jobs.ashbyhq.com/tempo-xyz/868c960e-0763-4f68-85ff-fa0c4d853c25",
+          "date": "2026-11-23T17:03:25.979+00:00",
+          "source": "Ashby: Tempo [tempo-xyz]",
+          "location": "New York, San Francisco",
+          "department": "Talent",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/tempo-xyz/868c960e-0763-4f68-85ff-fa0c4d853c25/application",
+          "slug": "rec83",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "868c960e-0763-4f68-85ff-fa0c4d853c25",
+        "slug": "rec83",
+        "url": "https://hashtagweb3.com/rec83?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Tempo",
+        "title": "Recruiter"
+      }
+    ],
+    "message": "- Codex is hiring <a href=\"https://hashtagweb3.com/tr158?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Trader</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/ba?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Borrower Advocate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/bcs3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Briefing Content Strategist</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/mgr439?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Office Manager</a>\n- Tempo is hiring <a href=\"https://hashtagweb3.com/rec83?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recruiter</a>",
+    "slotKey": "2026-12-15:evening"
   }
 }
