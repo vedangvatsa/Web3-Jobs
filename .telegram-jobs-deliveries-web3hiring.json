@@ -17503,5 +17503,121 @@
     "slotKey": "2026-12-15:afternoon",
     "messageId": 16743,
     "sentAt": "2026-12-15T11:58:08.454Z"
+  },
+  "3b8803af-5f0f-40f7-a813-9952519a0e77": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T11:58:10.364Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "1697a2d7-e151-4834-8913-910867110b94",
+          "title": "Senior Manager, Global Compliance Strategy and Policies (Malta)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/1697a2d7-e151-4834-8913-910867110b94",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Saint Julian's, Malta)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "salary": "EUR 40,000 - EUR 70,000 per year",
+          "active": true,
+          "slug": "cmp226"
+        },
+        "key": "1697a2d7-e151-4834-8913-910867110b94",
+        "slug": "cmp226",
+        "url": "https://hashtagweb3.com/cmp226?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8415849",
+          "title": "Partner Development Manager, Global Networks",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8415849",
+          "date": "2026-11-30T16:28:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Remote (US); US- Chicago; Atlanta, GA; Seattle, WA; Canada-Toronto; Canada-Remote",
+          "department": "3511 Payments Financial Partnerships",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr318"
+        },
+        "key": "8415849",
+        "slug": "mgr318",
+        "url": "https://hashtagweb3.com/mgr318?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Partner Development Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8412532",
+          "title": "Software Development Intern - Waterloo University - Web3 Core",
+          "company": "Brave",
+          "link": "https://job-boards.greenhouse.io/brave/jobs/8412532",
+          "date": "2026-11-23T16:31:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Brave [brave]",
+          "location": "Canada",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int66"
+        },
+        "key": "8412532",
+        "slug": "int66",
+        "url": "https://hashtagweb3.com/int66?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Brave",
+        "title": "Software Development Intern"
+      },
+      {
+        "snapshot": {
+          "id": "6284137004",
+          "title": "Operational Readiness Engineer (Data Centers)",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6284137004",
+          "date": "2026-12-08T14:52:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Afton, TX",
+          "department": "Data Centers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng930"
+        },
+        "key": "6284137004",
+        "slug": "eng930",
+        "url": "https://hashtagweb3.com/eng930?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "Operational Readiness Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8229096003",
+          "title": "Senior Product Designer, Risk",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8229096003",
+          "date": "2026-12-08T23:37:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm537"
+        },
+        "key": "8229096003",
+        "slug": "pm537",
+        "url": "https://hashtagweb3.com/pm537?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Product Designer"
+      }
+    ],
+    "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp226?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Global Compliance Strategy and Policies</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr318?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Development Manager, Global Networks</a>\n- Brave is hiring <a href=\"https://hashtagweb3.com/int66?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Development Intern</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng930?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operational Readiness Engineer</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm537?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Risk</a>",
+    "slotKey": "2026-12-15:afternoon"
   }
 }
