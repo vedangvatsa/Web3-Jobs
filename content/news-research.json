@@ -286805,11 +286805,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "9a78862014792387c8a3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T00:46:32.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "Read the Crypto Briefing item: it is prediction-market analysis of a Federal Reserve rate decision, macro monetary policy with no Web3-specific event and only one outlet covering it.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "e8ff488b5cdd3347057b": {
       "source": "Crypto Briefing",
@@ -286826,11 +286831,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "e8ff488b5cdd3347057b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T01:14:04.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "opinion",
+      "note": "Single-source commentary from a CoinShares manager about Fed policy and bank stress; no concrete event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "627e52b5d1aaef7e8ee2": {
       "source": "Unchained",
@@ -286868,11 +286878,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "4f59cd6b1855c1065904",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T02:57:48.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "Consolidation of Grok image lawsuits against SpaceX is AI litigation news with no Web3 or crypto angle.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "0425194796fb135c3d69": {
       "source": "Crypto Briefing",
@@ -286889,11 +286904,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "0425194796fb135c3d69",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T01:15:16.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "House Democrats letter on an AI select committee is congressional AI politics with no Web3 or crypto angle.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "189610110d042674d825": {
       "source": "CoinDesk",
@@ -286966,11 +286986,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "119140050b426eeed8d9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T23:00:12.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "opinion",
+      "note": "Interview video of an economist forecasting inflation and an AI-stock correction; opinion and prediction, not a concrete event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "b3916aaa726e9b172e41": {
       "source": "Cointelegraph",
@@ -289157,11 +289182,16 @@
         "The Defiant"
       ],
       "id": "7223b3d4a4416e94fb3d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T00:32:59.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "DeepSeek model release and Code Arena benchmark ranking is AI model news with no Web3 or crypto angle.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "aaf3d3f0dbf1cc73747c": {
       "source": "Crypto Briefing",
@@ -289678,11 +289708,16 @@
         "The Defiant"
       ],
       "id": "e231af96e986bf1f33fb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T22:00:00.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "US margin debt decline and hedge fund selling of AI stocks is traditional equity market news with no Web3 event; the paired second source covers an unrelated Visa AI wallet story.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "a9a32fb7b9ef7d3e0b50": {
       "source": "The Defiant",
@@ -289906,11 +289941,16 @@
         "The Defiant"
       ],
       "id": "c292f567bee17d59bb29",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T20:36:02.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "OpenAI Skydive desktop-control feature is consumer AI product news with no Web3 or crypto angle.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:25:13.371Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "8961dcdbab7de0ab16a1": {
       "source": "BeInCrypto",
@@ -564578,6 +564618,62 @@
           ],
           "reviewedAt": "2026-12-15T09:18:01.126Z",
           "articleSlug": "strategy5b"
+        },
+        "7223b3d4a4416e94fb3d": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "DeepSeek model release and Code Arena benchmark ranking is AI model news with no Web3 or crypto angle.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "c292f567bee17d59bb29": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "OpenAI Skydive desktop-control feature is consumer AI product news with no Web3 or crypto angle.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "4f59cd6b1855c1065904": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Consolidation of Grok image lawsuits against SpaceX is AI litigation news with no Web3 or crypto angle.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "0425194796fb135c3d69": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "House Democrats letter on an AI select committee is congressional AI politics with no Web3 or crypto angle.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "e8ff488b5cdd3347057b": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Single-source commentary from a CoinShares manager about Fed policy and bank stress; no concrete event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "119140050b426eeed8d9": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Interview video of an economist forecasting inflation and an AI-stock correction; opinion and prediction, not a concrete event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "e231af96e986bf1f33fb": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "US margin debt decline and hedge fund selling of AI stocks is traditional equity market news with no Web3 event; the paired second source covers an unrelated Visa AI wallet story.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "9a78862014792387c8a3": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the Crypto Briefing item: it is prediction-market analysis of a Federal Reserve rate decision, macro monetary policy with no Web3-specific event and only one outlet covering it.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:25:13.371Z"
         }
       },
       "baselineSlugs": [
