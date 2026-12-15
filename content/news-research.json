@@ -286923,11 +286923,33 @@
         "The Defiant"
       ],
       "id": "189610110d042674d825",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T23:13:16.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Read Cointelegraph on the 24-state coalition suit against the CFTC's prediction market rule filed in Ohio. CoinDesk returned HTTP 429 and The Defiant 403. Need a second independent readable outlet.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:00:24.383Z",
+      "retrySearches": [
+        "Find independent coverage of the 24-state coalition lawsuit against the CFTC's Dec. 4 prediction market rule, including the Ohio federal court filing"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "119140050b426eeed8d9": {
       "source": "Bitcoin Magazine",
@@ -564430,6 +564452,29 @@
           "reviewedAt": "2026-12-15T09:00:16.644Z",
           "retrySearches": [
             "Find independent coverage (Reuters, Bloomberg, CoinDesk via alternate route) of the Cayman court appointing provisional liquidators over BitMart parent GBM Global on Dec 8"
+          ]
+        },
+        "189610110d042674d825": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Cointelegraph on the 24-state coalition suit against the CFTC's prediction market rule filed in Ohio. CoinDesk returned HTTP 429 and The Defiant 403. Need a second independent readable outlet.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:00:24.383Z",
+          "retrySearches": [
+            "Find independent coverage of the 24-state coalition lawsuit against the CFTC's Dec. 4 prediction market rule, including the Ohio federal court filing"
           ]
         }
       },
