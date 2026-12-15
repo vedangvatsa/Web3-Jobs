@@ -288828,11 +288828,16 @@
         "The Defiant"
       ],
       "id": "143556d4a01fbced75a1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T01:50:57.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "not-a-concrete-event",
+      "note": "Analysis of how businesses spread across AI models; no launch, vote, ruling, filing or other concrete event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:55:25.686Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "f2cb08a616549b86150e": {
       "source": "Crypto Briefing",
@@ -564083,6 +564088,13 @@
           "note": "Analyst commentary that forced selling is over; opinion/prediction piece. Second listed source is an unrelated XRP price-target piece.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T08:55:20.483Z"
+        },
+        "143556d4a01fbced75a1": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Analysis of how businesses spread across AI models; no launch, vote, ruling, filing or other concrete event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:55:25.686Z"
         }
       },
       "baselineSlugs": [
