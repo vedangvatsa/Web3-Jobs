@@ -289786,6 +289786,46 @@
       "attemptId": "2fd8cf12-77b6-4b8a-bbe7-0ef7b2ba45ba",
       "verification": "verified",
       "postId": "0xde5d2a4673b13588df92356b3bd608b53ca25be4"
+    },
+    {
+      "slug": "do27",
+      "company": "Bybit",
+      "title": "Principal DevOps Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-15T03:22:21.681Z",
+      "expectedText": "Bybit is hiring Principal DevOps Engineer: https://hashtagweb3.com/do27/li",
+      "snapshot": {
+        "id": "5008561101",
+        "title": "Principal DevOps Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
+        "date": "2026-11-16T07:56:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "do27"
+      },
+      "payload": {
+        "text": "Bybit is hiring Principal DevOps Engineer: https://hashtagweb3.com/do27/li",
+        "link": {
+          "url": "https://hashtagweb3.com/do27/li",
+          "title": "Principal DevOps Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Principal DevOps Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/do27.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "7812c677-22ac-4101-a32c-8693c052499e",
+      "verification": "creating"
     }
   ]
 }
