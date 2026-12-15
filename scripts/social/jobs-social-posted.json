@@ -291103,7 +291103,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "ccc751c2-8421-4277-ae65-9159c300af20",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x677e37d5a8cb378df27a7ad62d9159840c93d11d"
     }
   ]
 }
