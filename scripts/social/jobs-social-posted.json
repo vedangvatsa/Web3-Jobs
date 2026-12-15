@@ -289868,6 +289868,34 @@
       "attemptId": "40f9ec8f-b28e-4eff-b8c5-f67f3f680a59",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "do27",
+      "company": "Bybit",
+      "title": "Principal DevOps Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-15T03:22:21.681Z",
+      "expectedText": "Bybit is hiring Principal DevOps Engineer: https://hashtagweb3.com/do27/fb",
+      "snapshot": {
+        "id": "5008561101",
+        "title": "Principal DevOps Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
+        "date": "2026-11-16T07:56:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "do27"
+      },
+      "payload": {
+        "message": "Bybit is hiring Principal DevOps Engineer: https://hashtagweb3.com/do27/fb",
+        "link": "https://hashtagweb3.com/do27/fb"
+      },
+      "attemptId": "50b26ec5-25f5-4849-9d07-7ff98a4dc229",
+      "verification": "creating"
     }
   ]
 }
