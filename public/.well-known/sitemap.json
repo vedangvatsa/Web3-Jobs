@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-15T03:31:46.984Z",
+  "generatedAt": "2026-12-15T08:12:38.524Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 6885,
+  "count": 6893,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -3575,6 +3575,12 @@
     },
     {
       "url": "https://hashtagweb3.com/basebatchx",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/basebldrgx",
       "lastmod": "2026-12-15",
       "changefreq": "monthly",
       "priority": 0.6
@@ -9438,6 +9444,12 @@
     {
       "url": "https://hashtagweb3.com/dcg-expeditions",
       "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/dclcreatrf",
+      "lastmod": "2026-12-15",
       "changefreq": "monthly",
       "priority": 0.6
     },
@@ -25210,6 +25222,12 @@
       "priority": 0.7
     },
     {
+      "url": "https://hashtagweb3.com/nosanagrant",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/notionx",
       "lastmod": "2026-12-15",
       "changefreq": "monthly",
@@ -31078,6 +31096,12 @@
       "priority": 0.6
     },
     {
+      "url": "https://hashtagweb3.com/rplgmcgrant",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/rroc",
       "lastmod": "2026-12-04",
       "changefreq": "daily",
@@ -33056,6 +33080,12 @@
       "lastmod": "2026-11-17",
       "changefreq": "daily",
       "priority": 0.8
+    },
+    {
+      "url": "https://hashtagweb3.com/skaleignit",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/skalgaacx",
@@ -35086,6 +35116,12 @@
       "priority": 0.7
     },
     {
+      "url": "https://hashtagweb3.com/starkseedgx",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
       "url": "https://hashtagweb3.com/starkware-industries",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
@@ -36080,6 +36116,12 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
+    },
+    {
+      "url": "https://hashtagweb3.com/team1grant",
+      "lastmod": "2026-12-15",
+      "changefreq": "monthly",
+      "priority": 0.6
     },
     {
       "url": "https://hashtagweb3.com/teamwork",
@@ -37884,6 +37926,12 @@
     {
       "url": "https://hashtagweb3.com/unicef-innovation-fund",
       "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/unichaingx",
+      "lastmod": "2026-12-15",
       "changefreq": "monthly",
       "priority": 0.6
     },
