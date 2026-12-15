@@ -290829,7 +290829,8 @@
       },
       "account": "channel:growth",
       "attemptId": "b3cbce18-3cd4-40c0-b616-fbb2ac116d53",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7157768fa36c80c41e3fb3483fa0e4d594e5859f"
     }
   ]
 }
