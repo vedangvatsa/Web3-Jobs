@@ -291523,7 +291523,8 @@
       },
       "account": "channel:ai",
       "attemptId": "342e2c82-693a-4e6a-904f-5edc6d4c4b25",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6f002444e590fef80a8d4f2a545c93b90c3dce4d"
     }
   ]
 }
