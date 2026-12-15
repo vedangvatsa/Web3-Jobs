@@ -289331,6 +289331,40 @@
       "attemptId": "dc256fb1-4f69-41dc-9aed-10939ce0bf24",
       "verification": "verified",
       "postId": "0x65815856e1b6aac7afc182b49a25eb2a128f9bef"
+    },
+    {
+      "slug": "do27",
+      "company": "Bybit",
+      "title": "Principal DevOps Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-15T03:22:21.681Z",
+      "expectedText": "Bybit is hiring Principal DevOps Engineer\n\nhttps://hashtagweb3.com/do27/fc",
+      "snapshot": {
+        "id": "5008561101",
+        "title": "Principal DevOps Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
+        "date": "2026-11-16T07:56:52-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "do27"
+      },
+      "payload": {
+        "text": "Bybit is hiring Principal DevOps Engineer\n\nhttps://hashtagweb3.com/do27/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/do27/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "e7340c79-99e2-4504-b3ff-06aa6f1f1b3a",
+      "verification": "creating"
     }
   ]
 }
