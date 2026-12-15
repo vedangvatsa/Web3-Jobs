@@ -290913,6 +290913,34 @@
       "attemptId": "a535aadb-fc54-451e-87e1-37cec542bc97",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng787",
+      "company": "Bybit",
+      "title": "Database Development Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-15T08:50:16.203Z",
+      "expectedText": "Bybit is hiring Database Development Engineer: https://hashtagweb3.com/eng787/fb",
+      "snapshot": {
+        "id": "4948701101",
+        "title": "Database Development Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948701101",
+        "date": "2026-11-16T07:53:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng787"
+      },
+      "payload": {
+        "message": "Bybit is hiring Database Development Engineer: https://hashtagweb3.com/eng787/fb",
+        "link": "https://hashtagweb3.com/eng787/fb"
+      },
+      "attemptId": "c67abffc-642c-48a1-a99a-b178ed803b67",
+      "verification": "creating"
     }
   ]
 }
