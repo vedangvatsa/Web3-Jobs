@@ -2773,7 +2773,7 @@
     "sentAt": "2026-12-15T12:02:24.809Z"
   },
   "e4e46b22-2eab-44b7-9757-603cbf3d77de": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T23:47:03.702Z",
     "stories": [
       {
@@ -2801,6 +2801,8 @@
         "originalTitle": "Starknet poll backs layer 1 research with 93.5% of voting power"
       }
     ],
-    "slotKey": "2026-12-15:evening"
+    "slotKey": "2026-12-15:evening",
+    "messageId": 156773,
+    "sentAt": "2026-12-15T23:47:11.332Z"
   }
 }
