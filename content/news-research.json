@@ -290980,7 +290980,31 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T10:24:52.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "etherscanbreach",
+      "draftProgress": {
+        "id": "1d1663796ab402ca2481",
+        "day": "2026-12-15",
+        "articleSlug": "etherscanbreach",
+        "note": "Read Decrypt and crypto.news in full; both quote Etherscan's Dec 14 notice (NemesIIS/IIS2Bleed, patches, key rotation, scope unknown). The Block returned 403. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/etherscan-confirms-server-breach-linked-to-microsoft-vulnerabilities/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-15T09:34:54.609Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "59763570764a368d6beb": {
       "source": "The Defiant",
