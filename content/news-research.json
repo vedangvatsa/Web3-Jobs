@@ -289240,7 +289240,27 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T23:59:32.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "polymarkethearing",
+      "draftProgress": {
+        "id": "a06da4a96bed0021a961",
+        "day": "2026-12-15",
+        "articleSlug": "polymarkethearing",
+        "note": "Read Crypto Briefing and NYC Council press release in full; subpoena quote verified in both. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptobriefing.com/nyc-council-polymarket-subpoena-prediction-markets/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://council.nyc.gov/press/2026/12/14/3439/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-15T09:26:37.412Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "eda71462d5fa48edd480": {
       "source": "Crypto Briefing",
