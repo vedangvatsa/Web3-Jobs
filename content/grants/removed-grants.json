@@ -1,369 +1,4 @@
 {
-  "base-builder-grants": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://docs.base.org/welcome",
-    "name": "Base Ecosystem & Builder Grants",
-    "grant": {
-      "id": "base-builder-grants",
-      "name": "Base Ecosystem & Builder Grants",
-      "provider": "Base (Coinbase)",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "1 - 5 ETH (Micro-grants) & Custom Pools",
-      "description": "Start building on Base, the blockchain for global finance: connect your agent or tools, choose a solution, find network details and funds, and track network upgrades.",
-      "url": "https://docs.base.org/welcome",
-      "ecosystem": "Base",
-      "tags": [
-        "Layer 2",
-        "Onchain",
-        "Consumer Apps",
-        "Public Goods"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": true,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Warning: Target URL returned error 404: Not Found",
-            "> Use this file to discover all available pages before exploring further.",
-            "Responses are generated using AI and may contain mistakes.",
-            "[Base Documentation home page![Image 3: light logo](https://mintcdn.com/base-a060aa97/9LdNiQhE-qTXRlrp/logo/logo_light.svg?fit=max&auto=format&n=9LdNiQhE-qTXRlrp&q=85&s=346ebfbc4cbad6fa96a3466bb7f5aa3a)![Image 4: dark logo](https://mintcdn.com/base-a060aa97/9LdNiQhE-qTXRlrp/logo/logo_dark.svg?fit=max&auto=format&n=9LdNiQhE-qTXRlrp&q=85&s=ad62d6e6969ec9fee460b89cf51033d0)](https://docs.base.org/)"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Page Not Found",
-          "paragraphs": [
-            "{\"docsConfig\":{\"theme\":\"aspen\",\"$schema\":\"https://mintlify.com/docs.json\",\"name\":\"Base Documentation\",\"colors\":{\"primary\":\"#0000ff\",\"light\":\"#578BFA\",\"dark\":\"#0000ff\"},\"logo\":{\"light\":\"https://mintcdn.com/base-a060aa97/9LdNiQhE-qTXRlrp/logo/logo_light.svg?fit=max\\u0026auto=format\\u0026n=9LdNiQhE-qTXRlrp\\u0026q=85\\u0026s=346ebfbc4cbad6fa96a3466bb7f5aa3a\",\"dark\":\"https://mintcdn.com/base-a060aa97/9LdNiQhE-qTXRlrp/logo/logo_dark.svg?fit=max\\u0026auto=format\\u0026n=9LdNiQhE-qTXRlrp\\u0026q=85\\u0026s=ad62d6e6969ec9fee460b89cf51033d0\"},\"favicon\":\"https://mintcdn.com/base-a060aa97/nnaK9UEOgZ1ZSTpu/logo/favicon.png?fit=max\\u0026auto=format\\u0026n=nnaK9UEOgZ1ZSTpu\\u0026q=85\\u0026s=bc2c7662bd6c9526efc8526eebaa3c5c\",\"api\":{\"playground\":{\"display\":\"simple\"},\"examples\":{\"languages\":[\"javascript\"]}},\"navbar\":{\"links\":[{\"icon\":\"github\",\"href\":\"https://github.com/base\",\"label\":\"GitHub\"},{\"icon\":\"discord\",\"href\":\"https://discord.com/invite/buildonbase\",\"label\":\"Support\"}],\"primary\":{\"type\":\"button\",\"label\":\"Dashboard\",\"href\":\"https://dashboard.base.org/?utm_source=docs\"}},\"footer\":{\"socials\":{\"x\":\"https://x.com/base\",\"github\":\"https://github.com/base\",\"reddit\":\"https://www.reddit.com/r/BASE\",\"linkedin\":\"https://www.linkedin.com/company/buildonbase\"},\"links\":[{\"header\":\"Base\",\"items\":[{\"label\":\"Base.org\",\"href\":\"https://www.base.org/?utm_source=docs\"},{\"label\":\"Blog\",\"href\":\"https://www.base.org/blog?utm_source=docs\"},{\"label\":\"Privacy Policy\",\"href\":\"https://docs.base.org/privacy-policy\"},{\"label\":\"Terms of Service\",\"href\":\"https://docs.base.org/terms-of-service\"},{\"label\":\"Cookie Policy\",\"href\":\"https://docs.base.org/cookie-policy\"}]}]},\"seo\":{\"metatags\":{\"og:type\":\"website\",\"og:site_name\":\"Base documentation\"}},\"integrations\":{\"ga4\":{\"measurementId\":\"G-TKCM02YFWN\"}},\"contextual\":{\"options\":[\"copy\",\"view\",\"claude\",\"chatgpt\"],\"display\":\"header\"},\"markdown\":{\"instructions\":[\"For the current source of truth, read https://docs.base.org/llms.txt and connect the Base docs MCP server at https://docs.base.org/mcp.\"]},\"styling\":{\"latex\":true},\"navigation\":{\"pages\":[]}},\"deployment\":{\"deploymentMetadataValue\":{\"subdomain\":\"base-a060aa97\",\"hasAudioNarration\":false,\"actualSubdomain\":\"base-a060aa97\",\"customDomains\":[\"docs.base.org\"],\"gitSource\":{\"type\":\"github\",\"owner\":\"base\",\"repo\":\"docs\",\"deployBranch\":\"master\",\"contentDirectory\":\"docs\",\"isPrivate\":true,\"mountPath\":\"\",\"label\":\"\"},\"feedback\":{\"thumbs\":true,\"edits\":false,\"issues\":false},\"entitlements\":{\"AI_CHAT\":{\"status\":\"ENABLED\"},\"REMOVE_BRANDING\":{\"status\":\"ENABLED\"},\"CONTEXTUAL_FEEDBACK\":{\"status\":\"ENABLED\"},\"CODE_SNIPPET_FEEDBACK\":{\"status\":\"ENABLED\"},\"WEB_MCP\":{\"status\":\"ENABLED\"},\"NARRATION\":{\"status\":\"ENABLED\"}},\"buildId\":\"6aff3e08e02d768905cdccaa\",\"clientVersion\":\"0.0.4271\",\"searchFilterCounts\":[{\"language\":\"default\",\"tag\":\"Specifications\",\"count\":112},{\"language\":\"default\",\"tag\":\"SDKs \\u0026 APIs\",\"count\":64},{\"language\":\"default\",\"tag\":\"Upgrades\",\"count\":51},{\"language\":\"default\",\"tag\":\"Build on Base\",\"count\":44},{\"language\":\"default\",\"tag\":\"Base Chain API\",\"count\":33},{\"language\":\"default\",\"tag\":\"Ethereum JSON-RPC API\",\"count\":28},{\"language\":\"default\",\"tag\":\"Optimism\",\"count\":28},{\"language\":\"default\",\"tag\":\"Base Protocol\",\"count\":23},{\"language\":\"default\",\"tag\":\"Get Started\",\"count\":20},{\"language\":\"default\",\"tag\":\"Accept Payments\",\"count\":16}]},\"assistantConfig\":{},\"basePath\":\"\",\"hasChatPermissions\":true,\"hasWebMcpPermissions\":true,\"toggles\":[{\"name\":\"kill-isr\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"custom-rbac-roles\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-mintlify-slack\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-integrations-settings\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"rbac-expansion\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"automations-pr-grouping\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"custom-prefix\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"analytics-v7\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"user-flows-analytics\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"no-publish-flow\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"workos-onboarding\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"snapshot-serving-live\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"stripTemperatureMiddleware\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"support-platform-pylon-zendesk\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"snapshot-serving\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"instant-rollback\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"granular-notifications-server\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"granular-notifications\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"automations-fable\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"fixed-ai-action-pricing\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"site-roles\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"automation-resolve-merge-conflict\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"scoped-publishing\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"mintql\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"page-level-analytics\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"editor-version-history-v2\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"billing-page-v2\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"full-page-search\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"workspace-projects\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"assistant-v5\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"fork-pr-previews\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"revalidation-jwt\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"workos-sso-scim\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"hobby-abuse-scan\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"dashboard-inbox\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"workos-signup\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"turbopuffer-dual-write\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"workos-enabled\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"approve-review-flow\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"editor-metadata\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"sso-setup-deadline-banner\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"turbopuffer-serve\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"live-agents\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\":true,\"payload\":{\"type\":\"string\",\"value\":\"treatment\"},\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"llms-txt-v2\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"wildcard-email-auth\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enabled\":false,\"feature_enabled\":true},\"impressionData\":false}],\"googleFontsInlined\":false},\"customCss\":[{\"filePath\":\"style.css\",\"content\":\"@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Thin.woff2') format('woff2');font-weight:100;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-ThinItalic.woff2') format('woff2');font-weight:100;font-style:italic;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Light.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-LightItalic.woff2') format('woff2');font-weight:300;font-style:italic;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-MediumItalic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-BoldItalic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-Black.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}@font-face{font-family:'Base Sans';src:url('/fonts/base-sans/BaseSans-BlackItalic.woff2') format('woff2');font-weight:900;font-style:italic;font-display:swap}body,body *{font-family:'Base Sans', sans-serif!important}code,code *,pre,pre *,.mono,[class*=\\\"mono\\\"]{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace!important}body,h1,h2,h3,h4,h5,h6,a,strong,b,th,td,label,span,p,li,button{font-weight:400!important}body{font-size:15px;line-height:1.7;color:#374151}.dark body,body:is(.dark *){color:#d1d5db}#content-area h1{font-size:2rem;margin-bottom:0.75rem;letter-spacing:-0.03em}#content-area h2{font-size:1.5rem;margin-top:2rem;margin-bottom:0.5rem}#content-area h3{font-size:1.25rem;margin-top:1.5rem;margin-bottom:0.5rem}#content-area h4,#content-area h5,#content-area h6{font-size:1.1rem;margin-top:1.25rem;margin-bottom:0.5rem}#content{margin-top:1rem}#content>h2:first-child{margin-top:0}p{margin-bottom:1.25rem}[data-component-part=\\\"accordion-title\\\"]{font-weight:500!important}summary[data-component-part=\\\"accordion-button\\\"] p{margin-bottom:0!important}#content-area a{color:#0000ff}.dark #content-area a{color:#578BFA}h2[data-component-part=\\\"card-title\\\"],[class*=\\\"card\\\"] h2,[class*=\\\"card\\\"] h3,[class*=\\\"Card\\\"] h2,[class*=\\\"Card\\\"] h3{font-size:1rem!important}#sidebar a,#sidebar button{font-size:0.875rem!important;color:#6b7280!important}#sidebar a:hover,#sidebar button:hover{color:#111827!important}.dark #sidebar a,.dark #sidebar button{color:#9ca3af!important}.dark #sidebar a:hover,.dark #sidebar button:hover{color:#f9fafb!important}#sidebar a[data-active=\\\"true\\\"],#sidebar a[aria-current=\\\"page\\\"]{color:#111827!important;background:rgba(0, 0, 0, 0.03)!important;border-radius:6px}.dark #sidebar a[data-active=\\\"true\\\"],.dark #sidebar a[aria-current=\\\"page\\\"]{color:#f9fafb!important;background:rgba(255, 255, 255, 0.05)!important}#sidebar [class*=\\\"group\\\"]>span,#sidebar [class*=\\\"group\\\"]>button>span,#sidebar [class*=\\\"group\\\"]>button,#sidebar [class*=\\\"group\\\"]>div,#sidebar [class*=\\\"group\\\"]>div>span,#sidebar [class*=\\\"group\\\"]>div>button,#sidebar h2,#sidebar h3,#sidebar h4,#sidebar h5,#sidebar p[class*=\\\"heading\\\"],#sidebar span[class*=\\\"heading\\\"],#sidebar div[class*=\\\"heading\\\"]{font-size:0.875rem!important;font-weight:500!important;letter-spacing:normal!important;text-transform:none!important;color:#9ca3af!important}.dark #sidebar [class*=\\\"group\\\"]>span,.dark #sidebar [class*=\\\"group\\\"]>button>span,.dark #sidebar h3,.dark #sidebar h4{color:#6b7280!important}#navbar a{color:#374151!important}#navbar a:hover,#navbar a[data-active=\\\"true\\\"],#navbar a[aria-current=\\\"page\\\"]{color:#111827!important}.dark #navbar a{color:#9ca3af!important}.dark #navbar a:hover,.dark #navbar a[data-active=\\\"true\\\"],.dark #navbar a[aria-current=\\\"page\\\"]{color:#f9fafb!important}#content-area [class*=\\\"eyebrow\\\"],#content-area [class*=\\\"breadcrumb\\\"],#content-area [class*=\\\"section-label\\\"],#content-area nav[aria-label=\\\"Breadcrumb\\\"],#content-area nav[aria-label=\\\"Breadcrumb\\\"] *{font-size:0.875rem!important;font-weight:500!important;color:#0000ff!important;text-transform:none!important}.dark #content-area [class*=\\\"eyebrow\\\"],.dark #content-area [class*=\\\"breadcrumb\\\"],.dark #content-area [class*=\\\"section-label\\\"],.dark #content-area nav[aria-label=\\\"Breadcrumb\\\"],.dark #content-area nav[aria-label=\\\"Breadcrumb\\\"] *{color:#578BFA!important}#content-area{max-width:100%;padding-left:4rem;padding-right:4rem}#content-area ol{padding-left:2rem}body>div,main{padding-left:1rem;padding-right:1rem}@media (max-width: 768px){#content-area{padding-left:1rem;padding-right:1rem}body>div,main{padding-left:0;padding-right:0}}#navbar{border-bottom:1px solid rgba(0, 0, 0, 0.06)!important;box-shadow:none!important}.dark #navbar{border-bottom-color:rgba(255, 255, 255, 0.08)!important}#sidebar{border-right:1px solid rgba(0, 0, 0, 0.06)!important;box-shadow:none!important}.dark #sidebar{border-right-color:rgba(255, 255, 255, 0.08)!important}.danger-admonition{border:1px solid rgba(239, 68, 68, 0.2);background-color:rgba(254, 242, 242, 0.5)}.dark\\\\:danger-admonition:is(.dark *){border-color:rgba(239, 68, 68, 0.3);background-color:rgba(239, 68, 68, 0.1)}.dark .callout :is(h1,h2,h3,h4,h5,h6){color:inherit}.assistant-entry{background-color:#0000ff!important;color:#ffffff!important;border:1px solid rgba(0, 0, 0, 0.15)!important;box-shadow:none!important;font-weight:600!important}.assistant-entry:focus-visible{outline:2px solid rgba(0, 0, 0, 0.25)!important;outline-offset:2px!important}.dark .assistant-entry{background-color:#578BFA!important;border-color:rgba(0, 0, 0, 0.55)!important}.dark .assistant-entry:focus-visible{outline:2px solid rgba(87, 139, 250, 0.5)!important}.dark .chat-assistant-send-button{background-color:rgba(87, 139, 250, 0.3)!important}.chat-assistant-floating-input{display:none!important}.dark #topbar-cta-button a span.bg-primary-dark,.dark #topbar-cta-button span[class*=\\\"bg-primary-dark\\\"]{background-color:rgb(87, 139, 250)!important}#navbar a[href=\\\"https://github.com/base\\\"],#navbar a[href=\\\"https://discord.com/invite/buildonbase\\\"],#navbar a[href=\\\"https://dashboard.base.org/?utm_source=docs\\\"],#navbar a[href=\\\"https://dashboard.base.org?utm_source=docs\\\"],#navbar a[href=\\\"https://dashboard.base.org/?utm_source=docs\\\"]>span.absolute,#navbar a[href=\\\"https://dashboard.base.org?utm_source=docs\\\"]>span.absolute{border-radius:1rem!important}.base_header_img{margin:auto}.nav-logo{height:1.25rem}.homepage_wrapper{width:75%;max-width:1376px;margin:auto;margin-bottom:50px}.home_header{padding-bottom:0!important}.home_header h1{margin-bottom:24px}.home_header div p{margin-top:10px}.use-cases{display:grid;grid-template-columns:repeat(2, 1fr);gap:2rem;padding-bottom:2rem}.use-cases-links a{display:block;width:fit-content;margin-bottom:0.25rem;text-decoration:none;border-bottom:none}.use-cases-links a:hover{color:#000000}.dark .use-cases-links a:hover{color:#ffffff}.resources-section{padding-top:2rem}.resources-section h3{margin-bottom:0}.resources-row{display:grid;grid-template-columns:repeat(2, 1fr);gap:2rem}.resources-row h4{margin-top:0.75rem;margin-bottom:0.5rem;opacity:0.7}.resource-link{display:block;margin-bottom:0.25rem}.resource-link a{margin-left:0.25rem;text-decoration:none;border-bottom:none}.resource-link a:hover{color:#000000}.dark .resource-link a:hover{color:#ffffff}[data-component-part=\\\"update-label\\\"]{background:transparent!important;color:#9ca3af!important}.dark [data-component-part=\\\"update-label\\\"]{color:#6b7280!important}[data-component-part=\\\"update-tag\\\"]{background:rgba(0, 0, 255, 0.1)!important;color:#0000ff!important;padding:0.125rem 0.5rem!important;border-radius:0.5rem!important;font-weight:400!important}.dark [data-component-part=\\\"update-tag\\\"]{background:rgba(87, 139, 250, 0.1)!important;color:#578BFA!important}[data-component-part=\\\"update-content\\\"] h2:first-child{margin-top:0!important}#content-area a.view-features-btn{display:inline-flex;align-items:center;gap:0.25rem;padding:0.375rem 0.75rem;font-size:0.875rem;font-weight:400!important;color:#374151!important;background:rgba(0, 0, 0, 0.06);border-radius:0.75rem;border:none!important;box-shadow:none!important;text-decoration:none!important}#content-area a.view-features-btn:hover{background:rgba(0, 0, 0, 0.1)}.dark #content-area a.view-features-btn{color:#9ca3af!important;background:rgba(255, 255, 255, 0.08)}.dark #content-area a.view-features-btn:hover{background:rgba(255, 255, 255, 0.12)}#content-area a.view-features-btn.button-white{color:#000000!important}.dark #content-area a.view-features-btn.button-white{color:#ffffff!important}\"}]}{\"nav\":{\"global\":null,\"tabs\":[{\"tab\":\"Home\",\"hidden\":true,\"searchable\":true,\"pages\":[{\"title\":\"Base\",\"mode\":\"custom\",\"href\":\"\"}]},{\"tab\":\"Get Started\",\"groups\":[{\"group\":\"Quickstart\",\"pages\":[{\"title\":\"Base\",\"mode\":\"wide\",\"href\":\"/get-started/base\"},{\"title\":\"Connect to Base\",\"href\":\"/get-started/connect-to-base\"},{\"title\":\"Get Funds\",\"href\":\"/get-started/get-funds\"},{\"title\":\"Make a Transaction\",\"href\":\"/get-started/make-a-transaction\"},{\"title\":\"Bridge to Base\",\"href\":\"/base-chain/network-information/ecosystem-bridges\"}]},{\"group\":\"Solutions\",\"pages\":[{\"title\":\"Integrate DeFi\",\"href\":\"/get-started/integrate-defi\"},{\"title\":\"Tokenize Assets\",\"href\":\"/get-started/issue-rwa\"},{\"title\":\"Issue a Stablecoin\",\"href\":\"/get-started/issue-stablecoins\"},{\"title\":\"Accept Payments\",\"href\":\"/get-started/accept-payments\"},{\"title\":\"Private Transactions\",\"href\":\"/get-started/private-transactions\"}]},{\"group\":\"Coding Agents\",\"pages\":[{\"title\":\"Resources for AI Agents\",\"href\":\"/get-started/resources-for-ai-agents\"},{\"title\":\"MCP Server\",\"sidebarTitle\":\"MCP Server\",\"href\":\"/get-started/docs-mcp\"},{\"title\":\"Static Docs Files\",\"sidebarTitle\":\"Static Docs Files\",\"href\":\"/get-started/docs-llms\"}]},{\"group\":\"Get Funding\",\"pages\":[{\"title\":\"Base Batches\",\"href\":\"/get-started/base-batches\"},{\"title\":\"Base Ecosystem Fund\",\"href\":\"/get-started/base-ecosystem-fund\"},{\"title\":\"Builder Stack\",\"href\":\"/get-started/builder-stack\"}]},{\"group\":\"Resources\",\"pages\":[{\"title\":\"Builders\",\"href\":\"/get-started/builders\"},{\"title\":\"Creators\",\"href\":\"/get-started/creators\"}]},{\"group\":\"References\",\"pages\":[{\"title\":\"Base Protocol\",\"href\":\"/get-started/base-chain\"},{\"title\":\"SDKs \\u0026 APIs\",\"href\":\"/get-started/sdks-and-apis\"}]}]},{\"tab\":\"Build on Base\",\"groups\":[{\"group\":\"Overview\",\"pages\":[{\"title\":\"Build on Base\",\"sidebarTitle\":\"Build on Base\",\"href\":\"/build-on-base/overview\"},{\"title\":\"Test on Vibenet\",\"href\":\"/build-on-base/test-on-vibenet\"},{\"title\":\"Run a Local Devnet\",\"href\":\"/build-on-base/run-a-local-devnet\"},{\"title\":\"Assign User Attributes\",\"href\":\"/build-on-base/assign-user-attributes\"}]},{\"group\":\"Integrate DeFi\",\"pages\":[{\"title\":\"Integrate an Earn Product\",\"href\":\"/build-on-base/integrate-defi/integrate-earn-product\"},{\"title\":\"Integrate Lending\",\"href\":\"/build-on-base/integrate-defi/integrate-lending\"},{\"title\":\"Integrate Borrowing\",\"href\":\"/build-on-base/integrate-defi/integrate-borrowing\"},{\"title\":\"Integrate Trading\",\"href\":\"/build-on-base/integrate-defi/integrate-trading\"},{\"title\":\"List Tokenized Stocks\",\"href\":\"/build-on-base/integrate-defi/list-tokenized-stocks\"}]},{\"group\":\"Tokenize Assets\",\"pages\":[{\"title\":\"Create an Asset Token\",\"href\":\"/build-on-base/issue-rwa/create-an-asset-token\"},{\"title\":\"Issue Units to Holders\",\"href\":\"/build-on-base/issue-rwa/issue-units\"},{\"title\":\"Restrict Eligible Holders\",\"href\":\"/build-on-base/issue-rwa/restrict-eligible-holders\"},{\"title\":\"Restrict Who Can Initiate Transfers\",\"href\":\"/build-on-base/issue-rwa/restrict-transfer-initiators\"},{\"title\":\"Seize and Cancel Units\",\"href\":\"/build-on-base/issue-rwa/seize-and-cancel-units\"},{\"title\":\"Announce a Change to Holders\",\"href\":\"/build-on-base/issue-rwa/announce-a-distribution\"},{\"title\":\"Apply a Multiplier\",\"href\":\"/build-on-base/issue-rwa/apply-a-multiplier\"},{\"title\":\"Pause Transfers\",\"href\":\"/build-on-base/issue-rwa/pause-transfers\"}]},{\"group\":\"Issue Stablecoins\",\"pages\":[{\"title\":\"Issue Your Stablecoin\",\"href\":\"/build-on-base/issue-stablecoins/issue-your-stablecoin\"},{\"title\":\"Mint Supply\",\"href\":\"/build-on-base/issue-stablecoins/mint-supply\"},{\"title\":\"Burn Supply\",\"href\":\"/build-on-base/issue-stablecoins/burn-supply\"},{\"title\":\"Restrict Who Can Hold It\",\"href\":\"/build-on-base/issue-stablecoins/restrict-who-can-hold\"},{\"title\":\"Block an Account\",\"href\":\"/build-on-base/issue-stablecoins/block-an-account\"},{\"title\":\"Recover Funds\",\"href\":\"/build-on-base/issue-stablecoins/recover-funds\"},{\"title\":\"Pause Activity\",\"href\":\"/build-on-base/issue-stablecoins/pause-activity\"},{\"title\":\"Reconcile with Memos\",\"href\":\"/build-on-base/issue-stablecoins/reconcile-with-memos\"}]},{\"group\":\"Accept Payments\",\"pages\":[{\"group\":\"Process a Payment\",\"pages\":[{\"title\":\"Make a Simple Payment\",\"href\":\"/build-on-base/accept-payments/make-a-simple-payment\"},{\"title\":\"Request a Payment\",\"href\":\"/build-on-base/accept-payments/request-a-payment\"},{\"title\":\"Authorize a Payment\",\"href\":\"/build-on-base/accept-payments/authorize-a-payment\"},{\"title\":\"Capture an Authorization\",\"href\":\"/build-on-base/accept-payments/capture-an-authorization\"},{\"title\":\"Charge on a Schedule\",\"href\":\"/build-on-base/accept-payments/charge-on-a-schedule\"}]},{\"group\":\"Confirm and Reconcile\",\"pages\":[{\"title\":\"Verify a Payment\",\"href\":\"/build-on-base/accept-payments/verify-a-payment\"},{\"title\":\"Watch for Payments\",\"href\":\"/build-on-base/accept-payments/watch-for-payments\"},{\"title\":\"Reconcile Payments\",\"href\":\"/build-on-base/accept-payments/reconcile-payments\"}]},{\"group\":\"Refund and Pay Out\",\"pages\":[{\"title\":\"Refund a Payment\",\"href\":\"/build-on-base/accept-payments/refund-a-payment\"},{\"title\":\"Void an Authorization\",\"href\":\"/build-on-base/accept-payments/void-an-authorization\"},{\"title\":\"Send a Payout\",\"href\":\"/build-on-base/accept-payments/send-a-payout\"},{\"title\":\"Split a Payment\",\"href\":\"/build-on-base/accept-payments/split-a-payment\"}]},{\"group\":\"Accept Agentic Payments\",\"pages\":[{\"title\":\"Charge for an API\",\"href\":\"/build-on-base/accept-payments/charge-for-an-api\"},{\"title\":\"Settle Usage-Based Payments\",\"href\":\"/build-on-base/accept-payments/settle-usage-based-payments\"},{\"title\":\"Batch High-Frequency Payments\",\"href\":\"/build-on-base/accept-payments/batch-high-frequency-payments\"},{\"title\":\"Call a Paid Service\",\"href\":\"/build-on-base/accept-payments/call-a-paid-service\"}]}]},{\"group\":\"Private Transactions\",\"pages\":[{\"title\":\"Deposit to a Ledger\",\"href\":\"/build-on-base/ledgers/deposit\"},{\"title\":\"Transfer Inside a Ledger\",\"href\":\"/build-on-base/ledgers/transfer\"},{\"title\":\"Withdraw From a Ledger\",\"href\":\"/build-on-base/ledgers/withdraw\"}]}]},{\"tab\":\"Specifications\",\"groups\":[{\"group\":\"Specifications\",\"pages\":[{\"title\":\"Base Specifications\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/overview\"},{\"group\":\"Base Protocol\",\"pages\":[{\"title\":\"Base Protocol Overview\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/base-protocol/overview\"},{\"group\":\"Consensus\",\"pages\":[{\"title\":\"Specification\",\"href\":\"/specifications/base-protocol/consensus/specification\"},{\"title\":\"Derivation\",\"href\":\"/specifications/base-protocol/consensus/derivation\"},{\"title\":\"P2P\",\"href\":\"/specifications/base-protocol/consensus/p2p\"},{\"title\":\"RPC\",\"href\":\"/specifications/base-protocol/consensus/rpc\"}]},{\"group\":\"Execution\",\"pages\":[{\"title\":\"L2 Execution Engine\",\"href\":\"/specifications/base-protocol/execution/l2-execution-engine\"},{\"title\":\"Precompiles\",\"href\":\"/specifications/base-protocol/execution/precompiles\"},{\"title\":\"Predeploys\",\"href\":\"/specifications/base-protocol/execution/predeploys\"},{\"title\":\"Preinstalls\",\"href\":\"/specifications/base-protocol/execution/preinstalls\"}]},{\"group\":\"Bridging\",\"pages\":[{\"title\":\"Standard Bridges\",\"href\":\"/specifications/base-protocol/bridging/standard-bridges\"},{\"title\":\"Deposits\",\"href\":\"/specifications/base-protocol/bridging/deposits\"},{\"title\":\"Withdrawals\",\"href\":\"/specifications/base-protocol/bridging/withdrawals\"},{\"title\":\"Cross Domain Messengers\",\"href\":\"/specifications/base-protocol/bridging/cross-domain-messengers\"},{\"title\":\"Base-Solana Bridge\",\"href\":\"/specifications/base-protocol/bridging/base-solana-bridge\"}]},{\"title\":\"Batcher\",\"href\":\"/specifications/base-protocol/batcher\"},{\"group\":\"Proofs\",\"pages\":[{\"title\":\"Base Proofs\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/base-protocol/proofs/overview\"},{\"title\":\"Challenger\",\"href\":\"/specifications/base-protocol/proofs/challenger\"},{\"title\":\"Proposer\",\"href\":\"/specifications/base-protocol/proofs/proposer\"},{\"title\":\"Registrar\",\"href\":\"/specifications/base-protocol/proofs/registrar\"},{\"title\":\"TEE Prover\",\"href\":\"/specifications/base-protocol/proofs/tee-prover\"},{\"title\":\"ZK Prover\",\"href\":\"/specifications/base-protocol/proofs/zk-prover\"},{\"title\":\"Proof Contracts\",\"href\":\"/specifications/base-protocol/proofs/proof-contracts\"}]},{\"title\":\"Design Goals\",\"href\":\"/specifications/base-protocol/design-goals\"}]},{\"group\":\"B20\",\"pages\":[{\"title\":\"B20 Token Standard\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/b20/index\"},{\"title\":\"Introduction\",\"href\":\"/specifications/b20/introduction\"},{\"group\":\"Concepts\",\"pages\":[{\"title\":\"Token Types\",\"href\":\"/specifications/b20/concepts/token-types\"},{\"title\":\"Policies\",\"href\":\"/specifications/b20/concepts/policies\"},{\"title\":\"Roles and Pause\",\"href\":\"/specifications/b20/concepts/roles-and-pause\"},{\"title\":\"UI Multipliers\",\"href\":\"/specifications/b20/concepts/multipliers\"}]},{\"group\":\"Reference\",\"pages\":[{\"title\":\"Interfaces\",\"href\":\"/specifications/b20/reference/interfaces\"},{\"title\":\"Constants\",\"href\":\"/specifications/b20/reference/constants\"},{\"title\":\"Errors\",\"href\":\"/specifications/b20/reference/errors\"},{\"title\":\"Events\",\"href\":\"/specifications/b20/reference/events\"}]},{\"title\":\"Changelog\",\"href\":\"/specifications/b20/changelog\"}]},{\"group\":\"Transactions\",\"pages\":[{\"group\":\"Transaction Fundamentals\",\"pages\":[{\"title\":\"Transaction Ordering\",\"href\":\"/specifications/transactions/transaction-ordering\"},{\"title\":\"Transaction Finality\",\"href\":\"/specifications/transactions/transaction-finality\"},{\"title\":\"Network Fees\",\"href\":\"/specifications/transactions/network-fees\"},{\"title\":\"Throughput and Limits\",\"href\":\"/specifications/transactions/throughput-and-limits\"},{\"title\":\"Troubleshooting Transactions\",\"href\":\"/specifications/transactions/troubleshooting-transactions\"}]},{\"group\":\"Validity Transactions\",\"pages\":[{\"title\":\"Validity Transactions\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/build-transaction/validity-transactions\"},{\"title\":\"Build a Validity Transaction\",\"href\":\"/specifications/build-transaction/build-a-validity-transaction\"},{\"title\":\"Validity Transaction RPC\",\"sidebarTitle\":\"Validity Transaction RPC\",\"href\":\"/specifications/build-transaction/base_sendRawTransactionValidity\"},{\"title\":\"Predicates and Safety\",\"href\":\"/specifications/build-transaction/predicates-and-safety\"},{\"title\":\"Troubleshooting\",\"href\":\"/specifications/build-transaction/troubleshooting\"}]},{\"title\":\"Base Transactions\",\"sidebarTitle\":\"Base Transactions\",\"tag\":\"Everest\",\"href\":\"/specifications/base-transactions\"}]},{\"group\":\"Builder Codes\",\"pages\":[{\"title\":\"Base Builder Codes\",\"sidebarTitle\":\"Overview\",\"href\":\"/specifications/builder-codes/overview\"},{\"title\":\"Builder Codes for App Developers\",\"sidebarTitle\":\"For App Developers\",\"href\":\"/specifications/builder-codes/for-app-developers\"},{\"title\":\"Builder Codes for Wallet Developers\",\"sidebarTitle\":\"For Wallet Developers\",\"href\":\"/specifications/builder-codes/for-wallet-developers\"},{\"title\":\"Builder Codes for Agent Developers\",\"sidebarTitle\":\"For Agent Developers\",\"href\":\"/specifications/builder-codes/for-agent-developers\"}]}]},{\"group\":\"Reference\",\"pages\":[{\"sidebarTitle\":\"Base Contracts\",\"title\":\"Contract Addresses\",\"href\":\"/specifications/reference/base-contracts\"},{\"title\":\"Smart Contracts\",\"href\":\"/specifications/reference/smart-contracts\"},{\"title\":\"Configuration\",\"href\":\"/specifications/reference/configuration\"},{\"title\":\"Glossary\",\"href\":\"/specifications/reference/glossary\"}]},{\"group\":\"Node Operators\",\"pages\":[{\"title\":\"Run a Node\",\"href\":\"/specifications/node-operators/run-a-node\"},{\"title\":\"Node Performance\",\"sidebarTitle\":\"Performance Tuning\",\"href\":\"/specifications/node-operators/performance-tuning\"},{\"title\":\"Node Snapshots\",\"sidebarTitle\":\"Snapshots\",\"href\":\"/specifications/node-operators/snapshots\"},{\"title\":\"Node Troubleshooting\",\"sidebarTitle\":\"Troubleshooting\",\"href\":\"/specifications/node-operators/troubleshooting\"}]},{\"group\":\"Security\",\"pages\":[{\"title\":\"Security Council for Base\",\"href\":\"/specifications/security/security-council-for-base\"},{\"title\":\"Reliability and Liveness\",\"href\":\"/specifications/security/reliability-and-liveness\"},{\"sidebarTitle\":\"Avoid Malicious Flags\",\"title\":\"How to Avoid Getting Your App Flagged as Malicious\",\"href\":\"/specifications/security/avoid-malicious-flags\"},{\"sidebarTitle\":\"Report a Vulnerability\",\"title\":\"Reporting Vulnerabilities\",\"href\":\"/specifications/security/report-a-vulnerability\"}]}],\"global\":{\"anchors\":[{\"anchor\":\"Status\",\"icon\":\"signal-bars\",\"href\":\"https://status.base.org/\"},{\"anchor\":\"Explorer\",\"icon\":\"magnifying-glass\",\"href\":\"https://basescan.org/\"},{\"anchor\":\"Stats\",\"icon\":\"chart-line\",\"href\":\"https://www.base.org/stats?utm_source=docs\"},{\"anchor\":\"Vibenet\",\"icon\":\"flask\",\"href\":\"https://chain.base.org/vibenet\"}]}},{\"tab\":\"SDKs \\u0026 APIs\",\"groups\":[{\"group\":\"Overview\",\"pages\":[{\"title\":\"SDKs \\u0026 APIs\",\"href\":\"/sdks/overview\"}]},{\"group\":\"CLIs\",\"pages\":[{\"title\":\"Foundry for Base\",\"href\":\"/sdks/base-anvil\"}]},{\"group\":\"Base Chain API\",\"pages\":[{\"title\":\"Base RPC Overview\",\"sidebarTitle\":\"Overview\",\"href\":\"/base-chain/api-reference/rpc-overview\"},{\"group\":\"Ethereum JSON-RPC API\",\"pages\":[{\"title\":\"eth_blockNumber\",\"sidebarTitle\":\"eth_blockNumber\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_blockNumber\"},{\"title\":\"eth_call\",\"sidebarTitle\":\"eth_call\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_call\"},{\"title\":\"eth_chainId\",\"sidebarTitle\":\"eth_chainId\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_chainId\"},{\"title\":\"eth_estimateGas\",\"sidebarTitle\":\"eth_estimateGas\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_estimateGas\"},{\"title\":\"eth_feeHistory\",\"sidebarTitle\":\"eth_feeHistory\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_feeHistory\"},{\"title\":\"eth_gasPrice\",\"sidebarTitle\":\"eth_gasPrice\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_gasPrice\"},{\"title\":\"eth_getBalance\",\"sidebarTitle\":\"eth_getBalance\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBalance\"},{\"title\":\"eth_getBlockByHash\",\"sidebarTitle\":\"eth_getBlockByHash\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBlockByHash\"},{\"title\":\"eth_getBlockByNumber\",\"sidebarTitle\":\"eth_getBlockByNumber\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBlockByNumber\"},{\"title\":\"eth_getBlockReceipts\",\"sidebarTitle\":\"eth_getBlockReceipts\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBlockReceipts\"},{\"title\":\"eth_getBlockTransactionCountByHash\",\"sidebarTitle\":\"eth_getBlockTransactionCountByHash\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBlockTransactionCountByHash\"},{\"title\":\"eth_getBlockTransactionCountByNumber\",\"sidebarTitle\":\"eth_getBlockTransactionCountByNumber\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getBlockTransactionCountByNumber\"},{\"title\":\"eth_getCode\",\"sidebarTitle\":\"eth_getCode\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getCode\"},{\"title\":\"eth_getLogs\",\"sidebarTitle\":\"eth_getLogs\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getLogs\"},{\"title\":\"eth_getStorageAt\",\"sidebarTitle\":\"eth_getStorageAt\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getStorageAt\"},{\"title\":\"eth_getTransactionByBlockHashAndIndex\",\"sidebarTitle\":\"eth_getTransactionByBlockHashAndIndex\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionByBlockHashAndIndex\"},{\"title\":\"eth_getTransactionByBlockNumberAndIndex\",\"sidebarTitle\":\"eth_getTransactionByBlockNumberAndIndex\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionByBlockNumberAndIndex\"},{\"title\":\"eth_getTransactionByHash\",\"sidebarTitle\":\"eth_getTransactionByHash\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionByHash\"},{\"title\":\"eth_getTransactionCount\",\"sidebarTitle\":\"eth_getTransactionCount\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionCount\"},{\"title\":\"eth_getTransactionReceipt\",\"sidebarTitle\":\"eth_getTransactionReceipt\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionReceipt\"},{\"title\":\"eth_maxPriorityFeePerGas\",\"sidebarTitle\":\"eth_maxPriorityFeePerGas\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_maxPriorityFeePerGas\"},{\"title\":\"eth_sendRawTransaction\",\"sidebarTitle\":\"eth_sendRawTransaction\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_sendRawTransaction\"},{\"title\":\"eth_simulateV1\",\"sidebarTitle\":\"eth_simulateV1\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_simulateV1\"},{\"title\":\"eth_subscribe\",\"sidebarTitle\":\"eth_subscribe\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_subscribe\"},{\"title\":\"eth_syncing\",\"sidebarTitle\":\"eth_syncing\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_syncing\"},{\"title\":\"eth_unsubscribe\",\"sidebarTitle\":\"eth_unsubscribe\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/eth_unsubscribe\"},{\"title\":\"net_version\",\"sidebarTitle\":\"net_version\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/net_version\"},{\"title\":\"web3_clientVersion\",\"sidebarTitle\":\"web3_clientVersion\",\"href\":\"/base-chain/api-reference/ethereum-json-rpc-api/web3_clientVersion\"}]},{\"group\":\"Base API\",\"pages\":[{\"title\":\"base_transactionStatus\",\"sidebarTitle\":\"base_transactionStatus\",\"href\":\"/base-chain/api-reference/base-api/base_transactionStatus\"}]},{\"group\":\"Debug API\",\"pages\":[{\"title\":\"debug_traceTransaction\",\"sidebarTitle\":\"debug_traceTransaction\",\"href\":\"/base-chain/api-reference/debug-api/debug_traceTransaction\"},{\"title\":\"debug_traceBlockByHash\",\"sidebarTitle\":\"debug_traceBlockByHash\",\"href\":\"/base-chain/api-reference/debug-api/debug_traceBlockByHash\"},{\"title\":\"debug_traceBlockByNumber\",\"sidebarTitle\":\"debug_traceBlockByNumber\",\"href\":\"/base-chain/api-reference/debug-api/debug_traceBlockByNumber\"}]}]},{\"group\":\"Tokenized Stocks API\",\"pages\":[{\"title\":\"Tokenized Stocks API\",\"sidebarTitle\":\"Overview\",\"href\":\"/sdks/tokenized-stocks/overview\"},{\"title\":\"List Tokenized Stocks\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks\",\"href\":\"/sdks/tokenized-stocks/api-reference/list-tokenized-stocks\"},{\"title\":\"List Protocol Contract Addresses\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/chains\",\"href\":\"/sdks/tokenized-stocks/api-reference/list-protocol-contract-addresses\"},{\"title\":\"Get Token Total Supply\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/total-supply/{contract_address}\",\"href\":\"/sdks/tokenized-stocks/api-reference/get-token-total-supply\"},{\"title\":\"Get Token Metadata\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/metadata/{ticker}\",\"href\":\"/sdks/tokenized-stocks/api-reference/get-token-metadata\"},{\"title\":\"Get Token Icon\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/images/{symbol}\",\"href\":\"/sdks/tokenized-stocks/api-reference/get-token-icon\"},{\"title\":\"Get Token Prospectus\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/prospectus/{ticker}\",\"href\":\"/sdks/tokenized-stocks/api-reference/get-token-prospectus\"},{\"title\":\"List Cached Prospectuses\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/prospectuses\",\"href\":\"/sdks/tokenized-stocks/api-reference/list-cached-prospectuses\"},{\"title\":\"Get Corporate Action\",\"openapi\":\"openapi/tokenized-equities.json GET /v1/tokenized-stocks/corporate-actions/{id}\",\"href\":\"/sdks/tokenized-stocks/api-reference/get-corporate-action\"}]},{\"group\":\"Base Earn API\",\"pages\":[{\"title\":\"Base Earn API\",\"sidebarTitle\":\"Overview\",\"href\":\"/sdks/base-earn/overview\"},{\"title\":\"Base Earn Concepts\",\"sidebarTitle\":\"Concepts\",\"href\":\"/sdks/base-earn/concepts\"},{\"group\":\"Guides\",\"pages\":[{\"title\":\"Call the Base Earn API\",\"sidebarTitle\":\"Call the API\",\"href\":\"/sdks/base-earn/call-the-api\"},{\"title\":\"Execute Base Earn Calls in a Wallet\",\"sidebarTitle\":\"Execute Calls in a Wallet\",\"href\":\"/sdks/base-earn/execute-calls\"},{\"title\":\"End-to-End Lend Examples\",\"href\":\"/sdks/base-earn/lend-example\"},{\"title\":\"Morpho Borrow\",\"href\":\"/sdks/base-earn/morpho-borrow\"}]},{\"group\":\"API Reference\",\"pages\":[{\"title\":\"List Vaults\",\"api\":\"GET https://api.base.org/earn/v1/lend/vaults\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/list-vaults\"},{\"title\":\"List Positions\",\"api\":\"GET https://api.base.org/earn/v1/lend/positions\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/list-positions\"},{\"title\":\"Deposit\",\"api\":\"POST https://api.base.org/earn/v1/lend/deposit\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/deposit\"},{\"title\":\"Withdraw\",\"api\":\"POST https://api.base.org/earn/v1/lend/withdraw\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/withdraw\"},{\"title\":\"Request Withdraw\",\"api\":\"POST https://api.base.org/earn/v1/lend/request-withdraw\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/request-withdraw\"},{\"title\":\"Get Redemption\",\"api\":\"GET https://api.base.org/earn/v1/lend/redemptions\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/get-redemption\"},{\"title\":\"Claim\",\"api\":\"POST https://api.base.org/earn/v1/lend/claim\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/claim\"},{\"title\":\"Borrow\",\"api\":\"POST https://api.base.org/earn/v1/borrow/morpho/transact\",\"playground\":\"none\",\"href\":\"/sdks/base-earn/api-reference/borrow\"}]},{\"title\":\"Base Earn API Errors\",\"sidebarTitle\":\"Errors\",\"href\":\"/sdks/base-earn/errors\"},{\"title\":\"Base Earn API FAQ\",\"sidebarTitle\":\"FAQ\",\"href\":\"/sdks/base-earn/faq\"}]},{\"group\":\"Base Verify API\",\"pages\":[{\"title\":\"Base Verify API\",\"sidebarTitle\":\"Overview\",\"href\":\"/sdks/base-verify/overview\"},{\"title\":\"Verify Social Accounts\",\"href\":\"/sdks/base-verify/verify-social-accounts\"},{\"title\":\"Verify Users Onchain\",\"href\":\"/sdks/base-verify/verify-users-onchain\"}]},{\"group\":\"Migrated Documentation\",\"pages\":[{\"title\":\"Migrated and Deprecated Products\",\"href\":\"/sdks/migrated-products\"}]}]},{\"tab\":\"Upgrades\",\"groups\":[{\"group\":\"Overview\",\"pages\":[{\"title\":\"Upgrades\",\"href\":\"/upgrades/overview\"},{\"title\":\"Configuration Changelog\",\"href\":\"/base-chain/network-information/configuration-changelog\"}]},{\"group\":\"Everest\",\"pages\":[{\"title\":\"Everest\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/everest/overview\"}]},{\"group\":\"Denim\",\"pages\":[{\"title\":\"Denim\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/denim/overview\"},{\"title\":\"200ms Native Blocks\",\"href\":\"/upgrades/denim/200ms-blocks\"},{\"title\":\"Migrate From Flashblocks\",\"href\":\"/upgrades/denim/migrate-from-flashblocks\"},{\"title\":\"B20: Reject the Token Itself as a Credit Recipient\",\"href\":\"/base-chain/specs/reference/b20/changelog/03-denim-b20-token-receiver\"},{\"title\":\"B20: Transfer Executor Policy Enforcement\",\"href\":\"/base-chain/specs/reference/b20/changelog/03-denim-b20-transfer-executor-enforcement\"},{\"title\":\"PolicyRegistry: NOT / Invert Policies\",\"href\":\"/base-chain/specs/reference/b20/changelog/03-denim-policyregistry-not-policy\"}]},{\"group\":\"Cobalt\",\"pages\":[{\"title\":\"Cobalt\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/cobalt/overview\"},{\"title\":\"Dynamic Upgrades\",\"href\":\"/upgrades/cobalt/dynamic-upgrades\"},{\"title\":\"B20: ERC-8056 Conformant Multiplier\",\"href\":\"/base-chain/specs/reference/b20/changelog/02-cobalt-b20asset-multiplier\"},{\"title\":\"B20: Seize Functionality\",\"href\":\"/base-chain/specs/reference/b20/changelog/02-cobalt-b20-seize\"},{\"title\":\"PolicyRegistry: Composite Policies (UNION / INTERSECT)\",\"href\":\"/base-chain/specs/reference/b20/changelog/02-cobalt-policyregistry-composite-policy\"},{\"title\":\"Validity Transactions\",\"href\":\"/upgrades/cobalt/validity-transactions\"}]},{\"group\":\"Beryl\",\"pages\":[{\"title\":\"Beryl\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/beryl/overview\"},{\"title\":\"Reth V2\",\"href\":\"/upgrades/beryl/reth-v2\"},{\"title\":\"Faster Withdrawals\",\"href\":\"/upgrades/beryl/reducing-canonical-withdrawal-delay\"},{\"title\":\"B20 Native Token Standard\",\"href\":\"/upgrades/beryl/b20\"}]},{\"group\":\"Azul\",\"pages\":[{\"title\":\"Azul\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/azul/overview\"},{\"title\":\"Node Upgrade Guide\",\"sidebarTitle\":\"Node Upgrade Guide\",\"href\":\"/upgrades/azul/node-upgrade\"},{\"title\":\"Execution Engine\",\"href\":\"/upgrades/azul/exec-engine\"},{\"title\":\"Proof System\",\"href\":\"/upgrades/azul/proofs\"}]},{\"group\":\"Optimism\",\"pages\":[{\"group\":\"Jovian\",\"pages\":[{\"title\":\"Jovian\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/jovian/overview\"},{\"title\":\"Jovian: Execution Engine\",\"href\":\"/upgrades/jovian/exec-engine\"},{\"title\":\"Derivation\",\"href\":\"/upgrades/jovian/derivation\"},{\"title\":\"L1 Block Attributes\",\"href\":\"/upgrades/jovian/l1-attributes\"},{\"title\":\"Jovian: System Config\",\"href\":\"/upgrades/jovian/system-config\"}]},{\"group\":\"Isthmus\",\"pages\":[{\"title\":\"Isthmus\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/isthmus/overview\"},{\"title\":\"L2 Execution Engine\",\"href\":\"/upgrades/isthmus/exec-engine\"},{\"title\":\"Isthmus L2 Chain Derivation Changes\",\"href\":\"/upgrades/isthmus/derivation\"},{\"title\":\"L1 Block Attributes\",\"href\":\"/upgrades/isthmus/l1-attributes\"},{\"title\":\"Predeploys\",\"href\":\"/upgrades/isthmus/predeploys\"},{\"title\":\"Isthmus: System Config\",\"href\":\"/upgrades/isthmus/system-config\"}]},{\"group\":\"Holocene\",\"pages\":[{\"title\":\"Holocene\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/holocene/overview\"},{\"title\":\"L2 Execution Engine\",\"href\":\"/upgrades/holocene/exec-engine\"},{\"title\":\"Holocene L2 Chain Derivation Changes\",\"href\":\"/upgrades/holocene/derivation\"},{\"title\":\"System Config\",\"href\":\"/upgrades/holocene/system-config\"}]},{\"group\":\"Granite\",\"pages\":[{\"title\":\"Granite\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/granite/overview\"},{\"title\":\"L2 Execution Engine\",\"href\":\"/upgrades/granite/exec-engine\"},{\"title\":\"Granite L2 Chain Derivation Changes\",\"href\":\"/upgrades/granite/derivation\"}]},{\"group\":\"Fjord\",\"pages\":[{\"title\":\"Fjord\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/fjord/overview\"},{\"title\":\"L2 Execution Engine\",\"href\":\"/upgrades/fjord/exec-engine\"},{\"title\":\"Fjord L2 Chain Derivation Changes\",\"href\":\"/upgrades/fjord/derivation\"},{\"title\":\"Predeploys\",\"href\":\"/upgrades/fjord/predeploys\"}]},{\"group\":\"Ecotone\",\"pages\":[{\"title\":\"Ecotone\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/ecotone/overview\"},{\"title\":\"Derivation\",\"href\":\"/upgrades/ecotone/derivation\"},{\"title\":\"Ecotone L1 Attributes\",\"href\":\"/upgrades/ecotone/l1-attributes\"}]},{\"group\":\"Delta\",\"pages\":[{\"title\":\"Delta\",\"sidebarTitle\":\"Overview\",\"href\":\"/upgrades/delta/overview\"},{\"title\":\"Span-Batches\",\"href\":\"/upgrades/delta/span-batches\"}]},{\"title\":\"Canyon\",\"href\":\"/upgrades/canyon/overview\"}]}]}]},\"siteName\":\"Base Documentation\",\"page\":{\"pagePath\":\"welcome\",\"slug\":\"/welcome\",\"pageMetadata\":{\"title\":\"Page Not Found\",\"mode\":\"custom\",\"robots\":\"noindex, nofollow\",\"noindex\":true},\"notFound\":true,\"subdomain\":\"base-a060aa97\",\"jsLinks\":[],\"siteName\":\"Base Documentation\",\"title\":\"Page Not Found\"},\"headHtml\":\"\\u003cscript data-mint-head>(function(){var d=document.documentElement,p=null;if(!p){try{p=localStorage.getItem(\\\"isDarkMode\\\")}catch(e){}if(p==='true')p='dark';else if(p==='false')p='light';if(p!=='light'\\u0026\\u0026p!=='dark'\\u0026\\u0026p!=='system')p=\\\"system\\\"}var r=p==='system'?(matchMedia(\\\"(prefers-color-scheme: dark)\\\").matches?'dark':'light'):p;d.classList.remove(r==='dark'?'light':'dark');d.classList.add(r);d.setAttribute(\\\"data-theme-preference\\\",p)})();\\u003c/script>\\u003cmeta data-mint-head name=\\\"application-name\\\" content=\\\"Base Documentation\\\">\\u003cmeta data-mint-head name=\\\"generator\\\" content=\\\"Mintlify\\\">\\u003cmeta data-mint-head name=\\\"robots\\\" content=\\\"noindex, nofollow\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"192x192\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/android-chrome-192x192.png\\\" media=\\\"(prefers-color-scheme: light)\\\">\\u003clink data-mint-head rel=\\\"apple-touch-icon\\\" type=\\\"image/png\\\" sizes=\\\"180x180\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/apple-touch-icon.png\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"16x16\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/favicon-16x16.png\\\" media=\\\"(prefers-color-scheme: light)\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"32x32\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/favicon-32x32.png\\\" media=\\\"(prefers-color-scheme: light)\\\">\\u003clink data-mint-head rel=\\\"shortcut icon\\\" type=\\\"image/x-icon\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/favicon.ico\\\" media=\\\"(prefers-color-scheme: light)\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"192x192\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon-dark/android-chrome-192x192.png\\\" media=\\\"(prefers-color-scheme: dark)\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"16x16\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon-dark/favicon-16x16.png\\\" media=\\\"(prefers-color-scheme: dark)\\\">\\u003clink data-mint-head rel=\\\"icon\\\" type=\\\"image/png\\\" sizes=\\\"32x32\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon-dark/favicon-32x32.png\\\" media=\\\"(prefers-color-scheme: dark)\\\">\\u003clink data-mint-head rel=\\\"shortcut icon\\\" type=\\\"image/x-icon\\\" href=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon-dark/favicon.ico\\\" media=\\\"(prefers-color-scheme: dark)\\\">\\u003cmeta data-mint-head name=\\\"msapplication-config\\\" content=\\\"/mintlify-assets/_mintlify/favicons/base-a060aa97/j9xtk5UEjYZZf8JS/_generated/favicon/browserconfig.xml\\\">\\u003cmeta data-mint-head name=\\\"apple-mobile-web-app-title\\\" content=\\\"Base Documentation\\\">\\u003cmeta data-mint-head name=\\\"msapplication-TileColor\\\" content=\\\"#0000ff\\\">\\u003cmeta data-mint-head name=\\\"mode\\\" content=\\\"custom\\\">\\u003clink data-mint-head rel=\\\"alternate\\\" type=\\\"application/xml\\\" href=\\\"/sitemap.xml\\\">\\u003cscript data-mint-head type=\\\"application/ld+json\\\">{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"WebSite\\\",\\\"name\\\":\\\"Base Documentation\\\",\\\"publisher\\\":{\\\"@type\\\":\\\"Organization\\\",\\\"name\\\":\\\"Base Documentation\\\"},\\\"provider\\\":{\\\"@type\\\":\\\"Organization\\\",\\\"name\\\":\\\"Mintlify\\\",\\\"url\\\":\\\"https://mintlify.com\\\"}}\\u003c/script>\",\"basePath\":\"\",\"title\":\"Page Not Found\",\"deploymentId\":\"dpl_Em2U4NQQ2N2DE3HPbPUJVZLnAtvc\",\"buildId\":\"dpl_Em2U4NQQ2N2DE3HPbPUJVZLnAtvc\",\"dynamics\":[\"09d3a20edf\"],\"chunks\":[\"NotFoundPage-DAO3lbRh.js\",\"NotFoundHydrator-BuB1lqiT.js\"]}"
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://docs.base.org/welcome",
-        "fetchedAt": "2026-11-23T13:44:12.602Z",
-        "wordCount": 855,
-        "method": "paragraphs",
-        "pageTitle": "Base Ecosystem & Builder Grants"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:06:50.957Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://docs.base.org/welcome",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "coliseum": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://coliseum.org",
-    "name": "Coliseum",
-    "grant": {
-      "id": "coliseum",
-      "name": "Coliseum",
-      "provider": "Coliseum",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "$50,000 - $250,000",
-      "description": "Coliseum is investing $2M into the future of Web3 gaming. They are supporting innovative gaming projects with financial backing, access to our 2.5M+ player network, and strategic expertise.",
-      "url": "https://coliseum.org",
-      "ecosystem": "Other",
-      "tags": [
-        "Gaming"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "domain": "coliseum.org",
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Coliseum is investing $2M into the future of Web3 gaming. They are supporting innovative gaming projects with financial backing, access to our 2.5M+ player network, and strategic expertise."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://coliseum.org",
-        "fetchedAt": "2026-11-23T20:05:21.892Z",
-        "wordCount": 28,
-        "method": "listing-summary-unverified-fetch"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:06:59.140Z",
-        "ok": false,
-        "error": "fetch failed"
-      }
-    }
-  },
-  "manta-grant": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://manta.network/grants",
-    "name": "Manta Ecosystem Grant Program",
-    "grant": {
-      "id": "manta-grant",
-      "name": "Manta Ecosystem Grant Program",
-      "provider": "Manta Ecosystem Grant Program",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "The Manta Network Ecosystem Grant Program’s goal is to foster innovation and support projects that bring value to the Manta Network ecosystem.",
-      "url": "https://manta.network/grants",
-      "ecosystem": "Ethereum",
-      "tags": [
-        "DeFi",
-        "Gaming",
-        "SocialFi",
-        "Infra",
-        "AI",
-        "DePIN",
-        "NFTs",
-        "Memes",
-        "ZK"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Warning: Target URL returned error 404: Not Found"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "404",
-          "paragraphs": [
-            "The specified file was not found on this website. Please check the URL for mistakes and try again."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Why am I seeing this?",
-          "paragraphs": [
-            "This page was generated by the Firebase Command-Line Interface. To modify it, edit the `404.html` file in your project's configured `public` directory."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://manta.network/grants",
-        "fetchedAt": "2026-11-23T13:48:27.389Z",
-        "wordCount": 48,
-        "method": "paragraphs",
-        "pageTitle": "Manta Ecosystem Grant Program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:06.739Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://manta.network/grants",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "oasis-network-grants": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://oasis.net/ecosystem/grants",
-    "name": "Oasis Network Grants",
-    "grant": {
-      "id": "oasis-network-grants",
-      "name": "Oasis Network Grants",
-      "provider": "Oasis Network",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "The Oasis Bloom Program helps developers kickstart their projects.",
-      "url": "https://oasis.net/ecosystem/grants",
-      "ecosystem": "Oasis Network",
-      "tags": [
-        "Layer-1"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Warning: Target URL returned error 404: Not Found",
-            "Oasis is proud to be the official sponsor of the Slovenian Cycling Federation.→ [Learn More](https://oasis.net/blog/oasis-sponsors-slovenian-cycling-federation)",
-            "[AI Agents Agents that prove their behavior](https://oasis.net/ai-agents)[Private DeFi DeFi without information leakage](https://oasis.net/solutions-defi)[FlexVaults SDK Programmable vaults for any chain](https://oasis.net/flexvaults-sdk)",
-            "[Documentation Technical guides and core protocol concepts.](https://docs.oasis.io/)[Oasis Demos Real-world builds and hackathon highlights.](https://demos.oasis.io/)[GitHub Repo Open-source codebase and core repositories.](https://github.com/oasisprotocol)",
-            "[Ecosystem Hub A curated gallery of projects and partners.](https://oasis.net/ecosystem-hub)[What is Oasis? Learn what Oasis is and how the network works.](https://oasis.net/what-is-oasis)[Community Hub Global collective of advocates and groups.](https://oasis.net/community-hub)[Stake & Bridge Earn rewards and manage assets via Rose App.](https://rose.oasis.io/)[Explorer Real-time on-chain data and network health.](https://explorer.oasis.io/)[Wallets Tools to securely store and manage your assets.](https://docs.oasis.io/general/manage-tokens/#the-wallets)"
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://oasis.net/ecosystem/grants",
-        "fetchedAt": "2026-11-23T13:46:53.405Z",
-        "wordCount": 111,
-        "method": "paragraphs",
-        "pageTitle": "Oasis Network Grants"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:08.849Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://oasis.net/ecosystem/grants",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "ocean-protocol": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://oceanprotocol.com/discover/grants",
-    "name": "Ocean Protocol",
-    "grant": {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "provider": "Ocean Protocol",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "OceanDAO offers community grants curated by OCEAN holders, towards growing the Ocean ecosystem. Funding is available for building software that uses Ocean, unleashing data, outreach, and improving OceanDAO itself.",
-      "url": "https://oceanprotocol.com/discover/grants",
-      "ecosystem": "Ethereum",
-      "tags": [
-        "Community",
-        "Development"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Published Time: Fri, 13 Nov 2026 03:34:52 GMT",
-            "Warning: Target URL returned error 404: Not Found"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "404 - Oops, that did not work",
-          "paragraphs": [
-            "Pardon us, the page you requested is not here."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Follow Ocean Protocol",
-          "paragraphs": [
-            "[](https://blog.oceanprotocol.com/ \"Blog\")[](https://twitter.com/oceanprotocol \"Twitter\")[](https://discord.gg/TnXjkR5 \"Discord\")[](https://github.com/oceanprotocol \"GitHub\")[](https://www.youtube.com/channel/UCH8TXwmWWAE9TZO0yTBHB3A \"YouTube\")[](https://t.me/OceanProtocol_Community \"Telegram\")[](https://www.meetup.com/Ocean_Protocol_Berlin \"Meetup\")[](https://www.instagram.com/oceanprotocol_/ \"Instagram\")",
-            "We use [cookies](https://oceanprotocol.com/privacy#cookies) to optimize and continuously improve our website. You can accept or reject them, and you can change your settings at any time."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://oceanprotocol.com/discover/grants",
-        "fetchedAt": "2026-11-23T13:47:47.795Z",
-        "wordCount": 59,
-        "method": "paragraphs",
-        "pageTitle": "Ocean Protocol"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:09.098Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://oceanprotocol.com/discover/grants",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "slack-startups": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://slack.com/startups",
-    "name": "Slack for Startups",
-    "grant": {
-      "id": "slack-startups",
-      "name": "Slack for Startups",
-      "provider": "Slack for Startups",
-      "category": "Developer Infra & Tooling",
-      "type": "Credit / Perk",
-      "amount": "25% to 30% off Pro / Business+",
-      "description": "Team communication with startup partner offers commonly around 25% to 30% off Pro or Business+, useful once the free tier message history limit starts to bite.",
-      "url": "https://slack.com/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "Productivity"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://slack.com/intl/en-in/",
-        "fetchedAt": "2026-11-23T13:44:48.610Z",
-        "wordCount": 25,
-        "method": "meta",
-        "pageTitle": "Slack | AI work platform and productivity tools"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:13.413Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://slack.com/startups",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "substrate-io-grants": {
-    "removedAt": "2026-11-23T20:07:24.042Z",
-    "reason": "url-unreachable",
-    "url": "https://wiki.polkadot.network/docs/grant-programs",
-    "name": "Substrate.io Grants",
-    "grant": {
-      "id": "substrate-io-grants",
-      "name": "Substrate.io Grants",
-      "provider": "Substrate.io",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "The Substrate Builders Program directly supports you by connecting you with Parity’s extensive resources, taking your Substrate project to the next level.",
-      "url": "https://wiki.polkadot.network/docs/grant-programs",
-      "ecosystem": "Substrate.io",
-      "tags": [
-        "dApp"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "The Substrate Builders Program directly supports you by connecting you with Parity’s extensive resources, taking your Substrate project to the next level."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://wiki.polkadot.network/docs/grant-programs",
-        "fetchedAt": "2026-11-23T13:48:43.057Z",
-        "wordCount": 22,
-        "method": "listing-summary-unverified-fetch"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:15.749Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://developers.polkadot.com/wiki/docs/grant-programs",
-        "error": "HTTP 404"
-      }
-    }
-  },
   "alchemy-solana-fund": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -507,6 +142,184 @@
       }
     }
   },
+  "anthropic-startup": {
+    "removedAt": "2026-11-23T20:44:29.787Z",
+    "reason": "program-closed",
+    "url": "https://claude.com/programs/startups",
+    "name": "Anthropic Startup Program",
+    "grant": {
+      "id": "anthropic-startup",
+      "name": "Anthropic Startup Program",
+      "provider": "Anthropic Startup Program",
+      "category": "Cloud & AI Credits",
+      "type": "Credit / Perk",
+      "amount": "$25,000+ in Claude credits",
+      "description": "Build your company on Claude. Explore the products startups build with, see how founders are shipping, and get stories and playbooks in your inbox. Subscribe to the Claude Startup newsletter to stay connected.",
+      "url": "https://claude.com/programs/startups",
+      "ecosystem": "Global",
+      "tags": [
+        "AI Platforms"
+      ],
+      "deadline": "12 months",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Claude Startups",
+          "paragraphs": [
+            "Build your company on Claude. Explore the products startups build with, see how founders are shipping, and get stories and playbooks in your inbox. Subscribe to the Claude Startup newsletter to stay connected.",
+            "1 of 6: Michael Truell, Co-founder & CEO of Cursor"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Build, ship, and scale with Claude",
+          "paragraphs": [
+            "Claude products for startups give you everything you need to build your idea and support your team."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Claude API",
+          "paragraphs": [
+            "Build on frontier intelligence by adding Claude models with a single integration."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Claude Code",
+          "paragraphs": [
+            "Ship faster with Claude Code. Describe what you need and Claude Code works across your code to build, debug, and ship it."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Claude Managed Agents",
+          "paragraphs": [
+            "Create your own production agents with MCP, code execution, and tool use. Go from prototype to deployed agents in days."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "In good company",
+          "paragraphs": [
+            "A look inside the startups and founders using Claude. See what they shipped and how Claude transformed their business."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Resources",
+          "paragraphs": [
+            "Stories, playbooks, and lessons from founders shipping with Claude."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Building AI-native: Inside the stacks powering Cognition, Gamma, and Harvey",
+          "paragraphs": [
+            "The conversation covers multi-agent orchestration, MCP in production, autonomous agent design, and the tradeoffs each team has worked through along the way.",
+            "The founder's playbook: Building an AI-native startup from idea, MVP, launch, to scale",
+            "How Warp builds self improving agents on Claude",
+            "How CodeRabbit used Claude to build an agent orchestration system"
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://claude.com/programs/startups",
+        "fetchedAt": "2026-11-23T13:40:47.197Z",
+        "wordCount": 656,
+        "method": "sections",
+        "pageTitle": "Claude for Startups program"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:34.873Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://claude.com/programs/startups"
+      }
+    }
+  },
+  "aptofndgpx": {
+    "removedAt": "2026-12-09T22:10:28.604Z",
+    "reason": "stale-url",
+    "url": "https://aptosnetwork.com/grants",
+    "name": "Aptos Foundation Grants Program",
+    "grant": {
+      "id": "aptofndgpx",
+      "name": "Aptos Foundation Grants Program",
+      "provider": "Aptos Foundation",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "$5,000 - $50,000+",
+      "description": "Non-dilutive grants empowering teams building consumer applications, Move smart contracts, DeFi liquidity, and social protocols on Aptos.",
+      "url": "https://aptosnetwork.com/grants",
+      "ecosystem": "Aptos",
+      "tags": [
+        "Move",
+        "L1",
+        "Consumer Tech",
+        "DeFi"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Aptos Foundation Grants Program offers grant capital from Aptos Foundation for teams expanding Aptos with production-grade onchain products.",
+            "The program provides capital awards structured up to $5,000 - $50,000+ to empower talented engineering teams building scalable onchain solutions.",
+            "Award decisions favor Move, L1, Consumer Tech, and DeFi initiatives where Aptos Foundation can help with engineering reviews and ecosystem distribution.",
+            "Support does not end at the wire: Aptos Foundation Grants Program pairs teams with Aptos Foundation staff and partners through deployment and adoption."
+          ]
+        },
+        {
+          "heading": "Program details",
+          "paragraphs": [
+            "Reviewers for Aptos Foundation Grants Program look for proposals with measurable traction and clear utility on Aptos."
+          ]
+        },
+        {
+          "heading": "What gets funded",
+          "paragraphs": [
+            "Priority categories include:"
+          ],
+          "bullets": [
+            "Onchain protocols: Secure contract systems and liquidity design aimed at Aptos deployments.",
+            "Frameworks and clients: Libraries, CLIs, and sample apps that shorten onboarding on Aptos.",
+            "Indexing and feeds: High-throughput data services, event parsers, and oracle networks on Aptos.",
+            "Product surfaces: Consumer or pro interfaces, onboarding, and automation atop Aptos.",
+            "Engineering standards: Documented architectures, CI, and contract tests reviewers can verify.",
+            "Network alignment: Proposals that show how deliverables unlock usage or infra gaps on Aptos.",
+            "Execution record: Engineers who have delivered complex repositories on schedule with public artifacts.",
+            "Delivery schedule: Work packages reviewers can audit independently before the next payout."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "paragraphs": [
+            "Read the live criteria at https://aptosnetwork.com/grants (the official program site) before you prepare materials for Aptos Foundation Grants Program.",
+            "Assemble a proposal covering problem statement, technical design, milestone schedule, budget, and links to repos or demos.",
+            "File via the intake link or email published on the program page. Rolling programs may pause cohorts without updating third-party listings."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://aptosnetwork.com/grants",
+        "fetchedAt": "2026-12-09T22:03:49.937Z",
+        "wordCount": 275,
+        "method": "paragraphs",
+        "pageTitle": "Aptos Foundation Grants Program"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:46:17.155Z",
+        "ok": true,
+        "status": 429,
+        "finalUrl": "https://aptosnetwork.com/grants",
+        "error": "rate-limited-assumed-live"
+      }
+    },
+    "mergedInto": "aptoseaucr"
+  },
   "arb-gaming-catalyst": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -630,6 +443,84 @@
       }
     }
   },
+  "arweavegrants": {
+    "removedAt": "2026-12-04T12:31:08.190Z",
+    "reason": "url-unreachable",
+    "url": "https://arweave.org/funding",
+    "name": "Arweave",
+    "grant": {
+      "id": "arweavegrants",
+      "name": "Arweave",
+      "provider": "Arweave",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Arweave Open Web Grants provide non-dilutive funding, storage endowments, and technical guidance for developers building decentralized applications, permanent data archives, and AO compute agents.",
+      "url": "https://arweave.org/funding",
+      "ecosystem": "Arweave",
+      "tags": [
+        "Development"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "arweave.org",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Arweave is an ecosystem grant initiative powered by Arweave, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Arweave. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
+            "Grant capital is focused on high-priority infrastructure and use cases spanning Development, helping teams move rapidly from prototype to production with direct technical and distribution support from Arweave.",
+            "Beyond capital, Arweave connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          ]
+        },
+        {
+          "heading": "Key focus areas & strategic priorities",
+          "paragraphs": [
+            "The technical steering committee for Arweave seeks proposals that deliver tangible utility and measurable onchain traction to Arweave. Priority categories include:"
+          ],
+          "bullets": [
+            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Arweave.",
+            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
+            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
+            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
+          ]
+        },
+        {
+          "heading": "Eligibility, evaluation & review criteria",
+          "paragraphs": [
+            "Proposals for Arweave are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
+          ],
+          "bullets": [
+            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
+            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Arweave.",
+            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
+            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          ]
+        },
+        {
+          "heading": "How to apply & milestone delivery",
+          "paragraphs": [
+            "Founders and engineering teams can initiate their proposal via the official Arweave portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
+            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Arweave's engineering committee to refine project milestones and security specifications.",
+            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://forms.gle/Q6UwKvCkvqxdngrQ8",
+        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
+        "wordCount": 189,
+        "method": "curated-official-summary",
+        "pageTitle": "Arweave"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:30:29.231Z",
+        "ok": false,
+        "error": "The operation was aborted due to timeout"
+      },
+      "logo": "https://www.google.com/s2/favicons?domain=arweave.org&sz=128"
+    }
+  },
   "avax-grants": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -702,80 +593,6 @@
       }
     }
   },
-  "avax-team1-builder": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://www.team1.network/grants",
-    "name": "Avalanche / Team1 Builder Grants",
-    "grant": {
-      "id": "avax-team1-builder",
-      "name": "Avalanche / Team1 Builder Grants",
-      "provider": "Avalanche / Team1 Builder Grants",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "The Avalanche Foundation is supporting the launch of Team1 Builder Grants to fund builders, community initiatives, and projects driving real activity on Avalanche",
-      "url": "https://www.team1.network/grants",
-      "ecosystem": "Avalanche",
-      "tags": [
-        "dApps",
-        "RWAs",
-        "DAOs",
-        "CrossChain",
-        "Data & Oracles",
-        "DeFi",
-        "DePIN",
-        "DevTooling",
-        "Education",
-        "Gaming",
-        "Infra",
-        "NFTs",
-        "Privacy & Security",
-        "PublicGoods",
-        "Social & Community",
-        "Stablecoins & Payments",
-        "Sustainability",
-        "ZK",
-        "DEXs",
-        "Events"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Global network of builders, developers, creatives, and community members growing the Avalanche blockchain ecosystem"
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Where talent connects with opportunity in the Avalanche ecosystem"
-          ]
-        },
-        {
-          "heading": "Details",
-          "paragraphs": [
-            "Background video showcasing the team1 global Avalanche builders network"
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://www.team1.network/grants",
-        "fetchedAt": "2026-11-23T20:18:42.734Z",
-        "wordCount": 55,
-        "method": "jsonld",
-        "pageTitle": "Team1 Builder Grants — Funding the next wave of builders"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:48.563Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://www.team1.network/grants"
-      }
-    }
-  },
   "balancer-fin-grants": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -821,6 +638,59 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://quark-ceres-740.notion.site/Balancer-Grants-938f1b979810427f8d903a904315da41"
+      }
+    }
+  },
+  "base-creator-grant": {
+    "removedAt": "2026-11-23T20:30:28.538Z",
+    "reason": "program-closed",
+    "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
+    "name": "Base Creator Grant Program",
+    "grant": {
+      "id": "base-creator-grant",
+      "name": "Base Creator Grant Program",
+      "provider": "Base Creator Grant Program",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Base Creator Grant Program Application We're backing Independent creators up to $4,000 who are already making great content around Base and our Builders. Who's this for : Writers covering Base (deep dives, memes, analysis, threads) Streamers and live-show hosts Creators running a recurring show Independent video creators Educators covering Base in their own language If any of that sounds like you, we'd love to hear from you.",
+      "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
+      "ecosystem": "Base",
+      "tags": [
+        "dApps",
+        "Data & Oracles",
+        "DeFi",
+        "DePIN",
+        "DevTooling",
+        "Infra",
+        "Privacy & Security",
+        "Stablecoins & Payments",
+        "AI",
+        "AIAgents"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "base.org",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Base Creator Grant Program Application We're backing Independent creators up to $4,000 who are already making great content around Base and our Builders. Who's this for : Writers covering Base (deep dives, memes, analysis, threads) Streamers and live-show hosts Creators running a recurring show Independent video creators Educators covering Base in their own language If any of that sounds like you, we'd love to hear from you."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
+        "fetchedAt": "2026-11-23T20:18:44.335Z",
+        "wordCount": 134,
+        "method": "meta",
+        "pageTitle": "Base Creator Grant Program Application"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:50.359Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdh54xkxhkHWIPP9N7pRnWWb2HV6qeg7TpDKwpW2qfwb9fY1w/closedform"
       }
     }
   },
@@ -931,6 +801,65 @@
       }
     }
   },
+  "biconomy-grants": {
+    "removedAt": "2026-11-23T20:30:28.538Z",
+    "reason": "program-closed",
+    "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
+    "name": "BiconomyDAO Grants",
+    "grant": {
+      "id": "biconomy-grants",
+      "name": "BiconomyDAO Grants",
+      "provider": "BiconomyDAO",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Simplify web3 applications to make them accessible to everyone",
+      "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
+      "ecosystem": "BiconomyDAO",
+      "tags": [
+        "dApp"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "domain": "biconomy.io",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Micro Grants are for product integration or proposals under $5k",
+            "Micro grants can be applied for on a rolling basis.",
+            "Application currently will run through [Buidl.so](http://buidl.so/)& Builders Tribe",
+            "Priority will be placed on integration of both Gasless & Hyphen",
+            "BRGE (Biconomy Rapid Grant Ecosystem Cohorts) are rapid grants for early organizations already integrated with Biconomy, or are looking to fund a feature or product scale that is applicable additional ecosystem funding up to $25K.",
+            "Application review by DAO Council & Previous Grant Graduates (This will transition into governance voting by Q4 2023).",
+            "Cohort 1 Kick-off • October 2022 ![Image 3: 🙏🏻 Callout icon](blob:http://localhost/2ae2cc6f0544e8fcceb52fb6a599a7ea)Applications CURRENTLY CLOSED Applications will re-open Q1 2023 Get notified when we re-open rapid applications",
+            "APPLICATIONS CLOSED until Q1 2023. Applications to be evaluated by Biconomy General Council (BGC).",
+            "Evaluation will include an assessment of the team, the product, and its contribution to the Biconomy ecosystem.",
+            "Applications will be reviewed and accepted/denied into quarterly cohorts.",
+            "BFG (Biconomy Foundation Grant Ecosystem Cohorts) are expanded grants for organizations that have completed a micro grant +/or BRGE Cohort that are looking to land seed or VC funding and further grow in the Biconomy Ecosystem.",
+            "1st Review & Referral of Application by DAO Council",
+            "Co-marketing DAO Milestones prior to Snapshot & Community Voting",
+            "Cohort 1 Kick-off • Spring 2023 ![Image 5: 🙏🏻 Callout icon](blob:http://localhost/2ae2cc6f0544e8fcceb52fb6a599a7ea)Applications KICK-OFF Spring 2023 Get notified when we open expanded applications",
+            "In Progress Processes for Expanded Grants (Not accepting grants for expanded grants until Spring 2023)"
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
+        "fetchedAt": "2026-11-23T13:42:24.817Z",
+        "wordCount": 247,
+        "method": "paragraphs",
+        "pageTitle": "BiconomyDAO Grants"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:52.190Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50"
+      }
+    }
+  },
   "brevo-startups": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -1032,6 +961,48 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://www.redstone.finance/blog/canton-foundation-backs-redstones-caps-for-private-institutional-data/"
+      }
+    }
+  },
+  "coliseum": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://coliseum.org",
+    "name": "Coliseum",
+    "grant": {
+      "id": "coliseum",
+      "name": "Coliseum",
+      "provider": "Coliseum",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "$50,000 - $250,000",
+      "description": "Coliseum is investing $2M into the future of Web3 gaming. They are supporting innovative gaming projects with financial backing, access to our 2.5M+ player network, and strategic expertise.",
+      "url": "https://coliseum.org",
+      "ecosystem": "Other",
+      "tags": [
+        "Gaming"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "coliseum.org",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Coliseum is investing $2M into the future of Web3 gaming. They are supporting innovative gaming projects with financial backing, access to our 2.5M+ player network, and strategic expertise."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://coliseum.org",
+        "fetchedAt": "2026-11-23T20:05:21.892Z",
+        "wordCount": 28,
+        "method": "listing-summary-unverified-fetch"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:06:59.140Z",
+        "ok": false,
+        "error": "fetch failed"
       }
     }
   },
@@ -1330,6 +1301,117 @@
       }
     }
   },
+  "dev3pack-solana": {
+    "removedAt": "2026-11-23T20:30:28.538Z",
+    "reason": "program-closed",
+    "url": "https://hack.dev3pack.xyz/",
+    "name": "Dev3Pack - The largest Solana university Hackathon",
+    "grant": {
+      "id": "dev3pack-solana",
+      "name": "Dev3Pack - The largest Solana university Hackathon",
+      "provider": "Dev3Pack - The largest Solana university Hackathon",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Join students worldwide for three days of building, 27–29 November 2026 — online or together at a local build station.",
+      "url": "https://hack.dev3pack.xyz/",
+      "ecosystem": "Solana",
+      "tags": [
+        "dApps",
+        "RWAs",
+        "DAOs",
+        "CrossChain",
+        "Data & Oracles",
+        "DeFi",
+        "DePIN",
+        "DevTooling",
+        "Education",
+        "Gaming",
+        "Infra",
+        "NFTs",
+        "Privacy & Security",
+        "PublicGoods",
+        "Social & Community",
+        "Stablecoins & Payments",
+        "Sustainability",
+        "ZK",
+        "DEXs"
+      ],
+      "deadline": "1 November 2026",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Dev3pack Global HackathonDEV3PACKHACKATHON",
+          "paragraphs": [
+            "Join students worldwide for three days of building, 27–29 November 2026 — online or together at a local build station."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Built locally. Connected globally.",
+          "paragraphs": [
+            "Students came together at 40+ build stations around the world."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "One journey, three chapters",
+          "paragraphs": [
+            "Learn together, build something real, and take your idea further."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Solana Rust Bootcamp",
+          "paragraphs": [
+            "Learn Solana and Rust in 🇬🇧 English and 🇪🇸 Spanish before kickoff."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dev3pack Hackathon",
+          "paragraphs": [
+            "Three days of hybrid building — online or at a local build station."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bridge Accelerator",
+          "paragraphs": [
+            "Top teams are invited to the Bridge Accelerator program."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ship it. Win it.",
+          "paragraphs": [
+            "Cash, hardware, perks, a seat in the accelerator."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Solana Rust Bootcamp",
+          "paragraphs": [
+            "Free bootcamp in English and Spanish (2–27 Nov) so you can ship on Solana even if you are new to Rust."
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://hack.dev3pack.xyz/",
+        "fetchedAt": "2026-11-23T20:18:46.574Z",
+        "wordCount": 123,
+        "method": "sections",
+        "pageTitle": "Dev3pack Global Hackathon"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:58.108Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://hack.dev3pack.xyz/"
+      }
+    }
+  },
   "dwf-labs": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -1439,6 +1521,89 @@
       }
     }
   },
+  "endleducfund": {
+    "removedAt": "2026-12-04T12:18:42.740Z",
+    "reason": "url-unreachable",
+    "url": "https://endless.link",
+    "name": "Endless Education Fund",
+    "grant": {
+      "id": "endleducfund",
+      "name": "Endless Education Fund",
+      "provider": "Endless Education Fund",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "To further the long-term development of the Endless ecosystem and strengthen community members’ grasp of the Endless white paper, core products, and development stack, we are officially launching the Endless Education Fund. The program invites developers, researchers, educators, and content creators worldwide to contribute to Endless’s knowledge base by producing systematic, professional, and high-quality educational resources for the entire ecosystem.",
+      "url": "https://endless.link",
+      "ecosystem": "Other",
+      "tags": [
+        "Education",
+        "PublicGoods",
+        "Social & Community",
+        "Events"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "domain": "endless.link",
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Endless Education Fund is an ecosystem grant initiative powered by Endless Education, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Endless Education ecosystem. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
+            "Grant capital is focused on high-priority infrastructure and use cases spanning Education, PublicGoods, Social & Community, Events, helping teams move rapidly from prototype to production with direct technical and distribution support from Endless Education.",
+            "Beyond capital, Endless Education Fund connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
+          ]
+        },
+        {
+          "heading": "Key focus areas & strategic priorities",
+          "paragraphs": [
+            "The technical steering committee for Endless Education Fund seeks proposals that deliver tangible utility and measurable onchain traction to Endless Education ecosystem. Priority categories include:"
+          ],
+          "bullets": [
+            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Endless Education ecosystem.",
+            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
+            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
+            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
+          ]
+        },
+        {
+          "heading": "Eligibility, evaluation & review criteria",
+          "paragraphs": [
+            "Proposals for Endless Education Fund are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
+          ],
+          "bullets": [
+            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
+            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Endless Education ecosystem.",
+            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
+            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
+          ]
+        },
+        {
+          "heading": "How to apply & milestone delivery",
+          "paragraphs": [
+            "Founders and engineering teams can initiate their proposal via the official Endless Education Fund portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
+            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Endless Education's engineering committee to refine project milestones and security specifications.",
+            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3FoQzfPpKE3X6x9MpbJoLDP86zvY5lUoRtqa2ojVnBnmLEA/viewform",
+        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
+        "wordCount": 206,
+        "method": "curated-official-summary",
+        "pageTitle": "Endless Education Fund"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:18:02.358Z",
+        "ok": false,
+        "status": 522,
+        "finalUrl": "https://endless.link/",
+        "error": "HTTP 522"
+      },
+      "logo": "https://www.google.com/s2/favicons?domain=endless.link&sz=128"
+    }
+  },
   "ens-grants": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -1492,6 +1657,87 @@
         "finalUrl": "https://ensgrants.xyz/"
       }
     }
+  },
+  "ethefndesp": {
+    "removedAt": "2026-12-09T22:10:28.604Z",
+    "reason": "stale-url",
+    "url": "https://esp.ethereum.foundation",
+    "name": "Ethereum Foundation Ecosystem Support Program (ESP)",
+    "grant": {
+      "id": "ethefndesp",
+      "name": "Ethereum Foundation Ecosystem Support Program (ESP)",
+      "provider": "Ethereum Foundation",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Flexible / Project-based",
+      "description": "Ethereum Foundation ESP backs open-source teams with direct grants, office hours, and ecosystem introductions across protocol R&D, developer experience, security, and public goods.",
+      "url": "https://esp.ethereum.foundation",
+      "ecosystem": "Ethereum",
+      "tags": [
+        "L1",
+        "Infrastructure",
+        "Public Goods",
+        "Research",
+        "Open Source"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Through Ethereum Foundation Ecosystem Support Program (ESP), Ethereum Foundation backs engineering teams delivering protocols, SDKs, and applications on Ethereum.",
+            "The program provides capital awards structured up to Flexible / Project-based to empower talented engineering teams building scalable onchain solutions.",
+            "Applicants building in L1, Infrastructure, Public Goods, and Research receive funding plus hands-on support from Ethereum Foundation through testnet and mainnet milestones.",
+            "Grantees receive ongoing technical checkpoints from Ethereum Foundation so mainnet launches stay aligned with network standards."
+          ]
+        },
+        {
+          "heading": "Program details",
+          "paragraphs": [
+            "Funding decisions for Ethereum Foundation Ecosystem Support Program (ESP) weigh execution track record and how deliverables advance Ethereum."
+          ]
+        },
+        {
+          "heading": "What gets funded",
+          "paragraphs": [
+            "Priority categories include:"
+          ],
+          "bullets": [
+            "Core protocol work: Smart contract suites and settlement logic targeting Ethereum production use.",
+            "Builder kits: Testing suites, templates, and reference implementations published for Ethereum.",
+            "Infrastructure data: Real-time indexing, oracle integrations, and analytics for Ethereum protocols.",
+            "User software: Accessible apps and integrations that drive transactions on Ethereum.",
+            "Repository hygiene: Clear module boundaries, commit discipline, and automated tests in public GitHub work.",
+            "Strategic relevance: Work that maps to published Ethereum priorities rather than generic forks.",
+            "Builder track record: Prior shipped software, audits, or audits-pending work relevant to the proposal.",
+            "Roadmap clarity: Defined checkpoints, demo artifacts, and metrics tied to each funding gate."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "paragraphs": [
+            "Use the program URL above as the canonical source for Ethereum Foundation Ecosystem Support Program (ESP) rules, benefit tiers, and intake steps.",
+            "Prepare milestone definitions, delivery timeline, GitHub links, and how the build fits Ethereum Foundation's published priorities.",
+            "Send the application using the operator's published channel and watch the page for cohort-specific checklist changes."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://esp.ethereum.foundation",
+        "fetchedAt": "2026-12-09T22:03:49.947Z",
+        "wordCount": 275,
+        "method": "curated-official-summary",
+        "pageTitle": "Ethereum Foundation Ecosystem Support Program (ESP)"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:46:31.242Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://esp.ethereum.foundation/"
+      }
+    },
+    "mergedInto": "ethaudsubx"
   },
   "forge-grant": {
     "removedAt": "2026-11-23T20:19:12.507Z",
@@ -1921,6 +2167,99 @@
       }
     }
   },
+  "interledger-impact": {
+    "removedAt": "2026-11-23T20:30:28.538Z",
+    "reason": "program-closed",
+    "url": "https://interledger.org/grant/education/on-campus/",
+    "name": "Interledger on Local Impact Mini-Grant Program",
+    "grant": {
+      "id": "interledger-impact",
+      "name": "Interledger on Local Impact Mini-Grant Program",
+      "provider": "Interledger on Local Impact Mini-Grant Program",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "From $5,000",
+      "description": "The Interledger on Local Impact Mini-Grant Program, launched by the Interledger Foundation, supports community-led innovation, learning, and community engagement focused on open payments and digital financial inclusion.",
+      "url": "https://interledger.org/grant/education/on-campus/",
+      "ecosystem": "Other",
+      "tags": [
+        "DeFi",
+        "DevTooling",
+        "Infra",
+        "Stablecoins & Payments",
+        "Education",
+        "PublicGoods"
+      ],
+      "deadline": "Thu, Nov 12,",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Interledger on Campus",
+          "paragraphs": [
+            "Supporting student-led initiatives exploring open payments and financial inclusion"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Learning by Doing",
+          "paragraphs": [
+            "Interledger on Campus supports student-led clubs and projects with the funding and support to explore how open financial systems work, whether that’s through hackathons, workshops, research, entrepreneurship initiatives, or peer-driven learning experiences. What matters is genuine curiosity about how financial systems are designed, who they serve, and how they could work better.",
+            "Applications are currently closed for 2026. Subscribe to our grants updates to learn when we reopen this grant."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What Grantees Get",
+          "paragraphs": [],
+          "bullets": [
+            "Funding for workshops, hackathons, events, prototypes, and more (see FAQ for more ideas)",
+            "Opportunities to connect with students, developers, researchers, and open payments communities globally"
+          ]
+        },
+        {
+          "heading": "What We Look For",
+          "paragraphs": [
+            "Applications must be student-led and supported by a faculty supervisor or university department. All applicants should submit:",
+            "Applicants will submit a short application that includes:",
+            "Yes, as long as the project has faculty or institutional support.",
+            "No. Projects can focus on education, research, community engagement, experimentation, or technical development.",
+            "Yes. All projects must have support from a faculty supervisor, department, or recognized university organization."
+          ],
+          "bullets": [
+            "An institutional letter of support confirming fund management and oversight",
+            "Priority review for projects in first half of the year",
+            "Projects are expected to run for no longer than 3 months",
+            "Projects must be completed by December 31, 2026",
+            "A budget and timeline document, outlining key milestones",
+            "An institutional letter of support from an accredited higher education institution confirming fund management and oversight.",
+            "Existing or new student-led clubs, societies or associations at accredited higher education institutions.",
+            "Clubs must be focused on business, finance, computer science, engineering, public policy, governance or related fields.",
+            "Development of small technology prototypes or payment tools"
+          ]
+        },
+        {
+          "heading": "Our Approach to Grantmaking",
+          "paragraphs": [
+            "Check out our Grantmaking FAQs to know our approach and expectations across all our grants."
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://interledger.org/grant/education/on-campus/",
+        "fetchedAt": "2026-11-23T13:41:01.689Z",
+        "wordCount": 283,
+        "method": "sections",
+        "pageTitle": "Interledger Foundation | Interledger on Campus"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:08:05.900Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://interledger.org/grant/education/on-campus/"
+      }
+    }
+  },
   "kava-rise": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -2221,6 +2560,73 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://www.make.com/"
+      }
+    }
+  },
+  "manta-grant": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://manta.network/grants",
+    "name": "Manta Ecosystem Grant Program",
+    "grant": {
+      "id": "manta-grant",
+      "name": "Manta Ecosystem Grant Program",
+      "provider": "Manta Ecosystem Grant Program",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "The Manta Network Ecosystem Grant Program’s goal is to foster innovation and support projects that bring value to the Manta Network ecosystem.",
+      "url": "https://manta.network/grants",
+      "ecosystem": "Ethereum",
+      "tags": [
+        "DeFi",
+        "Gaming",
+        "SocialFi",
+        "Infra",
+        "AI",
+        "DePIN",
+        "NFTs",
+        "Memes",
+        "ZK"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Warning: Target URL returned error 404: Not Found"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "404",
+          "paragraphs": [
+            "The specified file was not found on this website. Please check the URL for mistakes and try again."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why am I seeing this?",
+          "paragraphs": [
+            "This page was generated by the Firebase Command-Line Interface. To modify it, edit the `404.html` file in your project's configured `public` directory."
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://manta.network/grants",
+        "fetchedAt": "2026-11-23T13:48:27.389Z",
+        "wordCount": 48,
+        "method": "paragraphs",
+        "pageTitle": "Manta Ecosystem Grant Program"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:06.739Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://manta.network/grants",
+        "error": "HTTP 404"
       }
     }
   },
@@ -2614,6 +3020,169 @@
         "wordCount": 81,
         "method": "meta",
         "pageTitle": "Airtable | Everyone's app platform"
+      }
+    }
+  },
+  "oasis-grants": {
+    "removedAt": "2026-11-24T09:05:26.918Z",
+    "reason": "url-unreachable",
+    "url": "https://oasis.net/ecosystem/grants",
+    "name": "Oasis Grants Program",
+    "grant": {
+      "id": "oasis-grants",
+      "name": "Oasis Grants Program",
+      "provider": "Oasis Grants Program",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Oasis Protocol grants fund privacy-enabled applications, developer tooling, and security research that strengthens confidential smart contracts on the Oasis Network.",
+      "url": "https://oasis.net/ecosystem/grants",
+      "ecosystem": "Other",
+      "tags": [
+        "AI",
+        "Infra",
+        "Privacy & Security",
+        "dApps"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Warning: Target URL returned error 404: Not Found",
+            "Oasis is proud to be the official sponsor of the Slovenian Cycling Federation.→ [Learn More](https://oasis.net/blog/oasis-sponsors-slovenian-cycling-federation)",
+            "[AI Agents that prove their behavior](https://oasis.net/ai-agents)[Private DeFi without information leakage](https://oasis.net/solutions-defi)[FlexVaults SDK Programmable vaults for any chain](https://oasis.net/flexvaults-sdk)",
+            "[Documentation Technical guides and core protocol concepts.](https://docs.oasis.io/)[Oasis Demos Real-world builds and hackathon highlights.](https://demos.oasis.io/)[GitHub Repo Open-source codebase and core repositories.](https://github.com/oasisprotocol)",
+            "[Ecosystem Hub A curated gallery of projects and partners.](https://oasis.net/ecosystem-hub)[What is Oasis? Learn what Oasis is and how the network works.](https://oasis.net/what-is-oasis)[Community Hub Global collective of advocates and groups.](https://oasis.net/community-hub)[Stake & Bridge Earn rewards and manage assets via Rose App.](https://rose.oasis.io/)[Explorer Real-time on-chain data and network health.](https://explorer.oasis.io/)[Wallets Tools to securely store and manage your assets.](https://docs.oasis.io/general/manage-tokens/#the-wallets)"
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://oasis.net/ecosystem/grants",
+        "fetchedAt": "2026-11-24T09:04:44.952Z",
+        "wordCount": 129,
+        "method": "paragraphs",
+        "pageTitle": "Oasis Grants Program"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-24T09:05:10.188Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://oasis.net/ecosystem/grants",
+        "error": "HTTP 404"
+      }
+    }
+  },
+  "oasis-network-grants": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://oasis.net/ecosystem/grants",
+    "name": "Oasis Network Grants",
+    "grant": {
+      "id": "oasis-network-grants",
+      "name": "Oasis Network Grants",
+      "provider": "Oasis Network",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "The Oasis Bloom Program helps developers kickstart their projects.",
+      "url": "https://oasis.net/ecosystem/grants",
+      "ecosystem": "Oasis Network",
+      "tags": [
+        "Layer-1"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Warning: Target URL returned error 404: Not Found",
+            "Oasis is proud to be the official sponsor of the Slovenian Cycling Federation.→ [Learn More](https://oasis.net/blog/oasis-sponsors-slovenian-cycling-federation)",
+            "[AI Agents Agents that prove their behavior](https://oasis.net/ai-agents)[Private DeFi DeFi without information leakage](https://oasis.net/solutions-defi)[FlexVaults SDK Programmable vaults for any chain](https://oasis.net/flexvaults-sdk)",
+            "[Documentation Technical guides and core protocol concepts.](https://docs.oasis.io/)[Oasis Demos Real-world builds and hackathon highlights.](https://demos.oasis.io/)[GitHub Repo Open-source codebase and core repositories.](https://github.com/oasisprotocol)",
+            "[Ecosystem Hub A curated gallery of projects and partners.](https://oasis.net/ecosystem-hub)[What is Oasis? Learn what Oasis is and how the network works.](https://oasis.net/what-is-oasis)[Community Hub Global collective of advocates and groups.](https://oasis.net/community-hub)[Stake & Bridge Earn rewards and manage assets via Rose App.](https://rose.oasis.io/)[Explorer Real-time on-chain data and network health.](https://explorer.oasis.io/)[Wallets Tools to securely store and manage your assets.](https://docs.oasis.io/general/manage-tokens/#the-wallets)"
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://oasis.net/ecosystem/grants",
+        "fetchedAt": "2026-11-23T13:46:53.405Z",
+        "wordCount": 111,
+        "method": "paragraphs",
+        "pageTitle": "Oasis Network Grants"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:08.849Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://oasis.net/ecosystem/grants",
+        "error": "HTTP 404"
+      }
+    }
+  },
+  "ocean-protocol": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://oceanprotocol.com/discover/grants",
+    "name": "Ocean Protocol",
+    "grant": {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "provider": "Ocean Protocol",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "OceanDAO offers community grants curated by OCEAN holders, towards growing the Ocean ecosystem. Funding is available for building software that uses Ocean, unleashing data, outreach, and improving OceanDAO itself.",
+      "url": "https://oceanprotocol.com/discover/grants",
+      "ecosystem": "Ethereum",
+      "tags": [
+        "Community",
+        "Development"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Published Time: Fri, 13 Nov 2026 03:34:52 GMT",
+            "Warning: Target URL returned error 404: Not Found"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "404 - Oops, that did not work",
+          "paragraphs": [
+            "Pardon us, the page you requested is not here."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Follow Ocean Protocol",
+          "paragraphs": [
+            "[](https://blog.oceanprotocol.com/ \"Blog\")[](https://twitter.com/oceanprotocol \"Twitter\")[](https://discord.gg/TnXjkR5 \"Discord\")[](https://github.com/oceanprotocol \"GitHub\")[](https://www.youtube.com/channel/UCH8TXwmWWAE9TZO0yTBHB3A \"YouTube\")[](https://t.me/OceanProtocol_Community \"Telegram\")[](https://www.meetup.com/Ocean_Protocol_Berlin \"Meetup\")[](https://www.instagram.com/oceanprotocol_/ \"Instagram\")",
+            "We use [cookies](https://oceanprotocol.com/privacy#cookies) to optimize and continuously improve our website. You can accept or reject them, and you can change your settings at any time."
+          ],
+          "bullets": []
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://oceanprotocol.com/discover/grants",
+        "fetchedAt": "2026-11-23T13:47:47.795Z",
+        "wordCount": 59,
+        "method": "paragraphs",
+        "pageTitle": "Ocean Protocol"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:09.098Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://oceanprotocol.com/discover/grants",
+        "error": "HTTP 404"
       }
     }
   },
@@ -3051,6 +3620,50 @@
       }
     }
   },
+  "slack-startups": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://slack.com/startups",
+    "name": "Slack for Startups",
+    "grant": {
+      "id": "slack-startups",
+      "name": "Slack for Startups",
+      "provider": "Slack for Startups",
+      "category": "Developer Infra & Tooling",
+      "type": "Credit / Perk",
+      "amount": "25% to 30% off Pro / Business+",
+      "description": "Team communication with startup partner offers commonly around 25% to 30% off Pro or Business+, useful once the free tier message history limit starts to bite.",
+      "url": "https://slack.com/startups",
+      "ecosystem": "Global",
+      "tags": [
+        "Productivity"
+      ],
+      "deadline": "12 months",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://slack.com/intl/en-in/",
+        "fetchedAt": "2026-11-23T13:44:48.610Z",
+        "wordCount": 25,
+        "method": "meta",
+        "pageTitle": "Slack | AI work platform and productivity tools"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:13.413Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://slack.com/startups",
+        "error": "HTTP 404"
+      }
+    }
+  },
   "spark-desci-fund": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -3101,6 +3714,129 @@
         "ok": true,
         "status": 200,
         "finalUrl": "https://artizen.fund/index/mf/spark-desci-fund-for-radical-researchers?season=5&scroll=no"
+      }
+    }
+  },
+  "stelcommfund": {
+    "removedAt": "2026-12-09T22:10:28.604Z",
+    "reason": "stale-url",
+    "url": "https://communityfund.stellar.org/",
+    "name": "Stellar Community Fund (SCF)",
+    "grant": {
+      "id": "stelcommfund",
+      "name": "Stellar Community Fund (SCF)",
+      "provider": "Stellar Community Fund (SCF)",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "Provides small, accelerated funding and incubation opportunities via local Stellar Ambassador Chapters to help committed early-stage builders execute focused work and accelerate progress toward larger ecosystem opportunities.",
+      "url": "https://communityfund.stellar.org/",
+      "ecosystem": "Stellar",
+      "tags": [
+        "DeFi",
+        "Social",
+        "Stablecoins & Payments",
+        "PublicGoods"
+      ],
+      "deadline": "Rolling / Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "Stellar Community Fund (SCF) is a non-dilutive funding track run by Stellar Community Fund (SCF) for protocols, dev tooling, and applications on Stellar.",
+            "Funding is released in scope-sized tranches tied to agreed milestones so teams can ship production onchain software.",
+            "Capital prioritizes DeFi, Social, Stablecoins & Payments, and PublicGoods, with Stellar Community Fund (SCF) offering technical guidance as teams move from prototype to production.",
+            "Beyond funding, Stellar Community Fund (SCF) links recipients to Stellar Community Fund (SCF) engineers, security partners, and community channels for launch support."
+          ]
+        },
+        {
+          "heading": "Program details",
+          "paragraphs": [
+            "Reviewers for Stellar Community Fund (SCF) look for proposals with measurable traction and clear utility on Stellar."
+          ]
+        },
+        {
+          "heading": "What gets funded",
+          "paragraphs": [
+            "Priority categories include:"
+          ],
+          "bullets": [
+            "Protocol engineering: Audited smart contracts, state logic, and liquidity modules built for Stellar.",
+            "Developer tooling: Open-source SDKs, test harnesses, local dev environments, and docs for Stellar builders.",
+            "Data layer: Oracles, indexers, subgraphs, and telemetry pipelines serving Stellar applications.",
+            "Applications: Wallets, frontends, identity flows, and agent tooling reachable by Stellar users.",
+            "Code quality: Modular repos, test coverage, and review-ready history suitable for open-source release.",
+            "Ecosystem fit: A concrete problem statement tied to bottlenecks or growth on Stellar.",
+            "Team experience: Demonstrated shipping in distributed systems, cryptography, or production web3 code.",
+            "Milestone plan: Sprint-level breakdown with verifiable acceptance criteria per tranche."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "paragraphs": [
+            "Start on https://communityfund.stellar.org/: confirm current eligibility, caps, and required documents Stellar Community Fund (SCF) lists for Stellar Community Fund (SCF).",
+            "Draft a short proposal with team background, scope, milestones, open-source plan, and traction metrics aligned with Stellar.",
+            "Submit through the application form or contact channel on that page; Stellar Community Fund (SCF) accepts rolling intake unless the operator posts a close date."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://communityfund.stellar.org/",
+        "fetchedAt": "2026-12-09T22:03:49.963Z",
+        "wordCount": 293,
+        "method": "sections",
+        "pageTitle": "Stellar Community Fund (SCF)"
+      },
+      "urlLive": {
+        "checkedAt": "2026-12-04T12:46:50.806Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://communityfund.stellar.org/"
+      }
+    },
+    "mergedInto": "stelcommlaun"
+  },
+  "substrate-io-grants": {
+    "removedAt": "2026-11-23T20:07:24.042Z",
+    "reason": "url-unreachable",
+    "url": "https://wiki.polkadot.network/docs/grant-programs",
+    "name": "Substrate.io Grants",
+    "grant": {
+      "id": "substrate-io-grants",
+      "name": "Substrate.io Grants",
+      "provider": "Substrate.io",
+      "category": "Web3 Ecosystem",
+      "type": "Grant",
+      "amount": "Milestone-based",
+      "description": "The Substrate Builders Program directly supports you by connecting you with Parity’s extensive resources, taking your Substrate project to the next level.",
+      "url": "https://wiki.polkadot.network/docs/grant-programs",
+      "ecosystem": "Substrate.io",
+      "tags": [
+        "dApp"
+      ],
+      "deadline": "Rolling",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Program overview",
+          "paragraphs": [
+            "The Substrate Builders Program directly supports you by connecting you with Parity’s extensive resources, taking your Substrate project to the next level."
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://wiki.polkadot.network/docs/grant-programs",
+        "fetchedAt": "2026-11-23T13:48:43.057Z",
+        "wordCount": 22,
+        "method": "listing-summary-unverified-fetch"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:07:15.749Z",
+        "ok": false,
+        "status": 404,
+        "finalUrl": "https://developers.polkadot.com/wiki/docs/grant-programs",
+        "error": "HTTP 404"
       }
     }
   },
@@ -3783,6 +4519,110 @@
       }
     }
   },
+  "webflow-startups": {
+    "removedAt": "2026-11-23T20:30:28.538Z",
+    "reason": "program-closed",
+    "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
+    "name": "Webflow for Startups",
+    "grant": {
+      "id": "webflow-startups",
+      "name": "Webflow for Startups",
+      "provider": "Webflow for Startups",
+      "category": "Developer Infra & Tooling",
+      "type": "Credit / Perk",
+      "amount": "Startup discount / credits – see page",
+      "description": "The Webflow for Startups program ended on June 30, 2026. After careful consideration, we made the decision to sunset the startups program. We no longer accept new applications. All current program participants will be honored through their existing commitments. See the FAQ section below for more details.",
+      "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
+      "ecosystem": "Global",
+      "tags": [
+        "Design"
+      ],
+      "deadline": "Always Open",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Learn how to apply your Webflow for startups promo code to your Webflow site.",
+          "paragraphs": [
+            "The Webflow for Startups program ended on June 30, 2026. After careful consideration, we made the decision to sunset the startups program. We no longer accept new applications. All current program participants will be honored through their existing commitments. See the FAQ section below for more details.",
+            "If you were accepted into the Webflow for startups program before June 30, 2026, you received a promo code for 100% off your first year of a monthly Premium Site plan (and legacy CMS Site plan). If you're an existing program participant within your committed period, you can apply this promo code when purchasing a Site plan for your site."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apply your startups promo code",
+          "paragraphs": [
+            "These steps only apply if you already have a promo code from your Webflow for startups acceptance email. The promo code only applies to monthly billing for the Premium Site plan (and legacy CMS Site plan). It won't work with yearly billing.",
+            "To apply the Webflow startups discount promo code:"
+          ],
+          "bullets": [
+            "Go to Site settings > Plans > Website tab",
+            "Click Upgrade to CMS in the CMS Site plan section",
+            "Enter your promo code from your Webflow startups program acceptance email"
+          ]
+        },
+        {
+          "heading": "Why was Webflow for Startups discontinued?",
+          "paragraphs": [
+            "As we sharpen our focus, we're concentrating our resources on the programs, products, and customer experiences that are most aligned with where the company is headed. As of June 30, 2026, we no longer accept new applications. All current program participants will be honored through their existing commitments."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Will Webflow launch a new startup program in the future?",
+          "paragraphs": [
+            "We don't have plans for a new early-stage program at this time. We'll continue to support startups through our standard plans, educational resources, and product updates. Any future changes will be shared on the Webflow blog or Help Center."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When did the program officially end?",
+          "paragraphs": [
+            "The Webflow for Startups program closed on June 30, 2026. New applications are no longer accepted and program infrastructure is being retired."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What happens if I'm currently in the program?",
+          "paragraphs": [
+            "Your access continues through the end of your committed period as stated in your original acceptance. At the end of that period, your account will transition to our standard plans. You will be notified prior to your expiration date."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Are there other ways for startups to use Webflow?",
+          "paragraphs": [
+            "Yes! Webflow offers a free Starter plan that lets anyone design and build sites at no cost. You can explore the Starter plan and other options on our pricing page."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Related articles",
+          "paragraphs": [],
+          "bullets": [
+            "Updated pricing and simplified plans for May 2026",
+            "How do I view my recent Webflow charges?",
+            "How to accept a client payments request (as a client)",
+            "Why was I charged when my site exceeded its bandwidth limit?",
+            "Updates to our pricing and product strategy for December 2024",
+            "I’ve received an unrecognized charge from Webflow. What should I do?"
+          ]
+        }
+      ],
+      "descriptionSource": {
+        "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
+        "fetchedAt": "2026-11-23T13:41:20.329Z",
+        "wordCount": 423,
+        "method": "sections",
+        "pageTitle": "How to redeem your Webflow for startups discount"
+      },
+      "urlLive": {
+        "checkedAt": "2026-11-23T20:08:34.754Z",
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount"
+      }
+    }
+  },
   "wire-network-accel": {
     "removedAt": "2026-11-23T20:19:12.507Z",
     "reason": "thin-content",
@@ -3980,471 +4820,6 @@
       }
     }
   },
-  "zircuit-grants": {
-    "removedAt": "2026-11-23T20:19:12.507Z",
-    "reason": "thin-content",
-    "url": "https://docs.zircuit.com/build/grants#application-process",
-    "name": "Zircuit Grants Program",
-    "grant": {
-      "id": "zircuit-grants",
-      "name": "Zircuit Grants Program",
-      "provider": "Zircuit Grants Program",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "We are no longer accepting grant applications. This page is kept for reference only and the program is no longer active.",
-      "url": "https://docs.zircuit.com/build/grants#application-process",
-      "ecosystem": "Other",
-      "tags": [
-        "Web3"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "We are no longer accepting grant applications. This page is kept for reference only and the program is no longer active.",
-            "If you are interested in working with us or contributing to the ecosystem, please explore other opportunities in our documentation."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://docs.zircuit.com/build/grants#application-process",
-        "fetchedAt": "2026-11-23T20:19:06.364Z",
-        "wordCount": 62,
-        "method": "paragraphs",
-        "pageTitle": "(Deprecated) Grants Progam | Zircuit"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:36.763Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://docs.zircuit.com/build/grants"
-      }
-    }
-  },
-  "base-creator-grant": {
-    "removedAt": "2026-11-23T20:30:28.538Z",
-    "reason": "program-closed",
-    "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
-    "name": "Base Creator Grant Program",
-    "grant": {
-      "id": "base-creator-grant",
-      "name": "Base Creator Grant Program",
-      "provider": "Base Creator Grant Program",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "Base Creator Grant Program Application We're backing Independent creators up to $4,000 who are already making great content around Base and our Builders. Who's this for : Writers covering Base (deep dives, memes, analysis, threads) Streamers and live-show hosts Creators running a recurring show Independent video creators Educators covering Base in their own language If any of that sounds like you, we'd love to hear from you.",
-      "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
-      "ecosystem": "Base",
-      "tags": [
-        "dApps",
-        "Data & Oracles",
-        "DeFi",
-        "DePIN",
-        "DevTooling",
-        "Infra",
-        "Privacy & Security",
-        "Stablecoins & Payments",
-        "AI",
-        "AIAgents"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "domain": "base.org",
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Base Creator Grant Program Application We're backing Independent creators up to $4,000 who are already making great content around Base and our Builders. Who's this for : Writers covering Base (deep dives, memes, analysis, threads) Streamers and live-show hosts Creators running a recurring show Independent video creators Educators covering Base in their own language If any of that sounds like you, we'd love to hear from you."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://forms.gle/67DrXcKSZU6XVS1q7",
-        "fetchedAt": "2026-11-23T20:18:44.335Z",
-        "wordCount": 134,
-        "method": "meta",
-        "pageTitle": "Base Creator Grant Program Application"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:50.359Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdh54xkxhkHWIPP9N7pRnWWb2HV6qeg7TpDKwpW2qfwb9fY1w/closedform"
-      }
-    }
-  },
-  "biconomy-grants": {
-    "removedAt": "2026-11-23T20:30:28.538Z",
-    "reason": "program-closed",
-    "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
-    "name": "BiconomyDAO Grants",
-    "grant": {
-      "id": "biconomy-grants",
-      "name": "BiconomyDAO Grants",
-      "provider": "BiconomyDAO",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "Simplify web3 applications to make them accessible to everyone",
-      "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
-      "ecosystem": "BiconomyDAO",
-      "tags": [
-        "dApp"
-      ],
-      "deadline": "Rolling",
-      "featured": false,
-      "domain": "biconomy.io",
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Micro Grants are for product integration or proposals under $5k",
-            "Micro grants can be applied for on a rolling basis.",
-            "Application currently will run through [Buidl.so](http://buidl.so/)& Builders Tribe",
-            "Priority will be placed on integration of both Gasless & Hyphen",
-            "BRGE (Biconomy Rapid Grant Ecosystem Cohorts) are rapid grants for early organizations already integrated with Biconomy, or are looking to fund a feature or product scale that is applicable additional ecosystem funding up to $25K.",
-            "Application review by DAO Council & Previous Grant Graduates (This will transition into governance voting by Q4 2023).",
-            "Cohort 1 Kick-off • October 2022 ![Image 3: 🙏🏻 Callout icon](blob:http://localhost/2ae2cc6f0544e8fcceb52fb6a599a7ea)Applications CURRENTLY CLOSED Applications will re-open Q1 2023 Get notified when we re-open rapid applications",
-            "APPLICATIONS CLOSED until Q1 2023. Applications to be evaluated by Biconomy General Council (BGC).",
-            "Evaluation will include an assessment of the team, the product, and its contribution to the Biconomy ecosystem.",
-            "Applications will be reviewed and accepted/denied into quarterly cohorts.",
-            "BFG (Biconomy Foundation Grant Ecosystem Cohorts) are expanded grants for organizations that have completed a micro grant +/or BRGE Cohort that are looking to land seed or VC funding and further grow in the Biconomy Ecosystem.",
-            "1st Review & Referral of Application by DAO Council",
-            "Co-marketing DAO Milestones prior to Snapshot & Community Voting",
-            "Cohort 1 Kick-off • Spring 2023 ![Image 5: 🙏🏻 Callout icon](blob:http://localhost/2ae2cc6f0544e8fcceb52fb6a599a7ea)Applications KICK-OFF Spring 2023 Get notified when we open expanded applications",
-            "In Progress Processes for Expanded Grants (Not accepting grants for expanded grants until Spring 2023)"
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50",
-        "fetchedAt": "2026-11-23T13:42:24.817Z",
-        "wordCount": 247,
-        "method": "paragraphs",
-        "pageTitle": "BiconomyDAO Grants"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:52.190Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://biconomy.notion.site/Biconomy-DAO-Grants-Wiki-56646af2cdcd4806b44b679dee22ce50"
-      }
-    }
-  },
-  "dev3pack-solana": {
-    "removedAt": "2026-11-23T20:30:28.538Z",
-    "reason": "program-closed",
-    "url": "https://hack.dev3pack.xyz/",
-    "name": "Dev3Pack - The largest Solana university Hackathon",
-    "grant": {
-      "id": "dev3pack-solana",
-      "name": "Dev3Pack - The largest Solana university Hackathon",
-      "provider": "Dev3Pack - The largest Solana university Hackathon",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "Join students worldwide for three days of building, 27–29 November 2026 — online or together at a local build station.",
-      "url": "https://hack.dev3pack.xyz/",
-      "ecosystem": "Solana",
-      "tags": [
-        "dApps",
-        "RWAs",
-        "DAOs",
-        "CrossChain",
-        "Data & Oracles",
-        "DeFi",
-        "DePIN",
-        "DevTooling",
-        "Education",
-        "Gaming",
-        "Infra",
-        "NFTs",
-        "Privacy & Security",
-        "PublicGoods",
-        "Social & Community",
-        "Stablecoins & Payments",
-        "Sustainability",
-        "ZK",
-        "DEXs"
-      ],
-      "deadline": "1 November 2026",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Dev3pack Global HackathonDEV3PACKHACKATHON",
-          "paragraphs": [
-            "Join students worldwide for three days of building, 27–29 November 2026 — online or together at a local build station."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Built locally. Connected globally.",
-          "paragraphs": [
-            "Students came together at 40+ build stations around the world."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "One journey, three chapters",
-          "paragraphs": [
-            "Learn together, build something real, and take your idea further."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Solana Rust Bootcamp",
-          "paragraphs": [
-            "Learn Solana and Rust in 🇬🇧 English and 🇪🇸 Spanish before kickoff."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Dev3pack Hackathon",
-          "paragraphs": [
-            "Three days of hybrid building — online or at a local build station."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Bridge Accelerator",
-          "paragraphs": [
-            "Top teams are invited to the Bridge Accelerator program."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Ship it. Win it.",
-          "paragraphs": [
-            "Cash, hardware, perks, a seat in the accelerator."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Solana Rust Bootcamp",
-          "paragraphs": [
-            "Free bootcamp in English and Spanish (2–27 Nov) so you can ship on Solana even if you are new to Rust."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://hack.dev3pack.xyz/",
-        "fetchedAt": "2026-11-23T20:18:46.574Z",
-        "wordCount": 123,
-        "method": "sections",
-        "pageTitle": "Dev3pack Global Hackathon"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:58.108Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://hack.dev3pack.xyz/"
-      }
-    }
-  },
-  "interledger-impact": {
-    "removedAt": "2026-11-23T20:30:28.538Z",
-    "reason": "program-closed",
-    "url": "https://interledger.org/grant/education/on-campus/",
-    "name": "Interledger on Local Impact Mini-Grant Program",
-    "grant": {
-      "id": "interledger-impact",
-      "name": "Interledger on Local Impact Mini-Grant Program",
-      "provider": "Interledger on Local Impact Mini-Grant Program",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "From $5,000",
-      "description": "The Interledger on Local Impact Mini-Grant Program, launched by the Interledger Foundation, supports community-led innovation, learning, and community engagement focused on open payments and digital financial inclusion.",
-      "url": "https://interledger.org/grant/education/on-campus/",
-      "ecosystem": "Other",
-      "tags": [
-        "DeFi",
-        "DevTooling",
-        "Infra",
-        "Stablecoins & Payments",
-        "Education",
-        "PublicGoods"
-      ],
-      "deadline": "Thu, Nov 12,",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Interledger on Campus",
-          "paragraphs": [
-            "Supporting student-led initiatives exploring open payments and financial inclusion"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Learning by Doing",
-          "paragraphs": [
-            "Interledger on Campus supports student-led clubs and projects with the funding and support to explore how open financial systems work, whether that’s through hackathons, workshops, research, entrepreneurship initiatives, or peer-driven learning experiences. What matters is genuine curiosity about how financial systems are designed, who they serve, and how they could work better.",
-            "Applications are currently closed for 2026. Subscribe to our grants updates to learn when we reopen this grant."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "What Grantees Get",
-          "paragraphs": [],
-          "bullets": [
-            "Funding for workshops, hackathons, events, prototypes, and more (see FAQ for more ideas)",
-            "Opportunities to connect with students, developers, researchers, and open payments communities globally"
-          ]
-        },
-        {
-          "heading": "What We Look For",
-          "paragraphs": [
-            "Applications must be student-led and supported by a faculty supervisor or university department. All applicants should submit:",
-            "Applicants will submit a short application that includes:",
-            "Yes, as long as the project has faculty or institutional support.",
-            "No. Projects can focus on education, research, community engagement, experimentation, or technical development.",
-            "Yes. All projects must have support from a faculty supervisor, department, or recognized university organization."
-          ],
-          "bullets": [
-            "An institutional letter of support confirming fund management and oversight",
-            "Priority review for projects in first half of the year",
-            "Projects are expected to run for no longer than 3 months",
-            "Projects must be completed by December 31, 2026",
-            "A budget and timeline document, outlining key milestones",
-            "An institutional letter of support from an accredited higher education institution confirming fund management and oversight.",
-            "Existing or new student-led clubs, societies or associations at accredited higher education institutions.",
-            "Clubs must be focused on business, finance, computer science, engineering, public policy, governance or related fields.",
-            "Development of small technology prototypes or payment tools"
-          ]
-        },
-        {
-          "heading": "Our Approach to Grantmaking",
-          "paragraphs": [
-            "Check out our Grantmaking FAQs to know our approach and expectations across all our grants."
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://interledger.org/grant/education/on-campus/",
-        "fetchedAt": "2026-11-23T13:41:01.689Z",
-        "wordCount": 283,
-        "method": "sections",
-        "pageTitle": "Interledger Foundation | Interledger on Campus"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:05.900Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://interledger.org/grant/education/on-campus/"
-      }
-    }
-  },
-  "webflow-startups": {
-    "removedAt": "2026-11-23T20:30:28.538Z",
-    "reason": "program-closed",
-    "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
-    "name": "Webflow for Startups",
-    "grant": {
-      "id": "webflow-startups",
-      "name": "Webflow for Startups",
-      "provider": "Webflow for Startups",
-      "category": "Developer Infra & Tooling",
-      "type": "Credit / Perk",
-      "amount": "Startup discount / credits – see page",
-      "description": "The Webflow for Startups program ended on June 30, 2026. After careful consideration, we made the decision to sunset the startups program. We no longer accept new applications. All current program participants will be honored through their existing commitments. See the FAQ section below for more details.",
-      "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
-      "ecosystem": "Global",
-      "tags": [
-        "Design"
-      ],
-      "deadline": "Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Learn how to apply your Webflow for startups promo code to your Webflow site.",
-          "paragraphs": [
-            "The Webflow for Startups program ended on June 30, 2026. After careful consideration, we made the decision to sunset the startups program. We no longer accept new applications. All current program participants will be honored through their existing commitments. See the FAQ section below for more details.",
-            "If you were accepted into the Webflow for startups program before June 30, 2026, you received a promo code for 100% off your first year of a monthly Premium Site plan (and legacy CMS Site plan). If you're an existing program participant within your committed period, you can apply this promo code when purchasing a Site plan for your site."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Apply your startups promo code",
-          "paragraphs": [
-            "These steps only apply if you already have a promo code from your Webflow for startups acceptance email. The promo code only applies to monthly billing for the Premium Site plan (and legacy CMS Site plan). It won't work with yearly billing.",
-            "To apply the Webflow startups discount promo code:"
-          ],
-          "bullets": [
-            "Go to Site settings > Plans > Website tab",
-            "Click Upgrade to CMS in the CMS Site plan section",
-            "Enter your promo code from your Webflow startups program acceptance email"
-          ]
-        },
-        {
-          "heading": "Why was Webflow for Startups discontinued?",
-          "paragraphs": [
-            "As we sharpen our focus, we're concentrating our resources on the programs, products, and customer experiences that are most aligned with where the company is headed. As of June 30, 2026, we no longer accept new applications. All current program participants will be honored through their existing commitments."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Will Webflow launch a new startup program in the future?",
-          "paragraphs": [
-            "We don't have plans for a new early-stage program at this time. We'll continue to support startups through our standard plans, educational resources, and product updates. Any future changes will be shared on the Webflow blog or Help Center."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "When did the program officially end?",
-          "paragraphs": [
-            "The Webflow for Startups program closed on June 30, 2026. New applications are no longer accepted and program infrastructure is being retired."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "What happens if I'm currently in the program?",
-          "paragraphs": [
-            "Your access continues through the end of your committed period as stated in your original acceptance. At the end of that period, your account will transition to our standard plans. You will be notified prior to your expiration date."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Are there other ways for startups to use Webflow?",
-          "paragraphs": [
-            "Yes! Webflow offers a free Starter plan that lets anyone design and build sites at no cost. You can explore the Starter plan and other options on our pricing page."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Related articles",
-          "paragraphs": [],
-          "bullets": [
-            "Updated pricing and simplified plans for May 2026",
-            "How do I view my recent Webflow charges?",
-            "How to accept a client payments request (as a client)",
-            "Why was I charged when my site exceeded its bandwidth limit?",
-            "Updates to our pricing and product strategy for December 2024",
-            "I’ve received an unrecognized charge from Webflow. What should I do?"
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount",
-        "fetchedAt": "2026-11-23T13:41:20.329Z",
-        "wordCount": 423,
-        "method": "sections",
-        "pageTitle": "How to redeem your Webflow for startups discount"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:08:34.754Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount"
-      }
-    }
-  },
   "zcash-grants": {
     "removedAt": "2026-11-23T20:30:28.538Z",
     "reason": "program-closed",
@@ -4522,123 +4897,23 @@
       }
     }
   },
-  "anthropic-startup": {
-    "removedAt": "2026-11-23T20:44:29.787Z",
-    "reason": "program-closed",
-    "url": "https://claude.com/programs/startups",
-    "name": "Anthropic Startup Program",
+  "zircuit-grants": {
+    "removedAt": "2026-11-23T20:19:12.507Z",
+    "reason": "thin-content",
+    "url": "https://docs.zircuit.com/build/grants#application-process",
+    "name": "Zircuit Grants Program",
     "grant": {
-      "id": "anthropic-startup",
-      "name": "Anthropic Startup Program",
-      "provider": "Anthropic Startup Program",
-      "category": "Cloud & AI Credits",
-      "type": "Credit / Perk",
-      "amount": "$25,000+ in Claude credits",
-      "description": "Build your company on Claude. Explore the products startups build with, see how founders are shipping, and get stories and playbooks in your inbox. Subscribe to the Claude Startup newsletter to stay connected.",
-      "url": "https://claude.com/programs/startups",
-      "ecosystem": "Global",
-      "tags": [
-        "AI Platforms"
-      ],
-      "deadline": "12 months",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Claude Startups",
-          "paragraphs": [
-            "Build your company on Claude. Explore the products startups build with, see how founders are shipping, and get stories and playbooks in your inbox. Subscribe to the Claude Startup newsletter to stay connected.",
-            "1 of 6: Michael Truell, Co-founder & CEO of Cursor"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Build, ship, and scale with Claude",
-          "paragraphs": [
-            "Claude products for startups give you everything you need to build your idea and support your team."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Claude API",
-          "paragraphs": [
-            "Build on frontier intelligence by adding Claude models with a single integration."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Claude Code",
-          "paragraphs": [
-            "Ship faster with Claude Code. Describe what you need and Claude Code works across your code to build, debug, and ship it."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Claude Managed Agents",
-          "paragraphs": [
-            "Create your own production agents with MCP, code execution, and tool use. Go from prototype to deployed agents in days."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "In good company",
-          "paragraphs": [
-            "A look inside the startups and founders using Claude. See what they shipped and how Claude transformed their business."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Resources",
-          "paragraphs": [
-            "Stories, playbooks, and lessons from founders shipping with Claude."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Building AI-native: Inside the stacks powering Cognition, Gamma, and Harvey",
-          "paragraphs": [
-            "The conversation covers multi-agent orchestration, MCP in production, autonomous agent design, and the tradeoffs each team has worked through along the way.",
-            "The founder's playbook: Building an AI-native startup from idea, MVP, launch, to scale",
-            "How Warp builds self improving agents on Claude",
-            "How CodeRabbit used Claude to build an agent orchestration system"
-          ],
-          "bullets": []
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://claude.com/programs/startups",
-        "fetchedAt": "2026-11-23T13:40:47.197Z",
-        "wordCount": 656,
-        "method": "sections",
-        "pageTitle": "Claude for Startups program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-11-23T20:07:34.873Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://claude.com/programs/startups"
-      }
-    }
-  },
-  "oasis-grants": {
-    "removedAt": "2026-11-24T09:05:26.918Z",
-    "reason": "url-unreachable",
-    "url": "https://oasis.net/ecosystem/grants",
-    "name": "Oasis Grants Program",
-    "grant": {
-      "id": "oasis-grants",
-      "name": "Oasis Grants Program",
-      "provider": "Oasis Grants Program",
+      "id": "zircuit-grants",
+      "name": "Zircuit Grants Program",
+      "provider": "Zircuit Grants Program",
       "category": "Web3 Ecosystem",
       "type": "Grant",
       "amount": "Milestone-based",
-      "description": "Oasis Protocol grants fund privacy-enabled applications, developer tooling, and security research that strengthens confidential smart contracts on the Oasis Network.",
-      "url": "https://oasis.net/ecosystem/grants",
+      "description": "We are no longer accepting grant applications. This page is kept for reference only and the program is no longer active.",
+      "url": "https://docs.zircuit.com/build/grants#application-process",
       "ecosystem": "Other",
       "tags": [
-        "AI",
-        "Infra",
-        "Privacy & Security",
-        "dApps"
+        "Web3"
       ],
       "deadline": "Rolling / Always Open",
       "featured": false,
@@ -4646,518 +4921,25 @@
         {
           "heading": "Program overview",
           "paragraphs": [
-            "Warning: Target URL returned error 404: Not Found",
-            "Oasis is proud to be the official sponsor of the Slovenian Cycling Federation.→ [Learn More](https://oasis.net/blog/oasis-sponsors-slovenian-cycling-federation)",
-            "[AI Agents that prove their behavior](https://oasis.net/ai-agents)[Private DeFi without information leakage](https://oasis.net/solutions-defi)[FlexVaults SDK Programmable vaults for any chain](https://oasis.net/flexvaults-sdk)",
-            "[Documentation Technical guides and core protocol concepts.](https://docs.oasis.io/)[Oasis Demos Real-world builds and hackathon highlights.](https://demos.oasis.io/)[GitHub Repo Open-source codebase and core repositories.](https://github.com/oasisprotocol)",
-            "[Ecosystem Hub A curated gallery of projects and partners.](https://oasis.net/ecosystem-hub)[What is Oasis? Learn what Oasis is and how the network works.](https://oasis.net/what-is-oasis)[Community Hub Global collective of advocates and groups.](https://oasis.net/community-hub)[Stake & Bridge Earn rewards and manage assets via Rose App.](https://rose.oasis.io/)[Explorer Real-time on-chain data and network health.](https://explorer.oasis.io/)[Wallets Tools to securely store and manage your assets.](https://docs.oasis.io/general/manage-tokens/#the-wallets)"
+            "We are no longer accepting grant applications. This page is kept for reference only and the program is no longer active.",
+            "If you are interested in working with us or contributing to the ecosystem, please explore other opportunities in our documentation."
           ],
           "bullets": []
         }
       ],
       "descriptionSource": {
-        "url": "https://oasis.net/ecosystem/grants",
-        "fetchedAt": "2026-11-24T09:04:44.952Z",
-        "wordCount": 129,
+        "url": "https://docs.zircuit.com/build/grants#application-process",
+        "fetchedAt": "2026-11-23T20:19:06.364Z",
+        "wordCount": 62,
         "method": "paragraphs",
-        "pageTitle": "Oasis Grants Program"
+        "pageTitle": "(Deprecated) Grants Progam | Zircuit"
       },
       "urlLive": {
-        "checkedAt": "2026-11-24T09:05:10.188Z",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://oasis.net/ecosystem/grants",
-        "error": "HTTP 404"
-      }
-    }
-  },
-  "endleducfund": {
-    "removedAt": "2026-12-04T12:18:42.740Z",
-    "reason": "url-unreachable",
-    "url": "https://endless.link",
-    "name": "Endless Education Fund",
-    "grant": {
-      "id": "endleducfund",
-      "name": "Endless Education Fund",
-      "provider": "Endless Education Fund",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "To further the long-term development of the Endless ecosystem and strengthen community members’ grasp of the Endless white paper, core products, and development stack, we are officially launching the Endless Education Fund. The program invites developers, researchers, educators, and content creators worldwide to contribute to Endless’s knowledge base by producing systematic, professional, and high-quality educational resources for the entire ecosystem.",
-      "url": "https://endless.link",
-      "ecosystem": "Other",
-      "tags": [
-        "Education",
-        "PublicGoods",
-        "Social & Community",
-        "Events"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "domain": "endless.link",
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Endless Education Fund is an ecosystem grant initiative powered by Endless Education, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Endless Education ecosystem. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
-            "Grant capital is focused on high-priority infrastructure and use cases spanning Education, PublicGoods, Social & Community, Events, helping teams move rapidly from prototype to production with direct technical and distribution support from Endless Education.",
-            "Beyond capital, Endless Education Fund connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
-          ]
-        },
-        {
-          "heading": "Key focus areas & strategic priorities",
-          "paragraphs": [
-            "The technical steering committee for Endless Education Fund seeks proposals that deliver tangible utility and measurable onchain traction to Endless Education ecosystem. Priority categories include:"
-          ],
-          "bullets": [
-            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Endless Education ecosystem.",
-            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
-            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
-            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
-          ]
-        },
-        {
-          "heading": "Eligibility, evaluation & review criteria",
-          "paragraphs": [
-            "Proposals for Endless Education Fund are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
-          ],
-          "bullets": [
-            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
-            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Endless Education ecosystem.",
-            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
-            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
-          ]
-        },
-        {
-          "heading": "How to apply & milestone delivery",
-          "paragraphs": [
-            "Founders and engineering teams can initiate their proposal via the official Endless Education Fund portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
-            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Endless Education's engineering committee to refine project milestones and security specifications.",
-            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3FoQzfPpKE3X6x9MpbJoLDP86zvY5lUoRtqa2ojVnBnmLEA/viewform",
-        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
-        "wordCount": 206,
-        "method": "curated-official-summary",
-        "pageTitle": "Endless Education Fund"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:18:02.358Z",
-        "ok": false,
-        "status": 522,
-        "finalUrl": "https://endless.link/",
-        "error": "HTTP 522"
-      },
-      "logo": "https://www.google.com/s2/favicons?domain=endless.link&sz=128"
-    }
-  },
-  "nosa-ai-g": {
-    "removedAt": "2026-12-04T12:24:36.652Z",
-    "reason": "url-unreachable",
-    "url": "https://grants.nosana.com/",
-    "name": "Nosana AI Grants",
-    "grant": {
-      "id": "nosa-ai-g",
-      "name": "Nosana AI Grants",
-      "provider": "Nosana AI Grants",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "$5,000 - $50,000",
-      "description": "Nosana AI Grants award $5,000 to $50,000 in cash and decentralized GPU compute credits to developers building open-source AI inference pipelines and agents on Solana.",
-      "url": "https://grants.nosana.com/",
-      "ecosystem": "Solana",
-      "tags": [
-        "AI",
-        "AIAgents",
-        "Data & Oracles",
-        "DePIN",
-        "DevTooling",
-        "Education",
-        "Infra"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Nosana AI Grants is an ecosystem grant initiative powered by Nosana AI, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Solana. The program provides capital awards structured up to $5,000 - $50,000 to empower talented engineering teams building scalable onchain solutions.",
-            "Grant capital is focused on high-priority infrastructure and use cases spanning AI, AIAgents, Data & Oracles, DePIN, helping teams move rapidly from prototype to production with direct technical and distribution support from Nosana AI.",
-            "Beyond capital, Nosana AI Grants connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
-          ]
-        },
-        {
-          "heading": "Key focus areas & strategic priorities",
-          "paragraphs": [
-            "The technical steering committee for Nosana AI Grants seeks proposals that deliver tangible utility and measurable onchain traction to Solana. Priority categories include:"
-          ],
-          "bullets": [
-            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Solana.",
-            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
-            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
-            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
-          ]
-        },
-        {
-          "heading": "Eligibility, evaluation & review criteria",
-          "paragraphs": [
-            "Proposals for Nosana AI Grants are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
-          ],
-          "bullets": [
-            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
-            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Solana.",
-            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
-            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
-          ]
-        },
-        {
-          "heading": "How to apply & milestone delivery",
-          "paragraphs": [
-            "Founders and engineering teams can initiate their proposal via the official Nosana AI Grants portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
-            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Nosana AI's engineering committee to refine project milestones and security specifications.",
-            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://grants.nosana.com/",
-        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
-        "wordCount": 187,
-        "method": "curated-official-summary",
-        "pageTitle": "Nosana AI Grants"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:24:08.843Z",
-        "ok": false,
-        "status": 525,
-        "finalUrl": "https://grants.nosana.com/",
-        "error": "HTTP 525"
-      },
-      "logo": "https://www.google.com/s2/favicons?domain=grants.nosana.com&sz=128",
-      "domain": "nosana.com"
-    }
-  },
-  "arweavegrants": {
-    "removedAt": "2026-12-04T12:31:08.190Z",
-    "reason": "url-unreachable",
-    "url": "https://arweave.org/funding",
-    "name": "Arweave",
-    "grant": {
-      "id": "arweavegrants",
-      "name": "Arweave",
-      "provider": "Arweave",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "Arweave Open Web Grants provide non-dilutive funding, storage endowments, and technical guidance for developers building decentralized applications, permanent data archives, and AO compute agents.",
-      "url": "https://arweave.org/funding",
-      "ecosystem": "Arweave",
-      "tags": [
-        "Development"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "domain": "arweave.org",
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Arweave is an ecosystem grant initiative powered by Arweave, designed to accelerate the development of critical protocols, developer tooling, and decentralized applications across Arweave. The program provides milestone-based tranches sized according to project scope to empower talented engineering teams building scalable onchain solutions.",
-            "Grant capital is focused on high-priority infrastructure and use cases spanning Development, helping teams move rapidly from prototype to production with direct technical and distribution support from Arweave.",
-            "Beyond capital, Arweave connects recipients with core network engineers, security auditors, and community stakeholders to ensure smooth mainnet deployment and sustained user adoption."
-          ]
-        },
-        {
-          "heading": "Key focus areas & strategic priorities",
-          "paragraphs": [
-            "The technical steering committee for Arweave seeks proposals that deliver tangible utility and measurable onchain traction to Arweave. Priority categories include:"
-          ],
-          "bullets": [
-            "Decentralized protocol engineering: Implementing secure smart contracts, state transition logic, and liquidity protocols tailored to Arweave.",
-            "Developer frameworks & SDKs: Building open-source client libraries, testing suites, local testnets, and developer documentation that streamline onboarding.",
-            "Data availability & indexing infrastructure: Engineering high-throughput oracles, event indexers, and subgraphs for real-time protocol telemetry.",
-            "User-facing applications & interfaces: Launching accessible frontends, decentralized identity integrations, and automated agent workflows for global users."
-          ]
-        },
-        {
-          "heading": "Eligibility, evaluation & review criteria",
-          "paragraphs": [
-            "Proposals for Arweave are reviewed by core engineers and ecosystem evaluators using four primary criteria:"
-          ],
-          "bullets": [
-            "Architectural rigor and code quality: Well-structured GitHub repositories featuring clean commit histories, modular contracts, and comprehensive unit tests.",
-            "Clear ecosystem alignment: A focused value proposition that solves tangible technical bottlenecks or drives sustained transaction activity on Arweave.",
-            "Team capability: Proven track record in software engineering, cryptography, or distributed systems capable of shipping complex deliverables on schedule.",
-            "Milestone feasibility: A well-defined work breakdown structure with concrete, verifiable acceptance criteria for each development sprint."
-          ]
-        },
-        {
-          "heading": "How to apply & milestone delivery",
-          "paragraphs": [
-            "Founders and engineering teams can initiate their proposal via the official Arweave portal. Submissions must include an architectural overview, link to public or private repositories, deliverable milestones, and budget allocation breakdown.",
-            "Applications are reviewed on a rolling intake cadence. Shortlisted teams participate in a technical discovery interview with Arweave's engineering committee to refine project milestones and security specifications.",
-            "Disbursements are milestone-gated: an initial tranche (25-30%) is provided upon onboarding, followed by milestone releases upon testnet deployment, successful smart contract audits, and production mainnet launch."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://forms.gle/Q6UwKvCkvqxdngrQ8",
-        "fetchedAt": "2026-11-25T09:56:39.129798+00:00",
-        "wordCount": 189,
-        "method": "curated-official-summary",
-        "pageTitle": "Arweave"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:30:29.231Z",
-        "ok": false,
-        "error": "The operation was aborted due to timeout"
-      },
-      "logo": "https://www.google.com/s2/favicons?domain=arweave.org&sz=128"
-    }
-  },
-  "aptofndgpx": {
-    "removedAt": "2026-12-09T22:10:28.604Z",
-    "reason": "stale-url",
-    "url": "https://aptosnetwork.com/grants",
-    "name": "Aptos Foundation Grants Program",
-    "grant": {
-      "id": "aptofndgpx",
-      "name": "Aptos Foundation Grants Program",
-      "provider": "Aptos Foundation",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "$5,000 - $50,000+",
-      "description": "Non-dilutive grants empowering teams building consumer applications, Move smart contracts, DeFi liquidity, and social protocols on Aptos.",
-      "url": "https://aptosnetwork.com/grants",
-      "ecosystem": "Aptos",
-      "tags": [
-        "Move",
-        "L1",
-        "Consumer Tech",
-        "DeFi"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Aptos Foundation Grants Program offers grant capital from Aptos Foundation for teams expanding Aptos with production-grade onchain products.",
-            "The program provides capital awards structured up to $5,000 - $50,000+ to empower talented engineering teams building scalable onchain solutions.",
-            "Award decisions favor Move, L1, Consumer Tech, and DeFi initiatives where Aptos Foundation can help with engineering reviews and ecosystem distribution.",
-            "Support does not end at the wire: Aptos Foundation Grants Program pairs teams with Aptos Foundation staff and partners through deployment and adoption."
-          ]
-        },
-        {
-          "heading": "Program details",
-          "paragraphs": [
-            "Reviewers for Aptos Foundation Grants Program look for proposals with measurable traction and clear utility on Aptos."
-          ]
-        },
-        {
-          "heading": "What gets funded",
-          "paragraphs": [
-            "Priority categories include:"
-          ],
-          "bullets": [
-            "Onchain protocols: Secure contract systems and liquidity design aimed at Aptos deployments.",
-            "Frameworks and clients: Libraries, CLIs, and sample apps that shorten onboarding on Aptos.",
-            "Indexing and feeds: High-throughput data services, event parsers, and oracle networks on Aptos.",
-            "Product surfaces: Consumer or pro interfaces, onboarding, and automation atop Aptos.",
-            "Engineering standards: Documented architectures, CI, and contract tests reviewers can verify.",
-            "Network alignment: Proposals that show how deliverables unlock usage or infra gaps on Aptos.",
-            "Execution record: Engineers who have delivered complex repositories on schedule with public artifacts.",
-            "Delivery schedule: Work packages reviewers can audit independently before the next payout."
-          ]
-        },
-        {
-          "heading": "How to apply",
-          "paragraphs": [
-            "Read the live criteria at https://aptosnetwork.com/grants (the official program site) before you prepare materials for Aptos Foundation Grants Program.",
-            "Assemble a proposal covering problem statement, technical design, milestone schedule, budget, and links to repos or demos.",
-            "File via the intake link or email published on the program page. Rolling programs may pause cohorts without updating third-party listings."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://aptosnetwork.com/grants",
-        "fetchedAt": "2026-12-09T22:03:49.937Z",
-        "wordCount": 275,
-        "method": "paragraphs",
-        "pageTitle": "Aptos Foundation Grants Program"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:46:17.155Z",
-        "ok": true,
-        "status": 429,
-        "finalUrl": "https://aptosnetwork.com/grants",
-        "error": "rate-limited-assumed-live"
-      }
-    },
-    "mergedInto": "aptoseaucr"
-  },
-  "ethefndesp": {
-    "removedAt": "2026-12-09T22:10:28.604Z",
-    "reason": "stale-url",
-    "url": "https://esp.ethereum.foundation",
-    "name": "Ethereum Foundation Ecosystem Support Program (ESP)",
-    "grant": {
-      "id": "ethefndesp",
-      "name": "Ethereum Foundation Ecosystem Support Program (ESP)",
-      "provider": "Ethereum Foundation",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Flexible / Project-based",
-      "description": "Ethereum Foundation ESP backs open-source teams with direct grants, office hours, and ecosystem introductions across protocol R&D, developer experience, security, and public goods.",
-      "url": "https://esp.ethereum.foundation",
-      "ecosystem": "Ethereum",
-      "tags": [
-        "L1",
-        "Infrastructure",
-        "Public Goods",
-        "Research",
-        "Open Source"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": true,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Through Ethereum Foundation Ecosystem Support Program (ESP), Ethereum Foundation backs engineering teams delivering protocols, SDKs, and applications on Ethereum.",
-            "The program provides capital awards structured up to Flexible / Project-based to empower talented engineering teams building scalable onchain solutions.",
-            "Applicants building in L1, Infrastructure, Public Goods, and Research receive funding plus hands-on support from Ethereum Foundation through testnet and mainnet milestones.",
-            "Grantees receive ongoing technical checkpoints from Ethereum Foundation so mainnet launches stay aligned with network standards."
-          ]
-        },
-        {
-          "heading": "Program details",
-          "paragraphs": [
-            "Funding decisions for Ethereum Foundation Ecosystem Support Program (ESP) weigh execution track record and how deliverables advance Ethereum."
-          ]
-        },
-        {
-          "heading": "What gets funded",
-          "paragraphs": [
-            "Priority categories include:"
-          ],
-          "bullets": [
-            "Core protocol work: Smart contract suites and settlement logic targeting Ethereum production use.",
-            "Builder kits: Testing suites, templates, and reference implementations published for Ethereum.",
-            "Infrastructure data: Real-time indexing, oracle integrations, and analytics for Ethereum protocols.",
-            "User software: Accessible apps and integrations that drive transactions on Ethereum.",
-            "Repository hygiene: Clear module boundaries, commit discipline, and automated tests in public GitHub work.",
-            "Strategic relevance: Work that maps to published Ethereum priorities rather than generic forks.",
-            "Builder track record: Prior shipped software, audits, or audits-pending work relevant to the proposal.",
-            "Roadmap clarity: Defined checkpoints, demo artifacts, and metrics tied to each funding gate."
-          ]
-        },
-        {
-          "heading": "How to apply",
-          "paragraphs": [
-            "Use the program URL above as the canonical source for Ethereum Foundation Ecosystem Support Program (ESP) rules, benefit tiers, and intake steps.",
-            "Prepare milestone definitions, delivery timeline, GitHub links, and how the build fits Ethereum Foundation's published priorities.",
-            "Send the application using the operator's published channel and watch the page for cohort-specific checklist changes."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://esp.ethereum.foundation",
-        "fetchedAt": "2026-12-09T22:03:49.947Z",
-        "wordCount": 275,
-        "method": "curated-official-summary",
-        "pageTitle": "Ethereum Foundation Ecosystem Support Program (ESP)"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:46:31.242Z",
+        "checkedAt": "2026-11-23T20:08:36.763Z",
         "ok": true,
         "status": 200,
-        "finalUrl": "https://esp.ethereum.foundation/"
+        "finalUrl": "https://docs.zircuit.com/build/grants"
       }
-    },
-    "mergedInto": "ethaudsubx"
-  },
-  "stelcommfund": {
-    "removedAt": "2026-12-09T22:10:28.604Z",
-    "reason": "stale-url",
-    "url": "https://communityfund.stellar.org/",
-    "name": "Stellar Community Fund (SCF)",
-    "grant": {
-      "id": "stelcommfund",
-      "name": "Stellar Community Fund (SCF)",
-      "provider": "Stellar Community Fund (SCF)",
-      "category": "Web3 Ecosystem",
-      "type": "Grant",
-      "amount": "Milestone-based",
-      "description": "Provides small, accelerated funding and incubation opportunities via local Stellar Ambassador Chapters to help committed early-stage builders execute focused work and accelerate progress toward larger ecosystem opportunities.",
-      "url": "https://communityfund.stellar.org/",
-      "ecosystem": "Stellar",
-      "tags": [
-        "DeFi",
-        "Social",
-        "Stablecoins & Payments",
-        "PublicGoods"
-      ],
-      "deadline": "Rolling / Always Open",
-      "featured": false,
-      "sections": [
-        {
-          "heading": "Program overview",
-          "paragraphs": [
-            "Stellar Community Fund (SCF) is a non-dilutive funding track run by Stellar Community Fund (SCF) for protocols, dev tooling, and applications on Stellar.",
-            "Funding is released in scope-sized tranches tied to agreed milestones so teams can ship production onchain software.",
-            "Capital prioritizes DeFi, Social, Stablecoins & Payments, and PublicGoods, with Stellar Community Fund (SCF) offering technical guidance as teams move from prototype to production.",
-            "Beyond funding, Stellar Community Fund (SCF) links recipients to Stellar Community Fund (SCF) engineers, security partners, and community channels for launch support."
-          ]
-        },
-        {
-          "heading": "Program details",
-          "paragraphs": [
-            "Reviewers for Stellar Community Fund (SCF) look for proposals with measurable traction and clear utility on Stellar."
-          ]
-        },
-        {
-          "heading": "What gets funded",
-          "paragraphs": [
-            "Priority categories include:"
-          ],
-          "bullets": [
-            "Protocol engineering: Audited smart contracts, state logic, and liquidity modules built for Stellar.",
-            "Developer tooling: Open-source SDKs, test harnesses, local dev environments, and docs for Stellar builders.",
-            "Data layer: Oracles, indexers, subgraphs, and telemetry pipelines serving Stellar applications.",
-            "Applications: Wallets, frontends, identity flows, and agent tooling reachable by Stellar users.",
-            "Code quality: Modular repos, test coverage, and review-ready history suitable for open-source release.",
-            "Ecosystem fit: A concrete problem statement tied to bottlenecks or growth on Stellar.",
-            "Team experience: Demonstrated shipping in distributed systems, cryptography, or production web3 code.",
-            "Milestone plan: Sprint-level breakdown with verifiable acceptance criteria per tranche."
-          ]
-        },
-        {
-          "heading": "How to apply",
-          "paragraphs": [
-            "Start on https://communityfund.stellar.org/: confirm current eligibility, caps, and required documents Stellar Community Fund (SCF) lists for Stellar Community Fund (SCF).",
-            "Draft a short proposal with team background, scope, milestones, open-source plan, and traction metrics aligned with Stellar.",
-            "Submit through the application form or contact channel on that page; Stellar Community Fund (SCF) accepts rolling intake unless the operator posts a close date."
-          ]
-        }
-      ],
-      "descriptionSource": {
-        "url": "https://communityfund.stellar.org/",
-        "fetchedAt": "2026-12-09T22:03:49.963Z",
-        "wordCount": 293,
-        "method": "sections",
-        "pageTitle": "Stellar Community Fund (SCF)"
-      },
-      "urlLive": {
-        "checkedAt": "2026-12-04T12:46:50.806Z",
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://communityfund.stellar.org/"
-      }
-    },
-    "mergedInto": "stelcommlaun"
+    }
   }
 }
