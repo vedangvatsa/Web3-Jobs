@@ -17149,7 +17149,7 @@
     "sentAt": "2026-12-14T19:58:04.903Z"
   },
   "2d212383-68c2-4f08-be00-9395d39c36c0": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T08:49:28.233Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -17263,6 +17263,8 @@
       }
     ],
     "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng929?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SAP Engineer</a>\n- Ava Labs is hiring <a href=\"https://hashtagweb3.com/ep2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Producer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/imst?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Incident Management Specialist</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/ob18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Onboarding Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls562?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Senior Manager</a>",
-    "slotKey": "2026-12-15:morning"
+    "slotKey": "2026-12-15:morning",
+    "messageId": 16742,
+    "sentAt": "2026-12-15T08:49:31.311Z"
   }
 }
