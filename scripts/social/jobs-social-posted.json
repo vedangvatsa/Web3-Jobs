@@ -291243,7 +291243,8 @@
       },
       "account": "channel:dev",
       "attemptId": "5ef41fe8-4522-4c72-b34f-68515386e6a5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x45376dcfcffd58907d386da678956a9e04559c76"
     }
   ]
 }
