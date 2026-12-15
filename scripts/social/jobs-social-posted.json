@@ -293803,6 +293803,40 @@
       "attemptId": "08c9ab14-46fc-420d-a25b-8ff8bc41e08a",
       "verification": "verified",
       "postId": "0xde0fa7934d2179d7b47c60c94b47027c9adec917"
+    },
+    {
+      "slug": "pme",
+      "company": "Bybit",
+      "title": "Project Management Expert",
+      "platform": "farcaster",
+      "postedAt": "2026-12-15T23:45:14.701Z",
+      "expectedText": "Bybit is hiring Project Management Expert\n\nhttps://hashtagweb3.com/pme/fc",
+      "snapshot": {
+        "id": "4944123101",
+        "title": "Project Management Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+        "date": "2026-11-16T04:29:47-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "CTO Office",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pme"
+      },
+      "payload": {
+        "text": "Bybit is hiring Project Management Expert\n\nhttps://hashtagweb3.com/pme/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pme/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "8b3d6544-008f-4467-81f6-ac6ccdcf71b4",
+      "verification": "creating"
     }
   ]
 }
