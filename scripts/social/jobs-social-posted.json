@@ -291712,6 +291712,34 @@
       "attemptId": "0f87db16-6994-4f6c-81b7-0027c7d861f4",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ac3",
+      "company": "Stripe",
+      "title": "Administrative Coordinator",
+      "platform": "facebook",
+      "postedAt": "2026-12-15T08:55:53.617Z",
+      "expectedText": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac3/fb",
+      "snapshot": {
+        "id": "8442867",
+        "title": "Administrative Coordinator",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8442867",
+        "date": "2026-12-03T15:05:37-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin, IE",
+        "department": "6220 Executive Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ac3"
+      },
+      "payload": {
+        "message": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac3/fb",
+        "link": "https://hashtagweb3.com/ac3/fb"
+      },
+      "attemptId": "f45d77f5-5744-4991-b01b-cdccb6b126d0",
+      "verification": "creating"
     }
   ]
 }
