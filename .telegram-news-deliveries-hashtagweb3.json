@@ -2705,5 +2705,36 @@
     "slotKey": "2026-12-14:evening",
     "messageId": 156752,
     "sentAt": "2026-12-14T20:03:29.297Z"
+  },
+  "143ae08a-b8d3-458b-af91-7d27f1083f32": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T08:58:19.396Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Sui enables gasless stablecoin transfers using post-quantum keys",
+        "summary": "The network now covers transaction costs for stablecoin payments signed with ML-DSA-65 quantum-resistant security keys.",
+        "link": "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Sui says stablecoin transfers signed with post-quantum keys cost no gas"
+      },
+      {
+        "index": -1,
+        "headline": "BitGo Adds Jupiter Validator for Solana Staking",
+        "summary": "Institutional users can delegate SOL directly from custody to Jupiter's validator, which holds 9.72 million SOL.",
+        "link": "https://hashtagweb3.com/bitgojupiter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "BitGo adds Jupiter validator as SOL staking option for custody clients"
+      },
+      {
+        "index": -1,
+        "headline": "NY Seeks $1.37 Billion Judgment Against NovaTech Founders",
+        "summary": "The state attorney general also announced nearly $6 million in settlements with four NovaTech promoters.",
+        "link": "https://hashtagweb3.com/novatechjudgment?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "New York Seeks $1.37 Billion Judgment From NovaTech Founders"
+      }
+    ],
+    "slotKey": "2026-12-15:morning"
   }
 }
