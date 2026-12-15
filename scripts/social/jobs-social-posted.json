@@ -289997,7 +289997,8 @@
       },
       "account": "profile",
       "attemptId": "22fbbb1a-a7d2-4aa0-86e3-891756ad135e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0e3c584fdbe0bedd5a93589076aff6092f6e4f34"
     }
   ]
 }
