@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-14T19:57:42.770Z",
+  "generatedAt": "2026-12-15T03:21:27.514Z",
   "items": [
+    {
+      "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
+      "link": "https://dailyhodl.com/2026/12/14/polymarket-launches-50000-pre-ipo-trading-competition/",
+      "pubDate": "Tue, 15 Dec 2026 02:59:21 +0000",
+      "creator": "Chainwire",
+      "contentSnippet": "New York, United States, 15th December 2026, Chainwire\nThe post Polymarket Launches $50,000 Pre-IPO Trading Competition appeared first on The Daily Ho...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 01:43:07 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+      "pubDate": "Mon, 14 Dec 2026 23:59:32 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "A New York City Council meeting grew contentious between members and executives, with council members threatening legal action.",
+      "source": "The Block"
+    },
+    {
+      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "pubDate": "Mon, 14 Dec 2026 22:36:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family m...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 22:29:25 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users und...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "pubDate": "Mon, 14 Dec 2026 22:09:44 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 21:51:41 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 21:27:06 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 20:08:57 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
       "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
@@ -26,14 +98,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "pubDate": "Mon, 14 Dec 2026 18:00:00 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to appl...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
       "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
       "pubDate": "Mon, 14 Dec 2026 17:46:03 +0000",
@@ -51,7 +115,7 @@
     },
     {
       "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 14 Dec 2026 17:27:42 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
@@ -80,14 +144,6 @@
       "creator": "Blockchain.News",
       "contentSnippet": "The SEC approved the PCAOB's $350 million 2027 budget, reflecting a 3.4% reduction and a focus on efficiency through technology and training investmen...",
       "source": "Blockchain.News"
-    },
-    {
-      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-      "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-      "pubDate": "Mon, 14 Dec 2026 16:45:07 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "A ruling from the Supreme Judicial Court agreed with a lower court that state authorities should be able to halt event contracts on sporting matters.",
-      "source": "Coindesk"
     },
     {
       "title": "In the age of AI, cryptography cannot stand still",
@@ -239,6 +295,14 @@
       "pubDate": "Mon, 14 Dec 2026 10:16:02 +0000",
       "creator": "Francisco Rodrigues",
       "contentSnippet": "Your look at what's coming in the week starting Dec. 14.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+      "pubDate": "Mon, 14 Dec 2026 10:09:04 +0000",
+      "creator": "James Van Straten",
+      "contentSnippet": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
       "source": "Coindesk"
     },
     {
@@ -418,14 +482,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
@@ -482,19 +538,19 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "pubDate": "Fri, 11 Dec 2026 17:51:22 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
       "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 11 Dec 2026 17:43:44 +0000",
       "creator": "William Suberg",
       "contentSnippet": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking asset...",
       "source": "Cointelegraph"
     },
     {
@@ -514,52 +570,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 13:15:00 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market h...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 11:52:08 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen fund...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
       "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
       "pubDate": "Fri, 11 Dec 2026 11:35:15 +0000",
       "creator": "Agent",
       "contentSnippet": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
       "source": "Decrypt"
-    },
-    {
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 11:08:00 +0000",
-      "creator": "Yohan Yun",
-      "contentSnippet": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 10:02:35 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 09:14:53 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -618,67 +634,11 @@
       "source": "Decrypt"
     },
     {
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "pubDate": "Wed, 09 Dec 2026 19:28:03 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "pubDate": "Wed, 09 Dec 2026 19:10:07 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-      "pubDate": "Wed, 09 Dec 2026 18:15:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "pubDate": "Wed, 09 Dec 2026 17:19:04 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% b...",
-      "source": "Decrypt"
-    },
-    {
       "title": "Bitcoin Holders Confront Record $177,000,000,000 Paper Losses as Average Holder Goes Underwater",
       "link": "https://dailyhodl.com/2026/12/08/bitcoin-holders-confront-record-177000000000-paper-losses-as-average-holder-goes-underwater/",
       "pubDate": "Tue, 08 Dec 2026 23:01:22 +0000",
       "creator": "Agent",
       "contentSnippet": "Bitcoin native holders are sitting on a record $177 billion in unrealized paper losses, the largest ever recorded, with the average holder now at a lo...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "Strategy Buys $24,100,000 in Bitcoin Amid Massive Price Drop",
-      "link": "https://dailyhodl.com/2026/12/07/strategy-buys-24100000-in-bitcoin-amid-massive-price-drop/",
-      "pubDate": "Tue, 08 Dec 2026 01:06:52 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Strategy Inc acquired 500 BTC for $24.1 million and repurchased $292.7 million of preferred stock, funded by common stock sales, boosting holdings to ...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "NSA Pushes Urgent Post-Quantum Crypto Upgrade After AI Discoveries",
-      "link": "https://dailyhodl.com/2026/12/03/nsa-pushes-urgent-post-quantum-crypto-upgrade-after-ai-discoveries/",
-      "pubDate": "Thu, 03 Dec 2026 09:10:33 +0000",
-      "creator": "Agent",
-      "contentSnippet": "U.S. security officials are urging immediate acceleration of the shift to post-quantum cryptography for National Security Systems following disclosure...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
-      "link": "https://dailyhodl.com/2026/12/02/coinshares-forecasts-bitcoin-stuck-in-60000-to-90000-range-until-inflation-eases/",
-      "pubDate": "Wed, 02 Dec 2026 09:28:43 +0000",
-      "creator": "Agent",
-      "contentSnippet": "CoinShares projects Bitcoin will trade between $60,000 and $90,000 in 2027 unless inflation clearly falls or whales ramp up buying.\nThe post CoinShare...",
       "source": "Daily Hodl"
     }
   ]
