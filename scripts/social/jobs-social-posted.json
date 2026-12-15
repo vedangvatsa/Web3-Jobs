@@ -290974,6 +290974,34 @@
       "attemptId": "951e21b7-4fcd-4358-afe4-2a060b8a7aac",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "ac3",
+      "company": "Stripe",
+      "title": "Administrative Coordinator",
+      "platform": "threads",
+      "postedAt": "2026-12-15T08:55:53.617Z",
+      "expectedText": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac3/th",
+      "snapshot": {
+        "id": "8442867",
+        "title": "Administrative Coordinator",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8442867",
+        "date": "2026-12-03T15:05:37-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin, IE",
+        "department": "6220 Executive Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ac3"
+      },
+      "payload": {
+        "text": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac3/th",
+        "link_attachment": "https://hashtagweb3.com/ac3/th"
+      },
+      "attemptId": "ca504f85-4fa5-4524-a179-044530629c7c",
+      "verification": "creating"
     }
   ]
 }
