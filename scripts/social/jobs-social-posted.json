@@ -291068,7 +291068,8 @@
       },
       "account": "profile",
       "attemptId": "6b4297b2-2c67-4045-b098-f958ee11a8a7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7fa6438851eb3b3076c7f2a3a21af5efb7cc40e2"
     }
   ]
 }
