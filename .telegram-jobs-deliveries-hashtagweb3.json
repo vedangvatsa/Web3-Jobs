@@ -9670,5 +9670,123 @@
     "slotKey": "2026-12-14:evening",
     "messageId": 156751,
     "sentAt": "2026-12-14T19:58:11.617Z"
+  },
+  "eaeba364-1e4b-4133-bc1d-f6e5d394ab6d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T08:49:41.820Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5021310101",
+          "title": "Cloud Native Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5021310101",
+          "date": "2026-11-19T01:16:31-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+          "department": "Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng632"
+        },
+        "key": "5021310101",
+        "slug": "eng632",
+        "url": "https://hashtagweb3.com/eng632?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Cloud Native Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8b6dceb6-803e-4929-a971-9002be60821b",
+          "title": "Director of Marketing",
+          "company": "Blockworks",
+          "link": "https://jobs.ashbyhq.com/Blockworks/8b6dceb6-803e-4929-a971-9002be60821b",
+          "date": "2026-12-09T16:22:14.324+00:00",
+          "source": "Ashby: Blockworks [Blockworks]",
+          "location": "Remote - US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt229"
+        },
+        "key": "8b6dceb6-803e-4929-a971-9002be60821b",
+        "slug": "mkt229",
+        "url": "https://hashtagweb3.com/mkt229?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockworks",
+        "title": "Director of Marketing"
+      },
+      {
+        "snapshot": {
+          "id": "41a15aff-7024-4c65-ab87-519f9e4dfa65",
+          "title": "Enterprise Sales Director",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/41a15aff-7024-4c65-ab87-519f9e4dfa65",
+          "date": "2026-12-07T13:39:45.298+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (Singapore)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls586"
+        },
+        "key": "41a15aff-7024-4c65-ab87-519f9e4dfa65",
+        "slug": "sls586",
+        "url": "https://hashtagweb3.com/sls586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Enterprise Sales Director"
+      },
+      {
+        "snapshot": {
+          "id": "8164c93d-30ef-4d7d-b3e5-354a47bda9fb",
+          "title": "FIU EEA Team Lead",
+          "company": "MoonPay",
+          "link": "https://jobs.lever.co/moonpay/8164c93d-30ef-4d7d-b3e5-354a47bda9fb",
+          "date": "2026-12-08",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: MoonPay [moonpay]",
+          "location": "Portugal - Hybrid",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "active": true,
+          "slug": "fet"
+        },
+        "key": "8164c93d-30ef-4d7d-b3e5-354a47bda9fb",
+        "slug": "fet",
+        "url": "https://hashtagweb3.com/fet?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "MoonPay",
+        "title": "FIU EEA Team Lead"
+      },
+      {
+        "snapshot": {
+          "id": "cc310b2f-f6a0-4f54-bcf7-8c2dc3ac2860",
+          "title": "Quality Assurance Engineer",
+          "company": "Braiins",
+          "link": "https://jobs.ashbyhq.com/Braiins/cc310b2f-f6a0-4f54-bcf7-8c2dc3ac2860",
+          "date": "2026-12-07T11:11:58.683+00:00",
+          "source": "Ashby: Braiins [braiins]",
+          "location": "Hybrid",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Braiins Core",
+          "active": true,
+          "dateVerified": true,
+          "slug": "qa114"
+        },
+        "key": "cc310b2f-f6a0-4f54-bcf7-8c2dc3ac2860",
+        "slug": "qa114",
+        "url": "https://hashtagweb3.com/qa114?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Braiins",
+        "title": "Quality Assurance Engineer"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/eng632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Cloud Native Engineer</a>\n- Blockworks is hiring <a href=\"https://hashtagweb3.com/mkt229?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Marketing</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/sls586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Sales Director</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/fet?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">FIU EEA Team Lead</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/qa114?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quality Assurance Engineer</a>",
+    "slotKey": "2026-12-15:morning"
   }
 }
