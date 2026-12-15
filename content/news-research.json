@@ -287786,11 +287786,25 @@
         "Unchained"
       ],
       "id": "14ff4d87c3eb22ec5e72",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T03:10:25.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "CryptoSlate reports a proposal for home miners to bypass pools, but the second listed Unchained URL is an unrelated .1M BTC story. Need a second source on the same proposal.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/bitcoin-miner-takes-about-1-1-million-in-btc-sent-to-addresses-anyone-could-spend/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:50.088Z",
+      "retrySearches": [
+        "Find independent coverage of the Bitcoin proposal letting home miners bypass mining pools (BIP discussion, developer mailing list, or second outlet)"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "6b51f5a0f1ff10993800": {
       "source": "BeInCrypto",
@@ -564356,6 +564370,21 @@
           "reviewedAt": "2026-12-15T08:59:40.533Z",
           "retrySearches": [
             "Find independent coverage or an Anthropic official post on the Claude reseller program launching in Japan and South Korea"
+          ]
+        },
+        "14ff4d87c3eb22ec5e72": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "CryptoSlate reports a proposal for home miners to bypass pools, but the second listed Unchained URL is an unrelated .1M BTC story. Need a second source on the same proposal.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/bitcoin-miner-takes-about-1-1-million-in-btc-sent-to-addresses-anyone-could-spend/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:50.088Z",
+          "retrySearches": [
+            "Find independent coverage of the Bitcoin proposal letting home miners bypass mining pools (BIP discussion, developer mailing list, or second outlet)"
           ]
         }
       },
