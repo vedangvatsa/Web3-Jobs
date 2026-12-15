@@ -288542,11 +288542,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "c5a77ff6e069036cfef4",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T02:57:06.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "out-of-scope",
+      "note": "Oracle earnings backlog report with no web3 or crypto angle; both listed sources are the same outlet, not independent.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:55:31.204Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "2508213778b261047c25": {
       "source": "Crypto Briefing",
@@ -564095,6 +564100,13 @@
           "note": "Analysis of how businesses spread across AI models; no launch, vote, ruling, filing or other concrete event.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T08:55:25.686Z"
+        },
+        "c5a77ff6e069036cfef4": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Oracle earnings backlog report with no web3 or crypto angle; both listed sources are the same outlet, not independent.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:55:31.204Z"
         }
       },
       "baselineSlugs": [
