@@ -292087,7 +292087,8 @@
       },
       "account": "channel:build",
       "attemptId": "b69f70d9-bb4f-4629-9a9c-8061cbb90b88",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x76d2a9783f0e98b7290e64797674731f8d9ebcee"
     }
   ]
 }
