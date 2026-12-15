@@ -291034,7 +291034,8 @@
         "description": "Join Stripe as Administrative Coordinator. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "3c21a4e4-040d-4b8e-be41-308e99b23832",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4p3faod5v2q"
     }
   ]
 }
