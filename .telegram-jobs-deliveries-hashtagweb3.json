@@ -9792,7 +9792,7 @@
     "sentAt": "2026-12-15T08:49:44.985Z"
   },
   "e398e9c9-b577-4cc9-b1a3-da95ceff7401": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T11:58:18.998Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9904,6 +9904,8 @@
       }
     ],
     "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/eng635?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Systems Support Engineer</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/msap2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. MarTech Specialist</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/tstc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Specialist</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls594?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SMB Account Manager, Services</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/be139?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Backend Development Engineer</a>",
-    "slotKey": "2026-12-15:afternoon"
+    "slotKey": "2026-12-15:afternoon",
+    "messageId": 156765,
+    "sentAt": "2026-12-15T11:58:22.035Z"
   }
 }
