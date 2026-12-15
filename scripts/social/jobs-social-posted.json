@@ -290141,7 +290141,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "0fdbc292-b66a-4773-802a-69bb6a7beac1",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Outside posting window for 2026-12-14:evening; late or early runs must not send"
     }
   ]
 }
