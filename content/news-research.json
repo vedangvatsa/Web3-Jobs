@@ -280580,30 +280580,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "2c8a83bf69536c55b700",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 2,
       "expiresAt": "2026-12-15T06:44:22.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"MetaMask to End Validator and Pooled Staking Jan. 31\": https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-14T02:45:18.392Z"
-        }
-      ],
-      "reviewedAt": "2026-12-14T02:45:29.502Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"MetaMask to End Validator and Pooled Staking Jan. 31\": https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: MetaMask to End Validator and Pooled Staking Jan. 31",
         "Find independent reporting confirming the event in: MetaMask to End Validator and Pooled Staking Jan. 31",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-14",
-      "nextReviewDate": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-15",
+      "automatic": true
     },
     "e105dcc780169e30ead1": {
       "source": "The Block",
@@ -280620,30 +280613,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "e105dcc780169e30ead1",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 2,
       "expiresAt": "2026-12-15T05:40:00.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more\": https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-14T02:45:21.719Z"
-        }
-      ],
-      "reviewedAt": "2026-12-14T02:45:29.502Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more\": https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
         "Find independent reporting confirming the event in: Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-14",
-      "nextReviewDate": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-15",
+      "automatic": true
     },
     "b406836b8ea0c4944296": {
       "source": "The Defiant",
@@ -281377,11 +281363,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "7882bcd0f18b592ddf5a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 0,
       "expiresAt": "2026-12-15T08:30:52.000Z",
-      "lastSeenAt": "2026-12-12T18:50:46.130Z"
+      "lastSeenAt": "2026-12-12T18:50:46.130Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-15"
     },
     "cf92d805441455a25d1d": {
       "source": "BeInCrypto",
@@ -281398,30 +281390,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "cf92d805441455a25d1d",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 2,
       "expiresAt": "2026-12-15T06:45:19.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In\": https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-14T02:45:20.115Z"
-        }
-      ],
-      "reviewedAt": "2026-12-14T02:45:29.502Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In\": https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
         "Find independent reporting confirming the event in: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-14",
-      "nextReviewDate": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-15",
+      "automatic": true
     },
     "f946d247749f1c160a1b": {
       "source": "CryptoSlate",
@@ -282538,11 +282523,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "b85a4642b7fdb6e20570",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 0,
       "expiresAt": "2026-12-15T06:44:00.000Z",
-      "lastSeenAt": "2026-12-13T03:19:00.266Z"
+      "lastSeenAt": "2026-12-13T03:19:00.266Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-15"
     },
     "035672d5b17d23aa8ea9": {
       "source": "BeInCrypto",
@@ -282559,30 +282550,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "035672d5b17d23aa8ea9",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-12T18:50:46.130Z",
       "attempts": 2,
       "expiresAt": "2026-12-15T05:50:06.000Z",
       "lastSeenAt": "2026-12-13T03:19:00.266Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit\": https://beincrypto.com/texas-buys-gold-bars-states-central-banks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-14T02:45:20.323Z"
-        }
-      ],
-      "reviewedAt": "2026-12-14T02:45:29.502Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit\": https://beincrypto.com/texas-buys-gold-bars-states-central-banks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:49:19.815Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit",
         "Find independent reporting confirming the event in: Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-14",
-      "nextReviewDate": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-15",
+      "automatic": true
     },
     "d71ded4097e44703141a": {
       "source": "The Defiant",
@@ -562686,6 +562670,54 @@
           "note": "Already covered by /babylonstake; matched this story's URL or headline.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T03:33:09.099Z",
+          "automatic": true
+        },
+        "2c8a83bf69536c55b700": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"MetaMask to End Validator and Pooled Staking Jan. 31\": https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
+          "automatic": true
+        },
+        "e105dcc780169e30ead1": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more\": https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
+          "automatic": true
+        },
+        "7882bcd0f18b592ddf5a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
+          "automatic": true
+        },
+        "cf92d805441455a25d1d": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In\": https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
+          "automatic": true
+        },
+        "b85a4642b7fdb6e20570": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
+          "automatic": true
+        },
+        "035672d5b17d23aa8ea9": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit\": https://beincrypto.com/texas-buys-gold-bars-states-central-banks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:49:19.815Z",
           "automatic": true
         }
       },
