@@ -293322,6 +293322,34 @@
       "attemptId": "61483da5-f175-45ac-a723-ee77c8ae39d8",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "pme",
+      "company": "Bybit",
+      "title": "Project Management Expert",
+      "platform": "threads",
+      "postedAt": "2026-12-15T23:45:14.701Z",
+      "expectedText": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/th",
+      "snapshot": {
+        "id": "4944123101",
+        "title": "Project Management Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+        "date": "2026-11-16T04:29:47-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "CTO Office",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pme"
+      },
+      "payload": {
+        "text": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/th",
+        "link_attachment": "https://hashtagweb3.com/pme/th"
+      },
+      "attemptId": "012b5d84-f3d1-444d-8811-efd0852c3cab",
+      "verification": "creating"
     }
   ]
 }
