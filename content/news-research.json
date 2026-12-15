@@ -289236,9 +289236,9 @@
         "Crypto Briefing"
       ],
       "id": "a06da4a96bed0021a961",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T23:59:32.000Z",
       "lastSeenAt": "2026-12-15T03:33:09.099Z",
       "articleSlug": "polymarkethearing",
@@ -289268,7 +289268,33 @@
         "updatedAt": "2026-12-15T09:52:09.356Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 14 hearing, subpoena threat and report figures against the Council press release, Crypto Briefing and InGame in full; hero image self-hosted from Wikimedia; audits, formatting and tsc clean.",
+      "sourceChecks": [
+        {
+          "url": "https://council.nyc.gov/press/2026/12/14/3439/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/nyc-council-polymarket-subpoena-prediction-markets/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.ingame.com/nyc-city-council-hearing",
+          "outcome": "read"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Julie_Menin_2023.jpg",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:57:34.917Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "eda71462d5fa48edd480": {
       "source": "Crypto Briefing",
@@ -564813,6 +564839,35 @@
           "reviewedAt": "2026-12-15T09:34:49.475Z",
           "duplicateOf": "trezorleak",
           "mergedInto": "f0e745e0713f1a6e397b"
+        },
+        "a06da4a96bed0021a961": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 14 hearing, subpoena threat and report figures against the Council press release, Crypto Briefing and InGame in full; hero image self-hosted from Wikimedia; audits, formatting and tsc clean.",
+          "sourceChecks": [
+            {
+              "url": "https://council.nyc.gov/press/2026/12/14/3439/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/nyc-council-polymarket-subpoena-prediction-markets/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.ingame.com/nyc-city-council-hearing",
+              "outcome": "read"
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/File:Julie_Menin_2023.jpg",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:57:34.917Z",
+          "articleSlug": "polymarkethearing"
         }
       },
       "baselineSlugs": [
