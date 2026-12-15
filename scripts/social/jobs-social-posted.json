@@ -289930,6 +289930,39 @@
       "attemptId": "3046cc2a-d581-46de-baf8-d4a2257effdd",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "mkt173",
+      "company": "Robinhood",
+      "title": "Events Marketing Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-15T03:28:30.489Z",
+      "expectedText": "Robinhood is hiring Events Marketing Manager: https://hashtagweb3.com/mkt173/bsky",
+      "snapshot": {
+        "id": "8400286",
+        "title": "Events Marketing Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286",
+        "date": "2026-11-20T10:46:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Marketing Division",
+        "active": true,
+        "salary": "$136k – $160k/yr",
+        "dateVerified": true,
+        "slug": "mkt173"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Events Marketing Manager: https://hashtagweb3.com/mkt173/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt173/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt173.png?v=8",
+        "company": "Robinhood",
+        "title": "Events Marketing Manager",
+        "description": "Join Robinhood as Events Marketing Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "5fdce70b-2658-43eb-a132-6de8a4bff374",
+      "verification": "creating"
     }
   ]
 }
