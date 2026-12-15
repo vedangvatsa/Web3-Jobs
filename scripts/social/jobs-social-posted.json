@@ -290943,6 +290943,36 @@
       "attemptId": "c67abffc-642c-48a1-a99a-b178ed803b67",
       "verification": "verified",
       "postId": "691827047618629_1178059471467953"
+    },
+    {
+      "slug": "ac3",
+      "company": "Stripe",
+      "title": "Administrative Coordinator",
+      "platform": "x",
+      "postedAt": "2026-12-15T08:55:53.617Z",
+      "expectedText": "Stripe is hiring Administrative Coordinator\n\nhttps://hashtagweb3.com/ac3/x",
+      "snapshot": {
+        "id": "8442867",
+        "title": "Administrative Coordinator",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8442867",
+        "date": "2026-12-03T15:05:37-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin, IE",
+        "department": "6220 Executive Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ac3"
+      },
+      "payload": {
+        "text": "Stripe is hiring Administrative Coordinator\n\nhttps://hashtagweb3.com/ac3/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "951e21b7-4fcd-4358-afe4-2a060b8a7aac",
+      "verification": "creating"
     }
   ]
 }
