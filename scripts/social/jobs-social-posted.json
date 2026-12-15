@@ -291804,6 +291804,39 @@
       "attemptId": "ff61fbdc-53b9-4980-b48e-5d0dcc814263",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 15-Dec-26 08:20:58 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AMjEqVDL2XONkmsY5lLtRRX\"}"
+    },
+    {
+      "slug": "cdbc",
+      "company": "Robinhood",
+      "title": "Creative Director, Brand (Copy)",
+      "platform": "bluesky",
+      "postedAt": "2026-12-15T16:20:14.999Z",
+      "expectedText": "Robinhood is hiring Creative Director, Brand: https://hashtagweb3.com/cdbc/bsky",
+      "snapshot": {
+        "id": "8346575",
+        "title": "Creative Director, Brand (Copy)",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575",
+        "date": "2026-11-24T20:29:36-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Creative",
+        "active": true,
+        "salary": "$200k – $235k/yr",
+        "dateVerified": true,
+        "slug": "cdbc"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Creative Director, Brand: https://hashtagweb3.com/cdbc/bsky",
+        "linkUrl": "https://hashtagweb3.com/cdbc/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cdbc.png?v=8",
+        "company": "Robinhood",
+        "title": "Creative Director, Brand (Copy)",
+        "description": "Join Robinhood as Creative Director, Brand. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "24f8eed6-286a-433e-b061-936de0457909",
+      "verification": "creating"
     }
   ]
 }
