@@ -290474,11 +290474,18 @@
         "The Defiant"
       ],
       "id": "159eb75df8493420bcb4",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T15:23:36.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "duplicate",
+      "note": "Same Skladon leak of 114,133 customer records covered once in trezorleak; The Block and The Defiant items report the identical datasets and dates.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T09:34:49.475Z",
+      "duplicateOf": "trezorleak",
+      "mergedInto": "f0e745e0713f1a6e397b",
+      "lastReviewedDay": "2026-12-15"
     },
     "8ce4de27385913c655ab": {
       "source": "The Defiant",
@@ -564745,6 +564752,15 @@
           ],
           "reviewedAt": "2026-12-15T09:28:01.908Z",
           "articleSlug": "trezorleak"
+        },
+        "159eb75df8493420bcb4": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Skladon leak of 114,133 customer records covered once in trezorleak; The Block and The Defiant items report the identical datasets and dates.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T09:34:49.475Z",
+          "duplicateOf": "trezorleak",
+          "mergedInto": "f0e745e0713f1a6e397b"
         }
       },
       "baselineSlugs": [
