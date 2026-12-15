@@ -288236,11 +288236,29 @@
         "The Defiant"
       ],
       "id": "22d0a7d606eb3de0c21a",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T15:16:32.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "The Block returned 403 and The Defiant failed on the availability pass and WebFetch. No source read yet. Need readable coverage of Kraken's bitcoin-backed onchain USDC loans.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/kraken-pro-adds-bitcoin-backed-usdc-loans-through-tydro",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:26.503Z",
+      "retrySearches": [
+        "Find Kraken's official announcement of onchain USDC loans backed by bitcoin and independent coverage of the launch"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "48628d8fd10aa743b4bc": {
       "source": "CoinDesk",
@@ -564261,6 +564279,25 @@
           "reviewedAt": "2026-12-15T08:59:21.661Z",
           "retrySearches": [
             "Find Etherscan's official blog or status disclosure of the server breach and independent reporting citing it"
+          ]
+        },
+        "22d0a7d606eb3de0c21a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The Block returned 403 and The Defiant failed on the availability pass and WebFetch. No source read yet. Need readable coverage of Kraken's bitcoin-backed onchain USDC loans.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/kraken-pro-adds-bitcoin-backed-usdc-loans-through-tydro",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:26.503Z",
+          "retrySearches": [
+            "Find Kraken's official announcement of onchain USDC loans backed by bitcoin and independent coverage of the launch"
           ]
         }
       },
