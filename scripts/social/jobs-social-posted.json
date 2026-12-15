@@ -293179,6 +293179,46 @@
       "attemptId": "58f1d398-09b4-4aea-8bc8-9aead293b5a8",
       "verification": "verified",
       "postId": "0xd02d266161e196b8a7535676948bd8a6820dec75"
+    },
+    {
+      "slug": "eng776",
+      "company": "Bybit",
+      "title": "Principal - AI Strategy Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-15T16:26:47.476Z",
+      "expectedText": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/li",
+      "snapshot": {
+        "id": "4987105101",
+        "title": "Principal - AI Strategy Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4987105101",
+        "date": "2026-11-16T07:49:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng776"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng776/li",
+          "title": "Principal - AI Strategy Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Principal - AI Strategy Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng776.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "e32850fa-19b7-453e-bcbb-4dc7310e42e3",
+      "verification": "creating"
     }
   ]
 }
