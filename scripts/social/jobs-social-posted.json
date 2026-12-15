@@ -293107,7 +293107,8 @@
       },
       "account": "channel:product",
       "attemptId": "0daed807-beb7-4250-b6ac-21a6b79fd9a9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xafb35dce78ca0a2c7ea07abdd3e0f0d651b3b53f"
     }
   ]
 }
