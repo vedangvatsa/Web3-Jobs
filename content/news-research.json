@@ -289246,18 +289246,26 @@
         "id": "a06da4a96bed0021a961",
         "day": "2026-12-15",
         "articleSlug": "polymarkethearing",
-        "note": "Read Crypto Briefing and NYC Council press release in full; subpoena quote verified in both. Draft and image still needed.",
+        "note": "Re-read Council press release, Crypto Briefing and InGame in full; The Block 403. Draft and image still needed.",
         "sourceChecks": [
+          {
+            "url": "https://council.nyc.gov/press/2026/12/14/3439/",
+            "outcome": "read"
+          },
           {
             "url": "https://cryptobriefing.com/nyc-council-polymarket-subpoena-prediction-markets/",
             "outcome": "read"
           },
           {
-            "url": "https://council.nyc.gov/press/2026/12/14/3439/",
+            "url": "https://www.ingame.com/nyc-city-council-hearing",
             "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-15T09:26:37.412Z",
+        "updatedAt": "2026-12-15T09:52:09.356Z",
         "approved": false,
         "mustReview": true
       }
@@ -290952,7 +290960,27 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T10:25:49.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "kbanksbi",
+      "draftProgress": {
+        "id": "d41455fbe45182918fe0",
+        "day": "2026-12-15",
+        "articleSlug": "kbanksbi",
+        "note": "Read Cointelegraph and Unchained in full; MOU, JPYSC testnet PoC, Korean stablecoin bill dependency verified. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/south-koreas-k-bank-taps-japans-sbi-for-yen-stablecoin-transfer-tests/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-15T09:34:57.319Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1d1663796ab402ca2481": {
       "source": "The Block",
