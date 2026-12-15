@@ -292377,6 +292377,47 @@
       "attemptId": "dc964c8e-98d2-47c6-88a0-eb1d15841181",
       "verification": "verified",
       "postId": "0xb062cdadb63ee75dcccc4f122899d8e4eb087d55"
+    },
+    {
+      "slug": "cdbc",
+      "company": "Robinhood",
+      "title": "Creative Director, Brand (Copy)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-15T16:20:14.999Z",
+      "expectedText": "Robinhood is hiring Creative Director, Brand: https://hashtagweb3.com/cdbc/li",
+      "snapshot": {
+        "id": "8346575",
+        "title": "Creative Director, Brand (Copy)",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575",
+        "date": "2026-11-24T20:29:36-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Creative",
+        "active": true,
+        "salary": "$200k – $235k/yr",
+        "dateVerified": true,
+        "slug": "cdbc"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Creative Director, Brand: https://hashtagweb3.com/cdbc/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cdbc/li",
+          "title": "Creative Director, Brand (Copy) at Robinhood | Hashtag Web3",
+          "description": "Join Robinhood as Creative Director, Brand. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cdbc.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "ae1795b6-520a-4253-9b2f-0229bfd29e50",
+      "verification": "creating"
     }
   ]
 }
