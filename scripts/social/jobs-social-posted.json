@@ -291979,7 +291979,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "fa95aeed-3831-4eab-8545-4efcc488b965",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
