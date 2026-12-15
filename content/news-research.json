@@ -289550,11 +289550,33 @@
         "The Defiant"
       ],
       "id": "5c6b08ffc0eb327a794e",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T21:27:06.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Read Cointelegraph on the Akira ransomware disruption and M USDT seizure. Both The Defiant links failed (retry-after/denied). Need a second independent readable source.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:16.600Z",
+      "retrySearches": [
+        "Find the DOJ or FBI press release on the Akira ransomware disruption and any independent outlet (Reuters, Krebs, The Record) covering the M USDT seizure"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "033b495736023af50cd7": {
       "source": "CryptoSlate",
@@ -564179,6 +564201,29 @@
           "reviewedAt": "2026-12-15T08:59:03.542Z",
           "retrySearches": [
             "Find independent reporting (Reuters, Bloomberg, American Banker) on the OCC opening its stablecoin charter application and waiver window on Dec 14 2026"
+          ]
+        },
+        "5c6b08ffc0eb327a794e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Cointelegraph on the Akira ransomware disruption and M USDT seizure. Both The Defiant links failed (retry-after/denied). Need a second independent readable source.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:16.600Z",
+          "retrySearches": [
+            "Find the DOJ or FBI press release on the Akira ransomware disruption and any independent outlet (Reuters, Krebs, The Record) covering the M USDT seizure"
           ]
         }
       },
