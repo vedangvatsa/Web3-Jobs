@@ -287150,7 +287150,27 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T16:45:07.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "masskalshi",
+      "draftProgress": {
+        "id": "d72714a479073642d357",
+        "day": "2026-12-15",
+        "articleSlug": "masskalshi",
+        "note": "Read Cointelegraph and Crypto Briefing rulings coverage; drafting article; image and audits pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-15T08:57:35.640Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "044ba0f75052149b8670": {
       "source": "SEC Press Releases",
