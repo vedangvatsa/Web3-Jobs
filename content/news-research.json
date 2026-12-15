@@ -287106,11 +287106,37 @@
         "The Defiant"
       ],
       "id": "20590512b785294c0f86",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T18:00:00.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Read Decrypt coverage of the OCC application window opening. CoinDesk returned HTTP 429 on WebFetch and curl; The Block and The Defiant returned 403. Need a second readable independent report.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:03.542Z",
+      "retrySearches": [
+        "Find independent reporting (Reuters, Bloomberg, American Banker) on the OCC opening its stablecoin charter application and waiver window on Dec 14 2026"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "d72714a479073642d357": {
       "source": "CoinDesk",
@@ -564127,6 +564153,33 @@
           "note": "Oracle earnings backlog report with no web3 or crypto angle; both listed sources are the same outlet, not independent.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T08:55:31.204Z"
+        },
+        "20590512b785294c0f86": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Decrypt coverage of the OCC application window opening. CoinDesk returned HTTP 429 on WebFetch and curl; The Block and The Defiant returned 403. Need a second readable independent report.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:03.542Z",
+          "retrySearches": [
+            "Find independent reporting (Reuters, Bloomberg, American Banker) on the OCC opening its stablecoin charter application and waiver window on Dec 14 2026"
+          ]
         }
       },
       "baselineSlugs": [
