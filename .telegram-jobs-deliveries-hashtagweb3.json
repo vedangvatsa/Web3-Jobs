@@ -9672,7 +9672,7 @@
     "sentAt": "2026-12-14T19:58:11.617Z"
   },
   "eaeba364-1e4b-4133-bc1d-f6e5d394ab6d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T08:49:41.820Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -9787,6 +9787,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/eng632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Cloud Native Engineer</a>\n- Blockworks is hiring <a href=\"https://hashtagweb3.com/mkt229?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Marketing</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/sls586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Sales Director</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/fet?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">FIU EEA Team Lead</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/qa114?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quality Assurance Engineer</a>",
-    "slotKey": "2026-12-15:morning"
+    "slotKey": "2026-12-15:morning",
+    "messageId": 156761,
+    "sentAt": "2026-12-15T08:49:44.985Z"
   }
 }
