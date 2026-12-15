@@ -9790,5 +9790,120 @@
     "slotKey": "2026-12-15:morning",
     "messageId": 156761,
     "sentAt": "2026-12-15T08:49:44.985Z"
+  },
+  "e398e9c9-b577-4cc9-b1a3-da95ceff7401": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T11:58:18.998Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8401702",
+          "title": "Systems Support Engineer (UAT & Development)",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8401702",
+          "date": "2026-11-19T05:16:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Singapore",
+          "department": "Trading Platform Tech Ops - CHIP",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng635"
+        },
+        "key": "8401702",
+        "slug": "eng635",
+        "url": "https://hashtagweb3.com/eng635?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Systems Support Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "01818370-ec67-471f-b9e8-e401969258d9",
+          "title": "Sr. MarTech Specialist, Attribution & Performance",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/01818370-ec67-471f-b9e8-e401969258d9",
+          "date": "2026-11-24T14:12:30.785+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "msap2"
+        },
+        "key": "01818370-ec67-471f-b9e8-e401969258d9",
+        "slug": "msap2",
+        "url": "https://hashtagweb3.com/msap2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Sr. MarTech Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "4009921201",
+          "title": "Senior Treasury Specialist (Transaction Checker)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009921201",
+          "date": "2026-11-23T05:42:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Support",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tstc"
+        },
+        "key": "4009921201",
+        "slug": "tstc",
+        "url": "https://hashtagweb3.com/tstc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Treasury Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5497221008",
+          "title": "SMB Account Manager, Services",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5497221008?gh_jid=5497221008",
+          "date": "2026-12-08T12:09:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "San Francisco, CA, United States of America",
+          "department": "20405 S&M - Sales - Square Account Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls594"
+        },
+        "key": "5497221008",
+        "slug": "sls594",
+        "url": "https://hashtagweb3.com/sls594?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "SMB Account Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5051857101",
+          "title": "Principal Backend Development Engineer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5051857101",
+          "date": "2026-12-07T00:14:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "Central-Hub",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be139"
+        },
+        "key": "5051857101",
+        "slug": "be139",
+        "url": "https://hashtagweb3.com/be139?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Principal Backend Development Engineer"
+      }
+    ],
+    "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/eng635?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Systems Support Engineer</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/msap2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. MarTech Specialist</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/tstc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Specialist</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls594?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SMB Account Manager, Services</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/be139?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Backend Development Engineer</a>",
+    "slotKey": "2026-12-15:afternoon"
   }
 }
