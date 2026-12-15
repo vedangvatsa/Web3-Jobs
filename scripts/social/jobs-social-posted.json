@@ -291907,7 +291907,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "84924611-34e3-4bd9-92d9-581fbe775c2f",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
