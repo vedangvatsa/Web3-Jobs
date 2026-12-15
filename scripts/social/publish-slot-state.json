@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-14",
+  "deployed": "2026-12-15",
   "ingested": "2026-12-15",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2098,12 +2098,14 @@
           "polymarkethearing",
           "trezorleak"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-15T10:21:24.824Z",
         "buildId": "daily-20261215-49500965937-1",
         "rolloutId": "daily-20261215-49500965937-1",
         "buildState": "READY",
-        "observedAt": "2026-12-15T11:02:42.279Z"
+        "observedAt": "2026-12-15T11:03:16.437Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-15T11:03:16.437Z"
       }
     ]
   }
