@@ -289224,7 +289224,8 @@
       },
       "account": "profile",
       "attemptId": "70091641-3716-4ebc-9fc6-85aa8d3e6cd7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x09c62d3765b5a6fc1f1fab850a7f7d33af5b20d2"
     }
   ]
 }
