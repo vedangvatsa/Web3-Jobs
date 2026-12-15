@@ -292123,7 +292123,8 @@
       },
       "account": "channel:founders",
       "attemptId": "f733dd9c-44f0-4ecf-93f7-ef843d5c4ff1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcb4ad65208ad5b8e41ec044d3c692979db5fda60"
     }
   ]
 }
