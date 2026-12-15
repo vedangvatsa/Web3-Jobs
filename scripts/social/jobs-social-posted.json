@@ -293978,6 +293978,46 @@
       "attemptId": "1674c0dc-4909-4c66-b098-04bcd6d1719a",
       "verification": "verified",
       "postId": "0x1cce7641eca908953f2adf91d02ce23d91c6330b"
+    },
+    {
+      "slug": "pme",
+      "company": "Bybit",
+      "title": "Project Management Expert",
+      "platform": "linkedin",
+      "postedAt": "2026-12-15T23:45:14.701Z",
+      "expectedText": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/li",
+      "snapshot": {
+        "id": "4944123101",
+        "title": "Project Management Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+        "date": "2026-11-16T04:29:47-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "CTO Office",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pme"
+      },
+      "payload": {
+        "text": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pme/li",
+          "title": "Project Management Expert at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Project Management Expert. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pme.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "b7dce7cc-5e88-4ef9-8502-8472e9e90790",
+      "verification": "creating"
     }
   ]
 }
