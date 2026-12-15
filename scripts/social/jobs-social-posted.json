@@ -290304,7 +290304,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "61107b38-e3e3-4bf2-ac54-60d9aefec705",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9a4befbbfd1d5fae8c6a1c1562c3cc7983240d83"
     }
   ]
 }
