@@ -17147,5 +17147,122 @@
     "slotKey": "2026-12-14:evening",
     "messageId": 261,
     "sentAt": "2026-12-14T19:58:04.903Z"
+  },
+  "2d212383-68c2-4f08-be00-9395d39c36c0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T08:49:28.233Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8463606",
+          "title": "Senior SAP (FPSL) Engineer",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+          "date": "2026-12-08T14:30:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Luxembourg, Luxembourg (Bitstamp)",
+          "department": "Enterprise Technology Division",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng929"
+        },
+        "key": "8463606",
+        "slug": "eng929",
+        "url": "https://hashtagweb3.com/eng929?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior SAP"
+      },
+      {
+        "snapshot": {
+          "id": "b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+          "title": "Events Producer",
+          "company": "Ava Labs",
+          "link": "https://jobs.ashbyhq.com/ava-labs/b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+          "date": "2026-12-09T21:11:04.392+00:00",
+          "source": "Ashby: Ava Labs [ava-labs]",
+          "location": "Hybrid (HQ)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ep2"
+        },
+        "key": "b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+        "slug": "ep2",
+        "url": "https://hashtagweb3.com/ep2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ava Labs",
+        "title": "Events Producer"
+      },
+      {
+        "snapshot": {
+          "id": "5044189101",
+          "title": "Incident Management Specialist - TechOps",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5044189101",
+          "date": "2026-12-07T05:00:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "CTO Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "imst"
+        },
+        "key": "5044189101",
+        "slug": "imst",
+        "url": "https://hashtagweb3.com/imst?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Incident Management Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "5041477101",
+          "title": "Onboarding Analyst",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5041477101",
+          "date": "2026-11-18T10:19:47-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Bulgaria, Poland, Malta, Spain, South Africa",
+          "department": "Compliance",
+          "active": true,
+          "salary": "€25k – €35k/yr",
+          "dateVerified": true,
+          "slug": "ob18"
+        },
+        "key": "5041477101",
+        "slug": "ob18",
+        "url": "https://hashtagweb3.com/ob18?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Onboarding Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8415247",
+          "title": "Business Development Senior Manager",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8415247?gh_jid=8415247",
+          "date": "2026-11-24T19:02:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "San Francisco, CA, United States",
+          "department": "Business Development",
+          "active": true,
+          "salary": "$212k – $255k/yr",
+          "dateVerified": true,
+          "slug": "sls562"
+        },
+        "key": "8415247",
+        "slug": "sls562",
+        "url": "https://hashtagweb3.com/sls562?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Business Development Senior Manager"
+      }
+    ],
+    "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng929?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SAP Engineer</a>\n- Ava Labs is hiring <a href=\"https://hashtagweb3.com/ep2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Producer</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/imst?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Incident Management Specialist</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/ob18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Onboarding Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls562?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Senior Manager</a>",
+    "slotKey": "2026-12-15:morning"
   }
 }
