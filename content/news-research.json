@@ -288798,11 +288798,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "c4a32d3ead35b07377ce",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T01:56:11.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Both candidate URLs are on The Defiant, which failed access (retry-after); one is an unrelated Meta story anyway. No readable independent source yet.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:31.898Z",
+      "retrySearches": [
+        "Find Sakana AI's official announcement or GitHub release for open-sourcing Sakana Code core and CLI plus independent coverage"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "b2c145bfac32df28045b": {
       "source": "BeInCrypto",
@@ -564298,6 +564312,21 @@
           "reviewedAt": "2026-12-15T08:59:26.503Z",
           "retrySearches": [
             "Find Kraken's official announcement of onchain USDC loans backed by bitcoin and independent coverage of the launch"
+          ]
+        },
+        "c4a32d3ead35b07377ce": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Both candidate URLs are on The Defiant, which failed access (retry-after); one is an unrelated Meta story anyway. No readable independent source yet.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:31.898Z",
+          "retrySearches": [
+            "Find Sakana AI's official announcement or GitHub release for open-sourcing Sakana Code core and CLI plus independent coverage"
           ]
         }
       },
