@@ -17623,7 +17623,7 @@
     "sentAt": "2026-12-15T11:58:12.930Z"
   },
   "5ba09d34-66fb-4420-b243-900bfe921916": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T23:44:23.563Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -17735,6 +17735,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/cmp210?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Officer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/sec238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso192?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Vice President</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr127?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Controls &amp; Governance Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/sls679?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Lead</a>",
-    "slotKey": "2026-12-15:evening"
+    "slotKey": "2026-12-15:evening",
+    "messageId": 16744,
+    "sentAt": "2026-12-15T23:44:26.261Z"
   }
 }
