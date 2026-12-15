@@ -290831,6 +290831,46 @@
       "attemptId": "b3cbce18-3cd4-40c0-b616-fbb2ac116d53",
       "verification": "verified",
       "postId": "0x7157768fa36c80c41e3fb3483fa0e4d594e5859f"
+    },
+    {
+      "slug": "eng787",
+      "company": "Bybit",
+      "title": "Database Development Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-15T08:50:16.203Z",
+      "expectedText": "Bybit is hiring Database Development Engineer: https://hashtagweb3.com/eng787/li",
+      "snapshot": {
+        "id": "4948701101",
+        "title": "Database Development Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948701101",
+        "date": "2026-11-16T07:53:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng787"
+      },
+      "payload": {
+        "text": "Bybit is hiring Database Development Engineer: https://hashtagweb3.com/eng787/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng787/li",
+          "title": "Database Development Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Database Development Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng787.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "60ea2429-438b-4a6d-a747-f4d6276a8b1c",
+      "verification": "creating"
     }
   ]
 }
