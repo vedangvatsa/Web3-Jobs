@@ -287194,9 +287194,9 @@
         "The Defiant"
       ],
       "id": "d72714a479073642d357",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T16:45:07.000Z",
       "lastSeenAt": "2026-12-15T03:33:09.099Z",
       "articleSlug": "masskalshi",
@@ -287218,7 +287218,21 @@
         "updatedAt": "2026-12-15T08:57:35.640Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the unanimous Dec. 14 SJC ruling across Cointelegraph and Crypto Briefing; quality and formatting audits pass, image self-hosted from Wikimedia (John Adams Courthouse), links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:04:52.377Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "044ba0f75052149b8670": {
       "source": "SEC Press Releases",
@@ -564476,6 +564490,23 @@
           "retrySearches": [
             "Find independent coverage of the 24-state coalition lawsuit against the CFTC's Dec. 4 prediction market rule, including the Ohio federal court filing"
           ]
+        },
+        "d72714a479073642d357": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the unanimous Dec. 14 SJC ruling across Cointelegraph and Crypto Briefing; quality and formatting audits pass, image self-hosted from Wikimedia (John Adams Courthouse), links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:04:52.377Z",
+          "articleSlug": "masskalshi"
         }
       },
       "baselineSlugs": [
