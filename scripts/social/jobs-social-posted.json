@@ -289898,6 +289898,37 @@
       "attemptId": "50b26ec5-25f5-4849-9d07-7ff98a4dc229",
       "verification": "verified",
       "postId": "691827047618629_1177832358157331"
+    },
+    {
+      "slug": "mkt173",
+      "company": "Robinhood",
+      "title": "Events Marketing Manager",
+      "platform": "x",
+      "postedAt": "2026-12-15T03:28:30.489Z",
+      "expectedText": "Robinhood is hiring Events Marketing Manager\n\nhttps://hashtagweb3.com/mkt173/x",
+      "snapshot": {
+        "id": "8400286",
+        "title": "Events Marketing Manager",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286",
+        "date": "2026-11-20T10:46:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Menlo Park, CA; New York, NY",
+        "department": "Marketing Division",
+        "active": true,
+        "salary": "$136k – $160k/yr",
+        "dateVerified": true,
+        "slug": "mkt173"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Events Marketing Manager\n\nhttps://hashtagweb3.com/mkt173/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "3046cc2a-d581-46de-baf8-d4a2257effdd",
+      "verification": "creating"
     }
   ]
 }
