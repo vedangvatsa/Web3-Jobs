@@ -292652,7 +292652,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "deab4161-cf1f-41ce-9497-1305290e7a77",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbfe0d80ef9a6668b6cbab19310fd2bedc5bbbda4"
     }
   ]
 }
