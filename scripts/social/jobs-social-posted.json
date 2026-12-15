@@ -290656,6 +290656,40 @@
       "attemptId": "3c11d1ee-27eb-4e75-a51e-4f2f1abac160",
       "verification": "verified",
       "postId": "0x8e76e38551ec9ee3700b96f6469fdaa35fff24dc"
+    },
+    {
+      "slug": "eng787",
+      "company": "Bybit",
+      "title": "Database Development Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-15T08:50:16.203Z",
+      "expectedText": "Bybit is hiring Database Development Engineer\n\nhttps://hashtagweb3.com/eng787/fc",
+      "snapshot": {
+        "id": "4948701101",
+        "title": "Database Development Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948701101",
+        "date": "2026-11-16T07:53:27-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+        "department": "Infrastructure",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng787"
+      },
+      "payload": {
+        "text": "Bybit is hiring Database Development Engineer\n\nhttps://hashtagweb3.com/eng787/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng787/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "f579aef9-a775-4779-9935-4852751558e6",
+      "verification": "creating"
     }
   ]
 }
