@@ -288401,11 +288401,16 @@
         "BeInCrypto"
       ],
       "id": "6b3a9689abe48be1db37",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T06:29:54.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "opinion",
+      "note": "Analyst commentary that forced selling is over; opinion/prediction piece. Second listed source is an unrelated XRP price-target piece.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-15T08:55:20.483Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "2dce9ee5b89f94de34f3": {
       "source": "The Block",
@@ -564071,6 +564076,13 @@
           "note": "Live market updates on bitcoin's price move to 6,000; price chatter, no concrete non-market event.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T08:55:06.466Z"
+        },
+        "6b3a9689abe48be1db37": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Analyst commentary that forced selling is over; opinion/prediction piece. Second listed source is an unrelated XRP price-target piece.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-15T08:55:20.483Z"
         }
       },
       "baselineSlugs": [
