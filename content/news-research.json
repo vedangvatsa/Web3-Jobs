@@ -289345,9 +289345,9 @@
         "Decrypt"
       ],
       "id": "f0e745e0713f1a6e397b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T23:39:02.000Z",
       "lastSeenAt": "2026-12-15T03:33:09.099Z",
       "articleSlug": "trezorleak",
@@ -289369,7 +289369,21 @@
         "updatedAt": "2026-12-15T09:25:53.895Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 14 Trezor update across Cointelegraph and Decrypt: 114,133 customers in two datasets, retention cut to 90 days to 24 hours, November breach at 27,000 orders. Hero image self-hosted from Wikimedia.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:28:01.908Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "e70222592a177d4e6f61": {
       "source": "The Defiant",
@@ -564714,6 +564728,23 @@
           "note": "Read the Crypto Briefing item: it is prediction-market analysis of a Federal Reserve rate decision, macro monetary policy with no Web3-specific event and only one outlet covering it.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-15T09:25:13.371Z"
+        },
+        "f0e745e0713f1a6e397b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 14 Trezor update across Cointelegraph and Decrypt: 114,133 customers in two datasets, retention cut to 90 days to 24 hours, November breach at 27,000 orders. Hero image self-hosted from Wikimedia.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:28:01.908Z",
+          "articleSlug": "trezorleak"
         }
       },
       "baselineSlugs": [
