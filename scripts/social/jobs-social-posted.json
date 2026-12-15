@@ -292303,7 +292303,8 @@
       },
       "account": "channel:product",
       "attemptId": "5ff5e7ad-5d78-46f2-bfbd-c72ddbe63644",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1fb7e7c09addd35c0fea8d79aa05b8586fbc1054"
     }
   ]
 }
