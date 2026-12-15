@@ -287219,7 +287219,7 @@
         "The Defiant"
       ],
       "id": "d72714a479073642d357",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T16:45:07.000Z",
@@ -287257,7 +287257,8 @@
         }
       ],
       "reviewedAt": "2026-12-15T09:04:52.377Z",
-      "lastReviewedDay": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "publishedAt": "2026-12-15T10:20:12.295Z"
     },
     "044ba0f75052149b8670": {
       "source": "SEC Press Releases",
@@ -287354,7 +287355,7 @@
         "Unchained"
       ],
       "id": "93088017fb40a54a3126",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T13:22:54.000Z",
@@ -287404,7 +287405,8 @@
         }
       ],
       "reviewedAt": "2026-12-15T09:18:01.126Z",
-      "lastReviewedDay": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "publishedAt": "2026-12-15T10:20:12.295Z"
     },
     "adca2558b0169c9ae9c0": {
       "source": "The Block",
@@ -289236,7 +289238,7 @@
         "Crypto Briefing"
       ],
       "id": "a06da4a96bed0021a961",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T23:59:32.000Z",
@@ -289294,7 +289296,8 @@
         }
       ],
       "reviewedAt": "2026-12-15T09:57:34.917Z",
-      "lastReviewedDay": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "publishedAt": "2026-12-15T10:20:12.295Z"
     },
     "eda71462d5fa48edd480": {
       "source": "Crypto Briefing",
@@ -289379,7 +289382,7 @@
         "Decrypt"
       ],
       "id": "f0e745e0713f1a6e397b",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T23:39:02.000Z",
@@ -289417,7 +289420,8 @@
         }
       ],
       "reviewedAt": "2026-12-15T09:28:01.908Z",
-      "lastReviewedDay": "2026-12-15"
+      "lastReviewedDay": "2026-12-15",
+      "publishedAt": "2026-12-15T10:20:12.295Z"
     },
     "e70222592a177d4e6f61": {
       "source": "The Defiant",
@@ -562919,7 +562923,7 @@
     "2026-12-15": {
       "day": "2026-12-15",
       "startedAt": "2026-12-15T03:33:09.099Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "1277a2f0243194b6afaf",
         "01f7f32fc1d39fcf8ebe",
@@ -564717,7 +564721,7 @@
           ]
         },
         "d72714a479073642d357": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the unanimous Dec. 14 SJC ruling across Cointelegraph and Crypto Briefing; quality and formatting audits pass, image self-hosted from Wikimedia (John Adams Courthouse), links return 200.",
           "sourceChecks": [
@@ -564731,10 +564735,11 @@
             }
           ],
           "reviewedAt": "2026-12-15T09:04:52.377Z",
-          "articleSlug": "masskalshi"
+          "articleSlug": "masskalshi",
+          "publishedAt": "2026-12-15T10:20:12.295Z"
         },
         "93088017fb40a54a3126": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 14 Form 8-K (500 BTC at avg 7,590, holdings 853,500, cap B to B, 07.2M STRC buyback) against Cointelegraph, Decrypt and Unchained; wrote strategy5b.md with self-hosted image, audits clean.",
           "sourceChecks": [
@@ -564756,7 +564761,8 @@
             }
           ],
           "reviewedAt": "2026-12-15T09:18:01.126Z",
-          "articleSlug": "strategy5b"
+          "articleSlug": "strategy5b",
+          "publishedAt": "2026-12-15T10:20:12.295Z"
         },
         "7223b3d4a4416e94fb3d": {
           "status": "rejected",
@@ -564815,7 +564821,7 @@
           "reviewedAt": "2026-12-15T09:25:13.371Z"
         },
         "f0e745e0713f1a6e397b": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 14 Trezor update across Cointelegraph and Decrypt: 114,133 customers in two datasets, retention cut to 90 days to 24 hours, November breach at 27,000 orders. Hero image self-hosted from Wikimedia.",
           "sourceChecks": [
@@ -564829,7 +564835,8 @@
             }
           ],
           "reviewedAt": "2026-12-15T09:28:01.908Z",
-          "articleSlug": "trezorleak"
+          "articleSlug": "trezorleak",
+          "publishedAt": "2026-12-15T10:20:12.295Z"
         },
         "159eb75df8493420bcb4": {
           "status": "rejected",
@@ -564841,7 +564848,7 @@
           "mergedInto": "f0e745e0713f1a6e397b"
         },
         "a06da4a96bed0021a961": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 14 hearing, subpoena threat and report figures against the Council press release, Crypto Briefing and InGame in full; hero image self-hosted from Wikimedia; audits, formatting and tsc clean.",
           "sourceChecks": [
@@ -564867,7 +564874,8 @@
             }
           ],
           "reviewedAt": "2026-12-15T09:57:34.917Z",
-          "articleSlug": "polymarkethearing"
+          "articleSlug": "polymarkethearing",
+          "publishedAt": "2026-12-15T10:20:12.295Z"
         }
       },
       "baselineSlugs": [
@@ -565502,7 +565510,233 @@
         "total": 166,
         "checkedAt": "2026-12-15T03:33:09.099Z"
       },
-      "validationErrors": []
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-15T10:20:12.295Z",
+        "publishedIds": [
+          "d72714a479073642d357",
+          "93088017fb40a54a3126",
+          "a06da4a96bed0021a961",
+          "f0e745e0713f1a6e397b"
+        ],
+        "articleSlugs": [
+          "masskalshi",
+          "strategy5b",
+          "polymarkethearing",
+          "trezorleak"
+        ],
+        "pendingIds": [
+          "1277a2f0243194b6afaf",
+          "2e3b17502ddd082861c3",
+          "2faf02345452d352aead",
+          "a97d57f92230b69f8ea4",
+          "e0642c6a4115bf8ea12e",
+          "627e52b5d1aaef7e8ee2",
+          "189610110d042674d825",
+          "b3916aaa726e9b172e41",
+          "10e72c7a9ce5a78964cf",
+          "49616792d5faa3fe0ed2",
+          "3086a0e48cbea2998ce7",
+          "20590512b785294c0f86",
+          "044ba0f75052149b8670",
+          "4e5a6a3ac69ae5c4d03c",
+          "adca2558b0169c9ae9c0",
+          "5812a18213a47dedbb76",
+          "a0d8069452d5112b7f71",
+          "211451b4414a22b57864",
+          "dcf72bca6d589fec66d3",
+          "7ff192f7cf06055fac78",
+          "333313fdf871bb8cc854",
+          "e9db14b304e72d904b4c",
+          "f258181fd6587254edf0",
+          "15e8f9de5a5d5afe42a8",
+          "fe0dd5d9e5ebafd8a415",
+          "531994ead8c5a57034cf",
+          "e713bba47063d19ef644",
+          "87af131874eee1476346",
+          "14ff4d87c3eb22ec5e72",
+          "6b51f5a0f1ff10993800",
+          "47f41a6241b1794cba00",
+          "38605d655acbdb539b9d",
+          "9ea606f0a5a14e0aa0f7",
+          "d18884b01282a1d4cdc2",
+          "82263e436b166838e2fe",
+          "4ad130dfe378434d1817",
+          "ba1a2ed6c56726e2187f",
+          "f76587fe66c7a7362aae",
+          "6ca001cc8ef102e721cd",
+          "cec7817e2ccf0afcbfe8",
+          "1c77a43370a7e3fe573d",
+          "d4a96ef0c21bf64b46cb",
+          "91359ee9e2d4f498fb1e",
+          "7ec35ba09d2e48837229",
+          "07f21c2af1cf0673d3b7",
+          "22d0a7d606eb3de0c21a",
+          "48628d8fd10aa743b4bc",
+          "5bb717162aa9a6c9c2b8",
+          "53d0a741215d9ae23247",
+          "7fe7d4b2008bcafeaf0b",
+          "c57c7fb9290e7a2a978f",
+          "8a68fc715237baa530dd",
+          "835af363a09df63a8255",
+          "3143ddc5a669ad1cb7d3",
+          "2dce9ee5b89f94de34f3",
+          "34995766b58a335f4a58",
+          "f278dca24128cb9aeef6",
+          "e3bf649542ec8b64a9ab",
+          "2508213778b261047c25",
+          "9d8e58a44379583cafa8",
+          "8e33565635bec806ea16",
+          "3e3bfbdf9029c0c59112",
+          "422c2725a7da655d2b4a",
+          "c4a32d3ead35b07377ce",
+          "b2c145bfac32df28045b",
+          "2d521517f6647fd3938f",
+          "6c267089d4b4f5772296",
+          "f2cb08a616549b86150e",
+          "38261a5e7eb0615e13be",
+          "f6286e1a2e68b0ba4c06",
+          "aaf3d3f0dbf1cc73747c",
+          "eda71462d5fa48edd480",
+          "886e297f3329892f369c",
+          "e70222592a177d4e6f61",
+          "6590dd2d53bef70eec29",
+          "9bc90531108675f1aa4a",
+          "8480e828b0dcaa17cfee",
+          "a24c67c595db6976e2e2",
+          "4032093036ad24ddcfb8",
+          "de4637e83341333effd6",
+          "8e6e3fd1f4d79045f8ac",
+          "a9c2b59b0ab6e308744c",
+          "6a3d8cfba3b4f3f822c4",
+          "a9af001d79cfe3806e0e",
+          "13e757c03502a51c971b",
+          "05c2e0cafd350e9f538b",
+          "dd1cca31802057794462",
+          "79bdcd07c669c7031852",
+          "67878d112d1c4b068ac9",
+          "a9a32fb7b9ef7d3e0b50",
+          "5c6b08ffc0eb327a794e",
+          "033b495736023af50cd7",
+          "375d5315baae1f943921",
+          "3965c654872f633eb9aa",
+          "5463b28b8a245d342417",
+          "d0264ad2306a0676b26d",
+          "8961dcdbab7de0ab16a1",
+          "03a7bf4701e7925cec56",
+          "4fd1f18ac1c72930ec0c",
+          "9d4c1f1fffa3664460df",
+          "091041af343334644b32",
+          "0f2a3538cef05b086e0a",
+          "24e6948f5878ecdd22d7",
+          "7aeccb98b44a0c5eecc1",
+          "ff1eb3a97d95fea90282",
+          "028641071b761bd0112c",
+          "3c3e4119dfa6cd31ca80",
+          "2befc544abb615596dcc",
+          "95fe15ec276e162a7e4e",
+          "3259f0ab6facd81d69e3",
+          "c1ce048fd8af352bb793",
+          "cfb28889254b7a127f11",
+          "b56b57a678b19b9341b9",
+          "cd17d921336ea48f3b26",
+          "41b30c104693952a7fd4",
+          "8294fdc599a8d84f7045",
+          "8ce4de27385913c655ab",
+          "2010925fe2fcf0042c8d",
+          "c418e523f57d27b0d5da",
+          "7182bad3c1ea0a8959f3",
+          "2748a5bc8b7dabdbb181",
+          "0f91d5b6579739e2cdbc",
+          "686291918d5455cb72a8",
+          "c7405249d2f77a9edd39",
+          "c0cfec411c301928ad11",
+          "0b916b62bb083082b815",
+          "9fcdab3de58edce7aba8",
+          "804495dc526dc5b56004",
+          "a4dfef75eb94331fbb5f",
+          "8daea33b012f11ba68f5",
+          "11fe8ec99253e345a104",
+          "0933c3b2fa53ca22270f",
+          "235391653cc1664ff630",
+          "09e80853443edf454615",
+          "99c02266e1ad01770b94",
+          "949480cafc5281ca7256",
+          "d41455fbe45182918fe0",
+          "1d1663796ab402ca2481",
+          "59763570764a368d6beb",
+          "41edd415f829ea174720",
+          "9b2217ca90ceff1745a9",
+          "6fd34e44d10a037280ce",
+          "00af3588177cd6932132",
+          "0b021a507c1f16d909d8",
+          "69d9679f2750346fcbdf",
+          "cbc33160274cdccf60c8",
+          "27b888693fc79c2a9d8d",
+          "4c8385937ff7301099c2",
+          "b60857788178539b64ca",
+          "d3a3bda05c4e5cb42de8",
+          "5af2cafdf41604aed48a",
+          "4b6a261380a2cf08d207",
+          "b3f80c9ffd686ca6bd87",
+          "d5adbf90635b7df57f28",
+          "fadeeb5ac718c33fc89d",
+          "62171fb978ed31e1eb9b",
+          "5ecd552e68751a554111",
+          "14bf7876f93706dc4bef",
+          "73668e44d1dad59f4493",
+          "9c599992a7cfc4fb88fc",
+          "dcb5afae76f4a503d7bd",
+          "0faa19a55fc44a325757",
+          "553a547d84eb5d121c2c",
+          "0519c952426ab61e109f",
+          "6dfb63ef10e6e74cbd95",
+          "e1b6e57ff1a07b12e45a",
+          "bd117274f921dbb324fd",
+          "da122525d665f786d690",
+          "033b1cd113d1e42a2bfd",
+          "e9b089c7974e5a6773aa",
+          "8f6c72e6d98cf24a531f",
+          "33e77e3d9f6691bd02e3",
+          "4ba8b76bab00e5bfcc15",
+          "5551a19fb520b1508191",
+          "16f943d56ee76c455c40",
+          "78f507601e7f3bb84e22",
+          "a236c2e3286b15b1ffdf",
+          "305083c98977605a1d97",
+          "203e55530ad8f75d6758",
+          "8fca99f4d5e4f9537eef",
+          "a318507ffceca83f26e5",
+          "9992926305b2be4d3820",
+          "d4eaeec19379c69a8c85",
+          "bab6e3e4d3e427e71cae",
+          "c0b2322abdb56b578e92",
+          "4220c2239e5c3afd18b0",
+          "fda4e289bbb511086a5f",
+          "75d139e237cb016f0096",
+          "4ba24eed04b5f7e9514b",
+          "dabc329f52d87e4d3915",
+          "69d9b680ad75d856c9db",
+          "38b9da005b9960a1df60",
+          "50cdc71aa02c19554ec3",
+          "b55fd6f13dd7eafcf111",
+          "07638508a1d29def38fa",
+          "8bdb114c2f8fa9194b6e",
+          "dc6d877ae9a74f4a7009",
+          "0df3b8d434f832546a9b",
+          "b911671fd36353b2e26e",
+          "13aa83dc4d56e9f2fe5d",
+          "2efb9cd3fb49d29cfea1",
+          "b9f06f583afe7aa04050",
+          "4a500fd9f01247c8e765",
+          "37dadd639d2f4cc698c6",
+          "55284a5f0399d0c64ac4",
+          "acbf3eaf44510295e36e",
+          "e9cece290c0065368547",
+          "a5cfaa2124556c879bc6"
+        ]
+      }
     }
   }
 }

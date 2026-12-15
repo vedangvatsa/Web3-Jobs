@@ -1,42 +1,42 @@
 [
   {
+    "slug": "masskalshi",
+    "title": "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
+    "description": "Massachusetts' highest court unanimously upheld a preliminary injunction on Dec. 14 that bars Kalshi from offering sports event contracts in the state without a betting license, rejecting its swaps argument.",
+    "category": "News",
+    "publishedDate": "2026-12-15",
+    "image": "/images/news/masskalshi.jpg"
+  },
+  {
+    "slug": "polymarkethearing",
+    "title": "NYC Council threatens Polymarket with subpoena after prediction market hearing",
+    "description": "New York City Council Speaker Julie Menin threatened to subpoena Polymarket for user data after a five-hour oversight hearing with executives from five prediction market companies.",
+    "category": "News",
+    "publishedDate": "2026-12-15",
+    "image": "/images/news/polymarkethearing.jpg"
+  },
+  {
+    "slug": "strategy5b",
+    "title": "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion",
+    "description": "Strategy added 500 BTC for $23.8 million last week and its board raised the preferred stock repurchase authorization to $5 billion, a Form 8-K shows.",
+    "category": "News",
+    "publishedDate": "2026-12-15",
+    "image": "/images/news/strategy5b.jpg"
+  },
+  {
+    "slug": "trezorleak",
+    "title": "Trezor says Skladon leak exposed data for 114,133 more customers",
+    "description": "Trezor said its shipping partner Skladon confirmed two more datasets leaked, covering 114,133 customers, and cut the partner's data retention window to 24 hours.",
+    "category": "News",
+    "publishedDate": "2026-12-15",
+    "image": "/images/news/trezorleak.jpg"
+  },
+  {
     "slug": "bambooadmin",
     "title": "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
     "description": "FTI Consulting took control of Bamboo 61 on Dec. 11 after a service provider failed and crypto prices fell; about A$28.3 million sits in customer accounts and creditors meet by Dec. 22.",
     "category": "News",
     "publishedDate": "2026-12-14",
     "image": "/images/news/bambooadmin.jpg"
-  },
-  {
-    "slug": "bolt12receive",
-    "title": "LND merge brings reusable Lightning payment codes closer to release",
-    "description": "LND developers merged BOLT 12 receiving into the main branch on Dec. 9, 2026, letting one reusable offer generate fresh invoices at checkout, though no release ships the change yet.",
-    "category": "News",
-    "publishedDate": "2026-12-14",
-    "image": "/images/news/bolt12receive.jpg"
-  },
-  {
-    "slug": "hyloexploit",
-    "title": "Hylo offers 10% bounty after $9.86 million Solana exploit",
-    "description": "A flash-loan attack burned 9,863,670 hyUSD from Hylo's earn pool in 12 seconds on Dec. 11, and the protocol is offering the attacker 10% to return the rest.",
-    "category": "News",
-    "publishedDate": "2026-12-14",
-    "image": "/images/news/hyloexploit.jpg"
-  },
-  {
-    "slug": "quantummove",
-    "title": "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses",
-    "description": "Chainalysis counted more than $30 billion in bitcoin leaving addresses with exposed public keys in the week after the NSA's Dec. 2 post-quantum warning, cutting the vulnerable share from 35.9% to 33%.",
-    "category": "News",
-    "publishedDate": "2026-12-14",
-    "image": "/images/news/quantummove.jpg"
-  },
-  {
-    "slug": "suipostquantum",
-    "title": "Sui says stablecoin transfers signed with post-quantum keys cost no gas",
-    "description": "Sui said supported stablecoin transfers can be sent with zero gas fees when they are signed with an ML-DSA-65 post-quantum key, extending the network's gasless payments feature to quantum-resistant signatures.",
-    "category": "News",
-    "publishedDate": "2026-12-14",
-    "image": "/images/news/suipostquantum.jpg"
   }
 ]
