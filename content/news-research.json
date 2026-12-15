@@ -289329,7 +289329,27 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T23:39:02.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "trezorleak",
+      "draftProgress": {
+        "id": "f0e745e0713f1a6e397b",
+        "day": "2026-12-15",
+        "articleSlug": "trezorleak",
+        "note": "Read Cointelegraph and Decrypt in full; both confirm 114,133 customers, two datasets, retention cut to 24h. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-15T09:25:53.895Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e70222592a177d4e6f61": {
       "source": "The Defiant",
