@@ -294060,6 +294060,34 @@
       "attemptId": "b285cd2f-2043-4c50-ad12-6572468c3bfe",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pme",
+      "company": "Bybit",
+      "title": "Project Management Expert",
+      "platform": "facebook",
+      "postedAt": "2026-12-15T23:45:14.701Z",
+      "expectedText": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/fb",
+      "snapshot": {
+        "id": "4944123101",
+        "title": "Project Management Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+        "date": "2026-11-16T04:29:47-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "CTO Office",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pme"
+      },
+      "payload": {
+        "message": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/fb",
+        "link": "https://hashtagweb3.com/pme/fb"
+      },
+      "attemptId": "308f1712-f9f3-470a-903b-eaf07e35328f",
+      "verification": "creating"
     }
   ]
 }
