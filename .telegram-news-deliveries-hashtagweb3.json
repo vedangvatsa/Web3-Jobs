@@ -2738,5 +2738,36 @@
     "slotKey": "2026-12-15:morning",
     "messageId": 156762,
     "sentAt": "2026-12-15T08:58:46.685Z"
+  },
+  "81fd32e4-81ff-4055-a410-0ccf7d053514": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T12:02:20.699Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "NYC Council Threatens Polymarket Subpoena Over User Data",
+        "summary": "Speaker Julie Menin demanded company records after executives from five prediction market firms testified at an oversight hearing.",
+        "link": "https://hashtagweb3.com/polymarkethearing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NYC Council threatens Polymarket with subpoena after prediction market hearing"
+      },
+      {
+        "index": -1,
+        "headline": "Commodity Markets Council asks CFTC to reject Kalshi oil filing",
+        "summary": "The organization also requested that regulators limit retail access to offshore derivatives platforms.",
+        "link": "https://hashtagweb3.com/wtiperp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Commodity Markets Council asks CFTC to reject Kalshi perpetual oil filing"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum delays Hoodi testnet activation over smart contract concerns",
+        "summary": "Developers canceled the October 26 launch to study how EIP-8037 affects existing smart contracts before setting a new date.",
+        "link": "https://hashtagweb3.com/hoodidelay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum postpones Glamsterdam's Hoodi testnet activation over contract risks"
+      }
+    ],
+    "slotKey": "2026-12-15:afternoon"
   }
 }
