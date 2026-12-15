@@ -293261,6 +293261,34 @@
       "attemptId": "5decbf2f-bc5f-49d7-8791-7fd7525df09d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng776",
+      "company": "Bybit",
+      "title": "Principal - AI Strategy Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-15T16:26:47.476Z",
+      "expectedText": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/fb",
+      "snapshot": {
+        "id": "4987105101",
+        "title": "Principal - AI Strategy Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4987105101",
+        "date": "2026-11-16T07:49:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng776"
+      },
+      "payload": {
+        "message": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/fb",
+        "link": "https://hashtagweb3.com/eng776/fb"
+      },
+      "attemptId": "435a811e-3704-4677-a895-afea248a677e",
+      "verification": "creating"
     }
   ]
 }
