@@ -293731,7 +293731,8 @@
       },
       "account": "channel:base",
       "attemptId": "fc84be9b-7d29-4e3b-a13f-ac9bd0a2be97",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x32e035352c55757a3af5d7df98e60cb8c356a88c"
     }
   ]
 }
