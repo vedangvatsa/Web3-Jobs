@@ -287329,9 +287329,9 @@
         "Unchained"
       ],
       "id": "93088017fb40a54a3126",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T13:22:54.000Z",
       "lastSeenAt": "2026-12-15T03:33:09.099Z",
       "articleSlug": "strategy5b",
@@ -287357,7 +287357,29 @@
         "updatedAt": "2026-12-15T09:08:28.688Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 14 Form 8-K (500 BTC at avg 7,590, holdings 853,500, cap B to B, 07.2M STRC buyback) against Cointelegraph, Decrypt and Unchained; wrote strategy5b.md with self-hosted image, audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt85b3447a22745696/6b1f6fbaafae8d4e86da4b3d/form-8-k_12-14-2026.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/strategy-keeps-up-its-weekly-bitcoin-buying-adding-500-btc-for-a-second-straight-week/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:18:01.126Z",
+      "lastReviewedDay": "2026-12-15"
     },
     "adca2558b0169c9ae9c0": {
       "source": "The Block",
@@ -564531,6 +564553,31 @@
           ],
           "reviewedAt": "2026-12-15T09:04:52.377Z",
           "articleSlug": "masskalshi"
+        },
+        "93088017fb40a54a3126": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 14 Form 8-K (500 BTC at avg 7,590, holdings 853,500, cap B to B, 07.2M STRC buyback) against Cointelegraph, Decrypt and Unchained; wrote strategy5b.md with self-hosted image, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt85b3447a22745696/6b1f6fbaafae8d4e86da4b3d/form-8-k_12-14-2026.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strategy-keeps-up-its-weekly-bitcoin-buying-adding-500-btc-for-a-second-straight-week/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:18:01.126Z",
+          "articleSlug": "strategy5b"
         }
       },
       "baselineSlugs": [
