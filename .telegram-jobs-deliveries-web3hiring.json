@@ -17505,7 +17505,7 @@
     "sentAt": "2026-12-15T11:58:08.454Z"
   },
   "3b8803af-5f0f-40f7-a813-9952519a0e77": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T11:58:10.364Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -17618,6 +17618,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp226?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Global Compliance Strategy and Policies</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr318?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Development Manager, Global Networks</a>\n- Brave is hiring <a href=\"https://hashtagweb3.com/int66?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Development Intern</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/eng930?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operational Readiness Engineer</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm537?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Risk</a>",
-    "slotKey": "2026-12-15:afternoon"
+    "slotKey": "2026-12-15:afternoon",
+    "messageId": 263,
+    "sentAt": "2026-12-15T11:58:12.930Z"
   }
 }
