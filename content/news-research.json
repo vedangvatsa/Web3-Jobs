@@ -287367,11 +287367,33 @@
         "Unchained"
       ],
       "id": "5812a18213a47dedbb76",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T12:14:44.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Read Unchained's detailed report of the Dec. 8 Cayman order appointing provisional liquidators over BitMart's parent, linking the court order PDF. CoinDesk returned HTTP 429; The Defiant returned 403. Need a second independent readable outlet.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/bitmarts-keys-and-wallets-to-be-handed-over-to-court-appointed-liquidators/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/cefi/cayman-court-suspends-bitmart-parent-s-board-powers",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T09:00:16.644Z",
+      "retrySearches": [
+        "Find independent coverage (Reuters, Bloomberg, CoinDesk via alternate route) of the Cayman court appointing provisional liquidators over BitMart parent GBM Global on Dec 8"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "a0d8069452d5112b7f71": {
       "source": "Unchained",
@@ -564385,6 +564407,29 @@
           "reviewedAt": "2026-12-15T08:59:50.088Z",
           "retrySearches": [
             "Find independent coverage of the Bitcoin proposal letting home miners bypass mining pools (BIP discussion, developer mailing list, or second outlet)"
+          ]
+        },
+        "5812a18213a47dedbb76": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Unchained's detailed report of the Dec. 8 Cayman order appointing provisional liquidators over BitMart's parent, linking the court order PDF. CoinDesk returned HTTP 429; The Defiant returned 403. Need a second independent readable outlet.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/bitmarts-keys-and-wallets-to-be-handed-over-to-court-appointed-liquidators/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/cefi/cayman-court-suspends-bitmart-parent-s-board-powers",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T09:00:16.644Z",
+          "retrySearches": [
+            "Find independent coverage (Reuters, Bloomberg, CoinDesk via alternate route) of the Cayman court appointing provisional liquidators over BitMart parent GBM Global on Dec 8"
           ]
         }
       },
