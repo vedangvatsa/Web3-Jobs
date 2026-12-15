@@ -287599,11 +287599,29 @@
         "The Defiant"
       ],
       "id": "15e8f9de5a5d5afe42a8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-17T20:08:57.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Read Cointelegraph on the Etherscan server breach disclosure. The Defiant returned 403. Need a second readable independent source or Etherscan's own disclosure post.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:21.661Z",
+      "retrySearches": [
+        "Find Etherscan's official blog or status disclosure of the server breach and independent reporting citing it"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "fe0dd5d9e5ebafd8a415": {
       "source": "The Defiant",
@@ -564224,6 +564242,25 @@
           "reviewedAt": "2026-12-15T08:59:16.600Z",
           "retrySearches": [
             "Find the DOJ or FBI press release on the Akira ransomware disruption and any independent outlet (Reuters, Krebs, The Record) covering the M USDT seizure"
+          ]
+        },
+        "15e8f9de5a5d5afe42a8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Cointelegraph on the Etherscan server breach disclosure. The Defiant returned 403. Need a second readable independent source or Etherscan's own disclosure post.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:21.661Z",
+          "retrySearches": [
+            "Find Etherscan's official blog or status disclosure of the server breach and independent reporting citing it"
           ]
         }
       },
