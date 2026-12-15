@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 import { discoverNews, readNewsArticles } from './news-discover.mjs';
@@ -53,10 +53,57 @@ export async function prepareDailyResearch({ ledger, day, articles, tips = [], d
   const discovery = resume ? { ...ledger.runs[day].discovery, candidates: [] } : await discover();
   return prepareResearch({ ledger, discovery, articles, tips, day, now, preserveDiscovery: resume });
 }
-function checkpoint(current) {
-  if (!current.persist || process.env.GITHUB_ACTIONS !== 'true' || process.env.NEWS_DRY_RUN === 'true') return;
-  current.checkpointSha = pushNewsFiles({ baseSha: current.baseSha, expectedBaseSha: current.checkpointSha, files: [LEDGER_PATH], day: current.day, message: `news: checkpoint daily research for ${current.day} [skip ci]` });
-  fs.writeFileSync(path.join(RESEARCH_DIR, 'current.json'), JSON.stringify(current, null, 2) + '\n');
+function pidAlive(pid) {
+  if (!Number.isInteger(pid) || pid <= 0) return false;
+  try { process.kill(pid, 0); return true; }
+  catch (error) { return error.code === 'EPERM'; }
+}
+
+// One push at a time. The writer records while the coordinator flushes the same ledger.
+function withCheckpointLock(cwd, fn, { wait = true } = {}) {
+  const lockPath = path.join(cwd, RESEARCH_DIR, 'checkpoint.lock');
+  fs.mkdirSync(path.dirname(lockPath), { recursive: true });
+  const deadline = Date.now() + 180_000;
+  for (;;) {
+    try {
+      fs.writeFileSync(lockPath, String(process.pid), { flag: 'wx' });
+      break;
+    } catch (error) {
+      if (error.code !== 'EEXIST') throw error;
+      let owner = 0;
+      try { owner = Number(fs.readFileSync(lockPath, 'utf8')); } catch {}
+      if (!owner || !pidAlive(owner)) {
+        try { fs.unlinkSync(lockPath); } catch {}
+        continue;
+      }
+      if (!wait) return null;
+      if (Date.now() >= deadline) throw new Error('News checkpoint lock timed out');
+      spawnSync('sleep', ['0.2']);
+    }
+  }
+  try { return fn(); }
+  finally {
+    try { if (fs.readFileSync(lockPath, 'utf8') === String(process.pid)) fs.unlinkSync(lockPath); } catch {}
+  }
+}
+
+function checkpointUnlocked(current, cwd, env) {
+  if (!current?.persist || env.GITHUB_ACTIONS !== 'true' || env.NEWS_DRY_RUN === 'true') return false;
+  current.checkpointSha = pushNewsFiles({ cwd, baseSha: current.baseSha, expectedBaseSha: current.checkpointSha, files: [LEDGER_PATH], day: current.day, message: `news: checkpoint daily research for ${current.day} [skip ci]` });
+  fs.writeFileSync(path.join(cwd, RESEARCH_DIR, 'current.json'), JSON.stringify(current, null, 2) + '\n');
+  return true;
+}
+
+export function checkpointSavedResearch(cwd = process.cwd(), env = process.env, options) {
+  return withCheckpointLock(cwd, () => {
+    const currentPath = path.join(cwd, RESEARCH_DIR, 'current.json');
+    if (!fs.existsSync(currentPath)) return false;
+    return checkpointUnlocked(JSON.parse(fs.readFileSync(currentPath, 'utf8')), cwd, env);
+  }, options);
+}
+
+function checkpoint() {
+  checkpointSavedResearch();
 }
 function output(name, value) {
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${name}=${value}\n`);
@@ -85,14 +132,14 @@ async function main() {
       ...(previous?.day === day && previous.baseSha === baseSha && previous.publishedSha ? { checkpointSha: previous.publishedSha, publishedSha: previous.publishedSha } : {}) };
     fs.writeFileSync(path.join(RESEARCH_DIR, 'current.json'), JSON.stringify(current, null, 2) + '\n');
     const report = writeReport(ledger, day);
-    if (!report.publicationComplete) checkpoint(current);
+    if (!report.publicationComplete) checkpoint();
     output('day', day); output('needs_writer', !report.publicationComplete && report.counts.unreviewed > 0);
     console.log(JSON.stringify({ day, candidates: report.candidates, remaining: report.counts.unreviewed, publicationComplete: report.publicationComplete, coverageComplete: report.complete,
       workingFeeds: report.feeds.filter(feed => feed.ok).length, totalFeeds: report.feeds.length, queue: `${RESEARCH_DIR}/queue.json` }, null, 2));
   } else if (action === 'add') {
     const current = currentRun();
     const id = addResearchCandidate(ledger, current.day, values);
-    writeResearch(ledger); writeReport(ledger, current.day); checkpoint(current);
+    writeResearch(ledger); writeReport(ledger, current.day); checkpoint();
     console.log(JSON.stringify({ id }));
   } else if (action === 'record-batch') {
     if (!values.reviews) throw new Error('Use record-batch --reviews=.cache/news-research/reviews.json');
@@ -100,12 +147,12 @@ async function main() {
     const next = recordResearchBatch(ledger, current.day, JSON.parse(fs.readFileSync(values.reviews, 'utf8')), readNewsArticles());
     writeResearch(next);
     console.log(JSON.stringify(writeReport(next, current.day).counts));
-    checkpoint(current);
+    checkpoint();
   } else if (action === 'checkpoint') {
     const current = currentRun();
     const sourceChecks = ['read', 'blocked', 'unavailable'].flatMap(outcome => (values[outcome] || []).map(url => ({ url, outcome })));
     const progress = checkpointDraft(ledger, current.day, { id: values.id, articleSlug: values.article, note: values.note, sourceChecks });
-    writeResearch(ledger); writeReport(ledger, current.day); checkpoint(current);
+    writeResearch(ledger); writeReport(ledger, current.day); checkpoint();
     console.log(JSON.stringify(progress));
   } else if (action === 'record') {
     const current = currentRun(), { day } = current;
@@ -113,7 +160,7 @@ async function main() {
     reviewCandidate(ledger, day, { id: values.id, status: values.status, reason: values.reason, note: values.note, articleSlug: values.article, duplicateOf: values.duplicate, sourceChecks, retrySearches: values.search }, { articles: readNewsArticles() });
     writeResearch(ledger);
     console.log(JSON.stringify(writeReport(ledger, day).counts));
-    checkpoint(current);
+    checkpoint();
   } else if (action === 'queue') {
     const { day } = currentRun(); writeReport(ledger, day);
     console.log(values.assigned

@@ -144,6 +144,12 @@ test('writer subprocesses keep root cwd and workspace-owned temp paths without b
     assert.equal(env.TMPDIR, '/tmp');
     assert.deepEqual(JSON.parse(runtime.env.OPENCODE_CONFIG_CONTENT).permission, permission);
     assert.equal(JSON.parse(runtime.env.OPENCODE_CONFIG_CONTENT).small_model, env.NEWS_MODEL);
+    const shimDir = runtime.env.PATH.split(path.delimiter)[0];
+    const shim = fs.readFileSync(path.join(shimDir, 'node'), 'utf8');
+    assert.match(shim, /flock -w 180/);
+    assert.match(shim, new RegExp(process.execPath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+    assert.equal(runtime.env.NODE_OPTIONS, '--max-old-space-size=2048');
+    assert.equal(runtime.env.NEWS_SCRIPT_LOCK, path.join(fs.realpathSync(root), '.cache/news-research/scratch/tool.lock'));
     assert.match(runtime.instructions, /working directory at the repository root/);
     assert.throws(() => newsWriterRuntime({ cwd: root, env: { NEWS_MODEL: 'paid-model' } }), /free/i);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
@@ -587,6 +593,28 @@ test('unconfirmed child cleanup leaves a durable barrier against the independent
       validate: () => assert.fail('Unsafe writer cannot be audited'),
     }), /shutdown unknown/);
     assert.equal(JSON.parse(fs.readFileSync(path.join(root, '.cache/news-research/writer-state.json'), 'utf8')).state, 'unsafe');
+  } finally { fs.rmSync(root, { recursive: true, force: true }); }
+});
+
+test('a killed writer still checkpoints ledger edits for the next slot', async () => {
+  const { root, day, ids } = researchFixture();
+  const calls = [];
+  try {
+    await assert.rejects(runNewsResearch({
+      cwd: root,
+      env: { NEWS_MODEL: 'opencode/deepseek-v4.1-flash-free', NEWS_RESEARCH_BUDGET_MINUTES: '1' },
+      log: () => {},
+      checkpoint: checkpointCwd => { calls.push(checkpointCwd); return true; },
+      invoke: () => {
+        const ledger = loadResearch(root);
+        ledger.runs[day].outcomes[ids[0]] = { status: 'rejected', note: 'Price recap without a dated, concrete event to report.' };
+        writeResearch(ledger, root);
+        throw Object.assign(new Error('runner lost the process'), { fatal: true });
+      },
+      validate: () => assert.fail('killed writer is not audited'),
+    }), /lost the process/);
+    assert.deepEqual(calls, [root]);
+    assert.equal(loadResearch(root).runs[day].outcomes[ids[0]].status, 'rejected');
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
 

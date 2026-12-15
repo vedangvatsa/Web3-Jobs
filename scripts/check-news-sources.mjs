@@ -5,7 +5,7 @@ import { randomUUID } from 'node:crypto';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 import { readNewsArticles } from './news-discover.mjs';
-import { currentRun, loadResearch, recordResearchBatch } from './news-research.mjs';
+import { checkpointSavedResearch, currentRun, loadResearch, recordResearchBatch } from './news-research.mjs';
 import { RESEARCH_DIR } from './lib/news-research.mjs';
 import { checkNewsSourceReadiness } from './lib/news-source-readiness.mjs';
 
@@ -52,7 +52,7 @@ function snapshot(cwd) {
     restored: readOptional(cwd, `${RESEARCH_DIR}/restored.json`), articles: readNewsArticles(cwd) };
 }
 
-export async function runNewsSourceReadiness({ cwd = process.cwd(), record = execFileSync, env = process.env, dryRun = false, ...options } = {}) {
+export async function runNewsSourceReadiness({ cwd = process.cwd(), record = execFileSync, env = process.env, dryRun = false, checkpoint = checkpointSavedResearch, ...options } = {}) {
   cwd = safeDirectory(cwd);
   const before = snapshot(cwd), { current, ledger, restored, articles } = before;
   const previous = readOptional(cwd, SOURCE_READINESS_FILES.diagnostics);
@@ -78,6 +78,11 @@ export async function runNewsSourceReadiness({ cwd = process.cwd(), record = exe
       report.recording = 'failed';
       writeJson(cwd, SOURCE_READINESS_FILES.diagnostics, report);
       throw new Error(`Source readiness record-batch failed; inspect ${SOURCE_READINESS_FILES.diagnostics}: ${error.message}`);
+    }
+    try {
+      if (checkpoint(cwd, env) === null) console.error('Source readiness checkpoint is busy; the writer will retry it.');
+    } catch (error) {
+      console.error(`Source readiness checkpoint will retry with the writer: ${error.message}`);
     }
     writeJson(cwd, SOURCE_READINESS_FILES.diagnostics, report);
   }

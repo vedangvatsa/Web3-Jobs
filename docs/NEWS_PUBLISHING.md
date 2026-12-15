@@ -14,7 +14,9 @@ editorial checks. A quiet day can finish with zero articles when all candidates
 have explained outcomes and discovery actually succeeded.
 Research defaults to 75 minutes locally; live CI sets `NEWS_RESEARCH_BUDGET_MINUTES=90`.
 Individual invocations stay capped at 15 minutes. `NEWS_RESEARCH_BATCH_SIZE` (default 8,
-typically 16–24 in CI) controls how many pending candidates each research round assigns.
+4 in CI) is how many pending candidates each research round assigns. CI stays at 4
+because OpenCode runs every tool call in a step at once, and each review reloads the
+article corpus and research ledger.
 `NEWS_RESEARCH_BUDGET_MINUTES` can configure 1 through 90 minutes. Partial early stop waits
 for at least `MIN_READY_ARTICLES` audited ready drafts (default 5) before ending research
 with pending coverage, unless the budget is exhausted; set `NEWS_PARTIAL_PUBLISH_EARLY=false`

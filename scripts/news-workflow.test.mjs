@@ -216,7 +216,8 @@ test('automatic same-day recovery selects an authenticated exact artifact before
     assert.equal(steps[index].if, "${{ steps.recovery.outputs.run_id != '' && steps.research.outputs.needs_writer == 'true' }}");
   }
   assert.equal(steps[writer].if, "${{ steps.research.outputs.needs_writer == 'true' }}");
-  assert.equal(steps[writer].run, 'node scripts/run-news-research.mjs');
+  assert.equal(news.env.NEWS_RESEARCH_BATCH_SIZE, '4');
+  assert.equal(steps[writer].run, 'nice -n 19 node --max-old-space-size=2560 scripts/run-news-research.mjs');
   const upload = steps.find(step => step.uses === 'actions/upload-artifact@v4');
   assert.equal(upload.if, 'always()');
   assert.equal(upload.with.name, 'news-research-${{ github.run_id }}-${{ github.run_attempt }}');

@@ -32,7 +32,8 @@ function fixture(t) {
 test('CLI writes diagnostics and review JSON, then calls only the existing atomic record-batch command', async t => {
   const f = fixture(t), current = f.read('.cache/news-research/current.json');
   let calls = 0;
-  const summary = await runNewsSourceReadiness({ ...f, env: { GITHUB_ACTIONS: 'true', NEWS_DRY_RUN: 'false' }, record: (binary, args, options) => {
+  let checkpoints = 0;
+  const summary = await runNewsSourceReadiness({ ...f, env: { GITHUB_ACTIONS: 'true', NEWS_DRY_RUN: 'false' }, checkpoint: () => { checkpoints++; return true; }, record: (binary, args, options) => {
     calls++;
     assert.equal(binary, process.execPath);
     assert.deepEqual(args, ['scripts/news-research.mjs', 'record-batch', `--reviews=${SOURCE_READINESS_FILES.reviews}`]);
@@ -48,6 +49,7 @@ test('CLI writes diagnostics and review JSON, then calls only the existing atomi
     writeReport(next, day, f.cwd);
   } });
   assert.equal(calls, 1);
+  assert.equal(checkpoints, 1);
   assert.equal(summary.recording, 'recorded');
   assert.equal(summary.counts.deferredCandidates, 1);
   assert.equal(summary.counts.researchCandidates, 1);

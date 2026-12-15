@@ -1,9 +1,11 @@
+import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { currentRun, loadResearch, writeReport, writeResearch } from './news-research.mjs';
-import { researchReport, RESEARCH_DIR } from './lib/news-research.mjs';
+import { checkpointSavedResearch, currentRun, loadResearch, writeReport, writeResearch } from './news-research.mjs';
+import { researchReport, RESEARCH_DIR, LEDGER_PATH } from './lib/news-research.mjs';
 import { validateNewsRun } from './validate-news-run.mjs';
 import { requireFreeNewsModel } from './check-news-writer.mjs';
 import { runNewsWriterProcess } from './news-writer-process.mjs';
@@ -82,16 +84,51 @@ export function researchAssignment(ledger, day, { round, idle = 0, batchSize = 8
       ? { ...candidate, restoredDraft: drafts.get(candidate.id) } : candidate) };
 }
 
+function shellQuote(value) {
+  return `'${String(value).replaceAll("'", `'\\''`)}'`;
+}
+
+function writerToolShim(realBin, lock) {
+  return `#!/bin/sh\nif command -v flock >/dev/null 2>&1; then\n  exec flock -w 180 ${shellQuote(lock)} ${shellQuote(realBin)} "$@"\nfi\nexec ${shellQuote(realBin)} "$@"\n`;
+}
+
+function installWriterShim(binDir, name, realBin, lock) {
+  if (!realBin) return;
+  const file = path.join(binDir, name);
+  fs.writeFileSync(file, writerToolShim(realBin, lock), { mode: 0o755 });
+  fs.chmodSync(file, 0o755);
+}
+
+function resolveTool(name) {
+  const found = spawnSync('/bin/sh', ['-c', 'command -v "$1"', 'sh', name], { encoding: 'utf8' });
+  const bin = found.stdout?.trim();
+  return bin && !bin.includes('\n') && fs.existsSync(bin) ? bin : '';
+}
+
+function writerNodeOptions(existing = '') {
+  const kept = String(existing).split(/\s+/).filter(part => part && !part.startsWith('--max-old-space-size'));
+  kept.push('--max-old-space-size=2048');
+  return kept.join(' ');
+}
+
 export function newsWriterRuntime({ cwd = process.cwd(), env = process.env, model } = {}) {
   model = requireFreeNewsModel(model || env.NEWS_MODEL || 'opencode/deepseek-v4.1-flash-free');
   const root = fs.realpathSync(cwd);
   const scratch = path.join(root, RESEARCH_DIR, 'scratch');
   fs.mkdirSync(scratch, { recursive: true });
   if (!fs.realpathSync(scratch).startsWith(`${root}${path.sep}`)) throw new Error('News scratch directory must stay inside the repository');
+  const binDir = path.join(scratch, 'bin');
+  const lock = path.join(scratch, 'tool.lock');
+  fs.mkdirSync(binDir, { recursive: true });
+  installWriterShim(binDir, 'node', process.execPath, lock);
+  installWriterShim(binDir, 'python3', resolveTool('python3'), lock);
   const config = { ...JSON.parse(env.OPENCODE_CONFIG_CONTENT || '{}'), small_model: model, autoupdate: false, share: 'disabled' };
   return {
     cwd: root,
-    env: { ...env, TMPDIR: scratch, TMP: scratch, TEMP: scratch, NEWS_WORKSPACE_ROOT: root, NEWS_SCRATCH_DIR: scratch, OPENCODE_CONFIG_CONTENT: JSON.stringify(config) },
+    env: {
+      ...env, PATH: [binDir, env.PATH].filter(Boolean).join(path.delimiter), NODE_OPTIONS: writerNodeOptions(env.NODE_OPTIONS), NEWS_SCRIPT_LOCK: lock,
+      TMPDIR: scratch, TMP: scratch, TEMP: scratch, NEWS_WORKSPACE_ROOT: root, NEWS_SCRATCH_DIR: scratch, OPENCODE_CONFIG_CONTENT: JSON.stringify(config),
+    },
     instructions: `Repository root: ${root}\nScratch directory: ${scratch}\nKeep every shell command's working directory at the repository root. Put downloads, temporary scripts and source extracts in the scratch directory. Use repository-relative script paths from the root. Do not write to /tmp or change into a scratch directory to run repository scripts. Antislop DURING is already approved; this is an unattended run.\n\n`,
   };
 }
@@ -143,7 +180,7 @@ export async function runValidatedResearch({ remaining, reviewed, write, validat
   }
 }
 
-export async function runNewsResearch({ cwd = process.cwd(), env = process.env, now = Date.now, invoke = runNewsWriterProcess, validate = validateNewsRun, log = console.log } = {}) {
+export async function runNewsResearch({ cwd = process.cwd(), env = process.env, now = Date.now, invoke = runNewsWriterProcess, validate = validateNewsRun, log = console.log, checkpoint = checkpointSavedResearch } = {}) {
   const { day } = currentRun(cwd);
   const report = () => researchReport(loadResearch(cwd), day);
   const publicationComplete = () => report().publicationComplete === true;
@@ -164,6 +201,17 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
   const binary = env.OPENCODE_BIN || path.join(os.homedir(), '.opencode/bin/opencode');
   const model = requireFreeNewsModel(env.NEWS_MODEL || 'opencode/deepseek-v4.1-flash-free');
   const runtime = newsWriterRuntime({ cwd, env, model });
+  let seenLedger = '';
+  const flushLedger = ({ wait }) => {
+    try {
+      const file = path.join(cwd, LEDGER_PATH);
+      if (!fs.existsSync(file)) return;
+      const next = createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+      if (next === seenLedger) return;
+      if (checkpoint(cwd, env, { wait }) === null) return;
+      seenLedger = next;
+    } catch (error) { log(`Research checkpoint will retry: ${error.message}`); }
+  };
   const write = async (prompt, timeoutMs) => {
     const marker = { version: 1, day, state: 'running', startedAt: new Date(now()).toISOString() };
     const markerPath = path.join(cwd, RESEARCH_DIR, 'writer-state.json');
@@ -172,6 +220,8 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
       fs.renameSync(`${markerPath}.tmp`, markerPath);
     };
     persistMarker();
+    const timer = setInterval(() => flushLedger({ wait: false }), 60_000);
+    timer.unref();
     try {
       const result = await invoke(binary, ['--print-logs', '--log-level', 'WARN', 'run', '--model', model, runtime.instructions + prompt], {
         cwd: runtime.cwd, env: runtime.env, timeoutMs,
@@ -184,6 +234,9 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
       persistMarker();
       if (!error.writerStopped) error.fatal = true;
       throw error;
+    } finally {
+      clearInterval(timer);
+      flushLedger({ wait: true });
     }
   };
   log(`Research budget: ${budget.researchMs / 60_000} minutes; up to ${budget.maxRepairRounds} repairs of ${budget.repairTimeoutMs / 60_000} minutes. Unreviewed candidates stay pending.`);
@@ -208,7 +261,7 @@ export async function runNewsResearch({ cwd = process.cwd(), env = process.env, 
       const restored = fs.existsSync(restoredFile) ? JSON.parse(fs.readFileSync(restoredFile, 'utf8')) : null;
       const assignment = researchAssignment(loadResearch(cwd), day, { round, idle, restored, batchSize });
       fs.writeFileSync(path.join(cwd, RESEARCH_DIR, 'assignment.json'), JSON.stringify(assignment, null, 2) + '\n');
-      const prompt = `This is research round ${round} of the single daily batch. This invocation has at most ${Math.ceil(timeoutMs / 60_000)} minutes. Your assigned ${assignment.candidates.length} candidates are in .cache/news-research/assignment.json. Use node scripts/news-research.mjs queue --assigned for their current state. Review these candidates one at a time and checkpoint each outcome immediately; stop when this assignment is covered or time runs out. The coordinator assigns the remaining ${assignment.totalPending} pending candidates as the research budget permits, so this is not an article-count cap. At the deadline leave unfinished reviews genuinely pending; never blanket-defer them or invent outcomes. ${idle ? 'The previous invocation made no persisted progress. This retry assigns one candidate: finish its source checks and record its actual outcome before doing anything else. ' : ''}Do not reopen completed reviews. Reuse restored drafts when available and recheck their sources. Do not invent URLs or mark sources read from headlines alone. Apply the no-slop rules during writing. Do not ask interactive questions: record specific source blockers for retry. Do not launch the site, background or detach commands, signal processes, edit existing articles, commit or push. CI owns publication.\n\n${brief}`;
+      const prompt = `This is research round ${round} of the single daily batch. This invocation has at most ${Math.ceil(timeoutMs / 60_000)} minutes. Your assigned ${assignment.candidates.length} candidates are in .cache/news-research/assignment.json. Use node scripts/news-research.mjs queue --assigned for their current state. Review these candidates one at a time, record each outcome before opening the next candidate, and do not run ledger, article, image, or source commands for more than one candidate at once. Stop when this assignment is covered or time runs out. The coordinator assigns the remaining ${assignment.totalPending} pending candidates as the research budget permits, so this is not an article-count cap. At the deadline leave unfinished reviews genuinely pending; never blanket-defer them or invent outcomes. ${idle ? 'The previous invocation made no persisted progress. This retry assigns one candidate: finish its source checks and record its actual outcome before doing anything else. ' : ''}Do not reopen completed reviews. Reuse restored drafts when available and recheck their sources. Do not invent URLs or mark sources read from headlines alone. Apply the no-slop rules during writing. Do not ask interactive questions: record specific source blockers for retry. Do not launch the site, background or detach commands, signal processes, edit existing articles, commit or push. CI owns publication.\n\n${brief}`;
       return write(`${prompt}\n\nAssignment completion boundary: record real outcomes for reviewed IDs in assignment.json, then return. Do not run the whole-batch validator during research. Restored drafts outside this assignment are awaiting their own reviews; leave them intact. The coordinator stops writer tools before validating and repairing the ready batch when research ends, including at the time budget.`, timeoutMs);
     },
     validate: () => validate({ cwd, persist: true, publishReadyBatch: true }),

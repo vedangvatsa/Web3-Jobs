@@ -138,7 +138,7 @@ names, or plans.
 
 ## 3. Write (follow content/articles/AGENTS.md exactly)
 
-For multiple review outcomes, write a JSON array to `.cache/news-research/reviews.json` and run `node scripts/news-research.mjs record-batch --reviews=.cache/news-research/reviews.json`. Each object uses `id`, `status`, `note`, `articleSlug` (ready), `reason`, `duplicateOf` (duplicate), `sourceChecks: [{url, outcome}]`, and `retrySearches` (deferred). All existing validation still applies. Record a ready article before its duplicate leads. Do not construct shell command strings or use `eval`; quotes and dollar amounts in notes must remain exact. A batch fails atomically and reports the offending candidate ID. Fix that outcome before retrying.
+For multiple review outcomes, write a JSON array to `.cache/news-research/reviews.json` and run `node scripts/news-research.mjs record-batch --reviews=.cache/news-research/reviews.json`. Each object uses `id`, `status`, `note`, `articleSlug` (ready), `reason`, `duplicateOf` (duplicate), `sourceChecks: [{url, outcome}]`, and `retrySearches` (deferred). All existing validation still applies. Record a ready article before its duplicate leads. Do not construct shell command strings or use `eval`; quotes and dollar amounts in notes must remain exact. A batch fails atomically and reports the offending candidate ID. Fix that outcome before retrying. Record that batch before starting another candidate. Do not reload the ledger or resize images for several candidates at the same time.
 
 The queue is an object with a `candidates` array; the research report has an `outcomes` array. Do not guess their JSON shapes. Keep checkpoints small enough that useful progress survives interruption.
 

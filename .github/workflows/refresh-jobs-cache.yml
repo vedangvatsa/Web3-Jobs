@@ -448,7 +448,9 @@ jobs:
       NEWS_OPENCODE_VERSION: v1.19.2
       NEWS_VALIDATE_RESTORED_ONLY: ${{ inputs.validate_saved_news && 'true' || 'false' }}
       NEWS_RESEARCH_BUDGET_MINUTES: '90'
-      NEWS_RESEARCH_BATCH_SIZE: '16'
+      # OpenCode runs every tool call in a step at once. Four candidates keeps
+      # each review's ledger, article, and image work inside the hosted runner.
+      NEWS_RESEARCH_BATCH_SIZE: '4'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -542,7 +544,9 @@ jobs:
         if: ${{ steps.research.outputs.needs_writer == 'true' }}
         timeout-minutes: 135
         continue-on-error: true
-        run: node scripts/run-news-research.mjs
+        # Saturation here drops the runner ("lost communication") before publish.
+        # nice leaves the agent a turn; the heap cap stops V8 from taking the VM.
+        run: nice -n 19 node --max-old-space-size=2560 scripts/run-news-research.mjs
 
       - name: Validate review coverage and publish the daily batch
         id: publish
