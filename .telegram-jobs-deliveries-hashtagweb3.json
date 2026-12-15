@@ -9909,7 +9909,7 @@
     "sentAt": "2026-12-15T11:58:22.035Z"
   },
   "2db46e67-8442-4cf9-82d7-630339b074e4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T23:44:37.320Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10025,6 +10025,8 @@
       }
     ],
     "message": "- Codex is hiring <a href=\"https://hashtagweb3.com/tr158?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Trader</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/ba?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Borrower Advocate</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/bcs3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Briefing Content Strategist</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/mgr439?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Office Manager</a>\n- Tempo is hiring <a href=\"https://hashtagweb3.com/rec83?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recruiter</a>",
-    "slotKey": "2026-12-15:evening"
+    "slotKey": "2026-12-15:evening",
+    "messageId": 156772,
+    "sentAt": "2026-12-15T23:44:40.578Z"
   }
 }
