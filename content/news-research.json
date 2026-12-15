@@ -287333,7 +287333,31 @@
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
       "attempts": 0,
       "expiresAt": "2026-12-17T13:22:54.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "articleSlug": "strategy5b",
+      "draftProgress": {
+        "id": "93088017fb40a54a3126",
+        "day": "2026-12-15",
+        "articleSlug": "strategy5b",
+        "note": "Read Cointelegraph, Decrypt and Unchained reports; the Form 8-K primary source still needs opening and the draft is not started.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/strategy-keeps-up-its-weekly-bitcoin-buying-adding-500-btc-for-a-second-straight-week/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-15T09:08:28.688Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "adca2558b0169c9ae9c0": {
       "source": "The Block",
@@ -565140,7 +565164,8 @@
         ],
         "total": 166,
         "checkedAt": "2026-12-15T03:33:09.099Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
