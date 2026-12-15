@@ -293906,7 +293906,8 @@
       },
       "account": "channel:product",
       "attemptId": "048b1fc1-1ca1-43ec-bfe6-5b3229e4f872",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x39053e388e58b67b6de86029c3af26c4f87e7d68"
     }
   ]
 }
