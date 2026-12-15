@@ -292015,7 +292015,8 @@
       },
       "account": "channel:dev",
       "attemptId": "69ff811b-0c9c-4113-a33d-3c1cbbd4bfb0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa9a82658a397459bffa591cf8aa845c8a10377e8"
     }
   ]
 }
