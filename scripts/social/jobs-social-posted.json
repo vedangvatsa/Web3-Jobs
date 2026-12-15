@@ -293039,6 +293039,40 @@
       "attemptId": "2f9c2a7c-5f73-41d9-82b8-75d300aba330",
       "verification": "verified",
       "postId": "0xad5e8da9ae2400a6221cb06f4b0769de3ccd6a0c"
+    },
+    {
+      "slug": "eng776",
+      "company": "Bybit",
+      "title": "Principal - AI Strategy Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-15T16:26:47.476Z",
+      "expectedText": "Bybit is hiring AI Strategy Engineer\n\nhttps://hashtagweb3.com/eng776/fc",
+      "snapshot": {
+        "id": "4987105101",
+        "title": "Principal - AI Strategy Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4987105101",
+        "date": "2026-11-16T07:49:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng776"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Strategy Engineer\n\nhttps://hashtagweb3.com/eng776/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng776/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "eb10cff4-1115-49cf-9b7e-61a5ff517a5c",
+      "verification": "creating"
     }
   ]
 }
