@@ -291138,7 +291138,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ed48e69f-870b-4490-939d-df60515fd98c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x47665f1a66c1546052c18840e9148aa9ac49ae2b"
     }
   ]
 }
