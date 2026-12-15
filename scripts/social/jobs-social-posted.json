@@ -293351,6 +293351,38 @@
       "attemptId": "012b5d84-f3d1-444d-8811-efd0852c3cab",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 15-Dec-26 15:45:56 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A_H9Xv0U9nEKvj48yrBH4y_\"}"
+    },
+    {
+      "slug": "pme",
+      "company": "Bybit",
+      "title": "Project Management Expert",
+      "platform": "bluesky",
+      "postedAt": "2026-12-15T23:45:14.701Z",
+      "expectedText": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/bsky",
+      "snapshot": {
+        "id": "4944123101",
+        "title": "Project Management Expert",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944123101",
+        "date": "2026-11-16T04:29:47-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Kuala Lumpur, Malaysia",
+        "department": "CTO Office",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pme"
+      },
+      "payload": {
+        "text": "Bybit is hiring Project Management Expert: https://hashtagweb3.com/pme/bsky",
+        "linkUrl": "https://hashtagweb3.com/pme/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pme.png?v=8",
+        "company": "Bybit",
+        "title": "Project Management Expert",
+        "description": "Join Bybit as Project Management Expert. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6da66526-27a1-4905-83e9-ad1f1b55ab70",
+      "verification": "creating"
     }
   ]
 }
