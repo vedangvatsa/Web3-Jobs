@@ -17738,5 +17738,120 @@
     "slotKey": "2026-12-15:evening",
     "messageId": 16744,
     "sentAt": "2026-12-15T23:44:26.261Z"
+  },
+  "d52ee90d-b7d8-4790-9027-35e9589681b2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T23:44:28.361Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5052422101",
+          "title": "Compliance Officer",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5052422101",
+          "date": "2026-11-27T09:50:12-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Legal & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp210"
+        },
+        "key": "5052422101",
+        "slug": "cmp210",
+        "url": "https://hashtagweb3.com/cmp210?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Compliance Officer"
+      },
+      {
+        "snapshot": {
+          "id": "5048967101",
+          "title": "Senior Software Engineer (Security) - Platform & Supply Chain Security (Fully Remote)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5048967101",
+          "date": "2026-11-27T06:15:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+          "department": "Infra Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec238"
+        },
+        "key": "5048967101",
+        "slug": "sec238",
+        "url": "https://hashtagweb3.com/sec238?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8938433002",
+          "title": "Fund Origination - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938433002",
+          "date": "2026-11-24T16:48:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Greenwich, CT",
+          "department": "Fund Origination",
+          "active": true,
+          "salary": "$110k – $145k/yr",
+          "dateVerified": true,
+          "slug": "aso192"
+        },
+        "key": "8938433002",
+        "slug": "aso192",
+        "url": "https://hashtagweb3.com/aso192?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Fund Origination"
+      },
+      {
+        "snapshot": {
+          "id": "8217448003",
+          "title": "Controls & Governance Manager - OKX SG",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8217448003",
+          "date": "2026-11-25T21:41:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Strategic Markets",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr127"
+        },
+        "key": "8217448003",
+        "slug": "mgr127",
+        "url": "https://hashtagweb3.com/mgr127?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Controls & Governance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8472762",
+          "title": "Business Development Lead - Canton",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8472762",
+          "date": "2026-12-10T05:40:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "London",
+          "department": "Cumberland",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls679"
+        },
+        "key": "8472762",
+        "slug": "sls679",
+        "url": "https://hashtagweb3.com/sls679?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Business Development Lead"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/cmp210?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Officer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/sec238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso192?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Vice President</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr127?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Controls &amp; Governance Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/sls679?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Lead</a>",
+    "slotKey": "2026-12-15:evening"
   }
 }
