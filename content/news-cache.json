@@ -1,6 +1,110 @@
 {
-  "generatedAt": "2026-12-15T11:57:58.376Z",
+  "generatedAt": "2026-12-15T14:47:27.738Z",
   "items": [
+    {
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "pubDate": "Tue, 15 Dec 2026 14:01:02 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+      "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+      "pubDate": "Tue, 15 Dec 2026 13:59:32 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.",
+      "source": "The Block"
+    },
+    {
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "pubDate": "Tue, 15 Dec 2026 13:38:39 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
+      "source": "Decrypt"
+    },
+    {
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "pubDate": "Tue, 15 Dec 2026 13:35:02 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
+      "source": "The Block"
+    },
+    {
+      "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+      "link": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+      "pubDate": "Tue, 15 Dec 2026 13:31:02 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral...",
+      "source": "The Block"
+    },
+    {
+      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 13:30:00 +0000",
+      "creator": "Yohan Yun",
+      "contentSnippet": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "pubDate": "Tue, 15 Dec 2026 13:03:45 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Kraken’s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ).",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+      "link": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+      "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
+      "source": "The Block"
+    },
+    {
+      "title": "Circle Enables Onchain Actions with CCTP and Gateway Transfers",
+      "link": "https://blockchain.news/news/circle-onchain-actions-cctp-gateway",
+      "pubDate": "Tue, 15 Dec 2026 12:50:43 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Circle introduces onchain actions for USDC transfers, combining minting and application actions in a single transaction via CCTP and Gateway. (Read Mo...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 12:49:58 +0000",
+      "creator": "Yohan Yun",
+      "contentSnippet": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private key...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "pubDate": "Tue, 15 Dec 2026 12:15:00 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Your day-ahead look for Dec. 15, 2026",
+      "source": "Coindesk"
+    },
+    {
+      "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
+      "link": "https://dailyhodl.com/2026/12/15/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts/",
+      "pubDate": "Tue, 15 Dec 2026 12:06:16 +0000",
+      "creator": "Chainwire",
+      "contentSnippet": "Tallinn, Estonia, 15th December 2026, Chainwire\nThe post NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts appeared first on...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+      "pubDate": "Tue, 15 Dec 2026 12:03:46 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than four times the amount waiting to enter staking.",
+      "source": "The Block"
+    },
     {
       "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
       "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
@@ -42,11 +146,11 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
       "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
       "pubDate": "Tue, 15 Dec 2026 10:46:49 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "The dollar is on track for an eighth straight weekly gain as the pound, euro and yen weaken. Gold rises more than 1%.",
+      "contentSnippet": "U.S. stocks are set to rebound from big losses on Monday, while crypto remains under pressure.",
       "source": "Coindesk"
     },
     {
@@ -64,14 +168,6 @@
       "creator": "Danny Park",
       "contentSnippet": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
       "source": "The Block"
-    },
-    {
-      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 09:48:27 +0000",
-      "creator": "Yohan Yun",
-      "contentSnippet": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
-      "source": "Cointelegraph"
     },
     {
       "title": "US Bank Regulator Opens Stablecoin Application Window as GENIUS Act Deadline Looms",
@@ -104,6 +200,14 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; an...",
       "source": "The Block"
+    },
+    {
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "pubDate": "Tue, 15 Dec 2026 04:42:43 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
+      "source": "Coindesk"
     },
     {
       "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
@@ -346,22 +450,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
-      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-      "pubDate": "Mon, 14 Dec 2026 10:09:04 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
-      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-      "pubDate": "Mon, 14 Dec 2026 08:18:02 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
-      "source": "The Block"
-    },
-    {
       "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
       "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 14 Dec 2026 08:13:59 +0000",
@@ -418,14 +506,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-      "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-      "pubDate": "Sun, 13 Dec 2026 19:49:19 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
-      "source": "The Block"
-    },
-    {
       "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
       "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
       "pubDate": "Sun, 13 Dec 2026 19:30:00 +0000",
@@ -450,22 +530,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "pubDate": "Sun, 13 Dec 2026 15:31:17 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to prote...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "pubDate": "Sun, 13 Dec 2026 15:29:42 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ether...",
-      "source": "Coindesk"
-    },
-    {
       "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
       "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
       "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
@@ -482,52 +546,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 13 Dec 2026 07:07:00 +0000",
-      "creator": "Michael Millard",
-      "contentSnippet": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
-      "source": "Coindesk"
-    },
-    {
       "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
       "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
       "pubDate": "Sat, 12 Dec 2026 15:01:03 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
-      "creator": "Michael Millard",
-      "contentSnippet": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sat, 12 Dec 2026 09:13:00 +0000",
-      "creator": "Michael Millard",
-      "contentSnippet": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ledger App Flaw Exposes Bitcoin Taproot Keys, Triggering Urgent Updates and Fund Moves",
-      "link": "https://dailyhodl.com/2026/12/11/ledger-app-flaw-exposes-bitcoin-taproot-keys-triggering-urgent-updates-and-fund-moves/",
-      "pubDate": "Fri, 11 Dec 2026 19:22:06 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Researchers have identified a vulnerability in older Ledger Bitcoin app versions that risks exposing private keys on heavily reused Taproot addresses,...",
-      "source": "Daily Hodl"
     },
     {
       "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -584,22 +608,6 @@
       "creator": "Agent",
       "contentSnippet": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
       "source": "Decrypt"
-    },
-    {
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-      "pubDate": "Thu, 10 Dec 2026 13:34:20 +0000",
-      "creator": "Agent",
-      "contentSnippet": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Holders Confront Record $177,000,000,000 Paper Losses as Average Holder Goes Underwater",
-      "link": "https://dailyhodl.com/2026/12/08/bitcoin-holders-confront-record-177000000000-paper-losses-as-average-holder-goes-underwater/",
-      "pubDate": "Tue, 08 Dec 2026 23:01:22 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Bitcoin native holders are sitting on a record $177 billion in unrealized paper losses, the largest ever recorded, with the average holder now at a lo...",
-      "source": "Daily Hodl"
     }
   ]
 }
