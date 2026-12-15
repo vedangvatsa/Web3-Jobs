@@ -288880,11 +288880,25 @@
         "The Defiant"
       ],
       "id": "2d521517f6647fd3938f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-15T03:33:09.099Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T01:54:45.000Z",
-      "lastSeenAt": "2026-12-15T03:33:09.099Z"
+      "lastSeenAt": "2026-12-15T03:33:09.099Z",
+      "reason": "source-blocked",
+      "note": "Second listed source is an unrelated South Korea AI assistant story and The Defiant is blocked; only Crypto Briefing covers the Claude reseller program. Need independent corroboration.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-15T08:59:40.533Z",
+      "retrySearches": [
+        "Find independent coverage or an Anthropic official post on the Claude reseller program launching in Japan and South Korea"
+      ],
+      "lastReviewedDay": "2026-12-15",
+      "nextReviewDate": "2026-12-16"
     },
     "6c267089d4b4f5772296": {
       "source": "Crypto Briefing",
@@ -564327,6 +564341,21 @@
           "reviewedAt": "2026-12-15T08:59:31.898Z",
           "retrySearches": [
             "Find Sakana AI's official announcement or GitHub release for open-sourcing Sakana Code core and CLI plus independent coverage"
+          ]
+        },
+        "2d521517f6647fd3938f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Second listed source is an unrelated South Korea AI assistant story and The Defiant is blocked; only Crypto Briefing covers the Claude reseller program. Need independent corroboration.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-15T08:59:40.533Z",
+          "retrySearches": [
+            "Find independent coverage or an Anthropic official post on the Claude reseller program launching in Japan and South Korea"
           ]
         }
       },
