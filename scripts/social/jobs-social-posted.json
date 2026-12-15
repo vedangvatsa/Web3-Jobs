@@ -292552,6 +292552,38 @@
       "attemptId": "a3cac091-b05a-4b55-934a-2fb0afd76b31",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 15-Dec-26 08:27:32 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AagwWH5mdEfZ7oBhalVMYBD\"}"
+    },
+    {
+      "slug": "eng776",
+      "company": "Bybit",
+      "title": "Principal - AI Strategy Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-15T16:26:47.476Z",
+      "expectedText": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/bsky",
+      "snapshot": {
+        "id": "4987105101",
+        "title": "Principal - AI Strategy Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4987105101",
+        "date": "2026-11-16T07:49:05-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+        "department": "Applied AI",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng776"
+      },
+      "payload": {
+        "text": "Bybit is hiring AI Strategy Engineer: https://hashtagweb3.com/eng776/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng776/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng776.png?v=8",
+        "company": "Bybit",
+        "title": "Principal - AI Strategy Engineer",
+        "description": "Join Bybit as Principal - AI Strategy Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "ca51f6fa-5642-4a28-97a4-3706de7cabc5",
+      "verification": "creating"
     }
   ]
 }
