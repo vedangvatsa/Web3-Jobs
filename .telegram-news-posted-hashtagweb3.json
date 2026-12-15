@@ -244,6 +244,9 @@
   "https://hashtagweb3.com/bolt12receive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/efbn254?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tethermdk?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgojupiter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/novatechjudgment?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -733,6 +736,12 @@
   "Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw",
   "Tether's Bitcoin mining software gains support from 15 companies.",
   "Tether says 15 mining firms back its MDK automation layer for Bitcoin mines",
+  "Sui enables gasless stablecoin transfers using post-quantum keys",
+  "Sui says stablecoin transfers signed with post-quantum keys cost no gas",
+  "BitGo Adds Jupiter Validator for Solana Staking",
+  "BitGo adds Jupiter validator as SOL staking option for custody clients",
+  "NY Seeks $1.37 Billion Judgment Against NovaTech Founders",
+  "New York Seeks $1.37 Billion Judgment From NovaTech Founders",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -977,5 +986,8 @@
   "fp:10m|986m|attack|bounty|december11|earn|exploit|flash|follow|hylo",
   "fp:bolt12|branch|but|chang|checkout|closer|cod|creat|invoic|let",
   "fp:advis|antonio|attack|bn254|cash|classical|cryptographic|curv|drak|foundation",
-  "fp:automat|automation|back|driven|enabl|firm|fleet|from15|gain|integrat"
+  "fp:automat|automation|back|driven|enabl|firm|fleet|from15|gain|integrat",
+  "fp:cost|cover|dsa65|enabl|gasless|network|now|payment|post|quantum",
+  "fp:972m|add|bitgo|can|client|custody|delegat|directly|institutional|jupiter",
+  "fp:137b|against|also|announc|attorney|founder|four|general|judgment|nearly"
 ]
