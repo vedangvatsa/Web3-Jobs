@@ -2771,5 +2771,36 @@
     "slotKey": "2026-12-15:afternoon",
     "messageId": 156766,
     "sentAt": "2026-12-15T12:02:24.809Z"
+  },
+  "e4e46b22-2eab-44b7-9757-603cbf3d77de": {
+    "status": "reserved",
+    "reservedAt": "2026-12-15T23:47:03.702Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Trezor Vendor Leak Exposes 114,133 Additional Customer Records",
+        "summary": "Logistics partner Skladon confirmed two extra leaked datasets, leading Trezor to limit vendor data storage to 24 hours.",
+        "link": "https://hashtagweb3.com/trezorleak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trezor says Skladon leak exposed data for 114,133 more customers"
+      },
+      {
+        "index": -1,
+        "headline": "US Agencies Urge Faster Post-Quantum Cryptography Upgrades",
+        "summary": "On Dec. 2, officials stated frontier AI models solved mathematics relevant to cryptography, though no immediate threat exists.",
+        "link": "https://hashtagweb3.com/nsaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K"
+      },
+      {
+        "index": -1,
+        "headline": "Starknet community votes to study independent layer 1 network",
+        "summary": "StarkWare and its foundation started joint research after a non-binding poll showed 93.5% support.",
+        "link": "https://hashtagweb3.com/starknetresearch?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Starknet poll backs layer 1 research with 93.5% of voting power"
+      }
+    ],
+    "slotKey": "2026-12-15:evening"
   }
 }
