@@ -247,6 +247,9 @@
   "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgojupiter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/novatechjudgment?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/polymarkethearing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wtiperp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hoodidelay?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -742,6 +745,12 @@
   "BitGo adds Jupiter validator as SOL staking option for custody clients",
   "NY Seeks $1.37 Billion Judgment Against NovaTech Founders",
   "New York Seeks $1.37 Billion Judgment From NovaTech Founders",
+  "NYC Council Threatens Polymarket Subpoena Over User Data",
+  "NYC Council threatens Polymarket with subpoena after prediction market hearing",
+  "Commodity Markets Council asks CFTC to reject Kalshi oil filing",
+  "Commodity Markets Council asks CFTC to reject Kalshi perpetual oil filing",
+  "Ethereum delays Hoodi testnet activation over smart contract concerns",
+  "Ethereum postpones Glamsterdam's Hoodi testnet activation over contract risks",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -989,5 +998,8 @@
   "fp:automat|automation|back|driven|enabl|firm|fleet|from15|gain|integrat",
   "fp:cost|cover|dsa65|enabl|gasless|network|now|payment|post|quantum",
   "fp:972m|add|bitgo|can|client|custody|delegat|directly|institutional|jupiter",
-  "fp:137b|against|also|announc|attorney|founder|four|general|judgment|nearly"
+  "fp:137b|against|also|announc|attorney|founder|four|general|judgment|nearly",
+  "fp:council|demand|executiv|firm|fiv|hear|juli|menin|nyc|oversight",
+  "fp:access|also|ask|cftc|commodity|council|derivativ|fil|kalshi|limit",
+  "fp:activation|affect|cancel|concern|contract|dat|delay|eip8037|exist|glamsterdam"
 ]

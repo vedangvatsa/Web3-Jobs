@@ -2740,7 +2740,7 @@
     "sentAt": "2026-12-15T08:58:46.685Z"
   },
   "81fd32e4-81ff-4055-a410-0ccf7d053514": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-15T12:02:20.699Z",
     "stories": [
       {
@@ -2768,6 +2768,8 @@
         "originalTitle": "Ethereum postpones Glamsterdam's Hoodi testnet activation over contract risks"
       }
     ],
-    "slotKey": "2026-12-15:afternoon"
+    "slotKey": "2026-12-15:afternoon",
+    "messageId": 156766,
+    "sentAt": "2026-12-15T12:02:24.809Z"
   }
 }
