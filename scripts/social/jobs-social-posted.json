@@ -291313,7 +291313,8 @@
       },
       "account": "channel:build",
       "attemptId": "180f330d-7a4b-48a8-840d-b695b91cbe4e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8b83cde6a046734c54f4a85217647c9ad91d8aeb"
     }
   ]
 }
