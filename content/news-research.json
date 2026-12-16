@@ -291904,7 +291904,31 @@
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T17:43:48.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "articleSlug": "wisdomtreeetf",
+      "draftProgress": {
+        "id": "146e4992fadca8af708d",
+        "day": "2026-12-16",
+        "articleSlug": "wisdomtreeetf",
+        "note": "Read SEC no-action letter, Cointelegraph and Decrypt reports. Image and final draft still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-16T03:24:25.130Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "16a1a9979e464c5fee68": {
       "source": "Bitcoin Magazine",
