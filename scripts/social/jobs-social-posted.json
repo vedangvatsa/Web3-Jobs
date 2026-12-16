@@ -294670,7 +294670,8 @@
       },
       "account": "channel:ai",
       "attemptId": "81acfbd0-30f7-495c-8150-f37bebff4f0e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeeeabdf4110e4cb633b9bd6b0930c1aef8f72aa5"
     }
   ]
 }
