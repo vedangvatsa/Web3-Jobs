@@ -295990,6 +295990,40 @@
       "attemptId": "2cb7ff92-3f6f-4597-98fa-0950a7c1554c",
       "verification": "verified",
       "postId": "0x3ecda01e34e36df9bfcfe2513b5770c15ad3e442"
+    },
+    {
+      "slug": "be126",
+      "company": "Bybit",
+      "title": "Lead Backend Development Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T05:09:46.126Z",
+      "expectedText": "Bybit is hiring Lead Backend Development Engineer\n\nhttps://hashtagweb3.com/be126/fc",
+      "snapshot": {
+        "id": "5027374101",
+        "title": "Lead Backend Development Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5027374101",
+        "date": "2026-11-16T04:30:03-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Abu Dhabi, UAE",
+        "department": "Derivatives Business Unit (DBU)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "be126"
+      },
+      "payload": {
+        "text": "Bybit is hiring Lead Backend Development Engineer\n\nhttps://hashtagweb3.com/be126/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/be126/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "ce9e0967-ca6e-432a-bab4-bc9139b83571",
+      "verification": "creating"
     }
   ]
 }
