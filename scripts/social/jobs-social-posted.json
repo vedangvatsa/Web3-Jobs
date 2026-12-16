@@ -298646,7 +298646,8 @@
       },
       "account": "channel:ai",
       "attemptId": "7d09285e-c37d-40d0-8923-a2c0772262c9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1018e58bb9f333d690adcd83cdda091450b3250e"
     }
   ]
 }
