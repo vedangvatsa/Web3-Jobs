@@ -303283,7 +303283,8 @@
       },
       "account": "channel:founders",
       "attemptId": "f587d342-43fa-4bb0-b8d8-2deccc12bd31",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbc4819f0a1c2fded5d0d0e19fec81e13408fa27c"
     }
   ]
 }
