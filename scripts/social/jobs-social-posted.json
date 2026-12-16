@@ -302928,6 +302928,39 @@
       "attemptId": "7901fb5d-643a-4b62-a77f-ecab3e57869a",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 12:26:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEmylNnTrqwa5EGJzZAVJBG\"}"
+    },
+    {
+      "slug": "sls632",
+      "company": "Revolut",
+      "title": "API Enterprise Sales Executive",
+      "platform": "bluesky",
+      "postedAt": "2026-12-16T20:25:48.650Z",
+      "expectedText": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/bsky",
+      "snapshot": {
+        "id": "d4b0fef2-e124-4ad5-a263-c8c428fb74de",
+        "title": "API Enterprise Sales Executive",
+        "company": "Revolut",
+        "link": "https://www.revolut.com/careers/position/api-enterprise-sales-executive-d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "applyUrl": "https://www.revolut.com/careers/apply/d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Revolut Careers open listing",
+        "source": "Revolut Careers [revolut]",
+        "location": "Remote: Ireland - Remote, Poland - Remote, Portugal - Remote, Spain - Remote, UK - Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls632"
+      },
+      "payload": {
+        "text": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls632/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls632.png?v=8",
+        "company": "Revolut",
+        "title": "API Enterprise Sales Executive",
+        "description": "Join Revolut as API Enterprise Sales Executive. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "1970362e-70d0-422a-8a03-34c10d48d855",
+      "verification": "creating"
     }
   ]
 }
