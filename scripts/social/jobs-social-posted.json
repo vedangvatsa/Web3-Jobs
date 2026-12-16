@@ -297553,6 +297553,40 @@
       "attemptId": "3ba50189-2576-4fe8-9711-525ae62e252e",
       "verification": "verified",
       "postId": "0xfdab5e3839938a7a3fced4cf10347a6aab65a5dd"
+    },
+    {
+      "slug": "be147",
+      "company": "Binance",
+      "title": "Backend Engineer (Java) - KYB Tech",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T09:06:21.023Z",
+      "expectedText": "Binance is hiring Backend Engineer\n\nhttps://hashtagweb3.com/be147/fc",
+      "snapshot": {
+        "id": "5008234101",
+        "title": "Backend Engineer (Java) - KYB Tech",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5008234101",
+        "date": "2026-11-19T06:29:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "KYBKYC & Compliance Tech",
+        "active": true,
+        "dateVerified": true,
+        "slug": "be147"
+      },
+      "payload": {
+        "text": "Binance is hiring Backend Engineer\n\nhttps://hashtagweb3.com/be147/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/be147/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "1a10a631-24f6-4780-a423-a49b95f6225c",
+      "verification": "creating"
     }
   ]
 }
