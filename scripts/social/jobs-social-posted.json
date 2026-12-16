@@ -297901,7 +297901,8 @@
       },
       "account": "channel:product",
       "attemptId": "b21c4cde-bcef-4675-97f7-ded816aa93e4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9df1ed2c1c289355530b7b9396e17520a32441fb"
     }
   ]
 }
