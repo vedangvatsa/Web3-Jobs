@@ -294148,7 +294148,8 @@
         "link_attachment": "https://hashtagweb3.com/mkt244/th"
       },
       "attemptId": "17621148-c629-4f07-909b-997ae04418df",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 15-Dec-26 18:54:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AhcDG0DBFooHIZfKp-ZrXzp\"}"
     }
   ]
 }
