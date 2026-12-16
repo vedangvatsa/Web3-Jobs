@@ -300806,6 +300806,40 @@
       "attemptId": "2c01cfe2-9762-405f-bea6-2f501d10e532",
       "verification": "verified",
       "postId": "0x0c9da108c12cbaa3d03022f2c02690422ee04e47"
+    },
+    {
+      "slug": "mgr229",
+      "company": "Stripe",
+      "title": "Executive Briefing Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T14:56:40.698Z",
+      "expectedText": "Stripe is hiring Executive Briefing Manager\n\nhttps://hashtagweb3.com/mgr229/fc",
+      "snapshot": {
+        "id": "8430966",
+        "title": "Executive Briefing Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8430966",
+        "date": "2026-12-03T05:48:09-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "2325 Exec Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr229"
+      },
+      "payload": {
+        "text": "Stripe is hiring Executive Briefing Manager\n\nhttps://hashtagweb3.com/mgr229/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr229/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "debb78ff-9c27-41c0-8de5-d2c6b397030d",
+      "verification": "creating"
     }
   ]
 }
