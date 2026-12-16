@@ -300629,7 +300629,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "34358abf-1ee8-4d9a-8c50-38f748654cf7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x13c2e5e9a324dca20b65be1c75fc018202ccf71e"
     }
   ]
 }
