@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-16T07:22:33.238Z",
+  "generatedAt": "2026-12-16T08:59:16.477Z",
   "items": [
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 08:43:09 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 08:07:29 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
       "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
@@ -32,14 +48,6 @@
       "creator": "Timmy Shen",
       "contentSnippet": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.",
       "source": "The Block"
-    },
-    {
-      "title": "Binance Expands to U.S. Stocks and ETFs, Launches Tokenized Securities",
-      "link": "https://blockchain.news/news/binance-expands-us-stocks-etfs-tokenized-securities",
-      "pubDate": "Wed, 16 Dec 2026 03:45:46 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance integrates over 7,000 U.S. stocks and ETFs alongside crypto, introducing tokenized securities and stablecoin settlements for global users. (Re...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
@@ -122,14 +130,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "SEC Hosts Examinations Summit with CFTC, FINRA, and NFA",
-      "link": "https://blockchain.news/news/sec-examinations-summit-cftc-finra-nfa",
-      "pubDate": "Tue, 15 Dec 2026 18:56:54 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC, CFTC, FINRA, and NFA convened to enhance regulatory coordination and streamline examination processes. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
       "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 15 Dec 2026 18:19:39 +0000",
@@ -152,14 +152,6 @@
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Meesho Uses AI to Streamline Low-Risk Code Reviews with mReview",
-      "link": "https://blockchain.news/news/meesho-ai-low-risk-code-reviews",
-      "pubDate": "Tue, 15 Dec 2026 17:42:16 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Meesho's mReview, powered by GPT-6.1 Sol and Codex SDK, automates low-risk pull request reviews, enhancing developer trust and efficiency. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "Google Cloud shuts down blockchain node services amid institutional push",
@@ -234,14 +226,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "IOTA to Launch Onchain Trade Finance Platform in Early 2027",
-      "link": "https://blockchain.news/news/iota-trade-finance-platform-2027",
-      "pubDate": "Tue, 15 Dec 2026 15:06:17 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "IOTA Foundation to debut a trade finance platform in 2027, leveraging tokenization, stablecoins, and onchain vaults for global trade finance. (Read Mo...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
       "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
       "pubDate": "Tue, 15 Dec 2026 14:01:02 +0000",
@@ -296,14 +280,6 @@
       "creator": "Jason Shubnell",
       "contentSnippet": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
       "source": "The Block"
-    },
-    {
-      "title": "Circle Enables Onchain Actions with CCTP and Gateway Transfers",
-      "link": "https://blockchain.news/news/circle-onchain-actions-cctp-gateway",
-      "pubDate": "Tue, 15 Dec 2026 12:50:43 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Circle introduces onchain actions for USDC transfers, combining minting and application actions in a single transaction via CCTP and Gateway. (Read Mo...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
@@ -512,14 +488,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to ...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 14 Dec 2026 17:27:42 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
