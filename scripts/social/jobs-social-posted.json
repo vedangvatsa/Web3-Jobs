@@ -296684,6 +296684,40 @@
       "attemptId": "320dda9c-22c8-42e9-b622-1c214209f7ce",
       "verification": "verified",
       "postId": "0xb7a4962e2198081500340a2d9d907a7839f3a012"
+    },
+    {
+      "slug": "eng996",
+      "company": "Binance",
+      "title": "TechOps Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T09:00:18.300Z",
+      "expectedText": "Binance is hiring TechOps Engineer\n\nhttps://hashtagweb3.com/eng996/fc",
+      "snapshot": {
+        "id": "5041062101",
+        "title": "TechOps Engineer",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+        "date": "2026-11-20T02:33:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng996"
+      },
+      "payload": {
+        "text": "Binance is hiring TechOps Engineer\n\nhttps://hashtagweb3.com/eng996/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng996/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "86a4bb03-426d-40de-9f10-3d6450cbcb84",
+      "verification": "creating"
     }
   ]
 }
