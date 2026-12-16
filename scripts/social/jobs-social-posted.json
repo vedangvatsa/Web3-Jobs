@@ -302367,7 +302367,8 @@
       },
       "account": "channel:dev",
       "attemptId": "443a5658-d516-49aa-bf4d-7c79c8fd808b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x042fad93628686ae80459dbf0a1a233c7bbc984f"
     }
   ]
 }
