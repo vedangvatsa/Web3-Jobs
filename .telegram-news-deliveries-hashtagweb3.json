@@ -2870,5 +2870,36 @@
     "slotKey": "2026-12-16:afternoon",
     "messageId": 156777,
     "sentAt": "2026-12-16T14:54:56.991Z"
+  },
+  "49ed721f-3ffe-4cbc-b1e8-0f875b2fdc91": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T20:30:14.495Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "UK regulator consults on DeFi and cryptoasset rules",
+        "summary": "The consultation closes November 18, and the regulator plans to issue final guidance by January 2027.",
+        "link": "https://hashtagweb3.com/fcadefi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "FCA consults on DeFi operational resilience and perimeter exclusions"
+      },
+      {
+        "index": -1,
+        "headline": "Fireblocks denies reports of $2.5 billion Visa acquisition talks",
+        "summary": "The firm dismissed claims of a buyout after Axios cited sources suggesting negotiations were near completion.",
+        "link": "https://hashtagweb3.com/fireblocksvisa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Fireblocks denies report of $2.5 billion Visa acquisition talks"
+      },
+      {
+        "index": -1,
+        "headline": "US Senator requests records of Tether payments to Nxum Group",
+        "summary": "Richard Blumenthal asked for contracts and lobbying documents regarding millions paid to the firm co-founded by Bo Hines.",
+        "link": "https://hashtagweb3.com/tetherhines?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Senate investigator demands records of Tether payments to Bo Hines firm"
+      }
+    ],
+    "slotKey": "2026-12-16:evening"
   }
 }
