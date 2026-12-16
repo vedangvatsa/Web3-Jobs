@@ -18097,7 +18097,7 @@
     "sentAt": "2026-12-16T05:08:11.461Z"
   },
   "96900e31-0a86-49cc-9e7f-b4897ad36877": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T14:47:58.058Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -18213,6 +18213,8 @@
       }
     ],
     "message": "- Chainalysis is hiring <a href=\"https://hashtagweb3.com/mkt205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Growth Marketing Leader</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/sls655?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounting Operations &amp; Technical Accounting</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/an168?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SOC Analyst</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr455?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Competitive Intelligence</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/fs44?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer, Data Platform</a>",
-    "slotKey": "2026-12-16:afternoon"
+    "slotKey": "2026-12-16:afternoon",
+    "messageId": 16747,
+    "sentAt": "2026-12-16T14:48:00.890Z"
   }
 }
