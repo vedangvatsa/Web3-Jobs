@@ -301603,7 +301603,8 @@
       },
       "account": "channel:developers",
       "attemptId": "b9c8b532-68f1-43d1-bf51-53bdf974ed47",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x21d72c500bc2fb1c3d4a3614ca0ad3e8303b6444"
     }
   ]
 }
