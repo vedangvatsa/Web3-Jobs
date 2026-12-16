@@ -301393,7 +301393,8 @@
       },
       "account": "profile",
       "attemptId": "5f466e5f-460e-41ae-a526-59364bc6aaf1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5dad6f805148b8883f96d483530848fad4f618c9"
     }
   ]
 }
