@@ -295506,6 +295506,40 @@
       "attemptId": "0a5263ee-942a-4033-9ef4-f9e659830923",
       "verification": "verified",
       "postId": "0xae857a20249c40746788ed06e174692ffb3b18e1"
+    },
+    {
+      "slug": "sec118",
+      "company": "Bybit",
+      "title": "Security Operations Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T02:59:17.880Z",
+      "expectedText": "Bybit is hiring Security Operations Engineer\n\nhttps://hashtagweb3.com/sec118/fc",
+      "snapshot": {
+        "id": "5019167101",
+        "title": "Security Operations Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
+        "date": "2026-11-15T23:14:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec118"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Operations Engineer\n\nhttps://hashtagweb3.com/sec118/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec118/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "66c196b4-e013-41c7-8112-ee550833820e",
+      "verification": "creating"
     }
   ]
 }
