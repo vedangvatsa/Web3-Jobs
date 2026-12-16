@@ -294949,6 +294949,38 @@
       "attemptId": "b07350bb-8a86-4126-9782-5944d1ab72cc",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Tuesday, 15-Dec-26 18:59:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ad8CiMzgduf5OK1uN9urfOJ\"}"
+    },
+    {
+      "slug": "sec118",
+      "company": "Bybit",
+      "title": "Security Operations Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-16T02:59:17.880Z",
+      "expectedText": "Bybit is hiring Security Operations Engineer: https://hashtagweb3.com/sec118/bsky",
+      "snapshot": {
+        "id": "5019167101",
+        "title": "Security Operations Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
+        "date": "2026-11-15T23:14:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec118"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Operations Engineer: https://hashtagweb3.com/sec118/bsky",
+        "linkUrl": "https://hashtagweb3.com/sec118/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sec118.png?v=8",
+        "company": "Bybit",
+        "title": "Security Operations Engineer",
+        "description": "Join Bybit as Security Operations Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "e611c23c-d61a-49e6-8ce4-e5e69628eb25",
+      "verification": "creating"
     }
   ]
 }
