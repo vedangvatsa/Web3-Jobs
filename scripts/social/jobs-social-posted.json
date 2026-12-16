@@ -299138,6 +299138,40 @@
       "attemptId": "26b88527-d0d0-4900-b95b-94f188ba8221",
       "verification": "verified",
       "postId": "0x25228769d417acf2c5552e807823af8087b86c8a"
+    },
+    {
+      "slug": "mgr415",
+      "company": "Binance",
+      "title": "Incident Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T10:08:49.237Z",
+      "expectedText": "Binance is hiring Incident Manager\n\nhttps://hashtagweb3.com/mgr415/fc",
+      "snapshot": {
+        "id": "5036434101",
+        "title": "Incident Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036434101",
+        "date": "2026-11-19T00:59:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Finland; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr415"
+      },
+      "payload": {
+        "text": "Binance is hiring Incident Manager\n\nhttps://hashtagweb3.com/mgr415/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr415/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "c34b6eba-aace-438b-b265-11677cf2392f",
+      "verification": "creating"
     }
   ]
 }
