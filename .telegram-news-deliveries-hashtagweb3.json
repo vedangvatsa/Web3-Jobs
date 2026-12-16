@@ -2872,7 +2872,7 @@
     "sentAt": "2026-12-16T14:54:56.991Z"
   },
   "49ed721f-3ffe-4cbc-b1e8-0f875b2fdc91": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T20:30:14.495Z",
     "stories": [
       {
@@ -2900,6 +2900,8 @@
         "originalTitle": "Senate investigator demands records of Tether payments to Bo Hines firm"
       }
     ],
-    "slotKey": "2026-12-16:evening"
+    "slotKey": "2026-12-16:evening",
+    "messageId": 156779,
+    "sentAt": "2026-12-16T20:30:28.128Z"
   }
 }

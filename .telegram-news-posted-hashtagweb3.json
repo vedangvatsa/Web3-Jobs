@@ -259,6 +259,9 @@
   "https://hashtagweb3.com/strategy5b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/utexomint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/winklevosspac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fcadefi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fireblocksvisa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherhines?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -778,6 +781,12 @@
   "Utexo opens early access to bridged USDT on Bitcoin ahead of Nov. 28 launch",
   "Winklevoss Super PAC Spends $81,000 in Texas Senate Race",
   "Winklevoss super PAC reports first Texas Senate mail buy of $81,000",
+  "UK regulator consults on DeFi and cryptoasset rules",
+  "FCA consults on DeFi operational resilience and perimeter exclusions",
+  "Fireblocks denies reports of $2.5 billion Visa acquisition talks",
+  "Fireblocks denies report of $2.5 billion Visa acquisition talks",
+  "US Senator requests records of Tether payments to Nxum Group",
+  "Senate investigator demands records of Tether payments to Bo Hines firm",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1037,5 +1046,8 @@
   "fp:are|argument|ban|block|contract|court|event|gambl|high|injunction",
   "fp:238m|acquires500|alongsid|an8|authorization|buyback|buys500|cap|cryptocurrency|fil",
   "fp:access|ahead|bridg|can|early|exchang|nov28|november28|open|public",
-  "fp:000|buy|digital|founder|freedom|gemini|jam|ken|mail|mailer"
+  "fp:000|buy|digital|founder|freedom|gemini|jam|ken|mail|mailer",
+  "fp:consult|consultation|cryptoasset|defi|exclusion|fca|final|guidanc|issu|january2027",
+  "fp:25b|acquisition|axio|buyout|cit|claim|completion|deny|dismiss|fireblock",
+  "fp:ask|blumenthal|contract|demand|document|firm|found|group|hin|investigator"
 ]
