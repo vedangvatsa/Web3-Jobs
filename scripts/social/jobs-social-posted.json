@@ -299900,7 +299900,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "6fbf8d95-0c00-4257-9543-67487364a2e6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb09bbb98b53404079813e3c8dbcfedc362fe89c6"
     }
   ]
 }
