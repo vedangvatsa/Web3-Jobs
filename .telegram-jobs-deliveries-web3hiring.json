@@ -18458,7 +18458,7 @@
     "sentAt": "2026-12-16T20:24:12.060Z"
   },
   "f0045669-069b-4e4f-b6c5-ad63eed0ae3b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T20:24:13.888Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -18572,6 +18572,8 @@
       }
     ],
     "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/dt8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Discover DRW Trading</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls731?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Revenue Accountant</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/cou2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- Prime Intellect is hiring <a href=\"https://hashtagweb3.com/pm484?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineering</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/ops367?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Binance Accelerator Program</a>",
-    "slotKey": "2026-12-16:evening"
+    "slotKey": "2026-12-16:evening",
+    "messageId": 267,
+    "sentAt": "2026-12-16T20:24:16.202Z"
   }
 }
