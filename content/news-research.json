@@ -292954,7 +292954,35 @@
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T13:59:32.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "articleSlug": "ledgerrandomness",
+      "draftProgress": {
+        "id": "080b0c598d16533f4602",
+        "day": "2026-12-16",
+        "articleSlug": "ledgerrandomness",
+        "note": "Read Ledger technical report, Unchained, Bitcoin Magazine and Decrypt; draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/ledger-says-a-faulty-randomness-function-in-ledger-os-caused-its-taproot-key-flaw/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-16T03:40:27.215Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "131425ee65ce7960df1f": {
       "source": "Decrypt",
