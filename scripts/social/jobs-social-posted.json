@@ -295576,6 +295576,46 @@
       "attemptId": "92f45735-4b1d-4caf-bcdf-cb35312f4554",
       "verification": "verified",
       "postId": "0x4157db4e4b5c33bfa5cd384887ae34d09e44f995"
+    },
+    {
+      "slug": "sec118",
+      "company": "Bybit",
+      "title": "Security Operations Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T02:59:17.880Z",
+      "expectedText": "Bybit is hiring Security Operations Engineer: https://hashtagweb3.com/sec118/li",
+      "snapshot": {
+        "id": "5019167101",
+        "title": "Security Operations Engineer",
+        "company": "Bybit",
+        "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
+        "date": "2026-11-15T23:14:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bybit [bybit]",
+        "location": "Dubai, UAE",
+        "department": "Security",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec118"
+      },
+      "payload": {
+        "text": "Bybit is hiring Security Operations Engineer: https://hashtagweb3.com/sec118/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec118/li",
+          "title": "Security Operations Engineer at Bybit | Hashtag Web3",
+          "description": "Join Bybit as Security Operations Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec118.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "5aefaec2-c9a7-44be-8df3-13ace8bf8fb5",
+      "verification": "creating"
     }
   ]
 }
