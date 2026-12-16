@@ -303463,7 +303463,8 @@
       },
       "account": "channel:ai",
       "attemptId": "0229fdec-ed77-4bf1-a2ba-05f0bd788119",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x78a390b952e742226dd362f8c7f9905d18e5f1f7"
     }
   ]
 }
