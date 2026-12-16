@@ -304128,7 +304128,8 @@
       },
       "account": "channel:base",
       "attemptId": "b3b58992-9012-4664-9b7a-08375326d13b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3e441d508d6b1b4c6fffdefdf53a87d68912f030"
     }
   ]
 }
