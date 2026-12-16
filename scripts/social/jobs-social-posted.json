@@ -297726,7 +297726,8 @@
       },
       "account": "channel:base",
       "attemptId": "16a248cb-61dc-4310-add4-314aa838c539",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x330220eeb100448740aab1ebf787bc3bfe05a452"
     }
   ]
 }
