@@ -18216,5 +18216,124 @@
     "slotKey": "2026-12-16:afternoon",
     "messageId": 16747,
     "sentAt": "2026-12-16T14:48:00.890Z"
+  },
+  "3e766b4d-04fa-449d-a44b-4e75f344561a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T14:48:02.875Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "68201a84-36f8-4ac8-94fa-62d2677978a7",
+          "title": "Regional Growth Marketing Leader, EMEA",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/68201a84-36f8-4ac8-94fa-62d2677978a7",
+          "date": "2026-12-04T11:50:53.753+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote (London)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt205"
+        },
+        "key": "68201a84-36f8-4ac8-94fa-62d2677978a7",
+        "slug": "mkt205",
+        "url": "https://hashtagweb3.com/mkt205?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Regional Growth Marketing Leader"
+      },
+      {
+        "snapshot": {
+          "id": "8939774002",
+          "title": "Accounting Operations & Technical Accounting, Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939774002",
+          "date": "2026-11-16T14:57:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Corporate Finance",
+          "active": true,
+          "salary": "$110k – $140k/yr",
+          "dateVerified": true,
+          "slug": "sls655"
+        },
+        "key": "8939774002",
+        "slug": "sls655",
+        "url": "https://hashtagweb3.com/sls655?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Accounting Operations & Technical Accounting"
+      },
+      {
+        "snapshot": {
+          "id": "c18fb9ba-06aa-41ff-8173-716078a223b4",
+          "title": "SOC Analyst",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/c18fb9ba-06aa-41ff-8173-716078a223b4",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Remote (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "remote",
+          "department": "Security",
+          "active": true,
+          "slug": "an168"
+        },
+        "key": "c18fb9ba-06aa-41ff-8173-716078a223b4",
+        "slug": "an168",
+        "url": "https://hashtagweb3.com/an168?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "SOC Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "65815087-ad5a-4924-a67a-9e72e2a77e8b",
+          "title": "Senior Manager, Competitive Intelligence",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/65815087-ad5a-4924-a67a-9e72e2a77e8b",
+          "date": "2026-12-11T19:08:55.421+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr455"
+        },
+        "key": "65815087-ad5a-4924-a67a-9e72e2a77e8b",
+        "slug": "mgr455",
+        "url": "https://hashtagweb3.com/mgr455?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "b021b28c-916f-4cbd-b95c-7944a95484f5",
+          "title": "Full Stack Engineer, Data Platform",
+          "company": "Helius",
+          "link": "https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5",
+          "date": "2026-11-30T21:06:53.992+00:00",
+          "source": "Ashby: Helius [Helius]",
+          "location": "Remote (North America)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fs44"
+        },
+        "key": "b021b28c-916f-4cbd-b95c-7944a95484f5",
+        "slug": "fs44",
+        "url": "https://hashtagweb3.com/fs44?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Full Stack Engineer"
+      }
+    ],
+    "message": "- Chainalysis is hiring <a href=\"https://hashtagweb3.com/mkt205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Growth Marketing Leader</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/sls655?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounting Operations &amp; Technical Accounting</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/an168?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">SOC Analyst</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr455?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Competitive Intelligence</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/fs44?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer, Data Platform</a>",
+    "slotKey": "2026-12-16:afternoon"
   }
 }
