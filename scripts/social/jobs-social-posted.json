@@ -294635,7 +294635,8 @@
       },
       "account": "channel:defi",
       "attemptId": "307760a3-c1d4-4785-85d4-90cd3d8fbd25",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x80a909b0b92b6aa80d8eecb2b797b189a81c2acf"
     }
   ]
 }
