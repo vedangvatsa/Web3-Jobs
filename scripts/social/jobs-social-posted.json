@@ -301883,7 +301883,8 @@
       },
       "account": "channel:product",
       "attemptId": "9a35eba2-cd3e-4a6c-97d7-8aed5bef98a8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xea43ccbb7e2b51c8d43bac14870ffe6a84b93e1b"
     }
   ]
 }
