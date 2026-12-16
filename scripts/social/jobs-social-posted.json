@@ -302544,6 +302544,40 @@
       "attemptId": "a7595a99-34c1-4d4a-ad46-bc03f4d57cce",
       "verification": "verified",
       "postId": "0x5663dc4d7e5b204797694ddd8229b4e49e6e5799"
+    },
+    {
+      "slug": "sls466",
+      "company": "Stripe",
+      "title": "Channel Sales Executive, AWS",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T17:58:32.875Z",
+      "expectedText": "Stripe is hiring Channel Sales Executive, AWS\n\nhttps://hashtagweb3.com/sls466/fc",
+      "snapshot": {
+        "id": "8387826",
+        "title": "Channel Sales Executive, AWS",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8387826",
+        "date": "2026-12-02T11:17:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "San Francisco, Seattle, New York City, Chicago",
+        "department": "1630 Alliances & Channels",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls466"
+      },
+      "payload": {
+        "text": "Stripe is hiring Channel Sales Executive, AWS\n\nhttps://hashtagweb3.com/sls466/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls466/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "86d1da5e-1ebf-4a43-943a-c741755c04b0",
+      "verification": "creating"
     }
   ]
 }
