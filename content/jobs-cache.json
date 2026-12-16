@@ -1,5 +1,31 @@
 [
   {
+    "id": "moon-growth-20261217",
+    "title": "Head of Growth Marketing",
+    "company": "Moon",
+    "link": "mailto:jesse@paywithmoon.com",
+    "applyUrl": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
+    "date": "2026-12-17T04:44:33+05:30",
+    "dateVerified": true,
+    "dateSource": "Wellfound.JobPosting.datePosted",
+    "source": "Wellfound: Moon [paywithmoon]",
+    "location": "Remote (Global)",
+    "isRemote": true,
+    "workplaceType": "Remote",
+    "department": "Marketing",
+    "type": "Full-time",
+    "skills": [
+      "Growth Marketing",
+      "Bitcoin",
+      "Stablecoins",
+      "Payments",
+      "Fintech",
+      "Social Media"
+    ],
+    "active": true,
+    "slug": "mkt307"
+  },
+  {
     "id": "8384777",
     "title": "Technical Account Manager",
     "company": "Stripe",
@@ -25009,32 +25035,6 @@
     "salary": "$130k – $160k/yr",
     "dateVerified": true,
     "slug": "eng1024"
-  },
-  {
-    "id": "wellfound-5101765",
-    "title": "Head of Growth Marketing",
-    "company": "Moon",
-    "link": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
-    "applyUrl": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
-    "date": "2026-12-17T02:59:39+05:30",
-    "dateVerified": true,
-    "dateSource": "Wellfound.JobPosting.datePosted",
-    "source": "Wellfound: Moon [paywithmoon]",
-    "location": "Remote (Global)",
-    "isRemote": true,
-    "workplaceType": "Remote",
-    "department": "Marketing",
-    "type": "Full-time",
-    "skills": [
-      "Growth Marketing",
-      "Bitcoin",
-      "Stablecoins",
-      "Payments",
-      "Fintech",
-      "Social Media"
-    ],
-    "active": true,
-    "slug": "mkt182"
   },
   {
     "id": "8393436",
