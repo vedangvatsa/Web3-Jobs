@@ -300285,7 +300285,8 @@
       },
       "account": "channel:product",
       "attemptId": "d518f368-6096-4920-afa9-23a7e418150d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x41287b027de889928c020f73313d8196fa10dcdf"
     }
   ]
 }
