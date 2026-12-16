@@ -298055,6 +298055,34 @@
       "attemptId": "68c8bb36-fd68-456f-b2d4-3324df7fb8d8",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "be147",
+      "company": "Binance",
+      "title": "Backend Engineer (Java) - KYB Tech",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T09:06:21.023Z",
+      "expectedText": "Binance is hiring Backend Engineer: https://hashtagweb3.com/be147/fb",
+      "snapshot": {
+        "id": "5008234101",
+        "title": "Backend Engineer (Java) - KYB Tech",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5008234101",
+        "date": "2026-11-19T06:29:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "KYBKYC & Compliance Tech",
+        "active": true,
+        "dateVerified": true,
+        "slug": "be147"
+      },
+      "payload": {
+        "message": "Binance is hiring Backend Engineer: https://hashtagweb3.com/be147/fb",
+        "link": "https://hashtagweb3.com/be147/fb"
+      },
+      "attemptId": "e7b181bd-a547-4a43-8151-065b31ab527d",
+      "verification": "creating"
     }
   ]
 }
