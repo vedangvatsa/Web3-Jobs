@@ -17977,7 +17977,7 @@
     "sentAt": "2026-12-16T05:08:07.288Z"
   },
   "d13279d7-587c-4672-bdd1-8ba2ee17afa6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T05:08:08.982Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -18092,6 +18092,8 @@
       }
     ],
     "message": "- Localcoin is hiring <a href=\"https://hashtagweb3.com/eng897?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Engineering, Innovations</a>\n- Aspora is hiring <a href=\"https://hashtagweb3.com/pm415?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int74?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Capital Markets Intern</a>\n- Betsson Group is hiring <a href=\"https://hashtagweb3.com/fe77?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Frontend QA Engineer Web 3</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/sec130?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Engineer</a>",
-    "slotKey": "2026-12-16:morning"
+    "slotKey": "2026-12-16:morning",
+    "messageId": 265,
+    "sentAt": "2026-12-16T05:08:11.461Z"
   }
 }
