@@ -301238,6 +301238,34 @@
       "attemptId": "7a3f8b35-f58a-4fc2-a7da-ba3e745fd061",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr229",
+      "company": "Stripe",
+      "title": "Executive Briefing Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T14:56:40.698Z",
+      "expectedText": "Stripe is hiring Executive Briefing Manager: https://hashtagweb3.com/mgr229/fb",
+      "snapshot": {
+        "id": "8430966",
+        "title": "Executive Briefing Manager",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8430966",
+        "date": "2026-12-03T05:48:09-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "2325 Exec Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr229"
+      },
+      "payload": {
+        "message": "Stripe is hiring Executive Briefing Manager: https://hashtagweb3.com/mgr229/fb",
+        "link": "https://hashtagweb3.com/mgr229/fb"
+      },
+      "attemptId": "0d226cc4-142f-4f58-9eb1-90fc80ac24e7",
+      "verification": "creating"
     }
   ]
 }
