@@ -302037,6 +302037,34 @@
       "attemptId": "f65886d3-21f5-452b-9372-6de2b1ce4b08",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "arc31",
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Tax",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T17:52:30.513Z",
+      "expectedText": "Stripe is hiring Specialist Solutions Architect, Tax: https://hashtagweb3.com/arc31/fb",
+      "snapshot": {
+        "id": "8331459",
+        "title": "Specialist Solutions Architect, Tax",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8331459",
+        "date": "2026-12-02T12:20:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "AMER",
+        "department": "1154 Specialized Solutions Architecture",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc31"
+      },
+      "payload": {
+        "message": "Stripe is hiring Specialist Solutions Architect, Tax: https://hashtagweb3.com/arc31/fb",
+        "link": "https://hashtagweb3.com/arc31/fb"
+      },
+      "attemptId": "8cb5a73e-40e2-4726-8567-2e23839be991",
+      "verification": "creating"
     }
   ]
 }
