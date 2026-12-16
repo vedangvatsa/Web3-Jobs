@@ -294390,7 +294390,8 @@
       },
       "account": "channel:dev",
       "attemptId": "77775f80-62ab-46a4-b40a-cdcc7559bdf1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x05c7f8c41dd71af3865a5e2014c4838e1fe7bccb"
     }
   ]
 }
