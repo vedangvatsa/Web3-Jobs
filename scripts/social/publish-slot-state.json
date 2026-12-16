@@ -2107,6 +2107,23 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-15T11:03:16.437Z"
       }
+    ],
+    "2026-12-16": [
+      {
+        "date": "2026-12-16",
+        "id": "49705047349-1",
+        "sourceCommit": "c85599885fe8c7681e24eaf665b911d82b780ef6",
+        "jobsCheckedAt": "2026-12-16T03:04:59.020Z",
+        "newsCompletedAt": "2026-12-16T04:08:11.251Z",
+        "articleSlugs": [
+          "wisdomtreeetf",
+          "securitybits"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-16T04:09:27.666Z",
+        "buildId": "daily-20261216-49705047349-1",
+        "rolloutId": "daily-20261216-49705047349-1"
+      }
     ]
   }
 }
