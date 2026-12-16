@@ -300664,7 +300664,8 @@
       },
       "account": "channel:web3",
       "attemptId": "01efaef4-0ddd-4fc4-ac60-dab818c5a921",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4f0a1facd512fc52a24b4eb33d93e5c84eed7d9d"
     }
   ]
 }
