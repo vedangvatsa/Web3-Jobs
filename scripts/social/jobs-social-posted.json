@@ -304487,6 +304487,36 @@
       "attemptId": "868de432-3041-4eb1-8154-9fde44fe7e8f",
       "verification": "verified",
       "postId": "691827047618629_1179885397952027"
+    },
+    {
+      "slug": "arc56",
+      "company": "Stripe",
+      "title": "Solutions Architect, Enterprise, UK",
+      "platform": "x",
+      "postedAt": "2026-12-16T22:43:19.910Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Enterprise, UK\n\nhttps://hashtagweb3.com/arc56/x",
+      "snapshot": {
+        "id": "8336697",
+        "title": "Solutions Architect, Enterprise, UK",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8336697",
+        "date": "2026-11-25T10:44:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc56"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Enterprise, UK\n\nhttps://hashtagweb3.com/arc56/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "97bfb4ff-2f19-45b4-bd19-2ce68ee5c17a",
+      "verification": "creating"
     }
   ]
 }
