@@ -10156,5 +10156,120 @@
     "slotKey": "2026-12-16:morning",
     "messageId": 156774,
     "sentAt": "2026-12-16T05:08:31.013Z"
+  },
+  "12cf63fa-c246-4a41-a78f-40ce938794c5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T14:48:10.836Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "42eff3f8-1de8-48f3-a3a5-d366357e9417",
+          "title": "Account Executive, London",
+          "company": "Range",
+          "link": "https://talent.superteam.fun/jobs/account-executive-london-at-range-42eff3f8-1de8-48f3-a3a5-d366357e9417",
+          "date": "2026-12-02T18:34:02.146792+00:00",
+          "source": "Superteam: Range [superteam]",
+          "location": "Remote · London, United Kingkom",
+          "department": "Full-Time",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls578"
+        },
+        "key": "42eff3f8-1de8-48f3-a3a5-d366357e9417",
+        "slug": "sls578",
+        "url": "https://hashtagweb3.com/sls578?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Range",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "8222706003",
+          "title": "Global Head of Product Legal",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8222706003",
+          "date": "2026-12-02T15:51:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "New York, NY; San Jose, CA",
+          "department": "Central Functions",
+          "active": true,
+          "salary": "$288.5k – $432.8k/yr",
+          "dateVerified": true,
+          "slug": "pm500"
+        },
+        "key": "8222706003",
+        "slug": "pm500",
+        "url": "https://hashtagweb3.com/pm500?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Global Head of Product Legal"
+      },
+      {
+        "snapshot": {
+          "id": "4760770005",
+          "title": "Finance Transformation Manager",
+          "company": "FalconX",
+          "link": "https://job-boards.greenhouse.io/falconx/jobs/4760770005",
+          "date": "2026-12-11T11:31:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: FalconX [falconx]",
+          "location": "Bangalore, Karnataka, India",
+          "department": "Financial Transformation",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr454"
+        },
+        "key": "4760770005",
+        "slug": "mgr454",
+        "url": "https://hashtagweb3.com/mgr454?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "FalconX",
+        "title": "Finance Transformation Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6277147004",
+          "title": "Chief Financial Officer (TDAB)",
+          "company": "Telcoin",
+          "link": "https://job-boards.greenhouse.io/telcoin/jobs/6277147004",
+          "date": "2026-12-02T02:07:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Telcoin [telcoin]",
+          "location": "Norfolk, Nebraska - Flexible (remote, hybrid or on-site)",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fot"
+        },
+        "key": "6277147004",
+        "slug": "fot",
+        "url": "https://hashtagweb3.com/fot?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Telcoin",
+        "title": "Chief Financial Officer"
+      },
+      {
+        "snapshot": {
+          "id": "09584d35-ddca-4522-a9c0-c5772a1bef7b",
+          "title": "Senior Operations Support Analyst",
+          "company": "Aave Labs",
+          "link": "https://jobs.eu.lever.co/aavelabs/09584d35-ddca-4522-a9c0-c5772a1bef7b",
+          "date": "2026-11-25",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Aave Labs [aavelabs]",
+          "location": "Hybrid (Dublin)",
+          "workplaceType": "hybrid",
+          "department": "Operations",
+          "active": true,
+          "slug": "ops125"
+        },
+        "key": "09584d35-ddca-4522-a9c0-c5772a1bef7b",
+        "slug": "ops125",
+        "url": "https://hashtagweb3.com/ops125?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Aave Labs",
+        "title": "Senior Operations Support Analyst"
+      }
+    ],
+    "message": "- Range is hiring <a href=\"https://hashtagweb3.com/sls578?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, London</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm500?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global Head of Product Legal</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/mgr454?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance Transformation Manager</a>\n- Telcoin is hiring <a href=\"https://hashtagweb3.com/fot?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Financial Officer</a>\n- Aave Labs is hiring <a href=\"https://hashtagweb3.com/ops125?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Operations Support Analyst</a>",
+    "slotKey": "2026-12-16:afternoon"
   }
 }
