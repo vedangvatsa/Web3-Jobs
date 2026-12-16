@@ -296518,6 +296518,34 @@
       "attemptId": "e90d4e44-83a2-4118-a1ce-0e7e52ef4564",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng996",
+      "company": "Binance",
+      "title": "TechOps Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-16T09:00:18.300Z",
+      "expectedText": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/th",
+      "snapshot": {
+        "id": "5041062101",
+        "title": "TechOps Engineer",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+        "date": "2026-11-20T02:33:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng996"
+      },
+      "payload": {
+        "text": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/th",
+        "link_attachment": "https://hashtagweb3.com/eng996/th"
+      },
+      "attemptId": "60075d33-f34a-40ee-96a9-1b645635689a",
+      "verification": "creating"
     }
   ]
 }
