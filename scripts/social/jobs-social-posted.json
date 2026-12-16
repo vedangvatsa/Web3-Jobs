@@ -303105,6 +303105,41 @@
       "attemptId": "d29968c1-48f9-43a1-b879-ab016ed22e93",
       "verification": "verified",
       "postId": "0x2b62838e3806a92a649c24848a84170c9c4e02f6"
+    },
+    {
+      "slug": "sls632",
+      "company": "Revolut",
+      "title": "API Enterprise Sales Executive",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T20:25:48.650Z",
+      "expectedText": "Revolut is hiring API Enterprise Sales Executive\n\nhttps://hashtagweb3.com/sls632/fc",
+      "snapshot": {
+        "id": "d4b0fef2-e124-4ad5-a263-c8c428fb74de",
+        "title": "API Enterprise Sales Executive",
+        "company": "Revolut",
+        "link": "https://www.revolut.com/careers/position/api-enterprise-sales-executive-d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "applyUrl": "https://www.revolut.com/careers/apply/d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Revolut Careers open listing",
+        "source": "Revolut Careers [revolut]",
+        "location": "Remote: Ireland - Remote, Poland - Remote, Portugal - Remote, Spain - Remote, UK - Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls632"
+      },
+      "payload": {
+        "text": "Revolut is hiring API Enterprise Sales Executive\n\nhttps://hashtagweb3.com/sls632/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls632/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "766d7520-38e3-4288-9294-d2b15b9f1559",
+      "verification": "creating"
     }
   ]
 }
