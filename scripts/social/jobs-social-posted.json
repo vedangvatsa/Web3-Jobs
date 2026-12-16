@@ -299640,6 +299640,34 @@
       "attemptId": "2ed22c83-7617-4df1-b94f-6a97571fdb84",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr415",
+      "company": "Binance",
+      "title": "Incident Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T10:08:49.237Z",
+      "expectedText": "Binance is hiring Incident Manager: https://hashtagweb3.com/mgr415/fb",
+      "snapshot": {
+        "id": "5036434101",
+        "title": "Incident Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036434101",
+        "date": "2026-11-19T00:59:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Finland; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr415"
+      },
+      "payload": {
+        "message": "Binance is hiring Incident Manager: https://hashtagweb3.com/mgr415/fb",
+        "link": "https://hashtagweb3.com/mgr415/fb"
+      },
+      "attemptId": "d4e6ee1e-a4b6-4201-9a6f-8d00bbb198a3",
+      "verification": "creating"
     }
   ]
 }
