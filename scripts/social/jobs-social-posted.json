@@ -298430,7 +298430,8 @@
       },
       "account": "channel:build",
       "attemptId": "c943151b-a8ce-4f8e-b625-4ecd230b3bb4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x645d5063ca7f38fb39753295e4c16453580dcb65"
     }
   ]
 }
