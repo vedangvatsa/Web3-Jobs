@@ -299701,6 +299701,34 @@
       "attemptId": "cbffc9e7-36e1-406d-a578-29a32dae9973",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "ac2",
+      "company": "Stripe",
+      "title": "Administrative Coordinator",
+      "platform": "threads",
+      "postedAt": "2026-12-16T14:49:23.526Z",
+      "expectedText": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac2/th",
+      "snapshot": {
+        "id": "8435332",
+        "title": "Administrative Coordinator",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8435332",
+        "date": "2026-12-03T10:51:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Mexico City",
+        "department": "6220 Executive Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ac2"
+      },
+      "payload": {
+        "text": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac2/th",
+        "link_attachment": "https://hashtagweb3.com/ac2/th"
+      },
+      "attemptId": "6646064a-4d5b-4d1c-a9fb-9fcab5a70db1",
+      "verification": "creating"
     }
   ]
 }
