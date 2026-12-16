@@ -298145,7 +298145,8 @@
         "link_attachment": "https://hashtagweb3.com/cmp186/th"
       },
       "attemptId": "3929f43e-bbda-4980-83fe-94a1ccca6fcf",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: redirected job title or company does not match"
     }
   ]
 }
