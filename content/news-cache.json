@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-16T20:23:42.349Z",
+  "generatedAt": "2026-12-16T22:35:50.915Z",
   "items": [
+    {
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "pubDate": "Wed, 16 Dec 2026 22:35:09 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 21:44:46 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 21:19:53 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method i...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 20:20:56 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
       "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
@@ -218,11 +258,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "Live updates: Bitcoin slumps back to $43,000 as dollar's surge picks up steam",
+      "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
       "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
       "pubDate": "Wed, 16 Dec 2026 12:01:03 +0000",
       "creator": "Stephen Alpher",
-      "contentSnippet": "It's familiar price action for crypto: sinking alongside stocks when they fall but failing to participate when equities rally.",
+      "contentSnippet": "The Nasdaq gained nearly 2%, helping bitcoin climb nearly 3% from session lows.",
       "source": "Coindesk"
     },
     {
@@ -346,14 +386,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "pubDate": "Tue, 15 Dec 2026 21:19:08 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in no...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 15 Dec 2026 21:10:26 +0000",
@@ -439,14 +471,6 @@
       "pubDate": "Tue, 15 Dec 2026 16:05:02 +0000",
       "creator": "James Hunt",
       "contentSnippet": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
-      "source": "The Block"
-    },
-    {
-      "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
-      "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
-      "pubDate": "Tue, 15 Dec 2026 16:00:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.",
       "source": "The Block"
     },
     {
@@ -570,22 +594,6 @@
       "source": "Daily Hodl"
     },
     {
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 07:49:13 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "pubDate": "Tue, 15 Dec 2026 04:42:43 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
       "link": "https://dailyhodl.com/2026/12/14/polymarket-launches-50000-pre-ipo-trading-competition/",
       "pubDate": "Tue, 15 Dec 2026 02:59:21 +0000",
@@ -679,22 +687,6 @@
       "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
       "creator": "Agent",
       "contentSnippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "pubDate": "Sat, 12 Dec 2026 15:01:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
       "source": "Decrypt"
     }
   ]
