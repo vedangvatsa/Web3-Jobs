@@ -296303,7 +296303,8 @@
       },
       "account": "channel:product",
       "attemptId": "035554fa-4a3d-4129-ab19-6481198611b4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb3e708f73390c8128eeb123664e0a45e0ddac6d5"
     }
   ]
 }
