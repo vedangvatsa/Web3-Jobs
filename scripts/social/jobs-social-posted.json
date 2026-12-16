@@ -300110,7 +300110,8 @@
       },
       "account": "channel:base",
       "attemptId": "2fcafefc-8275-4bb3-9eef-ad00be9655c2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x156d9bc7f0be6d447bfa851e18c533871c97f728"
     }
   ]
 }
