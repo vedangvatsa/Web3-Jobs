@@ -297256,6 +297256,34 @@
       "attemptId": "f3361bbd-075e-4a25-8298-aa5fd71c3b1b",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng996",
+      "company": "Binance",
+      "title": "TechOps Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T09:00:18.300Z",
+      "expectedText": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/fb",
+      "snapshot": {
+        "id": "5041062101",
+        "title": "TechOps Engineer",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+        "date": "2026-11-20T02:33:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng996"
+      },
+      "payload": {
+        "message": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/fb",
+        "link": "https://hashtagweb3.com/eng996/fb"
+      },
+      "attemptId": "e54e27eb-3392-4efb-8845-63a4edbe3e5b",
+      "verification": "creating"
     }
   ]
 }
