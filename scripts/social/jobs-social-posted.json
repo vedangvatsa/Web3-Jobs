@@ -301500,6 +301500,40 @@
       "attemptId": "35d71321-46c2-407a-b84a-3c7fc7ae68e5",
       "verification": "verified",
       "postId": "0xf04247da52bcce016fb172d457432bf5b17fd687"
+    },
+    {
+      "slug": "arc31",
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Tax",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T17:52:30.513Z",
+      "expectedText": "Stripe is hiring Specialist Solutions Architect, Tax\n\nhttps://hashtagweb3.com/arc31/fc",
+      "snapshot": {
+        "id": "8331459",
+        "title": "Specialist Solutions Architect, Tax",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8331459",
+        "date": "2026-12-02T12:20:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "AMER",
+        "department": "1154 Specialized Solutions Architecture",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc31"
+      },
+      "payload": {
+        "text": "Stripe is hiring Specialist Solutions Architect, Tax\n\nhttps://hashtagweb3.com/arc31/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/arc31/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "2b2ba6ab-cc3d-4cec-b879-eefb218abc05",
+      "verification": "creating"
     }
   ]
 }
