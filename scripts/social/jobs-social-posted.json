@@ -303850,6 +303850,40 @@
       "attemptId": "dc7b12f8-fddf-40f6-bf18-2879dc195096",
       "verification": "verified",
       "postId": "0xe6c06821b82b742d53a0e94353b94414f1c48096"
+    },
+    {
+      "slug": "an171",
+      "company": "Stripe",
+      "title": "Finance & Strategy Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T22:36:49.204Z",
+      "expectedText": "Stripe is hiring Finance & Strategy Analyst\n\nhttps://hashtagweb3.com/an171/fc",
+      "snapshot": {
+        "id": "8397987",
+        "title": "Finance & Strategy Analyst",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8397987",
+        "date": "2026-11-25T12:24:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "SEA, SF, NYC, CHI",
+        "department": "6453 MaaS F&S",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an171"
+      },
+      "payload": {
+        "text": "Stripe is hiring Finance & Strategy Analyst\n\nhttps://hashtagweb3.com/an171/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an171/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "852a1619-3fe1-48d6-8840-d1d0495e3d36",
+      "verification": "creating"
     }
   ]
 }
