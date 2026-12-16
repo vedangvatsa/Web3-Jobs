@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-16T17:51:29.602Z",
+  "generatedAt": "2026-12-16T20:23:42.349Z",
   "items": [
+    {
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "pubDate": "Wed, 16 Dec 2026 19:21:42 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+      "source": "The Block"
+    },
+    {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "pubDate": "Wed, 16 Dec 2026 19:17:12 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
+      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
+      "pubDate": "Wed, 16 Dec 2026 19:08:15 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance now offers 7,000+ U.S. stocks and ETFs alongside crypto, settling trades in stablecoins and advancing its super app vision. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "pubDate": "Wed, 16 Dec 2026 18:50:08 +0000",
+      "creator": "Nikhilesh De",
+      "contentSnippet": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market effort...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "pubDate": "Wed, 16 Dec 2026 18:22:25 +0000",
+      "creator": "Jay Yarow",
+      "contentSnippet": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in ...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 18:17:25 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+      "pubDate": "Wed, 16 Dec 2026 18:12:13 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
+      "source": "The Block"
+    },
+    {
+      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+      "pubDate": "Wed, 16 Dec 2026 17:53:34 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses...",
+      "source": "Coindesk"
+    },
     {
       "title": "Algorand (ALGO) Introduces Solidity Support with Puya-Sol Compiler Frontend",
       "link": "https://blockchain.news/news/algorand-solidity-support-puya-sol",
@@ -200,14 +272,6 @@
       "creator": "Zoltan Vardai",
       "contentSnippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-      "pubDate": "Wed, 16 Dec 2026 06:34:54 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
-      "source": "The Block"
     },
     {
       "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
@@ -530,14 +594,6 @@
       "source": "Daily Hodl"
     },
     {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 01:43:07 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
       "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
       "pubDate": "Mon, 14 Dec 2026 22:36:03 +0000",
@@ -639,14 +695,6 @@
       "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "pubDate": "Fri, 11 Dec 2026 13:33:44 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
       "source": "Decrypt"
     }
   ]
