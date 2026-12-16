@@ -304093,7 +304093,8 @@
       },
       "account": "channel:founders",
       "attemptId": "6f475ab3-794e-4510-ad6a-e908b60271e0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x43ca333fd3c8ee675e0c91784c64359aabd62d85"
     }
   ]
 }
