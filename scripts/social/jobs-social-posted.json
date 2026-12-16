@@ -302098,6 +302098,34 @@
       "attemptId": "0faad127-1643-44f0-b0b0-7765ba74484f",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "sls466",
+      "company": "Stripe",
+      "title": "Channel Sales Executive, AWS",
+      "platform": "threads",
+      "postedAt": "2026-12-16T17:58:32.875Z",
+      "expectedText": "Stripe is hiring Channel Sales Executive, AWS: https://hashtagweb3.com/sls466/th",
+      "snapshot": {
+        "id": "8387826",
+        "title": "Channel Sales Executive, AWS",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8387826",
+        "date": "2026-12-02T11:17:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "San Francisco, Seattle, New York City, Chicago",
+        "department": "1630 Alliances & Channels",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls466"
+      },
+      "payload": {
+        "text": "Stripe is hiring Channel Sales Executive, AWS: https://hashtagweb3.com/sls466/th",
+        "link_attachment": "https://hashtagweb3.com/sls466/th"
+      },
+      "attemptId": "79e1e1db-3090-4197-a9d7-4b0f233bffa0",
+      "verification": "creating"
     }
   ]
 }
