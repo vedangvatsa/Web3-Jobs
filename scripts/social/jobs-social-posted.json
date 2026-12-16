@@ -304547,6 +304547,38 @@
       "attemptId": "f96fd8cd-bbf1-4c93-9857-0135b3aaf681",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 14:43:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ab-Kv4o_dGqRNDwlHFTFeN7\"}"
+    },
+    {
+      "slug": "arc56",
+      "company": "Stripe",
+      "title": "Solutions Architect, Enterprise, UK",
+      "platform": "bluesky",
+      "postedAt": "2026-12-16T22:43:19.910Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Enterprise, UK: https://hashtagweb3.com/arc56/bsky",
+      "snapshot": {
+        "id": "8336697",
+        "title": "Solutions Architect, Enterprise, UK",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8336697",
+        "date": "2026-11-25T10:44:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc56"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Enterprise, UK: https://hashtagweb3.com/arc56/bsky",
+        "linkUrl": "https://hashtagweb3.com/arc56/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/arc56.png?v=8",
+        "company": "Stripe",
+        "title": "Solutions Architect, Enterprise, UK",
+        "description": "Join Stripe as Solutions Architect, Enterprise, UK. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "f50d1f58-973d-4f56-8e73-e63ba5872c05",
+      "verification": "creating"
     }
   ]
 }
