@@ -302717,7 +302717,8 @@
       },
       "account": "channel:design",
       "attemptId": "f93406ef-2c5f-40d8-ace0-848aa85939cd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfb9f9da641c68ea13061363cd176f9ff0f1ecc09"
     }
   ]
 }
