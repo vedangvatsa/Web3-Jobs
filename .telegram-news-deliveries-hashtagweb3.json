@@ -2837,5 +2837,36 @@
     "slotKey": "2026-12-16:morning",
     "messageId": 156775,
     "sentAt": "2026-12-16T05:08:40.700Z"
+  },
+  "6f053944-0923-4c4d-aac3-b2529a126c08": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T14:54:50.743Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Strategy Acquires 500 Bitcoin and Expands Buyback Limit",
+        "summary": "An 8-K filing reveals the $23.8 million cryptocurrency purchase alongside an expanded $5 billion preferred stock repurchase authorization.",
+        "link": "https://hashtagweb3.com/strategy5b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion"
+      },
+      {
+        "index": -1,
+        "headline": "Utexo Opens Early Testing for Bridged USDT on Bitcoin",
+        "summary": "Exchanges, wallets, and market makers can test the platform before its November 28 public release.",
+        "link": "https://hashtagweb3.com/utexomint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Utexo opens early access to bridged USDT on Bitcoin ahead of Nov. 28 launch"
+      },
+      {
+        "index": -1,
+        "headline": "Winklevoss Super PAC Spends $81,000 in Texas Senate Race",
+        "summary": "Gemini founders' Digital Freedom Fund reported spending on mailers supporting Ken Paxton and opposing James Talarico.",
+        "link": "https://hashtagweb3.com/winklevosspac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Winklevoss super PAC reports first Texas Senate mail buy of $81,000"
+      }
+    ],
+    "slotKey": "2026-12-16:afternoon"
   }
 }
