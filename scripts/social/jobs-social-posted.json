@@ -295883,7 +295883,8 @@
       },
       "account": "channel:web3",
       "attemptId": "87e15c7a-acf5-45c8-9ed3-e4ad41d30b77",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x905d8a3a0b015a339dbe832acae6ef6fe5c62d8d"
     }
   ]
 }
