@@ -305174,6 +305174,46 @@
       "attemptId": "38dc9206-508b-40f7-b8c2-a2b57369c881",
       "verification": "verified",
       "postId": "0x3fed851cb34f3686e6100490e1545a6107ec2b5b"
+    },
+    {
+      "slug": "arc56",
+      "company": "Stripe",
+      "title": "Solutions Architect, Enterprise, UK",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T22:43:19.910Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Enterprise, UK: https://hashtagweb3.com/arc56/li",
+      "snapshot": {
+        "id": "8336697",
+        "title": "Solutions Architect, Enterprise, UK",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8336697",
+        "date": "2026-11-25T10:44:22-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc56"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Enterprise, UK: https://hashtagweb3.com/arc56/li",
+        "link": {
+          "url": "https://hashtagweb3.com/arc56/li",
+          "title": "Solutions Architect, Enterprise, UK at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Solutions Architect, Enterprise, UK. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/arc56.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "e1e499df-d1e8-4255-af90-325c7588f2e4",
+      "verification": "creating"
     }
   ]
 }
