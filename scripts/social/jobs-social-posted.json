@@ -294859,6 +294859,34 @@
       "attemptId": "6f468ad9-7261-4582-898b-65e25e2ec202",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mkt244",
+      "company": "Binance",
+      "title": "Growth & Campaign Manager - SEA",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T02:53:43.052Z",
+      "expectedText": "Binance is hiring Growth & Campaign Manager: https://hashtagweb3.com/mkt244/fb",
+      "snapshot": {
+        "id": "5042154101",
+        "title": "Growth & Campaign Manager - SEA",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5042154101",
+        "date": "2026-11-19T03:34:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Philippines",
+        "department": "Regional Growth & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt244"
+      },
+      "payload": {
+        "message": "Binance is hiring Growth & Campaign Manager: https://hashtagweb3.com/mkt244/fb",
+        "link": "https://hashtagweb3.com/mkt244/fb"
+      },
+      "attemptId": "f8a3a9dc-6e2a-44ce-b6d8-e586070868dc",
+      "verification": "creating"
     }
   ]
 }
