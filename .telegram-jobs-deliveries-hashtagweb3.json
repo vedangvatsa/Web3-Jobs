@@ -10028,5 +10028,131 @@
     "slotKey": "2026-12-15:evening",
     "messageId": 156772,
     "sentAt": "2026-12-15T23:44:40.578Z"
+  },
+  "21949f16-cae9-4e20-b23c-848c4ebf1db3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T05:08:28.026Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "b2929980-a1c0-4ae4-826c-034ae1b36f12",
+          "title": "Alternate Compliance Officer (ACO)",
+          "company": "Keyrock",
+          "link": "https://jobs.ashbyhq.com/Keyrock/b2929980-a1c0-4ae4-826c-034ae1b36f12",
+          "date": "2026-12-02T17:14:43.659+00:00",
+          "source": "Ashby: Keyrock [keyrock]",
+          "location": "Hybrid (Seychelles)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Risk, Compliance & Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp227"
+        },
+        "key": "b2929980-a1c0-4ae4-826c-034ae1b36f12",
+        "slug": "cmp227",
+        "url": "https://hashtagweb3.com/cmp227?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Keyrock",
+        "title": "Alternate Compliance Officer"
+      },
+      {
+        "snapshot": {
+          "id": "a780f600-5720-4025-9bf1-711f724b2730",
+          "title": "Senior Director, Enterprise Products & Solutions EMEA",
+          "company": "Blockstream",
+          "link": "https://jobs.ashbyhq.com/blockstream/a780f600-5720-4025-9bf1-711f724b2730",
+          "date": "2026-12-11T12:45:01.436+00:00",
+          "source": "Ashby: Blockstream [blockstream]",
+          "location": "Zurich",
+          "department": "Enterprise Products",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/blockstream/a780f600-5720-4025-9bf1-711f724b2730/application",
+          "slug": "pm666",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "a780f600-5720-4025-9bf1-711f724b2730",
+        "slug": "pm666",
+        "url": "https://hashtagweb3.com/pm666?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockstream",
+        "title": "Senior Director"
+      },
+      {
+        "snapshot": {
+          "id": "4735162006",
+          "title": "Sales Engineer",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4735162006",
+          "date": "2026-12-14T11:47:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "Sales",
+          "active": true,
+          "salary": "$141k – $194.5k/yr",
+          "dateVerified": true,
+          "slug": "eng1237"
+        },
+        "key": "4735162006",
+        "slug": "eng1237",
+        "url": "https://hashtagweb3.com/eng1237?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Sales Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8472795",
+          "title": "Senior Credit Analyst, Credit Decisioning Platform",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+          "date": "2026-12-10T06:46:01-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "London; Remote (UK)",
+          "department": "Borrowing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an242"
+        },
+        "key": "8472795",
+        "slug": "an242",
+        "url": "https://hashtagweb3.com/an242?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Senior Credit Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "66e3253ecbea",
+          "title": "Senior Network Engineer",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/66e3253ecbea-senior-network-engineer",
+          "date": "2026-12-03",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Massillon, OH",
+          "isRemote": false,
+          "department": "Information Security",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/66e3253ecbea-senior-network-engineer",
+            "checkedAt": "2026-12-05T02:01:59.315Z",
+            "bodySha256": "115ef0fb8d939568dee4c8831fcc88986ebe33c7082a2afc7faa0ab26bec9ba7",
+            "provider": "breezy",
+            "datePosted": "2026-12-03"
+          },
+          "slug": "eng859"
+        },
+        "key": "66e3253ecbea",
+        "slug": "eng859",
+        "url": "https://hashtagweb3.com/eng859?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Senior Network Engineer"
+      }
+    ],
+    "message": "- Keyrock is hiring <a href=\"https://hashtagweb3.com/cmp227?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Alternate Compliance Officer</a>\n- Blockstream is hiring <a href=\"https://hashtagweb3.com/pm666?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director, Enterprise Products &amp; Solutions EMEA</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1237?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/an242?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Credit Analyst, Credit Decisioning Platform</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/eng859?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Network Engineer</a>",
+    "slotKey": "2026-12-16:morning"
   }
 }
