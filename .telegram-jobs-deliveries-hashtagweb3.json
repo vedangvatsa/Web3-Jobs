@@ -10275,7 +10275,7 @@
     "sentAt": "2026-12-16T14:48:14.082Z"
   },
   "033ca477-bfe7-4524-8821-08c664935058": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T20:24:20.327Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10389,6 +10389,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/sec169?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security IT Support Engineer</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/int114?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">LATAM Market Intelligence Intern</a>\n- Bitstack is hiring <a href=\"https://hashtagweb3.com/an207?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">CFT &amp; Fraud Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls588?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Accountant</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Italy</a>",
-    "slotKey": "2026-12-16:evening"
+    "slotKey": "2026-12-16:evening",
+    "messageId": 156778,
+    "sentAt": "2026-12-16T20:24:23.162Z"
   }
 }
