@@ -294818,6 +294818,46 @@
       "attemptId": "0dad41f1-1549-4ee3-9b7b-c9afa9ecb8a0",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mkt244",
+      "company": "Binance",
+      "title": "Growth & Campaign Manager - SEA",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T02:53:43.052Z",
+      "expectedText": "Binance is hiring Growth & Campaign Manager: https://hashtagweb3.com/mkt244/li",
+      "snapshot": {
+        "id": "5042154101",
+        "title": "Growth & Campaign Manager - SEA",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5042154101",
+        "date": "2026-11-19T03:34:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Philippines",
+        "department": "Regional Growth & Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mkt244"
+      },
+      "payload": {
+        "text": "Binance is hiring Growth & Campaign Manager: https://hashtagweb3.com/mkt244/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt244/li",
+          "title": "Growth & Campaign Manager - SEA at Binance | Hashtag Web3",
+          "description": "Join Binance as Growth & Campaign Manager - SEA. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt244.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "6f468ad9-7261-4582-898b-65e25e2ec202",
+      "verification": "creating"
     }
   ]
 }
