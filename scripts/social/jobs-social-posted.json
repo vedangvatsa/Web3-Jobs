@@ -301996,6 +301996,46 @@
       "attemptId": "6a413201-25ad-40f5-854f-cba5b2b0f487",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "arc31",
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Tax",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T17:52:30.513Z",
+      "expectedText": "Stripe is hiring Specialist Solutions Architect, Tax: https://hashtagweb3.com/arc31/li",
+      "snapshot": {
+        "id": "8331459",
+        "title": "Specialist Solutions Architect, Tax",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8331459",
+        "date": "2026-12-02T12:20:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "AMER",
+        "department": "1154 Specialized Solutions Architecture",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc31"
+      },
+      "payload": {
+        "text": "Stripe is hiring Specialist Solutions Architect, Tax: https://hashtagweb3.com/arc31/li",
+        "link": {
+          "url": "https://hashtagweb3.com/arc31/li",
+          "title": "Specialist Solutions Architect, Tax at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Specialist Solutions Architect, Tax. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/arc31.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "f65886d3-21f5-452b-9372-6de2b1ce4b08",
+      "verification": "creating"
     }
   ]
 }
