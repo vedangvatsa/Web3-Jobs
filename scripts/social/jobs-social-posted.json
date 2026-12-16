@@ -301154,7 +301154,8 @@
       },
       "account": "channel:growth",
       "attemptId": "69e075ed-fcbb-4b80-b17f-6874d0d1845f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc6b1eefa2d2e359b1b8fde9ca0eae2b1c1c4c57d"
     }
   ]
 }
