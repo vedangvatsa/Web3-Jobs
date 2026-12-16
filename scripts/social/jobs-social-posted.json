@@ -304457,6 +304457,34 @@
       "attemptId": "74f9ee64-4417-4371-9c63-2acd4d93e102",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "an171",
+      "company": "Stripe",
+      "title": "Finance & Strategy Analyst",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T22:36:49.204Z",
+      "expectedText": "Stripe is hiring Finance & Strategy Analyst: https://hashtagweb3.com/an171/fb",
+      "snapshot": {
+        "id": "8397987",
+        "title": "Finance & Strategy Analyst",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8397987",
+        "date": "2026-11-25T12:24:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "SEA, SF, NYC, CHI",
+        "department": "6453 MaaS F&S",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an171"
+      },
+      "payload": {
+        "message": "Stripe is hiring Finance & Strategy Analyst: https://hashtagweb3.com/an171/fb",
+        "link": "https://hashtagweb3.com/an171/fb"
+      },
+      "attemptId": "868de432-3041-4eb1-8154-9fde44fe7e8f",
+      "verification": "creating"
     }
   ]
 }
