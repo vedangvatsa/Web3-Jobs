@@ -297067,7 +297067,8 @@
       },
       "account": "channel:ai",
       "attemptId": "514644b4-b604-4760-898b-a7f9f1d96a83",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf9856aba6c2f0191cfa1cf9b00e27c960f7cc69e"
     }
   ]
 }
