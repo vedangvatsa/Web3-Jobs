@@ -1,5 +1,26 @@
 [
   {
+    "slug": "coinbasebaseetfs",
+    "title": "Coinbase launches 11 tokenized iShares ETF products on Base",
+    "description": "Coinbase introduced 11 tokenized stock and fund products tracking BlackRock's iShares ETFs directly on its Base Layer-2 network for non-US investors.",
+    "category": "News",
+    "publishedDate": "2026-12-16"
+  },
+  {
+    "slug": "boestablecoincap",
+    "title": "Bank of England sets £40 billion cap on systemic sterling stablecoins",
+    "description": "The Bank of England finalized its systemic sterling stablecoin framework, imposing an initial issuance cap of £40 billion per coin.",
+    "category": "News",
+    "publishedDate": "2026-12-16"
+  },
+  {
+    "slug": "a16zfrontier",
+    "title": "Andreessen Horowitz rebrands $2.2B fifth crypto fund to a16z Frontier",
+    "description": "Andreessen Horowitz (a16z) rebranded its $2.2 billion fifth crypto fund to a16z Frontier, broadening its mandate to AI, robotics, and autonomous machines.",
+    "category": "News",
+    "publishedDate": "2026-12-16"
+  },
+  {
     "slug": "securitybits",
     "title": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
     "description": "Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature parameters.",
@@ -14,29 +35,5 @@
     "category": "News",
     "publishedDate": "2026-12-16",
     "image": "/images/news/wisdomtreeetf.jpg"
-  },
-  {
-    "slug": "masskalshi",
-    "title": "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
-    "description": "Massachusetts' highest court unanimously upheld a preliminary injunction on Dec. 14 that bars Kalshi from offering sports event contracts in the state without a betting license, rejecting its swaps argument.",
-    "category": "News",
-    "publishedDate": "2026-12-15",
-    "image": "/images/news/masskalshi.jpg"
-  },
-  {
-    "slug": "polymarkethearing",
-    "title": "NYC Council threatens Polymarket with subpoena after prediction market hearing",
-    "description": "New York City Council Speaker Julie Menin threatened to subpoena Polymarket for user data after a five-hour oversight hearing with executives from five prediction market companies.",
-    "category": "News",
-    "publishedDate": "2026-12-15",
-    "image": "/images/news/polymarkethearing.jpg"
-  },
-  {
-    "slug": "strategy5b",
-    "title": "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion",
-    "description": "Strategy added 500 BTC for $23.8 million last week and its board raised the preferred stock repurchase authorization to $5 billion, a Form 8-K shows.",
-    "category": "News",
-    "publishedDate": "2026-12-15",
-    "image": "/images/news/strategy5b.jpg"
   }
 ]
