@@ -304373,7 +304373,8 @@
       },
       "account": "channel:growth",
       "attemptId": "d439ab82-d3b2-423d-a4df-076155a8dd9e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1fc9bb67c952f3a58e1500375985eeee795e91f0"
     }
   ]
 }
