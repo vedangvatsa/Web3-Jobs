@@ -291900,9 +291900,9 @@
         "The Defiant"
       ],
       "id": "146e4992fadca8af708d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T17:43:48.000Z",
       "lastSeenAt": "2026-12-16T03:06:14.169Z",
       "articleSlug": "wisdomtreeetf",
@@ -291928,7 +291928,25 @@
         "updatedAt": "2026-12-16T03:24:25.130Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 15 SEC Division of Investment Management no-action letter text for the WisdomTree 500 Digital ETF and matched the mechanics, quotes and timing against Cointelegraph and Decrypt reports.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-16T03:36:07.594Z",
+      "lastReviewedDay": "2026-12-16"
     },
     "16a1a9979e464c5fee68": {
       "source": "Bitcoin Magazine",
@@ -571903,6 +571921,27 @@
           ],
           "reviewedAt": "2026-12-16T03:21:26.972Z",
           "articleSlug": "securitybits"
+        },
+        "146e4992fadca8af708d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 15 SEC Division of Investment Management no-action letter text for the WisdomTree 500 Digital ETF and matched the mechanics, quotes and timing against Cointelegraph and Decrypt reports.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-16T03:36:07.594Z",
+          "articleSlug": "wisdomtreeetf"
         }
       },
       "baselineSlugs": [
