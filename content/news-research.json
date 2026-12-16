@@ -293127,9 +293127,9 @@
         "Bankless"
       ],
       "id": "eda799b85454ff19f63c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-18T05:38:11.000Z",
       "lastSeenAt": "2026-12-16T03:06:14.169Z",
       "articleSlug": "securitybits",
@@ -293155,7 +293155,29 @@
         "updatedAt": "2026-12-16T03:07:46.018Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph, Decrypt, and the primary Ethereum Magicians forum post. Verified the 128-to-160-bit proposal, cost estimates, and timeline against the forum text; quality and formatting audits pass; hero image self-hosted from Wikimedia.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+          "outcome": "read"
+        },
+        {
+          "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-16T03:21:26.972Z",
+      "lastReviewedDay": "2026-12-16"
     },
     "719307115baa148c11ec": {
       "source": "The Defiant",
@@ -571832,6 +571854,31 @@
             "Find independent reporting confirming the event in: South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "eda799b85454ff19f63c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph, Decrypt, and the primary Ethereum Magicians forum post. Verified the 128-to-160-bit proposal, cost estimates, and timeline against the forum text; quality and formatting audits pass; hero image self-hosted from Wikimedia.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-16T03:21:26.972Z",
+          "articleSlug": "securitybits"
         }
       },
       "baselineSlugs": [
