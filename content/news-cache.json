@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-16T14:47:39.626Z",
+  "generatedAt": "2026-12-16T17:51:29.602Z",
   "items": [
+    {
+      "title": "Algorand (ALGO) Introduces Solidity Support with Puya-Sol Compiler Frontend",
+      "link": "https://blockchain.news/news/algorand-solidity-support-puya-sol",
+      "pubDate": "Wed, 16 Dec 2026 17:51:10 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Algorand (ALGO) launches an alpha for Solidity support in its Virtual Machine, enabling 81% of Ethereum contracts to run with cheaper storage and inst...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
+      "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
+      "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The Bitcoin-focused Crypto Fear and Greed Index is hitting an extreme low of 6, confirming widespread investor caution amid ongoing volatility.\nThe po...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "Stablecoin Supply Lowest Level Since 2025",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+      "pubDate": "Wed, 16 Dec 2026 16:45:04 +0000",
+      "creator": "Ivan Wu and Bryan Samsoedin",
+      "contentSnippet": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billi...",
+      "source": "The Block"
+    },
+    {
+      "title": "Securitize Launches Three Tokenized Funds on Injective (INJ) Blockchain",
+      "link": "https://blockchain.news/news/securitize-tokenized-funds-injective",
+      "pubDate": "Wed, 16 Dec 2026 16:40:16 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Securitize debuts HINC, STAC, and HLSCOPE tokenized funds on Injective (INJ), offering exposure to high-income fixed income, AAA CLOs, and senior priv...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "pubDate": "Wed, 16 Dec 2026 16:18:09 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "creator": "Martin Gaspar",
+      "contentSnippet": "Anthropic pre-IPO perpetuals traded within 0.2% of the stock’s opening price in the last minute before its first trade, closer than SpaceX’s perpetual...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Sergey Kravtsov's Journey to Papaya Finance and Onchain Subscriptions",
+      "link": "https://blockchain.news/news/sergey-kravtsov-papaya-finance-onchain-subscriptions",
+      "pubDate": "Wed, 16 Dec 2026 15:42:09 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Sergey Kravtsov's perseverance led him to co-found Papaya Finance, enabling non-custodial onchain subscriptions with USDC for recurring payments. (Rea...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "BNB Chain's New L1 Achieves 100K TPS in Devnet-3 Benchmark",
+      "link": "https://blockchain.news/news/bnb-chain-new-l1-100k-tps-devnet-3",
+      "pubDate": "Wed, 16 Dec 2026 15:41:09 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "BNB Chain's next-gen Layer 1 processed over 100,000 TPS with 200ms block times in Devnet-3 tests, showcasing significant scalability improvements. (Re...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+      "source": "The Block"
+    },
+    {
+      "title": "SEC Charges RTW Investments with Beneficial Ownership Violations",
+      "link": "https://blockchain.news/news/sec-charges-rtw-investments-beneficial-ownership-violations",
+      "pubDate": "Wed, 16 Dec 2026 15:02:36 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "RTW Investments settled SEC charges for failing to disclose beneficial ownership in Masimo Corporation during a contested director election. (Read Mor...",
+      "source": "Blockchain.News"
+    },
     {
       "title": "Bitcoin's obituaries are back, and that's a good thing",
       "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
@@ -8,14 +96,6 @@
       "creator": "Brian Cubellis",
       "contentSnippet": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along ...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-      "source": "The Block"
     },
     {
       "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
@@ -66,7 +146,7 @@
       "source": "Coindesk"
     },
     {
-      "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+      "title": "Live updates: Bitcoin slumps back to $43,000 as dollar's surge picks up steam",
       "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
       "pubDate": "Wed, 16 Dec 2026 12:01:03 +0000",
       "creator": "Stephen Alpher",
@@ -338,14 +418,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
-      "link": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
-      "pubDate": "Tue, 15 Dec 2026 13:31:02 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral...",
-      "source": "The Block"
-    },
-    {
       "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
       "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 15 Dec 2026 13:30:00 +0000",
@@ -360,14 +432,6 @@
       "creator": "Francisco Rodrigues",
       "contentSnippet": "Kraken’s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ).",
       "source": "Coindesk"
-    },
-    {
-      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
-      "link": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
-      "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
-      "source": "The Block"
     },
     {
       "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
@@ -482,14 +546,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 14 Dec 2026 22:29:25 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users und...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
       "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
       "pubDate": "Mon, 14 Dec 2026 19:36:04 +0000",
@@ -520,22 +576,6 @@
       "creator": "Agent",
       "contentSnippet": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
       "source": "Decrypt"
-    },
-    {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "pubDate": "Mon, 14 Dec 2026 16:33:08 +0000",
-      "creator": "Star Xu",
-      "contentSnippet": "We should not panic about quantum computing, writes Star Xu, CEO and Founder of OKX. We should prepare.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "pubDate": "Mon, 14 Dec 2026 15:09:46 +0000",
-      "creator": "Helene Braun",
-      "contentSnippet": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery.",
-      "source": "Coindesk"
     },
     {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -607,14 +647,6 @@
       "pubDate": "Fri, 11 Dec 2026 13:33:44 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "pubDate": "Fri, 11 Dec 2026 11:35:15 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
       "source": "Decrypt"
     }
   ]
