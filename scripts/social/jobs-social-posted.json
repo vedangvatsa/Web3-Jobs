@@ -299206,7 +299206,8 @@
       },
       "account": "channel:developers",
       "attemptId": "3982402f-2814-4109-b7ed-68ed24deabb7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8f07134ebfae4a649f36a0ba3fc79014876f3af8"
     }
   ]
 }
