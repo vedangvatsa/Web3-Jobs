@@ -298576,6 +298576,41 @@
       "attemptId": "80508bbc-ddd1-4e6b-9478-809b4f2c094b",
       "verification": "verified",
       "postId": "0xffe7f28a13d3af2c4ea55d9a8069d4171c12f12e"
+    },
+    {
+      "slug": "cmp186",
+      "company": "Robinhood",
+      "title": "Crypto Compliance Senior Lead",
+      "platform": "farcaster",
+      "postedAt": "2026-12-16T10:02:00.279Z",
+      "expectedText": "Robinhood is hiring Crypto Compliance Senior Lead\n\nhttps://hashtagweb3.com/cmp186/fc",
+      "snapshot": {
+        "id": "8399778",
+        "title": "Crypto Compliance Senior Lead",
+        "company": "Robinhood",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778",
+        "date": "2026-11-18T12:35:50-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Robinhood [robinhood]",
+        "location": "Denver, CO; Menlo Park, CA; New York, NY; Westlake, TX",
+        "department": "[INACTIVE] Crypto Compliance",
+        "active": true,
+        "salary": "$140k – $165k/yr",
+        "dateVerified": true,
+        "slug": "cmp186"
+      },
+      "payload": {
+        "text": "Robinhood is hiring Crypto Compliance Senior Lead\n\nhttps://hashtagweb3.com/cmp186/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp186/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "85cde979-034f-4641-97cb-40403217c0dc",
+      "verification": "creating"
     }
   ]
 }
