@@ -10030,7 +10030,7 @@
     "sentAt": "2026-12-15T23:44:40.578Z"
   },
   "21949f16-cae9-4e20-b23c-848c4ebf1db3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T05:08:28.026Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10153,6 +10153,8 @@
       }
     ],
     "message": "- Keyrock is hiring <a href=\"https://hashtagweb3.com/cmp227?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Alternate Compliance Officer</a>\n- Blockstream is hiring <a href=\"https://hashtagweb3.com/pm666?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Director, Enterprise Products &amp; Solutions EMEA</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1237?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/an242?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Credit Analyst, Credit Decisioning Platform</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/eng859?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Network Engineer</a>",
-    "slotKey": "2026-12-16:morning"
+    "slotKey": "2026-12-16:morning",
+    "messageId": 156774,
+    "sentAt": "2026-12-16T05:08:31.013Z"
   }
 }
