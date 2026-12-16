@@ -300005,7 +300005,8 @@
       },
       "account": "channel:developers",
       "attemptId": "83c4d5f8-3b03-4313-9602-3bf9e45d4aab",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x05cb75a4552465e5cfa56e55d808a500abc9d45a"
     }
   ]
 }
