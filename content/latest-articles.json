@@ -1,5 +1,21 @@
 [
   {
+    "slug": "securitybits",
+    "title": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
+    "description": "Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature parameters.",
+    "category": "News",
+    "publishedDate": "2026-12-16",
+    "image": "/images/news/securitybits.jpg"
+  },
+  {
+    "slug": "wisdomtreeetf",
+    "title": "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form",
+    "description": "SEC Division of Investment Management staff issued a first-of-its-kind no-action letter letting the WisdomTree 500 Digital ETF issue the same fund shares through traditional market plumbing and as blockchain tokens convertible one-for-one.",
+    "category": "News",
+    "publishedDate": "2026-12-16",
+    "image": "/images/news/wisdomtreeetf.jpg"
+  },
+  {
     "slug": "masskalshi",
     "title": "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
     "description": "Massachusetts' highest court unanimously upheld a preliminary injunction on Dec. 14 that bars Kalshi from offering sports event contracts in the state without a betting license, rejecting its swaps argument.",
@@ -22,21 +38,5 @@
     "category": "News",
     "publishedDate": "2026-12-15",
     "image": "/images/news/strategy5b.jpg"
-  },
-  {
-    "slug": "trezorleak",
-    "title": "Trezor says Skladon leak exposed data for 114,133 more customers",
-    "description": "Trezor said its shipping partner Skladon confirmed two more datasets leaked, covering 114,133 customers, and cut the partner's data retention window to 24 hours.",
-    "category": "News",
-    "publishedDate": "2026-12-15",
-    "image": "/images/news/trezorleak.jpg"
-  },
-  {
-    "slug": "bambooadmin",
-    "title": "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
-    "description": "FTI Consulting took control of Bamboo 61 on Dec. 11 after a service provider failed and crypto prices fell; about A$28.3 million sits in customer accounts and creditors meet by Dec. 22.",
-    "category": "News",
-    "publishedDate": "2026-12-14",
-    "image": "/images/news/bambooadmin.jpg"
   }
 ]
