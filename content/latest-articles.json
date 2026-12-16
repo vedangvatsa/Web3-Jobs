@@ -1,32 +1,30 @@
 [
   {
+    "slug": "zcashnu8",
+    "title": "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
+    "description": "Zcash activated Network Upgrade 8 (NU8) at block 3,685,000 via Zebra 8.0.0, introducing post-quantum transparent payments using Bonsai signatures.",
+    "category": "News",
+    "publishedDate": "2026-12-17"
+  },
+  {
+    "slug": "bittensorpq",
+    "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
+    "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.",
+    "category": "News",
+    "publishedDate": "2026-12-17"
+  },
+  {
+    "slug": "dprk74b",
+    "title": "North Korean hackers steal record $7.4 billion in crypto through 2026",
+    "description": "Blockchain intelligence reports show state-sponsored North Korean threat actors stole a record $7.4 billion in cryptocurrency in 2026 via social engineering and exploits.",
+    "category": "News",
+    "publishedDate": "2026-12-16"
+  },
+  {
     "slug": "coinbasebaseetfs",
     "title": "Coinbase launches 11 tokenized iShares ETF products on Base",
     "description": "Coinbase introduced 11 tokenized stock and fund products tracking BlackRock's iShares ETFs directly on its Base Layer-2 network for non-US investors.",
     "category": "News",
     "publishedDate": "2026-12-16"
-  },
-  {
-    "slug": "boestablecoincap",
-    "title": "Bank of England sets £40 billion cap on systemic sterling stablecoins",
-    "description": "The Bank of England finalized its systemic sterling stablecoin framework, imposing an initial issuance cap of £40 billion per coin.",
-    "category": "News",
-    "publishedDate": "2026-12-16"
-  },
-  {
-    "slug": "securitybits",
-    "title": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
-    "description": "Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature parameters.",
-    "category": "News",
-    "publishedDate": "2026-12-16",
-    "image": "/images/news/securitybits.jpg"
-  },
-  {
-    "slug": "wisdomtreeetf",
-    "title": "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form",
-    "description": "SEC Division of Investment Management staff issued a first-of-its-kind no-action letter letting the WisdomTree 500 Digital ETF issue the same fund shares through traditional market plumbing and as blockchain tokens convertible one-for-one.",
-    "category": "News",
-    "publishedDate": "2026-12-16",
-    "image": "/images/news/wisdomtreeetf.jpg"
   }
 ]
