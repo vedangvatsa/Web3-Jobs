@@ -300040,7 +300040,8 @@
       },
       "account": "channel:build",
       "attemptId": "d30e1afc-8d52-4b97-a835-0c2e18300ca5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9b696ec0557a194de2a7c24d9daa87c4e6ea9609"
     }
   ]
 }
