@@ -299970,7 +299970,8 @@
       },
       "account": "channel:dev",
       "attemptId": "9c584dd6-7ed1-4172-bfaa-679cd6295180",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb3b6fdfabdb389bece887dabcd1d3464d7a57d3d"
     }
   ]
 }
