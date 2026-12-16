@@ -10158,7 +10158,7 @@
     "sentAt": "2026-12-16T05:08:31.013Z"
   },
   "12cf63fa-c246-4a41-a78f-40ce938794c5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T14:48:10.836Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10270,6 +10270,8 @@
       }
     ],
     "message": "- Range is hiring <a href=\"https://hashtagweb3.com/sls578?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, London</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm500?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global Head of Product Legal</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/mgr454?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance Transformation Manager</a>\n- Telcoin is hiring <a href=\"https://hashtagweb3.com/fot?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Financial Officer</a>\n- Aave Labs is hiring <a href=\"https://hashtagweb3.com/ops125?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Operations Support Analyst</a>",
-    "slotKey": "2026-12-16:afternoon"
+    "slotKey": "2026-12-16:afternoon",
+    "messageId": 156776,
+    "sentAt": "2026-12-16T14:48:14.082Z"
   }
 }
