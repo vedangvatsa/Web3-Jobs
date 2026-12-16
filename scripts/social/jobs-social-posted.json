@@ -303813,7 +303813,8 @@
       },
       "account": "profile",
       "attemptId": "0413ec89-861c-4d81-af48-831fa1754bb1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb8c3a94b9a607109ce020ebcbf56fb3fee27f25a"
     }
   ]
 }
