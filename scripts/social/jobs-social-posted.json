@@ -296647,7 +296647,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "32b5f54f-e5e2-41bc-be77-51f991b5fea2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc670616c3d9f2ff257c3b09faa4a717055c99744"
     }
   ]
 }
