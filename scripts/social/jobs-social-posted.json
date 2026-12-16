@@ -296373,7 +296373,8 @@
       },
       "account": "channel:growth",
       "attemptId": "8c409dbf-7541-44ee-89e0-5f6e0abd7847",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2c1edbfdd12da4cc21466320abae992cbc4474c0"
     }
   ]
 }
