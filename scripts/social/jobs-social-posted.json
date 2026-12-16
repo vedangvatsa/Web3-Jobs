@@ -301848,7 +301848,8 @@
       },
       "account": "channel:ai",
       "attemptId": "91fd4313-6e2f-42b9-a6e6-72ede511f608",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x43e1db53904166cdc5e184cf9ee30e2446236a52"
     }
   ]
 }
