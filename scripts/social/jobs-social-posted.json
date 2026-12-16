@@ -297174,6 +297174,46 @@
       "attemptId": "a77d2816-335d-4d8d-82f9-0d80021bff33",
       "verification": "verified",
       "postId": "0x6cea1f2f90ba3c2c9dff5279532343c7698c5ca8"
+    },
+    {
+      "slug": "eng996",
+      "company": "Binance",
+      "title": "TechOps Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T09:00:18.300Z",
+      "expectedText": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/li",
+      "snapshot": {
+        "id": "5041062101",
+        "title": "TechOps Engineer",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+        "date": "2026-11-20T02:33:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng996"
+      },
+      "payload": {
+        "text": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng996/li",
+          "title": "TechOps Engineer at Binance | Hashtag Web3",
+          "description": "Join Binance as TechOps Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng996.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "0f2bd50b-aecc-45fe-b8be-0a698730fe08",
+      "verification": "creating"
     }
   ]
 }
