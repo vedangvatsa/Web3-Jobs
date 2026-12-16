@@ -17855,5 +17855,123 @@
     "slotKey": "2026-12-15:evening",
     "messageId": 264,
     "sentAt": "2026-12-15T23:44:30.975Z"
+  },
+  "6d3ff02c-73ac-459e-bcf6-d147f2b53c1a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T05:08:03.051Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6271652004",
+          "title": "Director of Engineering, Innovations",
+          "company": "Localcoin",
+          "link": "https://job-boards.greenhouse.io/localcoin/jobs/6271652004",
+          "date": "2026-11-25T22:31:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Localcoin [localcoin]",
+          "location": "Canada",
+          "department": "Engineering & Data",
+          "active": true,
+          "salary": "$20k – $180k/yr",
+          "dateVerified": true,
+          "slug": "eng897"
+        },
+        "key": "6271652004",
+        "slug": "eng897",
+        "url": "https://hashtagweb3.com/eng897?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Localcoin",
+        "title": "Director of Engineering"
+      },
+      {
+        "snapshot": {
+          "id": "33e09324-7a9a-4a74-96f2-bd2f9fa8a1f0",
+          "title": "Product Manager",
+          "company": "Aspora",
+          "link": "https://jobs.ashbyhq.com/Aspora/33e09324-7a9a-4a74-96f2-bd2f9fa8a1f0",
+          "date": "2026-11-17T16:29:57.633+00:00",
+          "source": "Ashby: Aspora [Aspora]",
+          "location": "Bangalore",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm415"
+        },
+        "key": "33e09324-7a9a-4a74-96f2-bd2f9fa8a1f0",
+        "slug": "pm415",
+        "url": "https://hashtagweb3.com/pm415?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Aspora",
+        "title": "Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8417892",
+          "title": "Capital Markets Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
+          "date": "2026-12-01T03:00:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "Treasury",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "int74"
+        },
+        "key": "8417892",
+        "slug": "int74",
+        "url": "https://hashtagweb3.com/int74?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Capital Markets Intern"
+      },
+      {
+        "snapshot": {
+          "id": "8487297",
+          "title": "Frontend QA Engineer Web 3",
+          "company": "Betsson Group",
+          "link": "https://job-boards.greenhouse.io/betsson/jobs/8487297",
+          "date": "2026-12-15T07:56:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Betsson Group [betsson]",
+          "location": "Tallinn",
+          "department": "Product Development",
+          "active": true,
+          "slug": "fe77",
+          "dateVerified": true
+        },
+        "key": "8487297",
+        "slug": "fe77",
+        "url": "https://hashtagweb3.com/fe77?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Betsson Group",
+        "title": "Frontend QA Engineer Web 3"
+      },
+      {
+        "snapshot": {
+          "id": "6effc9f0-068c-4cea-a255-35fcb801b10c",
+          "title": "Security Engineer",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/6effc9f0-068c-4cea-a255-35fcb801b10c",
+          "date": "2026-11-25T22:28:36.052+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec130"
+        },
+        "key": "6effc9f0-068c-4cea-a255-35fcb801b10c",
+        "slug": "sec130",
+        "url": "https://hashtagweb3.com/sec130?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Security Engineer"
+      }
+    ],
+    "message": "- Localcoin is hiring <a href=\"https://hashtagweb3.com/eng897?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Engineering, Innovations</a>\n- Aspora is hiring <a href=\"https://hashtagweb3.com/pm415?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/int74?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Capital Markets Intern</a>\n- Betsson Group is hiring <a href=\"https://hashtagweb3.com/fe77?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Frontend QA Engineer Web 3</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/sec130?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Engineer</a>",
+    "slotKey": "2026-12-16:morning"
   }
 }
