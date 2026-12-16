@@ -14,13 +14,6 @@
     "publishedDate": "2026-12-16"
   },
   {
-    "slug": "a16zfrontier",
-    "title": "Andreessen Horowitz rebrands $2.2B fifth crypto fund to a16z Frontier",
-    "description": "Andreessen Horowitz (a16z) rebranded its $2.2 billion fifth crypto fund to a16z Frontier, broadening its mandate to AI, robotics, and autonomous machines.",
-    "category": "News",
-    "publishedDate": "2026-12-16"
-  },
-  {
     "slug": "securitybits",
     "title": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
     "description": "Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature parameters.",
