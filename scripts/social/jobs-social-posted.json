@@ -294460,7 +294460,8 @@
       },
       "account": "channel:build",
       "attemptId": "61360f53-33f1-4dc7-bf6d-350452668755",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7b32bca23025450874b62a5a2c18875d9ed0b14f"
     }
   ]
 }
