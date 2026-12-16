@@ -300439,6 +300439,34 @@
       "attemptId": "f40179bb-c5b2-44eb-9eb3-83645d013035",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ac2",
+      "company": "Stripe",
+      "title": "Administrative Coordinator",
+      "platform": "facebook",
+      "postedAt": "2026-12-16T14:49:23.526Z",
+      "expectedText": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac2/fb",
+      "snapshot": {
+        "id": "8435332",
+        "title": "Administrative Coordinator",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8435332",
+        "date": "2026-12-03T10:51:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Mexico City",
+        "department": "6220 Executive Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ac2"
+      },
+      "payload": {
+        "message": "Stripe is hiring Administrative Coordinator: https://hashtagweb3.com/ac2/fb",
+        "link": "https://hashtagweb3.com/ac2/fb"
+      },
+      "attemptId": "890ef181-cce3-4fb1-95ed-7d214f8703bc",
+      "verification": "creating"
     }
   ]
 }
