@@ -256,6 +256,9 @@
   "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/strategy5b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/utexomint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/winklevosspac?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -769,6 +772,12 @@
   "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
   "Massachusetts court upholds ban on Kalshi sports event contracts",
   "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
+  "Strategy Acquires 500 Bitcoin and Expands Buyback Limit",
+  "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion",
+  "Utexo Opens Early Testing for Bridged USDT on Bitcoin",
+  "Utexo opens early access to bridged USDT on Bitcoin ahead of Nov. 28 launch",
+  "Winklevoss Super PAC Spends $81,000 in Texas Senate Race",
+  "Winklevoss super PAC reports first Texas Senate mail buy of $81,000",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1025,5 +1034,8 @@
   "fp:back|bind|community|foundation|independent|joint|layer1|network|non|poll",
   "fp:allow|blockchain|clear|convertibl|digital|etf|form|issu|letter|offer",
   "fp:address|align|bas|bit|buterin|cryptanalysis|driven|futur|hash|long",
-  "fp:are|argument|ban|block|contract|court|event|gambl|high|injunction"
+  "fp:are|argument|ban|block|contract|court|event|gambl|high|injunction",
+  "fp:238m|acquires500|alongsid|an8|authorization|buyback|buys500|cap|cryptocurrency|fil",
+  "fp:access|ahead|bridg|can|early|exchang|nov28|november28|open|public",
+  "fp:000|buy|digital|founder|freedom|gemini|jam|ken|mail|mailer"
 ]
