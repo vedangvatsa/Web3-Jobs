@@ -253,6 +253,9 @@
   "https://hashtagweb3.com/trezorleak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nsaquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/starknetresearch?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -760,6 +763,12 @@
   "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K",
   "Starknet community votes to study independent layer 1 network",
   "Starknet poll backs layer 1 research with 93.5% of voting power",
+  "SEC permits WisdomTree to offer ETF shares as digital tokens",
+  "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form",
+  "Vitalik Buterin recommends 160-bit security for Ethereum",
+  "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
+  "Massachusetts court upholds ban on Kalshi sports event contracts",
+  "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1013,5 +1022,8 @@
   "fp:activation|affect|cancel|concern|contract|dat|delay|eip8037|exist|glamsterdam",
   "fp:133|additional|confirm|customer|dataset|expos|exposes114|extra|for114|hour",
   "fp:56k|agency|below|cisa|cryptography|dec2|exist|fall|faster|frontier",
-  "fp:back|bind|community|foundation|independent|joint|layer1|network|non|poll"
+  "fp:back|bind|community|foundation|independent|joint|layer1|network|non|poll",
+  "fp:allow|blockchain|clear|convertibl|digital|etf|form|issu|letter|offer",
+  "fp:address|align|bas|bit|buterin|cryptanalysis|driven|futur|hash|long",
+  "fp:are|argument|ban|block|contract|court|event|gambl|high|injunction"
 ]

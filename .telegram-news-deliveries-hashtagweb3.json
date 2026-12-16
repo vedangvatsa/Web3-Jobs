@@ -2806,7 +2806,7 @@
     "sentAt": "2026-12-15T23:47:11.332Z"
   },
   "593a5a17-2b49-489b-b4b4-c4937ddaf900": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-16T05:08:37.798Z",
     "stories": [
       {
@@ -2834,6 +2834,8 @@
         "originalTitle": "Massachusetts high court upholds injunction blocking Kalshi sports contracts"
       }
     ],
-    "slotKey": "2026-12-16:morning"
+    "slotKey": "2026-12-16:morning",
+    "messageId": 156775,
+    "sentAt": "2026-12-16T05:08:40.700Z"
   }
 }
