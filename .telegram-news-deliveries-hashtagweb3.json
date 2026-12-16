@@ -2804,5 +2804,36 @@
     "slotKey": "2026-12-15:evening",
     "messageId": 156773,
     "sentAt": "2026-12-15T23:47:11.332Z"
+  },
+  "593a5a17-2b49-489b-b4b4-c4937ddaf900": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T05:08:37.798Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "SEC permits WisdomTree to offer ETF shares as digital tokens",
+        "summary": "The regulator issued a letter allowing the fund to issue shares via traditional systems and as convertible blockchain tokens.",
+        "link": "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form"
+      },
+      {
+        "index": -1,
+        "headline": "Vitalik Buterin recommends 160-bit security for Ethereum",
+        "summary": "This shift addresses risks from AI-driven cryptanalysis and aligns with future hash-based signature upgrades.",
+        "link": "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target"
+      },
+      {
+        "index": -1,
+        "headline": "Massachusetts court upholds ban on Kalshi sports event contracts",
+        "summary": "Judges rejected the company's argument that its offerings are swaps rather than regulated sports gambling products.",
+        "link": "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Massachusetts high court upholds injunction blocking Kalshi sports contracts"
+      }
+    ],
+    "slotKey": "2026-12-16:morning"
   }
 }
