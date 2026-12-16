@@ -301918,7 +301918,8 @@
       },
       "account": "channel:design",
       "attemptId": "3dd44053-15ae-41a4-b50b-d269be6ee180",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xee941a61d535ec9fe3d4a60d20ac745b705b6c8b"
     }
   ]
 }
