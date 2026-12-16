@@ -296547,6 +296547,38 @@
       "attemptId": "60075d33-f34a-40ee-96a9-1b645635689a",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 01:01:00 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AdmfiGMCmBlPbTv-FdCS_Wc\"}"
+    },
+    {
+      "slug": "eng996",
+      "company": "Binance",
+      "title": "TechOps Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-16T09:00:18.300Z",
+      "expectedText": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/bsky",
+      "snapshot": {
+        "id": "5041062101",
+        "title": "TechOps Engineer",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+        "date": "2026-11-20T02:33:49-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng996"
+      },
+      "payload": {
+        "text": "Binance is hiring TechOps Engineer: https://hashtagweb3.com/eng996/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng996/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng996.png?v=8",
+        "company": "Binance",
+        "title": "TechOps Engineer",
+        "description": "Join Binance as TechOps Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "cb9ccb3e-4616-439c-bc5a-f8ab8c43f98a",
+      "verification": "creating"
     }
   ]
 }
