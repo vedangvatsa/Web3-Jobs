@@ -298014,6 +298014,46 @@
       "attemptId": "495d4973-4625-484b-bc18-4699f29d8b84",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "be147",
+      "company": "Binance",
+      "title": "Backend Engineer (Java) - KYB Tech",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T09:06:21.023Z",
+      "expectedText": "Binance is hiring Backend Engineer: https://hashtagweb3.com/be147/li",
+      "snapshot": {
+        "id": "5008234101",
+        "title": "Backend Engineer (Java) - KYB Tech",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5008234101",
+        "date": "2026-11-19T06:29:59-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Hong Kong; Singapore; Taiwan",
+        "department": "KYBKYC & Compliance Tech",
+        "active": true,
+        "dateVerified": true,
+        "slug": "be147"
+      },
+      "payload": {
+        "text": "Binance is hiring Backend Engineer: https://hashtagweb3.com/be147/li",
+        "link": {
+          "url": "https://hashtagweb3.com/be147/li",
+          "title": "Backend Engineer (Java) - KYB Tech at Binance | Hashtag Web3",
+          "description": "Join Binance as Backend Engineer - KYB Tech. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/be147.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "68c8bb36-fd68-456f-b2d4-3324df7fb8d8",
+      "verification": "creating"
     }
   ]
 }
