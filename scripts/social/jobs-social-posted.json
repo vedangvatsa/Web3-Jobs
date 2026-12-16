@@ -298871,6 +298871,36 @@
       "attemptId": "0dacd426-623b-437f-836b-508386b57fdf",
       "verification": "creating",
       "error": "Employer application unverified: redirected job title or company does not match"
+    },
+    {
+      "slug": "mgr415",
+      "company": "Binance",
+      "title": "Incident Manager",
+      "platform": "x",
+      "postedAt": "2026-12-16T10:08:49.237Z",
+      "expectedText": "Binance is hiring Incident Manager\n\nhttps://hashtagweb3.com/mgr415/x",
+      "snapshot": {
+        "id": "5036434101",
+        "title": "Incident Manager",
+        "company": "Binance",
+        "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036434101",
+        "date": "2026-11-19T00:59:54-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Binance [binance]",
+        "location": "Finland; Hong Kong; Singapore; Taiwan; United Arab Emirates",
+        "department": "TechOps & Governance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr415"
+      },
+      "payload": {
+        "text": "Binance is hiring Incident Manager\n\nhttps://hashtagweb3.com/mgr415/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "0da3c4f9-1fb7-4bc1-a965-0fec6f6dbba9",
+      "verification": "creating"
     }
   ]
 }
