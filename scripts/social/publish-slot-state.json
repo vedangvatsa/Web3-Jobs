@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-15",
+  "deployed": "2026-12-16",
   "ingested": "2026-12-15",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2119,12 +2119,14 @@
           "wisdomtreeetf",
           "securitybits"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-16T04:09:27.666Z",
         "buildId": "daily-20261216-49705047349-1",
         "rolloutId": "daily-20261216-49705047349-1",
         "buildState": "READY",
-        "observedAt": "2026-12-16T04:48:18.286Z"
+        "observedAt": "2026-12-16T04:48:52.009Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-16T04:48:52.009Z"
       }
     ]
   }
