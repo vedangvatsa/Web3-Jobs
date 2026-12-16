@@ -18456,5 +18456,122 @@
     "slotKey": "2026-12-16:evening",
     "messageId": 16748,
     "sentAt": "2026-12-16T20:24:12.060Z"
+  },
+  "f0045669-069b-4e4f-b6c5-ad63eed0ae3b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T20:24:13.888Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8474234",
+          "title": "Discover DRW Trading",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8474234",
+          "date": "2026-12-14T09:34:30-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Singapore",
+          "department": "Campus",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dt8"
+        },
+        "key": "8474234",
+        "slug": "dt8",
+        "url": "https://hashtagweb3.com/dt8?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Discover DRW Trading"
+      },
+      {
+        "snapshot": {
+          "id": "7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
+          "title": "Senior Revenue Accountant",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
+          "date": "2026-12-14T13:58:41.221+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls731"
+        },
+        "key": "7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
+        "slug": "sls731",
+        "url": "https://hashtagweb3.com/sls731?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Senior Revenue Accountant"
+      },
+      {
+        "snapshot": {
+          "id": "4759149005",
+          "title": "Senior Counsel",
+          "company": "FalconX",
+          "link": "https://job-boards.greenhouse.io/falconx/jobs/4759149005",
+          "date": "2026-12-01T14:56:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: FalconX [falconx]",
+          "location": "New York City, NY",
+          "department": "Legal",
+          "active": true,
+          "salary": "$247k – $280k/yr",
+          "dateVerified": true,
+          "slug": "cou2"
+        },
+        "key": "4759149005",
+        "slug": "cou2",
+        "url": "https://hashtagweb3.com/cou2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "FalconX",
+        "title": "Senior Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+          "title": "Member of Technical Staff - Product Engineering",
+          "company": "Prime Intellect",
+          "link": "https://jobs.ashbyhq.com/PrimeIntellect/c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+          "date": "2026-11-30T18:12:38.992+00:00",
+          "source": "Ashby: Prime Intellect [primeintellect]",
+          "location": "San Francisco",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm484"
+        },
+        "key": "c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+        "slug": "pm484",
+        "url": "https://hashtagweb3.com/pm484?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Prime Intellect",
+        "title": "Member of Technical Staff"
+      },
+      {
+        "snapshot": {
+          "id": "5077767101",
+          "title": "Binance Accelerator Program - Business Operations (Binance Pay)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5077767101",
+          "date": "2026-12-14T05:23:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+          "department": "Big Pay - Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops367"
+        },
+        "key": "5077767101",
+        "slug": "ops367",
+        "url": "https://hashtagweb3.com/ops367?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Binance Accelerator Program"
+      }
+    ],
+    "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/dt8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Discover DRW Trading</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls731?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Revenue Accountant</a>\n- FalconX is hiring <a href=\"https://hashtagweb3.com/cou2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel</a>\n- Prime Intellect is hiring <a href=\"https://hashtagweb3.com/pm484?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Engineering</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/ops367?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Binance Accelerator Program</a>",
+    "slotKey": "2026-12-16:evening"
   }
 }
