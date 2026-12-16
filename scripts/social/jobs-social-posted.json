@@ -299066,7 +299066,8 @@
       },
       "account": "channel:web3",
       "attemptId": "39bd8000-9e1b-4984-9432-689749738c81",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa71c6a692befc5e87de895dda25ca58e051d327b"
     }
   ]
 }
