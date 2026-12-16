@@ -67892,5 +67892,505 @@
     "date": "2026-12-14T09:39:43+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
+  },
+  "greenhouse:5078871101": {
+    "date": "2026-12-15T01:44:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "lever:cc86ab14-1f6b-4198-aaf0-1a61fb97b442": {
+    "date": "2026-12-15",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:c3d9db47-ba20-4526-8221-52396aebcaf5": {
+    "date": "2026-12-15",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:59f8d266-9f33-4d42-89f7-27243be06aff": {
+    "date": "2026-12-15",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "https://jobs.solana.com/companies/kast-2-ea67dfad-ab09-48d0-81ed-001a66156d05/jobs/102960737-product-manager-ai": {
+    "date": "2026-12-15T11:59:36.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/ergonia/jobs/102924072-trading-systems-engineer-global-options": {
+    "date": "2026-12-15T11:59:36.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/ergonia/jobs/102924073-senior-iam-engineer": {
+    "date": "2026-12-15T11:59:36.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/ergonia/jobs/102924070-platform-engineer": {
+    "date": "2026-12-15T11:59:36.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:8487027": {
+    "date": "2026-12-15T04:25:11-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8965522002": {
+    "date": "2026-12-14T23:45:45-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "https://alphapoint.applytojob.com/apply/n6duPdv0ok/L3-Support-Engineer": {
+    "date": "2026-12-15T10:39:58.000Z",
+    "dateVerified": true
+  },
+  "https://alphapoint.applytojob.com/apply/mMMmZQFLYV/L3-Support-Engineer": {
+    "date": "2026-12-15T10:39:58.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/530ff529-ff0e-42f1-a07e-5e598b927934": {
+    "date": "2026-12-15T12:55:57.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/9ddf47e6-44a8-48f4-aa2d-daa1f553d504": {
+    "date": "2026-12-15T12:55:57.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/ff0b9ae5-e784-47b3-a129-2d505b9fb4f7": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/9accebe7-7d4c-4307-8903-8356c3f4f2cd": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/7fa37913-e77d-4f37-a3a9-d681fbda4a46": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/7ecd2a76-7fdf-4ebe-a7c6-5afff446c19f": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/f5349acc-4fa0-4c4a-af27-342d2132db2e": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/bb661680-bf3f-4077-b474-f189bfd81f81": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/b589d8c2-394a-4cd3-bf32-de76da21b229": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/95178db3-e876-4c1c-a1b6-35ed2c024b9b": {
+    "date": "2026-12-15T12:55:56.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/a8abeb64-2f39-42aa-939c-309fa1408f5d": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/d597b028-738e-457e-a0cc-3b44dc18fb16": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/ad862126-c0fe-4876-8e29-45084efa5e51": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/d4b09190-3ad7-4a22-a674-faa5510b0447": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/262e50e9-e6c7-48a2-b9f0-9bd7166dfdd2": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/34162a02-85c8-440c-a6d2-34f2b84958b7": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/bee27470-3b7c-442e-a752-1aa59312f03e": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/39a72ba6-ad9f-44ed-b63b-a77618547f66": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "https://ats.rippling.com/perle/jobs/d3c29aeb-67fb-4329-9673-e343956dc7ac": {
+    "date": "2026-12-15T12:55:55.000Z",
+    "dateVerified": true
+  },
+  "ashby:d42f68db-6279-49e4-8e85-bf41539e92a8": {
+    "date": "2026-12-15T13:17:07.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:8398395": {
+    "date": "2026-12-15T13:15:16-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8466019": {
+    "date": "2026-12-15T03:27:32-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8485422": {
+    "date": "2026-12-15T13:59:16-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8348332": {
+    "date": "2026-12-15T07:55:29-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8486680": {
+    "date": "2026-12-15T19:21:36-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8486948": {
+    "date": "2026-12-15T08:00:05-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8486684": {
+    "date": "2026-12-15T07:41:55-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8477562": {
+    "date": "2026-12-15T14:13:17-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8467496": {
+    "date": "2026-12-15T10:18:45-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8476324": {
+    "date": "2026-12-15T11:49:47-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8384777": {
+    "date": "2026-12-15T21:52:38-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8470800": {
+    "date": "2026-12-15T12:45:37-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8460673": {
+    "date": "2026-12-15T10:55:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8417743": {
+    "date": "2026-12-15T11:11:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8475722": {
+    "date": "2026-12-15T10:29:38-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8401028": {
+    "date": "2026-12-15T20:00:40-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8348044": {
+    "date": "2026-12-15T15:04:42-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8430135": {
+    "date": "2026-12-15T14:44:07-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8987298002": {
+    "date": "2026-12-15T14:20:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8987300002": {
+    "date": "2026-12-15T14:21:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8987295002": {
+    "date": "2026-12-15T14:18:40-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8984285002": {
+    "date": "2026-12-15T13:49:15-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5511920008": {
+    "date": "2026-12-15T17:44:28-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5078459101": {
+    "date": "2026-12-15T04:47:24-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6293761004": {
+    "date": "2026-12-15T16:04:38-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6293266004": {
+    "date": "2026-12-15T10:53:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5079306101": {
+    "date": "2026-12-15T08:14:33-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8488005": {
+    "date": "2026-12-15T12:41:10-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8488520": {
+    "date": "2026-12-15T14:56:21-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8235453003": {
+    "date": "2026-12-15T04:52:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8038802003": {
+    "date": "2026-12-15T08:43:54-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8236609003": {
+    "date": "2026-12-15T20:37:57-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5073671101": {
+    "date": "2026-12-15T06:04:53-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5071985101": {
+    "date": "2026-12-15T21:23:19-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5057155101": {
+    "date": "2026-12-15T04:08:03-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5052694101": {
+    "date": "2026-12-15T07:22:12-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5054695101": {
+    "date": "2026-12-14T23:33:41-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6293312004": {
+    "date": "2026-12-15T11:29:08-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6292914004": {
+    "date": "2026-12-15T03:34:08-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8488767": {
+    "date": "2026-12-15T16:25:20-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8477538": {
+    "date": "2026-12-15T15:02:23-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5512200008": {
+    "date": "2026-12-15T18:46:33-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4763345005": {
+    "date": "2026-12-15T12:13:15-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8487297": {
+    "date": "2026-12-15T07:56:49-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8487296": {
+    "date": "2026-12-15T07:56:46-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8963512002": {
+    "date": "2026-12-15T10:37:12-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8987474002": {
+    "date": "2026-12-15T15:46:32-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8963519002": {
+    "date": "2026-12-15T10:31:29-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8974895002": {
+    "date": "2026-12-15T06:02:34-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8963516002": {
+    "date": "2026-12-15T10:35:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8639467002": {
+    "date": "2026-07-24T09:49:29-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7732160003": {
+    "date": "2026-05-13T12:17:53-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8488070": {
+    "date": "2026-12-15T13:21:19-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8920557002": {
+    "date": "2026-12-04T15:31:57-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "lever:d59507d5-3a38-4d3a-b25e-9b39c89279fa": {
+    "date": "2025-10-21",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:612c6bad-9f3d-4d5f-8f39-22edd1237b5a": {
+    "date": "2026-12-15",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:78255efa-0423-4cf3-9bd8-8229e150616b": {
+    "date": "2026-06-06",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "ashby:add8bb4a-f618-44f9-9874-81b32d7d862b": {
+    "date": "2026-12-15T18:09:16.257+00:00",
+    "dateVerified": true
+  },
+  "ashby:164c8051-fe1b-456a-9ca2-bfb201b34cd5": {
+    "date": "2026-12-16T00:51:15.603+00:00",
+    "dateVerified": true
+  },
+  "ashby:60b61abe-3a57-4258-a978-45e444e52e2b": {
+    "date": "2026-12-15T16:32:37.541+00:00",
+    "dateVerified": true
+  },
+  "ashby:8d7872fa-6818-4ab8-9993-3ba149df3d3e": {
+    "date": "2026-12-15T19:07:16.794+00:00",
+    "dateVerified": true
+  },
+  "ashby:7d2dfb34-1724-43cf-a0b6-9631cda6c854": {
+    "date": "2026-12-15T04:36:27.465+00:00",
+    "dateVerified": true
+  },
+  "ashby:c4e8320d-9032-4777-84d5-95abc29f8ad8": {
+    "date": "2026-12-15T14:42:28.813+00:00",
+    "dateVerified": true
+  },
+  "ashby:5bc4dfdc-2a7d-47fc-ba7e-3eb6a8feb89c": {
+    "date": "2026-12-15T12:13:53.363+00:00",
+    "dateVerified": true
+  },
+  "ashby:6fa149a9-7e8b-4c56-90b1-f17c07992639": {
+    "date": "2026-12-15T17:18:38.287+00:00",
+    "dateVerified": true
+  },
+  "ashby:de30be24-eaa8-474c-81d3-28998b19b305": {
+    "date": "2026-12-15T15:06:55.087+00:00",
+    "dateVerified": true
+  },
+  "ashby:767c5ecf-1658-4ced-b6b7-b2e14c202715": {
+    "date": "2026-12-15T16:03:56.267+00:00",
+    "dateVerified": true
+  },
+  "ashby:3472d260-da0b-498c-903a-e231ba57f50b": {
+    "date": "2026-12-15T15:17:20.691+00:00",
+    "dateVerified": true
+  },
+  "ashby:02b1fcd6-2288-4f83-8cd9-da7a4fc3512f": {
+    "date": "2026-12-15T15:44:08.636+00:00",
+    "dateVerified": true
+  },
+  "ashby:5161b671-9f45-4561-9939-a0ac68321796": {
+    "date": "2026-12-15T22:48:15.511+00:00",
+    "dateVerified": true
+  },
+  "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance": {
+    "date": "2026-12-15T14:30:41Z",
+    "dateVerified": true
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189085": {
+    "date": "2026-12-15T16:29:14+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189086": {
+    "date": "2026-12-15T16:31:45+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/172257": {
+    "date": "2026-12-15T14:37:50+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813941": {
+    "date": "2026-12-15T14:00:00+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816767": {
+    "date": "2026-12-15T11:32:27+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
   }
 }
