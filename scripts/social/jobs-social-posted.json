@@ -303615,6 +303615,47 @@
       "attemptId": "985b49db-188f-492b-91a1-a3dc3e68ec3f",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sls632",
+      "company": "Revolut",
+      "title": "API Enterprise Sales Executive",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T20:25:48.650Z",
+      "expectedText": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/li",
+      "snapshot": {
+        "id": "d4b0fef2-e124-4ad5-a263-c8c428fb74de",
+        "title": "API Enterprise Sales Executive",
+        "company": "Revolut",
+        "link": "https://www.revolut.com/careers/position/api-enterprise-sales-executive-d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "applyUrl": "https://www.revolut.com/careers/apply/d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Revolut Careers open listing",
+        "source": "Revolut Careers [revolut]",
+        "location": "Remote: Ireland - Remote, Poland - Remote, Portugal - Remote, Spain - Remote, UK - Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls632"
+      },
+      "payload": {
+        "text": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls632/li",
+          "title": "API Enterprise Sales Executive at Revolut | Hashtag Web3",
+          "description": "Join Revolut as API Enterprise Sales Executive. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls632.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "2541161a-e28b-474b-8d68-f787cd058a7c",
+      "verification": "creating"
     }
   ]
 }
