@@ -300560,7 +300560,8 @@
         "description": "Join Stripe as Executive Briefing Manager. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "398c3a43-5b98-448e-9c03-569be0edd589",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4s7zkxns32x"
     }
   ]
 }
