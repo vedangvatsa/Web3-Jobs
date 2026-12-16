@@ -296857,7 +296857,8 @@
       },
       "account": "channel:build",
       "attemptId": "12a8ab75-94c9-4aa7-bab9-db1c1526f875",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x498bc1abaa48e34bd4a317f2fcf60e5893315b6a"
     }
   ]
 }
