@@ -303883,7 +303883,8 @@
       },
       "account": "channel:web3",
       "attemptId": "852a1619-3fe1-48d6-8840-d1d0495e3d36",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4f9bb7b47a0ac144954fd41118e30e3c361ef82c"
     }
   ]
 }
