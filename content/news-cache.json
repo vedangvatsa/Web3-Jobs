@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-16T02:52:57.641Z",
+  "generatedAt": "2026-12-16T05:07:38.645Z",
   "items": [
+    {
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 04:32:00 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+      "pubDate": "Wed, 16 Dec 2026 03:49:09 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.",
+      "source": "The Block"
+    },
+    {
+      "title": "Binance Expands to U.S. Stocks and ETFs, Launches Tokenized Securities",
+      "link": "https://blockchain.news/news/binance-expands-us-stocks-etfs-tokenized-securities",
+      "pubDate": "Wed, 16 Dec 2026 03:45:46 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance integrates over 7,000 U.S. stocks and ETFs alongside crypto, introducing tokenized securities and stablecoin settlements for global users. (Re...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+      "pubDate": "Wed, 16 Dec 2026 03:20:01 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferre...",
+      "source": "Coindesk"
+    },
     {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -402,14 +434,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
-      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
-      "pubDate": "Mon, 14 Dec 2026 23:59:32 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "A New York City Council meeting grew contentious between members and executives, with council members threatening legal action.",
-      "source": "The Block"
-    },
-    {
       "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
       "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
       "pubDate": "Mon, 14 Dec 2026 22:36:03 +0000",
@@ -538,28 +562,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 14 Dec 2026 13:00:03 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
       "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
       "pubDate": "Mon, 14 Dec 2026 12:20:45 +0000",
       "creator": "Agent",
       "contentSnippet": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 14 Dec 2026 11:49:54 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer bet...",
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
@@ -591,14 +599,6 @@
       "pubDate": "Mon, 14 Dec 2026 10:09:04 +0000",
       "creator": "James Van Straten",
       "contentSnippet": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "pubDate": "Mon, 14 Dec 2026 07:54:15 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates.",
       "source": "Coindesk"
     },
     {
