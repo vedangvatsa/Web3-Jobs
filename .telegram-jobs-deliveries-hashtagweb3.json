@@ -10273,5 +10273,122 @@
     "slotKey": "2026-12-16:afternoon",
     "messageId": 156776,
     "sentAt": "2026-12-16T14:48:14.082Z"
+  },
+  "033ca477-bfe7-4524-8821-08c664935058": {
+    "status": "reserved",
+    "reservedAt": "2026-12-16T20:24:20.327Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "da43da6a-87ba-453a-8b36-74962bfc37db",
+          "title": "Security IT Support Engineer",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/da43da6a-87ba-453a-8b36-74962bfc37db",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Seoul",
+          "workplaceType": "onsite",
+          "department": "Security",
+          "active": true,
+          "slug": "sec169"
+        },
+        "key": "da43da6a-87ba-453a-8b36-74962bfc37db",
+        "slug": "sec169",
+        "url": "https://hashtagweb3.com/sec169?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Security IT Support Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5512200008",
+          "title": "LATAM Market Intelligence Intern",
+          "company": "OpenFX",
+          "link": "https://job-boards.greenhouse.io/openfx/jobs/5512200008",
+          "date": "2026-12-15T18:46:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OpenFX [openfx]",
+          "location": "Miami, FL",
+          "department": "GTM",
+          "active": true,
+          "slug": "int114",
+          "dateVerified": true
+        },
+        "key": "5512200008",
+        "slug": "int114",
+        "url": "https://hashtagweb3.com/int114?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OpenFX",
+        "title": "LATAM Market Intelligence Intern"
+      },
+      {
+        "snapshot": {
+          "id": "16997efc-e5a9-4d4d-9685-e2059426f3ab",
+          "title": "AML/CFT & Fraud Analyst",
+          "company": "Bitstack",
+          "link": "https://jobs.ashbyhq.com/bitstack/16997efc-e5a9-4d4d-9685-e2059426f3ab",
+          "date": "2026-12-08T15:10:13.629+00:00",
+          "source": "Ashby: Bitstack [bitstack]",
+          "location": "Remote (France)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an207"
+        },
+        "key": "16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "slug": "an207",
+        "url": "https://hashtagweb3.com/an207?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitstack",
+        "title": "AML/CFT & Fraud Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8438041",
+          "title": "Senior Accountant",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8438041?gh_jid=8438041",
+          "date": "2026-12-07T09:24:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "Chicago, IL",
+          "department": "Finance",
+          "active": true,
+          "salary": "$116k – $140k/yr",
+          "dateVerified": true,
+          "slug": "sls588"
+        },
+        "key": "8438041",
+        "slug": "sls588",
+        "url": "https://hashtagweb3.com/sls588?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Senior Accountant"
+      },
+      {
+        "snapshot": {
+          "id": "5047621101",
+          "title": "VIP Relationship Manager, Italy",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5047621101",
+          "date": "2026-11-26T03:50:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Europe - Remote",
+          "department": "Europe",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr308"
+        },
+        "key": "5047621101",
+        "slug": "mgr308",
+        "url": "https://hashtagweb3.com/mgr308?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "VIP Relationship Manager"
+      }
+    ],
+    "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/sec169?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security IT Support Engineer</a>\n- OpenFX is hiring <a href=\"https://hashtagweb3.com/int114?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">LATAM Market Intelligence Intern</a>\n- Bitstack is hiring <a href=\"https://hashtagweb3.com/an207?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">CFT &amp; Fraud Analyst</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sls588?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Accountant</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager, Italy</a>",
+    "slotKey": "2026-12-16:evening"
   }
 }
