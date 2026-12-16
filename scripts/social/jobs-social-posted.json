@@ -303748,6 +303748,38 @@
       "attemptId": "06569460-83d8-4fcf-8c68-79d89b69d543",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 14:37:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2AMreo3cabIfmmNXpFgpIz\"}"
+    },
+    {
+      "slug": "an171",
+      "company": "Stripe",
+      "title": "Finance & Strategy Analyst",
+      "platform": "bluesky",
+      "postedAt": "2026-12-16T22:36:49.204Z",
+      "expectedText": "Stripe is hiring Finance & Strategy Analyst: https://hashtagweb3.com/an171/bsky",
+      "snapshot": {
+        "id": "8397987",
+        "title": "Finance & Strategy Analyst",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8397987",
+        "date": "2026-11-25T12:24:23-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "SEA, SF, NYC, CHI",
+        "department": "6453 MaaS F&S",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an171"
+      },
+      "payload": {
+        "text": "Stripe is hiring Finance & Strategy Analyst: https://hashtagweb3.com/an171/bsky",
+        "linkUrl": "https://hashtagweb3.com/an171/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/an171.png?v=8",
+        "company": "Stripe",
+        "title": "Finance & Strategy Analyst",
+        "description": "Join Stripe as Finance & Strategy Analyst. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "4f3be5a3-9f63-44e1-a1bf-d44ceba18b31",
+      "verification": "creating"
     }
   ]
 }
