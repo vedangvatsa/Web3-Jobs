@@ -303573,6 +303573,47 @@
       "attemptId": "01a403fa-8d24-4d92-a5af-1a0405d53efb",
       "verification": "verified",
       "postId": "0xec99a2f6d84864fc8de4afcd50fe91b9d5e1b795"
+    },
+    {
+      "slug": "sls632",
+      "company": "Revolut",
+      "title": "API Enterprise Sales Executive",
+      "platform": "linkedin",
+      "postedAt": "2026-12-16T20:25:48.650Z",
+      "expectedText": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/li",
+      "snapshot": {
+        "id": "d4b0fef2-e124-4ad5-a263-c8c428fb74de",
+        "title": "API Enterprise Sales Executive",
+        "company": "Revolut",
+        "link": "https://www.revolut.com/careers/position/api-enterprise-sales-executive-d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "applyUrl": "https://www.revolut.com/careers/apply/d4b0fef2-e124-4ad5-a263-c8c428fb74de/",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Revolut Careers open listing",
+        "source": "Revolut Careers [revolut]",
+        "location": "Remote: Ireland - Remote, Poland - Remote, Portugal - Remote, Spain - Remote, UK - Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls632"
+      },
+      "payload": {
+        "text": "Revolut is hiring API Enterprise Sales Executive: https://hashtagweb3.com/sls632/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls632/li",
+          "title": "API Enterprise Sales Executive at Revolut | Hashtag Web3",
+          "description": "Join Revolut as API Enterprise Sales Executive. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls632.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "985b49db-188f-492b-91a1-a3dc3e68ec3f",
+      "verification": "creating"
     }
   ]
 }
