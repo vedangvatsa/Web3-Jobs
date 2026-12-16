@@ -301673,7 +301673,8 @@
       },
       "account": "channel:founders",
       "attemptId": "d47155a7-5b0c-4975-bd12-c66c7751080a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb8beff7240fdfe1f1d26e9b3aca6d2752ea42f5e"
     }
   ]
 }
