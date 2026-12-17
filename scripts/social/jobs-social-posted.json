@@ -311109,7 +311109,8 @@
       },
       "account": "channel:design",
       "attemptId": "5d07819e-7430-4fe1-beaf-1a86a5eac7cc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfacf6e02d2e463871df1c44f9661865af61787ef"
     }
   ]
 }
