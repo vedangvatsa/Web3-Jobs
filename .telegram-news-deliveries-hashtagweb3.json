@@ -2969,5 +2969,36 @@
     "slotKey": "2026-12-17:afternoon",
     "messageId": 156785,
     "sentAt": "2026-12-17T14:14:38.321Z"
+  },
+  "aa950a36-971c-433b-b81e-1c68400946b6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T19:46:27.250Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Washington judge dismisses securities charges against Coinbase staking",
+        "summary": "The ruling cancels a $4 million fine and 2023 charges related to the exchange's custodial staking services.",
+        "link": "https://hashtagweb3.com/wastakingorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Washington judge clears Coinbase staking of state securities charges"
+      },
+      {
+        "index": -1,
+        "headline": "Trump Media pays $25 million after bitcoin margin call",
+        "summary": "The company sent funds to Blockchain.com because its bitcoin collateral fell below the required liquidation level.",
+        "link": "https://hashtagweb3.com/trumpcollateral?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trump Media transfers $25 million after margin call on Blockchain.com bitcoin loan"
+      },
+      {
+        "index": 1,
+        "headline": "Russia and Brazil approve new cryptocurrency laws",
+        "summary": "Russia removed taxes on stablecoins and Brazil moved to protect customer assets from corporate creditors.",
+        "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "Russia, Brazil move to close gaps in crypto regulation"
+      }
+    ],
+    "slotKey": "2026-12-17:evening"
   }
 }
