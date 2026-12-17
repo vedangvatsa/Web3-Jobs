@@ -308513,6 +308513,38 @@
       "attemptId": "f445739e-e7c9-4e85-b319-1755ae060ff1",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 02:27:02 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ac_ppS9sqwvsjjv7KSJCl2H\"}"
+    },
+    {
+      "slug": "cmp214",
+      "company": "Stripe",
+      "title": "Legal Entity Controller",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T10:26:19.683Z",
+      "expectedText": "Stripe is hiring Legal Entity Controller: https://hashtagweb3.com/cmp214/bsky",
+      "snapshot": {
+        "id": "8364864",
+        "title": "Legal Entity Controller",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8364864",
+        "date": "2026-11-30T02:11:44-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "4203 BFin - Accounting (SDC)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp214"
+      },
+      "payload": {
+        "text": "Stripe is hiring Legal Entity Controller: https://hashtagweb3.com/cmp214/bsky",
+        "linkUrl": "https://hashtagweb3.com/cmp214/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cmp214.png?v=8",
+        "company": "Stripe",
+        "title": "Legal Entity Controller",
+        "description": "Join Stripe as Legal Entity Controller. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "61e1aa88-d5af-4e4c-914f-37e396613771",
+      "verification": "creating"
     }
   ]
 }
