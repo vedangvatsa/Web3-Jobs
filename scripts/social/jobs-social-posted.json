@@ -306562,6 +306562,40 @@
       "attemptId": "f9f7b8b0-b1ab-4962-ba7f-c45da8763410",
       "verification": "verified",
       "postId": "0xa5e2a875986b5f54f15c57190112aa8674fcb7bc"
+    },
+    {
+      "slug": "pps2",
+      "company": "Stripe",
+      "title": "Payments Performance Strategist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T01:08:03.010Z",
+      "expectedText": "Stripe is hiring Payments Performance Strategist\n\nhttps://hashtagweb3.com/pps2/fc",
+      "snapshot": {
+        "id": "8405752",
+        "title": "Payments Performance Strategist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8405752",
+        "date": "2026-11-24T07:01:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "London",
+        "department": "1342 Payment Performance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pps2"
+      },
+      "payload": {
+        "text": "Stripe is hiring Payments Performance Strategist\n\nhttps://hashtagweb3.com/pps2/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pps2/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "2262f189-ac95-4c82-a330-2085211c851a",
+      "verification": "creating"
     }
   ]
 }
