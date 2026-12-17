@@ -311945,6 +311945,46 @@
       "attemptId": "73b39b00-38b5-4781-b262-39f96ffc3d60",
       "verification": "verified",
       "postId": "0x4ba4b1c7297cfdc908ed4ebddf25db827f0c6de3"
+    },
+    {
+      "slug": "aci",
+      "company": "Stripe",
+      "title": "Head of AML/CTF - Ireland",
+      "platform": "linkedin",
+      "postedAt": "2026-12-17T23:00:14.850Z",
+      "expectedText": "Stripe is hiring Head of AML: https://hashtagweb3.com/aci/li",
+      "snapshot": {
+        "id": "8394657",
+        "title": "Head of AML/CTF - Ireland",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8394657",
+        "date": "2026-11-20T10:33:02-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "3311 FinCRO",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aci"
+      },
+      "payload": {
+        "text": "Stripe is hiring Head of AML: https://hashtagweb3.com/aci/li",
+        "link": {
+          "url": "https://hashtagweb3.com/aci/li",
+          "title": "Head of AML/CTF - Ireland at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Head of AML/CTF - Ireland. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/aci.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "f83508b4-1dc0-467a-9e6a-fbdc81179ff1",
+      "verification": "creating"
     }
   ]
 }
