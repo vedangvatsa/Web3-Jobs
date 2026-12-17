@@ -310170,7 +310170,8 @@
       },
       "account": "channel:solana",
       "attemptId": "f96d1f03-2321-4938-80d7-ffc2c93c0958",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xeed14341ce0cee820a8d1610946aab83643fd84b"
     }
   ]
 }
