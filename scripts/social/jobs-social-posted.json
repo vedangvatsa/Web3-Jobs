@@ -311383,7 +311383,8 @@
       },
       "account": "profile",
       "attemptId": "c9f25f17-db05-4503-b9f6-60a47c75deaf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb37306092f2cf036341475a4066db0db34478979"
     }
   ]
 }
