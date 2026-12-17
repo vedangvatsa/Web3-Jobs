@@ -306770,7 +306770,8 @@
       },
       "account": "channel:growth",
       "attemptId": "92f77134-7d72-4540-a07d-1d3607829222",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd2cdd4d6fb70232bfa800a0c6c7732c79ec9e721"
     }
   ]
 }
