@@ -311418,7 +311418,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "c50b85af-4521-4dea-b7f5-203bf0b295da",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x49d516d046abd9c0efcf4fe4b25c614f52dba93d"
     }
   ]
 }
