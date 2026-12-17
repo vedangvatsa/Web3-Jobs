@@ -311770,6 +311770,40 @@
       "attemptId": "f18ea0f0-320b-4fb1-a547-8d9283cc81ac",
       "verification": "verified",
       "postId": "0x425cb509272e6bc63f0bf885a9caed7d6ee62392"
+    },
+    {
+      "slug": "aci",
+      "company": "Stripe",
+      "title": "Head of AML/CTF - Ireland",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T23:00:14.850Z",
+      "expectedText": "Stripe is hiring Head of AML\n\nhttps://hashtagweb3.com/aci/fc",
+      "snapshot": {
+        "id": "8394657",
+        "title": "Head of AML/CTF - Ireland",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8394657",
+        "date": "2026-11-20T10:33:02-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "3311 FinCRO",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aci"
+      },
+      "payload": {
+        "text": "Stripe is hiring Head of AML\n\nhttps://hashtagweb3.com/aci/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/aci/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "771b278b-e686-4f9f-b9b3-9699382f33d7",
+      "verification": "creating"
     }
   ]
 }
