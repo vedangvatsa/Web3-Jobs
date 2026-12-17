@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-12-17T14:05:11.162Z",
+  "generatedAt": "2026-12-17T17:18:40.163Z",
   "items": [
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemakin...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "pubDate": "Thu, 17 Dec 2026 17:06:05 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+      "pubDate": "Thu, 17 Dec 2026 16:55:02 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
+      "source": "The Block"
+    },
+    {
+      "title": "Post-Quantum Data Availability: Challenges for Rollups Ahead of 2027",
+      "link": "https://blockchain.news/news/post-quantum-data-availability-rollups-2027",
+      "pubDate": "Thu, 17 Dec 2026 16:30:08 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The transition to post-quantum cryptography in 2027 poses challenges for rollups, particularly in data availability and KZG dependency. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "pubDate": "Thu, 17 Dec 2026 16:28:17 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+      "source": "The Block"
+    },
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "pubDate": "Thu, 17 Dec 2026 16:26:58 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "pubDate": "Thu, 17 Dec 2026 16:20:22 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+      "source": "The Block"
+    },
+    {
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000",
+      "creator": "Jamie Crawley",
+      "contentSnippet": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+      "pubDate": "Thu, 17 Dec 2026 16:01:35 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
+      "source": "The Block"
+    },
+    {
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "pubDate": "Thu, 17 Dec 2026 15:27:34 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Binance Opens Free Community Hubs in Kyiv and Odesa Amid Energy Crisis",
+      "link": "https://blockchain.news/news/binance-community-hubs-kyiv-odesa",
+      "pubDate": "Thu, 17 Dec 2026 15:02:26 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance launches free hubs in Kyiv and Odesa to provide warmth, power, and internet access during Ukraine's energy crisis, open through March 2027. (R...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Avalanche Launches Quill for Post-Quantum Blockchain Security",
+      "link": "https://blockchain.news/news/avalanche-quill-post-quantum-security",
+      "pubDate": "Thu, 17 Dec 2026 14:20:38 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Ava Labs introduces Quill, enabling quantum-resistant cryptography for smart accounts on Avalanche's testnet L1. (Read More)",
+      "source": "Blockchain.News"
+    },
     {
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -8,22 +104,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
-      "source": "The Block"
-    },
-    {
-      "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "pubDate": "Thu, 17 Dec 2026 13:31:40 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
-      "source": "The Block"
     },
     {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -40,14 +120,6 @@
       "creator": "Isabelle Castro",
       "contentSnippet": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volu...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $...",
-      "source": "Coindesk"
     },
     {
       "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
@@ -74,20 +146,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "Anthropic has hit fresh highs, and the Bank of England surprised by refraining from raising interest rates.",
+      "contentSnippet": "The Nasdaq is higher by 3% as Nvidia surges 10%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
       "source": "Coindesk"
-    },
-    {
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 10:51:54 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
@@ -104,6 +168,14 @@
       "creator": "Omkar Godbole",
       "contentSnippet": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging...",
       "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Major privacy coin debuts quantum defenses on its mainnet ",
@@ -168,6 +240,14 @@
       "creator": "Isabelle Castro",
       "contentSnippet": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly...",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method i...",
+      "source": "Decrypt"
     },
     {
       "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
@@ -330,22 +410,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "pubDate": "Wed, 16 Dec 2026 12:21:44 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Your day-ahead look for Dec. 16, 2026",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-      "source": "The Block"
-    },
-    {
       "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
       "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 10:26:07 +0000",
@@ -378,14 +442,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "pubDate": "Wed, 16 Dec 2026 05:40:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; ...",
-      "source": "The Block"
-    },
-    {
       "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
       "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 04:32:00 +0000",
@@ -415,14 +471,6 @@
       "pubDate": "Tue, 15 Dec 2026 21:47:40 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 21:10:26 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
       "source": "Cointelegraph"
     },
     {
@@ -522,14 +570,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
-      "link": "https://dailyhodl.com/2026/12/14/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/",
-      "pubDate": "Mon, 14 Dec 2026 18:22:50 +0000",
-      "creator": "Chainwire",
-      "contentSnippet": "New York, United States, 14th December 2026, Chainwire\nThe post Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster appea...",
-      "source": "Daily Hodl"
-    },
-    {
       "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
       "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
       "pubDate": "Mon, 14 Dec 2026 17:46:03 +0000",
@@ -559,30 +599,6 @@
       "pubDate": "Mon, 14 Dec 2026 13:03:28 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-      "pubDate": "Mon, 14 Dec 2026 12:20:45 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-      "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-      "pubDate": "Mon, 14 Dec 2026 11:28:37 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-      "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-      "pubDate": "Mon, 14 Dec 2026 11:08:52 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
       "source": "Decrypt"
     }
   ]
