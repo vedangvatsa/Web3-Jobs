@@ -312287,7 +312287,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "71b5811f-e0fa-4a30-9ef5-e5f53bce10c3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa939174b085801f06455cf09edbe6f65b6c3e2dd"
     }
   ]
 }
