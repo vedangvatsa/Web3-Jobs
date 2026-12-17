@@ -312252,7 +312252,8 @@
       },
       "account": "channel:web3",
       "attemptId": "f840bd82-da9c-4bec-9712-3b1daae8eeda",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x048f0d5072513afed106bb2fc9ccd4fd9ffb5707"
     }
   ]
 }
