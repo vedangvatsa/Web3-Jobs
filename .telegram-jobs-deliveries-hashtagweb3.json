@@ -10642,7 +10642,7 @@
     "sentAt": "2026-12-17T14:04:57.770Z"
   },
   "546c4abd-6e1d-474a-98a1-a7499ddd298a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T19:42:00.496Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10755,6 +10755,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/psbm?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr233?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager, Public Sector EMEA</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng931?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Design Engineer, Design AI</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrs2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/adrs?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">ANZ Dispute Resolution Specialist</a>",
-    "slotKey": "2026-12-17:evening"
+    "slotKey": "2026-12-17:evening",
+    "messageId": 156786,
+    "sentAt": "2026-12-17T19:42:03.314Z"
   }
 }
