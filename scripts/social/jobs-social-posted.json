@@ -309338,6 +309338,40 @@
       "attemptId": "d58b973c-6101-45f4-85d4-8ceb5fce298c",
       "verification": "verified",
       "postId": "0x3624423a927d6ed2fc775ef558835398def1407c"
+    },
+    {
+      "slug": "arc55",
+      "company": "Stripe",
+      "title": "Solutions Architect, Platforms",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T14:06:02.574Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Platforms\n\nhttps://hashtagweb3.com/arc55/fc",
+      "snapshot": {
+        "id": "8396176",
+        "title": "Solutions Architect, Platforms",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8396176",
+        "date": "2026-11-25T09:07:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc55"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Platforms\n\nhttps://hashtagweb3.com/arc55/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/arc55/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "2e9c7a08-2218-49e9-b366-6aef200a0bf5",
+      "verification": "creating"
     }
   ]
 }
