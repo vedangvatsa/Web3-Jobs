@@ -309820,7 +309820,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "4aa993ef-5a46-494a-9ab5-bcc47f60e880",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xaa6037bee1f9f5eaa7bcb1aac695e33a7ba3d3c7"
     }
   ]
 }
