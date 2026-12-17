@@ -308123,7 +308123,8 @@
       },
       "account": "channel:base",
       "attemptId": "39ba2623-1c19-4efb-b461-45202a7b59b8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x39ae71cdc56a068f1b67a6b5e271646ad7d2ce68"
     }
   ]
 }
