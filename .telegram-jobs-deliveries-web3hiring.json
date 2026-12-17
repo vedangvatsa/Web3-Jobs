@@ -18575,5 +18575,133 @@
     "slotKey": "2026-12-16:evening",
     "messageId": 267,
     "sentAt": "2026-12-16T20:24:16.202Z"
+  },
+  "0fc1ab32-e036-4fa1-a7d9-b7d4bc0a8a28": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T03:49:20.247Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8199593",
+          "title": "Product Manager, Card Networks",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8199593",
+          "date": "2026-11-16T23:48:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Singapore",
+          "department": "8547 Cards Online - PM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm412"
+        },
+        "key": "8199593",
+        "slug": "pm412",
+        "url": "https://hashtagweb3.com/pm412?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5498131008",
+          "title": "Senior iOS Software Engineer, Banking",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008",
+          "date": "2026-12-01T15:00:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "New York, NY, United States of America",
+          "department": "10102 Engineering - Cash App",
+          "active": true,
+          "salary": "$217.8k – $326.8k/yr",
+          "dateVerified": true,
+          "slug": "eng704"
+        },
+        "key": "5498131008",
+        "slug": "eng704",
+        "url": "https://hashtagweb3.com/eng704?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior iOS Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4010027201",
+          "title": "Senior Forward Deployed Product Manager",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010027201",
+          "date": "2026-12-01T12:43:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "AI Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm489"
+        },
+        "key": "4010027201",
+        "slug": "pm489",
+        "url": "https://hashtagweb3.com/pm489?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Forward Deployed Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8932136002",
+          "title": "Senior Manager, Servicing Financial Transaction and Portfolio Management",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8932136002",
+          "date": "2026-11-24T17:41:00-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Remote",
+          "department": "Servicing",
+          "active": true,
+          "salary": "$156.8k – $235.2k/yr",
+          "dateVerified": true,
+          "slug": "mgr299"
+        },
+        "key": "8932136002",
+        "slug": "mgr299",
+        "url": "https://hashtagweb3.com/mgr299?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "moon-growth-20261217",
+          "title": "Head of Growth Marketing",
+          "company": "Moon",
+          "link": "mailto:jesse@paywithmoon.com",
+          "applyUrl": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
+          "date": "2026-12-17T04:44:33+05:30",
+          "dateVerified": true,
+          "dateSource": "Wellfound.JobPosting.datePosted",
+          "source": "Wellfound: Moon [paywithmoon]",
+          "location": "Remote (Global)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "type": "Full-time",
+          "skills": [
+            "Growth Marketing",
+            "Bitcoin",
+            "Stablecoins",
+            "Payments",
+            "Fintech",
+            "Social Media"
+          ],
+          "active": true,
+          "slug": "mkt307"
+        },
+        "key": "moon-growth-20261217",
+        "slug": "mkt307",
+        "url": "https://hashtagweb3.com/mkt307?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Moon",
+        "title": "Head of Growth Marketing"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/pm412?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Card Networks</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng704?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior iOS Software Engineer, Banking</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm489?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Forward Deployed Product Manager</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/mgr299?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Servicing Financial Transaction and Portfolio Management</a>\n- Moon is hiring <a href=\"https://hashtagweb3.com/mkt307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>",
+    "slotKey": "2026-12-17:morning"
   }
 }
