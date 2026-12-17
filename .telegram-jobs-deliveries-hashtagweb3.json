@@ -10392,5 +10392,133 @@
     "slotKey": "2026-12-16:evening",
     "messageId": 156778,
     "sentAt": "2026-12-16T20:24:23.162Z"
+  },
+  "397e9910-d712-4b0d-977b-c3722e48c458": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T03:49:31.102Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "moon-growth-20261217",
+          "title": "Head of Growth Marketing",
+          "company": "Moon",
+          "link": "mailto:jesse@paywithmoon.com",
+          "applyUrl": "https://wellfound.com/jobs/5101765-head-of-growth-marketing",
+          "date": "2026-12-17T04:44:33+05:30",
+          "dateVerified": true,
+          "dateSource": "Wellfound.JobPosting.datePosted",
+          "source": "Wellfound: Moon [paywithmoon]",
+          "location": "Remote (Global)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "type": "Full-time",
+          "skills": [
+            "Growth Marketing",
+            "Bitcoin",
+            "Stablecoins",
+            "Payments",
+            "Fintech",
+            "Social Media"
+          ],
+          "active": true,
+          "slug": "mkt307"
+        },
+        "key": "moon-growth-20261217",
+        "slug": "mkt307",
+        "url": "https://hashtagweb3.com/mkt307?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Moon",
+        "title": "Head of Growth Marketing"
+      },
+      {
+        "snapshot": {
+          "id": "8411018",
+          "title": "Partnership & Community Associate (3 - 6 Month Internship)",
+          "company": "Luno",
+          "link": "https://job-boards.greenhouse.io/luno/jobs/8411018",
+          "date": "2026-11-23T06:06:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Luno [luno]",
+          "location": "Malaysia",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt177"
+        },
+        "key": "8411018",
+        "slug": "mkt177",
+        "url": "https://hashtagweb3.com/mkt177?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Luno",
+        "title": "Partnership & Community Associate"
+      },
+      {
+        "snapshot": {
+          "id": "5073128101",
+          "title": "Full Stack Engineer - Recommendation Engine",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073128101",
+          "date": "2026-12-09T20:45:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore; Taiwan",
+          "department": "Experience & Connectivity Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fs57"
+        },
+        "key": "5073128101",
+        "slug": "fs57",
+        "url": "https://hashtagweb3.com/fs57?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Full Stack Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4541160009",
+          "title": "Financial Operations Specialist",
+          "company": "VIA",
+          "link": "https://job-boards.greenhouse.io/via99/jobs/4541160009",
+          "date": "2026-12-08T16:56:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: VIA [via99]",
+          "location": "Somerville, MA",
+          "department": "Finance",
+          "active": true,
+          "salary": "$75k – $95k/yr",
+          "dateVerified": true,
+          "slug": "ops235"
+        },
+        "key": "4541160009",
+        "slug": "ops235",
+        "url": "https://hashtagweb3.com/ops235?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "VIA",
+        "title": "Financial Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "95532750-c381-4a7b-8878-8c05757ef4d5",
+          "title": "Head of Security, APAC",
+          "company": "Reap",
+          "link": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5",
+          "date": "2026-12-14T14:51:06.926+00:00",
+          "source": "Ashby: Reap [reap]",
+          "location": "Remote (Hong Kong)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Security & IT",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec283"
+        },
+        "key": "95532750-c381-4a7b-8878-8c05757ef4d5",
+        "slug": "sec283",
+        "url": "https://hashtagweb3.com/sec283?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Reap",
+        "title": "Head of Security"
+      }
+    ],
+    "message": "- Moon is hiring <a href=\"https://hashtagweb3.com/mkt307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/mkt177?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnership &amp; Community Associate</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/fs57?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer</a>\n- VIA is hiring <a href=\"https://hashtagweb3.com/ops235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Operations Specialist</a>\n- Reap is hiring <a href=\"https://hashtagweb3.com/sec283?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Security</a>",
+    "slotKey": "2026-12-17:morning"
   }
 }
