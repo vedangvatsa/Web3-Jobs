@@ -42,6 +42,10 @@ jobs:
         run: npx tsx scripts/refresh-jobs-cache.ts
         continue-on-error: true
 
+      - name: Sync all Ashby and Greenhouse ATS boards
+        run: npx tsx scripts/sync-ats-boards.ts
+        continue-on-error: true
+
       - name: Ingest Mercuryo BambooHR jobs
         run: npx tsx scripts/ingest-mercuryo-bamboo.ts
         continue-on-error: true
