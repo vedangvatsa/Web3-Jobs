@@ -312674,6 +312674,40 @@
       "attemptId": "d49a892d-1dc4-4dc4-b427-fa3e043db51b",
       "verification": "verified",
       "postId": "0xdd0b0d920051043076e2e8118bad5ab6277144f3"
+    },
+    {
+      "slug": "ops193",
+      "company": "Stripe",
+      "title": "Team Lead (Risk Operations)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T23:06:56.711Z",
+      "expectedText": "Stripe is hiring Team Lead\n\nhttps://hashtagweb3.com/ops193/fc",
+      "snapshot": {
+        "id": "8236540",
+        "title": "Team Lead (Risk Operations)",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8236540",
+        "date": "2026-11-19T23:49:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bengaluru, India",
+        "department": "4129 SDC - User Policy Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops193"
+      },
+      "payload": {
+        "text": "Stripe is hiring Team Lead\n\nhttps://hashtagweb3.com/ops193/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops193/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "edcf030f-e08c-4fbc-bcc5-485d78f243fc",
+      "verification": "creating"
     }
   ]
 }
