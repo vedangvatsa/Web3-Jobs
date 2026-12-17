@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-16T22:35:50.915Z",
+  "generatedAt": "2026-12-17T01:01:23.874Z",
   "items": [
     {
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "pubDate": "Wed, 16 Dec 2026 22:35:09 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "source": "The Block"
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 00:44:15 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -40,14 +48,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "pubDate": "Wed, 16 Dec 2026 19:21:42 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
-      "source": "The Block"
     },
     {
       "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -546,28 +546,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
       "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
       "pubDate": "Tue, 15 Dec 2026 11:11:07 +0000",
       "creator": "Agent",
       "contentSnippet": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
       "source": "Decrypt"
-    },
-    {
-      "title": "EU regulator urges crypto users to avoid unauthorized providers",
-      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 10:57:55 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
