@@ -306944,6 +306944,38 @@
       "attemptId": "6925d035-baf8-45f8-b27c-344b7c5904c1",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 19:50:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AfKczOAi3uJCXMNto8CYL5F\"}"
+    },
+    {
+      "slug": "itss",
+      "company": "Stripe",
+      "title": "Indirect Tax Systems Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T03:49:39.044Z",
+      "expectedText": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/bsky",
+      "snapshot": {
+        "id": "7997359",
+        "title": "Indirect Tax Systems Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=7997359",
+        "date": "2026-11-23T13:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Seattle, San Francisco, Chicago, New York, Remote",
+        "department": "6430 Tax",
+        "active": true,
+        "dateVerified": true,
+        "slug": "itss"
+      },
+      "payload": {
+        "text": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/bsky",
+        "linkUrl": "https://hashtagweb3.com/itss/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/itss.png?v=8",
+        "company": "Stripe",
+        "title": "Indirect Tax Systems Specialist",
+        "description": "Join Stripe as Indirect Tax Systems Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "c3bf3411-ccec-4723-8cea-0b155332bd61",
+      "verification": "creating"
     }
   ]
 }
