@@ -310796,6 +310796,40 @@
       "attemptId": "a9f97f3e-a68b-457b-885d-16762741b926",
       "verification": "verified",
       "postId": "0x5d2b57b88132da851069912ba431cf09f17d334b"
+    },
+    {
+      "slug": "sls560",
+      "company": "Stripe",
+      "title": "Accounting Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T17:18:41.406Z",
+      "expectedText": "Stripe is hiring Accounting Analyst\n\nhttps://hashtagweb3.com/sls560/fc",
+      "snapshot": {
+        "id": "8401662",
+        "title": "Accounting Analyst",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8401662",
+        "date": "2026-11-24T12:31:28-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bengaluru",
+        "department": "4203 BFin - Accounting (SDC)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls560"
+      },
+      "payload": {
+        "text": "Stripe is hiring Accounting Analyst\n\nhttps://hashtagweb3.com/sls560/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls560/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "30ec0631-72b8-42a8-b7bf-ebfede310e5b",
+      "verification": "creating"
     }
   ]
 }
