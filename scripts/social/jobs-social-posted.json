@@ -311943,7 +311943,8 @@
       },
       "account": "channel:growth",
       "attemptId": "73b39b00-38b5-4781-b262-39f96ffc3d60",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4ba4b1c7297cfdc908ed4ebddf25db827f0c6de3"
     }
   ]
 }
