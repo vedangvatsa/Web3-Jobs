@@ -2155,10 +2155,12 @@
         "articleSlugs": [
           "ecdlogpaper"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-17T10:25:14.456Z",
         "buildId": "daily-20261217-50030774804-1",
-        "rolloutId": "daily-20261217-50030774804-1"
+        "rolloutId": "daily-20261217-50030774804-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-17T10:51:11.353Z"
       }
     ]
   }
