@@ -312117,6 +312117,38 @@
       "attemptId": "3e49be13-79a4-43a8-9510-77f96c74f71f",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 15:07:42 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ATSCGrj1Ik3pDbAtVzXp40V\"}"
+    },
+    {
+      "slug": "ops193",
+      "company": "Stripe",
+      "title": "Team Lead (Risk Operations)",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T23:06:56.711Z",
+      "expectedText": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/bsky",
+      "snapshot": {
+        "id": "8236540",
+        "title": "Team Lead (Risk Operations)",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8236540",
+        "date": "2026-11-19T23:49:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bengaluru, India",
+        "department": "4129 SDC - User Policy Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops193"
+      },
+      "payload": {
+        "text": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/bsky",
+        "linkUrl": "https://hashtagweb3.com/ops193/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/ops193.png?v=8",
+        "company": "Stripe",
+        "title": "Team Lead (Risk Operations)",
+        "description": "Join Stripe as Team Lead. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "e7b7f088-d097-4efa-8d96-4c78801bd78a",
+      "verification": "creating"
     }
   ]
 }
