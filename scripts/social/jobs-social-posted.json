@@ -311039,7 +311039,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a28c0f63-79fa-4d33-8317-b418adb7ea0f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9746d2ddf921e85f8fc6824516ad4fb0ea169ed1"
     }
   ]
 }
