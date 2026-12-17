@@ -1,30 +1,42 @@
 [
   {
-    "slug": "zcashnu8",
-    "title": "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
-    "description": "Zcash activated Network Upgrade 8 (NU8) at block 3,685,000 via Zebra 8.0.0, introducing post-quantum transparent payments using Bonsai signatures.",
-    "category": "News",
-    "publishedDate": "2026-12-17"
-  },
-  {
     "slug": "bittensorpq",
     "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
     "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.",
     "category": "News",
-    "publishedDate": "2026-12-17"
+    "publishedDate": "2026-12-17",
+    "image": "https://hashtagweb3.com/og-news.png"
   },
   {
-    "slug": "dprk74b",
-    "title": "North Korean hackers steal record $7.4 billion in crypto through 2026",
-    "description": "Blockchain intelligence reports show state-sponsored North Korean threat actors stole a record $7.4 billion in cryptocurrency in 2026 via social engineering and exploits.",
+    "slug": "ecdlogpaper",
+    "title": "AI-assisted preprint claims faster elliptic-curve attack, developers see no practical Bitcoin threat",
+    "description": "A largely AI-generated preprint from Tsinghua researcher Kaiyi Zhang claims the first classical L[1/2]-time algorithm for the problem behind Bitcoin keys, and Bitcoin developers said it still loses to the attacks already known.",
     "category": "News",
-    "publishedDate": "2026-12-16"
+    "publishedDate": "2026-12-17",
+    "image": "/images/news/ecdlogpaper.jpg"
+  },
+  {
+    "slug": "zcashnu8",
+    "title": "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
+    "description": "Zcash activated Network Upgrade 8 (NU8) at block 3,685,000 via Zebra 8.0.0, introducing post-quantum transparent payments using Bonsai signatures.",
+    "category": "News",
+    "publishedDate": "2026-12-17",
+    "image": "https://hashtagweb3.com/og-news.png"
+  },
+  {
+    "slug": "boestablecoincap",
+    "title": "Bank of England sets £40 billion cap on systemic sterling stablecoins",
+    "description": "The Bank of England finalized its systemic sterling stablecoin framework, imposing an initial issuance cap of £40 billion per coin.",
+    "category": "News",
+    "publishedDate": "2026-12-16",
+    "image": "https://hashtagweb3.com/og-news.png"
   },
   {
     "slug": "coinbasebaseetfs",
     "title": "Coinbase launches 11 tokenized iShares ETF products on Base",
     "description": "Coinbase introduced 11 tokenized stock and fund products tracking BlackRock's iShares ETFs directly on its Base Layer-2 network for non-US investors.",
     "category": "News",
-    "publishedDate": "2026-12-16"
+    "publishedDate": "2026-12-16",
+    "image": "https://hashtagweb3.com/og-news.png"
   }
 ]
