@@ -12,6 +12,7 @@ function main(): void {
     console.log('[production-build] FAH_FAST_PREBUILD — catalog smoke tests + next build');
     run('npm run test:catalog-recovery');
     run('npm run test:jobs-catalog');
+    run('npx tsx scripts/precompute-companies-runtime.ts');
     run('npm run test:company-jobs');
     run('next build');
     run('tsx scripts/copy-standalone-catalogs.ts');
