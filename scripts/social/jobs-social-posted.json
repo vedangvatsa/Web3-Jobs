@@ -312357,7 +312357,8 @@
       },
       "account": "channel:dev",
       "attemptId": "7dffe1ee-ad87-40e2-9994-8bddde514eb6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x92ac3dc1d5295685e966bb44294927261305c8f5"
     }
   ]
 }
