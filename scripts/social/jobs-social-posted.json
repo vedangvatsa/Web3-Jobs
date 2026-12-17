@@ -307983,7 +307983,8 @@
       },
       "account": "channel:dev",
       "attemptId": "f9ca5835-71f1-4f96-bb80-f7a0b2c52ec6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbf68f801ea4503843c02f98e7fb3b9e2203c7e60"
     }
   ]
 }
