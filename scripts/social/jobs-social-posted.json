@@ -307079,7 +307079,8 @@
       },
       "account": "channel:web3",
       "attemptId": "988d1531-4325-4c08-951c-41e874af19a8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8c7141a95761cb8d1679ebd290bed3ba71707879"
     }
   ]
 }
