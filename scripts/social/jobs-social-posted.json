@@ -308053,7 +308053,8 @@
       },
       "account": "channel:build",
       "attemptId": "1ba30a67-78a7-41a4-9657-d6447dc5addc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x79611b9443ef4ee3dd4a0b1c373d479bc321f8fb"
     }
   ]
 }
