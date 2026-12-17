@@ -310584,7 +310584,8 @@
       },
       "account": "profile",
       "attemptId": "bb8b8ae3-64f2-48e1-a6b0-0703f9926057",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x363475fb572187ea639f61c57c24a2add992d451"
     }
   ]
 }
