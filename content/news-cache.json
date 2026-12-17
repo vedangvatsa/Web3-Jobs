@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-17T17:18:40.163Z",
+  "generatedAt": "2026-12-17T19:41:14.839Z",
   "items": [
+    {
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+      "source": "The Block"
+    },
+    {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "pubDate": "Thu, 17 Dec 2026 18:46:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 18:45:33 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+      "pubDate": "Thu, 17 Dec 2026 18:05:02 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "pubDate": "Thu, 17 Dec 2026 18:01:58 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000",
+      "creator": "Will Canny",
+      "contentSnippet": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 17:35:38 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Injective (INJ) One Launches as Unified Platform for Onchain Finance",
+      "link": "https://blockchain.news/news/injective-one-launch-onchain-finance",
+      "pubDate": "Thu, 17 Dec 2026 17:29:35 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Injective (INJ) One integrates onboarding, staking, cross-chain swaps, and portfolio management into a single app, replacing Injective Hub. (Read More...",
+      "source": "Blockchain.News"
+    },
     {
       "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
       "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -16,6 +80,14 @@
       "creator": "Staff",
       "contentSnippet": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o...",
       "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "creator": "Ian Devendorf",
+      "contentSnippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie...",
+      "source": "The Block"
     },
     {
       "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
@@ -170,14 +242,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Major privacy coin debuts quantum defenses on its mainnet ",
       "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
       "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000",
@@ -210,20 +274,20 @@
       "source": "The Block"
     },
     {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 00:44:15 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Robinhood joins crypto firms seeking US national bank charters",
       "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
       "creator": "Felix Ng",
       "contentSnippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "pubDate": "Wed, 16 Dec 2026 22:35:09 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "source": "The Block"
     },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -314,14 +378,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
-      "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
-      "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The Bitcoin-focused Crypto Fear and Greed Index is hitting an extreme low of 6, confirming widespread investor caution amid ongoing volatility.\nThe po...",
-      "source": "Daily Hodl"
-    },
-    {
       "title": "Stablecoin Supply Lowest Level Since 2025",
       "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
       "pubDate": "Wed, 16 Dec 2026 16:45:04 +0000",
@@ -354,14 +410,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-      "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin's obituaries are back, and that's a good thing",
       "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
       "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
@@ -370,28 +418,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-      "source": "The Block"
-    },
-    {
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
       "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 13:15:00 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "pubDate": "Wed, 16 Dec 2026 13:13:29 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Investigators examined 17 prediction markets handling $185.7 billion in global volume, blocking access to multiple related websites.",
-      "source": "Coindesk"
     },
     {
       "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
@@ -458,20 +490,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 22:02:20 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic at...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 21:47:40 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate...",
-      "source": "Cointelegraph"
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "pubDate": "Tue, 15 Dec 2026 18:46:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with...",
+      "source": "Decrypt"
     },
     {
       "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
@@ -583,22 +607,6 @@
       "pubDate": "Mon, 14 Dec 2026 17:21:18 +0000",
       "creator": "Agent",
       "contentSnippet": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-      "pubDate": "Mon, 14 Dec 2026 13:28:36 +0000",
-      "creator": "Agent",
-      "contentSnippet": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Morning Minute: Washington Turns AI on the Hackers",
-      "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-      "pubDate": "Mon, 14 Dec 2026 13:03:28 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
       "source": "Decrypt"
     }
   ]
