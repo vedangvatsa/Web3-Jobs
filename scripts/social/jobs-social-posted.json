@@ -307219,7 +307219,8 @@
       },
       "account": "channel:developers",
       "attemptId": "207f02cc-1e11-4e7f-8876-65dd05c2d87b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2ee0a18922156342c8002561ca1b6d972e44a27b"
     }
   ]
 }
