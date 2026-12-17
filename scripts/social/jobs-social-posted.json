@@ -307843,7 +307843,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "038d4268-d652-4016-8d9c-b7b02f36e940",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x98b20426846d6f4a0449198cf90d3e280bcbb1d4"
     }
   ]
 }
