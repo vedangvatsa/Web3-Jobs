@@ -310310,7 +310310,8 @@
       },
       "account": "channel:design",
       "attemptId": "fca133c3-0936-4016-b908-5d14637e7042",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x33c2098e1397e035ee4c57396577c116922c099b"
     }
   ]
 }
