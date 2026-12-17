@@ -311453,7 +311453,8 @@
       },
       "account": "channel:web3",
       "attemptId": "a82faf4c-44b3-4d40-b40d-89095c7d668e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3ed13ceb3059c637f3350db3a80aaa53d508726b"
     }
   ]
 }
