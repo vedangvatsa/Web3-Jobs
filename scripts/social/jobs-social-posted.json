@@ -308544,7 +308544,8 @@
         "description": "Join Stripe as Legal Entity Controller. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "61e1aa88-d5af-4e4c-914f-37e396613771",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4ubewbxm426"
     }
   ]
 }
