@@ -306737,6 +306737,40 @@
       "attemptId": "8a550d38-206e-4f49-a32d-289770345744",
       "verification": "verified",
       "postId": "0x8f2f2ff78ce0b5e60a746679cfbd9dfbfac6fe99"
+    },
+    {
+      "slug": "pps2",
+      "company": "Stripe",
+      "title": "Payments Performance Strategist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T01:08:03.010Z",
+      "expectedText": "Stripe is hiring Payments Performance Strategist\n\nhttps://hashtagweb3.com/pps2/fc",
+      "snapshot": {
+        "id": "8405752",
+        "title": "Payments Performance Strategist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8405752",
+        "date": "2026-11-24T07:01:45-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "London",
+        "department": "1342 Payment Performance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pps2"
+      },
+      "payload": {
+        "text": "Stripe is hiring Payments Performance Strategist\n\nhttps://hashtagweb3.com/pps2/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pps2/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "92f77134-7d72-4540-a07d-1d3607829222",
+      "verification": "creating"
     }
   ]
 }
