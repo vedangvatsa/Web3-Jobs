@@ -309056,7 +309056,8 @@
       },
       "account": "channel:web3",
       "attemptId": "1ae3e56d-1c69-4fac-9a06-1682f5fa725f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc9d503eb16a6ee1e6b0b264b949aee35d1c1709b"
     }
   ]
 }
