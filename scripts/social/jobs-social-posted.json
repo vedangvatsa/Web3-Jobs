@@ -308720,6 +308720,40 @@
       "attemptId": "2801f2e2-cc9a-4f7c-a8ca-a49a941b2944",
       "verification": "verified",
       "postId": "0x47e4a5690f4566fd653526cd1963952805bfd217"
+    },
+    {
+      "slug": "cmp214",
+      "company": "Stripe",
+      "title": "Legal Entity Controller",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T10:26:19.683Z",
+      "expectedText": "Stripe is hiring Legal Entity Controller\n\nhttps://hashtagweb3.com/cmp214/fc",
+      "snapshot": {
+        "id": "8364864",
+        "title": "Legal Entity Controller",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8364864",
+        "date": "2026-11-30T02:11:44-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "4203 BFin - Accounting (SDC)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp214"
+      },
+      "payload": {
+        "text": "Stripe is hiring Legal Entity Controller\n\nhttps://hashtagweb3.com/cmp214/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp214/fc"
+          }
+        ],
+        "channel_id": "dev"
+      },
+      "account": "channel:dev",
+      "attemptId": "84780248-5883-4151-a29d-76e20d4096b0",
+      "verification": "creating"
     }
   ]
 }
