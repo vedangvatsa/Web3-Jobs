@@ -19077,7 +19077,7 @@
     "sentAt": "2026-12-17T14:04:48.684Z"
   },
   "60b72e7d-4f54-4336-bf78-ec4bfb68e599": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T19:41:45.836Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -19194,6 +19194,8 @@
       }
     ],
     "message": "- Securitize is hiring <a href=\"https://hashtagweb3.com/sec217?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Auditor</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/pm772?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Product Manager</a>\n- Rain is hiring <a href=\"https://hashtagweb3.com/cmp417?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Paralegal, Legal Operations</a>\n- Liquid is hiring <a href=\"https://hashtagweb3.com/mgc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Content</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/eng870?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">BRAIINS FORGE: Software Engineer</a>",
-    "slotKey": "2026-12-17:evening"
+    "slotKey": "2026-12-17:evening",
+    "messageId": 16751,
+    "sentAt": "2026-12-17T19:41:48.498Z"
   }
 }
