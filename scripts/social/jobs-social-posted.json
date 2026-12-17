@@ -308333,7 +308333,8 @@
       },
       "account": "channel:design",
       "attemptId": "19854430-1556-46e4-be37-8666864baeb4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf17b36ad2af281012bdedb460a32c7b870151822"
     }
   ]
 }
