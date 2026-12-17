@@ -121,5 +121,12 @@
   "hifi": "Hifi builds stablecoin payment rails, wallet infrastructure, and programmable fiat-to-crypto settlement APIs for global businesses.",
   "codex": "Codex builds real-time blockchain data indexing and token analytics APIs powering wallets, DeFi dashboards, and trading applications.",
   "consensys": "Consensys is a leading Ethereum and Web3 software company behind MetaMask, Infura, Linea, and developer tooling for decentralized applications.",
-  "nubank": "Nubank is one of the world's largest digital banking platforms, serving over 100 million customers across Brazil, Mexico, and Colombia with digital accounts, credit cards, investments, and crypto trading via Nu Cripto."
+  "nubank": "Nubank is one of the world's largest digital banking platforms, serving over 100 million customers across Brazil, Mexico, and Colombia with digital accounts, credit cards, investments, and crypto trading via Nu Cripto.",
+  "socket": "Socket builds chain abstraction and cross-chain interoperability infrastructure, enabling seamless asset transfers and messaging across blockchains.",
+  "amber": "Amber Group is a global digital asset financial services firm offering institutional liquidity, trading, wealth management, and Web3 infrastructure.",
+  "osmosis": "Osmosis is a leading decentralized exchange and Cosmos appchain built for cross-chain liquidity, automated market making, and DeFi.",
+  "trezor": "Trezor is the original Bitcoin and crypto hardware wallet pioneer, building open-source self-custody security devices and companion software.",
+  "foundation": "Foundation is a Web3 creative platform and NFT marketplace empowering digital artists, collectors, and onchain culture.",
+  "orca": "Orca is a concentrated-liquidity decentralized exchange (DEX) on Solana focused on capital-efficient swaps and user-friendly DeFi.",
+  "sei": "Sei is a high-speed Layer 1 blockchain optimized for parallelized EVM execution, decentralized trading, and consumer-scale Web3 applications."
 }

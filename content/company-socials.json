@@ -1838,5 +1838,33 @@
   "nubank": {
     "twitter": "https://x.com/nubank",
     "linkedin": "https://www.linkedin.com/company/nubank"
+  },
+  "socket": {
+    "twitter": "https://x.com/SocketProtocol",
+    "linkedin": "https://www.linkedin.com/company/socket-tech"
+  },
+  "amber": {
+    "twitter": "https://x.com/ambergroup_io",
+    "linkedin": "https://www.linkedin.com/company/ambergroup"
+  },
+  "osmosis": {
+    "twitter": "https://x.com/osmosiszone",
+    "linkedin": "https://www.linkedin.com/company/osmosis-labs"
+  },
+  "trezor": {
+    "twitter": "https://x.com/Trezor",
+    "linkedin": "https://www.linkedin.com/company/trezor"
+  },
+  "foundation": {
+    "twitter": "https://x.com/foundation",
+    "linkedin": "https://www.linkedin.com/company/foundation-app"
+  },
+  "orca": {
+    "twitter": "https://x.com/orca_so",
+    "linkedin": "https://www.linkedin.com/company/orca-so"
+  },
+  "sei": {
+    "twitter": "https://x.com/SeiNetwork",
+    "linkedin": "https://www.linkedin.com/company/sei-network"
   }
 }
