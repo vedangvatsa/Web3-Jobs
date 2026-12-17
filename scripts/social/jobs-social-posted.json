@@ -312427,7 +312427,8 @@
       },
       "account": "channel:build",
       "attemptId": "ed990baa-1925-4feb-8fda-c63948df6d38",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x938ab32e9a196d2c1e009421c14938954b53ed31"
     }
   ]
 }
