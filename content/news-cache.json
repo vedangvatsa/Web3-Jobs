@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-17T03:48:56.139Z",
+  "generatedAt": "2026-12-17T10:25:15.728Z",
   "items": [
+    {
+      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+      "pubDate": "Thu, 17 Dec 2026 09:56:37 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+      "source": "The Block"
+    },
+    {
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "pubDate": "Thu, 17 Dec 2026 09:38:54 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "pubDate": "Thu, 17 Dec 2026 07:16:27 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "source": "The Block"
+    },
+    {
+      "title": "Major privacy coin debuts quantum defenses on its mainnet ",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 05:14:29 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography th...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "pubDate": "Thu, 17 Dec 2026 05:09:21 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "source": "The Block"
+    },
+    {
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "pubDate": "Thu, 17 Dec 2026 04:35:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to...",
+      "source": "The Block"
+    },
     {
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
       "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,14 +122,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
-      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
-      "pubDate": "Wed, 16 Dec 2026 19:08:15 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers 7,000+ U.S. stocks and ETFs alongside crypto, settling trades in stablecoins and advancing its super app vision. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
       "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
@@ -114,14 +170,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Algorand (ALGO) Introduces Solidity Support with Puya-Sol Compiler Frontend",
-      "link": "https://blockchain.news/news/algorand-solidity-support-puya-sol",
-      "pubDate": "Wed, 16 Dec 2026 17:51:10 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Algorand (ALGO) launches an alpha for Solidity support in its Virtual Machine, enabling 81% of Ethereum contracts to run with cheaper storage and inst...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
       "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
       "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
@@ -136,14 +184,6 @@
       "creator": "Ivan Wu and Bryan Samsoedin",
       "contentSnippet": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billi...",
       "source": "The Block"
-    },
-    {
-      "title": "Securitize Launches Three Tokenized Funds on Injective (INJ) Blockchain",
-      "link": "https://blockchain.news/news/securitize-tokenized-funds-injective",
-      "pubDate": "Wed, 16 Dec 2026 16:40:16 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Securitize debuts HINC, STAC, and HLSCOPE tokenized funds on Injective (INJ), offering exposure to high-income fixed income, AAA CLOs, and senior priv...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -170,36 +210,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Sergey Kravtsov's Journey to Papaya Finance and Onchain Subscriptions",
-      "link": "https://blockchain.news/news/sergey-kravtsov-papaya-finance-onchain-subscriptions",
-      "pubDate": "Wed, 16 Dec 2026 15:42:09 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Sergey Kravtsov's perseverance led him to co-found Papaya Finance, enabling non-custodial onchain subscriptions with USDC for recurring payments. (Rea...",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "BNB Chain's New L1 Achieves 100K TPS in Devnet-3 Benchmark",
-      "link": "https://blockchain.news/news/bnb-chain-new-l1-100k-tps-devnet-3",
-      "pubDate": "Wed, 16 Dec 2026 15:41:09 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "BNB Chain's next-gen Layer 1 processed over 100,000 TPS with 200ms block times in Devnet-3 tests, showcasing significant scalability improvements. (Re...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
       "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
       "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
       "creator": "James Hunt",
       "contentSnippet": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
       "source": "The Block"
-    },
-    {
-      "title": "SEC Charges RTW Investments with Beneficial Ownership Violations",
-      "link": "https://blockchain.news/news/sec-charges-rtw-investments-beneficial-ownership-violations",
-      "pubDate": "Wed, 16 Dec 2026 15:02:36 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "RTW Investments settled SEC charges for failing to disclose beneficial ownership in Masimo Corporation during a contested director election. (Read Mor...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Bitcoin's obituaries are back, and that's a good thing",
@@ -210,11 +226,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-      "pubDate": "Wed, 16 Dec 2026 13:55:46 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
       "source": "The Block"
     },
     {
@@ -338,14 +354,6 @@
       "source": "The Block"
     },
     {
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "pubDate": "Wed, 16 Dec 2026 03:20:01 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferre...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 01:55:33 +0000",
@@ -426,14 +434,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-      "pubDate": "Tue, 15 Dec 2026 17:35:46 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business.",
-      "source": "Coindesk"
-    },
-    {
       "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
       "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
       "pubDate": "Tue, 15 Dec 2026 17:29:27 +0000",
@@ -450,44 +450,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "pubDate": "Tue, 15 Dec 2026 17:03:53 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-      "pubDate": "Tue, 15 Dec 2026 16:39:55 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
-      "source": "The Block"
-    },
-    {
-      "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-      "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-      "pubDate": "Tue, 15 Dec 2026 16:05:02 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
-      "source": "The Block"
-    },
-    {
       "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
       "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
       "pubDate": "Tue, 15 Dec 2026 15:54:09 +0000",
       "creator": "Agent",
       "contentSnippet": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
-      "pubDate": "Tue, 15 Dec 2026 14:55:50 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a trickle.",
-      "source": "Coindesk"
     },
     {
       "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
@@ -514,22 +482,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
-      "pubDate": "Tue, 15 Dec 2026 13:03:45 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Kraken’s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ).",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
-      "pubDate": "Tue, 15 Dec 2026 12:15:00 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Your day-ahead look for Dec. 15, 2026",
-      "source": "Coindesk"
-    },
-    {
       "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
       "link": "https://dailyhodl.com/2026/12/15/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts/",
       "pubDate": "Tue, 15 Dec 2026 12:06:16 +0000",
@@ -552,14 +504,6 @@
       "creator": "Agent",
       "contentSnippet": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-      "pubDate": "Tue, 15 Dec 2026 10:46:49 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary poli...",
-      "source": "Coindesk"
     },
     {
       "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
