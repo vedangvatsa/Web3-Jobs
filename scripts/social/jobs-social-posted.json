@@ -311663,7 +311663,8 @@
       },
       "account": "channel:founders",
       "attemptId": "c501a310-7938-4f79-b98a-36ca9652103c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa49108f5259d17f2db1e3cd69715bb843c9e56b9"
     }
   ]
 }
