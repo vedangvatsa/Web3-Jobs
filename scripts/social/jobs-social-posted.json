@@ -309960,7 +309960,8 @@
       },
       "account": "channel:dev",
       "attemptId": "65643d8c-66db-4960-8d5c-3653628ae02f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5f22b2766576f8c45dcfddaa334d048bbd318097"
     }
   ]
 }
