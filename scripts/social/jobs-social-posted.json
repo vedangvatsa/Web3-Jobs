@@ -308018,7 +308018,8 @@
       },
       "account": "channel:developers",
       "attemptId": "6cf53f99-fb1a-4a2f-8624-708c0249df50",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x85f41053a89dbd69ca0a1c8e0ae2699d57506e9a"
     }
   ]
 }
