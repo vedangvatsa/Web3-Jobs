@@ -312182,7 +312182,8 @@
       },
       "account": "profile",
       "attemptId": "ac3c9e6f-8962-4a57-bd7b-fb6a403f23fb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4a712896e35d804cbaeebfa9e8e431b131f2cf19"
     }
   ]
 }
