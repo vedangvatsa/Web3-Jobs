@@ -306280,7 +306280,8 @@
       },
       "account": "channel:web3",
       "attemptId": "00b50c7f-2615-49a1-9000-99e2335a4ba5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3aa7b5332c57fe9652d4b83ff0aac841ce6f79ff"
     }
   ]
 }
