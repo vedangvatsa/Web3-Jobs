@@ -310102,6 +310102,40 @@
       "attemptId": "68bbc92a-a462-4a6d-a76d-6f562ac3ae64",
       "verification": "verified",
       "postId": "0x732993abdc153ecec1d9749d54af027a9a323bf6"
+    },
+    {
+      "slug": "rec89",
+      "company": "Stripe",
+      "title": "SDC Recruiter",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T14:11:59.223Z",
+      "expectedText": "Stripe is hiring SDC Recruiter\n\nhttps://hashtagweb3.com/rec89/fc",
+      "snapshot": {
+        "id": "8288879",
+        "title": "SDC Recruiter",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8288879",
+        "date": "2026-11-25T05:37:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "6520 Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec89"
+      },
+      "payload": {
+        "text": "Stripe is hiring SDC Recruiter\n\nhttps://hashtagweb3.com/rec89/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rec89/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "f271600a-1d37-4007-a084-0a325f32ea27",
+      "verification": "creating"
     }
   ]
 }
