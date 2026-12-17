@@ -10522,5 +10522,121 @@
     "slotKey": "2026-12-17:morning",
     "messageId": 156780,
     "sentAt": "2026-12-17T03:49:34.025Z"
+  },
+  "3c7dd848-7f80-49ed-aee9-29890bf18094": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T14:04:54.287Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5059950101",
+          "title": "Business Development Manager",
+          "company": "PrimeXBT",
+          "link": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5059950101",
+          "date": "2026-12-07T07:35:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: PrimeXBT [primexbt]",
+          "location": "Remote",
+          "department": "Revenue Department",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls583"
+        },
+        "key": "5059950101",
+        "slug": "sls583",
+        "url": "https://hashtagweb3.com/sls583?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "PrimeXBT",
+        "title": "Business Development Manager"
+      },
+      {
+        "snapshot": {
+          "id": "24e4023e-6923-4ada-8af3-4716d047fc29",
+          "title": "Office Manager, SF",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/24e4023e-6923-4ada-8af3-4716d047fc29",
+          "date": "2026-12-08T17:50:14.999+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "San Francisco, CA",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "People & Talent",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr341"
+        },
+        "key": "24e4023e-6923-4ada-8af3-4716d047fc29",
+        "slug": "mgr341",
+        "url": "https://hashtagweb3.com/mgr341?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Office Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5042109101",
+          "title": "Fiat Operations Lead - Turkey",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042109101",
+          "date": "2026-11-26T09:49:08-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Istanbul, Turkey",
+          "department": "Fiat Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops134"
+        },
+        "key": "5042109101",
+        "slug": "ops134",
+        "url": "https://hashtagweb3.com/ops134?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Fiat Operations Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8920557002",
+          "title": "Business Development Analyst",
+          "company": "Virtu Financial",
+          "link": "https://job-boards.greenhouse.io/virtu/jobs/8920557002",
+          "date": "2026-12-04T15:31:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Virtu Financial [virtu]",
+          "location": "Austin, TX",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls747"
+        },
+        "key": "8920557002",
+        "slug": "sls747",
+        "url": "https://hashtagweb3.com/sls747?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Virtu Financial",
+        "title": "Business Development Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "1d0e6286-bc5f-487e-b1ca-a09597f50912",
+          "title": "Senior SecOps Engineer",
+          "company": "Lido",
+          "link": "https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912",
+          "date": "2026-12-01T15:55:48.751+00:00",
+          "source": "Ashby: Lido [Lido.fi]",
+          "location": "Worldwide",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "SecOps",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng700"
+        },
+        "key": "1d0e6286-bc5f-487e-b1ca-a09597f50912",
+        "slug": "eng700",
+        "url": "https://hashtagweb3.com/eng700?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Lido",
+        "title": "Senior SecOps Engineer"
+      }
+    ],
+    "message": "- PrimeXBT is hiring <a href=\"https://hashtagweb3.com/sls583?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr341?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Office Manager, SF</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops134?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fiat Operations Lead</a>\n- Virtu Financial is hiring <a href=\"https://hashtagweb3.com/sls747?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Analyst</a>\n- Lido is hiring <a href=\"https://hashtagweb3.com/eng700?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SecOps Engineer</a>",
+    "slotKey": "2026-12-17:afternoon"
   }
 }
