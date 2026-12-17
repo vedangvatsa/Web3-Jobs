@@ -310517,7 +310517,8 @@
         "link_attachment": "https://hashtagweb3.com/sls560/th"
       },
       "attemptId": "da0ae7a4-c283-4294-b84b-9e17f5914292",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 09:19:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2Jm-YOj6LQNsytiB0CvcJe\"}"
     }
   ]
 }
