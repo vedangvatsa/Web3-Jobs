@@ -311523,7 +311523,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "5ad53426-18b2-4aa5-bdc7-d9c02b796557",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x49cdec3efee4ca28c9302ee06530a012d28f661e"
     }
   ]
 }
