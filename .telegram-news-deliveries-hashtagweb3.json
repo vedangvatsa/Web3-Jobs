@@ -2903,5 +2903,36 @@
     "slotKey": "2026-12-16:evening",
     "messageId": 156779,
     "sentAt": "2026-12-16T20:30:28.128Z"
+  },
+  "c6621206-afdb-4db5-97cb-5a1bea57252f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T03:54:52.690Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bank of England Caps Systemic Sterling Stablecoins at £40 Billion",
+        "summary": "The central bank finalized rules setting an initial issuance limit for individual major pound-pegged digital assets.",
+        "link": "https://hashtagweb3.com/boestablecoincap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of England sets £40 billion cap on systemic sterling stablecoins"
+      },
+      {
+        "index": -1,
+        "headline": "North Korean Hackers Stole $7.4 Billion in Crypto During 2026",
+        "summary": "Blockchain data indicates state-sponsored actors used social engineering and technical exploits to conduct these record-breaking thefts.",
+        "link": "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "North Korean hackers steal record $7.4 billion in crypto through 2026"
+      },
+      {
+        "index": -1,
+        "headline": "Binance claims $1 billion SpaceX stake following security breach",
+        "summary": "Co-founder Yi He stated that annual revenue covers the $6.3 billion hack losses without selling any equity holdings.",
+        "link": "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack"
+      }
+    ],
+    "slotKey": "2026-12-17:morning"
   }
 }
