@@ -312567,7 +312567,8 @@
       },
       "account": "channel:solana",
       "attemptId": "c11d51e9-6be9-4187-8514-96989cd4b87f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb4b85c70e134c1b01f32d644282ba8cd1712b7a6"
     }
   ]
 }
