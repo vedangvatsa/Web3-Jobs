@@ -312217,7 +312217,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "9063655f-5397-40c1-98d2-76ad2661cf07",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9a646c27ba73ec83a22bc16a22388b07dc505437"
     }
   ]
 }
