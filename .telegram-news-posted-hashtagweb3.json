@@ -262,6 +262,9 @@
   "https://hashtagweb3.com/fcadefi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/fireblocksvisa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tetherhines?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/boestablecoincap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -787,6 +790,12 @@
   "Fireblocks denies report of $2.5 billion Visa acquisition talks",
   "US Senator requests records of Tether payments to Nxum Group",
   "Senate investigator demands records of Tether payments to Bo Hines firm",
+  "Bank of England Caps Systemic Sterling Stablecoins at £40 Billion",
+  "Bank of England sets £40 billion cap on systemic sterling stablecoins",
+  "North Korean Hackers Stole $7.4 Billion in Crypto During 2026",
+  "North Korean hackers steal record $7.4 billion in crypto through 2026",
+  "Binance claims $1 billion SpaceX stake following security breach",
+  "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1049,5 +1058,8 @@
   "fp:000|buy|digital|founder|freedom|gemini|jam|ken|mail|mailer",
   "fp:consult|consultation|cryptoasset|defi|exclusion|fca|final|guidanc|issu|january2027",
   "fp:25b|acquisition|axio|buyout|cit|claim|completion|deny|dismiss|fireblock",
-  "fp:ask|blumenthal|contract|demand|document|firm|found|group|hin|investigator"
+  "fp:ask|blumenthal|contract|demand|document|firm|found|group|hin|investigator",
+  "fp:40b|asset|bank|cap|central|digital|england|finaliz|individual|initial",
+  "fp:74b|actor|blockchain|break|conduct|during2026|engineer|exploit|hacker|indicat",
+  "fp:63b|annual|any|binanc|breach|cit|claim|cover|dollar|equity"
 ]
