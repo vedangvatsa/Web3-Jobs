@@ -311873,7 +311873,8 @@
       },
       "account": "channel:product",
       "attemptId": "dfb6d213-bd03-42e0-b304-8316718307e8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x11d95667a3bde2f769e66d9b20cf1a8b9f703443"
     }
   ]
 }
