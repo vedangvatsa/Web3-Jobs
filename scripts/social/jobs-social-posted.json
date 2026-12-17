@@ -306700,7 +306700,8 @@
       },
       "account": "channel:product",
       "attemptId": "055cce4f-53a9-48cd-99a5-514a40abe517",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc1655a62a77a019f50ec600e06507c48170b1f60"
     }
   ]
 }
