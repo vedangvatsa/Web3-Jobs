@@ -2139,10 +2139,12 @@
         "articleSlugs": [
           "ecdlogpaper"
         ],
-        "phase": "building",
+        "phase": "build-failed",
         "startedAt": "2026-12-17T04:40:18.966Z",
         "buildId": "daily-20261217-49963167438-1",
-        "rolloutId": "daily-20261217-49963167438-1"
+        "rolloutId": "daily-20261217-49963167438-1",
+        "buildState": "FAILED",
+        "observedAt": "2026-12-17T04:57:42.570Z"
       }
     ]
   }
