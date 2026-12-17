@@ -310240,7 +310240,8 @@
       },
       "account": "channel:ai",
       "attemptId": "c1cf7a96-6575-4314-a001-10e21276a861",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc6a421963a723b4c9190930a485f8fd999a5b85a"
     }
   ]
 }
