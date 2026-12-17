@@ -10394,7 +10394,7 @@
     "sentAt": "2026-12-16T20:24:23.162Z"
   },
   "397e9910-d712-4b0d-977b-c3722e48c458": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T03:49:31.102Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10519,6 +10519,8 @@
       }
     ],
     "message": "- Moon is hiring <a href=\"https://hashtagweb3.com/mkt307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/mkt177?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnership &amp; Community Associate</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/fs57?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer</a>\n- VIA is hiring <a href=\"https://hashtagweb3.com/ops235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Operations Specialist</a>\n- Reap is hiring <a href=\"https://hashtagweb3.com/sec283?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Security</a>",
-    "slotKey": "2026-12-17:morning"
+    "slotKey": "2026-12-17:morning",
+    "messageId": 156780,
+    "sentAt": "2026-12-17T03:49:34.025Z"
   }
 }
