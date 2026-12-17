@@ -311318,6 +311318,38 @@
       "attemptId": "2fe1926e-02b3-4c60-8de3-b7b7033d6687",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 15:00:55 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ArLkdBt58rbmUPwWKM2oVeY\"}"
+    },
+    {
+      "slug": "aci",
+      "company": "Stripe",
+      "title": "Head of AML/CTF - Ireland",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T23:00:14.850Z",
+      "expectedText": "Stripe is hiring Head of AML: https://hashtagweb3.com/aci/bsky",
+      "snapshot": {
+        "id": "8394657",
+        "title": "Head of AML/CTF - Ireland",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8394657",
+        "date": "2026-11-20T10:33:02-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "3311 FinCRO",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aci"
+      },
+      "payload": {
+        "text": "Stripe is hiring Head of AML: https://hashtagweb3.com/aci/bsky",
+        "linkUrl": "https://hashtagweb3.com/aci/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/aci.png?v=8",
+        "company": "Stripe",
+        "title": "Head of AML/CTF - Ireland",
+        "description": "Join Stripe as Head of AML/CTF - Ireland. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "6829f6a3-0791-4de5-bac7-9b13d68f373d",
+      "verification": "creating"
     }
   ]
 }
