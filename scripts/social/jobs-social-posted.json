@@ -309691,6 +309691,34 @@
       "attemptId": "be3a73e0-6a82-4948-8266-9a7247decdab",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "rec89",
+      "company": "Stripe",
+      "title": "SDC Recruiter",
+      "platform": "threads",
+      "postedAt": "2026-12-17T14:11:59.223Z",
+      "expectedText": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/th",
+      "snapshot": {
+        "id": "8288879",
+        "title": "SDC Recruiter",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8288879",
+        "date": "2026-11-25T05:37:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "6520 Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec89"
+      },
+      "payload": {
+        "text": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/th",
+        "link_attachment": "https://hashtagweb3.com/rec89/th"
+      },
+      "attemptId": "4a4427e4-c0bd-4a3b-9a85-14b88f246388",
+      "verification": "creating"
     }
   ]
 }
