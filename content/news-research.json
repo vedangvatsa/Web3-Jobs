@@ -297010,10 +297010,10 @@
         "id": "2e0ee15aa699afcdd7f4",
         "day": "2026-12-17",
         "articleSlug": "ecdlogpaper",
-        "note": "Read Cointelegraph and Bitcoin Magazine reports and the GitHub primary release; image and draft still pending.",
+        "note": "Restored the newer preserved draft and hero image; now re-verifying every fact against opened sources before audits.",
         "sourceChecks": [
           {
-            "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+            "url": "https://github.com/kzoacn/math/releases/tag/ec-dlog-sqrt12-v1",
             "outcome": "read"
           },
           {
@@ -297021,11 +297021,11 @@
             "outcome": "read"
           },
           {
-            "url": "https://github.com/kzoacn/math/releases/tag/ec-dlog-sqrt12-v1",
+            "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-17T01:18:39.249Z",
+        "updatedAt": "2026-12-17T01:47:27.808Z",
         "approved": false,
         "mustReview": true
       }
