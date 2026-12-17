@@ -307808,7 +307808,8 @@
       },
       "account": "profile",
       "attemptId": "f292ab3f-114e-4ed8-b3ac-3d6e4cca07df",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x70b874cbd565684d087a9f8ba079c3c18f849236"
     }
   ]
 }
