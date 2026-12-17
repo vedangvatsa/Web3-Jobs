@@ -18957,7 +18957,7 @@
     "sentAt": "2026-12-17T14:04:43.868Z"
   },
   "0fa6ec60-db83-48fe-a0d2-4c9221e8c17f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T14:04:45.728Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -19072,6 +19072,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr335?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Finance Systems &amp; Automation</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/fet?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">FIU EEA Team Lead</a>\n- Codex is hiring <a href=\"https://hashtagweb3.com/tr158?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Trader</a>\n- Keyrock is hiring <a href=\"https://hashtagweb3.com/cmp227?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Alternate Compliance Officer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/pm775?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounting Manager</a>",
-    "slotKey": "2026-12-17:afternoon"
+    "slotKey": "2026-12-17:afternoon",
+    "messageId": 269,
+    "sentAt": "2026-12-17T14:04:48.684Z"
   }
 }
