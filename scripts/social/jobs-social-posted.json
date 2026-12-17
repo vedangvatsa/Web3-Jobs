@@ -307743,6 +307743,38 @@
       "attemptId": "80637ada-d4cd-49ba-86e2-b709686f07eb",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 16-Dec-26 19:57:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AqekT9vzKacS4WbNJ5os-8H\"}"
+    },
+    {
+      "slug": "pm450",
+      "company": "Stripe",
+      "title": "Product Lead, Support Experience",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T03:56:48.525Z",
+      "expectedText": "Stripe is hiring Product Lead: https://hashtagweb3.com/pm450/bsky",
+      "snapshot": {
+        "id": "8332341",
+        "title": "Product Lead, Support Experience",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8332341",
+        "date": "2026-11-23T10:48:01-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "US - East Coast, New York, US - Remote",
+        "department": "4900 Support Eng & PM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm450"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Lead: https://hashtagweb3.com/pm450/bsky",
+        "linkUrl": "https://hashtagweb3.com/pm450/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm450.png?v=8",
+        "company": "Stripe",
+        "title": "Product Lead, Support Experience",
+        "description": "Join Stripe as Product Lead, Support Experience. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "31f0def9-1045-4cac-a9f4-585bde6a8313",
+      "verification": "creating"
     }
   ]
 }
