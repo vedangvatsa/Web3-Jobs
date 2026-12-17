@@ -284982,25 +284982,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "38b9da005b9960a1df60",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-14T02:45:07.893Z",
       "attempts": 1,
       "expiresAt": "2026-12-17T01:51:08.000Z",
       "lastSeenAt": "2026-12-17T01:14:07.965Z",
-      "reason": "needs-corroboration",
-      "note": "Read the Crypto Briefing article: Lubin said Consensys gnark optimizations on Montgomery multiplication are being folded into roasbeef's Bitcoin proposal pairing P-521 with SHRINCS via a GitHub pull request. Single outlet opened so far; the primary Lubin post, the GitHub pull request, and independent coverage still need to be opened and verified.",
-      "sourceChecks": [
-        {
-          "url": "https://cryptobriefing.com/consensys-p521-bitcoin-post-quantum/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-14T03:11:06.220Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Read the Crypto Briefing article: Lubin said Consensys gnark optimizations on Montgomery multiplication are being folded into roasbeef's Bitcoin proposal pairing P-521 with SHRINCS via a GitHub pull request. Single outlet opened so far; the primary Lubin post, the GitHub pull request, and independent coverage still need to be opened and verified.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-17T03:49:10.748Z",
       "retrySearches": [
         "Find the primary Joseph Lubin post, the Olaoluwa Osuntokun GitHub pull request pairing P-521 with SHRINCS, and any independent reporting on Consensys gnark optimizations for Bitcoin post-quantum work"
       ],
-      "lastReviewedDay": "2026-12-14",
-      "nextReviewDate": "2026-12-15"
+      "lastReviewedDay": "2026-12-17",
+      "nextReviewDate": "2026-12-15",
+      "automatic": true
     },
     "cf4f801e7cdf85897223": {
       "source": "Crypto Briefing",
@@ -578019,6 +578015,14 @@
             "Find independent reporting confirming the event in: Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "38b9da005b9960a1df60": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Read the Crypto Briefing article: Lubin said Consensys gnark optimizations on Montgomery multiplication are being folded into roasbeef's Bitcoin proposal pairing P-521 with SHRINCS via a GitHub pull request. Single outlet opened so far; the primary Lubin post, the GitHub pull request, and independent coverage still need to be opened and verified.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-17T03:49:10.748Z",
+          "automatic": true
         }
       },
       "baselineSlugs": [
@@ -578661,8 +578665,7 @@
         ],
         "total": 174,
         "checkedAt": "2026-12-17T01:14:07.965Z"
-      },
-      "validationErrors": []
+      }
     }
   }
 }
