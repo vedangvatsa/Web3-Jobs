@@ -310429,6 +310429,34 @@
       "attemptId": "3e4233e1-2e0c-4a56-b941-d45bda62bccb",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "rec89",
+      "company": "Stripe",
+      "title": "SDC Recruiter",
+      "platform": "facebook",
+      "postedAt": "2026-12-17T14:11:59.223Z",
+      "expectedText": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/fb",
+      "snapshot": {
+        "id": "8288879",
+        "title": "SDC Recruiter",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8288879",
+        "date": "2026-11-25T05:37:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "6520 Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec89"
+      },
+      "payload": {
+        "message": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/fb",
+        "link": "https://hashtagweb3.com/rec89/fb"
+      },
+      "attemptId": "6ce07128-77c7-4f23-9039-56863d759d86",
+      "verification": "creating"
     }
   ]
 }
