@@ -1814,5 +1814,25 @@
   "zumo": {
     "linkedin": "https://www.linkedin.com/company/zumo-enterprise/",
     "twitter": "https://twitter.com/zumopay"
+  },
+  "whop": {
+    "twitter": "https://x.com/whop",
+    "linkedin": "https://www.linkedin.com/company/whop"
+  },
+  "skymavis": {
+    "twitter": "https://x.com/SkyMavisHQ",
+    "linkedin": "https://www.linkedin.com/company/sky-mavis"
+  },
+  "ideasoft": {
+    "twitter": "https://x.com/IdeaSoft_io",
+    "linkedin": "https://www.linkedin.com/company/ideasoft-io"
+  },
+  "wormhole-labs": {
+    "twitter": "https://x.com/wormhole",
+    "linkedin": "https://www.linkedin.com/company/wormhole-labs"
+  },
+  "allium": {
+    "twitter": "https://x.com/AlliumLabs",
+    "linkedin": "https://www.linkedin.com/company/allium-so"
   }
 }
