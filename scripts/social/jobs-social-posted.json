@@ -306915,6 +306915,34 @@
       "attemptId": "657b2b2f-c279-4aeb-bb9d-7b55b295f49d",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "itss",
+      "company": "Stripe",
+      "title": "Indirect Tax Systems Specialist",
+      "platform": "threads",
+      "postedAt": "2026-12-17T03:49:39.044Z",
+      "expectedText": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/th",
+      "snapshot": {
+        "id": "7997359",
+        "title": "Indirect Tax Systems Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=7997359",
+        "date": "2026-11-23T13:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Seattle, San Francisco, Chicago, New York, Remote",
+        "department": "6430 Tax",
+        "active": true,
+        "dateVerified": true,
+        "slug": "itss"
+      },
+      "payload": {
+        "text": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/th",
+        "link_attachment": "https://hashtagweb3.com/itss/th"
+      },
+      "attemptId": "6925d035-baf8-45f8-b27c-344b7c5904c1",
+      "verification": "creating"
     }
   ]
 }
