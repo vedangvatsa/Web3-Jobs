@@ -2936,5 +2936,36 @@
     "slotKey": "2026-12-17:morning",
     "messageId": 156781,
     "sentAt": "2026-12-17T03:55:04.370Z"
+  },
+  "845d1d3f-591d-4879-99a6-b457f8edd986": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T14:14:29.505Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bittensor mandates post-quantum key migration by December 17",
+        "summary": "Opentensor requires node operators to update software to transition network security keys to quantum-resistant standards.",
+        "link": "https://hashtagweb3.com/bittensorpq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration"
+      },
+      {
+        "index": -1,
+        "headline": "OSL Group launches stablecoin checkout for corporate merchants",
+        "summary": "Eligible merchants can now accept stablecoin payments with settlement in local fiat currencies.",
+        "link": "https://hashtagweb3.com/oslbusinesscheckout?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OSL launches enterprise stablecoin checkout for corporate merchants"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase adds 11 tokenized iShares ETFs to Base network",
+        "summary": "Non-US investors can now trade these tokenized stock and fund products on the layer-2 network.",
+        "link": "https://hashtagweb3.com/coinbasebaseetfs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase launches 11 tokenized iShares ETF products on Base"
+      }
+    ],
+    "slotKey": "2026-12-17:afternoon"
   }
 }
