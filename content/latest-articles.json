@@ -1,5 +1,26 @@
 [
   {
+    "slug": "coinbasestockperps",
+    "title": "Coinbase launches 57 single-stock perpetual futures for US traders",
+    "description": "Following CFTC certification under filing 2026-132, Coinbase rolled out 57 single-stock perpetual futures contracts tracking Nvidia, Tesla, Apple, SPY, and QQQ.",
+    "category": "News",
+    "publishedDate": "2026-12-17"
+  },
+  {
+    "slug": "indiacryptotaxreview",
+    "title": "India's parliamentary panel opposes immediate crypto legalization, urges tax review",
+    "description": "India's Parliamentary Standing Committee on Finance advised against immediate crypto legalization while calling for a review of the 30% tax and 1% TDS rules.",
+    "category": "News",
+    "publishedDate": "2026-12-17"
+  },
+  {
+    "slug": "oslbusinesscheckout",
+    "title": "OSL launches enterprise stablecoin checkout for corporate merchants",
+    "description": "Hong Kong-listed OSL Group introduced OSL Business Checkout, enabling eligible corporate merchants to accept stablecoin payments with local currency settlement.",
+    "category": "News",
+    "publishedDate": "2026-12-17"
+  },
+  {
     "slug": "bittensorpq",
     "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
     "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.",
@@ -14,29 +35,5 @@
     "category": "News",
     "publishedDate": "2026-12-17",
     "image": "/images/news/ecdlogpaper.jpg"
-  },
-  {
-    "slug": "zcashnu8",
-    "title": "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
-    "description": "Zcash activated Network Upgrade 8 (NU8) at block 3,685,000 via Zebra 8.0.0, introducing post-quantum transparent payments using Bonsai signatures.",
-    "category": "News",
-    "publishedDate": "2026-12-17",
-    "image": "https://hashtagweb3.com/og-news.png"
-  },
-  {
-    "slug": "boestablecoincap",
-    "title": "Bank of England sets £40 billion cap on systemic sterling stablecoins",
-    "description": "The Bank of England finalized its systemic sterling stablecoin framework, imposing an initial issuance cap of £40 billion per coin.",
-    "category": "News",
-    "publishedDate": "2026-12-16",
-    "image": "https://hashtagweb3.com/og-news.png"
-  },
-  {
-    "slug": "coinbasebaseetfs",
-    "title": "Coinbase launches 11 tokenized iShares ETF products on Base",
-    "description": "Coinbase introduced 11 tokenized stock and fund products tracking BlackRock's iShares ETFs directly on its Base Layer-2 network for non-US investors.",
-    "category": "News",
-    "publishedDate": "2026-12-16",
-    "image": "https://hashtagweb3.com/og-news.png"
   }
 ]
