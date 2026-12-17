@@ -307774,7 +307774,8 @@
         "description": "Join Stripe as Product Lead, Support Experience. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "31f0def9-1045-4cac-a9f4-585bde6a8313",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4tlmfayp42x"
     }
   ]
 }
