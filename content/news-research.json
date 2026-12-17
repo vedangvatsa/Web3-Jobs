@@ -297053,9 +297053,9 @@
         "The Defiant"
       ],
       "id": "2e0ee15aa699afcdd7f4",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-17T01:14:07.965Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-19T13:05:34.000Z",
       "lastSeenAt": "2026-12-17T01:14:07.965Z",
       "articleSlug": "ecdlogpaper",
@@ -297081,7 +297081,37 @@
         "updatedAt": "2026-12-17T01:47:27.808Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Re-verified the restored draft against opened sources: GitHub release and README (37 pages, sqrt(12) constant, primarily AI-generated, awaits human review), Bitcoin Magazine, both Cointelegraph reports, and Zhang own site (2^151 vs 2^128). Fixed the banned delving template phrase; all audits pass and outbound links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/kzoacn/math/releases/tag/ec-dlog-sqrt12-v1",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/kzoacn/math/blob/ec-dlog-sqrt12-v1/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/README.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.kaiyizhang.com/articles/discrete-logarithms.html",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-17T04:37:50.598Z",
+      "lastReviewedDay": "2026-12-17"
     },
     "08f4575561d2a67eda45": {
       "source": "Unchained",
@@ -578140,6 +578170,39 @@
             "Find independent reporting confirming the event in: EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "2e0ee15aa699afcdd7f4": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-verified the restored draft against opened sources: GitHub release and README (37 pages, sqrt(12) constant, primarily AI-generated, awaits human review), Bitcoin Magazine, both Cointelegraph reports, and Zhang own site (2^151 vs 2^128). Fixed the banned delving template phrase; all audits pass and outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://github.com/kzoacn/math/releases/tag/ec-dlog-sqrt12-v1",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/kzoacn/math/blob/ec-dlog-sqrt12-v1/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/README.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.kaiyizhang.com/articles/discrete-logarithms.html",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-17T04:37:50.598Z",
+          "articleSlug": "ecdlogpaper"
         }
       },
       "baselineSlugs": [
