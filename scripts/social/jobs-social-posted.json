@@ -310030,7 +310030,8 @@
       },
       "account": "channel:build",
       "attemptId": "3c52f4ce-9537-48e3-b19d-a8f4b68740d0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdb972b3122651df8b508e72601d9aa814687138e"
     }
   ]
 }
