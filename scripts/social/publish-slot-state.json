@@ -2145,6 +2145,20 @@
         "rolloutId": "daily-20261217-49963167438-1",
         "buildState": "FAILED",
         "observedAt": "2026-12-17T04:57:42.570Z"
+      },
+      {
+        "date": "2026-12-17",
+        "id": "50030774804-1",
+        "sourceCommit": "85ced5731ecaade2c7abde822521c43815577cf2",
+        "jobsCheckedAt": "2026-12-17T01:12:29.311Z",
+        "newsCompletedAt": "2026-12-17T04:39:01.898Z",
+        "articleSlugs": [
+          "ecdlogpaper"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-17T10:25:14.456Z",
+        "buildId": "daily-20261217-50030774804-1",
+        "rolloutId": "daily-20261217-50030774804-1"
       }
     ]
   }
