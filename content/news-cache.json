@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-17T19:41:14.839Z",
+  "generatedAt": "2026-12-17T22:58:47.475Z",
   "items": [
+    {
+      "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
+      "link": "https://blockchain.news/news/crypto-theft-record-10-billion-2026",
+      "pubDate": "Thu, 17 Dec 2026 22:44:39 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Crypto theft surged to $10 billion in 2026, driven by the $6.4B Binance hack and North Korea-linked attacks. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
+      "creator": "Andrew Fenton",
+      "contentSnippet": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto o...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 21:44:08 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical ...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 20:55:43 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
+      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
+      "pubDate": "Thu, 17 Dec 2026 20:49:03 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs, alongside crypto, in a single app with 24/5 trading and tokenized securities functionality. (Read ...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "pubDate": "Thu, 17 Dec 2026 20:22:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum comput...",
+      "source": "The Block"
+    },
+    {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "pubDate": "Thu, 17 Dec 2026 20:05:41 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market p...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
       "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
@@ -40,14 +120,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000",
-      "creator": "Will Canny",
-      "contentSnippet": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
-      "source": "Coindesk"
     },
     {
       "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
@@ -106,14 +178,6 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "pubDate": "Thu, 17 Dec 2026 16:28:17 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-      "source": "The Block"
-    },
-    {
       "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
       "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
       "pubDate": "Thu, 17 Dec 2026 16:26:58 +0000",
@@ -170,14 +234,6 @@
       "source": "Blockchain.News"
     },
     {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
       "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 13:13:17 +0000",
@@ -218,11 +274,11 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "The Nasdaq is higher by 3% as Nvidia surges 10%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
+      "contentSnippet": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates stea...",
       "source": "Coindesk"
     },
     {
@@ -378,14 +434,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Stablecoin Supply Lowest Level Since 2025",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-      "pubDate": "Wed, 16 Dec 2026 16:45:04 +0000",
-      "creator": "Ivan Wu and Bryan Samsoedin",
-      "contentSnippet": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billi...",
-      "source": "The Block"
-    },
-    {
       "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
@@ -400,22 +448,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "creator": "Martin Gaspar",
-      "contentSnippet": "Anthropic pre-IPO perpetuals traded within 0.2% of the stock’s opening price in the last minute before its first trade, closer than SpaceX’s perpetual...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin's obituaries are back, and that's a good thing",
-      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "creator": "Brian Cubellis",
-      "contentSnippet": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along ...",
-      "source": "Coindesk"
     },
     {
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
@@ -463,30 +495,6 @@
       "pubDate": "Wed, 16 Dec 2026 08:43:09 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 08:07:29 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 04:32:00 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 01:55:33 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
       "source": "Cointelegraph"
     },
     {
@@ -591,22 +599,6 @@
       "pubDate": "Mon, 14 Dec 2026 19:36:04 +0000",
       "creator": "Staff",
       "contentSnippet": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH pri...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "pubDate": "Mon, 14 Dec 2026 17:46:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-      "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-      "pubDate": "Mon, 14 Dec 2026 17:21:18 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
       "source": "Decrypt"
     }
   ]
