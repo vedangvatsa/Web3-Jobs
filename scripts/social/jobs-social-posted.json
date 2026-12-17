@@ -308921,6 +308921,38 @@
       "attemptId": "427eb1ad-25d1-4e94-98b9-e2df88424d24",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 06:06:45 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AJFsuoDmDM-5Ba1V1WnkX5d\"}"
+    },
+    {
+      "slug": "arc55",
+      "company": "Stripe",
+      "title": "Solutions Architect, Platforms",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T14:06:02.574Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/bsky",
+      "snapshot": {
+        "id": "8396176",
+        "title": "Solutions Architect, Platforms",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8396176",
+        "date": "2026-11-25T09:07:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc55"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/bsky",
+        "linkUrl": "https://hashtagweb3.com/arc55/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/arc55.png?v=8",
+        "company": "Stripe",
+        "title": "Solutions Architect, Platforms",
+        "description": "Join Stripe as Solutions Architect, Platforms. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "bfc659d5-974a-4eca-8d74-7b0bf77a4267",
+      "verification": "creating"
     }
   ]
 }
