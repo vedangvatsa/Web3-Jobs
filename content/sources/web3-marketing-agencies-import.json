@@ -1,31 +1,9 @@
 {
-  "checkedAt": "2026-12-16T03:01:20.622Z",
-  "before": 2150,
-  "after": 2140,
+  "checkedAt": "2026-12-17T01:10:01.292Z",
+  "before": 2127,
+  "after": 2117,
   "added": [],
-  "reports": [
-    {
-      "company": "Wachsman",
-      "title": "Director of Communications and Public Relations",
-      "link": "https://wachsman.applytojob.com/apply/Kr1SaYfWWj/Director-Of-Communications-And-Public-Relations",
-      "date": "2026-11-12",
-      "outcome": "expired"
-    },
-    {
-      "company": "Wachsman",
-      "title": "Public Relations Account Director",
-      "link": "https://wachsman.applytojob.com/apply/MatXQtIcSp/Public-Relations-Account-Director",
-      "date": "2026-11-12",
-      "outcome": "expired"
-    },
-    {
-      "company": "Wachsman",
-      "title": "Public Relations Account Manager",
-      "link": "https://wachsman.applytojob.com/apply/MYBA7wfO1a/Public-Relations-Account-Manager",
-      "date": "2026-11-12",
-      "outcome": "expired"
-    }
-  ],
+  "reports": [],
   "countsByCompany": {
     "Wachsman": 0
   },
