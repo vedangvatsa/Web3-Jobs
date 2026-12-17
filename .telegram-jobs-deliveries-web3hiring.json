@@ -18707,7 +18707,7 @@
     "sentAt": "2026-12-17T03:49:22.911Z"
   },
   "8c97d2c1-3267-48c6-af61-e5755b0ab7eb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T03:49:24.757Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -18832,6 +18832,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/pm412?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Card Networks</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng704?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior iOS Software Engineer, Banking</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm489?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Forward Deployed Product Manager</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/mgr299?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Servicing Financial Transaction and Portfolio Management</a>\n- Moon is hiring <a href=\"https://hashtagweb3.com/mkt307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Marketing</a>",
-    "slotKey": "2026-12-17:morning"
+    "slotKey": "2026-12-17:morning",
+    "messageId": 268,
+    "sentAt": "2026-12-17T03:49:27.228Z"
   }
 }
