@@ -311908,7 +311908,8 @@
       },
       "account": "channel:design",
       "attemptId": "c5f202a7-c814-4d21-aef1-d6fce9ddf8f1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xca1d70b393cf9d36e71da6c7dae600924e9ae11e"
     }
   ]
 }
