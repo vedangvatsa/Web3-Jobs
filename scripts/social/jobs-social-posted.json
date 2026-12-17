@@ -307776,6 +307776,39 @@
       "attemptId": "31f0def9-1045-4cac-a9f4-585bde6a8313",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4tlmfayp42x"
+    },
+    {
+      "slug": "pm450",
+      "company": "Stripe",
+      "title": "Product Lead, Support Experience",
+      "platform": "farcaster",
+      "postedAt": "2026-12-17T03:56:48.525Z",
+      "expectedText": "Stripe is hiring Product Lead\n\nhttps://hashtagweb3.com/pm450/fc",
+      "snapshot": {
+        "id": "8332341",
+        "title": "Product Lead, Support Experience",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8332341",
+        "date": "2026-11-23T10:48:01-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "US - East Coast, New York, US - Remote",
+        "department": "4900 Support Eng & PM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm450"
+      },
+      "payload": {
+        "text": "Stripe is hiring Product Lead\n\nhttps://hashtagweb3.com/pm450/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm450/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "f292ab3f-114e-4ed8-b3ac-3d6e4cca07df",
+      "verification": "creating"
     }
   ]
 }
