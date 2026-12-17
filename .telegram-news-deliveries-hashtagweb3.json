@@ -2971,7 +2971,7 @@
     "sentAt": "2026-12-17T14:14:38.321Z"
   },
   "aa950a36-971c-433b-b81e-1c68400946b6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T19:46:27.250Z",
     "stories": [
       {
@@ -2999,6 +2999,8 @@
         "originalTitle": "Russia, Brazil move to close gaps in crypto regulation"
       }
     ],
-    "slotKey": "2026-12-17:evening"
+    "slotKey": "2026-12-17:evening",
+    "messageId": 156787,
+    "sentAt": "2026-12-17T19:46:31.106Z"
   }
 }

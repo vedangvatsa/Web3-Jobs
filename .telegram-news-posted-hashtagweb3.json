@@ -268,6 +268,9 @@
   "https://hashtagweb3.com/bittensorpq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/oslbusinesscheckout?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/coinbasebaseetfs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wastakingorder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/trumpcollateral?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -805,6 +808,12 @@
   "OSL launches enterprise stablecoin checkout for corporate merchants",
   "Coinbase adds 11 tokenized iShares ETFs to Base network",
   "Coinbase launches 11 tokenized iShares ETF products on Base",
+  "Washington judge dismisses securities charges against Coinbase staking",
+  "Washington judge clears Coinbase staking of state securities charges",
+  "Trump Media pays $25 million after bitcoin margin call",
+  "Trump Media transfers $25 million after margin call on Blockchain.com bitcoin loan",
+  "Russia and Brazil approve new cryptocurrency laws",
+  "Russia, Brazil move to close gaps in crypto regulation",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1073,5 +1082,8 @@
   "fp:63b|annual|any|binanc|breach|cit|claim|cover|dollar|equity",
   "fp:bittensor|cutoff|dec17|december17|mandat|migration|network|nod|opentensor|operator",
   "fp:accept|can|checkout|corporat|currency|eligibl|fiat|group|local|merchant",
-  "fp:adds11|bas|can|coinbas|etf|investor|ishar|launches11|layer2|network"
+  "fp:adds11|bas|can|coinbas|etf|investor|ishar|launches11|layer2|network",
+  "fp:against|and2023|cancel|charg|clear|coinbas|custodial|dismiss|exchang|fin",
+  "fp:25m|becaus|below|blockchain|call|collateral|com|fell|level|liquidation",
+  "fp:approv|asset|brazil|corporat|creditor|cryptocurrency|customer|gap|law|mov"
 ]
