@@ -309751,7 +309751,8 @@
         "description": "Join Stripe as SDC Recruiter. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "1430cbb5-1f52-4221-9812-bc6e8a6ef246",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4unyebrpe2o"
     }
   ]
 }
