@@ -312826,6 +312826,34 @@
       "attemptId": "c7109714-7f1f-4025-9e9d-bd7ebc583221",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ops193",
+      "company": "Stripe",
+      "title": "Team Lead (Risk Operations)",
+      "platform": "facebook",
+      "postedAt": "2026-12-17T23:06:56.711Z",
+      "expectedText": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/fb",
+      "snapshot": {
+        "id": "8236540",
+        "title": "Team Lead (Risk Operations)",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8236540",
+        "date": "2026-11-19T23:49:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bengaluru, India",
+        "department": "4129 SDC - User Policy Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops193"
+      },
+      "payload": {
+        "message": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/fb",
+        "link": "https://hashtagweb3.com/ops193/fb"
+      },
+      "attemptId": "00ee7b8c-7535-4082-bfa3-30144ad7f9cc",
+      "verification": "creating"
     }
   ]
 }
