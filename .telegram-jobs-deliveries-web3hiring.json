@@ -19075,5 +19075,125 @@
     "slotKey": "2026-12-17:afternoon",
     "messageId": 269,
     "sentAt": "2026-12-17T14:04:48.684Z"
+  },
+  "60b72e7d-4f54-4336-bf78-ec4bfb68e599": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T19:41:45.836Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4538794009",
+          "title": "Senior Auditor, Risk & Controls (SOX, IT & Business Process)",
+          "company": "Securitize",
+          "link": "https://job-boards.greenhouse.io/securitize/jobs/4538794009",
+          "date": "2026-12-07T14:07:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Securitize [securitize]",
+          "location": "Argentina",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec217"
+        },
+        "key": "4538794009",
+        "slug": "sec217",
+        "url": "https://hashtagweb3.com/sec217?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Securitize",
+        "title": "Senior Auditor"
+      },
+      {
+        "snapshot": {
+          "id": "c3d9db47-ba20-4526-8221-52396aebcaf5",
+          "title": "AI Product Manager",
+          "company": "Animoca Brands",
+          "link": "https://jobs.lever.co/animocabrands/c3d9db47-ba20-4526-8221-52396aebcaf5",
+          "date": "2026-12-15",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Animoca Brands [animocabrands]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Animoca Brands Limited",
+          "active": true,
+          "slug": "pm772"
+        },
+        "key": "c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "slug": "pm772",
+        "url": "https://hashtagweb3.com/pm772?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Animoca Brands",
+        "title": "AI Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+          "title": "Paralegal, Legal Operations",
+          "company": "Rain",
+          "link": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+          "date": "2026-12-16T19:54:08.660+00:00",
+          "source": "Ashby: Rain [rain]",
+          "location": "Hybrid (New York, NY)",
+          "department": "Corporate/G&A",
+          "salary": "$100,000–$140,000 per year (USD)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "applyUrl": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1/application",
+          "slug": "cmp417",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+        "slug": "cmp417",
+        "url": "https://hashtagweb3.com/cmp417?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Rain",
+        "title": "Paralegal, Legal Operations"
+      },
+      {
+        "snapshot": {
+          "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+          "title": "Member of GTM - Head of Content",
+          "company": "Liquid",
+          "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+          "date": "2026-12-14T18:06:09.443+00:00",
+          "source": "Ashby: Liquid [liquid]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Go-To Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgc"
+        },
+        "key": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "slug": "mgc",
+        "url": "https://hashtagweb3.com/mgc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Liquid",
+        "title": "Member of GTM"
+      },
+      {
+        "snapshot": {
+          "id": "2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+          "title": "BRAIINS FORGE: Software Engineer",
+          "company": "Braiins",
+          "link": "https://jobs.ashbyhq.com/Braiins/2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+          "date": "2026-11-24T10:11:08.132+00:00",
+          "source": "Ashby: Braiins [braiins]",
+          "location": "Hybrid",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Braiins Forge",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng870"
+        },
+        "key": "2cfb5ae1-e8be-450b-878d-1d369905e2ba",
+        "slug": "eng870",
+        "url": "https://hashtagweb3.com/eng870?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Braiins",
+        "title": "BRAIINS FORGE: Software Engineer"
+      }
+    ],
+    "message": "- Securitize is hiring <a href=\"https://hashtagweb3.com/sec217?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Auditor</a>\n- Animoca Brands is hiring <a href=\"https://hashtagweb3.com/pm772?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Product Manager</a>\n- Rain is hiring <a href=\"https://hashtagweb3.com/cmp417?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Paralegal, Legal Operations</a>\n- Liquid is hiring <a href=\"https://hashtagweb3.com/mgc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Content</a>\n- Braiins is hiring <a href=\"https://hashtagweb3.com/eng870?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">BRAIINS FORGE: Software Engineer</a>",
+    "slotKey": "2026-12-17:evening"
   }
 }
