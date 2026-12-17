@@ -306210,7 +306210,8 @@
       },
       "account": "profile",
       "attemptId": "779bc1ca-81d6-4cc7-a992-99c5862beb5e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0863981b2307ae5174bd46a181e280ed3c8a72d"
     }
   ]
 }
