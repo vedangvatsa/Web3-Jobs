@@ -265,6 +265,9 @@
   "https://hashtagweb3.com/boestablecoincap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bittensorpq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/oslbusinesscheckout?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasebaseetfs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -796,6 +799,12 @@
   "North Korean hackers steal record $7.4 billion in crypto through 2026",
   "Binance claims $1 billion SpaceX stake following security breach",
   "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack",
+  "Bittensor mandates post-quantum key migration by December 17",
+  "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
+  "OSL Group launches stablecoin checkout for corporate merchants",
+  "OSL launches enterprise stablecoin checkout for corporate merchants",
+  "Coinbase adds 11 tokenized iShares ETFs to Base network",
+  "Coinbase launches 11 tokenized iShares ETF products on Base",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1061,5 +1070,8 @@
   "fp:ask|blumenthal|contract|demand|document|firm|found|group|hin|investigator",
   "fp:40b|asset|bank|cap|central|digital|england|finaliz|individual|initial",
   "fp:74b|actor|blockchain|break|conduct|during2026|engineer|exploit|hacker|indicat",
-  "fp:63b|annual|any|binanc|breach|cit|claim|cover|dollar|equity"
+  "fp:63b|annual|any|binanc|breach|cit|claim|cover|dollar|equity",
+  "fp:bittensor|cutoff|dec17|december17|mandat|migration|network|nod|opentensor|operator",
+  "fp:accept|can|checkout|corporat|currency|eligibl|fiat|group|local|merchant",
+  "fp:adds11|bas|can|coinbas|etf|investor|ishar|launches11|layer2|network"
 ]
