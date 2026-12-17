@@ -312744,6 +312744,46 @@
       "attemptId": "bd1fed04-e67b-423b-916a-d3586e10ce61",
       "verification": "verified",
       "postId": "0x371f6e29fe12e0d405b1a9e1e59154558c7b7bce"
+    },
+    {
+      "slug": "ops193",
+      "company": "Stripe",
+      "title": "Team Lead (Risk Operations)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-17T23:06:56.711Z",
+      "expectedText": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/li",
+      "snapshot": {
+        "id": "8236540",
+        "title": "Team Lead (Risk Operations)",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8236540",
+        "date": "2026-11-19T23:49:48-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bengaluru, India",
+        "department": "4129 SDC - User Policy Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops193"
+      },
+      "payload": {
+        "text": "Stripe is hiring Team Lead: https://hashtagweb3.com/ops193/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ops193/li",
+          "title": "Team Lead (Risk Operations) at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Team Lead. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops193.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "ab8b86fd-c2ab-43f9-b96a-641d8ec2602e",
+      "verification": "creating"
     }
   ]
 }
