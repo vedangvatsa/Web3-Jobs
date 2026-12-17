@@ -119,9 +119,7 @@ scripts/manual-emails*.json
 /.agents/skills/hashtagweb3-agent-skill/
 
 # Generated/Build artifacts
-public/preview/
 !public/preview/.preview-manifest.json
-public/responsive/
 
 # Cache
 .cache/
