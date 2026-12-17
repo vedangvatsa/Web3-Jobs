@@ -311593,7 +311593,8 @@
       },
       "account": "channel:developers",
       "attemptId": "31fede2a-5095-44dc-b9ef-992c83d76de1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb36e0b363eab715b56fba97214d4e5f47627fd13"
     }
   ]
 }
