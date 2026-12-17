@@ -308788,7 +308788,8 @@
       },
       "account": "channel:developers",
       "attemptId": "84b6ce77-4402-4840-87af-e83f23784d5f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2caffad2bc96e0719dcdecb27d9a7496af387b88"
     }
   ]
 }
