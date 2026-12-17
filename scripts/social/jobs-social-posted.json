@@ -309890,7 +309890,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "6a4c59f0-a8c0-4a01-9ca6-4dbe89643802",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1eaf1239b3845c18c550c0e9e2be9753b652631b"
     }
   ]
 }
