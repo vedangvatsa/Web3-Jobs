@@ -309630,6 +309630,34 @@
       "attemptId": "e41fd663-858a-4438-8130-68e9aa2f3375",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "arc55",
+      "company": "Stripe",
+      "title": "Solutions Architect, Platforms",
+      "platform": "facebook",
+      "postedAt": "2026-12-17T14:06:02.574Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/fb",
+      "snapshot": {
+        "id": "8396176",
+        "title": "Solutions Architect, Platforms",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8396176",
+        "date": "2026-11-25T09:07:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc55"
+      },
+      "payload": {
+        "message": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/fb",
+        "link": "https://hashtagweb3.com/arc55/fb"
+      },
+      "attemptId": "339d5bf7-701c-4380-b865-87f412415c22",
+      "verification": "creating"
     }
   ]
 }
