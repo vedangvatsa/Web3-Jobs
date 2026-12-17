@@ -306055,6 +306055,34 @@
       "attemptId": "c3b73aa8-4db3-407c-80c8-db43b8c44df8",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pps3",
+      "company": "Stripe",
+      "title": "Payments Performance Strategist",
+      "platform": "facebook",
+      "postedAt": "2026-12-17T01:02:08.065Z",
+      "expectedText": "Stripe is hiring Payments Performance Strategist: https://hashtagweb3.com/pps3/fb",
+      "snapshot": {
+        "id": "8405746",
+        "title": "Payments Performance Strategist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8405746",
+        "date": "2026-11-24T07:16:04-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "1342 Payment Performance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pps3"
+      },
+      "payload": {
+        "message": "Stripe is hiring Payments Performance Strategist: https://hashtagweb3.com/pps3/fb",
+        "link": "https://hashtagweb3.com/pps3/fb"
+      },
+      "attemptId": "c52da810-d98f-4870-97a3-4bef836bc08c",
+      "verification": "creating"
     }
   ]
 }
