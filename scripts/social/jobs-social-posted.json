@@ -309720,6 +309720,38 @@
       "attemptId": "4a4427e4-c0bd-4a3b-9a85-14b88f246388",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 17-Dec-26 06:12:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AGuCPNiu4dxG1W-qjTaHYc7\"}"
+    },
+    {
+      "slug": "rec89",
+      "company": "Stripe",
+      "title": "SDC Recruiter",
+      "platform": "bluesky",
+      "postedAt": "2026-12-17T14:11:59.223Z",
+      "expectedText": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/bsky",
+      "snapshot": {
+        "id": "8288879",
+        "title": "SDC Recruiter",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8288879",
+        "date": "2026-11-25T05:37:07-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Bangalore",
+        "department": "6520 Recruiting",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec89"
+      },
+      "payload": {
+        "text": "Stripe is hiring SDC Recruiter: https://hashtagweb3.com/rec89/bsky",
+        "linkUrl": "https://hashtagweb3.com/rec89/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/rec89.png?v=8",
+        "company": "Stripe",
+        "title": "SDC Recruiter",
+        "description": "Join Stripe as SDC Recruiter. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "1430cbb5-1f52-4221-9812-bc6e8a6ef246",
+      "verification": "creating"
     }
   ]
 }
