@@ -307009,7 +307009,8 @@
       },
       "account": "profile",
       "attemptId": "17d559b2-3280-4e5d-ab8a-de51a255ac98",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4360e76d90748cc65e875d61fe9eee67a7c5939f"
     }
   ]
 }
