@@ -295882,11 +295882,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "22b51e9a4ddef559dd03",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-17T01:14:07.965Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-19T17:21:40.000Z",
-      "lastSeenAt": "2026-12-17T01:14:07.965Z"
+      "lastSeenAt": "2026-12-17T01:14:07.965Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"DOJ Names Five Banks in Political Debanking Report\": https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-17T03:49:32.632Z"
+        }
+      ],
+      "reviewedAt": "2026-12-17T03:49:43.064Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: DOJ Names Five Banks in Political Debanking Report",
+        "Find independent reporting confirming the event in: DOJ Names Five Banks in Political Debanking Report",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-17",
+      "nextReviewDate": "2026-12-18"
     },
     "1e0c9717d92ec49e9384": {
       "source": "SEC Press Releases",
@@ -296005,11 +296024,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "892ddb13fc56d6b35a7a",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-17T01:14:07.965Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-19T11:36:38.000Z",
-      "lastSeenAt": "2026-12-17T01:14:07.965Z"
+      "lastSeenAt": "2026-12-17T01:14:07.965Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"WisdomTree Brings Its Treasury Fund to Tempo\": https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-17T03:49:32.702Z"
+        }
+      ],
+      "reviewedAt": "2026-12-17T03:49:43.064Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: WisdomTree Brings Its Treasury Fund to Tempo",
+        "Find independent reporting confirming the event in: WisdomTree Brings Its Treasury Fund to Tempo",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-17",
+      "nextReviewDate": "2026-12-18"
     },
     "4e20bb9fb96f4e081cfb": {
       "source": "The Defiant",
@@ -296026,11 +296064,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "4e20bb9fb96f4e081cfb",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-17T01:14:07.965Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-19T08:56:17.000Z",
-      "lastSeenAt": "2026-12-17T01:14:07.965Z"
+      "lastSeenAt": "2026-12-17T01:14:07.965Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"EU Court Voids Decision to Review Nvidia’s Run:ai Deal\": https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-17T03:49:32.779Z"
+        }
+      ],
+      "reviewedAt": "2026-12-17T03:49:43.064Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+        "Find independent reporting confirming the event in: EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-17",
+      "nextReviewDate": "2026-12-18"
     },
     "a181061ffe8dfde2d57d": {
       "source": "The Block",
@@ -578023,6 +578080,66 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-17T03:49:10.748Z",
           "automatic": true
+        },
+        "22b51e9a4ddef559dd03": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"DOJ Names Five Banks in Political Debanking Report\": https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-17T03:49:32.632Z"
+            }
+          ],
+          "reviewedAt": "2026-12-17T03:49:43.064Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: DOJ Names Five Banks in Political Debanking Report",
+            "Find independent reporting confirming the event in: DOJ Names Five Banks in Political Debanking Report",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "892ddb13fc56d6b35a7a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"WisdomTree Brings Its Treasury Fund to Tempo\": https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-17T03:49:32.702Z"
+            }
+          ],
+          "reviewedAt": "2026-12-17T03:49:43.064Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: WisdomTree Brings Its Treasury Fund to Tempo",
+            "Find independent reporting confirming the event in: WisdomTree Brings Its Treasury Fund to Tempo",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "4e20bb9fb96f4e081cfb": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"EU Court Voids Decision to Review Nvidia’s Run:ai Deal\": https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-17T03:49:32.779Z"
+            }
+          ],
+          "reviewedAt": "2026-12-17T03:49:43.064Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+            "Find independent reporting confirming the event in: EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
         }
       },
       "baselineSlugs": [
