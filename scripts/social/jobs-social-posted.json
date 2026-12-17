@@ -308823,7 +308823,8 @@
       },
       "account": "channel:build",
       "attemptId": "97101294-a87c-4df0-ad1d-61e4e3347d0b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbe1b6e3723dfb867d40473fa4f1b08020f83acd4"
     }
   ]
 }
