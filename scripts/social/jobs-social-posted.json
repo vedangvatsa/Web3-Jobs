@@ -312497,7 +312497,8 @@
       },
       "account": "channel:base",
       "attemptId": "68b86e62-af36-43ce-9793-db7197a4b531",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc680ceb099fd32b6e7afce9f8648115da8fd9c71"
     }
   ]
 }
