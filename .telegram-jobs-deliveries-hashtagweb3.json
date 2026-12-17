@@ -10640,5 +10640,121 @@
     "slotKey": "2026-12-17:afternoon",
     "messageId": 156784,
     "sentAt": "2026-12-17T14:04:57.770Z"
+  },
+  "546c4abd-6e1d-474a-98a1-a7499ddd298a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-17T19:42:00.496Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "dbfaf592-086f-41b5-9c6b-b84d8d786027",
+          "title": "Payroll Specialist, Bulgaria (Maternity Cover 2 years)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/dbfaf592-086f-41b5-9c6b-b84d8d786027",
+          "date": "2026-11-30",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Sofia",
+          "workplaceType": "onsite",
+          "department": "Corporate",
+          "active": true,
+          "slug": "psbm"
+        },
+        "key": "dbfaf592-086f-41b5-9c6b-b84d8d786027",
+        "slug": "psbm",
+        "url": "https://hashtagweb3.com/psbm?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Payroll Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "aecf779d-8058-4b2a-93cb-755441897383",
+          "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/aecf779d-8058-4b2a-93cb-755441897383",
+          "date": "2026-11-25T16:58:17.134+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (EMEA)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr233"
+        },
+        "key": "aecf779d-8058-4b2a-93cb-755441897383",
+        "slug": "mgr233",
+        "url": "https://hashtagweb3.com/mgr233?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8464634",
+          "title": "Design Engineer, Design AI",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8464634",
+          "date": "2026-12-08T15:16:47-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US / Canada",
+          "department": "8811 Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng931"
+        },
+        "key": "8464634",
+        "slug": "eng931",
+        "url": "https://hashtagweb3.com/eng931?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Design Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5032336101",
+          "title": "Customer Service Representative (Spanish & English)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5032336101",
+          "date": "2026-11-30T05:55:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Panama",
+          "department": "Spanish Line",
+          "active": true,
+          "dateVerified": true,
+          "slug": "csrs2"
+        },
+        "key": "5032336101",
+        "slug": "csrs2",
+        "url": "https://hashtagweb3.com/csrs2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Customer Service Representative"
+      },
+      {
+        "snapshot": {
+          "id": "5495676008",
+          "title": "ANZ Dispute Resolution Specialist",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5495676008?gh_jid=5495676008",
+          "date": "2026-12-01T11:47:13-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "30216 Risk - Customer Operations - Commerce Collections",
+          "active": true,
+          "dateVerified": true,
+          "slug": "adrs"
+        },
+        "key": "5495676008",
+        "slug": "adrs",
+        "url": "https://hashtagweb3.com/adrs?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "ANZ Dispute Resolution Specialist"
+      }
+    ],
+    "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/psbm?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr233?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager, Public Sector EMEA</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng931?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Design Engineer, Design AI</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrs2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/adrs?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">ANZ Dispute Resolution Specialist</a>",
+    "slotKey": "2026-12-17:evening"
   }
 }
