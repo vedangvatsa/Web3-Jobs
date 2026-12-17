@@ -576406,7 +576406,7 @@
     "2026-12-17": {
       "day": "2026-12-17",
       "startedAt": "2026-12-17T01:14:07.965Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "38b9da005b9960a1df60",
         "e0642c6a4115bf8ea12e",
