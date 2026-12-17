@@ -309589,6 +309589,46 @@
       "attemptId": "c7fa8f09-dd51-48f9-9a5d-df262381c6c8",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "arc55",
+      "company": "Stripe",
+      "title": "Solutions Architect, Platforms",
+      "platform": "linkedin",
+      "postedAt": "2026-12-17T14:06:02.574Z",
+      "expectedText": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/li",
+      "snapshot": {
+        "id": "8396176",
+        "title": "Solutions Architect, Platforms",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=8396176",
+        "date": "2026-11-25T09:07:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Dublin",
+        "department": "1152 Solutions Architecture (EMEA)",
+        "active": true,
+        "dateVerified": true,
+        "slug": "arc55"
+      },
+      "payload": {
+        "text": "Stripe is hiring Solutions Architect, Platforms: https://hashtagweb3.com/arc55/li",
+        "link": {
+          "url": "https://hashtagweb3.com/arc55/li",
+          "title": "Solutions Architect, Platforms at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Solutions Architect, Platforms. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/arc55.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "e41fd663-858a-4438-8130-68e9aa2f3375",
+      "verification": "creating"
     }
   ]
 }
