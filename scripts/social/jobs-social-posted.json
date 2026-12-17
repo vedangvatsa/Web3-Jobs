@@ -312148,7 +312148,8 @@
         "description": "Join Stripe as Team Lead. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "e7b7f088-d097-4efa-8d96-4c78801bd78a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4vlv6uqeq26"
     }
   ]
 }
