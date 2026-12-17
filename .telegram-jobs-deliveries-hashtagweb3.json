@@ -10524,7 +10524,7 @@
     "sentAt": "2026-12-17T03:49:34.025Z"
   },
   "3c7dd848-7f80-49ed-aee9-29890bf18094": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-17T14:04:54.287Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10637,6 +10637,8 @@
       }
     ],
     "message": "- PrimeXBT is hiring <a href=\"https://hashtagweb3.com/sls583?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr341?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Office Manager, SF</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops134?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fiat Operations Lead</a>\n- Virtu Financial is hiring <a href=\"https://hashtagweb3.com/sls747?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Analyst</a>\n- Lido is hiring <a href=\"https://hashtagweb3.com/eng700?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior SecOps Engineer</a>",
-    "slotKey": "2026-12-17:afternoon"
+    "slotKey": "2026-12-17:afternoon",
+    "messageId": 156784,
+    "sentAt": "2026-12-17T14:04:57.770Z"
   }
 }
