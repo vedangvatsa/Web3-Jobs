@@ -308613,7 +308613,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "9db97af1-94f0-4830-906f-231e59c78c5a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa781ef929c86b1aca6af94591c93c4412eb761f5"
     }
   ]
 }
