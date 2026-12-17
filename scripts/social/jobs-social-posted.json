@@ -307612,6 +307612,46 @@
       "attemptId": "03215214-c8c3-4650-b3c7-c12f682cecfd",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "itss",
+      "company": "Stripe",
+      "title": "Indirect Tax Systems Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-17T03:49:39.044Z",
+      "expectedText": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/li",
+      "snapshot": {
+        "id": "7997359",
+        "title": "Indirect Tax Systems Specialist",
+        "company": "Stripe",
+        "link": "https://stripe.com/jobs/search?gh_jid=7997359",
+        "date": "2026-11-23T13:37:34-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Stripe [stripe]",
+        "location": "Seattle, San Francisco, Chicago, New York, Remote",
+        "department": "6430 Tax",
+        "active": true,
+        "dateVerified": true,
+        "slug": "itss"
+      },
+      "payload": {
+        "text": "Stripe is hiring Indirect Tax Systems Specialist: https://hashtagweb3.com/itss/li",
+        "link": {
+          "url": "https://hashtagweb3.com/itss/li",
+          "title": "Indirect Tax Systems Specialist at Stripe | Hashtag Web3",
+          "description": "Join Stripe as Indirect Tax Systems Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/itss.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "32408eac-bd66-4587-8a30-aa98a94518c1",
+      "verification": "creating"
     }
   ]
 }
