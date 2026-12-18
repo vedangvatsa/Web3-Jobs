@@ -320087,7 +320087,8 @@
       },
       "account": "channel:base",
       "attemptId": "163582c2-b9f4-4d49-9e03-483e47aa3df8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xefde8e73415d35e29d11020c809aaf19054fa976"
     }
   ]
 }
