@@ -318977,7 +318977,8 @@
       },
       "account": "profile",
       "attemptId": "a125f094-c561-4a4f-9621-11b3638ca9c0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x835276a69aebfc694c171f145308fc5b9afe1e5a"
     }
   ]
 }
