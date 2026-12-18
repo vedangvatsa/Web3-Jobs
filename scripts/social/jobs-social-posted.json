@@ -315566,6 +315566,36 @@
       "attemptId": "b1514a01-6795-4e00-94cf-80c97a64cbb4",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "infra124",
+      "company": "DFNS",
+      "title": "Principal Infrastructure Engineer, US",
+      "platform": "facebook",
+      "postedAt": "2026-12-18T13:45:16.182Z",
+      "expectedText": "DFNS is hiring Principal Infrastructure Engineer: https://hashtagweb3.com/infra124/fb",
+      "snapshot": {
+        "id": "deel-dfns-bef50426-29e9-4be8-aaf9-19fdaa68da64",
+        "title": "Principal Infrastructure Engineer, US",
+        "company": "DFNS",
+        "link": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
+        "date": "2026-12-16T22:09:16.545Z",
+        "dateVerified": true,
+        "dateSource": "DFNS Careers on Deel",
+        "source": "Deel: DFNS [dfns]",
+        "location": "Remote",
+        "department": "Infrastructure",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "active": true,
+        "slug": "infra124"
+      },
+      "payload": {
+        "message": "DFNS is hiring Principal Infrastructure Engineer: https://hashtagweb3.com/infra124/fb",
+        "link": "https://hashtagweb3.com/infra124/fb"
+      },
+      "attemptId": "2cff8a39-e4c4-486c-893a-61eb6d7fe1c5",
+      "verification": "creating"
     }
   ]
 }
