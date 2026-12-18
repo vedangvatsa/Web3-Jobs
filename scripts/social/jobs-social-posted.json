@@ -317097,7 +317097,8 @@
       },
       "account": "channel:design",
       "attemptId": "b01f5198-f90a-43db-a82d-3a7497dfe193",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2d44a6ad3f2628686ad4c2f70394170ab056b3c6"
     }
   ]
 }
