@@ -19674,7 +19674,7 @@
     "sentAt": "2026-12-18T13:44:30.122Z"
   },
   "38c6ad94-e193-46d7-9198-cf5bc6a6997e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T13:44:32.646Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -19786,6 +19786,8 @@
       }
     ],
     "message": "- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/eng1092?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Low latency Back-End Engineer, Trading Execution</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/pm419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Counsel, Tokenization &amp; Digital Assets</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/dev120?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Developer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/tcns?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Consultant</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/pm737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Product Manager</a>",
-    "slotKey": "2026-12-18:afternoon"
+    "slotKey": "2026-12-18:afternoon",
+    "messageId": 272,
+    "sentAt": "2026-12-18T13:44:35.502Z"
   }
 }
