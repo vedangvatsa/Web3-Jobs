@@ -2433,5 +2433,36 @@
     "slotKey": "2026-12-18:afternoon",
     "messageId": 65900,
     "sentAt": "2026-12-18T13:47:03.231Z"
+  },
+  "b3da366d-34c7-48a2-8f3d-a37e1b8cea35": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T19:42:36.992Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "North Korean hackers stole $7.4 billion in crypto in 2026",
+        "summary": "State-sponsored groups used social engineering and exploits to take the funds, according to blockchain intelligence reports.",
+        "link": "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "North Korean hackers steal record $7.4 billion in crypto through 2026"
+      },
+      {
+        "index": -1,
+        "headline": "SEC permits WisdomTree to offer tokenized and traditional ETF shares",
+        "summary": "The fund will issue identical shares through standard financial systems and as one-for-one convertible blockchain tokens.",
+        "link": "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form"
+      },
+      {
+        "index": -1,
+        "headline": "Vitalik Buterin proposes increasing Ethereum security to 160 bits",
+        "summary": "This change addresses risks from AI-driven cryptanalysis and prepares for upcoming hash-based signature upgrades.",
+        "link": "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target"
+      }
+    ],
+    "slotKey": "2026-12-18:evening"
   }
 }
