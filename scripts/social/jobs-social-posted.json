@@ -313217,7 +313217,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "6fe454b8-c7ec-4205-b2a1-c5fca09bb49b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3fff314fe32577ba3e8a046278f9f6d18543e523"
     }
   ]
 }
