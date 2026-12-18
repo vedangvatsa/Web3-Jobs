@@ -300999,11 +300999,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "04c7caf68292454807b6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T16:42:30.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"BN254 Warning Shows Which Privacy Pools Can Upgrade\": https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.433Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+        "Find independent reporting confirming the event in: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "79a411b037d760a6279c": {
       "source": "CryptoSlate",
@@ -301041,11 +301060,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "c5d11da08d3dd78a0785",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T16:08:04.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused\": https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.505Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+        "Find independent reporting confirming the event in: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "83fe79c0cd6e2f74a752": {
       "source": "Chainwire",
@@ -301339,11 +301377,37 @@
         "The Defiant"
       ],
       "id": "c44a62ba00474562b700",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T21:03:55.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%\": https://beincrypto.com/why-is-bitcoin-up-today-rally/ -> HTTP 403; https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/why-is-bitcoin-up-today-rally/",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:40.913Z"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.642Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+        "Find independent reporting confirming the event in: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "5b88434340b306545a74": {
       "source": "Cointelegraph",
@@ -301544,11 +301608,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a286c71233db09d8e82",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T18:46:46.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Colorado Judge Drops USDT Freeze Requirement for Tether\": https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.759Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Colorado Judge Drops USDT Freeze Requirement for Tether",
+        "Find independent reporting confirming the event in: Colorado Judge Drops USDT Freeze Requirement for Tether",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "64ec28eaee00a0d09d0a": {
       "source": "Bitcoin Magazine",
@@ -301715,11 +301798,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "6786dcf186c874eb6c88",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T16:44:47.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ethereum Clients Prepare for a 200M Gas Limit\": https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.799Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ethereum Clients Prepare for a 200M Gas Limit",
+        "Find independent reporting confirming the event in: Ethereum Clients Prepare for a 200M Gas Limit",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "693e348cce7a000b421b": {
       "source": "The Block",
@@ -301743,11 +301845,37 @@
         "The Defiant"
       ],
       "id": "693e348cce7a000b421b",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-20T16:20:22.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million\": https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966 -> HTTP 403; https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6 -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:40.110Z"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-18T16:52:31.863Z"
+        }
+      ],
+      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+        "Find independent reporting confirming the event in: Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-19"
     },
     "d2f9da1f1cc79799744e": {
       "source": "The Defiant",
@@ -587687,6 +587815,140 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-18T16:52:18.055Z",
           "automatic": true
+        },
+        "04c7caf68292454807b6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"BN254 Warning Shows Which Privacy Pools Can Upgrade\": https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.433Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+            "Find independent reporting confirming the event in: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c5d11da08d3dd78a0785": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused\": https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.505Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+            "Find independent reporting confirming the event in: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c44a62ba00474562b700": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%\": https://beincrypto.com/why-is-bitcoin-up-today-rally/ -> HTTP 403; https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/why-is-bitcoin-up-today-rally/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:40.913Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.642Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+            "Find independent reporting confirming the event in: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1a286c71233db09d8e82": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Colorado Judge Drops USDT Freeze Requirement for Tether\": https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.759Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Colorado Judge Drops USDT Freeze Requirement for Tether",
+            "Find independent reporting confirming the event in: Colorado Judge Drops USDT Freeze Requirement for Tether",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6786dcf186c874eb6c88": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum Clients Prepare for a 200M Gas Limit\": https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.799Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum Clients Prepare for a 200M Gas Limit",
+            "Find independent reporting confirming the event in: Ethereum Clients Prepare for a 200M Gas Limit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "693e348cce7a000b421b": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million\": https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966 -> HTTP 403; https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6 -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:40.110Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-18T16:52:31.863Z"
+            }
+          ],
+          "reviewedAt": "2026-12-18T16:52:47.465Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+            "Find independent reporting confirming the event in: Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
         }
       },
       "baselineSlugs": [
