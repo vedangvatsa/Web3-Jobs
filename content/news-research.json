@@ -292328,11 +292328,17 @@
         "Unchained"
       ],
       "id": "165eb19da3a36d0fb371",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T14:11:58.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "5941b57d4a1ab6d95e79": {
       "source": "CoinDesk",
@@ -292349,11 +292355,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5941b57d4a1ab6d95e79",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T14:00:00.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "6d236b517ceb5d7ddd9b": {
       "source": "The Defiant",
@@ -292625,30 +292637,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "232d7e9ce29778319ea6",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 1,
       "expiresAt": "2026-12-18T16:26:18.000Z",
       "lastSeenAt": "2026-12-16T03:06:14.169Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Chainflip Sets Payout Order for Vault Hack Recovery\": https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-16T03:06:35.831Z"
-        }
-      ],
-      "reviewedAt": "2026-12-16T03:06:46.533Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Chainflip Sets Payout Order for Vault Hack Recovery\": https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Chainflip Sets Payout Order for Vault Hack Recovery",
         "Find independent reporting confirming the event in: Chainflip Sets Payout Order for Vault Hack Recovery",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-16",
-      "nextReviewDate": "2026-12-17"
+      "lastReviewedDay": "2026-12-18",
+      "nextReviewDate": "2026-12-17",
+      "automatic": true
     },
     "fb8b7d2b9d62f050d38c": {
       "source": "Cointelegraph",
@@ -293254,11 +293259,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "2dc415d18545dd9c8744",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T15:46:44.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "0ff572854bd78ee0cee8": {
       "source": "The Defiant",
@@ -293275,11 +293286,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "0ff572854bd78ee0cee8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T15:46:10.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "080b0c598d16533f4602": {
       "source": "The Block",
@@ -293314,7 +293331,7 @@
         "Unchained"
       ],
       "id": "080b0c598d16533f4602",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T13:59:32.000Z",
@@ -293346,7 +293363,13 @@
         "updatedAt": "2026-12-16T03:40:27.215Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "131425ee65ce7960df1f": {
       "source": "Decrypt",
@@ -295321,11 +295344,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ddf9a62bde784ca32258",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T16:14:14.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "92155e3ff67ec72e29ed": {
       "source": "CryptoSlate",
@@ -295342,11 +295371,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "92155e3ff67ec72e29ed",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T16:00:22.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "979928350a8cd6db3864": {
       "source": "BeInCrypto",
@@ -295403,11 +295438,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ba7b0afd1f4549e042ee",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T15:27:17.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "5601936272d80a22312b": {
       "source": "BeInCrypto",
@@ -295464,11 +295505,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "fd567656c6bf5645b4d6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T14:46:28.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "cff45d559b52a2d301e5": {
       "source": "BeInCrypto",
@@ -295525,11 +295572,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "2204bbc59f2eac5e5333",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-16T03:06:14.169Z",
       "attempts": 0,
       "expiresAt": "2026-12-18T14:20:06.000Z",
-      "lastSeenAt": "2026-12-16T03:06:14.169Z"
+      "lastSeenAt": "2026-12-16T03:06:14.169Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-18T16:52:18.055Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-18"
     },
     "ee573f058365c0e80a23": {
       "source": "The Defiant",
@@ -301917,7 +301970,7 @@
         "Unchained"
       ],
       "id": "99e64541da91dd8aea69",
-      "status": "ready",
+      "status": "pending",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 1,
       "expiresAt": "2026-12-20T13:31:40.000Z",
@@ -587547,30 +587600,93 @@
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
         },
-        "99e64541da91dd8aea69": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Repair round 3: restored the preserved draft and hero image, re-read Decrypt, Unchained and Crypto Briefing in full plus the Ethereum Institutional webinar page, confirmed the Dec. 16 disclosure, the seven-expert team, the Binance bunker-mode steps, the Tornado Cash timeline and the Sanso L[1/2,2] estimates against those sources, linked the previously unattributed Binance detail to Unchained, and passed the quality, formatting and typecheck audits at 796 counted words with 4 external source hosts.",
-          "sourceChecks": [
-            {
-              "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-              "outcome": "read"
-            },
-            {
-              "url": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/",
-              "outcome": "read"
-            },
-            {
-              "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
-              "outcome": "read"
-            }
-          ],
-          "reviewedAt": "2026-12-18T14:45:21.494Z",
-          "articleSlug": "efcurvebreak"
+        "165eb19da3a36d0fb371": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "5941b57d4a1ab6d95e79": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "232d7e9ce29778319ea6": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Chainflip Sets Payout Order for Vault Hack Recovery\": https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "2dc415d18545dd9c8744": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "0ff572854bd78ee0cee8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "080b0c598d16533f4602": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "ddf9a62bde784ca32258": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "92155e3ff67ec72e29ed": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "ba7b0afd1f4549e042ee": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "fd567656c6bf5645b4d6": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
+        },
+        "2204bbc59f2eac5e5333": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-18T16:52:18.055Z",
+          "automatic": true
         }
       },
       "baselineSlugs": [
@@ -588218,10 +588334,7 @@
         ],
         "total": 172,
         "checkedAt": "2026-12-18T03:01:46.283Z"
-      },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
-      ]
+      }
     }
   }
 }
