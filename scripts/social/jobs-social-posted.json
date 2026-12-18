@@ -314314,6 +314314,41 @@
       "attemptId": "97b75f8e-4d17-43f2-b0cd-f717413340e7",
       "verification": "verified",
       "postId": "0xf623200ddfea0b223787fff0fbf0382b009f6128"
+    },
+    {
+      "slug": "cmp419",
+      "company": "OKX",
+      "title": "Data Science Director, Compliance & AI",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T10:08:35.660Z",
+      "expectedText": "OKX is hiring Data Science Director, Compliance & AI\n\nhttps://hashtagweb3.com/cmp419/fc",
+      "snapshot": {
+        "id": "8237409003",
+        "title": "Data Science Director, Compliance & AI",
+        "company": "OKX",
+        "link": "https://job-boards.greenhouse.io/okx/jobs/8237409003",
+        "date": "2026-12-16T17:20:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OKX [okx]",
+        "location": "San Jose, CA",
+        "department": "AI-Native Product & Engineering Center",
+        "active": true,
+        "salary": "$250.4k – $375.7k/yr",
+        "slug": "cmp419",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "OKX is hiring Data Science Director, Compliance & AI\n\nhttps://hashtagweb3.com/cmp419/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp419/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "726076ad-1e7d-4730-ae28-0aae8b9d96ee",
+      "verification": "creating"
     }
   ]
 }
