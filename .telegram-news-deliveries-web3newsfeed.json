@@ -2400,5 +2400,36 @@
     "slotKey": "2026-12-18:morning",
     "messageId": 65899,
     "sentAt": "2026-12-18T10:03:09.660Z"
+  },
+  "043032cf-b0ce-4519-8a1b-b593e1f2b639": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T13:46:54.940Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Zcash Network Upgrade 8 Adds Post-Quantum Transparent Payments",
+        "summary": "The update uses Bonsai signatures to enable quantum-resistant transparent transactions starting at block 3,685,000.",
+        "link": "https://hashtagweb3.com/zcashnu8?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zcash activates Network Upgrade 8 with post-quantum transparent payments"
+      },
+      {
+        "index": -1,
+        "headline": "Bank of England caps sterling stablecoin issuance at £40 billion",
+        "summary": "The finalized regulatory framework limits the total value each issuer can circulate within the United Kingdom.",
+        "link": "https://hashtagweb3.com/boestablecoincap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of England sets £40 billion cap on systemic sterling stablecoins"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase adds 11 tokenized iShares ETFs to Base network",
+        "summary": "Non-US investors can now access tokenized versions of BlackRock iShares funds directly on the Base blockchain.",
+        "link": "https://hashtagweb3.com/coinbasebaseetfs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase launches 11 tokenized iShares ETF products on Base"
+      }
+    ],
+    "slotKey": "2026-12-18:afternoon"
   }
 }
