@@ -319517,7 +319517,8 @@
       },
       "account": "channel:growth",
       "attemptId": "41c5c12d-10d4-472f-9c38-040839fea8fe",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
