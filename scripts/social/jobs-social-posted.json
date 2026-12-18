@@ -313687,7 +313687,8 @@
       },
       "account": "channel:product",
       "attemptId": "7d471c88-cb2c-4589-b675-c288a00ca157",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7eec2d6dbc928c360893c531d6c55a54c0a2d4eb"
     }
   ]
 }
