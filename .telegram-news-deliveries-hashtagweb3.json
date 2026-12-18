@@ -3004,7 +3004,7 @@
     "sentAt": "2026-12-17T19:46:31.106Z"
   },
   "bfd25979-2d1f-4d6f-84d7-2d73429f59d6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T10:06:40.029Z",
     "stories": [
       {
@@ -3032,6 +3032,8 @@
         "originalTitle": "SEC Names Three Operators Notifying It of Tokenized Stock Venue Plans"
       }
     ],
-    "slotKey": "2026-12-18:morning"
+    "slotKey": "2026-12-18:morning",
+    "messageId": 156791,
+    "sentAt": "2026-12-18T10:06:51.925Z"
   }
 }
