@@ -317690,7 +317690,8 @@
       },
       "account": "channel:base",
       "attemptId": "e4667387-92ed-4ddd-b4d8-30160e7c309b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1c8cc5dc9cd1b05f75e6e12e7a91e5e3dbfceee8"
     }
   ]
 }
