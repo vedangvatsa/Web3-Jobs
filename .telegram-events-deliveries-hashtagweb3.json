@@ -3264,5 +3264,49 @@
     "slotKey": "2026-12-18:afternoon",
     "messageId": 156792,
     "sentAt": "2026-12-18T13:44:18.559Z"
+  },
+  "2eb055c0-f4a5-457a-bde9-98e66f6a65ba": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T19:40:55.663Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-ftt-lending-london",
+        "slug": "ftt-lending-london-2027",
+        "name": "FTT Lending London 2027",
+        "startDate": "2027-03-17T09:00:00.000Z",
+        "keys": [
+          "premier-ftt-lending-london",
+          "ftt-lending-london-austin",
+          "page:ftt-lending-london-2027:2027-03-17",
+          "url:fintechtalents.com/events/europe/ftt-lending:2027-03-17",
+          "event:fttlendinglondon2027:2027-03-17:london"
+        ]
+      },
+      {
+        "id": "premier-t3-technology-conference",
+        "slug": "t3-technology-conference-las-vegas",
+        "name": "T3 Technology Conference 2027",
+        "startDate": "2027-03-22T09:00:00.000Z",
+        "keys": [
+          "premier-t3-technology-conference",
+          "page:t3-technology-conference-las-vegas:2027-03-22",
+          "event:t3technologyconference2027:2027-03-22:las vegas"
+        ]
+      },
+      {
+        "id": "premier-mining-disrupt-bitcoin-mining-expo",
+        "slug": "mining-disrupt-bitcoin-mining-expo-irving",
+        "name": "Mining Disrupt Bitcoin Mining Expo 2027",
+        "startDate": "2027-03-22T09:00:00.000Z",
+        "keys": [
+          "premier-mining-disrupt-bitcoin-mining-expo",
+          "page:mining-disrupt-bitcoin-mining-expo-irving:2027-03-22",
+          "event:miningdisruptbitcoinminingexpo2027:2027-03-22:irving"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-18:evening"
   }
 }
