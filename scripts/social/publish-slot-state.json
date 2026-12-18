@@ -2175,10 +2175,12 @@
         "articleSlugs": [
           "efcurvebreak"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-18T17:43:56.434Z",
         "buildId": "daily-20261218-50342578775-1",
-        "rolloutId": "daily-20261218-50342578775-1"
+        "rolloutId": "daily-20261218-50342578775-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-18T18:09:35.484Z"
       }
     ]
   }
