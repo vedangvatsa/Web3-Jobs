@@ -1,29 +1,24 @@
 [
   {
-    "slug": "coinbasestockperps",
-    "title": "Coinbase launches 57 single-stock perpetual futures for US traders",
-    "description": "Following CFTC certification under filing 2026-132, Coinbase rolled out 57 single-stock perpetual futures contracts tracking Nvidia, Tesla, Apple, SPY, and QQQ.",
+    "slug": "efcurvebreak",
+    "title": "Ethereum Foundation team found a stronger attack on elliptic curve cryptography, Justin Drake says",
+    "description": "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on Dec. 16, and urged large custodians and Tornado Cash users to move funds.",
     "category": "News",
-    "publishedDate": "2026-12-17"
-  },
-  {
-    "slug": "indiacryptotaxreview",
-    "title": "India's parliamentary panel opposes immediate crypto legalization, urges tax review",
-    "description": "India's Parliamentary Standing Committee on Finance advised against immediate crypto legalization while calling for a review of the 30% tax and 1% TDS rules.",
-    "category": "News",
-    "publishedDate": "2026-12-17"
-  },
-  {
-    "slug": "oslbusinesscheckout",
-    "title": "OSL launches enterprise stablecoin checkout for corporate merchants",
-    "description": "Hong Kong-listed OSL Group introduced OSL Business Checkout, enabling eligible corporate merchants to accept stablecoin payments with local currency settlement.",
-    "category": "News",
-    "publishedDate": "2026-12-17"
+    "publishedDate": "2026-12-18",
+    "image": "/images/news/efcurvebreak.jpg"
   },
   {
     "slug": "bittensorpq",
     "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
     "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.",
+    "category": "News",
+    "publishedDate": "2026-12-17",
+    "image": "https://hashtagweb3.com/og-news.png"
+  },
+  {
+    "slug": "coinbasestockperps",
+    "title": "Coinbase launches 57 single-stock perpetual futures for US traders",
+    "description": "Following CFTC certification under filing 2026-132, Coinbase rolled out 57 single-stock perpetual futures contracts tracking Nvidia, Tesla, Apple, SPY, and QQQ.",
     "category": "News",
     "publishedDate": "2026-12-17",
     "image": "https://hashtagweb3.com/og-news.png"
@@ -35,5 +30,13 @@
     "category": "News",
     "publishedDate": "2026-12-17",
     "image": "/images/news/ecdlogpaper.jpg"
+  },
+  {
+    "slug": "indiacryptotaxreview",
+    "title": "India's parliamentary panel opposes immediate crypto legalization, urges tax review",
+    "description": "India's Parliamentary Standing Committee on Finance advised against immediate crypto legalization while calling for a review of the 30% tax and 1% TDS rules.",
+    "category": "News",
+    "publishedDate": "2026-12-17",
+    "image": "https://hashtagweb3.com/og-news.png"
   }
 ]
