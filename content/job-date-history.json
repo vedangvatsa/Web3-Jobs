@@ -44895,8 +44895,9 @@
     "dateSource": "Lever.JobPosting.datePosted"
   },
   "lever:4a18faf8-2bee-4cf5-bd5f-9fed3d8eebb0": {
-    "date": "2026-11-12T10:30:44.585Z",
-    "dateVerified": true
+    "date": "2026-11-12",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
   },
   "ashby:330bae2f-2f9c-4beb-8cf6-322baa997e55": {
     "date": "2026-11-12T14:51:44.945+00:00",
@@ -69162,6 +69163,581 @@
   },
   "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191146": {
     "date": "2026-12-16T16:25:51+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jobs.solana.com/companies/coingecko/jobs/103152155-full-stack-engineer-l2": {
+    "date": "2026-12-17T09:56:31.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-offchain-4483724614": {
+    "date": "2026-12-17T20:59:17.000Z",
+    "dateVerified": true
+  },
+  "ashby:e3710cbd-806e-4d84-b973-e430dcdade3d": {
+    "date": "2026-12-17T14:34:27.000Z",
+    "dateVerified": true
+  },
+  "ashby:25524c45-f5d4-4fec-93b3-89bc035f379f": {
+    "date": "2026-12-17T14:34:27.000Z",
+    "dateVerified": true
+  },
+  "lever:2e8b0930-3890-444d-8bce-ff30228f9565": {
+    "date": "2026-12-17",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "greenhouse:8497265": {
+    "date": "2026-12-16T20:52:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "https://www.derive.xyz/": {
+    "date": "2026-12-17T14:39:59.000Z",
+    "dateVerified": true
+  },
+  "comeet:blockaid:d8.676": {
+    "date": "2026-12-17T13:19:39.000Z",
+    "dateVerified": true
+  },
+  "https://careers.circle.com/us/en/job/JR101221": {
+    "date": "2026-12-17T11:12:53.000Z",
+    "dateVerified": true
+  },
+  "https://www.etoro.com/about/careers/position/5074057101": {
+    "date": "2026-12-17T13:25:59.000Z",
+    "dateVerified": true
+  },
+  "https://www.etoro.com/about/careers/position/5081356101": {
+    "date": "2026-12-17T13:25:58.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/manufacturing-engineer-capabilities-tube-pipe-at-hadrian-4476630202": {
+    "date": "2026-12-17T16:07:37.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/federal-portfolio-manager-at-hadrian-4501610931": {
+    "date": "2026-12-17T16:07:37.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/director-cost-accounting-at-hadrian-4501100053": {
+    "date": "2026-12-17T16:07:36.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/quality-specialist-at-hadrian-4500368621": {
+    "date": "2026-12-17T16:07:36.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/all-levels-software-engineer-builder-tools-at-hadrian-4501197368": {
+    "date": "2026-12-17T16:07:35.000Z",
+    "dateVerified": true
+  },
+  "https://www.linkedin.com/jobs/view/director-of-product-factory-operations-at-hadrian-4501100054": {
+    "date": "2026-12-17T16:07:35.000Z",
+    "dateVerified": true
+  },
+  "ashby:d16b386a-bc30-412e-8859-1c35f7c19235": {
+    "date": "2026-12-17T12:51:45.000Z",
+    "dateVerified": true
+  },
+  "ashby:2eea171f-b901-4052-8799-479bbfa097d4": {
+    "date": "2026-12-17T12:51:44.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:5057152101": {
+    "date": "2026-12-17T01:39:53-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5082694101": {
+    "date": "2026-12-17T05:54:53-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8419947": {
+    "date": "2026-12-17T03:59:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8499408": {
+    "date": "2026-12-17T14:58:09-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8325189": {
+    "date": "2026-12-17T13:01:53-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8496305": {
+    "date": "2026-12-17T13:01:49-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8477960": {
+    "date": "2026-12-17T06:46:30-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8485545": {
+    "date": "2026-12-17T14:28:24-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8486347": {
+    "date": "2026-12-17T11:34:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8462863": {
+    "date": "2026-12-17T01:18:18-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8477560": {
+    "date": "2026-12-17T16:21:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8488861": {
+    "date": "2026-12-17T08:02:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8499597": {
+    "date": "2026-12-17T16:52:04-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8485330": {
+    "date": "2026-12-17T17:47:48-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498908": {
+    "date": "2026-12-17T13:02:43-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498860": {
+    "date": "2026-12-17T14:08:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498692": {
+    "date": "2026-12-17T18:05:23-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498684": {
+    "date": "2026-12-17T15:23:58-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498696": {
+    "date": "2026-12-17T15:39:46-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8457759": {
+    "date": "2026-12-17T14:11:32-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8430344": {
+    "date": "2026-12-17T17:59:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8333782": {
+    "date": "2026-12-17T13:20:42-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8457021": {
+    "date": "2026-12-17T12:59:36-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8496628": {
+    "date": "2026-12-17T11:26:17-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4558343009": {
+    "date": "2026-12-17T15:24:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5513097008": {
+    "date": "2026-12-17T16:38:16-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5503646008": {
+    "date": "2026-12-17T17:00:24-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5504387008": {
+    "date": "2026-12-17T15:50:48-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5083297101": {
+    "date": "2026-12-17T12:21:54-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6298408004": {
+    "date": "2026-12-17T12:51:33-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5075931101": {
+    "date": "2026-12-17T04:07:11-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8238347003": {
+    "date": "2026-12-17T20:39:57-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8237536003": {
+    "date": "2026-12-16T22:51:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8237534003": {
+    "date": "2026-12-16T22:36:20-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6292850003": {
+    "date": "2025-06-05T21:17:28-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8237529003": {
+    "date": "2026-12-16T22:23:59-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7985107003": {
+    "date": "2026-09-03T03:00:41-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8238095003": {
+    "date": "2026-12-17T14:02:47-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8238342003": {
+    "date": "2026-12-17T20:40:29-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8238344003": {
+    "date": "2026-12-17T20:41:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8237525003": {
+    "date": "2026-12-16T22:24:22-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8238334003": {
+    "date": "2026-12-17T20:41:24-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8237523003": {
+    "date": "2026-12-16T22:05:01-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5079283101": {
+    "date": "2026-12-17T00:47:36-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5082396101": {
+    "date": "2026-12-17T00:55:25-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5028795101": {
+    "date": "2026-12-17T11:17:53-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5080497101": {
+    "date": "2026-12-17T10:28:33-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5078856101": {
+    "date": "2026-12-16T22:21:11-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5079285101": {
+    "date": "2026-12-17T00:42:05-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5078139101": {
+    "date": "2026-12-17T01:24:52-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498382": {
+    "date": "2026-07-01T04:14:30-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8498383": {
+    "date": "2026-07-01T04:14:30-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4765370005": {
+    "date": "2026-12-17T06:36:56-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6294594004": {
+    "date": "2026-12-17T07:28:00-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6294581004": {
+    "date": "2026-12-17T07:24:39-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8497519": {
+    "date": "2026-12-17T01:43:56-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:7340244": {
+    "date": "2025-10-22T02:41:18-04:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8499282": {
+    "date": "2026-12-17T15:42:37-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8487400": {
+    "date": "2026-12-17T08:48:17-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8416864": {
+    "date": "2026-12-17T11:02:41-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8355488": {
+    "date": "2026-11-09T09:57:25-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "lever:48c6cabf-8e58-4226-a89b-38176f61d7e5": {
+    "date": "2026-12-17",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:3bf58167-6d8c-445d-a514-92d6b40daa67": {
+    "date": "2026-12-17",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:410c3285-0f31-4667-8544-932dd51ebc8b": {
+    "date": "2026-12-17",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:c09162bf-2d0b-4698-9041-d833d454c75c": {
+    "date": "2026-04-18",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:6a374f96-664c-41b6-8f2a-580be9ef3c97": {
+    "date": "2026-04-17",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "ashby:611472be-800f-4c85-907d-d864d515fbe2": {
+    "date": "2026-12-17T18:48:31.448+00:00",
+    "dateVerified": true
+  },
+  "ashby:ddceca80-3bf8-42c0-84ca-39d5ad09f736": {
+    "date": "2026-12-17T21:19:36.922+00:00",
+    "dateVerified": true
+  },
+  "ashby:507099e8-0ed9-40ed-8db8-96980f367a4f": {
+    "date": "2026-12-17T19:23:25.951+00:00",
+    "dateVerified": true
+  },
+  "ashby:d8d6d3a5-2492-47ce-aebd-a2ac03784a92": {
+    "date": "2026-12-17T18:16:39.112+00:00",
+    "dateVerified": true
+  },
+  "ashby:23198e82-f48b-4157-a55c-1eb2c6a91dce": {
+    "date": "2026-12-17T23:04:19.727+00:00",
+    "dateVerified": true
+  },
+  "ashby:5a3c2b03-311d-4735-bbf5-ecabc4ba2c8f": {
+    "date": "2026-12-17T21:45:40.238+00:00",
+    "dateVerified": true
+  },
+  "ashby:e812c664-c12f-455e-8f9e-854b7c277907": {
+    "date": "2026-12-17T12:20:55.429+00:00",
+    "dateVerified": true
+  },
+  "ashby:4d036cfb-c02c-4b48-a97e-366ce83a9199": {
+    "date": "2026-12-17T18:52:32.148+00:00",
+    "dateVerified": true
+  },
+  "ashby:17d180e4-4183-4e30-9e2b-e41f106f8fb6": {
+    "date": "2026-12-17T19:43:42.713+00:00",
+    "dateVerified": true
+  },
+  "ashby:9658c497-b8a6-476c-9234-b5d16af433ba": {
+    "date": "2026-12-17T23:32:21.580+00:00",
+    "dateVerified": true
+  },
+  "ashby:9afad83c-a04f-4f42-80a3-a2dfdc999d93": {
+    "date": "2026-12-17T23:33:19.797+00:00",
+    "dateVerified": true
+  },
+  "ashby:361a5ead-f053-41f5-b233-428ba80cb17b": {
+    "date": "2026-12-18T00:44:13.773+00:00",
+    "dateVerified": true
+  },
+  "ashby:14cb0a2f-ad6d-4c6a-8e68-646810f78cff": {
+    "date": "2026-12-18T00:31:25.420+00:00",
+    "dateVerified": true
+  },
+  "ashby:6e602643-8cbf-4cb0-9afa-7e91fad7243f": {
+    "date": "2026-12-18T00:32:20.113+00:00",
+    "dateVerified": true
+  },
+  "ashby:06623104-eff8-4c54-b13a-1432e129e59e": {
+    "date": "2026-12-18T00:33:03.352+00:00",
+    "dateVerified": true
+  },
+  "ashby:fe47ed58-84bb-4693-b22a-b4348cb479b3": {
+    "date": "2026-12-18T00:34:37.201+00:00",
+    "dateVerified": true
+  },
+  "ashby:3bb7c5ed-6598-4fd2-8192-30ac185589be": {
+    "date": "2026-12-18T00:35:06.648+00:00",
+    "dateVerified": true
+  },
+  "ashby:6de709da-633b-4900-947b-aa39d83a47cf": {
+    "date": "2026-12-17T21:56:17.002+00:00",
+    "dateVerified": true
+  },
+  "ashby:4d32d262-c91a-4a1e-ae51-b1c71d1d3e4d": {
+    "date": "2026-12-17T21:44:22.971+00:00",
+    "dateVerified": true
+  },
+  "ashby:6ddf3b02-058e-42e0-b5f6-796a2b44a10a": {
+    "date": "2026-12-17T18:32:38.888+00:00",
+    "dateVerified": true
+  },
+  "ashby:3fdb44fa-8285-4080-b840-bc645f8fef05": {
+    "date": "2026-12-17T18:15:49.029+00:00",
+    "dateVerified": true
+  },
+  "ashby:eddcc301-f7bd-4765-ae06-67ac15f5fd76": {
+    "date": "2026-12-17T01:07:06.937+00:00",
+    "dateVerified": true
+  },
+  "ashby:a5770058-be8c-41a2-81c8-bfc25c7a39e0": {
+    "date": "2026-12-17T15:21:13.498+00:00",
+    "dateVerified": true
+  },
+  "workable:6046025298": {
+    "date": "2026-12-17T00:00:00.000Z",
+    "dateVerified": true
+  },
+  "https://tether.recruitee.com/o/ai-researcher-worldwide": {
+    "date": "2026-12-17T14:56:34Z",
+    "dateVerified": true
+  },
+  "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-5": {
+    "date": "2026-12-17T10:44:32Z",
+    "dateVerified": true
+  },
+  "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-4": {
+    "date": "2026-12-17T10:40:58Z",
+    "dateVerified": true
+  },
+  "breezy:bitdeer.breezy.hr:581df0da468b": {
+    "date": "2026-12-17",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/581df0da468b-hpc-server-hardware-architect",
+      "checkedAt": "2026-12-18T01:54:54.547Z",
+      "bodySha256": "f53d645cb82a7805f5ea9b62980bdd38e9b54e10d4c6adc15f8e9ca2b041e2bb",
+      "provider": "breezy",
+      "datePosted": "2026-12-17"
+    }
+  },
+  "breezy:bitdeer.breezy.hr:df580e10969f": {
+    "date": "2026-12-16",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/df580e10969f-legal-counsel-senior-legal-counsel-export-control-sanctions",
+      "checkedAt": "2026-12-18T01:54:54.547Z",
+      "bodySha256": "8d8b646810df3fc439d23cefc34348e18223f809b84c0a82e90f93158ee011c9",
+      "provider": "breezy",
+      "datePosted": "2026-12-16"
+    }
+  },
+  "comeet:hypernative:31.77b": {
+    "date": "2026-12-17T18:37:21Z",
+    "dateVerified": true,
+    "dateSource": "Comeet.positions.datePosted"
+  },
+  "https://jobs.ripio.com/jobs/8885534-analista-de-legales-jr-contrato-por-tiempo-determinado": {
+    "date": "2026-12-14T19:12:26.000Z",
+    "dateVerified": true,
+    "dateSource": "Teamtailor.jobs.rss"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191609": {
+    "date": "2026-12-17T19:50:35+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191611": {
+    "date": "2026-12-17T19:52:32+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542": {
+    "date": "2026-12-17T23:58:31+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191610": {
+    "date": "2026-12-17T20:44:06+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191672": {
+    "date": "2026-12-17T06:48:56+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
   }
