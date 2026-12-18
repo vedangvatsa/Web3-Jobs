@@ -302098,9 +302098,9 @@
         "Unchained"
       ],
       "id": "99e64541da91dd8aea69",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T13:31:40.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "articleSlug": "efcurvebreak",
@@ -302124,7 +302124,7 @@
         "mustReview": true
       },
       "reason": "verified-event",
-      "note": "Repair round 3: restored the preserved draft and hero image, re-read Decrypt, Unchained and Crypto Briefing in full plus the Ethereum Institutional webinar page, confirmed the Dec. 16 disclosure, the seven-expert team, the Binance bunker-mode steps, the Tornado Cash timeline and the Sanso L[1/2,2] estimates against those sources, linked the previously unattributed Binance detail to Unchained, and passed the quality, formatting and typecheck audits at 796 counted words with 4 external source hosts.",
+      "note": "Repair round 2: restored the staged draft and hero image, re-read Decrypt and Unchained in full against the draft, confirmed the Dec. 16 webinar disclosure, the seven-expert team, Zhang's AI-assisted preprint and 8-million-x estimate, Sanso's L[1/2,2] numbers, the Binance bunker-mode steps and the Tornado Cash timeline, dropped the stale cryptobriefing link that returned HTTP 403, verified all four outbound links return 200, and passed the quality, formatting and typecheck audits at 801 counted words with 4 external source hosts.",
       "sourceChecks": [
         {
           "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -302135,15 +302135,11 @@
           "outcome": "read"
         },
         {
-          "url": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/",
-          "outcome": "read"
-        },
-        {
           "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-18T14:45:21.494Z",
+      "reviewedAt": "2026-12-18T17:41:46.081Z",
       "lastReviewedDay": "2026-12-18",
       "lastValidationErrors": [
         "Source link HTTP 403: https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
@@ -587949,6 +587945,27 @@
             "Find independent reporting confirming the event in: Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "99e64541da91dd8aea69": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Repair round 2: restored the staged draft and hero image, re-read Decrypt and Unchained in full against the draft, confirmed the Dec. 16 webinar disclosure, the seven-expert team, Zhang's AI-assisted preprint and 8-million-x estimate, Sanso's L[1/2,2] numbers, the Binance bunker-mode steps and the Tornado Cash timeline, dropped the stale cryptobriefing link that returned HTTP 403, verified all four outbound links return 200, and passed the quality, formatting and typecheck audits at 801 counted words with 4 external source hosts.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-18T17:41:46.081Z",
+          "articleSlug": "efcurvebreak"
         }
       },
       "baselineSlugs": [
