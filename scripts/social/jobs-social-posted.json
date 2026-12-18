@@ -319763,7 +319763,8 @@
       },
       "account": "profile",
       "attemptId": "5913d827-410a-4e5e-927d-a00e01a5e7ca",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x90c1bb6ebd569ee9b6c633ac403b5fc800955c89"
     }
   ]
 }
