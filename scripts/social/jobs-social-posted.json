@@ -317900,7 +317900,8 @@
       },
       "account": "channel:design",
       "attemptId": "e44b3e80-e2ed-4732-9c0a-18f75c26c6ae",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x30c7963ceea481379bc6ba14366905de901cb292"
     }
   ]
 }
