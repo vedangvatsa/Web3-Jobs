@@ -301927,22 +301927,34 @@
         "id": "99e64541da91dd8aea69",
         "day": "2026-12-18",
         "articleSlug": "efcurvebreak",
-        "note": "Restored staged draft and image; rechecking sources and audits before recording outcome.",
+        "note": "Read Decrypt, Unchained and Crypto Briefing in full plus the Ethereum Institutional webinar page; The Block and BeInCrypto return 403. Drafting now.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
             "outcome": "read"
           },
           {
-            "url": "https://beincrypto.com/ethereum-foundation-attack-bitcoin-cryptography/",
+            "url": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/",
             "outcome": "read"
           },
           {
             "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
             "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://beincrypto.com/ethereum-foundation-attack-bitcoin-cryptography/",
+            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-18T03:34:13.674Z",
+        "updatedAt": "2026-12-18T13:52:07.870Z",
         "approved": false,
         "mustReview": true
       }
