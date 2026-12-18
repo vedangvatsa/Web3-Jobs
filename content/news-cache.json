@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-17T22:58:47.475Z",
+  "generatedAt": "2026-12-18T01:52:03.398Z",
   "items": [
+    {
+      "title": "Circle Launches PQ Registry for Post-Quantum Wallet Key Records",
+      "link": "https://blockchain.news/news/circle-launches-pq-registry-post-quantum-wallets",
+      "pubDate": "Fri, 18 Dec 2026 00:27:20 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Circle introduces the PQ Registry, an onchain infrastructure to link wallet addresses to post-quantum keys, addressing ownership challenges in a quant...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 00:18:02 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exp...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa...",
+      "source": "Decrypt"
+    },
     {
       "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
       "link": "https://blockchain.news/news/crypto-theft-record-10-billion-2026",
@@ -8,14 +32,6 @@
       "creator": "Blockchain.News",
       "contentSnippet": "Crypto theft surged to $10 billion in 2026, driven by the $6.4B Binance hack and North Korea-linked attacks. (Read More)",
       "source": "Blockchain.News"
-    },
-    {
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ...",
-      "source": "Decrypt"
     },
     {
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -80,14 +96,6 @@
       "creator": "Jona Jaupi",
       "contentSnippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market p...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-      "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
-      "source": "The Block"
     },
     {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -223,14 +231,6 @@
       "pubDate": "Thu, 17 Dec 2026 15:02:26 GMT",
       "creator": "Blockchain.News",
       "contentSnippet": "Binance launches free hubs in Kyiv and Odesa to provide warmth, power, and internet access during Ukraine's energy crisis, open through March 2027. (R...",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "Avalanche Launches Quill for Post-Quantum Blockchain Security",
-      "link": "https://blockchain.news/news/avalanche-quill-post-quantum-security",
-      "pubDate": "Thu, 17 Dec 2026 14:20:38 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Ava Labs introduces Quill, enabling quantum-resistant cryptography for smart accounts on Avalanche's testnet L1. (Read More)",
       "source": "Blockchain.News"
     },
     {
@@ -487,14 +487,6 @@
       "pubDate": "Wed, 16 Dec 2026 10:05:34 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 08:43:09 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
       "source": "Cointelegraph"
     },
     {
