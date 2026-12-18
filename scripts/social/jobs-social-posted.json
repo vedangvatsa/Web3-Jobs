@@ -318454,7 +318454,8 @@
       },
       "account": "channel:founders",
       "attemptId": "ef7e23d6-e892-4c09-bc9a-d351a2bcf9e3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x477fdd39aaf7096e054b930d6d63a561c6cd9be1"
     }
   ]
 }
