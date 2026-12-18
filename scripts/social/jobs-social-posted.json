@@ -313836,6 +313836,58 @@
       "attemptId": "ff7bd023-f5c3-4677-af8d-fb63e75c1393",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mkt307",
+      "company": "Moon",
+      "title": "Head of Growth Marketing",
+      "platform": "linkedin",
+      "postedAt": "2026-12-18T10:01:50.299Z",
+      "expectedText": "Moon is hiring Head of Growth Marketing: https://hashtagweb3.com/mkt307/li",
+      "snapshot": {
+        "id": "moon-growth-20261217",
+        "title": "Head of Growth Marketing",
+        "company": "Moon",
+        "link": "mailto:jesse@paywithmoon.com",
+        "applyUrl": "mailto:jesse@paywithmoon.com",
+        "date": "2026-12-17T04:44:33+05:30",
+        "dateVerified": true,
+        "dateSource": "Wellfound.JobPosting.datePosted",
+        "source": "Direct: Moon [paywithmoon]",
+        "location": "Remote (Global)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "type": "Full-time",
+        "skills": [
+          "Growth Marketing",
+          "Bitcoin",
+          "Stablecoins",
+          "Payments",
+          "Fintech",
+          "Social Media"
+        ],
+        "active": true,
+        "slug": "mkt307"
+      },
+      "payload": {
+        "text": "Moon is hiring Head of Growth Marketing: https://hashtagweb3.com/mkt307/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mkt307/li",
+          "title": "Head of Growth Marketing at Moon | Hashtag Web3",
+          "description": "Join Moon as Head of Growth Marketing. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mkt307.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "fff54ef9-caba-4c89-86e8-70a159f6b72f",
+      "verification": "creating"
     }
   ]
 }
