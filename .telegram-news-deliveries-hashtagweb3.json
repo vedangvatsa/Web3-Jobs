@@ -3035,5 +3035,36 @@
     "slotKey": "2026-12-18:morning",
     "messageId": 156791,
     "sentAt": "2026-12-18T10:06:51.925Z"
+  },
+  "67ad5c40-02c6-4114-9b67-999a34940b22": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T13:48:31.302Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Thailand SEC receives no spot crypto ETF applications",
+        "summary": "Asset managers discussed spot products with the regulator, which cannot yet confirm a launch date for the funds.",
+        "link": "https://hashtagweb3.com/thailandapplicants?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Thailand SEC has received no crypto ETF applications"
+      },
+      {
+        "index": -1,
+        "headline": "Aerodrome and Velodrome merge into new exchange Aero",
+        "summary": "The platforms combined across seven networks, consolidating tokens into AERO and converting locked positions to sAERO.",
+        "link": "https://hashtagweb3.com/aeromerge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aero launches as Aerodrome and Velodrome merge across seven chains"
+      },
+      {
+        "index": -1,
+        "headline": "Malaysia launches SSDS+ platform for tokenized bonds and sukuk",
+        "summary": "This distributed ledger system provides 24/7 settlement and safekeeping for digital securities via the RENTAS+ payment network.",
+        "link": "https://hashtagweb3.com/malayssds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank Negara Malaysia launches SSDS+ platform for tokenized bonds and sukuk"
+      }
+    ],
+    "slotKey": "2026-12-18:afternoon"
   }
 }
