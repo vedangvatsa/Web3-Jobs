@@ -2164,6 +2164,22 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-17T10:51:44.315Z"
       }
+    ],
+    "2026-12-18": [
+      {
+        "date": "2026-12-18",
+        "id": "50342578775-1",
+        "sourceCommit": "9e2667dbf31cf2f45b81fd15b3d42b107517e98f",
+        "jobsCheckedAt": "2026-12-18T03:00:14.016Z",
+        "newsCompletedAt": "2026-12-18T17:42:32.452Z",
+        "articleSlugs": [
+          "efcurvebreak"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-18T17:43:56.434Z",
+        "buildId": "daily-20261218-50342578775-1",
+        "rolloutId": "daily-20261218-50342578775-1"
+      }
     ]
   }
 }
