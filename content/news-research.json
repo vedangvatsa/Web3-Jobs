@@ -302108,7 +302108,7 @@
         "id": "99e64541da91dd8aea69",
         "day": "2026-12-18",
         "articleSlug": "efcurvebreak",
-        "note": "Repair round 3: restored draft and image from recovery. Re-reading sources and re-running audits before recording an outcome.",
+        "note": "Research round 2 retry: restored draft staged in recovery. Re-reading Decrypt, Unchained and the Ethereum Institutional webinar page, then re-running audits before recording the outcome.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -302119,7 +302119,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-18T14:36:09.434Z",
+        "updatedAt": "2026-12-18T17:14:29.880Z",
         "approved": false,
         "mustReview": true
       },
