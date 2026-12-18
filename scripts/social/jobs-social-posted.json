@@ -320269,6 +320269,41 @@
       "attemptId": "123bad84-e966-443c-9a8d-3c534a3bbe3d",
       "verification": "verified",
       "postId": "0xa1e6f92c20e6729cb6019ad6c4408e872c30f94e"
+    },
+    {
+      "slug": "eng1372",
+      "company": "Gauntlet",
+      "title": "Software Engineer (Early Career)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T23:14:20.214Z",
+      "expectedText": "Gauntlet is hiring Software Engineer\n\nhttps://hashtagweb3.com/eng1372/fc",
+      "snapshot": {
+        "id": "2e8b0930-3890-444d-8bce-ff30228f9565",
+        "title": "Software Engineer (Early Career)",
+        "company": "Gauntlet",
+        "link": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Gauntlet [gauntlet]",
+        "location": "New York City / San Francisco / Los Angeles / Remote",
+        "workplaceType": "remote",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1372"
+      },
+      "payload": {
+        "text": "Gauntlet is hiring Software Engineer\n\nhttps://hashtagweb3.com/eng1372/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1372/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "cde62403-5dc3-4405-8fca-22b6ac40708a",
+      "verification": "creating"
     }
   ]
 }
