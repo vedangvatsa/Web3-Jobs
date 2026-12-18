@@ -1,13 +1,69 @@
 {
-  "generatedAt": "2026-12-18T01:52:03.398Z",
+  "generatedAt": "2026-12-18T09:59:50.160Z",
   "items": [
     {
-      "title": "Circle Launches PQ Registry for Post-Quantum Wallet Key Records",
-      "link": "https://blockchain.news/news/circle-launches-pq-registry-post-quantum-wallets",
-      "pubDate": "Fri, 18 Dec 2026 00:27:20 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Circle introduces the PQ Registry, an onchain infrastructure to link wallet addresses to post-quantum keys, addressing ownership challenges in a quant...",
-      "source": "Blockchain.News"
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 09:54:19 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "pubDate": "Fri, 18 Dec 2026 09:19:56 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for crypt...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 07:24:15 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "pubDate": "Fri, 18 Dec 2026 05:40:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devasta...",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 04:43:46 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "pubDate": "Fri, 18 Dec 2026 02:36:49 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+      "source": "The Block"
+    },
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 01:45:14 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -24,14 +80,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
-      "link": "https://blockchain.news/news/crypto-theft-record-10-billion-2026",
-      "pubDate": "Thu, 17 Dec 2026 22:44:39 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Crypto theft surged to $10 billion in 2026, driven by the $6.4B Binance hack and North Korea-linked attacks. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -58,28 +106,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
-      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
-      "pubDate": "Thu, 17 Dec 2026 20:49:03 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs, alongside crypto, in a single app with 24/5 trading and tokenized securities functionality. (Read ...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
       "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
       "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000",
       "creator": "Krisztian Sandor",
       "contentSnippet": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
       "source": "Coindesk"
-    },
-    {
-      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-      "pubDate": "Thu, 17 Dec 2026 20:22:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum comput...",
-      "source": "The Block"
     },
     {
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -96,6 +128,14 @@
       "creator": "Jona Jaupi",
       "contentSnippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market p...",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+      "source": "The Block"
     },
     {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -138,14 +178,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Injective (INJ) One Launches as Unified Platform for Onchain Finance",
-      "link": "https://blockchain.news/news/injective-one-launch-onchain-finance",
-      "pubDate": "Thu, 17 Dec 2026 17:29:35 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Injective (INJ) One integrates onboarding, staking, cross-chain swaps, and portfolio management into a single app, replacing Injective Hub. (Read More...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
       "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
@@ -176,14 +208,6 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
       "source": "The Block"
-    },
-    {
-      "title": "Post-Quantum Data Availability: Challenges for Rollups Ahead of 2027",
-      "link": "https://blockchain.news/news/post-quantum-data-availability-rollups-2027",
-      "pubDate": "Thu, 17 Dec 2026 16:30:08 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The transition to post-quantum cryptography in 2027 poses challenges for rollups, particularly in data availability and KZG dependency. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
@@ -226,12 +250,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Binance Opens Free Community Hubs in Kyiv and Odesa Amid Energy Crisis",
-      "link": "https://blockchain.news/news/binance-community-hubs-kyiv-odesa",
-      "pubDate": "Thu, 17 Dec 2026 15:02:26 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance launches free hubs in Kyiv and Odesa to provide warmth, power, and internet access during Ukraine's energy crisis, open through March 2027. (R...",
-      "source": "Blockchain.News"
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -314,36 +338,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
-      "pubDate": "Thu, 17 Dec 2026 05:09:21 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
-      "source": "The Block"
-    },
-    {
-      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-      "pubDate": "Thu, 17 Dec 2026 04:35:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to...",
-      "source": "The Block"
-    },
-    {
       "title": "Robinhood joins crypto firms seeking US national bank charters",
       "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
       "creator": "Felix Ng",
       "contentSnippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "pubDate": "Wed, 16 Dec 2026 22:35:09 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "source": "The Block"
     },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -418,22 +418,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-      "pubDate": "Wed, 16 Dec 2026 18:12:13 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-      "source": "The Block"
-    },
-    {
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "pubDate": "Wed, 16 Dec 2026 17:53:34 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
@@ -450,22 +434,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 13:15:00 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 13:05:34 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "pubDate": "Wed, 16 Dec 2026 13:01:02 +0000",
@@ -474,27 +442,19 @@
       "source": "Decrypt"
     },
     {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 10:26:07 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 10:05:34 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
       "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
       "pubDate": "Tue, 15 Dec 2026 18:46:03 +0000",
       "creator": "Staff",
       "contentSnippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "pubDate": "Tue, 15 Dec 2026 18:16:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admiss...",
       "source": "Decrypt"
     },
     {
