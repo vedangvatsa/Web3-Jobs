@@ -316557,7 +316557,8 @@
       },
       "account": "profile",
       "attemptId": "ac30b711-a3ec-4017-aabc-96b7b8284ae7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x92904a088c86d3c91a3fcace1360a9237c9dd21a"
     }
   ]
 }
