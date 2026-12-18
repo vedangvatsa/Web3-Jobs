@@ -314132,7 +314132,8 @@
       },
       "account": "channel:web3",
       "attemptId": "4537e5b4-7cf4-4f8d-a46c-d431f1c734a0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3eca64e449645640699c9a847400718756934d06"
     }
   ]
 }
