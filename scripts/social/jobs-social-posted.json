@@ -318384,7 +318384,8 @@
       },
       "account": "channel:developers",
       "attemptId": "4078e1f4-1440-49ac-8989-b7301756de9a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8b8f75d812d9a84c8d772b2555223159bed2f819"
     }
   ]
 }
