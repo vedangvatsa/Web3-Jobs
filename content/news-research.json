@@ -301927,7 +301927,7 @@
         "id": "99e64541da91dd8aea69",
         "day": "2026-12-18",
         "articleSlug": "efcurvebreak",
-        "note": "Restored staged draft and image for repair review; re-reading sources and running audits.",
+        "note": "Repair round 3: restored draft and image from recovery. Re-reading sources and re-running audits before recording an outcome.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -301936,17 +301936,9 @@
           {
             "url": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
             "outcome": "read"
-          },
-          {
-            "url": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/",
-            "outcome": "read"
-          },
-          {
-            "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
-            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-18T14:18:41.435Z",
+        "updatedAt": "2026-12-18T14:36:09.434Z",
         "approved": false,
         "mustReview": true
       }
