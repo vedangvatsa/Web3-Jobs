@@ -315367,7 +315367,8 @@
       },
       "account": "channel:ai",
       "attemptId": "600c41dc-3186-456c-8093-f0f32436878e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfd308d208ffc79c8f99fb6f61fd47a773d732a99"
     }
   ]
 }
