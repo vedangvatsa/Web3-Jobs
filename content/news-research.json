@@ -301963,7 +301963,10 @@
         }
       ],
       "reviewedAt": "2026-12-18T14:45:21.494Z",
-      "lastReviewedDay": "2026-12-18"
+      "lastReviewedDay": "2026-12-18",
+      "lastValidationErrors": [
+        "Source link HTTP 403: https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
+      ]
     },
     "7d09fb207ae2f9e7bfd2": {
       "source": "The Defiant",
@@ -588216,7 +588219,9 @@
         "total": 172,
         "checkedAt": "2026-12-18T03:01:46.283Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
+      ]
     }
   }
 }
