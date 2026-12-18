@@ -2369,7 +2369,7 @@
     "rejectedReason": "stale reservation cleared"
   },
   "199e4cff-ccfe-4f5f-8916-9039ab9f2d9d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T10:03:01.277Z",
     "stories": [
       {
@@ -2397,6 +2397,8 @@
         "originalTitle": "OSL launches enterprise stablecoin checkout for corporate merchants"
       }
     ],
-    "slotKey": "2026-12-18:morning"
+    "slotKey": "2026-12-18:morning",
+    "messageId": 65899,
+    "sentAt": "2026-12-18T10:03:09.660Z"
   }
 }

@@ -208,6 +208,9 @@
   "https://hashtagweb3.com/nba?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/vaneckbuilder?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/zcgstream?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ecdlogpaper?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/indiacryptotaxreview?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/oslbusinesscheckout?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -624,6 +627,12 @@
   "VanEck Lists Wealth Builder ETF With Bitcoin Exposure",
   "Zcash Proposal Suggests Halting Community Grant Funding",
   "Zcash Co-Founder Proposes Ending Grants Funding Stream",
+  "Developers Dismiss AI Paper Claiming Faster Bitcoin Key Attack",
+  "AI-assisted preprint claims faster elliptic-curve attack, developers see no practical Bitcoin threat",
+  "Indian Panel Rejects Immediate Crypto Legalization, Suggests Tax Review",
+  "India's parliamentary panel opposes immediate crypto legalization, urges tax review",
+  "OSL Group launches stablecoin checkout for corporate merchants",
+  "OSL launches enterprise stablecoin checkout for corporate merchants",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -832,5 +841,8 @@
   "fp:16m|brokerag|business|cloud|cmt|comput|derivativ|desk|digital|hardwar",
   "fp:agreement|basketball|cftc|designat|exchang|integrity|kalshi|leagu|nam|nba",
   "fp:allocation|bond|builder|combin|etf|exposur|gold|list|nys|percent",
-  "fp:125m|an8|becaus|block|community|draft|end|founder|grant|halt"
+  "fp:125m|an8|becaus|block|community|draft|end|founder|grant|halt",
+  "fp:assist|attack|break|claim|cryptographic|curv|dismiss|effectiv|elliptic|exist",
+  "fp:and1|committe|deduct|immediat|india|indian|legalization|oppos|panel|parliamentary",
+  "fp:accept|business|can|checkout|corporat|currency|eligibl|group|local|merchant"
 ]
