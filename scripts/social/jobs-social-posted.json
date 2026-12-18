@@ -318078,7 +318078,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "84228855-4d76-4c8c-9052-3fb49d2553df",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Buffer X request failed: HTTP 429"
     }
   ]
 }
