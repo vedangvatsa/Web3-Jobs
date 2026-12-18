@@ -312940,6 +312940,50 @@
       "attemptId": "6b72e042-b2f5-47ea-91dc-1ed529b9146c",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Friday, 18-Dec-26 02:02:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A3u9Koqkx5gEBl9QkFhKWzz\"}"
+    },
+    {
+      "slug": "mkt307",
+      "company": "Moon",
+      "title": "Head of Growth Marketing",
+      "platform": "bluesky",
+      "postedAt": "2026-12-18T10:01:50.299Z",
+      "expectedText": "Moon is hiring Head of Growth Marketing: https://hashtagweb3.com/mkt307/bsky",
+      "snapshot": {
+        "id": "moon-growth-20261217",
+        "title": "Head of Growth Marketing",
+        "company": "Moon",
+        "link": "mailto:jesse@paywithmoon.com",
+        "applyUrl": "mailto:jesse@paywithmoon.com",
+        "date": "2026-12-17T04:44:33+05:30",
+        "dateVerified": true,
+        "dateSource": "Wellfound.JobPosting.datePosted",
+        "source": "Direct: Moon [paywithmoon]",
+        "location": "Remote (Global)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "type": "Full-time",
+        "skills": [
+          "Growth Marketing",
+          "Bitcoin",
+          "Stablecoins",
+          "Payments",
+          "Fintech",
+          "Social Media"
+        ],
+        "active": true,
+        "slug": "mkt307"
+      },
+      "payload": {
+        "text": "Moon is hiring Head of Growth Marketing: https://hashtagweb3.com/mkt307/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt307/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt307.png?v=8",
+        "company": "Moon",
+        "title": "Head of Growth Marketing",
+        "description": "Join Moon as Head of Growth Marketing. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "eb5d0d23-10cb-471b-9dc8-9a458a9cc09c",
+      "verification": "creating"
     }
   ]
 }
