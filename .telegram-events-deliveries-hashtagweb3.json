@@ -3218,5 +3218,49 @@
     "slotKey": "2026-12-18:morning",
     "messageId": 156789,
     "sentAt": "2026-12-18T09:59:59.791Z"
+  },
+  "56af1720-5b1f-475e-aa2e-39c4b1c06d08": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T13:44:15.925Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-instant-payments-summit-usa",
+        "slug": "instant-payments-summit-usa-atlanta",
+        "name": "Instant Payments Summit USA 2026",
+        "startDate": "2027-03-11T09:00:00.000Z",
+        "keys": [
+          "premier-instant-payments-summit-usa",
+          "page:instant-payments-summit-usa-atlanta:2027-03-11",
+          "url:kinfos.events/ipsus:2027-03-11",
+          "event:instantpaymentssummitusa2026:2027-03-11:atlanta"
+        ]
+      },
+      {
+        "id": "premier-inclusive-fintech-forum",
+        "slug": "inclusive-fintech-forum-kigali",
+        "name": "Inclusive FinTech Forum 2027",
+        "startDate": "2027-03-16T09:00:00.000Z",
+        "keys": [
+          "premier-inclusive-fintech-forum",
+          "page:inclusive-fintech-forum-kigali:2027-03-16",
+          "event:inclusivefintechforum2027:2027-03-16:kigali"
+        ]
+      },
+      {
+        "id": "premier-fintech-americas-miami",
+        "slug": "fintech-americas-miami-miami-beach",
+        "name": "Fintech Americas Miami 2027",
+        "startDate": "2027-03-16T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-americas-miami",
+          "page:fintech-americas-miami-miami-beach:2027-03-16",
+          "url:fintechamericas.co/en/attend:2027-03-16",
+          "event:fintechamericasmiami2027:2027-03-16:miami beach"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-18:afternoon"
   }
 }
