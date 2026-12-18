@@ -2402,7 +2402,7 @@
     "sentAt": "2026-12-18T10:03:09.660Z"
   },
   "043032cf-b0ce-4519-8a1b-b593e1f2b639": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T13:46:54.940Z",
     "stories": [
       {
@@ -2430,6 +2430,8 @@
         "originalTitle": "Coinbase launches 11 tokenized iShares ETF products on Base"
       }
     ],
-    "slotKey": "2026-12-18:afternoon"
+    "slotKey": "2026-12-18:afternoon",
+    "messageId": 65900,
+    "sentAt": "2026-12-18T13:47:03.231Z"
   }
 }
