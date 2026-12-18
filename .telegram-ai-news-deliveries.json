@@ -2167,7 +2167,7 @@
     "sentAt": "2026-12-06T13:34:37.164Z"
   },
   "037ba021-1c9f-47d9-809a-3e580c9b40dd": {
-    "status": "reserved",
+    "status": "rejected",
     "reservedAt": "2026-12-06T13:45:37.380Z",
     "stories": [
       {
@@ -2199,6 +2199,8 @@
         "originalTitle": "Tidal Is Building a Safe Haven From AI Music Slop"
       }
     ],
-    "slotKey": "2026-12-06:evening"
+    "slotKey": "2026-12-06:evening",
+    "rejectedAt": "2026-12-18T08:16:32.516Z",
+    "rejectedReason": "stale reservation cleared"
   }
 }
