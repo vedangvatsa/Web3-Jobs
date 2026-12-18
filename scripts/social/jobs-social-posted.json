@@ -314204,7 +314204,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "f82483ce-6ce8-420e-9d54-7e7e1ec6f285",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa6b9c9824cb7858117ad324e4cb8e7fdd952cd40"
     }
   ]
 }
