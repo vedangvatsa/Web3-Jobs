@@ -301492,7 +301492,7 @@
         "id": "99e64541da91dd8aea69",
         "day": "2026-12-18",
         "articleSlug": "efcurvebreak",
-        "note": "Read Decrypt, BeInCrypto and the Ethereum Institutional webinar page; draft and image still needed.",
+        "note": "Restored staged draft and image; rechecking sources and audits before recording outcome.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -301507,7 +301507,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-18T03:06:43.470Z",
+        "updatedAt": "2026-12-18T03:34:13.674Z",
         "approved": false,
         "mustReview": true
       }
