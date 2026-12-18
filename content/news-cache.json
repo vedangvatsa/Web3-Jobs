@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-18T13:43:53.667Z",
+  "generatedAt": "2026-12-18T16:52:27.076Z",
   "items": [
+    {
+      "title": "SEC Reports Surge in IPO and Follow-On Offering Proceeds for 2026",
+      "link": "https://blockchain.news/news/sec-ipo-follow-on-proceeds-2026",
+      "pubDate": "Fri, 18 Dec 2026 16:05:33 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The SEC's latest data shows a 256% increase in IPO proceeds and 32% growth in follow-on offerings for the first three quarters of 2026. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
+      "source": "The Block"
+    },
     {
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
       "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
@@ -74,11 +106,11 @@
       "source": "The Block"
     },
     {
-      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "Micron falls 5% despite beating earnings expectations, while Nvidia retains most of its 11% rally and the dollar index remains near 106.",
+      "contentSnippet": "Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance.",
       "source": "Coindesk"
     },
     {
@@ -410,28 +442,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 20:20:56 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
       "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "pubDate": "Wed, 16 Dec 2026 19:17:12 +0000",
       "creator": "Staff",
       "contentSnippet": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh ...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
