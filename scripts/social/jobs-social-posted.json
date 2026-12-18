@@ -317343,6 +317343,39 @@
       "attemptId": "1c764802-0e4e-4dee-97d8-e461c6ef2db8",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4xquuzeic2b"
+    },
+    {
+      "slug": "ops410",
+      "company": "Shakepay",
+      "title": "Operations & Workplace Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T19:41:41.227Z",
+      "expectedText": "Shakepay is hiring Operations & Workplace Specialist\n\nhttps://hashtagweb3.com/ops410/fc",
+      "snapshot": {
+        "id": "4765370005",
+        "title": "Operations & Workplace Specialist",
+        "company": "Shakepay",
+        "link": "https://job-boards.greenhouse.io/shakepay/jobs/4765370005",
+        "date": "2026-12-17T06:36:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Shakepay [shakepay]",
+        "location": "Remote, Canada",
+        "department": "People and Culture",
+        "active": true,
+        "slug": "ops410",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Shakepay is hiring Operations & Workplace Specialist\n\nhttps://hashtagweb3.com/ops410/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops410/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "bba3c27a-6d32-4f3d-8e66-989ad628ae5f",
+      "verification": "creating"
     }
   ]
 }
