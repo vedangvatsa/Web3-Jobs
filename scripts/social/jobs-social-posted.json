@@ -318596,6 +318596,40 @@
       "attemptId": "8761bc34-5f2e-442e-909d-abf915cd2598",
       "verification": "verified",
       "postId": "0x4ae9f8ea3c571afaced4e2322b439d6120810c29"
+    },
+    {
+      "slug": "sec302",
+      "company": "Bitpanda",
+      "title": "Specialist, IT Audit",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T19:49:07.908Z",
+      "expectedText": "Bitpanda is hiring Specialist, IT Audit\n\nhttps://hashtagweb3.com/sec302/fc",
+      "snapshot": {
+        "id": "5075931101",
+        "title": "Specialist, IT Audit",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5075931101",
+        "date": "2026-12-17T04:07:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Legal & Compliance & Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec302"
+      },
+      "payload": {
+        "text": "Bitpanda is hiring Specialist, IT Audit\n\nhttps://hashtagweb3.com/sec302/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec302/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "b281a5d8-7f9e-4247-8db7-4d618ce03941",
+      "verification": "creating"
     }
   ]
 }
