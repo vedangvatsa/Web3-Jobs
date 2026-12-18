@@ -320303,7 +320303,8 @@
       },
       "account": "channel:design",
       "attemptId": "cde62403-5dc3-4405-8fca-22b6ac40708a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x223b790908711903f7e360c645961420ff6740a9"
     }
   ]
 }
