@@ -2435,7 +2435,7 @@
     "sentAt": "2026-12-18T13:47:03.231Z"
   },
   "b3da366d-34c7-48a2-8f3d-a37e1b8cea35": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T19:42:36.992Z",
     "stories": [
       {
@@ -2463,6 +2463,8 @@
         "originalTitle": "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target"
       }
     ],
-    "slotKey": "2026-12-18:evening"
+    "slotKey": "2026-12-18:evening",
+    "messageId": 65901,
+    "sentAt": "2026-12-18T19:42:41.410Z"
   }
 }

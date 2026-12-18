@@ -214,6 +214,9 @@
   "https://hashtagweb3.com/zcashnu8?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/boestablecoincap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/coinbasebaseetfs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -642,6 +645,12 @@
   "Bank of England sets £40 billion cap on systemic sterling stablecoins",
   "Coinbase adds 11 tokenized iShares ETFs to Base network",
   "Coinbase launches 11 tokenized iShares ETF products on Base",
+  "North Korean hackers stole $7.4 billion in crypto in 2026",
+  "North Korean hackers steal record $7.4 billion in crypto through 2026",
+  "SEC permits WisdomTree to offer tokenized and traditional ETF shares",
+  "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form",
+  "Vitalik Buterin proposes increasing Ethereum security to 160 bits",
+  "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -856,5 +865,8 @@
   "fp:accept|business|can|checkout|corporat|currency|eligibl|group|local|merchant",
   "fp:000|685|activat|add|block3|bonsai|enabl|network|payment|post",
   "fp:40b|bank|can|cap|circulat|each|england|finaliz|framework|issuanc",
-  "fp:access|adds11|bas|blackrock|blockchain|can|coinbas|directly|etf|investor"
+  "fp:access|adds11|bas|blackrock|blockchain|can|coinbas|directly|etf|investor",
+  "fp:74b|blockchain|engineer|exploit|group|hacker|in2026|korean|north|record",
+  "fp:blockchain|clear|convertibl|etf|financial|form|identical|issu|offer|one",
+  "fp:address|bas|bit|buterin|chang|cryptanalysis|driven|hash|increas|long"
 ]
