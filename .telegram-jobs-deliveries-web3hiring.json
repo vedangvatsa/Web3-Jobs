@@ -19439,7 +19439,7 @@
     "sentAt": "2026-12-18T10:00:19.079Z"
   },
   "29eae026-507f-4a2f-a821-5cef2c6800d1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T10:00:21.340Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -19552,6 +19552,8 @@
       }
     ],
     "message": "- Luno is hiring <a href=\"https://hashtagweb3.com/eng1289?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- Catena is hiring <a href=\"https://hashtagweb3.com/ceag?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Lead</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm456?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rs28?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/sls544?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Sales Associate</a>",
-    "slotKey": "2026-12-18:morning"
+    "slotKey": "2026-12-18:morning",
+    "messageId": 271,
+    "sentAt": "2026-12-18T10:00:24.220Z"
   }
 }
