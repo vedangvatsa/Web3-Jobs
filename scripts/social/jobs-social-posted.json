@@ -314240,7 +314240,8 @@
       },
       "account": "channel:dev",
       "attemptId": "8459d4f0-da41-4b6c-a0d0-a97bb65a2b69",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x76ae3452d33438eb2eb12742783f4187ce793b5f"
     }
   ]
 }
