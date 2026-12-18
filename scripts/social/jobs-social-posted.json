@@ -317445,7 +317445,8 @@
       },
       "account": "channel:web3",
       "attemptId": "1875f23e-1425-405b-95bd-22f7919d8a16",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe5dc36b8437585beb511a9fe6c41e4826a94f45c"
     }
   ]
 }
