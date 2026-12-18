@@ -314888,6 +314888,42 @@
       "attemptId": "63746863-69ee-44c8-a215-622acaf4ea47",
       "verification": "verified",
       "postId": "0xa603d7f67a291aa0e1702bab02c9a432a9fddcaf"
+    },
+    {
+      "slug": "infra124",
+      "company": "DFNS",
+      "title": "Principal Infrastructure Engineer, US",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T13:45:16.182Z",
+      "expectedText": "DFNS is hiring Principal Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra124/fc",
+      "snapshot": {
+        "id": "deel-dfns-bef50426-29e9-4be8-aaf9-19fdaa68da64",
+        "title": "Principal Infrastructure Engineer, US",
+        "company": "DFNS",
+        "link": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
+        "date": "2026-12-16T22:09:16.545Z",
+        "dateVerified": true,
+        "dateSource": "DFNS Careers on Deel",
+        "source": "Deel: DFNS [dfns]",
+        "location": "Remote",
+        "department": "Infrastructure",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "active": true,
+        "slug": "infra124"
+      },
+      "payload": {
+        "text": "DFNS is hiring Principal Infrastructure Engineer\n\nhttps://hashtagweb3.com/infra124/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/infra124/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "05ca0c9a-2252-4110-9467-b079f5e38e78",
+      "verification": "creating"
     }
   ]
 }
