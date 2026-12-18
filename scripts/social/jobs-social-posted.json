@@ -313170,7 +313170,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "90686907-bb28-434b-a814-3c29d1dbfbd1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2f2687c36a782a1d947a21da5418e42fb5e66f37"
     }
   ]
 }
