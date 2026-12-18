@@ -583686,7 +583686,7 @@
     "2026-12-18": {
       "day": "2026-12-18",
       "startedAt": "2026-12-18T03:01:46.283Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "9ea606f0a5a14e0aa0f7",
         "48628d8fd10aa743b4bc",
