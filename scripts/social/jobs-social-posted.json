@@ -318019,6 +318019,34 @@
       "attemptId": "53890e9a-32a2-4708-bba4-bcc210e56cf8",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ops410",
+      "company": "Shakepay",
+      "title": "Operations & Workplace Specialist",
+      "platform": "facebook",
+      "postedAt": "2026-12-18T19:41:41.227Z",
+      "expectedText": "Shakepay is hiring Operations & Workplace Specialist: https://hashtagweb3.com/ops410/fb",
+      "snapshot": {
+        "id": "4765370005",
+        "title": "Operations & Workplace Specialist",
+        "company": "Shakepay",
+        "link": "https://job-boards.greenhouse.io/shakepay/jobs/4765370005",
+        "date": "2026-12-17T06:36:56-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Shakepay [shakepay]",
+        "location": "Remote, Canada",
+        "department": "People and Culture",
+        "active": true,
+        "slug": "ops410",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Shakepay is hiring Operations & Workplace Specialist: https://hashtagweb3.com/ops410/fb",
+        "link": "https://hashtagweb3.com/ops410/fb"
+      },
+      "attemptId": "53c01a18-db01-41b8-a34f-eda5d5e3fd54",
+      "verification": "creating"
     }
   ]
 }
