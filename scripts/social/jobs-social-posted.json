@@ -314384,7 +314384,8 @@
       },
       "account": "channel:base",
       "attemptId": "dae46bf6-af6e-40e4-be6a-ad111d9c68d4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7a84783f10fc4a21c34553ecdaa292d1e2ff2d43"
     }
   ]
 }
