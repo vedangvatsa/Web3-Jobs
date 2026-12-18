@@ -3037,7 +3037,7 @@
     "sentAt": "2026-12-18T10:06:51.925Z"
   },
   "67ad5c40-02c6-4114-9b67-999a34940b22": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T13:48:31.302Z",
     "stories": [
       {
@@ -3065,6 +3065,8 @@
         "originalTitle": "Bank Negara Malaysia launches SSDS+ platform for tokenized bonds and sukuk"
       }
     ],
-    "slotKey": "2026-12-18:afternoon"
+    "slotKey": "2026-12-18:afternoon",
+    "messageId": 156794,
+    "sentAt": "2026-12-18T13:48:42.847Z"
   }
 }

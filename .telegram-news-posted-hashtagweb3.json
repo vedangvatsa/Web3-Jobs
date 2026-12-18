@@ -274,6 +274,9 @@
   "https://hashtagweb3.com/coinbasestockperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/indiacryptotaxreview?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/secstocks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/thailandapplicants?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aeromerge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/malayssds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -822,6 +825,12 @@
   "India's parliamentary panel opposes immediate crypto legalization, urges tax review",
   "Three firms notify SEC of plans for tokenized stock venues",
   "SEC Names Three Operators Notifying It of Tokenized Stock Venue Plans",
+  "Thailand SEC receives no spot crypto ETF applications",
+  "Thailand SEC has received no crypto ETF applications",
+  "Aerodrome and Velodrome merge into new exchange Aero",
+  "Aero launches as Aerodrome and Velodrome merge across seven chains",
+  "Malaysia launches SSDS+ platform for tokenized bonds and sukuk",
+  "Bank Negara Malaysia launches SSDS+ platform for tokenized bonds and sukuk",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1096,5 +1105,8 @@
   "fp:approv|asset|brazil|corporat|creditor|cryptocurrency|customer|gap|law|mov",
   "fp:alongsid|certifi|cftc|coinbas|contract|futur|index|individual|launches57|lik",
   "fp:call|chang|committe|current|deduction|delay|financ|immediat|india|indian",
-  "fp:but|corp|exemption|firm|fiv|intend|kepha|llc|nam|not"
+  "fp:but|corp|exemption|firm|fiv|intend|kepha|llc|nam|not",
+  "fp:application|asset|cannot|confirm|dat|discuss|etf|manager|receiv|regulator",
+  "fp:aero|aerodrom|chain|combin|consolidat|convert|exchang|lock|merg|network",
+  "fp:bank|bond|digital|distribut|ledger|malaysia|negara|network|payment|provides24"
 ]
