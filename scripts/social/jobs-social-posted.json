@@ -320339,7 +320339,8 @@
       },
       "account": "channel:growth",
       "attemptId": "d72b7d2e-1fbc-4f56-8601-4e6d3719623b",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
