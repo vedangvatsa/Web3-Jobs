@@ -277,6 +277,9 @@
   "https://hashtagweb3.com/thailandapplicants?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aeromerge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/malayssds?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cardanomica?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/digitalcommodity?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/duffyperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -831,6 +834,12 @@
   "Aero launches as Aerodrome and Velodrome merge across seven chains",
   "Malaysia launches SSDS+ platform for tokenized bonds and sukuk",
   "Bank Negara Malaysia launches SSDS+ platform for tokenized bonds and sukuk",
+  "Cardano Foundation opposes expanding MiCA rules to DeFi",
+  "Cardano Foundation tells EU not to extend MiCA rules to DeFi and staking",
+  "Blockchain groups ask SEC to define digital commodities",
+  "Chainlink, Cardano, five other groups ask SEC to codify digital commodity status",
+  "CME CEO says perpetual funding rates are regulated swaps",
+  "CME's Duffy calls perp funding a swap as CFTC lawsuit heads to full briefing",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1108,5 +1117,8 @@
   "fp:but|corp|exemption|firm|fiv|intend|kepha|llc|nam|not",
   "fp:application|asset|cannot|confirm|dat|discuss|etf|manager|receiv|regulator",
   "fp:aero|aerodrom|chain|combin|consolidat|convert|exchang|lock|merg|network",
-  "fp:bank|bond|digital|distribut|ledger|malaysia|negara|network|payment|provides24"
+  "fp:bank|bond|digital|distribut|ledger|malaysia|negara|network|payment|provides24",
+  "fp:cardano|commission|decentraliz|defi|european|exclud|extend|financ|foundation|mica",
+  "fp:ask|asset|blockchain|cardano|chainlink|codify|commodity|defin|definition|digital",
+  "fp:are|brief|call|ceo|cftc|cme|delay|disput|duffy|full"
 ]
