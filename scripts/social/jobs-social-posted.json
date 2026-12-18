@@ -319943,7 +319943,8 @@
       },
       "account": "channel:dev",
       "attemptId": "2b03cfbf-10a8-4134-a2cd-d79a2f7f54e7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4e7174d98e79ceae5aba35682372876befd65ec0"
     }
   ]
 }
