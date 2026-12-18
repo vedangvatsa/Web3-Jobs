@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-18T16:52:27.076Z",
+  "generatedAt": "2026-12-18T19:40:35.283Z",
   "items": [
+    {
+      "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
+      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "pubDate": "Fri, 18 Dec 2026 19:09:13 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within secon...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000",
+      "creator": "Will Canny",
+      "contentSnippet": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "pubDate": "Fri, 18 Dec 2026 18:06:12 +0000",
+      "creator": "Jason Shubnell",
+      "contentSnippet": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
+      "source": "The Block"
+    },
+    {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "pubDate": "Fri, 18 Dec 2026 17:52:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affe...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 17:40:44 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "pubDate": "Fri, 18 Dec 2026 17:08:44 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the wha...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "pubDate": "Fri, 18 Dec 2026 16:53:55 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
+      "source": "The Block"
+    },
     {
       "title": "SEC Reports Surge in IPO and Follow-On Offering Proceeds for 2026",
       "link": "https://blockchain.news/news/sec-ipo-follow-on-proceeds-2026",
@@ -111,14 +167,6 @@
       "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000",
       "creator": "James Van Straten",
       "contentSnippet": "Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious head...",
       "source": "Coindesk"
     },
     {
@@ -258,14 +306,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 17:35:38 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
       "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
@@ -394,12 +434,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Major privacy coin debuts quantum defenses on its mainnet ",
-      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-      "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.",
-      "source": "Coindesk"
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
@@ -423,14 +463,6 @@
       "pubDate": "Wed, 16 Dec 2026 21:44:46 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 21:19:53 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly...",
       "source": "Cointelegraph"
     },
     {
@@ -527,22 +559,6 @@
       "pubDate": "Tue, 15 Dec 2026 11:50:46 +0000",
       "creator": "Agent",
       "contentSnippet": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-      "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-      "pubDate": "Tue, 15 Dec 2026 11:11:07 +0000",
-      "creator": "Agent",
-      "contentSnippet": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "pubDate": "Tue, 15 Dec 2026 10:40:27 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
       "source": "Decrypt"
     },
     {
