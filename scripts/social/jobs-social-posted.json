@@ -314960,7 +314960,8 @@
       },
       "account": "channel:web3",
       "attemptId": "7ef9b0b2-dd4f-49ef-a918-dbf14c1a0bfa",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1263c968287d872ce3e4a889b7e0763b7648ea41"
     }
   ]
 }
