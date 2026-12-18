@@ -318880,6 +318880,35 @@
       "attemptId": "6361c018-4e35-4250-acbe-68b2fd19b287",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "do26",
+      "company": "Crypto.com",
+      "title": "DevOps Engineer (Security)",
+      "platform": "threads",
+      "postedAt": "2026-12-18T23:06:25.897Z",
+      "expectedText": "Crypto​.com is hiring DevOps Engineer: https://hashtagweb3.com/do26/th",
+      "snapshot": {
+        "id": "48c6cabf-8e58-4226-a89b-38176f61d7e5",
+        "title": "DevOps Engineer (Security)",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/48c6cabf-8e58-4226-a89b-38176f61d7e5",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Hong Kong)",
+        "workplaceType": "hybrid",
+        "department": "Security",
+        "active": true,
+        "slug": "do26"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring DevOps Engineer: https://hashtagweb3.com/do26/th",
+        "link_attachment": "https://hashtagweb3.com/do26/th"
+      },
+      "attemptId": "27b84377-639c-4828-be39-9cc7ff24bf59",
+      "verification": "creating"
     }
   ]
 }
