@@ -1,13 +1,85 @@
 {
-  "generatedAt": "2026-12-18T19:40:35.283Z",
+  "generatedAt": "2026-12-18T23:05:21.466Z",
   "items": [
     {
-      "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "pubDate": "Fri, 18 Dec 2026 19:09:13 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within secon...",
-      "source": "Coindesk"
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "pubDate": "Fri, 18 Dec 2026 22:09:09 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+      "source": "The Block"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 22:05:48 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "pubDate": "Fri, 18 Dec 2026 21:36:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunt...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Micropayments and Nanopayments: Transforming Small-Scale Transactions",
+      "link": "https://blockchain.news/news/micropayments-nanopayments-digital-transactions",
+      "pubDate": "Fri, 18 Dec 2026 21:31:28 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Micropayments and nanopayments enable cost-effective transactions for digital goods and services, leveraging blockchain and stablecoins to reduce fees...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 21:31:21 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallet...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+      "pubDate": "Fri, 18 Dec 2026 21:16:29 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+      "source": "The Block"
+    },
+    {
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 21:09:22 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 20:49:01 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+      "pubDate": "Fri, 18 Dec 2026 20:48:09 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
+      "source": "The Block"
+    },
+    {
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "pubDate": "Fri, 18 Dec 2026 19:36:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "source": "Decrypt"
     },
     {
       "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
@@ -79,14 +151,6 @@
       "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
       "creator": "James Hunt",
       "contentSnippet": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
-      "source": "The Block"
-    },
-    {
-      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
       "source": "The Block"
     },
     {
@@ -162,11 +226,11 @@
       "source": "The Block"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000",
       "creator": "James Van Straten",
-      "contentSnippet": "Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance.",
+      "contentSnippet": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
       "source": "Coindesk"
     },
     {
@@ -346,14 +410,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-      "pubDate": "Thu, 17 Dec 2026 16:20:22 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
-      "source": "The Block"
-    },
-    {
       "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
       "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000",
@@ -362,28 +418,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-      "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
-      "pubDate": "Thu, 17 Dec 2026 16:01:35 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
-      "source": "The Block"
-    },
-    {
       "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
       "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
       "pubDate": "Thu, 17 Dec 2026 15:27:34 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -432,38 +472,6 @@
       "creator": "Omkar Godbole",
       "contentSnippet": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 05:14:29 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography th...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 21:44:46 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -538,6 +546,14 @@
       "source": "Decrypt"
     },
     {
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "pubDate": "Tue, 15 Dec 2026 14:01:02 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+      "source": "Decrypt"
+    },
+    {
       "title": "Morning Minute: Will Clavicular Save Bitcoin?",
       "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
       "pubDate": "Tue, 15 Dec 2026 13:38:39 +0000",
@@ -552,14 +568,6 @@
       "creator": "Chainwire",
       "contentSnippet": "Tallinn, Estonia, 15th December 2026, Chainwire\nThe post NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts appeared first on...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "pubDate": "Tue, 15 Dec 2026 11:50:46 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-      "source": "Decrypt"
     },
     {
       "title": "US Bank Regulator Opens Stablecoin Application Window as GENIUS Act Deadline Looms",
