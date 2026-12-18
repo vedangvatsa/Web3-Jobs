@@ -320425,6 +320425,35 @@
       "attemptId": "ec581208-cb7e-450c-afb9-7aa3548dfd85",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1372",
+      "company": "Gauntlet",
+      "title": "Software Engineer (Early Career)",
+      "platform": "facebook",
+      "postedAt": "2026-12-18T23:14:20.214Z",
+      "expectedText": "Gauntlet is hiring Software Engineer: https://hashtagweb3.com/eng1372/fb",
+      "snapshot": {
+        "id": "2e8b0930-3890-444d-8bce-ff30228f9565",
+        "title": "Software Engineer (Early Career)",
+        "company": "Gauntlet",
+        "link": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Gauntlet [gauntlet]",
+        "location": "New York City / San Francisco / Los Angeles / Remote",
+        "workplaceType": "remote",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1372"
+      },
+      "payload": {
+        "message": "Gauntlet is hiring Software Engineer: https://hashtagweb3.com/eng1372/fb",
+        "link": "https://hashtagweb3.com/eng1372/fb"
+      },
+      "attemptId": "65e98f64-2cf0-4e7c-9973-e05516cbd77d",
+      "verification": "creating"
     }
   ]
 }
