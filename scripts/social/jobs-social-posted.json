@@ -317219,6 +317219,35 @@
       "attemptId": "53dacd66-f2ef-4d27-af08-c50c47f9f30a",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "ops397",
+      "company": "TRM Labs",
+      "title": "GTM AI Systems, Revenue Ops",
+      "platform": "facebook",
+      "postedAt": "2026-12-18T16:53:46.896Z",
+      "expectedText": "TRM Labs is hiring GTM AI Systems: https://hashtagweb3.com/ops397/fb",
+      "snapshot": {
+        "id": "0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "title": "GTM AI Systems, Revenue Ops",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "date": "2026-12-16T16:29:18.322+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Go-To-Market",
+        "active": true,
+        "slug": "ops397",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "TRM Labs is hiring GTM AI Systems: https://hashtagweb3.com/ops397/fb",
+        "link": "https://hashtagweb3.com/ops397/fb"
+      },
+      "attemptId": "5cbf4ece-5a44-408e-b78b-3989ff745161",
+      "verification": "creating"
     }
   ]
 }
