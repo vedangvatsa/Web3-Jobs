@@ -320383,6 +320383,47 @@
       "attemptId": "2630e0dd-5213-43f0-ad6c-833e4ac6f4cf",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1372",
+      "company": "Gauntlet",
+      "title": "Software Engineer (Early Career)",
+      "platform": "linkedin",
+      "postedAt": "2026-12-18T23:14:20.214Z",
+      "expectedText": "Gauntlet is hiring Software Engineer: https://hashtagweb3.com/eng1372/li",
+      "snapshot": {
+        "id": "2e8b0930-3890-444d-8bce-ff30228f9565",
+        "title": "Software Engineer (Early Career)",
+        "company": "Gauntlet",
+        "link": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Gauntlet [gauntlet]",
+        "location": "New York City / San Francisco / Los Angeles / Remote",
+        "workplaceType": "remote",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1372"
+      },
+      "payload": {
+        "text": "Gauntlet is hiring Software Engineer: https://hashtagweb3.com/eng1372/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1372/li",
+          "title": "Software Engineer (Early Career) at Gauntlet | Hashtag Web3",
+          "description": "Join Gauntlet as Software Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1372.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "ec581208-cb7e-450c-afb9-7aa3548dfd85",
+      "verification": "creating"
     }
   ]
 }
