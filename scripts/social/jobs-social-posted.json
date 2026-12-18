@@ -316351,6 +316351,49 @@
       "attemptId": "6087deb2-5989-49b9-9754-0eaded13649e",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp417",
+      "company": "Rain",
+      "title": "Paralegal, Legal Operations",
+      "platform": "linkedin",
+      "postedAt": "2026-12-18T13:53:16.783Z",
+      "expectedText": "Rain is hiring Paralegal, Legal Operations: https://hashtagweb3.com/cmp417/li",
+      "snapshot": {
+        "id": "5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+        "title": "Paralegal, Legal Operations",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+        "date": "2026-12-16T19:54:08.660+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Hybrid (New York, NY)",
+        "department": "Corporate/G&A",
+        "salary": "$100,000–$140,000 per year (USD)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "applyUrl": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1/application",
+        "slug": "cmp417",
+        "active": true,
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Rain is hiring Paralegal, Legal Operations: https://hashtagweb3.com/cmp417/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp417/li",
+          "title": "Paralegal, Legal Operations at Rain | Hashtag Web3",
+          "description": "Join Rain as Paralegal, Legal Operations. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp417.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "c7e5ef42-9f68-45ff-9195-5b4c90a97a04",
+      "verification": "creating"
     }
   ]
 }
