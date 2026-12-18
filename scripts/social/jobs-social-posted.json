@@ -319265,7 +319265,8 @@
       },
       "account": "channel:base",
       "attemptId": "a0bf7859-72ba-48ae-80ee-2d62180c89eb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc8a8f901e524a5e7ca1754357c65abc9482434f0"
     }
   ]
 }
