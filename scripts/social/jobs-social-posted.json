@@ -314060,7 +314060,8 @@
       },
       "account": "profile",
       "attemptId": "ff3fee97-dca8-426f-9afc-7fc3b613917e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfd83bc0381bc4f373ff8c1c277077882bed8aceb"
     }
   ]
 }
