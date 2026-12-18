@@ -10878,7 +10878,7 @@
     "sentAt": "2026-12-18T10:00:38.129Z"
   },
   "20753ba2-f928-423d-bafc-cf7141fd37f1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T13:44:40.504Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10993,6 +10993,8 @@
       }
     ],
     "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/cg2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Corporate Governance Lead &amp; Company Secretary</a>\n- Douro Labs is hiring <a href=\"https://hashtagweb3.com/pm480?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/tr194?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Trader Acquisition &amp; Host</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/sls750?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Account Manager, Partner Success</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/eng1062?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Engineer</a>",
-    "slotKey": "2026-12-18:afternoon"
+    "slotKey": "2026-12-18:afternoon",
+    "messageId": 156793,
+    "sentAt": "2026-12-18T13:44:46.465Z"
   }
 }
