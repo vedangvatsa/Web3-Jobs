@@ -10758,5 +10758,121 @@
     "slotKey": "2026-12-17:evening",
     "messageId": 156786,
     "sentAt": "2026-12-17T19:42:03.314Z"
+  },
+  "5ef6e89c-5f47-4113-bcc4-53ffb559fad8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T10:00:35.024Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5057154101",
+          "title": "Backend and AI Agent Development Intern",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101",
+          "date": "2026-12-07T05:50:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be141"
+        },
+        "key": "5057154101",
+        "slug": "be141",
+        "url": "https://hashtagweb3.com/be141?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Backend and AI Agent Development Intern"
+      },
+      {
+        "snapshot": {
+          "id": "8411973",
+          "title": "Senior Performance Marketing Manager, SEM",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973",
+          "date": "2026-11-24T19:21:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY",
+          "department": "Growth Acquisitions",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "mkt204"
+        },
+        "key": "8411973",
+        "slug": "mkt204",
+        "url": "https://hashtagweb3.com/mkt204?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior Performance Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "685cbfbd-2fa7-49c0-83d5-2f555c9e774b",
+          "title": "Affiliate & Influencer Marketing Specialist - Kraken Pro (US)",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/685cbfbd-2fa7-49c0-83d5-2f555c9e774b",
+          "date": "2026-11-19T09:41:45.910+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "asp3"
+        },
+        "key": "685cbfbd-2fa7-49c0-83d5-2f555c9e774b",
+        "slug": "asp3",
+        "url": "https://hashtagweb3.com/asp3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Affiliate & Influencer Marketing Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8419136",
+          "title": "Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8419136",
+          "date": "2026-11-26T09:26:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "Cardiff, London or Remote (UK)",
+          "department": "Risk & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp256"
+        },
+        "key": "8419136",
+        "slug": "cmp256",
+        "url": "https://hashtagweb3.com/cmp256?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Head of Compliance Advisory"
+      },
+      {
+        "snapshot": {
+          "id": "8445145",
+          "title": "OpenRouter Developer Product Marketing Manager",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8445145",
+          "date": "2026-12-14T09:30:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "SF, NYC, Seattle, Remote",
+          "department": "2312 Marketing - EMEA",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm740"
+        },
+        "key": "8445145",
+        "slug": "pm740",
+        "url": "https://hashtagweb3.com/pm740?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "OpenRouter Developer Product Marketing Manager"
+      }
+    ],
+    "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/be141?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Backend and AI Agent Development Intern</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mkt204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Performance Marketing Manager, SEM</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/asp3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Affiliate &amp; Influencer Marketing Specialist</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/cmp256?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Compliance Advisory - Payments and Mobile,</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm740?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">OpenRouter Developer Product Marketing Manager</a>",
+    "slotKey": "2026-12-18:morning"
   }
 }
