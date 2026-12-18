@@ -317375,7 +317375,8 @@
       },
       "account": "profile",
       "attemptId": "bba3c27a-6d32-4f3d-8e66-989ad628ae5f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x403a818f77afe9c7f4b81aa3e5eea15411dd9c08"
     }
   ]
 }
