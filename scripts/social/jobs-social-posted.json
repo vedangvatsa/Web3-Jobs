@@ -315404,7 +315404,8 @@
       },
       "account": "channel:product",
       "attemptId": "0b98821e-05ab-4906-a08a-7e6de4acdf66",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x036c267d983a26872c13da24fb7d34026ab5a117"
     }
   ]
 }
