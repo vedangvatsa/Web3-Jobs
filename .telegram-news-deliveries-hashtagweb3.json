@@ -3002,5 +3002,36 @@
     "slotKey": "2026-12-17:evening",
     "messageId": 156787,
     "sentAt": "2026-12-17T19:46:31.106Z"
+  },
+  "bfd25979-2d1f-4d6f-84d7-2d73429f59d6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T10:06:40.029Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase launches 57 single-stock perpetual futures for US traders",
+        "summary": "These CFTC-certified contracts track individual stocks like Nvidia and Tesla alongside major market index funds.",
+        "link": "https://hashtagweb3.com/coinbasestockperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase launches 57 single-stock perpetual futures for US traders"
+      },
+      {
+        "index": -1,
+        "headline": "Indian panel opposes crypto legalization, calls for tax review",
+        "summary": "The finance committee recommended delaying legalization while suggesting changes to current tax and transaction deduction rates.",
+        "link": "https://hashtagweb3.com/indiacryptotaxreview?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "India's parliamentary panel opposes immediate crypto legalization, urges tax review"
+      },
+      {
+        "index": -1,
+        "headline": "Three firms notify SEC of plans for tokenized stock venues",
+        "summary": "TSV LLC, OKXICE, and Kephas Corp intend to operate under a five-year exemption but have not started trading.",
+        "link": "https://hashtagweb3.com/secstocks?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC Names Three Operators Notifying It of Tokenized Stock Venue Plans"
+      }
+    ],
+    "slotKey": "2026-12-18:morning"
   }
 }
