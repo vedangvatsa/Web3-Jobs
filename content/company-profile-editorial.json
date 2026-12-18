@@ -128,5 +128,6 @@
   "trezor": "Trezor is the original Bitcoin and crypto hardware wallet pioneer, building open-source self-custody security devices and companion software.",
   "foundation": "Foundation is a Web3 creative platform and NFT marketplace empowering digital artists, collectors, and onchain culture.",
   "orca": "Orca is a concentrated-liquidity decentralized exchange (DEX) on Solana focused on capital-efficient swaps and user-friendly DeFi.",
-  "sei": "Sei is a high-speed Layer 1 blockchain optimized for parallelized EVM execution, decentralized trading, and consumer-scale Web3 applications."
+  "sei": "Sei is a high-speed Layer 1 blockchain optimized for parallelized EVM execution, decentralized trading, and consumer-scale Web3 applications.",
+  "mavryk-dynamics": "Mavryk Dynamics is the core contributor behind Mavryk Network, a Layer 1 blockchain built for real-world asset (RWA) tokenization and decentralized finance."
 }
