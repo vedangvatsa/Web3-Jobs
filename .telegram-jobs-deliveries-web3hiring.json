@@ -19555,5 +19555,120 @@
     "slotKey": "2026-12-18:morning",
     "messageId": 271,
     "sentAt": "2026-12-18T10:00:24.220Z"
+  },
+  "9900660b-35ab-4346-af74-123d8967909b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T13:44:27.316Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8473660",
+          "title": "Low latency Back-End Engineer, Trading Execution",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8473660",
+          "date": "2026-12-10T12:29:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "Paris",
+          "department": "Engineering - Back End",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1092"
+        },
+        "key": "8473660",
+        "slug": "eng1092",
+        "url": "https://hashtagweb3.com/eng1092?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Low latency Back-End Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6280466004",
+          "title": "Product Counsel, Tokenization & Digital Assets",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6280466004",
+          "date": "2026-12-03T20:06:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm419"
+        },
+        "key": "6280466004",
+        "slug": "pm419",
+        "url": "https://hashtagweb3.com/pm419?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Product Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "8963519002",
+          "title": "Pega Developer",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8963519002",
+          "date": "2026-12-15T10:31:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "IN - Jaipur",
+          "department": "Core Operations Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dev120"
+        },
+        "key": "8963519002",
+        "slug": "dev120",
+        "url": "https://hashtagweb3.com/dev120?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Pega Developer"
+      },
+      {
+        "snapshot": {
+          "id": "741dde51-4691-4a65-9dd5-44d01a887779",
+          "title": "Technical Consultant, NetSuite | Strategic",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779",
+          "date": "2026-12-03T22:48:40.030+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Remote (US)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tcns"
+        },
+        "key": "741dde51-4691-4a65-9dd5-44d01a887779",
+        "slug": "tcns",
+        "url": "https://hashtagweb3.com/tcns?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Technical Consultant"
+      },
+      {
+        "snapshot": {
+          "id": "5073275101",
+          "title": "KYB Product Manager",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073275101",
+          "date": "2026-12-14T04:27:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm737"
+        },
+        "key": "5073275101",
+        "slug": "pm737",
+        "url": "https://hashtagweb3.com/pm737?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "KYB Product Manager"
+      }
+    ],
+    "message": "- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/eng1092?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Low latency Back-End Engineer, Trading Execution</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/pm419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Counsel, Tokenization &amp; Digital Assets</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/dev120?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Developer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/tcns?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Consultant</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/pm737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Product Manager</a>",
+    "slotKey": "2026-12-18:afternoon"
   }
 }
