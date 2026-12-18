@@ -316701,7 +316701,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "57ba04a1-8317-4972-9883-d682e286985d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x47fef4fd9fb7dcd1d3ad9b05e2d7a652545285f6"
     }
   ]
 }
