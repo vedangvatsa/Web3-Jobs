@@ -317410,7 +317410,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "2dd69af3-f173-4eef-88e3-e54f28299ddc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8bc3618fff7c0336bda16b7dcc2c0ebab97cb7e8"
     }
   ]
 }
