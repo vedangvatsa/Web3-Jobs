@@ -313593,7 +313593,8 @@
       },
       "account": "channel:defi",
       "attemptId": "c4ca03b3-91ef-4f4b-9f67-0237c791720e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8ba9823ea57fb1ff10dd8ab979079e060dd02454"
     }
   ]
 }
