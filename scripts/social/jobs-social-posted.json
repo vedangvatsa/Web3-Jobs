@@ -317135,6 +317135,47 @@
       "attemptId": "854af605-bc99-479e-9e01-e59baf769d79",
       "verification": "verified",
       "postId": "0x45793a1c2ccd5957f4ca4f0b03bbbfae443e4f27"
+    },
+    {
+      "slug": "ops397",
+      "company": "TRM Labs",
+      "title": "GTM AI Systems, Revenue Ops",
+      "platform": "linkedin",
+      "postedAt": "2026-12-18T16:53:46.896Z",
+      "expectedText": "TRM Labs is hiring GTM AI Systems: https://hashtagweb3.com/ops397/li",
+      "snapshot": {
+        "id": "0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "title": "GTM AI Systems, Revenue Ops",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "date": "2026-12-16T16:29:18.322+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Go-To-Market",
+        "active": true,
+        "slug": "ops397",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "TRM Labs is hiring GTM AI Systems: https://hashtagweb3.com/ops397/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ops397/li",
+          "title": "GTM AI Systems, Revenue Ops at TRM Labs | Hashtag Web3",
+          "description": "Join TRM Labs as GTM AI Systems, Revenue Ops. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops397.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "d4627465-e530-4b0f-b93f-f0e6f64a87f7",
+      "verification": "creating"
     }
   ]
 }
