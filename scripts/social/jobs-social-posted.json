@@ -317830,7 +317830,8 @@
       },
       "account": "channel:ai",
       "attemptId": "8f98255f-2e2a-4d50-a275-ea1b1692a709",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe9074a121c58f4e9756927c6d73a95b921601c04"
     }
   ]
 }
