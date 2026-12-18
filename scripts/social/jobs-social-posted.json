@@ -316991,6 +316991,41 @@
       "attemptId": "59fb50e0-d81d-4c85-8908-0801eba3d10d",
       "verification": "verified",
       "postId": "0x43a8601013a8fdf2916f0ceda157896a6035fe77"
+    },
+    {
+      "slug": "ops397",
+      "company": "TRM Labs",
+      "title": "GTM AI Systems, Revenue Ops",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T16:53:46.896Z",
+      "expectedText": "TRM Labs is hiring GTM AI Systems\n\nhttps://hashtagweb3.com/ops397/fc",
+      "snapshot": {
+        "id": "0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "title": "GTM AI Systems, Revenue Ops",
+        "company": "TRM Labs",
+        "link": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+        "date": "2026-12-16T16:29:18.322+00:00",
+        "source": "Ashby: TRM Labs [trm-labs]",
+        "location": "Remote (São Paulo, Brazil)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Go-To-Market",
+        "active": true,
+        "slug": "ops397",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "TRM Labs is hiring GTM AI Systems\n\nhttps://hashtagweb3.com/ops397/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops397/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "0e96b888-cb28-4d26-ac92-1a9528a1a534",
+      "verification": "creating"
     }
   ]
 }
