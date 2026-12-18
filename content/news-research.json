@@ -301486,7 +301486,31 @@
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T13:31:40.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "articleSlug": "efcurvebreak",
+      "draftProgress": {
+        "id": "99e64541da91dd8aea69",
+        "day": "2026-12-18",
+        "articleSlug": "efcurvebreak",
+        "note": "Read Decrypt, BeInCrypto and the Ethereum Institutional webinar page; draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/ethereum-foundation-attack-bitcoin-cryptography/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-18T03:06:43.470Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7d09fb207ae2f9e7bfd2": {
       "source": "The Defiant",
