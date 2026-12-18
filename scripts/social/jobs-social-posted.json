@@ -316665,7 +316665,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "014a4e1a-11c1-48c0-a352-e0049d4f21f6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb9100afd668212228cdf9e908b181949f8a655c7"
     }
   ]
 }
