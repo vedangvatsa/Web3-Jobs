@@ -313595,6 +313595,52 @@
       "attemptId": "c4ca03b3-91ef-4f4b-9f67-0237c791720e",
       "verification": "verified",
       "postId": "0x8ba9823ea57fb1ff10dd8ab979079e060dd02454"
+    },
+    {
+      "slug": "mkt307",
+      "company": "Moon",
+      "title": "Head of Growth Marketing",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T10:01:50.299Z",
+      "expectedText": "Moon is hiring Head of Growth Marketing\n\nhttps://hashtagweb3.com/mkt307/fc",
+      "snapshot": {
+        "id": "moon-growth-20261217",
+        "title": "Head of Growth Marketing",
+        "company": "Moon",
+        "link": "mailto:jesse@paywithmoon.com",
+        "applyUrl": "mailto:jesse@paywithmoon.com",
+        "date": "2026-12-17T04:44:33+05:30",
+        "dateVerified": true,
+        "dateSource": "Wellfound.JobPosting.datePosted",
+        "source": "Direct: Moon [paywithmoon]",
+        "location": "Remote (Global)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "type": "Full-time",
+        "skills": [
+          "Growth Marketing",
+          "Bitcoin",
+          "Stablecoins",
+          "Payments",
+          "Fintech",
+          "Social Media"
+        ],
+        "active": true,
+        "slug": "mkt307"
+      },
+      "payload": {
+        "text": "Moon is hiring Head of Growth Marketing\n\nhttps://hashtagweb3.com/mkt307/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mkt307/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "18215977-e8ac-4e35-af1a-05f79cf506ce",
+      "verification": "creating"
     }
   ]
 }
