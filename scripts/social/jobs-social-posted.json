@@ -315071,7 +315071,8 @@
       },
       "account": "channel:dev",
       "attemptId": "5d71e32c-d943-4c1c-a935-26e3d405e711",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5fe546e0793a2c8189e84b851a24b23245880a48"
     }
   ]
 }
