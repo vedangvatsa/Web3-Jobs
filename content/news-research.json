@@ -301927,7 +301927,7 @@
         "id": "99e64541da91dd8aea69",
         "day": "2026-12-18",
         "articleSlug": "efcurvebreak",
-        "note": "Read Decrypt, Unchained and Crypto Briefing in full plus the Ethereum Institutional webinar page; The Block and BeInCrypto return 403. Drafting now.",
+        "note": "Restored staged draft and image for repair review; re-reading sources and running audits.",
         "sourceChecks": [
           {
             "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -301944,17 +301944,9 @@
           {
             "url": "https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16",
             "outcome": "read"
-          },
-          {
-            "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-            "outcome": "blocked"
-          },
-          {
-            "url": "https://beincrypto.com/ethereum-foundation-attack-bitcoin-cryptography/",
-            "outcome": "blocked"
           }
         ],
-        "updatedAt": "2026-12-18T13:52:07.870Z",
+        "updatedAt": "2026-12-18T14:18:41.435Z",
         "approved": false,
         "mustReview": true
       }
