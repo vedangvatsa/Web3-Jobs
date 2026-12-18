@@ -315523,6 +315523,48 @@
       "attemptId": "75e60ef1-689f-4045-97b8-0ca846be1d6d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "infra124",
+      "company": "DFNS",
+      "title": "Principal Infrastructure Engineer, US",
+      "platform": "linkedin",
+      "postedAt": "2026-12-18T13:45:16.182Z",
+      "expectedText": "DFNS is hiring Principal Infrastructure Engineer: https://hashtagweb3.com/infra124/li",
+      "snapshot": {
+        "id": "deel-dfns-bef50426-29e9-4be8-aaf9-19fdaa68da64",
+        "title": "Principal Infrastructure Engineer, US",
+        "company": "DFNS",
+        "link": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
+        "date": "2026-12-16T22:09:16.545Z",
+        "dateVerified": true,
+        "dateSource": "DFNS Careers on Deel",
+        "source": "Deel: DFNS [dfns]",
+        "location": "Remote",
+        "department": "Infrastructure",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "active": true,
+        "slug": "infra124"
+      },
+      "payload": {
+        "text": "DFNS is hiring Principal Infrastructure Engineer: https://hashtagweb3.com/infra124/li",
+        "link": {
+          "url": "https://hashtagweb3.com/infra124/li",
+          "title": "Principal Infrastructure Engineer, US at DFNS | Hashtag Web3",
+          "description": "Join DFNS as Principal Infrastructure Engineer,. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/infra124.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "b1514a01-6795-4e00-94cf-80c97a64cbb4",
+      "verification": "creating"
     }
   ]
 }
