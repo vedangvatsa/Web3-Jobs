@@ -2367,5 +2367,36 @@
     "slotKey": "2026-12-13:morning",
     "rejectedAt": "2026-12-18T08:16:32.516Z",
     "rejectedReason": "stale reservation cleared"
+  },
+  "199e4cff-ccfe-4f5f-8916-9039ab9f2d9d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T10:03:01.277Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Developers Dismiss AI Paper Claiming Faster Bitcoin Key Attack",
+        "summary": "Developers say a new AI-generated paper on breaking cryptographic keys is less effective than existing methods.",
+        "link": "https://hashtagweb3.com/ecdlogpaper?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "AI-assisted preprint claims faster elliptic-curve attack, developers see no practical Bitcoin threat"
+      },
+      {
+        "index": -1,
+        "headline": "Indian Panel Rejects Immediate Crypto Legalization, Suggests Tax Review",
+        "summary": "The committee recommended reviewing India's 30% crypto tax and 1% tax deducted at source.",
+        "link": "https://hashtagweb3.com/indiacryptotaxreview?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "India's parliamentary panel opposes immediate crypto legalization, urges tax review"
+      },
+      {
+        "index": -1,
+        "headline": "OSL Group launches stablecoin checkout for corporate merchants",
+        "summary": "Eligible businesses can now accept stablecoin payments and receive settlements in their local currency.",
+        "link": "https://hashtagweb3.com/oslbusinesscheckout?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OSL launches enterprise stablecoin checkout for corporate merchants"
+      }
+    ],
+    "slotKey": "2026-12-18:morning"
   }
 }
