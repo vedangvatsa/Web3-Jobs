@@ -315889,6 +315889,43 @@
       "attemptId": "dd77f9fd-1f80-4c75-8156-b2e3528945ba",
       "verification": "verified",
       "postId": "0x4f4581c9506e98d207a7122c7a9fcaf982486035"
+    },
+    {
+      "slug": "cmp417",
+      "company": "Rain",
+      "title": "Paralegal, Legal Operations",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T13:53:16.783Z",
+      "expectedText": "Rain is hiring Paralegal, Legal Operations\n\nhttps://hashtagweb3.com/cmp417/fc",
+      "snapshot": {
+        "id": "5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+        "title": "Paralegal, Legal Operations",
+        "company": "Rain",
+        "link": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
+        "date": "2026-12-16T19:54:08.660+00:00",
+        "source": "Ashby: Rain [rain]",
+        "location": "Hybrid (New York, NY)",
+        "department": "Corporate/G&A",
+        "salary": "$100,000–$140,000 per year (USD)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "applyUrl": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1/application",
+        "slug": "cmp417",
+        "active": true,
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Rain is hiring Paralegal, Legal Operations\n\nhttps://hashtagweb3.com/cmp417/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp417/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "47e4a676-c829-4748-8b15-db1fb81a5ba2",
+      "verification": "creating"
     }
   ]
 }
