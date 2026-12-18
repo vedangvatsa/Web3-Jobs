@@ -318818,6 +318818,34 @@
       "attemptId": "58f585c3-c9a3-4617-8a2a-c645a90ed61d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec302",
+      "company": "Bitpanda",
+      "title": "Specialist, IT Audit",
+      "platform": "facebook",
+      "postedAt": "2026-12-18T19:49:07.908Z",
+      "expectedText": "Bitpanda is hiring Specialist, IT Audit: https://hashtagweb3.com/sec302/fb",
+      "snapshot": {
+        "id": "5075931101",
+        "title": "Specialist, IT Audit",
+        "company": "Bitpanda",
+        "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5075931101",
+        "date": "2026-12-17T04:07:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Bitpanda [bitpanda]",
+        "location": "Vienna, Austria",
+        "department": "Legal & Compliance & Risk",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec302"
+      },
+      "payload": {
+        "message": "Bitpanda is hiring Specialist, IT Audit: https://hashtagweb3.com/sec302/fb",
+        "link": "https://hashtagweb3.com/sec302/fb"
+      },
+      "attemptId": "71326e9f-bd3b-4bd2-8ec7-e4a2be265ec3",
+      "verification": "creating"
     }
   ]
 }
