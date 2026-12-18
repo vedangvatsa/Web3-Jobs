@@ -3068,5 +3068,36 @@
     "slotKey": "2026-12-18:afternoon",
     "messageId": 156794,
     "sentAt": "2026-12-18T13:48:42.847Z"
+  },
+  "a8a718b3-4faa-469e-8cd2-93c1399a42d7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T19:43:57.503Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Cardano Foundation opposes expanding MiCA rules to DeFi",
+        "summary": "The organization requested that the European Commission exclude decentralized finance and staking from new regulatory requirements.",
+        "link": "https://hashtagweb3.com/cardanomica?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cardano Foundation tells EU not to extend MiCA rules to DeFi and staking"
+      },
+      {
+        "index": -1,
+        "headline": "Blockchain groups ask SEC to define digital commodities",
+        "summary": "Seven organizations requested that the SEC formally include digital commodity definitions within its proposed crypto asset regulations.",
+        "link": "https://hashtagweb3.com/digitalcommodity?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Chainlink, Cardano, five other groups ask SEC to codify digital commodity status"
+      },
+      {
+        "index": -1,
+        "headline": "CME CEO says perpetual funding rates are regulated swaps",
+        "summary": "CME will delay listing perpetual futures until its ongoing legal dispute with the CFTC is resolved.",
+        "link": "https://hashtagweb3.com/duffyperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CME's Duffy calls perp funding a swap as CFTC lawsuit heads to full briefing"
+      }
+    ],
+    "slotKey": "2026-12-18:evening"
   }
 }
