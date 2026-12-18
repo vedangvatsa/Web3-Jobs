@@ -315145,7 +315145,8 @@
       },
       "account": "channel:build",
       "attemptId": "016c2a9e-0b97-4c45-90f1-b3af33e69334",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x776ceb64e7e90e8e3c86cad737b21013219a9257"
     }
   ]
 }
