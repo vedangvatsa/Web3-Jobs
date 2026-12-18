@@ -19909,7 +19909,7 @@
     "sentAt": "2026-12-18T23:05:42.216Z"
   },
   "64e6a106-11dd-405c-868f-57dba319b507": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T23:05:44.022Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -20022,6 +20022,8 @@
       }
     ],
     "message": "- CoinsPaid is hiring <a href=\"https://hashtagweb3.com/an310?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business System Analyst</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/ops215?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Operations Specialist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sm7?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social Media Lead</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm536?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Risk</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int102?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Post-Investments Technology</a>",
-    "slotKey": "2026-12-18:evening"
+    "slotKey": "2026-12-18:evening",
+    "messageId": 273,
+    "sentAt": "2026-12-18T23:05:46.476Z"
   }
 }
