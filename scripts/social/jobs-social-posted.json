@@ -314600,7 +314600,8 @@
       },
       "account": "channel:design",
       "attemptId": "c12ab9ee-bca5-44cb-ad42-0212016524c4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfd1bf8c5935becb90f6079631a3807ca2f31c383"
     }
   ]
 }
