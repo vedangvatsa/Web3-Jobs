@@ -316267,7 +316267,8 @@
       },
       "account": "channel:design",
       "attemptId": "1b98b646-63a6-44f4-8319-de5fb48fae18",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xca0a40a1c7db4b9c1ee5f6676210df325456b57e"
     }
   ]
 }
