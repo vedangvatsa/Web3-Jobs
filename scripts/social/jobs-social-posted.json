@@ -319123,6 +319123,41 @@
       "attemptId": "9843f0bf-bbeb-410f-a7a1-e9eb777dddfd",
       "verification": "verified",
       "postId": "0x17c8dcc34e7047beb296dfaf2d182d39a43befcb"
+    },
+    {
+      "slug": "do26",
+      "company": "Crypto.com",
+      "title": "DevOps Engineer (Security)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-18T23:06:25.897Z",
+      "expectedText": "Crypto​.com is hiring DevOps Engineer\n\nhttps://hashtagweb3.com/do26/fc",
+      "snapshot": {
+        "id": "48c6cabf-8e58-4226-a89b-38176f61d7e5",
+        "title": "DevOps Engineer (Security)",
+        "company": "Crypto.com",
+        "link": "https://jobs.lever.co/crypto/48c6cabf-8e58-4226-a89b-38176f61d7e5",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Crypto.com [crypto]",
+        "location": "Hybrid (Hong Kong)",
+        "workplaceType": "hybrid",
+        "department": "Security",
+        "active": true,
+        "slug": "do26"
+      },
+      "payload": {
+        "text": "Crypto​.com is hiring DevOps Engineer\n\nhttps://hashtagweb3.com/do26/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/do26/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "79ca9d76-dd0e-4bfa-8461-21512685bacd",
+      "verification": "creating"
     }
   ]
 }
