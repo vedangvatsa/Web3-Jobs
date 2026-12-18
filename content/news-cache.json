@@ -1,28 +1,92 @@
 {
-  "generatedAt": "2026-12-18T09:59:50.160Z",
+  "generatedAt": "2026-12-18T13:43:53.667Z",
   "items": [
     {
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 09:54:19 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "pubDate": "Fri, 18 Dec 2026 13:18:36 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "BNB Chain Partners with HKGX to Bring Tokenized Gold Onchain",
+      "link": "https://blockchain.news/news/bnb-chain-hkgx-tokenized-gold",
+      "pubDate": "Fri, 18 Dec 2026 13:13:18 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "BNB Chain collaborates with HKGX to tokenize gold, enabling 24/7 trading, lending, and DeFi integration backed by physical gold in recognized vaults. ...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "pubDate": "Fri, 18 Dec 2026 12:55:58 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin’s year in summary: More pain, less gain",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Your day-ahead look for Dec. 18, 2026",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 12:00:07 +0000",
+      "creator": "Yohan Yun",
+      "contentSnippet": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
       "source": "Cointelegraph"
     },
     {
-      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-      "pubDate": "Fri, 18 Dec 2026 09:19:56 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "pubDate": "Fri, 18 Dec 2026 11:40:30 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "pubDate": "Fri, 18 Dec 2026 11:17:06 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
       "source": "The Block"
     },
     {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 11:03:17 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "pubDate": "Fri, 18 Dec 2026 10:42:08 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+      "source": "The Block"
+    },
+    {
+      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000",
+      "creator": "James Van Straten",
+      "contentSnippet": "Micron falls 5% despite beating earnings expectations, while Nvidia retains most of its 11% rally and the dollar index remains near 106.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000",
       "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for crypt...",
+      "contentSnippet": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious head...",
       "source": "Coindesk"
     },
     {
@@ -80,14 +144,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa...",
       "source": "Decrypt"
-    },
-    {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
-      "creator": "Andrew Fenton",
-      "contentSnippet": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto o...",
-      "source": "Cointelegraph"
     },
     {
       "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
@@ -298,22 +354,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-      "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates stea...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
-      "pubDate": "Thu, 17 Dec 2026 09:56:37 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
-      "source": "The Block"
-    },
-    {
       "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
       "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
       "pubDate": "Thu, 17 Dec 2026 09:38:54 +0000",
@@ -391,38 +431,6 @@
       "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
       "creator": "Nate Kostar",
       "contentSnippet": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "pubDate": "Wed, 16 Dec 2026 18:50:08 +0000",
-      "creator": "Nikhilesh De",
-      "contentSnippet": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market effort...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "pubDate": "Wed, 16 Dec 2026 18:22:25 +0000",
-      "creator": "Jay Yarow",
-      "contentSnippet": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in ...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 18:17:25 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
       "source": "Cointelegraph"
     },
     {
@@ -536,22 +544,6 @@
       "creator": "Chainwire",
       "contentSnippet": "New York, United States, 15th December 2026, Chainwire\nThe post Polymarket Launches $50,000 Pre-IPO Trading Competition appeared first on The Daily Ho...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-      "pubDate": "Mon, 14 Dec 2026 22:36:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family m...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "pubDate": "Mon, 14 Dec 2026 19:36:04 +0000",
-      "creator": "Staff",
-      "contentSnippet": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH pri...",
-      "source": "Decrypt"
     }
   ]
 }
