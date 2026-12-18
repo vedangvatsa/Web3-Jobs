@@ -10996,5 +10996,123 @@
     "slotKey": "2026-12-18:afternoon",
     "messageId": 156793,
     "sentAt": "2026-12-18T13:44:46.465Z"
+  },
+  "24829f57-b64b-440c-8c5e-347eaeefc0b7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T19:40:48.991Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5080353101",
+          "title": "Senior Legal Counsel - Product & Commercial",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5080353101",
+          "date": "2026-12-16T04:55:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Malta / Spain / Bulgaria / Poland",
+          "department": "Legal/Risk/Regulatory",
+          "active": true,
+          "salary": "€80k – €130k/yr",
+          "dateVerified": true,
+          "slug": "pm794"
+        },
+        "key": "5080353101",
+        "slug": "pm794",
+        "url": "https://hashtagweb3.com/pm794?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+          "title": "Content Marketer",
+          "company": "Pave Bank",
+          "link": "https://jobs.ashbyhq.com/PaveBank/dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+          "date": "2026-12-11T07:31:13.430+00:00",
+          "source": "Ashby: Pave Bank [PaveBank]",
+          "location": "Hybrid (Singapore)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cm23"
+        },
+        "key": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "slug": "cm23",
+        "url": "https://hashtagweb3.com/cm23?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Pave Bank",
+        "title": "Content Marketer"
+      },
+      {
+        "snapshot": {
+          "id": "8473655",
+          "title": "Low latency Back-End Engineer, Trading Execution",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8473655",
+          "date": "2026-12-10T12:24:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "London",
+          "department": "Engineering - Back End",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1091"
+        },
+        "key": "8473655",
+        "slug": "eng1091",
+        "url": "https://hashtagweb3.com/eng1091?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Low latency Back-End Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "410c3285-0f31-4667-8544-932dd51ebc8b",
+          "title": "Smart Contracts & Backend Engineer - Atlas",
+          "company": "CoinMarketCap",
+          "link": "https://jobs.lever.co/coinmarketcap/410c3285-0f31-4667-8544-932dd51ebc8b",
+          "date": "2026-12-17",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: CoinMarketCap [coinmarketcap]",
+          "location": "Remote (Global)",
+          "workplaceType": "remote",
+          "department": "Atlas",
+          "active": true,
+          "slug": "be186"
+        },
+        "key": "410c3285-0f31-4667-8544-932dd51ebc8b",
+        "slug": "be186",
+        "url": "https://hashtagweb3.com/be186?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinMarketCap",
+        "title": "Smart Contracts & Backend Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+          "title": "Member of GTM - Head of Content",
+          "company": "Liquid",
+          "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+          "date": "2026-12-14T18:06:09.443+00:00",
+          "source": "Ashby: Liquid [liquid]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Go-To Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgc"
+        },
+        "key": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "slug": "mgc",
+        "url": "https://hashtagweb3.com/mgc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Liquid",
+        "title": "Member of GTM"
+      }
+    ],
+    "message": "- BVNK is hiring <a href=\"https://hashtagweb3.com/pm794?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Pave Bank is hiring <a href=\"https://hashtagweb3.com/cm23?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Marketer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/eng1091?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Low latency Back-End Engineer, Trading Execution</a>\n- CoinMarketCap is hiring <a href=\"https://hashtagweb3.com/be186?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Smart Contracts &amp; Backend Engineer</a>\n- Liquid is hiring <a href=\"https://hashtagweb3.com/mgc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Content</a>",
+    "slotKey": "2026-12-18:evening"
   }
 }
