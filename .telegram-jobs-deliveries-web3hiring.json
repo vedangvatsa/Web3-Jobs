@@ -19319,5 +19319,121 @@
     "slotKey": "2026-12-17:evening",
     "messageId": 270,
     "sentAt": "2026-12-17T19:41:52.983Z"
+  },
+  "2b25228e-bd97-4144-bcb7-51c86aa0c1bf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-18T09:59:58.324Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8487027",
+          "title": "Senior Site Reliability Engineer",
+          "company": "Luno",
+          "link": "https://job-boards.greenhouse.io/luno/jobs/8487027",
+          "date": "2026-12-15T04:25:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Luno [luno]",
+          "location": "Jakarta",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1289"
+        },
+        "key": "8487027",
+        "slug": "eng1289",
+        "url": "https://hashtagweb3.com/eng1289?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Luno",
+        "title": "Senior Site Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "71ffed54-bfc8-4e8b-9d29-b73d6a1767cc",
+          "title": "Content Lead (Editorial, AEO/GEO & Social)",
+          "company": "Catena",
+          "link": "https://jobs.ashbyhq.com/catena/71ffed54-bfc8-4e8b-9d29-b73d6a1767cc",
+          "date": "2026-12-07T22:50:51.673+00:00",
+          "source": "Ashby: Catena [catena]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ceag"
+        },
+        "key": "71ffed54-bfc8-4e8b-9d29-b73d6a1767cc",
+        "slug": "ceag",
+        "url": "https://hashtagweb3.com/ceag?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Catena",
+        "title": "Content Lead"
+      },
+      {
+        "snapshot": {
+          "id": "4010235201",
+          "title": "Senior Product Manager (Payment Network/Channel Integration)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010235201",
+          "date": "2026-12-05T16:29:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Enterprise & Partnership Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm456"
+        },
+        "key": "4010235201",
+        "slug": "pm456",
+        "url": "https://hashtagweb3.com/pm456?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8495698",
+          "title": "Staff Software Engineer - Trust Platform",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8495698?gh_jid=8495698",
+          "date": "2026-12-16T15:48:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "San Francisco, CA, United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$220k – $275k/yr",
+          "slug": "rs28",
+          "dateVerified": true
+        },
+        "key": "8495698",
+        "slug": "rs28",
+        "url": "https://hashtagweb3.com/rs28?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8405912",
+          "title": "Institutional Sales Associate, Crypto Ecosystem",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8405912",
+          "date": "2026-11-20T09:06:00-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "New York",
+          "department": "Institutional ",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls544"
+        },
+        "key": "8405912",
+        "slug": "sls544",
+        "url": "https://hashtagweb3.com/sls544?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Institutional Sales Associate"
+      }
+    ],
+    "message": "- Luno is hiring <a href=\"https://hashtagweb3.com/eng1289?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- Catena is hiring <a href=\"https://hashtagweb3.com/ceag?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Lead</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm456?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/rs28?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/sls544?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institutional Sales Associate</a>",
+    "slotKey": "2026-12-18:morning"
   }
 }
