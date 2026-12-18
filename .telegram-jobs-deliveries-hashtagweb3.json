@@ -10760,7 +10760,7 @@
     "sentAt": "2026-12-17T19:42:03.314Z"
   },
   "5ef6e89c-5f47-4113-bcc4-53ffb559fad8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-18T10:00:35.024Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -10873,6 +10873,8 @@
       }
     ],
     "message": "- Bybit is hiring <a href=\"https://hashtagweb3.com/be141?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Backend and AI Agent Development Intern</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mkt204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Performance Marketing Manager, SEM</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/asp3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Affiliate &amp; Influencer Marketing Specialist</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/cmp256?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Compliance Advisory - Payments and Mobile,</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/pm740?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">OpenRouter Developer Product Marketing Manager</a>",
-    "slotKey": "2026-12-18:morning"
+    "slotKey": "2026-12-18:morning",
+    "messageId": 156790,
+    "sentAt": "2026-12-18T10:00:38.129Z"
   }
 }
