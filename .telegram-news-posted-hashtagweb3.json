@@ -286,6 +286,9 @@
   "https://hashtagweb3.com/stakingrecord?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/francevote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nearissuance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/honeyb?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/charonupgrade?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/occgenius?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -858,6 +861,12 @@
   "France sets Nov. 3 budget vote after one-vote stablecoin tax win",
   "NEAR community votes to lower annual token issuance to 1.6%",
   "NEAR opens House of Stake vote to cut annual token issuance to 1.6%",
+  "Nectar Group Raises $5 Million for Bitcoin Yield Platform",
+  "Nectar Group raises $5M seed to build HoneyB, a Bitcoin yield platform for institutions",
+  "Obol releases Charon update following certificate authority compromise",
+  "Obol ships urgent Charon patch after eMudhra certificate compromise",
+  "OCC Finalizes Stablecoin Rules for GENIUS Act",
+  "OCC finalizes GENIUS Act stablecoin rules ahead of January deadline",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1144,5 +1153,8 @@
   "fp:acinq|are|attack|bas|block|browser|day|eclair|exploitabl|fiv",
   "fp:438m|4405m|activ|bitwis|drop|eth|fall|gross|hit|reach",
   "fp:amendment|approv|assembly|budget|decision|final|franc|national|nov3|november3",
-  "fp:allocation|annual|community|cut|hous|hsp029|issuanc|keep|lower|month"
+  "fp:allocation|annual|community|cut|hous|hsp029|issuanc|keep|lower|month",
+  "fp:asset|back|credit|firm|group|honeyb|institution|investment|loan|nectar",
+  "fp:address|authority|certificat|charon|compromis|emudhra|follow|involv|mainnet|must",
+  "fp:2027|act|ahead|deadlin|effect|federal|finaliz|genius|january|january18"
 ]

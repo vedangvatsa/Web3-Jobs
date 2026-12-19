@@ -3169,7 +3169,7 @@
     "sentAt": "2026-12-19T13:08:49.245Z"
   },
   "2d600b8e-d0f8-4c6b-8966-f3b367375db2": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T22:32:33.145Z",
     "stories": [
       {
@@ -3197,6 +3197,8 @@
         "originalTitle": "OCC finalizes GENIUS Act stablecoin rules ahead of January deadline"
       }
     ],
-    "slotKey": "2026-12-19:evening"
+    "slotKey": "2026-12-19:evening",
+    "messageId": 156807,
+    "sentAt": "2026-12-19T22:32:43.072Z"
   }
 }
