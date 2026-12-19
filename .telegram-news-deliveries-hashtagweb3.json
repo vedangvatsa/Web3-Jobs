@@ -3103,7 +3103,7 @@
     "sentAt": "2026-12-18T19:44:09.321Z"
   },
   "7884bc75-9ee7-489a-b2b8-b37ea8c523cb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T09:45:44.943Z",
     "stories": [
       {
@@ -3131,6 +3131,8 @@
         "originalTitle": "Eclair ships second Lightning security patch in five days"
       }
     ],
-    "slotKey": "2026-12-19:morning"
+    "slotKey": "2026-12-19:morning",
+    "messageId": 156800,
+    "sentAt": "2026-12-19T09:46:05.142Z"
   }
 }

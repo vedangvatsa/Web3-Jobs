@@ -280,6 +280,9 @@
   "https://hashtagweb3.com/cardanomica?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/digitalcommodity?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/duffyperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bokforex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dogecoinlabs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/eclairpatches?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -840,6 +843,12 @@
   "Chainlink, Cardano, five other groups ask SEC to codify digital commodity status",
   "CME CEO says perpetual funding rates are regulated swaps",
   "CME's Duffy calls perp funding a swap as CFTC lawsuit heads to full briefing",
+  "South Korea Plans New Foreign Exchange Rules for Stablecoins",
+  "Bank of Korea Sets Out Stablecoin Forex Law Plan in Audit Filing",
+  "Dogecoin Labs forms to unify ecosystem wallet and tools",
+  "Dogecoin Labs launches to consolidate MyDoge, DogeOS and merchant tools",
+  "ACINQ Releases Second Eclair Security Update in Five Days",
+  "Eclair ships second Lightning security patch in five days",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1120,5 +1129,8 @@
   "fp:bank|bond|digital|distribut|ledger|malaysia|negara|network|payment|provides24",
   "fp:cardano|commission|decentraliz|defi|european|exclud|extend|financ|foundation|mica",
   "fp:ask|asset|blockchain|cardano|chainlink|codify|commodity|defin|definition|digital",
-  "fp:are|brief|call|ceo|cftc|cme|delay|disput|duffy|full"
+  "fp:are|brief|call|ceo|cftc|cme|delay|disput|duffy|full",
+  "fp:amend|audit|bank|central|exchang|fil|foreign|forex|intend|korea",
+  "fp:app|consolidat|dogecoin|dogeo|ecosystem|entity|form|jefferson|jordan|lab",
+  "fp:acinq|are|attack|bas|block|browser|day|eclair|exploitabl|fiv"
 ]
