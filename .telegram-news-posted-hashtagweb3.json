@@ -283,6 +283,9 @@
   "https://hashtagweb3.com/bokforex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dogecoinlabs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/eclairpatches?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/stakingrecord?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/francevote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nearissuance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -849,6 +852,12 @@
   "Dogecoin Labs launches to consolidate MyDoge, DogeOS and merchant tools",
   "ACINQ Releases Second Eclair Security Update in Five Days",
   "Eclair ships second Lightning security patch in five days",
+  "Ethereum Staking Reaches 43.8 Million ETH as Yields Drop",
+  "Ethereum staking hits record 43.8 million ETH as gross yield falls to 2.63%",
+  "France schedules budget vote after passing stablecoin tax amendment",
+  "France sets Nov. 3 budget vote after one-vote stablecoin tax win",
+  "NEAR community votes to lower annual token issuance to 1.6%",
+  "NEAR opens House of Stake vote to cut annual token issuance to 1.6%",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1132,5 +1141,8 @@
   "fp:are|brief|call|ceo|cftc|cme|delay|disput|duffy|full",
   "fp:amend|audit|bank|central|exchang|fil|foreign|forex|intend|korea",
   "fp:app|consolidat|dogecoin|dogeo|ecosystem|entity|form|jefferson|jordan|lab",
-  "fp:acinq|are|attack|bas|block|browser|day|eclair|exploitabl|fiv"
+  "fp:acinq|are|attack|bas|block|browser|day|eclair|exploitabl|fiv",
+  "fp:438m|4405m|activ|bitwis|drop|eth|fall|gross|hit|reach",
+  "fp:amendment|approv|assembly|budget|decision|final|franc|national|nov3|november3",
+  "fp:allocation|annual|community|cut|hous|hsp029|issuanc|keep|lower|month"
 ]

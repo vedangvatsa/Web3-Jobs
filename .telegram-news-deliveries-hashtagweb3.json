@@ -3136,7 +3136,7 @@
     "sentAt": "2026-12-19T09:46:05.142Z"
   },
   "83104442-e898-4249-98e0-406e205ffd51": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T13:08:45.777Z",
     "stories": [
       {
@@ -3164,6 +3164,8 @@
         "originalTitle": "NEAR opens House of Stake vote to cut annual token issuance to 1.6%"
       }
     ],
-    "slotKey": "2026-12-19:afternoon"
+    "slotKey": "2026-12-19:afternoon",
+    "messageId": 156803,
+    "sentAt": "2026-12-19T13:08:49.245Z"
   }
 }
