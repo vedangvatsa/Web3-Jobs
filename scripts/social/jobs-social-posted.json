@@ -324053,7 +324053,8 @@
       },
       "account": "profile",
       "attemptId": "70e1b36e-1bc2-4538-a963-f5d7e53a35be",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x42821841fbbc7779ef38fd050df7646fffac0f71"
     }
   ]
 }
