@@ -322957,7 +322957,8 @@
       },
       "account": "channel:design",
       "attemptId": "9de0bed5-7eb1-4546-a5ba-dab9f1c238a2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x47d695edcca8c3a69c01dbae69ded4e426194974"
     }
   ]
 }
