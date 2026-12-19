@@ -325609,6 +325609,38 @@
       "attemptId": "6848416f-6103-418b-bec7-05bba7116187",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 19-Dec-26 11:11:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AiXxZYAVsJxZ-mgdKHZgmG0\"}"
+    },
+    {
+      "slug": "rec109",
+      "company": "Copper.co",
+      "title": "HR and Payroll Specialist",
+      "platform": "bluesky",
+      "postedAt": "2026-12-19T19:11:03.363Z",
+      "expectedText": "Copper​.co is hiring HR and Payroll Specialist: https://hashtagweb3.com/rec109/bsky",
+      "snapshot": {
+        "id": "5078459101",
+        "title": "HR and Payroll Specialist",
+        "company": "Copper.co",
+        "link": "https://job-boards.eu.greenhouse.io/copperco/jobs/5078459101",
+        "date": "2026-12-15T04:47:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Copper.co [copperco]",
+        "location": "London",
+        "department": "Human Resources",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec109"
+      },
+      "payload": {
+        "text": "Copper​.co is hiring HR and Payroll Specialist: https://hashtagweb3.com/rec109/bsky",
+        "linkUrl": "https://hashtagweb3.com/rec109/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/rec109.png?v=8",
+        "company": "Copper.co",
+        "title": "HR and Payroll Specialist",
+        "description": "Join Copper.co as HR and Payroll Specialist. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "9a508acf-034e-4855-b375-6232ab0b26d3",
+      "verification": "creating"
     }
   ]
 }
