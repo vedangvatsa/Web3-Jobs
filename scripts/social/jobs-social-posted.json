@@ -326129,7 +326129,8 @@
       },
       "account": "channel:ai",
       "attemptId": "5bd66bc3-cdd1-4df2-a3b7-d3f60d4c3ab9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6d7329a730cc0acdafc216061390d4068ca6bf3b"
     }
   ]
 }
