@@ -325000,7 +325000,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "609aecc0-c2b4-4985-810b-bfd9d6e5702b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1f38212cb70e15dff1383ad1c24ba8eab13ab504"
     }
   ]
 }
