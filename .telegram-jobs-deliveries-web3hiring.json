@@ -20377,5 +20377,121 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 16757,
     "sentAt": "2026-12-19T13:01:23.497Z"
+  },
+  "63db20bd-160d-41b6-8e15-51691c192459": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T13:01:25.543Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8968211002",
+          "title": "Legal Privacy and Technology Attorney - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8968211002",
+          "date": "2026-12-11T10:49:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Lisbon, Portugal",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp347"
+        },
+        "key": "8968211002",
+        "slug": "cmp347",
+        "url": "https://hashtagweb3.com/cmp347?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Legal Privacy and Technology Attorney"
+      },
+      {
+        "snapshot": {
+          "id": "29cff7f3-8e32-45ce-b035-195a8832b44a",
+          "title": "Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/29cff7f3-8e32-45ce-b035-195a8832b44a",
+          "date": "2026-12-08",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "slug": "mgr334"
+        },
+        "key": "29cff7f3-8e32-45ce-b035-195a8832b44a",
+        "slug": "mgr334",
+        "url": "https://hashtagweb3.com/mgr334?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5047189101",
+          "title": "Corporate Governance Lead & Company Secretary",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5047189101",
+          "date": "2026-12-01T04:10:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "United Arab Emirates; United Kingdom",
+          "department": "Legal Corporate Affairs, Ops & GC Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cg2"
+        },
+        "key": "5047189101",
+        "slug": "cg2",
+        "url": "https://hashtagweb3.com/cg2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Corporate Governance Lead & Company Secretary"
+      },
+      {
+        "snapshot": {
+          "id": "8485426",
+          "title": "International People Risk & Compliance Lead",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8485426",
+          "date": "2026-12-16T10:55:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "London",
+          "department": "6516 Employee Relations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp415"
+        },
+        "key": "8485426",
+        "slug": "cmp415",
+        "url": "https://hashtagweb3.com/cmp415?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "International People Risk & Compliance Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8469660",
+          "title": "Finance & Strategy Analyst",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660",
+          "date": "2026-12-09T13:53:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "[INACTIVE] Talent Acquisition",
+          "active": true,
+          "salary": "$87.3k – $100.4k/yr",
+          "dateVerified": true,
+          "slug": "an308"
+        },
+        "key": "8469660",
+        "slug": "an308",
+        "url": "https://hashtagweb3.com/an308?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Finance & Strategy Analyst"
+      }
+    ],
+    "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp347?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Privacy and Technology Attorney</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr334?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Finance Systems &amp; Automation</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/cg2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Corporate Governance Lead &amp; Company Secretary</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/cmp415?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">International People Risk &amp; Compliance Lead</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/an308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Analyst</a>",
+    "slotKey": "2026-12-19:afternoon"
   }
 }
