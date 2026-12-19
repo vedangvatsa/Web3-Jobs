@@ -327243,7 +327243,8 @@
       },
       "account": "profile",
       "attemptId": "0012cf10-b407-439c-83aa-7bebddb49ed1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x205eff8e6aa0373661c8d37d2c8d31fd965b361f"
     }
   ]
 }
