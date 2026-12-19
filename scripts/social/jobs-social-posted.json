@@ -323897,6 +323897,35 @@
       "attemptId": "da374a46-2257-4ca3-aa77-51541e70e2fd",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1334",
+      "company": "Trust Wallet",
+      "title": "Senior Data Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-19T16:00:04.851Z",
+      "expectedText": "Trust Wallet is hiring Senior Data Engineer: https://hashtagweb3.com/eng1334/fb",
+      "snapshot": {
+        "id": "aec7dcb2-241d-4e76-a876-a45db14a1851",
+        "title": "Senior Data Engineer",
+        "company": "Trust Wallet",
+        "link": "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851",
+        "date": "2026-12-16T05:33:12.144+00:00",
+        "source": "Ashby: Trust Wallet [trust-wallet]",
+        "location": "Remote - Global",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1334"
+      },
+      "payload": {
+        "message": "Trust Wallet is hiring Senior Data Engineer: https://hashtagweb3.com/eng1334/fb",
+        "link": "https://hashtagweb3.com/eng1334/fb"
+      },
+      "attemptId": "31d9aa13-d618-4072-acaf-cf4bf6c1a930",
+      "verification": "creating"
     }
   ]
 }
