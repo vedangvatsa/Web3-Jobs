@@ -325254,6 +325254,41 @@
       "attemptId": "333bf921-2fae-4e36-8aff-eea5c13f33fe",
       "verification": "verified",
       "postId": "0x6e207fe330bd69a313c1df1ae1cab113b064cde0"
+    },
+    {
+      "slug": "eng1290",
+      "company": "CoW DAO",
+      "title": "Junior Software/Data Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T19:05:32.578Z",
+      "expectedText": "CoW DAO is hiring Data Engineer\n\nhttps://hashtagweb3.com/eng1290/fc",
+      "snapshot": {
+        "id": "c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "title": "Junior Software/Data Engineer",
+        "company": "CoW DAO",
+        "link": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "date": "2026-12-15T14:42:28.813+00:00",
+        "source": "Ashby: CoW DAO [cow-dao]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering ",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1290"
+      },
+      "payload": {
+        "text": "CoW DAO is hiring Data Engineer\n\nhttps://hashtagweb3.com/eng1290/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1290/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "d238311f-61f8-482d-9d8b-3afee88750be",
+      "verification": "creating"
     }
   ]
 }
