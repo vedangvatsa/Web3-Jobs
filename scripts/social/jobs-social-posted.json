@@ -327423,7 +327423,8 @@
       },
       "account": "channel:dev",
       "attemptId": "2d84e267-7554-4d2a-941a-f74c4b62c08a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xee66b3169198919bea1effe8820a99fe6deb996c"
     }
   ]
 }
