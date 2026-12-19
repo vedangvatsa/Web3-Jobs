@@ -320613,7 +320613,8 @@
       },
       "account": "profile",
       "attemptId": "72d495df-29eb-4242-b343-531fe265c9c4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x84f55768e3f5177b8f4231151a301aaacfc0603f"
     }
   ]
 }
