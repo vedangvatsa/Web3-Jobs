@@ -322432,7 +322432,8 @@
       },
       "account": "profile",
       "attemptId": "b0923231-4fcd-491c-8c53-1cfde5a5f2ef",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6539dbb31c55459a31f74a3ad9e8a8a05ea4db35"
     }
   ]
 }
