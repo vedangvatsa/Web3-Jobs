@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-19T19:04:44.323Z",
+  "generatedAt": "2026-12-19T22:28:12.383Z",
   "items": [
+    {
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "pubDate": "Sat, 19 Dec 2026 21:47:34 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "source": "The Block"
+    },
     {
       "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
       "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
@@ -464,14 +472,6 @@
       "creator": "Staff",
       "contentSnippet": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "creator": "Ian Devendorf",
-      "contentSnippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie...",
-      "source": "The Block"
     },
     {
       "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
