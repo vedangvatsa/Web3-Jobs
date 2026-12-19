@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-18T02:56:48.931Z",
+  "checkedAt": "2026-12-19T01:55:21.015Z",
   "dryRun": false,
-  "before": 2085,
-  "after": 2085,
+  "before": 2061,
+  "after": 2061,
   "added": [],
   "removed": [],
   "expiryRemovals": [],
@@ -23,15 +23,15 @@
         "url": "https://ankr.com",
         "finalUrl": "https://www.ankr.com/",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:34.431Z",
+        "checkedAt": "2026-12-19T01:54:59.870Z",
         "bodySha256": "89900b2afe49a2163d1512c0dc60707729960e50223637dced47452ee09504b0"
       },
       "board": {
         "url": "https://ankr-pbc.breezy.hr",
         "finalUrl": "https://ankr-pbc.breezy.hr",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:34.659Z",
-        "bodySha256": "57e42036a0750df5220c8d2af9fdfdfa828a086a51aca2002c5f70fcf69431d2"
+        "checkedAt": "2026-12-19T01:55:00.251Z",
+        "bodySha256": "004eb578eddc014826917ddf2f88700f1679b2547455c1b12686c59911e69d4e"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -44,15 +44,15 @@
         "url": "https://www.appliedblockchain.com/careers",
         "finalUrl": "https://www.appliedblockchain.com/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:34.835Z",
+        "checkedAt": "2026-12-19T01:55:00.571Z",
         "bodySha256": "264988f74669520f2993cb82319733a0aeb864ff344a71800c491f62d410f145"
       },
       "board": {
         "url": "https://apply.workable.com/appliedblockchain",
         "finalUrl": "https://apply.workable.com/appliedblockchain",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:34.913Z",
-        "bodySha256": "bf03c91433a4449cfe5285586b70a1c96251236a39ce2d3289f9fce25764ceeb"
+        "checkedAt": "2026-12-19T01:55:00.736Z",
+        "bodySha256": "b60a96ce30512596b74f0bcdd6b69310fe3a3486d1f8abd55c6cf9e769cb09b9"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -65,15 +65,15 @@
         "url": "https://arcus.xyz/careers",
         "finalUrl": "https://arcus.xyz/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:35.038Z",
-        "bodySha256": "198af2acc98e3c669b9af67fbe54907645f5aff61a223bfef479aa2b1c6e97f5"
+        "checkedAt": "2026-12-19T01:55:01.016Z",
+        "bodySha256": "79b3f451013b23c3843e4a7ceb081851b1a21c5e7e5845539ade4b218cba93e4"
       },
       "board": {
         "url": "https://jobs.gem.com/arcus",
         "finalUrl": "https://jobs.gem.com/arcus",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:35.295Z",
-        "bodySha256": "837dec085d8455eba179bf7860f6cda02f30551a1d592e0d2965e3225b143153"
+        "checkedAt": "2026-12-19T01:55:01.392Z",
+        "bodySha256": "e5eb54b09a56c4391151c063c9da00cc479347ad412017efd74fefc63d5c58df"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -86,15 +86,15 @@
         "url": "https://argus.gg",
         "finalUrl": "https://argus.gg",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:35.571Z",
+        "checkedAt": "2026-12-19T01:55:01.674Z",
         "bodySha256": "648672bdbbaedbb9aa373c12b1dcafd24a4136fa0cee160b76972ec725aa579f"
       },
       "board": {
         "url": "https://jobs.gem.com/argus-labs",
         "finalUrl": "https://jobs.gem.com/argus-labs",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:35.753Z",
-        "bodySha256": "4d15fa4f3147b86c16a8a2bce7a76d3b1b52a2668fb6f5c6fbdc01c4ad0068f7"
+        "checkedAt": "2026-12-19T01:55:01.988Z",
+        "bodySha256": "d0a01fa3533fa049c58db69e80862de15d9e337878420d22c53580344fecd332"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -115,15 +115,15 @@
         "url": "https://www.auros.global/careers",
         "finalUrl": "https://www.auros.global/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:36.233Z",
-        "bodySha256": "b1119d81653fafbadb600f3a66cbc1793685f07f8ee5064b316c18ae86b33bf8"
+        "checkedAt": "2026-12-19T01:55:02.657Z",
+        "bodySha256": "c145a48229633477187846e2c8ebb57bb107508c12eb81a99d3fcabdfabccf78"
       },
       "board": {
         "url": "https://job-boards.greenhouse.io/aurosglobal",
         "finalUrl": "https://job-boards.greenhouse.io/aurosglobal",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:36.371Z",
-        "bodySha256": "3e227672d062a9d584656592c0312c659c52531dc52e93e4d0d57b76c4b91a08"
+        "checkedAt": "2026-12-19T01:55:02.823Z",
+        "bodySha256": "201de75d7aca50eb11e700371796217cecd3aa8fafc86c159e9a6a390399ba65"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -144,15 +144,15 @@
         "url": "https://bitaccess.ca",
         "finalUrl": "https://bitaccess.ca",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:36.867Z",
+        "checkedAt": "2026-12-19T01:55:04.134Z",
         "bodySha256": "6863f3aee1d1e36cdfba73849d0cee389d6eddf5eac46aa3c9951446dfab17b7"
       },
       "board": {
         "url": "https://apply.workable.com/bitaccess",
         "finalUrl": "https://apply.workable.com/bitaccess",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:36.919Z",
-        "bodySha256": "55036a9630e8233000bfa805a8d3e1e2ab714a2e6aea2e39cc5329ca8daceeda"
+        "checkedAt": "2026-12-19T01:55:04.253Z",
+        "bodySha256": "603657b9a6e9be72b7d138de594e9a678c37035249fb859c19ad628489bf690a"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -165,14 +165,14 @@
         "url": "https://bitonic.nl/nl/jobs",
         "finalUrl": "https://bitonic.nl/nl/jobs",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:37.500Z",
+        "checkedAt": "2026-12-19T01:55:04.994Z",
         "bodySha256": "081580964b2bc75a1066f6f5185afbb8ec430239e4060c0c1c7ca14ca65d328f"
       },
       "board": {
         "url": "https://bitonic.homerun.co",
         "finalUrl": "https://bitonic.homerun.co",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:37.964Z",
+        "checkedAt": "2026-12-19T01:55:05.651Z",
         "bodySha256": "60291851b392a982afcd4e6e43fe3444dc4390d09ccdef1df4bb9f06228625a7"
       },
       "apiJobCount": null,
@@ -186,15 +186,15 @@
         "url": "https://bluefin.io/careers",
         "finalUrl": "https://bluefin.io/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:38.100Z",
+        "checkedAt": "2026-12-19T01:55:05.885Z",
         "bodySha256": "d24f1ec6abb4f1344fa4bdb9b1ee8bbcfc3f8d7fd7458d13fe330af221ce65ce"
       },
       "board": {
         "url": "https://apply.workable.com/bluefin",
         "finalUrl": "https://apply.workable.com/bluefin",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:38.171Z",
-        "bodySha256": "a3ac571044acef6cbb2681e5f2ec8f033c025efe8464d458be36ab802a8b1d8d"
+        "checkedAt": "2026-12-19T01:55:06.025Z",
+        "bodySha256": "132245934c3d4a9436c95408d22051cb54d45771703a78a20a1abcd32736269e"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -207,15 +207,15 @@
         "url": "https://gobob.xyz",
         "finalUrl": "https://www.gobob.xyz/en",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:38.761Z",
-        "bodySha256": "789849ba08b5da025b0c1c0848cab215176e4d1a9d97bd7b572f2ef660a661bc"
+        "checkedAt": "2026-12-19T01:55:06.829Z",
+        "bodySha256": "289abcce1a290c89a323de9cc14a104778d07e83be43765d024296fe6cb3b68d"
       },
       "board": {
         "url": "https://apply.workable.com/distributedcrafts",
         "finalUrl": "https://apply.workable.com/distributedcrafts",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:38.842Z",
-        "bodySha256": "382739f10c9176b2f3577f0ea7b045d2ce59f2f2608206e32318f0ffd7da4eca"
+        "checkedAt": "2026-12-19T01:55:07.007Z",
+        "bodySha256": "ae2e6ecfbcb889a5f99eae50bd0c2efff8ef72f206c45f8a5f7b417f043ea4cd"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -228,15 +228,15 @@
         "url": "https://boost.xyz",
         "finalUrl": "https://www.boost.xyz/",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:39.187Z",
+        "checkedAt": "2026-12-19T01:55:07.331Z",
         "bodySha256": "d227c1f7b855bef7e37ed81ce99855389f59dc1e5d2a7875d89eda12f0ad7134"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/Boost",
         "finalUrl": "https://jobs.ashbyhq.com/Boost",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:39.288Z",
-        "bodySha256": "d64fc978e15ebcc307331b6414d72d61ac03aa882df693018f3587fd9c8ab580"
+        "checkedAt": "2026-12-19T01:55:07.503Z",
+        "bodySha256": "67c4d9900ea32b9e9dc05030f59bed08ce617c85d412ea19ab33a4de9e49af61"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -257,15 +257,15 @@
         "url": "https://dialectic.com/jobs",
         "finalUrl": "https://dialectic.com/jobs",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:39.971Z",
+        "checkedAt": "2026-12-19T01:55:08.278Z",
         "bodySha256": "928a35ffa317103e076deb4b2702c1f211b2170b6f09251de2f5ff0baec91951"
       },
       "board": {
         "url": "https://job-boards.greenhouse.io/dialecticch",
         "finalUrl": "https://job-boards.greenhouse.io/dialecticch",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:40.042Z",
-        "bodySha256": "5c50b43e4e764f7582e4b4876b5688b5b62b9390b204fdd2fc44d01b3f2e9873"
+        "checkedAt": "2026-12-19T01:55:08.430Z",
+        "bodySha256": "882ab67dee058b91cfd16a8d2838c750a88ade6455a5f2520090c68fc1c717e5"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -278,14 +278,14 @@
         "url": "https://eco.com",
         "finalUrl": "https://eco.com",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:40.147Z",
+        "checkedAt": "2026-12-19T01:55:08.762Z",
         "bodySha256": "8b7ec52c77d4ac4fdb928f425d99861da628f4332c1478bf5853f9929340f962"
       },
       "board": {
         "url": "https://job-boards.greenhouse.io/ecoinc",
         "finalUrl": "https://job-boards.greenhouse.io/ecoinc",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:40.509Z",
+        "checkedAt": "2026-12-19T01:55:08.921Z",
         "bodySha256": "73656d507d4365be6d5b000d41109341d0297bec427f458a7c059da9906d6970"
       },
       "apiJobCount": null,
@@ -299,14 +299,14 @@
         "url": "https://hy.pe",
         "finalUrl": "https://www.hy.pe/",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:40.818Z",
+        "checkedAt": "2026-12-19T01:55:09.585Z",
         "bodySha256": "f0d4ce584e0aafa1cd7dcacb07edbd13ed5288422317bb5ee34ccf234c35fa65"
       },
       "board": {
         "url": "https://hypepartners.recruitee.com",
         "finalUrl": "https://hypepartners.recruitee.com",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:41.457Z",
+        "checkedAt": "2026-12-19T01:55:10.012Z",
         "bodySha256": "43ec4de5133e9b63af6e5ce69a247e0e485a54dd19e457e21fb982a2b0883ff0"
       },
       "apiJobCount": null,
@@ -336,15 +336,15 @@
         "url": "https://www.intellecteu.com/careers",
         "finalUrl": "https://www.intellecteu.com/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:41.743Z",
+        "checkedAt": "2026-12-19T01:55:10.769Z",
         "bodySha256": "dfa994bde1e8ab241c48bdeaf80c4b4b3e6b01e3ee42d015760c542c84289aa1"
       },
       "board": {
         "url": "https://intellecteu.bamboohr.com/careers",
         "finalUrl": "https://intellecteu.bamboohr.com/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:42.541Z",
-        "bodySha256": "21781938e46bdfcbe1c848ca2688dae39375781347533f94adb5bdf326ce3add"
+        "checkedAt": "2026-12-19T01:55:11.802Z",
+        "bodySha256": "6d30455f85f81f7c7e7c66f787ec06f481d04647589b9238e142689704e07ef9"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -373,15 +373,15 @@
         "url": "https://lisk.com",
         "finalUrl": "https://lisk.com",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:43.311Z",
+        "checkedAt": "2026-12-19T01:55:12.387Z",
         "bodySha256": "cda11b2e79538951706a1d1beec6ba7d2c0ad57dc0d96e69c54997b415e428c9"
       },
       "board": {
         "url": "https://lisk.jobs.personio.com",
         "finalUrl": "https://lisk.jobs.personio.com",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:44.029Z",
-        "bodySha256": "b508b966b9b272857415ed1c23e20f86c1d4e8e38ba33e0d0d82efcc1e9b3eb3"
+        "checkedAt": "2026-12-19T01:55:13.377Z",
+        "bodySha256": "e36b5e4a128dc41617eaae9896369495eb0344804e0d644317cc8200ee002877"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -402,15 +402,15 @@
         "url": "https://n1.xyz",
         "finalUrl": "https://www.n1.xyz/",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:44.566Z",
+        "checkedAt": "2026-12-19T01:55:14.139Z",
         "bodySha256": "0b4ff34c0b2efd75f5d0ab9876e0ab5a2617245a343bcb3b14367a677bd9857d"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/n1",
         "finalUrl": "https://jobs.ashbyhq.com/n1",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:44.669Z",
-        "bodySha256": "820cb09cd1031f25d06ed9af6c224439a951303761b54c0035ff8990d9919c98"
+        "checkedAt": "2026-12-19T01:55:14.278Z",
+        "bodySha256": "207bb63c41f86b91134d155b0f3d59f91cfcfc57d72d0850341d83fb697e6583"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -431,15 +431,15 @@
         "url": "https://optimism.io/careers",
         "finalUrl": "https://optimism.io/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:45.290Z",
-        "bodySha256": "48ce0d927777f6e6d4e5f3fcc67b3fba61decea7824a42ac7d05a92070a2da15"
+        "checkedAt": "2026-12-19T01:55:15.084Z",
+        "bodySha256": "ca74200f5f880246c9917d8f4b405c25b46307b98ffad628a59ed30e1908ba61"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/opfoundation",
         "finalUrl": "https://jobs.ashbyhq.com/opfoundation",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:45.399Z",
-        "bodySha256": "94af2ccff2bc4a4e86edf8ba0b32a3ca61c3ff26c0cb2dc4d7b74c776ff988dd"
+        "checkedAt": "2026-12-19T01:55:15.284Z",
+        "bodySha256": "4bd31f2b2547b19435d8940b9901d8599c067b16bd02e104224978aa2e66c818"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -460,15 +460,15 @@
         "url": "https://quantstamp.com/careers",
         "finalUrl": "https://quantstamp.com/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:45.586Z",
+        "checkedAt": "2026-12-19T01:55:15.799Z",
         "bodySha256": "2619ce44271d7817d0fa61f35d47e300442a011d5567de1238e8c3e1c44069ae"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/quantstamp",
         "finalUrl": "https://jobs.ashbyhq.com/quantstamp",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:45.865Z",
-        "bodySha256": "cb8fe5232529f20a2c6b5ce4999d42a7e666893967d4611437b997358abc27fd"
+        "checkedAt": "2026-12-19T01:55:15.970Z",
+        "bodySha256": "59a353f68391de4a988d84aa0dcda29c1670fbcaeb5b032ac7e607aae68cc26c"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -481,15 +481,15 @@
         "url": "https://bettermoney.com",
         "finalUrl": "https://bettermoney.com",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:45.968Z",
+        "checkedAt": "2026-12-19T01:55:16.146Z",
         "bodySha256": "2631b3c6f2e6d6d660ea058aaa778545ae09d387d478e4265c93476c163a1d89"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/bettermoney",
         "finalUrl": "https://jobs.ashbyhq.com/bettermoney",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:46.238Z",
-        "bodySha256": "ca763a1f646df6ffd201ef5bc85eb6a1d9742243b0ad475763c5766582861db1"
+        "checkedAt": "2026-12-19T01:55:16.524Z",
+        "bodySha256": "9de322f648d6fb3f13a3cb14a4d8cdd635f6c3cae7f4c4c29beea867c8fbc259"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -502,15 +502,15 @@
         "url": "https://www.trili.tech/careers",
         "finalUrl": "https://www.trili.tech/careers",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:46.384Z",
+        "checkedAt": "2026-12-19T01:55:16.806Z",
         "bodySha256": "fe0a9b3268e35174cf5556a27b8eb8062458e0c035a1a1d90061296c36487e14"
       },
       "board": {
         "url": "https://jobs.ashbyhq.com/trilitech",
         "finalUrl": "https://jobs.ashbyhq.com/trilitech",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:46.672Z",
-        "bodySha256": "85861e97c31e7183c39ef0f4fd43f3b7f7bd15a37199ba01fb31e5d84be049d1"
+        "checkedAt": "2026-12-19T01:55:17.056Z",
+        "bodySha256": "88a7f4737c7b00f85b2ac499b72cef4f79d29fe4c709793c5909370dcc7bc38b"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -523,15 +523,15 @@
         "url": "https://usual.money",
         "finalUrl": "https://usual.money",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:46.931Z",
+        "checkedAt": "2026-12-19T01:55:17.628Z",
         "bodySha256": "b46ac609cd0b549643f66f427b2aa83f7cd123efb07ef904075a54208b4708bc"
       },
       "board": {
         "url": "https://usual.breezy.hr",
         "finalUrl": "https://usual.breezy.hr",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:47.345Z",
-        "bodySha256": "cf3214863be25b445af206220ffc044a7b6c41a02f929e498f126c6d8a67b304"
+        "checkedAt": "2026-12-19T01:55:18.208Z",
+        "bodySha256": "45fcee85258d5c9ae4129c1917f7aa7b3b720ef3df71edd1cb80ddee430d5e50"
       },
       "apiJobCount": null,
       "acceptedCount": 0,
@@ -552,15 +552,15 @@
         "url": "https://violet.co",
         "finalUrl": "https://www.violet.co/",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:47.756Z",
+        "checkedAt": "2026-12-19T01:55:19.088Z",
         "bodySha256": "baf12aa2c5fe9cafb29907011255ea1a70343d154fc2af14a74d08159c37a166"
       },
       "board": {
         "url": "https://violet.breezy.hr",
         "finalUrl": "https://violet.breezy.hr",
         "status": 200,
-        "checkedAt": "2026-12-18T02:56:48.299Z",
-        "bodySha256": "d89bb51b68ddaa17cb7e9da15155f6b4d8401f839605d7a8e0a792201bcfd4cd"
+        "checkedAt": "2026-12-19T01:55:20.193Z",
+        "bodySha256": "426464b56cbec638a88bcd0199b23d4e8f658e0b616f7b8ed44a30b342a71afe"
       },
       "apiJobCount": null,
       "acceptedCount": 0,

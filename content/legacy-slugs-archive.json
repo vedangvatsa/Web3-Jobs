@@ -182667,5 +182667,1707 @@
     "company": "Fasset",
     "title": "Community Manager Bangladesh",
     "newSlug": "cm28"
+  },
+  "pm816": {
+    "id": "1014",
+    "link": "https://bitso.bamboohr.com/careers/1014",
+    "company": "Bitso",
+    "title": "Product Director",
+    "newSlug": "pm845"
+  },
+  "cmp430": {
+    "id": "61d470d1-b1b7-4408-8c00-c87c74614a08",
+    "link": "https://jobs.ripio.com/jobs/8885534-analista-de-legales-jr-contrato-por-tiempo-determinado",
+    "company": "Ripio",
+    "title": "Analista de Legales Jr - Contrato por tiempo determinado",
+    "newSlug": "cmp436"
+  },
+  "cmp428": {
+    "id": "d82117d0-cdce-4454-946c-9d1b9b6dc7c2",
+    "link": "https://jobs.ripio.com/jobs/8875093-compliance-officer-uruguay",
+    "company": "Ripio",
+    "title": "🇺🇾 Compliance Officer (Uruguay)",
+    "newSlug": "cmp435"
+  },
+  "cmp427": {
+    "id": "ee5c9640-d264-4a46-a9ec-575dcf044a91",
+    "link": "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil",
+    "company": "Ripio",
+    "title": "🇧🇷 Compliance Analyst Senior (Brasil)",
+    "newSlug": "cmp434"
+  },
+  "pmid": {
+    "id": "8950801002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8950801002",
+    "title": "Private Markets, Investment Due Diligence - Vice President",
+    "company": "iCapital"
+  },
+  "int92": {
+    "id": "8950295002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8950295002",
+    "title": "iCapital Marketplace - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int91": {
+    "id": "8945261002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8945261002",
+    "title": "Data Solutions - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int90": {
+    "id": "8938447002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938447002",
+    "title": "Risk Services - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int89": {
+    "id": "8938467002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938467002",
+    "title": "Investor Relations - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "ops286": {
+    "id": "8938135002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938135002",
+    "title": "Transactional Operations - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int88": {
+    "id": "8937982002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8937982002",
+    "title": "Corporate Finance - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int87": {
+    "id": "8938112002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938112002",
+    "title": "Fund Origination - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "int86": {
+    "id": "8938097002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938097002",
+    "title": "Fund Finance - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "eng1026": {
+    "id": "8949753002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949753002",
+    "title": "C#/.NET Actuarial Engineering Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng1025": {
+    "id": "8939708002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939708002",
+    "title": "C#.NET Actuarial Engineering Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng1024": {
+    "id": "8939706002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939706002",
+    "title": "C#/.NET Actuarial Engineering Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "an224": {
+    "id": "8385865",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
+    "title": "Senior Regulatory Reporting Analyst",
+    "company": "Monzo"
+  },
+  "qa122": {
+    "id": "8204649003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8204649003",
+    "title": "Senior QA Engineer",
+    "company": "Cross River Bank"
+  },
+  "eng1410": {
+    "id": "5934d4a2-14d7-4056-a336-b470b60df581",
+    "link": "https://jobs.lever.co/getmidas/5934d4a2-14d7-4056-a336-b470b60df581",
+    "title": "New Grad - Engineering",
+    "company": "Midas"
+  },
+  "pm832": {
+    "id": "bf57eb95-8942-47c7-aeb6-8ef2664a4308",
+    "link": "https://jobs.lever.co/getmidas/bf57eb95-8942-47c7-aeb6-8ef2664a4308",
+    "title": "New Grad - Product",
+    "company": "Midas"
+  },
+  "sss16": {
+    "id": "ac1e3001-4fe5-401f-8d13-793591c1e21c",
+    "link": "https://jobs.lever.co/getmidas/ac1e3001-4fe5-401f-8d13-793591c1e21c",
+    "title": "Senior Segment Strategy Specialist",
+    "company": "Midas"
+  },
+  "pm831": {
+    "id": "8930010002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8930010002",
+    "title": "Product Manager - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso631": {
+    "id": "8936117002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936117002",
+    "title": "Market Data Analyst - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1409": {
+    "id": "8944310002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944310002",
+    "title": "Actuarial Software Engineer II - Associate",
+    "company": "iCapital"
+  },
+  "sls796": {
+    "id": "8939774002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939774002",
+    "title": "Accounting Operations & Technical Accounting, Assistant Vice President",
+    "company": "iCapital"
+  },
+  "sls795": {
+    "id": "8939773002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939773002",
+    "title": "Accounting Operations & Technical Accounting, Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1408": {
+    "id": "8750491002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8750491002",
+    "title": "AI Engineer- Assistant Vice President",
+    "company": "iCapital"
+  },
+  "pm830": {
+    "id": "8392439",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8392439",
+    "title": "Product Operations Manager",
+    "company": "Monzo"
+  },
+  "sls794": {
+    "id": "8188282",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8188282",
+    "title": "Global Director of Sales",
+    "company": "Monzo"
+  },
+  "ps17": {
+    "id": "1ee8a3e0-0522-4d3d-9bb1-4f781eb341e1",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/1ee8a3e0-0522-4d3d-9bb1-4f781eb341e1",
+    "title": "Lead, People Systems",
+    "company": "Wealthsimple"
+  },
+  "dsbd7": {
+    "id": "5ad17d9a-fb95-4978-a26f-8382e5a4a892",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892",
+    "title": "Senior Data Scientist, Banking Data",
+    "company": "Wealthsimple"
+  },
+  "aso630": {
+    "id": "8935132002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8935132002",
+    "title": "Data Solutions Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "slct6": {
+    "id": "8203308003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8203308003",
+    "title": "SBA Loan Closer (Temporary)",
+    "company": "Cross River Bank"
+  },
+  "aso629": {
+    "id": "8941021002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8941021002",
+    "title": "Project Manager - Associate",
+    "company": "iCapital"
+  },
+  "ops423": {
+    "id": "8385203",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8385203",
+    "title": "Interim Director of Financial Operations & Control",
+    "company": "Monzo"
+  },
+  "fs81": {
+    "id": "8452443002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8452443002",
+    "title": "Full Stack Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "mgr554": {
+    "id": "8379323",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8379323",
+    "title": "Senior Treasury Capital Manager",
+    "company": "Monzo"
+  },
+  "an332": {
+    "id": "8378844",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8378844",
+    "title": "Senior Financial Control Analyst, 9 Month Fixed Term Contract",
+    "company": "Monzo"
+  },
+  "fe87": {
+    "id": "8937084002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8937084002",
+    "title": "UX Writer - Vice President",
+    "company": "iCapital"
+  },
+  "eng1407": {
+    "id": "8936227002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936227002",
+    "title": "Actuarial Software Engineer II - Associate",
+    "company": "iCapital"
+  },
+  "eng1406": {
+    "id": "8936222002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936222002",
+    "title": "Actuarial Software Engineer II - Associate",
+    "company": "iCapital"
+  },
+  "eng1405": {
+    "id": "8920562002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8920562002",
+    "title": "Actuarial Software Engineer II - Associate",
+    "company": "iCapital"
+  },
+  "dev146": {
+    "id": "8747986002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8747986002",
+    "title": "Configuration Developer - Analyst",
+    "company": "iCapital"
+  },
+  "pm829": {
+    "id": "8199515003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8199515003",
+    "title": "AVP, Product Manager, Payments",
+    "company": "Cross River Bank"
+  },
+  "mgr553": {
+    "id": "8365388",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8365388",
+    "title": "Senior Manager, Supplier Performance",
+    "company": "Monzo"
+  },
+  "prd2": {
+    "id": "8355488",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8355488",
+    "title": "Partner Risk Delivery Lead",
+    "company": "Monzo"
+  },
+  "ddsm11": {
+    "id": "8933569002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8933569002",
+    "title": "Global Head of Distribution, Data Solutions - Managing Director",
+    "company": "iCapital"
+  },
+  "aso628": {
+    "id": "8932773002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8932773002",
+    "title": "Feeder Fund Vendor Management - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso627": {
+    "id": "8659521002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8659521002",
+    "title": "Microsoft Dynamics Technical Lead - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso626": {
+    "id": "8065884002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8065884002",
+    "title": "Private Markets, Investment Due Diligence - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "an331": {
+    "id": "8932470002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8932470002",
+    "title": "Alternatives, Operational Due Diligence Analyst - Vice President",
+    "company": "iCapital"
+  },
+  "an330": {
+    "id": "8932452002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8932452002",
+    "title": "Alternatives, Operational Due Diligence Analyst - Vice President",
+    "company": "iCapital"
+  },
+  "aso625": {
+    "id": "8932438002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8932438002",
+    "title": "Alternatives, Operational Due Diligence Analyst - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso624": {
+    "id": "8932433002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8932433002",
+    "title": "Alternatives, Operational Due Diligence Analyst - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "mkt242": {
+    "id": "8336726",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8336726",
+    "title": "Data Director, Growth and Marketing",
+    "company": "Monzo"
+  },
+  "cmp431": {
+    "id": "8931989002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931989002",
+    "title": "Legal Analyst",
+    "company": "iCapital"
+  },
+  "rfav22": {
+    "id": "8929962002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8929962002",
+    "title": "Registered Fund Attorney - Senior Vice President",
+    "company": "iCapital"
+  },
+  "rfav21": {
+    "id": "8929961002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8929961002",
+    "title": "Registered Fund Attorney - Senior Vice President",
+    "company": "iCapital"
+  },
+  "qa108": {
+    "id": "8009789003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8009789003",
+    "title": "Senior QA Engineer",
+    "company": "Cross River Bank"
+  },
+  "eng1404": {
+    "id": "8931055002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931055002",
+    "title": "Senior Software Integration Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1403": {
+    "id": "8931048002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931048002",
+    "title": "Senior Software Integration Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1402": {
+    "id": "8919357002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8919357002",
+    "title": "Senior Software Integration Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1401": {
+    "id": "8930954002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8930954002",
+    "title": "Software Integration Engineer - Associate",
+    "company": "iCapital"
+  },
+  "eng1400": {
+    "id": "8930899002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8930899002",
+    "title": "Software Integration Engineer - Associate",
+    "company": "iCapital"
+  },
+  "eng1399": {
+    "id": "8919341002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8919341002",
+    "title": "Software Integration Engineer - Associate",
+    "company": "iCapital"
+  },
+  "acmv11": {
+    "id": "8919960002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8919960002",
+    "title": "Alternatives Content Marketer - Vice President",
+    "company": "iCapital"
+  },
+  "dev145": {
+    "id": "8733135002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8733135002",
+    "title": "Python Engineer and Developer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso623": {
+    "id": "8925979002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8925979002",
+    "title": "Corporate Finance, Equity - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso622": {
+    "id": "8643933002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8643933002",
+    "title": "Strategic Planning and Business Management - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "pm828": {
+    "id": "70c7af08-e836-4719-8d11-3d64ce125bab",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/70c7af08-e836-4719-8d11-3d64ce125bab",
+    "title": "Staff/Senior Product Designer, Growth",
+    "company": "Wealthsimple"
+  },
+  "sec311": {
+    "id": "1c468e02-4abf-452a-8952-aa5082b7157a",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/1c468e02-4abf-452a-8952-aa5082b7157a",
+    "title": "Senior Security Incident Response Developer",
+    "company": "Wealthsimple"
+  },
+  "sccr11": {
+    "id": "ed9628aa-3401-4f07-a329-0ca425258da1",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/ed9628aa-3401-4f07-a329-0ca425258da1",
+    "title": "Specialist, Counterparty Credit Risk",
+    "company": "Wealthsimple"
+  },
+  "mgr552": {
+    "id": "8331328",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8331328",
+    "title": "Credit Model Validation Manager",
+    "company": "Monzo"
+  },
+  "eng1398": {
+    "id": "8910953002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8910953002",
+    "title": "Site Reliability Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "srvp22": {
+    "id": "8920178002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8920178002",
+    "title": "SEC Reporting - Vice President",
+    "company": "iCapital"
+  },
+  "srvp21": {
+    "id": "8920161002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8920161002",
+    "title": "SEC Reporting - Vice President",
+    "company": "iCapital"
+  },
+  "mgr551": {
+    "id": "8045116003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8045116003",
+    "title": "Relationship Manager, BaaS / Cards",
+    "company": "Cross River Bank"
+  },
+  "pm827": {
+    "id": "8919214002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8919214002",
+    "title": "Tier 1 Production Support Analyst - Analyst",
+    "company": "iCapital"
+  },
+  "aso621": {
+    "id": "8917667002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8917667002",
+    "title": "Business Solutions Consultant II - Associate",
+    "company": "iCapital"
+  },
+  "aso620": {
+    "id": "8917663002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8917663002",
+    "title": "Business Solutions Consultant II - Associate",
+    "company": "iCapital"
+  },
+  "mkt214": {
+    "id": "28542a52-6354-45b6-8ba6-42879583da90",
+    "link": "https://jobs.lever.co/getmidas/28542a52-6354-45b6-8ba6-42879583da90",
+    "title": "Senior Growth Strategy",
+    "company": "Midas"
+  },
+  "mgr550": {
+    "id": "8043210003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8043210003",
+    "title": "Relationship Manager, Cross Border",
+    "company": "Cross River Bank"
+  },
+  "frs11": {
+    "id": "937c2a7a-4b2a-4525-8737-0c92a02f6f06",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/937c2a7a-4b2a-4525-8737-0c92a02f6f06",
+    "title": "Staff, Fraud Risk Strategy",
+    "company": "Wealthsimple"
+  },
+  "eng1397": {
+    "id": "8909681002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8909681002",
+    "title": "Senior Cloud Platform Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "pm826": {
+    "id": "8908729002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8908729002",
+    "title": "Product Trainer - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "des61": {
+    "id": "8908466002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8908466002",
+    "title": "Financial Designer- Assistant Vice President",
+    "company": "iCapital"
+  },
+  "des60": {
+    "id": "8907701002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907701002",
+    "title": "Graphic Designer, Finance- Assistant Vice President",
+    "company": "iCapital"
+  },
+  "ccpv11": {
+    "id": "8899982002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8899982002",
+    "title": "Senior Creative Campaign Producer- Vice President",
+    "company": "iCapital"
+  },
+  "des59": {
+    "id": "8900065002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8900065002",
+    "title": "Graphic Designer, Finance- Assistant Vice President",
+    "company": "iCapital"
+  },
+  "pm825": {
+    "id": "8887921002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8887921002",
+    "title": "Product Trainer - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "an329": {
+    "id": "8903193002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8903193002",
+    "title": "Alternative Data Management - Analyst",
+    "company": "iCapital"
+  },
+  "sec310": {
+    "id": "33b1ecaa-2c38-4cea-83d2-38b372cc6328",
+    "link": "https://jobs.lever.co/getmidas/33b1ecaa-2c38-4cea-83d2-38b372cc6328",
+    "title": "IT Auditor",
+    "company": "Midas"
+  },
+  "an326": {
+    "id": "8888735002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8888735002",
+    "title": "Office Coordinator - Analyst",
+    "company": "iCapital"
+  },
+  "eng1396": {
+    "id": "8035024003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8035024003",
+    "title": "Software Engineer II",
+    "company": "Cross River Bank"
+  },
+  "eng1395": {
+    "id": "8034862003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8034862003",
+    "title": "AVP, Engineering",
+    "company": "Cross River Bank"
+  },
+  "mgr549": {
+    "id": "8288562",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8288562",
+    "title": "Model Validation Senior Manager",
+    "company": "Monzo"
+  },
+  "cdvp13": {
+    "id": "8858486002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8858486002",
+    "title": "Client Delivery - Senior Vice President",
+    "company": "iCapital"
+  },
+  "ops422": {
+    "id": "8878942002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8878942002",
+    "title": "Transactional Operations Strategic Transformation - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "ops421": {
+    "id": "8892793002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8892793002",
+    "title": "Transactional Operations Strategic Transformation - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "sls793": {
+    "id": "8281671",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8281671",
+    "title": "Sales Account Executive",
+    "company": "Monzo"
+  },
+  "ops420": {
+    "id": "8889724002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889724002",
+    "title": "Corporate Finance, Revenue Operations - Associate",
+    "company": "iCapital"
+  },
+  "ops419": {
+    "id": "8889716002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002",
+    "title": "Corporate Finance, Revenue Operations - Associate",
+    "company": "iCapital"
+  },
+  "st12": {
+    "id": "8034152003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8034152003",
+    "title": "SVP, Tokenization",
+    "company": "Cross River Bank"
+  },
+  "pm824": {
+    "id": "8876005002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8876005002",
+    "title": "Product Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "ops418": {
+    "id": "8586833002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8586833002",
+    "title": "Data Feed Operations - Associate",
+    "company": "iCapital"
+  },
+  "aso619": {
+    "id": "8885060002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8885060002",
+    "title": "Fund Finance - Associate",
+    "company": "iCapital"
+  },
+  "sdpv11": {
+    "id": "8878977002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8878977002",
+    "title": "Senior Strategic Development & Planning - Senior Vice President",
+    "company": "iCapital"
+  },
+  "sls792": {
+    "id": "8753622002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8753622002",
+    "title": "Strategic Accounts - Vice President",
+    "company": "iCapital"
+  },
+  "eng1394": {
+    "id": "8861304002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8861304002",
+    "title": "Sales Solutions Engineer - Associate",
+    "company": "iCapital"
+  },
+  "pm823": {
+    "id": "8842359002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8842359002",
+    "title": "Tier 1 Production Support Analyst - Analyst",
+    "company": "iCapital"
+  },
+  "ob52": {
+    "id": "8871013002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8871013002",
+    "title": "United Arab Emirates, AML Onboarding - Vice President",
+    "company": "iCapital"
+  },
+  "aso618": {
+    "id": "3921e82f-a19c-4b40-b540-4710100b0355",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/3921e82f-a19c-4b40-b540-4710100b0355",
+    "title": "Associate Creative Director, Art Director",
+    "company": "Wealthsimple"
+  },
+  "dd10": {
+    "id": "8258208",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8258208",
+    "title": "Data Director, EU",
+    "company": "Monzo"
+  },
+  "sls791": {
+    "id": "8753584002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8753584002",
+    "title": "Account Manager- Associate",
+    "company": "iCapital"
+  },
+  "aso617": {
+    "id": "8861975002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8861975002",
+    "title": "Client Success Manager - Associate",
+    "company": "iCapital"
+  },
+  "uou11": {
+    "id": "0bebdc52-9fdc-48d5-b927-460d6dad65e2",
+    "link": "https://jobs.lever.co/getmidas/0bebdc52-9fdc-48d5-b927-460d6dad65e2",
+    "title": "Uyum Operasyon Uzmanı",
+    "company": "Midas"
+  },
+  "dev144": {
+    "id": "8853762002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8853762002",
+    "title": "Business Process Analyst, UiPath Developer - Associate",
+    "company": "iCapital"
+  },
+  "ds61": {
+    "id": "8232732",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8232732",
+    "title": "Staff Data Scientist",
+    "company": "Monzo"
+  },
+  "dev143": {
+    "id": "8844044002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8844044002",
+    "title": "UiPath - RPA Developer (Python) - Associate",
+    "company": "iCapital"
+  },
+  "int122": {
+    "id": "8773472002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8773472002",
+    "title": "Alternatives Distribution, Internal Wholesale Associate",
+    "company": "iCapital"
+  },
+  "csvp11": {
+    "id": "8853402002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8853402002",
+    "title": "Head of Content Strategy - Senior Vice President / Managing Director",
+    "company": "iCapital"
+  },
+  "ops417": {
+    "id": "8005480003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=8005480003",
+    "title": "Analyst, Operations",
+    "company": "Cross River Bank"
+  },
+  "aso616": {
+    "id": "8802924002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8802924002",
+    "title": "Business Solutions Consultant II - Associate",
+    "company": "iCapital"
+  },
+  "aso615": {
+    "id": "8748074002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8748074002",
+    "title": "Project Manager - Associate",
+    "company": "iCapital"
+  },
+  "hffv11": {
+    "id": "8821609002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8821609002",
+    "title": "Hedge Fund Finance - Vice President",
+    "company": "iCapital"
+  },
+  "ecsv22": {
+    "id": "8817080002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8817080002",
+    "title": "Event Content Strategist- Vice President",
+    "company": "iCapital"
+  },
+  "vfpm11": {
+    "id": "7997142003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7997142003",
+    "title": "VP, Fraud Prevention & Monitoring",
+    "company": "Cross River Bank"
+  },
+  "cdsv11": {
+    "id": "8790230002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8790230002",
+    "title": "Corporate Development & Strategy - Vice President",
+    "company": "iCapital"
+  },
+  "cmec11": {
+    "id": "8592703002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8592703002",
+    "title": "Client Management and Enterprise Coverage, Wires/Private Banks - Vice President",
+    "company": "iCapital"
+  },
+  "scm11": {
+    "id": "7976991003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7976991003",
+    "title": "SVP, Capital Markets",
+    "company": "Cross River Bank"
+  },
+  "eng1393": {
+    "id": "8607441002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8607441002",
+    "title": "Software Engineer II - Analyst",
+    "company": "iCapital"
+  },
+  "tr200": {
+    "id": "06b3a906-b139-41b7-b3a2-b794992af3f2",
+    "link": "https://jobs.lever.co/getmidas/06b3a906-b139-41b7-b3a2-b794992af3f2",
+    "title": "Quantitative Developer",
+    "company": "Midas"
+  },
+  "eng1392": {
+    "id": "0f746779-a756-49b0-94f4-d1c5232ee94c",
+    "link": "https://jobs.lever.co/getmidas/0f746779-a756-49b0-94f4-d1c5232ee94c",
+    "title": "Senior Blockchain Engineer",
+    "company": "Midas"
+  },
+  "eng1391": {
+    "id": "8750444002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8750444002",
+    "title": "AI Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "pm822": {
+    "id": "8185694",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8185694",
+    "title": "Lead Product Designer, Growth",
+    "company": "Monzo"
+  },
+  "aso614": {
+    "id": "8778405002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8778405002",
+    "title": "Global Payroll - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "sls790": {
+    "id": "8637198002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8637198002",
+    "title": "Alternatives Distribution, Hybrid Sales - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso613": {
+    "id": "8766868002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002",
+    "title": "Investment Strategy - Associate",
+    "company": "iCapital"
+  },
+  "sec235": {
+    "id": "8653759002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8653759002",
+    "title": "Application Security Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "cct11": {
+    "id": "7984835003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7984835003",
+    "title": "Counsel, Commercial Transactions",
+    "company": "Cross River Bank"
+  },
+  "sec211": {
+    "id": "8631923002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8631923002",
+    "title": "Audit and Regulatory Reporting - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso612": {
+    "id": "8637232002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8637232002",
+    "title": "Alternatives Distribution, Outbound Specialist - Associate",
+    "company": "iCapital"
+  },
+  "sls789": {
+    "id": "8768949002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8768949002",
+    "title": "Sales & Partnerships Europe - Vice President",
+    "company": "iCapital"
+  },
+  "sls788": {
+    "id": "8651616002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8651616002",
+    "title": "Alternative Distribution Sales Desk Manager - Vice President / Senior Vice President",
+    "company": "iCapital"
+  },
+  "eng1390": {
+    "id": "7978428003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7978428003",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Cross River Bank"
+  },
+  "dev142": {
+    "id": "8736569002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8736569002",
+    "title": "Python Developer",
+    "company": "iCapital"
+  },
+  "dev141": {
+    "id": "8736575002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8736575002",
+    "title": "Lead Python Developer",
+    "company": "iCapital"
+  },
+  "aso611": {
+    "id": "8723959002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8723959002",
+    "title": "Platform Implementation Specialist- Assistant Vice President",
+    "company": "iCapital"
+  },
+  "mgr548": {
+    "id": "d7c5d2de-f04c-41d8-b77d-5b0fe999f10b",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/d7c5d2de-f04c-41d8-b77d-5b0fe999f10b",
+    "title": "Senior Manager, Corporate Development",
+    "company": "Wealthsimple"
+  },
+  "an310": {
+    "id": "8143930",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8143930",
+    "title": "Anaplan Support Analyst",
+    "company": "Monzo"
+  },
+  "sec183": {
+    "id": "8658252002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8658252002",
+    "title": "Application Security Architect- Vice President",
+    "company": "iCapital"
+  },
+  "csdv11": {
+    "id": "8742055002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8742055002",
+    "title": "Client Solutions DACH - Senior Vice President",
+    "company": "iCapital"
+  },
+  "dev140": {
+    "id": "8733129002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8733129002",
+    "title": "Python Engineer and Developer - Associate",
+    "company": "iCapital"
+  },
+  "vgmc11": {
+    "id": "7904073003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7904073003",
+    "title": "VP, Go-to-Market & Commercialization, Fintech Banking",
+    "company": "Cross River Bank"
+  },
+  "cmp429": {
+    "id": "7905365003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7905365003",
+    "title": "Associate General Counsel, Regulatory Compliance",
+    "company": "Cross River Bank"
+  },
+  "aso610": {
+    "id": "8622421002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8622421002",
+    "title": "Feeder Fund Vendor Management - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "jcs11": {
+    "id": "8611719002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8611719002",
+    "title": "Head of Japan and Client Solutions",
+    "company": "iCapital"
+  },
+  "aso609": {
+    "id": "8720515002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8720515002",
+    "title": "Client Delivery Specialist, Automation - Associate",
+    "company": "iCapital"
+  },
+  "sls787": {
+    "id": "8649096002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8649096002",
+    "title": "Annuities Sales - Analyst",
+    "company": "iCapital"
+  },
+  "int121": {
+    "id": "8679210002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8679210002",
+    "title": "Asset Manager Solutions, International - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "dev139": {
+    "id": "6f8ab2cd-3426-4e9e-bc53-2b5534a29601",
+    "link": "https://jobs.ashbyhq.com/wealthsimple/6f8ab2cd-3426-4e9e-bc53-2b5534a29601",
+    "title": "Sr Analytics Developer, Finance, Brokerage & Market Risk",
+    "company": "Wealthsimple"
+  },
+  "ops416": {
+    "id": "8659791002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8659791002",
+    "title": "Outcome Driven Strategies, Trading and Portfolio Operations - Associate",
+    "company": "iCapital"
+  },
+  "vesw11": {
+    "id": "7865596003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7865596003",
+    "title": "VP, Enterprise Systems, Workday Finance",
+    "company": "Cross River Bank"
+  },
+  "aicg11": {
+    "id": "7850070003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7850070003",
+    "title": "AVP, IT Controls & Governance",
+    "company": "Cross River Bank"
+  },
+  "aso608": {
+    "id": "8699794002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8699794002",
+    "title": "Client Delivery Specialist, Automation - Associate",
+    "company": "iCapital"
+  },
+  "pm821": {
+    "id": "8121253",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8121253",
+    "title": "Senior Product Marketing Manager, Business Banking",
+    "company": "Monzo"
+  },
+  "aso607": {
+    "id": "8637214002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8637214002",
+    "title": "Alternatives Distribution, Outbound Specialist - Associate",
+    "company": "iCapital"
+  },
+  "ops415": {
+    "id": "8660767002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8660767002",
+    "title": "Structured Investments Operations - Analyst",
+    "company": "iCapital"
+  },
+  "infra131": {
+    "id": "7836396003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7836396003",
+    "title": "Systems Engineer, IT Infrastructure",
+    "company": "Cross River Bank"
+  },
+  "aso606": {
+    "id": "8675723002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8675723002",
+    "title": "Client Relationship Manager, Structured Investments - IBD Coverage - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso605": {
+    "id": "8611022002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8611022002",
+    "title": "Client Relationship Manager, Structured Investments, IBD Coverage - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "an297": {
+    "id": "8098960",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8098960",
+    "title": "Senior Credit Analyst, Flex",
+    "company": "Monzo"
+  },
+  "an201": {
+    "id": "8646158002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8646158002",
+    "title": "Master Data Management - Analyst",
+    "company": "iCapital"
+  },
+  "mgr547": {
+    "id": "8658580002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8658580002",
+    "title": "Client Relationship Manager, Structured Investments - Issuer Coverage - Vice President",
+    "company": "iCapital"
+  },
+  "mgr452": {
+    "id": "8611008002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8611008002",
+    "title": "Client Relationship Manager, Structured Investments, Issuer Coverage - Vice President",
+    "company": "iCapital"
+  },
+  "be191": {
+    "id": "8645615002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8645615002",
+    "title": "Backend Engineer, Blockchain - Vice President",
+    "company": "iCapital"
+  },
+  "pm820": {
+    "id": "8639467002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8639467002",
+    "title": "Senior Product Designer - Vice President",
+    "company": "iCapital"
+  },
+  "aso604": {
+    "id": "8631907002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8631907002",
+    "title": "Private Capital Fund Finance - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "an147": {
+    "id": "8634279002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8634279002",
+    "title": "Client Delivery Advocate - Analyst",
+    "company": "iCapital"
+  },
+  "ops414": {
+    "id": "8606952002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8606952002",
+    "title": "Strategic Transformation, Data Operations - Associate",
+    "company": "iCapital"
+  },
+  "sls574": {
+    "id": "7798195003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7798195003",
+    "title": "SVP, Chief Accounting Officer",
+    "company": "Cross River Bank"
+  },
+  "tr199": {
+    "id": "7796042003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7796042003",
+    "title": "VP, Portfolio Management, Quantitative Strategies Group",
+    "company": "Cross River Bank"
+  },
+  "aso603": {
+    "id": "8627497002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8627497002",
+    "title": "Corporate Governance Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "aso602": {
+    "id": "8627493002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8627493002",
+    "title": "Corporate Governance - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "aso601": {
+    "id": "8627490002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8627490002",
+    "title": "Corporate Governance - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "aso600": {
+    "id": "8589205002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8589205002",
+    "title": "Corporate Governance Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "sls567": {
+    "id": "8627456002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8627456002",
+    "title": "National Accounts, IBD Coverage - Vice President",
+    "company": "iCapital"
+  },
+  "sls546": {
+    "id": "8592676002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8592676002",
+    "title": "National Accounts, IBD Coverage - Vice President",
+    "company": "iCapital"
+  },
+  "sls543": {
+    "id": "8627403002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8627403002",
+    "title": "Head of Managed Accounts and Model Portfolio Delivery - Senior Vice President",
+    "company": "iCapital"
+  },
+  "eng1389": {
+    "id": "8622275002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8622275002",
+    "title": "Site Reliability Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "aso599": {
+    "id": "8606954002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8606954002",
+    "title": "Corporate Finance, Equity - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "pm819": {
+    "id": "8589954002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8589954002",
+    "title": "Distributed Ledger Technology Product Manager - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "ob51": {
+    "id": "7784442003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7784442003",
+    "title": "Associate, Fintech Onboarding",
+    "company": "Cross River Bank"
+  },
+  "eng1388": {
+    "id": "8025854",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8025854",
+    "title": "Engineering Director, EU",
+    "company": "Monzo"
+  },
+  "aso598": {
+    "id": "8580306002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8580306002",
+    "title": "Project Manager - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "mgr417": {
+    "id": "7996955",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7996955",
+    "title": "Senior Machine Learning Manager, Borrowing",
+    "company": "Monzo"
+  },
+  "mgr276": {
+    "id": "8023162",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8023162",
+    "title": "Credit Model Validation Manager (Machine Learning & NPV Models)",
+    "company": "Monzo"
+  },
+  "aso597": {
+    "id": "8596858002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8596858002",
+    "title": "Structured Investments Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "aso596": {
+    "id": "8585428002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8585428002",
+    "title": "Structured Investments Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng1387": {
+    "id": "8576779002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8576779002",
+    "title": "Software Engineer - Associate",
+    "company": "iCapital"
+  },
+  "tr198": {
+    "id": "7770430003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7770430003",
+    "title": "Quantitative Analyst, Quantitative Strategies Group",
+    "company": "Cross River Bank"
+  },
+  "vfpc11": {
+    "id": "7769984003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7769984003",
+    "title": "VP, FinTech Partner & Counterparty Credit Risk",
+    "company": "Cross River Bank"
+  },
+  "pm818": {
+    "id": "0cc957ea-ceef-4609-88b1-024e301279fc",
+    "link": "https://jobs.lever.co/getmidas/0cc957ea-ceef-4609-88b1-024e301279fc",
+    "title": "Product Specialist",
+    "company": "Midas"
+  },
+  "viam11": {
+    "id": "7763974003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7763974003",
+    "title": "VP, Identity & Access Management",
+    "company": "Cross River Bank"
+  },
+  "eng1386": {
+    "id": "8577716002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8577716002",
+    "title": "Senior Cloud Platform Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "mkt206": {
+    "id": "93dba5b0-e9bb-4d10-b019-4c98e23d8300",
+    "link": "https://jobs.lever.co/getmidas/93dba5b0-e9bb-4d10-b019-4c98e23d8300",
+    "title": "Content Marketing Manager",
+    "company": "Midas"
+  },
+  "pm817": {
+    "id": "7966820",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7966820",
+    "title": "Product Marketing Lead",
+    "company": "Monzo"
+  },
+  "fs80": {
+    "id": "8452446002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8452446002",
+    "title": "Full Stack Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1385": {
+    "id": "8559595002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8559595002",
+    "title": "Agentic AI Engineer - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng1384": {
+    "id": "8530256002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8530256002",
+    "title": "Data Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "infra130": {
+    "id": "7732160003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7732160003",
+    "title": "Cloud Systems Engineer, IT Infrastructure",
+    "company": "Cross River Bank"
+  },
+  "sls538": {
+    "id": "8546335002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8546335002",
+    "title": "Enterprise Business Development, RIA Channel - Vice President",
+    "company": "iCapital"
+  },
+  "fe86": {
+    "id": "8534763002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8534763002",
+    "title": "UX Writer - Vice President",
+    "company": "iCapital"
+  },
+  "ffm10": {
+    "id": "7904675",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7904675",
+    "title": "Finance Forecasting Modeller",
+    "company": "Monzo"
+  },
+  "sls537": {
+    "id": "7904498",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7904498",
+    "title": "People Governance and Accountability Senior Manager",
+    "company": "Monzo"
+  },
+  "be190": {
+    "id": "8534813002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8534813002",
+    "title": "Backend Engineer, Blockchain - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso595": {
+    "id": "8537287002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8537287002",
+    "title": "Fund Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "aso594": {
+    "id": "8537283002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8537283002",
+    "title": "Fund Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng1383": {
+    "id": "536b118f-21c2-4467-b893-c5dc3c90e9ca",
+    "link": "https://jobs.lever.co/getmidas/536b118f-21c2-4467-b893-c5dc3c90e9ca",
+    "title": "Senior Software Engineer",
+    "company": "Midas"
+  },
+  "mgr275": {
+    "id": "8532476002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8532476002",
+    "title": "Alternative Distribution Relationship Manager, Texas and Oklahoma - Vice President",
+    "company": "iCapital"
+  },
+  "pm579": {
+    "id": "7861991",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7861991",
+    "title": "Senior Product Marketing Manager",
+    "company": "Monzo"
+  },
+  "eng1382": {
+    "id": "7709838003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7709838003",
+    "title": "Senior AI/ML Engineer",
+    "company": "Cross River Bank"
+  },
+  "ecsv21": {
+    "id": "8499194002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8499194002",
+    "title": "Event Content Strategist- Vice President",
+    "company": "iCapital"
+  },
+  "pm426": {
+    "id": "7775842",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7775842",
+    "title": "Product Director, Flex (Borrowing)",
+    "company": "Monzo"
+  },
+  "sivp22": {
+    "id": "8490480002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8490480002",
+    "title": "Structured Investments - Vice President / Senior Vice President",
+    "company": "iCapital"
+  },
+  "sivp21": {
+    "id": "8487942002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8487942002",
+    "title": "Structured Investments - Vice President / Senior Vice President",
+    "company": "iCapital"
+  },
+  "sec181": {
+    "id": "8470974002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8470974002",
+    "title": "Cloud Security Engineer - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso593": {
+    "id": "8427049002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8427049002",
+    "title": "Investor Relations - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "eng1381": {
+    "id": "7666383003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7666383003",
+    "title": "Software Engineer II",
+    "company": "Cross River Bank"
+  },
+  "pm425": {
+    "id": "7732437",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7732437",
+    "title": "Senior Product Director, Business Banking",
+    "company": "Monzo"
+  },
+  "fs79": {
+    "id": "8458253002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8458253002",
+    "title": "Full Stack Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "eng1380": {
+    "id": "7626998003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7626998003",
+    "title": "Senior Software Engineer",
+    "company": "Cross River Bank"
+  },
+  "eng1379": {
+    "id": "8390657002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8390657002",
+    "title": "Technology Data Solutions Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "infra95": {
+    "id": "8390699002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8390699002",
+    "title": "Lead AI/MLOPs Infrastructure Engineer - Senior Vice President",
+    "company": "iCapital"
+  },
+  "co13": {
+    "id": "06d7bba7-d5ce-40be-bf1c-5c105ef5e2d8",
+    "link": "https://jobs.lever.co/getmidas/06d7bba7-d5ce-40be-bf1c-5c105ef5e2d8",
+    "title": "CEO Office",
+    "company": "Midas"
+  },
+  "eng1378": {
+    "id": "8393357002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8393357002",
+    "title": "DevSecOps Platform Engineer - Vice President",
+    "company": "iCapital"
+  },
+  "fe85": {
+    "id": "356a88af-cf73-4137-b843-e7b66c6929d0",
+    "link": "https://jobs.lever.co/getmidas/356a88af-cf73-4137-b843-e7b66c6929d0",
+    "title": "Software Engineer, Atlas (Frontend)",
+    "company": "Midas"
+  },
+  "aso592": {
+    "id": "7600632003",
+    "link": "https://www.crossriver.com/greenhouse?gh_jid=7600632003",
+    "title": "Associate, FP&A",
+    "company": "Cross River Bank"
+  },
+  "aso591": {
+    "id": "8372721002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8372721002",
+    "title": "Client Delivery, Team Lead - Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso590": {
+    "id": "8299529002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8299529002",
+    "title": "Corporate Finance, Strategic Finance - Associate / Assistant Vice President",
+    "company": "iCapital"
+  },
+  "aso589": {
+    "id": "8295136002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8295136002",
+    "title": "Private Capital Fund Finance - Associate",
+    "company": "iCapital"
+  },
+  "ops252": {
+    "id": "8235821002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8235821002",
+    "title": "Alternative Investment Operations - Associate",
+    "company": "iCapital"
+  },
+  "aso588": {
+    "id": "8244324002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8244324002",
+    "title": "Client Delivery Specialist - Associate",
+    "company": "iCapital"
+  },
+  "eng1371": {
+    "id": "7343996",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/7343996",
+    "title": "Android Engineer",
+    "company": "Monzo"
+  },
+  "eng1370": {
+    "id": "79cce898-6063-43b2-819a-2f4072dd8bcb",
+    "link": "https://jobs.lever.co/getmidas/79cce898-6063-43b2-819a-2f4072dd8bcb",
+    "title": "Software Engineer",
+    "company": "Midas"
+  },
+  "pm424": {
+    "id": "ed388233-6400-4fc1-a1d1-9687324c1eb3",
+    "link": "https://jobs.lever.co/getmidas/ed388233-6400-4fc1-a1d1-9687324c1eb3",
+    "title": "Product Manager",
+    "company": "Midas"
+  },
+  "eng1332": {
+    "id": "d18b92b4-1c03-4903-9c5d-f4604164a733",
+    "link": "https://jobs.lever.co/getmidas/d18b92b4-1c03-4903-9c5d-f4604164a733",
+    "title": "Software Engineer, Data Platform",
+    "company": "Midas"
+  },
+  "mkt162": {
+    "id": "00e534d8-5ed1-4de0-8f9b-43e9149523ec",
+    "link": "https://jobs.lever.co/getmidas/00e534d8-5ed1-4de0-8f9b-43e9149523ec",
+    "title": "Data Analyst, Performance Marketing",
+    "company": "Midas"
+  },
+  "eng1125": {
+    "id": "6758449",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6758449",
+    "title": "Software Engineer III",
+    "company": "Monzo"
+  },
+  "eng826": {
+    "id": "6674282",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6674282",
+    "title": "Senior Android Engineer",
+    "company": "Monzo"
+  },
+  "be189": {
+    "id": "6656228",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
+    "title": "Staff Backend Engineer",
+    "company": "Monzo"
+  },
+  "be188": {
+    "id": "6635595",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6635595",
+    "title": "Backend Engineer III",
+    "company": "Monzo"
+  },
+  "eng825": {
+    "id": "6394676",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6394676",
+    "title": "Senior Engineering Manager",
+    "company": "Monzo"
+  },
+  "ds60": {
+    "id": "6369658",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6369658",
+    "title": "Lead Data Scientist",
+    "company": "Monzo"
+  },
+  "ds59": {
+    "id": "6180814",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6180814",
+    "title": "Senior Data Scientist",
+    "company": "Monzo"
+  },
+  "be187": {
+    "id": "6036797",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/6036797",
+    "title": "Senior Staff Backend Engineer",
+    "company": "Monzo"
+  },
+  "aso100": {
+    "id": "7117424002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/7117424002",
+    "title": "Fund Attorney - Assistant Vice President / Vice President",
+    "company": "iCapital"
+  },
+  "eng822": {
+    "id": "5018066",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/5018066",
+    "title": "Engineering Manager",
+    "company": "Monzo"
+  },
+  "ia13": {
+    "id": "4362736002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/4362736002",
+    "title": "Interested in Applying?",
+    "company": "iCapital"
+  },
+  "mkt333": {
+    "id": "060ea4bb-6af3-4dff-aa5f-3d0f53aabd21",
+    "link": "https://jobs.ashbyhq.com/mergemoney/060ea4bb-6af3-4dff-aa5f-3d0f53aabd21",
+    "company": "Merge",
+    "title": "Marketing Associate"
+  },
+  "mkt332": {
+    "id": "f4aeaef4-b675-4cfc-a460-ce5e74beff10",
+    "link": "https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10",
+    "company": "Merge",
+    "title": "Marketing Associate"
+  },
+  "mkt331": {
+    "id": "541dfb77-aaca-4e5f-bba6-d79925acd607",
+    "link": "https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607",
+    "company": "Merge",
+    "title": "Research and Content Marketing"
+  },
+  "mkt245": {
+    "id": "c5db7574-17a1-45cc-9b42-c99db0906201",
+    "link": "https://jobs.ashbyhq.com/mergemoney/c5db7574-17a1-45cc-9b42-c99db0906201",
+    "company": "Merge",
+    "title": "Research and Content Marketing"
+  },
+  "fe88": {
+    "id": "dd3d3de0-f8d9-4320-82ab-7e632b503a28",
+    "link": "https://jobs.ashbyhq.com/mergemoney/dd3d3de0-f8d9-4320-82ab-7e632b503a28",
+    "company": "Merge",
+    "title": "Frontend Engineer - Fintech"
+  },
+  "pm836": {
+    "id": "ab0549cd-83ea-4cf2-b8c5-cdefcca8a40d",
+    "link": "https://jobs.ashbyhq.com/mergemoney/ab0549cd-83ea-4cf2-b8c5-cdefcca8a40d",
+    "company": "Merge",
+    "title": "Technical Product Manager - Payments Fintech"
+  },
+  "ops424": {
+    "id": "78e0ff3b-ea76-4c9e-98e8-5b877405f5b0",
+    "link": "https://jobs.ashbyhq.com/mergemoney/78e0ff3b-ea76-4c9e-98e8-5b877405f5b0",
+    "company": "Merge",
+    "title": "Business Operations Lead"
+  },
+  "pm834": {
+    "id": "68287d43-67cd-433b-9220-fb3a6c8119c0",
+    "link": "https://jobs.ashbyhq.com/mergemoney/68287d43-67cd-433b-9220-fb3a6c8119c0",
+    "company": "Merge",
+    "title": "Technical Product Manager - Fintech"
+  },
+  "arc62": {
+    "id": "8477562",
+    "link": "https://stripe.com/jobs/search?gh_jid=8477562",
+    "company": "Stripe",
+    "title": "Solutions Architect, Canada"
+  },
+  "cesm": {
+    "id": "8234023003",
+    "link": "https://job-boards.greenhouse.io/okx/jobs/8234023003",
+    "company": "OKX",
+    "title": "Customer Experience Specialist, Mandarin Speaking | Multiple Hiring"
+  },
+  "drs": {
+    "id": "5505502008",
+    "link": "http://block.xyz/careers/jobs/5505502008?gh_jid=5505502008",
+    "company": "Block",
+    "title": "Disputes Resolution Specialist"
+  },
+  "do33": {
+    "id": "5057673101",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5057673101",
+    "company": "Binance",
+    "title": "DevOps Engineer (SPIFFE / SPIRE)"
+  },
+  "cp9": {
+    "id": "8468562",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8468562",
+    "company": "Monzo",
+    "title": "Change Partner"
+  },
+  "rfaf": {
+    "id": "8412981",
+    "link": "https://stripe.com/jobs/search?gh_jid=8412981",
+    "company": "Stripe",
+    "title": "Head of Revenue Finance Automation, Finance & Strategy"
+  },
+  "mc": {
+    "id": "6268865004",
+    "link": "https://job-boards.greenhouse.io/alpaca/jobs/6268865004",
+    "company": "Alpaca",
+    "title": "Head of Multimodal Clearing, US"
+  },
+  "dcb": {
+    "id": "8395496",
+    "link": "https://job-boards.greenhouse.io/consensys/jobs/8395496",
+    "company": "Consensys",
+    "title": "Senior Director, Compensation & Benefits"
+  },
+  "bao": {
+    "id": "88441980-1cb0-46a2-ae01-ee358650fd6c",
+    "link": "https://jobs.ashbyhq.com/polygon-labs/88441980-1cb0-46a2-ae01-ee358650fd6c",
+    "company": "Polygon Labs",
+    "title": "BSA/AML Officer"
+  },
+  "dt": {
+    "id": "13ab13db-df13-4093-847a-acc31f88f46e",
+    "link": "https://jobs.ashbyhq.com/ava-labs/13ab13db-df13-4093-847a-acc31f88f46e",
+    "company": "Ava Labs",
+    "title": "Director of Treasury"
+  },
+  "ppsf": {
+    "id": "8374754",
+    "link": "https://stripe.com/jobs/search?gh_jid=8374754",
+    "company": "Stripe",
+    "title": "Payments Performance Strategist, Fraud"
+  },
+  "san": {
+    "id": "5040761101",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040761101",
+    "company": "Binance",
+    "title": "Global Head of Sanctions"
+  },
+  "tdl": {
+    "id": "69295",
+    "link": "https://careers.kula.ai/relay/69295",
+    "company": "Relay",
+    "title": "Trading Desk Lead (Liquidity)"
+  },
+  "mkt243": {
+    "id": "5036865101",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5036865101",
+    "company": "Binance",
+    "title": "Binance Accelerator Program - CIS Growth Marketing"
+  },
+  "job41": {
+    "id": "0000326",
+    "link": "https://hrmos.co/pages/bitbank/jobs/0000326",
+    "company": "bitbank",
+    "title": "売買審査担当"
+  },
+  "fs41": {
+    "id": "ey-1449887333",
+    "link": "https://careers.ey.com/ey/job/Milano-Senior-Full-Stack-Developer-Blockchain-&-Digital-Asset-20123/1449887333/",
+    "company": "EY",
+    "title": "Senior Full Stack Developer Blockchain & Digital Asset"
   }
 }
