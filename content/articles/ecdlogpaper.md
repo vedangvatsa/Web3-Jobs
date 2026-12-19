@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tsinghua%20University%20
 category: News
 data-ai-hint: university library campus building
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-17'
 ---
 
 A 37-page mathematics preprint released this week claims the first publicly described classical algorithm to reach the L[1/2] time bound for the elliptic-curve discrete logarithm problem, the task of deriving a private key from a public key and the math behind Bitcoin's signatures. The GitHub release for "Elliptic Curve Discrete Logarithms in L[1/2] Time" went up on Dec. 15 and dates the manuscript Dec. 16, crediting Tsinghua University researcher Kaiyi Zhang as author with 27 references.

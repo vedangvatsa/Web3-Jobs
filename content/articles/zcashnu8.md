@@ -5,7 +5,7 @@ description: Zcash activated Network Upgrade 8 (NU8) at block 3,685,000 via Zebr
 category: News
 data-ai-hint: zcash nu8 post quantum upgrade
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-17'
 ---
 
 Zcash has activated Network Upgrade 8 (NU8) at block height 3,685,000, rolling out post-quantum transparent payment support through the Zebra 8.0.0 client release.

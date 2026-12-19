@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:CreditRich%20Nasdaq%20To
 category: News
 data-ai-hint: times square tower lights
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-11'
 ---
 
 Nasdaq said on Thursday it plans to launch Latitude ATS, a trading venue for issuer-sponsored tokenized equities, in the second quarter of 2027, subject to regulatory approval. The venue will introduce Nasdaq Equity Tokens, digital representations of US-listed securities, with same-day settlement through a planned collaboration with BNY and Payward, the parent company of crypto exchange Kraken. [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading) the announcement, and [Cointelegraph](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue) reported that LeveL Markets, an off-exchange equities trading platform owned by Nasdaq, will operate the venue.

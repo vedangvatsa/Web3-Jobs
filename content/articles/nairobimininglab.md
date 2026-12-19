@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gigiri_Nairobi.jpg
 category: News
 data-ai-hint: gigiri nairobi district
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Gridless, Btrust, the 256 Foundation and Block's Proto mining team said on Dec. 3 they are opening an open-source bitcoin mining lab in Nairobi, Kenya, aimed at the hardware and firmware layer that still runs largely closed. Gridless co-founder Erik Hersman announced the project during a session on powering communities with bitcoin mining at the Africa Bitcoin Conference, alongside Btrust chief executive Abubakar Nur Khalil. The lab will sit inside Node NBO, a bitcoin, energy and compute hub in Nairobi's Gigiri district.

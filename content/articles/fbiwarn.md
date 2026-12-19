@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Ed
 category: News
 data-ai-hint: government building facade
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-03'
 ---
 
 The FBI's Internet Crime Complaint Center issued a public service announcement on Dec. 1 warning that criminals posing as European venture capitalists are targeting technology startups across the United States and stealing their cryptocurrency.

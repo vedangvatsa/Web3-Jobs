@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:US_Commodity_Futures_Tra
 category: News
 data-ai-hint: government agency building facade
 publishedDate: '2026-12-05'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-05'
 ---
 
 The Commodity Futures Trading Commission approved a final rule on Dec. 4 that sets out how the agency will decide whether an event contract is "contrary to the public interest" and, if so, bars it from listing or clearing on any CFTC-registered venue. The rule amends Regulation 40.11 and adds a new Appendix F to part 40, according to the agency's [press release](https://www.cftc.gov/PressRoom/PressReleases/9334-26).

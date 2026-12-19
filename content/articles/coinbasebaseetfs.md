@@ -5,7 +5,7 @@ description: Coinbase introduced 11 tokenized stock and fund products tracking B
 category: News
 data-ai-hint: coinbase base tokenized etf
 publishedDate: '2026-12-16'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-16'
 ---
 
 Coinbase has expanded its on-chain product lineup by launching 11 tokenized fund products tracking BlackRock's iShares exchange-traded funds directly on Base, its Ethereum Layer-2 network.

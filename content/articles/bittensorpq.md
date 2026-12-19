@@ -5,7 +5,7 @@ description: "Opentensor set a Dec. 17 mainnet deadline for Bittensor node opera
 category: News
 data-ai-hint: bittensor tao post quantum upgrade
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-17'
 ---
 
 Opentensor has set a Dec. 17 mainnet deadline at 22:00 UTC for Bittensor (TAO) node operators to upgrade to version v501, transitioning the network's block-producing and finalizing keys to post-quantum cryptography.

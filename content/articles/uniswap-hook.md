@@ -7,7 +7,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrun
 category: News
 data-ai-hint: vitalik buterin ethereum stage
 publishedDate: '2026-09-12'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-27'
 ogTitle: UNISWAP DEPLOYS STABLEPAIR HOOK ON ETHEREUM
 ---
 

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Department%20of%20Justic
 category: News
 data-ai-hint: federal building stone facade
 publishedDate: '2026-11-28'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-28'
 ---
 
 Binance said on Thursday it has finished the withdrawal recovery work that followed last month's hack and fully lifted the suspension it imposed after the theft. "Our withdrawal recovery work is completed and the withdrawal suspension from the security incident has been fully lifted," the exchange wrote in a post to X on November 26, which [Decrypt reported](https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack). Withdrawals are open across nearly all supported networks, while a small number remain paused for maintenance or planned upgrades that Binance said are separate from the incident and affect a very small share of normal traffic.

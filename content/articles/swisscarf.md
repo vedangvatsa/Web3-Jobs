@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bern_Parliament_Plaza_Fl
 category: News
 data-ai-hint: parliament building plaza
 publishedDate: '2026-11-27'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-27'
 ---
 
 Switzerland's Federal Council approved 57 partner jurisdictions on Nov. 25 for the automatic exchange of information on cryptoassets, setting up cross-border tax data sharing that begins in 2028. The [press release](https://www.admin.ch/en/newnsb/hy3YlIU2OxQn) states that Switzerland will share cryptoasset information with any of those jurisdictions that express interest and comply with the OECD standard.

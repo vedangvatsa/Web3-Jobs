@@ -8,7 +8,7 @@ imageCreditUrl: https://metamask.io/news/consensys-software-inc-to-become-two-in
 category: News
 data-ai-hint: MetaMask Money Account
 publishedDate: '2026-09-12'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-27'
 ogTitle: METAMASK PREPARES CONSUMER SPLIT FROM CONSENSYS
 ---
 

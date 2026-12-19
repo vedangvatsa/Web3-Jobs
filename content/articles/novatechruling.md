@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Council_Member_Letitia_J
 category: News
 data-ai-hint: attorney general portrait
 publishedDate: '2026-11-29'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-29'
 ---
 
 Justice Anar Rathod Patel of the New York County Supreme Court signed an order on Nov. 24 holding NovaTech founders Cynthia and Eddy Petion and their companies jointly liable for $1,367,023,585 over the collapse of the crypto and forex trading platform, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion). New York Attorney General Letitia James announced the judgment on Wednesday. "Today's historic judgment finally delivers some semblance of justice for the thousands of New Yorkers who were targeted by this merciless scam," she said in a statement quoted by [Cointelegraph](https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech).

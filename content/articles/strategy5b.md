@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius%20coin.jpg
 category: News
 data-ai-hint: physical bitcoin coin token
 publishedDate: '2026-12-15'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-15'
 ---
 
 Strategy bought 500 bitcoin for $23.8 million last week while its board raised the cap on the preferred stock repurchase program to $5 billion, [a Form 8-K](https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt85b3447a22745696/6b1f6fbaafae8d4e86da4b3d/form-8-k_12-14-2026.pdf) filed on Dec. 14 shows. The coins were purchased between Dec. 7 and Dec. 13 at an average price of $47,590 per coin including fees, lifting holdings to 853,500 BTC.

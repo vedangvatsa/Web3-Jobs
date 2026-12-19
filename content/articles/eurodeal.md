@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seat%20of%20the%20Europe
 category: News
 data-ai-hint: european central bank towers frankfurt
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-11'
 ---
 
 The Council of the European Union and the European Parliament reached a provisional agreement on Thursday, Dec. 10, on the legal framework for the digital euro, settling a long-running fight over who sets holding limits and how merchants get paid for accepting it.

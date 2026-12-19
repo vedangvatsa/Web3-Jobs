@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hemicycle%20of%20the%20F
 category: News
 data-ai-hint: parliament chamber debate
 publishedDate: '2026-12-10'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-10'
 ---
 
 A bill filed in France's National Assembly on Dec. 8 would make using a privacy coin or a crypto mixer a criminal offense, punishable by up to five years in prison and a fine of 375,000 euros, about $412,000. The text was registered as proposition de loi number 3590 and referred to the Assembly's finance committee, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison). No date has been set for the committee to examine it.

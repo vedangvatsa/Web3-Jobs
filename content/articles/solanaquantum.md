@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Dem
 category: News
 data-ai-hint: quantum computer exhibition
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Solana's core developers have put dates on the network's quantum defenses for the first time. They are aiming for March 31, 2027 as the point when holders can secure their assets on mainnet with post-quantum cryptography, and the end of 2027 for a quantum-resistant overhaul of validator consensus, according to [Unchained](https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/), which read the plan published on [Solana's website](https://unchainedcrypto.com/solana-puts-a-date-on-quantum-defense-aiming-for-recovery-keys-on-mainnet-by-march-2027/) on Dec. 3. [CryptoSlate](https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/) separately confirmed the March 31 target the same day.

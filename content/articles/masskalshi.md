@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:2010_AdamsCourthouse_Bos
 category: News
 data-ai-hint: courthouse facade
 publishedDate: '2026-12-15'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-15'
 ---
 
 The Massachusetts Supreme Judicial Court unanimously upheld a preliminary injunction on Dec. 14 that blocks Kalshi from offering sports event contracts in the state without a sports betting license. The ruling rejects the exchange's core legal theory that its sports markets are federally regulated swaps, and it is the first decision by a state's highest court to limit Kalshi's sports offerings, according to [Crypto Briefing](https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/).

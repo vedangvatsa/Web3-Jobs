@@ -5,7 +5,7 @@ description: Hong Kong-listed OSL Group introduced OSL Business Checkout, enabli
 category: News
 data-ai-hint: osl stablecoin enterprise checkout
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-17'
 ---
 
 Hong Kong-listed digital asset platform OSL Group has launched OSL Business Checkout, a merchant-facing payment product designed for corporate businesses accepting stablecoins.

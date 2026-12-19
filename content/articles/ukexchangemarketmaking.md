@@ -7,7 +7,7 @@ imageCaption: "Canary Wharf in London, center of UK financial market operations.
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Canary%20Wharf%20from%20Limehouse%20London%20June%202016%20HDR.jpg
 category: News
 publishedDate: '2026-11-26'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-27'
 ---
 
 United Kingdom financial regulators have moved to prohibit centralized cryptocurrency exchanges from operating proprietary market-making desks on their own trading platforms.

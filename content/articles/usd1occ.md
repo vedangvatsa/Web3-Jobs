@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Testimony_of_Federal_Hou
 category: News
 data-ai-hint: "congressional hearing"
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-03'
 ---
 
 The Office of the Comptroller of the Currency plans to examine why World Liberty Financial's USD1 stablecoin lost its dollar peg last weekend, Comptroller Jonathan Gould told the House Financial Services Committee on Tuesday.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dan_Boneh_1.jpg
 category: News
 data-ai-hint: cryptographer portrait
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-01'
 ---
 
 Twenty-one cryptographers launched a new body on Sunday, Nov. 29, that says it will "review and help navigate cryptanalytic advances," appearing publicly as unconfirmed rumors circulated that an artificial intelligence lab had found a way to break widely used encryption. The Cryptography Incident Review Group, or CIRG, lists its members on a public site and describes a mission of advising on how a break would be disclosed, who needs to be reached, and how to plan for "cryptographic resilience," [Unchained reported](https://unchainedcrypto.com/cryptography-review-group-surfaces-amid-unproven-ai-rsa-claims/).

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Steps%20of%20Legislative
 category: News
 data-ai-hint: capitol building steps
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-11'
 ---
 
 An administrative law judge in Washington granted Coinbase summary judgment on Dec. 10, finding that the exchange's custodial staking service is not a security under state law and setting aside charges that had sought a $4 million fine. The initial order, which [OnchainBeat reported](https://onchainbeat.com/news/2026/12/washington-judge-rules-coinbase-staking-is-not-a-security/), closes, for now, a case the state Department of Financial Institutions opened in June 2023, but either side can still ask the department's director to review it.

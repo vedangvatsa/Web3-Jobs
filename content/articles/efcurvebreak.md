@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:TechCrunch%20Disrupt%20B
 category: News
 data-ai-hint: conference speaker on stage
 publishedDate: '2026-12-18'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-18'
 ---
 
 Ethereum Foundation researcher Justin Drake said on Wednesday, Dec. 16, that seven researchers at the foundation have found a "much more devastating attack" on the elliptic curve cryptography that secures Bitcoin and Ethereum wallets, stronger than the AI-assisted preprint a Tsinghua University researcher published that morning. Drake disclosed the finding during a [webinar hosted by Ethereum Institutional](https://www.ethereuminstitutional.org/events/webinars/the-institutional-path-to-pqai-readiness-a-live-webinar-on-december-16) and said the foundation has not released the work.

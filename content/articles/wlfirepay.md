@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:P20260425DT-0229_Preside
 category: News
 data-ai-hint: president speaking crypto conference
 publishedDate: '2026-11-29'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-29'
 ---
 
 World Liberty Financial, the crypto project tied to the Trump family, sold about $20 million of Ethereum and staked ether from its treasury on Nov. 27 and 28 to pay down loans on the Dolomite lending protocol, without selling any of its own WLFI tokens, [Crypto Briefing reported](https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/). The sale covered roughly 10,600 to 12,121 ETH and 1,378 mETH, a staked-ether token on the Mantle network, and the proceeds came back in USDC and USD1, the report said. Dolomite is the lending protocol that held the project's three positions, each backed by WLFI posted as collateral.

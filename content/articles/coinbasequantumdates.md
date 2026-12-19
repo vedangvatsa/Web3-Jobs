@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%
 category: News
 data-ai-hint: conference panel speakers
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-11'
 ---
 
 Coinbase published a dated custody roadmap on Dec. 10 that aims to finish moving all the bitcoin it stores for customers onto single-use keys around Jan. 19, 2027, and tells anyone watching its wallets to expect large onchain transfers while the work proceeds. The plan sets three targets: all bitcoin stored on Coinbase by Jan. 19, 85% of assets by the end of February, and as close to every asset as possible by the end of 2027. [Unchained reported](https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/) the schedule, and [CryptoSlate](https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/) reported that the change is designed to reduce how long funds remain tied to public keys that have already been revealed.

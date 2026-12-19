@@ -5,7 +5,7 @@ description: Following CFTC certification under filing 2026-132, Coinbase rolled
 category: News
 data-ai-hint: coinbase stock perpetual futures
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-17'
 ---
 
 Coinbase has launched its first batch of single-stock perpetual futures for U.S. traders following Commodity Futures Trading Commission (CFTC) certification under filing 2026-132.

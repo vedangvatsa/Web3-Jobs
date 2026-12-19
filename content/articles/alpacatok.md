@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Financial_Industry_Regul
 category: News
 data-ai-hint: financial regulator office building
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-03'
 ---
 
 FINRA has approved Alpaca Clearing's continuing membership application, letting the broker-dealer custody, clear and trade digital asset securities including tokenized stocks inside its regulated U.S. brokerage framework, [Alpaca announced on Dec. 2](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/).

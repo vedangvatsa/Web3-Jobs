@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter
 category: News
 data-ai-hint: "tech office visit"
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-01'
 ---
 
 Anthropic released a set of theoretical papers on lattice cryptography on Monday, Nov. 30, closing a week of rumors that an artificial intelligence lab had found a way to break widely used encryption. The results "do not have practical, real-world consequences for today's security systems," the company wrote in a post on X, and it recommended continuing the transition to post-quantum cryptography with hybrid setups and agile systems that can be switched quickly if flaws are found, [WIRED reported](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/). The papers are posted in the company's [formal-math repository](https://github.com/anthropics/formal-math/tree/main/lattices), and [Crypto Briefing](https://cryptobriefing.com/anthropic-reveals-cryptanalytic-breakthrough-challenging-lattice-based/) described the disclosure as part of a series of four research papers.

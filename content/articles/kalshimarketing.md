@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:CFTC_headquarters,_Lafay
 category: News
 data-ai-hint: cftc headquarters exterior
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 The Commodity Futures Trading Commission on Dec. 3 published a notice of proposed rulemaking that would impose marketing standards on federally regulated exchanges and clearinghouses, including prediction market platforms, and would require the agency to review the incentive programs those venues use to attract traders. The release, numbered 9333-26 and titled "Regulation Customer Protection & Identification," covers three areas: new conditions on clearing organizations that clear directly for retail customers, marketing and incentive rules for designated contract markets and derivatives clearing organizations, and changes to Part 39 of the agency's regulations on protection of clearing members' property.

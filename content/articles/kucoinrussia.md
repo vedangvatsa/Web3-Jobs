@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Belgique%20-%20Bruxelles
 category: News
 data-ai-hint: berlaymont building brussels
 publishedDate: '2026-12-09'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-09'
 ---
 
 The European Commission has proposed banning transactions with cryptocurrency exchange KuCoin as part of its 22nd package of sanctions against Russia, according to a draft document cited by Reuters and [reported by Decrypt](https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report) on Dec. 8. The Commission listed KuCoin alongside 16 other banks, payment providers and crypto companies as firms that have been "significantly frustrating" existing sanctions against Moscow. EU member states are still negotiating the final text, which requires unanimous approval to become law.

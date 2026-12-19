@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Maxine%20Waters%20(48010
 category: News
 data-ai-hint: congress member portrait
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-11'
 ---
 
 House Democrats on Thursday elected California Rep. Maxine Waters to chair the House Financial Services Committee in the next Congress, defeating Illinois Rep. Sean Casten 153-107 in a contest over the direction of the panel with jurisdiction over digital assets. [Roll Call reported](https://rollcall.com/2026/12/10/house-democrats-elect-waters-to-chair-financial-services) that Waters, currently the committee's ranking member, prevailed in the full caucus vote after the House Democratic Steering and Policy Committee recommended her 47-17 on Wednesday. The House Democrats account on X announced the result at 10:15 a.m. ET, according to [Bitcoin Magazine](https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service).

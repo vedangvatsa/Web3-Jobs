@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg
 category: News
 data-ai-hint: physical bitcoin coin close up
 publishedDate: '2026-12-14'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-14'
 ---
 
 More than $30 billion worth of bitcoin moved out of addresses with exposed public keys in the week after the NSA urged a shift to post-quantum cryptography, according to a [Chainalysis blog post published Dec. 11](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/). The firm counted more than 610,000 transactions that cut the share of bitcoin held in quantum-vulnerable addresses from 35.9% to 33%, and it dated the surge to the days after the agency's notice.

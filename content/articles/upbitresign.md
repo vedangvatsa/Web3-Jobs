@@ -6,7 +6,7 @@ image: /images/news/upbitresign.jpg
 category: News
 data-ai-hint: Korea Fair Trade Commission building
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 imageCaption: "The Korea Fair Trade Commission building in Sejong. Photo: Minseong Kim via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG
 ---

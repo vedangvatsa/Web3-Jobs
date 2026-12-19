@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gelephu%20Post%20Office%
 category: News
 data-ai-hint: bhutan town building
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-01'
 ---
 
 Binance received in-principle approval from Bhutan's Gelephu Central Bank to establish regulated digital-asset operations in Gelephu Mindfulness City, and signed a cooperation agreement that names the planned special administrative region its Asia hub for users. The milestone was marked at Binance Blockchain Week 2026, where the exchange and the city signed the broader partnership, [the company's release said](https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html).

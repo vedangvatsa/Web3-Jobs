@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Dem
 category: News
 data-ai-hint: quantum computer demonstration
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Nine prominent Bitcoin developers signed a joint statement on Thursday making the availability of post-quantum signatures in Bitcoin their top priority, and they plan to draft a set of proposals by the end of January 2027, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures).

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_Wroc%C5%82aw
 category: News
 data-ai-hint: bitcoin ATM machine
 publishedDate: '2026-12-13'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-13'
 ---
 
 Bitcoin staked on Babylon has fallen about 90% since Nov. 25, to roughly 4,150 BTC, after Kraken ended its bitcoin staking service on Dec. 10, according to DefiLlama data [compiled by OnchainBeat](https://onchainbeat.com/news/2026/12/bitcoin-staked-on-babylon-drops-87-as-kraken-exits/). Kraken's staking page now lists Auto Earn, Flexible and Bonded BTC staking as unavailable after that date, the same report said.

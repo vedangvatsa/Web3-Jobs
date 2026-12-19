@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor
 category: News
 data-ai-hint: code on computer monitor
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 The National Security Agency asked OpenAI and Anthropic in recent weeks to pause their cryptography research, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research), citing The New York Times. Citing people familiar with the matter, the Times said the agency wanted any further work on the topic "tightly restricted to a small, dedicated team that coordinates closely with the spy agency," and that the request "reflected the growing level of alarm" inside an agency that specializes in both code-making and code-breaking.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarte
 category: News
 data-ai-hint: central bank building
 publishedDate: '2026-11-29'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-29'
 ---
 
 Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need "appropriate regulation of reserves and arrangements, together with well-designed links to central bank money," in a keynote speech at an International Monetary Fund seminar in Tokyo on Nov. 27. The Bank of Japan posted the speech on its website, and [Unchained](https://unchainedcrypto.com/boj-wants-stablecoins-linked-to-central-bank-money/) and [Decrypt](https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking) both reported on it the same day.

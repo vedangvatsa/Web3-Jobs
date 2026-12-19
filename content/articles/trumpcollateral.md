@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_20
 category: News
 data-ai-hint: president at podium
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Trump Media & Technology Group transferred $25 million to Blockchain.com after receiving a margin call on the lender's $200 million bitcoin-backed loan, [Reuters reported on Friday](https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report), citing a person familiar with the matter. Cointelegraph carried the report the same day. The transfer came as bitcoin's decline tested financing the Truth Social parent had secured only days earlier.

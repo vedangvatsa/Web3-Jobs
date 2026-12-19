@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old
 category: News
 data-ai-hint: senate chamber capitol
 publishedDate: '2026-12-10'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-10'
 ---
 
 The Senate Armed Services Committee [released the negotiated text](https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text) of the fiscal 2027 National Defense Authorization Act on Dec. 8, and the [3,701-page bill](https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf) carries two provisions that bar parts of the national security workforce from trading on prediction markets with information they learn on the job. Chairman Roger Wicker, a Mississippi Republican, and Ranking Member Jack Reed, a Rhode Island Democrat, published the text on the committee's site as the product of the Senate committee's June 16 bill and the version the House passed on July 22.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%
 category: News
 data-ai-hint: crypto founders panel
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Polygon Labs said on Dec. 3 that its Open Money Stack payments platform is now live on Base with full service, so businesses can collect payments, hold funds and pay merchants and customers on the Coinbase-incubated network through a single integration. The [company's announcement](https://polygon.technology/blog/polygon-oms-supports-base) lists five parts of the offering on Base: fiat onramps, wallets that hold and manage funds on the network, routing between Base and other supported networks, payment and settlement in USDC, and offramps that convert stablecoin balances back to bank money.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Devcon_18_100%25_quantiq
 category: News
 data-ai-hint: quantum computing conference keynote
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-06'
 ---
 
 Ethereum's six execution-client teams agreed on Dec. 3 to remove FOCIL, the censorship-resistance feature that had been set to headline the consensus layer of the upcoming Hegotá upgrade, so the fork can center on post-quantum security. The decision still needs formal ratification from consensus-layer developers on Dec. 17.

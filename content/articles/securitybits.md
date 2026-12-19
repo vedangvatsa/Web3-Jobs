@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik%20Buterin%20Tech
 category: News
 data-ai-hint: developer speaking conference
 publishedDate: '2026-12-16'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-16'
 ---
 
 Ethereum co-founder Vitalik Buterin has proposed raising the network's long-term security target from 128 bits to 160 bits, arguing that artificial intelligence makes it risky to assume today's cryptographic margins will hold. "128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think," Buterin wrote on X on Dec. 14. "Going above 128 bits has a cost; once we rip that bandaid off, we might as well get a lot out of it. Hence, 160 bits."

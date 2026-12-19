@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sao_Paulo_Stock_Exchange
 category: News
 data-ai-hint: sao paulo stock exchange building
 publishedDate: '2026-11-30'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-30'
 ---
 
 Brazil's stock exchange B3 is joining with six of the country's largest financial institutions to build Open BRL, a stablecoin pegged to the Brazilian real, the exchange [announced on Nov. 27](https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm). Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander and XP are the partners on the project, which also covers shared infrastructure for moving money and settling digital-asset trades across institutions that run different systems.

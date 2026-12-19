@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20York%20Stock%20Exc
 category: News
 data-ai-hint: stock exchange facade
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-01'
 ---
 
 MSCI deleted Strategy's shares from its indexes after the close on Monday, Nov. 30, ending the stock's place in benchmarks that passive funds track worldwide. The index provider confirmed the removal on Nov. 11, listing MSTR for deletion from the MSCI USA Index and the broader MSCI World and MSCI All Country World indexes under a screen adopted Oct. 15 that treats companies holding mainly financial assets as non-operating issuers, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin).

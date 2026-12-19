@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency
 category: News
 data-ai-hint: agency headquarters building
 publishedDate: '2026-12-09'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-09'
 ---
 
 The weakness that AI models at Anthropic and OpenAI turned up in widely used encryption sits in elliptic curve cryptography, The New York Times reported on Monday, citing people familiar with the matter. [Decrypt summarized](https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report) the account as "a serious mathematical attack" on the math family that secures web browsing, banking transactions and cryptocurrencies. Anthropic reached the finding in October and OpenAI largely replicated it in November, according to the report.

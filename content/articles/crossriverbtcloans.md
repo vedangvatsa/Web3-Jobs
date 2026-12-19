@@ -7,7 +7,7 @@ imageCaption: "Banking headquarters and institutional lending infrastructure. Ph
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Jeonju%20City%20Hall%2020230408%20004.jpg
 category: News
 publishedDate: '2026-11-26'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-27'
 ---
 
 Cross River Bank, a U.S. state-chartered bank known for powering fintech infrastructure, has entered the digital asset credit market with a Bitcoin-backed lending product offering loans of up to $250,000.

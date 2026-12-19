@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mobile_payment_03.JPG
 category: News
 data-ai-hint: contactless payment at checkout terminal
 publishedDate: '2026-12-14'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-14'
 ---
 
 LND developers merged a change on Dec. 9, 2026 that lets standard builds of the Bitcoin Lightning node software receive payments through reusable [BOLT 12 offers](https://github.com/lightning/bolts/tree/master/bolt12). An operator can post a single payment code on a checkout page or show it as a QR code, and each customer with compatible software requests their own invoice from that same offer. [CryptoSlate reported](https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/) the merge on Dec. 13, noting that no published release contains it yet.

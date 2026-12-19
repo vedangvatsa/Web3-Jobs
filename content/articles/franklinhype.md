@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:One%20Franklin%20Parkway
 category: News
 data-ai-hint: office tower facade
 publishedDate: '2026-11-28'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-11-28'
 ---
 
 Franklin Crypto Trust filed a prospectus supplement with the SEC on Nov. 25 saying its Franklin Crypto Index ETF will buy Hyperliquid's HYPE token on or about Dec. 1, 2026, when CF Benchmarks adds HYPE to the index the fund tracks. The [424B3 supplement](https://www.sec.gov/Archives/edgar/data/2033807/000207184426001935/draftezpz424b3nov2026.htm) states that HYPE becomes an index constituent effective Dec. 1, joining bitcoin, ether, XRP, Solana, Dogecoin, Cardano and Stellar Lumens.

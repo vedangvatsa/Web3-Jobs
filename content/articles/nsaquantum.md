@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency
 category: News
 data-ai-hint: government agency headquarters building
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-20'
+lastUpdated: '2026-12-03'
 ---
 
 The Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency released a [joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) on Dec. 2 saying frontier artificial intelligence models built by U.S. companies have demonstrated the ability to solve complex mathematical problems that had gone unsolved, and that the results carry "real implications for the digital security systems" that protect communications and other digital infrastructure.
