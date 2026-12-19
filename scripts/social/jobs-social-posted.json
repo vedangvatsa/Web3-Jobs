@@ -327747,7 +327747,8 @@
       },
       "account": "channel:product",
       "attemptId": "37a6435e-1561-4fdd-a3fe-94d1718ccad1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x20069cdad4a4270e4b3d40218871ebcb0b37dc85"
     }
   ]
 }
