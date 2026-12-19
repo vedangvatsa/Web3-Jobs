@@ -361,6 +361,7 @@ export async function middleware(request: NextRequest) {
 
   const KNOWN_MD_PATHS = new Set([
     '/index.md',
+    '/jobs.md',
     '/auth.md',
     '/404.md',
     '/terms-of-use.md',
