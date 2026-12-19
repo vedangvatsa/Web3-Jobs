@@ -321215,7 +321215,8 @@
       },
       "account": "channel:product",
       "attemptId": "a41da295-89b1-4ee8-9205-af9a8fe81fdf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4b699e0e3cc88f0b967c8c5215ad812f79f73f55"
     }
   ]
 }
