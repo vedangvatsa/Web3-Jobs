@@ -324263,7 +324263,8 @@
       },
       "account": "channel:developers",
       "attemptId": "a20d6640-c9d9-4f49-a533-edcb17614f3f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9cccc3f6d6d8e7737ae340e37dd3b125abe98a1f"
     }
   ]
 }
