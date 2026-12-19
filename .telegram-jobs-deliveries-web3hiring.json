@@ -20025,5 +20025,120 @@
     "slotKey": "2026-12-18:evening",
     "messageId": 273,
     "sentAt": "2026-12-18T23:05:46.476Z"
+  },
+  "1cf7cd36-301d-46da-a0f4-1e4e2312df89": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T09:36:42.245Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4732733006",
+          "title": "Strategic Customer Success Manager",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4732733006",
+          "date": "2026-11-30T13:14:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "New York",
+          "department": "Customer Operations",
+          "active": true,
+          "salary": "$150k – $190k/yr",
+          "dateVerified": true,
+          "slug": "mgr316"
+        },
+        "key": "4732733006",
+        "slug": "mgr316",
+        "url": "https://hashtagweb3.com/mgr316?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Strategic Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8330808",
+          "title": "Account Executive, SMB Hunter",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8330808",
+          "date": "2026-12-02T18:11:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Sydney Or Mebourne",
+          "department": "1195 Account Executives (APAC)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls580"
+        },
+        "key": "8330808",
+        "slug": "sls580",
+        "url": "https://hashtagweb3.com/sls580?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5511920008",
+          "title": "Retail Partner Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5511920008?gh_jid=5511920008",
+          "date": "2026-12-15T17:44:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Sydney, Australia",
+          "department": "20243 S&M - Marketing - Retail",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr518"
+        },
+        "key": "5511920008",
+        "slug": "mgr518",
+        "url": "https://hashtagweb3.com/mgr518?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Retail Partner Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5506725008",
+          "title": "Hyperscale Leasing (Partner)",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5506725008",
+          "date": "2026-12-10T12:51:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "hlp"
+        },
+        "key": "5506725008",
+        "slug": "hlp",
+        "url": "https://hashtagweb3.com/hlp?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Hyperscale Leasing"
+      },
+      {
+        "snapshot": {
+          "id": "5074269101",
+          "title": "Head of Growth Programme",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5074269101",
+          "date": "2026-12-14T11:16:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+          "department": "Centralised Operations Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt305"
+        },
+        "key": "5074269101",
+        "slug": "mkt305",
+        "url": "https://hashtagweb3.com/mkt305?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Head of Growth Programme"
+      }
+    ],
+    "message": "- Fireblocks is hiring <a href=\"https://hashtagweb3.com/mgr316?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Customer Success Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls580?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, SMB Hunter</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/mgr518?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Retail Partner Manager</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/hlp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Hyperscale Leasing</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/mkt305?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth Programme</a>",
+    "slotKey": "2026-12-19:morning"
   }
 }
