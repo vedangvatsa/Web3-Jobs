@@ -193,15 +193,15 @@ async function runMiddlewareTests() {
 
   console.log('\n7. Testing root redirect and RFC rate-limit headers on HTML routes...');
   try {
-    const root = await middleware(
-      new NextRequest('https://hashtagweb3.com/', {
+    const jobsRedirect = await middleware(
+      new NextRequest('https://hashtagweb3.com/jobs', {
         headers: { 'user-agent': 'Mozilla/5.0', accept: 'text/html' },
       }),
     );
-    assert(root.status === 307, 'Root / redirects with status 307');
-    assert(root.headers.get('location') === 'https://hashtagweb3.com/jobs', 'Root / Location is /jobs');
+    assert(jobsRedirect.status === 308, '/jobs redirects with status 308');
+    assert(jobsRedirect.headers.get('location') === 'https://hashtagweb3.com/', '/jobs Location is /');
     const jobs = await middleware(
-      new NextRequest('https://hashtagweb3.com/jobs', {
+      new NextRequest('https://hashtagweb3.com/', {
         headers: { 'user-agent': 'Mozilla/5.0', accept: 'text/html' },
       }),
     );

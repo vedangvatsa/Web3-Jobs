@@ -198,11 +198,11 @@ export function missingPageResponse(request: NextRequest, status: 404 | 410 = 40
 
 export async function middleware(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
-  // When `/` reaches the app, send visitors to the job board (see docs/FIREBASE_AND_CLOUDFLARE.md).
-  if (pathname === '/') {
+  // Redirect `/jobs` to `/` so the job board lives directly at root `/`.
+  if (pathname === '/jobs') {
     const url = request.nextUrl.clone();
-    url.pathname = '/jobs';
-    return NextResponse.redirect(url, 307);
+    url.pathname = '/';
+    return NextResponse.redirect(url, 308);
   }
   const safeMethod = request.method === 'GET' || request.method === 'HEAD';
   const rateLimit: RateLimitSnapshot | null = safeMethod ? getRateLimitInfo(request) : null;
