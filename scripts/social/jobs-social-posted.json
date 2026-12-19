@@ -326580,7 +326580,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "1d6333d5-620c-48d7-ab52-482cdcffcea7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb42345490dcbc85c39c0919a1912157961c9a9c0"
     }
   ]
 }
