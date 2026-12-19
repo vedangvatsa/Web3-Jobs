@@ -321539,7 +321539,8 @@
         "description": "Join HIFI as Customer Success Associate. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "ca07798c-b995-46aa-8655-f83bed6077eb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4z7kodbol26"
     }
   ]
 }
