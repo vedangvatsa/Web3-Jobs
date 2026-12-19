@@ -327387,7 +327387,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "4169f1f2-6b63-4b04-8722-8602678c1bc4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7e398bb07175c5e3660d71ed8b1f951a88b0d716"
     }
   ]
 }
