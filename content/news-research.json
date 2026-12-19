@@ -305750,9 +305750,9 @@
         "The Defiant"
       ],
       "id": "0dc7ea6181e3808c7715",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T22:05:48.000Z",
       "lastSeenAt": "2026-12-19T02:02:06.850Z",
       "articleSlug": "binancekucoin",
@@ -305782,7 +305782,29 @@
         "updatedAt": "2026-12-19T02:31:13.273Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Binance's Friday restriction notice against Cointelegraph's report, KuCoin's primary statement on the EU transaction ban, and Crypto Economy's independent coverage of the 16-entity list and the 22nd package. The Defiant URL returned 403 and was not cited. Drafted binancekucoin.md at 762 words; quality, formatting and typecheck audits clean; all outbound links HTTP 200; hero image self-hosted from Wikimedia (CC BY-SA 3.0).",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto-economy.com/binance-blocks-transactions-with-kucoin-under-new-eu-sanctions/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-19T02:42:18.519Z",
+      "lastReviewedDay": "2026-12-19"
     },
     "758867988027a6697ba6": {
       "source": "The Block",
@@ -594946,6 +594968,31 @@
           ],
           "reviewedAt": "2026-12-19T02:29:00.013Z",
           "articleSlug": "au10tixcut"
+        },
+        "0dc7ea6181e3808c7715": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Binance's Friday restriction notice against Cointelegraph's report, KuCoin's primary statement on the EU transaction ban, and Crypto Economy's independent coverage of the 16-entity list and the 22nd package. The Defiant URL returned 403 and was not cited. Drafted binancekucoin.md at 762 words; quality, formatting and typecheck audits clean; all outbound links HTTP 200; hero image self-hosted from Wikimedia (CC BY-SA 3.0).",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto-economy.com/binance-blocks-transactions-with-kucoin-under-new-eu-sanctions/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-19T02:42:18.519Z",
+          "articleSlug": "binancekucoin"
         }
       },
       "baselineSlugs": [
