@@ -322338,6 +322338,34 @@
       "attemptId": "9b8647cf-5bd6-4cea-bf31-4bff69c2ca83",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng1376",
+      "company": "Alpaca",
+      "title": "Engineering Operations TPM",
+      "platform": "threads",
+      "postedAt": "2026-12-19T09:42:12.282Z",
+      "expectedText": "Alpaca is hiring Engineering Operations TPM: https://hashtagweb3.com/eng1376/th",
+      "snapshot": {
+        "id": "6294594004",
+        "title": "Engineering Operations TPM",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294594004",
+        "date": "2026-12-17T07:28:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1376"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Engineering Operations TPM: https://hashtagweb3.com/eng1376/th",
+        "link_attachment": "https://hashtagweb3.com/eng1376/th"
+      },
+      "attemptId": "d414406f-bcb4-48f3-8d19-0e5116145f75",
+      "verification": "creating"
     }
   ]
 }
