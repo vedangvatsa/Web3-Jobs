@@ -325674,7 +325674,8 @@
       },
       "account": "profile",
       "attemptId": "6c72ad80-d6cf-4d95-b6e9-4764cfec9cab",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf7c440bf480430346c1c000ab35c7c16555ad306"
     }
   ]
 }
