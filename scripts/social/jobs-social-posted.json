@@ -323703,7 +323703,8 @@
       },
       "account": "channel:ai",
       "attemptId": "fad61a18-f259-45be-9421-cd505978679c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8b5ef2dba0366aed263651ee92026b707278219e"
     }
   ]
 }
