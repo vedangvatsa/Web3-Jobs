@@ -3134,5 +3134,36 @@
     "slotKey": "2026-12-19:morning",
     "messageId": 156800,
     "sentAt": "2026-12-19T09:46:05.142Z"
+  },
+  "83104442-e898-4249-98e0-406e205ffd51": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T13:08:45.777Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Ethereum Staking Reaches 43.8 Million ETH as Yields Drop",
+        "summary": "Bitwise reports 35.9% of ETH supply is staked and Solana active stake reached 440.5 million SOL.",
+        "link": "https://hashtagweb3.com/stakingrecord?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum staking hits record 43.8 million ETH as gross yield falls to 2.63%"
+      },
+      {
+        "index": -1,
+        "headline": "France schedules budget vote after passing stablecoin tax amendment",
+        "summary": "The National Assembly approved taxing crypto-to-stablecoin swaps by one vote and set a final decision for November 3.",
+        "link": "https://hashtagweb3.com/francevote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "France sets Nov. 3 budget vote after one-vote stablecoin tax win"
+      },
+      {
+        "index": -1,
+        "headline": "NEAR community votes to lower annual token issuance to 1.6%",
+        "summary": "Proposal HSP-029 would phase in the reduction over 24 months while keeping the 90/10 staker-treasury allocation split.",
+        "link": "https://hashtagweb3.com/nearissuance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NEAR opens House of Stake vote to cut annual token issuance to 1.6%"
+      }
+    ],
+    "slotKey": "2026-12-19:afternoon"
   }
 }
