@@ -2468,7 +2468,7 @@
     "sentAt": "2026-12-18T19:42:41.410Z"
   },
   "c8c2fa4c-f109-4c8c-b05d-1c008102e4c3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T09:46:37.841Z",
     "stories": [
       {
@@ -2496,6 +2496,8 @@
         "originalTitle": "Bamboo administrators freeze withdrawals for 10,579 Australian customers"
       }
     ],
-    "slotKey": "2026-12-19:morning"
+    "slotKey": "2026-12-19:morning",
+    "messageId": 65902,
+    "sentAt": "2026-12-19T09:46:56.988Z"
   }
 }

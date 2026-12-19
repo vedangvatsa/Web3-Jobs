@@ -217,6 +217,9 @@
   "https://hashtagweb3.com/dprk74b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/wisdomtreeetf?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/securitybits?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/polymarkethearing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bambooadmin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -651,6 +654,12 @@
   "SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form",
   "Vitalik Buterin proposes increasing Ethereum security to 160 bits",
   "Vitalik Buterin pitches 160-bit security as Ethereum's long-term target",
+  "Massachusetts Court Upholds Ban on Kalshi Sports Betting Contracts",
+  "Massachusetts high court upholds injunction blocking Kalshi sports contracts",
+  "NYC Council threatens Polymarket with subpoena for user data",
+  "NYC Council threatens Polymarket with subpoena after prediction market hearing",
+  "Administrators freeze withdrawals for 10,579 Australian Bamboo customers",
+  "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -868,5 +877,8 @@
   "fp:access|adds11|bas|blackrock|blockchain|can|coinbas|directly|etf|investor",
   "fp:74b|blockchain|engineer|exploit|group|hacker|in2026|korean|north|record",
   "fp:blockchain|clear|convertibl|etf|financial|form|identical|issu|offer|one",
-  "fp:address|bas|bit|buterin|chang|cryptanalysis|driven|hash|increas|long"
+  "fp:address|bas|bit|buterin|chang|cryptanalysis|driven|hash|increas|long",
+  "fp:ban|bett|block|contract|court|event|high|injunction|judg|kalshi",
+  "fp:council|executiv|fiv|hear|issu|juli|menin|nyc|polymarket|speaker",
+  "fp:283m|579|administrator|asset|australian|bamboo|consult|control|customer|fail"
 ]
