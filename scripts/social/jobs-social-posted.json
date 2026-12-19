@@ -327146,6 +327146,35 @@
       "attemptId": "8bfd0e3b-449e-4cfc-a14c-11c326a45540",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "f0f",
+      "company": "0G Labs",
+      "title": "Head of Finance - 0g Foundation",
+      "platform": "threads",
+      "postedAt": "2026-12-19T22:35:45.022Z",
+      "expectedText": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/th",
+      "snapshot": {
+        "id": "7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "title": "Head of Finance - 0g Foundation",
+        "company": "0G Labs",
+        "link": "https://jobs.ashbyhq.com/0g/7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "date": "2026-12-15T04:36:27.465+00:00",
+        "source": "Ashby: 0G Labs [0g]",
+        "location": "Hybrid (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "f0f"
+      },
+      "payload": {
+        "text": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/th",
+        "link_attachment": "https://hashtagweb3.com/f0f/th"
+      },
+      "attemptId": "7b47f1cd-dcbb-469f-abd0-04894366255b",
+      "verification": "creating"
     }
   ]
 }
