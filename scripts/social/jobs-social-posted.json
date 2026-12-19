@@ -325360,7 +325360,8 @@
       },
       "account": "channel:product",
       "attemptId": "3f32e493-e851-41c1-b2c0-ef1a8d2c7ef5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x88acb86db58550e791d8bd060f16cbbebe698117"
     }
   ]
 }
