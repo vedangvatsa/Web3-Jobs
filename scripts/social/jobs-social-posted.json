@@ -322959,6 +322959,40 @@
       "attemptId": "9de0bed5-7eb1-4546-a5ba-dab9f1c238a2",
       "verification": "verified",
       "postId": "0x47d695edcca8c3a69c01dbae69ded4e426194974"
+    },
+    {
+      "slug": "eng1376",
+      "company": "Alpaca",
+      "title": "Engineering Operations TPM",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T09:42:12.282Z",
+      "expectedText": "Alpaca is hiring Engineering Operations TPM\n\nhttps://hashtagweb3.com/eng1376/fc",
+      "snapshot": {
+        "id": "6294594004",
+        "title": "Engineering Operations TPM",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294594004",
+        "date": "2026-12-17T07:28:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1376"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Engineering Operations TPM\n\nhttps://hashtagweb3.com/eng1376/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1376/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "54e835c0-f9e9-4f89-964a-654e966664cb",
+      "verification": "creating"
     }
   ]
 }
