@@ -321918,7 +321918,8 @@
       },
       "account": "channel:base",
       "attemptId": "6a147c4b-574d-4c48-8ec3-6283257f5e3f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf50d06d1d825c18ddd4336cc343db77d5ab8604a"
     }
   ]
 }
