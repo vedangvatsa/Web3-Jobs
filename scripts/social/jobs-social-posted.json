@@ -326930,7 +326930,8 @@
       },
       "account": "channel:product",
       "attemptId": "33ca774d-ca8e-4347-902c-f57650d62674",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb6c8525e10daecdc6fa3fd696f3fc7ca2068797e"
     }
   ]
 }
