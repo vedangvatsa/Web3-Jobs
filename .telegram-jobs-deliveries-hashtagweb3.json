@@ -11235,5 +11235,121 @@
     "slotKey": "2026-12-19:morning",
     "messageId": 156799,
     "sentAt": "2026-12-19T09:37:18.753Z"
+  },
+  "be8cb244-1322-481c-9357-464c5595d7f2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T13:01:33.544Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8407180",
+          "title": "Engineering Manager - Developer Tooling",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8407180",
+          "date": "2026-11-22T15:55:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "8126 Developer Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dev54"
+        },
+        "key": "8407180",
+        "slug": "dev54",
+        "url": "https://hashtagweb3.com/dev54?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Engineering Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8977740002",
+          "title": "Compliance Manager - FIU",
+          "company": "BitGo",
+          "link": "https://job-boards.greenhouse.io/bitgo/jobs/8977740002",
+          "date": "2026-12-10T11:45:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BitGo [bitgo]",
+          "location": "India",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp330"
+        },
+        "key": "8977740002",
+        "slug": "cmp330",
+        "url": "https://hashtagweb3.com/cmp330?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BitGo",
+        "title": "Compliance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8961443002",
+          "title": "Board and Governance - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8961443002",
+          "date": "2026-12-11T17:29:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Greenwich, CT",
+          "department": "Product Development",
+          "active": true,
+          "salary": "$115k – $145k/yr",
+          "dateVerified": true,
+          "slug": "aso323"
+        },
+        "key": "8961443002",
+        "slug": "aso323",
+        "url": "https://hashtagweb3.com/aso323?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Board and Governance"
+      },
+      {
+        "snapshot": {
+          "id": "8404511",
+          "title": "Finance & Strategy Senior Manager",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511",
+          "date": "2026-11-24T14:25:41-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+          "department": "Finance Division",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "mgr297"
+        },
+        "key": "8404511",
+        "slug": "mgr297",
+        "url": "https://hashtagweb3.com/mgr297?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Finance & Strategy Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5059025101",
+          "title": "Head of Operations",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5059025101",
+          "date": "2026-12-09T08:26:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Wealth Business Unit (WBU)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops241"
+        },
+        "key": "5059025101",
+        "slug": "ops241",
+        "url": "https://hashtagweb3.com/ops241?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Head of Operations"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/dev54?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Engineering Manager</a>\n- BitGo is hiring <a href=\"https://hashtagweb3.com/cmp330?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso323?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Board and Governance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr297?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Senior Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Operations</a>",
+    "slotKey": "2026-12-19:afternoon"
   }
 }
