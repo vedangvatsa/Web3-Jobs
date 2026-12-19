@@ -325182,6 +325182,41 @@
       "attemptId": "3c5580e4-2034-48ba-a437-2d15eaf97c8f",
       "verification": "verified",
       "postId": "0x1cffd30802a45a3f07929f672f5405d2e8ead255"
+    },
+    {
+      "slug": "eng1290",
+      "company": "CoW DAO",
+      "title": "Junior Software/Data Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T19:05:32.578Z",
+      "expectedText": "CoW DAO is hiring Data Engineer\n\nhttps://hashtagweb3.com/eng1290/fc",
+      "snapshot": {
+        "id": "c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "title": "Junior Software/Data Engineer",
+        "company": "CoW DAO",
+        "link": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "date": "2026-12-15T14:42:28.813+00:00",
+        "source": "Ashby: CoW DAO [cow-dao]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering ",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1290"
+      },
+      "payload": {
+        "text": "CoW DAO is hiring Data Engineer\n\nhttps://hashtagweb3.com/eng1290/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1290/fc"
+          }
+        ],
+        "channel_id": "ethereum"
+      },
+      "account": "channel:ethereum",
+      "attemptId": "7cdfc456-9446-4aa0-a4aa-7d9813fe88e4",
+      "verification": "creating"
     }
   ]
 }
