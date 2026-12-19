@@ -323667,7 +323667,8 @@
       },
       "account": "channel:defi",
       "attemptId": "e41ae73a-cc2f-42a1-b40e-d2ceb86aeb87",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x77edf687ffb61535001dfae94857395ff8f92406"
     }
   ]
 }
