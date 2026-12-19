@@ -323202,6 +323202,40 @@
       "attemptId": "9b0c6ba7-e8e0-4fde-94c8-368c5393961b",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n4zuxmertk2a"
+    },
+    {
+      "slug": "eng1334",
+      "company": "Trust Wallet",
+      "title": "Senior Data Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T16:00:04.851Z",
+      "expectedText": "Trust Wallet is hiring Senior Data Engineer\n\nhttps://hashtagweb3.com/eng1334/fc",
+      "snapshot": {
+        "id": "aec7dcb2-241d-4e76-a876-a45db14a1851",
+        "title": "Senior Data Engineer",
+        "company": "Trust Wallet",
+        "link": "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851",
+        "date": "2026-12-16T05:33:12.144+00:00",
+        "source": "Ashby: Trust Wallet [trust-wallet]",
+        "location": "Remote - Global",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1334"
+      },
+      "payload": {
+        "text": "Trust Wallet is hiring Senior Data Engineer\n\nhttps://hashtagweb3.com/eng1334/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1334/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "f7d955bd-24f8-42d0-84de-c30804149d42",
+      "verification": "creating"
     }
   ]
 }
