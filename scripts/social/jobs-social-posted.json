@@ -327176,6 +327176,39 @@
       "attemptId": "7b47f1cd-dcbb-469f-abd0-04894366255b",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 19-Dec-26 14:36:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aa8-hzf1g7e_9Th94QqizUr\"}"
+    },
+    {
+      "slug": "f0f",
+      "company": "0G Labs",
+      "title": "Head of Finance - 0g Foundation",
+      "platform": "bluesky",
+      "postedAt": "2026-12-19T22:35:45.022Z",
+      "expectedText": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/bsky",
+      "snapshot": {
+        "id": "7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "title": "Head of Finance - 0g Foundation",
+        "company": "0G Labs",
+        "link": "https://jobs.ashbyhq.com/0g/7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "date": "2026-12-15T04:36:27.465+00:00",
+        "source": "Ashby: 0G Labs [0g]",
+        "location": "Hybrid (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "f0f"
+      },
+      "payload": {
+        "text": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/bsky",
+        "linkUrl": "https://hashtagweb3.com/f0f/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/f0f.png?v=8",
+        "company": "0G Labs",
+        "title": "Head of Finance - 0g Foundation",
+        "description": "Join 0G Labs as Head of Finance - 0g Foundation. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "11ad7358-3a7a-431b-9c33-0c99b2bd2a5b",
+      "verification": "creating"
     }
   ]
 }
