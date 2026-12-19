@@ -321439,6 +321439,39 @@
       "attemptId": "8328f84c-ce57-485d-908c-cf09d3adc005",
       "verification": "verified",
       "postId": "691827047618629_1182209351052965"
+    },
+    {
+      "slug": "aso586",
+      "company": "HIFI",
+      "title": "Customer Success Associate",
+      "platform": "x",
+      "postedAt": "2026-12-19T09:37:09.991Z",
+      "expectedText": "HIFI is hiring Customer Success Associate\n\nhttps://hashtagweb3.com/aso586/x",
+      "snapshot": {
+        "id": "a5770058-be8c-41a2-81c8-bfc25c7a39e0",
+        "title": "Customer Success Associate",
+        "company": "HIFI",
+        "link": "https://jobs.ashbyhq.com/hifi/a5770058-be8c-41a2-81c8-bfc25c7a39e0",
+        "date": "2026-12-17T15:21:13.498+00:00",
+        "source": "Ashby: HIFI [hifi]",
+        "location": "New York City",
+        "department": "Customer Success",
+        "salary": "$100,000–$120,000 per year (USD)",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "applyUrl": "https://jobs.ashbyhq.com/hifi/a5770058-be8c-41a2-81c8-bfc25c7a39e0/application",
+        "slug": "aso586",
+        "active": true,
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "HIFI is hiring Customer Success Associate\n\nhttps://hashtagweb3.com/aso586/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "60b2ef63-b97f-44de-8c2b-24f5400db9cc",
+      "verification": "creating"
     }
   ]
 }
