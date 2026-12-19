@@ -11237,7 +11237,7 @@
     "sentAt": "2026-12-19T09:37:18.753Z"
   },
   "be8cb244-1322-481c-9357-464c5595d7f2": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T13:01:33.544Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -11350,6 +11350,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/dev54?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Engineering Manager</a>\n- BitGo is hiring <a href=\"https://hashtagweb3.com/cmp330?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso323?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Board and Governance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr297?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Senior Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Operations</a>",
-    "slotKey": "2026-12-19:afternoon"
+    "slotKey": "2026-12-19:afternoon",
+    "messageId": 156802,
+    "sentAt": "2026-12-19T13:01:36.876Z"
   }
 }
