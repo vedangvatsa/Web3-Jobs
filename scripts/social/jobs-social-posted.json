@@ -321301,7 +321301,8 @@
       },
       "account": "channel:growth",
       "attemptId": "81175a91-b0b2-431b-a07a-30ea61e1c5ae",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x973d78799edde64567a8e2f17768763b3a39f5d6"
     }
   ]
 }
