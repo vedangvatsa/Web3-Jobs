@@ -20261,7 +20261,7 @@
     "sentAt": "2026-12-19T09:37:02.479Z"
   },
   "4841a609-2c16-43ef-a4a1-6ad1cbc221bc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T13:01:17.826Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -20374,6 +20374,8 @@
       }
     ],
     "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp347?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Privacy and Technology Attorney</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr334?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Finance Systems &amp; Automation</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/cg2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Corporate Governance Lead &amp; Company Secretary</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/cmp415?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">International People Risk &amp; Compliance Lead</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/an308?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Analyst</a>",
-    "slotKey": "2026-12-19:afternoon"
+    "slotKey": "2026-12-19:afternoon",
+    "messageId": 16757,
+    "sentAt": "2026-12-19T13:01:23.497Z"
   }
 }
