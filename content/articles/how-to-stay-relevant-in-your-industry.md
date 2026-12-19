@@ -57,7 +57,7 @@ Comfort can hinder relevance. Constantly challenge yourself by stepping into sli
 
 Learning is not enough; you must also make your growth visible.
 
-- **Maintain a "Brag Document":** Keep a record of your accomplishments, both big and small. Whenever you complete a project, solve a challenging problem, or receive positive feedback, document it. This resource is invaluable for updating your resume or preparing for performance reviews.
+- **Maintain a "Brag Document":** Keep a record of your accomplishments, both big and small. Whenever you complete a project, solve a challenging problem, or receive positive feedback, document it. This resource is useful for updating your resume or preparing for performance reviews.
 - **Share Your Learning Journey:** If you are acquiring new skills, share updates on your progress. Write blog posts or create projects to showcase your expertise on platforms like [GitHub](/building-web3-portfolio).
 
 Staying relevant is an ongoing process. You must take charge of your career by investing in your most valuable asset: yourself. By Building habits of continuous learning, strategic networking, and proactive skill development, you can ensure not only your survival but also your success in a dynamic work environment.

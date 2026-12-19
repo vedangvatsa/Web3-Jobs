@@ -14,7 +14,7 @@ The technical evaluation process for smart contract developers differs fundament
 Because deployed smart contracts manage hundreds of millions of dollars in user collateral verified on [Etherscan](https://etherscan.io) without the possibility of post-exploit transaction rollbacks, protocol teams maintain rigorous screening filters. According to industry hiring telemetry from [Web3.career](https://web3.career) and the [Electric Capital Developer Report](https://developerreport.com), protocol engineering teams accept fewer than five percent of applicants who enter live technical interview loops. A candidate must demonstrate far more than basic syntax fluency. They must show that they think like a defensive security researcher, an assembly-level gas optimizer, and a protocol architect.
 
 ![Solidity Technical Interview Evaluation Matrix](/images/articles/charts/solidity-interview-matrix.svg)
-*Figure 1: Core technical screening domains, candidate live coding expectations, and scoring distributions utilized across institutional Web3 hiring processes.*
+*Figure 1: Core technical screening domains, candidate live coding expectations, and scoring distributions used across institutional Web3 hiring processes.*
 
 ## The Structure of a Modern Smart Contract Technical Loop
 
@@ -244,7 +244,7 @@ contract HighPerformanceVault {
 }
 ```
 
-By leveraging inline Yul assembly with `tstore` and `tload`, the candidate demonstrates awareness of cutting-edge gas optimization, reducing reentrancy guard overhead from 2,100 gas to a mere 100 gas per execution.
+By leveraging inline Yul assembly with `tstore` and `tload`, the candidate demonstrates awareness of modern gas optimization, reducing reentrancy guard overhead from 2,100 gas to a mere 100 gas per execution.
 
 ## The Signature Verification Assessment: EIP-712 and Permit Standards
 

@@ -23,7 +23,7 @@ The closing completes an offering that started as a proposal the prior week. Cle
 
 The Sandersville campus carries a lease supporting 175 megawatts of critical IT load. Rent under long-term arrangements of that kind is what will service the debt once the halls are energized, a structure the company laid out when it first described the financing vehicle.
 
-CleanSpark describes itself as a market-leading data center developer with more than 1.8 gigawatts of power, land and data centers across the United States, supplied by competitively priced energy. The company sits at the intersection of Bitcoin mining, energy and compute infrastructure, and it now monetizes low-cost power by producing compute alongside coins.
+CleanSpark describes itself as a market-leading data center developer with more than 1.8 gigawatts of power, land and data centers across the United States, supplied by competitively priced energy. The company sits combining Bitcoin mining, energy and compute infrastructure, and it now monetizes low-cost power by producing compute alongside coins.
 
 The release carries the standard warnings. Its forward-looking statements cover the terms of the notes, the timing and size of the offering and the intended use of proceeds, and the company notes that actual results can differ. It points readers to the risk factors in its annual report for the fiscal year ended Sept. 30, 2025, its quarterly reports through June 30, 2026, and later SEC filings.
 

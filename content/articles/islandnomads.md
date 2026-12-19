@@ -81,7 +81,7 @@ The capital city of Funchal offers historic cobblestone avenues, dramatic volcan
 
 Penang is an island off the northwest coast of Peninsular Malaysia, connected to the mainland by two major road bridges. It combines UNESCO World Heritage historic architecture, world-renowned street food, and modern high-rise living along the Malacca Strait.
 
-A luxury high-rise condominium in Tanjung Tokong overlooking the ocean with an infinity pool and fitness center rents for 450 to 700 dollars per month. English is spoken fluently across the island, medical facilities are world-class, and Malaysia's DE Rantau Nomad Pass offers zero local tax liability on foreign-sourced earnings, as analyzed in our [Zero-Tax Nomad Visas Guide](/zerotaxvisas).
+A luxury high-rise condominium in Tanjung Tokong overlooking the ocean with an infinity pool and fitness center rents for 450 to 700 dollars per month. English is spoken fluently across the island, medical facilities are top, and Malaysia's DE Rantau Nomad Pass offers zero local tax liability on foreign-sourced earnings, as analyzed in our [Zero-Tax Nomad Visas Guide](/zerotaxvisas).
 
 ---
 

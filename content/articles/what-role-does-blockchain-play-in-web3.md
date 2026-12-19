@@ -261,7 +261,7 @@ client.query_smart_contract_state("0xUniswapV3Factory", "pool_count")
 
 ---
 
-## 11. Career Opportunities at the Intersection of Blockchain & Web3
+## 11. Career Opportunities combining Blockchain & Web3
 
 As the Web3 ecosystem expands across financial, gaming, and social sectors, demand for engineers who understand low-level blockchain mechanics alongside full-stack Web3 integration is at an all-time high.
 
@@ -343,7 +343,7 @@ As the Web3 landscape fragment into hundreds of specialized L1 and L2 blockchain
 - **Cross-Chain Communication Protocols**: Protocols like LayerZero v2, Chainlink CCIP, and Cosmos IBC pass arbitrary state messages across chains using decentralized oracle networks and light-client validation.
 - **Unified Liquidity Abstraction**: Cross-chain smart contracts allow users to execute dApp transactions on any chain while maintaining their primary asset collateral on Ethereum L1, removing multi-chain friction for end users.
 
-## 14. Parallel Execution Engines and Next-Generation Throughput
+## 14. Parallel Execution Engines and Modern Throughput
 
 To support real-time decentralized social applications, gaming, and high-frequency orderbook trading, modern blockchain architectures are upgrading from single-threaded state execution to parallel transaction processing engines:
 
@@ -355,7 +355,7 @@ To support real-time decentralized social applications, gaming, and high-frequen
 While blockchain execution layers store small state variables (balances, contract storage slots, transaction receipts), storing large media files or dApp static assets on L1 is prohibitively expensive.
 
 - **InterPlanetary File System (IPFS)**: Content-addressed P2P storage network where files are retrieved via unique cryptographic Content Identifiers (CIDs) derived from SHA-256 hashes of the file payload.
-- **Arweave Blockweave**: Permaweb protocol utilizing Proof of Access (PoA) consensus to guarantee permanent, immutable data storage for NFT metadata, decentralized web frontends, and historical blockchain transaction archives.
+- **Arweave Blockweave**: Permaweb protocol using Proof of Access (PoA) consensus to guarantee permanent, immutable data storage for NFT metadata, decentralized web frontends, and historical blockchain transaction archives.
 
 ---
 

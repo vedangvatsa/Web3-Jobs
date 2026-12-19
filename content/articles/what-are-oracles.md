@@ -154,7 +154,7 @@ The on-chain aggregator contract executes a single signature verification, reduc
 
 ## Cryptographic Data Attestation and Web Proofs
 
-While financial oracles primarily report aggregated market prices, next-generation oracles must verify sensitive off-chain credentials, private bank balances, and web sessions without exposing confidential data. This has driven the deployment of cryptographic web attestation protocols:
+While financial oracles primarily report aggregated market prices, modern oracles must verify sensitive off-chain credentials, private bank balances, and web sessions without exposing confidential data. This has driven the deployment of cryptographic web attestation protocols:
 
 ```
 +---------------------------------------------------------------------------------+
@@ -179,7 +179,7 @@ Formalized by [Fan Zhang, Ethan Cecchetti, Kyle Croman, Ari Juels, and Elaine Sh
 
 Developed at [Cornell Tech](https://www.tech.cornell.edu) by [Fan Zhang, Sai Krishna Deepak Maram, Harjasleen Malvai, Steven Goldfeder, and Ari Juels](https://eprint.iacr.org/2019/1456.pdf) and acquired by Chainlink Labs, DECO eliminates trusted hardware entirely. 
 
-DECO utilizes a three-party handshake protocol over Transport Layer Security (TLS):
+DECO uses a three-party handshake protocol over Transport Layer Security (TLS):
 - A user establishes a standard TLS connection with a web server (e.g., their bank or government identity portal).
 - An oracle acts as an interactive verifier, holding shares of the symmetric encryption key via secure multi-party computation.
 - The user proves to the oracle via zero-knowledge proofs that their account holds a balance exceeding $\$10,000$, or that they are a citizen of a specific country, without disclosing account numbers, passwords, or session cookies.
@@ -217,7 +217,7 @@ If an oracle secures $\$5 	ext{ billion}$ of collateral across money markets suc
 
 To align incentives, modern networks implement staking mechanisms:
 - **Cryptographic Slashing**: Node operators lock tokens into a staking contract. If a node signs an observation that deviates significantly from the honest median, their stake is automatically slashed and distributed to victim contracts or burned.
-- **Enterprise Reputation Value**: Institutions like [Deutsche Telekom](https://www.telekom.com) generate billions in core telecom revenue. The reputational damage and legal liability of colluding to steal funds on-chain far outweigh potential short-term crypto exploit profits, establishing an invaluable layer of off-chain economic disincentive.
+- **Enterprise Reputation Value**: Institutions like [Deutsche Telekom](https://www.telekom.com) generate billions in core telecom revenue. The reputational damage and legal liability of colluding to steal funds on-chain far outweigh potential short-term crypto exploit profits, establishing an useful layer of off-chain economic disincentive.
 
 ---
 
@@ -322,7 +322,7 @@ The Web3 landscape features several distinct oracle architectures optimized for 
 
 ### 1. Chainlink
 
-Serving as the undisputed industry standard, [Chainlink](https://chain.link) secures tens of billions in total value across hundreds of decentralized applications. With its Off-Chain Reporting protocol, Verifiable Random Function (VRF), Proof of Reserve (PoR), and Cross-Chain Interoperability Protocol (CCIP), Chainlink provides enterprise-grade infrastructure adopted by institutional finance leaders including [SWIFT](https://www.swift.com), [Euroclear](https://www.euroclear.com), [Franklin Templeton](https://www.franklintempleton.com), and tokenized treasury issuers like [Ondo Finance](https://ondo.finance) and [Paxos Trust](https://paxos.com).
+Serving as the undisputed industry standard, [Chainlink](https://chain.link) secures tens of billions in total value across hundreds of decentralized applications. With its Off-Chain Reporting protocol, Verifiable Random Function (VRF), Proof of Reserve (PoR), and Cross-Chain Interoperability Protocol (CCIP), Chainlink provides production infrastructure adopted by institutional finance leaders including [SWIFT](https://www.swift.com), [Euroclear](https://www.euroclear.com), [Franklin Templeton](https://www.franklintempleton.com), and tokenized treasury issuers like [Ondo Finance](https://ondo.finance) and [Paxos Trust](https://paxos.com).
 
 ### 2. Pyth Network
 
@@ -340,10 +340,10 @@ Engineered by specialized market-making firms and trading venues, [Pyth Network]
 
 ## Future Frontiers in Oracle Technology
 
-The evolution of decentralized oracles is rapidly converging with cutting-edge cryptographic research:
+The evolution of decentralized oracles is rapidly converging with modern cryptographic research:
 
-- **Zero-Knowledge Oracle Proofs**: Projects like [Polyhedra Network](https://polyhedra.network) and [Succinct Labs](https://blog.succinct.xyz) utilize zero-knowledge proofs to verify historical state from one blockchain and import it into another without trusting multi-sig relayer sets.
-- **AI Model Validation Oracles**: As decentralized artificial intelligence models deploy on-chain, oracles will verify that an off-chain AI model generated a specific inference output faithfully, utilizing technologies like zkML (zero-knowledge machine learning) pioneered by [Modulus Labs](https://moduluslabs.xyz) and [EZKL](https://ezkl.xyz).
+- **Zero-Knowledge Oracle Proofs**: Projects like [Polyhedra Network](https://polyhedra.network) and [Succinct Labs](https://blog.succinct.xyz) use zero-knowledge proofs to verify historical state from one blockchain and import it into another without trusting multi-sig relayer sets.
+- **AI Model Validation Oracles**: As decentralized artificial intelligence models deploy on-chain, oracles will verify that an off-chain AI model generated a specific inference output faithfully, using technologies like zkML (zero-knowledge machine learning) pioneered by [Modulus Labs](https://moduluslabs.xyz) and [EZKL](https://ezkl.xyz).
 - **Institutional Real-World Asset Rails**: With institutions like [BlackRock](https://www.blackrock.com) tokenizing funds on-chain, oracles provide real-time valuation of off-chain liquidity pools, collateralization ratios, and compliance screening, forming the essential bridge between traditional Wall Street finance and decentralized ledgers, supporting real-world insurance protocols like [Arbol Insurance](https://www.arbol.io) and [Etherisc](https://etherisc.com), alongside cross-chain transport layers like [LayerZero](https://layerzero.network).
 
 Decentralized oracles resolve the fundamental contradiction of public blockchains: granting smart contracts the ability to interact with real-world human data while strictly maintaining the mathematical certainty of decentralized consensus.

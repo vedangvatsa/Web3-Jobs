@@ -17,7 +17,7 @@ His career supplies some context for why his writing moves between software, bio
 
 ## A route from startups to crypto
 
-Counsyl was a genetics company. In 2018, Myriad Genetics announced an agreement to acquire it, describing Counsyl's products as reproductive-health screening and related genetic tests in its [release](https://investor.myriad.com/news-releases/news-release-details/myriad-genetics-acquire-counsyl). That work helps explain Srinivasan's recurring interest in technical systems that turn measurement into a decision: genomic testing, software, and blockchains all produce records that people and institutions may rely on.
+Counsyl was a genetics company. In 2018, Many Genetics announced an agreement to acquire it, describing Counsyl's products as reproductive-health screening and related genetic tests in its [release](https://investor.myriad.com/news-releases/news-release-details/myriad-genetics-acquire-counsyl). That work helps explain Srinivasan's recurring interest in technical systems that turn measurement into a decision: genomic testing, software, and blockchains all produce records that people and institutions may rely on.
 
 Earn.com began as 21 Inc and built products around paid messages. Coinbase announced its acquisition in April 2018 and said Srinivasan would become its first CTO in the same [announcement](https://www.coinbase.com/blog/coinbase-acquires-earn-com). Coinbase's language was promotional, but the underlying event is clear: the acquisition brought Srinivasan into a large US crypto exchange during a period when crypto businesses were building custody, trading, and stablecoin infrastructure for wider use.
 

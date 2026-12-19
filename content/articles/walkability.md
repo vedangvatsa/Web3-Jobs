@@ -75,7 +75,7 @@ Kuala Lumpur provides modern high-rise living at accessible Southeast Asian pric
 
 ## 2. Premium Safe Havens ($2,900 to $5,600/Month)
 
-These world-class metropolises set the global gold standard for safety, cleanliness, and public transit. However, high rents, dining prices, and service costs place them in a premium budget category.
+These top metropolises set the global gold standard for safety, cleanliness, and public transit. However, high rents, dining prices, and service costs place them in a premium budget category.
 
 ### [Tokyo](/tokyo), Japan
 - **Safety Rating:** 88 / 100
@@ -129,7 +129,7 @@ Medellín features year-round spring weather, mountain views, and an active inte
 - **Estimated Monthly Cost:** $1,500 / month
 - **Key Neighborhoods:** Palermo Soho, Palermo Hollywood, Recoleta, Belgrano
 
-Buenos Aires offers European architectural elegance, rich literary culture, world-class steakhouses, and an active tech startup scene at accessible prices. Districts like Palermo and Recoleta are pleasant to explore on foot, with wide sidewalks, green parks, and lively cafe terraces. The underground Subte and dedicated Metrobus lanes make transit simple. However, opportunistic theft, bag snatching, and pickpocketing are frequent around major transit terminals like Retiro and crowded shopping streets. Exercising basic caution allows you to enjoy an affordable lifestyle in one of South America's greatest cultural capitals.
+Buenos Aires offers European architectural elegance, rich literary culture, top steakhouses, and an active tech startup scene at accessible prices. Districts like Palermo and Recoleta are pleasant to explore on foot, with wide sidewalks, green parks, and lively cafe terraces. The underground Subte and dedicated Metrobus lanes make transit simple. However, opportunistic theft, bag snatching, and pickpocketing are frequent around major transit terminals like Retiro and crowded shopping streets. Exercising basic caution allows you to enjoy an affordable lifestyle in one of South America's greatest cultural capitals.
 
 ### [Cape Town](/cape-town), South Africa
 - **Safety Rating:** 42 / 100

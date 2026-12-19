@@ -338,7 +338,7 @@ query GetTopPools {
 }
 ```
 
-Frontend integration utilizing libraries such as [Apollo Client](https://www.apollographql.com/docs/react/), [urql](https://formidable.com/open-source/urql/), and [Wagmi React Hooks](https://wagmi.sh), connected via [Viem](https://viem.sh) and [Ethers.js](https://docs.ethers.org) allows React components to bind directly to reactive GraphQL queries, updating the UI in real time as new blocks confirm on-chain.
+Frontend integration using libraries such as [Apollo Client](https://www.apollographql.com/docs/react/), [urql](https://formidable.com/open-source/urql/), and [Wagmi React Hooks](https://wagmi.sh), connected via [Viem](https://viem.sh) and [Ethers.js](https://docs.ethers.org) allows React components to bind directly to reactive GraphQL queries, updating the UI in real time as new blocks confirm on-chain.
 
 ---
 
@@ -469,7 +469,7 @@ Running an enterprise Indexer on The Graph decentralized query network is a soph
 
 ## Subgraph Developer Ecosystem and Best Practices
 
-To build enterprise-grade subgraphs that synchronize efficiently and resist indexing crashes, developers follow established production guidelines:
+To build production subgraphs that synchronize efficiently and resist indexing crashes, developers follow established production guidelines:
 
 ```
 +-----------------------------------------------------------------------------------+

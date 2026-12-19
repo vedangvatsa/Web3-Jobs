@@ -60,7 +60,7 @@ The bedrock of Web3 privacy engineering resides in applied cryptography. Enginee
 - **Zero-Knowledge Proofs (ZKPs)**: Designing non-interactive zero-knowledge arguments (NIZKs). Engineers must differentiate between pairing-friendly systems like [Groth16](https://eprint.iacr.org/2016/260.pdf) and [PLONK](https://eprint.iacr.org/2019/953.pdf) requiring structured reference strings, transparent hash-based systems like [zk-STARKs](https://eprint.iacr.org/2018/046.pdf), and discrete-log systems like [Bulletproofs](https://eprint.iacr.org/2017/1066.pdf).
 - **Stealth Addresses**: Implementing non-interactive stealth address schemes, specifically the [EIP-5564 Standard](https://eips.ethereum.org/EIPS/eip-5564) and [EIP-6538 Stealth Meta-Address Registry](https://eips.ethereum.org/EIPS/eip-6538). These protocols allow recipients to publish a single public identifier while senders generate unique, mathematically unlinkable, one-time destination addresses on-chain using Diffie-Hellman key exchanges over curves such as `secp256k1`.
 - **Ring Signatures and Confidential Transactions**: Understanding UTXO obfuscation techniques pioneered by [Monero Project](https://www.getmonero.org) via Ring Confidential Transactions (RingCT) and Pedersen commitments, ensuring that input ownership and transferred quantities remain hidden in mathematical anonymity sets.
-- **Secure Multi-Party Computation (MPC)**: Constructing threshold signature schemes (TSS) utilizing protocols such as FROST (Flexible Round-Optimized Schnorr Threshold) documented by [Chelsea Komlo and Ian Goldberg](https://eprint.iacr.org/2020/852.pdf) and threshold ECDSA algorithms analyzed across the [IACR Cryptology ePrint Archive](https://eprint.iacr.org).
+- **Secure Multi-Party Computation (MPC)**: Constructing threshold signature schemes (TSS) using protocols such as FROST (Flexible Round-Optimized Schnorr Threshold) documented by [Chelsea Komlo and Ian Goldberg](https://eprint.iacr.org/2020/852.pdf) and threshold ECDSA algorithms analyzed across the [IACR Cryptology ePrint Archive](https://eprint.iacr.org).
 
 ### Pillar 2: Circuit Engineering, Compilers, and zkVMs
 
@@ -70,7 +70,7 @@ Writing privacy-preserving smart contracts requires compiling business logic int
 
 For high-performance applications where proof size and constraint counts must be minimized, engineers write custom arithmetic circuits:
 
-- **Circom**: Maintained by [iden3](https://github.com/iden3/circom), Circom compiles Rank-1 Constraint Systems (R1CS) for integration with [SnarkJS](https://github.com/iden3/snarkjs). It is widely utilized in identity circuits such as [Semaphore](https://semaphore.pse.dev) and privacy protocols like [Tornado Cash](https://tornado.cash).
+- **Circom**: Maintained by [iden3](https://github.com/iden3/circom), Circom compiles Rank-1 Constraint Systems (R1CS) for integration with [SnarkJS](https://github.com/iden3/snarkjs). It is widely used in identity circuits such as [Semaphore](https://semaphore.pse.dev) and privacy protocols like [Tornado Cash](https://tornado.cash).
 - **Noir**: Developed by [Aztec Network](https://noir-lang.org), Noir is a Rust-inspired domain-specific language designed specifically for confidential smart contracts. It abstracts algebraic constraint generation while compiling down to an intermediate representation (ACIR) compatible with multiple proving backends, including Barretenberg.
 - **Gnark**: Engineered by [Consensys Software](https://github.com/Consensys/gnark), Gnark is a high-performance Go framework providing expressive primitives for constructing Plonk and Groth16 circuits with native zero-knowledge testing harnesses.
 
@@ -78,7 +78,7 @@ For high-performance applications where proof size and constraint counts must be
 
 Rather than writing hand-crafted arithmetic constraints, the industry is rapidly adopting zero-knowledge virtual machines (zkVMs) that execute compiled standard binaries:
 
-- **RISC Zero**: Utilizing a STARK-based arithmetization, [RISC Zero](https://www.risczero.com) executes standard RISC-V 32IM target binaries compiled directly from Rust or C++, allowing engineers to embed complex cryptographic routines without manual circuit wiring.
+- **RISC Zero**: Using a STARK-based arithmetization, [RISC Zero](https://www.risczero.com) executes standard RISC-V 32IM target binaries compiled directly from Rust or C++, allowing engineers to embed complex cryptographic routines without manual circuit wiring.
 - **Succinct SP1**: Open-sourced by [Succinct Labs](https://github.com/succinctlabs/sp1), SP1 provides a performant 100% RISC-V zkVM with specialized precompiled coprocessors for sha256, keccak256, and ed25519 arithmetic, enabling light-client proofs and cross-chain messaging.
 - **Jolt**: Conceived by [Justin Thaler and collaborators](https://eprint.iacr.org/2023/1217), Jolt pioneers lookup-argument-driven execution, drastically simplifying the mathematical auditability of virtual machine state transitions.
 

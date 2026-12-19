@@ -13,7 +13,7 @@ Distributed consensus networks operate under computational constraints that puni
 
 Over the past decade, the [Rust Programming Language](https://www.rust-lang.org) has emerged as the premier systems language for mission-critical Web3 infrastructure. From execution clients and consensus engines to parallel smart contract virtual machines and zero-knowledge cryptographic provers, Rust provides memory safety, thread safety, and predictable execution without a runtime garbage collector.
 
-According to metrics from the [Electric Capital Developer Report](https://developerreport.com), developer adoption of Rust across crypto ecosystems tracked across [DefiLlama](https://defillama.com) and [Dune Analytics](https://dune.com) has grown faster than any other systems language, powering high-throughput networks like the [Solana Foundation](https://solana.com), the [Polkadot Developer Portal](https://polkadot.network/development/), and next-generation Ethereum clients developed by [Paradigm](https://paradigm.xyz). Understanding why Rust dominates blockchain engineering requires analyzing its memory model, zero-cost abstractions, deterministic execution characteristics, and asynchronous concurrency frameworks.
+According to metrics from the [Electric Capital Developer Report](https://developerreport.com), developer adoption of Rust across crypto ecosystems tracked across [DefiLlama](https://defillama.com) and [Dune Analytics](https://dune.com) has grown faster than any other systems language, powering high-throughput networks like the [Solana Foundation](https://solana.com), the [Polkadot Developer Portal](https://polkadot.network/development/), and modern Ethereum clients developed by [Paradigm](https://paradigm.xyz). Understanding why Rust dominates blockchain engineering requires analyzing its memory model, zero-cost abstractions, deterministic execution characteristics, and asynchronous concurrency frameworks.
 
 ![Rust Systems Architecture in Web3 Infrastructure](/images/articles/charts/rust-blockchain-architecture.svg)
 *Figure 1: Architectural layers showing how the Rust programming language powers base consensus nodes, parallel execution runtimes, developer tooling, and zero-knowledge circuit pipelines.*
@@ -67,7 +67,7 @@ The shift toward Rust is most visible at the core infrastructure layer of base p
 
 Historically, the Ethereum network relied almost exclusively on [Geth](https://geth.ethereum.org), an execution client written in Go. While Geth proved dependable, its reliance on Go garbage collection and complex memory management created performance bottlenecks during high-throughput state synchronization.
 
-In response, Paradigm built [Reth by Paradigm](https://github.com/paradigmxyz/reth), an execution client engineered from first principles in Rust. Reth utilizes [Alloy by Paradigm](https://alloy.rs) for type-safe Ethereum primitives and [Revm](https://github.com/bluealloy/revm) as an embedded, ultra-fast EVM interpreter.
+In response, Paradigm built [Reth by Paradigm](https://github.com/paradigmxyz/reth), an execution client engineered from first principles in Rust. Reth uses [Alloy by Paradigm](https://alloy.rs) for type-safe Ethereum primitives and [Revm](https://github.com/bluealloy/revm) as an embedded, ultra-fast EVM interpreter.
 
 By integrating the high-performance [MDBX Key-Value Store](https://github.com/erthink/libmdbx) and designing lock-free pipelined state stages, Reth achieves full-node sync speeds up to ten times faster than legacy Go clients while maintaining a drastically smaller disk footprint. The entire codebase guarantees memory safety without garbage collector latency spikes.
 
@@ -160,7 +160,7 @@ Security audit firms specializing in Rust, including [OtterSec](https://osec.io)
 
 In the Cosmos ecosystem, decentralized applications deploy using [CosmWasm](https://cosmwasm.com), a secure smart contract module executing WebAssembly bytecode compiled from Rust. CosmWasm prevents reentrancy by design using an actor-based execution model where contracts cannot call each other synchronously; instead, contracts return messages dispatched sequentially by the base blockchain.
 
-Similarly, [Near Protocol](https://near.org) utilizes the [Near Rust SDK](https://docs.near.org/build/smart-contracts/what-is), offering asynchronous cross-contract promise calls with fine-grained gas budgeting. Alternative execution environments like [Fuel Network](https://fuel.network) also employ Rust-inspired domain-specific languages (Sway) to achieve parallel UTXO smart contract validation.
+Similarly, [Near Protocol](https://near.org) uses the [Near Rust SDK](https://docs.near.org/build/smart-contracts/what-is), offering asynchronous cross-contract promise calls with fine-grained gas budgeting. Alternative execution environments like [Fuel Network](https://fuel.network) also employ Rust-inspired domain-specific languages (Sway) to achieve parallel UTXO smart contract validation.
 
 ## Zero-Knowledge Cryptography and Prover Pipelines
 
@@ -200,7 +200,7 @@ Understanding smart contract development in Rust requires mastering the executio
 
 ### Program Derived Addresses (PDAs) and Autonomous Authority
 
-Because Solana programs are stateless, they cannot possess private cryptographic keys. To allow programs to sign transactions, own liquidity vaults, or authorize token mints autonomously, the runtime utilizes Program Derived Addresses (PDAs).
+Because Solana programs are stateless, they cannot possess private cryptographic keys. To allow programs to sign transactions, own liquidity vaults, or authorize token mints autonomously, the runtime uses Program Derived Addresses (PDAs).
 
 A PDA is an address derived deterministically using a collection of user-defined seeds and the program's unique ID. The runtime iterates through a descending nonce (bump seed, from 255 down to 0) until it finds a 32-byte hash that falls off the ed25519 elliptic curve. Because the address lacks a corresponding private key, no external actor can forge signatures for it. 
 

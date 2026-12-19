@@ -20,7 +20,7 @@ Before applying for jobs, immerse yourself in the Web3 ecosystem. This sector fu
 
 - **Engage on Twitter:** Twitter serves as the primary platform for Web3 discussions. Follow influential builders, thinkers, and projects. Engage with the community by asking questions, sharing insights, and participating in conversations.
 - **Join Relevant Discords:** Select a project that captures your interest, such as a [DeFi](/what-is-defi) protocol or an [NFT](/what-are-nfts) collection. Actively participate in its Discord community by sharing knowledge, assisting newcomers, and observing the community dynamics.
-- **Experience the Technology:** Practical experience is important. Create a MetaMask [wallet](/how-to-choose-a-crypto-wallet), purchase a small amount of [ETH](/what-is-ethereum) from an exchange, and interact with decentralized applications (dApps). Engage in token swaps on Uniswap, mint affordable NFTs, or participate in governance voting. These hands-on experiences are invaluable.
+- **Experience the Technology:** Practical experience is important. Create a MetaMask [wallet](/how-to-choose-a-crypto-wallet), purchase a small amount of [ETH](/what-is-ethereum) from an exchange, and interact with decentralized applications (dApps). Engage in token swaps on Uniswap, mint affordable NFTs, or participate in governance voting. These hands-on experiences are useful.
 
 >**Practical Tip:** Consider creating a dedicated Twitter account for Web3. This account allows you to focus your professional presence and cultivate a feed that highlights industry-related content.
 

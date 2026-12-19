@@ -37,7 +37,7 @@ In competitive DeFi markets, protocols employ aggressive token distributions kno
 
 ## 2. Technical Architecture of Airdrop Execution
 
-Modern Web3 token distributions rely on scalable, gas-efficient smart contract architectures. Early airdrops attempted to execute thousands of direct transfer transactions (`push` model), resulting in prohibitive network gas expenditures and chain congestion. Contemporary implementations utilize cryptographic data structures to enable a `pull` mechanism where users submit cryptographic proofs to claim allocated tokens.
+Modern Web3 token distributions rely on scalable, gas-efficient smart contract architectures. Early airdrops attempted to execute thousands of direct transfer transactions (`push` model), resulting in prohibitive network gas expenditures and chain congestion. Contemporary implementations use cryptographic data structures to enable a `pull` mechanism where users submit cryptographic proofs to claim allocated tokens.
 
 ```
 +-----------------------------------------------------------------------+
@@ -88,7 +88,7 @@ Once raw data is captured, protocols apply multi-variable scoring models to eval
 - **Public Goods & Ecosystem Support:** Qualifying users based on historical contributions to Gitcoin Grants, Ethereum Name Service (ENS) registration, or active multi-sig participation.
 
 ### Merkle Tree Proof Mechanics
-To avoid storing millions of eligible addresses directly in Ethereum state storage (which would cost millions of dollars in storage gas fees), protocols utilize **Merkle Trees**.
+To avoid storing millions of eligible addresses directly in Ethereum state storage (which would cost millions of dollars in storage gas fees), protocols use **Merkle Trees**.
 
 1. **Leaf Creation:** Each eligible address and its corresponding token allocation are formatted into a string and hashed:
    $$\text{Leaf} = \text{keccak256}(\text{abi.encodePacked}(\text{address}, \text{amount}))$$

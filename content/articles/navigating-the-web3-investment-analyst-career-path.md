@@ -46,7 +46,7 @@ The main objective of an analyst is to assist the fund's partners in making info
 
 Gaining entry into a crypto VC role often requires demonstrating passion and analytical skills publicly.
 
-1. **Become a "Degen" and a User**: First-hand experience with the products you will evaluate is invaluable.
+1. **Become a "Degen" and a User**: First-hand experience with the products you will evaluate is useful.
 2. **Develop a Public "Spike"**: Establish yourself as an expert in a specific niche by creating a blog, newsletter, or Twitter account where you publish high-quality research on topics like zero-knowledge proofs, MEV, or a specific Layer 1 ecosystem.
 3. **Build a Portfolio of Public Work**: Your analyses act as your [resume](/how-to-build-a-web3-resume-that-stands-out).
  * Create insightful Dune dashboards.

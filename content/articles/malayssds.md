@@ -11,7 +11,7 @@ publishedDate: '2026-10-22'
 lastUpdated: '2026-11-27'
 ---
 
-Bank Negara Malaysia launched SSDS+ on Oct. 20, a next-generation platform for the issuance, depository and safekeeping of tokenized bonds and Islamic sukuk, the central bank said in a [press release](https://www.bnm.gov.my/-/ssdsplus) embargored for 17:00 local time that day.
+Bank Negara Malaysia launched SSDS+ on Oct. 20, a modern platform for the issuance, depository and safekeeping of tokenized bonds and Islamic sukuk, the central bank said in a [press release](https://www.bnm.gov.my/-/ssdsplus) embargored for 17:00 local time that day.
 
 [Cointelegraph](https://cointelegraph.com/news/malaysia-central-bank-tokenized-bonds-sukuk-dlt-platform) reported the launch on Oct. 21. The announcement did not identify any securities already issued through the platform or disclose transaction volumes.
 

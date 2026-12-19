@@ -32,7 +32,7 @@ Focus on your future plans and the new opportunity rather than any negative reas
 
 Your final two weeks represent a chance to showcase your professionalism and dedication. Resist the urge to disengage mentally. Instead, aim to be as helpful as possible to enable a smooth handover.
 
-- **Create a Transition Document**: Compile a detailed document that outlines your key projects, responsibilities, essential contacts, and any recurring tasks. This resource will be invaluable for your successor.
+- **Create a Transition Document**: Compile a detailed document that outlines your key projects, responsibilities, essential contacts, and any recurring tasks. This resource will be useful for your successor.
 - **Organize Your Files**: Clean up and structure your digital files so that they are easy for your colleagues to work through and comprehend.
 - **Offer to Train Your Replacement**: If your successor is hired before your departure, proactively offer to train them. Walk them through your processes and introduce them to key stakeholders.
 - **Stay Engaged**: Continue to participate in team meetings and complete any outstanding projects. A strong finish will be remembered and appreciated.

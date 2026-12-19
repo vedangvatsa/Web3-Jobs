@@ -31,7 +31,7 @@ The primary technique for burning tokens involves transferring them to a designa
    The most common burn target on EVM-compatible chains is the zero address. Because the probability of deriving a private key corresponding to `0x0` via elliptic curve cryptography (secp256k1) is effectively zero ($1 \text{ in } 2^{160}$), any tokens transferred to this address are permanently locked out of circulation.
 
 2. **Eater Addresses and Vanity Dead Addresses**:
-   Protocols frequently utilize custom unspendable addresses such as `0x000000000000000000000000000000000000dEaD` (often called the `dEaD` address). These addresses are derived by concatenating recognizable hex strings. Because the private key derivation path for an arbitrary 160-bit hex string is computationally infeasible, tokens sent to `0x...dEaD` are verifiably unspendable.
+   Protocols frequently use custom unspendable addresses such as `0x000000000000000000000000000000000000dEaD` (often called the `dEaD` address). These addresses are derived by concatenating recognizable hex strings. Because the private key derivation path for an arbitrary 160-bit hex string is computationally infeasible, tokens sent to `0x...dEaD` are verifiably unspendable.
 
 3. **Bitcoin Proof-of-Burn (`OP_RETURN`)**:
    In the Bitcoin network, burning non-native tokens or committing data via Proof of Burn relies on the `OP_RETURN` script opcode. An output marked with `OP_RETURN` is declared provably unspendable by protocol consensus rules. Nodes instantly remove `OP_RETURN` outputs from the active UTXO (Unspent Transaction Output) set, keeping the ledger state trim while confirming that the associated satoshis cannot be spent.

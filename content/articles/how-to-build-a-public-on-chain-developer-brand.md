@@ -86,7 +86,7 @@ The ability to articulate complex ideas clearly is both rare and valuable. Hone 
 Adopt a systematic approach to problem-solving: define the problem, research solutions, evaluate options, implement, and measure results. This framework is effective for both technical and non-technical challenges.
 
 #### Learning Agility
-In fast-paced industries, quickly acquiring new skills is invaluable. Engage in hands-on practice rather than passively consuming content.
+In fast-paced industries, quickly acquiring new skills is useful. Engage in hands-on practice rather than passively consuming content.
 
 #### Emotional Intelligence
 Understanding and managing your emotions while being attuned to those of others enhances your effectiveness in team settings and negotiations.

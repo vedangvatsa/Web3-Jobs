@@ -261,7 +261,7 @@ The Web3 community is small, and reputation holds significant weight.
 - **Consistency:** Regularly participate in community activities to build relationships over time.
 - **Authenticity:** Be genuine in your interactions; insincerity is easily detected.
 - **Reliability:** Follow through on commitments; your word is your currency.
-- **Integrity:** In a close-knit community, a reputation for honesty is invaluable.
+- **Integrity:** In a close-knit community, a reputation for honesty is useful.
 - **Generosity:** Offer help without expecting anything in return; trust builds over time.
 
 Someone you assisted years ago may invite you to collaborate on their next project. The individual you mentored could become a valuable partner in the future. Networks compound, leading to more opportunities.

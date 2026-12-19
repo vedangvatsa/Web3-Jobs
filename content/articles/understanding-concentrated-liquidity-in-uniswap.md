@@ -12,7 +12,7 @@ Decentralized automated market makers transformed digital asset trading by repla
 
 Uniswap v3 revolutionized decentralized finance by introducing concentrated liquidity, formalized in the canonical [Uniswap v3 Core Whitepaper](https://uniswap.org/whitepaper-v3.pdf) and implemented in the open-source [Uniswap v3 Core Contracts](https://github.com/Uniswap/v3-core) and [Periphery Contracts](https://github.com/Uniswap/v3-periphery) documented at [Uniswap Developer Docs](https://docs.uniswap.org/). Instead of spreading capital across an infinite price continuum, liquidity providers can allocate their assets within discrete, customizable price intervals. 
 
-This architectural paradigm unlocked unprecedented capital efficiency, enabling market makers to replicate the market depth of massive liquidity pools using a fraction of the underlying capital. However, concentrated liquidity fundamentally altered the risk-reward profile of automated market making, converting passive liquidity provision into an active game of tick management, Loss Versus Rebalancing (LVR), and just-in-time MEV dynamics.
+This architectural paradigm unlocked unmatched capital efficiency, enabling market makers to replicate the market depth of massive liquidity pools using a fraction of the underlying capital. However, concentrated liquidity fundamentally altered the risk-reward profile of automated market making, converting passive liquidity provision into an active game of tick management, Loss Versus Rebalancing (LVR), and just-in-time MEV dynamics.
 
 ---
 
@@ -181,7 +181,7 @@ When a liquidity provider collects fees or modifies a position, the contract mul
 
 Because each liquidity position in Uniswap v3 possesses unique parameters (lower tick, upper tick, fee tier, and liquidity quantity), LP positions cannot be represented by standard fungible ERC-20 tokens.
 
-Uniswap v3 encapsulates liquidity positions inside an [ERC-721](https://eips.ethereum.org/EIPS/eip-721) non-fungible token contract called [`NonfungiblePositionManager.sol`](https://github.com/Uniswap/v3-periphery/blob/main/contracts/NonfungiblePositionManager.sol), managing underlying [ERC-20](https://eips.ethereum.org/EIPS/eip-20) token pairs and utilizing audited library routines from [OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/). 
+Uniswap v3 encapsulates liquidity positions inside an [ERC-721](https://eips.ethereum.org/EIPS/eip-721) non-fungible token contract called [`NonfungiblePositionManager.sol`](https://github.com/Uniswap/v3-periphery/blob/main/contracts/NonfungiblePositionManager.sol), managing underlying [ERC-20](https://eips.ethereum.org/EIPS/eip-20) token pairs and using audited library routines from [OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/). 
 
 Each minted NFT represents ownership of a specific liquidity position with custom range bounds. The NFT metadata encodes:
 - Token 0 and Token 1 addresses

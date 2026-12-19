@@ -19,7 +19,7 @@ Hyderabad's Web3 scene is characterized by a strong link to enterprise technolog
 
 | Key Area | Description |
 | --- | --- |
-| **Enterprise Blockchain and R&D** | The city hosts research and development centers for major tech firms such as Microsoft, Google, and Oracle, many of which maintain dedicated blockchain divisions. This creates a high demand for engineers skilled in enterprise-grade blockchain solutions. |
+| **Enterprise Blockchain and R&D** | The city hosts research and development centers for major tech firms such as Microsoft, Google, and Oracle, many of which maintain dedicated blockchain divisions. This creates a high demand for engineers skilled in production blockchain solutions. |
 | **Supportive Government Initiatives** | The Telangana government has adopted progressive policies towards blockchain. Establishments like T-Hub and the India Blockchain Accelerator provide startups with structured support, attracting both funding and talent. |
 | **Growing DeFi and NFT Community** | In addition to enterprise-focused projects, a active community is developing in Decentralized Finance (DeFi), Non-Fungible Tokens (NFTs), and Web3 gaming, driven by local developers. |
 | **Educational Institutions** | Institutions such as IIT Hyderabad and IIIT Hyderabad offer strong computer science programs and are focusing on blockchain research, producing a consistent stream of qualified talent. |

@@ -81,7 +81,7 @@ Success in the Korean Web3 sector hinges on understanding its cultural context.
 * **Language Proficiency:** While many companies operate in English, fluency in Korean is advantageous, especially for community-facing and business development roles. It demonstrates commitment to the local market.
 * **Networking:** The Korean tech ecosystem is close-knit. Engaging in local meetups, conferences like Korea Blockchain Week, and participating in online communities can be more effective than online applications alone.
 * **Understanding Company Culture:** Working for a large corporation like Kakao or Netmarble entails a more traditional corporate structure. In contrast, a crypto-native startup backed by a firm like Hashed will likely operate in a faster-paced environment. Understand where you thrive.
-* **Build a "Proof of Work":** For technical positions, contributing to open-source projects is invaluable. For non-technical roles, building a personal brand on platforms like Twitter, writing insightful blog posts, or being active in Discord communities can enhance visibility.
+* **Build a "Proof of Work":** For technical positions, contributing to open-source projects is useful. For non-technical roles, building a personal brand on platforms like Twitter, writing insightful blog posts, or being active in Discord communities can enhance visibility.
 
 ## How to Find a Job
 

@@ -41,7 +41,7 @@ In traditional client-server architecture (such as Web2 cloud applications hoste
 
 ---
 
-## 2. Deep Dive into the Blockchain Networking Stack
+## 2. Closer look into the Blockchain Networking Stack
 
 Modern blockchain execution clients, such as Go-Ethereum (Geth), Nethermind, Prysm, Lighthouse (Ethereum), and Agave (Solana), organize their networking infrastructure into four distinct layers.
 
@@ -73,7 +73,7 @@ Once a peer is discovered, the node establishes a persistent transport connectio
 
 ### Layer 3: PubSub Propagation (GossipSub v1.1)
 
-To broadcast data efficiently across tens of thousands of nodes without creating exponential bandwidth amplification, blockchains utilize GossipSub.
+To broadcast data efficiently across tens of thousands of nodes without creating exponential bandwidth amplification, blockchains use GossipSub.
 
 ```
                          [ Node A (Block Producer) ]
@@ -94,7 +94,7 @@ When a new validator joins the network, it must synchronize historical state. Ne
 
 ## 3. Key Responsibilities of a Blockchain Networking Engineer
 
-A Blockchain Networking Engineer operates at the intersection of systems programming, network security, and distributed algorithms. Typical day-to-day responsibilities include:
+A Blockchain Networking Engineer operates combining systems programming, network security, and distributed algorithms. Typical day-to-day responsibilities include:
 
 ```
 +-------------------------------------------------------------------+
@@ -306,7 +306,7 @@ Network Address Translation (NAT) traversal enables nodes situated behind home r
 The Fiber Network (and similar low-latency relay networks like Bloxroute) is a high-speed backbone infrastructure built on dedicated fiber-optic links between global node hubs. Rather than relying solely on P2P gossip networks, block producers stream block data through Fiber relays to achieve sub-100-millisecond global block delivery.
 
 ### What technical challenges arise when scaling P2P networks for high-throughput Layer 1 blockchains?
-High-throughput Layer 1 blockchains (such as Solana or Aptos) process tens of thousands of transactions per second, generating gigabytes of network traffic every minute. Networking engineers address these challenges by replacing traditional TCP with QUIC transport, implementing custom UDP packet shredding, and utilizing hardware-accelerated NIC packet filtering to prevent CPU congestion.
+High-throughput Layer 1 blockchains (such as Solana or Aptos) process tens of thousands of transactions per second, generating gigabytes of network traffic every minute. Networking engineers address these challenges by replacing traditional TCP with QUIC transport, implementing custom UDP packet shredding, and using hardware-accelerated NIC packet filtering to prevent CPU congestion.
 
 ---
 

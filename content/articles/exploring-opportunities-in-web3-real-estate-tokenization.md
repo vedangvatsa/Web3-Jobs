@@ -164,7 +164,7 @@ Managing a tokenized real estate portfolio requires traditional real estate asse
 
 ### 4. RWA DeFi Integration Engineers
 
-The true power of tokenized real estate is unlocked when security tokens can be utilized as productive collateral across decentralized finance protocols.
+The true power of tokenized real estate is unlocked when security tokens can be used as productive collateral across decentralized finance protocols.
 
 - **Core Responsibilities**: Designing permissioned liquidity pools, constructing automated market maker (AMM) algorithms tailored for low-volatility real estate security tokens, and integrating real-world valuation data via Chainlink Proof of Reserve (PoR) oracles.
 - **Required Tech Stack**: Solidity, Chainlink Oracles, Centrifuge Protocol, Ondo Finance architecture, Aave GHO integration, and Python quantitative risk modeling.
@@ -283,7 +283,7 @@ While smart contracts operate flawlessly on-chain, physical real estate requires
 
 ### 3. Secondary Market Liquidity Depth
 
-Although tokenization enables fractional ownership, secondary market liquidity for individual property security tokens remains limited compared to major cryptocurrencies like Bitcoin or liquid equities like Apple stock. Platforms utilize automated market maker (AMM) liquidity pools and institutional market makers to improve secondary trading volumes.
+Although tokenization enables fractional ownership, secondary market liquidity for individual property security tokens remains limited compared to major cryptocurrencies like Bitcoin or liquid equities like Apple stock. Platforms use automated market maker (AMM) liquidity pools and institutional market makers to improve secondary trading volumes.
 
 ---
 

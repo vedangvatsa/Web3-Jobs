@@ -182,7 +182,7 @@ Teams hire people who have already contributed. A short analysis, a DAO bounty, 
 - Become a power user and analyst of one protocol. Publish one governance improvement post on its forum that identifies a clear problem, proposes a scoped change, and lists risks and metrics.
 - Ship a small Dune dashboard that visualizes the protocol's activation or retention and link it in your application. Teams invite people who already show product sense in public.
 
-**Trade-offs:** You work at the intersection of users, engineers, and governance voters, which is high influence. You also have fewer private user data sets than in Web2, so you must read pseudonymous on-chain signals carefully and manage public debate.
+**Trade-offs:** You work combining users, engineers, and governance voters, which is high influence. You also have fewer private user data sets than in Web2, so you must read pseudonymous on-chain signals carefully and manage public debate.
 
 ### 6. DAO Facilitator and Governance Manager
 

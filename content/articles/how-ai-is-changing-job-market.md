@@ -44,7 +44,7 @@ AI's influence extends across various sectors, but some are witnessing more rapi
 
 As the job market shifts, so too do the skills employers seek. Success now hinges on the ability to collaborate effectively with intelligent systems. 
 
-Employees who can bridge the gap between human expertise and AI capabilities are becoming invaluable. This includes both hard and soft skills.
+Employees who can bridge the gap between human expertise and AI capabilities are becoming useful. This includes both hard and soft skills.
 
 **In-Demand Hard Skills**:
 * **Data Literacy**: The ability to read, interpret, and critically assess data is essential. Employees need not be data scientists, but they should feel comfortable working with AI outputs.

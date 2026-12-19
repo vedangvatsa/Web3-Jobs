@@ -16,7 +16,7 @@ The professionals who work on this problem are
 
 **Consensus Mechanism Architects** or
 
-**Protocol Researchers**. These are not typical software engineers; they are often PhDs in computer science, mathematics, or cryptography. They operate at the intersection of distributed systems, game theory, and economic design. Their job is to invent and analyze the foundational algorithms that allow decentralized networks to function securely and efficiently.
+**Protocol Researchers**. These are not typical software engineers; they are often PhDs in computer science, mathematics, or cryptography. They operate combining distributed systems, game theory, and economic design. Their job is to invent and analyze the foundational algorithms that allow decentralized networks to function securely and efficiently.
 
 ## What Makes Consensus Design So Hard?
 
@@ -208,7 +208,7 @@ Multiple researchers proposed alternatives:
 
 **Rollups + Light Clients:** Combining different consensus layers for scalability.
 
-Related:**[A Deep Dive into Rollups for Ethereum Scaling](a-deep-dive-into-rollups-for-ethereum-scaling)**- How consensus works with scaling solutions.
+Related:**[A Closer look into Rollups for Ethereum Scaling](a-deep-dive-into-rollups-for-ethereum-scaling)**- How consensus works with scaling solutions.
 
 ## Major Challenges in Consensus Design
 
@@ -303,7 +303,7 @@ Established tech companies hiring blockchain/consensus experts as they enter the
 
 If you don't want to pursue academic degrees:
 
-1. **Deep Dive Into Academic Literature:** Study papers on Byzantine fault tolerance, consensus mechanisms, game theory
+1. **Closer look Into Academic Literature:** Study papers on Byzantine fault tolerance, consensus mechanisms, game theory
 2. **Build Projects:** Implement consensus mechanisms; experiment with modifications
 3. **Publish:** Write research papers or detailed technical articles
 4. **Engage in Community:** Ethereum Research, Bitcoin Development Mailing List, etc.

@@ -228,7 +228,7 @@ Engineering teams establishing a decentralized protocol should adhere to these b
 2. Separate Governance from Custody: Never grant a direct smart contract execution path from unverified voting proposals to the primary treasury vault. Always enforce a `TimelockController` with at least a 72-hour delay.
 3. Enforce Multi-Sig Hygiene: Mandate hardware wallet signing for all Safe signers. Implement automated signer rotation policies, and ensure that signer addresses are geographically and legally distributed.
 4. Continuous Asset Liability Management: Deploy excess stablecoins into tokenized short-term US Treasury bills or conservative liquid staking derivatives to generate yield while preserving capital liquidity.
-5. Deploy Streaming for Contributors: Eliminate lumpsum salary payouts. Utilize continuous streaming protocols with cancellation rights to align incentives with active contribution.
+5. Deploy Streaming for Contributors: Eliminate lumpsum salary payouts. Use continuous streaming protocols with cancellation rights to align incentives with active contribution.
 
 By treating decentralized treasury management as an exercise in adversarial engineering, mathematical asset allocation, and strict cryptographic custody, DAOs can build robust financial foundations capable of surviving cyclical market downturns and sustaining decentralized protocols for decades to come.
 

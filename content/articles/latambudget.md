@@ -27,7 +27,7 @@ This guide analyzes the five top budget-friendly nomad cities in Latin America, 
 
 [Buenos Aires](/buenos-aires) is the cultural and architectural capital of South America. Its wide boulevards, public parks, historic cafes, and literary culture give it a distinct European character at a fraction of European prices.
 
-A furnished one-bedroom apartment with high ceilings and a balcony in trendy Palermo or leafy Colegiales ranges from 550 to 850 dollars per month. The local food scene is exceptional: world-class grass-fed steaks, artisanal Italian-style gelato, and local Malbec wine cost between 10 and 20 dollars at sit-down bistros. Buenos Aires also hosts South America's most dynamic cryptocurrency and tech developer community, as covered in our [Web3 Nomad Hubs Guide](/dnhubs). The Subte subway and dedicated Metrobus network make the entire city easy to navigate without a car.
+A furnished one-bedroom apartment with high ceilings and a balcony in trendy Palermo or leafy Colegiales ranges from 550 to 850 dollars per month. The local food scene is exceptional: top grass-fed steaks, artisanal Italian-style gelato, and local Malbec wine cost between 10 and 20 dollars at sit-down bistros. Buenos Aires also hosts South America's most dynamic cryptocurrency and tech developer community, as covered in our [Web3 Nomad Hubs Guide](/dnhubs). The Subte subway and dedicated Metrobus network make the entire city easy to navigate without a car.
 
 ## 2. Medellín, Colombia ($1,400 - $1,800/Month)
 - **Median Download Speed:** 85 Mbps
@@ -55,7 +55,7 @@ The island offers a healthy, outdoor-focused lifestyle centered around surfing, 
 - **Key Neighborhoods:** [Chapinero Alto](/bogota), Rosales, Usaquén
 - **Primary Visa:** [Colombia V Nómadas Digitales Visa](/visas)
 
-While Medellín attracts sun-seekers, Colombia's high-altitude capital city of [Bogotá](/bogota) offers rich intellectual culture, world-class museums, and the country's deepest startup ecosystem.
+While Medellín attracts sun-seekers, Colombia's high-altitude capital city of [Bogotá](/bogota) offers rich intellectual culture, top museums, and the country's deepest startup ecosystem.
 
 Neighborhoods like Chapinero Alto and historic Usaquén are packed with specialty coffee roasters, independent bookshops, and coworking offices. The cool mountain climate (highs around 65°F/18°C) eliminates the need for air conditioning. A modern furnished flat in Chapinero costs between 450 and 700 dollars per month. The city is famous for its Ciclovía on Sundays, where over 120 kilometers of roads close to cars for cyclists and runners.
 

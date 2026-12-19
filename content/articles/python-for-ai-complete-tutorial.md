@@ -194,4 +194,4 @@ With just a few lines of code, you create a complete machine learning workflow. 
 
 **Scikit-learn** to split the dataset, train a `LinearRegression` model, and make predictions.
 
-The pattern (`fit`, `predict`) is consistent across nearly all models in Scikit-learn, making it an invaluable resource for newcomers.
+The pattern (`fit`, `predict`) is consistent across nearly all models in Scikit-learn, making it an useful resource for newcomers.

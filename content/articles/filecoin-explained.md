@@ -18,7 +18,7 @@ tags:
 
 Public blockchains such as the [Ethereum Foundation](https://ethereum.org) network, [Solana Protocol](https://solana.com), and the [Bitcoin Network](https://bitcoin.org) excel at achieving global consensus across compact state variables: account balances, cryptographic public keys, and smart contract execution parameters. However, their underlying consensus engines are fundamentally unsuited for storing large digital files. Storing a single gigabyte of video data or machine learning weights directly on Ethereum mainnet would cost millions of dollars in gas fees and trigger state bloat that would paralyze validating nodes globally.
 
-Early decentralized applications addressed this limitation by utilizing the [InterPlanetary File System (IPFS)](https://ipfs.tech), pioneered by [Juan Benet and Protocol Labs](https://protocol.ai). While IPFS revolutionized content addressing by replacing location-based URLs with cryptographic content identifiers (CIDs), natively integrated into web browsers like [Brave Browser](https://brave.com) and [Opera Browser](https://opera.com), it lacked a native incentive mechanism. If an IPFS node hosting a critical dataset goes offline or clears its local garbage collection cache, the data becomes permanently inaccessible across the peer-to-peer network.
+Early decentralized applications addressed this limitation by using the [InterPlanetary File System (IPFS)](https://ipfs.tech), pioneered by [Juan Benet and Protocol Labs](https://protocol.ai). While IPFS revolutionized content addressing by replacing location-based URLs with cryptographic content identifiers (CIDs), natively integrated into web browsers like [Brave Browser](https://brave.com) and [Opera Browser](https://opera.com), it lacked a native incentive mechanism. If an IPFS node hosting a critical dataset goes offline or clears its local garbage collection cache, the data becomes permanently inaccessible across the peer-to-peer network.
 
 **Filecoin** was engineered to solve this incentive dilemma. Launched as an open-source decentralized storage network, Filecoin wraps an algorithmic incentive layer around peer-to-peer content storage. Through advanced zero-knowledge cryptography, verifiable storage proofs, and automated collateral pledges, Filecoin converts commodity hard drive capacity across global data centers into an auditable, decentralized cloud storage market. This guide provides an in-depth technical analysis of Filecoin storage architecture, mathematical replication proofs, the Filecoin Virtual Machine (FVM), and its cryptoeconomic security models.
 
@@ -164,11 +164,11 @@ In 2023, the protocol underwent an architectural upgrade with the launch of the 
 +---------------------------------------------------------------------------------+
 ```
 
-### Transformative Use Cases Enabled by FVM
+### Major Use Cases Enabled by FVM
 
 - **DataDAOs and Curated Data Collectives**: Decentralized Autonomous Organizations can govern sovereign, shared datasets (such as genomic databases, machine learning training corpuses, or public history archives like the [Internet Archive](https://archive.org)). The DataDAO smart contract controls a treasury that programmatically finances ongoing storage deals across multiple global storage providers, guaranteeing permanent availability.
 - **Automated Repair and Replication Contracts**: An FVM smart contract can monitor storage deals continuously. If a storage provider drops off-chain and fails its WindowPoSt audits, the contract automatically invokes secondary storage providers, draws capital from an escrow reserve, and initiates fresh deals without requiring human administrator intervention.
-- **Undercollateralized Storage Provider Lending**: Storage providers require massive amounts of liquid FIL to lock as initial pledge collateral before they can onboard new sectors. Protocols like [GLIF Protocol](https://www.glif.io) utilize FVM smart contracts to pool FIL from passive liquidity providers and lend it to enterprise storage operators, earning stable protocol yield.
+- **Undercollateralized Storage Provider Lending**: Storage providers require massive amounts of liquid FIL to lock as initial pledge collateral before they can onboard new sectors. Protocols like [GLIF Protocol](https://www.glif.io) use FVM smart contracts to pool FIL from passive liquidity providers and lend it to enterprise storage operators, earning stable protocol yield.
 
 ---
 
@@ -272,12 +272,12 @@ Filecoin consensus does not depend upon a single monolithic client implementatio
 
 ### Developer Tooling and Storage APIs
 
-For software engineers building decentralized applications, interacting directly with low-level Lotus daemons can be complex. Modern developers utilize high-level abstractions:
+For software engineers building decentralized applications, interacting directly with low-level Lotus daemons can be complex. Modern developers use high-level abstractions:
 - [Web3.Storage](https://web3.storage) and [Lighthouse Storage](https://www.lighthouse.storage): Developer APIs that automate IPFS pinning and Filecoin deal brokering in a single API call.
 - [Pinata Cloud](https://www.pinata.cloud) and [Infura IPFS](https://www.infura.io/product/ipfs): Managed pinning services providing low-latency gateway caching and persistent IPFS storage.
 - [Cloudflare Web3 IPFS Gateway](https://www.cloudflare.com/web3/): Enterprise edge caching providing sub-50ms HTTP gateway resolution for decentralized content.
 - [Foundry](https://book.getfoundry.sh) and [Hardhat](https://hardhat.org): Smart contract frameworks used to deploy Solidity contracts to the Filecoin Virtual Machine (FEVM), interacting with client libraries like [Viem](https://viem.sh) and [Ethers.js](https://docs.ethers.org).
-- [OpenZeppelin Contracts](https://www.openzeppelin.com): Standardized ERC-20 and AccessControl libraries utilized across FVM DataDAO governance architectures.
+- [OpenZeppelin Contracts](https://www.openzeppelin.com): Standardized ERC-20 and AccessControl libraries used across FVM DataDAO governance architectures.
 
 ## Architectural Comparison: Filecoin vs Arweave vs IPFS vs AWS S3
 

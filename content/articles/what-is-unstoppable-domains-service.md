@@ -175,7 +175,7 @@ Understanding the technical trade-offs between Unstoppable Domains (UD) and the 
 
 ## 5. Gasless Meta-Transactions and EIP-712 Signature Resolution
 
-To allow non-technical users to update domain records (such as linking a new Solana or Bitcoin wallet address) without requiring them to pay Polygon MATIC/POL gas fees directly, Unstoppable Domains utilizes **EIP-712 Typed Structured Data Signatures** and meta-transaction relayers.
+To allow non-technical users to update domain records (such as linking a new Solana or Bitcoin wallet address) without requiring them to pay Polygon MATIC/POL gas fees directly, Unstoppable Domains uses **EIP-712 Typed Structured Data Signatures** and meta-transaction relayers.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -249,7 +249,7 @@ A primary challenge facing Web3 domain systems is bridging resolution between tr
 ```
 
 ### ICANN Top-Level Domain Expansion
-While early Unstoppable Domains utilized non-ICANN TLDs (such as `.crypto` or `.x`), recent developments bridge ICANN-accredited TLDs (like `.polygon` or traditional `.com`/`.net` extensions) onto Web3 ledgers using **DNSSEC (Domain Name System Security Extensions)** verification:
+While early Unstoppable Domains used non-ICANN TLDs (such as `.crypto` or `.x`), recent developments bridge ICANN-accredited TLDs (like `.polygon` or traditional `.com`/`.net` extensions) onto Web3 ledgers using **DNSSEC (Domain Name System Security Extensions)** verification:
 
 - **DNSSEC TXT Records:** Domain owners configure a public `TXT` record on their registrar pointing to their Polygon or Ethereum wallet address.
 - **On-Chain Proof Verification:** Smart contracts verify the RSA/ECC cryptographic signatures embedded in the DNSSEC chain of trust, granting on-chain representation of traditional ICANN domains.
@@ -375,7 +375,7 @@ While forward resolution translates a human-readable domain (e.g., `alice.crypto
 ```
 
 ### High-Performance Indexing Infrastructure
-Querying the Polygon blockchain on every web page render introduces unacceptable latency. Production Web3 platforms deploy dedicated indexing nodes (utilizing The Graph, Goldsky, or custom PostgreSQL indexers) to maintain real-time local replicas of domain mappings:
+Querying the Polygon blockchain on every web page render introduces unacceptable latency. Production Web3 platforms deploy dedicated indexing nodes (using The Graph, Goldsky, or custom PostgreSQL indexers) to maintain real-time local replicas of domain mappings:
 
 ```sql
 -- SQL Schema for Indexing Unstoppable Domains Mappings

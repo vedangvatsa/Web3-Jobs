@@ -47,7 +47,7 @@ The Engineering Manager role is the first formal people-management position and 
 - **One-on-Ones:** Conduct recurring, dedicated 1-on-1 meetings with each engineer to discuss career trajectories, professional growth, feedback, and well-being.
   - **Hiring & Team Building:** Define job requirements, run interviews, attract top engineering talent, and onboard new hires effectively.
   - **Performance Management:** Write balanced performance evaluations, deliver continuous actionable feedback, recognize high performers, and proactively manage underperformance.
-  - **Delivery & Agile Processes:** Facilitate sprint cadences, retrospective reviews, post-mortems, and engineering delivery workflows.
+  - **Delivery & Agile Processes:** Enable sprint cadences, retrospective reviews, post-mortems, and engineering delivery workflows.
   - **Shielding the Team:** Protect engineers from unplanned scope creep, distracting meetings, and conflicting stakeholder requests.
   - **Cross-Functional Partnership:** Collaborate closely with Product Managers, UX Designers, and QA leads to align sprint backlogs with product roadmaps.
 - **The Skill Shift:** Emotional intelligence (EQ), coaching, active listening, and conflict resolution supersede raw coding speed. The hardest hurdle for new EMs is relinquishing technical control and measuring success through the accomplishments of their direct reports.
@@ -66,7 +66,7 @@ Upon successfully managing teams, the next stage is becoming a "manager of manag
   - **Resource Allocation & Headcount:** Partner with VP-level leadership and finance to forecast headcount, manage department compensation budgets, and allocate engineering capacity to strategic priorities.
   - **Cross-Departmental Governance:** Spearhead engineering-wide initiatives, establish incident management standards, and align cross-functional dependencies across organizational silos.
   - **Engineering Culture:** Cultivate hiring rubrics, career ladders, and inclusive engineering values across the entire department.
-- **The Skill Shift:** Your focus broadens from immediate sprint cycles to multi-quarter planning, organizational design, and systems-level thinking. You operate primarily through delegation, influence, and high-utilize organizational processes.
+- **The Skill Shift:** Your focus broadens from immediate sprint cycles to multi-quarter planning, organizational design, and systems-level thinking. You operate primarily through delegation, influence, and high-use organizational processes.
 
 ---
 
@@ -114,6 +114,6 @@ Management is a practice, not a one-way promotion. Many successful tech leaders 
 1-on-1 meetings belong to the direct report, not the manager. Effective managers avoid status updates in 1-on-1s (which belong in async standups or project boards) and instead focus on career growth, interpersonal blockers, team health, and constructive bidirectional feedback.
 
 ### 3. Delegation and Multiplier Mindset
-As an individual contributor, your impact is additive: Individual Output. As an engineering manager, your impact is multiplicative: Team Output amplified by leadership utilize. Effective delegation, clear documentation, and mentoring create compounding organizational utilize.
+As an individual contributor, your impact is additive: Individual Output. As an engineering manager, your impact is multiplicative: Team Output amplified by leadership use. Effective delegation, clear documentation, and mentoring create compounding organizational use.
 
 ---

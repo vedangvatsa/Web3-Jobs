@@ -21,7 +21,7 @@ Pune's rise as a Web3 hub is fueled by its distinct advantages and strategic pos
 
 - **active Startup Environment:** The city hosts a lively startup scene, supported by a network of co-working spaces and local angel investors. This environment encourages innovation and entrepreneurship, essential for the growth of Web3 initiatives.
 
-- **Active Community Engagement:** The Pune Web3 community is recognized for its inclusivity and activity. Regular meetups, workshops, and hackathons, such as ETHPune, serve as platforms for learning and networking, making them invaluable for professionals looking to connect.
+- **Active Community Engagement:** The Pune Web3 community is recognized for its inclusivity and activity. Regular meetups, workshops, and hackathons, such as ETHPune, serve as platforms for learning and networking, making them useful for professionals looking to connect.
 
 - **Strategic Proximity to Mumbai:** Just a few hours from Mumbai, Pune benefits from access to financial capital, business networks, and expertise that strengthen the city's Web3 projects.
 

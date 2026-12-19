@@ -11,7 +11,7 @@ lastUpdated: '2026-11-27'
 
 The rapid evolution of [smart agents in AI](/smart-agents-in-ai) marks a fundamental shift from passive, prompt-based LLMs to autonomous goal-seeking software entities. Known as **agentic AI**, these systems possess the capacity to formulate multi-step plans, maintain persistent vector memory stores, interact with external software APIs, execute financial transactions on [blockchains](/what-is-a-blockchain), and adapt execution strategies dynamically without continuous human prompting.
 
-While agentic AI promises unprecedented productivity across software development, quantitative finance, and decentralized protocol operations, it introduces profound governance challenges. Traditional AI risk management models - built around human-in-the-loop oversight and static classification heuristics - break down when applied to autonomous entities operating at millisecond speeds. Establishing robust governance frameworks for agentic systems requires integrating advanced technical alignment protocols, zero-knowledge computational proofs, and smart contract spending caps.
+While agentic AI promises unmatched productivity across software development, quantitative finance, and decentralized protocol operations, it introduces profound governance challenges. Traditional AI risk management models - built around human-in-the-loop oversight and static classification heuristics - break down when applied to autonomous entities operating at millisecond speeds. Establishing robust governance frameworks for agentic systems requires integrating advanced technical alignment protocols, zero-knowledge computational proofs, and smart contract spending caps.
 
 ![Agentic AI Governance Framework: Autonomous Control & Safeguards](/images/articles/charts/agentic-ai-governance-architecture.svg)
 
@@ -154,7 +154,7 @@ When agents control cryptocurrency wallets or smart contract permissions, govern
 - **Multi-Sig Escalation:** Requiring human multi-signature approval (e.g., 2-of-3 human signatures) for any transaction exceeding pre-approved financial limits.
 
 ### 3. Zero-Knowledge Machine Learning (zkML) Proofs
-To ensure that an autonomous agent executed its reasoning against a specific, un-tampered AI model weight without revealing proprietary model parameters, engineers utilize **Zero-Knowledge Machine Learning (zkML)**. A zkML proof mathematically asserts:
+To ensure that an autonomous agent executed its reasoning against a specific, un-tampered AI model weight without revealing proprietary model parameters, engineers use **Zero-Knowledge Machine Learning (zkML)**. A zkML proof mathematically asserts:
 
 $$\text{Proof} = \pi \quad \text{such that} \quad M(x) = y$$
 
@@ -170,7 +170,7 @@ The convergence of AI agents and Web3 infrastructure offers novel mechanisms for
 | :--- | :--- | :--- |
 ### Python Implementation of an Agent Policy Guardrail
 
-To illustrate how deterministic policy engines sanitize agent actions before execution, inspect the following Python framework utilizing AST parsing and schema validation to enforce bounded autonomy:
+To illustrate how deterministic policy engines sanitize agent actions before execution, inspect the following Python framework using AST parsing and schema validation to enforce bounded autonomy:
 
 ```python
 import re
@@ -380,7 +380,7 @@ A major threat vector specific to agentic AI is **indirect prompt injection**. W
 ### Advanced Defense Countermeasures
 1. **Dual-LLM Architecture:** Using a lightweight "Sanitizer Model" to strip untrusted execution instructions from external data before passing content to the primary "Planner Model."
 2. **Context Privilege Separation:** Marking context inputs with cryptographic tokens or structural tags (e.g., XML `<user_data>` vs `<system_instructions>`), instructing the model to reject instructions contained within data tags.
-3. **Automated Adversarial Red-Teaming:** Utilizing automated attack frameworks (such as PyRIT or GCG attack loops) during CI/CD to continuously probe agent workflows for jailbreak vulnerabilities prior to production release.
+3. **Automated Adversarial Red-Teaming:** Using automated attack frameworks (such as PyRIT or GCG attack loops) during CI/CD to continuously probe agent workflows for jailbreak vulnerabilities prior to production release.
 
 ### zk-SNARK Verifier Circuit Details
 In a zkML deployment, the on-chain verifier contract relies on pairing-friendly elliptic curves (such as BN254 / alt_bn128) to verify a Groth16 or PLONK proof of model execution. The verifier contract receives public inputs - including the hashed prompt vector $x$, output action vector $y$, and the commitment hash of the model parameters - and executes scalar multiplication and bilinear pairing checks in $O(1)$ constant time. If an agent attempts to execute an action derived from an unverified model or altered weights, the cryptographic pairing check fails, reverting the transaction automatically.

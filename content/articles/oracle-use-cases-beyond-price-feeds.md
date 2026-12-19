@@ -184,7 +184,7 @@ Because the output $R$ is strictly determined by the seed $X$ and the secret key
 
 ### Practical Applications of VRF
 
-- **Fair NFT Minting and Lootboxes**: Eliminating insider frontrunning where bot operators inspect transaction memory to cherry-pick rare metadata traits, utilized by major collections and gaming studios.
+- **Fair NFT Minting and Lootboxes**: Eliminating insider frontrunning where bot operators inspect transaction memory to cherry-pick rare metadata traits, used by major collections and gaming studios.
 - **Validator Shuffling and Shard Assignment**: Randomly assigning proof-of-stake validators to consensus committees and data availability sampling groups, preventing targeted denial-of-service attacks against designated block proposers.
 - **Provably Fair On-Chain Gaming**: Powering decentralized lottery systems and dynamic multiplayer games where outcomes must be mathematically auditable by all participants.
 
@@ -296,9 +296,9 @@ Advanced oracle systems resolve this tension through **Zero-Knowledge Web Attest
 +---------------------------------------------------------------------------------+
 ```
 
-Protocols utilizing [DECO by Chainlink Labs](https://eprint.iacr.org/2019/1456.pdf) and [TLSNotary](https://tlsnotary.org) enable individuals to prove creditworthiness, accredited investor status, or legal citizenship directly from existing Web2 portals without requiring those institutions to deploy blockchain APIs.
+Protocols using [DECO by Chainlink Labs](https://eprint.iacr.org/2019/1456.pdf) and [TLSNotary](https://tlsnotary.org) enable individuals to prove creditworthiness, accredited investor status, or legal citizenship directly from existing Web2 portals without requiring those institutions to deploy blockchain APIs.
 
-Similarly, identity protocols such as [World Network](https://world.org) and [Privado ID](https://privadoid.com) utilize zero-knowledge proofs to establish human uniqueness, integrating with standards set by the [World Wide Web Consortium (W3C)](https://www.w3.org) and credential attestation, protecting decentralized voting systems from Sybil manipulation.
+Similarly, identity protocols such as [World Network](https://world.org) and [Privado ID](https://privadoid.com) use zero-knowledge proofs to establish human uniqueness, integrating with standards set by the [World Wide Web Consortium (W3C)](https://www.w3.org) and credential attestation, protecting decentralized voting systems from Sybil manipulation.
 
 ---
 

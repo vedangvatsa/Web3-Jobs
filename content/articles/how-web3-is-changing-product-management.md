@@ -45,7 +45,7 @@ In Web2, a company's advantage often lies in proprietary code or private user da
 
 1. **Liquidity:** In [DeFi](/what-is-defi) protocols, having significant liquidity is a strong moat. Traders prefer platforms offering the best prices, creating a network effect that is challenging for new competitors to replicate.
 
-2. **Community and Brand:** A strong community and trusted brand are invaluable assets that cannot be duplicated.
+2. **Community and Brand:** A strong community and trusted brand are useful assets that cannot be duplicated.
 
 3. **Integrations:** The more other protocols build on your protocol, the higher the switching costs for users. Becoming a foundational component for a DeFi ecosystem provides a strong competitive advantage.
 

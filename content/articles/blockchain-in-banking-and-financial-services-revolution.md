@@ -79,7 +79,7 @@ Run a limited pilot with real controls and clear success measures. Measure recon
 
 Plan integration with existing systems. General ledgers, payment engines, customer records, sanctions screening, accounting, risk reporting, and support tools remain necessary. Build audit trails that explain which system made a decision and when. Train operations staff before launch so they can handle mistaken transfers, customer questions, and incident escalation.
 
-## Careers at the intersection of finance and blockchain
+## Careers combining finance and blockchain
 
 Engineers in this area need both software skill and respect for financial controls. Useful roles include smart contract engineer, backend engineer, security engineer, data engineer, solutions architect, product manager, operations analyst, custody specialist, and compliance technologist. The exact job title varies, so read responsibilities rather than assuming a token-related title means a role is technical.
 

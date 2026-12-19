@@ -34,7 +34,7 @@ To thrive as a crypto journalist, you need to blend traditional journalistic eth
 
 2. **Writing and Storytelling Proficiency:** Clear and compelling storytelling is important. You must translate complex, technical subjects into engaging narratives that resonate with readers.
 
-3. **On-Chain Analysis Skills:** Basic on-chain analytical capabilities are invaluable. Familiarity with tools like Etherscan for transaction tracing or creating simple dashboards on Dune to monitor a protocol's growth will give you a competitive edge.
+3. **On-Chain Analysis Skills:** Basic on-chain analytical capabilities are useful. Familiarity with tools like Etherscan for transaction tracing or creating simple dashboards on Dune to monitor a protocol's growth will give you a competitive edge.
 
 4. **Networking Abilities:** The best stories often emerge from insider information. You must excel at building relationships with founders, developers, investors, and community members on platforms like Twitter and Discord.
 

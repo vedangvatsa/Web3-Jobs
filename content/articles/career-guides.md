@@ -89,7 +89,7 @@ Sources: FindFi Blog, Web3 Salary Guide 2025 to 2026, 9 Feb 2026. web3.career /w
 
 **Trade-offs:** High pay and clear demand. Also high responsibility. Bugs lose money and audits are slow, detailed work. You will spend more time testing than writing.
 
-Deep dive: [From Web2 to Web3 Developer Career Guide](/from-web2-to-web3-developer-career-guide), [Smart Contract Career Guide](/smart-contract-career-guide-roles-salaries-learning-paths), [Ethereum.org docs](https://ethereum.org/en/developers/docs/smart-contracts/).
+Closer look: [From Web2 to Web3 Developer Career Guide](/from-web2-to-web3-developer-career-guide), [Smart Contract Career Guide](/smart-contract-career-guide-roles-salaries-learning-paths), [Ethereum.org docs](https://ethereum.org/en/developers/docs/smart-contracts/).
 
 ### 2. Frontend and Full-Stack dApp Developer
 
@@ -163,7 +163,7 @@ Deep dive: [From Web2 to Web3 Developer Career Guide](/from-web2-to-web3-develop
 
 **Trade-offs:** Fast access to core teams. Also on-call hours and repeated scam pressure. Shifts and playbooks reduce burnout.
 
-Deep dive: [Web3 Community Manager Career](/web3-community-manager-career).
+Closer look: [Web3 Community Manager Career](/web3-community-manager-career).
 
 ### 6. Marketing and Growth
 

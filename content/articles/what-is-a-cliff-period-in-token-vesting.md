@@ -206,7 +206,7 @@ contract TokenVestingVault is Ownable, ReentrancyGuard {
 
 ## 5. Modern Streaming Protocols: Sablier & LlamaPay
 
-While custom vesting contracts process periodic manual claims, modern Web3 protocols utilize continuous token streaming protocols like **Sablier** and **LlamaPay**.
+While custom vesting contracts process periodic manual claims, modern Web3 protocols use continuous token streaming protocols like **Sablier** and **LlamaPay**.
 
 ```
 +-------------------------------------------------------------------+

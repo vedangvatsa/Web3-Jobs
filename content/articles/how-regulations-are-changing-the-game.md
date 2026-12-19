@@ -94,7 +94,7 @@ To navigate global regulations while maintaining community trust, modern Web3 pr
 ### Legal Structuring for Web3 Protocols
 
 - **DevCo / Foundation Split**: Software development is conducted by a commercial entity (DevCo), while protocol IP and treasury assets are held by an offshore non-profit foundation (e.g., Swiss Foundation, Cayman Foundation Company, or Marshall Islands DAO LLC).
-- **Unincorporated Nonprofit Associations (UNA)**: Utilizing state-level UNA frameworks (such as Wyoming's Decentralized Unincorporated Nonprofit Association Act) to provide DAO members with limited liability protection without requiring centralized corporate registration.
+- **Unincorporated Nonprofit Associations (UNA)**: Using state-level UNA frameworks (such as Wyoming's Decentralized Unincorporated Nonprofit Association Act) to provide DAO members with limited liability protection without requiring centralized corporate registration.
 - **Front-End Compliance vs. Protocol Layer**: Centralized web front-ends enforce geoblocking or OFAC wallet screening to satisfy local laws, while the underlying smart contracts remain permissionless on the blockchain layer.
 
 ---

@@ -71,7 +71,7 @@ In Web3, your non-technical skills often hold equal importance to your technical
 
 ### 6. Technical Writing & Communication
 
-**Importance:** Web3 is inherently complex. The ability to convey complex technical concepts in a straightforward manner is invaluable.
+**Importance:** Web3 is inherently complex. The ability to convey complex technical concepts in a straightforward manner is useful.
 
 - **Need for Clear Communication:** Projects require individuals who can produce clear documentation for developers, insightful blog posts for the community, and succinct announcements regarding new features.
 - **Skill Development:** Beyond grammar, effective communication involves empathy for the reader and the capacity to organize information logically.

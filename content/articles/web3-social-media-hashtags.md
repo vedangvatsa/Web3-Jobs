@@ -48,7 +48,7 @@ The strategic use of these hashtags is important. They reflect the current promi
 | **`#RWA`** | Represents the trend of tokenizing traditional assets. It indicates a focus on the future of finance. |
 | **`#DePIN`** | Relates to projects building real-world infrastructure with crypto incentives. |
 
-**`#AI`**/**`#AIcrypto`**| For content at the intersection of AI and Web3, one of the fastest-growing sectors. |
+**`#AI`**/**`#AIcrypto`**| For content combining AI and Web3, one of the fastest-growing sectors. |
 | **`#Restaking`** | A narrative in DeFi focused on protocols like EigenLayer. |
 | **`#SocialFi`** | Discusses decentralized social media platforms such as Farcaster and Lens. |
 

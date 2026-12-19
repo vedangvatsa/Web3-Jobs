@@ -14,7 +14,7 @@ lastUpdated: '2026-11-27'
 
 A technical interview checks whether you can do the work, not whether you can describe it. In 2026 most companies use a sequence of filters: resume screen, automated coding check, then a live round where you write, explain, and debug code with an engineer watching. For Web3 roles the same sequence applies, but the live round adds chain-specific checks: EVM behavior, gas cost, and security.
 
-Expect four parts across most pipelines: coding and data structures, system or contract design, a deep dive on your past projects, and behavioral questions. Mid-level and senior roles add design. You need to pass each part separately. Strength in one does not cancel a weak score in another.
+Expect four parts across most pipelines: coding and data structures, system or contract design, a closer look on your past projects, and behavioral questions. Mid-level and senior roles add design. You need to pass each part separately. Strength in one does not cancel a weak score in another.
 
 ## Who this guide is for
 

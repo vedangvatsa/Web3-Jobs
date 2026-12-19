@@ -281,8 +281,8 @@ Attend regional Web3 events such as **ETHBali**, **Coinfest Asia**, and local Et
 ### Step 3: Master English and Remote Collaboration Tools
 While Bahasa Indonesia is critical for local exchange roles, international remote jobs require fluent written and spoken English. Proficiency with asynchronous collaboration tools (GitHub, Notion, Discord, Linear) is essential for securing USD-denominated remote positions while living in Indonesia.
 
-### Step 4: Utilize Specialized Web3 Job Platforms
-Avoid relying solely on traditional legacy job boards. Utilize specialized Web3 job platforms, join regional Web3 developer Discord servers, and network directly with founders on X (Twitter) and LinkedIn.
+### Step 4: Use Specialized Web3 Job Platforms
+Avoid relying solely on traditional legacy job boards. Use specialized Web3 job platforms, join regional Web3 developer Discord servers, and network directly with founders on X (Twitter) and LinkedIn.
 
 ### Interview Preparation for Indonesian Web3 Engineering Applicants
 When interviewing with local crypto exchanges or remote Web3 startups operating in Indonesia:

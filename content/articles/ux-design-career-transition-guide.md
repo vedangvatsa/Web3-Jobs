@@ -87,7 +87,7 @@ Your portfolio should consist of case studies, not just visual showcases. Each p
 Your prior career experience can be an asset during your transition. Frame your existing skills within the context of UX.
 
 - **Graphic Design**: You possess a strong foundation in visual design and aesthetics.
-- **Marketing**: Your understanding of user psychology, communication, and market research is invaluable.
+- **Marketing**: Your understanding of user psychology, communication, and market research is useful.
 - **Customer Support**: Your experience provides empathy for users and insight into their pain points.
 - **Engineering**: You have a grasp of technical constraints and can collaborate effectively with developers.
 

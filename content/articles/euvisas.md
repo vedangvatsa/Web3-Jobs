@@ -43,7 +43,7 @@ Below is the definitive ranking of European digital nomad visas, ordered from lo
 
 While Bulgaria does not offer a branded "digital nomad" visa, its standard self-employment D-Visa provides the lowest cost of entry into the European Union. Once you register a freelance activity or establish an agency in Bulgaria, you can secure a one-year renewable residence permit.
 
-Bulgaria operates the lowest flat income tax rate in the EU at 10 percent. Towns like [Bansko](/bansko) have become major mountain hubs for software engineers, and the capital city of Sofia offers modern coworking offices and gigabit fiber internet. Bulgaria joined the Schengen Area by air and sea in 2024, facilitating travel across member states.
+Bulgaria operates the lowest flat income tax rate in the EU at 10 percent. Towns like [Bansko](/bansko) have become major mountain hubs for software engineers, and the capital city of Sofia offers modern coworking offices and gigabit fiber internet. Bulgaria joined the Schengen Area by air and sea in 2024, enabling travel across member states.
 
 ## 2. Albania (Unique Permit for Digital Nomads)
 - **Minimum Qualifying Monthly Income:** ~$1,600 (€1,500)

@@ -11,7 +11,7 @@ lastUpdated: '2026-11-27'
 
 As decentralized finance and computational demand expanded across [Ethereum](/what-is-ethereum), mainnet gas fee dynamics necessitated high-throughput, low-latency scaling solutions. **Arbitrum One** has established itself as the leading **[Layer 2 (L2) scaling solution](/guide-to-layer-2s)** on Ethereum, processing thousands of transactions per second while anchoring security guarantees directly to Layer 1.
 
-Engineered by Offchain Labs, Arbitrum One utilizes an **Optimistic Rollup** framework powered by the **Arbitrum Nitro** technology stack. Offering bytecode-level EVM equivalence, Arbitrum enables developers to deploy existing Ethereum [smart contracts](/what-are-smart-contracts) written in Solidity or Vyper with zero modification, immediately benefiting from dramatic execution cost reductions and sub-second user responsiveness.
+Engineered by Offchain Labs, Arbitrum One uses an **Optimistic Rollup** framework powered by the **Arbitrum Nitro** technology stack. Offering bytecode-level EVM equivalence, Arbitrum enables developers to deploy existing Ethereum [smart contracts](/what-are-smart-contracts) written in Solidity or Vyper with zero modification, immediately benefiting from dramatic execution cost reductions and sub-second user responsiveness.
 
 ![Arbitrum One Architecture: Rollup Execution & Fraud Proving](/images/articles/charts/arbitrum-one-architecture.svg)
 
@@ -67,7 +67,7 @@ Arbitrum operates on an "optimistic" security assumption. The system assumes tha
 
 1. **Transaction Submission:** A user submits a transaction to the Arbitrum Sequencer node via RPC.
 2. **Sequencer Execution & Soft Finality:** The Sequencer orders the transaction, executes it against the local L2 state, and issues a sub-second "soft finality" receipt to the user.
-3. **L1 Batch Posting (Data Availability):** The Sequencer packs thousands of soft-finalized transactions into a compressed batch and submits them to Ethereum Layer 1 contracts (utilizing EIP-4844 Blob space).
+3. **L1 Batch Posting (Data Availability):** The Sequencer packs thousands of soft-finalized transactions into a compressed batch and submits them to Ethereum Layer 1 contracts (using EIP-4844 Blob space).
 4. **State Root Assertion:** A Rollup Validator asserts a new L2 state root commitment on the Layer 1 `RollupCore` contract.
 5. **The 7-Day Challenge Window:** A 7-day challenge period opens. Honest validators continuously download transaction batches from L1, re-execute state transitions locally, and compare their computed state root against the asserted state root.
 
@@ -120,7 +120,7 @@ Stylus leverages a WebAssembly (WASM) co-processor integrated directly into the 
 
 ### Stylus SDK Rust Smart Contract Example
 
-To appreciate how Arbitrum Stylus expands language boundaries beyond EVM bytecode, consider a basic counter smart contract written in Rust using the `stylus-sdk`. Unlike Solidity, which requires custom state mapping abstractions, Rust contracts utilize native types with zero-overhead WASM compilation.
+To appreciate how Arbitrum Stylus expands language boundaries beyond EVM bytecode, consider a basic counter smart contract written in Rust using the `stylus-sdk`. Unlike Solidity, which requires custom state mapping abstractions, Rust contracts use native types with zero-overhead WASM compilation.
 
 ```rust
 #![no_main]
@@ -175,7 +175,7 @@ $$\text{Total Fee} = (\text{L2 Gas Used} \times \text{L2 Gas Price}) + (\text{L1
 2. **L1 Data Posting Fee:** Dynamically estimates the gas cost to publish compressed transaction data to Ethereum Layer 1. Following Ethereum's Dencun upgrade (EIP-4844), data is posted as dedicated **Blobs** rather than costly `CALLDATA`, reducing L1 data posting overhead by over 90%.
 
 ### L2 Gas Price Mechanism
-Arbitrum One utilizes an EIP-1559 style dynamic fee market for Layer 2 execution gas. When transaction demand spikes, the L2 base fee automatically adjusts upward to regulate congestion. However, because L2 block space capacity is orders of magnitude higher than L1, base fees remain consistently below a few cents during normal network activity.
+Arbitrum One uses an EIP-1559 style dynamic fee market for Layer 2 execution gas. When transaction demand spikes, the L2 base fee automatically adjusts upward to regulate congestion. However, because L2 block space capacity is orders of magnitude higher than L1, base fees remain consistently below a few cents during normal network activity.
 
 ---
 
@@ -207,7 +207,7 @@ Moving assets between Ethereum L1 and Arbitrum One occurs through canonical smar
 +--------------------------------------------------------------------------+
 ```
 
-To bypass the 7-day withdrawal window for liquid ERC-20 tokens, users frequently utilize third-party liquidity bridges (such as Hop Protocol, Across, or Stargate). These protocol liquidity providers issue instant funds on Layer 1 in exchange for taking on the 7-day L2 state root settlement risk for a small convenience fee.
+To bypass the 7-day withdrawal window for liquid ERC-20 tokens, users frequently use third-party liquidity bridges (such as Hop Protocol, Across, or Stargate). These protocol liquidity providers issue instant funds on Layer 1 in exchange for taking on the 7-day L2 state root settlement risk for a small convenience fee.
 
 ### Arbitrum DAO and $ARB Governance
 In March 2023, Arbitrum launched its native governance token, **\$ARB**, alongside the establishment of the **Arbitrum DAO**. The DAO governs both Arbitrum One and Arbitrum Nova.

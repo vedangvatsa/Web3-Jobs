@@ -18,7 +18,7 @@ Finding and securing a Web3 internship requires a tailored approach compared to 
 
 - **Accelerated Learning:** A three-month Web3 internship can teach you more than a year at many traditional companies. The rapid pace of innovation in this space offers strong learning opportunities.
 - **High Impact:** Web3 teams tend to be small and agile. As an intern, you will likely take on significant responsibilities and contribute to projects that genuinely matter.
-- **Networking Opportunities:** You will connect with founders and developers leading the industry. These relationships can prove invaluable as you advance your career.
+- **Networking Opportunities:** You will connect with founders and developers leading the industry. These relationships can prove useful as you advance your career.
 - **Lucrative Career Path:** Internships often serve as the best gateway to full-time positions in one of the highest-paying sectors in technology.
 
 ### What Companies Seek in Interns
@@ -49,7 +49,7 @@ Standing out requires tangible evidence of your skills.
 - **GitHub as Your Resume:** Develop personal projects.
  - *Beginner Level:* Create your own ERC-20 or ERC-721 token using OpenZeppelin contracts and deploy it to a testnet.
  - *Intermediate Level:* Construct a simple full-stack dApp, such as a staking contract with a React frontend.
-- **Participate in Hackathons:** Engage in events like ETHGlobal hackathons. Many companies hire directly from hackathon teams, making this experience invaluable.
+- **Participate in Hackathons:** Engage in events like ETHGlobal hackathons. Many companies hire directly from hackathon teams, making this experience useful.
 
 **For Aspiring Non-Technical Interns (Marketing, Community, Product):**
 

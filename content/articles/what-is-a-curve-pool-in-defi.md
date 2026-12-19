@@ -297,7 +297,7 @@ LLAMMA replaces cliff liquidations with continuous, reversible **Soft Liquidatio
 +---------------------------------------------------------------------------------+
 ```
 
-By segmenting collateral across discrete price bands and using internal AMM trades rather than external auction liquidators, LLAMMA provides borrowing rails utilized by institutional protocols like [[Yearn Finance](https://docs.yearn.fi/)](https://yearn.fi), [Alchemix](https://alchemix.fi), and [[MakerDAO](https://docs.makerdao.com/) Spark](https://spark.fi).
+By segmenting collateral across discrete price bands and using internal AMM trades rather than external auction liquidators, LLAMMA provides borrowing rails used by institutional protocols like [[Yearn Finance](https://docs.yearn.fi/)](https://yearn.fi), [Alchemix](https://alchemix.fi), and [[MakerDAO](https://docs.makerdao.com/) Spark](https://spark.fi).
 
 ## Developer Integration: Interacting with Curve Pools via [Solidity](https://docs.soliditylang.org/)
 
@@ -400,7 +400,7 @@ While [Uniswap v3](https://uniswap.org) excels at volatile trading pairs through
 
 ## Summary of the Curve Protocol Evolution
 
-Curve Finance demonstrated that specialized financial primitives outperform general-purpose models when applied to specific asset classes. Through the StableSwap invariant, Curve unlocked unprecedented capital efficiency for pegged digital assets. 
+Curve Finance demonstrated that specialized financial primitives outperform general-purpose models when applied to specific asset classes. Through the StableSwap invariant, Curve unlocked unmatched capital efficiency for pegged digital assets. 
 
 Through veTokenomics, Curve created the modern standard for decentralized governance and token incentive distribution. Through Curve v2, it expanded automated market making into self-rebalancing volatile pools. 
 

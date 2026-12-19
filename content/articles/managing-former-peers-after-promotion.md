@@ -19,7 +19,7 @@ Start your new role by having one-on-one meetings with each team member. A group
 
 Acknowledge the awkwardness of the situation. You might say, "I understand this may feel strange since we were peers last week. I want to discuss how we can work together effectively." This straightforward recognition can help ease tension and encourage open communication.
 
-Express your respect for their skills and contributions. Remind them that while you were selected for the managerial role, their expertise remains invaluable. Acknowledge that you will rely on their insights to lead the team effectively.
+Express your respect for their skills and contributions. Remind them that while you were selected for the managerial role, their expertise remains useful. Acknowledge that you will rely on their insights to lead the team effectively.
 
 ### Set Clear Boundaries and Expectations
 

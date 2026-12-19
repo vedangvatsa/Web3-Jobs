@@ -78,7 +78,7 @@ Decentralized insurance protocols (such as Nexus Mutual, InsurAce, and Unslashed
 
 ## 3. Key In-Demand Roles in Web3 Risk Management
 
-As the market for Web3 risk coverage expands, specialized roles are emerging at the intersection of cybersecurity, actuarial science, and quantitative finance.
+As the market for Web3 risk coverage expands, specialized roles are emerging combining cybersecurity, actuarial science, and quantitative finance.
 
 ```
                            CAREER SPECIALIZATION ROADMAP

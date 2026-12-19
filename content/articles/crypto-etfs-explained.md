@@ -155,7 +155,7 @@ Holding tens of billions of dollars worth of bearer digital assets requires mili
 Spot crypto ETF issuers rely on qualified custodians like Coinbase Prime, Fidelity Digital Assets, and BNY Mellon.
 
 - **Air-Gapped Isolation**: Private keys are generated and stored on non-networked Hardware Security Modules (HSMs) housed inside underground physical vaults protected by biometric security, armed guards, and Faraday cages to prevent radio frequency interception.
-- **Sharded Key Management (MPC)**: Custodians utilize Multi-Party Computation (MPC) or multi-signature smart contract protocols (such as 3-of-5 key thresholds). No single individual possesses complete private key access. Signing a transaction requires threshold approvals from compliance officers located in different geographical time zones.
+- **Sharded Key Management (MPC)**: Custodians use Multi-Party Computation (MPC) or multi-signature smart contract protocols (such as 3-of-5 key thresholds). No single individual possesses complete private key access. Signing a transaction requires threshold approvals from compliance officers located in different geographical time zones.
 - **Segregated On-Chain Addresses**: ETF assets are not commingled with exchange customer funds. Each ETF maintains segregated, publicly verifiable on-chain wallet addresses, allowing third-party analytics firms like Arkham Intelligence to monitor real-time wallet balances.
 
 ---

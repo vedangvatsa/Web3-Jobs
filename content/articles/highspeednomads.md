@@ -55,7 +55,7 @@ Latency from Singapore to regional servers across Asia is exceptionally low (und
 - **Monthly Living Cost:** $3,200 / month
 - **Key Providers:** NTT Docomo (FLET'S Hikari), Nuro Hikari (Sony)
 
-[Tokyo](/tokyo) combines world-class urban transit with ultra-reliable digital infrastructure. Sony's Nuro Hikari fiber network provides standard residential connections reaching 2 Gbps download and 1 Gbps upload speeds with negligible downtime.
+[Tokyo](/tokyo) combines top urban transit with ultra-reliable digital infrastructure. Sony's Nuro Hikari fiber network provides standard residential connections reaching 2 Gbps download and 1 Gbps upload speeds with negligible downtime.
 
 Cellular 5G coverage covers every subway tunnel, train platform, and mountain park. While short-term apartment leases require using expat platforms like MetroResidences, internet speeds inside modern Japanese residences are consistently rock solid. Japan now offers a dedicated six-month [Digital Nomad Visa](/visas) for remote knowledge workers.
 

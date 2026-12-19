@@ -15,7 +15,7 @@ Unlike citizens of nearly every other nation on earth—who can sever domestic t
 
 However, the US tax code also contains powerful statutory provisions designed to prevent double taxation for expatriates and overseas remote workers. 
 
-By properly utilizing the Foreign Earned Income Exclusion (FEIE), the Foreign Housing Exclusion, and the Foreign Tax Credit (FTC), American digital nomads earning up to roughly $126,500 (adjusted annually for inflation) can legally reduce their US federal income tax liability to zero dollars.
+By properly using the Foreign Earned Income Exclusion (FEIE), the Foreign Housing Exclusion, and the Foreign Tax Credit (FTC), American digital nomads earning up to roughly $126,500 (adjusted annually for inflation) can legally reduce their US federal income tax liability to zero dollars.
 
 In addition, severing state-level tax domicile from high-tax states like California or New York can save an additional 8 to 13 percent in state income taxes every single year.
 

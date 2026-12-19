@@ -128,7 +128,7 @@ Mastering these communication competencies is important for success across vario
 | Technical Foundation | Understand essential technical concepts relevant to your field. Foundational knowledge helps prevent costly mistakes. |
 | Communication Excellence | Clearly articulating complex ideas is rare and valuable. Regularly practice writing emails, documentation, and presentations. Clarity compounds over time. |
 | Problem-Solving Methodology | Address challenges systematically: define, research, evaluate options, implement, and assess. This framework applies to both technical and non-technical issues. |
-| Learning Agility | In fast-paced fields, the ability to acquire new skills quickly is invaluable. Engage in hands-on learning rather than solely consuming content. |
+| Learning Agility | In fast-paced fields, the ability to acquire new skills quickly is useful. Engage in hands-on learning rather than solely consuming content. |
 | Emotional Intelligence | Recognizing and managing emotions, as well as interpreting others' emotions, enhances effectiveness in teams and negotiations. |
 
 ## Development Roadmap

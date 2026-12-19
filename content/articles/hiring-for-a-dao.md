@@ -73,7 +73,7 @@ DAO compensation architecture combines liquid stablecoins for living expenses wi
 
 Paying contributors across global borders using traditional bank wires involves excessive transaction fees, multi-day delays, and bureaucratic currency controls. Modern DAOs deploy programmatic on-chain payroll rails that execute disbursements directly from treasury multisigs.
 
-Leading protocols utilize automated payment streaming protocols:
+Leading protocols use automated payment streaming protocols:
 - [Sablier continuous token streaming](https://sablier.com/) and [Superfluid real-time finance](https://www.superfluid.finance/) stream token compensation by the second directly into contributor wallets. Contributors can withdraw earned funds continuously without waiting for bi-weekly or monthly payroll cycles.
 - Payment streams integrate cliff mechanisms: If a contributor steps down or fails to deliver agreed milestones, governance delegates can pause or revoke unvested streams instantly through multisig transactions.
 - Automated mass payouts: For discrete bounties and operational expenses, protocols use [Rise Works DAO contractor management](https://www.riseworks.io/blog/2025-crypto-payroll-report) and [Bitwage remote contributor payments](https://www.bitwage.com/) to disburse payments in stablecoins while allowing recipients to automatically convert funds into local fiat currencies directly deposited into domestic bank accounts.
@@ -118,7 +118,7 @@ Decentralized dispute resolution protocols provide an essential safety valve whe
 - Contributor agreements incorporate smart contract escrow locks. If a guild lead disputes deliverable completion, the escrow contract freezes funds until decentralized jurors review code commits and cast cryptographic rulings.
 - Programmable arbitration establishes objective fairness for global contractors who lack legal recourse in foreign courts, strengthening trust between pseudonymous contributors and protocol treasuries.
 
-By transforming passive community members into sovereign protocol owners, decentralized organizations establish highly adaptable economic engines. Protocols that align operational clarity with decentralized culture attract the world-class talent needed to build generational infrastructure.
+By transforming passive community members into sovereign protocol owners, decentralized organizations establish highly adaptable economic engines. Protocols that align operational clarity with decentralized culture attract the top talent needed to build generational infrastructure.
 
 Decentralized workforce management represents the cutting edge of global organizational engineering.
 

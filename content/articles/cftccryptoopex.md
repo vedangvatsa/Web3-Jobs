@@ -18,6 +18,6 @@ Under the new advisory, firms must apply conservative valuation haircuts to acco
 
 The move builds on the CFTC's broader effort to integrate blockchain-based collateral and settlement infrastructure into traditional derivatives markets. Industry participants noted that allowing BTC and ETH to count toward operating and financial resource buffers reduces capital friction for regulated exchanges and clearinghouses operating 24/7 digital asset markets.
 
-For institutional market makers and crypto-native clearing firms, the change means existing digital asset reserves can be utilized more efficiently without forcing unnecessary fiat conversions. At the same time, regulators emphasized that the advisory applies strictly to firm-level financial resource requirements and does not alter existing customer-fund protection rules or segregation mandates.
+For institutional market makers and crypto-native clearing firms, the change means existing digital asset reserves can be used more efficiently without forcing unnecessary fiat conversions. At the same time, regulators emphasized that the advisory applies strictly to firm-level financial resource requirements and does not alter existing customer-fund protection rules or segregation mandates.
 
 Market observers expect the guidance to encourage more traditional clearinghouses and futures brokers to expand their digital asset product suites, particularly as institutional demand for regulated crypto derivatives continues to grow.

@@ -9,7 +9,7 @@ publishedDate: '2026-03-11'
 lastUpdated: '2026-11-27'
 ---
 
-Total Value Locked (TVL) is the primary benchmark metric utilized across the cryptocurrency ecosystem to quantify the market size, adoption velocity, capital efficiency, and economic health of Decentralized Finance (DeFi) protocols. Expressed in fiat terms (typically USD), TVL represents the aggregate dollar value of all digital assets currently deposited into a protocol's smart contracts.
+Total Value Locked (TVL) is the primary benchmark metric used across the cryptocurrency ecosystem to quantify the market size, adoption velocity, capital efficiency, and economic health of Decentralized Finance (DeFi) protocols. Expressed in fiat terms (typically USD), TVL represents the aggregate dollar value of all digital assets currently deposited into a protocol's smart contracts.
 
 Whether locked inside automated market maker (AMM) liquidity pools, collateralized debt position (CDP) vaults, algorithmic lending markets, or liquid staking contracts, TVL measures the total capital under protocol management. 
 

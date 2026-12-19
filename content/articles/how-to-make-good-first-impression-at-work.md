@@ -150,7 +150,7 @@ In your first week:
 - Batch related questions: "I have a few questions about the project."
 - Acknowledge their time: "I know you're busy, but when you have a moment..."
 
-Related:**[Asking Smart Questions as a New Employee](asking-smart-questions-as-new-employee)**- Deep dive on asking questions strategically.
+Related:**[Asking Smart Questions as a New Employee](asking-smart-questions-as-new-employee)**- Closer look on asking questions strategically.
 
 ### 4. Build Relationships Intentionally
 

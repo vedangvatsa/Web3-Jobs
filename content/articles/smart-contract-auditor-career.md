@@ -50,7 +50,7 @@ Tools like [Aderyn](https://github.com/Cyfrin/aderyn) by Cyfrin and [Solhint](ht
 
 Unit tests only verify code against scenarios the developer anticipated. Fuzz testing, in contrast, bombards contracts with thousands of pseudorandom transactions to break system invariants.
 
-Auditors utilize [Foundry](https://book.getfoundry.sh) Forge to write invariant tests in Solidity, alongside dedicated fuzzing engines like [Echidna](https://github.com/crytic/echidna) and Medusa. Stateful fuzzers maintain execution state across sequential contract calls, discovering obscure edge cases such as multi-step flash loan liquidations or rounding accumulations.
+Auditors use [Foundry](https://book.getfoundry.sh) Forge to write invariant tests in Solidity, alongside dedicated fuzzing engines like [Echidna](https://github.com/crytic/echidna) and Medusa. Stateful fuzzers maintain execution state across sequential contract calls, discovering obscure edge cases such as multi-step flash loan liquidations or rounding accumulations.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -167,9 +167,9 @@ rule systemSolvencyNeverBreached(method f) {
 }
 ```
 
-Under the hood, formal verification tools compile this specification alongside contract bytecode into Satisfiability Modulo Theories (SMT) formulas. These formulas are ingested by state-of-the-art automated theorem provers such as the [Z3 SMT Solver](https://github.com/Z3Prover/z3) and CVC5. The solver attempts to find a mathematical counterexample. If the solver reports `UNSAT` (unsatisfiable), it has mathematically proven that no combination of inputs or storage states can ever violate the property. If it reports `SAT` (satisfiable), it outputs a concrete transaction trace illustrating the exact exploit path.
+Under the hood, formal verification tools compile this specification alongside contract bytecode into Satisfiability Modulo Theories (SMT) formulas. These formulas are ingested by modern automated theorem provers such as the [Z3 SMT Solver](https://github.com/Z3Prover/z3) and CVC5. The solver attempts to find a mathematical counterexample. If the solver reports `UNSAT` (unsatisfiable), it has mathematically proven that no combination of inputs or storage states can ever violate the property. If it reports `SAT` (satisfiable), it outputs a concrete transaction trace illustrating the exact exploit path.
 
-Complementing Certora, researchers utilize [Halmos](https://github.com/a16z/halmos), a symbolic execution tool developed by [Paradigm](https://paradigm.xyz). Halmos executes tests written natively in Solidity, treating inputs as mathematical symbols rather than concrete values. This enables developers building on networks like [Arbitrum](https://docs.arbitrum.io), [Optimism](https://optimism.io), and [Base](https://docs.base.org) to formally verify core invariants on [Polygon Labs](https://polygon.technology) zkEVM without leaving their native Foundry workflow. Transaction simulation environments like [Tenderly](https://tenderly.co) empower auditors to reproduce execution state diffs locally.
+Complementing Certora, researchers use [Halmos](https://github.com/a16z/halmos), a symbolic execution tool developed by [Paradigm](https://paradigm.xyz). Halmos executes tests written natively in Solidity, treating inputs as mathematical symbols rather than concrete values. This enables developers building on networks like [Arbitrum](https://docs.arbitrum.io), [Optimism](https://optimism.io), and [Base](https://docs.base.org) to formally verify core invariants on [Polygon Labs](https://polygon.technology) zkEVM without leaving their native Foundry workflow. Transaction simulation environments like [Tenderly](https://tenderly.co) empower auditors to reproduce execution state diffs locally.
 
 ## Autopsies of Major DeFi Exploits: Lessons for Security Researchers
 
@@ -189,7 +189,7 @@ The lesson for auditors: every state transition that modifies balance ratios mus
 
 In July 2023, several liquidity pools on [Curve Finance](https://curve.fi) were drained due to a compiler-level bug in Vyper versions 0.2.15, 0.2.16, and 0.3.0.
 
-Curve utilized non-reentrant locks (`@nonreentrant('lock')`) to protect liquidity removal and swap functions. However, due to a bug in the Vyper compiler, the reentrancy lock storage slot was allocated dynamically across separate functions rather than referencing a single global storage slot. Consequently, when an external call occurred during liquidity removal, an attacker was able to re-enter a separate pool function because the lock variable resided in an unshared storage location.
+Curve used non-reentrant locks (`@nonreentrant('lock')`) to protect liquidity removal and swap functions. However, due to a bug in the Vyper compiler, the reentrancy lock storage slot was allocated dynamically across separate functions rather than referencing a single global storage slot. Consequently, when an external call occurred during liquidity removal, an attacker was able to re-enter a separate pool function because the lock variable resided in an unshared storage location.
 
 This exploit reinforced a vital reality for auditors: security reviews must extend beyond high-level application source code to evaluate compiler mechanics, intermediate representation (IR) pipelines, and low-level storage layouts documented in the [Solidity Documentation](https://docs.soliditylang.org).
 

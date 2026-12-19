@@ -8,7 +8,7 @@ publishedDate: '2026-03-11'
 lastUpdated: '2026-11-27'
 image: /images/articles/charts/balancer-weighted-math-architecture.svg
 ---
-Decentralized finance relies heavily on automated market makers to facilitate token exchanges without centralized intermediaries. While the constant product formula pioneered by early protocols documented in [Ethereum Developer Docs](https://ethereum.org/en/developers/docs/) and [Uniswap v3 Whitepaper](https://uniswap.org/whitepaper-v3.pdf) established foundational liquidity pools, it imposed rigid constraints on liquidity providers. Specifically, standard automated market makers required liquidity providers to deposit pairs of assets in strictly equal monetary proportions, establishing an immutable fifty-fifty value split.
+Decentralized finance relies heavily on automated market makers to enable token exchanges without centralized intermediaries. While the constant product formula pioneered by early protocols documented in [Ethereum Developer Docs](https://ethereum.org/en/developers/docs/) and [Uniswap v3 Whitepaper](https://uniswap.org/whitepaper-v3.pdf) established foundational liquidity pools, it imposed rigid constraints on liquidity providers. Specifically, standard automated market makers required liquidity providers to deposit pairs of assets in strictly equal monetary proportions, establishing an immutable fifty-fifty value split.
 
 Balancer revolutionized decentralized automated market making by generalizing the constant product model into an arbitrary Constant Mean Market Maker model, formalized in the [Balancer Protocol v2 Whitepaper](https://balancer.fi/whitepaper.pdf) and implemented in the open-source [Balancer Core Contracts Repository](https://github.com/balancer/balancer-v2-monorepo). Through Balancer Weighted Pools, decentralized finance engineers and liquidity providers can build multi-asset liquidity pools containing up to eight different tokens in custom, non-equal proportions, such as eighty-twenty, sixty-forty, or diversified multi-token portfolios. 
 
@@ -74,7 +74,7 @@ Balancer resolved this by developing [`LogExpMath.sol`](https://github.com/balan
 
 $$x^y = \exp(y \cdot \ln(x))$$
 
-To prevent truncation errors and overflow vulnerabilities, the library utilizes Taylor series expansions with optimal convergence boundaries, ensuring that every on-chain swap executes deterministically with predictable gas consumption and negligible rounding errors.
+To prevent truncation errors and overflow vulnerabilities, the library uses Taylor series expansions with optimal convergence boundaries, ensuring that every on-chain swap executes deterministically with predictable gas consumption and negligible rounding errors.
 
 ---
 
@@ -83,7 +83,7 @@ To prevent truncation errors and overflow vulnerabilities, the library utilizes 
 In first-generation automated market makers like [Uniswap v2](https://uniswap.org) and early Balancer v1, each individual liquidity pool was deployed as an independent smart contract holding its own ERC-20 token reserves. While conceptually straightforward, this decentralized architecture suffered from profound inefficiencies during multi-hop trades:
 
 1. Token Transfers: Swapping from Token A to Token C via an intermediate Token B required transferring ERC-20 tokens between multiple disparate pool contracts, triggering redundant storage updates and expensive gas penalties.
-2. Fragmented Liquidity: Capital was isolated inside isolated smart contracts, preventing protocols from utilizing idle reserves for external yield generation.
+2. Fragmented Liquidity: Capital was isolated inside isolated smart contracts, preventing protocols from using idle reserves for external yield generation.
 3. Complex Routing: Liquidity aggregators had to orchestrate complex transaction pipelines across scattered addresses.
 
 Balancer v2 fundamentally transformed decentralized exchange architecture by introducing the Single Vault model ([`Vault.sol`](https://github.com/balancer/balancer-v2-monorepo/blob/master/pkg/core/contracts/Vault.sol)) described in the [Balancer Developer Documentation](https://docs.balancer.fi/).
@@ -378,7 +378,7 @@ contract BalancerWeightedSwapper {
 
 ## Architectural Comparison: Balancer vs Uniswap vs Curve
 
-Each major decentralized exchange protocol utilizes distinct mathematical invariants to address different liquidity profiles:
+Each major decentralized exchange protocol uses distinct mathematical invariants to address different liquidity profiles:
 
 ```
 +-----------------------------------------------------------------------------------+

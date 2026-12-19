@@ -57,7 +57,7 @@ Web3 lawyers operate leading evolving legal challenges. Their roles involve appl
 
 ### How to Start a Legal Career in Web3
 
-1. **Engage with the Community:** Immerse yourself in the Web3 ecosystem. Create a [wallet](/how-to-choose-a-crypto-wallet), use DeFi protocols, and participate in DAO voting. Direct experience is invaluable.
+1. **Engage with the Community:** Immerse yourself in the Web3 ecosystem. Create a [wallet](/how-to-choose-a-crypto-wallet), use DeFi protocols, and participate in DAO voting. Direct experience is useful.
 2. **Focus Your Expertise:** Web3 encompasses a broad range of topics. If you specialize in securities law, aim to become an expert on the Howey Test. If your background is in IP law, concentrate on NFT licensing.
 3. **Establish a Public Track Record:** Your [resume](/how-to-build-a-web3-resume-that-stands-out) is less significant than your demonstrated expertise.
  - **Actionable Step:** Launch a blog or Substack newsletter. Analyze recent SEC enforcement actions or explore legal questions related to new DAO structures. Public writing showcases your knowledge and serves as an effective marketing tool.

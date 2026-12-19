@@ -208,7 +208,7 @@ EigenLayer introduces restaking, allowing Ethereum validators to reuse their sta
 
 ## 8. Operational Monitoring and Automated Incident Alerts
 
-Maintaining enterprise-grade validator performance requires real-time telemetry and automated alerting rules.
+Maintaining production validator performance requires real-time telemetry and automated alerting rules.
 
 ### Essential Validator Metrics
 
@@ -272,7 +272,7 @@ Securing private validator signing keys requires isolating keys within dedicated
 
 ## 13. Zero-Knowledge Proofs in Light Client Validation
 
-Next-generation validator systems utilize Zero-Knowledge Proofs (zk-SNARKs) to compress light-client consensus verification:
+Modern validator systems use Zero-Knowledge Proofs (zk-SNARKs) to compress light-client consensus verification:
 
 - **ZK-Consensus Proofs (Succinct / Helios)**: Generate succinct proofs of header state transitions, allowing light clients to verify validator committee signatures in milliseconds on mobile or embedded devices.
 

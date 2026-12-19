@@ -25,7 +25,7 @@ The native architecture of the EVM presents three massive hurdles for cryptograp
 
 ### 1. 256-Bit Word Sizes and Arithmetic Mismatch
 
-The EVM operates with native 256-bit word registers to facilitate cryptographic hashing and address arithmetic. However, standard zero-knowledge proof systems operate over finite fields whose prime moduli are around 254 bits (like the scalar field of BN254) or 64 bits (like Goldilocks in Polygon Plonky2). 
+The EVM operates with native 256-bit word registers to enable cryptographic hashing and address arithmetic. However, standard zero-knowledge proof systems operate over finite fields whose prime moduli are around 254 bits (like the scalar field of BN254) or 64 bits (like Goldilocks in Polygon Plonky2). 
 
 Simulating a 256-bit integer addition with carry bits or executing a bitwise XOR opcode over a 254-bit field requires decomposing each 256-bit word into multiple smaller 16-bit or 32-bit limbs. A single 256-bit multiplication can explode into dozens of arithmetic constraints, expanding the prover's computational burden by orders of magnitude.
 
@@ -94,7 +94,7 @@ Once polynomials are constructed, the prover must commit to them without disclos
 
 ### Stage 4: Recursive Proof Compression and L1 Verification
 
-Posting a 50-kilobyte proof directly to Ethereum Layer 1 is expensive. Modern zkEVM architectures utilize recursive proof composition.
+Posting a 50-kilobyte proof directly to Ethereum Layer 1 is expensive. Modern zkEVM architectures use recursive proof composition.
 
 The prover generates multiple STARK proofs across small transaction chunks in parallel. Then, a recursive circuit proves the correct verification of those proofs, aggregating thousands of transactions into a single top-level proof. Finally, a tool like [Snarkjs](https://github.com/iden3/snarkjs) or a Groth16/Plonk wrapper wraps the final proof into an ultra-succinct SNARK measuring under 300 bytes.
 
@@ -147,11 +147,11 @@ Type 4 systems take an entirely different architectural route. Rather than provi
 
 - Trade-Off: Substantially faster proof turnaround and native support for Account Abstraction under [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) and [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702). However, bytecodes differ completely from Ethereum L1, meaning tools that depend on raw EVM opcode inspection (like low-level debuggers or contracts relying on inline Yul assembly memory layouts) may require modification.
 
-## Deep Dive into Plonkish Arithmetization and Polynomial Mathematics
+## Closer look into Plonkish Arithmetization and Polynomial Mathematics
 
 To understand how high-throughput zkEVMs like Scroll and Linea function in production, engineers must analyze the mathematics of Plonkish arithmetization, implemented via frameworks like [Halo2 by Zcash](https://zcash.github.io/halo2/) and [Arkworks](https://arkworks.rs).
 
-In classical R1CS (Rank-1 Constraint Systems) utilized by systems like [Circom](https://docs.circom.io), every constraint is restricted to the bilinear form:
+In classical R1CS (Rank-1 Constraint Systems) used by systems like [Circom](https://docs.circom.io), every constraint is restricted to the bilinear form:
 
 $$\langle A, w 
 angle \cdot \langle B, w 
@@ -206,7 +206,7 @@ Data analysis compiled on [Dune Analytics](https://dune.com) reveals that post-4
 
 The final frontier of zkEVM production engineering is hardware acceleration. In software, computing Fast Fourier Transforms and Multi-Scalar Multiplications across matrices with millions of elements requires immense CPU parallelization.
 
-Prover infrastructure teams, including engineers at [SP1 by Succinct](https://succinct.xyz) and [RISC Zero](https://risczero.com), construct specialized prover farms utilizing high-end data center GPUs (such as NVIDIA H100s and A100s) programmed with CUDA and Metal. 
+Prover infrastructure teams, including engineers at [SP1 by Succinct](https://succinct.xyz) and [RISC Zero](https://risczero.com), construct specialized prover farms using high-end data center GPUs (such as NVIDIA H100s and A100s) programmed with CUDA and Metal. 
 
 Hardware firms are developing dedicated Zero-Knowledge Application-Specific Integrated Circuits (ZK-ASICs). Custom silicon hard-wires finite field modular multipliers and polynomial pipelines directly into silicon gates, achieving proof generation speeds up to one hundred times faster than general-purpose GPUs while consuming eighty percent less electrical power.
 
@@ -216,7 +216,7 @@ Once ASIC proving reaches commercial maturity, real-time zero-knowledge proving 
 
 For application engineers, the defining triumph of the zkEVM is complete tooling parity. Developers build smart contracts without learning exotic mathematical languages or altering their established workflows:
 
-- Tooling Compatibility: Developers test and deploy contracts using standard frameworks like [Foundry](https://book.getfoundry.sh) and [Hardhat](https://hardhat.org), utilizing standard [OpenZeppelin](https://openzeppelin.com) contract libraries.
+- Tooling Compatibility: Developers test and deploy contracts using standard frameworks like [Foundry](https://book.getfoundry.sh) and [Hardhat](https://hardhat.org), using standard [OpenZeppelin](https://openzeppelin.com) contract libraries.
 
 - Client Libraries: Web applications interact with zkEVM RPC endpoints using standard TypeScript libraries like [Viem](https://viem.sh) and [Wagmi](https://wagmi.sh).
 
@@ -234,4 +234,4 @@ The intersection of cryptographic engineering, systems programming, and decentra
 
 - Smart Contract Application Developers: Engineers building dApps that deploy on zkEVMs command salaries ranging from $130,000 to $220,000 USD.
 
-By bridging cutting-edge zero-knowledge cryptography with the established network effects of the Ethereum Virtual Machine, zkEVMs provide the mathematical scaling foundation necessary to onboard millions of users to the decentralized global economy.
+By bridging modern zero-knowledge cryptography with the established network effects of the Ethereum Virtual Machine, zkEVMs provide the mathematical scaling foundation necessary to onboard millions of users to the decentralized global economy.

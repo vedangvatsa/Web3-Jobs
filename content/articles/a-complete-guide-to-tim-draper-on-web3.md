@@ -29,7 +29,7 @@ The event most closely associated with Draper's bitcoin advocacy is the 2014 auc
 
 Draper later said he won the entire auction lot. The [Draper Associates profile](https://www.draper.vc/team/tim-draper) makes that claim directly. The Marshals Service did not publicly identify winning bidders in its initial announcement, so reporting the purchaser's identity requires either the purchaser's statement or later reporting. The fact that he acquired bitcoin in that auction is central to his public image because it was a large, visible purchase at a time when the asset was far less accepted by mainstream financial institutions than it later became.
 
-The auction also gives useful historical context. Silk Road was an online marketplace that U.S. authorities said facilitated illegal drug sales and other criminal activity. Bitcoin's association with that case shaped public debate, but the network itself is not an entity that sold goods. A bitcoin transaction is a transfer under a public protocol. The legality of a transaction depends on the conduct and jurisdiction involved, not on the protocol alone.
+The auction also gives useful historical context. Silk Road was an online marketplace that U.S. authorities said enabled illegal drug sales and other criminal activity. Bitcoin's association with that case shaped public debate, but the network itself is not an entity that sold goods. A bitcoin transaction is a transfer under a public protocol. The legality of a transaction depends on the conduct and jurisdiction involved, not on the protocol alone.
 
 ## What his bitcoin thesis says
 

@@ -87,7 +87,7 @@ In public blockchain networks, transactions sit in an unconfirmed mempool prior 
 +-------------------------------------------------------------------------+
 ```
 
-When building decentralized exchanges or lending liquidations, developers cannot assume that a transaction will execute against the spot price visible on a user's client screen. Contracts must enforce strict minimum output parameters (slippage bounds), deadlines, and utilize oracle architectures like [Chainlink Data Feeds](https://data.chain.link) or [Pyth Network](https://pyth.network) to prevent single-block price manipulation. Engineers routing sensitive transactions also utilize private RPC endpoints like Flashbots Protect to bypass public mempools entirely.
+When building decentralized exchanges or lending liquidations, developers cannot assume that a transaction will execute against the spot price visible on a user's client screen. Contracts must enforce strict minimum output parameters (slippage bounds), deadlines, and use oracle architectures like [Chainlink Data Feeds](https://data.chain.link) or [Pyth Network](https://pyth.network) to prevent single-block price manipulation. Engineers routing sensitive transactions also use private RPC endpoints like Flashbots Protect to bypass public mempools entirely.
 
 ## What Transfers Directly from Web2 Engineering
 
@@ -201,7 +201,7 @@ Decentralized finance composability relies on standardized interfaces establishe
 
 ### 5. Native Development Tooling: The Foundry Paradigm
 
-While earlier developers utilized JavaScript-based tools like [Hardhat](https://hardhat.org), modern protocol engineering is dominated by Foundry. Developed in Rust by [Paradigm](https://paradigm.xyz), Foundry allows engineers to write both contracts and tests natively in Solidity:
+While earlier developers used JavaScript-based tools like [Hardhat](https://hardhat.org), modern protocol engineering is dominated by Foundry. Developed in Rust by [Paradigm](https://paradigm.xyz), Foundry allows engineers to write both contracts and tests natively in Solidity:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -239,7 +239,7 @@ contract ModernVaultTest is Test {
 }
 ```
 
-Foundry unlocks instantaneous mainnet state forking, deterministic gas profiling, and stateful invariant fuzzing, ensuring that developers test contracts under production conditions. Systems engineers extending EVM runtimes also utilize low-level Rust libraries such as [Alloy](https://github.com/alloy-rs/alloy) and [Revm](https://github.com/bluealloy/revm) to build fast indexing engines and local test nodes.
+Foundry unlocks instantaneous mainnet state forking, deterministic gas profiling, and stateful invariant fuzzing, ensuring that developers test contracts under production conditions. Systems engineers extending EVM runtimes also use low-level Rust libraries such as [Alloy](https://github.com/alloy-rs/alloy) and [Revm](https://github.com/bluealloy/revm) to build fast indexing engines and local test nodes.
 
 ## The Adversarial Mindset: Security, Auditing, and Wargames
 
@@ -283,7 +283,7 @@ Study the cryptographic underpinnings of decentralized networks. Read the Bitcoi
 
 ### Weeks 4 Through 6: Solidity and the Foundry Toolchain
 
-Install Foundry and begin writing smart contracts. Implement the core ERC-20, ERC-721, and ERC-4626 standards from scratch before utilizing [OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts). Author comprehensive unit tests using Forge cheatcodes (`vm.prank`, `vm.deal`, `vm.warp`), achieving 100% test coverage. Master custom errors, Yul basics, and storage packing rules.
+Install Foundry and begin writing smart contracts. Implement the core ERC-20, ERC-721, and ERC-4626 standards from scratch before using [OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts). Author comprehensive unit tests using Forge cheatcodes (`vm.prank`, `vm.deal`, `vm.warp`), achieving 100% test coverage. Master custom errors, Yul basics, and storage packing rules.
 
 ### Weeks 7 Through 9: DeFi Architecture and Adversarial Security
 

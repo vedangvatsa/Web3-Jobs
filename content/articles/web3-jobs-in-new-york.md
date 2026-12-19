@@ -69,4 +69,4 @@ To thrive in the New York Web3 job market, consider the following strategies:
 
 ### Finding Your Web3 Job in New York
 
-For individuals eager to build a career in this new sector, explore current opportunities on our [Web3 job board](/jobs). New York provides a unique environment for professionals who excel at the intersection of finance and technology.
+For individuals eager to build a career in this new sector, explore current opportunities on our [Web3 job board](/jobs). New York provides a unique environment for professionals who excel combining finance and technology.

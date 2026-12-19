@@ -17,7 +17,7 @@ Across announced the restoration on X at 01:16 UTC on Wednesday, saying the brid
 
 The trouble started on Nov. 10 at roughly 18:45 UTC, when Across said a social engineering attack on Namecheap handed an attacker control of the domain and the team pointed visitors at a fake copy of the app. Across said it learned of the attack within 15 minutes and moved to take the site offline. SEAL911, a crypto security emergency hotline, flagged the address to major wallets as a phishing site, and Cloudflare helped label the domain risky before stripping its DNS records, the entries that tell browsers which server a name points to.
 
-Earlier, Across had said Namecheap had not responded to its requests for help and that its domain "was fully locked down with best-in-class security practices," adding that "this unauthorized takeover should not have been possible." The team promised a post-mortem covering how the takeover happened.
+Earlier, Across had said Namecheap had not responded to its requests for help and that its domain "was fully locked down with leading security practices," adding that "this unauthorized takeover should not have been possible." The team promised a post-mortem covering how the takeover happened.
 
 Visitors who reached across.to before Cloudflare shut the page off completely "may have been affected," Across said, while third-party integrations and developers using its API were not. The team asked anyone hit to message it with transaction details and to revoke any permissions granted to the attacker. The protocol warned users on Tuesday to avoid its app amid reports of drained wallets, and it has not disclosed its own loss total or a count of affected users.
 

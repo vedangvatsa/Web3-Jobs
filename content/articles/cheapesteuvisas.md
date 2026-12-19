@@ -51,7 +51,7 @@ Towns like [Bansko](/bansko) and the capital city of Sofia offer vibrant tech co
 
 Spain's Digital Nomad Visa is one of the most generous and cost-effective residency programs in the European Union. The government application fee is under €100 total.
 
-Crucially, if you enter Spain as a tourist and submit your digital nomad application online via the UGE-CE (Unidad de Grandes Empresas) portal, you receive an immediate three-year residency permit (rather than a one-year consular visa). In addition, applicants can apply for the Special Expats Tax Regime (the Beckham Law), which caps their income tax at a flat 24 percent on earnings up to €600,000. Spain offers world-class public infrastructure, high safety, and walkable cities like [Valencia](/valencia), as reviewed in our [Walkability and Safety Report](/walkability).
+Crucially, if you enter Spain as a tourist and submit your digital nomad application online via the UGE-CE (Unidad de Grandes Empresas) portal, you receive an immediate three-year residency permit (rather than a one-year consular visa). In addition, applicants can apply for the Special Expats Tax Regime (the Beckham Law), which caps their income tax at a flat 24 percent on earnings up to €600,000. Spain offers top public infrastructure, high safety, and walkable cities like [Valencia](/valencia), as reviewed in our [Walkability and Safety Report](/walkability).
 
 ## 3. Hungary (White Card)
 - **Government Application Fee:** €110 (Application fee) + €20 (Biometric card)

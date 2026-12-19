@@ -294,7 +294,7 @@ Securing signing keys for validators, cross-chain bridges, and automated protoco
 
 ## 11. Multi-Region Disaster Recovery and Chaos Engineering
 
-Operating enterprise-grade blockchain infrastructure requires robust disaster recovery (DR) protocols and proactive fault injection testing.
+Operating production blockchain infrastructure requires robust disaster recovery (DR) protocols and proactive fault injection testing.
 
 ### 1. Multi-Region Failover Architecture
 - **Active-Active RPC Deployments**: Distribute RPC node clusters across US-East, Europe-Central, and Asia-Pacific regions to minimize round-trip latency for global users.
@@ -401,7 +401,7 @@ Candidates interviewing for Senior Blockchain Infrastructure roles are routinely
 **Structured Engineering Answer**:
 1. **Log and Metric Inspection**: Check CPU usage, memory pressure, and disk I/O metrics via Grafana. Verify whether the bottleneck is CPU execution saturation or storage IOPS throttling.
 2. **P2P Peer Health**: Query node peer counts (`net_peerCount`). If peer count is low (<10), update bootstrap nodes and verify firewall rules for P2P TCP/UDP ports.
-3. **State Database Optimization**: Switch from legacy execution clients to next-generation high-performance clients (such as Reth or Erigon) optimized for parallel state execution and MDBX storage backends.
+3. **State Database Optimization**: Switch from legacy execution clients to modern high-performance clients (such as Reth or Erigon) optimized for parallel state execution and MDBX storage backends.
 4. **Hardware Storage Upgrade**: Migrate node persistent volumes from network-attached block storage (AWS EBS `gp3`) to local NVMe SSD storage arrays configured in RAID 0 for maximum write throughput.
 
 ---

@@ -18,7 +18,7 @@ Jaipur's Web3 scene is nascent, offering both challenges and significant opportu
 - **Startup Activity:** The city hosts numerous tech startups, with an increasing number venturing into Web3. These startups often focus on user-facing applications, e-commerce solutions, and tools that support the creator economy.
 - **Remote Work Appeal:** Jaipur's affordable living costs, active culture, and quality of life draw Web3 professionals who work remotely for local or international companies. This influx of skilled talent contributes to the local ecosystem, enhancing knowledge and networking.
 - **Community and Education Focus:** The local community prioritizes learning and development through meetups, workshops, and study groups. These initiatives support a collaborative environment for newcomers to explore blockchain technology.
-- **Creator Economy Potential:** Jaipur's rich artistic heritage presents untapped opportunities at the intersection of [NFTs](/what-are-nfts), art, and tourism. 
+- **Creator Economy Potential:** Jaipur's rich artistic heritage presents untapped opportunities combining [NFTs](/what-are-nfts), art, and tourism. 
 
 ### In-Demand Roles and Salary Expectations
 

@@ -122,7 +122,7 @@ Transferable skills serve as a foundation for success in various career paths. W
 
 3. **Problem-Solving Methodology:** Tackle problems systematically: define the issue, research solutions, evaluate options, implement, and measure outcomes. This approach applies to both technical and non-technical challenges.
 
-4. **Learning Agility:** In fast-paced industries, the ability to quickly acquire new skills is invaluable. Focus on experiential learning rather than passive consumption of information.
+4. **Learning Agility:** In fast-paced industries, the ability to quickly acquire new skills is useful. Focus on experiential learning rather than passive consumption of information.
 
 5. **Emotional Intelligence:** The capability to understand and manage your emotions, as well as interpret those of others, influences your effectiveness in teamwork and negotiations.
 

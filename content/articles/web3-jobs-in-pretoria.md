@@ -20,7 +20,7 @@ Pretoria's Web3 ecosystem is shaped by its close ties to government institutions
 - **A Hub for GovTech and Public Sector Innovation:** The city leads initiatives aimed at modernizing public services through blockchain. Projects such as digital identity systems, land registries, and government procurement transparency are underway.
 - **Center for Regulatory and Policy Development:** As the administrative capital, Pretoria hosts key regulatory bodies and government departments, making it essential for legal and compliance professionals who influence South Africa's digital asset policies.
 - **Strong Research and Academic Institutions:** The Council for Scientific and Industrial Research (CSIR) and the University of Pretoria contribute to a strong talent pipeline through their active research programs in computer science and technology.
-- **Focus on Enterprise Blockchain:** Pretoria's connections to government and state-owned enterprises position it as a prime market for enterprise-grade blockchain solutions, particularly those built on platforms like Hyperledger or Corda.
+- **Focus on Enterprise Blockchain:** Pretoria's connections to government and state-owned enterprises position it as a prime market for production blockchain solutions, particularly those built on platforms like Hyperledger or Corda.
 
 ### In-Demand Roles and Salary Expectations
 
@@ -52,7 +52,7 @@ The job market in Pretoria shows strong demand for professionals experienced in 
 
 3. **Network in Policy and Academic Circles:** Engage with institutions in the city. Attend seminars at the CSIR and the University of Pretoria. Build relationships with policymakers and technologists in government innovation departments.
 
-4. **Prioritize Practicality and Security:** The Pretoria market values reliable, secure, and practical solutions over speculative ideas. In your [portfolio](/building-web3-portfolio) and interviews, showcase your ability to deliver enterprise-grade systems that address real-world challenges.
+4. **Prioritize Practicality and Security:** The Pretoria market values reliable, secure, and practical solutions over speculative ideas. In your [portfolio](/building-web3-portfolio) and interviews, showcase your ability to deliver production systems that address real-world challenges.
 
 ### Salary Overview: Web3 Jobs in Pretoria
 
@@ -148,7 +148,7 @@ Salaries in Pretoria reflect the city's focus on government and enterprise, cont
 - Solution: Use patience as an advantage. Specialize in understanding bureaucratic timelines.
 
 **Challenge 2: Regulatory Uncertainty**- Crypto regulation is still evolving in South Africa.
-- Solution: Position yourself as an expert amid this ambiguity. Your insights will be invaluable as clarity develops.
+- Solution: Position yourself as an expert amid this ambiguity. Your insights will be useful as clarity develops.
 
 **Challenge 3: Economic Constraints**- Limited capital and economic pressures exist locally.
 - Solution: Focus on stable enterprise projects with government and major corporations. Consider remote work for additional income.

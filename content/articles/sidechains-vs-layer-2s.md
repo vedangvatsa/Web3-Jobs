@@ -209,7 +209,7 @@ For engineering leads evaluating where to launch a decentralized protocol, this 
 +-------------------------------------------------------------------------+
 ```
 
-1. Deploy on a Layer 2 Rollup if you are building decentralized financial primitives, automated market makers like [Uniswap Labs](https://uniswap.org), collateralized lending markets like [Aave](https://aave.com), or institutional asset tokenization platforms where bridge security and censorship resistance are paramount.
+1. Deploy on a Layer 2 Rollup if you are building decentralized financial primitives, automated market makers like [Uniswap Labs](https://uniswap.org), collateralized lending markets like [Aave](https://aave.com), or institutional asset tokenization platforms where bridge security and censorship resistance are essential.
 
 2. Deploy on a Sovereign Sidechain or Subnet if your application requires a custom consensus mechanism, compliance-enforced permissioned validator sets, or unconstrained execution where low security guarantees are acceptable in exchange for complete operational autonomy.
 

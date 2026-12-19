@@ -16,7 +16,7 @@ However, poorly structured token designs routinely conceal severe structural fla
 According to market telemetry compiled by [TokenUnlocks](https://tokenomist.ai) and [Binance Research](https://research.binance.com), hundreds of projects launched between 2022 and 2025 with low-float, high-FDV structures, resulting in over tens of billions of dollars in structural sell pressure hitting secondary markets. Institutional research desks at [Delphi Digital](https://delphidigital.io), [Messari](https://messari.io), and [The Block Research](https://theblock.co) have consequently established dedicated tokenomics evaluation standards. Becoming a token analyst requires combining financial modeling, on-chain SQL query proficiency, smart contract audit reading, and game-theoretic mechanism design.
 
 ![Tokenomics Due Diligence and Valuation Framework](/images/articles/charts/tokenomics-valuation-framework.svg)
-*Figure 1: Core four-pillar evaluation framework utilized by professional token analysts to audit token supply schedules, unlock overhangs, economic sinks, and valuation multiples.*
+*Figure 1: Core four-pillar evaluation framework used by professional token analysts to audit token supply schedules, unlock overhangs, economic sinks, and valuation multiples.*
 
 ## The Core Mandate of a Professional Token Analyst
 

@@ -47,7 +47,7 @@ Modern high-rise apartments in An Thuong or Son Tra rent for 350 to 600 dollars 
 
 Penang is world-renowned for its culinary culture, combining Malay, Chinese, and Indian cooking traditions with UNESCO World Heritage streetscapes. 
 
-George Town offers modern high-rise living with views of the Malacca Strait. A furnished one-bedroom high-rise flat in Tanjung Tokong costs between 450 and 700 dollars per month. English is spoken fluently by virtually all residents, medical care is world-class, and Malaysia's DE Rantau Nomad Pass provides a structured legal framework with zero local tax liability on foreign-sourced earnings, as analyzed in our [Zero-Tax Nomad Visas Guide](/zerotaxvisas).
+George Town offers modern high-rise living with views of the Malacca Strait. A furnished one-bedroom high-rise flat in Tanjung Tokong costs between 450 and 700 dollars per month. English is spoken fluently by virtually all residents, medical care is top, and Malaysia's DE Rantau Nomad Pass provides a structured legal framework with zero local tax liability on foreign-sourced earnings, as analyzed in our [Zero-Tax Nomad Visas Guide](/zerotaxvisas).
 
 ## 4. Kuala Lumpur, Malaysia ($1,500 - $1,850/Month)
 - **Median Download Speed:** 150 Mbps

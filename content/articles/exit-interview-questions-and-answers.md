@@ -61,7 +61,7 @@ The questions should encourage detailed responses. Here are ten essential questi
 
 4. **"Thinking about your relationship with your manager, what did they do that was most helpful for your development, and what could they have done better?"**
 
-- **Why it matters:** Employees often leave due to poor management. This question can yield invaluable feedback for managerial improvement. Look for patterns; if multiple employees mention the same manager, that indicates a problem needing attention.
+- **Why it matters:** Employees often leave due to poor management. This question can yield useful feedback for managerial improvement. Look for patterns; if multiple employees mention the same manager, that indicates a problem needing attention.
 
 5. **"Did you feel your work was recognized and appreciated?"**
 

@@ -22,7 +22,7 @@ While the core responsibilities are similar-managing timelines, resources, and s
 - **Decentralized Teams:** You are not managing a team in an office. You are coordinating a global, often pseudonymous, group of contributors across multiple time zones.
 - **Community as a Stakeholder:** Your key stakeholders are not just internal executives; they include the entire community of [token](/what-is-a-token) holders who have a direct say in the project's direction via governance.
 - **Transparent and Public Roadmaps:** Project plans and progress are often public. You must be comfortable with a high degree of transparency and public scrutiny.
-- **Security is Paramount:** A delay in a traditional project is a business issue. A security flaw in a Web3 project can be a catastrophic failure. Security must be integrated into every step of the project lifecycle.
+- **Security is Essential:** A delay in a traditional project is a business issue. A security flaw in a Web3 project can be a catastrophic failure. Security must be integrated into every step of the project lifecycle.
 
 ### Key Responsibilities
 
@@ -87,7 +87,7 @@ For experienced project managers from the Web2 world, the transition is very ach
 
 ### Path 2: DAO Operations Manager (Community & Governance) (8-14 Month Timeline)
 
-**Months 1-4: DAO Deep Dive**- Join 5+ DAOs; understand governance
+**Months 1-4: DAO Closer look**- Join 5+ DAOs; understand governance
 - Study: Snapshot voting, Tally governance, multisig management
 - Learn: legal, treasury management, community operations
 - Network: 25+ DAO leaders, community managers
@@ -162,7 +162,7 @@ For experienced project managers from the Web2 world, the transition is very ach
 - [ ] Set up Twitter, Discord, [GitHub](/building-web3-portfolio) **Week 3-4:**
 
 - [ ] Complete CSM (or take Agile basics course)
-- [ ] Deep dive: read whitepapers, governance docs
+- [ ] Closer look: read whitepapers, governance docs
 - [ ] Attend: 2 DAO governance calls
 - [ ] Contribute: 1 community forum post or proposal
 

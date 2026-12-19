@@ -83,7 +83,7 @@ Settlement typically takes three to five business days. If an intermediary bank 
 For non-G10 currency pairs, such as paying a Brazilian, Indian, or Nigerian supplier, commercial banks quote wide bid-ask spreads well above the interbank mid-market rate. Suppliers price this exchange-rate volatility directly into their wholesale catalog pricing, raising costs for downstream buyers.
 
 ### 4. Trapped Nostro Liquidity
-According to research by the [Bank for International Settlements](https://www.bis.org/publ/bppdf/bispap131.htm), global commercial banks maintain hundreds of billions of dollars in pre-funded foreign Nostro accounts simply to facilitate daily payment execution for corporate clients. This locked capital earns minimal return and creates systemic liquidity drag across the banking sector.
+According to research by the [Bank for International Settlements](https://www.bis.org/publ/bppdf/bispap131.htm), global commercial banks maintain hundreds of billions of dollars in pre-funded foreign Nostro accounts simply to enable daily payment execution for corporate clients. This locked capital earns minimal return and creates systemic liquidity drag across the banking sector.
 
 ---
 

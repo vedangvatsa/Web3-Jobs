@@ -81,10 +81,10 @@ Every validator on the Avalanche network is required to validate all three chain
 
 ### 1. The Platform Chain (P-Chain)
 
-The P-Chain is the administrative coordinator of Avalanche. It utilizes Snowman consensus (a linear-chain variant of Avalanche consensus) to manage network-level operations:
+The P-Chain is the administrative coordinator of Avalanche. It uses Snowman consensus (a linear-chain variant of Avalanche consensus) to manage network-level operations:
 - Coordinates the active validator set and processes staking delegations.
 - Tracks active Subnets and enforces validator membership rules.
-- Manages consensus-level upgrades and tracks BLS public keys utilized for cross-chain messaging.
+- Manages consensus-level upgrades and tracks BLS public keys used for cross-chain messaging.
 
 ### 2. The Contract Chain (C-Chain)
 
@@ -240,7 +240,7 @@ When evaluating whether to build on the shared C-Chain or launch a dedicated Sub
    - Your application requires custom precompiles, bespoke virtual machine runtimes, or custom native gas tokens.
    - You are an enterprise or institutional entity requiring permissioned validator membership, geographic node restrictions, or private ledger visibility.
 
-By combining the mathematical breakthrough of metastable sub-sampled consensus with the flexibility of sovereign Subnets and native Warp Messaging, Avalanche provides an enterprise-grade platform capable of scaling decentralized computing to global commercial adoption.
+By combining the mathematical breakthrough of metastable sub-sampled consensus with the flexibility of sovereign Subnets and native Warp Messaging, Avalanche provides an production platform capable of scaling decentralized computing to global commercial adoption.
 
 ## Authoritative Research and Technical Documentation
 

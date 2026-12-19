@@ -100,7 +100,7 @@ contract Web3GameItems is ERC1155, Ownable {
 
 Traditional Web3 user onboarding was notoriously terrible for gamers. Requiring a player to open a browser extension wallet, write down 12 seed words, fund the wallet with ETH, and sign a pop-up confirmation modal every time their character swings a sword or opens a chest completely destroys gameplay immersion.
 
-Modern Web3 games utilize **Account Abstraction (ERC-4337)** and **Session Keys** to eliminate UX friction.
+Modern Web3 games use **Account Abstraction (ERC-4337)** and **Session Keys** to eliminate UX friction.
 
 ```
 +-------------------------------------------------------------------+
@@ -268,7 +268,7 @@ Deploy an ERC-1155 smart contract on an EVM testnet. Bind in-game equipment (e.g
 
 ### Step 3: Implement Gasless UX
 
-Utilize Thirdweb, Sequence, or Immutable Passport to implement social sign-in and gasless Paymaster transaction relaying so players can play without manual wallet approvals.
+Use Thirdweb, Sequence, or Immutable Passport to implement social sign-in and gasless Paymaster transaction relaying so players can play without manual wallet approvals.
 
 ### Step 4: Index On-Chain Inventory with GraphQL
 

@@ -99,7 +99,7 @@ Tooling in 2026:
 * **Scarb** is the package manager, similar to Cargo.
 * **Starknet Foundry** provides testing, deployment, and fork tests.
 * **Cairo Native** by LambdaClass compiles Cairo ahead of time to machine code for faster execution. Docs flag it as a key lever toward the 10,000 TPS target.
-* **Stwo** is StarkWare's next-generation prover. Posts from StarkWare report roughly 100x proving throughput improvement over Stone in benchmarks, which lowers cost to prove blocks and supports client-side proving experiments.
+* **Stwo** is StarkWare's modern prover. Posts from StarkWare report roughly 100x proving throughput improvement over Stone in benchmarks, which lowers cost to prove blocks and supports client-side proving experiments.
 
 You write contracts with `#[starknet::contract]` macros, compile with Scarb, and deploy with Starkli or Foundry.
 

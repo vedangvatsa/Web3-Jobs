@@ -11,7 +11,7 @@ lastUpdated: '2026-11-27'
 category: Educational
 ---
 
-Liquidity provision is the structural foundation of Decentralized Finance (DeFi). Unlike traditional financial markets that rely on centralized order books operated by high-frequency trading desks, decentralized exchanges (DEXs) use Automated Market Maker (AMM) algorithms. These self-executing protocols depend on independent Web3 Liquidity Providers (LPs) who deposit crypto-asset pairs into smart contract pools to facilitate continuous, automated token swaps.
+Liquidity provision is the structural foundation of Decentralized Finance (DeFi). Unlike traditional financial markets that rely on centralized order books operated by high-frequency trading desks, decentralized exchanges (DEXs) use Automated Market Maker (AMM) algorithms. These self-executing protocols depend on independent Web3 Liquidity Providers (LPs) who deposit crypto-asset pairs into smart contract pools to enable continuous, automated token swaps.
 
 Becoming a proficient liquidity provider requires a thorough understanding of constant-product invariant math, concentrated liquidity range selection, impermanent loss (IL) mitigation, MEV protection, and dynamic yield optimization. This technical guide examines the software engineering, financial modeling, and risk strategies required to operate as an independent LP or institutional market maker in DeFi.
 
@@ -181,7 +181,7 @@ To mitigate impermanent loss and achieve delta-neutral yield generation, profess
 
 ### Options Collar Hedging Strategy
 
-In addition to perpetual futures, sophisticated quantitative LPs utilize option contracts to hedge tail-risk price movements:
+In addition to perpetual futures, sophisticated quantitative LPs use option contracts to hedge tail-risk price movements:
 - **Long Put Options**: Purchased at strike price $P_{\text{put}} = P_a$ to establish a floor on asset depreciation when price breaks below the lower tick boundary.
 - **Short Call Options**: Written at strike price $P_{\text{call}} = P_b$ to collect premium yield, offsetting the cost of the protective put options.
 
@@ -318,7 +318,7 @@ In modern multi-chain Web3 architecture, liquidity is fragmented across Ethereum
 
 ### 1. Cross-Chain Intent Solvers and Just-In-Time (JIT) Liquidity
 
-Modern DEX aggregators utilize cross-chain intent frameworks (e.g., UniswapX, Across Protocol, 1inch Fusion) where private market makers fulfill user cross-chain swaps using off-chain inventory before settling on-chain:
+Modern DEX aggregators use cross-chain intent frameworks (e.g., UniswapX, Across Protocol, 1inch Fusion) where private market makers fulfill user cross-chain swaps using off-chain inventory before settling on-chain:
 
 ```
 [User Request: Swap ETH on Base for SOL on Solana]

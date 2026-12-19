@@ -26,7 +26,7 @@ A competitive Web3 offer consists of distinct financial layers, each carrying sp
 
 Base compensation provides downside protection and covers living expenses. In Web3, candidates frequently have the option to receive base compensation in fiat currency (USD, EUR, GBP) via traditional payroll providers or in USD-denominated stablecoins (USDC or USDT) paid directly to a self-custodial wallet like [Safe (Gnosis Safe)](https://safe.global).
 
-Global payroll compliance platforms like [Deel](https://deel.com), [Remote](https://remote.com), and [Oyster](https://oysterhr.com) allow remote teams to issue legal local contracts with automated tax withholding while facilitating crypto-to-fiat payroll splits. Candidates living in countries with high local currency inflation or restrictive capital controls often negotiate for one hundred percent stablecoin compensation.
+Global payroll compliance platforms like [Deel](https://deel.com), [Remote](https://remote.com), and [Oyster](https://oysterhr.com) allow remote teams to issue legal local contracts with automated tax withholding while enabling crypto-to-fiat payroll splits. Candidates living in countries with high local currency inflation or restrictive capital controls often negotiate for one hundred percent stablecoin compensation.
 
 ### 2. Incentive Units: Equity vs Tokens vs Both
 
@@ -246,7 +246,7 @@ In decentralized autonomous organizations governed by token voting, such as the 
 
 Key operational strategies for DAO contributors include:
 
-- Multi-Signature Escrow Streaming: Utilizing tools like Sablier, LlamaPay, or Superfluid to establish real-time per-second salary streaming from an audited [Safe (Gnosis Safe)](https://safe.global) multi-signature treasury. This prevents arbitrary payroll halts caused by sudden governance disputes.
+- Multi-Signature Escrow Streaming: Using tools like Sablier, LlamaPay, or Superfluid to establish real-time per-second salary streaming from an audited [Safe (Gnosis Safe)](https://safe.global) multi-signature treasury. This prevents arbitrary payroll halts caused by sudden governance disputes.
 
 - Governance Delegation Terms: If compensation includes voting tokens, contributors should negotiate clear guidelines on voting rights. Can the contributor vote their unvested tokens in governance elections, or do voting rights remain with the foundation until tokens unlock? Major DAOs typically allow unvested tokens to vote on protocol proposals, empowering contributors to shape product strategy.
 

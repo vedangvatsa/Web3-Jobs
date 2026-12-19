@@ -148,7 +148,7 @@ Understanding how these core features operate in production provides insights in
 ### Case Study 1: Cross-Border Liquidity and Settlement (Ripple / Stellar)
 
 Traditional correspondent banking transactions pass through multiple intermediary banks, taking 3 to 5 business days and charging high wire fees.
-- **Decentralized Settlement**: Utilizing P2P consensus networks allows financial institutions to settle cross-border fiat-backed stablecoin transactions in under 5 seconds.
+- **Decentralized Settlement**: Using P2P consensus networks allows financial institutions to settle cross-border fiat-backed stablecoin transactions in under 5 seconds.
 - **Transparency**: Both sending and receiving entities inspect real-time transaction status without relying on opaque SWIFT clearinghouses.
 
 ### Case Study 2: Supply Chain Provenance (IBM Food Trust / VeChain)
@@ -189,7 +189,7 @@ The Ethereum Virtual Machine uses a 16-ary Modified Merkle Patricia Trie to stor
 
 1. **Path-Based Lookup**: Every account address maps to a 32-byte key path within the trie. Traversal from the root node to a leaf node verifies the exact balance, nonce, code hash, and storage root for that specific account.
 2. **State Root Commitment**: The 32-byte Merkle root of the state trie is included in every block header. Any modification to an account balance changes the root hash, enabling instant cryptographically proven consensus across all validating nodes.
-3. **Verkle Tries (Next-Generation State Vector)**: Upcoming blockchain upgrades replace Merkle trees with Verkle trees (using Vector Commitments and Polynomial Elliptic Curve Pairings). Verkle trees reduce witness proof sizes from kilobytes to under 200 bytes, enabling stateless client nodes.
+3. **Verkle Tries (Modern State Vector)**: Upcoming blockchain upgrades replace Merkle trees with Verkle trees (using Vector Commitments and Polynomial Elliptic Curve Pairings). Verkle trees reduce witness proof sizes from kilobytes to under 200 bytes, enabling stateless client nodes.
 
 ---
 
@@ -359,7 +359,7 @@ Zero-knowledge cryptography represents the next evolution of public blockchain a
 
 ## Summary and Key Takeaways
 
-The convergence of decentralization, cryptographic immutability, public transparency, and smart contract automation makes blockchain technology a transformative foundation for digital finance, digital identity, and global supply chains.
+The convergence of decentralization, cryptographic immutability, public transparency, and smart contract automation makes blockchain technology a major foundation for digital finance, digital identity, and global supply chains.
 
 By mastering these core features, software engineers and protocol architects can build secure, permissionless applications that operate without single points of failure.
 

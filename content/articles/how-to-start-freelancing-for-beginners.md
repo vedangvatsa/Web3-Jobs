@@ -23,7 +23,7 @@ Assess Your Skills
 
 **Investigate what services are in demand by reviewing platforms like Upwork or Fiverr. Identify gaps in the market and consider how your skills can fill those needs.** Intersect Your Strengths and Market Demand
 
-Your ideal niche lies at the intersection of what you excel at, what you enjoy, and what clients are willing to pay for. For instance, rather than labeling yourself simply as a "writer," define your niche as "a writer specializing in blog posts for tech startups." This specificity increases your visibility and makes you more hireable.
+Your ideal niche lies combining what you excel at, what you enjoy, and what clients are willing to pay for. For instance, rather than labeling yourself simply as a "writer," define your niche as "a writer specializing in blog posts for tech startups." This specificity increases your visibility and makes you more hireable.
 
 ### 2. Build Your Portfolio
 

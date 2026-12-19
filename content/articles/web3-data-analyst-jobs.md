@@ -34,7 +34,7 @@ To answer these questions, analysts employ specialized tools to construct querie
 
 2. **Dune Analytics:** This platform is the leader in community-driven on-chain analysis. It allows users to write SQL queries against [Ethereum](/what-is-ethereum) and other blockchain datasets, visualizing results in powerful shareable dashboards. Creating a high-quality dashboard on Dune serves as an excellent [portfolio](/building-web3-portfolio) project for aspiring analysts.
 
-3. **Python:** For more sophisticated analysis, Python is preferred. It offers libraries like Pandas for data manipulation, Matplotlib for visualization, and Web3.py for direct blockchain interaction, making it an invaluable tool for in-depth research.
+3. **Python:** For more sophisticated analysis, Python is preferred. It offers libraries like Pandas for data manipulation, Matplotlib for visualization, and Web3.py for direct blockchain interaction, making it an useful tool for in-depth research.
 
 4. **Block Explorers (e.g., Etherscan):** Analysts must excel at using block explorers like Etherscan to investigate individual transactions, understand [smart contract](/what-are-smart-contracts) interactions, and trace fund movements between wallets.
 

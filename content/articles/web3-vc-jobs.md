@@ -50,6 +50,6 @@ The pathway to a Web3 VC position is rarely straightforward. Few individuals sec
 2. **Establish Yourself as a Researcher or Writer:** Develop a blog, newsletter, or social media presence where you share in-depth research on Web3 topics. Many prominent crypto VCs began as influential writers or researchers.
 3. **Act as an On-Chain Analyst:** Use tools like Dune and Nansen to create insightful analyses of on-chain activities. This showcases analytical skills and the ability to generate unique insights.
 4. **Contribute to DAOs:** Being an influential delegate in a major DAO demonstrates governance knowledge and strategic thinking.
-5. **Gain Founding or Operational Experience:** Having been on the other side of the investment table enhances an individual's perspective as an investor. Experience in a successful Web3 startup provides invaluable operational insights.
+5. **Gain Founding or Operational Experience:** Having been on the other side of the investment table enhances an individual's perspective as an investor. Experience in a successful Web3 startup provides useful operational insights.
 
 A career in Web3 VC requires a sustained commitment to learning, relationship building, and ecosystem engagement. For passionate individuals, it offers a unique opportunity to influence the future of decentralized technology.

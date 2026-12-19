@@ -97,15 +97,15 @@ Hyperchains connect through the Elastic Chain architecture:
 
 ### 3. Starknet Appchains and the Madara Sequencer
 
-Built around StarkWare cryptographic research, Starknet appchains utilize the Cairo programming language, a Turing-complete language designed specifically for generating STARK proofs of computational integrity.
+Built around StarkWare cryptographic research, Starknet appchains use the Cairo programming language, a Turing-complete language designed specifically for generating STARK proofs of computational integrity.
 
-Utilizing the Madara sequencer and the SHARP (Shared Prover) system:
+Using the Madara sequencer and the SHARP (Shared Prover) system:
 - High-Throughput Verification: Thousands of appchain transactions are batched into algebraic execution traces and proven via STARKs.
 - Quantum Resistance: STARK proofs rely exclusively on collision-resistant hash functions rather than elliptic curve pairings, providing mathematical resistance against future quantum decryption attacks.
 
 ### 4. OP Stack Layer 3s
 
-The [Optimism Collective](https://optimism.io) provides the OP Stack, a standardized modular framework. While primarily used for Layer 2s within the Superchain, developers utilize Rollup-as-a-Service (RaaS) providers like [Caldera](https://caldera.xyz), [Conduit](https://conduit.xyz), and [Gelato Network](https://gelato.network) to deploy OP Stack rollups that settle directly onto Layer 2 networks like Base or Optimism Mainnet.
+The [Optimism Collective](https://optimism.io) provides the OP Stack, a standardized modular framework. While primarily used for Layer 2s within the Superchain, developers use Rollup-as-a-Service (RaaS) providers like [Caldera](https://caldera.xyz), [Conduit](https://conduit.xyz), and [Gelato Network](https://gelato.network) to deploy OP Stack rollups that settle directly onto Layer 2 networks like Base or Optimism Mainnet.
 
 ## The Operational Pipeline: From L3 User Action to L1 Finality
 
@@ -194,7 +194,7 @@ Because all L3s within an ecosystem settle to the same parent Layer 2, transferr
 
 ### 2. Cross-Chain Intent Networks
 
-Decentralized intent protocols like [Across Protocol](https://across.to) and [Hop Protocol](https://hop.exchange) utilize off-chain market makers to fulfill cross-chain user requests instantaneously. A user on an Arbitrum Orbit gaming chain can initiate an action on a Base DeFi protocol, and relayers execute the transaction atomically, settling underlying capital rebalancing asynchronously.
+Decentralized intent protocols like [Across Protocol](https://across.to) and [Hop Protocol](https://hop.exchange) use off-chain market makers to fulfill cross-chain user requests instantaneously. A user on an Arbitrum Orbit gaming chain can initiate an action on a Base DeFi protocol, and relayers execute the transaction atomically, settling underlying capital rebalancing asynchronously.
 
 ### 3. Hyperchain Interop Clusters
 
@@ -202,7 +202,7 @@ In zero-knowledge ecosystems like the ZK Stack, hyperchains share cryptographic 
 
 ## Critical Trade-Offs and Architectural Risks
 
-While Layer 3 networks unlock unprecedented throughput and customization, they introduce structural trade-offs that systems architects must carefully evaluate:
+While Layer 3 networks unlock unmatched throughput and customization, they introduce structural trade-offs that systems architects must carefully evaluate:
 
 ### 1. Sequencer Centralization and Censorship Risk
 
@@ -216,7 +216,7 @@ In an optimistic L3, a dispute requires multi-tier verification. If an invalid s
 
 ### 3. Data Availability Trust Trade-Offs
 
-Appchains utilizing external Data Availability Committees (such as Arbitrum AnyTrust) sacrifice the pure trustless guarantees of Ethereum mainnet. If a threshold of committee members withholds transaction data, users cannot independently verify state transitions. Developers must be transparent regarding the trust assumptions governing their chosen DA layer.
+Appchains using external Data Availability Committees (such as Arbitrum AnyTrust) sacrifice the pure trustless guarantees of Ethereum mainnet. If a threshold of committee members withholds transaction data, users cannot independently verify state transitions. Developers must be transparent regarding the trust assumptions governing their chosen DA layer.
 
 ## When to Build on Layer 3 vs Layer 2: A Decision Matrix
 

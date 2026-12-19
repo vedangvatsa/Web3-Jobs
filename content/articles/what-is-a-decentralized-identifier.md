@@ -238,7 +238,7 @@ A major vulnerability of self-sovereign identity is seed phrase management. If a
 
 ### Account Abstraction and Social Recovery (ERC-4337)
 
-Modern DID implementations utilize Account Abstraction smart contract wallets (ERC-4337) with built-in social recovery guardians:
+Modern DID implementations use Account Abstraction smart contract wallets (ERC-4337) with built-in social recovery guardians:
 
 ```
 [User Wallet (Key Lost)] ──► [Guardian A (Friend)] ──┐
@@ -259,7 +259,7 @@ In long-lived identity systems, Issuers must have the ability to revoke credenti
 
 ### Cryptographic Revocation Architecture
 1. **Revocation Bitmaps (W3C RevocationList2020)**: The Issuer hosts an encrypted, compressed bitstring array on IPFS or an immutable smart contract. Each credential contains a `revocationListIndex`. To check validity, the Verifier fetches the bitmap byte and evaluates whether the target index bit is `0` (Valid) or `1` (Revoked).
-2. **Stealth Revocation Accumulators**: Utilizing cryptographic accumulators (such as RSA accumulators or Merkle Trees) where the Issuer updates a single root hash on-chain when revoking a credential.
+2. **Stealth Revocation Accumulators**: Using cryptographic accumulators (such as RSA accumulators or Merkle Trees) where the Issuer updates a single root hash on-chain when revoking a credential.
 
 ---
 
@@ -366,7 +366,7 @@ When choosing a DID method for production Web3 identity architecture, protocol e
 
 1. **`did:key`**: Encodes raw public key material directly into the DID string format using Multicodec and Base58Btc. Because there is no underlying blockchain registry, `did:key` documents cannot support cryptographic key rotation or service endpoint update operations. Updating a key creates a completely distinct `did:key` identity string.
 
-2. **`did:ethr`**: Utilizes the EIP-1056 Lightweight Identity Registry smart contract deployed across EVM-compatible networks. A DID string maps directly to a 20-byte EVM address. Public key updates, delegate additions, and service endpoint configurations are recorded as EVM contract storage updates, maintaining a history of identity state changes without requiring high-maintenance custom node infrastructures.
+2. **`did:ethr`**: Uses the EIP-1056 Lightweight Identity Registry smart contract deployed across EVM-compatible networks. A DID string maps directly to a 20-byte EVM address. Public key updates, delegate additions, and service endpoint configurations are recorded as EVM contract storage updates, maintaining a history of identity state changes without requiring high-maintenance custom node infrastructures.
 
 3. **`did:ion`**: Built on the Sidetree protocol over Bitcoin and IPFS, ION provides massive throughput by batching thousands of identity operation payloads into single Bitcoin transactions. ION resolves DID documents by fetching IPFS content hashes anchored in Bitcoin transactions, allowing scalable enterprise credential issuing without saturating layer-1 block space.
 
@@ -452,7 +452,7 @@ Candidates interviewing for Decentralized Identity Engineering positions are rou
 
 ### Scenario 2: Handling Emergency Key Compromise in Self-Sovereign Identity Wallets
 
-**Interview Question**: "If an identity holder loses their private key or suffers a device compromise, how does a smart-contract-based DID registry facilitate recovery without relying on a central administrator?"
+**Interview Question**: "If an identity holder loses their private key or suffers a device compromise, how does a smart-contract-based DID registry enable recovery without relying on a central administrator?"
 
 **Structured Engineering Answer**:
 1. **Social Recovery Guardians**: Use smart-contract-based registries (such as EIP-1056 or ERC-4337 Account Abstraction) configured with trusted guardian addresses.

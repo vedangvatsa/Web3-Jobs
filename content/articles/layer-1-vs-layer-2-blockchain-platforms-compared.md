@@ -47,7 +47,7 @@ To break this trilemma, modern distributed systems separate the four core functi
 3. Data Availability (DA): Ensuring that all transaction data is publicly accessible so any participant can reconstruct the world state.
 4. Settlement: Providing an immutable resolution layer where state transitions are definitively finalized and disputes adjudicated.
 
-Monolithic Layer 1 networks combine all four functions into a single consensus environment. Modular Layer 2 systems, by contrast, offload execution to specialized virtual machines, utilizing the underlying Layer 1 strictly for consensus, data availability, and dispute settlement.
+Monolithic Layer 1 networks combine all four functions into a single consensus environment. Modular Layer 2 systems, by contrast, offload execution to specialized virtual machines, using the underlying Layer 1 strictly for consensus, data availability, and dispute settlement.
 
 ## Architectural Anatomy of Layer 1 Networks
 
@@ -59,7 +59,7 @@ Layer 1 blockchains enforce transaction finality using native consensus mechanis
 
 - Proof of Stake (PoS): Implemented on Ethereum post-Merge, [Solana Foundation](https://solana.com), [Cardano](https://cardano.org), and [Avalanche](https://avax.network). Validators commit native capital as economic collateral. If a validator proposes conflicting blocks or signs fraudulent state transitions, their stake is permanently slashed through protocol rules. Economic security is measured by the total capital cost required to execute a 51% attack against network finality.
 
-- Proof of Work (PoW): Utilized by [Bitcoin Core](https://bitcoincore.org), [Litecoin](https://litecoin.org), and [Dogecoin](https://dogecoin.com). Miners expend thermodynamic energy to solve hash puzzles, establishing an unforgeable cost to rewrite transaction history.
+- Proof of Work (PoW): Used by [Bitcoin Core](https://bitcoincore.org), [Litecoin](https://litecoin.org), and [Dogecoin](https://dogecoin.com). Miners expend thermodynamic energy to solve hash puzzles, establishing an unforgeable cost to rewrite transaction history.
 
 - Proof of History (PoH): Combined with Tower BFT on Solana to provide a cryptographic clock before consensus, enabling high-frequency block propagation without waiting for global node synchronization.
 
@@ -200,7 +200,7 @@ The activation of [EIP-4844](https://eips.ethereum.org/EIPS/eip-4844) (Proto-Dan
 ### Alternative Data Availability (Validiums and Celestia)
 
 For applications requiring even lower transaction overhead (such as high-volume gaming or micro-tipping), developers deploy validiums. Validiums generate validity proofs on Ethereum but post raw data to external, off-chain availability layers:
-- [Celestia](https://celestia.org): A modular data availability network utilizing 2D Reed-Solomon erasure coding and Data Availability Sampling (DAS), allowing light clients to verify data integrity with minimal bandwidth.
+- [Celestia](https://celestia.org): A modular data availability network using 2D Reed-Solomon erasure coding and Data Availability Sampling (DAS), allowing light clients to verify data integrity with minimal bandwidth.
 - [EigenDA by EigenLayer](https://www.eigenlayer.xyz): A high-throughput data availability store secured by restaked Ethereum validators.
 - Data Availability Committees (DACs): Permissioned consortiums (such as Arbitrum AnyTrust) where trusted members attest that data has been archived off-chain.
 
@@ -232,7 +232,7 @@ A Layer 2 rollup functions economically as an infrastructure business that resel
 - Outflow (L1 Settlement Costs): The sequencer pays Ethereum validators in ETH to execute state root updates and store EIP-4844 data blobs.
 - Sequencer Gross Margin: The spread between the aggregate fees collected from users and the wholesale gas costs paid to Ethereum represents sequencer gross profit, tracked transparently on [Token Terminal](https://tokenterminal.com) and [Dune Analytics](https://dune.com).
 
-Rollup ecosystems utilize these sequencer revenues to fund ecosystem grants, developer incentives, and decentralized sequencer staking mechanisms.
+Rollup ecosystems use these sequencer revenues to fund ecosystem grants, developer incentives, and decentralized sequencer staking mechanisms.
 
 ## Comprehensive Ecosystem Comparison
 
@@ -258,7 +258,7 @@ To evaluate where to build, deploy, or invest, consider the operational paramete
 
 - [Ethereum Foundation](https://ethereum.org): The institutional settlement layer of Web3. Securing over $100 billion in staked ETH across more than one million active validators, Ethereum prioritizes maximum decentralization and uptime over raw base execution speed.
 
-- [Solana Foundation](https://solana.com): The primary high-throughput monolithic Layer 1. Solana utilizes parallel transaction scheduling via its Sealevel runtime, enabling continuous execution across multiple CPU cores without state contention.
+- [Solana Foundation](https://solana.com): The primary high-throughput monolithic Layer 1. Solana uses parallel transaction scheduling via its Sealevel runtime, enabling continuous execution across multiple CPU cores without state contention.
 
 - [Avalanche](https://avax.network): Built on a novel metastable consensus protocol, Avalanche enables horizontal scaling through application-specific subnets, allowing enterprises to configure sovereign validator sets.
 
@@ -286,13 +286,13 @@ To evaluate where to build, deploy, or invest, consider the operational paramete
 
 When architecting a decentralized application, protocol developers must evaluate their application's specific technical requirements against infrastructure constraints:
 
-1. High-Frequency Micro-Transactions and Social Applications: Deploy on low-cost Layer 2s (Base, Arbitrum) or modular validiums utilizing Celestia DA. The sub-cent fee structure ensures that micro-tipping, profile creation, and gaming state updates do not price out consumers.
+1. High-Frequency Micro-Transactions and Social Applications: Deploy on low-cost Layer 2s (Base, Arbitrum) or modular validiums using Celestia DA. The sub-cent fee structure ensures that micro-tipping, profile creation, and gaming state updates do not price out consumers.
 
 2. Institutional Settlement and Massive Liquidity Pools: Deploy directly on Ethereum Layer 1 if the protocol manages multi-billion dollar collateral pools or requires immediate atomic composability with foundational primitives like [MakerDAO / Sky](https://sky.money), [Aave](https://aave.com), and [Compound Finance](https://compound.finance).
 
 3. Complex Financial Order Books and Continuous Trading: Deploy on high-throughput parallelized Layer 1s like Solana or specialized Layer 2 app-chains where sub-second deterministic block confirmations prevent frontrunning and MEV extraction.
 
-4. Privacy-Preserving Transactions: Deploy on Zero-Knowledge rollups like Starknet or Aztec, utilizing native zero-knowledge cryptographic primitives to shield financial records while inheriting Ethereum settlement.
+4. Privacy-Preserving Transactions: Deploy on Zero-Knowledge rollups like Starknet or Aztec, using native zero-knowledge cryptographic primitives to shield financial records while inheriting Ethereum settlement.
 
 ```
 +-------------------------------------------------------------------------+

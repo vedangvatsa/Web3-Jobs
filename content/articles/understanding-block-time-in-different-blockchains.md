@@ -167,7 +167,7 @@ Block time is intrinsically tied to **block gas limits** and gas pricing dynamic
 ### EIP-1559 Dynamic Fee Calculation
 
 1. **Target vs. Max Block Size**: Ethereum targets a block gas size of 15 Million gas, with a maximum hard cap of 30 Million gas.
-2. **Algorithmic Base Fee Adjustment**: If a block utilizes more than 15M gas, the base fee for the next 12-second slot automatically increases by up to 12.5%. Conversely, if block utilization falls below 15M gas, the base fee decreases by up to 12.5%:
+2. **Algorithmic Base Fee Adjustment**: If a block uses more than 15M gas, the base fee for the next 12-second slot automatically increases by up to 12.5%. Conversely, if block utilization falls below 15M gas, the base fee decreases by up to 12.5%:
 
 $$\text{BaseFee}_{\text{next}} = \text{BaseFee}_{\text{current}} \times \left( 1 + 0.125 \times \frac{\text{GasUsed} - \text{GasTarget}}{\text{GasTarget}} \right)$$
 
@@ -314,7 +314,7 @@ Candidates interviewing for blockchain engineering roles must demonstrate an und
 
 ## 12. MEV-Boost and Proposer-Builder Separation (PBS) Timing Dynamics
 
-In modern PoS Ethereum, block timing within each 12-second slot is strictly partitioned to facilitate Maximal Extractable Value (MEV) auction markets:
+In modern PoS Ethereum, block timing within each 12-second slot is strictly partitioned to enable Maximal Extractable Value (MEV) auction markets:
 
 ```
                     12-SECOND SLOT MEV TIMING PIPELINE

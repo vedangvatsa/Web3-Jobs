@@ -341,7 +341,7 @@ When a project lists its token on a decentralized exchange, founders deposit rai
 Primary token sales occur during the IDO phase on the launchpad, where whitelisted participants purchase tokens directly from the project escrow contract at a fixed initial price. Secondary trading occurs after the TGE unlock, where tokens trade publicly on decentralized exchanges (such as Uniswap or PancakeSwap) at dynamic market prices driven by supply and demand.
 
 ### How do launchpads manage multi-chain token distributions?
-Modern launchpads utilize cross-border messaging protocols (such as LayerZero, Chainlink CCIP, or Wormhole) to host token sales across multiple blockchain networks. Users can deposit payment stablecoins on Layer 2 networks like Base or Arbitrum, while receiving their target project tokens on Ethereum mainnet or Solana seamlessly.
+Modern launchpads use cross-border messaging protocols (such as LayerZero, Chainlink CCIP, or Wormhole) to host token sales across multiple blockchain networks. Users can deposit payment stablecoins on Layer 2 networks like Base or Arbitrum, while receiving their target project tokens on Ethereum mainnet or Solana seamlessly.
 
 ---
 

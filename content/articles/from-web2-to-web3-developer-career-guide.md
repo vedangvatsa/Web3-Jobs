@@ -17,7 +17,7 @@ For developers entrenched in the Web2 ecosystem, the emergence of [Web3](/what-i
 
 This guide provides a practical roadmap for Web2 developers aiming to shift into a fulfilling [Web3 career](/web3-jobs-for-beginners). It will clarify essential concepts, identify critical technical skills, and outline a strategy for building a [portfolio](/building-web3-portfolio) that showcases your capabilities to prospective employers.
 
-Your existing skills are invaluable. The analytical thinking, problem-solving ability, and coding expertise honed in Web2 serve as a strong foundation for a Web3 career. This guide will help you build upon that foundation, connecting the centralized web you've mastered with the decentralized applications you can help create.
+Your existing skills are useful. The analytical thinking, problem-solving ability, and coding expertise honed in Web2 serve as a strong foundation for a Web3 career. This guide will help you build upon that foundation, connecting the centralized web you've mastered with the decentralized applications you can help create.
 
 ## Step 1: Grasp the Foundational Concepts
 

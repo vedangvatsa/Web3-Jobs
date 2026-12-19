@@ -65,7 +65,7 @@ Avoid negative remarks about the company as you leave. Express gratitude to coll
 
 This time is yours to disconnect and rejuvenate. However, maintaining a light connection with your professional life can be beneficial.Document Your Experiences.
 
-**Keep a journal or blog to reflect on your experiences. This record can be invaluable when you begin job searching again.** Stay Lightly Connected.
+**Keep a journal or blog to reflect on your experiences. This record can be useful when you begin job searching again.** Stay Lightly Connected.
 
 **While daily engagement on LinkedIn isn't necessary, periodically check in with key professional contacts through friendly emails.** Work on a Small Project.
 

@@ -246,7 +246,7 @@ The Cosmos network has evolved into an expansive federation of specialized block
 
 - [Cosmos Hub](https://hub.cosmos.network): The central coordination chain and economic router of the interchain, secured by staked ATOM and providing shared security to consumer networks.
 - [Osmosis](https://osmosis.zone): The primary decentralized liquidity center of the Cosmos ecosystem, implementing custom automated market maker curves, superfluid staking, and concentrated liquidity modules.
-- [Celestia](https://celestia.org): The pioneer of modular blockchain architecture, utilizing CometBFT consensus to provide high-throughput data availability sampling (DAS) to external Layer 2 rollups.
+- [Celestia](https://celestia.org): The pioneer of modular blockchain architecture, using CometBFT consensus to provide high-throughput data availability sampling (DAS) to external Layer 2 rollups.
 - [Injective](https://injective.com): A high-speed financial app-chain featuring native on-chain order books, zero gas fees for trading, and cross-chain execution modules.
 - [Sei Network](https://sei.io): An optimized Layer 1 engineered for decentralized trading, featuring twin-turbo consensus and optimistic parallel execution.
 - [Kava](https://kava.io): A dual-architecture blockchain combining the developer environment of the EVM with the speed and interoperability of the Cosmos SDK.
@@ -255,7 +255,7 @@ The Cosmos network has evolved into an expansive federation of specialized block
 
 The reach of the Inter-Blockchain Communication protocol is no longer restricted to CometBFT-based chains. Engineering initiatives are extending native IBC verification across heterogeneous networks:
 
-1. IBC to Ethereum and EVM Networks: Protocols like [Union Build](https://union.build) and [Polymer Labs](https://polymerlabs.org) utilize zero-knowledge state proofs to verify CometBFT headers inside Ethereum smart contracts, enabling trustless IBC connections between Cosmos app-chains and Ethereum Layer 2 rollups.
+1. IBC to Ethereum and EVM Networks: Protocols like [Union Build](https://union.build) and [Polymer Labs](https://polymerlabs.org) use zero-knowledge state proofs to verify CometBFT headers inside Ethereum smart contracts, enabling trustless IBC connections between Cosmos app-chains and Ethereum Layer 2 rollups.
 
 2. IBC to Polkadot and Solana: Through light client implementations and zero-knowledge coprocessors, developers are linking the Cosmos ecosystem directly into Substrate and Solana runtimes, unifying fragmented on-chain liquidity into a cohesive multichain mesh.
 

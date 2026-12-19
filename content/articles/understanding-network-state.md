@@ -80,7 +80,7 @@ type Account struct {
 
 ## 3. Cryptographic Storage: The Merkle Patricia Trie
 
-Storing raw state data sequentially in flat databases makes verifying historical accounts computationally inefficient. To allow light clients to verify individual account balances without downloading hundreds of gigabytes of raw data, Ethereum utilizes a **Modified Merkle Patricia Trie (MPT)**.
+Storing raw state data sequentially in flat databases makes verifying historical accounts computationally inefficient. To allow light clients to verify individual account balances without downloading hundreds of gigabytes of raw data, Ethereum uses a **Modified Merkle Patricia Trie (MPT)**.
 
 ```
                   +-----------------------------------+
@@ -130,7 +130,7 @@ A common point of confusion among developers is the operational distinction betw
 
 ## 5. State Representation Across Different Blockchain Architectures
 
-Not all blockchain networks model network state using the EVM account-based Merkle Patricia Trie model. Different consensus and execution environments utilize distinct state storage models:
+Not all blockchain networks model network state using the EVM account-based Merkle Patricia Trie model. Different consensus and execution environments use distinct state storage models:
 
 ```
 +-----------------------------------------------------------------------+
@@ -240,7 +240,7 @@ contract OptimizedState {
 
 ### Memory vs. Storage vs. Transient Storage (EIP-1153)
 
-Solidity developers utilize three distinct data locations during transaction execution:
+Solidity developers use three distinct data locations during transaction execution:
 - **`storage`:** Permanent network state recorded on-chain in the contract's Merkle Patricia Trie.
 - **`memory`:** Temporary byte arrays wiped clean after transaction completion.
 - **`transient` (EIP-1153):** Low-cost temporary storage accessible across nested EVM calls within a single transaction, useful for reentrancy locks.

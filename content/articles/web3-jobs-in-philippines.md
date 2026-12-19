@@ -194,7 +194,7 @@ The Philippines presents a unique opportunity for talent in GameFi:
 - [ ] Refine your second artifact for better quality.
 - [ ] Apply for 5 community or developer roles.
 - [ ] Arrange five coffee meetings with industry leaders.
-- [ ] Publish a technical deep dive.
+- [ ] Publish a technical closer look.
 
 **Week 9-10:**
 

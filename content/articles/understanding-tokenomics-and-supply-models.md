@@ -151,7 +151,7 @@ The veToken architecture introduces powerful cryptoeconomic dynamics:
 
 Rather than distributing inflationary rewards, mature protocols generate substantial real cash flows from trading spreads, liquidation penalties, and lending interest:
 - [MakerDAO / Sky](https://sky.money): Generates hundreds of millions in annual stability fees from collateralized debt positions and tokenized US Treasury reserves. Excess revenues are routed into the Smart Burn Engine, which automatically purchases native MKR tokens on Uniswap and burns them or pairs them into protocol-owned liquidity pools.
-- [Aave](https://aave.com): Channels flash loan fees and reserve factor interest into the Aave Collector treasury, utilizing reserves to repurchase AAVE tokens from open markets.
+- [Aave](https://aave.com): Channels flash loan fees and reserve factor interest into the Aave Collector treasury, using reserves to repurchase AAVE tokens from open markets.
 - [Uniswap Protocol](https://docs.uniswap.org): The long-debated "Fee Switch" proposal models routing a fraction of pool trading fees directly to UNI holders who stake and delegate their governance weight, transforming a purely political governance token into a cash-flow-producing asset.
 
 ## The Market Structure Trap: Low Float, High FDV
@@ -218,7 +218,7 @@ Protocol architects designing a tokenomic architecture should enforce these defe
 
 1. Maximize Initial Circulating Float: Launch with at least 25% to 40% of tokens in public circulation. High initial float prevents artificial price spikes and protects secondary market buyers from catastrophic dilution cliffs.
 2. Demand Multi-Year Vesting Schedules: Subject core team and early venture capital allocations to 4-year linear vesting with at least a 12-month cliff. Stagger investor unlock dates across multiple quarters to prevent coordinated market dumping.
-3. Align Emissions with Net Protocol Revenue: Never deploy permanent liquidity mining subsidies. If token emissions are utilized for initial liquidity bootstrapping, programmatically reduce emissions according to a strict logarithmic decay curve tied to fee generation milestones.
+3. Align Emissions with Net Protocol Revenue: Never deploy permanent liquidity mining subsidies. If token emissions are used for initial liquidity bootstrapping, programmatically reduce emissions according to a strict logarithmic decay curve tied to fee generation milestones.
 4. Establish Structural Sinks Before Launch: Integrate fee burning, veToken lockups, or staking security requirements from day one. Do not launch a token as a pure medium of exchange and attempt to bolt on utility years later.
 5. Maintain Complete On-Chain Verification: Publish all token distribution addresses, vesting contracts, and multi-sig parameters openly in project documentation, ensuring that the community can verify token movements on public block explorers.
 

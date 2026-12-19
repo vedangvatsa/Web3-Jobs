@@ -274,7 +274,7 @@ Reputation systems integrated into platforms like Gitcoin Grants verify that eac
 
 ### Decentralized Labor Markets and Web3 Hiring
 
-Hiring in Web3 often suffers from resume inflation and unverified claims. Decentralized labor platforms utilize reputation attestations to verify skills directly:
+Hiring in Web3 often suffers from resume inflation and unverified claims. Decentralized labor platforms use reputation attestations to verify skills directly:
 - **Smart Contract Engineering:** Attestations generated automatically upon merging code into audited open-source repositories.
 - **Security Auditing:** On-chain records of bugs submitted through bug bounty platforms like Immunefi.
 - **Community Management:** Verifiable governance participation metrics indexed directly from DAO proposal history.

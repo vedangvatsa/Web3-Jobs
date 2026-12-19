@@ -72,7 +72,7 @@ At the core of every intelligent agent lies an iterative control loop that gover
 ### Breakdown of Cognitive Stages
 
 1. **Sense (Perception)**: The agent monitors environmental telemetry. In Web3 applications, this includes monitoring mempool transactions, DEX liquidity pool balances, or DAO governance proposal events.
-2. **Think (Reasoning & Decomposition)**: Utilizing reasoning frameworks such as ReAct (Reason + Act) or Plan-and-Solve, the LLM analyzes the current environment state against the primary goal, breaking complex objectives down into a directed acyclic graph (DAG) of actionable sub-tasks.
+2. **Think (Reasoning & Decomposition)**: Using reasoning frameworks such as ReAct (Reason + Act) or Plan-and-Solve, the LLM analyzes the current environment state against the primary goal, breaking complex objectives down into a directed acyclic graph (DAG) of actionable sub-tasks.
 3. **Act (Tool Execution)**: The agent emits a structured function call matching an registered tool schema (e.g., `executeSwap(tokenIn, tokenOut, amount)`). The runtime executes the call and returns the raw output payload.
 4. **Reflect (Self-Correction)**: The agent inspects the tool result. If an API call fails or a smart contract transaction reverts due to gas limits, the reflection loop prompts the LLM to analyze the execution error and adjust its strategy rather than crashing.
 
@@ -205,7 +205,7 @@ To maintain contextual continuity across multi-day execution trajectories, auton
 
 ## 8. Advanced Cognitive Architectures: Tree-of-Thoughts and Reflexion
 
-While basic ReAct loops execute single-path linear reasoning, production-grade AI agents utilize advanced graph-based reasoning frameworks to explore multi-step solution spaces.
+While basic ReAct loops execute single-path linear reasoning, production-grade AI agents use advanced graph-based reasoning frameworks to explore multi-step solution spaces.
 
 ```
                       TREE-OF-THOUGHTS REASONING GRAPH

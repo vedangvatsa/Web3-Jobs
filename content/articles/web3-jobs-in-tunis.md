@@ -24,7 +24,7 @@ Tunis's emergence as a Web3 talent hub rests on a solid educational foundation a
 
 - **Remote Work Opportunities:** Due to the abundance of skilled talent and a lower cost of living compared to Europe, Tunis has become an attractive location for international Web3 companies hiring remote engineers. Many top career opportunities for Tunisian professionals are found within these global, remote-first teams.
 
-- **Supportive Community:** The local developer community is active and collaborative. Organizations and tech hubs are focused on nurturing the growth of the startup and blockchain ecosystem, providing invaluable support to emerging developers.
+- **Supportive Community:** The local developer community is active and collaborative. Organizations and tech hubs are focused on nurturing the growth of the startup and blockchain ecosystem, providing useful support to emerging developers.
 
 ### In-Demand Roles and Salary Expectations
 
@@ -57,7 +57,7 @@ The job market for Tunisian Web3 professionals primarily targets global and remo
 
 **Months 1-4: Solidity Fundamentals + Security**- Set up GitHub, Twitter, and LinkedIn; enroll in Alchemy University and CryptoZombies.
 - Complete Solidity basics and build three simple contracts: a token, a simple DEX, and an NFT.
-- Deep dive into OpenZeppelin Solidity security patterns; study smart contract audit reports.
+- Closer look into OpenZeppelin Solidity security patterns; study smart contract audit reports.
 - Build a portfolio project: a gas-optimized ERC-20 token with custom features.
 - Contribute to open-source Solidity projects such as OpenZeppelin and Uniswap v4.
 

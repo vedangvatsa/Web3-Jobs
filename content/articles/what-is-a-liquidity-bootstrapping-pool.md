@@ -12,7 +12,7 @@ Decentralized token launches have historically struggled with adverse selection,
 
 The Liquidity Bootstrapping Pool (LBP), invented by [Balancer](https://balancer.fi/whitepaper.pdf) and built upon the open-source [Balancer Core Contracts](https://github.com/balancer/balancer-v2-monorepo) documented at [Balancer Docs](https://docs.balancer.fi/), introduced an elegant algorithmic mechanism designed to achieve decentralized, fair, and bot-resistant price discovery. 
 
-By utilizing dynamic, time-decaying pool weights, an LBP continuously applies downward pressure on token prices throughout the sale event. This dynamic turns automated market making into a continuous Dutch auction (expanding on Dutch auction primitives like [Gnosis DutchX](https://github.com/gnosis/dx-contracts) and auction research from [Paradigm on Batch Auctions](https://www.paradigm.xyz/2020/08/batch-auctions-and-continuous-double-auctions) and [VRGDAs](https://www.paradigm.xyz/2022/08/vrgda)), enabling nascent decentralized organizations to raise capital and distribute tokens without prohibitive upfront collateral or vulnerability to front-running bots.
+By using dynamic, time-decaying pool weights, an LBP continuously applies downward pressure on token prices throughout the sale event. This dynamic turns automated market making into a continuous Dutch auction (expanding on Dutch auction primitives like [Gnosis DutchX](https://github.com/gnosis/dx-contracts) and auction research from [Paradigm on Batch Auctions](https://www.paradigm.xyz/2020/08/batch-auctions-and-continuous-double-auctions) and [VRGDAs](https://www.paradigm.xyz/2022/08/vrgda)), enabling nascent decentralized organizations to raise capital and distribute tokens without prohibitive upfront collateral or vulnerability to front-running bots.
 
 ---
 
@@ -47,7 +47,7 @@ This requirement creates two severe structural vulnerabilities:
 
 ## The Mathematical Model of Dynamic Weight Decay
 
-Liquidity Bootstrapping Pools solve these structural issues by generalizing the Constant Mean Market Maker formula utilizing fixed-point computational libraries including [`LogExpMath.sol`](https://github.com/balancer/balancer-v2-monorepo/blob/master/pkg/solidity-utils/contracts/math/LogExpMath.sol), [`FixedPoint.sol`](https://github.com/balancer/balancer-v2-monorepo/blob/master/pkg/solidity-utils/contracts/math/FixedPoint.sol), and [PRBMath](https://github.com/PaulRBerg/prb-math), compliant with the [Solidity Language Specification](https://docs.soliditylang.org/) and [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf), with gas costs optimized via [EIP-1153 Transient Storage](https://eips.ethereum.org/EIPS/eip-1153) originally developed by [Balancer](https://balancer.fi):
+Liquidity Bootstrapping Pools solve these structural issues by generalizing the Constant Mean Market Maker formula using fixed-point computational libraries including [`LogExpMath.sol`](https://github.com/balancer/balancer-v2-monorepo/blob/master/pkg/solidity-utils/contracts/math/LogExpMath.sol), [`FixedPoint.sol`](https://github.com/balancer/balancer-v2-monorepo/blob/master/pkg/solidity-utils/contracts/math/FixedPoint.sol), and [PRBMath](https://github.com/PaulRBerg/prb-math), compliant with the [Solidity Language Specification](https://docs.soliditylang.org/) and [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf), with gas costs optimized via [EIP-1153 Transient Storage](https://eips.ethereum.org/EIPS/eip-1153) originally developed by [Balancer](https://balancer.fi):
 
 $$V = \prod_{i=1}^{n} B_i^{w_i(t)}$$
 
@@ -225,7 +225,7 @@ An LBP is designed as a temporary price discovery mechanism, typically operating
 
 ### Establishing Protocol-Owned Liquidity (POL)
 
-Modern decentralized protocols utilize the proceeds generated during an LBP to seed permanent Protocol-Owned Liquidity rather than distributing capital to team wallets:
+Modern decentralized protocols use the proceeds generated during an LBP to seed permanent Protocol-Owned Liquidity rather than distributing capital to team wallets:
 
 1. Pool Finalization: The pool controller disables public trading in the LBP contract and withdraws both the accumulated USDC/ETH collateral and unsold project tokens.
 2. Permanent AMM Seeding: The protocol pairs the accumulated collateral with project tokens and deposits them into a permanent liquidity venue, such as a [Balancer 80/20 weighted pool](https://docs.balancer.fi/concepts/pools/weighted.html) (incentivized through protocols like [Aura Finance](https://docs.aura.finance/) and [Convex Finance](https://docs.convexfinance.com/), or structured products by [Index Coop](https://indexcoop.com/) and [Set Protocol](https://www.tokensets.com/)) or a [Uniswap v3](https://uniswap.org) position.

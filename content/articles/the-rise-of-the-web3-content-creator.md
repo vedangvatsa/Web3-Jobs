@@ -18,7 +18,7 @@ For adept writers, podcasters, and video producers, Web3 presents an opportunity
 
 ### The Value of "Proof of Knowledge"
 
-In an industry marked by rapid technological and narrative shifts, being a reliable source of information is invaluable. For non-technical professionals, producing high-quality content serves as a form of "proof of work." This public [portfolio](/building-web3-portfolio) showcases expertise, communication skills, and enthusiasm for the field.
+In an industry marked by rapid technological and narrative shifts, being a reliable source of information is useful. For non-technical professionals, producing high-quality content serves as a form of "proof of work." This public [portfolio](/building-web3-portfolio) showcases expertise, communication skills, and enthusiasm for the field.
 
 A carefully crafted Twitter thread or an in-depth blog post can hold more weight in your career than a traditional [resume](/how-to-build-a-web3-resume-that-stands-out). This approach establishes you as a recognized figure in the industry, drawing opportunities directly to you.
 

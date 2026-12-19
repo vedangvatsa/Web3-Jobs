@@ -212,7 +212,7 @@ The study of how digital currencies are designed, distributed, and monetized wit
 
 ---
 
-## 8. Career Opportunities at the Intersection of Web3 and Digital Currencies
+## 8. Career Opportunities combining Web3 and Digital Currencies
 
 The convergence of Web3 software engineering and quantitative digital currency economics has generated substantial demand for specialized professionals.
 
@@ -276,7 +276,7 @@ Zero-knowledge proofs (zkSNARKs and zkSTARKs) allow a sender to prove mathematic
 ### What is the difference between inflationary and deflationary digital currencies?
 Inflationary digital currencies increase their total circulating supply over time through continuous block rewards (such as Dogecoin or early Proof of Work networks). Deflationary digital currencies implement token burning mechanisms (such as Ethereum under EIP-1559 or BNB token burns) where transaction fees are permanently destroyed at a faster rate than new tokens are minted, reducing total supply over time.
 
-### How do decentralized exchanges (DEXs) facilitate peer-to-peer digital currency swaps?
+### How do decentralized exchanges (DEXs) enable peer-to-peer digital currency swaps?
 Decentralized exchanges like Uniswap and Curve use Automated Market Maker (AMM) smart contracts containing Liquidity Pools of paired digital currencies (such as ETH/USDC). Users swap tokens directly against the smart contract pool using mathematical constant-product formulas ($x \times y = k$) without requiring a centralized order book or intermediary broker.
 
 ### How do hardware wallets protect private keys and digital currencies?

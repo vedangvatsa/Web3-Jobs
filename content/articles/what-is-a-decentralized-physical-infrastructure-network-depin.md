@@ -20,7 +20,7 @@ For over a century, the deployment of critical physical infrastructure, includin
 
 Once constructed, these centralized infrastructure giants extract monopoly rents from consumers while exhibiting chronic vulnerabilities: single points of failure, centralized surveillance, regional price gouging, and slow technological innovation. 
 
-**Decentralized Physical Infrastructure Networks (DePIN)** invert this legacy economic model. Coined and formalized by researchers at [Messari Crypto](https://messari.io) and policy advocates at [Coin Center](https://www.coincenter.org), DePIN utilizes public blockchain networks, cryptographic verification proofs, and token economic incentives to bootstrap physical hardware rollout without centralized capital expenditure. 
+**Decentralized Physical Infrastructure Networks (DePIN)** invert this legacy economic model. Coined and formalized by researchers at [Messari Crypto](https://messari.io) and policy advocates at [Coin Center](https://www.coincenter.org), DePIN uses public blockchain networks, cryptographic verification proofs, and token economic incentives to bootstrap physical hardware rollout without centralized capital expenditure. 
 
 Instead of a telecom company spending $\$20 	ext{ billion}$ to erect cell towers, thousands of independent individuals purchase, install, and operate wireless access points, dashcams, weather stations, or GPU servers in their homes and vehicles. In exchange for providing verified physical utility to the network, hardware operators receive cryptographic token emissions. 
 
@@ -159,7 +159,7 @@ Digital Resource Networks aggregate fungible, location-independent computing ass
 
 The explosion of generative artificial intelligence and large language models (LLMs) created a global shortage of high-performance GPUs, such as NVIDIA H100 and A100 processors. Traditional cloud providers like [Amazon Web Services](https://aws.amazon.com) and [Google Cloud](https://cloud.google.com) frequently impose months-long waitlists.
 
-- [Render Network](https://rendernetwork.com): Connects 3D artists, visual effects studios, and AI developers to a decentralized pool of idle consumer and enterprise GPUs, utilizing the OctaneRender engine.
+- [Render Network](https://rendernetwork.com): Connects 3D artists, visual effects studios, and AI developers to a decentralized pool of idle consumer and enterprise GPUs, using the OctaneRender engine.
 - [io.net](https://io.net): Aggregates underutilized GPUs from independent data centers, crypto miners, and consumer rigs into massive, clustered compute arrays. By coordinating parallel machine learning model training across distributed nodes, io.net delivers enterprise GPU capacity at up to 90% savings compared to centralized cloud providers.
 - [Akash Network](https://akash.network): Operates an open-source decentralized cloud computing marketplace built on the [Cosmos SDK](https://cosmos.network), allowing developers to lease CPU and memory resources via permissionless reverse auctions.
 
@@ -269,7 +269,7 @@ Traditional mobile network operators (MNOs) like [AT&T](https://www.att.com) and
 [Helium Mobile](https://hellohelium.com) solves this through a hybrid architectural model:
 - **Crowdsourced Small Cells**: Small business owners and consumers purchase plug-and-play CBRS and carrier-grade Wi-Fi hotspots, installing them in cafes, offices, and residential windows.
 - **T-Mobile MVNO Roaming Partnership**: When a subscriber travels outside crowdsourced Helium coverage, the phone seamlessly roams onto the nationwide [T-Mobile 5G Network](https://www.t-mobile.com).
-- **Consumer Savings**: By utilizing decentralized hardware to carry up to 70% of local subscriber traffic in dense urban areas, Helium Mobile offers unlimited cellular service for $\$20 	ext{ per month}$, undercutting traditional carrier pricing by over 70%.
+- **Consumer Savings**: By using decentralized hardware to carry up to 70% of local subscriber traffic in dense urban areas, Helium Mobile offers unlimited cellular service for $\$20 	ext{ per month}$, undercutting traditional carrier pricing by over 70%.
 
 ### 2. Hivemapper vs Google Street View
 

@@ -69,7 +69,7 @@ Ultimately, the decision is personal. It's about weighing the benefits of stayin
 Whether you plan to stay for six months or six years, your goal should be to extract as much value as possible from your first job.
 
 * **Be a Sponge:** Learn everything you can. Ask questions. Sit in on meetings that aren't directly related to your role.
-* **Build Relationships:** Get to know your colleagues. Find a mentor. These relationships will be invaluable throughout your career.
+* **Build Relationships:** Get to know your colleagues. Find a mentor. These relationships will be useful throughout your career.
 * **Document Your Achievements:** Keep a running list of your accomplishments, the projects you've worked on, and the skills you've learned. This will be important for updating your resume.
 * **Seek Feedback:** Regularly ask your manager and peers for feedback on your performance. This is the fastest way to grow.
 

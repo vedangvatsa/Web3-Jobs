@@ -36,7 +36,7 @@ The first week should concentrate on learning and cultural immersion rather than
 - **Hands-On Experience:** Provide the new hire with a hardware [wallet](/how-to-choose-a-crypto-wallet) and a small budget of [ETH](/what-is-ethereum). Their assignment is to set up their wallet, transfer funds, execute a swap on a [DEX](/what-is-a-decentralized-exchange-dex), and mint an [NFT](/what-are-nfts). This practical experience will expose them to the user experience and the excitement of their first transaction.
 - **Culture and Communication:** Set them up on Discord and Twitter. Offer a list of key figures to follow and encourage them to listen and absorb the community's conversation.
 
-**Week 2: Deep Dive into Product and Protocol** The focus in the second week shifts to a detailed understanding of your project.
+**Week 2: Closer look into Product and Protocol** The focus in the second week shifts to a detailed understanding of your project.
 
 - **Attend Internal Meetings:** Have the new hire participate in as many meetings as possible, such as engineering stand-ups, product reviews, and community calls. Their goal is to absorb information and insights.
 - **Paired Mentorship:** Assign them an "onboarding buddy" from a technical team, such as an engineer or product manager. This mentor can address their questions in a private, supportive environment.

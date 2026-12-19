@@ -45,7 +45,7 @@ Understanding the engineering mechanics of token swaps requires contrasting them
 
 ## 2. Automated Market Maker (AMM) Mechanics and Price Invariants
 
-Modern decentralized exchanges - such as Uniswap, Sushiswap, and Curve - utilize **Automated Market Makers (AMMs)** to enable instant, continuous asset swaps without requiring an active counterparty for every individual trade order.
+Modern decentralized exchanges - such as Uniswap, Sushiswap, and Curve - use **Automated Market Makers (AMMs)** to enable instant, continuous asset swaps without requiring an active counterparty for every individual trade order.
 
 ### The Constant Product Formula
 The foundational mathematical algorithm powering most spot token swaps is the **Constant Product Formula**, first popularized by Uniswap:
@@ -285,7 +285,7 @@ As token swapping infrastructure forms the backbone of crypto market liquidity, 
 - **Smart Contract Auditing & Formal Verification:** Analyzing access control flaws, flash loan vulnerabilities, and mathematical invariant edge cases.
 
 ### High-Demand Technical Roles
-- **DEX Protocol Engineer:** Designs next-generation AMM bonding curves, concentrated liquidity vaults, and yield-farming contracts.
+- **DEX Protocol Engineer:** Designs modern AMM bonding curves, concentrated liquidity vaults, and yield-farming contracts.
 - **MEV & Arbitrage Engineer:** Builds low-latency mempool monitoring scripts, private RPC routing networks, and intent solver infrastructure.
 - **Quantitative Risk Analyst:** Simulates liquidity pool resilience under extreme price volatility and constructs dynamic fee models.
 
@@ -322,7 +322,7 @@ As MEV extraction on public mempools escalated, the Web3 industry shifted toward
 
 ## 9. Flash Loans and Arbitrage Rebalancing Mechanisms
 
-AMM liquidity pools remain balanced across global markets due to automated arbitrageurs utilizing **Flash Loans**.
+AMM liquidity pools remain balanced across global markets due to automated arbitrageurs using **Flash Loans**.
 
 ```solidity
 // SPDX-License-Identifier: MIT

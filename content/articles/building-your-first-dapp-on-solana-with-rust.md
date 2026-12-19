@@ -220,7 +220,7 @@ Consider Alex, a developer who transitioned from a traditional software engineer
 Maria, a project manager in a Web3 startup, used her understanding of decentralized finance (DeFi) to simplify project workflows. By implementing agile methodologies tailored for blockchain projects, she improved team productivity and enhanced project outcomes.
 
 1. **Rushing Development:** Building blockchain applications takes time. Hasty decisions can lead to critical mistakes.
-2. **Neglecting User Feedback:** Engage with users and stakeholders to gather feedback. This input is invaluable for improving your application.
+2. **Neglecting User Feedback:** Engage with users and stakeholders to gather feedback. This input is useful for improving your application.
 3. **One-Size-Fits-All Solutions:** Tailor your approaches based on specific project needs. What works for one project may not suit another.
 4. **Fear of Failure:** adopt failure as a learning opportunity. Iteration and improvement are part of the development process.
 5. **Ignoring Metrics:** Track your progress and metrics diligently. Data-driven insights can guide your development efforts effectively.

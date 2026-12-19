@@ -35,7 +35,7 @@ Achieving immutability requires the synchronous interaction of four fundamental 
 
 ### Cryptographic Hash Functions
 
-A cryptographic hash function is a deterministic mathematical algorithm that converts an arbitrary length input string into a fixed-size byte array. Public blockchains like [Bitcoin](/what-is-bitcoin) utilize double SHA-256 hashing, whereas [Ethereum](/what-is-ethereum) relies on Keccak-256. Cryptographic hash functions possess four critical properties that guarantee ledger permanence:
+A cryptographic hash function is a deterministic mathematical algorithm that converts an arbitrary length input string into a fixed-size byte array. Public blockchains like [Bitcoin](/what-is-bitcoin) use double SHA-256 hashing, whereas [Ethereum](/what-is-ethereum) relies on Keccak-256. Cryptographic hash functions possess four critical properties that guarantee ledger permanence:
 
 1. **Deterministic Execution**: Passing the exact same input string into SHA-256 will always generate the identical hexadecimal digest, regardless of when or where the code is executed.
 2. **Preimage Resistance (One-Way Property)**: Given a hash output digest, it is computationally impossible to reverse engineer or compute the original input string.
@@ -346,7 +346,7 @@ Land ownership registries in developing nations frequently suffer from corruptio
 ## 9. Frequently Asked Questions
 
 ### What happens if a smart contract has a bug? Can immutability be bypassed?
-If a deployed smart contract contains a vulnerability, the code itself cannot be edited on-chain. Developers must deploy a fixed version of the smart contract to a new address and migrate user states, or utilize pre-configured proxy contracts if governance upgrade keys were implemented beforehand.
+If a deployed smart contract contains a vulnerability, the code itself cannot be edited on-chain. Developers must deploy a fixed version of the smart contract to a new address and migrate user states, or use pre-configured proxy contracts if governance upgrade keys were implemented beforehand.
 
 ### Can quantum computers break blockchain immutability?
 Quantum computers running Shor's algorithm could theoretically break public-key cryptography (ECDSA secp256k1) used for transaction signatures. However, cryptographic hash functions like SHA-256 are resistant to quantum attacks due to Grover's algorithm, which only reduces security margins from 256 bits to 128 bits, a threshold still far beyond current or near-future computational limits.

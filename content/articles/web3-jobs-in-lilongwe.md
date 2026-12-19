@@ -35,7 +35,7 @@ Currently, the formal Web3 job market in Lilongwe is limited. Aspiring professio
 
 ### Building a Web3 Career in Lilongwe
 
-1. **Focus on AgriTech and ReFi:** Capitalize on Malawi's unique strengths. Specialize your learning and [portfolio](/building-web3-portfolio) on projects related to agriculture and regenerative finance. Develop a proof-of-concept for a decentralized application (dApp) that assists a farming cooperative in tracking produce or securing microloans. This niche expertise will be invaluable.
+1. **Focus on AgriTech and ReFi:** Capitalize on Malawi's unique strengths. Specialize your learning and [portfolio](/building-web3-portfolio) on projects related to agriculture and regenerative finance. Develop a proof-of-concept for a decentralized application (dApp) that assists a farming cooperative in tracking produce or securing microloans. This niche expertise will be useful.
 
 2. **Become a Community Leader:** In an emerging market, those who educate become leaders. Organize a Web3 study group in Lilongwe. Collaborate with a local tech hub to conduct a free workshop on setting up a crypto [wallet](/how-to-choose-a-crypto-wallet). Your initiative will establish you as a key figure within the ecosystem.
 

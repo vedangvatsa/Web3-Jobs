@@ -20,7 +20,7 @@ This guide targets professionals already working within the Web3 ecosystem who s
 A relentless curiosity is essential for long-term success in Web3. The technology, narratives, and best practices constantly evolve.
 
 - **Deepen Your Expertise:** If you're a [smart contract](/what-are-smart-contracts) developer, focus on advanced security patterns or formal verification. Marketers should gain insights into [DAO](/what-is-a-dao) governance or tokenomics.
-- **Explore Related Fields:** A "T-shaped" skillset, which combines deep expertise in one area with broad knowledge in others, is invaluable. An engineer who understands marketing and tokenomics will be more sought after than one who only knows coding. Similarly, a product manager who can interpret smart contracts adds significant value to their role.
+- **Explore Related Fields:** A "T-shaped" skillset, which combines deep expertise in one area with broad knowledge in others, is useful. An engineer who understands marketing and tokenomics will be more sought after than one who only knows coding. Similarly, a product manager who can interpret smart contracts adds significant value to their role.
 - **Engage with Current Research:** Dedicate time weekly to read research papers, test new protocols, and engage in discussions on platforms like Twitter and Farcaster. For practical advice, refer to our guide on [how to keep up with the Web3 market](/how-to-keep-up-with-web3-job-market).
 
 ### Principle 2: Specialize and Build a "Spike"

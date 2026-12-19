@@ -11,7 +11,7 @@ lastUpdated: '2026-11-27'
 
 While decentralized application (dApp) developers write user-facing [smart contracts](/what-are-smart-contracts) using Solidity or Vyper, a specialized engineering discipline operates at a deeper layer of the software stack. Known as **Core Blockchain Infrastructure Engineers**, these developers build, maintain, and scale the foundational software that powers global peer-to-peer networks: execution client nodes, consensus clients, RPC gateway relays, and high-performance data indexers.
 
-Operating at the intersection of distributed systems, systems programming (Rust, Go, C++), network cryptography, and cloud DevOps, infrastructure engineers ensure that [blockchains](/what-is-a-blockchain) maintain sub-second block propagation, high availability, zero downtime, and absolute data integrity across thousands of independent nodes worldwide.
+Operating combining distributed systems, systems programming (Rust, Go, C++), network cryptography, and cloud DevOps, infrastructure engineers ensure that [blockchains](/what-is-a-blockchain) maintain sub-second block propagation, high availability, zero downtime, and absolute data integrity across thousands of independent nodes worldwide.
 
 ![Core Blockchain Infrastructure & Protocol Engineering Architecture](/images/articles/charts/blockchain-infrastructure-architecture.svg)
 
@@ -43,7 +43,7 @@ Execution clients process transactions, manage state transitions, execute EVM op
 
 - **Go-Ethereum (Geth):** The legacy reference execution client written in Go, maintaining the largest execution client market share.
 - **Reth (Rust Ethereum):** Developed by Paradigm, Reth is a modular, high-performance Ethereum execution client built in Rust, emphasizing modularity and extreme sync speeds.
-- **Besu (Java):** An enterprise-grade Ethereum execution client designed for public and private permissioned networks.
+- **Besu (Java):** An production Ethereum execution client designed for public and private permissioned networks.
 
 ### Consensus Clients (Proof-of-Stake Consensus)
 Consensus clients implement Proof-of-Stake consensus rules, tracking beacon chain state, collecting validator attestations, proposing new blocks, and executing finality algorithms (Gasper / LMD-GHOST and Casper-FFG).
@@ -54,7 +54,7 @@ Consensus clients implement Proof-of-Stake consensus rules, tracking beacon chai
 
 ---
 
-## 2. Deep Dive: Client Software Architecture in Rust and Go
+## 2. Closer look: Client Software Architecture in Rust and Go
 
 Core protocol engineers spend their time modifying and optimizing client node codebases. Inspecting the execution pipeline reveals how nodes ingest, validate, and broadcast transactions.
 
@@ -291,7 +291,7 @@ scrape_configs:
 
 ---
 
-## 7. Next-Generation State Cryptography: Verkle Trees and Statelessness
+## 7. Modern State Cryptography: Verkle Trees and Statelessness
 
 A major bottleneck facing current execution clients (such as Geth) is the size of the **Merkle-Patricia Trie (MPT)**. Validating transactions requires nodes to hold hundreds of gigabytes of Merkle state proofs. Core protocol developers are actively engineering **Verkle Trees** to transition Ethereum toward **Stateless Execution**.
 
@@ -384,7 +384,7 @@ At the transport layer, blockchain nodes do not communicate via standard HTTP/RE
 
 ### Technical Challenges in P2P Protocol Engineering
 - **Gossipsub Amplification Mitigation:** Preventing malicious peers from flooding the network with invalid or duplicated transaction messages using score-based peer pruning.
-- **NAT Traversal:** Utilizing UPnP, STUN, and ICE protocols to enable nodes behind residential routers to accept incoming peer connections without manual port forwarding.
+- **NAT Traversal:** Using UPnP, STUN, and ICE protocols to enable nodes behind residential routers to accept incoming peer connections without manual port forwarding.
 - **Bandwidth Optimization:** Compressing block propagation payloads using Snappy compression before emitting data over the P2P wire format.
 
 ---

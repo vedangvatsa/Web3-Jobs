@@ -110,9 +110,9 @@ The job market in Singapore is sophisticated and demands highly skilled professi
 
 ### Pathway to Securing a Web3 Job in Singapore
 
-1. **Capitalize on Your TradFi or FinTech Background:** Experience in traditional finance or established fintech firms is invaluable. Companies actively seek candidates with backgrounds in investment banks, hedge funds, or trading firms, as these skills translate well into the crypto space.
+1. **Capitalize on Your TradFi or FinTech Background:** Experience in traditional finance or established fintech firms is useful. Companies actively seek candidates with backgrounds in investment banks, hedge funds, or trading firms, as these skills translate well into the crypto space.
 
-2. **Highlight Institutional-Grade Expertise:** Singapore's market prioritizes professionalism and compliance. Showcase your ability to manage enterprise-grade systems, handle risk management, and understand complex regulatory environments.
+2. **Highlight Institutional-Grade Expertise:** Singapore's market prioritizes professionalism and compliance. Showcase your ability to manage production systems, handle risk management, and understand complex regulatory environments.
 
 3. **Network at Notable Events:** Major events like TOKEN2049, Money 20/20 Asia, and the Singapore Fintech Festival provide excellent networking opportunities. Attend these events and participate in local meetups to connect with industry leaders and peers.
 

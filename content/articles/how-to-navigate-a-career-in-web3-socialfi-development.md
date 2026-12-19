@@ -55,7 +55,7 @@ interface IFarcasterIdRegistry {
 A major engineering challenge in SocialFi is throughput. Traditional blockchains like [Ethereum](/what-is-ethereum) execute 15 transactions per second, with mainnet gas fees rendering on-chain posts, likes, or comments economically impossible.
 
 SocialFi architectures resolve this scalability challenge through hybrid message handling:
-- **Farcaster Hubs:** Farcaster utilizes a peer-to-peer network of gRPC-connected nodes called Hubs. Users sign social messages (casts, reactions, follows) off-chain using an Ed25519 signer key authorized by their mainnet FID. Hubs validate cryptographic signatures, store state in RocksDB, and sync via a delta-based gossip protocol.
+- **Farcaster Hubs:** Farcaster uses a peer-to-peer network of gRPC-connected nodes called Hubs. Users sign social messages (casts, reactions, follows) off-chain using an Ed25519 signer key authorized by their mainnet FID. Hubs validate cryptographic signatures, store state in RocksDB, and sync via a delta-based gossip protocol.
 - **Lens Protocol Momoka:** Lens uses Momoka, an off-chain data availability layer that batches social actions into cryptographic Merkle trees, submitting root hashes to Arweave or Celestia for verifiable storage at fractional costs.
 
 ```

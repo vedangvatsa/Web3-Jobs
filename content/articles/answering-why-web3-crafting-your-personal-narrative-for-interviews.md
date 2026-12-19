@@ -23,7 +23,7 @@ Interviewers are asking three things at once:
 2. Do you have a habit of learning and shipping without being assigned work?
 3. Can you connect your interest to the specific product and role in front of you?
 
-Hiring pages and interview guides from teams that hire Web3 regularly describe this as a culture and alignment check before any technical deep dive. Recruiters at gm.careers and CryptoRecruit note that strong answers point to a specific protocol you have used, a community you take part in, or an open source contribution. Weak answers talk only about price, vague belief in "the future of finance," or repeat the company's website without detail.
+Hiring pages and interview guides from teams that hire Web3 regularly describe this as a culture and alignment check before any technical closer look. Recruiters at gm.careers and CryptoRecruit note that strong answers point to a specific protocol you have used, a community you take part in, or an open source contribution. Weak answers talk only about price, vague belief in "the future of finance," or repeat the company's website without detail.
 
 A good answer runs 60 to 90 seconds, names specifics, and invites a follow-up about something you built, wrote, or debugged.
 

@@ -40,7 +40,7 @@ Web3 represents a fundamental technological shift, enabling verifiable digital s
 The complexity and high stakes of the Web3 industry attract some of the brightest minds in technology, finance, and cryptography.
 
 - **Collaborative Environment:** You will work alongside top-tier professionals who will challenge you to learn and grow rapidly. The pace of innovation builds a culture of continuous learning that is difficult to find elsewhere.
-- **Skill Development:** You will tackle problems at the intersection of distributed systems, game theory, financial engineering, and community governance. The skills gained are highly transferable and position you leading technological advancements.
+- **Skill Development:** You will tackle problems combining distributed systems, game theory, financial engineering, and community governance. The skills gained are highly transferable and position you leading technological advancements.
 
 #### 3. Long-Term Commitment from Capital Investors
 While market prices fluctuate, substantial venture capital investment into Web3 provides a measure of stability.

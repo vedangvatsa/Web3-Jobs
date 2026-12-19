@@ -129,7 +129,7 @@ While Bitcoin is the most prominent halving asset, several other Proof-of-Work b
 
 ## 6. How Proof-of-Stake Networks Manage Token Emission
 
-Proof-of-Stake (PoS) blockchains like [Ethereum](/what-is-ethereum), Solana, and Cardano do not utilize traditional mining halving events. Instead, supply emission is regulated dynamically through staking yield parameters and fee-burning mechanics.
+Proof-of-Stake (PoS) blockchains like [Ethereum](/what-is-ethereum), Solana, and Cardano do not use traditional mining halving events. Instead, supply emission is regulated dynamically through staking yield parameters and fee-burning mechanics.
 
 ```
 +------------------------------------------------------------------------+

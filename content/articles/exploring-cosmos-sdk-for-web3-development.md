@@ -193,7 +193,7 @@ x/vault/
 
 ### 1. Protobuf Definitions: Defining the State Machine Interface
 
-Cosmos SDK utilizes Google Protocol Buffers (Protobuf v3) via the `cosmos/gogoproto` compiler for message serialization, gRPC service routing, and CLI generation.
+Cosmos SDK uses Google Protocol Buffers (Protobuf v3) via the `cosmos/gogoproto` compiler for message serialization, gRPC service routing, and CLI generation.
 
 In `proto/vault/v1/tx.proto`, developers define transactions as gRPC services:
 
@@ -301,8 +301,8 @@ The premier developer tool for scaffolding and maintaining Cosmos SDK chains is 
 
 Unlike smart contract development in [Foundry](https://book.getfoundry.sh) where tests execute inside an EVM sandbox, Cosmos SDK testing spans three comprehensive tiers:
 1. Unit Tests: Test isolated keeper functions using mock contexts and in-memory databases.
-2. Integration Tests: Utilize `SimApp` (Simulation Application), booting the full Cosmos SDK application with all registered modules to verify multi-module interactions.
-3. End-to-End (E2E) Testnets: Utilize tools like [InterchainTest](https://github.com/strangelove-ventures/interchaintest), launching multi-container Docker topologies running multiple sovereign chains and active IBC relayers to verify cross-chain message passing under real network conditions.
+2. Integration Tests: Use `SimApp` (Simulation Application), booting the full Cosmos SDK application with all registered modules to verify multi-module interactions.
+3. End-to-End (E2E) Testnets: Use tools like [InterchainTest](https://github.com/strangelove-ventures/interchaintest), launching multi-container Docker topologies running multiple sovereign chains and active IBC relayers to verify cross-chain message passing under real network conditions.
 
 ## Comparative Architecture: Cosmos SDK vs Substrate vs EVM
 

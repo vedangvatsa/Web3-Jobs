@@ -76,7 +76,7 @@ The proposed state root is finalized on Ethereum through one of two distinct mat
 
 ## The EIP-4844 Proto-Danksharding Revolution
 
-The activation of the Dencun hard fork on Ethereum mainnet marked a pivotal turning point for Layer 2 rollups through the introduction of [EIP-4844](https://eips.ethereum.org/EIPS/eip-4844) (Proto-Danksharding).
+The activation of the Dencun hard fork on Ethereum mainnet marked a key turning point for Layer 2 rollups through the introduction of [EIP-4844](https://eips.ethereum.org/EIPS/eip-4844) (Proto-Danksharding).
 
 ```
 +-------------------------------------------------------------------------+
@@ -111,7 +111,7 @@ The dispute resolution mechanism determines how disagreements between validators
 
 1. Single-Round Fraud Proofs: Early designs attempted to re-execute an entire disputed transaction inside an Ethereum smart contract. This approach suffered from severe gas limits: if the disputed transaction exceeded the L1 block gas limit, it could not be proven, creating a fatal security vulnerability.
 
-2. Interactive Multi-Round Bisection: Production rollups like [Arbitrum Nitro](https://developer.arbitrum.io) and [OP Stack Bedrock](https://specs.optimism.io) utilize interactive bisection games. When an assertion is challenged, the asserter and challenger engage in an on-chain binary search:
+2. Interactive Multi-Round Bisection: Production rollups like [Arbitrum Nitro](https://developer.arbitrum.io) and [OP Stack Bedrock](https://specs.optimism.io) use interactive bisection games. When an assertion is challenged, the asserter and challenger engage in an on-chain binary search:
    - Round 1: The asserter splits 1,000,000 computational steps into two halves of 500,000 steps each. The challenger identifies which half contains the disagreement.
    - Subsequent Rounds: This bisection process continues recursively until the dispute is narrowed down to a single execution instruction (a single WebAssembly or RISC-V opcode).
    - Final Step: The single disputed instruction is executed on Ethereum L1 via the OneStepProver contract. If the challenger proves the sequencer erred, the invalid state root is reverted, the sequencer security deposit is slashed, and the challenger receives a financial bounty.
@@ -140,7 +140,7 @@ The dispute resolution mechanism determines how disagreements between validators
 
 Because of the necessity of allowing validators sufficient time to detect, formulate, and execute interactive fraud proofs even during periods of extreme L1 network congestion, optimistic rollups enforce a mandatory seven-day challenge period for canonical bridge withdrawals.
 
-Users requiring instant liquidity utilize third-party bridge protocols like [Across Protocol](https://across.to), [Hop Protocol](https://hop.exchange), and [Stargate Finance](https://stargate.finance). These platforms employ automated liquidity providers who verify L2 state transitions locally and front the capital on Ethereum L1 instantly in exchange for a nominal liquidity fee.
+Users requiring instant liquidity use third-party bridge protocols like [Across Protocol](https://across.to), [Hop Protocol](https://hop.exchange), and [Stargate Finance](https://stargate.finance). These platforms employ automated liquidity providers who verify L2 state transitions locally and front the capital on Ethereum L1 instantly in exchange for a nominal liquidity fee.
 
 ## Zero-Knowledge Rollups: Cryptographic Validity Proofs
 
@@ -148,7 +148,7 @@ Zero-Knowledge rollups take the inverse security approach: no state transition i
 
 ### SNARKs vs STARKs in Production
 
-ZK-rollups utilize one of two primary zero-knowledge proof systems:
+ZK-rollups use one of two primary zero-knowledge proof systems:
 
 1. zk-SNARKs (Zero-Knowledge Succinct Non-Interactive Arguments of Knowledge):
    - Implemented by [zkSync Era](https://docs.zksync.io), [Scroll](https://scroll.io), and [Linea](https://linea.build).
@@ -244,9 +244,9 @@ The Layer 2 landscape features a rich ecosystem of competing architectures, each
 - [Base](https://base.org): Incubated by Coinbase and built on the open-source OP Stack, Base has become the primary retail and institutional gateway to decentralized applications, processing millions of daily transactions.
 - [Optimism Collective](https://optimism.io): The pioneer of the Superchain vision, creating an interconnected cluster of independent Layer 2s (including Base, Zora, and Mode) that share sequencing standards, governance, and upgrade paths.
 - [zkSync Era](https://zksync.io): Leading the development of hyper-scalable ZK systems through its Elastic Chain architecture, featuring native account abstraction and modular ZK Stack appchains.
-- [Starknet](https://starknet.io): Designed by StarkWare for massive computational throughput, Starknet utilizes the Cairo language to optimize algebraic execution traces for STARK provers.
+- [Starknet](https://starknet.io): Designed by StarkWare for massive computational throughput, Starknet uses the Cairo language to optimize algebraic execution traces for STARK provers.
 - [Scroll](https://scroll.io): Dedicated to maintaining exact bytecode equivalence with Ethereum, Scroll provides an environment where smart contracts and developer tooling work out of the box with zero modifications.
-- [Linea](https://linea.build): Engineered by Consensys, Linea integrates natively with [MetaMask](https://metamask.io), utilizing lattice-based cryptography to generate low-cost zero-knowledge proofs.
+- [Linea](https://linea.build): Engineered by Consensys, Linea integrates natively with [MetaMask](https://metamask.io), using lattice-based cryptography to generate low-cost zero-knowledge proofs.
 
 ## Developer Decision Guide: Choosing the Right Layer 2
 

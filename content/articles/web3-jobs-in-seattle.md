@@ -146,7 +146,7 @@ There are various career paths one can pursue in Seattle's Web3 ecosystem, each 
 Seattle offers several advantages for professionals in the Web3 sector:
 
 - **Technical Excellence**: The city's AWS and Azure talent pool builds infrastructure expertise. Its gaming heritage contributes to experienced game developers, creating an engineering-first culture that emphasizes quality.
-- **Market Dynamics**: Seattle's market is less saturated than other major tech cities, offering high salaries for quality work and unique opportunities at the intersection of gaming and Web3.
+- **Market Dynamics**: Seattle's market is less saturated than other major tech cities, offering high salaries for quality work and unique opportunities combining gaming and Web3.
 
 ### Challenges and Solutions
 
@@ -182,7 +182,7 @@ Seattle offers several advantages for professionals in the Web3 sector:
 - [ ] Develop your second project with production quality.
 - [ ] Apply for five roles in your chosen field.
 - [ ] Network through informal meetings.
-- [ ] Publish a technical deep dive.
+- [ ] Publish a technical closer look.
 
 **Week 9-10**:
 - [ ] Land your first freelance or consulting opportunity.

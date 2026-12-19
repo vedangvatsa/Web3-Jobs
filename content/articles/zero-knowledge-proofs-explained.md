@@ -107,7 +107,7 @@ High-Level Program (Solidity / Rust)
 
 ### Rank-1 Constraint Systems (R1CS)
 
-Rank-1 Constraint Systems represent one of the earliest and most widespread forms of circuit arithmetization, utilized by [Christian Reitwiessner in Circom](https://docs.circom.io) and [scipr-lab in libsnark](https://github.com/scipr-lab/libsnark). An R1CS consists of a sequence of constraint equations involving an assignment vector $s \in \mathbb{F}_p^m$ containing public inputs, public outputs, the constant 1, and intermediate witness variables:
+Rank-1 Constraint Systems represent one of the earliest and most widespread forms of circuit arithmetization, used by [Christian Reitwiessner in Circom](https://docs.circom.io) and [scipr-lab in libsnark](https://github.com/scipr-lab/libsnark). An R1CS consists of a sequence of constraint equations involving an assignment vector $s \in \mathbb{F}_p^m$ containing public inputs, public outputs, the constant 1, and intermediate witness variables:
 
 $$\langle A_i, s 
 angle \cdot \langle B_i, s 
@@ -146,7 +146,7 @@ Where $q_L, q_R, q_O, q_M, q_C$ are selector polynomials defining the algebraic 
 Plonkish arithmetization provides two distinct engineering advantages over R1CS:
 
 - **Custom Gates**: Engineers can configure high-degree polynomial gates executing specialized operations (such as hash round functions or elliptic curve additions) in a single row rather than decomposing them across dozens of standard multiplication gates.
-- **Lookup Arguments**: Utilizing the [Plookup protocol developed by Ariel Gabizon and Dmitry Khovratovich](https://eprint.iacr.org/2020/315.pdf), or advanced techniques such as [cq (Cached Quotients)](https://eprint.iacr.org/2022/1763) and [LogUp by Ulrich Habock](https://eprint.iacr.org/2022/1530.pdf), provers can demonstrate that witness values exist within a predefined table. This avoids circuit decomposition for bitwise operations (such as XOR and bit-shifts in SHA-256 or Keccak) by performing direct memory lookups at fractional constraint costs.
+- **Lookup Arguments**: Using the [Plookup protocol developed by Ariel Gabizon and Dmitry Khovratovich](https://eprint.iacr.org/2020/315.pdf), or advanced techniques such as [cq (Cached Quotients)](https://eprint.iacr.org/2022/1763) and [LogUp by Ulrich Habock](https://eprint.iacr.org/2022/1530.pdf), provers can demonstrate that witness values exist within a predefined table. This avoids circuit decomposition for bitwise operations (such as XOR and bit-shifts in SHA-256 or Keccak) by performing direct memory lookups at fractional constraint costs.
 
 ### Algebraic Intermediate Representation (AIR)
 
@@ -432,7 +432,7 @@ Users execute private transactions by generating local proofs inside client-side
 
 ### 3. Sovereign Decentralized Identity
 
-Using zero-knowledge proofs, individuals can verify personal attributes without exposing raw identity documents. Projects like [Worldcoin](https://world.org) utilize Semaphore circuits on Ethereum to prove uniqueness through iris biometric hashes without linking individual identity to specific wallet addresses. 
+Using zero-knowledge proofs, individuals can verify personal attributes without exposing raw identity documents. Projects like [Worldcoin](https://world.org) use Semaphore circuits on Ethereum to prove uniqueness through iris biometric hashes without linking individual identity to specific wallet addresses. 
 
 Similarly, [Privado ID (formerly Polygon ID)](https://privadoid.com) enables users to prove they hold accredited investor status, reside in an approved jurisdiction, or exceed legal age limits without disclosing their name, passport number, or date of birth.
 

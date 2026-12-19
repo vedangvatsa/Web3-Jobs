@@ -20,7 +20,7 @@ According to market data aggregators like [DefiLlama](https://defillama.com), to
 
 ## What a DeFi Analyst Actually Does
 
-A DeFi analyst operates at the intersection of quantitative data science, financial economics, smart contract architecture, and governance mechanics. Unlike speculative commentators, professional analysts produce reproducible research that guides capital deployment and protocol parameters.
+A DeFi analyst operates combining quantitative data science, financial economics, smart contract architecture, and governance mechanics. Unlike speculative commentators, professional analysts produce reproducible research that guides capital deployment and protocol parameters.
 
 The core responsibilities of a professional DeFi analyst encompass four primary domains:
 
@@ -205,7 +205,7 @@ In addition to SQL, analysts track institutional fund movements and smart money 
 
 DeFi analytics extends beyond valuation into defensive security analysis. Even a protocol with pristine unit economics can collapse if its smart contracts possess economic design flaws.
 
-1. Flash Loan Attack Vulnerabilities: Flash loans allow an actor to borrow millions in capital without collateral, provided the loan is repaid within the same execution block. If a protocol calculates collateral values using spot prices from a single decentralized AMM pool, an attacker can manipulate that pool with a flash loan, borrow unbacked assets from the lending protocol, and exit before the block concludes. Analysts ensure protocols utilize decentralized oracle feeds from [Chainlink Documentation](https://docs.chain.link) or [Pyth Network](https://pyth.network), backed by robust time-weighted average prices.
+1. Flash Loan Attack Vulnerabilities: Flash loans allow an actor to borrow millions in capital without collateral, provided the loan is repaid within the same execution block. If a protocol calculates collateral values using spot prices from a single decentralized AMM pool, an attacker can manipulate that pool with a flash loan, borrow unbacked assets from the lending protocol, and exit before the block concludes. Analysts ensure protocols use decentralized oracle feeds from [Chainlink Documentation](https://docs.chain.link) or [Pyth Network](https://pyth.network), backed by robust time-weighted average prices.
 
 2. Governance Attack Vectors: Many protocols govern system parameters through token voting. If the market value of voting tokens needed to pass a governance proposal is lower than the liquid value in the protocol treasury, malicious actors can borrow governance tokens, pass a malicious transfer proposal, and drain the treasury. Analysts audit governance timelocks, quorum requirements, and multisig threshold signers.
 

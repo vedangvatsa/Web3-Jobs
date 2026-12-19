@@ -71,7 +71,7 @@ Oracle nodes are mission-critical financial servers. If an enterprise node fails
 - **Primary Scope**: Maintaining 99.99% uptime for distributed validator clusters running [Chainlink Core Node](https://github.com/smartcontractkit/chainlink) software in Golang, or Pyth publisher daemons in Rust.
 - **RPC Infrastructure**: Configuring and maintaining dedicated, self-hosted full execution nodes (including [Erigon](https://github.com/ledgerwatch/erigon), [Reth](https://github.com/paradigmxyz/reth), [Geth](https://geth.ethereum.org), and [Hyperledger Besu](https://www.hyperledger.org/projects/besu)), backed by commercial fallback providers like [Alchemy](https://www.alchemy.com), [Infura](https://www.infura.io), and [QuickNode](https://www.quicknode.com).
 - **Key Custody and Transaction Broadcasting**: Managing automated hot-wallet signing keys using Hardware Security Modules (HSM) and [AWS KMS](https://aws.amazon.com/kms/). Engineers must implement automated gas price escalation algorithms to prevent transaction nonce blocking during extreme network congestion events.
-- **Monitoring and Alerting**: Building automated telemetry pipelines utilizing [Prometheus](https://prometheus.io) and [Grafana](https://grafana.com), connected to [PagerDuty](https://www.pagerduty.com) for real-time incident response when node memory leaks, WebSocket feeds disconnect, or RPC latency spikes.
+- **Monitoring and Alerting**: Building automated telemetry pipelines using [Prometheus](https://prometheus.io) and [Grafana](https://grafana.com), connected to [PagerDuty](https://www.pagerduty.com) for real-time incident response when node memory leaks, WebSocket feeds disconnect, or RPC latency spikes.
 
 ### Track 2: Smart Contract Oracle Integration Specialist
 
@@ -260,7 +260,7 @@ Enterprise node operators such as [Deutsche Telekom MMS](https://www.telekom-mms
 In high-congestion environments, node SREs must ensure transactions never get stuck in mempools:
 - **Gas War Reserves**: An oracle hot wallet must hold tens of thousands of dollars in native gas tokens (ETH, AVAX, MATIC) to ensure that high-priority price reports confirm within target block windows.
 - **Automated Gas Escalation**: Implementing automated replace-by-fee (RBF) daemons that monitor the [Ethereum Mempool](https://mempool.space) and automatically rebroadcast transactions with 20% higher priority fees if unconfirmed after two blocks.
-- **Transaction Simulation Testing**: Utilizing developer platforms like [Tenderly](https://tenderly.co) and [Foundry](https://book.getfoundry.sh) to simulate transaction execution against live state forks before broadcasting calldata to mainnet nodes.
+- **Transaction Simulation Testing**: Using developer platforms like [Tenderly](https://tenderly.co) and [Foundry](https://book.getfoundry.sh) to simulate transaction execution against live state forks before broadcasting calldata to mainnet nodes.
 
 ## Interview Preparation and Common Technical Scenarios
 

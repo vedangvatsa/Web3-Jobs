@@ -132,7 +132,7 @@ $$c = (c_0, c_1) = (-a \cdot s + m + t \cdot e, a)$$
 
 Addition: Summing two ciphertexts directly sums their elements, with noise accumulating linearly: $e_{\text{add}} = e_1 + e_2$.
 
-Multiplication: Multiplying two ciphertexts expands the representation from a 2-tuple $(c_0, c_1)$ to a 3-tuple $(c_0', c_1', c_2')$. A relinearization step utilizing precomputed public evaluation keys maps the degree-2 product back to a 2-tuple, while the noise accumulates multiplicatively: $e_{\text{mult}} \approx e_1 \cdot e_2$.
+Multiplication: Multiplying two ciphertexts expands the representation from a 2-tuple $(c_0, c_1)$ to a 3-tuple $(c_0', c_1', c_2')$. A relinearization step using precomputed public evaluation keys maps the degree-2 product back to a 2-tuple, while the noise accumulates multiplicatively: $e_{\text{mult}} \approx e_1 \cdot e_2$.
 
 To manage noise accumulation across multi-level circuits, BGV employs modulus switching. By scaling down the ciphertext and its modulus from $q$ to a smaller modulus $q'$, the noise shrinks proportionally by a factor of $q'/q$, enabling long evaluation pipelines without triggering expensive bootstrapping.
 
@@ -140,7 +140,7 @@ To manage noise accumulation across multi-level circuits, BGV employs modulus sw
 
 The CKKS scheme, developed by [Jung Hee Cheon, Andrey Kim, Miran Kim, and Yongsoo Song](https://eprint.iacr.org/2016/421.pdf), treats noise as part of numerical quantization error. Rather than enforcing exact integer congruence, CKKS enables approximate real and complex number arithmetic. 
 
-CKKS is heavily utilized in privacy-preserving machine learning and encrypted neural network inference, but its approximate arithmetic makes it unsuitable for financial ledgers where precise balance accounting is required.
+CKKS is heavily used in privacy-preserving machine learning and encrypted neural network inference, but its approximate arithmetic makes it unsuitable for financial ledgers where precise balance accounting is required.
 
 ### 3. TFHE: Fast Gate Bootstrapping
 
@@ -288,7 +288,7 @@ Despite rapid cryptographic optimization, homomorphic encryption remains computa
 
 Achieving high transactional throughput for decentralized FHE networks requires moving beyond general-purpose x86 server architectures:
 
-- GPU Acceleration: Libraries such as [Zama Concrete Core CUDA](https://github.com/zama-ai/concrete), alongside general-purpose homomorphic engines like [Microsoft SEAL](https://www.microsoft.com/en-us/research/project/microsoft-seal/), [IBM HElib](https://github.com/homenc/HElib), and [Lattigo by Tune Insight](https://github.com/tuneinsight/lattigo), execute parallel polynomial Fast Fourier Transforms and Number Theoretic Transforms across thousands of GPU cores. Utilizing NVIDIA H100 and A100 architectures programmed using the [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) and vectorized acceleration standards established by [OpenFHE Consortium](https://openfhe.org), single-gate bootstrapping times have dropped below 10 milliseconds.
+- GPU Acceleration: Libraries such as [Zama Concrete Core CUDA](https://github.com/zama-ai/concrete), alongside general-purpose homomorphic engines like [Microsoft SEAL](https://www.microsoft.com/en-us/research/project/microsoft-seal/), [IBM HElib](https://github.com/homenc/HElib), and [Lattigo by Tune Insight](https://github.com/tuneinsight/lattigo), execute parallel polynomial Fast Fourier Transforms and Number Theoretic Transforms across thousands of GPU cores. Using NVIDIA H100 and A100 architectures programmed using the [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) and vectorized acceleration standards established by [OpenFHE Consortium](https://openfhe.org), single-gate bootstrapping times have dropped below 10 milliseconds.
 - Custom ASICs: Initiatives such as the [DARPA DPRIVE Program](https://www.darpa.mil/program/data-protection-in-virtual-environments) have partnered with [Intel Cryptography Labs](https://www.intel.com) and [Duality Technologies](https://dualitytech.com) to engineer dedicated silicon processors for FHE. ASICs target substantial speedups by integrating high-bandwidth memory and on-die interconnects designed for lattice ring reductions.
 - Modular Coprocessors: Networks like [Fhenix](https://www.fhenix.io) decouple execution into standard rollup sequencers and external FHE Coprocessors. The primary blockchain executes high-speed sequencing, while heavy homomorphic operations are offloaded to specialized coprocessor nodes that return cryptographically verifiable state roots.
 
@@ -329,7 +329,7 @@ Built as a confidential Layer 2 rollup, [Fhenix Layer 2](https://www.fhenix.io) 
 
 ### 4. Mind Network
 
-Positioned at the convergence of decentralized AI and restaking, [Mind Network](https://mindnetwork.xyz) utilizes fully homomorphic encryption to secure Proof-of-Stake consensus voting and AI subnet validations. By integrating FHE with restaked assets from [EigenLayer Restaking](https://www.eigenlayer.xyz), Mind Network prevents validator collusion and bias in decentralized AI model evaluation, complementing institutional privacy frameworks championed by [Coinbase Developer Platform](https://www.coinbase.com/developer-platform) and [W3C Decentralized Identifiers](https://www.w3.org/TR/did-core/).
+Positioned at the convergence of decentralized AI and restaking, [Mind Network](https://mindnetwork.xyz) uses fully homomorphic encryption to secure Proof-of-Stake consensus voting and AI subnet validations. By integrating FHE with restaked assets from [EigenLayer Restaking](https://www.eigenlayer.xyz), Mind Network prevents validator collusion and bias in decentralized AI model evaluation, complementing institutional privacy frameworks championed by [Coinbase Developer Platform](https://www.coinbase.com/developer-platform) and [W3C Decentralized Identifiers](https://www.w3.org/TR/did-core/).
 
 ### 5. Octra
 
@@ -337,7 +337,7 @@ Focusing on scalable confidential computation, [Octra Network](https://octra.org
 
 ---
 
-## Transformative Web3 Use Cases Unlocked by FHE
+## Major Web3 Use Cases Unlocked by FHE
 
 Homomorphic encryption enables application designs that were previously mathematically impossible on transparent ledgers:
 

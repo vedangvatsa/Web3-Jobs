@@ -162,7 +162,7 @@ The demand for [Blockchain Developers](/how-to-become-a-blockchain-developer) sp
 **Weeks 5-6:**
 
 - Deploy a mainnet project (using Polygon, Optimism).
-- Publish a second article that offers a technical deep dive.
+- Publish a second article that offers a technical closer look.
 - Apply to local or remote roles.
 - Start the KBA application process if pursuing that path.
 

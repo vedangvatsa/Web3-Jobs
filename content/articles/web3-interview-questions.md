@@ -45,12 +45,12 @@ Most teams run four to five stages. The exact order varies, but the pattern is c
 The recruiter checks location, compensation, availability, and baseline Web3 interest. Expect "Tell me about yourself" and "Why Web3." They also test if you can explain a concept simply without jargon.
 
 #### 2. Hiring manager interview, 30 to 45 minutes.
-The manager checks role fit. For technical roles, expect a light technical pass. For non-technical roles, expect a deep dive on past work with numbers and outcomes. Prepare two or three work stories with measurable results.
+The manager checks role fit. For technical roles, expect a light technical pass. For non-technical roles, expect a closer look on past work with numbers and outcomes. Prepare two or three work stories with measurable results.
 
 #### 3. Take-home or live exercise.
 Developers often get a 48 hour take-home. Common prompts from hiring managers: add a feature to a small DEX, write an ERC-20 with tests, or find bugs in a vulnerable staking contract. Review [common take-home assignments](/common-take-home-assignments-for-web3-developer-roles) before you start. Non-technical roles get a case: draft a launch plan, review a tokenomics memo, or write a partnership brief.
 
-#### 4. Technical or domain deep dive, 45 to 60 minutes.
+#### 4. Technical or domain closer look, 45 to 60 minutes.
 For engineers this is live coding plus system design. For other roles this is a case discussion and past work review.
 
 #### 5. Team and culture round, 30 to 45 minutes.

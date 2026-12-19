@@ -58,7 +58,7 @@ Attention from executives is limited. Therefore, structure your presentation to 
 4. **The Ask & The Plan (2-3 Minutes):** Clearly specify what you need from the executives. Detail the budget, headcount, or approval required, along with a high-level timeline.
  - *Example: "To proceed, we need a budget for the upcoming quarter and the assignment of one backend engineer. We aim to deliver Phase 1 within six weeks."*
 
-5. **Appendix/Deep Dive (For Q&A):** Prepare detailed slides as an appendix for specific questions regarding technical architecture, financial models, or user research. Present these only if asked.
+5. **Appendix/Closer look (For Q&A):** Prepare detailed slides as an appendix for specific questions regarding technical architecture, financial models, or user research. Present these only if asked.
 
 ## Step 3: Master the Data and the Story
 

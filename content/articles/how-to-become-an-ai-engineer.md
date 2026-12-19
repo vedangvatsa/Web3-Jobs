@@ -87,7 +87,7 @@ While degrees and certificates are valuable, a well-crafted [portfolio](/buildin
 | Classic Datasets | Create models to classify handwritten digits using the MNIST dataset or predict housing prices with the Boston Housing dataset. These serve as foundational projects in machine learning. |  |
 | Kaggle Competitions | Engage in data science competitions on Kaggle. Participation helps you tackle real-world problems and assess your skills against others. You don't need to win; showing your work holds value. |  |
 | Passion Projects | Choose datasets that interest you. If you enjoy sports, analyze game statistics; if music fascinates you, create a genre classifier. Personal projects are often the most rewarding and likely to be completed. |  |
-| Open Source Contributions | Contribute to smaller AI libraries on GitHub. Fixing bugs or adding features offers invaluable experience and enhances your visibility to employers. |  |
+| Open Source Contributions | Contribute to smaller AI libraries on GitHub. Fixing bugs or adding features offers useful experience and enhances your visibility to employers. |  |
 
 **Your GitHub profile serves as your [resume](/how-to-build-a-web3-resume-that-stands-out).
 

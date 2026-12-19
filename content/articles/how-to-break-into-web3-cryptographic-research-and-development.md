@@ -223,7 +223,7 @@ Because cryptographic talent is exceptionally scarce, compensation in Web3 crypt
 
 - **Profile**: Recognized authority in the cryptographic community with multiple tier-1 publications (IACR Crypto, Eurocrypt, Asiacrypt) and substantial contributions to production blockchain protocols.
 - **Responsibilities**: Setting the technical and cryptographic roadmap for foundational protocols, proving universal composability theorems, advising executive leadership on security and post-quantum migration, and serving as a public thought leader.
-- **Deliverables**: Architectural conception of novel proof systems, groundbreaking academic preprints, and safeguarding billions in economic security.
+- **Deliverables**: Architectural conception of novel proof systems, new academic preprints, and safeguarding billions in economic security.
 
 ---
 
@@ -304,7 +304,7 @@ To accelerate your preparation, immerse yourself in the following production lib
 
 ## The Road Ahead for Cryptographic R&D
 
-Cryptographic R&D in Web3 is evolving at an unprecedented pace. The coming decade will witness the practical deployment of:
+Cryptographic R&D in Web3 is evolving at an unmatched pace. The coming decade will witness the practical deployment of:
 
 - **Tower-Field and Multilinear SNARKs**: Architectures like [Binius](https://eprint.iacr.org/2023/1784) operating over 1-bit binary base fields, eliminating the need for expensive elliptic curve group arithmetic entirely.
 - **Post-Quantum Layer 1 Migrations**: Upgrading the core signature schemes and state commitment trees of major blockchains to quantum-resistant lattice alternatives.

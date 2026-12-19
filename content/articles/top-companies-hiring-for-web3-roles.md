@@ -50,7 +50,7 @@ These companies create user-facing products that bring Web3 to a broader audienc
 
 - **What they do:** A prominent and recognized [NFT](/what-are-nfts) marketplace in the world.
 - **Typical Roles:** Frontend/Backend Engineers, Mobile Engineers (iOS/Android), Product Managers, Data Analysts, Trust & Safety Specialists.
-- **Why work here:** Work at the intersection of crypto and culture, building a dominant platform that supports the creator economy.
+- **Why work here:** Work combining crypto and culture, building a dominant platform that supports the creator economy.
 
 **6. MetaMask (ConsenSys)**
 

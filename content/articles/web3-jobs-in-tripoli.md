@@ -117,7 +117,7 @@ Tripoli's crypto market stands out for several reasons:
 | Mid-Level | Significant income potential | Varies |
 | Senior | Significant income potential | Varies |
 
-**Your Unique Advantage:** Your intimate understanding of the Libyan P2P market is invaluable. International firms require someone who:
+**Your Unique Advantage:** Your intimate understanding of the Libyan P2P market is useful. International firms require someone who:
 - Knows local traders and market dynamics.
 - Understands regulatory nuances.
 - Can manage local challenges.

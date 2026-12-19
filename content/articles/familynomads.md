@@ -32,7 +32,7 @@ When assessing international destinations for family living, evaluate these non-
 ## 1. Valencia, Spain (The Premier European Family Base)
 - **Safety Rating:** 78 / 100
 - **Monthly Family Budget (Family of 3-4):** $3,200 - $4,200 / month
-- **Healthcare Quality:** World-class European public and private hospitals
+- **Healthcare Quality:** Top European public and private hospitals
 - **Key Neighborhoods:** [Ruzafa](/valencia), Benimaclet, El Pla del Real
 
 [Valencia](/valencia) is consistently ranked among the best cities in the world for family life. Spain's third-largest city offers a warm Mediterranean climate, flat topography, and exceptional pedestrian safety.
@@ -92,8 +92,8 @@ Children can spend their winters learning to ski and snowboard and their summers
 | **[Bansko](/bansko)** | Bulgaria | $1,800 - $2,400 | 76 | Homeschool co-ops, nature clubs | Regional clinics (Sofia 2h) |
 | **[Chiang Mai](/chiang-mai)**| Thailand | $2,200 - $3,000 | 79 | International & forest schools | Excellent (JCI Accredited) |
 | **[Bali](/bali)** | Indonesia | $2,500 - $3,500 | 71 | Green School, nature co-ops | Good (BIMC Clinic) |
-| **[Valencia](/valencia)** | Spain | $3,200 - $4,200 | 78 | British & Spanish bilingual | World-Class EU Standard |
-| **[Taipei](/taipei)** | Taiwan | $3,400 - $4,500 | 85 | American & European schools | World-Class Public System |
+| **[Valencia](/valencia)** | Spain | $3,200 - $4,200 | 78 | British & Spanish bilingual | Top EU Standard |
+| **[Taipei](/taipei)** | Taiwan | $3,400 - $4,500 | 85 | American & European schools | Top Public System |
 
 ---
 

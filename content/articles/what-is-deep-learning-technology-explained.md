@@ -100,7 +100,7 @@ Technical Foundation
 
 **Adopt a systematic approach to challenges: define the problem, research possible solutions, evaluate options, implement, and measure outcomes. This framework applies to both technical and non-technical issues.** Learning Agility
 
-**The capacity to swiftly learn new skills is invaluable in fast-paced fields. Engage in hands-on learning rather than passive consumption of content.** Emotional Intelligence
+**The capacity to swiftly learn new skills is useful in fast-paced fields. Engage in hands-on learning rather than passive consumption of content.** Emotional Intelligence
 
 Understanding and managing your emotions, as well as recognizing those of others, significantly enhances your effectiveness in teamwork and negotiations.
 

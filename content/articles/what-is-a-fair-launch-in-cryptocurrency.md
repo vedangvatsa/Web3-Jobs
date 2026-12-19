@@ -163,7 +163,7 @@ When a protocol announces a community airdrop or fair distribution based on user
 To protect token distributions from automated exploitation, modern protocols integrate decentralized identity and anti-Sybil infrastructures:
 
 1. [Gitcoin Passport](https://passport.gitcoin.co): Aggregates verifiable credentials (such as GitHub commits, ENS domains, Google accounts, and on-chain tenure) into a cryptographic anti-Sybil score.
-2. Zero-Knowledge Proof of Humanity: Protocols utilizing [Worldcoin](https://worldcoin.org) or [Proof of Humanity](https://proofofhumanity.id) verify uniqueness through zero-knowledge biometric or web-of-trust proofs without revealing personal identity.
+2. Zero-Knowledge Proof of Humanity: Protocols using [Worldcoin](https://worldcoin.org) or [Proof of Humanity](https://proofofhumanity.id) verify uniqueness through zero-knowledge biometric or web-of-trust proofs without revealing personal identity.
 3. On-Chain Graph Clustering: Analytics algorithms track wallet transaction graphs, identifying and blacklisting clusters that share common funding sources or execute identical transaction timestamps.
 
 ## Legal and Regulatory Architecture: The SEC Howey Framework

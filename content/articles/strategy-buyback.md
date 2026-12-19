@@ -25,7 +25,7 @@ The week's bitcoin purchase was funded mostly with stock sales. The [release](ht
 
 The company keeps two separate dollar buckets for different purposes. A USD Reserve meant to cover preferred dividends and debt interest stood at 4.88 billion dollars as of Oct. 11, while USD Cash for broader uses including bitcoin buys and capital moves stood at 640.5 million dollars.
 
-Both the buyback and the bitcoin purchase fall in the Oct. 5 to Oct. 11 window, [the release shows](https://unchainedcrypto.com/strategy-spends-192-million-buying-back-its-preferred-stock-nearly-nine-times-its-bitcoin-buy/). Traders on the Myriad prediction market put only a 5 percent chance on Strategy holdings passing one million BTC before 2027, [according to the coverage](https://decrypt.co/380677/strategy-scoops-up-21-5m-in-bitcoin-buys-back-192m-in-strc).
+Both the buyback and the bitcoin purchase fall in the Oct. 5 to Oct. 11 window, [the release shows](https://unchainedcrypto.com/strategy-spends-192-million-buying-back-its-preferred-stock-nearly-nine-times-its-bitcoin-buy/). Traders on the Many prediction market put only a 5 percent chance on Strategy holdings passing one million BTC before 2027, [according to the coverage](https://decrypt.co/380677/strategy-scoops-up-21-5m-in-bitcoin-buys-back-192m-in-strc).
 
 The pattern extends a shift that has been building for weeks. In the prior week Strategy bought 29 million dollars in bitcoin and repurchased 176 million dollars of STRC, while posting a 21 billion dollar third-quarter gain. Chief executive Phong Le defended selling bitcoin as the right trade in September, weeks before the firm set a new holdings record at the end of that month with a 143 million dollar purchase, Decrypt wrote.
 

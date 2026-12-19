@@ -26,7 +26,7 @@ Your previous career has equipped you with valuable skills. These transferable s
 | Problem-Solving | Ability to analyze complex problems and devise creative solutions. |
 | Data Analysis | Expertise in using data to inform decisions and strategies. |
 
-Compile a list of your top transferable skills. Consider how these skills can be applied in your target industry. For example, strong communication skills are invaluable in marketing, customer service, or any role that involves stakeholder interaction.
+Compile a list of your top transferable skills. Consider how these skills can be applied in your target industry. For example, strong communication skills are useful in marketing, customer service, or any role that involves stakeholder interaction.
 
 ### 2. Rebrand Your Resume and LinkedIn Profile
 
@@ -50,7 +50,7 @@ Building a network is essential when transitioning to a new industry. Relationsh
 
 * **Conduct Informational Interviews:** Reach out to professionals in your desired industry via LinkedIn. Request short, 15-minute conversations to learn about their experiences and gather advice.
 * **Attend Industry Events:** Participate in meetups, webinars, and conferences, both online and in-person. These events provide opportunities to learn and connect with industry insiders.
-* **Identify a Mentor:** A mentor who has successfully transitioned to your target industry can provide invaluable guidance and support throughout your journey.
+* **Identify a Mentor:** A mentor who has successfully transitioned to your target industry can provide useful guidance and support throughout your journey.
 
 ### 5. Craft a Compelling Career Change Narrative
 

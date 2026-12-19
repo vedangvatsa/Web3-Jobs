@@ -353,7 +353,7 @@ Even the most robust decentralized oracle network can experience edge-case anoma
 +---------------------------------------------------------------------------------+
 ```
 
-Protocols such as [Liquity Protocol](https://www.liquity.org) popularized dual-oracle architectures in their decentralized borrowing protocol. Liquity utilizes Chainlink as its primary feed and [Tellor Oracle](https://tellor.io) as an automated secondary fallback. 
+Protocols such as [Liquity Protocol](https://www.liquity.org) popularized dual-oracle architectures in their decentralized borrowing protocol. Liquity uses Chainlink as its primary feed and [Tellor Oracle](https://tellor.io) as an automated secondary fallback. 
 
 If the primary oracle halts updates, reports a value outside historical volatility bands, or diverges from the secondary oracle by more than a predefined threshold, the smart contract automatically engages circuit-breaker protections. Liquidations and debt issuance are paused until price feeds reconverge, protecting borrowers from predatory liquidation cascades.
 
@@ -384,7 +384,7 @@ The critical importance of oracle defensive engineering is underscored by notabl
 
 ### 1. The Mango Markets Spot Oracle Manipulation
 
-In October 2022, [Mango Markets on Solana](https://solana.com) was exploited for $\$114 	ext{ million}$. The attacker utilized two accounts funded with USDC to take opposing massive positions in the illiquid MNGO perpetual market. By aggressively dumping millions of USDC into the underlying spot market on the [Serum DEX](https://projectserum.com), the attacker spiked the spot price of MNGO from $\$0.038$ to $\$0.91$ in minutes. 
+In October 2022, [Mango Markets on Solana](https://solana.com) was exploited for $\$114 	ext{ million}$. The attacker used two accounts funded with USDC to take opposing massive positions in the illiquid MNGO perpetual market. By aggressively dumping millions of USDC into the underlying spot market on the [Serum DEX](https://projectserum.com), the attacker spiked the spot price of MNGO from $\$0.038$ to $\$0.91$ in minutes. 
 
 Because the Mango risk engine calculated account equity based directly on this warped spot oracle, the attacker account showed unrealized collateral value exceeding $\$400 	ext{ million}$. The attacker borrowed genuine assets (SOL, BTC, USDT) against this paper collateral, draining the protocol reserves before the price crashed back to equilibrium. 
 
@@ -404,7 +404,7 @@ Securing oracle consumption requires integrating automated testing into the cont
 
 - **Static Analysis with Slither**: Maintained by [Trail of Bits Crytic](https://github.com/crytic/slither), Slither features automated detectors that flag unvalidated oracle calls and unsafe spot arithmetic.
 - **Symbolic Execution with Mythril**: Developed by [Consensys Software](https://github.com/Consensys/mythril), Mythril tests smart contract bytecode for assertion violations and reentrancy loops that intersect with oracle price updates.
-- **Client-Side Simulation Libraries**: Toolchains like [Viem](https://viem.sh) and [Ethers.js](https://docs.ethers.org) facilitate pre-flight transaction simulations, verifying that user transactions execute against expected price bounds before broadcasting calldata to public mempools.
+- **Client-Side Simulation Libraries**: Toolchains like [Viem](https://viem.sh) and [Ethers.js](https://docs.ethers.org) enable pre-flight transaction simulations, verifying that user transactions execute against expected price bounds before broadcasting calldata to public mempools.
 - **Comprehensive Cross-Chain Messaging**: Securing cross-chain oracle feeds across [Optimism Bedrock](https://optimism.io) and [Base Protocol](https://base.org) via verifiable messaging layers like [Chainlink CCIP](https://chain.link/cross-chain) and [Wormhole](https://wormhole.com).
 
 ## Security Auditing Checklist for Oracle Integrations

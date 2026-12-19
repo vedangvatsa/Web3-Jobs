@@ -72,7 +72,7 @@ Building these competencies is vital for success in any career, whether in [Web3
 | Technical Foundation | Essential | Familiarity with technical concepts relevant to your field is non-negotiable. You do not need to be an expert, but foundational knowledge can prevent mistakes. |
 | Communication Excellence | Highly Valuable | The ability to articulate complex ideas clearly sets you apart. Practice writing emails, documentation, and presentations to enhance this skill. |
 | Problem-Solving Methodology | Critical | Tackle problems systematically: define the issue, research solutions, evaluate options, implement, and measure outcomes. This framework applies to various challenges. |
-| Learning Agility | Key Asset | In fast-paced environments, the ability to acquire new skills rapidly is invaluable. Engage in hands-on learning rather than passively consuming content. |
+| Learning Agility | Key Asset | In fast-paced environments, the ability to acquire new skills rapidly is useful. Engage in hands-on learning rather than passively consuming content. |
 | Emotional Intelligence | Determines Team Effectiveness | The ability to manage your emotions and understand others significantly influences your effectiveness in collaboration and negotiations. |
 
 ## Development Roadmap

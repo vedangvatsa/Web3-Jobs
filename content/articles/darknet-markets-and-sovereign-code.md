@@ -75,7 +75,7 @@ Furthermore, early darknet platforms relied on PGP (Pretty Good Privacy) asymmet
 
 In February 2011, Ross Ulbricht launched Silk Road under the administrator pseudonym Dread Pirate Roberts.
 
-As documented in official trial exhibits from [United States v. Ross Ulbricht (2015)](https://www.justice.gov), the platform grew rapidly, facilitating over 1.2 million commercial transactions valued at more than 9.5 million BTC between 2011 and October 2013.
+As documented in official trial exhibits from [United States v. Ross Ulbricht (2015)](https://www.justice.gov), the platform grew rapidly, enabling over 1.2 million commercial transactions valued at more than 9.5 million BTC between 2011 and October 2013.
 
 Despite leveraging Tor's location privacy and Bitcoin's pseudonymity, Silk Road contained three critical architectural vulnerabilities:
 

@@ -64,7 +64,7 @@ Empirical research from [Spindl Web3 attribution platform](https://spindl.xyz/),
 Modern go-to-market strategy replaces unconstrained token emissions with structured economic alignment:
 1. Dynamic emission curves: Token distributions must adjust automatically based on protocol fee revenue and market utilization. If protocol volume declines, emissions taper to protect treasury reserves.
 2. Time-weighted governance locking: Borrowing from the veToken model, protocols require liquidity providers to lock tokens for extended periods (ranging from six months to four years) to unlock maximum fee share and voting weight. Time-locks filter out short-term speculators in favor of long-term protocol partners.
-3. Protocol-Owned Liquidity (POL): Rather than renting liquidity forever through inflationary token emissions, protocols utilize mechanisms to acquire their own liquidity pool shares. Owning protocol liquidity guarantees baseline market depth, eliminates mercenary withdrawal risks, and captures trading fees directly into the protocol treasury.
+3. Protocol-Owned Liquidity (POL): Rather than renting liquidity forever through inflationary token emissions, protocols use mechanisms to acquire their own liquidity pool shares. Owning protocol liquidity guarantees baseline market depth, eliminates mercenary withdrawal risks, and captures trading fees directly into the protocol treasury.
 
 Guidance from [Variant Fund token distribution design](https://variant.fund/writing/token-distribution-design) and [a16z crypto State of Crypto Report 2024](https://a16zcrypto.com/posts/article/state-of-crypto-report-2024/) stresses that token incentives should function as a catalyst for genuine network effects rather than a permanent substitute for product utility.
 

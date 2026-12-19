@@ -75,7 +75,7 @@ Short, specific writing proves you can explain. In remote-first Web3 teams, that
 
 Good formats:
 
-- Protocol deep dive: walk through a contract you studied, its access pattern, and one trade-off you found.
+- Protocol closer look: walk through a contract you studied, its access pattern, and one trade-off you found.
 - Security note: a post-mortem on an exploit, the invariant that broke, and a regression test you added.
 - Build log: why you picked Foundry over Hardhat, or viem over web3.js, and what failed during setup.
 - Dune analysis: one chart, one query link, one paragraph on what changed and why it matters.

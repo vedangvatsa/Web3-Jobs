@@ -17,7 +17,7 @@ While the consumer-oriented Web3 scene in Djibouti City is still developing, sig
 
 ### Geographic and Economic Positioning
 
-Djibouti's location is its most significant asset in the Web3 sector. Positioned at the intersection of the Red Sea and the Indian Ocean, it controls one of the most critical shipping lanes worldwide. A significant portion of global trade traverses the waters near Djibouti. The Port of Djibouti itself manages a substantial number of containers each year, establishing it as one of Africa's busiest ports.
+Djibouti's location is its most significant asset in the Web3 sector. Positioned combining the Red Sea and the Indian Ocean, it controls one of the most critical shipping lanes worldwide. A significant portion of global trade traverses the waters near Djibouti. The Port of Djibouti itself manages a substantial number of containers each year, establishing it as one of Africa's busiest ports.
 
 **The Blockchain Opportunity:** Traditional maritime trade often involves numerous intermediaries, extensive paperwork, and manual verification processes. A shipment from Shanghai to Ethiopia may necessitate:
 - More than 10 different parties (including shippers, customs agents, port authorities, insurance companies, and banks)
@@ -245,7 +245,7 @@ Focus your network on decision-makers within Djibouti's economy.
 - Reach out directly to DPFZA with specific proposals.
 - Connect with international organizations operating in Djibouti.
 
-**Use:** If you are from Djibouti or the surrounding region, your local understanding is invaluable.
+**Use:** If you are from Djibouti or the surrounding region, your local understanding is useful.
 
 ### Step 3: Build Enterprise-Focused Skills
 
