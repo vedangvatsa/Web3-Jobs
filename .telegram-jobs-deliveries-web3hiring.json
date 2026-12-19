@@ -20495,5 +20495,120 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 275,
     "sentAt": "2026-12-19T13:01:28.539Z"
+  },
+  "0a36e73d-278a-4b98-b4cf-f629ffe2a3e3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T22:28:30.144Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5059048101",
+          "title": "Compliance Training Specialist",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5059048101",
+          "date": "2026-12-18T02:35:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+          "department": "Core Compliance",
+          "active": true,
+          "slug": "cmp432",
+          "dateVerified": true
+        },
+        "key": "5059048101",
+        "slug": "cmp432",
+        "url": "https://hashtagweb3.com/cmp432?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Compliance Training Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8959801002",
+          "title": "Investor Relations - Analyst / Associate",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959801002",
+          "date": "2026-12-03T05:14:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Lisbon, Portugal",
+          "department": "Investor Relations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso196"
+        },
+        "key": "8959801002",
+        "slug": "aso196",
+        "url": "https://hashtagweb3.com/aso196?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Investor Relations"
+      },
+      {
+        "snapshot": {
+          "id": "5042946101",
+          "title": "Process Owner - Regional & Business Unit Governance",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042946101",
+          "date": "2026-12-04T06:59:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE",
+          "department": "Centralised Operations Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "porb"
+        },
+        "key": "5042946101",
+        "slug": "porb",
+        "url": "https://hashtagweb3.com/porb?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Process Owner"
+      },
+      {
+        "snapshot": {
+          "id": "8329091",
+          "title": "Software Engineer, Developer Infrastructure",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
+          "date": "2026-12-01T21:18:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA",
+          "department": "Engineering Excellence",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "infra59"
+        },
+        "key": "8329091",
+        "slug": "infra59",
+        "url": "https://hashtagweb3.com/infra59?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8398395",
+          "title": "Account Executive - LATAM (Hunter)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8398395",
+          "date": "2026-12-15T13:15:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Mexico City, MX",
+          "department": "1175 Enterprise - Account Executives (NA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls754"
+        },
+        "key": "8398395",
+        "slug": "sls754",
+        "url": "https://hashtagweb3.com/sls754?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/cmp432?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Training Specialist</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso196?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Investor Relations - Analyst</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/porb?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional &amp; Business Unit Governance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/infra59?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Developer Infrastructure</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls754?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>",
+    "slotKey": "2026-12-19:evening"
   }
 }
