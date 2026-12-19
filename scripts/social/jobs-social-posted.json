@@ -322677,7 +322677,8 @@
       },
       "account": "channel:build",
       "attemptId": "fef56dbd-d0db-41cd-a1e2-42bc051f5ecb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1def25747487fde51e57744537f6d1549c7ecdba"
     }
   ]
 }
