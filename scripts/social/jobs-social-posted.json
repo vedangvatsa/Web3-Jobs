@@ -321000,7 +321000,8 @@
       },
       "account": "channel:base",
       "attemptId": "5a02ca5c-8fc0-43b6-ad74-fc1e400e6480",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2753d94c2740aedc6f997afc64fc14561fd11a82"
     }
   ]
 }
