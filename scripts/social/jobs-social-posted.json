@@ -322887,7 +322887,8 @@
       },
       "account": "channel:ai",
       "attemptId": "4b9ffd33-8a7f-4cbf-9082-df953e5df1b2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1929cdd1ae810201484c3dca867dcda2dfca654e"
     }
   ]
 }
