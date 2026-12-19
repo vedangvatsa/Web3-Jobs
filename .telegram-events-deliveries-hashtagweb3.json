@@ -3355,5 +3355,48 @@
     "slotKey": "2026-12-19:morning",
     "messageId": 156798,
     "sentAt": "2026-12-19T09:36:49.263Z"
+  },
+  "e177b45f-b690-4db3-a38b-bb92c9a3e11d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T13:01:10.672Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-global-game-connect",
+        "slug": "global-game-connect-colombo",
+        "name": "GLOBAL GAME CONNECT 2027",
+        "startDate": "2027-03-24T09:00:00.000Z",
+        "keys": [
+          "premier-global-game-connect",
+          "page:global-game-connect-colombo:2027-03-24",
+          "url:ggcgame.com/zh-tw:2027-03-24",
+          "event:globalgameconnect2027:2027-03-24:colombo"
+        ]
+      },
+      {
+        "id": "premier-ethdenver-2027",
+        "slug": "ethdenver-2027",
+        "name": "ETHDenver 10",
+        "startDate": "2027-03-24T09:00:00.000Z",
+        "keys": [
+          "premier-ethdenver-2027",
+          "page:ethdenver-2027:2027-03-24",
+          "event:ethdenver10:2027-03-24:denver"
+        ]
+      },
+      {
+        "id": "premier-bitblockboom",
+        "slug": "bitblockboom-fort-worth",
+        "name": "BitBlockBoom 2027",
+        "startDate": "2027-04-01T09:00:00.000Z",
+        "keys": [
+          "premier-bitblockboom",
+          "page:bitblockboom-fort-worth:2027-04-01",
+          "event:bitblockboom2027:2027-04-01:fort worth"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-19:afternoon"
   }
 }
