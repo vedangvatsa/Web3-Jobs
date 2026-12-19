@@ -305136,9 +305136,9 @@
         "The Defiant"
       ],
       "id": "ee9ea6a8f843cfd7adbd",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T17:52:03.000Z",
       "lastSeenAt": "2026-12-19T02:02:06.850Z",
       "articleSlug": "au10tixcut",
@@ -305164,7 +305164,29 @@
         "updatedAt": "2026-12-19T02:06:54.134Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Rechecked all three sources: Decrypt and BeInCrypto reporting plus the AU10TIX Dec 5 primary disclosure. Verified quotes, the Nov 25 detection date, the 23-day disclosure gap, and the Wikimedia image credit for Steve Jennings under CC BY 2.0 dated Sept 7 2018. Reduced BeInCrypto naming from four mentions to three. Quality, formatting and typecheck audits are clean for this file; all cited links return HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/coinbase-data-breach-customer-id-records/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.au10tix.com/blog/security-incident-update/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2018_-_Day_3_-_194_(30671213538).jpg",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-19T02:29:00.013Z",
+      "lastReviewedDay": "2026-12-19"
     },
     "49fd06b6153e64cf501e": {
       "source": "CryptoSlate",
@@ -594871,6 +594893,31 @@
             "Find independent reporting confirming the event in: Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "ee9ea6a8f843cfd7adbd": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Rechecked all three sources: Decrypt and BeInCrypto reporting plus the AU10TIX Dec 5 primary disclosure. Verified quotes, the Nov 25 detection date, the 23-day disclosure gap, and the Wikimedia image credit for Steve Jennings under CC BY 2.0 dated Sept 7 2018. Reduced BeInCrypto naming from four mentions to three. Quality, formatting and typecheck audits are clean for this file; all cited links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/coinbase-data-breach-customer-id-records/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.au10tix.com/blog/security-incident-update/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2018_-_Day_3_-_194_(30671213538).jpg",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-19T02:29:00.013Z",
+          "articleSlug": "au10tixcut"
         }
       },
       "baselineSlugs": [
