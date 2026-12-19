@@ -326547,6 +326547,40 @@
       "attemptId": "b80c42ad-77f4-4153-9852-d579ad60c6ad",
       "verification": "verified",
       "postId": "0x3d48102678c60c72246bc66a9873ea4adf3d684b"
+    },
+    {
+      "slug": "eng1289",
+      "company": "Luno",
+      "title": "Senior Site Reliability Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T22:30:02.848Z",
+      "expectedText": "Luno is hiring Senior Site Reliability Engineer\n\nhttps://hashtagweb3.com/eng1289/fc",
+      "snapshot": {
+        "id": "8487027",
+        "title": "Senior Site Reliability Engineer",
+        "company": "Luno",
+        "link": "https://job-boards.greenhouse.io/luno/jobs/8487027",
+        "date": "2026-12-15T04:25:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Luno [luno]",
+        "location": "Jakarta",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1289"
+      },
+      "payload": {
+        "text": "Luno is hiring Senior Site Reliability Engineer\n\nhttps://hashtagweb3.com/eng1289/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1289/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "1d6333d5-620c-48d7-ab52-482cdcffcea7",
+      "verification": "creating"
     }
   ]
 }
