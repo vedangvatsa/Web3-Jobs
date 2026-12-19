@@ -321994,7 +321994,8 @@
       },
       "account": "channel:solana",
       "attemptId": "7219cc99-bb23-44fd-965c-9865ad991660",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf108833f870ccc209af212868e24b0374b808a22"
     }
   ]
 }
