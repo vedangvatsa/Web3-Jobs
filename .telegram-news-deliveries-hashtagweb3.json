@@ -3101,5 +3101,36 @@
     "slotKey": "2026-12-18:evening",
     "messageId": 156797,
     "sentAt": "2026-12-18T19:44:09.321Z"
+  },
+  "7884bc75-9ee7-489a-b2b8-b37ea8c523cb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T09:45:44.943Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "South Korea Plans New Foreign Exchange Rules for Stablecoins",
+        "summary": "The central bank intends to amend foreign exchange laws this year to regulate stablecoins as a payment method.",
+        "link": "https://hashtagweb3.com/bokforex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of Korea Sets Out Stablecoin Forex Law Plan in Audit Filing"
+      },
+      {
+        "index": -1,
+        "headline": "Dogecoin Labs forms to unify ecosystem wallet and tools",
+        "summary": "Jordan Jefferson leads the new entity managing MyDoge, DogeOS, and Such App merchant services.",
+        "link": "https://hashtagweb3.com/dogecoinlabs?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Dogecoin Labs launches to consolidate MyDoge, DogeOS and merchant tools"
+      },
+      {
+        "index": -1,
+        "headline": "ACINQ Releases Second Eclair Security Update in Five Days",
+        "summary": "Node operators are urged to update to fix peer-exploitable flaws and block a browser-based attack vector.",
+        "link": "https://hashtagweb3.com/eclairpatches?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Eclair ships second Lightning security patch in five days"
+      }
+    ],
+    "slotKey": "2026-12-19:morning"
   }
 }
