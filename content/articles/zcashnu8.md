@@ -19,3 +19,5 @@ The activation lands on the same day Bittensor scheduled its own post-quantum ke
 Activated on December 17, 2026 at block height **3,685,000**, **Zcash NU8** introduced **Bonsai**—a hash-based signature scheme from the SPHINCS family—allowing users to voluntarily migrate funds from legacy elliptic-curve transparent addresses to quantum-resistant transparent addresses.
 
 NU8 also closed the older **Sapling shielded pool** to new deposits while keeping withdrawals open so users can move funds to newer pools. In addition, the upgrade rolled out **v7 transactions** with explicit on-chain fee recording (such as a 4,000-zatoshi minimum for single-key post-quantum transfers) and reallocated an 8% block subsidy stream from Zcash Community Grants into a new *Future Dev and Legal Defense Fund Lockbox*.
+
+NU8 also introduced a voluntary supply-reduction mechanism requiring designated committees to remove specified amounts of ZEC from circulation, marking one of the first live post-quantum security rollouts on a major public blockchain.

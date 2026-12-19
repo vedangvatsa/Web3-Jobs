@@ -21,3 +21,5 @@ According to **TRM Labs** and **Chainalysis**, North Korea-linked hackers stole 
 The bulk of the total came from the October 29, 2026 breach of **Binance**, in which roughly **$6.36 billion to $6.4 billion** was drained across 10 blockchains in about 20 minutes. US law enforcement, including the FBI, attributed the attack to state-backed DPRK units such as **TraderTraitor**, noting their use of fake job-interview social engineering and automated laundering pipelines across cross-chain bridges and privacy tools.
 
 Despite international sanctions, Pyongyang’s denials, and multi-billion-dollar freezes coordinated by exchanges and law enforcement, DPRK cyber units remain the largest single source of crypto-theft losses globally.
+
+Even after excluding the Binance outlier, security researchers reported that baseline DeFi exploits and automated AI-assisted attacks continued to climb compared with prior years.

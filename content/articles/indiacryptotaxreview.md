@@ -21,3 +21,5 @@ Parliamentary Standing Committee on Finance Chairman Bhartruhari Mahtab stated t
 At the same time, the committee urged a time-bound assessment of India’s Virtual Digital Asset (VDA) tax regime—specifically the **30% flat tax** on gains (with no loss offsetting) and the **1% TDS** on transactions—citing user migration to offshore exchanges despite roughly 691,000 taxpayers reporting VDAs for AY 2025–26. The draft report, informed by consultations with the RBI, Ministry of Corporate Affairs, Department of Revenue, and the Bharat Web3 Association, will be tabled in Parliament’s Winter Session.
 
 Lawmakers noted that while roughly 691,000 taxpayers reported VDA income for AY 2025–26, high transaction taxes have pushed domestic trading volume toward offshore platforms.
+
+The panel recommended evaluating whether rationalizing rates or thresholds could improve compliance without weakening enforcement.
