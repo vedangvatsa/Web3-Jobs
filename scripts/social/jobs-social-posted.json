@@ -324613,7 +324613,8 @@
       },
       "account": "channel:growth",
       "attemptId": "0e88995d-c91e-43b1-a4b5-c7f4be897347",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x78d506bc37f14d85dc6f0be6c3170e4263d7334e"
     }
   ]
 }
