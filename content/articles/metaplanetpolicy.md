@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Int
 category: News
 data-ai-hint: stock exchange trading floor
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-06'
+lastUpdated: '2026-12-20'
 ---
 
 Metaplanet published a revised capital allocation policy on Dec. 4 that lets the Tokyo-listed treasury company sell part of its bitcoin, and it dropped the goal of holding 100,000 BTC by the end of this year. The new principle says the company "may sell a portion of its Bitcoin holdings," sized as a guideline at about 15% of the bitcoin the group held on the date of the revision, according to the [policy notice](https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf) and [Unchained's report on it](https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal).

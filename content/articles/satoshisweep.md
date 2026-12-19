@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Avalon3_single.jpg
 category: News
 data-ai-hint: bitcoin mining hardware
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-06'
+lastUpdated: '2026-12-20'
 ---
 
 Owners swept 1,350 bitcoin out of 27 block rewards that had sat untouched since they were mined nearly 17 years ago, according to an [Unchained count of on-chain transactions](https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/) as of 2:26 p.m. ET on Dec. 3. The rewards, 50 BTC apiece, came from blocks 29,989 through 33,935, mined between Dec. 16, 2009 and Jan. 10, 2010, and were worth about $69 million at bitcoin's CoinGecko price of $51,372 at 3:03 p.m. ET.

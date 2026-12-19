@@ -7,7 +7,7 @@ imageCaption: "Financial district in Tokyo, center of Japanese government bond m
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_extension_part_2010.jpg
 category: News
 publishedDate: '2026-11-26'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 Standard Chartered analysts project that Japan's push into tokenized government and corporate bonds could serve as a major catalyst for the global real-world asset (RWA) market, helping drive total tokenized asset value toward $2 trillion.

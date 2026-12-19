@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cloudflare_office_entran
 category: News
 data-ai-hint: cloudflare office entrance
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-06'
+lastUpdated: '2026-12-20'
 ---
 
 Cloudflare on Dec. 3 said it will finish moving its products and internal infrastructure to post-quantum cryptography by the end of 2027, two years earlier than the 2029 target the company set earlier this year. In a [blog post](https://blog.cloudflare.com/project-quantum-leap) titled "Project Quantum Leap," authors JP Aumasson, Mari Galicer, Sharon Goldberg and John Graham-Cumming wrote that every system that depends on RSA or elliptic-curve cryptography will switch to post-quantum algorithms on the new schedule.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo%20Blockchain%20Mira
 category: News
 data-ai-hint: bitcoin mining facility
 publishedDate: '2026-12-13'
-lastUpdated: '2026-12-13'
+lastUpdated: '2026-12-20'
 ---
 
 Bitcoin's mining difficulty fell 7.18% in the network's latest retarget, lowering the work required to win block rewards on December 12 as miner revenue per unit of computing power sat at record lows. The change took effect at block 979,776, mined at 07:16 UTC, and brought difficulty down from 145.09 trillion to 134.68 trillion, according to [mempool.space adjustment data](https://mempool.space/api/v1/mining/difficulty-adjustments/1y).

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Binance_t-shirt_and_bag_
 category: News
 data-ai-hint: binance merchandise
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-01'
+lastUpdated: '2026-12-20'
 ---
 
 The IBS token of BNB Chain project Pots Money lost nearly all of its liquidity on Nov. 29 when a privileged governance account minted 1 billion new tokens and sold them into the project's USDT pool in two transactions about a minute apart. [Cointelegraph](https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain) put the haul at about $5.71 million in Tether's USDT, and said the token afterwards fell 100%.

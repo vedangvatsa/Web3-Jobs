@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrun
 category: News
 data-ai-hint: conference speaker ethereum
 publishedDate: '2026-12-07'
-lastUpdated: '2026-12-07'
+lastUpdated: '2026-12-20'
 ---
 
 Ethereum Foundation researchers Justin Drake and Antonio Sanso published a security warning on Dec. 6 saying the BN254 elliptic curve, which underpins Tornado Cash and other zero-knowledge systems, must now be treated as insecure. "BN254 should now be treated as insecure, including against classical, non-quantum attackers," the pair wrote in the [foundation post](https://blog.ethereum.org/2026/12/06/bn254-security-warning), widening the risk beyond the quantum-computing fears that have roiled crypto markets all week.

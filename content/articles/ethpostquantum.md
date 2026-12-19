@@ -7,7 +7,7 @@ imageCaption: "Vitalik Buterin speaking on Ethereum core research and developmen
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg
 category: News
 publishedDate: '2026-11-26'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 The Ethereum Foundation has doubled the size of its internal security team as part of a multi-year effort to prepare the Ethereum protocol for post-quantum cryptography.

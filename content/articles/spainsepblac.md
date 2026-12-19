@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Ma
 category: News
 data-ai-hint: central bank building
 publishedDate: '2026-11-29'
-lastUpdated: '2026-11-29'
+lastUpdated: '2026-12-20'
 ---
 
 Spain's financial intelligence unit can freeze crypto accounts on its own authority, without first obtaining a judge's approval, under a royal decree-law published in the country's official gazette on Wednesday. The measure sits inside Royal Decree-Law 44/2026, a wider decree that mostly deals with consumer credit contracts and the sale of bad loan portfolios, and it adds an Article 46 bis to Spain's 2010 anti-money laundering law, letting the Executive Service of the Commission for the Prevention of Money Laundering and Monetary Offenses, known as Sepblac, suspend or refuse to authorize a transaction in progress, [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts).

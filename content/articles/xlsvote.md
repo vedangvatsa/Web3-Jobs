@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_cente
 category: News
 data-ai-hint: data center server racks
 publishedDate: '2026-11-30'
-lastUpdated: '2026-11-30'
+lastUpdated: '2026-12-20'
 ---
 
 Native lending on the XRP Ledger cleared its validator vote on Nov. 27 and now faces a two-week countdown that would switch the feature on no earlier than Dec. 11. The LendingProtocol amendment, known as XLS-66, drew 30 of 35 validator votes, about 85.7%, which Crypto Briefing [reported](https://cryptobriefing.com/xrp-ledger-lendingprotocol-amendment-dec-11/) on Nov. 28. That crosses the 80% bar the network requires and starts a mandatory 14-day window.

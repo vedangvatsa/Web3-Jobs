@@ -8,7 +8,7 @@ description: >-
 category: Career Guides
 data-ai-hint: finding mentor
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ## How to Find a Mentor at a New Company
 

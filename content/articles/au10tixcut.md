@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2018_
 category: News
 data-ai-hint: Coinbase CEO onstage at conference
 publishedDate: '2026-12-19'
-lastUpdated: '2026-12-19'
+lastUpdated: '2026-12-20'
 ---
 
 Coinbase has ended its relationship with identity verification provider AU10TIX after a security incident at the vendor involved data belonging to an undisclosed number of the exchange's customers, the company said on Friday. Coinbase said it notified affected customers directly and had already moved its identity checks to another provider.

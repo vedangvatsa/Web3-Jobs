@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Co-founder_and_CEO_of_Cl
 category: News
 data-ai-hint: executive speaking conference
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-03'
+lastUpdated: '2026-12-20'
 ---
 
 Eight of the largest technology companies in the United States signed a joint statement on Dec. 2 endorsing the government's push to move to post-quantum cryptography. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published the same two-sentence text on their own sites, with [Anthropic's page](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) dated Dec. 2 under its Security category.

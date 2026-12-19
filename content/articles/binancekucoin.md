@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Justus%20Lipsius%20EU%20
 category: News
 data-ai-hint: eu council building brussels
 publishedDate: '2026-12-19'
-lastUpdated: '2026-12-19'
+lastUpdated: '2026-12-20'
 ---
 
 Binance said on Friday it would no longer process transactions involving KuCoin Global and 15 other platforms targeted by the European Union's latest sanctions package against Russia, according to [Cointelegraph](https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions). The restrictions bar users from directly or indirectly sending funds to, receiving funds from, or otherwise engaging in transactions through Binance with entities subject to EU transaction bans or asset freezes.

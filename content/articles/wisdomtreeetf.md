@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.
 category: News
 data-ai-hint: sec headquarters facade
 publishedDate: '2026-12-16'
-lastUpdated: '2026-12-16'
+lastUpdated: '2026-12-20'
 ---
 
 Staff at the Securities and Exchange Commission's Division of Investment Management issued a no-action letter on Dec. 15, 2026 to WisdomTree covering a fund that would issue the same ETF shares both through ordinary market plumbing and as blockchain tokens. The [response letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526) answers a request from Ryan M. Louvar, chief legal officer and head of business and legal affairs at WisdomTree Onchain, and applies to the WisdomTree 500 Digital ETF, a series of the WisdomTree Digital Trust.

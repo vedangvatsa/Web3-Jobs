@@ -5,7 +5,7 @@ description: India's Parliamentary Standing Committee on Finance advised against
 category: News
 data-ai-hint: india crypto regulation tax
 publishedDate: '2026-12-17'
-lastUpdated: '2026-12-17'
+lastUpdated: '2026-12-20'
 ---
 
 India's Parliamentary Standing Committee on Finance has adopted a draft report on virtual digital assets (VDAs), recommending against the immediate legalization of cryptocurrencies while urging a comprehensive review of the country's tax regime.

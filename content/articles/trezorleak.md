@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:10elqpi.jpg
 category: News
 data-ai-hint: trezor hardware wallet
 publishedDate: '2026-12-15'
-lastUpdated: '2026-12-15'
+lastUpdated: '2026-12-20'
 ---
 
 Hardware wallet maker Trezor said on Monday that its shipping partner Skladon confirmed two additional data leaks covering 114,133 customers, expanding a breach the company first disclosed in November. Cointelegraph [reported](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers) that the update warned customers to watch out for phishing by phone, text, email and post, and also flagged "potential risks to physical security."

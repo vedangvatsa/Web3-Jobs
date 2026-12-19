@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Icarus_Bitcoin_Mining_ri
 category: News
 data-ai-hint: bitcoin mining rig hardware
 publishedDate: '2026-11-27'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 Bitcoin mining pool operator Braiins published a [security report](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1) on Nov. 25 warning that attackers have been rerouting traffic between miners and their pools to steal computing power. On Nov. 20, the report says, more than a thousand mining sites lost their pool connections in the same second. [Cointelegraph](https://cointelegraph.com/news/braiins-warns-bitcoin-mining-attacks-affecting-1000-sites) covered the warning the same day.

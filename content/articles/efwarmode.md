@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrun
 category: News
 data-ai-hint: conference speaker on stage
 publishedDate: '2026-12-10'
-lastUpdated: '2026-12-10'
+lastUpdated: '2026-12-20'
 ---
 
 The Ethereum Foundation said on Dec. 8 that defending the network against quantum computers and AI-driven cryptanalysis is now the top priority for every employee, "even at the expense of progress on other roadmaps and internal initiatives." The organization wrote in a [blog post](https://blog.ethereum.org/2026/12/08/pqai-2) that "until Ethereum is post-quantum on Mainnet, the EF is in war mode."

@@ -5,7 +5,7 @@ description: Blockchain intelligence reports show state-sponsored North Korean t
 category: News
 data-ai-hint: crypto security hack north korea
 publishedDate: '2026-12-16'
-lastUpdated: '2026-12-16'
+lastUpdated: '2026-12-20'
 ---
 
 State-sponsored North Korean threat actors have stolen a record $7.4 billion in cryptocurrency over the course of 2026, according to new blockchain intelligence reporting published this week.

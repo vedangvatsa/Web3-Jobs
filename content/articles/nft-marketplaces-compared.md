@@ -12,7 +12,7 @@ description: >-
   shutdowns.
 category: Getting Started
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ## What is an NFT marketplace
 

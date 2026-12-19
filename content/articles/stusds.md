@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Michael_Novogratz.jpg
 category: News
 data-ai-hint: Galaxy Digital founder on stage
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-01'
+lastUpdated: '2026-12-20'
 ---
 
 A Galaxy Digital-led investor group completed a roughly $103 million purchase of about 3.227 billion SKY tokens on Monday, settling in a single day the deal that had been signed earlier that morning. [Cointelegraph reported](https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt) that Sky confirmed the sale in an X post, closing at 20:05 UTC.

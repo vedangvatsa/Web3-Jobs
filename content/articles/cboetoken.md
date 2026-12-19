@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Chicago_Board_of_Trade_a
 category: News
 data-ai-hint: chicago exchange building
 publishedDate: '2026-12-10'
-lastUpdated: '2026-12-10'
+lastUpdated: '2026-12-20'
 ---
 
 Cboe Global Markets and Ondo Finance said on Dec. 9 they had signed a memorandum of understanding to explore tokenized financial markets together, covering a plan to bring Cboe-listed ETFs and equities onchain for investors outside the United States and a study of an onshore US venue for tokenized stocks. The [press release](https://www.prnewswire.com/news-releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities-302961674.html) describes the MOU as a framework for evaluating opportunities rather than a binding product commitment.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Technician_with_laptop_w
 category: News
 data-ai-hint: technician server rack
 publishedDate: '2026-12-13'
-lastUpdated: '2026-12-13'
+lastUpdated: '2026-12-20'
 ---
 
 Ethereum developers are reviewing a revision to a post-quantum consensus proposal that would concentrate finality votes in a stake-ranked core of up to 6,144 validator accounts, while every other validator keeps the right to propose blocks. The developer terencechain [opened the revision of EIP-8558 as pull request #12904](https://github.com/ethereum/EIPs/pull/12904) on Dec. 11, writing that it adapts EIP-8530 so consensus-layer blocks carry individual leanXMSS signatures instead of an aggregated proof. The pull request is still open: the repository bot recorded on Dec. 11 that the file needs one more review from editors and carries the labels for waiting on editor consensus and waiting on editor review.

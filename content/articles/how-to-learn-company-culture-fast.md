@@ -7,7 +7,7 @@ description: >-
   faster.
 category: Career Guides
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ### 1. Observe - The Silent Curriculum
 

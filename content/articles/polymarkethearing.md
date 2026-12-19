@@ -6,7 +6,7 @@ image: /images/news/polymarkethearing.jpg
 category: News
 data-ai-hint: council hearing microphone
 publishedDate: '2026-12-15'
-lastUpdated: '2026-12-15'
+lastUpdated: '2026-12-20'
 imageCaption: "Council Speaker Julie Menin in New York in 2023. Photo: Metropolitan Transportation Authority via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Julie_Menin_2023.jpg
 ---

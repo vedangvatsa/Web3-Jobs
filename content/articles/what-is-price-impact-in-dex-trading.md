@@ -7,7 +7,7 @@ description: >-
 category: Educational
 data-ai-hint: price impact
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ## Understanding Price Impact in DEX Trading
 

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Donald_Trump_in_Saudi_Ar
 category: News
 data-ai-hint: president speaking
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-03'
+lastUpdated: '2026-12-20'
 ---
 
 Trump Media & Technology Group paid off all $883.5 million of its outstanding convertible notes on Nov. 30, financing the repurchase with $450 million in new bitcoin-backed loans and cash on hand, according to a [Form 8-K filed with the Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm).

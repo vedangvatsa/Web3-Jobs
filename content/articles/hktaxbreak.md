@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hong%20Kong%20Legislativ
 category: News
 data-ai-hint: government building waterfront
 publishedDate: '2026-12-11'
-lastUpdated: '2026-12-11'
+lastUpdated: '2026-12-20'
 ---
 
 Hong Kong's Legislative Council passed a bill on Wednesday, Dec. 9 that widens the city's profits tax exemptions for privately offered funds and single family offices, and digital assets are among the investments it brings under those breaks. The [Inland Revenue Department announced the passage](https://www.ird.gov.hk/eng/ppr/archives/26120905.htm) the same day and said the measures take effect from the year of assessment 2025/26. The Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest Bill 2026 was reported by both [Unchained](https://unchainedcrypto.com/hong-kong-lawmakers-add-digital-assets-to-tax-breaks-for-funds-and-family-offices/) and [Cointelegraph](https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices).

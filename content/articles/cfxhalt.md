@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Datacenter%20Server%20Ra
 category: News
 data-ai-hint: data center server racks
 publishedDate: '2026-12-13'
-lastUpdated: '2026-12-13'
+lastUpdated: '2026-12-20'
 ---
 
 Upbit and Bithumb, South Korea's two biggest crypto exchanges, suspended deposits and withdrawals of Conflux's CFX token in the early hours of Dec. 13 Seoul time after the network went hours without producing a new block, according to [Crypto Briefing](https://cryptobriefing.com/upbit-bithumb-suspend-cfx-conflux-block-issues/). Spot trading of CFX kept running on both platforms throughout the freeze, and neither exchange announced a time for transfers to resume.

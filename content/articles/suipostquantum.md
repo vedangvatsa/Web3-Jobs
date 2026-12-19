@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmer
 category: News
 data-ai-hint: quantum computer
 publishedDate: '2026-12-14'
-lastUpdated: '2026-12-14'
+lastUpdated: '2026-12-20'
 ---
 
 Sui said on Dec. 13 that supported stablecoin transfers on the network carry no gas fees when they are signed with a post-quantum key. "On Sui, supported stablecoin transfers have zero gas fees, even when signed with a post-quantum key," the network's official account [wrote on X](https://x.com/SuiNetwork/status/2132228124222083441), tying the fee waiver to the quantum-resistant signing scheme the network activated on mainnet the previous week.

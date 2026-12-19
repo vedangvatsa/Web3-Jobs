@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Fountain_in_National_Ass
 category: News
 data-ai-hint: parliament building fountain
 publishedDate: '2026-12-03'
-lastUpdated: '2026-12-03'
+lastUpdated: '2026-12-20'
 ---
 
 South Korea's National Assembly passed a bill on Dec. 2 that pushes the country's planned tax on cryptocurrency gains back two years, from Jan. 1, 2027 to Jan. 1, 2029, according to [Cointelegraph](https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029) and Korea's [Financial News](https://en.fnnews.com/news/202612022307529318).

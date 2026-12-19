@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statist
 category: News
 data-ai-hint: physical bitcoin coin
 publishedDate: '2026-12-01'
-lastUpdated: '2026-12-01'
+lastUpdated: '2026-12-20'
 ---
 
 Strive bought 48 bitcoin between Nov. 21 and Nov. 29 at an average of about $62,257 per coin including fees, roughly $3 million in all, according to a Form 8-K dated Nov. 30. The purchase lifted the company's treasury to 43,452 BTC as of Nov. 27, up from 43,404 a week earlier, Unchained [reported](https://unchainedcrypto.com/strive-adds-48-bitcoin-shrinks-its-board-as-marketing-chief-gives-up-his-seat/).

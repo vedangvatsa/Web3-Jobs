@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Zuerich_Boerse.jpg
 category: News
 data-ai-hint: stock exchange building
 publishedDate: '2026-11-27'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 BIT Asset Management's Bitcoin Fund ETF, the first Swiss exchange-traded fund to hold bitcoin directly, began trading on SIX Swiss Exchange on Nov. 26 under the ticker BBIT. The fund launched with 350 bitcoin in assets, the company said in [its announcement](https://www.bit.com/pressroom/six-listing), and SIX welcomed the listing in a [media release](https://www.six-group.com/en/newsroom/media-releases/2026/20261126-bit-etf-issuer.html) the same day.

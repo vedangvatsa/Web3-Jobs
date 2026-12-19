@@ -7,7 +7,7 @@ description: >-
 category: Industry Insights
 data-ai-hint: man portrait
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ## Marc Andreessen on Web3: The Internet's Next Evolution
 

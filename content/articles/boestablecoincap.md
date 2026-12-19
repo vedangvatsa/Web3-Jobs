@@ -5,7 +5,7 @@ description: The Bank of England finalized its systemic sterling stablecoin fram
 category: News
 data-ai-hint: bank of england stablecoin regulation
 publishedDate: '2026-12-16'
-lastUpdated: '2026-12-16'
+lastUpdated: '2026-12-20'
 ---
 
 The Bank of England has finalized its regulatory framework for systemic sterling-denominated stablecoins, setting an initial issuance cap of £40 billion per coin.

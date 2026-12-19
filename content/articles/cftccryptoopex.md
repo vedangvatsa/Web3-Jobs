@@ -7,7 +7,7 @@ imageCaption: "The Dirksen Senate Office Building in Washington, where CFTC over
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg
 category: News
 publishedDate: '2026-11-26'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 Staff at the U.S. Commodity Futures Trading Commission issued a formal advisory permitting registered derivatives clearing organizations (DCOs) and futures commission merchants (FCMs) to count qualifying crypto assets, including Bitcoin and Ether, toward their financial resource and operating expense requirements.

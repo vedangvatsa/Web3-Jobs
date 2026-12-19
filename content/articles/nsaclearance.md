@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency
 category: News
 data-ai-hint: NSA headquarters building
 publishedDate: '2026-12-08'
-lastUpdated: '2026-12-08'
+lastUpdated: '2026-12-20'
 ---
 
 The National Security Agency is weighing a requirement that people in the AI industry hold security clearances before working on sensitive code-breaking research, and that the agency get a first look at significant AI-assisted findings, two people familiar with the matter told Reuters in a report that [Unchained](https://unchainedcrypto.com/nsa-weighs-security-clearances-and-a-first-look-at-ai-code-breaking-work-reuters-reports/) detailed on Sunday. The same sources said the plans would also curb how far commercial users of AI models can probe encryption algorithms for flaws, and that the NSA has already shared them with AI companies.

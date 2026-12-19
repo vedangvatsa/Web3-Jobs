@@ -8,7 +8,7 @@ description: >-
 category: Career Guides
 data-ai-hint: email marketing
 publishedDate: '2026-03-11'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 ## Introduction: The Art and Science of the Cold Email
 

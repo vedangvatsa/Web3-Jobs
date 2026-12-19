@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Perth%20(AU)%2C%20View%2
 category: News
 data-ai-hint: Perth skyline waterfront
 publishedDate: '2026-12-14'
-lastUpdated: '2026-12-14'
+lastUpdated: '2026-12-20'
 ---
 
 Hayden White and Antonetta Carroll of FTI Consulting were appointed voluntary administrators of Bamboo 61 Pty Ltd on Dec. 11, 2026, and immediately suspended every customer instruction on the Perth-based crypto and precious metals micro-investing app, according to the firm's [administrator media release](https://www.getbamboo.io/assets/media-release-2026-12-11.pdf). Contributions, direct debits, promotions, rewards programs, withdrawals and buy or sell orders are all on hold while the administrators assess the company's finances.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Twitter_headquarters,_Sa
 category: News
 data-ai-hint: twitter headquarters building
 publishedDate: '2026-11-27'
-lastUpdated: '2026-11-27'
+lastUpdated: '2026-12-20'
 ---
 
 London's High Court entered a default judgment on Nov. 20 against two men accused of running a network of Bitcoin-focused accounts that collected payouts from X's now-retired Creator Revenue Sharing program. Master Teverson made the order in claim BL-2026-001161 for X Internet Unlimited Company and X Corp against Vivek Kumar Sen and Zamyang Sherpa after neither man filed an acknowledgment of service or a defense. [Decrypt](https://decrypt.co/383985/elon-musk-x-court-judgment-bitcoin-bot-farm-operators) and [crypto.news](https://crypto.news/x-wins-bitcoin-creator-payout-fraud-lawsuit/) both reported the ruling.

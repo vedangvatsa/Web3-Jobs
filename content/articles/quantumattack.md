@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum_Computing_for_Go
 category: News
 data-ai-hint: quantum computer hardware
 publishedDate: '2026-12-10'
-lastUpdated: '2026-12-10'
+lastUpdated: '2026-12-20'
 ---
 
 Researchers at Google Quantum AI and Sweden's KTH Royal Institute of Technology posted a paper to arXiv on Dec. 8 estimating that a fleet of up to 13 quantum computers linked through a quantum network could recover a Bitcoin private key in roughly 21 seconds. The authors, Tanuj Khattar, Adam Zalcman, Martin Ekerå, Ryan Babbush and Craig Gidney, describe the result as a resource estimate on paper rather than a working attack, and the machines the scenario requires are not known to exist.

@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%
 category: News
 data-ai-hint: business panel speakers
 publishedDate: '2026-12-04'
-lastUpdated: '2026-12-04'
+lastUpdated: '2026-12-20'
 ---
 
 Coinbase chief executive Brian Armstrong declared an internal "Code Red" on Thursday, making quantum-resistant security the exchange's top priority while telling staff that customer assets face no immediate danger. "To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe," Armstrong wrote in a note to employees that he shared on X, [Decrypt reported](https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum). "Therefore I've decided to call a Code Red to accelerate our work delivering post-quantum protections," he wrote, as [Bitcoin Magazine reported](https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum).

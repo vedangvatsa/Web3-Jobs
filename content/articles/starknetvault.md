@@ -8,7 +8,7 @@ imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmer
 category: News
 data-ai-hint: quantum computer laboratory
 publishedDate: '2026-12-06'
-lastUpdated: '2026-12-06'
+lastUpdated: '2026-12-20'
 ---
 
 StarkWare proposed on Dec. 3 a new base blockchain beneath Starknet that would hold the network's STRK token and settle its transactions in place of Ethereum, according to a press release the company shared with [Unchained](https://unchainedcrypto.com/starkware-proposes-a-post-quantum-vault-chain-under-starknet-targets-mainnet-in-early-2027/). The plan arrives as a vision paper from chief executive Eli Ben-Sasson titled "Starknet L1: Safe Ground for Money," and it rests the chain's security only on hash functions rather than the elliptic-curve signatures used across most of crypto today.
