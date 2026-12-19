@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-18",
+  "deployed": "2026-12-19",
   "ingested": "2026-12-18",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2196,12 +2196,14 @@
           "au10tixcut",
           "binancekucoin"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-19T03:16:33.776Z",
         "buildId": "daily-20261219-50427296338-1",
         "rolloutId": "daily-20261219-50427296338-1",
         "buildState": "READY",
-        "observedAt": "2026-12-19T03:43:55.038Z"
+        "observedAt": "2026-12-19T03:44:28.634Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-19T03:44:28.634Z"
       }
     ]
   }
