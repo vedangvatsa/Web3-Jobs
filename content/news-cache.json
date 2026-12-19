@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-19T15:59:18.317Z",
+  "generatedAt": "2026-12-19T19:04:44.323Z",
   "items": [
+    {
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "pubDate": "Sat, 19 Dec 2026 18:32:21 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+      "source": "The Block"
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "pubDate": "Sat, 19 Dec 2026 15:01:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "source": "Decrypt"
+    },
     {
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -18,7 +34,7 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
       "creator": "Francisco Rodrigues",
@@ -90,6 +106,14 @@
       "source": "Cointelegraph"
     },
     {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "pubDate": "Fri, 18 Dec 2026 21:36:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunt...",
+      "source": "Decrypt"
+    },
+    {
       "title": "Micropayments and Nanopayments: Transforming Small-Scale Transactions",
       "link": "https://blockchain.news/news/micropayments-nanopayments-digital-transactions",
       "pubDate": "Fri, 18 Dec 2026 21:31:28 GMT",
@@ -138,6 +162,14 @@
       "source": "The Block"
     },
     {
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "pubDate": "Fri, 18 Dec 2026 19:36:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "source": "Decrypt"
+    },
+    {
       "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
       "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
       "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000",
@@ -154,12 +186,28 @@
       "source": "The Block"
     },
     {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "pubDate": "Fri, 18 Dec 2026 17:52:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affe...",
+      "source": "Decrypt"
+    },
+    {
       "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 17:40:44 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "pubDate": "Fri, 18 Dec 2026 17:08:44 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the wha...",
+      "source": "Decrypt"
     },
     {
       "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
@@ -194,12 +242,28 @@
       "source": "The Block"
     },
     {
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "pubDate": "Fri, 18 Dec 2026 13:18:36 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+      "source": "Decrypt"
+    },
+    {
       "title": "BNB Chain Partners with HKGX to Bring Tokenized Gold Onchain",
       "link": "https://blockchain.news/news/bnb-chain-hkgx-tokenized-gold",
       "pubDate": "Fri, 18 Dec 2026 13:13:18 GMT",
       "creator": "Blockchain.News",
       "contentSnippet": "BNB Chain collaborates with HKGX to tokenize gold, enabling 24/7 trading, lending, and DeFi integration backed by physical gold in recognized vaults. ...",
       "source": "Blockchain.News"
+    },
+    {
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "pubDate": "Fri, 18 Dec 2026 12:55:58 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "source": "Decrypt"
     },
     {
       "title": "Bitcoin’s year in summary: More pain, less gain",
@@ -240,14 +304,6 @@
       "creator": "James Van Straten",
       "contentSnippet": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
       "source": "Coindesk"
-    },
-    {
-      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-      "pubDate": "Fri, 18 Dec 2026 09:19:56 +0000",
-      "creator": "Brian Danga",
-      "contentSnippet": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
-      "source": "The Block"
     },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
@@ -306,12 +362,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
-      "creator": "Andrew Fenton",
-      "contentSnippet": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto o...",
-      "source": "Cointelegraph"
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa...",
+      "source": "Decrypt"
     },
     {
       "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
@@ -338,6 +394,14 @@
       "source": "Coindesk"
     },
     {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "pubDate": "Thu, 17 Dec 2026 20:05:41 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "source": "Decrypt"
+    },
+    {
       "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
       "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
@@ -352,6 +416,14 @@
       "creator": "Kyle Baird",
       "contentSnippet": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
       "source": "The Block"
+    },
+    {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "pubDate": "Thu, 17 Dec 2026 18:46:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a ...",
+      "source": "Decrypt"
     },
     {
       "title": "Russia, Brazil move to close gaps in crypto regulation",
@@ -370,12 +442,28 @@
       "source": "The Block"
     },
     {
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "pubDate": "Thu, 17 Dec 2026 18:01:58 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "source": "Decrypt"
+    },
+    {
       "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
       "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
       "creator": "Isabelle Castro",
       "contentSnippet": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemakin...",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "pubDate": "Thu, 17 Dec 2026 17:06:05 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o...",
+      "source": "Decrypt"
     },
     {
       "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
@@ -386,12 +474,12 @@
       "source": "The Block"
     },
     {
-      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-      "pubDate": "Thu, 17 Dec 2026 16:55:02 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-      "source": "The Block"
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "pubDate": "Thu, 17 Dec 2026 16:26:58 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking ...",
+      "source": "Decrypt"
     },
     {
       "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
@@ -402,12 +490,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "source": "Cointelegraph"
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "pubDate": "Thu, 17 Dec 2026 15:27:34 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "source": "Decrypt"
     },
     {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -442,12 +530,84 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
-      "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
-      "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method i...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "pubDate": "Wed, 16 Dec 2026 19:17:12 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "pubDate": "Wed, 16 Dec 2026 16:18:09 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "pubDate": "Wed, 16 Dec 2026 13:01:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "pubDate": "Tue, 15 Dec 2026 18:46:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "pubDate": "Tue, 15 Dec 2026 18:16:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admiss...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "pubDate": "Tue, 15 Dec 2026 17:29:27 +0000",
       "creator": "Agent",
-      "contentSnippet": "The Bitcoin-focused Crypto Fear and Greed Index is hitting an extreme low of 6, confirming widespread investor caution amid ongoing volatility.\nThe po...",
-      "source": "Daily Hodl"
+      "contentSnippet": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+      "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+      "pubDate": "Tue, 15 Dec 2026 17:15:36 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+      "pubDate": "Tue, 15 Dec 2026 15:54:09 +0000",
+      "creator": "Agent",
+      "contentSnippet": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "pubDate": "Tue, 15 Dec 2026 14:01:02 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+      "source": "Decrypt"
     },
     {
       "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
