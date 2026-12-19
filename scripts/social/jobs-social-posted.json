@@ -326236,6 +326236,46 @@
       "attemptId": "db1315e3-67dd-49dd-b186-1af9233c05b5",
       "verification": "verified",
       "postId": "0x39a303df4f872d134ddcdf027fb14a0a0cf0d358"
+    },
+    {
+      "slug": "rec109",
+      "company": "Copper.co",
+      "title": "HR and Payroll Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-19T19:11:03.363Z",
+      "expectedText": "Copper​.co is hiring HR and Payroll Specialist: https://hashtagweb3.com/rec109/li",
+      "snapshot": {
+        "id": "5078459101",
+        "title": "HR and Payroll Specialist",
+        "company": "Copper.co",
+        "link": "https://job-boards.eu.greenhouse.io/copperco/jobs/5078459101",
+        "date": "2026-12-15T04:47:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Copper.co [copperco]",
+        "location": "London",
+        "department": "Human Resources",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec109"
+      },
+      "payload": {
+        "text": "Copper​.co is hiring HR and Payroll Specialist: https://hashtagweb3.com/rec109/li",
+        "link": {
+          "url": "https://hashtagweb3.com/rec109/li",
+          "title": "HR and Payroll Specialist at Copper.co | Hashtag Web3",
+          "description": "Join Copper.co as HR and Payroll Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/rec109.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "01c58baf-94bd-4d07-9e25-578e7f22b2ca",
+      "verification": "creating"
     }
   ]
 }
