@@ -11353,5 +11353,121 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 156802,
     "sentAt": "2026-12-19T13:01:36.876Z"
+  },
+  "75af0a6e-1ec1-4232-ab32-080342065e60": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T22:28:44.560Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "7526d1e9-b047-4377-8ccf-9f9bf95fe44d",
+          "title": "Onboarding & Client Lifecycle Operations Manager",
+          "company": "Reap",
+          "link": "https://jobs.ashbyhq.com/reap/7526d1e9-b047-4377-8ccf-9f9bf95fe44d",
+          "date": "2026-11-24T13:49:38.737+00:00",
+          "source": "Ashby: Reap [reap]",
+          "location": "Remote (Hong Kong)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Regional Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ob30"
+        },
+        "key": "7526d1e9-b047-4377-8ccf-9f9bf95fe44d",
+        "slug": "ob30",
+        "url": "https://hashtagweb3.com/ob30?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Reap",
+        "title": "Onboarding & Client Lifecycle Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5057152101",
+          "title": "VIP Relationship Manager - Korean Speaking",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057152101",
+          "date": "2026-12-17T01:39:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "APAC - Remote",
+          "department": "Global Regions",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr541"
+        },
+        "key": "5057152101",
+        "slug": "mgr541",
+        "url": "https://hashtagweb3.com/mgr541?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "VIP Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8467481",
+          "title": "Treasury Specialist, Digital Assets",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8467481",
+          "date": "2026-12-09T13:00:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "NYC",
+          "department": "6410 Treasury Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tsda"
+        },
+        "key": "8467481",
+        "slug": "tsda",
+        "url": "https://hashtagweb3.com/tsda?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Treasury Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "46da49f4-3b4e-43fd-97b1-039407f7d621",
+          "title": "Research Analyst",
+          "company": "Allium",
+          "link": "https://jobs.ashbyhq.com/allium/46da49f4-3b4e-43fd-97b1-039407f7d621",
+          "date": "2026-12-02T18:58:23.732+00:00",
+          "source": "Ashby: Allium [allium]",
+          "location": "Remote",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an189"
+        },
+        "key": "46da49f4-3b4e-43fd-97b1-039407f7d621",
+        "slug": "an189",
+        "url": "https://hashtagweb3.com/an189?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Allium",
+        "title": "Research Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "ey-1459112533",
+          "title": "Senior auditor (DATAS group)",
+          "company": "EY",
+          "link": "https://careers.ey.com/ey/job/Astana-Senior-auditor-%28DATAS-group%29-010000/1459112533/",
+          "applyUrl": "https://careers.ey.com/ey/job/Astana-Senior-auditor-%28DATAS-group%29-010000/1459112533/",
+          "date": "2026-11-20T00:00:00.000Z",
+          "dateVerified": true,
+          "dateSource": "EY Careers",
+          "source": "EY Careers [ey]",
+          "active": true,
+          "slug": "sec315",
+          "location": ""
+        },
+        "key": "ey-1459112533",
+        "slug": "sec315",
+        "url": "https://hashtagweb3.com/sec315?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "EY",
+        "title": "Senior auditor"
+      }
+    ],
+    "message": "- Reap is hiring <a href=\"https://hashtagweb3.com/ob30?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Onboarding &amp; Client Lifecycle Operations Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/mgr541?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VIP Relationship Manager</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/tsda?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Treasury Specialist</a>\n- Allium is hiring <a href=\"https://hashtagweb3.com/an189?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Research Analyst</a>\n- EY is hiring <a href=\"https://hashtagweb3.com/sec315?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior auditor</a>",
+    "slotKey": "2026-12-19:evening"
   }
 }
