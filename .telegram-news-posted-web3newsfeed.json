@@ -223,6 +223,9 @@
   "https://hashtagweb3.com/hyloexploit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bolt12receive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/difficultycut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/trezorleak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -668,6 +671,12 @@
   "LND merge brings reusable Lightning payment codes closer to release",
   "Bitcoin mining difficulty dropped 7.18% to 134.68 trillion",
   "Bitcoin Mining Difficulty Falls 7.18% at December Retarget",
+  "Trezor shipping partner data leak affects 114,133 customers",
+  "Trezor says Skladon leak exposed data for 114,133 more customers",
+  "Sui enables gasless stablecoin transfers using post-quantum keys",
+  "Sui says stablecoin transfers signed with post-quantum keys cost no gas",
+  "Bitcoin staked on Babylon drops 90% after Kraken exit",
+  "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -891,5 +900,8 @@
   "fp:283m|579|administrator|asset|australian|bamboo|consult|control|customer|fail",
   "fp:986m|attacker|bounty|december11|drain|earn|exploit|flash|hylo|hyusd",
   "fp:availabl|bolt12|branch|but|closer|cod|enabl|generat|invoic|lightn",
-  "fp:adjustment|december|difficulty|dropped718|dur|falls718|increas|low|min|november"
+  "fp:adjustment|december|difficulty|dropped718|dur|falls718|increas|low|min|november",
+  "fp:133|additional|affects114|confirm|customer|expos|for114|information|leak|partner",
+  "fp:cost|dsa65|enabl|fee|gasless|pay|post|quantum|resistant|stablecoin",
+  "fp:150|604|babylon|btc|closur|december10|drops90|end|exit|falls90"
 ]

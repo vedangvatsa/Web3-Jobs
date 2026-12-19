@@ -2534,7 +2534,7 @@
     "sentAt": "2026-12-19T13:04:05.764Z"
   },
   "b4c0ed1f-b56a-47b9-bc1d-099bae662da1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T22:30:55.102Z",
     "stories": [
       {
@@ -2562,6 +2562,8 @@
         "originalTitle": "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service"
       }
     ],
-    "slotKey": "2026-12-19:evening"
+    "slotKey": "2026-12-19:evening",
+    "messageId": 65904,
+    "sentAt": "2026-12-19T22:31:05.474Z"
   }
 }
