@@ -327000,7 +327000,8 @@
       },
       "account": "channel:growth",
       "attemptId": "168b209f-d266-4c1d-8181-ad0a36c335e5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd4b7a5301550b63503170d9c3d778690899f601c"
     }
   ]
 }
