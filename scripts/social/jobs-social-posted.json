@@ -327821,6 +327821,47 @@
       "attemptId": "59f64f77-756d-4da3-9c48-162e9e0c8c64",
       "verification": "verified",
       "postId": "0x99ec7a7836c058bdf6b0d1174666924e6109bdb0"
+    },
+    {
+      "slug": "f0f",
+      "company": "0G Labs",
+      "title": "Head of Finance - 0g Foundation",
+      "platform": "linkedin",
+      "postedAt": "2026-12-19T22:35:45.022Z",
+      "expectedText": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/li",
+      "snapshot": {
+        "id": "7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "title": "Head of Finance - 0g Foundation",
+        "company": "0G Labs",
+        "link": "https://jobs.ashbyhq.com/0g/7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "date": "2026-12-15T04:36:27.465+00:00",
+        "source": "Ashby: 0G Labs [0g]",
+        "location": "Hybrid (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "f0f"
+      },
+      "payload": {
+        "text": "0G Labs is hiring Head of Finance: https://hashtagweb3.com/f0f/li",
+        "link": {
+          "url": "https://hashtagweb3.com/f0f/li",
+          "title": "Head of Finance - 0g Foundation at 0G Labs | Hashtag Web3",
+          "description": "Join 0G Labs as Head of Finance - 0g Foundation. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/f0f.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "45a75736-d77b-4de7-b88d-277449835795",
+      "verification": "creating"
     }
   ]
 }
