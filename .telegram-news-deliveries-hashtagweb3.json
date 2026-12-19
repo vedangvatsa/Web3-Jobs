@@ -3167,5 +3167,36 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 156803,
     "sentAt": "2026-12-19T13:08:49.245Z"
+  },
+  "2d600b8e-d0f8-4c6b-8966-f3b367375db2": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T22:32:33.145Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Nectar Group Raises $5 Million for Bitcoin Yield Platform",
+        "summary": "The firm will offer institutions Bitcoin-backed loans for investment in Treasuries and credit strategies without wrapping the asset.",
+        "link": "https://hashtagweb3.com/honeyb?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nectar Group raises $5M seed to build HoneyB, a Bitcoin yield platform for institutions"
+      },
+      {
+        "index": -1,
+        "headline": "Obol releases Charon update following certificate authority compromise",
+        "summary": "Mainnet operators must upgrade to version 1.11.2 to address security risks involving Go certificate verification.",
+        "link": "https://hashtagweb3.com/charonupgrade?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Obol ships urgent Charon patch after eMudhra certificate compromise"
+      },
+      {
+        "index": -1,
+        "headline": "OCC Finalizes Stablecoin Rules for GENIUS Act",
+        "summary": "New federal standards for stablecoin reserves and redemptions take effect on January 18, 2027.",
+        "link": "https://hashtagweb3.com/occgenius?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OCC finalizes GENIUS Act stablecoin rules ahead of January deadline"
+      }
+    ],
+    "slotKey": "2026-12-19:evening"
   }
 }
