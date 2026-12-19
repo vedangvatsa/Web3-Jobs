@@ -324473,7 +324473,8 @@
       },
       "account": "channel:defi",
       "attemptId": "b5466a86-8c38-4b6c-afe4-eea3f58893f0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa505e7416bf49b34ae8236ba2666cd91735cca62"
     }
   ]
 }
