@@ -327783,7 +327783,8 @@
       },
       "account": "channel:design",
       "attemptId": "a086687d-d421-4f4c-ad48-c6e8528f93b8",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe048f58443b0e654760ccdd5cb2cae6cd4ece9dd"
     }
   ]
 }
