@@ -3,7 +3,7 @@ title: Tokenomics and Supply Models
 ogTitle: "UNDERSTANDING TOKENOMICS AND SUPPLY MODELS"
 image: /images/articles/charts/tokenomics-supply-sink-model.svg
 data-ai-hint: tokenomics cryptoeconomics supply sink fdv vetoken models
-description: An empirical mathematical thesis on tokenomics and cryptocurrency supply models, analyzing inflation vectors, deflationary sinks, veToken game theory, and the low-float high-FDV market trap.
+description: "An empirical mathematical thesis on tokenomics and cryptocurrency supply models, analyzing inflation vectors, deflationary sinks, veToken game theory, and..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

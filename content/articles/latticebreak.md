@@ -1,7 +1,7 @@
 ---
 title: "Anthropic releases lattice cryptography papers and rules out present-day risk"
 ogTitle: "ANTHROPIC RELEASES LATTICE CRYPTOGRAPHY PAPERS AND RULES OUT PRESENT-DAY RISK"
-description: Anthropic published theoretical papers on lattice cryptography after a week of rumors, and the independent cryptographer group that reviewed the work said the new attack falls far short of current standards.
+description: "Anthropic published theoretical papers on lattice cryptography after a week of rumors, and the independent cryptographer group that reviewed the work said..."
 image: /images/news/latticebreak.jpg
 imageCaption: "UK Secretary of State Peter Kyle visits Anthropic's San Francisco office. Photo: Department for Science, Innovation and Technology via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg

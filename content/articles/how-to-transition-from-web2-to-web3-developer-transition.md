@@ -3,7 +3,7 @@ title: How to Transition from Web2 to Web3
 ogTitle: "TRANSITION FROM WEB2 TO WEB3 GUIDE"
 image: /images/articles/charts/web2-to-web3-skills-bridge.svg
 data-ai-hint: web2 to web3 developer career transition engineering
-description: An empirical thesis and transition roadmap for software engineers moving from centralized cloud architectures to decentralized state machines, smart contract programming, and adversarial security paradigms.
+description: "An empirical thesis and transition roadmap for software engineers moving from centralized cloud architectures to decentralized state machines, smart..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

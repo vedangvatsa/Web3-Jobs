@@ -1,7 +1,7 @@
 ---
 title: CFTC Sets Dec. 15 Roundtable on 24/7 Derivatives Trading
 ogTitle: "CFTC SETS DEC. 15 ROUNDTABLE ON 24/7 DERIVATIVES TRADING"
-description: The Commodity Futures Trading Commission will hold a public roundtable on Dec. 15 to examine whether derivatives markets can move to around-the-clock trading, building on its summer request for comment.
+description: "The Commodity Futures Trading Commission will hold a public roundtable on Dec. 15 to examine whether derivatives markets can move to around-the-clock..."
 image: /images/news/cftc247.jpg
 imageCaption: "Interior of the Commodity Futures Trading Commission headquarters in Washington. Photo: G. Edward Johnson via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CFTC_lobby_Washington_DC_2026-03-15_08-48-24.jpg

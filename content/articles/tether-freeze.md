@@ -1,7 +1,7 @@
 ---
 title: Conduit sues Tether over $2.76M USDT freeze tied to Brazil probe
 ogTitle: "CONDUIT SUES TETHER OVER $2.76M USDT FREEZE TIED TO BRAZIL PROBE"
-description: Conduit Technology sued Tether in New York federal court over $2.76 million in USDT frozen since September 2025, saying police in Brazil never flagged its wallet.
+description: "Conduit Technology sued Tether in New York federal court over $2.76 million in USDT frozen since September 2025, saying police in Brazil never flagged its..."
 image: /images/news/tether-freeze.jpg
 imageCaption: "Lower Manhattan's Civic Center, home to New York's federal and state courthouses. Photo: MusikAnimal via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Civic_Center,_Manhattan_from_One_World_Observatory.JPG

@@ -1,7 +1,7 @@
 ---
 title: EU negotiators reach provisional deal on digital euro rules
 ogTitle: "EU REACHES PROVISIONAL DEAL ON DIGITAL EURO RULES"
-description: The Council and Parliament agreed on holding limits, merchant fees and cash safeguards for the digital euro, with formal votes still pending before the ECB can set a launch date.
+description: "The Council and Parliament agreed on holding limits, merchant fees and cash safeguards for the digital euro, with formal votes still pending before the ECB..."
 image: /images/news/eurodeal.jpg
 imageCaption: "The seat of the European Central Bank and the Frankfurt skyline at dawn. Photo: DXR via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seat%20of%20the%20European%20Central%20Bank%20and%20Frankfurt%20Skyline%20at%20dawn%2020150422%201.jpg

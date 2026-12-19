@@ -1,7 +1,7 @@
 ---
 title: CFTC gives futures exchanges 30 days to drop domestic geographic restrictions
 ogTitle: "CFTC GIVES FUTURES EXCHANGES 30 DAYS TO DROP DOMESTIC GEOGRAPHIC RESTRICTIONS"
-description: The Commodity Futures Trading Commission said federally registered futures exchanges must stop restricting traders by their US location within 30 days or explain to the Division of Market Oversight why compliance is not feasible.
+description: "The Commodity Futures Trading Commission said federally registered futures exchanges must stop restricting traders by their US location within 30 days or..."
 image: /images/news/dcmaccess.jpg
 imageCaption: "CFTC headquarters at the Lafayette Centre in Washington, D.C. Photo: Dclemens1971 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CFTC_headquarters,_Lafayette_Center.jpg

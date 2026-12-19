@@ -1,7 +1,7 @@
 ---
 title: Ledger warns Berlin buyers as tampering probe reaches Germany and Dubai
 ogTitle: "LEDGER WARNS BERLIN BUYERS AS TAMPERING PROBE REACHES GERMANY AND DUBAI"
-description: Ledger said Nov. 18 it confirmed tampered devices in Berlin and is examining two suspected units in Dubai, linking both to the Southeast Asia reseller campaign it disclosed in October.
+description: "Ledger said Nov. 18 it confirmed tampered devices in Berlin and is examining two suspected units in Dubai, linking both to the Southeast Asia reseller..."
 image: /images/news/ledgerberlin.jpg
 imageCaption: "A Ledger HW.1 hardware wallet with its accessories. Photo: Gareth Halfacree via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ledger_HW.1_(29165329233).png

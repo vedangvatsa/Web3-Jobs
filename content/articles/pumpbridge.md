@@ -1,7 +1,7 @@
 ---
 title: Pump.fun makes its own Pump Bridge the default crosschain route
 ogTitle: "PUMP.FUN MAKES ITS OWN PUMP BRIDGE THE DEFAULT ROUTE"
-description: Pump.fun replaced Relay with its in-house Pump Bridge for crosschain trades, publishing test data that shows buy errors falling from 11.2% to 0.9% and typical buys dropping from 3.88 seconds to 1.95 seconds.
+description: "Pump.fun replaced Relay with its in-house Pump Bridge for crosschain trades, publishing test data that shows buy errors falling from 11.2% to 0.9% and..."
 image: /images/news/pumpbridge.jpg
 imageCaption: "The Vasco da Gama Bridge in Lisbon, Portugal. Photo: William Warby / Bruce1ee via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vasco%20da%20Gama%20Bridge%20B%26W%20(crop2).jpg

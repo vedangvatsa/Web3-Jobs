@@ -1,11 +1,7 @@
 ---
 title: Solflare Says Staking Provider Key Incident Stopped Validator Rewards
 ogTitle: "SOLFLARE SAYS STAKING PROVIDER KEY INCIDENT STOPPED VALIDATOR REWARDS"
-description: >-
-  Solflare told users on Oct. 27 that a security incident at its staking
-  provider affected the keys held for its validator, pausing rewards for
-  about 1.56 million SOL delegated while user principal stayed in their own
-  stake accounts.
+description: "Solflare told users on Oct. 27 that a security incident at its staking provider affected the keys held for its validator, pausing rewards for about 1.56..."
 image: /images/news/solflareincident.jpg
 imageCaption: "Solana co-founder Anatoly Yakovenko speaking at TechCrunch Disrupt 2022. Photo: TechCrunch via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Anatoly_Yakovenko_(TechCrunch_2022).jpg

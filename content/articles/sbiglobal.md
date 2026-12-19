@@ -1,7 +1,7 @@
 ---
 title: SBI, SMFG and Solana Foundation begin operations of SBI Solana Global joint venture
 ogTitle: "SBI, SMFG AND SOLANA FOUNDATION BEGIN SBI SOLANA GLOBAL OPERATIONS"
-description: SBI Holdings, Sumitomo Mitsui Financial Group and the Solana Foundation said they completed agreements for a joint venture focused on stablecoin payments and asset tokenization.
+description: "SBI Holdings, Sumitomo Mitsui Financial Group and the Solana Foundation said they completed agreements for a joint venture focused on stablecoin payments..."
 image: /images/news/sbiglobal.jpg
 imageCaption: "The SMBC Osaka headquarters building of Sumitomo Mitsui Financial Group's banking unit. Photo: 掬茶 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:SMBC_Osaka_Headquarters_Building.jpg

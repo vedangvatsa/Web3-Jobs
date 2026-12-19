@@ -1,7 +1,7 @@
 ---
 title: Papertrade launches 1000x perps, then tightens limits after manipulation claims
 ogTitle: "PAPERTRADE LAUNCHES 1000X PERPS, TIGHTENS LIMITS"
-description: Papertrade opened 1000x perpetuals on HyperEVM on Oct. 10 with heavy early volume and staker payouts, then limited new exposure on Oct. 11 after observers alleged oracle manipulation around a trader's $1.28 million run.
+description: "Papertrade opened 1000x perpetuals on HyperEVM on Oct. 10 with heavy early volume and staker payouts, then limited new exposure on Oct. 11 after observers..."
 image: /images/news/papertrade.jpg
 imageCaption: "Traders on the floor of the New York Stock Exchange. Photo: Thomas J. O'Halloran via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg

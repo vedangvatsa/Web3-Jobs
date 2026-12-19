@@ -1,7 +1,7 @@
 ---
 title: Ethereum staking hits record 43.8 million ETH as gross yield falls to 2.63%
 ogTitle: "ETHEREUM STAKING HITS RECORD 43.8M ETH AS YIELDS FALL"
-description: Bitwise's Q4 2026 Staking Report puts Ethereum's staked supply at 35.9% after a sixth straight quarter of net inflows, while the gross staking yield slipped to 2.63% and Solana's active stake rose to 440.5 million SOL.
+description: "Bitwise's Q4 2026 Staking Report puts Ethereum's staked supply at 35.9% after a sixth straight quarter of net inflows, while the gross staking yield slipped..."
 image: /images/news/stakingrecord.jpg
 imageCaption: "A commemorative plaque in London marking the offices where Ethereum went live in 2015. Photo: Matt Brown via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ethereum_was_invented_here_plaque.jpg

@@ -1,7 +1,7 @@
 ---
 title: SEC comment window closes on Reg Crypto with submissions still arriving
 ogTitle: "SEC KEEPS TAKING REG CRYPTO COMMENTS AFTER DEADLINE"
-description: The formal comment period on the SEC's Regulation Crypto Assets proposal closed on Oct. 20 after roughly 140 submissions, and the agency says it will keep accepting letters even though no extension was formally noticed.
+description: "The formal comment period on the SEC's Regulation Crypto Assets proposal closed on Oct. 20 after roughly 140 submissions, and the agency says it will keep..."
 image: /images/news/regcrypto.jpg
 imageCaption: "The entrance to the U.S. Securities and Exchange Commission headquarters in Washington. Photo: AgnosticPreachersKid via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG

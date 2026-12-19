@@ -1,7 +1,7 @@
 ---
 title: Blockchain Association asks Congress for digital asset tax legislation
 ogTitle: "BLOCKCHAIN ASSOCIATION ASKS CONGRESS FOR CRYPTO TAX BILL"
-description: The Blockchain Association sent a Oct. 22 letter to Senate and House leaders asking for bipartisan digital asset tax legislation, declining to endorse either of the two bills now before tax writers.
+description: "The Blockchain Association sent a Oct. 22 letter to Senate and House leaders asking for bipartisan digital asset tax legislation, declining to endorse..."
 image: /images/news/bcatax.jpg
 imageCaption: "The United States Capitol at dusk in Washington. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg

@@ -1,7 +1,7 @@
 ---
 title: Washington judge clears Coinbase staking of state securities charges
 ogTitle: "WASHINGTON JUDGE CLEARS COINBASE STAKING CHARGES"
-description: An administrative law judge granted Coinbase summary judgment on Dec. 10, setting aside Washington's 2023 charges and a proposed $4 million fine over custodial staking.
+description: "An administrative law judge granted Coinbase summary judgment on Dec. 10, setting aside Washington's 2023 charges and a proposed $4 million fine over..."
 image: /images/news/wastakingorder.jpg
 imageCaption: "Steps of the Legislative Building at the Washington State Capitol in Olympia. Photo: OceanLoop via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Steps%20of%20Legislative%20Building%2C%20Washington%20State%20Capitol%2C%20Olympia%2C%20Washington%2C%20June%2023%2C%202025.jpg

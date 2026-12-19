@@ -3,7 +3,7 @@ title: Block Time Across Blockchains
 ogTitle: "UNDERSTANDING BLOCK TIME IN DIFFERENT BLOCKCHAINS ARCHITECTURE"
 image: /images/nasa-Q1p7bh3SHj8-unsplash.jpg
 data-ai-hint: blockchain time
-description: A technical comparison of block time across Bitcoin, Ethereum, Solana, and Layer 2 rollups, examining difficulty adjustments, network propagation latency, probabilistic versus deterministic finality, and protocol engineering.
+description: "A technical comparison of block time across Bitcoin, Ethereum, Solana, and Layer 2 rollups, examining difficulty adjustments, network propagation latency,..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

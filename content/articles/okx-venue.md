@@ -1,7 +1,7 @@
 ---
 title: OKX and ICE Venture Files to Launch 24-7 Tokenized Stock Venue
 ogTitle: "OKX AND ICE VENTURE FILES TO LAUNCH 24-7 TOKENIZED STOCK VENUE"
-description: OKXICE, the 50-50 venture of OKX and Intercontinental Exchange, published an Oct. 4 notice to run a 24-7 tokenized securities venue for 63 US stocks under the SEC Innovation Exemption.
+description: "OKXICE, the 50-50 venture of OKX and Intercontinental Exchange, published an Oct. 4 notice to run a 24-7 tokenized securities venue for 63 US stocks under..."
 image: /images/news/okx-venue.jpg
 imageCaption: "The New York Stock Exchange facade in Lower Manhattan. Photo: Arild Vagen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20York%20Stock%20Exchange%20August%202017%2002.jpg

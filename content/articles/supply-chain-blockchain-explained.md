@@ -3,10 +3,7 @@ title: Supply Chain Blockchain
 ogTitle: "SUPPLY CHAIN BLOCKCHAIN EXPLAINED: HOW SHARED LEDGERS TRACK"
 image: /images/thisisengineering-zBLtU0zbJcU-unsplash.webp
 data-ai-hint: supply chain logistics
-description: >-
-  How blockchain tracks goods across supply chains, from tokenized products and
-  GS1 EPCIS events to smart contract payments and oracle-fed IoT data. Real
-  deployments, tradeoffs, and how to get started.
+description: "How blockchain tracks goods across supply chains, from tokenized products and GS1 EPCIS events to smart contract payments and oracle-fed IoT data. Real..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: Jensen Huang weighs Nvidia comeback as allies organize campaign
 ogTitle: "JENSEN HUANG WEIGHS NVIDIA COMEBACK AS ALLIES ORGANIZE CAMPAIGN"
-description: The Financial Times reported that the former Nvidia chief is discussing a return and that Silicon Valley executives are assembling a lobbying effort with White House outreach.
+description: "The Financial Times reported that the former Nvidia chief is discussing a return and that Silicon Valley executives are assembling a lobbying effort with..."
 image: /images/news/comeback.jpg
 imageCaption: "Jensen Huang at Stanford University in April 2026. Photo: Anders Eidesvik via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Jensen%20huang%20stanford%202026-04-30%20025.jpg

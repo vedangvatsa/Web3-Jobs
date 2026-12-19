@@ -1,7 +1,7 @@
 ---
 title: SEC charges eight Colorado firms in $37 million fake crypto platform scam
 ogTitle: "SEC CHARGES EIGHT COLORADO FIRMS IN $37M FAKE CRYPTO SCAM"
-description: The SEC sued eight Colorado-linked firms in federal court, alleging more than $37 million in investor losses tied to fraudulent advisory and trading fronts since August 2024.
+description: "The SEC sued eight Colorado-linked firms in federal court, alleging more than $37 million in investor losses tied to fraudulent advisory and trading fronts..."
 image: /images/news/secscam.jpg
 imageCaption: "The facade of the US Securities and Exchange Commission headquarters in Washington. Photo: David (dbking) via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg

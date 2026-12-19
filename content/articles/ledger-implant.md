@@ -1,7 +1,7 @@
 ---
 title: Ledger confirms hardware implant in reseller device as losses may top $86M
 ogTitle: "LEDGER CONFIRMS HARDWARE IMPLANT AS LOSSES MAY TOP $86M"
-description: Ledger confirmed an unauthorized hardware implant in a device sold by reseller CryptoBilis, with investigator estimates putting losses above $86 million, while PeckShield traced $3.89 million to Binance deposits.
+description: "Ledger confirmed an unauthorized hardware implant in a device sold by reseller CryptoBilis, with investigator estimates putting losses above $86 million,..."
 image: /images/news/ledger-implant.jpg
 imageCaption: "A hardware wallet receiving a bitcoin transaction. Photo: FlippyFlink via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:An%20actual%20Bitcoin%20transaction%20from%20the%20Kraken%20cryptocurrency%20exchange%20to%20a%20hardware%20LedgerWallet.jpg

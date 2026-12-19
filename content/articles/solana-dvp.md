@@ -1,7 +1,7 @@
 ---
 title: Solana Foundation Launches DvP Atomic Settlement Program for Banks
 ogTitle: "SOLANA FOUNDATION LAUNCHES DVP ATOMIC SETTLEMENT PROGRAM FOR BANKS"
-description: Solana Foundation released an open-source delivery-versus-payment program on Oct. 5 with input from J.P. Morgan, aiming to settle institutional trades atomically in seconds.
+description: "Solana Foundation released an open-source delivery-versus-payment program on Oct. 5 with input from J.P. Morgan, aiming to settle institutional trades..."
 image: /images/news/solana-dvp.jpg
 category: News
 data-ai-hint: stock exchange trading floor

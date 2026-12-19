@@ -1,10 +1,7 @@
 ---
 title: BitGo Launches Bitcoin Staking Through Stacks for Institutional Clients
 ogTitle: "BITGO LAUNCHES BITCOIN STAKING THROUGH STACKS FOR INSTITUTIONAL CLIENTS"
-description: >-
-  BitGo will let whitelisted institutional clients earn BTC rewards on Stacks
-  while their bitcoin stays timelocked in qualified custody, with bonds running
-  about six months and a 5% STX pairing requirement.
+description: "BitGo will let whitelisted institutional clients earn BTC rewards on Stacks while their bitcoin stays timelocked in qualified custody, with bonds running..."
 image: /images/news/bitgostacks.jpg
 category: News
 data-ai-hint: hardware wallet bitcoin

@@ -1,7 +1,7 @@
 ---
 title: Coldcard probes phishing post on its X account after July exploit
 ogTitle: "COLDCARD PROBES PHISHING POST ON ITS X ACCOUNT"
-description: Coldcard said an unauthorized phishing link appeared on its official X account on Oct. 11 and asked X to investigate, months after a $100 million-plus exploit of its wallets.
+description: "Coldcard said an unauthorized phishing link appeared on its official X account on Oct. 11 and asked X to investigate, months after a $100 million-plus..."
 image: /images/news/coldcard-phish.jpg
 imageCaption: "A Coinkite Coldcard hardware wallet. Photo: Gareth Halfacree via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Coinkite%20Coldcard%20Hardware%20Wallet%20(43153914460).png

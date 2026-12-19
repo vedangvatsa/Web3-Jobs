@@ -3,10 +3,7 @@ title: Web3 Digital Rights and Copyright Jobs
 ogTitle: "THE FUTURE OF WEB3 IN DIGITAL RIGHTS AND COPYRIGHT PROTECTION"
 image: /images/articles/charts/digital-rights-copyright-architecture.svg
 data-ai-hint: digital rights copyright IP NFT ERC-721 Lit Protocol Story
-description: >-
-  A technical guide to Web3 digital rights management and copyright protection.
-  Explore programmable IP licensing, threshold encryption, EIP-2981 royalties,
-  and career paths for Web3 IP specialists.
+description: "A technical guide to Web3 digital rights management and copyright protection. Explore programmable IP licensing, threshold encryption, EIP-2981 royalties,..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

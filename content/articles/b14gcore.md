@@ -1,10 +1,7 @@
 ---
 title: Hacker Drains 97 Million CORE From Bitcoin Staking Platform b14g
 ogTitle: "HACKER DRAINS 97 MILLION CORE FROM BITCOIN STAKING PLATFORM B14G"
-description: >-
-  An attacker took about 97 million CORE, worth 1.47 million dollars, from
-  b14g on Oct. 31 by filing zero-value withdrawal requests that Core's
-  staking code read as a demand for the full balance.
+description: "An attacker took about 97 million CORE, worth 1.47 million dollars, from b14g on Oct. 31 by filing zero-value withdrawal requests that Core's staking code..."
 image: /images/news/b14gcore.jpg
 imageCaption: "A Hut 8 bitcoin mining facility in Medicine Hat, Alberta. Photo: Curtis Huisman via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hut_8_Medicine_Hat_box_1.jpg

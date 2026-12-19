@@ -1,10 +1,7 @@
 ---
 title: Generative Art and NFTs
 ogTitle: "GENERATIVE ART AND NFTS - HOW CODE BECOMES COLLECTIBLE ART"
-description: >-
-  Learn what generative art is, how it works with NFTs, and why platforms like
-  Art Blocks and fxhash changed collecting. Covers history, on-chain mechanics,
-  key projects, trade-offs, and how to start.
+description: "Learn what generative art is, how it works with NFTs, and why platforms like Art Blocks and fxhash changed collecting. Covers history, on-chain mechanics,..."
 category: Educational
 data-ai-hint: generative code art
 publishedDate: '2026-03-11'

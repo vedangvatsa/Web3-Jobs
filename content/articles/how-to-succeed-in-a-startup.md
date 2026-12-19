@@ -1,10 +1,7 @@
 ---
 title: How to Succeed in a Startup
 ogTitle: "SUCCEED IN A STARTUP GUIDE"
-description: >-
-  Practical habits for doing well in an early-stage team. Learn how work
-  actually runs, what managers reward, and how to ship, learn, and stay
-  effective without burning out.
+description: "Practical habits for doing well in an early-stage team. Learn how work actually runs, what managers reward, and how to ship, learn, and stay effective..."
 image: /images/shane-rounce-1ZZ96uESRJQ-unsplash.jpg
 data-ai-hint: team working in startup
 category: Career Guides

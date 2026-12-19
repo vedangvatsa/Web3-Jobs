@@ -1,7 +1,7 @@
 ---
 title: Polymarket Rebuilds Core Contracts With Protocol V2
 ogTitle: "POLYMARKET REBUILDS CORE CONTRACTS WITH PROTOCOL V2"
-description: Polymarket introduced Protocol V2 on Oct. 5, a rebuilt contract system with a single ERC-1155 positions contract, with new markets tentatively moving over Nov. 2.
+description: "Polymarket introduced Protocol V2 on Oct. 5, a rebuilt contract system with a single ERC-1155 positions contract, with new markets tentatively moving over..."
 image: /images/news/polymarket-v2.jpg
 category: News
 data-ai-hint: financial trading charts and hands

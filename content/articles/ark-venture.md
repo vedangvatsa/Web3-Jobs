@@ -1,10 +1,7 @@
 ---
 title: ARK Invest puts venture fund on Ethereum rails with Securitize
 ogTitle: "ARK INVEST PUTS VENTURE FUND ON ETHEREUM WITH SECURITIZE"
-description: >-
-  ARK Invest and Securitize said tokenized interests in the ARK Venture Fund would be
-  available on Ethereum, giving eligible investors blockchain-based exposure to a portfolio
-  holding OpenAI, Anthropic, Stripe and Databricks.
+description: "ARK Invest and Securitize said tokenized interests in the ARK Venture Fund would be available on Ethereum, giving eligible investors blockchain-based..."
 image: /images/news/ark-venture.jpg
 imageCaption: "Cathie Wood, founder, CEO and CIO of ARK Invest. Photo: 3948wmc via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cathie_Wood_ARK_Invest_Photo.jpg

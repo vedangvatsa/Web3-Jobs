@@ -1,10 +1,7 @@
 ---
 title: SEC Exam Priorities Name Tokenization a High-Risk Area at Clearing Agencies
 ogTitle: "SEC EXAM PRIORITIES NAME TOKENIZATION A HIGH-RISK AREA AT CLEARING AGENCIES"
-description: >-
-  The SEC Division of Examinations listed tokenization among the high-risk areas
-  for clearing-agency exams and as an emerging trend under Regulation SCI in the
-  fiscal 2027 priorities it published on Oct. 23.
+description: "The SEC Division of Examinations listed tokenization among the high-risk areas for clearing-agency exams and as an emerging trend under Regulation SCI in..."
 image: /images/news/sectokenization.jpg
 imageCaption: "The facade of the U.S. Securities and Exchange Commission headquarters in Washington. Photo: David via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.%20Securities%20and%20Exchange%20Commission%20headquarters%2C%20Washington%2C%20D.C.jpg

@@ -1,7 +1,7 @@
 ---
 title: Illinois Officials Join Industry Bid to Delay Digital Asset Tax to July 2027
 ogTitle: "ILLINOIS OFFICIALS JOIN INDUSTRY BID TO DELAY DIGITAL ASSET TAX TO JULY 2027"
-description: Illinois officials joined crypto groups in an Oct. 1 joint motion asking a Sangamon County court to move the 0.2% Digital Asset Tax start from Jan. 1 to July 1, 2027, with judge approval still pending.
+description: "Illinois officials joined crypto groups in an Oct. 1 joint motion asking a Sangamon County court to move the 0.2% Digital Asset Tax start from Jan. 1 to..."
 image: /images/news/illinois-tax.jpg
 imageCaption: "Chicago skyline seen from downtown. Photo: Diego Delso via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Skyline%20de%20Chicago%20desde%20el%20centro%2C%20Illinois%2C%20Estados%20Unidos%2C%202012-10-20%2C%20DD%2006.jpg

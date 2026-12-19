@@ -1,7 +1,7 @@
 ---
 title: CFTC Proposes Marketing and Bonus Rules for Prediction Market Exchanges
 ogTitle: "CFTC PROPOSES MARKETING AND BONUS RULES FOR PREDICTION MARKET EXCHANGES"
-description: The CFTC published a Dec. 3 proposal that would bar high-pressure marketing, hold exchanges responsible for third-party promoters, and put its review in front of trading incentive programs at Kalshi, Polymarket and other venues.
+description: "The CFTC published a Dec. 3 proposal that would bar high-pressure marketing, hold exchanges responsible for third-party promoters, and put its review in..."
 image: /images/news/kalshimarketing.jpg
 imageCaption: "The Commodity Futures Trading Commission headquarters at Lafayette Center in Washington. Photo: Dclemens1971 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CFTC_headquarters,_Lafayette_Center.jpg

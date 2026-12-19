@@ -1,7 +1,7 @@
 ---
 title: Canton Strategic Completes First Issuer-Sponsored Tokenized Stock Trades Under SEC Exemption
 ogTitle: "CANTON STRATEGIC COMPLETES FIRST ISSUER-SPONSORED TOKENIZED STOCK TRADES UNDER SEC EXEMPTION"
-description: "Canton Strategic Holdings said on Nov. 4 that Five North, DRW Cumberland and Flowdesk completed the first trades of issuer-sponsored tokenized CNTN shares on TSV under the SEC's Innovation Exemption."
+description: "Canton Strategic Holdings said on Nov. 4 that Five North, DRW Cumberland and Flowdesk completed the first trades of issuer-sponsored tokenized CNTN shares..."
 image: /images/news/cantonstock.jpg
 imageCaption: "The Condé Nast Building at 4 Times Square in Manhattan. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Conde%20Nast%20Building,%20Manhattan,%20New%20York%20(7237735828).jpg

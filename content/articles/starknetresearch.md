@@ -1,7 +1,7 @@
 ---
 title: Starknet poll backs layer 1 research with 93.5% of voting power
 ogTitle: "STARKNET POLL BACKS LAYER 1 RESEARCH WITH 93.5%"
-description: Starknet's non-binding poll closed Oct. 22 with 93.52% of voting power in favor of researching an independent layer 1, and StarkWare and the Starknet Foundation began joint research without approving a transition.
+description: "Starknet's non-binding poll closed Oct. 22 with 93.52% of voting power in favor of researching an independent layer 1, and StarkWare and the Starknet..."
 image: /images/news/starknetresearch.jpg
 imageCaption: "A quantum computer at Chalmers University of Technology. Photo: Anita Fors (Chalmers) via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers%202017.jpg

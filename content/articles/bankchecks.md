@@ -1,7 +1,7 @@
 ---
 title: Fed and OCC Contact Banks About Unusual Activity After the Binance Hack
 ogTitle: "FED AND OCC CONTACT BANKS ABOUT UNUSUAL ACTIVITY AFTER THE BINANCE HACK"
-description: Federal Reserve and OCC officials contacted banks on Nov. 2 to ask about unusual activity or service disruptions following Binance's $6.34 billion security incident, Reuters reported.
+description: "Federal Reserve and OCC officials contacted banks on Nov. 2 to ask about unusual activity or service disruptions following Binance's $6.34 billion security..."
 image: /images/news/bankchecks.jpg
 imageCaption: "The Marriner S. Eccles Federal Reserve Board Building in Washington. Photo: AgnosticPreachersKid via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg

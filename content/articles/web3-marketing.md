@@ -3,8 +3,7 @@ title: 'Web3 Marketing Playbook'
 ogTitle: "WEB3 MARKETING PLAYBOOK"
 image: /images/articles/charts/marketing-cac-retention.svg
 data-ai-hint: web3 marketing user acquisition attribution
-description: >-
-  An empirical thesis on Web3 marketing: why traditional ad channels fail, on-chain attribution models, quest farming churn, developer relations as acquisition, and token-gated retention.
+description: "An empirical thesis on Web3 marketing: why traditional ad channels fail, on-chain attribution models, quest farming churn, developer relations as..."
 category: Career Guides
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

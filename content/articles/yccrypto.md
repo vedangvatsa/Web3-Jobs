@@ -1,10 +1,7 @@
 ---
 title: Y Combinator's October crypto request puts AI fundraising and agent tools at the center
 ogTitle: "Y COMBINATOR'S OCTOBER CRYPTO REQUEST PUTS AI FUNDRAISING AND AGENT TOOLS AT THE CENTER"
-description: >-
-  Y Combinator's October Crypto Request for Startups asks founders to build
-  blockchain tools for AI fundraising, dollar stablecoins for underserved
-  customers, tokenized assets and trading infrastructure for software agents.
+description: "Y Combinator's October Crypto Request for Startups asks founders to build blockchain tools for AI fundraising, dollar stablecoins for underserved customers,..."
 image: /images/news/yccrypto.jpg
 imageCaption: "Y Combinator headquarters at 335 Pioneer Way in Mountain View, California. Photo: Coolcaesar via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:335%20Pioneer%20Way.jpg

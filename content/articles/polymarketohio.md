@@ -1,7 +1,7 @@
 ---
 title: Polymarket sues Ohio in federal court over sports event contract order
 ogTitle: "POLYMARKET SUES OHIO IN FEDERAL COURT OVER SPORTS EVENT CONTRACT ORDER"
-description: Polymarket's U.S. exchange sued Ohio officials on Oct. 16, arguing the state's license demand violates the Commerce Clause and is preempted by federal commodities law.
+description: "Polymarket's U.S. exchange sued Ohio officials on Oct. 16, arguing the state's license demand violates the Commerce Clause and is preempted by federal..."
 image: /images/news/polymarketohio.jpg
 imageCaption: "The Ohio Statehouse in Columbus, Ohio. Photo: JThorne via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ohio_Statehouse,_October_2024.jpg

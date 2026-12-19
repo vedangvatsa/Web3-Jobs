@@ -1,10 +1,7 @@
 ---
 title: Professional Email Etiquette Rules
 ogTitle: "PROFESSIONAL EMAIL ETIQUETTE RULES"
-description: >-
-  Master the unwritten rules of professional email communication. This guide
-  covers everything from subject lines to sign-offs to help you build a strong
-  professional reputation.
+description: "Master the unwritten rules of professional email communication. This guide covers everything from subject lines to sign-offs to help you build a strong..."
 category: Career Guides
 data-ai-hint: professional email
 publishedDate: '2026-03-11'

@@ -1,7 +1,7 @@
 ---
 title: Bitmine adds 7,653 ETH as Tom Lee ties ether's slide to Nvidia and the Anthropic IPO
 ogTitle: "BITMINE ADDS 7,653 ETH AS TOM LEE TIES ETHER'S SLIDE TO NVIDIA AND THE ANTHROPIC IPO"
-description: Bitmine's Nov. 16 release shows weekly purchases of 7,653 ETH, holdings of 6,077,745 ETH worth $11.8 billion in total, and chairman Tom Lee blaming the price drop on margin selling and pre-IPO cash raising.
+description: "Bitmine's Nov. 16 release shows weekly purchases of 7,653 ETH, holdings of 6,077,745 ETH worth $11.8 billion in total, and chairman Tom Lee blaming the..."
 image: /images/news/bitmineeth.jpg
 imageCaption: "Tom Lee speaking at Consensus Hong Kong 2026. Photo: Xuthoria via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Consensus_2026_-_Tom_Lee_05.jpg

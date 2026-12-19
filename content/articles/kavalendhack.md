@@ -1,7 +1,7 @@
 ---
 title: Kava Lend exploit borrows 55.2 million KAVA as Korean exchanges halt deposits
 ogTitle: "KAVA LEND EXPLOIT DRAINS 55.2M KAVA"
-description: Attackers borrowed 55.2 million KAVA from Kava Lend through 127 loans on a dormant BUSD market, sold most for $2.09 million, and Upbit, Bithumb and Coinone suspended deposits.
+description: "Attackers borrowed 55.2 million KAVA from Kava Lend through 127 loans on a dormant BUSD market, sold most for $2.09 million, and Upbit, Bithumb and Coinone..."
 image: /images/news/kavalendhack.jpg
 imageCaption: "N Seoul Tower above the city. Upbit, Bithumb and Coinone, South Korea's major crypto exchanges, halted KAVA deposits and withdrawals after the exploit. Photo: Larry Koester via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seoul_Tower_View.jpg

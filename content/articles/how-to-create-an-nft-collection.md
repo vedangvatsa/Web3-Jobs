@@ -3,11 +3,7 @@ title: 'How to Create an NFT Collection'
 ogTitle: "CREATE AN NFT COLLECTION GUIDE"
 image: /images/simon-abrams-k_T9Zj3SE8k-unsplash.webp
 data-ai-hint: nft collection creation
-description: >-
-  A practical guide to creating an NFT collection in 2026. Learn how collections
-  work on chain, when to use ERC-721 vs ERC-1155, how to prepare art and
-  metadata, choose a chain and contract, store data on IPFS, and launch through
-  OpenSea Studio or Manifold without wasting gas or rights.
+description: "A practical guide to creating an NFT collection in 2026. Learn how collections work on chain, when to use ERC-721 vs ERC-1155, how to prepare art and..."
 category: Getting Started
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

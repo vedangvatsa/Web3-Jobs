@@ -1,7 +1,7 @@
 ---
 title: Evernorth wins vote for Nasdaq listing as XRP treasury
 ogTitle: "EVERNORTH WINS VOTE FOR NASDAQ LISTING AS XRP TREASURY"
-description: Armada Acquisition Corp. II shareholders approved the Evernorth merger on Sept. 30, 2026, clearing a path to Nasdaq trading under XRPN on Oct. 8 with about 473 million XRP expected at closing.
+description: "Armada Acquisition Corp. II shareholders approved the Evernorth merger on Sept. 30, 2026, clearing a path to Nasdaq trading under XRPN on Oct. 8 with about..."
 image: /images/news/evernorth-listing.jpg
 imageCaption: "The Nasdaq tower in New York City. Photo: Aylakinn via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CreditRich_Nasdaq_Tower_NYC.jpg

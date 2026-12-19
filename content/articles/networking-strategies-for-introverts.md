@@ -1,10 +1,7 @@
 ---
 title: Networking Strategies for Introverts
 ogTitle: "NETWORKING STRATEGIES FOR INTROVERTS"
-description: >-
-  A guide for introverts on how to network effectively without feeling drained.
-  Learn strategies that play to your strengths, such as one-on-one conversations
-  and thoughtful follow-ups.
+description: "A guide for introverts on how to network effectively without feeling drained. Learn strategies that play to your strengths, such as one-on-one conversations..."
 category: Career Guides
 data-ai-hint: people talking
 publishedDate: '2026-03-11'

@@ -1,7 +1,7 @@
 ---
 title: "South Korea's National Assembly delays crypto income tax to 2029"
 ogTitle: "SOUTH KOREA DELAYS CRYPTO TAX TO 2029"
-description: South Korea's National Assembly passed a Dec. 2 Income Tax Act amendment pushing the planned 22% tax on crypto gains from Jan. 1, 2027 to Jan. 1, 2029, the fourth delay, while adding a three-year loss carryforward.
+description: "South Korea's National Assembly passed a Dec. 2 Income Tax Act amendment pushing the planned 22% tax on crypto gains from Jan. 1, 2027 to Jan. 1, 2029, the..."
 image: /images/news/koreatax.jpg
 imageCaption: "The fountain outside the National Assembly Building of South Korea in Seoul. Photo: AnbyG via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Fountain_in_National_Assembly_Building_of_South_Korea.jpg

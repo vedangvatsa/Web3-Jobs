@@ -2,10 +2,7 @@
 title: Best AI Writing Tools for Students
 ogTitle: "BEST AI WRITING TOOLS FOR STUDENTS"
 data-ai-hint: robot student writing
-description: >-
-  Discover the best AI writing tools that can help students with brainstorming,
-  research, grammar, and citations. Learn how to use these tools ethically and
-  responsibly.
+description: "Discover the best AI writing tools that can help students with brainstorming, research, grammar, and citations. Learn how to use these tools ethically and..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

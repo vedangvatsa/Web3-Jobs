@@ -1,10 +1,7 @@
 ---
 title: Anza Tells Solana Validators to Mitigate Critical Linux Kernel Flaw
 ogTitle: "ANZA TELLS SOLANA VALIDATORS TO MITIGATE CRITICAL LINUX KERNEL FLAW"
-description: >-
-  Anza warned Solana validators running Ubuntu to block inbound packets and
-  disable two networking features while Ubuntu's kernel package for
-  CVE-2026-98432 remains a work in progress.
+description: "Anza warned Solana validators running Ubuntu to block inbound packets and disable two networking features while Ubuntu's kernel package for CVE-2026-98432..."
 image: /images/news/anzalinux.jpg
 imageCaption: "A technician working on a server rack at the National Energy Research Scientific Computing Center. Photo: Derrick Coetzee via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg

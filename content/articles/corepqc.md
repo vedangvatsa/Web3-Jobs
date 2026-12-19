@@ -1,7 +1,7 @@
 ---
 title: Nine Bitcoin developers set end-of-January target for post-quantum signature proposals
 ogTitle: "BITCOIN DEVELOTERS TARGET JANUARY FOR POST-QUANTUM PROPOSALS"
-description: Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, called post-quantum signatures their top priority in a Dec. 3 statement and said they plan to draft the proposals by the end of January 2027.
+description: "Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, called post-quantum signatures their top priority in a Dec. 3 statement and said they..."
 image: /images/news/corepqc.jpg
 imageCaption: "An IBM quantum computer on display at the ITU World Telecom Standardization Assembly in Delhi in 2024. Photo: Dev Jadiya via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_1.jpg

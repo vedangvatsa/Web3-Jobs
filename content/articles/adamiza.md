@@ -1,7 +1,7 @@
 ---
 title: Crypto Godfather Adam Iza Gets 78 Months for Meta Fraud and Deputy Scheme
 ogTitle: "CRYPTO GODFATHER ADAM IZA GETS 78 MONTHS FOR META FRAUD AND DEPUTY SCHEME"
-description: Adam Iza was sentenced on Oct. 5 to 78 months in prison and $23.4 million in restitution for a $37 million Meta ad fraud, tax evasion and hiring sheriff's deputies to harass his rivals.
+description: "Adam Iza was sentenced on Oct. 5 to 78 months in prison and $23.4 million in restitution for a $37 million Meta ad fraud, tax evasion and hiring sheriff's..."
 image: /images/news/godfather-fraud.jpg
 imageCaption: "The downtown Los Angeles skyline. Photo: Diliff via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Los_Angeles_Pollution.jpg

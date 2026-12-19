@@ -1,11 +1,7 @@
 ---
 title: How to Overcome Imposter Syndrome in Web3
 ogTitle: "OVERCOME IMPOSTER SYNDROME IN WEB3 GUIDE"
-description: >-
-  Impostor feelings are common in Web3, where the stack changes fast and your
-  work is public on GitHub and on chain. This guide explains what research
-  shows, why Web3 can make doubt louder, and gives specific steps you can use
-  this week to work with more steadiness.
+description: "Impostor feelings are common in Web3, where the stack changes fast and your work is public on GitHub and on chain. This guide explains what research shows,..."
 category: Career Guides
 data-ai-hint: person working at desk with notes
 publishedDate: '2026-03-11'

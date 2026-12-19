@@ -1,7 +1,7 @@
 ---
 title: Coinbase sets Jan. 19 date to move stored bitcoin onto single-use keys
 ogTitle: "COINBASE SETS JAN. 19 QUANTUM TARGET FOR STORED BITCOIN"
-description: Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to expect large wallet transfers.
+description: "Coinbase's Dec. 10 roadmap targets all bitcoin it stores on single-use keys by Jan. 19, 85% of platform assets by the end of February, and warns watchers to..."
 image: /images/news/coinbasequantumdates.jpg
 imageCaption: "Tim Draper, Coinbase chief executive Brian Armstrong and Jason Calacanis at a 2017 panel. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%20(38552330941).jpg

@@ -1,7 +1,7 @@
 ---
 title: Across restores website after domain hijack as Bitquery traces $402,000 in losses
 ogTitle: "ACROSS RESTORES WEBSITE AFTER DOMAIN HIJACK AS BITQUERY TRACES $402,000 IN LOSSES"
-description: Across Protocol said on Nov. 11 it regained across.to after a social engineering attack on Namecheap, and a Bitquery trace put losses at $401,900 across nine wallets on five chains.
+description: "Across Protocol said on Nov. 11 it regained across.to after a social engineering attack on Namecheap, and a Bitquery trace put losses at $401,900 across..."
 image: /images/news/acrosshack.jpg
 imageCaption: "Network cables in a server rack. Photo: Kim Scarborough via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg

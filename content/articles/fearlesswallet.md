@@ -1,7 +1,7 @@
 ---
 title: Polkadot tells Fearless Wallet users to move funds after private-key leak
 ogTitle: "POLKADOT TELLS FEARLESS WALLET USERS TO MOVE FUNDS AFTER KEY LEAK"
-description: The Polkadot Community Foundation said four versions of the third-party Fearless Wallet browser extension sent private keys to an attacker-controlled server, and urged anyone who used the extension since February 2025 to generate new keys and move funds.
+description: "The Polkadot Community Foundation said four versions of the third-party Fearless Wallet browser extension sent private keys to an attacker-controlled..."
 image: /images/news/fearlesswallet.jpg
 imageCaption: "A physical padlock on a laptop. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Lock_it_down_(4040440).jpeg

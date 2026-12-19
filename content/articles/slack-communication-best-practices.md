@@ -1,10 +1,7 @@
 ---
 title: Slack Communication Best Practices
 ogTitle: "SLACK COMMUNICATION BEST PRACTICES"
-description: >-
-  Master the art of effective Slack communication. This guide covers best
-  practices for channels, threads, notifications, and etiquette to improve
-  productivity and reduce noise.
+description: "Master the art of effective Slack communication. This guide covers best practices for channels, threads, notifications, and etiquette to improve..."
 category: Career Guides
 data-ai-hint: team communication
 publishedDate: '2026-03-11'

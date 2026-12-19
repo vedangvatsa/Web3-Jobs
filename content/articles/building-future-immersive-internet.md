@@ -1,11 +1,7 @@
 ---
 title: 'Building the Immersive Internet'
 ogTitle: "BUILDING THE IMMERSIVE INTERNET"
-description: >-
-  A practical guide to the immersive internet in 2026: what it is, who it is
-  for, how WebXR, WebGPU, OpenXR, glTF and USD work together, where Apple Vision
-  Pro and Meta Quest fit, and how to ship a fast, accessible immersive web
-  experience.
+description: "A practical guide to the immersive internet in 2026: what it is, who it is for, how WebXR, WebGPU, OpenXR, glTF and USD work together, where Apple Vision..."
 category: Technology Deep Dives
 image: 'https://images.unsplash.com/photo-1626379616459-b2ce1d9decbc?q=80&w=1080'
 imageAlt: Person using a mixed reality headset with spatial browser windows

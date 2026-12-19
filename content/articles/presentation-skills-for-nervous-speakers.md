@@ -1,10 +1,7 @@
 ---
 title: Presentation Skills for Nervous Speakers
 ogTitle: "PRESENTATION SKILLS FOR NERVOUS SPEAKERS"
-description: >-
-  A guide to help nervous speakers build confidence and deliver impactful
-  presentations. Learn techniques for preparation, managing anxiety, and
-  engaging your audience.
+description: "A guide to help nervous speakers build confidence and deliver impactful presentations. Learn techniques for preparation, managing anxiety, and engaging your..."
 category: Career Guides
 data-ai-hint: public speaking
 publishedDate: '2026-03-11'

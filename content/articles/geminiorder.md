@@ -1,7 +1,7 @@
 ---
 title: Judge rejects Gemini and CFTC bid to void $5 million settlement
 ogTitle: "JUDGE REJECTS GEMINI AND CFTC BID TO VOID $5 MILLION SETTLEMENT"
-description: A federal judge denied a joint request from Gemini and the CFTC to vacate the exchange's 2025 settlement, keeping a $5 million penalty and a conduct order in place.
+description: "A federal judge denied a joint request from Gemini and the CFTC to vacate the exchange's 2025 settlement, keeping a $5 million penalty and a conduct order..."
 image: /images/news/geminiorder.jpg
 imageCaption: "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, which houses the Southern District of New York. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Daniel%20Patrick%20Moynihan%20U.S.%20Courthouse%2C%20Manhattan%2C%20New%20York%20(7237347688).jpg

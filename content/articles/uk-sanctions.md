@@ -1,7 +1,7 @@
 ---
 title: UK sanctions crypto exchanges Cryptomus, Heleket and TokenSpot over Russia links
 ogTitle: "UK SANCTIONS CRYPTOMUS, HELEKET AND TOKENSPOT OVER RUSSIA LINKS"
-description: Britain designated 38 targets including Xeltox Enterprises behind Cryptomus and Heleket, plus TokenSpot and two payment firms, saying Russia used them to move money around sanctions through the A7 network.
+description: "Britain designated 38 targets including Xeltox Enterprises behind Cryptomus and Heleket, plus TokenSpot and two payment firms, saying Russia used them to..."
 image: /images/news/uk-sanctions.jpg
 imageCaption: "Canary Wharf in London, home to banks and financial firms. Photo: King of Hearts via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Canary%20Wharf%20from%20Limehouse%20London%20June%202016%20HDR.jpg

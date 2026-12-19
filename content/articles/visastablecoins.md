@@ -1,7 +1,7 @@
 ---
 title: Visa reports $25 billion annualized stablecoin settlement run rate in Q4
 ogTitle: "VISA HITS $25B ANNUALIZED STABLECOIN SETTLEMENT RUN RATE"
-description: Visa reported that its stablecoin settlement run rate reached $25 billion in annualized volume during fiscal Q4 2026, driven by 225 card programs and over 150% volume growth.
+description: "Visa reported that its stablecoin settlement run rate reached $25 billion in annualized volume during fiscal Q4 2026, driven by 225 card programs and over..."
 image: /images/news/visamesh.jpg
 imageCaption: "A contactless card payment terminal at checkout. Photo: Marlith via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cash_Registers.JPG

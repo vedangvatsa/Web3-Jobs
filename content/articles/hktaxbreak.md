@@ -1,7 +1,7 @@
 ---
 title: Hong Kong adds digital assets to fund and family office tax breaks
 ogTitle: "HONG KONG ADDS DIGITAL ASSETS TO FUND TAX BREAKS"
-description: Lawmakers passed a bill on Dec. 9 widening profits tax exemptions for private funds and single family offices, with digital assets among the newly covered investments.
+description: "Lawmakers passed a bill on Dec. 9 widening profits tax exemptions for private funds and single family offices, with digital assets among the newly covered..."
 image: /images/news/hktaxbreak.jpg
 imageCaption: "The Hong Kong Legislative Council Complex. Photo: 17jiangz1 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hong%20Kong%20Legislative%20Council%20Complex.jpg

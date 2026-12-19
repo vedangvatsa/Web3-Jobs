@@ -1,7 +1,7 @@
 ---
 title: Coinbase cuts ties with identity verification provider AU10TIX after data breach
 ogTitle: "COINBASE CUTS TIES WITH AU10TIX AFTER CUSTOMER DATA BREACH"
-description: Coinbase said on Dec. 18 it stopped sharing customer data with identity verification vendor AU10TIX after a breach at the vendor involved records belonging to some of its customers.
+description: "Coinbase said on Dec. 18 it stopped sharing customer data with identity verification vendor AU10TIX after a breach at the vendor involved records belonging..."
 image: /images/news/au10tixcut.jpg
 imageCaption: "Coinbase CEO Brian Armstrong onstage at TechCrunch Disrupt San Francisco on Sept. 7, 2018. Photo: Steve Jennings/Getty Images for TechCrunch via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2018_-_Day_3_-_194_(30671213538).jpg

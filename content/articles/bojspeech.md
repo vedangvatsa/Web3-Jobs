@@ -1,7 +1,7 @@
 ---
 title: Bank of Japan executive calls for stablecoin reserve rules in IMF speech
 ogTitle: "BANK OF JAPAN EXECUTIVE CALLS FOR STABLECOIN RESERVE RULES IN IMF SPEECH"
-description: Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need regulation of reserves and links to central bank money, while no decision has been made on issuing a retail digital yen.
+description: "Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need regulation of reserves and links to central bank money, while no decision has been..."
 image: /images/news/bojspeech.jpg
 imageCaption: "The Bank of Japan headquarters in Tokyo. Photo: Wiiii via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_extension_part_2010.jpg

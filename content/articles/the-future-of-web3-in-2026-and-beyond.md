@@ -1,10 +1,7 @@
 ---
 title: 'The Future of Web3 in 2026 and Beyond'
 ogTitle: "THE FUTURE OF WEB3 IN 2026 AND BEYOND"
-description: >-
-  Web3 predictions for 2026: which technologies will dominate, what skills are
-  in demand, and where the highest-paying jobs will be. Expert analysis of
-  modular blockchains, AI integration, and emerging career opportunities.
+description: "Web3 predictions for 2026: which technologies will dominate, what skills are in demand, and where the highest-paying jobs will be. Expert analysis of..."
 image: /images/andrea-de-santis-zwd435-ewb4-unsplash.jpg
 category: Industry Insights
 data-ai-hint: futuristic city

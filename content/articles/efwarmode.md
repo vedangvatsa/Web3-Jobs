@@ -1,7 +1,7 @@
 ---
 title: Ethereum Foundation puts every team on quantum defense
 ogTitle: "ETHEREUM FOUNDATION DECLARES WAR MODE ON QUANTUM THREAT"
-description: The foundation called post-quantum and post-AI security its top priority for all staff and said it favors a first-quarter 2027 mainnet release of the Hegotá upgrade.
+description: "The foundation called post-quantum and post-AI security its top priority for all staff and said it favors a first-quarter 2027 mainnet release of the Hegotá..."
 image: /images/news/efwarmode.jpg
 imageCaption: "Vitalik Buterin speaking at TechCrunch London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg

@@ -1,7 +1,7 @@
 ---
 title: Binance wins in-principle approval for Asia hub in Bhutan
 ogTitle: "BINANCE WINS IN-PRINCIPLE APPROVAL FOR ASIA HUB IN BHUTAN"
-description: Binance received in-principle approval from Bhutan's Gelephu Central Bank and signed a cooperation agreement naming Gelephu Mindfulness City its Asia hub, short of a full licence.
+description: "Binance received in-principle approval from Bhutan's Gelephu Central Bank and signed a cooperation agreement naming Gelephu Mindfulness City its Asia hub,..."
 image: /images/news/bhutan.jpg
 imageCaption: "A post office building in Gelephu, Bhutan. Photo: Leovdvxxx via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gelephu%20Post%20Office%206%20499kb%20LVDV.jpg

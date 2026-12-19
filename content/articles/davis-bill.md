@@ -1,7 +1,7 @@
 ---
 title: Don Davis Bill Would Fine Federal Candidates for Trading on Their Own Races
 ogTitle: "DON DAVIS BILL WOULD FINE FEDERAL CANDIDATES FOR TRADING ON THEIR OWN RACES"
-description: Rep. Don Davis introduced the No Betting on Your Own Race Act on Oct. 5, which would fine federal candidates $10,000 or more for trading prediction-market contracts on their own elections.
+description: "Rep. Don Davis introduced the No Betting on Your Own Race Act on Oct. 5, which would fine federal candidates $10,000 or more for trading prediction-market..."
 image: /images/news/davis-bill.jpg
 imageCaption: "The Times Square Ball above New York City. Photo: Anthony Quintano via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Times%20Square%20Ball%20from%20above.jpg

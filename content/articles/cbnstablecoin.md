@@ -1,10 +1,7 @@
 ---
 title: Nigeria Requires Offshore Stablecoin Issuers to License Locally
 ogTitle: "NIGERIA REQUIRES OFFSHORE STABLECOIN ISSUERS TO LICENSE LOCALLY"
-description: >-
-  Central Bank of Nigeria rules effective Nov. 5 make foreign stablecoin issuers
-  incorporate locally, hold up to 15 billion naira in capital and back tokens with
-  a 2% reserve buffer.
+description: "Central Bank of Nigeria rules effective Nov. 5 make foreign stablecoin issuers incorporate locally, hold up to 15 billion naira in capital and back tokens..."
 image: /images/news/cbnstablecoin.jpg
 imageCaption: "The Central Bank of Nigeria headquarters in Abuja. Photo: GodwinPaya via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Central%20Bank%20of%20Nigeria.jpg

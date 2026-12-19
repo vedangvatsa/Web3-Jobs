@@ -1,10 +1,6 @@
 ---
 title: Preprint Reports Lower Quantum Cost Metric for Bitcoin's Curve
-description: >-
-  A preprint reports that an open human-and-AI effort reduced the benchmark
-  score for a reversible secp256k1 point-addition circuit used in Shor-algorithm
-  research, while the authors say the timing of cryptographically relevant
-  quantum computing remains uncertain.
+description: "A preprint reports that an open human-and-AI effort reduced the benchmark score for a reversible secp256k1 point-addition circuit used in Shor-algorithm..."
 image: /images/news/quantum-bitcoin.webp
 imageCaption: "IBM Quantum System One quantum computer. Photo: OJB Quantum via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg

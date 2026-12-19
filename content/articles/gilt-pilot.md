@@ -1,7 +1,7 @@
 ---
 title: UK names six banks to lead first digital gilt pilot
 ogTitle: "UK NAMES SIX BANKS TO LEAD FIRST DIGITAL GILT PILOT"
-description: HM Treasury appointed Barclays, HSBC, Lloyds, Morgan Stanley, NatWest and RBC Capital Markets as joint lead managers for the DIGIT pilot, expected by early 2027.
+description: "HM Treasury appointed Barclays, HSBC, Lloyds, Morgan Stanley, NatWest and RBC Capital Markets as joint lead managers for the DIGIT pilot, expected by early..."
 image: /images/news/gilt-pilot.jpg
 imageCaption: "The New Government Offices housing HM Treasury on Whitehall, London. Photo: Tilman2007 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:1066103_II_Star_New_Government_Offices_(HM_Treasury),_WHITEHALL_SW1_London_20250616_0001.jpg

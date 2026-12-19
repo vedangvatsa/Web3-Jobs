@@ -1,10 +1,7 @@
 ---
 title: Bitcoin Genesis Block Day
 ogTitle: "BITCOIN GENESIS BLOCK DAY - UNDERSTANDING THE BIRTH OF BITCOIN"
-description: >-
-  Explore the Bitcoin Genesis Block - its technical significance, historical
-  impact, and what it means for blockchain careers. A full guide for Web3
-  professionals.
+description: "Explore the Bitcoin Genesis Block - its technical significance, historical impact, and what it means for blockchain careers. A full guide for Web3..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

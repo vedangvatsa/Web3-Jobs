@@ -3,10 +3,7 @@ title: Consensus Layer
 ogTitle: "CONSENSUS LAYER EXPLAINED - WHAT IT IS AND HOW IT WORKS ON"
 image: /images/johannes-plenio-FZpCcPss9to-unsplash.jpg
 data-ai-hint: ethereum consensus layer
-description: >-
-  The consensus layer is the proof-of-stake system that secures Ethereum after
-  The Merge. Learn what it does, how Gasper and the Engine API work, who needs
-  it, trade-offs, and how to run or build on it.
+description: "The consensus layer is the proof-of-stake system that secures Ethereum after The Merge. Learn what it does, how Gasper and the Engine API work, who needs..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

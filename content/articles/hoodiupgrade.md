@@ -1,7 +1,7 @@
 ---
 title: Ethereum sets Oct. 26 for Glamsterdam's Hoodi testnet activation
 ogTitle: "GLAMSTERDAM HOODI ACTIVATION SET FOR OCT. 26"
-description: Ethereum's Glamsterdam upgrade activates on the Hoodi testnet on Oct. 26 at 17:42:48 UTC, pushing the testnet's gas target to 200 million and forcing operators to update clients.
+description: "Ethereum's Glamsterdam upgrade activates on the Hoodi testnet on Oct. 26 at 17:42:48 UTC, pushing the testnet's gas target to 200 million and forcing..."
 image: /images/news/hoodiupgrade.jpg
 imageCaption: "Server racks in a data center. Testnet operators run similar hardware. Photo: Wilweterings via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Datacenter.jpg

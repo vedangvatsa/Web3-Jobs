@@ -1,7 +1,7 @@
 ---
 title: CME's Duffy calls perp funding a swap as CFTC lawsuit heads to full briefing
 ogTitle: "CME'S DUFFY CALLS PERP FUNDING A SWAP AS CFTC SUIT NEARS FULL BRIEFING"
-description: On CME's Q3 call, Terry Duffy said a perpetual's funding rate is deemed a swap under Dodd-Frank and that CME will not decide on listing perps until its CFTC lawsuit resolves.
+description: "On CME's Q3 call, Terry Duffy said a perpetual's funding rate is deemed a swap under Dodd-Frank and that CME will not decide on listing perps until its CFTC..."
 image: /images/news/duffyperps.jpg
 imageCaption: "CME Group Chairman and CEO Terry Duffy. Photo: E254 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Terry_Duffy_CME_Group.jpg

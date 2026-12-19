@@ -1,7 +1,7 @@
 ---
 title: Zcash developers lock Nov. activation height for NU7 upgrade
 ogTitle: "ZCASH DEVELOPERS LOCK NOV. ACTIVATION HEIGHT FOR NU7"
-description: Zcash developers merged the NU7 mainnet activation height of 3,543,405, expected around Nov. 5, and shipped Zebra 7.0.0 carrying the change that cuts block times from 75 seconds to 25 seconds.
+description: "Zcash developers merged the NU7 mainnet activation height of 3,543,405, expected around Nov. 5, and shipped Zebra 7.0.0 carrying the change that cuts block..."
 image: /images/news/zcashnu7.jpg
 imageCaption: "Server racks in a data center. Photo: Carl Lender via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg

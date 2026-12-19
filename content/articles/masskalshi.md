@@ -1,7 +1,7 @@
 ---
 title: Massachusetts high court upholds injunction blocking Kalshi sports contracts
 ogTitle: "MASSACHUSETTS HIGH COURT UPHOLDS KALSHI SPORTS INJUNCTION"
-description: Massachusetts' highest court unanimously upheld a preliminary injunction on Dec. 14 that bars Kalshi from offering sports event contracts in the state without a betting license, rejecting its swaps argument.
+description: "Massachusetts' highest court unanimously upheld a preliminary injunction on Dec. 14 that bars Kalshi from offering sports event contracts in the state..."
 image: /images/news/masskalshi.jpg
 imageCaption: "The John Adams Courthouse in Boston, home of the Massachusetts Supreme Judicial Court. Photo: Emmanuel Huybrechts via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2010_AdamsCourthouse_Boston_4765611709.jpg

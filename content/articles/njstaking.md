@@ -1,10 +1,7 @@
 ---
 title: New Jersey Rescinds Coinbase Staking Order and Drops $5 Million Penalty
 ogTitle: "NEW JERSEY RESCINDS COINBASE STAKING ORDER AND DROPS $5 MILLION PENALTY"
-description: >-
-  New Jersey's securities bureau rescinded its 2023 cease-and-desist order against
-  Coinbase staking on Oct. 30, 2026, withdrawing a $5 million penalty without prejudice
-  and without a ruling on the merits.
+description: "New Jersey's securities bureau rescinded its 2023 cease-and-desist order against Coinbase staking on Oct. 30, 2026, withdrawing a $5 million penalty without..."
 image: /images/news/njstaking.jpg
 imageCaption: "The New Jersey State House in Trenton. Photo: Niagara via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20Jersey%20State%20House%20north%20panorama.jpg

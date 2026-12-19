@@ -1,7 +1,7 @@
 ---
 title: Sophon sets Nov. 25 withdrawal deadline before mainnet shutdown
 ogTitle: "SOPHON SETS NOV. 25 WITHDRAWAL DEADLINE"
-description: The zkSync-based entertainment chain will shut down infrastructure on Nov. 25 and its mainnet on Nov. 30, giving users a five-day window to move assets and claim rewards.
+description: "The zkSync-based entertainment chain will shut down infrastructure on Nov. 25 and its mainnet on Nov. 30, giving users a five-day window to move assets and..."
 image: /images/news/sophon.jpg
 imageCaption: "A Nintendo Switch Pro controller. Sophon launched as an entertainment-focused chain. Photo: Evan-Amos via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg

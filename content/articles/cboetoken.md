@@ -1,7 +1,7 @@
 ---
 title: "Cboe and Ondo sign MOU to study tokenized stocks and a US venue"
 ogTitle: "CBOE AND ONDO STUDY TOKENIZED STOCK VENUE"
-description: Cboe Global Markets and Ondo Finance signed a memorandum of understanding on Dec. 9 to explore onchain Cboe-listed ETFs and stocks for investors outside the United States and a possible onshore tokenized equities venue.
+description: "Cboe Global Markets and Ondo Finance signed a memorandum of understanding on Dec. 9 to explore onchain Cboe-listed ETFs and stocks for investors outside the..."
 image: /images/news/cboetoken.jpg
 imageCaption: "The Chicago Board of Trade building in Chicago. Photo: Wynn Diancin via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Chicago_Board_of_Trade_and_Continental_and_Commercial_Bank.jpg

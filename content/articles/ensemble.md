@@ -1,7 +1,7 @@
 ---
 title: HKMA and Swift explore tokenized deposits for cross-border payments
 ogTitle: "HKMA AND SWIFT EXPLORE TOKENIZED DEPOSITS FOR CROSS-BORDER PAYMENTS"
-description: The Hong Kong Monetary Authority said on Nov. 16, 2026, that it will work with Swift and banks including HSBC and Standard Chartered to link tokenized deposits across the Swift ledger and Project Ensemble.
+description: "The Hong Kong Monetary Authority said on Nov. 16, 2026, that it will work with Swift and banks including HSBC and Standard Chartered to link tokenized..."
 image: /images/news/ensemble.jpg
 imageCaption: "Office towers in Hong Kong's Kwun Tong district. Photo: WiNG via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:HK%20Kwun%20Tong%20223%20View%20From%20Island%20East.jpg

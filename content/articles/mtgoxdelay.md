@@ -1,7 +1,7 @@
 ---
 title: Mt. Gox extends creditor repayment deadline to October 2027
 ogTitle: "MT. GOX EXTENDS CREDITOR REPAYMENT DEADLINE TO OCTOBER 2027"
-description: The Mt. Gox rehabilitation trustee pushed the repayment deadline from October 2026 to October 2027, the fourth yearly extension since distributions were first scheduled.
+description: "The Mt. Gox rehabilitation trustee pushed the repayment deadline from October 2026 to October 2027, the fourth yearly extension since distributions were..."
 image: /images/news/mtgoxdelay.jpg
 imageCaption: "Bitcoin coins in a stack. Photo: Pixabay via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin%20currency%20stack.jpg

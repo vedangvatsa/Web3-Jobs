@@ -1,7 +1,7 @@
 ---
 title: LDK patches reconnect flaw that let peers steal forwarded bitcoin
 ogTitle: "LDK PATCHES RECONNECT FLAW THAT LET PEERS STEAL FORWARDED BITCOIN"
-description: LDK's Oct. 1 security releases v0.2.7 and v0.1.13 fix a channel-reconnect lie that could cost forwarding nodes a payment, plus an LSPS2 amount check and a stale-state loss.
+description: "LDK's Oct. 1 security releases v0.2.7 and v0.1.13 fix a channel-reconnect lie that could cost forwarding nodes a payment, plus an LSPS2 amount check and a..."
 image: /images/news/ldk-fix.jpg
 imageCaption: "Lightning over the ESO headquarters. Photo: ESO/P. Horalek via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Lightning_over_ESO_Headquarters.jpg

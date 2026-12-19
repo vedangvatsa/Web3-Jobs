@@ -3,11 +3,7 @@ title: Multisig Wallets
 ogTitle: "MULTISIG WALLETS EXPLAINED"
 image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80'
 data-ai-hint: multisig wallet security
-description: >-
-  A multisig wallet needs M of N private keys to approve a transaction, so no
-  single key can move funds alone. Learn how M-of-N works on Bitcoin and on
-  Ethereum with Safe, where it helps, where it adds cost and complexity, and how
-  to set one up safely.
+description: "A multisig wallet needs M of N private keys to approve a transaction, so no single key can move funds alone. Learn how M-of-N works on Bitcoin and on..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

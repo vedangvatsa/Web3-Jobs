@@ -1,7 +1,7 @@
 ---
 title: Upbit and Bithumb halt CYBER deposits after suspected bridge minting
 ogTitle: "UPBIT AND BITHUMB HALT CYBER DEPOSITS AFTER SUSPECTED BRIDGE MINTING"
-description: South Korean exchanges Upbit and Bithumb suspended CYBER deposits and withdrawals on Nov. 22 after the Cyber project reported unexpected token minting on Solana and tokens leaving its Ethereum bridge lockbox.
+description: "South Korean exchanges Upbit and Bithumb suspended CYBER deposits and withdrawals on Nov. 22 after the Cyber project reported unexpected token minting on..."
 image: /images/news/cyberbridge.jpg
 imageCaption: "The entrance to Upbit's offices in Seoul. Photo: Altostratus via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg

@@ -1,11 +1,7 @@
 ---
 title: 'Building with Ethereum Account Abstraction'
 ogTitle: "BUILDING WITH ETHEREUM ACCOUNT ABSTRACTION"
-description: >-
-  A practical guide to building with Ethereum account abstraction. Learn how
-  ERC-4337 smart accounts and EIP-7702 delegated EOAs work, when to use each,
-  and how to ship batching, gas sponsorship, and passkey login with working
-  code.
+description: "A practical guide to building with Ethereum account abstraction. Learn how ERC-4337 smart accounts and EIP-7702 delegated EOAs work, when to use each, and..."
 category: Technology Deep Dives
 data-ai-hint: blockchain ethereum
 publishedDate: '2026-03-11'

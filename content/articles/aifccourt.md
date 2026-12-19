@@ -1,7 +1,7 @@
 ---
 title: Kazakhstan court limits Coinbase, BingX and four others in AIFC
 ogTitle: "KAZAKHSTAN COURT LIMITS COINBASE, BINGX AND FOUR OTHERS IN AIFC"
-description: An Astana International Financial Centre court ordered restrictions on Coinbase, BingX, HTX, BitMart, Huobi Global and WEEX for unlicensed crypto services inside the AIFC.
+description: "An Astana International Financial Centre court ordered restrictions on Coinbase, BingX, HTX, BitMart, Huobi Global and WEEX for unlicensed crypto services..."
 image: /images/news/aifccourt.jpg
 imageCaption: "Bilingual sign in Astana, Kazakhstan. Photo: Matti Blume via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bilingual_sign,_Astana_(P1190757).jpg

@@ -1,10 +1,7 @@
 ---
 title: How to Write Cold Emails That Get Responses
 ogTitle: "WRITE COLD EMAILS THAT GET RESPONSES GUIDE"
-description: >-
-  A step-by-step guide to writing effective cold emails. Learn how to craft a
-  compelling subject line, personalize your message, and write a clear call to
-  action that gets replies.
+description: "A step-by-step guide to writing effective cold emails. Learn how to craft a compelling subject line, personalize your message, and write a clear call to..."
 category: Career Guides
 data-ai-hint: email marketing
 publishedDate: '2026-03-11'

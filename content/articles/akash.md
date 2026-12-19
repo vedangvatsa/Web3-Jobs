@@ -1,7 +1,7 @@
 ---
 title: Akash Opens Vote to Move Its Network From Cosmos to Solana
 ogTitle: "AKASH OPENS VOTE TO MOVE NETWORK FROM COSMOS TO SOLANA"
-description: Governance Proposal 346 would launch AKT as a Solana SPL token through a one-way migration portal, with a separate later vote required to move the compute marketplace itself.
+description: "Governance Proposal 346 would launch AKT as a Solana SPL token through a one-way migration portal, with a separate later vote required to move the compute..."
 image: /images/news/akash.jpg
 imageCaption: "Server racks at the Wikimedia Foundation data center. Photo: Victorgrigas via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg

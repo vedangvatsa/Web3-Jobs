@@ -1,7 +1,7 @@
 ---
 title: Keystone to destroy almost 19,000 wallets after breach exposes customer data and device verification key
 ogTitle: "KEYSTONE TO DESTROY 19,000 WALLETS AFTER BREACH"
-description: Keystone said a website intruder obtained shipping data on almost 26,000 records and the WebAuth key used to verify devices, so it will destroy about 19,000 unshipped wallets and suspend shipping.
+description: "Keystone said a website intruder obtained shipping data on almost 26,000 records and the WebAuth key used to verify devices, so it will destroy about 19,000..."
 image: /images/news/keystonebreach.jpg
 imageCaption: "A Ledger hardware wallet during a Bitcoin transaction. Photo: FlippyFlink via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg

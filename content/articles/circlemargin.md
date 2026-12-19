@@ -1,7 +1,7 @@
 ---
 title: Circle says it kept 7 cents of each USDC revenue dollar in first half
 ogTitle: "CIRCLE SAYS IT KEPT 7 CENTS OF EACH USDC REVENUE DOLLAR IN FIRST HALF"
-description: Circle disclosed that it paid 59 cents of each first-half revenue dollar to USDC partners and transaction costs and reinvested 34 cents, leaving about 7 cents of net profit.
+description: "Circle disclosed that it paid 59 cents of each first-half revenue dollar to USDC partners and transaction costs and reinvested 34 cents, leaving about 7..."
 image: /images/news/circlemargin.jpg
 imageCaption: "A United States one-hundred-dollar bill. Photo: Mohammad Mehdi Dorani via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:United%20States%20one-hundred-dollar%20bill.jpg

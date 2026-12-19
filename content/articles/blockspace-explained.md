@@ -3,10 +3,7 @@ title: Blockspace
 ogTitle: "BLOCKSPACE EXPLAINED - WHAT IT IS, WHY IT IS SCARCE, AND HOW"
 image: /images/nasa-Q1p7bh3SHj8-unsplash.jpg
 data-ai-hint: blockchain blocks data network
-description: >-
-  Blockspace is the limited capacity inside each block for transactions and
-  data. Learn how Bitcoin, Ethereum, Polkadot and Avalanche define, measure and
-  price it, and what that means for fees and scaling.
+description: "Blockspace is the limited capacity inside each block for transactions and data. Learn how Bitcoin, Ethereum, Polkadot and Avalanche define, measure and..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

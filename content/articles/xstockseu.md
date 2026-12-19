@@ -1,7 +1,7 @@
 ---
 title: Kraken's xStocks adds more than 200 UK and EU stocks as assets top $1.1 billion
 ogTitle: "XSTOCKS ADDS 200+ UK AND EU STOCKS"
-description: Payward tokenized more than 200 UK and EU-listed equities through xStocks on Nov. 11, taking the platform past 1,500 assets with more than $1.1 billion in holdings.
+description: "Payward tokenized more than 200 UK and EU-listed equities through xStocks on Nov. 11, taking the platform past 1,500 assets with more than $1.1 billion in..."
 image: /images/news/xstockseu.jpg
 imageCaption: "The New York Stock Exchange facade. Photo: Arild Vagen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg

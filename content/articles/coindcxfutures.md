@@ -1,10 +1,7 @@
 ---
 title: CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption
 ogTitle: "COINDCX PUTS FUTURES INTO REDUCE-ONLY MODE AFTER BINANCE DISRUPTION"
-description: >-
-  CoinDCX restricted new futures positions on Oct. 30 after Binance's security
-  incident disrupted a liquidity provider, then reopened most markets the same
-  day while four tokens stayed limited.
+description: "CoinDCX restricted new futures positions on Oct. 30 after Binance's security incident disrupted a liquidity provider, then reopened most markets the same..."
 image: /images/news/coindcxfutures.jpg
 imageCaption: "The National Stock Exchange building in Mumbai. Photo: Jnpet via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:National%20Stock%20exchange%20Mumbai.JPG

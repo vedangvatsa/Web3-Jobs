@@ -1,7 +1,7 @@
 ---
 title: "Sui says stablecoin transfers signed with post-quantum keys cost no gas"
 ogTitle: "SUI SAYS POST-QUANTUM STABLECOIN TRANSFERS COST NO GAS"
-description: "Sui said supported stablecoin transfers can be sent with zero gas fees when they are signed with an ML-DSA-65 post-quantum key, extending the network's gasless payments feature to quantum-resistant signatures."
+description: "Sui said supported stablecoin transfers can be sent with zero gas fees when they are signed with an ML-DSA-65 post-quantum key, extending the network's..."
 image: /images/news/suipostquantum.jpg
 imageCaption: "A quantum computer at Chalmers University of Technology in 2017. Photo: Anita Fors (Chalmers) via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers_2017.jpg

@@ -3,10 +3,7 @@ title: "What Are Crypto Faucets?"
 ogTitle: "WHAT ARE CRYPTO FAUCETS AND HOW TO USE THEM"
 image: /images/articles/charts/crypto-faucets-testnet-architecture.svg
 data-ai-hint: crypto faucet testnet Sepolia Holesky Alchemy Infura developer
-description: >-
-  A technical guide to crypto faucets and testnet infrastructure. Learn how
-  Sepolia and Holesky testnet faucets power Web3 smart contract development,
-  anti-Sybil mechanisms, and developer tooling.
+description: "A technical guide to crypto faucets and testnet infrastructure. Learn how Sepolia and Holesky testnet faucets power Web3 smart contract development,..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

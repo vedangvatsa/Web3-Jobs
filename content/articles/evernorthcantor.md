@@ -1,7 +1,7 @@
 ---
 title: Evernorth signs Cantor equity facility to fund XRP purchases
 ogTitle: "EVERNORTH SIGNS CANTOR EQUITY FACILITY TO FUND XRP PURCHASES"
-description: Evernorth agreed on Oct. 23 to sell up to 5,218,935 new shares to a Cantor Fitzgerald affiliate in a facility that could raise about $80.7 million, and it plans to put a substantial portion of the proceeds into more XRP.
+description: "Evernorth agreed on Oct. 23 to sell up to 5,218,935 new shares to a Cantor Fitzgerald affiliate in a facility that could raise about $80.7 million, and it..."
 image: /images/news/evernorthcantor.jpg
 imageCaption: "Cantor Fitzgerald in New York City. Photo: Ajay Suresh via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cantor%20Fitzgerald%20(55284018285).jpg

@@ -1,10 +1,6 @@
 ---
 title: House Weighs Two Crypto Tax Bills With Markup Scheduled for Sept. 16
-description: >-
-  The House Ways and Means Committee plans to review H.R. 9175, which would
-  let miners and stakers defer taxes on new token rewards, and H.R. 9172,
-  which would extend wash-sale restrictions to digital assets, though reports
-  say Republicans may strip the mining provisions.
+description: "The House Ways and Means Committee plans to review H.R. 9175, which would let miners and stakers defer taxes on new token rewards, and H.R. 9172, which..."
 image: /images/news/tax-bills.webp
 imageCaption: "Wide view of the western front of the U.S. Capitol, seat of the U.S. Congress. Photo: Noclip via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg

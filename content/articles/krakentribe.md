@@ -1,7 +1,7 @@
 ---
 title: Payward agrees to buy Tribe Capital in private-markets push
 ogTitle: "PAYWARD AGREES TO BUY TRIBE CAPITAL IN PRIVATE-MARKETS PUSH"
-description: Kraken parent Payward signed a definitive agreement on 18 November to acquire venture firm Tribe Capital, which manages $2.7 billion, with terms undisclosed and closing expected in the first quarter of 2027.
+description: "Kraken parent Payward signed a definitive agreement on 18 November to acquire venture firm Tribe Capital, which manages $2.7 billion, with terms undisclosed..."
 image: /images/news/krakentribe.jpg
 category: News
 data-ai-hint: menlo park downtown

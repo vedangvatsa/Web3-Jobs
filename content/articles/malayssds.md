@@ -1,7 +1,7 @@
 ---
 title: Bank Negara Malaysia launches SSDS+ platform for tokenized bonds and sukuk
 ogTitle: "BANK NEGARA MALAYSIA LAUNCHES SSDS+ FOR TOKENIZED BONDS"
-description: Malaysia's central bank launched SSDS+, a distributed-ledger platform for issuing, depository and safekeeping of tokenized bonds and Islamic sukuk, integrated with the RENTAS+ payment system for around-the-clock settlement.
+description: "Malaysia's central bank launched SSDS+, a distributed-ledger platform for issuing, depository and safekeeping of tokenized bonds and Islamic sukuk,..."
 image: /images/news/malayssds.jpg
 imageCaption: "Central Bank of Malaysia headquarters in Kuala Lumpur. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Central_Bank_of_Malaysia_headquarters,_Kuala_Lumpur.jpg

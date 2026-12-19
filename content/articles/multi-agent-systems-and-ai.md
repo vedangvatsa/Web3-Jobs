@@ -3,10 +3,7 @@ title: Multi-Agent AI Systems in Web3
 ogTitle: "AN INTRODUCTION TO MULTI-AGENT AI SYSTEMS IN WEB3"
 image: /images/articles/charts/multi-agent-ai-web3-architecture.svg
 data-ai-hint: multi agent AI Web3 zkML opML Autonolas Fetch.ai
-description: >-
-  A technical introduction to Multi-Agent AI Systems (MAS) and their convergence
-  with Web3. Explore agent communication protocols, opML/ZKML verifiable inference,
-  autonomous DeFi execution, and engineering careers.
+description: "A technical introduction to Multi-Agent AI Systems (MAS) and their convergence with Web3. Explore agent communication protocols, opML/ZKML verifiable..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

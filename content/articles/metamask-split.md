@@ -1,9 +1,6 @@
 ---
 title: MetaMask Plans Consumer Split from Consensys
-description: >-
-  MetaMask says it will become a consumer-focused company while a new Consensys
-  takes on Linea, Besu, Teku, and institutional infrastructure. The plan is
-  expected to complete by the end of 2026.
+description: "MetaMask says it will become a consumer-focused company while a new Consensys takes on Linea, Besu, Teku, and institutional infrastructure. The plan is..."
 image: /images/news/metamask-split.png
 imageFit: contain
 imageCaption: "MetaMask and Consensys separation announcement imagery. Image via MetaMask."

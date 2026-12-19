@@ -1,7 +1,7 @@
 ---
 title: UK court applies Chinese law to claims on 61,000 seized bitcoin
 ogTitle: "UK COURT APPLIES CHINESE LAW TO CLAIMS ON 61,000 SEIZED BITCOIN"
-description: London's High Court ruled Chinese law governs victim claims to 61,000 seized bitcoin worth about $5 billion, narrowing the claimants' path and improving the state's odds of keeping the coins.
+description: "London's High Court ruled Chinese law governs victim claims to 61,000 seized bitcoin worth about $5 billion, narrowing the claimants' path and improving the..."
 image: /images/news/seized-bitcoin.jpg
 imageCaption: "The Royal Courts of Justice in London, home of the High Court. Photo: David Castor via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg

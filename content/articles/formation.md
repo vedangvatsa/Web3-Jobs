@@ -1,7 +1,7 @@
 ---
 title: Formation Securities files notice for Solana tokenized stock venue
 ogTitle: "FORMATION SECURITIES FILES NOTICE FOR SOLANA TOKENIZED STOCK VENUE"
-description: "Formation Securities told the SEC on Nov. 9 it plans a Solana venue for tokenized U.S.-listed shares under the Innovation Exemption, with trading expected in early 2027."
+description: "Formation Securities told the SEC on Nov. 9 it plans a Solana venue for tokenized U.S.-listed shares under the Innovation Exemption, with trading expected..."
 image: /images/news/formation.jpg
 imageCaption: "The New York Stock Exchange building in August 2017. Photo: Arild Vågen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg

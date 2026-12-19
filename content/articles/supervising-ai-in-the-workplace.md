@@ -2,11 +2,7 @@
 title: 'Supervising AI in the Workplace'
 ogTitle: "SUPERVISING AI IN THE WORKPLACE"
 data-ai-hint: manager reviewing AI system output
-description: >-
-  Supervising AI in the workplace means keeping a trained person able to
-  understand, check, and stop AI that affects work. Learn who must supervise,
-  what the EU AI Act, US DOL guidance, and NIST require, and how to set up
-  oversight that holds up in an audit.
+description: "Supervising AI in the workplace means keeping a trained person able to understand, check, and stop AI that affects work. Learn who must supervise, what the..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: Monad joins Visa's stablecoin settlement program as run rate tops $25 billion
 ogTitle: "MONAD JOINS VISA STABLECOIN SETTLEMENT PROGRAM"
-description: Visa added Monad as a settlement network option for participating issuers and acquirers, the Monad Foundation said on Nov. 10, with privacy functionality planned for the coming months.
+description: "Visa added Monad as a settlement network option for participating issuers and acquirers, the Monad Foundation said on Nov. 10, with privacy functionality..."
 image: /images/news/monadvisa.jpg
 imageCaption: "A credit card terminal at a shop counter. Photo: Basile Morin via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg

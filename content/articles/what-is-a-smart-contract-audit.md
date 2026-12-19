@@ -1,10 +1,7 @@
 ---
 title: "What Is a Smart Contract Audit?"
 ogTitle: "SMART CONTRACT AUDIT AND WHY IS IT IMPORTANT EXPLAINED"
-description: >-
-  A smart contract audit is an essential security check for any Web3 project.
-  Discover how auditors find vulnerabilities and why this process is critical
-  for protecting user funds.
+description: "A smart contract audit is an essential security check for any Web3 project. Discover how auditors find vulnerabilities and why this process is critical for..."
 image: /images/alex-knight-2EJCSULRwC8-unsplash.webp
 category: Educational
 data-ai-hint: security code

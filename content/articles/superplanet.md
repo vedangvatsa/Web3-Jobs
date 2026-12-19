@@ -1,7 +1,7 @@
 ---
 title: Super League owners approve Metaplanet's 2,100 BTC deal and Superplanet rebrand
 ogTitle: "SUPER LEAGUE OKAYS METAPLANET BTC DEAL"
-description: Super League stockholders approved Metaplanet's 2,100 BTC and $2.5 million investment on Oct. 19, clearing the way for the Nasdaq company to rename itself Superplanet under the ticker SUPA.
+description: "Super League stockholders approved Metaplanet's 2,100 BTC and $2.5 million investment on Oct. 19, clearing the way for the Nasdaq company to rename itself..."
 image: /images/news/superplanet.jpg
 imageCaption: "The Nasdaq MarketSite tower in Times Square, New York. Photo: ajay_suresh via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg

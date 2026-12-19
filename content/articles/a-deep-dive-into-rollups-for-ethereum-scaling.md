@@ -3,10 +3,7 @@ title: Rollups for Ethereum Scaling
 ogTitle: "A DEEP DIVE INTO ROLLUPS FOR ETHEREUM SCALING"
 image: /images/bilge-tekin-GiATUqz4NYY-unsplash.jpg
 data-ai-hint: ethereum scaling rollup
-description: >-
-  Rollups execute transactions off chain and post data to Ethereum for security.
-  Learn how optimistic and ZK rollups work, their trade-offs, and how to choose
-  and use them.
+description: "Rollups execute transactions off chain and post data to Ethereum for security. Learn how optimistic and ZK rollups work, their trade-offs, and how to choose..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

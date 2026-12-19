@@ -1,7 +1,7 @@
 ---
 title: XRP Ledger patched decade-old bug that could have minted trillions
 ogTitle: "XRP LEDGER PATCHED DECADE-OLD BUG THAT COULD HAVE MINTED TRILLIONS"
-description: Developers disclosed a payment-engine overflow that could have created 18 trillion XRP in one transaction, found by Veria AI and patched in xrpld 3.4.1 after bypassing the normal validator vote.
+description: "Developers disclosed a payment-engine overflow that could have created 18 trillion XRP in one transaction, found by Veria AI and patched in xrpld 3.4.1..."
 image: /images/news/xrpl-overflow.jpg
 imageCaption: "Computer code on a monitor. Photo: Markus Spiske via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg

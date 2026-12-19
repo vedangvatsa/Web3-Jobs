@@ -1,7 +1,7 @@
 ---
 title: Coinbase wins final OCC approval for national trust bank charter
 ogTitle: "COINBASE WINS FINAL OCC APPROVAL FOR NATIONAL TRUST BANK CHARTER"
-description: The Office of the Comptroller of the Currency granted Coinbase final approval for a federal trust bank charter, placing its custody and stablecoin operations under direct US banking supervision.
+description: "The Office of the Comptroller of the Currency granted Coinbase final approval for a federal trust bank charter, placing its custody and stablecoin..."
 image: /images/news/coinbasetrust.jpg
 imageCaption: "Cryptocurrency cachet hardware. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency_Cachet_(38552330941).jpg

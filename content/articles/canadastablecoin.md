@@ -1,7 +1,7 @@
 ---
 title: Canada Opens 60-Day Consultation on Draft Stablecoin Rules
 ogTitle: "CANADA OPENS 60-DAY CONSULTATION ON DRAFT STABLECOIN RULES"
-description: Draft regulations published in the Canada Gazette would require one-to-one reserves at Canadian custodians, redemption within three business days for a fee capped at 1%, and a continued ban on paying holders interest.
+description: "Draft regulations published in the Canada Gazette would require one-to-one reserves at Canadian custodians, redemption within three business days for a fee..."
 image: /images/news/canadastablecoin.jpg
 imageCaption: "The Bank of Canada headquarters in Ottawa. Photo: shankar s. via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_Canada_building_(20564038590).jpg

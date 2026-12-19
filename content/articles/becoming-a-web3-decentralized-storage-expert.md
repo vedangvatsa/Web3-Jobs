@@ -2,7 +2,7 @@
 title: Becoming a Web3 Decentralized Storage Expert
 ogTitle: "BECOMING A WEB3 DECENTRALIZED STORAGE EXPERT"
 image: /images/articles/charts/decentralized-storage-matrix.svg
-description: A comprehensive career and technical roadmap for becoming a Web3 decentralized storage expert, examining IPFS, Arweave, Filecoin, erasure coding, and infrastructure engineering.
+description: "A comprehensive career and technical roadmap for becoming a Web3 decentralized storage expert, examining IPFS, Arweave, Filecoin, erasure coding, and..."
 category: Career Guides
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

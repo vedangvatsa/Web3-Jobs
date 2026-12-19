@@ -1,7 +1,7 @@
 ---
 title: Thailand finalizes bitcoin and ether ETF rules effective Oct. 16
 ogTitle: "THAILAND FINALIZES BITCOIN AND ETHER ETF RULES FOR OCT. 16"
-description: Thailand's SEC issued 11 notifications opening the Stock Exchange of Thailand to passive single-asset bitcoin and ether ETFs from Oct. 16, while keeping retail investors away from foreign crypto fund products.
+description: "Thailand's SEC issued 11 notifications opening the Stock Exchange of Thailand to passive single-asset bitcoin and ether ETFs from Oct. 16, while keeping..."
 image: /images/news/thailand-etfs.jpg
 imageCaption: "A company lists on the Stock Exchange of Thailand. Photo: Scotted400 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bangkok%20Genomics%20Innovation%20(BKGI)%20floating%20on%20the%20SET.jpg

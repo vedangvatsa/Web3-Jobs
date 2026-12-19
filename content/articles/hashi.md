@@ -1,7 +1,7 @@
 ---
 title: Hashi goes live on Sui mainnet with Bitcoin-backed lending and 20-plus partners
 ogTitle: "HASHI GOES LIVE ON SUI MAINNET WITH BITCOIN-BACKED LENDING"
-description: Sui's Hashi protocol opened its mainnet on November 19, minting hBTC against bitcoin held on the Bitcoin network for lending and vault products with more than 20 partners.
+description: "Sui's Hashi protocol opened its mainnet on November 19, minting hBTC against bitcoin held on the Bitcoin network for lending and vault products with more..."
 image: /images/news/hashi.jpg
 imageCaption: "A physical bitcoin token. Photo: AntanaCoins via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG

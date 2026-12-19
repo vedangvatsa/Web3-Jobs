@@ -1,7 +1,7 @@
 ---
 title: Former FBI agent pleads guilty to stealing $2.47 million in crypto from bureau cases
 ogTitle: "FORMER FBI AGENT PLEADS GUILTY TO STEALING $2.47 MILLION IN CRYPTO FROM BUREAU CASES"
-description: Patrick Steven Yaroch admitted to wire fraud and money laundering after using credentials collected in 35 FBI investigations to move about $2.47 million into wallets he controlled.
+description: "Patrick Steven Yaroch admitted to wire fraud and money laundering after using credentials collected in 35 FBI investigations to move about $2.47 million..."
 image: /images/news/yaroch.jpg
 category: News
 data-ai-hint: FBI headquarters building facade

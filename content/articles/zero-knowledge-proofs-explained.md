@@ -2,7 +2,7 @@
 title: Zero-Knowledge Proofs
 ogTitle: "ZERO-KNOWLEDGE PROOFS EXPLAINED"
 image: /images/articles/charts/zero-knowledge-proof-systems.svg
-description: An empirical analysis of zero-knowledge proof architectures, covering polynomial commitment schemes, arithmetization models, recursive verification, and hardware acceleration constraints.
+description: "An empirical analysis of zero-knowledge proof architectures, covering polynomial commitment schemes, arithmetization models, recursive verification, and..."
 category: Technology Deep Dives
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

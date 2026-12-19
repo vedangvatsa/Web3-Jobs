@@ -1,10 +1,7 @@
 ---
 title: Hackers Swap About $50 Million of Stolen XRP Into Bitcoin, Elliptic Says
 ogTitle: "HACKERS SWAP ABOUT $50 MILLION OF STOLEN XRP INTO BITCOIN, ELLIPTIC SAYS"
-description: >-
-  Elliptic said hackers tied to the Binance theft swapped about 42 million XRP,
-  worth roughly $50 million, into bitcoin through THORChain, with about 192
-  million XRP still unmoved.
+description: "Elliptic said hackers tied to the Binance theft swapped about 42 million XRP, worth roughly $50 million, into bitcoin through THORChain, with about 192..."
 image: /images/news/xrplaunder.jpg
 imageCaption: "A bitcoin ATM at a Primera store in Nesselande, Rotterdam. Photo: Donald Trung via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_at_the_Primera,_Nesselande,_Rotterdam_(2021)_02.jpg

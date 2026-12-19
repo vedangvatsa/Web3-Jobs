@@ -1,7 +1,7 @@
 ---
 title: Grvt launches Stable Funding Perps tied to traditional financing costs
 ogTitle: "GRVT LAUNCHES STABLE FUNDING PERPS TIED TO TRADITIONAL FINANCING"
-description: Grvt rolled out Stable Funding Perps on Nov. 17, 2026, starting with seven commodity markets whose funding rates follow market makers' traditional financing costs instead of crypto positioning.
+description: "Grvt rolled out Stable Funding Perps on Nov. 17, 2026, starting with seven commodity markets whose funding rates follow market makers' traditional financing..."
 image: /images/news/stablesfp.jpg
 imageCaption: "Traders on a commodities futures trading floor. Photo: Lars Plougmann via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Commodities_futures_trading_(2535018248).jpg

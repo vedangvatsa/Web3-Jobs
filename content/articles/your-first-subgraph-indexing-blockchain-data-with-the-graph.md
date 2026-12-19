@@ -2,7 +2,7 @@
 title: Indexing Blockchain Data with The Graph
 ogTitle: "INDEXING BLOCKCHAIN DATA WITH THE GRAPH"
 image: /images/articles/charts/the-graph-indexing-pipeline.svg
-description: A comprehensive technical guide to blockchain indexing with The Graph, exploring Graph Node architecture, AssemblyScript WASM mappings, GraphQL schemas, and decentralized GRT query markets.
+description: "A comprehensive technical guide to blockchain indexing with The Graph, exploring Graph Node architecture, AssemblyScript WASM mappings, GraphQL schemas, and..."
 category: Getting Started
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

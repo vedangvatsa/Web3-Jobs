@@ -2,10 +2,7 @@
 title: 'How to Use AI in Hiring'
 ogTitle: "USE AI IN HIRING GUIDE"
 data-ai-hint: hiring manager reviewing candidates
-description: >-
-  A practical guide to using AI in hiring without creating legal or trust
-  problems. Learn where AI helps, where it adds risk, what NYC, Illinois, and EU
-  rules require, and a seven-step setup with bias checks and human oversight.
+description: "A practical guide to using AI in hiring without creating legal or trust problems. Learn where AI helps, where it adds risk, what NYC, Illinois, and EU rules..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

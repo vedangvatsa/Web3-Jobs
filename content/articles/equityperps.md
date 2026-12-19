@@ -1,7 +1,7 @@
 ---
 title: CFTC clears stock perpetual futures as an industry group sues to stop them
 ogTitle: "CFTC CLEARS STOCK PERPETUAL FUTURES AS INDUSTRY GROUP SUES"
-description: The CFTC said equity perpetual futures can trade on US exchanges for the first time on Nov. 3, and the Capital Markets Alliance sued the same day, losing its bid for an emergency halt.
+description: "The CFTC said equity perpetual futures can trade on US exchanges for the first time on Nov. 3, and the Capital Markets Alliance sued the same day, losing..."
 image: /images/news/equityperps.jpg
 imageCaption: "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg

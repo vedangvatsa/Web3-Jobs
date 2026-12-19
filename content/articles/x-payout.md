@@ -1,10 +1,7 @@
 ---
 title: X Sues Operators of Six Bitcoin Accounts Over Creator Payouts
 ogTitle: "X SUES OPERATORS OF SIX BITCOIN ACCOUNTS OVER CREATOR PAYOUTS"
-description: >-
-  X filed in England's High Court on Sept. 17 against two named defendants and
-  unknown operators, alleging fraudulent creator revenue-sharing payouts tied to
-  six Bitcoin-focused accounts.
+description: "X filed in England's High Court on Sept. 17 against two named defendants and unknown operators, alleging fraudulent creator revenue-sharing payouts tied to..."
 image: /images/news/x-payout.webp
 imageCaption: "The Royal Courts of Justice in London. Photo: David Castor via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg

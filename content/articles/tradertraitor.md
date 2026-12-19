@@ -1,10 +1,7 @@
 ---
 title: Chainalysis Ties $6.4 Billion Binance Hack to North Korea
 ogTitle: "CHAINALYSIS TIES $6.4 BILLION BINANCE HACK TO NORTH KOREA"
-description: >-
-  Chainalysis attributed the $6.4 billion theft from Binance hot wallets to the
-  North Korean group TraderTraitor, saying the stolen funds commingled with
-  proceeds of the Bitget exploit and that about $2.8 billion has been frozen.
+description: "Chainalysis attributed the $6.4 billion theft from Binance hot wallets to the North Korean group TraderTraitor, saying the stolen funds commingled with..."
 image: /images/news/tradertraitor.jpg
 imageCaption: "Binance co-founder Changpeng Zhao at the Vietnam NFT Summit. Photo: Aevozer via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CZ_at_Vietnam_NFT_Summit.jpg

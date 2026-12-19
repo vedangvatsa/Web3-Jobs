@@ -1,10 +1,7 @@
 ---
 title: Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack
 ogTitle: "BINANCE MOVES 7,499 BTC OUT OF SAFU RESERVE AFTER $6.3 BILLION HACK"
-description: >-
-  Binance's public emergency wallet holds about 7,500 bitcoin after the exchange
-  confirmed a 7,499 BTC transfer out of the SAFU fund to help cover losses from the
-  $6.3 billion hack, with no stated timeline to refill the reserve.
+description: "Binance's public emergency wallet holds about 7,500 bitcoin after the exchange confirmed a 7,499 BTC transfer out of the SAFU fund to help cover losses from..."
 image: /images/news/safubtc.jpg
 imageCaption: "A bitcoin medallion in a leather wallet. Photo: CryptoWallet.com Images via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin%20Medallion%20in%20Wallet.jpg

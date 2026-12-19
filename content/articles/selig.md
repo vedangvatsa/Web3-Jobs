@@ -1,7 +1,7 @@
 ---
 title: CFTC Frontier Forum presses who is liable when AI agents trade
 ogTitle: "CFTC FORUM ASKS WHO IS LIABLE WHEN AI AGENTS TRADE"
-description: At the CFTC's first Frontier Forum on Oct. 28, Chairman Michael Selig and panelists debated whether developers, operators or customers bear responsibility when autonomous trading software breaks market rules.
+description: "At the CFTC's first Frontier Forum on Oct. 28, Chairman Michael Selig and panelists debated whether developers, operators or customers bear responsibility..."
 image: /images/news/selig.jpg
 imageCaption: "The United States Capitol at dusk in Washington, near the site of the CFTC's Oct. 28 Frontier Forum. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg

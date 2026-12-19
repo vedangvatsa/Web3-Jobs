@@ -1,7 +1,7 @@
 ---
 title: "Eight tech giants sign rare joint statement backing faster post-quantum migration"
 ogTitle: "EIGHT TECH GIANTS BACK FASTER POST-QUANTUM MIGRATION"
-description: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a two-sentence statement on Dec. 2 supporting the US government's call to accelerate migration to NIST post-quantum cryptography standards.
+description: "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a two-sentence statement on Dec. 2 supporting the US government's call to..."
 image: /images/news/techpqc.jpg
 imageCaption: "Cloudflare co-founder and CEO Matthew Prince. Photo: Noam Galai for TechCrunch via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Co-founder_and_CEO_of_Cloudflare_Matthew_Prince.jpg

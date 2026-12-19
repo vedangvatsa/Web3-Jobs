@@ -1,7 +1,7 @@
 ---
 title: Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue
 ogTitle: "OSMOSIS VOTES TO END OSMO INFLATION, FUND STAKING FROM REVENUE"
-description: Governance Proposal 1053 passed with 91.07% support, stopping all new OSMO minting so staking rewards come only from protocol revenue and the daily developer token release pauses.
+description: "Governance Proposal 1053 passed with 91.07% support, stopping all new OSMO minting so staking rewards come only from protocol revenue and the daily..."
 image: /images/news/osmosis.jpg
 imageCaption: "A view of the server room at The National Archives in Kew, London. Photo: The National Archives (UK) via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg

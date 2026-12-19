@@ -1,7 +1,7 @@
 ---
 title: CFTC Proposes Federal Exchange Rules Triggered by Crypto Margin Trading
 ogTitle: "CFTC PROPOSES FEDERAL EXCHANGE RULES TRIGGERED BY CRYPTO MARGIN TRADING"
-description: The CFTC published an advance notice on Oct. 5 outlining Regulation CTX and Regulation CAM, which would bring margin-based crypto trading onto federally registered venues after a 60-day comment period.
+description: "The CFTC published an advance notice on Oct. 5 outlining Regulation CTX and Regulation CAM, which would bring margin-based crypto trading onto federally..."
 image: /images/news/cftc-leverage.jpg
 imageCaption: "The White House in Washington, D.C. Photo: Daniel Schwen via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:White%20House%20lawn.jpg

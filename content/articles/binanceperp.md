@@ -1,7 +1,7 @@
 ---
 title: Binance Excludes Blue Ocean Outage Window From US Stock Perp Funding
 ogTitle: "BINANCE EXCLUDES BLUE OCEAN OUTAGE WINDOW FROM US STOCK PERP FUNDING"
-description: Binance left nearly three hours of premium index data out of one funding settlement for its US equity perpetual futures after Blue Ocean halted overnight trading on Oct. 20.
+description: "Binance left nearly three hours of premium index data out of one funding settlement for its US equity perpetual futures after Blue Ocean halted overnight..."
 image: /images/news/binanceperp.jpg
 imageCaption: "Market data on display at the Taiwan Stock Exchange. Photo: Office of the President, R.O.C. (Taiwan) via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg

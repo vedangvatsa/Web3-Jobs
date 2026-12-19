@@ -1,7 +1,7 @@
 ---
 title: Circle Asks EU to Keep Multi-Issuance and Ease MiCA Reserve Rules
 ogTitle: "CIRCLE ASKS EU TO KEEP MULTI-ISSUANCE AND EASE MICA RESERVE RULES"
-description: Circle filed its Oct. 1 response to the European Commission MiCA review asking to preserve multi-issuance, add an equivalence regime, and replace bank-deposit floors with a liquidity standard.
+description: "Circle filed its Oct. 1 response to the European Commission MiCA review asking to preserve multi-issuance, add an equivalence regime, and replace..."
 image: /images/news/mica-review.jpg
 imageCaption: "The hemicycle of the European Parliament in Strasbourg. Photo: Diliff via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:European%20Parliament%20Strasbourg%20Hemicycle%20-%20Diliff.jpg

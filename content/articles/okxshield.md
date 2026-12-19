@@ -1,7 +1,7 @@
 ---
 title: OKX Shield extends customer reimbursements to US users
 ogTitle: "OKX SHIELD EXTENDS CUSTOMER REIMBURSEMENTS TO US USERS"
-description: OKX opened its Shield security reimbursement program to US customers, offering up to $100,000 in discretionary coverage once required security settings are enabled.
+description: "OKX opened its Shield security reimbursement program to US customers, offering up to $100,000 in discretionary coverage once required security settings are..."
 image: /images/news/okxshield.jpg
 imageCaption: "Cyber Shield 2016 exercise. Photo: Sgt. Stephanie Hargett (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cyber_Shield_2016_160428-A-TP734-054-PS.jpg

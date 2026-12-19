@@ -1,7 +1,7 @@
 ---
 title: Anthropic launches IPO roadshow with $70 to $78 price range on Nasdaq
 ogTitle: "ANTHROPIC LAUNCHES IPO ROADSHOW AT $70-78"
-description: Anthropic launched its IPO roadshow proposing 825 million Class A shares at $70 to $78 each on Nasdaq under ANT, a range that values the company up to about $1.4 trillion fully diluted.
+description: "Anthropic launched its IPO roadshow proposing 825 million Class A shares at $70 to $78 each on Nasdaq under ANT, a range that values the company up to about..."
 image: /images/news/anthropicipo.jpg
 imageCaption: "Secretary of State Peter Kyle visits Anthropic in San Francisco. Photo: Alecsandra Dragoi / DSIT via Wikimedia Commons (CC BY 2.0); resized and compressed."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg

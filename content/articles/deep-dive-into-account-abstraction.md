@@ -1,10 +1,7 @@
 ---
 title: The Future of Web3 Wallets
 ogTitle: "A DEEP DIVE INTO THE FUTURE OF WEB3 WALLETS"
-description: >-
-  Account Abstraction (EIP-4337) is set to change Web3 user experience. This
-  guide explains what it is, how it works, and why it's a significant
-  development that for.
+description: "Account Abstraction (EIP-4337) is set to change Web3 user experience. This guide explains what it is, how it works, and why it's a significant development..."
 image: /images/bilge-tekin-GiATUqz4NYY-unsplash.jpg
 category: Technology Deep Dives
 data-ai-hint: abstract shapes

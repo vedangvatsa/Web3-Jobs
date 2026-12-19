@@ -1,7 +1,7 @@
 ---
 title: Bamboo administrators freeze withdrawals for 10,579 Australian customers
 ogTitle: "BAMBOO ADMINISTRATORS FREEZE WITHDRAWALS FOR 10,579 AUSTRALIAN CUSTOMERS"
-description: FTI Consulting took control of Bamboo 61 on Dec. 11 after a service provider failed and crypto prices fell; about A$28.3 million sits in customer accounts and creditors meet by Dec. 22.
+description: "FTI Consulting took control of Bamboo 61 on Dec. 11 after a service provider failed and crypto prices fell; about A$28.3 million sits in customer accounts..."
 image: /images/news/bambooadmin.jpg
 imageCaption: "Perth, Western Australia, viewed from Kings Park. Photo: Dietmar Rabich via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Perth%20(AU)%2C%20View%20from%20Kings%20Park%20--%202019%20--%200525-30.jpg

@@ -1,7 +1,7 @@
 ---
 title: New iPhone spyware scans crypto wallets, iVerify finds
 ogTitle: "NEW IPHONE SPYWARE SCANS CRYPTO WALLETS, IVERIFY FINDS"
-description: iVerify disclosed a DarkSword variant called P7 that scans infected iPhones for wallet apps, pulls imToken data and Keychain passwords, and checks for orders every 15 seconds.
+description: "iVerify disclosed a DarkSword variant called P7 that scans infected iPhones for wallet apps, pulls imToken data and Keychain passwords, and checks for..."
 image: /images/news/iphone-spyware.jpg
 imageCaption: "A hand holding an iPhone. Photo: Jeremy Levin via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bridge-gadget-hand-iPhone-macro-1845364_1280.jpg

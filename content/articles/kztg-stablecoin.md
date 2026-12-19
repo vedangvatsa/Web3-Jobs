@@ -1,10 +1,6 @@
 ---
 title: Kazakhstan Launches Tenge-Pegged KZTg Stablecoin on Telegram
-description: >-
-  Kazakhstan has launched the KZTg stablecoin on Telegram, pegged 1:1 to the
-  tenge, positioning it as the first non-U.S.-dollar stablecoin on the TON
-  network and the first national-currency stablecoin on Telegram in Central
-  Asia.
+description: "Kazakhstan has launched the KZTg stablecoin on Telegram, pegged 1:1 to the tenge, positioning it as the first non-U.S.-dollar stablecoin on the TON network..."
 image: /images/news/kztg-stablecoin.webp
 imageCaption: "Night panorama of central Astana with the Ak Orda Presidential Palace. Photo: Ken and Nyetta via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Central_Downtown_Astana_pamorama.jpg

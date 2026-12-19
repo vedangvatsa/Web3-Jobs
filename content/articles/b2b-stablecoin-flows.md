@@ -3,11 +3,7 @@ title: 'The Digital Eurodollar'
 ogTitle: "THE DIGITAL EURODOLLAR"
 image: /images/johannes-plenio-FZpCcPss9to-unsplash.jpg
 data-ai-hint: stablecoins trade finance b2b macroeconomics eurodollars
-description: >-
-  Beyond cryptocurrency trading, stablecoins have quietly replaced correspondent
-  banking across wholesale supply chains. A 3,500-word examination of working
-  capital mechanics, offshore dollar systems, ERP integration, and emerging
-  trade corridors.
+description: "Beyond cryptocurrency trading, stablecoins have quietly replaced correspondent banking across wholesale supply chains. A 3,500-word examination of working..."
 category: Industry Insights
 publishedDate: '2026-09-04'
 lastUpdated: '2026-12-20'

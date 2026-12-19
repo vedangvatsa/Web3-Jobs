@@ -1,7 +1,7 @@
 ---
 title: Sui Foundation invests $30M as DATA Network retires its chain for Sui
 ogTitle: "SUI FOUNDATION INVESTS $30M AS DATA NETWORK JOINS SUI"
-description: The Sui Foundation is investing $30 million in DATA Network and becoming its largest institutional holder as the AI training-data protocol, formerly Story, shuts its own chain and rebuilds natively on Sui with Walrus as default storage.
+description: "The Sui Foundation is investing $30 million in DATA Network and becoming its largest institutional holder as the AI training-data protocol, formerly Story,..."
 image: /images/news/sui-data.jpg
 imageCaption: "The Seoul skyline at night in South Korea. Photo: Joon Kyu Park via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seoul%20(175734251).jpeg

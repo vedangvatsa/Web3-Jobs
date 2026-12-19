@@ -3,11 +3,7 @@ title: How to Write a Web3 Job Description
 ogTitle: "WRITE AN EFFECTIVE JOB DESCRIPTION FOR WEB3 ROLES GUIDE"
 image: /images/christopher-gower-m_HRfLhgABo-unsplash.jpg
 data-ai-hint: hiring job description writing
-description: >-
-  A practical guide to writing a Web3 job description that attracts qualified
-  candidates and passes legal checks. Learn what to include, how long it should
-  be, how to set pay ranges and requirements, and how to tailor it for Solidity,
-  Rust, and other Web3 roles.
+description: "A practical guide to writing a Web3 job description that attracts qualified candidates and passes legal checks. Learn what to include, how long it should..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

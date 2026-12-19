@@ -1,7 +1,7 @@
 ---
 title: SEC clears Cboe listing rules for six 3x Volatility Shares funds
 ogTitle: "SEC CLEARS CBOE LISTING RULES FOR SIX 3X VOLATILITY SHARES FUNDS"
-description: The SEC approved Cboe BZX listing rules on Oct. 2, 2026 for six 3x Volatility Shares commodity trusts tied to gold, silver, bitcoin, ether, crude oil and natural gas.
+description: "The SEC approved Cboe BZX listing rules on Oct. 2, 2026 for six 3x Volatility Shares commodity trusts tied to gold, silver, bitcoin, ether, crude oil and..."
 image: /images/news/triple-funds.jpg
 imageCaption: "The Chicago Board of Trade building. Photo: Wynn Diancin via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Chicago%20Board%20of%20Trade%20and%20Continental%20and%20Commercial%20Bank.jpg

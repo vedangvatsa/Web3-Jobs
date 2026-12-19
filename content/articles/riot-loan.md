@@ -1,7 +1,7 @@
 ---
 title: Riot Platforms Repays $200M Coinbase Loan and Frees Collateral
 ogTitle: "RIOT PLATFORMS REPAYS $200M COINBASE LOAN AND FREES COLLATERAL"
-description: Riot Platforms repaid the remaining principal and interest on its $200 million Coinbase Credit facility on September 21, releasing bitcoin, USDC and cash collateral held in custody.
+description: "Riot Platforms repaid the remaining principal and interest on its $200 million Coinbase Credit facility on September 21, releasing bitcoin, USDC and cash..."
 image: /images/news/riot-loan.jpg
 imageCaption: "An immersion-cooling cell holding bitcoin mining hardware. Photo: Stealth2021 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cell%20BiXBiT.jpg

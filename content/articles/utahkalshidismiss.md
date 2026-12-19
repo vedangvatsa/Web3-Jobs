@@ -1,7 +1,7 @@
 ---
 title: Utah moves to drop 14 criminal charges against Kalshi after it blocks state users
 ogTitle: "UTAH MOVES TO DROP 14 CRIMINAL CHARGES AGAINST KALSHI"
-description: Utah's attorney general asked a state court to dismiss the criminal case against Kalshi without prejudice after the exchange geofenced the state and stopped new trades for its Utah users.
+description: "Utah's attorney general asked a state court to dismiss the criminal case against Kalshi without prejudice after the exchange geofenced the state and stopped..."
 image: /images/news/utahkalshidismiss.jpg
 imageCaption: "The Utah State Capitol in Salt Lake City. Photo: Pocksuppet1999 via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2010_Utah_State_Capitol_Salt_Lake_City.jpg

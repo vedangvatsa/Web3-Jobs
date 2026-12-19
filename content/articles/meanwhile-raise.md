@@ -1,7 +1,7 @@
 ---
 title: Bitcoin insurer Meanwhile raises $37.5M led by Bain Capital Crypto
 ogTitle: "BITCOIN INSURER MEANWHILE RAISES $37.5M LED BY BAIN"
-description: Bermuda-based Meanwhile raised $37.5 million from existing investors led by Bain Capital Crypto, passing $180 million raised as demand for bitcoin-denominated life insurance spreads across Asia, Europe and the Middle East.
+description: "Bermuda-based Meanwhile raised $37.5 million from existing investors led by Bain Capital Crypto, passing $180 million raised as demand for..."
 image: /images/news/meanwhile-raise.jpg
 imageCaption: "The Spirit of Bermuda sloop in Hamilton Harbour, Bermuda. Photo: Sean P O Creachmhaoil via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:The%20Bermuda%20Sloop%20the%20Spirit%20of%20Bermuda%20in%20Hamilton%20Harbour.jpeg

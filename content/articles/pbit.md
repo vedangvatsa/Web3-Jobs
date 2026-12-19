@@ -1,7 +1,7 @@
 ---
 title: BlackRock files for third bitcoin ETF, a protected-outcome fund on IBIT
 ogTitle: "BLACKROCK FILES FOR THIRD BITCOIN ETF"
-description: BlackRock asked the SEC on Oct. 19 to launch the iShares Bitcoin Managed Protection ETF, ticker PBIT, a third bitcoin vehicle that trades capped upside for partial downside floors using options on IBIT.
+description: "BlackRock asked the SEC on Oct. 19 to launch the iShares Bitcoin Managed Protection ETF, ticker PBIT, a third bitcoin vehicle that trades capped upside for..."
 image: /images/news/pbit.jpg
 imageCaption: "Wall Street signage outside the New York Stock Exchange. Photo: Carlos Delgado via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg

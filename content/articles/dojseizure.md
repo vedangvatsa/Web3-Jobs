@@ -1,7 +1,7 @@
 ---
 title: DOJ gets court authority to seize $1.2 billion of Binance hack crypto, disrupts FaceStealer
 ogTitle: "DOJ SEIZES $1.2B OF BINANCE HACK CRYPTO"
-description: The Justice Department said Nov. 12 it has court authorization to seize or restrain more than $1.2 billion of crypto stolen from Binance, and that it disrupted FaceStealer infrastructure tied to over $400 million in theft.
+description: "The Justice Department said Nov. 12 it has court authorization to seize or restrain more than $1.2 billion of crypto stolen from Binance, and that it..."
 image: /images/news/dojseizure.jpg
 imageCaption: "U.S. Department of Justice headquarters in Washington. Photo: Sebmol via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_headquarters,_August_12,_2006.jpg

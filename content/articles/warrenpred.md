@@ -1,7 +1,7 @@
 ---
 title: Warren to target prediction market oversight as incoming Senate Banking chair
 ogTitle: "WARREN TO TARGET PREDICTION MARKET OVERSIGHT AS INCOMING SENATE BANKING CHAIR"
-description: Sen. Elizabeth Warren plans to use Senate Banking Committee powers against prediction markets and election betting platforms after Democrats take the gavel in January, an aide said.
+description: "Sen. Elizabeth Warren plans to use Senate Banking Committee powers against prediction markets and election betting platforms after Democrats take the gavel..."
 image: /images/news/warrenpred.jpg
 imageCaption: "Sen. Elizabeth Warren speaks at a podium with supporters standing behind her. Photo: Office of Senator Elizabeth Warren via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Elizabeth%20Warren%20Twitter%20banner.jpg

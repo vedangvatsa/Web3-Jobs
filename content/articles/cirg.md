@@ -1,7 +1,7 @@
 ---
 title: "Twenty-one cryptographers launch review group as AI encryption rumors circulate"
 ogTitle: "TWENTY-ONE CRYPTOGRAPHERS LAUNCH REVIEW GROUP AS AI ENCRYPTION RUMORS CIRCULATE"
-description: Twenty-one cryptographers, including Dan Boneh and Matthew Green, launched the Cryptography Incident Review Group on Nov. 29 to advise on how encryption breaks get disclosed.
+description: "Twenty-one cryptographers, including Dan Boneh and Matthew Green, launched the Cryptography Incident Review Group on Nov. 29 to advise on how encryption..."
 image: /images/news/cirg.jpg
 imageCaption: "Stanford cryptographer Dan Boneh. Photo: Joe Hall via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dan_Boneh_1.jpg

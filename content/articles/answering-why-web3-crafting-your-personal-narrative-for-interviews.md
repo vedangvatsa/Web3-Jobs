@@ -3,10 +3,7 @@ title: 'How to Answer Why Web3 in Job Interviews'
 ogTitle: "ANSWER WHY WEB3 IN JOB INTERVIEWS GUIDE"
 image: /images/alexandre-debieve-FO7JIlwjOtU-unsplash.jpg
 data-ai-hint: job interview question
-description: >-
-  Learn how to answer "Why Web3?" in interviews with a clear three-part story,
-  role-specific examples that check out against real protocols, and a checklist
-  to tailor your answer to any team.
+description: "Learn how to answer \"Why Web3?\" in interviews with a clear three-part story, role-specific examples that check out against real protocols, and a checklist..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

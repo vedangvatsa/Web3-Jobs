@@ -1,7 +1,7 @@
 ---
 title: Luxor Says Hackers Redirected Customer Bitcoin Hashrate Through Its Commander Tool
 ogTitle: "LUXOR SAYS HACKERS REDIRECTED MINER HASHRATE"
-description: Attackers broke into Luxor's Commander fleet software and pointed more than a dozen customer accounts at the OCEAN pool, prompting CEO Nick Hansen to warn that AI-enabled attacks are speeding up.
+description: "Attackers broke into Luxor's Commander fleet software and pointed more than a dozen customer accounts at the OCEAN pool, prompting CEO Nick Hansen to warn..."
 image: /images/news/luxorhack.jpg
 imageCaption: "A Bitfury BlockBox AC mining datacenter at Hut 8's site in Medicine Hat, Alberta. Photo: Curtis Huisman via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hut_8_Medicine_Hat_box_1.jpg

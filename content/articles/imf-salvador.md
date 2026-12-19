@@ -1,7 +1,7 @@
 ---
 title: IMF clears 138 million dollars for El Salvador after Bitcoin waivers
 ogTitle: "IMF CLEARS 138 MILLION DOLLARS FOR EL SALVADOR AFTER BITCOIN WAIVERS"
-description: The IMF completed the second and third reviews of El Salvador's 40-month program on Oct. 1, disbursing about 138 million dollars while waiving missed Bitcoin-accumulation criteria.
+description: "The IMF completed the second and third reviews of El Salvador's 40-month program on Oct. 1, disbursing about 138 million dollars while waiving missed..."
 image: /images/news/imf-salvador.jpg
 imageCaption: "Bitcoin mining containers at the Argo Blockchain Mirabel facility. Photo: MikeBogosian via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo%20Blockchain%20Mirabel%20Facility.jpg

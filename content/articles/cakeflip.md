@@ -1,7 +1,7 @@
 ---
 title: PancakeSwap fee overhaul vote faces 98% opposition before Saturday close
 ogTitle: "PANCAKESWAP FEE OVERHAUL VOTE FACES 98% OPPOSITION BEFORE SATURDAY CLOSE"
-description: PancakeSwap's vote on The Flip, which would raise liquidity providers' swap-fee share to 88% and cut daily CAKE emissions about 69%, stands at roughly 98% against with voting open through Oct. 24.
+description: "PancakeSwap's vote on The Flip, which would raise liquidity providers' swap-fee share to 88% and cut daily CAKE emissions about 69%, stands at roughly 98%..."
 image: /images/news/cakeflip.jpg
 imageCaption: "Breakfast table with pancakes. Photo via Wikimedia Commons (Unsplash)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Breakfast_table_with_pancakes_(Unsplash).jpg

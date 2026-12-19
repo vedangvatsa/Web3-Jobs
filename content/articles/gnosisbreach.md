@@ -1,7 +1,7 @@
 ---
 title: Gnosis Pay Breach Exposed Card Numbers, Addresses and Wallet Details
 ogTitle: "GNOSIS PAY BREACH EXPOSED CARD NUMBERS, ADDRESSES AND WALLET DETAILS"
-description: Gnosis Pay said unauthorized access to its legacy consumer card system on Nov. 3 exposed customer information including card numbers, home addresses and linked wallet addresses, without affecting customer funds.
+description: "Gnosis Pay said unauthorized access to its legacy consumer card system on Nov. 3 exposed customer information including card numbers, home addresses and..."
 image: /images/news/gnosisbreach.jpg
 imageCaption: "A credit card terminal in Laos. Photo: Basile Morin via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg

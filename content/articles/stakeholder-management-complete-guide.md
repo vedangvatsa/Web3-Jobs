@@ -1,10 +1,7 @@
 ---
 title: Stakeholder Management Guide
 ogTitle: "STAKEHOLDER MANAGEMENT COMPLETE GUIDE"
-description: >-
-  A full guide to identifying, analyzing, and engaging stakeholders to ensure
-  your projects succeed. Learn practical strategies for effective communication
-  and relationship building.
+description: "A full guide to identifying, analyzing, and engaging stakeholders to ensure your projects succeed. Learn practical strategies for effective communication..."
 category: Career Guides
 data-ai-hint: team business
 publishedDate: '2026-03-11'

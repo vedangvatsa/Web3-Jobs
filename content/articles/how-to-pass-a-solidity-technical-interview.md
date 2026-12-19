@@ -3,7 +3,7 @@ title: How to Pass a Solidity Technical Interview
 ogTitle: "PASS A SOLIDITY TECHNICAL INTERVIEW GUIDE"
 image: /images/articles/charts/solidity-interview-matrix.svg
 data-ai-hint: solidity technical interview smart contract engineering hiring
-description: An empirical thesis and comprehensive preparation guide for passing senior Solidity technical interviews, analyzing live coding challenges, EVM storage mechanics, adversarial exploit modeling, and protocol architecture rounds.
+description: "An empirical thesis and comprehensive preparation guide for passing senior Solidity technical interviews, analyzing live coding challenges, EVM storage..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

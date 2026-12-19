@@ -1,7 +1,7 @@
 ---
 title: Warsh to open San Francisco Fed forum on AI, jobs and inflation Monday
 ogTitle: "WARSH TO OPEN SAN FRANCISCO FED FORUM ON AI, JOBS AND INFLATION MONDAY"
-description: Federal Reserve Chair Kevin Warsh opens a Nov. 16 San Francisco conference on whether AI raises or lowers inflation, with three panels and a livestreamed fireside chat.
+description: "Federal Reserve Chair Kevin Warsh opens a Nov. 16 San Francisco conference on whether AI raises or lowers inflation, with three panels and a livestreamed..."
 image: /images/news/warshforum.jpg
 imageCaption: "Federal Reserve Chair Kevin Warsh. Photo: The White House via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Kevin%20Warsh%20webtake.jpg

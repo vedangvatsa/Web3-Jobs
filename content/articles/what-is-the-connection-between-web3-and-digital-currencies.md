@@ -3,8 +3,7 @@ title: Web3 and Digital Currencies
 ogTitle: "WEB3 AND DIGITAL CURRENCIES EXPLAINED"
 image: /images/alesia-kazantceva-XLm6-fPwK5Q-unsplash.jpg
 data-ai-hint: digital currency web3
-description: >-
-  A deep architectural and economic analysis of the symbiotic relationship between Web3 and digital currencies, covering gas metering, protocol governance, stablecoin rails, and tokenomics.
+description: "A deep architectural and economic analysis of the symbiotic relationship between Web3 and digital currencies, covering gas metering, protocol governance,..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

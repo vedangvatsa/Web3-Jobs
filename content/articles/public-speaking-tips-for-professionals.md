@@ -1,10 +1,7 @@
 ---
 title: Public Speaking Tips for Professionals
 ogTitle: "PUBLIC SPEAKING TIPS FOR PROFESSIONALS"
-description: >-
-  Go from a nervous speaker to a confident presenter with these practical public
-  speaking tips. Learn how to structure your speech, engage your audience, and
-  deliver with impact.
+description: "Go from a nervous speaker to a confident presenter with these practical public speaking tips. Learn how to structure your speech, engage your audience, and..."
 category: Career Guides
 data-ai-hint: person speaking
 publishedDate: '2026-03-11'

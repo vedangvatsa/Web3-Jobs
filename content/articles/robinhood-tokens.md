@@ -1,10 +1,6 @@
 ---
 title: Robinhood CEO Rejects Issuer Veto in AMC Stock-Token Dispute
-description: >-
-  Robinhood CEO Vlad Tenev says companies should control shareholder rights but
-  should not be able to block separate token instruments tied to freely
-  transferable shares, responding to AMC CEO Adam Aron's objections to
-  AMC-linked tokens.
+description: "Robinhood CEO Vlad Tenev says companies should control shareholder rights but should not be able to block separate token instruments tied to freely..."
 image: /images/news/robinhood-tokens.webp
 imageCaption: "Stock brokers on the New York Stock Exchange floor. Photo: Library of Congress via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg

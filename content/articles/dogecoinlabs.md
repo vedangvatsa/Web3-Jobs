@@ -1,7 +1,7 @@
 ---
 title: Dogecoin Labs launches to consolidate MyDoge, DogeOS and merchant tools
 ogTitle: "DOGECOIN LABS LAUNCHES WITH FOUNDATION PARTNERSHIP"
-description: Dogecoin Labs was formed with the Dogecoin Foundation on Oct. 21 to consolidate the MyDoge wallet, DogeOS app platform, and Such App merchant tools under CEO Jordan Jefferson.
+description: "Dogecoin Labs was formed with the Dogecoin Foundation on Oct. 21 to consolidate the MyDoge wallet, DogeOS app platform, and Such App merchant tools under..."
 image: /images/news/dogecoinlabs.jpg
 imageCaption: "A physical Dogecoin commemorative coin. Photo: Cyril Ernst via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dogecoin_gold_coin_black_background_1_-_tails.jpg

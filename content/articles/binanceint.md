@@ -1,10 +1,7 @@
 ---
 title: Binance Says $6.34 Billion Hack Began With Fake Job Interview
 ogTitle: "BINANCE SAYS $6.34 BILLION HACK BEGAN WITH FAKE JOB INTERVIEW"
-description: >-
-  Binance's first public account of the Oct. 29 theft says a five-month campaign
-  started with a poisoned software download and a fake job interview that handed
-  attackers a channel into its wallet engineers' machines.
+description: "Binance's first public account of the Oct. 29 theft says a five-month campaign started with a poisoned software download and a fake job interview that..."
 image: /images/news/fakeinterview.jpg
 category: News
 data-ai-hint: job interview

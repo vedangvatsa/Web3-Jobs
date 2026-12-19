@@ -1,7 +1,7 @@
 ---
 title: Citizenship by Investment Programs Ranked by Upfront Capital and Processing Speed
 ogTitle: "CITIZENSHIP BY INVESTMENT PROGRAMS RANKED BY UPFRONT CAPITAL AND PROCESSING SPEED"
-description: A comparative review of legal citizenship by investment and fast-track naturalization programs analyzing minimum capital requirements and statutory processing times.
+description: "A comparative review of legal citizenship by investment and fast-track naturalization programs analyzing minimum capital requirements and statutory..."
 image: /images/articles/citizenship-by-investment-capital-vs-speed.png
 category: Career Guides
 data-ai-hint: citizenship by investment capital vs speed chart

@@ -3,8 +3,7 @@ title: Go-to-Market Strategy for Web3 Projects
 ogTitle: "THE MODERN GO-TO-MARKET STRATEGY FOR WEB3 PROJECTS"
 image: /images/articles/charts/gtm-infra-flywheel.svg
 data-ai-hint: web3 gtm developer infrastructure flywheel
-description: >-
-  An empirical analysis of modern Web3 go-to-market strategies: infrastructure versus application flywheels, composable moats, developer acquisition, and sustainable token models.
+description: "An empirical analysis of modern Web3 go-to-market strategies: infrastructure versus application flywheels, composable moats, developer acquisition, and..."
 category: Industry Insights
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

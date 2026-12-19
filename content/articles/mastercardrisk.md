@@ -1,7 +1,7 @@
 ---
 title: Mastercard scores stablecoin payments for fraud before they settle
 ogTitle: "MASTERCARD SCORES STABLECOIN FRAUD RISK"
-description: Mastercard launched Stablecoin Security at Money20/20 on Oct. 19, an API that scores stablecoin payments for fraud, scams and sanctions exposure before settlement, with Borderless.xyz and Keyrails as first participants.
+description: "Mastercard launched Stablecoin Security at Money20/20 on Oct. 19, an API that scores stablecoin payments for fraud, scams and sanctions exposure before..."
 image: /images/news/mastercardrisk.jpg
 imageCaption: "A customer pays by card at a counter. Photo: Hloom Templates via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Paying_with_a_Credit_Card_(28886645201).jpg

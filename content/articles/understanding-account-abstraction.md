@@ -2,10 +2,7 @@
 title: Account Abstraction
 ogTitle: "UNDERSTANDING ACCOUNT ABSTRACTION"
 image: /images/brian-kostiuk-S4jSvcHYcOs-unsplash.webp
-description: >-
-  A deep dive into Account Abstraction (EIP-4337), explaining how it works,
-  specific UX improvements it enables (social recovery, gasless transactions,
-  MFA), and how it reduces Web3 onboarding friction.
+description: "A deep dive into Account Abstraction (EIP-4337), explaining how it works, specific UX improvements it enables (social recovery, gasless transactions, MFA),..."
 category: Technology Deep Dives
 data-ai-hint: abstract shapes
 publishedDate: '2026-03-11'

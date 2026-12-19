@@ -1,7 +1,7 @@
 ---
 title: "Google researchers model 21-second quantum attack on Bitcoin keys"
 ogTitle: "GOOGLE PAPER MODELS 21-SECOND BITCOIN KEY ATTACK"
-description: A Google Quantum AI and KTH paper posted Dec. 8 estimates that 13 networked quantum computers could recover a Bitcoin private key in about 21 seconds, though the required machines do not exist.
+description: "A Google Quantum AI and KTH paper posted Dec. 8 estimates that 13 networked quantum computers could recover a Bitcoin private key in about 21 seconds,..."
 image: /images/news/quantumattack.jpg
 imageCaption: "A D-Wave quantum computer photographed in 2009. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum_Computing_for_Google_Goggles_(4171280876).jpg

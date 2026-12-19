@@ -1,7 +1,7 @@
 ---
 title: Coinbase targets first half of 2027 for its own prediction market contracts
 ogTitle: "COINBASE TARGETS FIRST HALF OF 2027 FOR ITS OWN PREDICTION MARKET CONTRACTS"
-description: Coinbase plans to offer its own event contracts to U.S. retail and institutional customers in the first half of 2027, Bloomberg reported, as the exchange builds clearing and trading infrastructure around the business.
+description: "Coinbase plans to offer its own event contracts to U.S. retail and institutional customers in the first half of 2027, Bloomberg reported, as the exchange..."
 image: /images/news/eventcontracts.jpg
 imageCaption: "Coinbase CEO Brian Armstrong with investor Tim Draper and moderator Jason Calacanis. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency_Cachet_(38552330941).jpg

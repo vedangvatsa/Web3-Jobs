@@ -1,7 +1,7 @@
 ---
 title: CFTC proposes swap status for event contracts, excludes casino wagers
 ogTitle: "CFTC PROPOSES SWAP STATUS FOR EVENT CONTRACTS"
-description: "The CFTC issued two Oct. 9 actions - a proposal defining sports, politics, culture and weather event contracts as swaps, and an immediately effective interim rule keeping sportsbook and casino wagers outside the swap definition."
+description: "The CFTC issued two Oct. 9 actions - a proposal defining sports, politics, culture and weather event contracts as swaps, and an immediately effective..."
 image: /images/news/cftc-swaps.jpg
 imageCaption: "The US Capitol in Washington at dusk. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg

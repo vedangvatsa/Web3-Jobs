@@ -1,7 +1,7 @@
 ---
 title: Initia hack drove its USDC bridge reserve down to $63 as withdrawals failed
 ogTitle: "INITIA HACK DROVE ITS USDC BRIDGE RESERVE DOWN TO $63 AS WITHDRAWALS FAILED"
-description: An Oct. 23 exploit on Initia printed $7.48 million in unbacked tokens, paid out $2.73 million from bridge reserves, and left the Noble USDC reserve holding $63 while ordinary withdrawals bounced.
+description: "An Oct. 23 exploit on Initia printed $7.48 million in unbacked tokens, paid out $2.73 million from bridge reserves, and left the Noble USDC reserve holding..."
 image: /images/news/initiareserve.jpg
 imageCaption: "Server racks inside a data center. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

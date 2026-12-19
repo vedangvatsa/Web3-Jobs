@@ -1,7 +1,7 @@
 ---
 title: Aero launches as Aerodrome and Velodrome merge across seven chains
 ogTitle: "AERO LAUNCHES AS AERODROME AND VELODROME MERGE"
-description: Aerodrome and Velodrome merged into Aero, a single decentralized exchange now live on seven networks, with AERO and VELO converting into one token and locked positions becoming sAERO.
+description: "Aerodrome and Velodrome merged into Aero, a single decentralized exchange now live on seven networks, with AERO and VELO converting into one token and..."
 image: /images/news/aeromerge.jpg
 imageCaption: "Server racks in a data center. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

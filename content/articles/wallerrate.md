@@ -1,7 +1,7 @@
 ---
 title: Fed's Waller Backs Traditional Rails for Tokenized Markets in TCH Speech
 ogTitle: "FED'S WALLER BACKS TRADITIONAL RAILS FOR TOKENIZED MARKETS IN TCH SPEECH"
-description: Federal Reserve Governor Christopher Waller said traditional payment rails and central bank money will keep underpinning tokenized markets, even as tokenized money expands.
+description: "Federal Reserve Governor Christopher Waller said traditional payment rails and central bank money will keep underpinning tokenized markets, even as..."
 image: /images/news/wallerrate.jpg
 imageCaption: "Federal Reserve Governor Christopher Waller at his swearing-in. Photo: Federalreserve via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Waller%20FOMC%20Swearing%20in%20(50733781258).png

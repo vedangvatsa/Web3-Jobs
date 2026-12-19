@@ -1,10 +1,7 @@
 ---
 title: Aave raises Bitcoin and Ether borrowing limits across V3 and V4
 ogTitle: "AAVE RAISES BITCOIN, ETHER BORROWING LIMITS"
-description: >-
-  Governance proposal 536 lifted maximum loan-to-value ratios for WBTC and cbBTC
-  to 81% on V3 Ethereum Core and raised V4 Main Spoke collateral factors, based
-  on a LlamaRisk calibration against two years of price data.
+description: "Governance proposal 536 lifted maximum loan-to-value ratios for WBTC and cbBTC to 81% on V3 Ethereum Core and raised V4 Main Spoke collateral factors, based..."
 image: /images/news/aavebtc.jpg
 imageCaption: "A physical Ethereum coin. Photo: Ivan Radic via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Close-up_of_a_physical_Ethereum_coin_(51002904687).jpg

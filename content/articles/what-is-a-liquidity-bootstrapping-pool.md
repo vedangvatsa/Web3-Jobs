@@ -1,7 +1,7 @@
 ---
 title: "What Is a Liquidity Bootstrapping Pool?"
 ogTitle: "LIQUIDITY BOOTSTRAPPING POOL AND HOW IT WORKS EXPLAINED"
-description: A comprehensive technical guide to Liquidity Bootstrapping Pools, dynamic weight decay mathematics, anti-bot price discovery, and capital-efficient token launches.
+description: "A comprehensive technical guide to Liquidity Bootstrapping Pools, dynamic weight decay mathematics, anti-bot price discovery, and capital-efficient token..."
 category: Educational
 data-ai-hint: liquidity bootstrapping pool
 publishedDate: '2026-03-11'

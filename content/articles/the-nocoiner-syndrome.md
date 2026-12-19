@@ -1,8 +1,7 @@
 ---
 title: 'The Nocoiner Syndrome'
 ogTitle: "THE NOCOINER SYNDROME"
-description: >-
-  An investigative thesis analyzing how central bank money printing creates Cantillon Effects and why legacy financial elites experience cognitive dissonance toward Bitcoin.
+description: "An investigative thesis analyzing how central bank money printing creates Cantillon Effects and why legacy financial elites experience cognitive dissonance..."
 category: Technology Deep Dives
 publishedDate: '2026-09-08'
 lastUpdated: '2026-12-20'

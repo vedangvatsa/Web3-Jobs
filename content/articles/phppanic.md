@@ -1,7 +1,7 @@
 ---
 title: PHP releases emergency patches for two critical bugs after government sites go offline
 ogTitle: "PHP EMERGENCY PATCHES AFTER CRITICAL BUGS"
-description: PHP shipped fixes for CVE-2026-109618 and CVE-2026-109619 on Oct. 21 after governments took websites offline and Cloudflare reported attacks hours before the patch landed.
+description: "PHP shipped fixes for CVE-2026-109618 and CVE-2026-109619 on Oct. 21 after governments took websites offline and Cloudflare reported attacks hours before..."
 image: /images/news/phppanic.jpg
 imageCaption: "Damage control drills aboard a ship. Photo: U.S. Coast Guard via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Damage_Control_Drills_(2888227102).jpg

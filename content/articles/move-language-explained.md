@@ -3,10 +3,7 @@ title: Move Language
 ogTitle: "MOVE LANGUAGE EXPLAINED - RESOURCES, ABILITIES, AND HOW APTOS"
 image: /images/christopher-gower-m_HRfLhgABo-unsplash.jpg
 data-ai-hint: code on screen
-description: >-
-  What Move is, who it is for, how it works under the hood with resources and
-  abilities, how Aptos Move and Sui Move differ, pros and cons, and how to start
-  building today.
+description: "What Move is, who it is for, how it works under the hood with resources and abilities, how Aptos Move and Sui Move differ, pros and cons, and how to start..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

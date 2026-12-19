@@ -1,7 +1,7 @@
 ---
 title: Bitget plans Thai exchange acquisition after $388 million hack
 ogTitle: "BITGET PLANS THAI EXCHANGE ACQUISITION AFTER $388 MILLION HACK"
-description: Bitget said it is behind the buyer of GMO Internet's licensed Thai exchange, a deal that still needs regulatory approval weeks after a $388 million wallet attack.
+description: "Bitget said it is behind the buyer of GMO Internet's licensed Thai exchange, a deal that still needs regulatory approval weeks after a $388 million wallet..."
 image: /images/news/bitgetthai.jpg
 imageCaption: "Bangkok Genomics Innovation listing on the Stock Exchange of Thailand. Photo: Scotted400 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bangkok_Genomics_Innovation_(BKGI)_floating_on_the_SET.jpg

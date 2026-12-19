@@ -1,7 +1,7 @@
 ---
 title: SEC Names Three Operators Notifying It of Tokenized Stock Venue Plans
 ogTitle: "SEC NAMES THREE OPERATORS NOTIFYING IT OF TOKENIZED STOCK VENUE PLANS"
-description: The SEC said on Oct. 21 that TSV LLC, OKXICE and Perpetuals.com operator Kephas Corp notified it of plans to run tokenized securities venues under the five-year innovation exemption, with none of the three yet trading.
+description: "The SEC said on Oct. 21 that TSV LLC, OKXICE and Perpetuals.com operator Kephas Corp notified it of plans to run tokenized securities venues under the..."
 image: /images/news/secstocks.jpg
 imageCaption: "The U.S. Securities and Exchange Commission headquarters in Washington, D.C. Photo: AgnosticPreachersKid via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG

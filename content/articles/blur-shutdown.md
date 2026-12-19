@@ -1,7 +1,7 @@
 ---
 title: Blur to retire marketplace site and end new Blend loans on Nov. 12
 ogTitle: "BLUR TO RETIRE MARKETPLACE SITE AND END NEW BLEND LOANS ON NOV. 12"
-description: Blur will deprecate the blur.io frontend on Nov. 12 while its Ethereum marketplace contracts stay live onchain, and its Blend lending service will stop matching new loans the same day.
+description: "Blur will deprecate the blur.io frontend on Nov. 12 while its Ethereum marketplace contracts stay live onchain, and its Blend lending service will stop..."
 image: /images/news/blur-shutdown.jpg
 imageCaption: "A Vienna mural depicting CryptoPunks, an Ethereum NFT collection. Photo: Matthias Weiss 2026 via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptopunks.png

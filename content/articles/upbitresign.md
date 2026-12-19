@@ -1,7 +1,7 @@
 ---
 title: Dunamu vice chairman Kim Hyoung-nyon resigns over regulatory pressure on the Naver merger
 ogTitle: "DUNAMU VICE CHAIRMAN KIM HYOUNG-NYON RESIGNS OVER REGULATORY PRESSURE ON THE NAVER MERGER"
-description: Dunamu vice chairman Kim Hyoung-nyon resigned on Dec. 3, citing Fair Trade Commission review delays and a draft bill capping exchange ownership that could block Naver Financial's planned acquisition of the Upbit operator.
+description: "Dunamu vice chairman Kim Hyoung-nyon resigned on Dec. 3, citing Fair Trade Commission review delays and a draft bill capping exchange ownership that could..."
 image: /images/news/upbitresign.jpg
 category: News
 data-ai-hint: Korea Fair Trade Commission building

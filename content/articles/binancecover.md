@@ -1,11 +1,7 @@
 ---
 title: Binance Sets Aside $6.34 Billion to Cover Hack Losses
 ogTitle: "BINANCE SETS ASIDE $6.34 BILLION TO COVER HACK LOSSES"
-description: >-
-  Binance said it has reserved more than $6.34 billion in company funds to restore
-  customer balances after attackers stole an estimated $6.3 billion, with about
-  $5 billion already held in the affected tokens and a withdrawal restart targeted
-  within about 34 hours.
+description: "Binance said it has reserved more than $6.34 billion in company funds to restore customer balances after attackers stole an estimated $6.3 billion, with..."
 image: /images/news/binancecover.jpg
 imageCaption: "Binance CEO Richard Teng at Blockchain Week Istanbul in November 2023. Photo: Binance via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:RichardTeng%20BBW2023%20Istanbul1.jpg

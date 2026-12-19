@@ -3,10 +3,7 @@ title: "What Is a Protocol in Web3?"
 ogTitle: "PROTOCOL IN WEB3? EXPLAINED"
 image: /images/articles/charts/web3-protocol-stack-architecture.svg
 data-ai-hint: web3 protocol architecture composability smart contracts L1 L2
-description: >-
-  A technical deep dive into what defines a Web3 protocol. Compare Web2 platform
-  silos against composable, permissionless smart contract protocols, architectural layers,
-  and protocol engineering careers.
+description: "A technical deep dive into what defines a Web3 protocol. Compare Web2 platform silos against composable, permissionless smart contract protocols,..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

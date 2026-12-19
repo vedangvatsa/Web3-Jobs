@@ -1,7 +1,7 @@
 ---
 title: World Liberty sells $20 million of treasury ETH and mETH to repay loans as WLFI slides to record low
 ogTitle: "WORLD LIBERTY SELLS $20M OF TREASURY ETH AND METH TO REPAY LOANS"
-description: The Trump family-linked project sold about $20 million of crypto on Nov. 27-28 to cut its Dolomite debt, lowering its WLFI liquidation trigger to roughly $0.00631 while the token fell more than half.
+description: "The Trump family-linked project sold about $20 million of crypto on Nov. 27-28 to cut its Dolomite debt, lowering its WLFI liquidation trigger to roughly..."
 image: /images/news/wlfirepay.jpg
 imageCaption: "President Donald Trump delivers remarks at a crypto conference at Mar-a-Lago on April 25, 2026. Photo: The White House (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:P20260425DT-0229_President_Donald_J._Trump_delivers_remarks_at_a_Crypto_conference_at_Mar-a-Lago.jpg

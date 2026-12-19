@@ -1,7 +1,7 @@
 ---
 title: Ramp applies to the OCC for a national trust bank and digital asset custody
 ogTitle: "RAMP SEEKS OCC TRUST BANK CHARTER"
-description: Ramp filed with the OCC on Oct. 16 to establish Ramp National Trust Bank, a federal charter for fiduciary investment management and digital asset custody that would take no deposits and make no loans.
+description: "Ramp filed with the OCC on Oct. 16 to establish Ramp National Trust Bank, a federal charter for fiduciary investment management and digital asset custody..."
 image: /images/news/ramptrust.jpg
 imageCaption: "The U.S. Treasury building in Washington. The OCC operates under Treasury. Photo: MeanieHyaena via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg

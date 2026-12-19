@@ -3,8 +3,7 @@ title: Blockchain Networking Engineer Career Guide
 ogTitle: "BLOCKCHAIN NETWORKING ENGINEER CAREER GUIDE"
 image: /images/philipp-katzenberger-iIJrUoeRoCQ-unsplash.webp
 data-ai-hint: blockchain network nodes
-description: >-
-  A technical career guide for Web3 blockchain networking engineers covering P2P node communication, Libp2p, GossipSub, Discv5, transaction propagation, and low-latency networking.
+description: "A technical career guide for Web3 blockchain networking engineers covering P2P node communication, Libp2p, GossipSub, Discv5, transaction propagation, and..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

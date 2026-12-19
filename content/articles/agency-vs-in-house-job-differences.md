@@ -1,10 +1,7 @@
 ---
 title: 'Agency vs In-House Careers in Web3'
 ogTitle: "AGENCY VS IN-HOUSE CAREERS IN WEB3"
-description: >-
-  Agency or in-house changes how you work each day, what skills you build, and
-  how you are paid. This guide compares scope, pace, pay, growth paths, and Web3
-  specifics to help you choose.
+description: "Agency or in-house changes how you work each day, what skills you build, and how you are paid. This guide compares scope, pace, pay, growth paths, and Web3..."
 data-ai-hint: two doors
 category: Career Guides
 publishedDate: '2026-03-11'

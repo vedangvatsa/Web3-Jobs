@@ -1,10 +1,7 @@
 ---
 title: US prosecutors target $84.2 million tied to Tether banking partner in forfeiture case
 ogTitle: "US PROSECUTORS TARGET $84.2 MILLION TIED TO TETHER BANKING PARTNER"
-description: >-
-  Federal prosecutors filed a civil forfeiture complaint targeting $84.2 million that moved
-  through Capstone, a payments firm accused of transmitting money without a license, while
-  Tether says its exposure through EQIBank is under 0.034 percent of group assets.
+description: "Federal prosecutors filed a civil forfeiture complaint targeting $84.2 million that moved through Capstone, a payments firm accused of transmitting money..."
 image: /images/news/eqibank-seizure.jpg
 imageCaption: "The U.S. Courthouse and Federal Building in Sacramento, California. The forfeiture case was filed in the Eastern District of California. Photo: Rojer Wisner via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S._Courthouse_%26_Federal_Building%2C_Sacramento%2C_south_side.jpg

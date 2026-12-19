@@ -1,7 +1,7 @@
 ---
 title: DBS and JPMorgan launch 24/7 tokenized deposit transfers between Singapore and the US
 ogTitle: "DBS AND JPMORGAN LAUNCH 24/7 TOKENIZED DEPOSIT TRANSFERS BETWEEN SINGAPORE AND THE US"
-description: The banks connected DBS Token Services with JPMorgan's Kinexys network so clients can move dollar deposits around the clock, with Ant International as the first user.
+description: "The banks connected DBS Token Services with JPMorgan's Kinexys network so clients can move dollar deposits around the clock, with Ant International as the..."
 image: /images/news/dbskinexys.jpg
 imageCaption: "Fireworks over Marina Bay during Singapore's National Day parade. Photo: chensiyuan via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:1%20singapore%20national%20day%20parade%202011%20fireworks.jpg

@@ -2,10 +2,7 @@
 title: Best AI Courses Online
 ogTitle: "BEST AI COURSES FOR BEGINNERS ONLINE"
 data-ai-hint: person online learning
-description: >-
-  A verified guide to the best beginner AI courses online in 2026. Six courses
-  compared on content, time, cost, and who each one fits, with official details
-  and trade-offs.
+description: "A verified guide to the best beginner AI courses online in 2026. Six courses compared on content, time, cost, and who each one fits, with official details..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

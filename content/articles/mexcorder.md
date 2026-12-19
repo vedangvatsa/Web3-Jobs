@@ -1,7 +1,7 @@
 ---
 title: Treasury orders US banks to stop transfers to MEXC over $16 billion in illicit transactions
 ogTitle: "TREASURY ORDERS US BANKS TO STOP TRANSFERS TO MEXC OVER $16 BILLION IN ILLICIT TRANSACTIONS"
-description: FinCEN barred US financial institutions from processing transfers involving MEXC Global, accusing the exchange of moving at least $16 billion linked to sanctions evasion and cybercrime.
+description: "FinCEN barred US financial institutions from processing transfers involving MEXC Global, accusing the exchange of moving at least $16 billion linked to..."
 image: /images/news/mexcorder.jpg
 category: News
 data-ai-hint: US Treasury Department building facade

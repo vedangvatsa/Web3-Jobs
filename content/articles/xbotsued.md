@@ -1,7 +1,7 @@
 ---
 title: UK Court Enters Default Judgment Against Two in X Bitcoin Account Case
 ogTitle: "UK COURT ENTERS DEFAULT JUDGMENT AGAINST TWO IN X BITCOIN ACCOUNT CASE"
-description: London's High Court entered judgment for X against Vivek Kumar Sen and Zamyang Sherpa on Nov. 20 after neither responded to the creator-payout fraud claim, with damages to be fixed at a later hearing.
+description: "London's High Court entered judgment for X against Vivek Kumar Sen and Zamyang Sherpa on Nov. 20 after neither responded to the creator-payout fraud claim,..."
 image: /images/news/xbotsued.jpg
 imageCaption: "The Twitter headquarters building in San Francisco. Photo: Wgreaves via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Twitter_headquarters,_San_Francisco.jpg

@@ -1,7 +1,7 @@
 ---
 title: French lawmakers propose five-year jail terms for privacy coin and mixer use
 ogTitle: "FRENCH BILL WOULD JAIL PRIVACY COIN USERS FOR FIVE YEARS"
-description: A bill filed in the National Assembly on Dec. 8 would criminalize anonymized crypto transactions, force declarations on self-custody wallets over 50,000 euros and tax stablecoin swaps.
+description: "A bill filed in the National Assembly on Dec. 8 would criminalize anonymized crypto transactions, force declarations on self-custody wallets over 50,000..."
 image: /images/news/frenchprivacy.jpg
 imageCaption: "The hemicycle of the French National Assembly at the Palais Bourbon in Paris, July 2026. Photo: Dev Jadiya via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hemicycle%20of%20the%20French%20National%20Assembly%20at%20the%20Palais%20Bourbon%20in%20Paris%2C%20July%202026%2001.jpg

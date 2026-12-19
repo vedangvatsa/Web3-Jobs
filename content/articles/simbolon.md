@@ -1,7 +1,7 @@
 ---
 title: Singapore and Germany test cross-border CBDC settlement with Project Simbolon
 ogTitle: "SINGAPORE AND GERMANY TEST CROSS-BORDER CBDC SETTLEMENT"
-description: The Monetary Authority of Singapore and the Deutsche Bundesbank settled euro-Singapore dollar trades between their test environments using wholesale CBDCs and zero-knowledge proofs.
+description: "The Monetary Authority of Singapore and the Deutsche Bundesbank settled euro-Singapore dollar trades between their test environments using wholesale CBDCs..."
 image: /images/news/simbolon.jpg
 imageCaption: "The Deutsche Bundesbank building in Frankfurt with the Europaturm tower behind it. Photo: Dr. Thomas Liptak via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Frankfurt,_Europaturm_und_Deutsche_Bundesbank.jpg

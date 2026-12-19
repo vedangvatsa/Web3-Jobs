@@ -1,7 +1,7 @@
 ---
 title: NEAR Intents recovers full $3.8M and closes exploit investigation
 ogTitle: "NEAR INTENTS RECOVERS FULL $3.8M AND CLOSES EXPLOIT INVESTIGATION"
-description: NEAR Intents said on Oct. 2, 2026 that the party behind the Oct. 1 exploit returned about $3.8 million in full, ending the investigation with users to be made whole.
+description: "NEAR Intents said on Oct. 2, 2026 that the party behind the Oct. 1 exploit returned about $3.8 million in full, ending the investigation with users to be..."
 image: /images/news/near-recovery.jpg
 imageCaption: "Person coding on a laptop. Photo: TechEquity via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Playing-video-game-on-laptop-coding.jpg

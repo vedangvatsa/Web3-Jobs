@@ -1,7 +1,7 @@
 ---
 title: MSCI adopts rules that could oust Strategy from indexes
 ogTitle: "MSCI ADOPTS RULES THAT COULD OUST STRATEGY FROM INDEXES"
-description: MSCI adopted a non-operating company methodology effective Nov. 30, with a final list due Nov. 11, that could remove Strategy and other treasury firms from its global indexes.
+description: "MSCI adopted a non-operating company methodology effective Nov. 30, with a final list due Nov. 11, that could remove Strategy and other treasury firms from..."
 image: /images/news/msci.jpg
 imageCaption: "The trading floor of the New York Stock Exchange. Photo: Thomas J. O'Halloran via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NY%20stock%20exchange%20traders%20floor%20LC-U9-10548-6.jpg

@@ -1,7 +1,7 @@
 ---
 title: Fairshake Backs 32 House Incumbents With at Least $6 Million for Six Races
 ogTitle: "FAIRSHAKE BACKS 32 HOUSE INCUMBENTS WITH AT LEAST $6 MILLION FOR SIX RACES"
-description: Fairshake said on Oct. 5 it will support 19 Republicans and 13 Democrats running for the House, with $1 million each committed to six incumbents who backed the Clarity Act.
+description: "Fairshake said on Oct. 5 it will support 19 Republicans and 13 Democrats running for the House, with $1 million each committed to six incumbents who backed..."
 image: /images/news/fairshake-house.jpg
 imageCaption: "The U.S. Capitol in Washington, D.C. Photo: Noclip via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol%20Building%20Full%20View.jpg

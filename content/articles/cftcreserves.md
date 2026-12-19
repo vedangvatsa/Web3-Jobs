@@ -1,7 +1,7 @@
 ---
 title: CFTC staff let exchanges count Bitcoin toward operating reserves
 ogTitle: "CFTC STAFF LET EXCHANGES COUNT BITCOIN TOWARD OPERATING RESERVES"
-description: A CFTC staff advisory issued Nov. 23 says regulated trading venues and clearinghouses may count bitcoin, ether and payment stablecoins toward financial resources covering at least one year of operating costs, subject to haircuts.
+description: "A CFTC staff advisory issued Nov. 23 says regulated trading venues and clearinghouses may count bitcoin, ether and payment stablecoins toward financial..."
 image: /images/news/cftcreserves.jpg
 imageCaption: "The lobby of the Commodity Futures Trading Commission headquarters in Washington. Photo: G. Edward Johnson via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CFTC%20lobby%20Washington%20DC%202026-03-15%2008-48-24.jpg

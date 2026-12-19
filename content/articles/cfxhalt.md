@@ -1,7 +1,7 @@
 ---
 title: Upbit and Bithumb freeze CFX transfers as Conflux block production stalls
 ogTitle: "UPBIT AND BITHUMB FREEZE CFX TRANSFERS AS CONFLUX BLOCK PRODUCTION STALLS"
-description: South Korea's two largest exchanges paused CFX deposits and withdrawals on Dec. 13 after the Conflux network went hours without a new block, while spot trading continued on both venues.
+description: "South Korea's two largest exchanges paused CFX deposits and withdrawals on Dec. 13 after the Conflux network went hours without a new block, while spot..."
 image: /images/news/cfxhalt.jpg
 imageCaption: "Server racks in a data center. Photo: Carl Lender via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Datacenter%20Server%20Racks%20(22370909788).jpg

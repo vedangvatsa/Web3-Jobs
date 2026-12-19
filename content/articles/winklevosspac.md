@@ -1,7 +1,7 @@
 ---
 title: Winklevoss super PAC reports first Texas Senate mail buy of $81,000
 ogTitle: "WINKLEVOSS SUPER PAC REPORTS FIRST TEXAS SENATE MAIL BUY"
-description: Digital Freedom Fund, the super PAC started by Gemini's founders, disclosed more than $81,000 in Texas direct mail backing Ken Paxton and opposing James Talarico in an Oct. 20 FEC filing.
+description: "Digital Freedom Fund, the super PAC started by Gemini's founders, disclosed more than $81,000 in Texas direct mail backing Ken Paxton and opposing James..."
 image: /images/news/winklevosspac.jpg
 imageCaption: "The Texas State Capitol in Austin. Photo: Farragutful via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2025%20Texas%20State%20Capitol%2003.jpg

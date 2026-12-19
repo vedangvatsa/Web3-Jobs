@@ -2,10 +2,7 @@
 title: "What Is a DAO?"
 ogTitle: "DAO? A BEGINNER'S GUIDE TO DECENTRALIZED ORGS EXPLAINED"
 image: /images/christina-wocintechchat-com-glRqyWJgUeY-unsplash.jpg
-description: >-
-  What is a Decentralized Autonomous Organization (DAO)? Learn how DAOs work,
-  how voting and treasuries function, real examples, trade-offs, and how to join
-  or start one.
+description: "What is a Decentralized Autonomous Organization (DAO)? Learn how DAOs work, how voting and treasuries function, real examples, trade-offs, and how to join..."
 category: Industry Insights
 data-ai-hint: dao explained
 publishedDate: '2026-03-11'

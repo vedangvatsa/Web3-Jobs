@@ -1,11 +1,7 @@
 ---
 title: Ethereum Merge
 ogTitle: "ETHEREUM MERGE EXPLAINED"
-description: >-
-  What the Merge was, when it happened, and what it changed. Ethereum switched
-  from proof-of-work to proof-of-stake on September 15, 2022 without downtime,
-  cutting energy use by about 99.95 percent and changing how blocks are produced
-  and how ETH is issued.
+description: "What the Merge was, when it happened, and what it changed. Ethereum switched from proof-of-work to proof-of-stake on September 15, 2022 without downtime,..."
 category: Technology Deep Dives
 data-ai-hint: ethereum merge beacon chain
 publishedDate: '2022-09-15'

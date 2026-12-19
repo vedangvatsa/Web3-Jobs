@@ -1,7 +1,7 @@
 ---
 title: Kalshi lets Prime clients borrow against bitcoin and ether for perpetual futures margin
 ogTitle: "KALSHI LETS PRIME CLIENTS BORROW AGAINST BTC AND ETH"
-description: Kalshi Prime customers can fund perpetual futures margin with loans secured by bitcoin, ether and GENIUS Act-compliant stablecoins held at BitGo Bank and Trust, while Webull will list Kalshi perpetuals in November.
+description: "Kalshi Prime customers can fund perpetual futures margin with loans secured by bitcoin, ether and GENIUS Act-compliant stablecoins held at BitGo Bank and..."
 image: /images/news/kalshibitgo.jpg
 imageCaption: "The New York Stock Exchange floor. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg

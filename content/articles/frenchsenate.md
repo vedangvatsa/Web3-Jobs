@@ -1,7 +1,7 @@
 ---
 title: French Senate rejects 100,000 euro crypto wallet disclosure rule
 ogTitle: "FRENCH SENATE REJECTS 100,000 EURO CRYPTO WALLET DISCLOSURE RULE"
-description: French senators voted down three crypto tax amendments to the 2027 budget, including a requirement to declare self-custodied crypto worth at least 100,000 euros.
+description: "French senators voted down three crypto tax amendments to the 2027 budget, including a requirement to declare self-custodied crypto worth at least 100,000..."
 image: /images/news/frenchsenate.jpg
 imageCaption: "The Palais du Luxembourg, seat of the French Senate, in Paris. Photo: DXR via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Palais_du_Luxembourg,_South_View_140116_1.jpg

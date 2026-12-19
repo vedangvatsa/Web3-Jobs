@@ -1,7 +1,7 @@
 ---
 title: Strategy spends $192 million on preferred buyback, nine times its bitcoin buy
 ogTitle: "STRATEGY SPENDS $192 MILLION ON BUYBACK, NINE TIMES BTC BUY"
-description: Strategy repurchased 1.93 million STRC preferred shares for $192.4 million in the week to Oct. 11 while buying 250 BTC for $21.5 million, leaving $354.8 million of its buyback authorization.
+description: "Strategy repurchased 1.93 million STRC preferred shares for $192.4 million in the week to Oct. 11 while buying 250 BTC for $21.5 million, leaving $354.8..."
 image: /images/news/strategy-buyback.jpg
 imageCaption: "A physical bitcoin token. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius%20coin.jpg

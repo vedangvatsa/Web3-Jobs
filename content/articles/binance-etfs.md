@@ -1,10 +1,7 @@
 ---
 title: Binance Adds 11 US-Listed ETFs to Wealth Service
 ogTitle: "BINANCE ADDS 11 US-LISTED ETFS TO WEALTH SERVICE"
-description: >-
-  Binance launched an ETF Wealth Management service on Sept. 15 offering 11
-  US-listed Treasury and bond ETFs through its Earn section, with execution and
-  custody handled by licensed brokers.
+description: "Binance launched an ETF Wealth Management service on Sept. 15 offering 11 US-listed Treasury and bond ETFs through its Earn section, with execution and..."
 image: /images/news/binance-etfs.webp
 imageCaption: "Traders on the floor of the New York Stock Exchange. Photo: Thomas J. O'Halloran via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NY%20stock%20exchange%20traders%20floor%20LC-U9-10548-6.jpg

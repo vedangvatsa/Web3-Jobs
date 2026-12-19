@@ -1,7 +1,7 @@
 ---
 title: Trezor cuts resellers as Ledger halts sales in seven markets
 ogTitle: "TREZOR CUTS RESELLERS AS LEDGER HALTS SALES IN SEVEN MARKETS"
-description: Trezor told resellers their authorizations end Jan. 1, 2027, while Ledger asked distributors in six Southeast Asian countries and Hong Kong to suspend sales during its implant probe.
+description: "Trezor told resellers their authorizations end Jan. 1, 2027, while Ledger asked distributors in six Southeast Asian countries and Hong Kong to suspend sales..."
 image: /images/news/resellers.jpg
 imageCaption: "The interior of a consumer electronics store in Wuppertal, Germany. Photo: Gravis2 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Store%20Wuppertal.jpg

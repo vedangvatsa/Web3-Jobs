@@ -1,9 +1,6 @@
 ---
 title: Starknet's Fee and Privacy Overhauls Land as v0.14.4 Enters Prerelease
-description: >-
-  Starknet put an EIP-1559-style STRK fee market and a 30 percent gas-target cut
-  on mainnet in July, shipped in-protocol privacy tooling through the spring,
-  and opened v0.14.4 prerelease notes on Sept. 9.
+description: "Starknet put an EIP-1559-style STRK fee market and a 30 percent gas-target cut on mainnet in July, shipped in-protocol privacy tooling through the spring,..."
 image: /images/news/starknet-upgrade.webp
 imageCaption: "Tel Aviv skyline. Photo: Ynhockey via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_03.jpg

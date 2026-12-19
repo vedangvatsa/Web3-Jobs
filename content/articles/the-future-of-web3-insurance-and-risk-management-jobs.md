@@ -3,7 +3,7 @@ title: Web3 Insurance and Risk Management Jobs
 ogTitle: "THE FUTURE OF WEB3 INSURANCE AND RISK MANAGEMENT JOBS"
 image: /images/maximalfocus-naSAHDWRNbQ-unsplash.jpg
 data-ai-hint: web3 insurance risk
-description: A technical guide to careers in Web3 insurance and risk management, covering smart contract underwriting, parametric claims execution, actuarial risk modeling, and protocol security evaluation.
+description: "A technical guide to careers in Web3 insurance and risk management, covering smart contract underwriting, parametric claims execution, actuarial risk..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

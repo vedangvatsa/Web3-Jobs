@@ -1,7 +1,7 @@
 ---
 title: Trump nominates Peirce successor and three others to SEC, CFTC
 ogTitle: "TRUMP NOMINATES PEIRCE SUCCESSOR AND THREE OTHERS TO SEC, CFTC"
-description: President Trump sent four Senate nominations on Nov. 12 to fill seats at the SEC and CFTC, including Steven Levine for Hester Peirce's seat, with two Democrats and two Republicans on the slate.
+description: "President Trump sent four Senate nominations on Nov. 12 to fill seats at the SEC and CFTC, including Steven Levine for Hester Peirce's seat, with two..."
 image: /images/news/secnoms.jpg
 imageCaption: "The Commodity Futures Trading Commission building in Washington. Photo: ajay_suresh via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Commodity%20Futures%20Trading%20Commission%20(CFTC)%20(55264578721).jpg

@@ -1,7 +1,7 @@
 ---
 title: Strategy buys 485 bitcoin for $33.4 million as preferred buybacks reach $228 million
 ogTitle: "STRATEGY BUYS 485 BITCOIN FOR $33.4 MILLION AS PREFERRED BUYBACKS REACH $228 MILLION"
-description: Strategy's weekly filing shows a 485 BTC purchase at $68,887 average, holdings of 850,849 BTC and $228.1 million spent repurchasing STRC shares in the week to Nov. 15.
+description: "Strategy's weekly filing shows a 485 BTC purchase at $68,887 average, holdings of 850,849 BTC and $228.1 million spent repurchasing STRC shares in the week..."
 image: /images/news/strategy485.jpg
 imageCaption: "The Argo Blockchain Mirabel bitcoin mining facility. Photo: MikeBogosian via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo%20Blockchain%20Mirabel%20Facility.jpg

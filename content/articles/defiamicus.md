@@ -1,7 +1,7 @@
 ---
 title: "DeFi coalition asks Illinois court to declare the 0.2% digital asset tax unlawful"
 ogTitle: "DEFI COALITION ASKS ILLINOIS COURT TO DECLARE THE 0.2% DIGITAL ASSET TAX UNLAWFUL"
-description: "Eighteen crypto groups including a16z, Uniswap Labs and the DeFi Education Fund asked a Sangamon County court on Nov. 11 for leave to file a brief calling Illinois' 0.2% digital asset tax vague, discriminatory and unenforceable."
+description: "Eighteen crypto groups including a16z, Uniswap Labs and the DeFi Education Fund asked a Sangamon County court on Nov. 11 for leave to file a brief calling..."
 image: /images/news/defiamicus.jpg
 imageCaption: "Illinois State Capitol in Springfield. Photo: Daniel Schwen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_pano.jpg

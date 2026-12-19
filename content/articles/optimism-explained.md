@@ -1,11 +1,7 @@
 ---
 title: Optimism
 ogTitle: "OPTIMISM EXPLAINED - OP MAINNET, THE OP STACK, AND THE SUPERCHAIN"
-description: >-
-  Optimism is an Ethereum Layer 2 optimistic rollup that runs transactions off
-  chain and settles to Ethereum. Learn how OP Mainnet works, what the OP Stack
-  and Superchain are, how fees and fault proofs operate, and how governance and
-  the OP token fund public goods.
+description: "Optimism is an Ethereum Layer 2 optimistic rollup that runs transactions off chain and settles to Ethereum. Learn how OP Mainnet works, what the OP Stack..."
 category: Technology Deep Dives
 data-ai-hint: optimism blockchain layer2
 publishedDate: '2026-03-11'

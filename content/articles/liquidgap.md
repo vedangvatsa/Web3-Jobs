@@ -1,7 +1,7 @@
 ---
 title: Liquid reserve gap narrows to 600 BTC after test transfer
 ogTitle: "LIQUID RESERVE GAP NARROWS TO 600 BTC AFTER TEST TRANSFER"
-description: A 2.53 BTC test transfer on Oct. 27 left Liquid's federation wallet about 600 BTC short of circulating L-BTC, and JAN3 CEO Samson Mow said the remainder will be covered within days.
+description: "A 2.53 BTC test transfer on Oct. 27 left Liquid's federation wallet about 600 BTC short of circulating L-BTC, and JAN3 CEO Samson Mow said the remainder..."
 image: /images/news/liquidgap.jpg
 imageCaption: "A Casascius physical bitcoin token. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

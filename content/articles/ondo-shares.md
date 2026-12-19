@@ -1,10 +1,7 @@
 ---
 title: Ondo Opens In-Kind Route for Tokenized Stocks With Alpaca
 ogTitle: "ONDO OPENS IN-KIND ROUTE FOR TOKENIZED STOCKS WITH ALPACA"
-description: >-
-  Ondo Finance says approved institutions can mint and redeem Ondo Stocks using
-  underlying share inventory through Alpaca's Instant Tokenization Network on
-  Ethereum and BNB Chain.
+description: "Ondo Finance says approved institutions can mint and redeem Ondo Stocks using underlying share inventory through Alpaca's Instant Tokenization Network on..."
 image: /images/news/ondo-shares.webp
 imageCaption: "The New York Stock Exchange on Wall Street. Photo: Ryan Stavely via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg

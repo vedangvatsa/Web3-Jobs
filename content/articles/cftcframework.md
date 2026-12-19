@@ -1,7 +1,7 @@
 ---
 title: CFTC finalizes public-interest test for prediction market contracts
 ogTitle: "CFTC FINALIZES PUBLIC-INTEREST TEST FOR PREDICTION MARKETS"
-description: The CFTC approved a final rule on Dec. 4 outlining when event contracts covering sports, war or unlawful activity are contrary to the public interest and barred from US registered venues.
+description: "The CFTC approved a final rule on Dec. 4 outlining when event contracts covering sports, war or unlawful activity are contrary to the public interest and..."
 image: /images/news/cftcframework.jpg
 imageCaption: "The Commodity Futures Trading Commission building in Washington. Photo: ajay_suresh via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US_Commodity_Futures_Trading_Commission_(CFTC)_(55264578721).jpg

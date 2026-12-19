@@ -1,7 +1,7 @@
 ---
 title: Hoskinson says he is writing a new Cardano language with Groth16 proofs
 ogTitle: "HOSKINSON REVEALS NEW CARDANO LANGUAGE"
-description: Charles Hoskinson said on Oct. 18 he is personally building a Cardano programming language with Lucas Rosa, enabling intents and proof-carrying data via Groth16, with no name, code or launch date yet.
+description: "Charles Hoskinson said on Oct. 18 he is personally building a Cardano programming language with Lucas Rosa, enabling intents and proof-carrying data via..."
 image: /images/news/cardanolang.jpg
 imageCaption: "Code on a monitor. Photo: Markus Spiske via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg

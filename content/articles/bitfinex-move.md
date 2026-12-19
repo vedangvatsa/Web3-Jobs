@@ -1,7 +1,7 @@
 ---
 title: US government moves $1B in seized Bitfinex bitcoin to unlabeled wallets
 ogTitle: "US GOVERNMENT MOVES $1B IN SEIZED BITFINEX BITCOIN"
-description: The US government shifted 12,267 bitcoin worth about $1.01 billion from a Bitfinex-seizure wallet to unlabeled addresses on Oct. 8, a day after $383 million in seized crypto hit Coinbase Prime, with no sale indicated under a March 2025 reserve order.
+description: "The US government shifted 12,267 bitcoin worth about $1.01 billion from a Bitfinex-seizure wallet to unlabeled addresses on Oct. 8, a day after $383 million..."
 image: /images/news/bitfinex-move.jpg
 imageCaption: "The US Department of Justice headquarters in Washington. Photo: Sebmol via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg

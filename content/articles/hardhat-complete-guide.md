@@ -3,11 +3,7 @@ title: Hardhat Guide
 ogTitle: "HARDHAT COMPLETE GUIDE"
 image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1080'
 data-ai-hint: ethereum smart contract development hardhat
-description: >-
-  Hardhat is the Ethereum development environment by Nomic Foundation for
-  compiling, testing, debugging, and deploying smart contracts. Learn how its
-  Runner, EDR network, Ignition, and toolbox fit together, when to choose
-  Hardhat, and how to ship a tested contract to Sepolia in under an hour.
+description: "Hardhat is the Ethereum development environment by Nomic Foundation for compiling, testing, debugging, and deploying smart contracts. Learn how its Runner,..."
 category: Technology Deep Dives
 slug: hardhat-complete-guide
 imageAlt: Developer writing Hardhat smart contract code on laptop

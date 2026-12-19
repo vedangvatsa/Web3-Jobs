@@ -1,10 +1,7 @@
 ---
 title: How to Run Effective Team Meetings
 ogTitle: "RUN EFFECTIVE TEAM MEETINGS GUIDE"
-description: >-
-  Stop wasting time in unproductive meetings. This guide provides a step-by-step
-  framework for running effective team meetings that are focused, engaging, and
-  result in clear actions.
+description: "Stop wasting time in unproductive meetings. This guide provides a step-by-step framework for running effective team meetings that are focused, engaging, and..."
 category: Career Guides
 data-ai-hint: team meeting
 publishedDate: '2026-03-11'

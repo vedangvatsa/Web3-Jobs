@@ -3,7 +3,7 @@ title: How to Become a DeFi Analyst
 ogTitle: "BECOME A DEFI ANALYST GUIDE"
 image: /images/articles/charts/defi-metrics-hierarchy.svg
 data-ai-hint: defi analyst decentralized finance on chain data research
-description: An empirical thesis and career guide on becoming a decentralized finance analyst, exploring quantitative on-chain metrics, economic risk modeling, protocol solvency, and market compensation bands.
+description: "An empirical thesis and career guide on becoming a decentralized finance analyst, exploring quantitative on-chain metrics, economic risk modeling, protocol..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: Senate passes DEATH BETS Act banning prediction market bets on war and death
 ogTitle: "SENATE PASSES DEATH BETS ACT BANNING WAR, DEATH BETS"
-description: The Senate passed the DEATH BETS Act by voice vote on Nov. 19, 2026, a bill to bar CFTC-registered exchanges from listing contracts on war, terrorism, assassination and death.
+description: "The Senate passed the DEATH BETS Act by voice vote on Nov. 19, 2026, a bill to bar CFTC-registered exchanges from listing contracts on war, terrorism,..."
 image: /images/news/deathbets.jpg
 imageCaption: "The east side of the US Capitol in Washington, where the Senate passed the DEATH BETS Act on Nov. 19, 2026. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Capitol%20east%20side.JPG

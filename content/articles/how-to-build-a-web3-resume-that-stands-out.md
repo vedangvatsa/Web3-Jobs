@@ -3,7 +3,7 @@ title: How to Build a Web3 Resume That Stands Out
 ogTitle: "BUILD A WEB3 RESUME THAT STANDS OUT GUIDE"
 image: /images/articles/charts/web3-resume-portfolio-matrix.svg
 data-ai-hint: web3 resume crypto portfolio engineering career
-description: An empirical thesis and comprehensive guide on crafting a high-signal Web3 resume, structuring on-chain proof of work, optimizing GitHub repositories, and navigating automated ATS parsers.
+description: "An empirical thesis and comprehensive guide on crafting a high-signal Web3 resume, structuring on-chain proof of work, optimizing GitHub repositories, and..."
 category: Getting Started
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

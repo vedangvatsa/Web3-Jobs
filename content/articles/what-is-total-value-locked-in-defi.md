@@ -3,7 +3,7 @@ title: "What Is Total Value Locked (TVL) in DeFi?"
 ogTitle: "TOTAL VALUE LOCKED (TVL) IN DEFI ARCHITECTURE AND ANALYTICS"
 image: /images/christin-hume-Hcfwew744z4-unsplash.jpg
 data-ai-hint: defi crypto vault
-description: A comprehensive technical and financial breakdown of Total Value Locked (TVL) in Decentralized Finance, covering calculation methodologies, double-counting issues, valuation ratios, and analytical scripts.
+description: "A comprehensive technical and financial breakdown of Total Value Locked (TVL) in Decentralized Finance, covering calculation methodologies, double-counting..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

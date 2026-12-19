@@ -1,7 +1,7 @@
 ---
 title: XRP Ledger activates account delegation for banks and stablecoin issuers
 ogTitle: "XRP LEDGER ACTIVATES ACCOUNT DELEGATION FOR BANKS"
-description: The PermissionDelegationV1_1 amendment went live Oct. 8 at ledger 107,524,865, letting institutions split account duties across delegates without sharing keys, while a related minting fix moved into its activation countdown.
+description: "The PermissionDelegationV1_1 amendment went live Oct. 8 at ledger 107,524,865, letting institutions split account duties across delegates without sharing..."
 image: /images/news/xrpl-delegation.jpg
 imageCaption: "The Bank of England building in London. Photo: Diliff via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg

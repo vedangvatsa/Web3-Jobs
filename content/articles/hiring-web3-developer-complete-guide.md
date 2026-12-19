@@ -3,8 +3,7 @@ title: 'How to Hire a Web3 Developer'
 ogTitle: "HIRE A WEB3 DEVELOPER GUIDE"
 image: /images/articles/charts/dev-hiring-stack-matrix.svg
 data-ai-hint: hiring web3 developer technical screening
-description: >-
-  A technical guide for founders and engineering leads: screening smart contract habits, salary bands, take-home audit tests, token compensation, and infiltration defenses.
+description: "A technical guide for founders and engineering leads: screening smart contract habits, salary bands, take-home audit tests, token compensation, and..."
 category: Industry Insights
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

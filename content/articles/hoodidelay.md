@@ -1,7 +1,7 @@
 ---
 title: Ethereum postpones Glamsterdam's Hoodi testnet activation over contract risks
 ogTitle: "ETHEREUM POSTPONES GLAMSTERDAM HOODI ACTIVATION"
-description: The Ethereum Foundation canceled the Oct. 26 Glamsterdam activation on the Hoodi testnet and set no replacement date after developers ordered more study of EIP-8037's effects on existing smart contracts.
+description: "The Ethereum Foundation canceled the Oct. 26 Glamsterdam activation on the Hoodi testnet and set no replacement date after developers ordered more study of..."
 image: /images/news/hoodidelay.jpg
 imageCaption: "Ethereum co-founder Vitalik Buterin speaking at TechCrunch London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg

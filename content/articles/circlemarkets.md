@@ -1,7 +1,7 @@
 ---
 title: Circle plans push into about 40 emerging markets, Allaire says
 ogTitle: "CIRCLE PLANS PUSH INTO ABOUT 40 EMERGING MARKETS, ALLAIRE SAYS"
-description: Circle CEO Jeremy Allaire said the USDC issuer is preparing to enter roughly 40 developing markets, citing demand in Southeast Asia, Latin America, Africa and the Middle East.
+description: "Circle CEO Jeremy Allaire said the USDC issuer is preparing to enter roughly 40 developing markets, citing demand in Southeast Asia, Latin America, Africa..."
 image: /images/news/circlemarkets.jpg
 imageCaption: "The Bangkok skyline in 2022. Photo: Bigcitydata via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bangkok%20skyline%20September%202022.jpg

@@ -1,11 +1,7 @@
 ---
 title: Liquidity in Crypto
 ogTitle: "LIQUIDITY IN CRYPTO EXPLAINED - WHAT IT IS, HOW IT WORKS, AND"
-description: >-
-  Liquidity in crypto is how easily you can buy or sell near the quoted price
-  without moving the market. Learn how spread, depth, and pool reserves measure
-  it, how order books and AMMs create it, and how to check it before you trade
-  or provide liquidity.
+description: "Liquidity in crypto is how easily you can buy or sell near the quoted price without moving the market. Learn how spread, depth, and pool reserves measure..."
 category: Educational
 data-ai-hint: crypto liquidity trading
 publishedDate: '2026-03-11'

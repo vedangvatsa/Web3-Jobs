@@ -1,7 +1,7 @@
 ---
 title: "LDK Patch Blocks Probe Linking Private Channels to Their Funding Output"
 ogTitle: "LDK PATCH BLOCKS PROBE LINKING PRIVATE CHANNELS TO THEIR FUNDING OUTPUT"
-description: A merged LDK pull request stops onion-message forwarding from resolving real short-channel IDs for unannounced channels, closing a probe that could tie hidden channels to onchain outputs.
+description: "A merged LDK pull request stops onion-message forwarding from resolving real short-channel IDs for unannounced channels, closing a probe that could tie..."
 image: /images/news/ldkprobe.jpg
 imageCaption: "A lightning strike at night. Photo: Rollingskyphoto via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:High%20Quality%20Lightning%20Strike.jpg

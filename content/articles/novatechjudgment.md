@@ -1,7 +1,7 @@
 ---
 title: New York Seeks $1.37 Billion Judgment From NovaTech Founders
 ogTitle: "NEW YORK SEEKS $1.37 BILLION JUDGMENT FROM NOVATECH FOUNDERS"
-description: New York's attorney general asked a state court to order NovaTech founders Cynthia and Eddy Petion to pay $1.37 billion, the same day she announced nearly $6 million in settlements with four promoters.
+description: "New York's attorney general asked a state court to order NovaTech founders Cynthia and Eddy Petion to pay $1.37 billion, the same day she announced nearly..."
 image: /images/news/novatechjudgment.jpg
 imageCaption: "New York Attorney General Letitia James at a march in New York. Photo: Er-nay via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Letitia%20James%20at%20March%20for%20Our%20Lives%20NYC.jpg

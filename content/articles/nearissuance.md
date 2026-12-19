@@ -1,7 +1,7 @@
 ---
 title: NEAR opens House of Stake vote to cut annual token issuance to 1.6%
 ogTitle: "NEAR OPENS VOTE TO CUT TOKEN ISSUANCE TO 1.6%"
-description: NEAR's House of Stake is voting on HSP-029, a 24-month ramp that would lower the network's maximum annual token issuance from 2.5% to 1.6% and hold the 90/10 staker-treasury split.
+description: "NEAR's House of Stake is voting on HSP-029, a 24-month ramp that would lower the network's maximum annual token issuance from 2.5% to 1.6% and hold the..."
 image: /images/news/nearissuance.jpg
 imageCaption: "A ballot dropped into a ballot box during the 2024 Swedish EU election. Photo: W.carter via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ballot_dropped_into_ballot_box_2024_Swedish_EU_election_at_St%C3%A5ngen%C3%A4sskolan,_Brastad.jpg

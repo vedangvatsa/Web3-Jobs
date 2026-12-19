@@ -1,7 +1,7 @@
 ---
 title: Tether says 15 mining firms back its MDK automation layer for Bitcoin mines
 ogTitle: "TETHER SAYS 15 MINING FIRMS BACK ITS MDK AUTOMATION LAYER FOR BITCOIN MINES"
-description: Tether announced Oct. 24 that 15 mining operators, ASIC manufacturers and pools committed to build integrations with its open-source Mining Development Kit, aimed at making mining fleets controllable by shared software and AI agents.
+description: "Tether announced Oct. 24 that 15 mining operators, ASIC manufacturers and pools committed to build integrations with its open-source Mining Development Kit,..."
 image: /images/news/tethermdk.jpg
 imageCaption: "An Avalon ASIC Bitcoin mining machine. Photo: Zhang Nangeng via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Avalon-An_ASIC_base_bitcoin_machine.jpg

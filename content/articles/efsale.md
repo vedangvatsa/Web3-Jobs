@@ -1,7 +1,7 @@
 ---
 title: Ethereum Foundation-linked wallet sells 2,000 ETH over two days
 ogTitle: "ETHEREUM FOUNDATION-LINKED WALLET SELLS 2,000 ETH OVER TWO DAYS"
-description: A wallet traced to the Ethereum Foundation sold 1,000 ETH on Nov. 10 and 1,000 ETH on Nov. 11 through CoW Protocol, converting the proceeds to USDS, on-chain analyst Lookonchain said.
+description: "A wallet traced to the Ethereum Foundation sold 1,000 ETH on Nov. 10 and 1,000 ETH on Nov. 11 through CoW Protocol, converting the proceeds to USDS,..."
 image: /images/news/efsale.jpg
 imageCaption: "Vitalik Buterin at TechCrunch London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik%20Buterin%20TechCrunch%20London%202015.jpg

@@ -1,7 +1,7 @@
 ---
 title: OFAC sanctions 41 companies tied to Prince Group scam network
 ogTitle: "OFAC SANCTIONS 41 COMPANIES TIED TO PRINCE GROUP SCAM NETWORK"
-description: Treasury on Nov. 5 sanctioned four people and 41 entities that it says kept Prince Group's scam operations running after earlier designations, naming offshore shells and nominees.
+description: "Treasury on Nov. 5 sanctioned four people and 41 entities that it says kept Prince Group's scam operations running after earlier designations, naming..."
 image: /images/news/princescams.jpg
 imageCaption: "The U.S. Treasury Department building in Washington. Photo: MeanieHyaena via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg

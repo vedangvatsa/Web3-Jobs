@@ -1,7 +1,7 @@
 ---
 title: South Korea regulator urges exchanges to lift cold wallet share after Binance hack
 ogTitle: "SOUTH KOREA REGULATOR URGES EXCHANGES TO LIFT COLD WALLET SHARE AFTER BINANCE HACK"
-description: South Korea's Financial Services Commission urged exchanges to hold more assets in cold wallets after the $6.3 billion Binance hot-wallet attack, following an emergency meeting on Nov. 2.
+description: "South Korea's Financial Services Commission urged exchanges to hold more assets in cold wallets after the $6.3 billion Binance hot-wallet attack, following..."
 image: /images/news/koreacold.jpg
 imageCaption: "Seoul's city centre, where the Financial Services Commission is based. Photo: Piotrus via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seoul%20centre%20004.JPG

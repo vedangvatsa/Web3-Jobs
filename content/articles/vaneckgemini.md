@@ -1,7 +1,7 @@
 ---
 title: VanEck to end Gemini custody and clearing agreements for three crypto ETFs
 ogTitle: "VANECK TO END GEMINI CUSTODY DEALS FOR THREE CRYPTO ETFS"
-description: VanEck notified Gemini on Nov. 16, 2026 that it will terminate custody and clearing agreements for its Bitcoin, Ether and Solana ETFs on about Feb. 16, 2027, while Coinbase Custody stays on.
+description: "VanEck notified Gemini on Nov. 16, 2026 that it will terminate custody and clearing agreements for its Bitcoin, Ether and Solana ETFs on about Feb. 16,..."
 image: /images/news/vaneckgemini.jpg
 imageCaption: "Gemini co-founders Cameron and Tyler Winklevoss on stage at TechCrunch Disrupt NY in 2015. Photo: TechCrunch via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2015_-_Day_3_(17391085782).jpg

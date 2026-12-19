@@ -1,7 +1,7 @@
 ---
 title: Coinbase Launches ChatGPT Plugin for Trading Bitcoin, Stocks, and Derivatives
 ogTitle: "COINBASE LAUNCHES CHATGPT PLUGIN FOR TRADING BITCOIN, STOCKS, AND DERIVATIVES"
-description: An official ChatGPT plugin lets U.S. Coinbase users link accounts and place crypto, stock and futures orders from the chat, with a confirmation card on every trade.
+description: "An official ChatGPT plugin lets U.S. Coinbase users link accounts and place crypto, stock and futures orders from the chat, with a confirmation card on..."
 image: /images/news/chatgptplug.jpg
 imageCaption: "Coinbase CEO Brian Armstrong at a 2017 panel in San Francisco. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency_Cachet_(38552330941).jpg

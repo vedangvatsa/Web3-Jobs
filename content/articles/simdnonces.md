@@ -1,7 +1,7 @@
 ---
 title: Anza files Solana proposal to remove durable nonces
 ogTitle: "ANZA FILES SOLANA PROPOSAL TO REMOVE DURABLE NONCES"
-description: SIMD-0723 would end Solana's durable nonce feature, the mechanism behind pre-signed approvals in the April Drift hack, with no mainnet activation before May 5, 2027.
+description: "SIMD-0723 would end Solana's durable nonce feature, the mechanism behind pre-signed approvals in the April Drift hack, with no mainnet activation before May..."
 image: /images/news/simdnonces.jpg
 imageCaption: "Rows of illuminated server racks inside a data center. Photo: Carl Lender via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Datacenter%20Server%20Racks%20(22370909788).jpg

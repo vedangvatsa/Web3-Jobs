@@ -3,7 +3,7 @@ title: Layer 1 vs Layer 2 Blockchain Platforms Compared
 ogTitle: "LAYER 1 VS LAYER 2 BLOCKCHAIN PLATFORMS COMPARED"
 image: /images/articles/charts/l1-vs-l2-architectural-taxonomy.svg
 data-ai-hint: blockchain layers comparison architecture
-description: An empirical comparative thesis analyzing Layer 1 sovereign settlement platforms and Layer 2 scaling rollups, examining consensus models, data availability, proof verification, and economic throughput.
+description: "An empirical comparative thesis analyzing Layer 1 sovereign settlement platforms and Layer 2 scaling rollups, examining consensus models, data availability,..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

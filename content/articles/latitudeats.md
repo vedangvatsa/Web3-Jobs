@@ -1,7 +1,7 @@
 ---
 title: Nasdaq plans Latitude ATS venue for tokenized equities in Q2 2027
 ogTitle: "NASDAQ PLANS LATITUDE ATS FOR TOKENIZED EQUITIES"
-description: Nasdaq said on Dec. 10 it will launch Latitude ATS in the second quarter of 2027, subject to regulatory approval, with BNY and Payward as initial settlement counterparties.
+description: "Nasdaq said on Dec. 10 it will launch Latitude ATS in the second quarter of 2027, subject to regulatory approval, with BNY and Payward as initial settlement..."
 image: /images/news/latitudeats.jpg
 imageCaption: "The Nasdaq Tower in Times Square, New York. Photo: Aylakinn via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CreditRich%20Nasdaq%20Tower%20NYC.jpg

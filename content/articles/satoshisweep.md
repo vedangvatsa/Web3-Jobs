@@ -1,7 +1,7 @@
 ---
 title: Owners move 1,350 BTC from 2009 mining rewards into new addresses
 ogTitle: "1,350 BTC FROM 2009 REWARDS MOVES"
-description: Owners swept 1,350 bitcoin out of 27 untouched Satoshi-era mining rewards in early December, and Arkham assessed that one 50 BTC spend on Dec. 5 did not come from Satoshi Nakamoto.
+description: "Owners swept 1,350 bitcoin out of 27 untouched Satoshi-era mining rewards in early December, and Arkham assessed that one 50 BTC spend on Dec. 5 did not..."
 image: /images/news/satoshisweep.jpg
 imageCaption: "An Avalon bitcoin miner. Photo: ngzhang via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Avalon3_single.jpg

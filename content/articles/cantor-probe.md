@@ -1,7 +1,7 @@
 ---
 title: Blumenthal demands Cantor records on Tether stake and custody role
 ogTitle: "BLUMENTHAL DEMANDS CANTOR RECORDS ON TETHER TIES"
-description: Senator Richard Blumenthal asked Cantor Fitzgerald chairman Brandon Lutnick for 13 categories of records on the firm's Tether business and Lutnick family profits, with responses due Oct. 23, without accusing the firm of breaking a specific law.
+description: "Senator Richard Blumenthal asked Cantor Fitzgerald chairman Brandon Lutnick for 13 categories of records on the firm's Tether business and Lutnick family..."
 image: /images/news/cantor-probe.jpg
 imageCaption: "Wall Street and the New York Stock Exchange. Photo: Carlos Delgado via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Wall%20Street%20-%20New%20York%20Stock%20Exchange.jpg

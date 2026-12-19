@@ -1,7 +1,7 @@
 ---
 title: World Bank Taps Circle and Citi to Test Stablecoins for Development Payments
 ogTitle: "WORLD BANK TAPS CIRCLE AND CITI TO TEST STABLECOINS FOR DEVELOPMENT PAYMENTS"
-description: The World Bank Group will explore using Circle's USDC and Citi's banking rails to disburse development funds, building on its FundsChain ledgers covering 350-plus projects.
+description: "The World Bank Group will explore using Circle's USDC and Citi's banking rails to disburse development funds, building on its FundsChain ledgers covering..."
 image: /images/news/worldbankusdc.jpg
 imageCaption: "World Bank Group headquarters sign in Washington, D.C. Photo: Victorgrigas via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:The_World_Bank_Group.jpg

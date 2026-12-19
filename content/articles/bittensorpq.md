@@ -1,7 +1,7 @@
 ---
 title: Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration
 ogTitle: "BITTENSOR SETS DEC 17 V501 CUTOFF FOR POST-QUANTUM KEY MIGRATION"
-description: Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.
+description: "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum..."
 category: News
 data-ai-hint: bittensor tao post quantum upgrade
 publishedDate: '2026-12-17'

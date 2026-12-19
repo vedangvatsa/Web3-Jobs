@@ -1,7 +1,7 @@
 ---
 title: Revolut gets Gibraltar DLT licence for international crypto expansion
 ogTitle: "REVOLUT GETS GIBRALTAR DLT LICENCE FOR INTERNATIONAL CRYPTO EXPANSION"
-description: Gibraltar's regulator granted Revolut Global Digital Assets Limited a DLT provider licence the fintech will use to support crypto services in additional markets.
+description: "Gibraltar's regulator granted Revolut Global Digital Assets Limited a DLT provider licence the fintech will use to support crypto services in additional..."
 image: /images/news/revolutgib.jpg
 imageCaption: "Gibraltar Harbour. Photo: Olaf Tausch via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gibraltar_Harbour_03.jpg

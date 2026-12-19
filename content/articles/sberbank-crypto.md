@@ -1,7 +1,7 @@
 ---
 title: Sberbank wins crypto exchange approval, targets Dec. 1 launch
 ogTitle: "SBERBANK WINS CRYPTO EXCHANGE APPROVAL, TARGETS DEC. 1 LAUNCH"
-description: The Bank of Russia added Sberbank to its crypto exchange register on Oct. 12, and the bank plans to offer crypto trading through familiar app interfaces from Dec. 1.
+description: "The Bank of Russia added Sberbank to its crypto exchange register on Oct. 12, and the bank plans to offer crypto trading through familiar app interfaces..."
 image: /images/news/sberbank-crypto.jpg
 imageCaption: "A Sberbank building in Moscow. Photo: Retired electrician via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Moscow%2C_Gagarina_Square%2C_Sberbank_building_June_2025_04.jpg

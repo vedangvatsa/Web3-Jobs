@@ -1,7 +1,7 @@
 ---
 title: Ethereum Foundation says BN254 curve is insecure, tells Tornado Cash users to withdraw
 ogTitle: "EF FLAGS BN254 AS INSECURE, URGES TORNADO CASH WITHDRAWALS"
-description: Ethereum Foundation researchers Justin Drake and Antonio Sanso wrote on Dec. 6 that the BN254 curve should be treated as insecure against classical attackers and advised Tornado Cash users to withdraw calmly over the coming weeks.
+description: "Ethereum Foundation researchers Justin Drake and Antonio Sanso wrote on Dec. 6 that the BN254 curve should be treated as insecure against classical..."
 image: /images/news/efbn254.jpg
 imageCaption: "Vitalik Buterin speaking at TechCrunch Disrupt London 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg

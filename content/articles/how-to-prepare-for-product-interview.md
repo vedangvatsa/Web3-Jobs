@@ -2,11 +2,7 @@
 title: How to Prepare for a Product Interview
 ogTitle: "PREPARE FOR A PRODUCT INTERVIEW GUIDE"
 data-ai-hint: product manager interview whiteboard
-description: >-
-  A practical guide to preparing for product manager interviews in 2026, with
-  specific steps for product sense, analytical and execution rounds, behavioral
-  stories, technical fluency, and Web3 checks on tokenomics, governance, and
-  security.
+description: "A practical guide to preparing for product manager interviews in 2026, with specific steps for product sense, analytical and execution rounds, behavioral..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

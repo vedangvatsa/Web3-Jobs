@@ -1,7 +1,7 @@
 ---
 title: SEAL Says Binance Hackers Had an Eight-Week Intrusion Window
 ogTitle: "SEAL SAYS BINANCE HACKERS HAD AN EIGHT-WEEK INTRUSION WINDOW"
-description: A Security Alliance report estimates a Binance engineer's device was compromised in September through a fake recruitment approach, about eight weeks before the exchange's Oct. 29 exploit, while Binance says wallet infrastructure access came on Oct. 20.
+description: "A Security Alliance report estimates a Binance engineer's device was compromised in September through a fake recruitment approach, about eight weeks before..."
 image: /images/news/binanceseal.jpg
 imageCaption: "Binance co-founder Changpeng Zhao at Web Summit 2022. Photo: Ben McShane/Web Summit via Sportsfile (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2022%20-%20Press%20Conferences%20BE6%201683%20(52472715583).jpg

@@ -3,8 +3,7 @@ title: 'How to Hire for a DAO'
 ogTitle: "HIRE FOR A DAO GUIDE"
 image: /images/articles/charts/dao-contributor-funnel.svg
 data-ai-hint: dao hiring contributor retention governance
-description: >-
-  A comprehensive operational thesis on DAO recruitment: contributor funnels, pseudonymous vetting, legal wrappers, streaming payroll, and token compensation frameworks.
+description: "A comprehensive operational thesis on DAO recruitment: contributor funnels, pseudonymous vetting, legal wrappers, streaming payroll, and token compensation..."
 category: Industry Insights
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: Six senators urge Treasury to give state stablecoin issuers GENIUS Act safe harbor
 ogTitle: "SIX SENATORS URGE TREASURY TO GIVE STATE STABLECOIN ISSUERS SAFE HARBOR"
-description: Lummis, Gillibrand and four colleagues asked Treasury Secretary Bessent on November 17 to extend GENIUS Act section 3 safe harbor protection to state-licensed stablecoin issuers.
+description: "Lummis, Gillibrand and four colleagues asked Treasury Secretary Bessent on November 17 to extend GENIUS Act section 3 safe harbor protection to..."
 image: /images/news/geniusletter.jpg
 imageCaption: "The United States Capitol at dusk. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg

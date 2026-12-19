@@ -1,7 +1,7 @@
 ---
 title: Bitget confirms $351.6 million wallet breach and suspends withdrawals
 ogTitle: "BITGET CONFIRMS $351.6 MILLION WALLET BREACH"
-description: Bitget has paused withdrawals after unauthorized wallet transfers, while CEO Gracy Chen says its protection fund covers the affected amount and promises a report within 24 hours.
+description: "Bitget has paused withdrawals after unauthorized wallet transfers, while CEO Gracy Chen says its protection fund covers the affected amount and promises a..."
 image: /images/news/bitget-breach.jpg
 imageCaption: "Bitget's exhibition stand in May 2025, before the incident. Photo: Harris de Weerd via Wikimedia Commons (CC BY-SA 4.0); resized and compressed."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitget_event_(1).jpg

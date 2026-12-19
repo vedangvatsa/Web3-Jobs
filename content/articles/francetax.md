@@ -1,7 +1,7 @@
 ---
 title: French Assembly backs tax on crypto-to-stablecoin swaps by one vote
 ogTitle: "FRENCH ASSEMBLY BACKS TAX ON CRYPTO-TO-STABLECOIN SWAPS BY ONE VOTE"
-description: France's National Assembly adopted an amendment to tax some crypto-to-stablecoin swaps from 2027, while proposals on an exit tax and self-custodial wallet reporting remain under review.
+description: "France's National Assembly adopted an amendment to tax some crypto-to-stablecoin swaps from 2027, while proposals on an exit tax and self-custodial wallet..."
 image: /images/news/francetax.jpg
 imageCaption: "The Palais Bourbon, home of the French National Assembly, seen from the Pont de la Concorde. Photo: Jebulon via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Pont%20de%20la%20Concorde%20Palais%20Bourbon%20Paris.jpg

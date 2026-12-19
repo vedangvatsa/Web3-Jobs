@@ -1,7 +1,7 @@
 ---
 title: Trump Media transfers $25 million after margin call on Blockchain.com bitcoin loan
 ogTitle: "TRUMP MEDIA PAYS $25M MARGIN CALL"
-description: Trump Media transferred $25 million to Blockchain.com after a margin call on its $200 million bitcoin-backed loan, as the contractual price index fell below independently estimated liquidation levels.
+description: "Trump Media transferred $25 million to Blockchain.com after a margin call on its $200 million bitcoin-backed loan, as the contractual price index fell below..."
 image: /images/news/trumpcollateral.jpg
 imageCaption: "President Donald Trump at the Republican National Convention in Cleveland in July 2016. Photo: Ali Shaker/VOA via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_2016.jpg

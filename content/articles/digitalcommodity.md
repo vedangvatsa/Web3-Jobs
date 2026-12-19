@@ -1,7 +1,7 @@
 ---
 title: Chainlink, Cardano, five other groups ask SEC to codify digital commodity status
 ogTitle: "CHAINLINK, CARDANO ASK SEC TO CODIFY DIGITAL COMMODITY STATUS"
-description: Six blockchain organizations filed a joint Oct. 20 letter asking the SEC to write its digital commodity definition into the proposed Regulation Crypto Assets rule text rather than leave it in interpretive guidance.
+description: "Six blockchain organizations filed a joint Oct. 20 letter asking the SEC to write its digital commodity definition into the proposed Regulation Crypto..."
 image: /images/news/digitalcommodity.jpg
 imageCaption: "Facade of the U.S. Securities and Exchange Commission headquarters in Washington, D.C. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg

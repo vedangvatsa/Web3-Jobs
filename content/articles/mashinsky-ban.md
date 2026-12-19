@@ -1,7 +1,7 @@
 ---
 title: New York bars ex-Celsius CEO Mashinsky in $35M conditional settlement
 ogTitle: "NEW YORK BARS EX-CELSIUS CEO MASHINSKY IN $35M SETTLEMENT"
-description: New York Attorney General Letitia James permanently barred Alex Mashinsky from the securities, commodities and crypto industries and set up to $35 million in conditional payments tied to his federal forfeiture and prison term.
+description: "New York Attorney General Letitia James permanently barred Alex Mashinsky from the securities, commodities and crypto industries and set up to $35 million..."
 image: /images/news/mashinsky-ban.jpg
 imageCaption: "The New York State Supreme Courthouse at 60 Centre Street in Manhattan. Photo: Beyond My Ken via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20York%20State%20Supreme%20Courthouse%2060%20Centre%20Street%20from%20southwest.jpg

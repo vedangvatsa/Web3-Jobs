@@ -3,7 +3,7 @@ title: What Is a Reputation System in Web3
 ogTitle: "REPUTATION SYSTEM IN WEB3 EXPLAINED"
 image: "/images/christopher-gower-m_HRfLhgABo-unsplash.jpg"
 data-ai-hint: "person reputation score onchain identity chart"
-description: "An architectural guide to Web3 reputation systems, soulbound tokens, verifiable credentials, zero-knowledge proofs, and decentralized identity scoring algorithms."
+description: "An architectural guide to Web3 reputation systems, soulbound tokens, verifiable credentials, zero-knowledge proofs, and decentralized identity scoring..."
 category: "Educational"
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

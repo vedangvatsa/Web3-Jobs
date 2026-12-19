@@ -1,10 +1,7 @@
 ---
 title: Starknet Explained
 ogTitle: "STARKNET EXPLAINED - THE CAIRO ZK ROLLUP SCALING ETHEREUM"
-description: >-
-  Starknet is an Ethereum Layer 2 validity rollup that uses STARK proofs and the
-  Cairo language to bundle thousands of transactions off chain and settle them
-  on Ethereum. Learn how it works, what it costs, and how to build on it.
+description: "Starknet is an Ethereum Layer 2 validity rollup that uses STARK proofs and the Cairo language to bundle thousands of transactions off chain and settle them..."
 category: Technology Deep Dives
 data-ai-hint: starknet blockchain layer2
 publishedDate: '2026-03-11'

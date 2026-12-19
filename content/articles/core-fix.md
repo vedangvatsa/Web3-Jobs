@@ -1,7 +1,7 @@
 ---
 title: Bitcoin Core Merged Fix for SIGHASH_SINGLE Signing Gap on September 25
 ogTitle: "BITCOIN CORE MERGED FIX FOR SIGHASH_SINGLE SIGNING GAP ON SEPTEMBER 25"
-description: Bitcoin Core merged PR #35984 on Sept. 25, 2026 to stop signing SIGHASH_SINGLE inputs that lack a matching output, leaving affected inputs unsigned while other inputs still sign.
+description: "Bitcoin Core merged PR #35984 on Sept. 25, 2026 to stop signing SIGHASH_SINGLE inputs that lack a matching output, leaving affected inputs unsigned while..."
 image: /images/news/core-fix.jpg
 imageCaption: "Golden Bitcoin coins arranged for a close photograph. Photo: Satheesh Sankaran via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin%20BTC%20Golden%20coins%208K%20wallpaper.jpg

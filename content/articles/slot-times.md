@@ -1,7 +1,7 @@
 ---
 title: Solana activates final 200-millisecond slots at epoch 1053
 ogTitle: "SOLANA ACTIVATES FINAL 200-MILLISECOND SLOTS"
-description: Solana cut slot time to 200 milliseconds on Oct. 9 at epoch 1053, completing the four-step SIMD-0525 rollout from 400 milliseconds and doubling block-production opportunities ahead of Alpenglow.
+description: "Solana cut slot time to 200 milliseconds on Oct. 9 at epoch 1053, completing the four-step SIMD-0525 rollout from 400 milliseconds and doubling..."
 image: /images/news/slot-times.jpg
 imageCaption: "Rows of servers in a data center. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

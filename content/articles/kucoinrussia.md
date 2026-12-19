@@ -1,7 +1,7 @@
 ---
 title: EU proposes KuCoin transaction ban in 22nd Russia sanctions package
 ogTitle: "EU PROPOSES KUCOIN TRANSACTION BAN IN RUSSIA SANCTIONS PACKAGE"
-description: The European Commission proposed banning transactions with KuCoin in its 22nd Russia sanctions package, a day after Austria's regulator ordered the exchange's EU entity to halt operations.
+description: "The European Commission proposed banning transactions with KuCoin in its 22nd Russia sanctions package, a day after Austria's regulator ordered the..."
 image: /images/news/kucoinrussia.jpg
 imageCaption: "The Berlaymont building, headquarters of the European Commission in Brussels. Photo: EmDee via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Belgique%20-%20Bruxelles%20-%20Schuman%20-%20Berlaymont%20-%2001.jpg

@@ -1,7 +1,7 @@
 ---
 title: French Hill Wins Reelection but Is Set to Lose House Financial Services Chair
 ogTitle: "FRENCH HILL WINS REELECTION BUT IS SET TO LOSE HOUSE FINANCIAL SERVICES CHAIR"
-description: Republican French Hill won reelection in Arkansas' 2nd District and is expected to lose the House Financial Services Committee chairmanship when Democrats take control in January.
+description: "Republican French Hill won reelection in Arkansas' 2nd District and is expected to lose the House Financial Services Committee chairmanship when Democrats..."
 image: /images/news/frenchhill.jpg
 imageCaption: "Rep. French Hill of Arkansas. Photo: Office of French Hill, United States Congress (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:French_Hill_-_5.5.20.jpg

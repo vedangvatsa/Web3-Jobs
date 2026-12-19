@@ -1,7 +1,7 @@
 ---
 title: CFTC Wins $31.5M Fundsz Fraud Judgment in Florida Court
 ogTitle: "CFTC WINS $31.5M FUNDSZ FRAUD JUDGMENT IN FLORIDA COURT"
-description: A federal court in Florida ordered two Fundsz operators to pay more than $31 million in restitution and penalties after finding they sold investors on fictitious crypto and metals trading.
+description: "A federal court in Florida ordered two Fundsz operators to pay more than $31 million in restitution and penalties after finding they sold investors on..."
 image: /images/news/fundsz.jpg
 imageCaption: "Gold bullion bars. Photo: Stevebidmead via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gold%20bullion%20bars.jpg

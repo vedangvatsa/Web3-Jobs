@@ -1,7 +1,7 @@
 ---
 title: XRP Ledger patches its lending code before the feature ever turns on
 ogTitle: "XRPL PATCHES LENDING CODE PRE-LAUNCH"
-description: A bug-fix package is set to activate on the XRP Ledger on Oct. 23, repairing Ripple's uncollateralized lending design while the LendingProtocol amendment still sits in the voting queue.
+description: "A bug-fix package is set to activate on the XRP Ledger on Oct. 23, repairing Ripple's uncollateralized lending design while the LendingProtocol amendment..."
 image: /images/news/xrplending.jpg
 imageCaption: "A signed contract. XRP Ledger lending uses off-chain underwriting rather than on-chain collateral. Photo: Blogtrepreneur via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg

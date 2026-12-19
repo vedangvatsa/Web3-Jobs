@@ -1,7 +1,7 @@
 ---
 title: Binance Fully Lifts Withdrawal Suspension Four Weeks After Hack
 ogTitle: "BINANCE FULLY LIFTS WITHDRAWAL SUSPENSION FOUR WEEKS AFTER HACK"
-description: Binance said it fully lifted the withdrawal suspension from the October 29 hack, reopening nearly all networks while about $2.85 billion of the stolen crypto stays frozen and the Justice Department pursues a $1.1 billion forfeiture case.
+description: "Binance said it fully lifted the withdrawal suspension from the October 29 hack, reopening nearly all networks while about $2.85 billion of the stolen..."
 image: /images/news/binancewithdrawals.jpg
 imageCaption: "The U.S. Department of Justice building in Washington, D.C. Photo: Tony Webster via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Department%20of%20Justice%20Building%20-%20Washington%2C%20DC%20(14323816141).jpg

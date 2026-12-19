@@ -1,7 +1,7 @@
 ---
 title: Coinbase declares Code Red to speed up post-quantum protections
 ogTitle: "COINBASE DECLARES CODE RED ON QUANTUM SECURITY"
-description: Brian Armstrong told staff on Dec. 3 that there is no immediate threat, then made quantum-resistant security the exchange's top priority through the end of the year.
+description: "Brian Armstrong told staff on Dec. 3 that there is no immediate threat, then made quantum-resistant security the exchange's top priority through the end of..."
 image: /images/news/coinbasequantum.jpg
 imageCaption: "Tim Draper, Coinbase chief executive Brian Armstrong and Jason Calacanis at a 2017 panel. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%20(38552330941).jpg

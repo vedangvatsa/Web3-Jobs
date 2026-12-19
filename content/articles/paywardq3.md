@@ -1,7 +1,7 @@
 ---
 title: Kraken parent Payward posts 66% drop in Q3 adjusted EBITDA
 ogTitle: "KRAKEN PARENT PAYWARD POSTS 66% DROP IN Q3 ADJUSTED EBITDA"
-description: Payward reported $60 million in third-quarter adjusted EBITDA as trading volumes fell, while its share of global spot trading rose to 6.5% and non-trading income grew.
+description: "Payward reported $60 million in third-quarter adjusted EBITDA as trading volumes fell, while its share of global spot trading rose to 6.5% and non-trading..."
 image: /images/news/paywardq3.jpg
 imageCaption: "The Seattle skyline along Interstate 5. Photo: Dllu via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Seattle%20I-5%20skyline%20dllu.jpg

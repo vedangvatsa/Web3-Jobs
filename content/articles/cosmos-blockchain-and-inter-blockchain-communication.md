@@ -3,7 +3,7 @@ title: Cosmos and Inter-Blockchain Communication
 ogTitle: "COSMOS BLOCKCHAIN AND INTER BLOCKCHAIN COMMUNICATION"
 image: /images/articles/charts/cosmos-ibc-architecture.svg
 data-ai-hint: cosmos ibc cometbft interchain blockchain
-description: An empirical technical thesis on the Cosmos ecosystem and the Inter-Blockchain Communication protocol, exploring CometBFT consensus, light-client verification, interchain accounts, and sovereign app-chain topology.
+description: "An empirical technical thesis on the Cosmos ecosystem and the Inter-Blockchain Communication protocol, exploring CometBFT consensus, light-client..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

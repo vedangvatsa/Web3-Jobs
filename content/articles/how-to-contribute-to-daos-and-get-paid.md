@@ -3,10 +3,7 @@ title: Getting Paid as a DAO Contributor
 ogTitle: "EARNING STABLECOINS AND TOKENS AS A DAO CONTRIBUTOR"
 image: /images/anton-maksimov-5642-su-MSzGw5V0ui8-unsplash.jpg
 data-ai-hint: dao crypto tokens
-description: >-
-  A practical guide to getting paid for DAO work. Learn what DAO contributions
-  are, who this path fits, how bounties and grants are approved and paid, and
-  the exact steps to find work and earn in stablecoins or tokens.
+description: "A practical guide to getting paid for DAO work. Learn what DAO contributions are, who this path fits, how bounties and grants are approved and paid, and the..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

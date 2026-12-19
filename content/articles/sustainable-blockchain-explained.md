@@ -3,10 +3,7 @@ title: Sustainable Blockchain
 ogTitle: "SUSTAINABLE BLOCKCHAIN EXPLAINED: ENERGY, CONSENSUS, AND WHAT"
 image: /images/nasa-Q1p7bh3SHj8-unsplash.jpg
 data-ai-hint: earth sustainability green energy
-description: >-
-  What makes a blockchain sustainable, how much energy different chains actually
-  use, and how to choose or run a low-impact network. Verified data from
-  ethereum.org, CCRI, and Cambridge CCAF.
+description: "What makes a blockchain sustainable, how much energy different chains actually use, and how to choose or run a low-impact network. Verified data from..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

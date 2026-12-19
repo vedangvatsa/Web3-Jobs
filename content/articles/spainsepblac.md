@@ -1,7 +1,7 @@
 ---
 title: Spain gives its financial intelligence unit power to freeze crypto accounts without a judge
 ogTitle: "SPAIN GIVES ITS FINANCIAL INTELLIGENCE UNIT POWER TO FREEZE CRYPTO ACCOUNTS WITHOUT A JUDGE"
-description: Royal Decree-Law 44/2026 lets Spain's Sepblac freeze crypto, bank and payment accounts for up to five business days on its own authority, with court ratification required to extend.
+description: "Royal Decree-Law 44/2026 lets Spain's Sepblac freeze crypto, bank and payment accounts for up to five business days on its own authority, with court..."
 image: /images/news/spainsepblac.jpg
 imageCaption: "The Bank of Spain building in Madrid. Photo: Luis García (Zaqarbal) via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_06.jpg

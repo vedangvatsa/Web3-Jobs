@@ -1,7 +1,7 @@
 ---
 title: MARA prices $185 million secured notes to fund its Long Ridge power plant acquisition
 ogTitle: "MARA PRICES $185 MILLION SECURED NOTES"
-description: MARA Holdings priced a $185 million offering of 8.750% senior secured notes due 2032 through its Long Ridge subsidiary to help fund its $1.5 billion acquisition of an Ohio gas power plant, with closing set for November 27.
+description: "MARA Holdings priced a $185 million offering of 8.750% senior secured notes due 2032 through its Long Ridge subsidiary to help fund its $1.5 billion..."
 image: /images/news/maradebt.jpg
 imageCaption: "A natural gas-fired power plant. Photo: Rumlin via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mobile_natural_gas-fired_power_plant_in_Crimea.jpg

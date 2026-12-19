@@ -1,7 +1,7 @@
 ---
 title: Kyrgyzstan winds down gold-backed USDKG and state exchange
 ogTitle: "KYRGYZSTAN WINDS DOWN GOLD-BACKED USDKG AND STATE EXCHANGE"
-description: Kyrgyzstan ordered the liquidation of USDKG issuer EVA and Coin Nomad Exchange under an Aug. 20 cabinet order, leaving holders to seek redemption with no published deadline.
+description: "Kyrgyzstan ordered the liquidation of USDKG issuer EVA and Coin Nomad Exchange under an Aug. 20 cabinet order, leaving holders to seek redemption with no..."
 image: /images/news/usdkg-shutdown.jpg
 imageCaption: "Bishkek, the capital of Kyrgyzstan. Photo: Ninara via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bishkek,_Kyrgyzstan_(44662092801).jpg

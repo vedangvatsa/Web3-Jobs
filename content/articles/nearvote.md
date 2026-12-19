@@ -1,10 +1,7 @@
 ---
 title: NEAR holders approve 1.6% issuance cap, with validators still to act
 ogTitle: "NEAR VOTERS APPROVE 1.6% ISSUANCE CAP"
-description: >-
-  The House of Stake approved HSP-029 on Nov. 2 with 99.97% support, starting a
-  24-month ramp from a 2.5% annual issuance ceiling to 1.6% that still needs a
-  Security Council review and a validator upgrade.
+description: "The House of Stake approved HSP-029 on Nov. 2 with 99.97% support, starting a 24-month ramp from a 2.5% annual issuance ceiling to 1.6% that still needs a..."
 image: /images/news/nearvote.jpg
 imageCaption: "Members of the European Parliament in the hemicycle during a vote. Photo: European Parliament via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Parliament_to_vote_on_new_European_Commission_(49133145422).jpg

@@ -1,7 +1,7 @@
 ---
 title: Cryptocurrency Token Burning
 ogTitle: "CRYPTOCURRENCY TOKEN BURNING MECHANICS ARCHITECTURAL BLUEPRINT"
-description: A comprehensive technical and financial analysis of token burning mechanisms in blockchain protocols, covering cryptographic provability, economic supply dynamics, governance models, tax implications, and smart contract implementations.
+description: "A comprehensive technical and financial analysis of token burning mechanisms in blockchain protocols, covering cryptographic provability, economic supply..."
 date: 2026-03-28
 author: Alex Rivera
 tags: Tokenomics, Smart Contracts, DeFi, Blockchain Security, Protocol Governance

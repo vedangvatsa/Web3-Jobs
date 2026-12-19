@@ -3,10 +3,7 @@ title: 'Web3 Supply Chain Experts and Solutions'
 ogTitle: "WEB3 SUPPLY CHAIN EXPERTS AND SOLUTIONS"
 image: /images/thisisengineering-zBLtU0zbJcU-unsplash.webp
 data-ai-hint: supply chain logistics
-description: >-
-  A career guide for supply chain and logistics professionals moving into Web3.
-  How shared ledgers, GS1 EPCIS events, smart contracts, and oracle-fed IoT are
-  used in real pilots, what the tradeoffs are, and which roles to target.
+description: "A career guide for supply chain and logistics professionals moving into Web3. How shared ledgers, GS1 EPCIS events, smart contracts, and oracle-fed IoT are..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

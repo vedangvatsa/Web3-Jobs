@@ -1,7 +1,7 @@
 ---
 title: Galaxy-led buyers complete $103 million SKY sale to repay stUSDS debt
 ogTitle: "GALAXY-LED BUYERS COMPLETE $103M SKY SALE TO REPAY STUSDS DEBT"
-description: A Galaxy Digital-led group bought about 3.227 billion SKY tokens for roughly $103 million, repaying most of the largest stUSDS pool debt tied to a company owned by Sky co-founder Rune Christensen.
+description: "A Galaxy Digital-led group bought about 3.227 billion SKY tokens for roughly $103 million, repaying most of the largest stUSDS pool debt tied to a company..."
 image: /images/news/stusds.jpg
 imageCaption: "Galaxy Digital founder Mike Novogratz. Photo: RISE via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Michael_Novogratz.jpg

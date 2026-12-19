@@ -1,7 +1,7 @@
 ---
 title: Vitalik Buterin pitches 160-bit security as Ethereum's long-term target
 ogTitle: "VITALIK BUTERIN PITCHES 160-BIT SECURITY AS ETHEREUM'S LONG-TERM TARGET"
-description: Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature parameters.
+description: "Buterin argued Ethereum should settle on 160 bits of security instead of 128, citing AI-driven cryptanalysis and a coming upgrade to hash-based signature..."
 image: /images/news/securitybits.jpg
 imageCaption: "Vitalik Buterin speaking at TechCrunch London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik%20Buterin%20TechCrunch%20London%202015.jpg

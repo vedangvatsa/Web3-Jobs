@@ -1,7 +1,7 @@
 ---
 title: Ledger unveils $849 Atom device with Solana Seeker app
 ogTitle: "LEDGER UNVEILS $849 ATOM DEVICE WITH SOLANA SEEKER APP"
-description: Ledger unveiled the Atom, an Android device with a Ledger OS Secure Mode, priced at $849 for a Founder's Edition and due in summer 2027, with Solana Mobile's Seeker app preinstalled.
+description: "Ledger unveiled the Atom, an Android device with a Ledger OS Secure Mode, priced at $849 for a Founder's Edition and due in summer 2027, with Solana..."
 image: /images/news/atom.jpg
 imageCaption: "A Ledger hardware wallet receiving a bitcoin transaction. Photo: FlippyFlink via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:An%20actual%20Bitcoin%20transaction%20from%20the%20Kraken%20cryptocurrency%20exchange%20to%20a%20hardware%20LedgerWallet.jpg

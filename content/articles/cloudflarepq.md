@@ -1,7 +1,7 @@
 ---
 title: Cloudflare Moves Full Post-Quantum Deadline Up to 2027
 ogTitle: "CLOUDFLARE MOVES FULL POST-QUANTUM DEADLINE UP TO 2027"
-description: Cloudflare said on Dec. 3 it will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than its 2029 target, citing AI-accelerated research and a joint US agency statement.
+description: "Cloudflare said on Dec. 3 it will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than its 2029..."
 image: /images/news/cloudflarepq.jpg
 imageCaption: "The entrance area of a Cloudflare office. Photo: HaeB via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg

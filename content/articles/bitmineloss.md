@@ -1,7 +1,7 @@
 ---
 title: Bitmine posts $6.3 billion net loss for fiscal 2026 as ether fell
 ogTitle: "BITMINE POSTS $6.3 BILLION NET LOSS FOR FISCAL 2026 AS ETHER FELL"
-description: The largest corporate ether holder's Form 10-K shows a $6.31 billion annual net loss, material weaknesses for a second year, and holdings worth $5.4 billion below cost.
+description: "The largest corporate ether holder's Form 10-K shows a $6.31 billion annual net loss, material weaknesses for a second year, and holdings worth $5.4 billion..."
 image: /images/news/bitmineloss.jpg
 imageCaption: "Tom Lee at Consensus 2026. Photo: Xuthoria via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Consensus%202026%20-%20Tom%20Lee%2010.jpg

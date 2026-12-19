@@ -1,7 +1,7 @@
 ---
 title: Ukraine Central Bank Opposes Crypto Bill Cleared for Second Reading
 ogTitle: "UKRAINE CENTRAL BANK OPPOSES CRYPTO BILL CLEARED FOR SECOND READING"
-description: Ukraine's National Bank said on Nov. 4 it cannot support Draft Law No. 10225-d on virtual assets in its current form, objecting to foreign token access and operator licensing terms after a Rada committee cleared the bill for a final vote.
+description: "Ukraine's National Bank said on Nov. 4 it cannot support Draft Law No. 10225-d on virtual assets in its current form, objecting to foreign token access and..."
 image: /images/news/nbubill.jpg
 imageCaption: "The National Bank of Ukraine building in Kyiv. Photo: Musia-97 via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BA%D0%BE%D0%BD%D1%82%D0%BE%D1%80%D0%B8_%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D0%BD%D0%BA%D1%83.JPG

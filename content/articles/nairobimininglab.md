@@ -1,7 +1,7 @@
 ---
 title: Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi
 ogTitle: "GRIDLESS, BLOCK AND BTRUST LAUNCH OPEN-SOURCE MINING LAB IN NAIROBI"
-description: Gridless, Btrust, the 256 Foundation and Block's Proto team said on Dec. 3 they will open an open-source bitcoin mining lab at Node NBO in Nairobi with benches, grants and rural test sites.
+description: "Gridless, Btrust, the 256 Foundation and Block's Proto team said on Dec. 3 they will open an open-source bitcoin mining lab at Node NBO in Nairobi with..."
 image: /images/news/nairobimininglab.jpg
 imageCaption: "Gigiri, the Nairobi district where Node NBO sits. Photo: Queen Asali via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Gigiri_Nairobi.jpg

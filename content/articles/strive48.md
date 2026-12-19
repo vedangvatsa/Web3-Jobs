@@ -1,7 +1,7 @@
 ---
 title: Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC
 ogTitle: "STRIVE BUYS 48 BITCOIN FOR $3 MILLION AS HOLDINGS REACH 43,452 BTC"
-description: Strive disclosed a Form 8-K showing 48 BTC bought between Nov. 21 and Nov. 29 at about $62,257 per coin, lifting its treasury to 43,452 BTC while cash slipped to $461.8 million.
+description: "Strive disclosed a Form 8-K showing 48 BTC bought between Nov. 21 and Nov. 29 at about $62,257 per coin, lifting its treasury to 43,452 BTC while cash..."
 image: /images/news/strive48.jpg
 imageCaption: "A physical bitcoin statistic coin. Photo: AntanaCoins via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG

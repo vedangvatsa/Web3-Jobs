@@ -1,7 +1,7 @@
 ---
 title: Cysic halts bridge after unauthorized mint of 10 million CYS
 ogTitle: "CYSIC HALTS BRIDGE AFTER UNAUTHORIZED MINT OF 10 MILLION CYS"
-description: Cysic suspended its cross-chain bridge after 10 million CYS were minted without authorization on BNB Smart Chain, then blacklisted the recipient address with about 2.8 million tokens still in it.
+description: "Cysic suspended its cross-chain bridge after 10 million CYS were minted without authorization on BNB Smart Chain, then blacklisted the recipient address..."
 image: /images/news/cysicmint.jpg
 imageCaption: "A data center server room. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers%20data%20center.jpg

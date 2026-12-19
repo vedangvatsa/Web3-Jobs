@@ -1,7 +1,7 @@
 ---
 title: Kraken parent wins full Dubai approval, targets UAE launch in weeks
 ogTitle: "KRAKEN PARENT WINS FULL DUBAI APPROVAL, TARGETS UAE LAUNCH"
-description: Payward received Full Market Approval from Dubai's VARA, clearing Kraken to offer dirham-denominated spot and margin trading, staking, and tokenized stocks to UAE clients in the coming weeks.
+description: "Payward received Full Market Approval from Dubai's VARA, clearing Kraken to offer dirham-denominated spot and margin trading, staking, and tokenized stocks..."
 image: /images/news/kraken-dubai.jpg
 imageCaption: "Dubai Marina skyline. Photo: Norlando Pobre via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg

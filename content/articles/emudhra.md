@@ -1,7 +1,7 @@
 ---
 title: Tech giants block eMudhra certificates as CertiK warns crypto apps may stay exposed
 ogTitle: "EMUDHRA CERT BLOCKS DEPLOYED; CERTIK FLAGS CRYPTO RISK"
-description: Google, Apple, Microsoft, Mozilla and Cloudflare blocked eight flawed eMudhra intermediate certificates, while CertiK warned crypto bots and exchange apps may remain exposed outside browser ecosystems.
+description: "Google, Apple, Microsoft, Mozilla and Cloudflare blocked eight flawed eMudhra intermediate certificates, while CertiK warned crypto bots and exchange apps..."
 image: /images/news/emudhra.jpg
 imageCaption: "EU cyber security conference 2017. Photo: Rain Ottis via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:EU_cyber_security_conference_2017_-_Rain_Ottis.jpg

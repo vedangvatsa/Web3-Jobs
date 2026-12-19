@@ -2,10 +2,7 @@
 title: "What Is DeFi?"
 ogTitle: "DEFI? A BEGINNER'S GUIDE TO DECENTRALIZED FINANCE EXPLAINED"
 image: /images/carl-heyerdahl-KE0nC8-58MQ-unsplash.jpg
-description: >-
-  DeFi (Decentralized Finance) rebuilds financial services on blockchain
-  networks using smart contracts. Learn how lending, trading, and stablecoins
-  work, who it is for, and the risks to weigh before you use it.
+description: "DeFi (Decentralized Finance) rebuilds financial services on blockchain networks using smart contracts. Learn how lending, trading, and stablecoins work, who..."
 category: Industry Insights
 data-ai-hint: defi explained
 publishedDate: '2026-03-11'

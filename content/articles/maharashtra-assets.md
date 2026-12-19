@@ -1,9 +1,6 @@
 ---
 title: Indian State of Maharashtra Explores Tokenizing Infrastructure Assets
-description: >-
-  Maharashtra, a state in western India, is developing a policy that could
-  tokenize electricity-transmission assets, while a separate proposed
-  land-token law remains in draft.
+description: "Maharashtra, a state in western India, is developing a policy that could tokenize electricity-transmission assets, while a separate proposed land-token law..."
 image: /images/news/maharashtra-assets.webp
 imageCaption: "The Bandra-Worli Sea Link spanning Mahim Bay in Mumbai. Photo: Rutiknatekar via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg

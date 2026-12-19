@@ -1,7 +1,7 @@
 ---
 title: Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses
 ogTitle: "CHAINALYSIS TRACKS $30B MOVING OUT OF QUANTUM-VULNERABLE ADDRESSES"
-description: Chainalysis counted more than $30 billion in bitcoin leaving addresses with exposed public keys in the week after the NSA's Dec. 2 post-quantum warning, cutting the vulnerable share from 35.9% to 33%.
+description: "Chainalysis counted more than $30 billion in bitcoin leaving addresses with exposed public keys in the week after the NSA's Dec. 2 post-quantum warning,..."
 image: /images/news/quantummove.jpg
 imageCaption: "A physical Casascius bitcoin coin. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

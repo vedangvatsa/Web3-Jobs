@@ -2,10 +2,7 @@
 title: Career Change Guide for Professionals
 ogTitle: "CAREER CHANGE GUIDE FOR PROFESSIONALS"
 data-ai-hint: crossroads sign different directions
-description: >-
-  A step-by-step guide for professionals on how to work through a successful
-  career change. Learn how to plan your transition and make your next move with
-  confidence.
+description: "A step-by-step guide for professionals on how to work through a successful career change. Learn how to plan your transition and make your next move with..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

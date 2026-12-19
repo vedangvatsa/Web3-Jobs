@@ -1,7 +1,7 @@
 ---
 title: Crypto.com and Novig sue Missouri over sports event contracts
 ogTitle: "CRYPTO.COM AND NOVIG SUE MISSOURI OVER SPORTS EVENT CONTRACTS"
-description: Two CFTC-regulated exchanges filed federal suits on Oct. 16 arguing that federal commodities law preempts Missouri's move to license their sports event contracts as gambling.
+description: "Two CFTC-regulated exchanges filed federal suits on Oct. 16 arguing that federal commodities law preempts Missouri's move to license their sports event..."
 image: /images/news/novig.jpg
 imageCaption: "The Missouri State Capitol in Jefferson City. Photo: KTrimble via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:AP%20of%20Missouri%20State%20Capitol%20Building.jpg

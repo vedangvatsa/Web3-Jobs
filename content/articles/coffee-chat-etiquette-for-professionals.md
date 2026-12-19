@@ -1,10 +1,7 @@
 ---
 title: Coffee Chat Etiquette for Professionals
 ogTitle: "COFFEE CHAT ETIQUETTE FOR PROFESSIONALS"
-description: >-
-  A guide to the unwritten rules of the professional coffee chat. Learn how to
-  request, prepare for, and conduct a virtual or in-person coffee chat to build
-  your network.
+description: "A guide to the unwritten rules of the professional coffee chat. Learn how to request, prepare for, and conduct a virtual or in-person coffee chat to build..."
 category: Career Guides
 data-ai-hint: people talking
 publishedDate: '2026-03-11'

@@ -1,7 +1,7 @@
 ---
 title: NYC Council threatens Polymarket with subpoena after prediction market hearing
 ogTitle: "NYC COUNCIL THREATENS POLYMARKET WITH SUBPOENA AFTER PREDICTION MARKET HEARING"
-description: New York City Council Speaker Julie Menin threatened to subpoena Polymarket for user data after a five-hour oversight hearing with executives from five prediction market companies.
+description: "New York City Council Speaker Julie Menin threatened to subpoena Polymarket for user data after a five-hour oversight hearing with executives from five..."
 image: /images/news/polymarkethearing.jpg
 category: News
 data-ai-hint: council hearing microphone

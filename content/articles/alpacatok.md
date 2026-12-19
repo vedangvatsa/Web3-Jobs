@@ -1,7 +1,7 @@
 ---
 title: "FINRA approves Alpaca Clearing to custody and clear tokenized stocks alongside their shares"
 ogTitle: "FINRA CLEARS ALPACA TO CUSTODY TOKENIZED STOCKS"
-description: Alpaca Clearing's continuing membership application approval lets the broker-dealer hold tokenized stocks and the underlying shares in one FINRA-member framework, with more than 300 broker partners gaining access through existing APIs.
+description: "Alpaca Clearing's continuing membership application approval lets the broker-dealer hold tokenized stocks and the underlying shares in one FINRA-member..."
 image: /images/news/alpacatok.jpg
 imageCaption: "The Financial Industry Regulatory Authority office in New York. Photo: Ajay Suresh via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Financial_Industry_Regulatory_Authority_(FINRA)_(48126619532).jpg

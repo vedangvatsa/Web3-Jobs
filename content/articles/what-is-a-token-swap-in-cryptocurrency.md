@@ -3,7 +3,7 @@ title: "What Is a Token Swap in Cryptocurrency?"
 ogTitle: "TOKEN SWAP IN CRYPTOCURRENCY ARCHITECTURE MECHANICS AND DEX"
 image: /images/maxim-hopman-8vn4KvfU640-unsplash.webp
 data-ai-hint: token swap crypto
-description: A comprehensive technical guide to cryptocurrency token swaps, exploring Automated Market Maker (AMM) formulas, DEX aggregation, MEV protection, and cross-chain HTLC atomic swap mechanics.
+description: "A comprehensive technical guide to cryptocurrency token swaps, exploring Automated Market Maker (AMM) formulas, DEX aggregation, MEV protection, and..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

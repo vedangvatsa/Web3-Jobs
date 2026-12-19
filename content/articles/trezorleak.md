@@ -1,7 +1,7 @@
 ---
 title: "Trezor says Skladon leak exposed data for 114,133 more customers"
 ogTitle: "TREZOR SAYS SKLADON LEAK EXPOSED DATA FOR 114,133 MORE CUSTOMERS"
-description: "Trezor said its shipping partner Skladon confirmed two more datasets leaked, covering 114,133 customers, and cut the partner's data retention window to 24 hours."
+description: "Trezor said its shipping partner Skladon confirmed two more datasets leaked, covering 114,133 customers, and cut the partner's data retention window to 24..."
 image: /images/news/trezorleak.jpg
 imageCaption: "The first Trezor hardware wallet. Photo: Ladislav Mecir via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:10elqpi.jpg

@@ -1,7 +1,7 @@
 ---
 title: Moody's and Chainlink test sending credit ratings to several chains at once
 ogTitle: "MOODY'S AND CHAINLINK TEST SENDING CREDIT RATINGS TO SEVERAL CHAINS AT ONCE"
-description: Moody's Ratings and Chainlink said on Nov. 10 they used CCIP to distribute test credit ratings simultaneously across permissioned and permissionless networks through Moody's Token Integration Engine.
+description: "Moody's Ratings and Chainlink said on Nov. 10 they used CCIP to distribute test credit ratings simultaneously across permissioned and permissionless..."
 image: /images/news/moodyspilot.jpg
 imageCaption: "Lower Manhattan seen from Jersey City, September 2020. Photo: King of Hearts via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Lower%20Manhattan%20from%20Jersey%20City%20September%202020%20panorama.jpg

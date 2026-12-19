@@ -3,7 +3,7 @@ title: Blockchain-Based Voting Systems
 ogTitle: "BLOCKCHAIN BASED VOTING SYSTEMS AND THEIR REAL WORLD IMPACT"
 image: /images/articles/charts/decentralized-voting-architectures.svg
 data-ai-hint: blockchain voting systems governance quadratic maci snapshot
-description: An empirical technical thesis on blockchain-based voting systems, exploring token-weighted governance, quadratic preference aggregation, gasless off-chain signaling, and zero-knowledge anti-collusion infrastructure.
+description: "An empirical technical thesis on blockchain-based voting systems, exploring token-weighted governance, quadratic preference aggregation, gasless off-chain..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

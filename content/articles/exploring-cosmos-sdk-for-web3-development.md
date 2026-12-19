@@ -3,7 +3,7 @@ title: Exploring Cosmos SDK for Web3 Development
 ogTitle: "EXPLORING COSMOS SDK FOR WEB3 DEVELOPMENT"
 image: /images/articles/charts/cosmos-sdk-modular-runtime.svg
 data-ai-hint: cosmos sdk golang appchain blockchain development
-description: An in-depth engineering thesis on the Cosmos SDK framework, examining ABCI 2.0, BaseApp architecture, keeper object capabilities, Protobuf schemas, and custom Go state machine development.
+description: "An in-depth engineering thesis on the Cosmos SDK framework, examining ABCI 2.0, BaseApp architecture, keeper object capabilities, Protobuf schemas, and..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

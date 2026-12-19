@@ -1,7 +1,7 @@
 ---
 title: Jeonbuk Bank issues South Korea's first bitcoin-backed bank loans
 ogTitle: "JEONBUK BANK ISSUES SOUTH KOREA'S FIRST BITCOIN-BACKED BANK LOANS"
-description: Jeonbuk Bank has made a won-denominated corporate loan secured by bitcoin held with a third-party custodian, with defaults handled through court-ordered sales under rules that took effect Oct. 1.
+description: "Jeonbuk Bank has made a won-denominated corporate loan secured by bitcoin held with a third-party custodian, with defaults handled through court-ordered..."
 image: /images/news/jeonbuk-loans.jpg
 imageCaption: "Jeonju City Hall in Jeonju, the home city of Jeonbuk Bank. Photo: Mobius6 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Jeonju%20City%20Hall%2020230408%20004.jpg

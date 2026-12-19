@@ -1,7 +1,7 @@
 ---
 title: Ethereum Exit Queue Hits 2026 High as MetaMask Withdraws Validators
 ogTitle: "ETHEREUM EXIT QUEUE HITS 2026 HIGH AS METAMASK WITHDRAWS VALIDATORS"
-description: Ethereum staking queues hit 2026 highs on Oct. 5 with about 786,000 ETH waiting to exit and about 1.5 million ETH waiting to enter amid MetaMask precautionary withdrawals.
+description: "Ethereum staking queues hit 2026 highs on Oct. 5 with about 786,000 ETH waiting to exit and about 1.5 million ETH waiting to enter amid MetaMask..."
 image: /images/news/staking-queue.jpg
 imageCaption: "Rows of servers in a server room. Photo: The National Archives (UK) via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:A%20view%20of%20the%20server%20room%20at%20The%20National%20Archives.jpg

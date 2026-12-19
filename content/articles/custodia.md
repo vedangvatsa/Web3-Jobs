@@ -1,7 +1,7 @@
 ---
 title: Supreme Court turns down Custodia Bank's bid for Federal Reserve payment access
 ogTitle: "SUPREME COURT TURNS DOWN CUSTODIA BANK'S BID FOR FED PAYMENT ACCESS"
-description: The Supreme Court denied Custodia Bank's certiorari petition on Nov. 16, leaving a Tenth Circuit ruling intact that lets regional Federal Reserve Banks reject eligible applicants for master accounts.
+description: "The Supreme Court denied Custodia Bank's certiorari petition on Nov. 16, leaving a Tenth Circuit ruling intact that lets regional Federal Reserve Banks..."
 image: /images/news/custodia.jpg
 imageCaption: "The Supreme Court building in Washington. Photo: Joe Ravi via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg

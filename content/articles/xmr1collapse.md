@@ -1,7 +1,7 @@
 ---
 title: Wrapped Monero token XMR1 collapses 99.8% after $13.5 million sell-off
 ogTitle: "WRAPPED MONERO TOKEN XMR1 COLLAPSES 99.8% AFTER $13.5 MILLION SELL-OFF"
-description: XMR1, Wagyu's wrapped Monero token on Hyperliquid, fell from about $500 to near zero on Nov. 20 as a deployer-linked wallet sold $13.5 million of the asset; the operator blamed a breach at its web host.
+description: "XMR1, Wagyu's wrapped Monero token on Hyperliquid, fell from about $500 to near zero on Nov. 20 as a deployer-linked wallet sold $13.5 million of the asset;..."
 image: /images/news/xmr1collapse.jpg
 imageCaption: "A server room. Photo: The National Archives (UK) via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg

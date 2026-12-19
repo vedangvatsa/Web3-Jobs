@@ -1,7 +1,7 @@
 ---
 title: Papertrade locks PAPER token to its own contract after launch week
 ogTitle: "PAPERTRADE LOCKS PAPER TOKEN TO ITS OWN CONTRACT AFTER LAUNCH WEEK"
-description: HyperEVM perps protocol Papertrade said PAPER, its loss-minted reward token, will never leave the contract, blocking transfers and exchange listings indefinitely.
+description: "HyperEVM perps protocol Papertrade said PAPER, its loss-minted reward token, will never leave the contract, blocking transfers and exchange listings..."
 image: /images/news/paperlock.jpg
 imageCaption: "Stock exchange ticker boards. Photo: Francisco Gonzalez via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tickers_(8085342806).jpg

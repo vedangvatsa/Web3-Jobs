@@ -1,7 +1,7 @@
 ---
 title: Bitcoin staked on Babylon falls 90% as Kraken ends its staking service
 ogTitle: "BITCOIN STAKED ON BABYLON FALLS 90% AS KRAKEN ENDS ITS STAKING SERVICE"
-description: Bitcoin staked on Babylon has dropped to about 4,150 BTC from 41,604 BTC on Nov. 25 after Kraken ended its Babylon-powered staking service on Dec. 10, DefiLlama data shows.
+description: "Bitcoin staked on Babylon has dropped to about 4,150 BTC from 41,604 BTC on Nov. 25 after Kraken ended its Babylon-powered staking service on Dec. 10,..."
 image: /images/news/babylonstake.jpg
 imageCaption: "A bitcoin ATM in Wroclaw, Poland. Photo: Olgierd Rudak via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_Wroc%C5%82aw_(2026-01-04).jpg

@@ -1,7 +1,7 @@
 ---
 title: Visa and Mesh let wallets spend stablecoins at 175 million merchants
 ogTitle: "VISA, MESH OPEN 175M MERCHANTS TO WALLETS"
-description: Visa partnered with payments network Mesh so users can spend crypto and stablecoin balances from existing wallets at 175 million merchant locations, with credentials provisioned in the background and no separate card.
+description: "Visa partnered with payments network Mesh so users can spend crypto and stablecoin balances from existing wallets at 175 million merchant locations, with..."
 image: /images/news/visamesh.jpg
 imageCaption: "Cash registers at a retail counter. Photo: Marlith via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cash_Registers.JPG

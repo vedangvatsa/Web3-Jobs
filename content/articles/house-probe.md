@@ -1,7 +1,7 @@
 ---
 title: House Oversight widens prediction market insider trading probe
 ogTitle: "HOUSE OVERSIGHT WIDENS PREDICTION MARKET INSIDER TRADING PROBE"
-description: Chairman James Comer sent letters on September 29 to Hyperliquid, Crypto.com and PredictIt owner Aristotle Exchange seeking documents on identity checks and suspicious trade detection, expanding a probe opened in May.
+description: "Chairman James Comer sent letters on September 29 to Hyperliquid, Crypto.com and PredictIt owner Aristotle Exchange seeking documents on identity checks and..."
 image: /images/news/house-probe.jpg
 imageCaption: "The United States Capitol in Washington, D.C., seat of the House Oversight Committee. Photo: Noclip via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg

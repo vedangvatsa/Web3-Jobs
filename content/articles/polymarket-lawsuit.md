@@ -1,9 +1,7 @@
 ---
 title: New York sues Polymarket alleging unlicensed gambling operation
 ogTitle: "NEW YORK SUES POLYMARKET OVER ALLEGED GAMBLING OPERATION"
-description: >-
-  Attorney General Letitia James and Governor Kathy Hochul sued QCX LLC, doing business as
-  Polymarket US, seeking to bar it from New York and to recover gains, restitution and triple fines.
+description: "Attorney General Letitia James and Governor Kathy Hochul sued QCX LLC, doing business as Polymarket US, seeking to bar it from New York and to recover..."
 image: /images/news/polymarket-lawsuit.jpg
 imageCaption: "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, New York. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Daniel%20Patrick%20Moynihan%20U.S.%20Courthouse%2C%20Manhattan%2C%20New%20York%20(7237347688).jpg

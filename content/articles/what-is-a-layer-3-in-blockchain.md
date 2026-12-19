@@ -3,7 +3,7 @@ title: "What Is a Layer 3 in Blockchain?"
 ogTitle: "LAYER 3 IN BLOCKCHAIN? EXPLAINED"
 image: /images/articles/charts/layer-3-recursive-rollup-hierarchy.svg
 data-ai-hint: layer 3 blockchain appchains recursive rollups
-description: An empirical technical thesis on Layer 3 blockchain architectures, examining fractal scaling, recursive zero-knowledge proofs, application-specific rollups, and multi-tier settlement hierarchies.
+description: "An empirical technical thesis on Layer 3 blockchain architectures, examining fractal scaling, recursive zero-knowledge proofs, application-specific rollups,..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -3,10 +3,7 @@ title: How to Break Into Web3 Smart Contract Auditing
 ogTitle: "BREAK INTO WEB3 SMART CONTRACT AUDITING GUIDE"
 image: /images/articles/charts/smart-contract-auditing-pipeline.svg
 data-ai-hint: smart contract audit security EVM foundry slither
-description: >-
-  A technical guide for security researchers breaking into smart contract auditing.
-  Master EVM opcodes, static analysis, stateful fuzzing, formal verification,
-  and competitive contest leaderboards.
+description: "A technical guide for security researchers breaking into smart contract auditing. Master EVM opcodes, static analysis, stateful fuzzing, formal..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

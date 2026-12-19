@@ -1,7 +1,7 @@
 ---
 title: Bithumb says October breach ran 15 days and exposed passports and wallet addresses
 ogTitle: "BITHUMB SAYS OCTOBER BREACH RAN 15 DAYS AND EXPOSED PASSPORTS AND WALLET ADDRESSES"
-description: In a Nov. 25 update, Bithumb said intruders had its internal groupware for about 15 days, not one hour, and that up to 19 categories of personal data were taken.
+description: "In a Nov. 25 update, Bithumb said intruders had its internal groupware for about 15 days, not one hour, and that up to 19 categories of personal data were..."
 image: /images/news/bithumbnotice.jpg
 imageCaption: "Skyscrapers on Yeouido island in Seoul, where Bithumb is based. Photo: Ox1997cow via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Yeouido_Skyscrapers_from_Yongsan_Station.jpg

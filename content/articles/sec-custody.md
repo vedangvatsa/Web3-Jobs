@@ -1,7 +1,7 @@
 ---
 title: SEC proposes crypto custody rules for advisers and funds
 ogTitle: "SEC PROPOSES CRYPTO CUSTODY RULES FOR ADVISERS AND FUNDS"
-description: The SEC proposed rules on Oct. 1, 2026 that would let investment advisers self-custody client crypto when no qualified custodian is available and allow state trust companies to serve as crypto custodians.
+description: "The SEC proposed rules on Oct. 1, 2026 that would let investment advisers self-custody client crypto when no qualified custodian is available and allow..."
 image: /images/news/sec-custody.jpg
 imageCaption: "President Donald Trump stands with SEC Chair Paul Atkins at Atkins' swearing-in ceremony in the Oval Office on April 22, 2025. Official White House photo by Molly Riley (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_the_Swearing-in_of_SEC_Chair_Paul_Atkins_in_the_Oval_Office_of_the_White_House_on_April_22_2025.png

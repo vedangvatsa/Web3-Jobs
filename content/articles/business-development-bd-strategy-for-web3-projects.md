@@ -3,10 +3,7 @@ title: 'Web3 BD Strategy 2026'
 ogTitle: "WEB3 BD STRATEGY 2026"
 image: /images/alex-knight-2EJCSULRwC8-unsplash.webp
 data-ai-hint: business development handshake
-description: >-
-  Master Web3 business development in 2026. Proven strategies for partnerships,
-  integrations, and ecosystem growth. How to land $110K-$220K BD roles at top
-  crypto projects.
+description: "Master Web3 business development in 2026. Proven strategies for partnerships, integrations, and ecosystem growth. How to land $110K-$220K BD roles at top..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

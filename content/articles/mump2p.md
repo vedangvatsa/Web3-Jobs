@@ -1,7 +1,7 @@
 ---
 title: Optimum brings mump2p block propagation to Ethereum mainnet with 16 operators
 ogTitle: "OPTIMUM BRINGS MUMP2P BLOCK PROPAGATION TO ETHEREUM MAINNET"
-description: Optimum says its mump2p protocol is live on Ethereum mainnet with 16 node operators and about 22,000 validator keys, delivering blocks faster than GossipSub in early measurements.
+description: "Optimum says its mump2p protocol is live on Ethereum mainnet with 16 node operators and about 22,000 validator keys, delivering blocks faster than GossipSub..."
 image: /images/news/mump2p.jpg
 imageCaption: "MIT's main campus in Cambridge, Massachusetts, where Random Linear Network Coding underpinning mump2p was developed. Photo: DrKenneth via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:MIT_Main_Campus_Aerial.jpg

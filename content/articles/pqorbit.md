@@ -1,7 +1,7 @@
 ---
 title: Ethereum quantum proposal would limit finality votes to 6,144 validators
 ogTitle: "ETHEREUM QUANTUM PROPOSAL WOULD LIMIT FINALITY VOTES TO 6,144 VALIDATORS"
-description: A Dec. 11 revision of EIP-8558 would confine finality votes to a stake-ranked core of up to 6,144 validators while smaller validators keep block proposals and orbit attestation duties.
+description: "A Dec. 11 revision of EIP-8558 would confine finality votes to a stake-ranked core of up to 6,144 validators while smaller validators keep block proposals..."
 image: /images/news/pqorbit.jpg
 imageCaption: "A technician working on a server rack at the National Energy Research Scientific Computing Center. Photo: Derrick Coetzee via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg

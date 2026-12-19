@@ -1,7 +1,7 @@
 ---
 title: Binance CFO Kaiser Ng steps down as Justin Yek appointed finance chief
 ogTitle: "BINANCE CFO KAISER NG STEPS DOWN AS JUSTIN YEK APPOINTED FINANCE CHIEF"
-description: Binance finance chief Kaiser Ng stepped down and was succeeded by Justin Yek, following a leadership transition planned prior to the exchange's record security breach.
+description: "Binance finance chief Kaiser Ng stepped down and was succeeded by Justin Yek, following a leadership transition planned prior to the exchange's record..."
 image: /images/news/binancecfo.jpg
 imageCaption: "A Binance-branded T-shirt and tote bag. Photo: Bretwa via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Binance_t-shirt_and_bag_-_2022-07-09.jpg

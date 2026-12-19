@@ -3,8 +3,7 @@ title: Breaking Into Web3 Game Development Jobs
 ogTitle: "BREAKING INTO WEB3 GAME DEVELOPMENT JOBS"
 image: /images/christopher-gower-m_HRfLhgABo-unsplash.jpg
 data-ai-hint: web3 game development
-description: >-
-  A technical guide for game developers entering Web3, covering Unity/Unreal integration, ERC-1155 smart contracts, account abstraction, and tokenomic game design.
+description: "A technical guide for game developers entering Web3, covering Unity/Unreal integration, ERC-1155 smart contracts, account abstraction, and tokenomic game..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

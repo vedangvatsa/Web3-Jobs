@@ -1,7 +1,7 @@
 ---
 title: Bessent Gives Nvidia's Board 10 Days to Explain Export-Control Failures
 ogTitle: "BESSENT GIVES NVIDIA BOARD 10 DAYS ON EXPORT CONTROLS"
-description: Treasury Secretary Scott Bessent demanded on Nov. 15 that Nvidia's directors answer within 10 days on alleged chip diversions to China through Singapore-based Megaspeed, and he faulted the Commerce Department for not listing the firm.
+description: "Treasury Secretary Scott Bessent demanded on Nov. 15 that Nvidia's directors answer within 10 days on alleged chip diversions to China through..."
 image: /images/news/bessentnvidia.jpg
 imageCaption: "Treasury Secretary Scott Bessent with Senator Tim Scott in 2024. Photo: Senator Tim Scott via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tim_Scott_and_Scott_Bessent.jpg

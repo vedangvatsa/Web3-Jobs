@@ -3,7 +3,7 @@ title: Core Blockchain Development and Infrastructure
 ogTitle: "CORE BLOCKCHAIN DEVELOPMENT AND INFRASTRUCTURE PROTOCOL CLIENT"
 image: /images/nasa-Q1p7bh3SHj8-unsplash.jpg
 data-ai-hint: blockchain infrastructure core
-description: A comprehensive technical guide to core blockchain infrastructure engineering, exploring client software development in Rust and Go, consensus engines, RPC node architecture, state pruning, and Web3 DevOps.
+description: "A comprehensive technical guide to core blockchain infrastructure engineering, exploring client software development in Rust and Go, consensus engines, RPC..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: "AI-assisted preprint claims faster elliptic-curve attack, developers see no practical Bitcoin threat"
 ogTitle: "PREPRINT CLAIMS FASTER ELLIPTIC-CURVE ATTACK, NO BITCOIN THREAT"
-description: "A largely AI-generated preprint from Tsinghua researcher Kaiyi Zhang claims the first classical L[1/2]-time algorithm for the problem behind Bitcoin keys, and Bitcoin developers said it still loses to the attacks already known."
+description: "A largely AI-generated preprint from Tsinghua researcher Kaiyi Zhang claims the first classical L[1/2]-time algorithm for the problem behind Bitcoin keys,..."
 image: /images/news/ecdlogpaper.jpg
 imageCaption: "The Arts Library at Tsinghua University in Beijing in April 2023. Photo: Lining Huo via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tsinghua%20University%20Arts%20Library%20(April%202023).jpg

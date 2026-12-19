@@ -1,7 +1,7 @@
 ---
 title: MAS settles S$100 million tokenised bill sale with wholesale CBDC
 ogTitle: "MAS SETTLES S$100 MILLION TOKENISED BILL SALE WITH WHOLESALE CBDC"
-description: The Monetary Authority of Singapore issued S$100 million of four-week tokenised MAS Bills on 6 November, settled with wholesale CBDC, and said the test network will be renamed SG Digital Ledger.
+description: "The Monetary Authority of Singapore issued S$100 million of four-week tokenised MAS Bills on 6 November, settled with wholesale CBDC, and said the test..."
 image: /images/news/masbills.jpg
 category: News
 data-ai-hint: singapore skyline evening

@@ -1,10 +1,7 @@
 ---
 title: Coinbase Says Analytics Vendor Amplitude Exposed Customer Contact Data
 ogTitle: "COINBASE SAYS ANALYTICS VENDOR AMPLITUDE EXPOSED CUSTOMER CONTACT DATA"
-description: >-
-  Coinbase said a security incident at analytics vendor Amplitude touched contact
-  data for a small subset of customers, while the exchange reported no breach of
-  its own systems and no impact to customer funds.
+description: "Coinbase said a security incident at analytics vendor Amplitude touched contact data for a small subset of customers, while the exchange reported no breach..."
 image: /images/news/amplitude.jpg
 imageCaption: "Server racks and cable trays inside a data center. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

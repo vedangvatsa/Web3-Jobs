@@ -1,7 +1,7 @@
 ---
 title: "FBI warns fake European VCs are draining crypto from US startups"
 ogTitle: "FBI WARNS OF FAKE EUROPEAN VC CRYPTO SCAM"
-description: An FBI IC3 public service announcement dated Dec. 1 describes criminals posing as European venture capitalists who negotiate for months, then demand crypto collateral of at least 10% of the deal and steal it.
+description: "An FBI IC3 public service announcement dated Dec. 1 describes criminals posing as European venture capitalists who negotiate for months, then demand crypto..."
 image: /images/news/fbiwarn.jpg
 imageCaption: "The J. Edgar Hoover Building, FBI headquarters in Washington, DC. Photo: Ajay Suresh via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg

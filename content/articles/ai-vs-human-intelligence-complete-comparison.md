@@ -1,10 +1,7 @@
 ---
 title: 'AI vs Human Intelligence'
 ogTitle: "AI VS HUMAN INTELLIGENCE"
-description: >-
-  An in-depth look at the fundamental differences between artificial
-  intelligence and human cognition, exploring their unique strengths and
-  weaknesses in learning, creativity, and adaptability.
+description: "An in-depth look at the fundamental differences between artificial intelligence and human cognition, exploring their unique strengths and weaknesses in..."
 image: /images/christina-wocintechchat-com-glRqyWJgUeY-unsplash.jpg
 category: Industry Insights
 data-ai-hint: woman laptop

@@ -1,7 +1,7 @@
 ---
 title: Researcher claims Steal My Bitcoin prize by exploiting patched PHP flaw
 ogTitle: "RESEARCHER CLAIMS STEAL MY BITCOIN PRIZE VIA PHP EXPLOIT"
-description: A researcher won about $2,020 in bitcoin from stealmybitcoin.com on Oct. 25, proving the critical PHP flaws patched on Oct. 21 can be exploited on a vulnerable server.
+description: "A researcher won about $2,020 in bitcoin from stealmybitcoin.com on Oct. 25, proving the critical PHP flaws patched on Oct. 21 can be exploited on a..."
 image: /images/news/phpctf.jpg
 imageCaption: "Server racks in a data center, the class of infrastructure the challenge targeted. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0); resized and compressed."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

@@ -3,11 +3,7 @@ title: How to Become a Web3 Technical Writer in 2026
 ogTitle: "BECOME A WEB3 TECHNICAL WRITER IN 2026 | $90K-$180K REMOTE GUIDE"
 image: /images/chris-ried-bN5XdU-bap4-unsplash.jpg
 data-ai-hint: technical writer keyboard
-description: >-
-  Complete guide to becoming a Web3 technical writer in 2026. What the role
-  does, who it fits, skills and tools you need, verified salary ranges from $84K
-  to $200K based on live Web3 postings and BLS data, and a step-by-step plan to
-  build a portfolio and land a remote role without a coding background.
+description: "Complete guide to becoming a Web3 technical writer in 2026. What the role does, who it fits, skills and tools you need, verified salary ranges from $84K to..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

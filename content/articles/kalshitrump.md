@@ -1,7 +1,7 @@
 ---
 title: Kalshi ends Donald Trump Jr.'s advisory role over Polymarket investment
 ogTitle: "KALSHI ENDS DONALD TRUMP JR.'S ADVISORY ROLE OVER POLYMARKET INVESTMENT"
-description: Kalshi mutually ended Donald Trump Jr.'s advisory contract after his venture firm 1789 Capital increased its investment in rival Polymarket, with midterm-election scrutiny of the Trump family's prediction-market ties rising.
+description: "Kalshi mutually ended Donald Trump Jr.'s advisory contract after his venture firm 1789 Capital increased its investment in rival Polymarket, with..."
 image: /images/news/kalshitrump.jpg
 imageCaption: "Donald Trump Jr. Photo: Gage Skidmore via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Donald_Trump,_Jr._(55021621367).jpg

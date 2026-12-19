@@ -1,7 +1,7 @@
 ---
 title: "Senate defense bill would bar military and intel staff from trading on prediction markets"
 ogTitle: "SENATE DEFENSE BILL CURBS PREDICTION MARKET TRADES"
-description: The FY27 NDAA text released Dec. 8 bars service members, Pentagon staff and cleared intelligence personnel from trading on prediction markets using nonpublic information, and extends the Fed CBDC ban to June 12, 2031.
+description: "The FY27 NDAA text released Dec. 8 bars service members, Pentagon staff and cleared intelligence personnel from trading on prediction markets using..."
 image: /images/news/milpred.jpg
 imageCaption: "The old Senate Chamber in the U.S. Capitol. Photo: USCapitol via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber_(1).jpg

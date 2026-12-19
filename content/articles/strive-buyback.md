@@ -1,7 +1,7 @@
 ---
 title: Strive buys 2,000 BTC and opens $500M buyback facility for SATA preferred stock
 ogTitle: "STRIVE BUYS 2,000 BTC AND OPENS $500M BUYBACK FACILITY FOR SATA PREFERRED STOCK"
-description: Strive disclosed an Oct. 5 8-K showing a 2,000 BTC purchase that lifted holdings to 29,462 BTC alongside an optional $500 million repurchase facility for its SATA preferred shares.
+description: "Strive disclosed an Oct. 5 8-K showing a 2,000 BTC purchase that lifted holdings to 29,462 BTC alongside an optional $500 million repurchase facility for..."
 image: /images/news/strive-buyback.jpg
 imageCaption: "A hand holds a physical Bitcoin coin. Photo: Satheesh Sankaran via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Holding_Bitcoin_cryptocurrency_coin.jpg

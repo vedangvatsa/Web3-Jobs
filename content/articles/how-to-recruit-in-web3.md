@@ -3,8 +3,7 @@ title: 'The Web3 Recruiter Playbook'
 ogTitle: "THE WEB3 RECRUITER PLAYBOOK"
 image: /images/articles/charts/recruiting-channel-yield.svg
 data-ai-hint: web3 recruiting talent acquisition
-description: >-
-  An operational manual for crypto recruiters: sourcing across GitHub and hackathons, screening pseudonymous candidates, detecting infiltration malware, and closing token packages.
+description: "An operational manual for crypto recruiters: sourcing across GitHub and hackathons, screening pseudonymous candidates, detecting infiltration malware, and..."
 category: Career Guides
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

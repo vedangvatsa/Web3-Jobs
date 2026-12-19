@@ -1,7 +1,7 @@
 ---
 title: Germany's Sparkasse banks turn on crypto trading inside their app
 ogTitle: "SPARKASSE BANKS LAUNCH CRYPTO TRADING"
-description: Sparkasse savings banks began offering bitcoin, ether, XRP, Solana and Polygon trading on Oct. 19 through DekaBank, reaching toward 50 million customers one institution at a time.
+description: "Sparkasse savings banks began offering bitcoin, ether, XRP, Solana and Polygon trading on Oct. 19 through DekaBank, reaching toward 50 million customers one..."
 image: /images/news/sparkasse.jpg
 imageCaption: "The Frankfurt skyline, home of DekaBank. Photo: Christian Wolf via Wikimedia Commons (CC BY-SA 3.0 de)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main_2015.jpg

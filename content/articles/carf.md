@@ -1,7 +1,7 @@
 ---
 title: Hong Kong Lawmakers Pass Crypto Tax Reporting Bill for 2027 Collection
 ogTitle: "HONG KONG LAWMAKERS PASS CRYPTO TAX REPORTING BILL FOR 2027 COLLECTION"
-description: Hong Kong's Legislative Council passed a bill on Nov. 4 putting the OECD Crypto-Asset Reporting Framework into local law, with service providers collecting user data from 2027 and exchanges starting in 2028.
+description: "Hong Kong's Legislative Council passed a bill on Nov. 4 putting the OECD Crypto-Asset Reporting Framework into local law, with service providers collecting..."
 image: /images/news/carf.jpg
 imageCaption: "Hong Kong's Victoria Harbour at night. Photo: Benh LIEU SONG via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg

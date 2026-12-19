@@ -1,7 +1,7 @@
 ---
 title: Base Activates Cobalt Upgrade With Conditional Transactions
 ogTitle: "BASE ACTIVATES COBALT UPGRADE WITH CONDITIONAL TRANSACTIONS"
-description: Base put its third 2026 upgrade live on mainnet, adding Validity Transactions that wait for preset conditions plus new issuer controls for its B20 token standard.
+description: "Base put its third 2026 upgrade live on mainnet, adding Validity Transactions that wait for preset conditions plus new issuer controls for its B20 token..."
 image: /images/news/cobalt.jpg
 imageCaption: "Coinbase CEO Brian Armstrong (center) with Tim Draper and Jason Calacanis in 2017. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%20(38552330941).jpg

@@ -1,7 +1,7 @@
 ---
 title: "NSA, ONCD and CISA urge immediate post-quantum shift as Bitcoin falls below $56K"
 ogTitle: "US AGENCIES URGE IMMEDIATE POST-QUANTUM SHIFT"
-description: The NSA, ONCD and CISA issued a joint statement on Dec. 2 saying frontier AI models have solved unsolved mathematics with implications for cryptography, and urged faster upgrades without calling the advances an immediate threat.
+description: "The NSA, ONCD and CISA issued a joint statement on Dec. 2 saying frontier AI models have solved unsolved mathematics with implications for cryptography, and..."
 image: /images/news/nsaquantum.jpg
 imageCaption: "The National Security Agency headquarters at Fort Meade, Maryland. Photo: Trevor Paglen via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg

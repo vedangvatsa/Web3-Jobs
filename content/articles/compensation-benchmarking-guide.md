@@ -3,10 +3,7 @@ title: Compensation Benchmarking Guide for Web3 in 2026
 ogTitle: "COMPENSATION BENCHMARKING GUIDE FOR WEB3 IN 2026"
 image: /images/maximalfocus-naSAHDWRNbQ-unsplash.jpg
 data-ai-hint: salary benchmarking compensation
-description: >-
-  Learn how to benchmark Web3 compensation in 2026. Compare base pay, token
-  grants, and equity using verified data from BLS, Glassdoor, and industry
-  surveys, and apply a step-by-step check for location, level, and vesting.
+description: "Learn how to benchmark Web3 compensation in 2026. Compare base pay, token grants, and equity using verified data from BLS, Glassdoor, and industry surveys,..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

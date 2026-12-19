@@ -1,7 +1,7 @@
 ---
 title: Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt
 ogTitle: "HONG KONG CENTRAL BANK LAUNCHES CMU DIGITAL ASSET PLATFORM"
-description: The HKMA launched the CMU Digital Asset Platform on Nov 25, offering 24-hour multi-currency settlement of tokenized debt securities with 10 banks in its first participant batch.
+description: "The HKMA launched the CMU Digital Asset Platform on Nov 25, offering 24-hour multi-currency settlement of tokenized debt securities with 10 banks in its..."
 image: /images/news/cmudap.jpg
 imageCaption: "The Hong Kong Monetary Authority headquarters in Central, Hong Kong. Photo: Alan Mak via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Hong%20Kong%20Monetary%20Authority.jpg

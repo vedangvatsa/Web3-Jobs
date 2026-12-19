@@ -1,7 +1,7 @@
 ---
 title: Coinbase wins CFTC clearing license to complete US derivatives stack
 ogTitle: "COINBASE WINS CFTC CLEARING LICENSE TO COMPLETE US DERIVATIVES STACK"
-description: The CFTC registered Coinbase Clearing LLC as a derivatives clearing organization on September 28, giving Coinbase its own exchange, brokerage and clearing layers for fully collateralized US derivatives.
+description: "The CFTC registered Coinbase Clearing LLC as a derivatives clearing organization on September 28, giving Coinbase its own exchange, brokerage and clearing..."
 image: /images/news/coinbase-clearing.jpg
 imageCaption: "The Chicago Board of Trade Building, home of US futures trading since 1930. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Chicago_Board_of_Trade_Building,_Chicago,_Illinois_(11045690454).jpg

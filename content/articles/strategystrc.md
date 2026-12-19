@@ -1,7 +1,7 @@
 ---
 title: Strategy lifts STRC buyback cap to $3 billion after $193 million week
 ogTitle: "STRATEGY LIFTS STRC BUYBACK CAP TO $3 BILLION AFTER $193 MILLION WEEK"
-description: Strategy bought 267 BTC for $22.1 million and repurchased 1.94 million STRC shares for $193.1 million in the week to Oct. 18, then raised its preferred buyback authorization to $3 billion.
+description: "Strategy bought 267 BTC for $22.1 million and repurchased 1.94 million STRC shares for $193.1 million in the week to Oct. 18, then raised its preferred..."
 image: /images/news/strategystrc.jpg
 imageCaption: "Michael Saylor delivers a keynote address. Photo: MicroStrategy via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Michael%20Saylor%20Keynote%20Address.jpg

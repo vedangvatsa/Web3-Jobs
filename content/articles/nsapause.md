@@ -1,7 +1,7 @@
 ---
 title: "NSA asked OpenAI and Anthropic to pause cryptography research, report says"
 ogTitle: "NSA ASKED OPENAI AND ANTHROPIC TO PAUSE CRYPTOGRAPHY RESEARCH"
-description: The NSA asked OpenAI and Anthropic in recent weeks to pause cryptography research and confine further work to a small team coordinating with the agency, the New York Times reported, while the Financial Times said undisclosed lab findings prompted this week's warning.
+description: "The NSA asked OpenAI and Anthropic in recent weeks to pause cryptography research and confine further work to a small team coordinating with the agency, the..."
 image: /images/news/nsapause.jpg
 imageCaption: "Code displayed on a computer monitor. Photo: Markus Spiske via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg

@@ -3,7 +3,7 @@ title: Web3 NFT Marketplace Developer
 ogTitle: "GET STARTED AS A WEB3 NFT MARKETPLACE DEVELOPER GUIDE"
 image: "/images/maximalfocus-0n4jhVGS4zs-unsplash.jpg"
 data-ai-hint: "nft marketplace developer smart contract architecture"
-description: "A comprehensive engineering and career guide to building NFT marketplaces, off-chain orderbooks, EIP-712 signatures, Seaport protocol integration, and subgraphs."
+description: "A comprehensive engineering and career guide to building NFT marketplaces, off-chain orderbooks, EIP-712 signatures, Seaport protocol integration, and..."
 category: "Career Guides"
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

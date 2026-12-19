@@ -1,10 +1,7 @@
 ---
 title: White House Starts Review of SEC Crypto Broker-Dealer Rule Draft
 ogTitle: "WHITE HOUSE STARTS REVIEW OF SEC CRYPTO BROKER-DEALER RULE DRAFT"
-description: >-
-  The White House regulatory review office logged an SEC draft on Nov. 3 that
-  would rework how broker-dealer capital, custody and recordkeeping rules apply
-  to crypto assets; the draft text is not public.
+description: "The White House regulatory review office logged an SEC draft on Nov. 3 that would rework how broker-dealer capital, custody and recordkeeping rules apply to..."
 image: /images/news/secdraft.jpg
 imageCaption: "The U.S. Securities and Exchange Commission headquarters in Washington. Photo: dbking via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.%20Securities%20and%20Exchange%20Commission%20headquarters%2C%20Washington%2C%20D.C.jpg

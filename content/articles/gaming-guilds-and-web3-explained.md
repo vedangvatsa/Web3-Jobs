@@ -3,11 +3,7 @@ title: Gaming Guilds and Web3
 ogTitle: "GAMING GUILDS AND WEB3 EXPLAINED"
 image: >-
   https://images.unsplash.com/photo-1542751371-adc38448a05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmd8ZW58MHx8fHwxNzU1MDA4OTAyfDA&ixlib=rb-4.1.0&q=80&w=1080
-description: >-
-  What Web3 gaming guilds are, how the scholarship model worked, why it broke in
-  2022, and how leading guilds now use questing, subDAOs, and onchain
-  reputation. Includes mechanics, costs, revenue splits, and practical steps to
-  join.
+description: "What Web3 gaming guilds are, how the scholarship model worked, why it broke in 2022, and how leading guilds now use questing, subDAOs, and onchain..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

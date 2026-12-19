@@ -1,7 +1,7 @@
 ---
 title: Shinhan Card and SBI test yen stablecoin payments for Japan-Korea travel
 ogTitle: "SHINHAN AND SBI TEST YEN STABLECOIN PAYMENTS"
-description: Shinhan Card signed a pact with SBI VC Trade and SBI XDC Network APAC to test yen stablecoin card payments, wallet transfers, and trade settlement between Japan and South Korea.
+description: "Shinhan Card signed a pact with SBI VC Trade and SBI XDC Network APAC to test yen stablecoin card payments, wallet transfers, and trade settlement between..."
 image: /images/news/shinhanstable.jpg
 imageCaption: "A credit card terminal in Laos. Photo: Basile Morin via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg

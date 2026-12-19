@@ -1,7 +1,7 @@
 ---
 title: Banks commit $270 million to Project Faro stablecoin venture
 ogTitle: "BANKS COMMIT $270M TO PROJECT FARO STABLECOIN"
-description: Goldman Sachs, Citi, Santander and Deutsche Bank are among the banks that have committed about $270 million to fund a joint dollar stablecoin venture known as Project Faro.
+description: "Goldman Sachs, Citi, Santander and Deutsche Bank are among the banks that have committed about $270 million to fund a joint dollar stablecoin venture known..."
 image: /images/news/faro.jpg
 imageCaption: "The Goldman Sachs headquarters building. Photo: Z4dude via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Goldman_Sachs_New_World_Headquarters.JPG

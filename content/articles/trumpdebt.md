@@ -1,7 +1,7 @@
 ---
 title: "Trump Media repays $883.5 million in notes with Coinbase and Blockchain.com bitcoin loans"
 ogTitle: "TRUMP MEDIA REPAYS $883.5M IN NOTES WITH BITCOIN LOANS"
-description: Trump Media & Technology Group retired all of its 0.00% convertible notes on Nov. 30 using $450 million in bitcoin-backed loans from Coinbase Credit and Blockchain.com plus cash on hand, an amended Form 8-K shows.
+description: "Trump Media & Technology Group retired all of its 0.00% convertible notes on Nov. 30 using $450 million in bitcoin-backed loans from Coinbase Credit and..."
 image: /images/news/trumpdebt.jpg
 imageCaption: "President Donald Trump in Riyadh, Saudi Arabia, on May 13, 2025. Photo: The White House (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Donald_Trump_in_Saudi_Arabia,_May_13,_2025_(7).jpg

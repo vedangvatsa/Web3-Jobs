@@ -1,7 +1,7 @@
 ---
 title: KPMG audit confirms $2.2 billion of gold behind Tether Gold
 ogTitle: "KPMG AUDIT CONFIRMS $2.2 BILLION OF GOLD BEHIND TETHER GOLD"
-description: Tether said on Nov. 12 that KPMG issued an unqualified opinion on TG Commodities' 2025 financial statements, covering 520,089 troy ounces of allocated gold valued at $2.246 billion.
+description: "Tether said on Nov. 12 that KPMG issued an unqualified opinion on TG Commodities' 2025 financial statements, covering 520,089 troy ounces of allocated gold..."
 image: /images/news/tethergold.jpg
 imageCaption: "Stacked 400-ounce gold bars. Photo: Chepry (Andrzej Barabasz) via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg

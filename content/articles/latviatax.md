@@ -1,7 +1,7 @@
 ---
 title: Latvia adopts 10% one-time crypto declaration and investment-account tax
 ogTitle: "LATVIA ADOPTS 10% ONE-TIME CRYPTO DECLARATION AND INVESTMENT-ACCOUNT TAX"
-description: Latvia's parliament passed urgent amendments creating a 2027 window to declare crypto holdings at a flat 10% rate and moving future taxes onto an investment-account model.
+description: "Latvia's parliament passed urgent amendments creating a 2027 window to declare crypto holdings at a flat 10% rate and moving future taxes onto an..."
 image: /images/news/latviatax.jpg
 imageCaption: "The Riga skyline in Latvia. Photo: Diliff via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Riga%20Skyline%20Panorama%2C%20Latvia%20-%20Diliff.jpg

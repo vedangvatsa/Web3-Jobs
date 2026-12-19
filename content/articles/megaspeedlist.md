@@ -1,7 +1,7 @@
 ---
 title: US adds Megaspeed and six affiliates to Commerce Entity List
 ogTitle: "US ADDS MEGASPEED AND SIX AFFILIATES TO COMMERCE ENTITY LIST"
-description: The Bureau of Industry and Security put seven Megaspeed-linked companies in Singapore, Malaysia and Thailand on the trade blacklist, citing risk of diversion of advanced computing hardware.
+description: "The Bureau of Industry and Security put seven Megaspeed-linked companies in Singapore, Malaysia and Thailand on the trade blacklist, citing risk of..."
 image: /images/news/megaspeedlist.jpg
 imageCaption: "The Herbert C. Hoover Building, headquarters of the US Department of Commerce in Washington. Photo: Tony Webster via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:United_States_Department_of_Commerce_-_Herbert_C._Hoover_Building_-_Washington_D.C..jpg

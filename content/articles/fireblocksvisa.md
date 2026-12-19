@@ -1,7 +1,7 @@
 ---
 title: Fireblocks denies report of $2.5 billion Visa acquisition talks
 ogTitle: "FIREBLOCKS DENIES REPORTED $2.5B VISA DEAL"
-description: Fireblocks said a reported late-stage acquisition by Visa for about $2.5 billion is not true at present, hours after Axios cited multiple sources close to a deal.
+description: "Fireblocks said a reported late-stage acquisition by Visa for about $2.5 billion is not true at present, hours after Axios cited multiple sources close to a..."
 image: /images/news/fireblocksvisa.jpg
 imageCaption: "The Visa headquarters building. Photo: Sarah Stierch via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Visa_headquarters_-_August_2025_-_Sarah_Stierch.jpg

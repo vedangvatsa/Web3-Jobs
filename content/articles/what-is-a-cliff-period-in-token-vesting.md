@@ -3,8 +3,7 @@ title: What Is a Cliff Period in Token Vesting
 ogTitle: "CLIFF PERIOD IN TOKEN VESTING EXPLAINED"
 image: /images/christopher-gower-vjMgqUkS8q8-unsplash.webp
 data-ai-hint: cliff vesting crypto
-description: >-
-  A deep technical and economic analysis of cliff periods in token vesting, covering smart contract lockups, linear streaming protocols, legal token agreements, and tokenomics.
+description: "A deep technical and economic analysis of cliff periods in token vesting, covering smart contract lockups, linear streaming protocols, legal token..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

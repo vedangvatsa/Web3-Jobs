@@ -1,7 +1,7 @@
 ---
 title: Judge acquits Peraire-Bueno brothers in $25 million Ethereum MEV case
 ogTitle: "JUDGE ACQUITS PERAIRE-BUENO BROTHERS IN $25M ETHEREUM MEV CASE"
-description: A federal judge acquitted Anton and James Peraire-Bueno of wire fraud and money laundering charges on Nov. 16, 2026, finding prosecutors never proved a material misrepresentation in their 2023 exploit of sandwich-trading bots.
+description: "A federal judge acquitted Anton and James Peraire-Bueno of wire fraud and money laundering charges on Nov. 16, 2026, finding prosecutors never proved a..."
 image: /images/news/mevacquittal.jpg
 imageCaption: "A federal courthouse and post office. Photo: McGhiever via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mankato%20Federal%20Courthouse%20%26%20Post%20Office.jpg

@@ -3,7 +3,7 @@ title: How to Become a Token Analyst
 ogTitle: "BECOME A TOKEN ANALYST GUIDE"
 image: /images/articles/charts/tokenomics-valuation-framework.svg
 data-ai-hint: token analyst tokenomics crypto research valuation
-description: An empirical thesis and professional guide on becoming a token analyst, auditing tokenomics architectures, calculating fully diluted valuation overhangs, analyzing value capture sinks, and mapping on-chain liquidity distributions.
+description: "An empirical thesis and professional guide on becoming a token analyst, auditing tokenomics architectures, calculating fully diluted valuation overhangs,..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

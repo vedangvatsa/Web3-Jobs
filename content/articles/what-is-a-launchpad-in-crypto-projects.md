@@ -3,8 +3,7 @@ title: What Is a Launchpad in Crypto Projects
 ogTitle: "LAUNCHPAD IN CRYPTO PROJECTS EXPLAINED"
 image: /images/nasa-1lfI7wkGWZ4-unsplash.jpg
 data-ai-hint: rocket launch crypto
-description: >-
-  An in-depth technical and financial analysis of crypto launchpads, Initial DEX Offerings (IDOs), tiered staking mechanisms, smart contract vesting vaults, and project due diligence.
+description: "An in-depth technical and financial analysis of crypto launchpads, Initial DEX Offerings (IDOs), tiered staking mechanisms, smart contract vesting vaults,..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

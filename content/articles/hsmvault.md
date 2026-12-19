@@ -1,10 +1,7 @@
 ---
 title: Blockstream Launches Offline Bitcoin Custody System Built With Thales
 ogTitle: "BLOCKSTREAM LAUNCHES OFFLINE BITCOIN CUSTODY SYSTEM BUILT WITH THALES"
-description: >-
-  Blockstream's institutional custody product pairs Thales hardware security modules
-  with the company's Secure-MPC signing, keeping keys and key shares inside dedicated
-  hardware for banks, prime brokers and other professional clients.
+description: "Blockstream's institutional custody product pairs Thales hardware security modules with the company's Secure-MPC signing, keeping keys and key shares inside..."
 image: /images/news/hsmvault.jpg
 imageCaption: "Adam Back in 2014. Photo: Joi Ito via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Adam_Back_2014.jpg

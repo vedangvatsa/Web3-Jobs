@@ -1,7 +1,7 @@
 ---
 title: Bitcoin Mining Difficulty Falls 7.18% at December Retarget
 ogTitle: "BITCOIN MINING DIFFICULTY FALLS 7.18% AT DECEMBER RETARGET"
-description: Bitcoin's mining difficulty dropped 7.18% to 134.68 trillion at block 979,776 on December 12, 2026, reversing November's increase while hashprice hovered at record lows for miners.
+description: "Bitcoin's mining difficulty dropped 7.18% to 134.68 trillion at block 979,776 on December 12, 2026, reversing November's increase while hashprice hovered at..."
 image: /images/news/difficultycut.jpg
 imageCaption: "The Argo Blockchain Mirabel mining facility in Quebec. Photo: MikeBogosian via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo%20Blockchain%20Mirabel%20Facility.jpg

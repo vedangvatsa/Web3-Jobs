@@ -1,7 +1,7 @@
 ---
 title: Thailand SEC has received no crypto ETF applications
 ogTitle: "THAILAND SEC HAS RECEIVED NO CRYPTO ETF APPLICATIONS"
-description: Thailand's markets regulator says several asset managers have consulted it about spot crypto ETFs but none has filed an application, and it cannot confirm a 2026 launch.
+description: "Thailand's markets regulator says several asset managers have consulted it about spot crypto ETFs but none has filed an application, and it cannot confirm a..."
 image: /images/news/thailandapplicants.jpg
 imageCaption: "Thailand SEC secretary-general Rapee Sucharitakul keynotes an event. Photo: Richter Frank-Jurgen via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Rapee_Sucharitakul,_Secretary-General,_Securities_and_Exchange_Commission,_Thailand,_keynoting_the_event_(30571350353).jpg

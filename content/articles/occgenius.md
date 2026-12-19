@@ -1,7 +1,7 @@
 ---
 title: OCC finalizes GENIUS Act stablecoin rules ahead of January deadline
 ogTitle: "OCC FINALIZES GENIUS ACT STABLECOIN RULES"
-description: The OCC issued its final rule implementing the GENIUS Act on Oct. 21, setting reserve, redemption, and risk standards for payment stablecoin issuers under its jurisdiction before the law takes effect on Jan. 18, 2027.
+description: "The OCC issued its final rule implementing the GENIUS Act on Oct. 21, setting reserve, redemption, and risk standards for payment stablecoin issuers under..."
 image: /images/news/occgenius.jpg
 imageCaption: "Office of the Comptroller of the Currency headquarters sign in Washington, D.C. Photo: Matthew Bisanz via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Comptroller_of_the_Currency_HQ_sign_by_Matthew_Bisanz.jpg

@@ -2,10 +2,7 @@
 title: Glossary of Web3 Terms
 ogTitle: "GLOSSARY OF WEB3 TERMS - 65 DEFINITIONS FOR JOBS AND INTERVIEWS"
 image: 'https://images.unsplash.com/photo-1639762681057-408e52192e55?q=80&w=1080'
-description: >-
-  Plain definitions for 65 Web3 terms you will see in job listings, whitepapers,
-  and interviews - from blockchain and smart contracts to rollups, wallets, and
-  token standards - with examples and what hiring managers actually test.
+description: "Plain definitions for 65 Web3 terms you will see in job listings, whitepapers, and interviews - from blockchain and smart contracts to rollups, wallets, and..."
 category: Industry Insights
 data-ai-hint: blockchain glossary
 publishedDate: '2026-03-11'

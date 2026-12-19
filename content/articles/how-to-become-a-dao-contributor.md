@@ -3,8 +3,7 @@ title: "How to Contribute to a DAO and Get Paid"
 ogTitle: "CONTRIBUTE TO A DAO AND GET PAID GUIDE"
 image: /images/articles/charts/dao-contributor-funnel.svg
 data-ai-hint: dao crypto contributor compensation bounties
-description: >-
-  A practical manual for earning in decentralized organizations: finding bounties, submitting governance proposals, navigating streaming payroll, and managing self-custody taxes.
+description: "A practical manual for earning in decentralized organizations: finding bounties, submitting governance proposals, navigating streaming payroll, and managing..."
 category: Career Guides
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

@@ -1,7 +1,7 @@
 ---
 title: Luxor Raises $16 Million to Expand AI Compute Business
 ogTitle: "LUXOR RAISES $16 MILLION TO EXPAND AI COMPUTE BUSINESS"
-description: Bitcoin mining firm Luxor closed a $16 million strategic round led by CMT Digital to scale its agentic cloud platform, hardware brokerage and compute derivatives desk.
+description: "Bitcoin mining firm Luxor closed a $16 million strategic round led by CMT Digital to scale its agentic cloud platform, hardware brokerage and compute..."
 image: /images/news/luxorai.jpg
 imageCaption: "Racks of Bitcoin mining machines at a facility operated by Argo Blockchain in Mirabel, Canada. Photo: MikeBogosian via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo_Blockchain_Mirabel_Facility.jpg

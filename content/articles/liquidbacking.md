@@ -1,7 +1,7 @@
 ---
 title: Liquid Network restores full bitcoin backing two months after exploit
 ogTitle: "LIQUID NETWORK RESTORES FULL BITCOIN BACKING TWO MONTHS AFTER EXPLOIT"
-description: The Liquid Federation said its bitcoin reserves now back every LBTC one for one, closing the roughly 600 BTC shortfall left by the September exploit, while direct federation peg-outs stay restricted.
+description: "The Liquid Federation said its bitcoin reserves now back every LBTC one for one, closing the roughly 600 BTC shortfall left by the September exploit, while..."
 image: /images/news/liquidbacking.jpg
 imageCaption: "Blockstream CEO Adam Back. Photo: Joi Ito via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Adam%20Back%202014.jpg

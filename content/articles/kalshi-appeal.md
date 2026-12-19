@@ -1,7 +1,7 @@
 ---
 title: Kalshi Loses Sixth Circuit Appeal Over Sports Contracts
 ogTitle: "KALSHI LOSES SIXTH CIRCUIT APPEAL OVER SPORTS CONTRACTS"
-description: The Sixth Circuit ruled Kalshi failed to show its sports-event contracts are swaps, letting Ohio and Tennessee enforce their gambling laws against the prediction market.
+description: "The Sixth Circuit ruled Kalshi failed to show its sports-event contracts are swaps, letting Ohio and Tennessee enforce their gambling laws against the..."
 image: /images/news/kalshi-appeal.jpg
 imageCaption: "The Potter Stewart U.S. Courthouse in Cincinnati, Ohio. Photo: U.S. National Institute for Occupational Safety and Health via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Potter%20Stewart%20United%20States%20Courthouse%201979.png

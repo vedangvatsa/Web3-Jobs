@@ -1,7 +1,7 @@
 ---
 title: Tether blacklists four THORChain vaults, then reverses within hours
 ogTitle: "TETHER BLACKLISTS FOUR THORCHAIN VAULTS, THEN REVERSES"
-description: Tether blacklisted four THORChain Tron vaults holding about 1.45 million USDT on Oct. 9, freezing most of the protocol's Tron funds for about two hours before lifting the block with balances intact and swaps resuming.
+description: "Tether blacklisted four THORChain Tron vaults holding about 1.45 million USDT on Oct. 9, freezing most of the protocol's Tron funds for about two hours..."
 image: /images/news/thorchain-freeze.jpg
 imageCaption: "A bitcoin ATM in Prague. Photo: Perituss via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_Prague.jpg

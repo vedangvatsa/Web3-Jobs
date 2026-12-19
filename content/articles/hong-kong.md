@@ -1,7 +1,7 @@
 ---
 title: Hong Kong Plans 2026 Bill for Four Virtual Asset Licenses
 ogTitle: "HONG KONG PLANS 2026 BILL FOR FOUR VIRTUAL ASSET LICENSES"
-description: Hong Kong's treasury chief said on Oct 5 the government will submit a bill this year to license virtual asset trading, custody, advisory and management services.
+description: "Hong Kong's treasury chief said on Oct 5 the government will submit a bill this year to license virtual asset trading, custody, advisory and management..."
 image: /images/news/hong-kong.jpg
 category: News
 data-ai-hint: hong kong harbour at night

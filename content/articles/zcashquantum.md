@@ -1,7 +1,7 @@
 ---
 title: Zcash builder Zakura proposes per-swap keys to close a quantum privacy gap
 ogTitle: "ZCASH BUILDER ZAKURA PROPOSES PER-SWAP KEYS TO CLOSE A QUANTUM PRIVACY GAP"
-description: Zakura published a design giving each shielded Zcash address posted during a NEAR Intents swap its own viewing key, limiting what a future quantum computer could link.
+description: "Zakura published a design giving each shielded Zcash address posted during a NEAR Intents swap its own viewing key, limiting what a future quantum computer..."
 image: /images/news/zcashquantum.jpg
 imageCaption: "A quantum computer laboratory at Chalmers University of Technology in 2017. Photo: Anita Fors via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers%202017.jpg

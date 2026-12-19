@@ -1,7 +1,7 @@
 ---
 title: Robinhood wins Dubai license for 2027 Middle East launch
 ogTitle: "ROBINHOOD WINS DUBAI LICENSE FOR 2027 LAUNCH"
-description: Robinhood received DFSA authorization on Oct. 22 to offer trading and custody across 10 asset classes from a Dubai International Financial Centre headquarters, with a launch planned for 2027.
+description: "Robinhood received DFSA authorization on Oct. 22 to offer trading and custody across 10 asset classes from a Dubai International Financial Centre..."
 image: /images/news/robinhooddubai.jpg
 imageCaption: "The Dubai skyline along the city's waterfront. Photo: Robert Bock via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dubai%20skyline%20unsplash.jpg

@@ -1,7 +1,7 @@
 ---
 title: Decrypt Money Account adds confidential transfers through Helius privacy rings
 ogTitle: "DECRYPT MONEY ACCOUNT ADDS CONFIDENTIAL TRANSFERS THROUGH HELIUS PRIVACY RINGS"
-description: Helius launched Solana Privacy Rings on mainnet Nov. 10 and integrated them with the Decrypt Money Account, hiding transfer amounts while wallet addresses stay visible.
+description: "Helius launched Solana Privacy Rings on mainnet Nov. 10 and integrated them with the Decrypt Money Account, hiding transfer amounts while wallet addresses..."
 image: /images/news/heliusmoney.jpg
 imageCaption: "Servers at the Wikimedia Foundation data center. Photo: Victorgrigas via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Wikimedia%20Foundation%20Servers-8055%2013.jpg

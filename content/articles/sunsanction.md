@@ -1,10 +1,7 @@
 ---
 title: Justin Sun Seeks $264,000 in Sanctions Over World Liberty's UAE Disclosure
 ogTitle: "JUSTIN SUN SEEKS $264,000 IN SANCTIONS OVER WORLD LIBERTY'S UAE DISCLOSURE"
-description: >-
-  Tron founder Justin Sun asked a federal court to sanction World Liberty Financial
-  and its lawyers over an ownership disclosure that added United Arab Emirates citizenship
-  months into litigation, seeking $263,821.20 with a hearing set for Dec. 10.
+description: "Tron founder Justin Sun asked a federal court to sanction World Liberty Financial and its lawyers over an ownership disclosure that added United Arab..."
 image: /images/news/sunsanction.jpg
 imageCaption: "TRON founder Justin Sun in an August 2023 headshot. Photo: MelfarraTron via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Justin_Sun-1_(cropped).jpg

@@ -1,10 +1,7 @@
 ---
 title: BlackRock Ether Staking ETF Extends Inflow Run to 20 Days
 ogTitle: "BLACKROCK ETHER STAKING ETF EXTENDS INFLOW RUN TO 20 DAYS"
-description: >-
-  BlackRock's ETHB has drawn $307.72 million across 20 trading days without a
-  single outflow day as its assets pass $1 billion, while the larger ETHA still
-  leads ether ETF demand.
+description: "BlackRock's ETHB has drawn $307.72 million across 20 trading days without a single outflow day as its assets pass $1 billion, while the larger ETHA still..."
 image: /images/news/ether-staking.webp
 imageCaption: "50 Hudson Yards, Manhattan, headquarters of BlackRock. Photo: Dazzling4 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:50_Hudson_Yards.png

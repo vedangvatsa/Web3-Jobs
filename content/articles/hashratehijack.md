@@ -1,7 +1,7 @@
 ---
 title: Braiins Says Bitcoin Mining Hijacks Hit More Than 1,000 Sites at Once
 ogTitle: "BRAIINS SAYS BITCOIN MINING HIJACKS HIT MORE THAN 1,000 SITES AT ONCE"
-description: Bitcoin mining pool Braiins reported that attackers rerouted traffic to unsecured mining connections in 24 incidents between Nov. 7 and Nov. 20, with four episodes on Nov. 20 each affecting 1,050 to 1,600 sites.
+description: "Bitcoin mining pool Braiins reported that attackers rerouted traffic to unsecured mining connections in 24 incidents between Nov. 7 and Nov. 20, with four..."
 image: /images/news/hashratehijack.jpg
 imageCaption: "A Bitcoin mining rig with four cooling fans. Photo: Xiangfu via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Icarus_Bitcoin_Mining_rig.jpg

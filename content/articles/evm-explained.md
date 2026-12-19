@@ -3,11 +3,7 @@ title: The Ethereum Virtual Machine
 ogTitle: "WHAT THE ETHEREUM VIRTUAL MACHINE IS AND HOW IT WORKS"
 image: /images/zhenyu-luo-kE0JmtbvXxM-unsplash.webp
 data-ai-hint: ethereum virtual machine
-description: >-
-  The Ethereum Virtual Machine is the sandboxed runtime that executes smart
-  contract bytecode on Ethereum and every EVM-compatible chain. Learn how its
-  stack, memory, storage, gas metering and determinism work, where it helps,
-  where it costs, and how to build with it.
+description: "The Ethereum Virtual Machine is the sandboxed runtime that executes smart contract bytecode on Ethereum and every EVM-compatible chain. Learn how its stack,..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

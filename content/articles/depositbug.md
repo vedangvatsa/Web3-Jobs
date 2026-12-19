@@ -1,7 +1,7 @@
 ---
 title: Ethereum Merges Fix for Glamsterdam Staking Deposit Bug
 ogTitle: "ETHEREUM MERGES FIX FOR GLAMSTERDAM STAKING DEPOSIT BUG"
-description: Developers merged a consensus-specs change on Oct. 26 that stops builder deposits from capturing ETH meant for new validators under the coming Glamsterdam upgrade.
+description: "Developers merged a consensus-specs change on Oct. 26 that stops builder deposits from capturing ETH meant for new validators under the coming Glamsterdam..."
 image: /images/news/depositbug.jpg
 imageCaption: "Ethereum co-founder Vitalik Buterin at TechCrunch Disrupt London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg

@@ -1,7 +1,7 @@
 ---
 title: Justice Department files to forfeit $1.1B in USDC from Binance hack
 ogTitle: "DOJ FILES TO FORFEIT $1.1B IN USDC FROM BINANCE HACK"
-description: The Justice Department filed a civil forfeiture action on Nov 23 for over $1.1 billion in USDC tied to the October Binance theft, with Circle agreeing to mint replacement tokens if a court orders forfeiture.
+description: "The Justice Department filed a civil forfeiture action on Nov 23 for over $1.1 billion in USDC tied to the October Binance theft, with Circle agreeing to..."
 image: /images/news/usdcforfeit.jpg
 imageCaption: "The United States Department of Justice headquarters in Washington. Photo: Sebmol via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:U.S.%20Department%20of%20Justice%20headquarters%2C%20August%2012%2C%202006.jpg

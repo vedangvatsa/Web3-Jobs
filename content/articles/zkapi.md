@@ -1,7 +1,7 @@
 ---
 title: Ethereum Foundation launches zkAPI private metered credits on mainnet
 ogTitle: "ETHEREUM FOUNDATION LAUNCHES ZKAPI PRIVATE METERED CREDITS ON MAINNET"
-description: The Ethereum Foundation said on Oct. 1, 2026 that zkAPI, a zero-knowledge system for paying metered APIs without linking requests to payer identity, is live on Ethereum mainnet.
+description: "The Ethereum Foundation said on Oct. 1, 2026 that zkAPI, a zero-knowledge system for paying metered APIs without linking requests to payer identity, is live..."
 image: /images/news/zkapi.jpg
 imageCaption: "Ethereum price chart. Photo: Wikideas1 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ethereum%20price.webp

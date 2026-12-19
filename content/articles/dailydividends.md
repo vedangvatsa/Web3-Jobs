@@ -1,7 +1,7 @@
 ---
 title: Strategy shareholders approve daily dividends on four preferred stocks
 ogTitle: "STRATEGY SHAREHOLDERS APPROVE DAILY DIVIDENDS ON FOUR PREFERRED STOCKS"
-description: Strategy shareholders voted on Oct. 28 to let STRF, STRC, STRK and STRD accrue dividends every calendar day, with payments on business days starting in November.
+description: "Strategy shareholders voted on Oct. 28 to let STRF, STRC, STRK and STRD accrue dividends every calendar day, with payments on business days starting in..."
 image: /images/news/dailydividends.jpg
 imageCaption: "Aerial view of Tysons Corner, Virginia, the address listed on Strategy's Form 8-K. Photo: La Citta Vita via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Tysons_Corner,_Virginia_2010.jpg

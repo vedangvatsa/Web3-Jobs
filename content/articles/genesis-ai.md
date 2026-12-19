@@ -1,7 +1,7 @@
 ---
 title: SWI raises $894 million to turn former FTX miner toward AI
 ogTitle: "SWI RAISES $894 MILLION TO TURN FORMER FTX MINER TOWARD AI"
-description: SWI Group raised 800 million euros from institutional investors at a 6.1 billion euro valuation and plans to repurpose Genesis Digital Assets sites in the US and Sweden for AI computing.
+description: "SWI Group raised 800 million euros from institutional investors at a 6.1 billion euro valuation and plans to repurpose Genesis Digital Assets sites in the..."
 image: /images/news/genesis-ai.jpg
 imageCaption: "A data center hallway with server cabinets. Photo: GAP via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Suite_Hallway.jpg

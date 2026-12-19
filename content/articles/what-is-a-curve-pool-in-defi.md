@@ -2,7 +2,7 @@
 title: What Is a Curve Pool in DeFi
 ogTitle: "CURVE POOL IN DEFI AND HOW DOES IT WORK EXPLAINED"
 image: /images/articles/charts/curveswap-invariant-curve.svg
-description: A comprehensive mathematical analysis of Curve Finance, exploring the StableSwap invariant, amplification coefficient A, CryptoSwap dynamic pegs, veCRV tokenomics, and depeg dynamics.
+description: "A comprehensive mathematical analysis of Curve Finance, exploring the StableSwap invariant, amplification coefficient A, CryptoSwap dynamic pegs, veCRV..."
 category: Educational
 publishedDate: "2026-03-11"
 lastUpdated: '2026-12-20'

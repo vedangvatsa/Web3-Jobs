@@ -1,10 +1,7 @@
 ---
 title: SEC staff says token buybacks on working networks are not securities promises
 ogTitle: "SEC STAFF SAYS TOKEN BUYBACKS ON WORKING NETWORKS ARE NOT SECURITIES PROMISES"
-description: >-
-  New SEC staff FAQs say announcing a token buyback on a functional network does not
-  amount to promising essential managerial efforts, while the same pitch on an unfinished
-  network could cross the line if sold as yield.
+description: "New SEC staff FAQs say announcing a token buyback on a functional network does not amount to promising essential managerial efforts, while the same pitch on..."
 image: /images/news/sec-buybacks.jpg
 imageCaption: "The U.S. Capitol building in Washington, D.C. Photo: Noclip via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg

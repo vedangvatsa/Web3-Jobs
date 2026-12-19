@@ -3,10 +3,7 @@ title: Sui Blockchain and Developer Ecosystem
 ogTitle: "SUI BLOCKCHAIN TECHNOLOGY AND DEVELOPER ECOSYSTEM"
 image: /images/maxim-hopman-8vn4KvfU640-unsplash.webp
 data-ai-hint: sui blockchain
-description: >-
-  What Sui is, how its object-centric model and Sui Move enable parallel
-  execution, how Mysticeti consensus works, trade-offs versus EVM chains, and
-  how developers build and find work in the ecosystem.
+description: "What Sui is, how its object-centric model and Sui Move enable parallel execution, how Mysticeti consensus works, trade-offs versus EVM chains, and how..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

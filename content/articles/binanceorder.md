@@ -1,7 +1,7 @@
 ---
 title: Binance Says It Won $6.5 Billion Freezing Order From Abu Dhabi Court
 ogTitle: "BINANCE SAYS IT WON $6.5 BILLION FREEZING ORDER FROM ABU DHABI COURT"
-description: Binance disclosed a $6.5 billion worldwide freezing injunction from the ADGM courts to recover assets stolen in its Oct. 29 hack, with notices servable onchain across 26,000 wallets.
+description: "Binance disclosed a $6.5 billion worldwide freezing injunction from the ADGM courts to recover assets stolen in its Oct. 29 hack, with notices servable..."
 image: /images/news/binanceorder.jpg
 category: News
 data-ai-hint: abu dhabi skyline

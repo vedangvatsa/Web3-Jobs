@@ -1,10 +1,7 @@
 ---
 title: Circle Opens Bitcoin-Backed USDC Borrowing in Mint
 ogTitle: "CIRCLE OPENS BITCOIN-BACKED USDC BORROWING IN MINT"
-description: >-
-  Circle says eligible Mint customers can deposit BTC, mint cirBTC, and borrow
-  USDC through third-party lending markets on Arc and Ethereum without selling
-  bitcoin.
+description: "Circle says eligible Mint customers can deposit BTC, mint cirBTC, and borrow USDC through third-party lending markets on Arc and Ethereum without selling..."
 image: /images/news/circle-borrow.webp
 imageCaption: "Bitcoin held near a laptop keyboard. Photo: Nenad Stojkovic via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Child_holding_bitcoin_near_laptop_from_above._(51631979079).jpg

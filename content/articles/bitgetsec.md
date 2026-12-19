@@ -1,10 +1,7 @@
 ---
 title: Thailand SEC Files Criminal Complaint Against Bitget Operator
 ogTitle: "THAILAND SEC FILES CRIMINAL COMPLAINT AGAINST BITGET OPERATOR"
-description: >-
-  Thailand's SEC filed a criminal complaint against BG Limited over unlicensed
-  Bitget trading from 2022 to 2025 and asked the government to block the platform
-  from Dec. 5.
+description: "Thailand's SEC filed a criminal complaint against BG Limited over unlicensed Bitget trading from 2022 to 2025 and asked the government to block the platform..."
 image: /images/news/bitgetsec.jpg
 imageCaption: "Rapee Sucharitakul, Secretary-General of Thailand's Securities and Exchange Commission, speaking at an event. Photo: Richter Frank-Jurgen via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Rapee%20Sucharitakul%2C%20Secretary-General%2C%20Securities%20and%20Exchange%20Commission%2C%20Thailand%2C%20keynoting%20the%20event%20%2830571350353%29.jpg

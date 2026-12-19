@@ -1,7 +1,7 @@
 ---
 title: "Polygon Open Money Stack goes live on Base for USDC payouts"
 ogTitle: "POLYGON OPEN MONEY STACK GOES LIVE ON BASE"
-description: Polygon Labs put its Open Money Stack payments platform on Coinbase's Base network on Dec. 3, letting businesses fund, route and settle cross-border payouts in USDC or local currency through one integration.
+description: "Polygon Labs put its Open Money Stack payments platform on Coinbase's Base network on Dec. 3, letting businesses fund, route and settle cross-border payouts..."
 image: /images/news/omsbase.jpg
 imageCaption: "Tim Draper with Coinbase chief executive Brian Armstrong at a panel in November 2017. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Cryptocurrency%20Cachet%20(38552330941).jpg

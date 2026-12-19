@@ -1,10 +1,7 @@
 ---
 title: Duelbits confirms $7 million hot-wallet hack and extends casino downtime
 ogTitle: "DUELBITS CONFIRMS $7 MILLION HOT-WALLET HACK AND EXTENDS CASINO DOWNTIME"
-description: >-
-  Crypto casino Duelbits confirmed a roughly $7 million hack across several blockchains,
-  took its site offline, and said user funds are safe while it rebuilds deposit and
-  withdrawal systems.
+description: "Crypto casino Duelbits confirmed a roughly $7 million hack across several blockchains, took its site offline, and said user funds are safe while it rebuilds..."
 image: /images/news/duelbits-hack.jpg
 imageCaption: "A roulette wheel in a casino. Duelbits, a crypto casino, lost about $7 million in a hot-wallet breach. Photo: Oniff via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG

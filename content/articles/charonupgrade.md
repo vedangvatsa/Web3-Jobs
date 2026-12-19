@@ -1,7 +1,7 @@
 ---
 title: Obol ships urgent Charon patch after eMudhra certificate compromise
 ogTitle: "OBOL SHIPS URGENT CHARON PATCH AFTER E-MUDHRA COMPROMISE"
-description: Obol released Charon v1.11.2 on Oct. 21, urging mainnet operators to upgrade after the eMudhra certificate authority incident affected Go certificate checks used by the distributed-validator client.
+description: "Obol released Charon v1.11.2 on Oct. 21, urging mainnet operators to upgrade after the eMudhra certificate authority incident affected Go certificate checks..."
 image: /images/news/charonupgrade.jpg
 imageCaption: "Close-up of a physical Ethereum coin resting on fiat coins. Photo: Ivan Radic via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Close-up_of_a_physical_Ethereum_coin_(51002904687).jpg

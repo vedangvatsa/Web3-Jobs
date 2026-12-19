@@ -1,7 +1,7 @@
 ---
 title: Coinbase and Broadridge publish standard for tokenized stock shareholder notices
 ogTitle: "COINBASE AND BROADRIDGE PUBLISH TOKENIZED STOCK NOTICE STANDARD"
-description: Coinbase and Broadridge published a joint open standard on Nov. 16 that gives wallets holding tokenized shares a shared format for shareholder notices, and submitted it for review as an Ethereum Improvement Proposal.
+description: "Coinbase and Broadridge published a joint open standard on Nov. 16 that gives wallets holding tokenized shares a shared format for shareholder notices, and..."
 image: /images/news/onchainrights.jpg
 imageCaption: "Frankfurt Stock Exchange trading floor. Photo: Ank Kumar via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg

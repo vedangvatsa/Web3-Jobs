@@ -3,10 +3,7 @@ title: "What Is a Nonce in Blockchain?"
 ogTitle: "NONCE IN BLOCKCHAIN MINING AND SMART CONTRACTS? EXPLAINED"
 image: /images/articles/charts/blockchain-nonce-mechanics.svg
 data-ai-hint: nonce blockchain mining Proof of Work EVM Ethereum Bitcoin
-description: >-
-  A technical guide to cryptographic nonces. Compare Proof-of-Work mining nonces
-  used in Nakamoto consensus against EVM account nonces used for transaction ordering
-  and replay attack prevention.
+description: "A technical guide to cryptographic nonces. Compare Proof-of-Work mining nonces used in Nakamoto consensus against EVM account nonces used for transaction..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

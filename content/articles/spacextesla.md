@@ -1,7 +1,7 @@
 ---
 title: Tesla and SpaceX explore merger that would unite 30,221 bitcoin
 ogTitle: "TESLA AND SPACEX EXPLORE MERGER WITH 30,221 BTC"
-description: Elon Musk said both boards formed special committees to weigh a SpaceX-Tesla merger that would combine Tesla's 11,509 BTC and SpaceX's 18,712 BTC, about $2.5 billion, onto one balance sheet.
+description: "Elon Musk said both boards formed special committees to weigh a SpaceX-Tesla merger that would combine Tesla's 11,509 BTC and SpaceX's 18,712 BTC, about..."
 image: /images/news/spacextesla.jpg
 imageCaption: "New Tesla vehicles at the factory. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_Teslas_at_the_factory.jpg

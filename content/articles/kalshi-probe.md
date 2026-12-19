@@ -1,7 +1,7 @@
 ---
 title: Kalshi investigates wagers placed before Trump press secretary pick
 ogTitle: "KALSHI INVESTIGATES WAGERS BEFORE PRESS SECRETARY PICK"
-description: Kalshi is investigating at least three small bets placed before Katie Zacharia was named White House press secretary, with a $19 stake set to pay $1,896 and later wagers turning about $80 into thousands, the Wall Street Journal reported.
+description: "Kalshi is investigating at least three small bets placed before Katie Zacharia was named White House press secretary, with a $19 stake set to pay $1,896 and..."
 image: /images/news/kalshi-probe.jpg
 imageCaption: "The White House lawn in Washington. Photo: Daniel Schwen via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:White_House_lawn.jpg

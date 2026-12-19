@@ -1,7 +1,7 @@
 ---
 title: Bank of Korea Sets Out Stablecoin Forex Law Plan in Audit Filing
 ogTitle: "BANK OF KOREA SETS OUT STABLECOIN FOREX LAW PLAN IN AUDIT FILING"
-description: The Bank of Korea told lawmakers on Oct. 22 it will draft a Foreign Exchange Transactions Act amendment this year to regulate stablecoins as a means of payment, while a separate crypto bill and a tax fight move toward year-end.
+description: "The Bank of Korea told lawmakers on Oct. 22 it will draft a Foreign Exchange Transactions Act amendment this year to regulate stablecoins as a means of..."
 image: /images/news/bokforex.jpg
 imageCaption: "A Bank of Korea branch building in Chungbuk, South Korea. Photo: Neoalpha via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:The_Bank_of_Korea_Chungbuk_Branch.jpg

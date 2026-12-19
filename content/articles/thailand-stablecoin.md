@@ -1,10 +1,7 @@
 ---
 title: Thailand Proposes 5 Million Baht Stablecoin Transfer Cap
 ogTitle: "THAILAND PROPOSES 5 MILLION BAHT STABLECOIN TRANSFER CAP"
-description: >-
-  Thailand's SEC board has approved principles capping stablecoin transfers at
-  5 million baht a day and banning third-party wallet movements, with public
-  comments open until Sept. 25.
+description: "Thailand's SEC board has approved principles capping stablecoin transfers at 5 million baht a day and banning third-party wallet movements, with public..."
 image: /images/news/thailand-stablecoin.webp
 imageCaption: "The Grand Palace, Bangkok, at night. Photo: Kevin Poh via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:The_Grand_Palace_@_Bangkok.jpg

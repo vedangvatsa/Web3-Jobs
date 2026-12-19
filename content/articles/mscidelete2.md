@@ -1,7 +1,7 @@
 ---
 title: Strategy leaves MSCI indexes at Monday's close as it buys 1,195 bitcoin
 ogTitle: "STRATEGY LEAVES MSCI INDEXES AT MONDAY'S CLOSE AS IT BUYS 1,195 BITCOIN"
-description: MSCI deleted Strategy's shares from its global benchmarks after the Nov. 30 close, hours after the company disclosed a $71.5 million bitcoin purchase and a $227.1 million preferred-stock buyback.
+description: "MSCI deleted Strategy's shares from its global benchmarks after the Nov. 30 close, hours after the company disclosed a $71.5 million bitcoin purchase and a..."
 image: /images/news/mscidelete2.jpg
 imageCaption: "The New York Stock Exchange facade on Wall Street. Photo: Arild Vågen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20York%20Stock%20Exchange%20August%202017%2002.jpg

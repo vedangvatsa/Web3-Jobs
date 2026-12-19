@@ -1,7 +1,7 @@
 ---
 title: Zcash Co-Founder Proposes Ending Grants Funding Stream
 ogTitle: "ZCASH CO-FOUNDER PROPOSES ENDING GRANTS FUNDING STREAM"
-description: Sean Bowe's draft ZIP would halt the 8% block-subsidy share flowing to Zcash Community Grants and redirect it to the Network Sustainability Mechanism, citing a treasury near $125 million.
+description: "Sean Bowe's draft ZIP would halt the 8% block-subsidy share flowing to Zcash Community Grants and redirect it to the Network Sustainability Mechanism,..."
 image: /images/news/zcgstream.jpg
 imageCaption: "Zooko Wilcox-O'Hearn speaking at the 34th Chaos Communication Congress in Leipzig. Photo: Tobias Klenze via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2017-12-29_Zooko_Wilcox-O%27Hearn_8102.jpg

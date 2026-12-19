@@ -3,7 +3,7 @@ title: How to Negotiate Your Web3 Salary
 ogTitle: "NEGOTIATE YOUR WEB3 SALARY AND COMPENSATION PACKAGE GUIDE"
 image: /images/articles/charts/salary-negotiation-framework.svg
 data-ai-hint: web3 salary negotiation token compensation equity vesting
-description: An empirical thesis and strategic negotiation guide for evaluating Web3 compensation packages, structuring fiat and stablecoin base salaries, valuing token grants, and auditing vesting clauses.
+description: "An empirical thesis and strategic negotiation guide for evaluating Web3 compensation packages, structuring fiat and stablecoin base salaries, valuing token..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

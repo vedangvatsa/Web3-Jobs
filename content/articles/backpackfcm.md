@@ -1,7 +1,7 @@
 ---
 title: Backpack gets NFA approval, completing its US licensing stack for leveraged perps
 ogTitle: "BACKPACK GETS NFA FCM APPROVAL, COMPLETING US STACK"
-description: Backpack said the National Futures Association approved it to operate as a futures commission merchant, the third US approval in a week and the last piece for its planned leveraged perpetual futures launch.
+description: "Backpack said the National Futures Association approved it to operate as a futures commission merchant, the third US approval in a week and the last piece..."
 image: /images/news/backpackfcm.jpg
 imageCaption: "Traders at a commodities futures trading floor. Photo: Lars Plougmann via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Commodities_futures_trading_(2535018248).jpg

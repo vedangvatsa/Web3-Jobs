@@ -1,10 +1,7 @@
 ---
 title: How to Return to Work After a Career Break
 ogTitle: "RETURN TO WORK AFTER A CAREER BREAK GUIDE"
-description: >-
-  Returning to the workforce after a career break can be intimidating. This
-  guide provides actionable steps to help you work through your job search with
-  confidence.
+description: "Returning to the workforce after a career break can be intimidating. This guide provides actionable steps to help you work through your job search with..."
 data-ai-hint: return to office
 category: Career Guides
 publishedDate: '2026-03-11'

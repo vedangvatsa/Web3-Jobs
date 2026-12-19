@@ -1,7 +1,7 @@
 ---
 title: Lighter restores withdrawals and recovers $5 million after $10.4 million exploit
 ogTitle: "LIGHTER RESTORES WITHDRAWALS AND RECOVERS $5 MILLION AFTER $10.4 MILLION EXPLOIT"
-description: A compromised trader API key let an attacker pull 10.39 million USDC out of Lighter's Ethereum contract; the DEX paused withdrawals, recovered about $5 million and reopened transfers.
+description: "A compromised trader API key let an attacker pull 10.39 million USDC out of Lighter's Ethereum contract; the DEX paused withdrawals, recovered about $5..."
 image: /images/news/lighterhalt.jpg
 imageCaption: "A data center server hall. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers%20data%20center.jpg

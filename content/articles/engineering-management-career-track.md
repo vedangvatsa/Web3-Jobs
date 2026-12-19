@@ -1,9 +1,7 @@
 ---
 title: 'Engineering Management Career Track'
 ogTitle: "ENGINEERING MANAGEMENT CAREER TRACK"
-description: >-
-  Navigate the transition from individual contributor to engineering manager,
-  understanding leadership skill shifts, team dynamics, and executive career progression.
+description: "Navigate the transition from individual contributor to engineering manager, understanding leadership skill shifts, team dynamics, and executive career..."
 image: /images/shane-rounce-1ZZ96uESRJQ-unsplash.jpg
 data-ai-hint: flowchart diagram
 category: Career Guides

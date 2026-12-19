@@ -1,7 +1,7 @@
 ---
 title: French crypto tax votes wiped out as committee rejects budget revenues
 ogTitle: "FRENCH CRYPTO TAX VOTES WIPED OUT AS BUDGET REJECTED"
-description: France's finance committee adopted a stablecoin-swap tax and an exit tax on large crypto holders for the 2027 budget, then rejected the entire revenue section 31 to 3, forcing backers to retable the amendments for floor debate starting Oct. 13.
+description: "France's finance committee adopted a stablecoin-swap tax and an exit tax on large crypto holders for the 2027 budget, then rejected the entire revenue..."
 image: /images/news/france-taxes.jpg
 imageCaption: "Statue of Michel de l'Hospital outside the Palais Bourbon in Paris, seat of the National Assembly. Photo: DimiTalen via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Michel%20de%20l'Hospital%20statue%2C%20Louis-Pierre%20Deseine%2C%20Palais%20Bourbon%2C%20Paris%2C%202016.jpg

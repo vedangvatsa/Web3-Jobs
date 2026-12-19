@@ -2,10 +2,7 @@
 title: How to Prepare for a Technical Interview
 ogTitle: "PREPARE FOR A TECHNICAL INTERVIEW GUIDE"
 data-ai-hint: technical interview coding whiteboard
-description: >-
-  A practical guide to preparing for technical interviews in 2026, with specific
-  steps for coding rounds, system design, take-home projects, live Solidity
-  challenges, security checks, and behavioral questions.
+description: "A practical guide to preparing for technical interviews in 2026, with specific steps for coding rounds, system design, take-home projects, live Solidity..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

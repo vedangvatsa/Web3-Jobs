@@ -1,11 +1,7 @@
 ---
 title: Tether Reports $1.5 Billion Q3 Operating Profit as Reserve Buffer Nears $8 Billion
 ogTitle: "TETHER REPORTS $1.5B Q3 PROFIT AS BUFFER NEARS $8B"
-description: >-
-  Tether said its Q3 2026 attestation shows $1.5 billion in net operating
-  profit and a reserve buffer of $7.95 billion, up from $4.1 billion at the
-  end of June, with most income coming from US Treasury bills and reverse
-  repurchase agreements.
+description: "Tether said its Q3 2026 attestation shows $1.5 billion in net operating profit and a reserve buffer of $7.95 billion, up from $4.1 billion at the end of..."
 image: /images/news/tetherq3.jpg
 imageCaption: "A 1969 $100,000 US Treasury bill certificate. Photo: JHerbstman via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:1969%20%24100K%20Treasury%20Bill%20(front).jpg

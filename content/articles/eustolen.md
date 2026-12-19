@@ -1,7 +1,7 @@
 ---
 title: Mystery $106 million theft drains EU entity exchange accounts
 ogTitle: "MYSTERY $106 MILLION THEFT DRAINS EU ENTITY EXCHANGE ACCOUNTS"
-description: Onchain investigator ZachXBT said an unnamed European entity lost more than $106 million from centralized exchange accounts on Nov. 1, with the funds run through instant exchanges and Monero.
+description: "Onchain investigator ZachXBT said an unnamed European entity lost more than $106 million from centralized exchange accounts on Nov. 1, with the funds run..."
 image: /images/news/eustolen.jpg
 imageCaption: "European Union flags outside the Berlaymont building in Brussels. Photo: Thijs ter Haar via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:European%20Union%20Flags%202.jpg

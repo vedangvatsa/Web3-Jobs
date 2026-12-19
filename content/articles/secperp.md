@@ -1,7 +1,7 @@
 ---
 title: SEC backs CFTC in court fight over single-stock perpetual futures
 ogTitle: "SEC BACKS CFTC IN COURT FIGHT OVER SINGLE-STOCK PERPETUAL FUTURES"
-description: The SEC filed an amicus brief supporting the CFTC's approval of perpetual futures on single stocks, siding with its sister agency in a suit brought by an industry group that includes Cboe and Citadel Securities.
+description: "The SEC filed an amicus brief supporting the CFTC's approval of perpetual futures on single stocks, siding with its sister agency in a suit brought by an..."
 image: /images/news/secperp.jpg
 imageCaption: "The facade of the U.S. Securities and Exchange Commission headquarters in Washington. Photo: David (dbking) via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.%20Securities%20and%20Exchange%20Commission%20headquarters%2C%20Washington%2C%20D.C.jpg

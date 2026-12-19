@@ -1,7 +1,7 @@
 ---
 title: Twenty One Capital reports $1.09 billion Q3 net income from bitcoin gains
 ogTitle: "TWENTY ONE CAPITAL REPORTS $1.09 BILLION Q3 NET INCOME FROM BITCOIN GAINS"
-description: The Tether-backed company told shareholders nearly all of its third-quarter profit came from fair-value gains on 43,514 BTC, while the 10-Q shows a $186.5 million nine-month loss.
+description: "The Tether-backed company told shareholders nearly all of its third-quarter profit came from fair-value gains on 43,514 BTC, while the 10-Q shows a $186.5..."
 image: /images/news/twentyoneq3.jpg
 imageCaption: "Facade of the U.S. Securities and Exchange Commission headquarters in Washington, D.C. Photo: David (dbking) via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.%20Securities%20and%20Exchange%20Commission%20headquarters%2C%20Washington%2C%20D.C.jpg

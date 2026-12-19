@@ -1,7 +1,7 @@
 ---
 title: Ondo, Binance and Kraken sell tokenized Anthropic exposure ahead of the IPO
 ogTitle: "CRYPTO PLATFORMS SELL TOKENIZED ANTHROPIC BEFORE IPO"
-description: Crypto platforms lined up to sell tokenized Anthropic stock ahead of its Nasdaq debut, with Ondo announcing an ANTon launch, Binance Wallet's 500 million USDC subscription filling early and the IPO priced at $83 a share.
+description: "Crypto platforms lined up to sell tokenized Anthropic stock ahead of its Nasdaq debut, with Ondo announcing an ANTon launch, Binance Wallet's 500 million..."
 image: /images/news/anton.jpg
 imageCaption: "Secretary of State Peter Kyle visits Anthropic in San Francisco. Photo: Department for Science, Innovation and Technology via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg

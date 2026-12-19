@@ -1,7 +1,7 @@
 ---
 title: Community Bankers Sue OCC Over Crypto Trust Bank Charters
 ogTitle: "COMMUNITY BANKERS SUE OCC OVER CRYPTO TRUST CHARTERS"
-description: The Independent Community Bankers of America sued the OCC on Oct. 2, asking a federal court to vacate the rule behind crypto firms' national trust bank charters.
+description: "The Independent Community Bankers of America sued the OCC on Oct. 2, asking a federal court to vacate the rule behind crypto firms' national trust bank..."
 image: /images/news/occ-lawsuit.jpg
 imageCaption: "The U.S. Treasury building in Washington, D.C. Photo: MeanieHyaena via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg

@@ -1,7 +1,7 @@
 ---
 title: Starknet opens vote on becoming an independent layer 1
 ogTitle: "STARKNET OPENS VOTE ON BECOMING AN INDEPENDENT LAYER 1"
-description: Starknet opened a seven-day non-binding poll on Oct. 15 asking STRK holders whether to research becoming an independent post-quantum layer 1, with voting closing Oct. 22.
+description: "Starknet opened a seven-day non-binding poll on Oct. 15 asking STRK holders whether to research becoming an independent post-quantum layer 1, with voting..."
 image: /images/news/starknet-vote.jpg
 imageCaption: "A quantum computer at Chalmers University of Technology. Photo: Anita Fors (Chalmers) via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers%202017.jpg

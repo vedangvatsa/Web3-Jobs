@@ -2,8 +2,7 @@
 title: How to Build Credibility in a New Role
 ogTitle: "BUILD CREDIBILITY IN A NEW ROLE GUIDE"
 image: /images/nasa-1lfI7wkGWZ4-unsplash.jpg
-description: >-
-  A comprehensive guide for Web3 engineers, managers, and specialists on building technical authority, trust, and influence in decentralized and remote organizations.
+description: "A comprehensive guide for Web3 engineers, managers, and specialists on building technical authority, trust, and influence in decentralized and remote..."
 category: Career Guides
 data-ai-hint: building trust
 publishedDate: '2026-03-11'

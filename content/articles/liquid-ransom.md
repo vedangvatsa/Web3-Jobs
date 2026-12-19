@@ -1,9 +1,6 @@
 ---
 title: Liquid Restarts Transactions as Blockstream Declines Ransom Demand
-description: >-
-  Liquid has resumed block production and transactions after an Elements
-  vulnerability created unbacked LBTC, while peg-outs remain suspended and
-  Blockstream says 598.5 BTC is still outstanding.
+description: "Liquid has resumed block production and transactions after an Elements vulnerability created unbacked LBTC, while peg-outs remain suspended and Blockstream..."
 image: /images/news/liquid-ransom.webp
 imageCaption: "Bitcoin mining hardware in a mining farm. Photo: Marko Ahtisaari via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin_mining_farm.jpg

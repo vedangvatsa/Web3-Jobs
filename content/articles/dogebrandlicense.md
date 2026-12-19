@@ -1,7 +1,7 @@
 ---
 title: Dogecoin Foundation ends exclusive House of Doge trademark license
 ogTitle: "DOGECOIN FOUNDATION ENDS HOUSE OF DOGE EXCLUSIVE LICENSE"
-description: The Dogecoin Foundation and House of Doge terminated their exclusive trademark license effective Oct. 19, requiring both companies to rename by Dec. 31 and the subsidiary to pay $400,000.
+description: "The Dogecoin Foundation and House of Doge terminated their exclusive trademark license effective Oct. 19, requiring both companies to rename by Dec. 31 and..."
 image: /images/news/dogebrandlicense.jpg
 imageCaption: "A Dogecoin sticker on a pole in Tokyo. Photo: Syced via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dogecoin%20to%20the%20moon%20sticker%20on%20pole%20in%20Tokyo.jpg

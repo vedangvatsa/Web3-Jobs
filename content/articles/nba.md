@@ -1,7 +1,7 @@
 ---
 title: NBA signs CFTC integrity pact and names Kalshi, Polymarket preferred exchanges
 ogTitle: "NBA SIGNS CFTC INTEGRITY PACT, NAMES KALSHI AND POLYMARKET PREFERRED"
-description: The NBA signed a memorandum of understanding with the CFTC on Oct. 26 and designated Kalshi and Polymarket as its preferred prediction market exchanges while the NFL refuses similar deals.
+description: "The NBA signed a memorandum of understanding with the CFTC on Oct. 26 and designated Kalshi and Polymarket as its preferred prediction market exchanges..."
 image: /images/news/nba.jpg
 imageCaption: "NBA game, Toronto Raptors at the Phoenix Suns, December 2017. Photo: Cltjames via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NBA_basketball,_Raptors_in_Phoenix.jpg

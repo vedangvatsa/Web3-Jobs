@@ -1,7 +1,7 @@
 ---
 title: Strive holds 36,818 bitcoin ahead of $700 million SATS settlement
 ogTitle: "STRIVE HOLDS 36,818 BITCOIN AHEAD OF $700 MILLION SATS SETTLEMENT"
-description: Strive bought 1,223 BTC for about $100 million in the three days to Oct. 16, completing a 4,045 BTC week as its $700 million SATS preferred offering heads to settlement on Oct. 20.
+description: "Strive bought 1,223 BTC for about $100 million in the three days to Oct. 16, completing a 4,045 BTC week as its $700 million SATS preferred offering heads..."
 image: /images/news/strivesats.jpg
 imageCaption: "A Casascius physical bitcoin coin. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

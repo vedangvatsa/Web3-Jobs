@@ -1,7 +1,7 @@
 ---
 title: CFTC reopens probe into whether Polymarket broke its 2022 US-user settlement
 ogTitle: "CFTC REOPENS PROBE INTO POLYMARKET 2022 SETTLEMENT"
-description: The Commodity Futures Trading Commission is again examining whether Polymarket kept US users off its offshore platform, a year after earlier probes closed without charges.
+description: "The Commodity Futures Trading Commission is again examining whether Polymarket kept US users off its offshore platform, a year after earlier probes closed..."
 image: /images/news/cftcprobe.jpg
 imageCaption: "The Commodity Futures Trading Commission building in Washington. Photo: ajay_suresh via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Commodity%20Futures%20Trading%20Commission%20(CFTC)%20(55264578721).jpg

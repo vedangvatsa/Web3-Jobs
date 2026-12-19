@@ -1,7 +1,7 @@
 ---
 title: Rain Files OCC Bid to Charter National Trust Bank for Stablecoin Business
 ogTitle: "RAIN FILES OCC BID TO CHARTER NATIONAL TRUST BANK FOR STABLECOIN BUSINESS"
-description: Rain said on Oct. 5 it applied to the Office of the Comptroller of the Currency to establish Rain National Trust Bank for custody, reserve management and stablecoin issuance.
+description: "Rain said on Oct. 5 it applied to the Office of the Comptroller of the Currency to establish Rain National Trust Bank for custody, reserve management and..."
 image: /images/news/rain-charter.jpg
 imageCaption: "The Manhattan skyline in New York City. Photo: Dmitry Avdeev via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Manhattan%20from%20Weehawken%2C%20NJ.jpg

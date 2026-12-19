@@ -1,10 +1,7 @@
 ---
 title: CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack
 ogTitle: "CZ CITES BILLION-DOLLAR SPACEX STAKE AFTER MUSK HACK JOKES"
-description: >-
-  Changpeng Zhao told Elon Musk that Binance holds more than $1 billion in SPCX
-  shares from its $500 million Twitter investment, while co-founder Yi He said
-  annual revenue covers the $6.3 billion hack losses without selling the stake.
+description: "Changpeng Zhao told Elon Musk that Binance holds more than $1 billion in SPCX shares from its $500 million Twitter investment, while co-founder Yi He said..."
 image: /images/news/spacexstake.jpg
 imageCaption: "Changpeng Zhao at the Vietnam NFT Summit. Photo: Aevozer via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:CZ_at_Vietnam_NFT_Summit.jpg

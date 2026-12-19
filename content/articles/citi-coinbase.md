@@ -1,7 +1,7 @@
 ---
 title: Citi and Coinbase Bring Stablecoin Checkout to Corporate Clients
 ogTitle: "CITI AND COINBASE BRING STABLECOIN CHECKOUT TO CORPORATE CLIENTS"
-description: Citi and Coinbase said on September 28 that merchants using Spring by Citi will accept stablecoins at checkout with automatic fiat settlement, while Coinbase Virtual Accounts will run on Citi banking rails.
+description: "Citi and Coinbase said on September 28 that merchants using Spring by Citi will accept stablecoins at checkout with automatic fiat settlement, while..."
 image: /images/news/citi-coinbase.jpg
 imageCaption: "Citigroup Center in New York. Photo: Kidfly182 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Citigroup_Center_August_2024.jpg

@@ -1,10 +1,7 @@
 ---
 title: 7 Best Web3 Job Boards in 2026
 ogTitle: "7 BEST WEB3 JOB BOARDS FOR CRYPTO CAREERS IN 2026 | WHERE"
-description: >-
-  A recruiter-tested guide to the top channels for finding Web3 roles in 2026.
-  Covers curated boards, major aggregators, VC portfolio hubs, and community
-  hiring channels.
+description: "A recruiter-tested guide to the top channels for finding Web3 roles in 2026. Covers curated boards, major aggregators, VC portfolio hubs, and community..."
 image: /images/bilge-tekin-GiATUqz4NYY-unsplash.jpg
 category: Career Guides
 data-ai-hint: job search

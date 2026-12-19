@@ -1,10 +1,7 @@
 ---
 title: Bitcoin ETFs Draw 999 Million Dollars in Largest Inflow Since October
 ogTitle: "BITCOIN ETFS DRAW 999 MILLION DOLLARS IN LARGEST INFLOW SINCE OCTOBER"
-description: >-
-  United States spot bitcoin ETFs pulled in a net 998.9 million dollars on
-  Sept. 21, the ninth-largest daily intake since launch, led by BlackRock,
-  Ark and Fidelity funds.
+description: "United States spot bitcoin ETFs pulled in a net 998.9 million dollars on Sept. 21, the ninth-largest daily intake since launch, led by BlackRock, Ark and..."
 image: /images/news/etf-inflows.webp
 imageCaption: "Physical bitcoin tokens arranged in rows. Photo: Satheesh Sankaran via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitcoin%20BTC%20Golden%20coins%208K%20wallpaper.jpg

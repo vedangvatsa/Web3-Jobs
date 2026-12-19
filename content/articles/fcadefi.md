@@ -1,7 +1,7 @@
 ---
 title: FCA consults on DeFi operational resilience and perimeter exclusions
 ogTitle: "FCA CONSULTS ON DEFI RESILIENCE AND PERIMETER EXCLUSIONS"
-description: The FCA opened GC26/7 and CP26/36 on Oct. 21, consulting on DeFi operational-resilience guidance and new cryptoasset perimeter exclusions, with both closing Nov. 18 and final guidance due Jan. 2027.
+description: "The FCA opened GC26/7 and CP26/36 on Oct. 21, consulting on DeFi operational-resilience guidance and new cryptoasset perimeter exclusions, with both closing..."
 image: /images/news/fcadefi.jpg
 imageCaption: "The Bank of England on Threadneedle Street in the City of London. Photo: Images George Rex via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bank%20of%20England%20Threadneedle%20St.%20(12565194585).jpg

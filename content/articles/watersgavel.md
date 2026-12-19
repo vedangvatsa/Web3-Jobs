@@ -1,7 +1,7 @@
 ---
 title: Waters wins House Financial Services gavel over Casten, 153-107
 ogTitle: "WATERS WINS HOUSE FINANCIAL SERVICES GAVEL 153-107"
-description: House Democrats elected Maxine Waters to lead the House Financial Services Committee on Dec. 10, putting a longtime crypto skeptic in charge of the panel in the 120th Congress.
+description: "House Democrats elected Maxine Waters to lead the House Financial Services Committee on Dec. 10, putting a longtime crypto skeptic in charge of the panel in..."
 image: /images/news/watersgavel.jpg
 imageCaption: "Rep. Maxine Waters at the U.S. Capitol. Photo: Gage Skidmore via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Maxine%20Waters%20(48010686342).jpg

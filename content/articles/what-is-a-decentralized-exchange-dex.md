@@ -1,10 +1,7 @@
 ---
 title: What Is a Decentralized Exchange (DEX)
 ogTitle: "DECENTRALIZED EXCHANGE (DEX) EXPLAINED"
-description: >-
-  Explore how decentralized exchanges (DEXs) are changing crypto trading by
-  enabling peer-to-peer transactions without intermediaries, and learn how they
-  differ from centralized exchanges.
+description: "Explore how decentralized exchanges (DEXs) are changing crypto trading by enabling peer-to-peer transactions without intermediaries, and learn how they..."
 image: /images/austin-distel-tLZhFRLj6nY-unsplash.jpg
 category: Educational
 data-ai-hint: cryptocurrency exchange

@@ -2,10 +2,7 @@
 title: 'AI-Driven Agency from Automation to Autonomy'
 ogTitle: "AI-DRIVEN AGENCY FROM AUTOMATION TO AUTONOMY"
 image: /images/anton-maksimov-5642-su-MSzGw5V0ui8-unsplash.jpg
-description: >-
-  AI agency is the shift from rule-based automation to systems that perceive,
-  plan, and act with tools. Learn the spectrum, how Web3 changes it, real use
-  cases, risks, and how to build or work with agents.
+description: "AI agency is the shift from rule-based automation to systems that perceive, plan, and act with tools. Learn the spectrum, how Web3 changes it, real use..."
 category: Industry Insights
 data-ai-hint: ai autonomy
 publishedDate: '2026-03-11'

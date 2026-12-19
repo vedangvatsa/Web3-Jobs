@@ -1,7 +1,7 @@
 ---
 title: New York judge denies Novig injunction, rules sports event contracts are not swaps
 ogTitle: "NEW YORK JUDGE DENIES NOVIG INJUNCTION BID"
-description: A federal judge denied Novig's bid to block New York from requiring a gambling license for its sports event contracts, finding at the preliminary-injunction stage that the contracts are likely not swaps under federal law.
+description: "A federal judge denied Novig's bid to block New York from requiring a gambling license for its sports event contracts, finding at the preliminary-injunction..."
 image: /images/news/novigrule.jpg
 imageCaption: "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, where the Southern District of New York sits. Photo: Ken Lund via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Daniel%20Patrick%20Moynihan%20U.S.%20Courthouse%2C%20Manhattan%2C%20New%20York_%287237347688%29.jpg

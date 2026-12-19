@@ -1,7 +1,7 @@
 ---
 title: Drift opens DFX claims with redemptions near one cent per dollar
 ogTitle: "DRIFT OPENS DFX CLAIMS WITH REDEMPTIONS NEAR ONE CENT PER DOLLAR"
-description: The Drift Foundation opened DFX claims and redemptions on Oct. 1 for April exploit victims, with the launch rate near 0.0104 USDT per token against about 299.5 million in verified losses.
+description: "The Drift Foundation opened DFX claims and redemptions on Oct. 1 for April exploit victims, with the launch rate near 0.0104 USDT per token against about..."
 image: /images/news/drift-claims.jpg
 imageCaption: "Rows of servers inside a data center. Photo: Victorgrigas via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Wikimedia%20Foundation%20Servers-8055%2013.jpg

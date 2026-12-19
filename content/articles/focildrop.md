@@ -1,7 +1,7 @@
 ---
 title: "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority"
 ogTitle: "ETHEREUM DROPS FOCIL FROM UPGRADE"
-description: All six execution-client teams backed removing the censorship-resistance feature from the Hegotá upgrade on the Dec. 3 core developers call, with formal sign-off deferred to the consensus layer on Dec. 17.
+description: "All six execution-client teams backed removing the censorship-resistance feature from the Hegotá upgrade on the Dec. 3 core developers call, with formal..."
 image: /images/news/focildrop.jpg
 imageCaption: "A quantum computing keynote at Devcon 18 in February 2023. Photo: Benoît Prieur (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Devcon_18_100%25_quantique_(f%C3%A9vrier_2023)_-_keynote_de_Vivien_Londe_(Microsoft)_-_2.jpg

@@ -1,10 +1,7 @@
 ---
 title: What does Gary Vaynerchuk think about Web3
 ogTitle: "WHAT DOES GARY VAYNERCHUK THINK ABOUT WEB3"
-description: >-
-  Learn about Gary Vaynerchuk's (GaryVee) perspective on Web3 and NFTs. This
-  guide covers his investment thesis, his emphasis on community building, and
-  his brand strategy in crypto.
+description: "Learn about Gary Vaynerchuk's (GaryVee) perspective on Web3 and NFTs. This guide covers his investment thesis, his emphasis on community building, and his..."
 image: /images/zhenyu-luo-kE0JmtbvXxM-unsplash.webp
 category: Industry Insights
 data-ai-hint: man drawing

@@ -1,11 +1,7 @@
 ---
 title: House Oversight Chair Opens Investigation of Delaware Plan for AI-Run Companies
 ogTitle: "OVERSIGHT CHAIR OPENS PROBE OF DELAWARE AI-RUN COMPANY PLAN"
-description: >-
-  Rep. James Comer asked Delaware's governor for documents on the state's
-  proposed Artificial Intelligence Company structure, warning it could shield
-  AI companies and their investors from liability for harms caused by the
-  agents running the firms.
+description: "Rep. James Comer asked Delaware's governor for documents on the state's proposed Artificial Intelligence Company structure, warning it could shield AI..."
 image: /images/news/comer.jpg
 imageCaption: "Rep. James Comer speaking at the 2025 Conservative Political Action Conference. Photo: Gage Skidmore via Wikimedia Commons (CC BY-SA 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2025_James_Comer_(cropped).jpg

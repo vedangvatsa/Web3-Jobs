@@ -1,7 +1,7 @@
 ---
 title: Binance Files for Brazil License as Product Cuts Take Effect
 ogTitle: "BINANCE FILES FOR BRAZIL LICENSE AS PRODUCT CUTS TAKE EFFECT"
-description: Binance applied to Brazil's central bank on Oct. 23 under its local entity BBrasil, days before an Oct. 30 licensing deadline, while Brazilian users lost eight products and 22 tokens.
+description: "Binance applied to Brazil's central bank on Oct. 23 under its local entity BBrasil, days before an Oct. 30 licensing deadline, while Brazilian users lost..."
 image: /images/news/binancebr.jpg
 imageCaption: "Traders on the floor of the B3 exchange in Sao Paulo, Brazil's main securities market. Photo: Rafael Matsunaga via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sao_Paulo_Stock_Exchange.jpg

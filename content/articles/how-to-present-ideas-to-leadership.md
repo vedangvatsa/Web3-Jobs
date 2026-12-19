@@ -1,10 +1,7 @@
 ---
 title: How to Present Ideas to Leadership
 ogTitle: "PRESENT IDEAS TO LEADERSHIP GUIDE"
-description: >-
-  A practical guide on structuring your presentation, anticipating questions,
-  and communicating with confidence to get buy-in from senior executives for
-  your best ideas.
+description: "A practical guide on structuring your presentation, anticipating questions, and communicating with confidence to get buy-in from senior executives for your..."
 category: Career Guides
 data-ai-hint: business presentation
 publishedDate: '2026-03-11'

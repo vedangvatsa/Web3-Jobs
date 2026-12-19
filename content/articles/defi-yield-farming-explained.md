@@ -3,10 +3,7 @@ title: DeFi Yield Farming
 ogTitle: "DEFI YIELD FARMING EXPLAINED - HOW IT WORKS, YIELDS, AND RISKS"
 image: >-
   https://images.unsplash.com/photo-1518458028785-8fbcd101ebb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmNvbWV8ZW58MHx8fHwxNzU1MDA3MTkxfDA&lib=rb-4.1.0&q=80&w=1080
-description: >-
-  DeFi yield farming is putting crypto to work in lending pools, liquidity
-  pools, and vaults to earn fees and interest. Learn where yield comes from, how
-  APY works, real 2026 return ranges, and the risks to check before you deposit.
+description: "DeFi yield farming is putting crypto to work in lending pools, liquidity pools, and vaults to earn fees and interest. Learn where yield comes from, how APY..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

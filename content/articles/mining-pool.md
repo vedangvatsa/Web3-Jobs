@@ -1,7 +1,7 @@
 ---
 title: Binance to shut mining pool and cloud services on Nov. 10
 ogTitle: "BINANCE TO SHUT MINING POOL AND CLOUD SERVICES ON NOV. 10"
-description: Binance will discontinue Binance Pool, Pool Savings, Cloud Mining and Transaction Accelerator at 07:00 UTC on Nov. 10, giving miners four weeks to move hashrate elsewhere.
+description: "Binance will discontinue Binance Pool, Pool Savings, Cloud Mining and Transaction Accelerator at 07:00 UTC on Nov. 10, giving miners four weeks to move..."
 image: /images/news/mining-pool.jpg
 imageCaption: "A Butterfly Labs bitcoin mining unit. Photo: Joshua Zerlan via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Butterfly_Labs_60GH_Bitcoin_Miner_Single_SC.jpg

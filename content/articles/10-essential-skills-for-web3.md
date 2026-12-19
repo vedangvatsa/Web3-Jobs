@@ -1,10 +1,7 @@
 ---
 title: 10 Essential Web3 Skills for Blockchain Careers
 ogTitle: "10 ESSENTIAL WEB3 SKILLS FOR BLOCKCHAIN CAREERS: DEVELOPER,"
-description: >-
-  A hiring manager breaks down the 10 skills Web3 teams actually test for, from
-  Solidity and viem to tokenomics, DAOs, and on-chain SQL, with tools, interview
-  signals, and trade-offs for each role.
+description: "A hiring manager breaks down the 10 skills Web3 teams actually test for, from Solidity and viem to tokenomics, DAOs, and on-chain SQL, with tools, interview..."
 image: >-
   https://images.unsplash.com/photo-1629721671030-a83edbb11211?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxza2lsbHxlbnwwfHx8fDE3NjE4ODg3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080
 category: Career Guides

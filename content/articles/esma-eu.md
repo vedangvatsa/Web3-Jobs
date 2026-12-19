@@ -1,9 +1,6 @@
 ---
 title: ESMA Sets Out EU Rules and Risks for Prediction Markets
-description: >-
-  ESMA's latest Risk Monitor and July statement say the treatment of event
-  contracts in the EU turns on the contract and can involve financial-services,
-  crypto-asset, or national gambling rules.
+description: "ESMA's latest Risk Monitor and July statement say the treatment of event contracts in the EU turns on the contract and can involve financial-services,..."
 image: /images/news/esma-eu.webp
 imageCaption: "European Commission representation office with EU flags in Paris. Photo: Richardprins via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Representation_Europeenne_Paris.jpg

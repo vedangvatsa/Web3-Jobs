@@ -1,7 +1,7 @@
 ---
 title: Trump names Jay Clayton to lead new Super Intelligence Force on AI
 ogTitle: "TRUMP NAMES JAY CLAYTON TO LEAD NEW SUPER INTELLIGENCE FORCE ON AI"
-description: President Trump announced a Super Intelligence Force on Oct. 4 to coordinate federal AI policy under intelligence chief Jay Clayton, the former SEC chair who sued Ripple in 2020.
+description: "President Trump announced a Super Intelligence Force on Oct. 4 to coordinate federal AI policy under intelligence chief Jay Clayton, the former SEC chair..."
 image: /images/news/clayton-ai.jpg
 imageCaption: "The White House lawn in Washington, D.C. Photo: Daniel Schwen via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:White%20House%20lawn.jpg

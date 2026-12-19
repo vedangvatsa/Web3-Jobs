@@ -1,7 +1,7 @@
 ---
 title: Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package
 ogTitle: "BINANCE HALTS KUCOIN TRANSFERS AFTER EU ADOPTS 22ND RUSSIA SANCTIONS PACKAGE"
-description: Binance said it will stop processing transactions involving KuCoin Global and 15 other platforms, a day after the EU adopted its 22nd Russia sanctions package naming the exchange's operator.
+description: "Binance said it will stop processing transactions involving KuCoin Global and 15 other platforms, a day after the EU adopted its 22nd Russia sanctions..."
 image: /images/news/binancekucoin.jpg
 imageCaption: "The Justus Lipsius building, seat of the Council of the European Union in Brussels. Photo: JLogan via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Justus%20Lipsius%20EU%20Council%20489%20Wide.jpg

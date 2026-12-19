@@ -1,7 +1,7 @@
 ---
 title: Standard Chartered signs definitive agreements to acquire Zodia Custody
 ogTitle: "STANDARD CHARTERED SIGNS DEAL TO ACQUIRE ZODIA"
-description: Standard Chartered signed definitive agreements on Oct. 21 to acquire 100% of Zodia Custody UK Limited and its regulated operating entities in Singapore, Hong Kong, Australia, Luxembourg, and the UAE, subject to regulatory approval.
+description: "Standard Chartered signed definitive agreements on Oct. 21 to acquire 100% of Zodia Custody UK Limited and its regulated operating entities in Singapore,..."
 image: /images/news/zodia.jpg
 imageCaption: "Hong Kong financial district skyline. Zodia operates regulated entities in Hong Kong, Singapore, Australia, Luxembourg, and the UAE. Photo: WiNG via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:HK_Kwun_Tong_223_View_From_Island_East.jpg

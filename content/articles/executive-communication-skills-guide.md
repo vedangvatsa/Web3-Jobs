@@ -1,10 +1,7 @@
 ---
 title: Executive Communication Skills Guide
 ogTitle: "EXECUTIVE COMMUNICATION SKILLS GUIDE"
-description: >-
-  Master the art of executive communication. This guide covers the key
-  principles of clarity, brevity, and context to help you communicate
-  effectively with senior leadership.
+description: "Master the art of executive communication. This guide covers the key principles of clarity, brevity, and context to help you communicate effectively with..."
 category: Career Guides
 data-ai-hint: business meeting
 publishedDate: '2026-03-11'

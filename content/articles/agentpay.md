@@ -1,7 +1,7 @@
 ---
 title: Mastercard opens early access for AI agent payments after pilots
 ogTitle: "MASTERCARD OPENS EARLY ACCESS FOR AI AGENT PAYMENTS AFTER PILOTS"
-description: Mastercard opened early access to Agent Pay for Machines, which lets AI agents buy digital services within human-set budgets after pilots with Coinbase, Base and Cloudflare.
+description: "Mastercard opened early access to Agent Pay for Machines, which lets AI agents buy digital services within human-set budgets after pilots with Coinbase,..."
 image: /images/news/agentpay.jpg
 imageCaption: "Mastercard headquarters at 2000 Purchase Street, Purchase, New York. Photo: USGS (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:2000PurchaseSt-USGS.jpg

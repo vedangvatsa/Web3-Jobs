@@ -3,7 +3,7 @@ title: Core Blockchain Features
 ogTitle: "BLOCKCHAIN CORE FEATURES DECENTRALIZATION IMMUTABILITY"
 image: /images/maxim-hopman-8vn4KvfU640-unsplash.webp
 data-ai-hint: blockchain technology abstract
-description: A comprehensive technical exploration of the core features of blockchain technology—decentralization, cryptographic immutability, public transparency, and smart contract automation.
+description: "A comprehensive technical exploration of the core features of blockchain technology—decentralization, cryptographic immutability, public transparency, and..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

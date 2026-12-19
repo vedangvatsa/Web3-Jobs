@@ -1,7 +1,7 @@
 ---
 title: Deutsche Bank starts crypto custody for institutional clients
 ogTitle: "DEUTSCHE BANK STARTS CRYPTO CUSTODY FOR INSTITUTIONAL CLIENTS"
-description: Germany's largest lender went live with digital asset custody for European corporate and institutional clients, holding Bitcoin, Ether and three stablecoins, and signed a tokenization memo with Deutsche Asset Management.
+description: "Germany's largest lender went live with digital asset custody for European corporate and institutional clients, holding Bitcoin, Ether and three..."
 image: /images/news/dbcustody.jpg
 imageCaption: "The Frankfurt skyline along the Main river. Photo: Christian Wolf via Wikimedia Commons (CC BY-SA 3.0 de)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main_2015.jpg

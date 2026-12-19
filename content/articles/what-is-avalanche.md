@@ -3,7 +3,7 @@ title: "What Is Avalanche?"
 ogTitle: "AVALANCHE? A GUIDE TO THE HIGH-THROUGHPUT BLOCKCHAIN EXPLAINED"
 image: /images/articles/charts/avalanche-multichain-subnets.svg
 data-ai-hint: avalanche avax snowball consensus subnets c-chain p-chain
-description: An empirical technical thesis on Avalanche architecture, exploring metastable Snowball consensus, the Primary Network tri-chain design, custom sovereign Subnets, and Avalanche Warp Messaging.
+description: "An empirical technical thesis on Avalanche architecture, exploring metastable Snowball consensus, the Primary Network tri-chain design, custom sovereign..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

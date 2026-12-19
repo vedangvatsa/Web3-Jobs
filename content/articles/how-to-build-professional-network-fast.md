@@ -1,10 +1,7 @@
 ---
 title: How to Build Professional Network Fast
 ogTitle: "BUILD PROFESSIONAL NETWORK FAST GUIDE"
-description: >-
-  A strategic guide to rapidly building a strong professional network. Learn
-  actionable strategies for both online and in-person networking to accelerate
-  your career growth.
+description: "A strategic guide to rapidly building a strong professional network. Learn actionable strategies for both online and in-person networking to accelerate your..."
 category: Career Guides
 data-ai-hint: people connecting
 publishedDate: '2026-03-11'

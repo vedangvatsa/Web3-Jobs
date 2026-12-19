@@ -1,7 +1,7 @@
 ---
 title: CFTC Approves Backpack's Blockchain-Based Derivatives Exchange and Clearinghouse
 ogTitle: "CFTC APPROVES BACKPACK BLOCKCHAIN DERIVATIVES VENUE"
-description: The CFTC approved Backpack's exchange and clearinghouse registrations on Nov. 16, clearing the crypto venue to plan around-the-clock margined futures for US customers, though the company has not set a launch date.
+description: "The CFTC approved Backpack's exchange and clearinghouse registrations on Nov. 16, clearing the crypto venue to plan around-the-clock margined futures for US..."
 image: /images/news/backpackcftc.jpg
 imageCaption: "A Sentinel-2 satellite image of Washington, DC, where the CFTC is based. Photo: European Space Agency via Wikimedia Commons (CC BY-SA 3.0 IGO)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Washington_DC_ESA385709.jpg

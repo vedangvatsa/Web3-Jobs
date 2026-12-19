@@ -1,7 +1,7 @@
 ---
 title: XRP Ledger lending vote clears threshold, activation eyed Dec. 11
 ogTitle: "XRPL LENDING VOTE CLEARS, DEC. 11 EYED"
-description: Validators approved the XRP Ledger's LendingProtocol amendment with 30 of 35 votes on Nov. 27, starting a 14-day countdown that puts native uncollateralized lending no earlier than Dec. 11 if support holds.
+description: "Validators approved the XRP Ledger's LendingProtocol amendment with 30 of 35 votes on Nov. 27, starting a 14-day countdown that puts native uncollateralized..."
 image: /images/news/xlsvote.jpg
 imageCaption: "Server racks in a data center. XRP Ledger validators must hold support above 80% for two weeks before an amendment activates. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

@@ -1,7 +1,7 @@
 ---
 title: Pots Money IBS exploit drains $5.71M in USDT on BNB Chain
 ogTitle: "POTS MONEY IBS EXPLOIT DRAINS $5.71M IN USDT ON BNB CHAIN"
-description: A privileged governance account minted 1 billion IBS tokens and swapped them into the token's PancakeSwap pool on Nov. 29, pulling out about $5.71 million in USDT, onchain records show.
+description: "A privileged governance account minted 1 billion IBS tokens and swapped them into the token's PancakeSwap pool on Nov. 29, pulling out about $5.71 million..."
 image: /images/news/potsmoney.jpg
 imageCaption: "Binance-branded t-shirt and bag. Photo: Bretwa via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Binance_t-shirt_and_bag_-_2022-07-09.jpg

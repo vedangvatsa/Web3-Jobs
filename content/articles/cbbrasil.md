@@ -1,7 +1,7 @@
 ---
 title: Coinbase Files for Brazil Crypto License Before Central Bank Deadline
 ogTitle: "COINBASE FILES FOR BRAZIL CRYPTO LICENSE"
-description: Coinbase applied to Brazil's central bank on Wednesday under the country's new virtual asset service provider framework, joining Binance and Itau Unibanco in the Oct. 30 filing rush.
+description: "Coinbase applied to Brazil's central bank on Wednesday under the country's new virtual asset service provider framework, joining Binance and Itau Unibanco..."
 image: /images/news/cbbrasil.jpg
 imageCaption: "Headquarters of the Banco Central do Brasil in Brasilia. Photo: Senado Federal via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011634694).jpg

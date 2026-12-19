@@ -1,7 +1,7 @@
 ---
 title: US and CFTC sue Arkansas to stop its case against Kalshi
 ogTitle: "US AND CFTC SUE ARKANSAS TO STOP ITS CASE AGAINST KALSHI"
-description: Federal lawyers asked a judge to bar Arkansas from enforcing state gambling law against Kalshi, arguing the Commodity Exchange Act gives the CFTC exclusive jurisdiction over the exchange's event contracts.
+description: "Federal lawyers asked a judge to bar Arkansas from enforcing state gambling law against Kalshi, arguing the Commodity Exchange Act gives the CFTC exclusive..."
 image: /images/news/arkansaskalshi.jpg
 imageCaption: "United States Bankruptcy Court building for the Eastern and Western Districts of Arkansas in Little Rock. Photo: Kenneth C. Zirkel via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:United%20States%20Bankruptcy%20Court%20for%20the%20Eastern%20and%20Western%20Districts%20of%20Arkansas.jpg

@@ -1,7 +1,7 @@
 ---
 title: SEC staff clears WisdomTree to issue one ETF in traditional and tokenized form
 ogTitle: "SEC STAFF CLEARS WISDOMTREE TO ISSUE ONE ETF IN TRADITIONAL AND TOKENIZED FORM"
-description: SEC Division of Investment Management staff issued a first-of-its-kind no-action letter letting the WisdomTree 500 Digital ETF issue the same fund shares through traditional market plumbing and as blockchain tokens convertible one-for-one.
+description: "SEC Division of Investment Management staff issued a first-of-its-kind no-action letter letting the WisdomTree 500 Digital ETF issue the same fund shares..."
 image: /images/news/wisdomtreeetf.jpg
 imageCaption: "The facade of the U.S. Securities and Exchange Commission headquarters in Washington. Photo: David via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Facade%20of%20the%20U.S.%20Securities%20and%20Exchange%20Commission%20headquarters%2C%20Washington%2C%20D.C.jpg

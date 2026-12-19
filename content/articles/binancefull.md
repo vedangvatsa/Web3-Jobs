@@ -1,7 +1,7 @@
 ---
 title: Binance Says It Has Finished Covering the $6.34 Billion Hack
 ogTitle: "BINANCE SAYS IT HAS FINISHED COVERING THE $6.34 BILLION HACK"
-description: Binance said it replaced all customer tokens drained in the October 29 hack with more than $6.34 billion of company funds, while the DOJ won authority to seize $1.2 billion of the stolen crypto.
+description: "Binance said it replaced all customer tokens drained in the October 29 hack with more than $6.34 billion of company funds, while the DOJ won authority to..."
 image: /images/news/binancefull.jpg
 imageCaption: "Binance CEO Richard Teng at Blockchain Week Istanbul in November 2023. Photo: Binance via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:RichardTeng%20BBW2023%20Istanbul1.jpg

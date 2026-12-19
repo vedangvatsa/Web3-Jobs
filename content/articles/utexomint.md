@@ -1,7 +1,7 @@
 ---
 title: Utexo opens early access to bridged USDT on Bitcoin ahead of Nov. 28 launch
 ogTitle: "UTEXO OPENS EARLY ACCESS TO BRIDGED USDT ON BITCOIN"
-description: Utexo opened its Utexo Mint platform on Oct. 22 so exchanges, wallets and market makers can test bridged USDT on Bitcoin Signet before a public launch scheduled for Nov. 28.
+description: "Utexo opened its Utexo Mint platform on Oct. 22 so exchanges, wallets and market makers can test bridged USDT on Bitcoin Signet before a public launch..."
 image: /images/news/utexomint.jpg
 imageCaption: "A Casascius physical bitcoin coin. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

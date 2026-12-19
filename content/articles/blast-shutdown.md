@@ -1,7 +1,7 @@
 ---
 title: Blast shuts down Ethereum layer 2 as costs exceed revenue
 ogTitle: "BLAST SHUTS DOWN ETHEREUM LAYER 2 AS COSTS EXCEED REVENUE"
-description: Blast said on Oct. 2, 2026 it will wind down its Ethereum layer 2 because operating costs exceed revenue, asking users to withdraw to Ethereum mainnet by Oct. 26.
+description: "Blast said on Oct. 2, 2026 it will wind down its Ethereum layer 2 because operating costs exceed revenue, asking users to withdraw to Ethereum mainnet by..."
 image: /images/news/blast-shutdown.jpg
 imageCaption: "Server racks in a data center. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg

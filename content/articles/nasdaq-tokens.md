@@ -1,9 +1,6 @@
 ---
 title: Nasdaq Invests $100 Million in Payward to Advance Tokenized Equities
-description: >-
-  Nasdaq Ventures agreed to invest $100 million in Payward, the parent company
-  of Kraken, and the companies advanced their collaboration on Nasdaq Equity
-  Tokens with an expected launch in the second quarter of 2027.
+description: "Nasdaq Ventures agreed to invest $100 million in Payward, the parent company of Kraken, and the companies advanced their collaboration on Nasdaq Equity..."
 image: /images/news/nasdaq-tokens.webp
 imageCaption: "Nasdaq MarketSite tower at Times Square at night. Photo: bfishadow via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NASDAQ_stock_market_display.jpg

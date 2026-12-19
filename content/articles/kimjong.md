@@ -1,10 +1,7 @@
 ---
 title: Kim Yo Jong Rejects FBI Blame in the Binance Hack
 ogTitle: "KIM YO JONG REJECTS FBI BLAME IN THE BINANCE HACK"
-description: >-
-  North Korea's Kim Yo Jong denied the FBI's attribution of the $6.3 billion Binance
-  theft in a Nov. 2 KCNA statement, hinting without evidence that Washington could be
-  behind the hack.
+description: "North Korea's Kim Yo Jong denied the FBI's attribution of the $6.3 billion Binance theft in a Nov. 2 KCNA statement, hinting without evidence that..."
 image: /images/news/kimjong.jpg
 imageCaption: "Kim Yo Jong presents photographs to U.S. Secretary of State Mike Pompeo in Pyongyang in May 2018. Photo: U.S. Department of State (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Secretary%20Pompeo%20Receives%20Photos%20from%20Kim%20Yo%20Jong%20in%20Pyongyang%20(31278287498).jpg

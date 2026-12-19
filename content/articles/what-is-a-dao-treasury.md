@@ -3,7 +3,7 @@ title: What Is a DAO Treasury and How is it Managed
 ogTitle: "DAO TREASURY AND HOW IS IT MANAGED EXPLAINED"
 image: /images/articles/charts/dao-treasury-asset-allocation.svg
 data-ai-hint: dao treasury balance sheet safe gnosis timelock governance
-description: An empirical technical thesis on DAO treasury architecture, analyzing balance sheet diversification, multi-signature custody, timelock governance controllers, and risk mitigation against hostile takeovers.
+description: "An empirical technical thesis on DAO treasury architecture, analyzing balance sheet diversification, multi-signature custody, timelock governance..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

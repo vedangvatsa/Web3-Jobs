@@ -1,7 +1,7 @@
 ---
 title: Brooklyn prosecutors dismantle crypto scam aimed at Russian speakers
 ogTitle: "BROOKLYN PROSECUTORS DISMANTLE CRYPTO SCAM"
-description: Brooklyn prosecutors and the FBI seized 241 domains and 112 servers from a crypto investment scam aimed at Russian speakers, with about $300,000 recovered so far.
+description: "Brooklyn prosecutors and the FBI seized 241 domains and 112 servers from a crypto investment scam aimed at Russian speakers, with about $300,000 recovered..."
 image: /images/news/brooklyn.jpg
 imageCaption: "The Brooklyn Bridge at night. Photo: Martin St-Amant via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Pont%20de%20Brooklyn%20de%20nuit%20-%20Octobre%202008%20edit.jpg

@@ -1,7 +1,7 @@
 ---
 title: Four Democratic senators press SEC on illicit finance gaps in its tokenized stock exemption
 ogTitle: "FOUR DEMOCRATIC SENATORS PRESS SEC ON ILLICIT FINANCE GAPS IN ITS TOKENIZED STOCK EXEMPTION"
-description: Senators Alsobrooks, Cortez Masto, Warner and Gallego asked Chairman Paul Atkins 13 questions about AML rules, token-level transfer limits and issuer objections under the Sept. 17 exemption.
+description: "Senators Alsobrooks, Cortez Masto, Warner and Gallego asked Chairman Paul Atkins 13 questions about AML rules, token-level transfer limits and issuer..."
 image: /images/news/tokenizedaml.jpg
 imageCaption: "Senator Angela Alsobrooks with Senator Lisa Blunt Rochester and Senator Laphonza Butler. Photo: Sen. Laphonza Butler via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Angela_Alsobrooks%2C_Lisa_Blunt_Rochester%2C_and_Laphonza_Butler.jpg

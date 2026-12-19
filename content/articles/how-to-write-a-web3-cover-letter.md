@@ -3,10 +3,7 @@ title: How to Write a Web3 Cover Letter
 ogTitle: "WRITE A WEB3 COVER LETTER THAT GETS YOU HIRED GUIDE"
 image: /images/thisisengineering-83udtzyaTS4-unsplash.webp
 data-ai-hint: writing cover letter
-description: >-
-  A practical guide to writing a Web3 cover letter that hiring managers read.
-  Includes structure, Web3-specific examples, proof-of-work tips, and common
-  mistakes to avoid.
+description: "A practical guide to writing a Web3 cover letter that hiring managers read. Includes structure, Web3-specific examples, proof-of-work tips, and common..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

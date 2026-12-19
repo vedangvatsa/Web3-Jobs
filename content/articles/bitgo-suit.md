@@ -1,7 +1,7 @@
 ---
 title: DWF Labs affiliates sue BitGo for $141M over early token sales
 ogTitle: "DWF LABS AFFILIATES SUE BITGO FOR $141M OVER TOKEN SALES"
-description: DWF Maas and Falcon Digital sued BitGo in London's High Court, saying the custodian moved Falcon Finance and ESPORTS tokens to exchanges about two months before the first unlock after buying them at a discount.
+description: "DWF Maas and Falcon Digital sued BitGo in London's High Court, saying the custodian moved Falcon Finance and ESPORTS tokens to exchanges about two months..."
 image: /images/news/bitgo-suit.jpg
 imageCaption: "The Royal Courts of Justice in London, home of the High Court. Photo: David Castor via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg

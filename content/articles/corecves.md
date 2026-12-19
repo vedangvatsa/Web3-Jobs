@@ -1,7 +1,7 @@
 ---
 title: Bitcoin Core discloses three patched security bugs
 ogTitle: "BITCOIN CORE DISCLOSES THREE PATCHED SECURITY BUGS"
-description: Bitcoin Core published advisories for two medium-severity flaws and a high-severity bug that could halt a mining node's block production, all fixed in releases from October 2025.
+description: "Bitcoin Core published advisories for two medium-severity flaws and a high-severity bug that could halt a mining node's block production, all fixed in..."
 image: /images/news/corecves.jpg
 imageCaption: "The Argo Blockchain Mirabel mining facility in Quebec. Photo: MikeBogosian via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Argo_Blockchain_Mirabel_Facility.jpg

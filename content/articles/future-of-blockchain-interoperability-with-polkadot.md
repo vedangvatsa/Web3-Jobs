@@ -3,7 +3,7 @@ title: Blockchain Interoperability and Polkadot
 ogTitle: "THE FUTURE OF BLOCKCHAIN INTEROPERABILITY WITH POLKADOT"
 image: /images/articles/charts/polkadot-relay-parachain-architecture.svg
 data-ai-hint: polkadot substrate parachains agile coretime xcm interoperability
-description: A comprehensive technical thesis on Polkadot 2.0 architecture, exploring the Relay Chain, Substrate Wasm runtimes, Agile Coretime blockspace allocation, XCM cross-consensus messaging, and pooled economic security.
+description: "A comprehensive technical thesis on Polkadot 2.0 architecture, exploring the Relay Chain, Substrate Wasm runtimes, Agile Coretime blockspace allocation, XCM..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

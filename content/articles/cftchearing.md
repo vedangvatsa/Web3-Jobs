@@ -1,7 +1,7 @@
 ---
 title: Senate Agriculture questions Trump's CFTC nominees on prediction markets
 ogTitle: "SENATE AGRICULTURE QUESTIONS TRUMP'S CFTC NOMINEES ON PREDICTION MARKETS"
-description: The Senate Agriculture Committee questioned Nathan Anonick and Matthew Rowland on Nov. 18 about prediction markets, staffing and conflicts, with committee and full Senate votes still ahead.
+description: "The Senate Agriculture Committee questioned Nathan Anonick and Matthew Rowland on Nov. 18 about prediction markets, staffing and conflicts, with committee..."
 image: /images/news/cftchearing.jpg
 imageCaption: "The Dirksen Senate Office Building in Washington, where the committee held the hearing in Room 106. Photo: ajay_suresh via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg

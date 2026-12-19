@@ -1,7 +1,7 @@
 ---
 title: Zcash Advocacy Group Registers Its First Washington Lobbyist Effective October 1
 ogTitle: "ZCASH ADVOCACY GROUP REGISTERS ITS FIRST WASHINGTON LOBBYIST EFFECTIVE OCTOBER 1"
-description: Pretty Good Policy for Zcash filed a lobbying registration effective Oct. 1, 2026 naming executive director Divij Pandya as its sole lobbyist on market-structure and tax measures.
+description: "Pretty Good Policy for Zcash filed a lobbying registration effective Oct. 1, 2026 naming executive director Divij Pandya as its sole lobbyist on..."
 image: /images/news/zcash-lobbyist.jpg
 imageCaption: "East side of the United States Capitol. Photo: Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Capitol%20east%20side.JPG

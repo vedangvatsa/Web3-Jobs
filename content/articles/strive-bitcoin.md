@@ -1,7 +1,7 @@
 ---
 title: Strive adds 3,311 bitcoin for $280 million as warrants near expiry
 ogTitle: "STRIVE ADDS 3,311 BITCOIN FOR $280 MILLION AS WARRANTS NEAR EXPIRY"
-description: Strive disclosed a 3,311 BTC purchase at about $84,500 per coin that lifted holdings to 32,773 BTC, alongside $208 million in warrant exercises and a binding $100 floor for SATA preferred shares.
+description: "Strive disclosed a 3,311 BTC purchase at about $84,500 per coin that lifted holdings to 32,773 BTC, alongside $208 million in warrant exercises and a..."
 image: /images/news/strive-bitcoin.jpg
 imageCaption: "A Casascius physical bitcoin coin. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

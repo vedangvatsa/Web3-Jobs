@@ -1,7 +1,7 @@
 ---
 title: California Bars Public Officials From Issuing Memecoins
 ogTitle: "CALIFORNIA BARS PUBLIC OFFICIALS FROM ISSUING MEMECOINS"
-description: Governor Gavin Newsom signed Assembly Bill 2409 on September 27, barring state and local officials from issuing memecoins and restricting platforms from offering official-linked tokens to Californians from 2027.
+description: "Governor Gavin Newsom signed Assembly Bill 2409 on September 27, barring state and local officials from issuing memecoins and restricting platforms from..."
 image: /images/news/california-memecoins.jpg
 imageCaption: "The California State Capitol in Sacramento, where lawmakers passed Assembly Bill 2409 before sending it to the governor. Photo: Radomianin via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:California%20State%20Capitol%20(top)%2C_NW_view_up.jpg

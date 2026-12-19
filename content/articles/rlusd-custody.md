@@ -1,7 +1,7 @@
 ---
 title: Standard Chartered holds Ripple's RLUSD in Dubai, plans collateral link with LMAX
 ogTitle: "STANDARD CHARTERED HOLDS RIPPLE'S RLUSD, PLANS LMAX COLLATERAL LINK"
-description: Standard Chartered now offers institutional custody of Ripple's RLUSD on the XRP Ledger through its Dubai branch and plans to let clients post the token as trading collateral on LMAX without moving it.
+description: "Standard Chartered now offers institutional custody of Ripple's RLUSD on the XRP Ledger through its Dubai branch and plans to let clients post the token as..."
 image: /images/news/rlusd-custody.jpg
 imageCaption: "London skyline. Photo: Ilya Grigorik via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:London%20Skyline%20(125508655).jpeg

@@ -1,7 +1,7 @@
 ---
 title: StarkWare reports 79% cut in estimated quantum-safe Bitcoin compute cost
 ogTitle: "QUANTUM-SAFE BITCOIN COMPUTE ESTIMATE FALLS 79%"
-description: An open GPU optimization challenge reduced the estimated cost of preparing an experimental Bitcoin transaction to about $67, with production testing and access limits still unresolved.
+description: "An open GPU optimization challenge reduced the estimated cost of preparing an experimental Bitcoin transaction to about $67, with production testing and..."
 image: /images/news/quantum-cost.jpg
 imageCaption: "Nvidia RTX 4090 Founders Edition graphics card and packaging; the challenge benchmarks GPU code on an RTX 4090. Photo: ZMASLO via Wikimedia Commons (CC BY 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NVIDIA%20RTX%204090%20Founders%20Edition%20-%20Verpackung%20(ZMASLO).png

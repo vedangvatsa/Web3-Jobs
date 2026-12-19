@@ -1,7 +1,7 @@
 ---
 title: Franklin Crypto Index ETF to Add HYPE on Dec. 1 Index Rebalance
 ogTitle: "FRANKLIN CRYPTO INDEX ETF TO ADD HYPE ON DEC. 1 INDEX REBALANCE"
-description: Franklin Crypto Trust filed a prospectus supplement saying the EZPZ fund will buy Hyperliquid's HYPE on or about Dec. 1, 2026, when CF Benchmarks adds it to the underlying index.
+description: "Franklin Crypto Trust filed a prospectus supplement saying the EZPZ fund will buy Hyperliquid's HYPE on or about Dec. 1, 2026, when CF Benchmarks adds it to..."
 image: /images/news/franklinhype.jpg
 imageCaption: "One Franklin Parkway, the Philadelphia office tower that houses Franklin Templeton. Photo: Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:One%20Franklin%20Parkway.jpg

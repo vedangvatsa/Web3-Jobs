@@ -1,7 +1,7 @@
 ---
 title: SkyAI sells its entire Solana treasury and offers a $201 million tender
 ogTitle: "SKYAI DUMPS SOL TREASURY, OFFERS TENDER"
-description: Former Sharps Technology sold all its SOL by Oct. 16, holding $223.8 million in cash, and launched a tender offer for up to $201.3 million in shares and warrants at a fixed $3 per share.
+description: "Former Sharps Technology sold all its SOL by Oct. 16, holding $223.8 million in cash, and launched a tender offer for up to $201.3 million in shares and..."
 image: /images/news/skyaitender.jpg
 imageCaption: "A 1913 share certificate. Photo: Aktiebolaget Svenska Kullagerfabriken via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Stock_Certficate_SKF_1913.jpg

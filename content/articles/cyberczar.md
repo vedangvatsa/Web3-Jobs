@@ -1,10 +1,7 @@
 ---
 title: South Korea's president orders a review of a government-wide cybersecurity czar
 ogTitle: "SOUTH KOREA ORDERS REVIEW OF CYBERSECURITY CZAR BODY"
-description: >-
-  President Lee Jae Myung told a Cabinet meeting on Nov. 3 that South Korea should
-  consider a cybersecurity czar agency to coordinate security work split across
-  government, citing the $6.3 billion Binance theft and a wave of domestic breaches.
+description: "President Lee Jae Myung told a Cabinet meeting on Nov. 3 that South Korea should consider a cybersecurity czar agency to coordinate security work split..."
 image: /images/news/cyberczar.jpg
 imageCaption: "Japanese Prime Minister Sanae Takaichi and South Korean President Lee Jae Myung at Horyu-ji in Nara, Japan. Photo: Cabinet Public Affairs Office via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_and_Lee_Jae_Myung_visit_H%C5%8Dry%C5%AB-ji_01.jpg

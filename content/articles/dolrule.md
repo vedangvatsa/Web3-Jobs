@@ -1,10 +1,7 @@
 ---
 title: DOL Final Rule on Crypto in 401(k)s Reaches White House Review
 ogTitle: "DOL FINAL RULE ON CRYPTO IN 401(K)S REACHES WHITE HOUSE REVIEW"
-description: >-
-  A final Department of Labor rule that would give 401(k) fiduciaries a safe
-  harbor for offering crypto and other alternative assets entered White House
-  review on Nov. 5.
+description: "A final Department of Labor rule that would give 401(k) fiduciaries a safe harbor for offering crypto and other alternative assets entered White House..."
 image: /images/news/dolrule.jpg
 imageCaption: "The Frances Perkins Building, headquarters of the U.S. Department of Labor, in Washington, D.C. Photo: US Department of Labor via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Frances%20Perkins%20Building%20of%20the%20United%20States%20Department%20of%20Labor%20in%20Washington%2C%20D.C.%20-%205.jpg

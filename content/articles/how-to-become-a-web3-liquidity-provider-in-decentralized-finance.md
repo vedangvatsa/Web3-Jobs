@@ -1,7 +1,7 @@
 ---
 title: How to Become a Web3 Liquidity Provider
 ogTitle: "TECHNICAL GUIDE TO BECOMING A WEB3 LIQUIDITY PROVIDER AND"
-description: An architecture guide to decentralized liquidity provision, covering automated market maker mechanics, concentrated liquidity math, impermanent loss hedging, smart contract integration, and career pathways.
+description: "An architecture guide to decentralized liquidity provision, covering automated market maker mechanics, concentrated liquidity math, impermanent loss..."
 date: 2026-03-28
 author: Alex Rivera
 tags: DeFi, Liquidity Provision, AMM, Quantitative Finance, Smart Contracts

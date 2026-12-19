@@ -1,7 +1,7 @@
 ---
 title: StarkWare proposes a quantum-safe Starknet L1 vault to replace Ethereum settlement
 ogTitle: "STARKWARE PROPOSES QUANTUM-SAFE STARKNET L1 VAULT"
-description: StarkWare pitched a transfers-only base chain secured by hash functions that would hold STRK and take over settlement from Ethereum, with a holder vote and a first-quarter 2027 mainnet target.
+description: "StarkWare pitched a transfers-only base chain secured by hash functions that would hold STRK and take over settlement from Ethereum, with a holder vote and..."
 image: /images/news/starknetvault.jpg
 imageCaption: "A quantum computer at Chalmers University of Technology in Gothenburg, Sweden, in 2017. Photo: Anita Fors (Chalmers) via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers%202017.jpg

@@ -2,10 +2,7 @@
 title: AI Resume Builder Best Practices Guide
 ogTitle: "AI RESUME BUILDER BEST PRACTICES GUIDE"
 data-ai-hint: robot reviewing document
-description: >-
-  Learn how to use AI resume builders effectively. This guide covers best
-  practices for crafting a compelling resume that gets noticed by both AI
-  screening and human recruiters.
+description: "Learn how to use AI resume builders effectively. This guide covers best practices for crafting a compelling resume that gets noticed by both AI screening..."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

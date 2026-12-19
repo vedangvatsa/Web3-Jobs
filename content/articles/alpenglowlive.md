@@ -1,7 +1,7 @@
 ---
 title: Solana Alpenglow goes live on mainnet, cutting finality to 150 milliseconds
 ogTitle: "SOLANA ALPENGLOW GOES LIVE ON MAINNET"
-description: Alpenglow activated on Solana mainnet-beta at slot 459,653,000 on Oct. 21, replacing TowerBFT and cutting transaction finality from about 12.8 seconds to roughly 150 milliseconds.
+description: "Alpenglow activated on Solana mainnet-beta at slot 459,653,000 on Oct. 21, replacing TowerBFT and cutting transaction finality from about 12.8 seconds to..."
 image: /images/news/alpenglowlive.jpg
 imageCaption: "Physical Solana cryptocurrency tokens. Photo: Clearus via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Solana_cryptocurrency_two.jpg

@@ -1,7 +1,7 @@
 ---
 title: LND merge brings reusable Lightning payment codes closer to release
 ogTitle: "LND MERGE BRINGS REUSABLE LIGHTNING PAYMENT CODES CLOSER TO RELEASE"
-description: LND developers merged BOLT 12 receiving into the main branch on Dec. 9, 2026, letting one reusable offer generate fresh invoices at checkout, though no release ships the change yet.
+description: "LND developers merged BOLT 12 receiving into the main branch on Dec. 9, 2026, letting one reusable offer generate fresh invoices at checkout, though no..."
 image: /images/news/bolt12receive.jpg
 imageCaption: "A customer making a contactless mobile payment at a card terminal. Photo: HLundgaard via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mobile_payment_03.JPG

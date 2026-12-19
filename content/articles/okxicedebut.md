@@ -1,7 +1,7 @@
 ---
 title: OKXICE sets Nov. 23 open for tokenized stock trading
 ogTitle: "OKXICE SETS NOV. 23 OPEN FOR TOKENIZED STOCK TRADING"
-description: The OKX and ICE joint venture will start round-the-clock tokenized stock trading at 9 a.m. ET on Nov. 23 with more than 70 confirmed assets, even as 67 issuers object.
+description: "The OKX and ICE joint venture will start round-the-clock tokenized stock trading at 9 a.m. ET on Nov. 23 with more than 70 confirmed assets, even as 67..."
 image: /images/news/okxicedebut.jpg
 imageCaption: "The advanced trading floor of the New York Stock Exchange. Photo: Asy arch via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:NYSE%20Advanced%20Trading%20Floor.jpg

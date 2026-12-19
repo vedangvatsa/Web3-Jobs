@@ -1,7 +1,7 @@
 ---
 title: Bybit secures full VARA license for spot trading in Dubai
 ogTitle: "BYBIT SECURES FULL VARA LICENSE FOR SPOT TRADING IN DUBAI"
-description: Bybit's Dubai entity holds an active VARA license for exchange services including spot trading, but the company must still complete the regulator's launch process before serving customers.
+description: "Bybit's Dubai entity holds an active VARA license for exchange services including spot trading, but the company must still complete the regulator's launch..."
 image: /images/news/bybitvara.jpg
 imageCaption: "The Dubai skyline. Photo: Robert Bock via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Dubai_skyline_unsplash.jpg

@@ -1,7 +1,7 @@
 ---
 title: B3 and six banks unite to build real-backed Open BRL stablecoin
 ogTitle: "B3 AND SIX BANKS UNITE TO BUILD OPEN BRL STABLECOIN"
-description: Brazil's stock exchange B3 said on Nov. 27 that it is developing Open BRL, a real-backed stablecoin with Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander and XP, with the platform targeted to start operating in the first quarter of 2027.
+description: "Brazil's stock exchange B3 said on Nov. 27 that it is developing Open BRL, a real-backed stablecoin with Bradesco, BTG Pactual, Itaú Unibanco, Safra,..."
 image: /images/news/openbrl.jpg
 imageCaption: "The Sao Paulo Stock Exchange building in Sao Paulo. Photo: Rafael Matsunaga via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sao_Paulo_Stock_Exchange.jpg

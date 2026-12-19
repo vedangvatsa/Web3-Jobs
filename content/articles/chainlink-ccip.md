@@ -1,7 +1,7 @@
 ---
 title: Chainlink Launches CCIP 2.0 With Custom Bridge Checks
 ogTitle: "CHAINLINK LAUNCHES CCIP 2.0 WITH CUSTOM BRIDGE CHECKS"
-description: Chainlink released CCIP 2.0 on September 28, letting institutions run their own cross-chain verifiers or hire providers such as Infosys and Nethermind, five months after the $292 million Kelp DAO bridge hack.
+description: "Chainlink released CCIP 2.0 on September 28, letting institutions run their own cross-chain verifiers or hire providers such as Infosys and Nethermind, five..."
 image: /images/news/chainlink-ccip.jpg
 imageCaption: "Sergey Nazarov, co-founder of Chainlink. Photo: Breadcrumb777 via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sergey_Nazarov_Chainlink.jpg

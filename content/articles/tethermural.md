@@ -1,7 +1,7 @@
 ---
 title: Tether leads $15 million Series A in AI payments startup Mural
 ogTitle: "TETHER LEADS $15M SERIES A IN AI PAYMENTS STARTUP MURAL"
-description: Tether led a $15 million Series A for New York fintech Mural, bringing total funding to $28 million as the company builds accounts and controls for payments by AI agents.
+description: "Tether led a $15 million Series A for New York fintech Mural, bringing total funding to $28 million as the company builds accounts and controls for payments..."
 image: /images/news/tethermural.jpg
 imageCaption: "A payment terminal at a retail counter. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Payment_terminal.jpg

@@ -1,10 +1,7 @@
 ---
 title: North Korean WaterPlum Crew Stole $10.7M in Fake-Job Crypto Raids
 ogTitle: "NORTH KOREAN WATERPLUM CREW STOLE $10.7M IN FAKE-JOB CRYPTO RAIDS"
-description: >-
-  A joint advisory from Japanese, US, Australian and German agencies says
-  North Korea's WaterPlum group hit 30,000 devices and took $10.7 million
-  through bogus recruiter approaches.
+description: "A joint advisory from Japanese, US, Australian and German agencies says North Korea's WaterPlum group hit 30,000 devices and took $10.7 million through..."
 image: /images/news/waterplum.webp
 imageCaption: "Tokyo Metropolitan Police Department headquarters in Tokyo. Photo: っ via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Keishicho.jpg

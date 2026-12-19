@@ -3,8 +3,7 @@ title: Web3 Real Estate Tokenization
 ogTitle: "EXPLORING OPPORTUNITIES IN WEB3 REAL ESTATE TOKENIZATION"
 image: /images/nasa-Q1p7bh3SHj8-unsplash.jpg
 data-ai-hint: real estate tokenization
-description: >-
-  An in-depth technical and legal guide to real-world asset (RWA) real estate tokenization, ERC-3643 smart contracts, SPV legal wrappers, and emerging career opportunities.
+description: "An in-depth technical and legal guide to real-world asset (RWA) real estate tokenization, ERC-3643 smart contracts, SPV legal wrappers, and emerging career..."
 category: Industry Insights
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

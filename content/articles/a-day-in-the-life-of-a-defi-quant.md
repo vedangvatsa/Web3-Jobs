@@ -2,10 +2,7 @@
 title: A Day in the Life of a DeFi Quant
 ogTitle: "A DAY IN THE LIFE OF A DEFI QUANT | $150K-$400K SALARY 2026"
 image: /images/christopher-gower-m_HRfLhgABo-unsplash.jpg
-description: >-
-  What does a DeFi quantitative analyst earning $150K-$400K actually do?
-  Hour-by-hour schedule, core responsibilities, required skills, and how to land
-  this high-paying Web3 role in 2026.
+description: "What does a DeFi quantitative analyst earning $150K-$400K actually do? Hour-by-hour schedule, core responsibilities, required skills, and how to land this..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

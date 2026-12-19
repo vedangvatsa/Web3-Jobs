@@ -1,7 +1,7 @@
 ---
 title: Blumenthal sets Jan. 4 records deadline for Binance, Tether and Trump-linked crypto firms
 ogTitle: "BLUMENTHAL SETS JAN. 4 RECORDS DEADLINE"
-description: The incoming chair of the Senate Permanent Subcommittee on Investigations gave four crypto firms until Jan. 4, 2027, to hand over records, with first production due Nov. 30.
+description: "The incoming chair of the Senate Permanent Subcommittee on Investigations gave four crypto firms until Jan. 4, 2027, to hand over records, with first..."
 image: /images/news/blumenthaldeadline.jpg
 imageCaption: "Senator Richard Blumenthal with Senator Susan Collins in 2023. Photo: Senator Richard Blumenthal Press Office via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Senator%20Richard%20Blumenthal%20with%20Senator%20Susan%20Collins%2C%202023.jpg

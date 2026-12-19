@@ -1,7 +1,7 @@
 ---
 title: Nine public companies block tokenized shares on OKX and ICE venue
 ogTitle: "NINE PUBLIC COMPANIES BLOCK TOKENIZED SHARES ON OKX AND ICE VENUE"
-description: Broadcom, Verizon, UnitedHealth and six other listed companies objected to having their shares traded on OKXICE, the tokenized stock venue planned by OKX and NYSE owner ICE.
+description: "Broadcom, Verizon, UnitedHealth and six other listed companies objected to having their shares traded on OKXICE, the tokenized stock venue planned by OKX..."
 image: /images/news/okxice.jpg
 imageCaption: "The New York Stock Exchange building in 2017. Photo: Arild Vagen via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New%20York%20Stock%20Exchange%20August%202017%2002.jpg

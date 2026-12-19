@@ -1,9 +1,7 @@
 ---
 title: "Moscow Exchange Sets Dec. 1 for Bitcoin, Ether and USDT Trading"
 ogTitle: "MOSCOW EXCHANGE SETS DEC. 1 FOR BITCOIN, ETHER AND USDT TRADING"
-description: >-
-  Moscow Exchange will open Russia's first organized digital currency market on Dec. 1 with bitcoin,
-  ether and USDT, cleared through the National Clearing Center under the country's new crypto law.
+description: "Moscow Exchange will open Russia's first organized digital currency market on Dec. 1 with bitcoin, ether and USDT, cleared through the National Clearing..."
 image: /images/news/moexcrypto.jpg
 imageCaption: "Moscow's international business district. Photo: Dmitry A. Mottl via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Moscow_International_Business_Centre,_Marc_2008.JPG

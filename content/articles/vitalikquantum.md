@@ -1,7 +1,7 @@
 ---
 title: Vitalik Buterin backs leanPCS as the fast route to quantum-safe Ethereum
 ogTitle: "VITALIK BUTERIN BACKS LEANPCS AS THE FAST ROUTE TO QUANTUM-SAFE ETHEREUM"
-description: Buterin reversed his earlier view of leanPCS in an X thread on EIP-8288, the draft that would keep bulky quantum-safe signatures and proofs off Ethereum's blocks.
+description: "Buterin reversed his earlier view of leanPCS in an X thread on EIP-8288, the draft that would keep bulky quantum-safe signatures and proofs off Ethereum's..."
 image: /images/news/vitalikquantum.jpg
 imageCaption: "Vitalik Buterin speaking at TechCrunch London in 2015. Photo: John Phillips via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015.jpg

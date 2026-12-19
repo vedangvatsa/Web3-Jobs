@@ -3,10 +3,7 @@ title: Gas Fees and Optimization on Ethereum
 ogTitle: "UNDERSTANDING GAS FEES AND OPTIMIZATION IN ETHEREUM"
 image: /images/nasa-1lfI7wkGWZ4-unsplash.jpg
 data-ai-hint: ethereum gas fees
-description: >-
-  What gas measures, how EIP-1559 sets base fee and tip, why fees spike, and
-  what users and Solidity developers can do to cut costs - with current numbers
-  and verified EVM costs.
+description: "What gas measures, how EIP-1559 sets base fee and tip, why fees spike, and what users and Solidity developers can do to cut costs - with current numbers and..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

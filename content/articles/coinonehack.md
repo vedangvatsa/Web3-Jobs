@@ -1,7 +1,7 @@
 ---
 title: Coinone warns customers after support contractor breach exposes IDs, passwords
 ogTitle: "COINONE WARNS CUSTOMERS AFTER SUPPORT CONTRACTOR BREACH EXPOSES IDS, PASSWORDS"
-description: The South Korean exchange said an attacker reached its outsourced support provider MetaM on Nov. 12 and may have taken records including passwords, national IDs and wallet addresses.
+description: "The South Korean exchange said an attacker reached its outsourced support provider MetaM on Nov. 12 and may have taken records including passwords, national..."
 image: /images/news/coinonehack.jpg
 imageCaption: "Customer support staff at a call center. Photo: Kellie Walenciak via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Call_center_PV.jpg

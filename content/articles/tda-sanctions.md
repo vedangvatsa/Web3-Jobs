@@ -1,7 +1,7 @@
 ---
 title: US Sanctions Tren de Aragua Network Over ATM Cash Thefts
 ogTitle: "US SANCTIONS TREN DE ARAGUA NETWORK OVER ATM CASH THEFTS"
-description: The Treasury sanctioned 10 people and companies tied to Tren de Aragua, saying an ATM jackpotting crew stole millions from US banks and moved proceeds through Tron wallets.
+description: "The Treasury sanctioned 10 people and companies tied to Tren de Aragua, saying an ATM jackpotting crew stole millions from US banks and moved proceeds..."
 image: /images/news/tda-sanctions.jpg
 imageCaption: "A bank automated teller machine. Photo: Saniboh via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Ashikaga%20Bank%20Automated%20teller%20machine.jpg

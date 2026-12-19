@@ -1,7 +1,7 @@
 ---
 title: India-attributed exchange inflows hit $88.4B as domestic platforms keep 0.7%
 ogTitle: "INDIA-ATTRIBUTED EXCHANGE INFLOWS HIT $88.4B AS DOMESTIC PLATFORMS KEEP 0.7%"
-description: Chainalysis said on Sept. 30, 2026 that India-attributed centralized-exchange inflows reached $88.4 billion in the year to June 2026 while domestic platforms received 0.7% of that value.
+description: "Chainalysis said on Sept. 30, 2026 that India-attributed centralized-exchange inflows reached $88.4 billion in the year to June 2026 while domestic..."
 image: /images/news/india-inflows.jpg
 imageCaption: "Mumbai skyline at night. Photo: Cididity Hat via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mumbai%20Skyline%20at%20Night.jpg

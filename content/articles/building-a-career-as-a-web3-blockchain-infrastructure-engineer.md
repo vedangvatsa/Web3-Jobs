@@ -1,7 +1,7 @@
 ---
 title: Web3 Blockchain Infrastructure Engineer Career
 ogTitle: "BUILDING A CAREER AS A WEB3 BLOCKCHAIN INFRASTRUCTURE ENGINEER"
-description: A technical roadmap and systems architecture guide for blockchain infrastructure engineers, covering RPC node orchestration, validator sentry architecture, NVMe storage optimization, indexer pipelines, and career progression.
+description: "A technical roadmap and systems architecture guide for blockchain infrastructure engineers, covering RPC node orchestration, validator sentry architecture,..."
 date: 2026-03-28
 author: Alex Rivera
 tags: Infrastructure, DevOps, Blockchain Nodes, Kubernetes, RPC Systems

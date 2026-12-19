@@ -3,7 +3,7 @@ title: How to Become a Blockchain Developer
 ogTitle: "BECOME A BLOCKCHAIN DEVELOPER GUIDE"
 image: /images/articles/charts/blockchain-dev-languages.svg
 data-ai-hint: blockchain developer roadmap engineering web3 careers
-description: An empirical thesis and comprehensive roadmap for engineering distributed ledger protocols, smart contract execution systems, cryptographic primitives, and decentralized application infrastructure.
+description: "An empirical thesis and comprehensive roadmap for engineering distributed ledger protocols, smart contract execution systems, cryptographic primitives, and..."
 category: Getting Started
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

@@ -1,10 +1,7 @@
 ---
 title: CFTC Chair Says Binance Hack Proves Case for US Oversight of Offshore Exchanges
 ogTitle: "CFTC CHAIR SAYS BINANCE HACK PROVES CASE FOR US OVERSIGHT"
-description: >-
-  CFTC Chairman Michael Selig said the roughly $6.4 billion Binance hack shows
-  why offshore crypto exchanges should register with his agency and submit to
-  US cybersecurity standards, comments he made on CNBC on Oct. 30.
+description: "CFTC Chairman Michael Selig said the roughly $6.4 billion Binance hack shows why offshore crypto exchanges should register with his agency and submit to US..."
 image: /images/news/cftchack.jpg
 imageCaption: "The US Commodity Futures Trading Commission building in Washington. Photo: ajay_suresh via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Commodity%20Futures%20Trading%20Commission%20(CFTC)%20(55264578721).jpg

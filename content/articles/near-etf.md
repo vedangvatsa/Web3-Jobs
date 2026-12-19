@@ -1,7 +1,7 @@
 ---
 title: Bitwise NEAR ETF Clears SEC Registration and NYSE Arca Listing
 ogTitle: "BITWISE NEAR ETF CLEARS SEC REGISTRATION AND NYSE ARCA LISTING"
-description: The SEC declared the Bitwise NEAR ETF registration effective on September 24 and NYSE Arca approved the listing under ticker NRR, leaving the spot fund with a staking component one step from trading.
+description: "The SEC declared the Bitwise NEAR ETF registration effective on September 24 and NYSE Arca approved the listing under ticker NRR, leaving the spot fund with..."
 image: /images/news/near-etf.jpg
 imageCaption: "The New York Stock Exchange building in New York. Photo: Kidfly182 via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_June_2024.jpg

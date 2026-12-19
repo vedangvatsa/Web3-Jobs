@@ -1,7 +1,7 @@
 ---
 title: "Aztec Launches Tierra Upgrade, Patching Critical Flaw in Privacy Network"
 ogTitle: "AZTEC LAUNCHES TIERRA UPGRADE, PATCHING CRITICAL FLAW IN PRIVACY NETWORK"
-description: Aztec's Tierra upgrade fixes a critical V5 proving flaw, adds formal verification of its cryptography and cuts Ethereum-to-Aztec message delivery from two minutes to as little as 12 seconds.
+description: "Aztec's Tierra upgrade fixes a critical V5 proving flaw, adds formal verification of its cryptography and cuts Ethereum-to-Aztec message delivery from two..."
 image: /images/news/aztectierra.jpg
 imageCaption: "An artifact on display at the Aztec Great Temple ruins in Mexico City. Photo: Gary Todd via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Spanish%3F%20Artifact%20at%20Aztec%20Great%20Temple%20(9779135215).jpg

@@ -1,7 +1,7 @@
 ---
 title: Metaplanet may sell about 15% of its bitcoin and drops 100,000 BTC target
 ogTitle: "METAPLANET MAY SELL 15% OF ITS BITCOIN"
-description: Metaplanet revised its capital allocation policy on Dec. 4 to allow staged sales of roughly 15% of group bitcoin holdings and withdrew its target of holding 100,000 BTC by the end of 2026.
+description: "Metaplanet revised its capital allocation policy on Dec. 4 to allow staged sales of roughly 15% of group bitcoin holdings and withdrew its target of holding..."
 image: /images/news/metaplanetpolicy.jpg
 imageCaption: "The Tokyo Stock Exchange trading floor in Tokyo. Photo: Wpcpey via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Interior_201505.JPG

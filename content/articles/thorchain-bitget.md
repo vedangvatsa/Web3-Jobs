@@ -1,7 +1,7 @@
 ---
 title: THORChain Refuses Bitget Plea to Block Hacker Wallets
 ogTitle: "THORCHAIN REFUSES BITGET PLEA TO BLOCK HACKER WALLETS"
-description: THORChain rejected Bitget CEO Gracy Chen's formal request to refuse service to wallets tied to the September 24 theft, calling itself as permissionless as Bitcoin, as OKX's founder disputed that claim.
+description: "THORChain rejected Bitget CEO Gracy Chen's formal request to refuse service to wallets tied to the September 24 theft, calling itself as permissionless as..."
 image: /images/news/thorchain-bitget.jpg
 imageCaption: "Bitget's exhibition stand at an event in May 2025. Photo: Harris de Weerd via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bitget%20event%20(2).jpg

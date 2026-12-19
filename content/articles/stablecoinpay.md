@@ -1,7 +1,7 @@
 ---
 title: Stablecoin payments jump 45% to $482B while supply barely moves
 ogTitle: "STABLECOIN PAYMENTS JUMP 45% TO $482B WHILE SUPPLY BARELY MOVES"
-description: An Allium report found stablecoin payment volume rose 45% through September even as the value in circulation grew just 0.4%, with Visa, Mastercard and Stripe adding payment rails.
+description: "An Allium report found stablecoin payment volume rose 45% through September even as the value in circulation grew just 0.4%, with Visa, Mastercard and..."
 image: /images/news/stablecoinpay.jpg
 imageCaption: "A contactless mobile payment at a card terminal. Photo: HLundgaard via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Mobile%20payment%2003.JPG

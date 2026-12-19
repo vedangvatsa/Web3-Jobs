@@ -1,7 +1,7 @@
 ---
 title: Brazil depository CSD BR to mirror fund records on XRP Ledger
 ogTitle: "BRAZIL DEPOSITORY CSD BR TO MIRROR FUND RECORDS ON XRP LEDGER"
-description: CSD BR and Ripple said on September 29 that the Brazilian depository will copy ownership records for BTG Pactual fund shares onto the public XRP Ledger while its own systems remain the official record.
+description: "CSD BR and Ripple said on September 29 that the Brazilian depository will copy ownership records for BTG Pactual fund shares onto the public XRP Ledger..."
 image: /images/news/brazil-depository.jpg
 imageCaption: "Detail of the Palacio do Cafe in Sao Paulo, built in 1933 to house Brazil's first commodities exchange. Photo: Diego Torres Silvestre via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sometimes_I_just_love_this_city..._(28209177897).jpg

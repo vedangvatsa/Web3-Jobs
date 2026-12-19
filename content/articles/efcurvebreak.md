@@ -1,7 +1,7 @@
 ---
 title: "Ethereum Foundation team found a stronger attack on elliptic curve cryptography, Justin Drake says"
 ogTitle: "DRAKE SAYS EF TEAM FOUND STRONGER UNRELEASED ELLIPTIC-CURVE ATTACK"
-description: "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on Dec. 16, and urged large custodians and Tornado Cash users to move funds."
+description: "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on..."
 image: /images/news/efcurvebreak.jpg
 imageCaption: "Ethereum Foundation researcher Justin Drake on stage at TechCrunch Disrupt Berlin in December 2019. Photo: Noam Galai via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:TechCrunch%20Disrupt%20Berlin%202019%20-%20Day%202%20(49207945957).jpg

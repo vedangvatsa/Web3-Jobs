@@ -1,7 +1,7 @@
 ---
 title: Nectar Group raises $5M seed to build HoneyB, a Bitcoin yield platform for institutions
 ogTitle: "NECTAR GROUP RAISES $5M SEED FOR BITCOIN YIELD PLATFORM HONEYB"
-description: Nectar Group closed a $5 million seed led by Portal Ventures for HoneyB, which plans to let institutions borrow against Bitcoin and route the proceeds into Treasuries, credit and options strategies without wrapping the asset.
+description: "Nectar Group closed a $5 million seed led by Portal Ventures for HoneyB, which plans to let institutions borrow against Bitcoin and route the proceeds into..."
 image: /images/news/honeyb.jpg
 imageCaption: "A physical Casascius bitcoin. Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Casascius_coin.jpg

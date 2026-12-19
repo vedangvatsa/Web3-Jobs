@@ -1,10 +1,7 @@
 ---
 title: Federal Reserve proposes reserve and capital rules for stablecoin issuers under GENIUS Act
 ogTitle: "FED PROPOSES RESERVE AND CAPITAL RULES UNDER GENIUS ACT"
-description: >-
-  The Federal Reserve asked for 60 days of public comment on two proposals that would set
-  reserve backing, capital standards and a bank application process for stablecoin issuers
-  under the GENIUS Act.
+description: "The Federal Reserve asked for 60 days of public comment on two proposals that would set reserve backing, capital standards and a bank application process..."
 image: /images/news/fed-stablecoin.jpg
 imageCaption: "The Marriner S. Eccles Federal Reserve Board Building in Washington. Photo: Federalreserve via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:US%20Federal%20Reserve%20Eccles%20Building%201937.jpg

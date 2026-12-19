@@ -3,7 +3,7 @@ title: Rust for Blockchain
 ogTitle: "RUST FOR BLOCKCHAIN EXPLAINED"
 image: /images/articles/charts/rust-blockchain-architecture.svg
 data-ai-hint: rust blockchain engineering solana substrate rethink systems
-description: An empirical thesis on why the Rust programming language has become the industry standard for high-performance blockchain nodes, parallel execution virtual machines, and zero-knowledge prover pipelines.
+description: "An empirical thesis on why the Rust programming language has become the industry standard for high-performance blockchain nodes, parallel execution virtual..."
 category: Technology Deep Dives
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

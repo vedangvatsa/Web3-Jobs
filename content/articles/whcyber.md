@@ -1,7 +1,7 @@
 ---
 title: Trump to spotlight overseas crypto scams at White House cybercrime event
 ogTitle: "TRUMP TO SPOTLIGHT OVERSEAS CRYPTO SCAMS AT WHITE HOUSE"
-description: President Trump planned an Oct. 21 White House cybercrime event highlighting seizures of fraudulent crypto investment sites and enforcement against overseas scam compounds.
+description: "President Trump planned an Oct. 21 White House cybercrime event highlighting seizures of fraudulent crypto investment sites and enforcement against overseas..."
 image: /images/news/trumpscam.jpg
 imageCaption: "The White House lawn. Photo: Daniel Schwen via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:White_House_lawn.jpg

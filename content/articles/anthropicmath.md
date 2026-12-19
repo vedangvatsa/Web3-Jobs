@@ -1,7 +1,7 @@
 ---
 title: NYT report says AI-found encryption weakness lies in elliptic curves
 ogTitle: "NYT REPORT TIES AI-FOUND ENCRYPTION WEAKNESS TO ELLIPTIC CURVES"
-description: The New York Times reported that the weakness Anthropic and OpenAI models found sits in elliptic curve cryptography, with sources calling the attack practical and no curve named publicly.
+description: "The New York Times reported that the weakness Anthropic and OpenAI models found sits in elliptic curve cryptography, with sources calling the attack..."
 image: /images/news/anthropicmath.jpg
 imageCaption: "The National Security Agency headquarters at Fort Meade, Maryland. Photo: Trevor Paglen via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency%2C_2013.jpg

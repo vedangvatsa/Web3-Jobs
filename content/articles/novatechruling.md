@@ -1,7 +1,7 @@
 ---
 title: New York court orders NovaTech founders to pay $1.37 billion
 ogTitle: "NEW YORK COURT ORDERS NOVATECH FOUNDERS TO PAY $1.37 BILLION"
-description: A New York Supreme Court justice signed an order holding NovaTech founders Cynthia and Eddy Petion and their companies liable for $1.37 billion over a crypto Ponzi scheme that collapsed in 2023.
+description: "A New York Supreme Court justice signed an order holding NovaTech founders Cynthia and Eddy Petion and their companies liable for $1.37 billion over a..."
 image: /images/news/novatechruling.jpg
 imageCaption: "New York Attorney General Letitia James. Photo: Freelancers Union via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Council_Member_Letitia_James.jpg

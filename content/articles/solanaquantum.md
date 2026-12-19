@@ -1,7 +1,7 @@
 ---
 title: "Solana sets March 2027 date for post-quantum backup keys on mainnet"
 ogTitle: "SOLANA SETS MARCH 2027 POST-QUANTUM DATE"
-description: "Solana core developers targeted March 31, 2027 for post-quantum backup keys on mainnet and the end of 2027 for a hash-based consensus overhaul, according to a plan published on Solana's website."
+description: "Solana core developers targeted March 31, 2027 for post-quantum backup keys on mainnet and the end of 2027 for a hash-based consensus overhaul, according to..."
 image: /images/news/solanaquantum.jpg
 imageCaption: "An IBM quantum computer demonstrated at the ITU World Telecom 2024 exhibition in Delhi. Photo: Dev Jadiya via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_1.jpg

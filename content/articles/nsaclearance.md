@@ -1,7 +1,7 @@
 ---
 title: NSA weighs security clearances for AI cryptography researchers
 ogTitle: "NSA WEIGHS SECURITY CLEARANCES FOR AI CRYPTOGRAPHY RESEARCHERS"
-description: The NSA is considering security clearances and a first look at AI code-breaking findings, while Google, OpenAI and Anthropic have already paused cryptography work at the agency's request.
+description: "The NSA is considering security clearances and a first look at AI code-breaking findings, while Google, OpenAI and Anthropic have already paused..."
 image: /images/news/nsaclearance.jpg
 imageCaption: "The National Security Agency headquarters at Fort Meade, Maryland. Photo: National Security Agency via Wikimedia Commons (public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg

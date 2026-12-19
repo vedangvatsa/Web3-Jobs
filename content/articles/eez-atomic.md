@@ -1,7 +1,7 @@
 ---
 title: Ethereum Economic Zone Tests First Atomic L1 to L2 Transaction
 ogTitle: "ETHEREUM ECONOMIC ZONE TESTS FIRST ATOMIC L1 TO L2 TRANSACTION"
-description: The Ethereum Economic Zone demonstrated a first atomic cross-layer transaction on mainnet on Oct. 5-6, linking layer 1 and layer 2 in one all-or-nothing operation.
+description: "The Ethereum Economic Zone demonstrated a first atomic cross-layer transaction on mainnet on Oct. 5-6, linking layer 1 and layer 2 in one all-or-nothing..."
 image: /images/news/eez-atomic.jpg
 category: News
 data-ai-hint: code on a computer monitor

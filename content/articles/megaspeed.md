@@ -1,7 +1,7 @@
 ---
 title: Megaspeed confirms Alice Huang left in August 2025 as espionage claims swirl
 ogTitle: "MEGASPEED CONFIRMS ALICE HUANG LEFT IN AUGUST 2025 AS ESPIONAGE CLAIMS SWIRL"
-description: The Singapore Nvidia partner's first direct statement says Alice Huang left effective Aug. 30, 2025, denies unsupported claims about its operations and says external counsel is running an internal investigation.
+description: "The Singapore Nvidia partner's first direct statement says Alice Huang left effective Aug. 30, 2025, denies unsupported claims about its operations and says..."
 image: /images/news/megaspeed.jpg
 imageCaption: "Jensen Huang after a talk at Stanford University in April 2026. Photo: Anders Eidesvik via Wikimedia Commons (CC BY 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg

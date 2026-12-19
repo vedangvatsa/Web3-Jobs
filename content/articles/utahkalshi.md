@@ -1,7 +1,7 @@
 ---
 title: Utah sues Kalshi and Susquehanna firms over prediction market betting
 ogTitle: "UTAH SUES KALSHI AND SUSQUEHANNA FIRMS OVER PREDICTION MARKET BETTING"
-description: Utah's attorney general sued Kalshi and Susquehanna affiliates, calling the prediction market an illegal bookmaking operation and seeking up to $60 million in restitution.
+description: "Utah's attorney general sued Kalshi and Susquehanna affiliates, calling the prediction market an illegal bookmaking operation and seeking up to $60 million..."
 image: /images/news/utahkalshi.jpg
 imageCaption: "Fourth District Court building in American Fork, Utah. Photo: An Errant Knight via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:American_Fork_Police_Department_%26_4th_District_Court,_American_Fork,_Utah,_Jun_16.jpg

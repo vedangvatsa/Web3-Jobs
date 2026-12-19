@@ -1,7 +1,7 @@
 ---
 title: Mercado Bitcoin to restore account access Monday after $46M hack
 ogTitle: "MERCADO BITCOIN TO RESTORE ACCOUNT ACCESS MONDAY AFTER $46M HACK"
-description: Mercado Bitcoin said customers could view balances again from Monday after a hack that analysts estimated stole more than $46 million, with withdrawals and trading to follow in later phases.
+description: "Mercado Bitcoin said customers could view balances again from Monday after a hack that analysts estimated stole more than $46 million, with withdrawals and..."
 image: /images/news/mercadobitcoin.jpg
 imageCaption: "Sao Paulo skyline aerial view. Photo: Spicypepper999 via Wikimedia Commons (CC0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Sao_Paulo_Brazil_Skyline_Aerial,_December_2024.jpg

@@ -4,10 +4,7 @@ ogTitle: "WEB3 CAREER GUIDE FOR FINDING THE RIGHT ROLE"
 image: >-
   https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJlZXIlMjBndWlkZXxlbnwwfHx8fDE3NTYzMjAwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080
 data-ai-hint: team career planning
-description: >-
-  A practical hub for Web3 career guides in 2026. Compare roles, salaries, and
-  skills for developers, designers, PMs, marketers, and more, learn how hiring
-  really works, and follow a 30-day plan to land your first role.
+description: "A practical hub for Web3 career guides in 2026. Compare roles, salaries, and skills for developers, designers, PMs, marketers, and more, learn how hiring..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

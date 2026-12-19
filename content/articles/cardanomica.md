@@ -1,7 +1,7 @@
 ---
 title: Cardano Foundation tells EU not to extend MiCA rules to DeFi and staking
 ogTitle: "CARDANO FOUNDATION OPPOSES MiCA EXPANSION TO DEFI"
-description: In a 19-page response to the European Commission, the Cardano Foundation argued that DeFi and protocol-level staking should not face standalone regimes under a MiCA expansion.
+description: "In a 19-page response to the European Commission, the Cardano Foundation argued that DeFi and protocol-level staking should not face standalone regimes..."
 image: /images/news/cardanomica.jpg
 imageCaption: "The Berlaymont building, seat of the European Commission. Photo via Wikimedia Commons."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg

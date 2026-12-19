@@ -1,7 +1,7 @@
 ---
 title: Senate investigator demands records of Tether payments to Bo Hines firm
 ogTitle: "SENATE INVESTIGATOR DEMANDS TETHER RECORDS"
-description: Blumenthal wrote to Tether and to Nxum Group on Oct. 22 seeking contracts, payment and lobbying records tied to the millions the stablecoin issuer paid to the firm co-founded by Bo Hines.
+description: "Blumenthal wrote to Tether and to Nxum Group on Oct. 22 seeking contracts, payment and lobbying records tied to the millions the stablecoin issuer paid to..."
 image: /images/news/tetherhines.jpg
 imageCaption: "Senator Richard Blumenthal at the 2021 inauguration of President Joe Biden. Photo: Richard Blumenthal via Wikimedia Commons (Public domain)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Richard%20Blumenthal%20at%20the%202021%20inauguration%20of%20Joe%20Biden%2002.jpg

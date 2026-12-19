@@ -3,11 +3,7 @@ title: 'How to Create and Sell NFTs'
 ogTitle: "CREATE AND SELL NFTS GUIDE"
 image: /images/simon-abrams-k_T9Zj3SE8k-unsplash.webp
 data-ai-hint: nft creation selling
-description: >-
-  A practical guide to creating and selling NFTs in 2026. Learn how minting
-  works on chain, when to use ERC-721 vs ERC-1155, how to store art on IPFS,
-  deploy your own contract with OpenSea Studio or Manifold, price and list for
-  sale, handle royalties, and avoid common gas and rights mistakes.
+description: "A practical guide to creating and selling NFTs in 2026. Learn how minting works on chain, when to use ERC-721 vs ERC-1155, how to store art on IPFS, deploy..."
 category: Getting Started
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

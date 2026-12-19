@@ -1,7 +1,7 @@
 ---
 title: CFTC sues Utah to block enforcement against Kalshi prediction markets
 ogTitle: "CFTC SUES UTAH TO BLOCK KALSHI ENFORCEMENT"
-description: The CFTC and Justice Department sued Utah and its attorney general on Oct. 27 to stop state gambling-law enforcement against CFTC-registered prediction markets, making Utah the tenth state the agency has taken to court.
+description: "The CFTC and Justice Department sued Utah and its attorney general on Oct. 27 to stop state gambling-law enforcement against CFTC-registered prediction..."
 image: /images/news/cftcutah.jpg
 imageCaption: "The Scott M. Matheson Courthouse in Salt Lake City, where the CFTC filed its complaint against Utah. Photo: Tamanoeconomico via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Scott_M._Matheson_Courthouse_(1).jpg

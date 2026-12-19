@@ -1,7 +1,7 @@
 ---
 title: ESMA gives EU crypto firms until Jan. 8 to wind down non-MiCA stablecoins
 ogTitle: "ESMA GIVES EU FIRMS UNTIL JAN. 8 ON NON-MICA STABLECOINS"
-description: ESMA told national regulators on Oct. 8 that licensed crypto platforms must stop all services tied to non-MiCA stablecoins, with leftover customer exposure remediated within three months, by about Jan. 8, 2027.
+description: "ESMA told national regulators on Oct. 8 that licensed crypto platforms must stop all services tied to non-MiCA stablecoins, with leftover customer exposure..."
 image: /images/news/esma-stablecoins.jpg
 imageCaption: "European Union flags. Photo: Thijs ter Haar via Wikimedia Commons (CC BY 2.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:European%20Union%20Flags%202.jpg

@@ -1,7 +1,7 @@
 ---
 title: Greenfield Asks Swiss Watchdog to Review Safe Foundation Governance
 ogTitle: "GREENFIELD ASKS SWISS WATCHDOG TO REVIEW SAFE FOUNDATION GOVERNANCE"
-description: Greenfield Capital said on Oct. 4 it filed a supervisory complaint with Switzerland's foundation authority over the Safe Ecosystem Foundation's board after months of failed talks.
+description: "Greenfield Capital said on Oct. 4 it filed a supervisory complaint with Switzerland's foundation authority over the Safe Ecosystem Foundation's board after..."
 image: /images/news/safe-complaint.jpg
 imageCaption: "Parliament Square in Bern, Switzerland. Photo: Axel Tschentscher via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Bern%20Parliament%20Plaza%20Flagged%20Wide%202019-09-13%2023-11.jpg

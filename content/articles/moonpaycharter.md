@@ -1,7 +1,7 @@
 ---
 title: MoonPay applies for OCC national trust bank charter for custody, stablecoins
 ogTitle: "MOONPAY APPLIES FOR OCC NATIONAL TRUST BANK CHARTER"
-description: MoonPay filed with the OCC on Nov. 17, 2026 to create MoonPay National Trust Bank in Miami Beach, a non-depository that would offer stablecoin issuance and digital asset custody under federal oversight.
+description: "MoonPay filed with the OCC on Nov. 17, 2026 to create MoonPay National Trust Bank in Miami Beach, a non-depository that would offer stablecoin issuance and..."
 image: /images/news/moonpaycharter.jpg
 imageCaption: "The Miami skyline seen from the ocean; MoonPay's proposed national trust bank would be headquartered in Miami Beach. Photo: Matthew T Rader via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Miami_skyline_from_the_ocean.jpg

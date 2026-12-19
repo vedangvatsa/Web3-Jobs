@@ -1,7 +1,7 @@
 ---
 title: Essential Web3 Skills for Your Career
 ogTitle: "WEB3 SKILLS GUIDE ESSENTIAL KNOWLEDGE FOR CAREER SUCCESS"
-description: A comprehensive technical and strategic guide covering core skills, programming languages, security auditing, financial engineering, and governance models for Web3 careers.
+description: "A comprehensive technical and strategic guide covering core skills, programming languages, security auditing, financial engineering, and governance models..."
 category: Career Guides
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'

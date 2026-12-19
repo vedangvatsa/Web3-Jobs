@@ -1,11 +1,7 @@
 ---
 title: Bitcoin ETFs Shed 643 Million Dollars in First Session After Binance Hack
 ogTitle: "BITCOIN ETFS SHED 643 MILLION DOLLARS IN FIRST SESSION AFTER BINANCE HACK"
-description: >-
-  United States spot bitcoin ETFs posted 643.2 million dollars of net
-  redemptions on Friday, Oct. 30, the first full session after attackers
-  drained about 6.4 billion dollars from Binance, erasing four days of
-  inflows.
+description: "United States spot bitcoin ETFs posted 643.2 million dollars of net redemptions on Friday, Oct. 30, the first full session after attackers drained about 6.4..."
 image: /images/news/etfoutflows.jpg
 imageCaption: "The trading floor of the Frankfurt Stock Exchange. Photo: Ank Kumar via Wikimedia Commons (CC BY-SA 4.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg

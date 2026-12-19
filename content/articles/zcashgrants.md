@@ -1,7 +1,7 @@
 ---
 title: Grayscale pledges $1 million to Zcash ecosystem with first $400,000 in grants
 ogTitle: "GRAYSCALE PLEDGES $1 MILLION TO ZCASH ECOSYSTEM WITH FIRST $400,000 IN GRANTS"
-description: Grayscale said on Nov. 10 it will direct $1 million from ZCSH fund fees to Zcash ecosystem groups, awarding four $100,000 grants and launching a national ad campaign.
+description: "Grayscale said on Nov. 10 it will direct $1 million from ZCSH fund fees to Zcash ecosystem groups, awarding four $100,000 grants and launching a national ad..."
 image: /images/news/zcashgrants.jpg
 imageCaption: "A plains zebra in Namibia. Grayscale's Zcash campaign uses zebra imagery drawn from the Zcash community. Photo: Yathin S Krishnappa via Wikimedia Commons (CC BY-SA 3.0)."
 imageCreditUrl: https://commons.wikimedia.org/wiki/File:Equus%20quagga%20%28Namutoni%2C%202012%29.jpg
