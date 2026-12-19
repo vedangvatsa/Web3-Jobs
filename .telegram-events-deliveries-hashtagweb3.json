@@ -3310,5 +3310,48 @@
     "slotKey": "2026-12-18:evening",
     "messageId": 156796,
     "sentAt": "2026-12-18T19:40:58.304Z"
+  },
+  "2e34bcca-26e5-42a7-9c90-c69b5a8b4d8d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T09:36:43.384Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-convergence-india-expo",
+        "slug": "convergence-india-expo-delhi-ncr",
+        "name": "Convergence India Expo 2027",
+        "startDate": "2027-03-23T09:00:00.000Z",
+        "keys": [
+          "premier-convergence-india-expo",
+          "page:convergence-india-expo-delhi-ncr:2027-03-23",
+          "event:convergenceindiaexpo2027:2027-03-23:delhi ncr"
+        ]
+      },
+      {
+        "id": "premier-global-ai-show-abu-dhabi",
+        "slug": "global-ai-show-abu-dhabi-2027",
+        "name": "Global AI Show Abu Dhabi 2027",
+        "startDate": "2027-03-23T09:00:00.000Z",
+        "keys": [
+          "premier-global-ai-show-abu-dhabi",
+          "page:global-ai-show-abu-dhabi-2027:2027-03-23",
+          "url:globalaishow.com/abu-dhabi:2027-03-23",
+          "event:globalaishowabudhabi2027:2027-03-23:abu dhabi"
+        ]
+      },
+      {
+        "id": "premier-fintech-india-expo",
+        "slug": "fintech-india-expo-delhi-ncr",
+        "name": "Fintech India Expo 2027",
+        "startDate": "2027-03-23T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-india-expo",
+          "page:fintech-india-expo-delhi-ncr:2027-03-23",
+          "event:fintechindiaexpo2027:2027-03-23:delhi ncr"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-19:morning"
   }
 }
