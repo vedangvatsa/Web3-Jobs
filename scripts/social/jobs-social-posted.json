@@ -326440,7 +326440,8 @@
       },
       "account": "profile",
       "attemptId": "09893141-fc27-424f-a614-f911898b2517",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: no matching job and application action"
     }
   ]
 }
