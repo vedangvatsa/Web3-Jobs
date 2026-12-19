@@ -326792,6 +326792,40 @@
       "attemptId": "d8ef2e58-de41-4a0d-b411-56f606980337",
       "verification": "creating",
       "error": "Employer application unverified: no matching job and application action"
+    },
+    {
+      "slug": "eng1289",
+      "company": "Luno",
+      "title": "Senior Site Reliability Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T22:30:02.848Z",
+      "expectedText": "Luno is hiring Senior Site Reliability Engineer\n\nhttps://hashtagweb3.com/eng1289/fc",
+      "snapshot": {
+        "id": "8487027",
+        "title": "Senior Site Reliability Engineer",
+        "company": "Luno",
+        "link": "https://job-boards.greenhouse.io/luno/jobs/8487027",
+        "date": "2026-12-15T04:25:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Luno [luno]",
+        "location": "Jakarta",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1289"
+      },
+      "payload": {
+        "text": "Luno is hiring Senior Site Reliability Engineer\n\nhttps://hashtagweb3.com/eng1289/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1289/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "2d1d4fd7-4ff3-41d0-a019-63292886d70a",
+      "verification": "creating"
     }
   ]
 }
