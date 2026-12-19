@@ -624,7 +624,8 @@
     "fromChatId": "@hashtagweb3",
     "sourceMessageId": 156801,
     "destination": "@eventsweb3",
-    "status": "pending",
-    "attempts": 0
+    "status": "reserved",
+    "attempts": 1,
+    "reservedAt": "2026-12-19T13:01:15.430Z"
   }
 }
