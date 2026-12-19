@@ -321614,7 +321614,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "4064afbe-3d22-442d-80b8-a532e515fa55",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb0c39032eb0053df7ea68187874b799035def72f"
     }
   ]
 }
