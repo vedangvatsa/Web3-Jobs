@@ -322467,7 +322467,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "2c8699c8-09c8-41c0-87c4-d1579a4d9bbf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfdfa6ce34913199e431f727274c0501eaae95a77"
     }
   ]
 }
