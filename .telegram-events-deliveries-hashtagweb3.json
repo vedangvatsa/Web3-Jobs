@@ -3400,5 +3400,50 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 156801,
     "sentAt": "2026-12-19T13:01:13.656Z"
+  },
+  "de828a38-faeb-4d24-b1bb-878c766b39db": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T22:28:07.428Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-fintech-week-sf",
+        "slug": "fintech-week-sf-san-francisco",
+        "name": "Fintech Week SF 2027",
+        "startDate": "2027-04-04T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-week-sf",
+          "page:fintech-week-sf-san-francisco:2027-04-04",
+          "url:fintechweek.xyz/sf:2027-04-04",
+          "event:fintechweeksf2027:2027-04-04:san francisco"
+        ]
+      },
+      {
+        "id": "ma-dc-blockchain-summit-2027",
+        "slug": "dc",
+        "name": "DC Blockchain Summit 2027",
+        "startDate": "2027-04-06T00:00:00.000Z",
+        "keys": [
+          "ma-dc-blockchain-summit-2027",
+          "dc-blockchain-summit",
+          "page:dc:2027-04-06",
+          "event:dcblockchainsummit2027:2027-04-06:washington dc"
+        ]
+      },
+      {
+        "id": "ma-teamz-web3-ai-summit-2027",
+        "slug": "teamzai",
+        "name": "TEAMZ Web3/AI Summit 2027",
+        "startDate": "2027-04-06T00:00:00.000Z",
+        "keys": [
+          "ma-teamz-web3-ai-summit-2027",
+          "teamz-summit-ai-edition",
+          "page:teamzai:2027-04-06",
+          "event:teamzweb3aisummit2027:2027-04-06:tokyo"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-19:evening"
   }
 }
