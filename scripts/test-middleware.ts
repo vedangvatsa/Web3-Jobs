@@ -133,7 +133,7 @@ async function runMiddlewareTests() {
   // 3. Test ?mode=agent Rewrite
   console.log('\n3. Testing ?mode=agent rewrite...');
   try {
-    const req = new NextRequest('https://hashtagweb3.com/jobs?mode=agent');
+    const req = new NextRequest('https://hashtagweb3.com/?mode=agent');
     const res = await middleware(req);
     assert(
       res.status === 200 && Boolean(res.headers.get('x-middleware-rewrite')?.includes('/agent-view.json')),
