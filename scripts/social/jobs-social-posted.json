@@ -326860,7 +326860,8 @@
       },
       "account": "channel:defi",
       "attemptId": "11424fc7-6ce8-44ce-89ae-31720724de9e",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: no matching job and application action"
     }
   ]
 }
