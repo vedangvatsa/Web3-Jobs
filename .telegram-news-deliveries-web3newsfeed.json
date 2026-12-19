@@ -2466,5 +2466,36 @@
     "slotKey": "2026-12-18:evening",
     "messageId": 65901,
     "sentAt": "2026-12-18T19:42:41.410Z"
+  },
+  "c8c2fa4c-f109-4c8c-b05d-1c008102e4c3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T09:46:37.841Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Massachusetts Court Upholds Ban on Kalshi Sports Betting Contracts",
+        "summary": "State judges unanimously ruled that the prediction market requires a betting license to offer sports event contracts.",
+        "link": "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Massachusetts high court upholds injunction blocking Kalshi sports contracts"
+      },
+      {
+        "index": -1,
+        "headline": "NYC Council threatens Polymarket with subpoena for user data",
+        "summary": "Speaker Julie Menin issued the warning after a hearing with executives from five prediction market companies.",
+        "link": "https://hashtagweb3.com/polymarkethearing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NYC Council threatens Polymarket with subpoena after prediction market hearing"
+      },
+      {
+        "index": -1,
+        "headline": "Administrators freeze withdrawals for 10,579 Australian Bamboo customers",
+        "summary": "FTI Consulting took control of A$28.3 million in assets after a service provider failed and crypto prices fell.",
+        "link": "https://hashtagweb3.com/bambooadmin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bamboo administrators freeze withdrawals for 10,579 Australian customers"
+      }
+    ],
+    "slotKey": "2026-12-19:morning"
   }
 }
