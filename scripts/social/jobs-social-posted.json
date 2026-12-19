@@ -326650,7 +326650,8 @@
       },
       "account": "channel:developers",
       "attemptId": "83ec48cf-422f-4a53-90cf-b0422589515b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7b6b24caf3ebe38f01243f0689afdc339d3b8ecb"
     }
   ]
 }
