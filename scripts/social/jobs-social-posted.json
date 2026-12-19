@@ -325518,6 +325518,35 @@
       "attemptId": "67e27de6-96a7-4093-9c55-4842fe35ee3e",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1290",
+      "company": "CoW DAO",
+      "title": "Junior Software/Data Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-19T19:05:32.578Z",
+      "expectedText": "CoW DAO is hiring Data Engineer: https://hashtagweb3.com/eng1290/fb",
+      "snapshot": {
+        "id": "c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "title": "Junior Software/Data Engineer",
+        "company": "CoW DAO",
+        "link": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "date": "2026-12-15T14:42:28.813+00:00",
+        "source": "Ashby: CoW DAO [cow-dao]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering ",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1290"
+      },
+      "payload": {
+        "message": "CoW DAO is hiring Data Engineer: https://hashtagweb3.com/eng1290/fb",
+        "link": "https://hashtagweb3.com/eng1290/fb"
+      },
+      "attemptId": "758788b6-4811-42d0-879d-32abeb74bc2b",
+      "verification": "creating"
     }
   ]
 }
