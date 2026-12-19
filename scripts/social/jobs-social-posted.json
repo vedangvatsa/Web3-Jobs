@@ -323307,7 +323307,8 @@
       },
       "account": "channel:web3",
       "attemptId": "c7a4e033-a0e9-4ee0-a1dc-936a0bbc5bc6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1faf90db7c1d91ff9d88fcd9516994f64e408842"
     }
   ]
 }
