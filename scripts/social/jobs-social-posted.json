@@ -324193,7 +324193,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "9c269a0e-b2af-4a20-8f58-236db61a029a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbc6ab40b8fef43352d0f259a07252b7841fe3252"
     }
   ]
 }
