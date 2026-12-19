@@ -325432,7 +325432,8 @@
       },
       "account": "channel:growth",
       "attemptId": "a74f407a-9046-442a-919f-a058bc08ad4b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb7a9ae5e3934a1874737586083f27bdc2a753476"
     }
   ]
 }
