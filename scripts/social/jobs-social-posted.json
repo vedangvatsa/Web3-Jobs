@@ -325180,7 +325180,8 @@
       },
       "account": "channel:base",
       "attemptId": "3c5580e4-2034-48ba-a437-2d15eaf97c8f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1cffd30802a45a3f07929f672f5405d2e8ead255"
     }
   ]
 }
