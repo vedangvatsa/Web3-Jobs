@@ -327002,6 +327002,46 @@
       "attemptId": "168b209f-d266-4c1d-8181-ad0a36c335e5",
       "verification": "verified",
       "postId": "0xd4b7a5301550b63503170d9c3d778690899f601c"
+    },
+    {
+      "slug": "eng1289",
+      "company": "Luno",
+      "title": "Senior Site Reliability Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-19T22:30:02.848Z",
+      "expectedText": "Luno is hiring Senior Site Reliability Engineer: https://hashtagweb3.com/eng1289/li",
+      "snapshot": {
+        "id": "8487027",
+        "title": "Senior Site Reliability Engineer",
+        "company": "Luno",
+        "link": "https://job-boards.greenhouse.io/luno/jobs/8487027",
+        "date": "2026-12-15T04:25:11-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Luno [luno]",
+        "location": "Jakarta",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1289"
+      },
+      "payload": {
+        "text": "Luno is hiring Senior Site Reliability Engineer: https://hashtagweb3.com/eng1289/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1289/li",
+          "title": "Senior Site Reliability Engineer at Luno | Hashtag Web3",
+          "description": "Join Luno as Senior Site Reliability Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1289.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "caa74fae-e893-49bf-8c8a-6b10488f2bd7",
+      "verification": "creating"
     }
   ]
 }
