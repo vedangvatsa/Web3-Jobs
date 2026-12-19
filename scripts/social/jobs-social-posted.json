@@ -326720,7 +326720,8 @@
       },
       "account": "channel:founders",
       "attemptId": "9e061e9e-1f39-488b-a34e-1dcf912b5746",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfb7f0a5786580f435adc086545751ab67e94787e"
     }
   ]
 }
