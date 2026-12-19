@@ -2501,7 +2501,7 @@
     "sentAt": "2026-12-19T09:46:56.988Z"
   },
   "cdf6699f-f2d3-459c-9878-64cea448bd30": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-19T13:04:02.689Z",
     "stories": [
       {
@@ -2529,6 +2529,8 @@
         "originalTitle": "Bitcoin Mining Difficulty Falls 7.18% at December Retarget"
       }
     ],
-    "slotKey": "2026-12-19:afternoon"
+    "slotKey": "2026-12-19:afternoon",
+    "messageId": 65903,
+    "sentAt": "2026-12-19T13:04:05.764Z"
   }
 }

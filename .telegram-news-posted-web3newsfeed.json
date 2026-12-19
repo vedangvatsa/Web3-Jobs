@@ -220,6 +220,9 @@
   "https://hashtagweb3.com/masskalshi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/polymarkethearing?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bambooadmin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hyloexploit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bolt12receive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/difficultycut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -660,6 +663,11 @@
   "NYC Council threatens Polymarket with subpoena after prediction market hearing",
   "Administrators freeze withdrawals for 10,579 Australian Bamboo customers",
   "Bamboo administrators freeze withdrawals for 10,579 Australian customers",
+  "Hylo offers 10% bounty after $9.86 million Solana exploit",
+  "LND Developers Merge BOLT 12 Support into Main Branch",
+  "LND merge brings reusable Lightning payment codes closer to release",
+  "Bitcoin mining difficulty dropped 7.18% to 134.68 trillion",
+  "Bitcoin Mining Difficulty Falls 7.18% at December Retarget",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -880,5 +888,8 @@
   "fp:address|bas|bit|buterin|chang|cryptanalysis|driven|hash|increas|long",
   "fp:ban|bett|block|contract|court|event|high|injunction|judg|kalshi",
   "fp:council|executiv|fiv|hear|issu|juli|menin|nyc|polymarket|speaker",
-  "fp:283m|579|administrator|asset|australian|bamboo|consult|control|customer|fail"
+  "fp:283m|579|administrator|asset|australian|bamboo|consult|control|customer|fail",
+  "fp:986m|attacker|bounty|december11|drain|earn|exploit|flash|hylo|hyusd",
+  "fp:availabl|bolt12|branch|but|closer|cod|enabl|generat|invoic|lightn",
+  "fp:adjustment|december|difficulty|dropped718|dur|falls718|increas|low|min|november"
 ]
