@@ -324508,7 +324508,8 @@
       },
       "account": "channel:ai",
       "attemptId": "0874a0f7-9b1d-4941-b090-2b5659a6dd95",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8306cbfada5e45fb77e796722aa14b587299d7f3"
     }
   ]
 }
