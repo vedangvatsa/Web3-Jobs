@@ -2532,5 +2532,36 @@
     "slotKey": "2026-12-19:afternoon",
     "messageId": 65903,
     "sentAt": "2026-12-19T13:04:05.764Z"
+  },
+  "b4c0ed1f-b56a-47b9-bc1d-099bae662da1": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T22:30:55.102Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Trezor shipping partner data leak affects 114,133 customers",
+        "summary": "Trezor reduced its partner's data retention period after confirming two additional customer information leaks.",
+        "link": "https://hashtagweb3.com/trezorleak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trezor says Skladon leak exposed data for 114,133 more customers"
+      },
+      {
+        "index": -1,
+        "headline": "Sui enables gasless stablecoin transfers using post-quantum keys",
+        "summary": "Users pay no fees for supported stablecoin transactions signed with ML-DSA-65 quantum-resistant keys.",
+        "link": "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Sui says stablecoin transfers signed with post-quantum keys cost no gas"
+      },
+      {
+        "index": -1,
+        "headline": "Bitcoin staked on Babylon drops 90% after Kraken exit",
+        "summary": "Staked Bitcoin fell from 41,604 to 4,150 BTC following the closure of Kraken's staking service on December 10.",
+        "link": "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service"
+      }
+    ],
+    "slotKey": "2026-12-19:evening"
   }
 }
