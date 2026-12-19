@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-18T23:05:21.466Z",
+  "generatedAt": "2026-12-19T01:47:11.525Z",
   "items": [
+    {
+      "title": "Qodo Accelerates Code Reviews with GPT-5.6 and GPT-6 Enhancements",
+      "link": "https://blockchain.news/news/qodo-accelerates-code-reviews-gpt5-6-gpt6",
+      "pubDate": "Sat, 19 Dec 2026 00:17:46 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Qodo uses GPT-5.6 to review code 1.5x faster with 50% fewer tokens, while GPT-6 boosts actionable bug findings by 20%. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Tether to End USD₮ Support on Tezos and Kava by December 2027",
+      "link": "https://blockchain.news/news/tether-ends-usdt-support-tezos-kava",
+      "pubDate": "Sat, 19 Dec 2026 00:15:50 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Tether will cease USD₮ issuance on Tezos and Kava starting Dec. 18, 2026, with redemptions available until Dec. 18, 2027, following a strategic review...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000",
+      "creator": "Nikhilesh De",
+      "contentSnippet": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e) to Modernize Equity Markets",
+      "link": "https://blockchain.news/news/sec-rescinds-regulation-nms-rules-611-610e",
+      "pubDate": "Fri, 18 Dec 2026 23:30:55 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "The SEC has rescinded Regulation NMS Rules 611 and 610(e), citing reduced market efficiency and increased costs, to foster competition and innovation...",
+      "source": "Blockchain.News"
+    },
     {
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
       "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
@@ -466,14 +498,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "pubDate": "Thu, 17 Dec 2026 09:38:54 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
       "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
       "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
@@ -575,14 +599,6 @@
       "pubDate": "Tue, 15 Dec 2026 08:42:27 +0000",
       "creator": "Agent",
       "contentSnippet": "The OCC has begun accepting applications and waiver requests from stablecoin issuers under the GENIUS Act, giving existing operators a narrow window b...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
-      "link": "https://dailyhodl.com/2026/12/14/polymarket-launches-50000-pre-ipo-trading-competition/",
-      "pubDate": "Tue, 15 Dec 2026 02:59:21 +0000",
-      "creator": "Chainwire",
-      "contentSnippet": "New York, United States, 15th December 2026, Chainwire\nThe post Polymarket Launches $50,000 Pre-IPO Trading Competition appeared first on The Daily Ho...",
       "source": "Daily Hodl"
     }
   ]
