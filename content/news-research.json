@@ -305140,7 +305140,31 @@
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T17:52:03.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "articleSlug": "au10tixcut",
+      "draftProgress": {
+        "id": "ee9ea6a8f843cfd7adbd",
+        "day": "2026-12-19",
+        "articleSlug": "au10tixcut",
+        "note": "Read Decrypt, BeInCrypto and the AU10TIX primary disclosure; draft and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/coinbase-data-breach-customer-id-records/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.au10tix.com/blog/security-incident-update/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-19T02:06:54.134Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "49fd06b6153e64cf501e": {
       "source": "CryptoSlate",
