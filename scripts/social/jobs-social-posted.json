@@ -322070,7 +322070,8 @@
       },
       "account": "channel:ai",
       "attemptId": "b4e4c9d9-753e-43fb-aa4b-a966d6c5c386",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0d49ea7ba4bf2dcc8ff994c7aa3ee5a54e3af5a3"
     }
   ]
 }
