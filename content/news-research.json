@@ -306076,7 +306076,35 @@
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T16:55:00.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "articleSlug": "waystone",
+      "draftProgress": {
+        "id": "b5ed9bd7d911d614f312",
+        "day": "2026-12-19",
+        "articleSlug": "waystone",
+        "note": "Read Bitcoin Magazine, Delving Bitcoin primary thread by sipa, and Decrypt. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+            "outcome": "read"
+          },
+          {
+            "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/bitcoin-cryptography-upgrade-sheds-tripwire-in-waystone-rewrite/",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-19T02:43:46.766Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1253484a9aaab4bb1e0f": {
       "source": "The Block",
