@@ -19,3 +19,9 @@ Historically, crypto-collateralized lending was dominated by non-bank crypto len
 For long-term Bitcoin holders, founders, and high-net-worth individuals, the offering provides a regulated alternative for accessing working capital or personal liquidity. Borrowers retain exposure to Bitcoin price movements while paying structured interest rates backed by overcollateralized reserves.
 
 The launch marks a notable step by a regulated U.S. bank into crypto-collateralized lending and underscores how traditional financial institutions are increasingly integrating digital assets into core credit products.
+
+## LendingUSA Partnership and Institutional Expansion
+
+In late November 2026, Cross River Bank partnered with LendingUSA to launch **LendingUSA Crypto-Secured Lending**, starting with Bitcoin. Eligible borrowers can access **$10,000 to $250,000** against their BTC holdings without selling, choosing between **30%, 50%, or 70%** loan-to-value (LTV) ratios, with interest-only and no-monthly-payment options and zero prepayment penalties.
+
+Cross River serves as the regulated loan originator, pairing bank-grade compliance and custody with real-time collateral monitoring. Beyond consumer lending, Cross River also entered a $250 million forward-flow agreement with Figure to purchase and back crypto-secured loans using automated collateral valuation and rapid liquidation controls.

@@ -17,3 +17,9 @@ Japan has established one of the clearest regulatory frameworks for security tok
 According to Standard Chartered's research, institutional appetite for programmable settlement, fractionalized bond access, and automated coupon distribution is accelerating adoption across Asia-Pacific capital markets. Tokenizing fixed-income instruments reduces settlement times from days to near-instantaneous finality while lowering administrative overhead for issuers and custodians.
 
 Analysts noted that sovereign and investment-grade corporate debt represent the largest addressable pool for onchain migration, outpacing earlier RWA experiments in private credit, money market funds, and real estate. As major Asian financial centers compete to modernize market infrastructure, Japan's bond tokenization initiatives are emerging as a blueprint for large-scale institutional adoption.
+
+## Why Japan’s JGB Tokenization Drives the $2T Forecast
+
+Standard Chartered’s digital assets research team, led by Geoffrey Kendrick, projects that the global tokenized Real-World Asset (RWA) market (excluding stablecoins) will grow from roughly $35–$45 billion to **$2 trillion by the end of 2028**, anchored by tokenized money market funds (~$750 billion) and listed equities (~$750 billion).
+
+The bank singled out Japan’s push to bring **Japanese Government Bonds (JGBs)** onto blockchain rails—including institutional repo trials by Progmat and Digital Asset on the Canton Network, as well as BlackRock’s MOU with SBI and Startale—as a major catalyst. Tokenizing longer-dated sovereign debt in one of the world’s largest bond markets demonstrates 24/7 settlement, fractional ownership, and collateral efficiency, alongside Standard Chartered’s own **Libeara** tokenization platform.

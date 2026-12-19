@@ -13,3 +13,9 @@ Hong Kong-listed digital asset platform OSL Group has launched OSL Business Chec
 The service enables eligible merchants to receive multi-wallet and exchange-based stablecoin payments while settling into local fiat currencies, reducing friction for cross-border B2B and enterprise commerce.
 
 The rollout adds to growing institutional stablecoin infrastructure across Asia-Pacific as regulated exchanges expand into merchant settlement and treasury rails.
+
+## Unified Merchant Gateway and Fiat Settlement
+
+**OSL Group** (HKEX: 863) built **OSL Business Checkout** to solve a recurring bottleneck for corporate merchants: accepting stablecoin payments from international customers without holding volatile crypto assets on their balance sheets.
+
+Instead of integrating separate wallets and exchanges one by one, merchants connect through a single API gateway that supports 24/7 payment processing and settles proceeds directly into **local fiat currency**—reducing conversion slippage and foreign exchange risk. The product targets cross-border e-commerce, digital content and gaming subscriptions, online travel agencies (OTAs), and hospitality or F&B merchants serving international travelers, alongside **OSL Business Card** and **OSL Business Treasury**.

@@ -21,3 +21,7 @@ The move builds on the CFTC's broader effort to integrate blockchain-based colla
 For institutional market makers and crypto-native clearing firms, the change means existing digital asset reserves can be used more efficiently without forcing unnecessary fiat conversions. At the same time, regulators emphasized that the advisory applies strictly to firm-level financial resource requirements and does not alter existing customer-fund protection rules or segregation mandates.
 
 Market observers expect the guidance to encourage more traditional clearinghouses and futures brokers to expand their digital asset product suites, particularly as institutional demand for regulated crypto derivatives continues to grow.
+
+## Haircuts and Liquidity Rules for 12-Month Opex
+
+CFTC staff guidance clarifies that **Designated Contract Markets (DCMs), Swap Execution Facilities (SEFs), and Derivatives Clearing Organizations (DCOs)** may count holdings of **Bitcoin (BTC), Ether (ETH), and qualifying payment stablecoins** toward their mandatory 12-month rolling operating cost (opex) cushion—subject to a **minimum 20% haircut** on BTC and ETH and a **minimum 2% haircut** on qualifying stablecoins. However, crypto assets still do not satisfy strict liquidity rules because they are not classified as cash or highly liquid securities.

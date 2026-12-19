@@ -19,3 +19,9 @@ Currently, Ethereum relies on ECDSA (secp256k1) for user transaction signatures 
 Key workstreams for the expanded security group include evaluating lattice-based and hash-based signature alternatives, minimizing calldata and verification overhead for post-quantum proofs, and designing backward-compatible migration paths through account abstraction so existing externally owned accounts can upgrade smoothly.
 
 The hiring expansion reflects a broader industry shift toward long-term cryptographic resilience across Layer 1 networks. By investing in dedicated security engineering now, the Ethereum Foundation aims to ensure that quantum-resistant standards are thoroughly battle-tested long before quantum hardware poses a practical threat to onchain assets.
+
+## LeanVM, Hegotá Priorities, and H1 2027 Target
+
+While no existing quantum computer can break Ethereum’s *secp256k1* ECDSA wallet keys or BLS consensus signatures, Externally Owned Accounts (EOAs) expose their public keys on-chain once they send a transaction—making them vulnerable to Shor’s algorithm once sufficiently powerful quantum hardware arrives.
+
+To avoid massive calldata bloat from larger post-quantum signatures, Ethereum’s strategy centers on hash-based schemes (such as **leanXMSS** and **leanSPHINCS**) paired with **leanVM** to recursively aggregate signatures. In late December 2026, core developers refocused the **Hegotá** hard fork around security and post-quantum migration paths (including EIP-8151 and EIP-8141), targeting **H1 2027** for mainnet quantum-resistant capabilities.

@@ -19,3 +19,9 @@ For years, critics and institutional investors have raised concerns that vertica
 The policy aligns digital asset trading venues more closely with traditional equities and derivatives exchanges, where venue operators are strictly barred from trading against their own customers. Under the UK rules, exchanges must establish clear legal and operational separation between order-matching infrastructure and any affiliated trading entities.
 
 Compliance teams at affected platforms will need to restructure affiliated market-making entities, overhaul internal surveillance systems, or ring-fence order-book access ahead of enforcement deadlines. Industry analysts expect the shift to benefit independent quantitative market makers while raising compliance standards for exchanges seeking to maintain UK market access.
+
+## Proprietary Desk Ban, MARC, and Authorisation Deadlines
+
+Under the UK Financial Conduct Authority’s (FCA) finalized cryptoasset regime, operators of UK Qualifying Cryptoasset Trading Platforms (QCATPs) are **barred from operating proprietary market-making desks** on their own venues, eliminating the conflict of interest of trading against customer order flow.
+
+Independent third-party market makers remain permitted to provide liquidity without separate FCA permission, but must comply with the **Market Abuse Regime for Cryptoassets (MARC)**—covering wash trading, spoofing, layering, and inside information—regardless of whether activity occurs inside or outside the UK. The FCA’s FSMA authorisation gateway opened on **September 30, 2026**, with a **February 28, 2027** submission cutoff for transitional protections ahead of full enforcement on **October 25, 2027**.
