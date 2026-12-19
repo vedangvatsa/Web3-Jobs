@@ -321880,7 +321880,8 @@
       },
       "account": "channel:founders",
       "attemptId": "83b365b6-ad73-401f-b2ee-151b5f478697",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2498a6d4a62384a01680f255a3168ab9d0b5193b"
     }
   ]
 }
