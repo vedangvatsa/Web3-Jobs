@@ -324697,6 +324697,34 @@
       "attemptId": "fc45f68b-9b51-47b5-b7b5-835498e0b680",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "int114",
+      "company": "OpenFX",
+      "title": "LATAM Market Intelligence Intern",
+      "platform": "facebook",
+      "postedAt": "2026-12-19T16:07:02.104Z",
+      "expectedText": "OpenFX is hiring LATAM Market Intelligence Intern: https://hashtagweb3.com/int114/fb",
+      "snapshot": {
+        "id": "5512200008",
+        "title": "LATAM Market Intelligence Intern",
+        "company": "OpenFX",
+        "link": "https://job-boards.greenhouse.io/openfx/jobs/5512200008",
+        "date": "2026-12-15T18:46:33-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OpenFX [openfx]",
+        "location": "Miami, FL",
+        "department": "GTM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "int114"
+      },
+      "payload": {
+        "message": "OpenFX is hiring LATAM Market Intelligence Intern: https://hashtagweb3.com/int114/fb",
+        "link": "https://hashtagweb3.com/int114/fb"
+      },
+      "attemptId": "68352112-bda3-4b7f-8d69-50fd2c6889dc",
+      "verification": "creating"
     }
   ]
 }
