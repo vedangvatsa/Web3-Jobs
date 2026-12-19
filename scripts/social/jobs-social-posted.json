@@ -327567,7 +327567,8 @@
       },
       "account": "channel:base",
       "attemptId": "9fbeaddf-6b44-4ccd-84e3-8a940551c859",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x15a72cbf3c9cba821892bdab7262f69b7e5933f1"
     }
   ]
 }
