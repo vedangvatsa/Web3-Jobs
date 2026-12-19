@@ -324928,7 +324928,8 @@
       },
       "account": "channel:web3",
       "attemptId": "76880c09-d0d5-4581-ae51-5e44ca3aa545",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7222999f0455462c2578c9c529a599cc35126b2b"
     }
   ]
 }
