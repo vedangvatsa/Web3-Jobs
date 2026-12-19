@@ -323957,7 +323957,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "7439a0a6-c6fb-4e43-b9f0-d940f8e1d922",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Buffer X request failed: HTTP 429"
     }
   ]
 }
