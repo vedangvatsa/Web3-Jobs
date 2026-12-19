@@ -11116,5 +11116,122 @@
     "slotKey": "2026-12-18:evening",
     "messageId": 156795,
     "sentAt": "2026-12-18T19:40:51.472Z"
+  },
+  "332b0702-0d70-400c-a44a-639fad58a8fe": {
+    "status": "reserved",
+    "reservedAt": "2026-12-19T09:37:08.402Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "1d094d92-ca66-45f7-9475-1980a6d32e60",
+          "title": "Transaction Monitoring Lead (Card & Crypto Payments)",
+          "company": "Reap",
+          "link": "https://jobs.ashbyhq.com/reap/1d094d92-ca66-45f7-9475-1980a6d32e60",
+          "date": "2026-11-20T12:14:57.055+00:00",
+          "source": "Ashby: Reap [reap]",
+          "location": "Remote (Australia)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tmcc"
+        },
+        "key": "1d094d92-ca66-45f7-9475-1980a6d32e60",
+        "slug": "tmcc",
+        "url": "https://hashtagweb3.com/tmcc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Reap",
+        "title": "Transaction Monitoring Lead"
+      },
+      {
+        "snapshot": {
+          "id": "5041060101",
+          "title": "AI Engineer （internal tool)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041060101",
+          "date": "2026-11-24T07:08:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore",
+          "department": "Infra Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng997"
+        },
+        "key": "5041060101",
+        "slug": "eng997",
+        "url": "https://hashtagweb3.com/eng997?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "AI Engineer （internal tool)"
+      },
+      {
+        "snapshot": {
+          "id": "8972214002",
+          "title": "Data Center Engineer",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8972214002?gh_jid=8972214002",
+          "date": "2026-12-16T15:17:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "Oklahoma",
+          "department": "Network Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1341"
+        },
+        "key": "8972214002",
+        "slug": "eng1341",
+        "url": "https://hashtagweb3.com/eng1341?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Data Center Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "164c8051-fe1b-456a-9ca2-bfb201b34cd5",
+          "title": "Senior Strategic Events Manager",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/164c8051-fe1b-456a-9ca2-bfb201b34cd5",
+          "date": "2026-12-16T00:51:15.603+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr519"
+        },
+        "key": "164c8051-fe1b-456a-9ca2-bfb201b34cd5",
+        "slug": "mgr519",
+        "url": "https://hashtagweb3.com/mgr519?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Senior Strategic Events Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5042075101",
+          "title": "Senior Product Manager - Fiat Payment Operations",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5042075101",
+          "date": "2026-11-19T09:52:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "England, Bulgaria, Poland, Spain, Malta, South Africa",
+          "department": "Product",
+          "active": true,
+          "salary": "€75k – €100k/yr",
+          "dateVerified": true,
+          "slug": "pm325"
+        },
+        "key": "5042075101",
+        "slug": "pm325",
+        "url": "https://hashtagweb3.com/pm325?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Product Manager"
+      }
+    ],
+    "message": "- Reap is hiring <a href=\"https://hashtagweb3.com/tmcc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transaction Monitoring Lead</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng997?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Engineer</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/eng1341?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Center Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr519?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Strategic Events Manager</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/pm325?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>",
+    "slotKey": "2026-12-19:morning"
   }
 }
