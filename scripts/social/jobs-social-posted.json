@@ -324055,6 +324055,40 @@
       "attemptId": "70e1b36e-1bc2-4538-a963-f5d7e53a35be",
       "verification": "verified",
       "postId": "0x42821841fbbc7779ef38fd050df7646fffac0f71"
+    },
+    {
+      "slug": "int114",
+      "company": "OpenFX",
+      "title": "LATAM Market Intelligence Intern",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T16:07:02.104Z",
+      "expectedText": "OpenFX is hiring LATAM Market Intelligence Intern\n\nhttps://hashtagweb3.com/int114/fc",
+      "snapshot": {
+        "id": "5512200008",
+        "title": "LATAM Market Intelligence Intern",
+        "company": "OpenFX",
+        "link": "https://job-boards.greenhouse.io/openfx/jobs/5512200008",
+        "date": "2026-12-15T18:46:33-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: OpenFX [openfx]",
+        "location": "Miami, FL",
+        "department": "GTM",
+        "active": true,
+        "dateVerified": true,
+        "slug": "int114"
+      },
+      "payload": {
+        "text": "OpenFX is hiring LATAM Market Intelligence Intern\n\nhttps://hashtagweb3.com/int114/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/int114/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "c861e3a5-41fd-4efc-ac81-f04e39654ead",
+      "verification": "creating"
     }
   ]
 }
