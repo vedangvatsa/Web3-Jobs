@@ -326790,7 +326790,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "d8ef2e58-de41-4a0d-b411-56f606980337",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: no matching job and application action"
     }
   ]
 }
