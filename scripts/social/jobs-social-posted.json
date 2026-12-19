@@ -322994,6 +322994,46 @@
       "attemptId": "54e835c0-f9e9-4f89-964a-654e966664cb",
       "verification": "verified",
       "postId": "0x5b844759364318469467820f79aa55f5e3beea32"
+    },
+    {
+      "slug": "eng1376",
+      "company": "Alpaca",
+      "title": "Engineering Operations TPM",
+      "platform": "linkedin",
+      "postedAt": "2026-12-19T09:42:12.282Z",
+      "expectedText": "Alpaca is hiring Engineering Operations TPM: https://hashtagweb3.com/eng1376/li",
+      "snapshot": {
+        "id": "6294594004",
+        "title": "Engineering Operations TPM",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294594004",
+        "date": "2026-12-17T07:28:00-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1376"
+      },
+      "payload": {
+        "text": "Alpaca is hiring Engineering Operations TPM: https://hashtagweb3.com/eng1376/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1376/li",
+          "title": "Engineering Operations TPM at Alpaca | Hashtag Web3",
+          "description": "Join Alpaca as Engineering Operations TPM. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1376.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "debec2f2-0108-42ad-a96c-eb5668b0e9de",
+      "verification": "creating"
     }
   ]
 }
