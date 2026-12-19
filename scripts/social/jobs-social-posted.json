@@ -327245,6 +327245,41 @@
       "attemptId": "0012cf10-b407-439c-83aa-7bebddb49ed1",
       "verification": "verified",
       "postId": "0x205eff8e6aa0373661c8d37d2c8d31fd965b361f"
+    },
+    {
+      "slug": "f0f",
+      "company": "0G Labs",
+      "title": "Head of Finance - 0g Foundation",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T22:35:45.022Z",
+      "expectedText": "0G Labs is hiring Head of Finance\n\nhttps://hashtagweb3.com/f0f/fc",
+      "snapshot": {
+        "id": "7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "title": "Head of Finance - 0g Foundation",
+        "company": "0G Labs",
+        "link": "https://jobs.ashbyhq.com/0g/7d2dfb34-1724-43cf-a0b6-9631cda6c854",
+        "date": "2026-12-15T04:36:27.465+00:00",
+        "source": "Ashby: 0G Labs [0g]",
+        "location": "Hybrid (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "f0f"
+      },
+      "payload": {
+        "text": "0G Labs is hiring Head of Finance\n\nhttps://hashtagweb3.com/f0f/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/f0f/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "ce5a271b-b7fa-496e-9ea9-307428c2186c",
+      "verification": "creating"
     }
   ]
 }
