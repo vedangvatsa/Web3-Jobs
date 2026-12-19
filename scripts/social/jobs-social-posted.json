@@ -324123,7 +324123,8 @@
       },
       "account": "channel:web3",
       "attemptId": "56d4b795-b924-4c79-8fac-7f2c305b879d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0bb1c47efc75237ba33e4531e08edc95e059685e"
     }
   ]
 }
