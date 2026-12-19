@@ -2196,10 +2196,12 @@
           "au10tixcut",
           "binancekucoin"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-19T03:16:33.776Z",
         "buildId": "daily-20261219-50427296338-1",
-        "rolloutId": "daily-20261219-50427296338-1"
+        "rolloutId": "daily-20261219-50427296338-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-19T03:43:55.038Z"
       }
     ]
   }
