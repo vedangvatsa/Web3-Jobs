@@ -305754,7 +305754,35 @@
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T22:05:48.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "articleSlug": "binancekucoin",
+      "draftProgress": {
+        "id": "0dc7ea6181e3808c7715",
+        "day": "2026-12-19",
+        "articleSlug": "binancekucoin",
+        "note": "Read Cointelegraph report, KuCoin primary statement, and Crypto Economy independent coverage. Draft and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto-economy.com/binance-blocks-transactions-with-kucoin-under-new-eu-sanctions/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-19T02:31:13.273Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "758867988027a6697ba6": {
       "source": "The Block",
