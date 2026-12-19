@@ -14,7 +14,7 @@ tags:
   - fhEVM
   - Smart Contracts
 ---
-# How Homomorphic Encryption Powers Web3 Privacy
+## How Homomorphic Encryption Powers Web3 Privacy
 
 Public decentralized ledgers resolve Byzantine fault tolerance and eliminate centralized points of failure by enforcing radical transparency. On networks such as the [Ethereum Foundation](https://ethereum.org), [Solana Protocol](https://solana.com), and the [Bitcoin Network](https://bitcoin.org), every account balance, token transfer, smart contract interaction, and automated market maker parameter is recorded directly to an immutable public ledger. 
 

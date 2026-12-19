@@ -14,7 +14,7 @@ tags:
   - StableSwap
   - Tokenomics
 ---
-# What is a Curve Pool in DeFi and How Does It Work
+## What is a Curve Pool in DeFi and How Does It Work
 
 In early decentralized finance, automated market makers (AMMs) were dominated by the constant product formula ($x \cdot y = k$), popularized by [Uniswap v1 and v2](https://uniswap.org) and [SushiSwap](https://sushi.com). While constant product invariant curves functioned effectively for trading volatile, unpegged cryptocurrency pairs such as ETH/USDC or WBTC/DAI, they proved profoundly inefficient for pegged or like-kind assets. 
 

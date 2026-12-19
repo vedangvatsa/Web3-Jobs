@@ -14,7 +14,7 @@ tags:
   - Filecoin
   - DevOps
 ---
-# Becoming a Web3 Decentralized Storage Expert
+## Becoming a Web3 Decentralized Storage Expert
 
 Decentralized storage is not one service or one durability guarantee. It is a set of systems that separate a file's identity from a single server and distribute storage, retrieval, or verification across participants. A useful design starts by deciding what must be immutable, who may read it, how long it must remain retrievable, and who will verify that it is still available.
 

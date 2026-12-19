@@ -14,7 +14,7 @@ tags:
   - FVM
   - Web3 Infrastructure
 ---
-# Filecoin Explained and How Cryptographic Storage Proofs Work
+## Filecoin Explained and How Cryptographic Storage Proofs Work
 
 Public blockchains such as the [Ethereum Foundation](https://ethereum.org) network, [Solana Protocol](https://solana.com), and the [Bitcoin Network](https://bitcoin.org) excel at achieving global consensus across compact state variables: account balances, cryptographic public keys, and smart contract execution parameters. However, their underlying consensus engines are fundamentally unsuited for storing large digital files. Storing a single gigabyte of video data or machine learning weights directly on Ethereum mainnet would cost millions of dollars in gas fees and trigger state bloat that would paralyze validating nodes globally.
 

@@ -14,7 +14,7 @@ tags:
   - Blockchain Architecture
   - Web3
 ---
-# What Are Blockchain Oracles and How Do They Work
+## What Are Blockchain Oracles and How Do They Work
 
 A smart contract deployed to a public distributed ledger represents an immutable, self-executing software program. When certain predefined conditions are met, the contract automatically updates account balances, issues synthetic debt, or liquidates collateral positions without human intervention. However, despite their execution speed and tamper resistance, smart contracts suffer from a fundamental architectural limitation known as **The Oracle Problem**.
 

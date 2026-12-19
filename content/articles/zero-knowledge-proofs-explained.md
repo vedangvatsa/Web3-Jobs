@@ -14,7 +14,7 @@ tags:
   - Rollups
   - Blockchain Engineering
 ---
-# Zero-Knowledge Proofs Explained
+## Zero-Knowledge Proofs Explained
 
 Modern distributed state machines require cryptographic verification systems capable of validating complex state transitions without incurring proportional computational overhead across every consensus node. In classical distributed ledgers such as the [Bitcoin Network](https://bitcoin.org) and the [Ethereum Foundation](https://ethereum.org) execution layer, every validating node executes every transaction redundantly. This direct execution model enforces global state consensus at the cost of bounding network throughput to the computational limits of consumer hardware. 
 

@@ -14,7 +14,7 @@ tags:
   - Parametric Insurance
   - Cross-Chain
 ---
-# Oracle Use Cases Beyond Financial Price Feeds
+## Oracle Use Cases Beyond Financial Price Feeds
 
 When software engineers and crypto market participants discuss blockchain oracles, conversation almost invariably centers on cryptocurrency price feeds. In the popular imagination, an oracle exists primarily to tell an on-chain lending contract that Ethereum is trading at $\$3,000$ or that Bitcoin is trading at $\$60,000$. While price discovery across decentralized exchanges like [Uniswap](https://uniswap.org) and lending protocols like [Aave](https://aave.com) represents a multi-billion-dollar use case, viewing oracles strictly as asset tickers fundamentally misunderstands their architectural role.
 

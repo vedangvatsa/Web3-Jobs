@@ -14,7 +14,7 @@ tags:
   - Web3 Development
   - Smart Contracts
 ---
-# Indexing Blockchain Data with The Graph
+## Indexing Blockchain Data with The Graph
 
 Modern web applications rely upon relational databases, document stores, and search indexes to serve responsive user interfaces. When a user navigates to an e-commerce platform or social media dashboard, backend systems query indexed PostgreSQL, Redis, or Elasticsearch clusters, returning user profiles, transaction histories, and real-time feeds in tens of milliseconds.
 

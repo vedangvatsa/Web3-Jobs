@@ -14,7 +14,7 @@ tags:
   - Web3 Infrastructure
   - Cryptoeconomics
 ---
-# What is a Decentralized Physical Infrastructure Network DePIN
+## What is a Decentralized Physical Infrastructure Network DePIN
 
 For over a century, the deployment of critical physical infrastructure, including telecommunications towers, electricity distribution grids, global mapping networks, and data center compute clusters, has been the exclusive domain of multinational corporate monopolies and sovereign nation-states. Building a nationwide wireless network or street-level mapping database requires tens of billions of dollars in upfront capital expenditure (CapEx), complex regulatory lobbying, real estate acquisitions, and massive bureaucratic management layers.
 

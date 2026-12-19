@@ -14,7 +14,7 @@ tags:
   - Pyth Network
   - Chainlink
 ---
-# Blockchain Oracle Networks and Data Integration
+## Blockchain Oracle Networks and Data Integration
 
 Smart contracts deployed across decentralized financial ecosystems govern tens of billions of dollars in collateralized loans, synthetic assets, perpetual futures, and algorithmic automated market makers. Because public state machines such as the [Ethereum Foundation](https://ethereum.org) execution layer, [Solana Protocol](https://solana.com), and the [Arbitrum Layer 2](https://arbitrum.io) are deterministic environments that cannot make external HTTP calls, protocols rely on decentralized oracle networks to inject off-chain market truth into on-chain storage.
 

@@ -14,7 +14,7 @@ tags:
   - DevOps
   - Smart Contract Security
 ---
-# Exploring Careers in Web3 Oracles and Data Feeds
+## Exploring Careers in Web3 Oracles and Data Feeds
 
 In the decentralized finance ecosystem, smart contracts manage tens of billions of dollars in collateral, automated lending pools, perpetual futures, and cross-chain liquidity bridges. Yet, every smart contract deployed on the [Ethereum Foundation](https://ethereum.org) network, [Solana Protocol](https://solana.com), or [Arbitrum Layer 2](https://arbitrum.io) is essentially blind, deaf, and mute without external data. Blockchains are deterministic state machines that cannot connect to the internet, read external APIs, or observe real-world market movements natively.
 
