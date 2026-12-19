@@ -326475,7 +326475,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "0deb8192-0bc2-4a9e-97e8-6f961abdc3e0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5b5d01074189370070643cca31842507ddbc95b8"
     }
   ]
 }
