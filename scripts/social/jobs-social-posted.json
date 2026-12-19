@@ -321260,6 +321260,48 @@
       "attemptId": "74a741dc-ab30-42a0-b072-f103a926d97e",
       "verification": "verified",
       "postId": "0x281efb13c577818db32d577ac9196c04fedaad2a"
+    },
+    {
+      "slug": "arc65",
+      "company": "Bitdeer",
+      "title": "HPC Server Hardware Architect",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T01:48:04.435Z",
+      "expectedText": "Bitdeer is hiring HPC Server Hardware Architect\n\nhttps://hashtagweb3.com/arc65/fc",
+      "snapshot": {
+        "id": "581df0da468b",
+        "title": "HPC Server Hardware Architect",
+        "company": "Bitdeer",
+        "link": "https://bitdeer.breezy.hr/p/581df0da468b-hpc-server-hardware-architect",
+        "date": "2026-12-17",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Bitdeer [bitdeer]",
+        "location": "Singapore, SG",
+        "isRemote": false,
+        "department": "IC Lab",
+        "active": true,
+        "dateEvidence": {
+          "url": "https://bitdeer.breezy.hr/p/581df0da468b-hpc-server-hardware-architect",
+          "checkedAt": "2026-12-18T01:54:54.547Z",
+          "bodySha256": "f53d645cb82a7805f5ea9b62980bdd38e9b54e10d4c6adc15f8e9ca2b041e2bb",
+          "provider": "breezy",
+          "datePosted": "2026-12-17"
+        },
+        "slug": "arc65"
+      },
+      "payload": {
+        "text": "Bitdeer is hiring HPC Server Hardware Architect\n\nhttps://hashtagweb3.com/arc65/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/arc65/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "81175a91-b0b2-431b-a07a-30ea61e1c5ae",
+      "verification": "creating"
     }
   ]
 }
