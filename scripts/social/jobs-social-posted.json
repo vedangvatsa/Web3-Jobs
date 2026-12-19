@@ -325886,6 +325886,40 @@
       "attemptId": "49adf1f7-1230-444d-9123-91aed53af9aa",
       "verification": "verified",
       "postId": "0x418f8ae57f60315737280f7589cdaffb2f48d7eb"
+    },
+    {
+      "slug": "rec109",
+      "company": "Copper.co",
+      "title": "HR and Payroll Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-19T19:11:03.363Z",
+      "expectedText": "Copper​.co is hiring HR and Payroll Specialist\n\nhttps://hashtagweb3.com/rec109/fc",
+      "snapshot": {
+        "id": "5078459101",
+        "title": "HR and Payroll Specialist",
+        "company": "Copper.co",
+        "link": "https://job-boards.eu.greenhouse.io/copperco/jobs/5078459101",
+        "date": "2026-12-15T04:47:24-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Copper.co [copperco]",
+        "location": "London",
+        "department": "Human Resources",
+        "active": true,
+        "dateVerified": true,
+        "slug": "rec109"
+      },
+      "payload": {
+        "text": "Copper​.co is hiring HR and Payroll Specialist\n\nhttps://hashtagweb3.com/rec109/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rec109/fc"
+          }
+        ],
+        "channel_id": "build"
+      },
+      "account": "channel:build",
+      "attemptId": "06f544ac-8a85-4fbd-9df9-602c0ab1f553",
+      "verification": "creating"
     }
   ]
 }
