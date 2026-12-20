@@ -3,7 +3,7 @@ import { BookOpen, BrainCircuit, Calculator, FileSignature, FileText, ListChecks
 import { XBrandIcon } from '@/components/x-brand-icon';
 
 export const stats = [
-  { value: '100k+', label: 'Web3 Professionals' },
+  { value: '200k+', label: 'Web3 Professionals' },
   { value: '55M+', label: 'Job Post Views' },
   { value: '40k', label: 'Avg. Listeners per Space' },
   { value: '35M+', label: 'LinkedIn Post Impressions' },
@@ -129,10 +129,10 @@ export const hiredCompanies = [
 export const channels = [
  { icon: Users, title: 'Networking Community', description: '18,000 member Telegram group with spam-bot-moderated topics for community-driven content.' },
  { icon: XBrandIcon, title: 'X & Spotify', description: 'Twitter Spaces with guests like a Pink Floyd member got up to 42k avg listeners. 50k tuned-in to our podcasts.' },
- { icon: Rss, title: 'Telegram Channels', description: '60,000+ subscribers for Web3 job feed (one of the largest) and 11,000+ for our news feed.' },
+ { icon: Rss, title: 'Telegram Channels', description: '100,000+ subscribers across our Web3 job feed (60,000+), news feed (11,000+), and community channels.' },
  { icon: Newspaper, title: 'Newsletter', description: 'Delivered to 150,000 subscribers, averaging 5,700 views per issue, primarily from Europe and Asia.' },
  { icon: BotMessageSquare, title: 'Social Messaging', description: 'Regional WhatsApp groups with over 26,000 members including top VCs and founders.' },
- { icon: Linkedin, title: 'Professional Social Circle', description: '36,000+ followers on LinkedIn for broad professional outreach; 35M+ annual post impressions.' },
+ { icon: Linkedin, title: 'Professional Social Circle', description: '38,000+ followers on LinkedIn for broad professional outreach; 35M+ annual post impressions.' },
 ];
 
 export const caseStudies = [
