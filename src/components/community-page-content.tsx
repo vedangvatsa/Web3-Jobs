@@ -35,9 +35,9 @@ import {
 
 function AgeDonutCard() {
   const segments = [
-    { label: '20 to 30', pct: 50, color: 'stroke-foreground', dot: 'bg-foreground', desc: 'Early-career builders & devs' },
-    { label: '30 to 50', pct: 30, color: 'stroke-foreground/55', dot: 'bg-foreground/55', desc: 'Senior leads, founders & VCs' },
-    { label: 'Other', pct: 20, color: 'stroke-foreground/25', dot: 'bg-foreground/25', desc: 'Students & seasoned advisors' },
+    { label: '20 to 30', pct: 50, color: 'stroke-foreground', dot: 'bg-foreground', desc: 'Gen Z & young millennials' },
+    { label: '30 to 50', pct: 30, color: 'stroke-foreground/55', dot: 'bg-foreground/55', desc: 'Established professionals' },
+    { label: 'Other', pct: 20, color: 'stroke-foreground/25', dot: 'bg-foreground/25', desc: 'Under 20 & 50+' },
   ];
   const [active, setActive] = useState(0);
   const r = 42;
