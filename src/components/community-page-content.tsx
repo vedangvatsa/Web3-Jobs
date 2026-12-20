@@ -17,7 +17,7 @@ import { NewsCard } from '@/components/news-card';
 import { ArticleCard } from '@/components/article-card';
 import type { CompanyLogoMap } from '@/lib/job-logo-map';
 import { getCompanySlug, getJobSlug } from '@/lib/job-slugs';
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import {
   Carousel,
   CarouselContent,
@@ -32,6 +32,85 @@ import {
   channels, caseStudies, communityPhotos,
   testimonials, resources,
 } from '@/lib/community-data';
+
+function AgeDonutCard() {
+  const segments = [
+    { label: '20 to 30', pct: 50, color: 'stroke-foreground', dot: 'bg-foreground', desc: 'Early-career builders & devs' },
+    { label: '30 to 50', pct: 30, color: 'stroke-foreground/55', dot: 'bg-foreground/55', desc: 'Senior leads, founders & VCs' },
+    { label: 'Other', pct: 20, color: 'stroke-foreground/25', dot: 'bg-foreground/25', desc: 'Students & seasoned advisors' },
+  ];
+  const [active, setActive] = useState(0);
+  const r = 42;
+  const c = 2 * Math.PI * r;
+  let offset = 0;
+
+  return (
+    <Card>
+      <CardHeader className="pb-3">
+        <CardTitle className="text-base">Age</CardTitle>
+        <CardDescription>Core working-age builder demographic</CardDescription>
+      </CardHeader>
+      <CardContent className="flex flex-col items-center gap-4 sm:flex-row">
+        <div className="relative h-28 w-28 shrink-0">
+          <svg viewBox="0 0 100 100" className="h-full w-full -rotate-90">
+            {segments.map((seg, i) => {
+              const dash = (seg.pct / 100) * c;
+              const gap = c - dash;
+              const currentOffset = offset;
+              offset += dash;
+              const isActive = active === i;
+              return (
+                <circle
+                  key={seg.label}
+                  cx="50"
+                  cy="50"
+                  r={r}
+                  fill="none"
+                  strokeWidth={isActive ? 12 : 9}
+                  strokeDasharray={`${dash} ${gap}`}
+                  strokeDashoffset={-currentOffset}
+                  className={`${seg.color} cursor-pointer transition-all duration-200`}
+                  onMouseEnter={() => setActive(i)}
+                  onClick={() => setActive(i)}
+                />
+              );
+            })}
+          </svg>
+          <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
+            <span className="text-lg font-bold leading-none">{segments[active].pct}%</span>
+            <span className="mt-1 text-[10px] text-muted-foreground">{segments[active].label}</span>
+          </div>
+        </div>
+
+        <div className="w-full space-y-2 text-sm">
+          {segments.map((seg, i) => {
+            const isActive = active === i;
+            return (
+              <button
+                key={seg.label}
+                type="button"
+                onMouseEnter={() => setActive(i)}
+                onClick={() => setActive(i)}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left transition-colors ${
+                  isActive ? 'bg-muted' : 'hover:bg-muted/50'
+                }`}
+              >
+                <div className="flex items-center gap-2">
+                  <span className={`h-2.5 w-2.5 rounded-full ${seg.dot}`} />
+                  <div>
+                    <p className="font-medium leading-none">{seg.label}</p>
+                    <p className="mt-0.5 text-[11px] text-muted-foreground">{seg.desc}</p>
+                  </div>
+                </div>
+                <span className="font-semibold">{seg.pct}%</span>
+              </button>
+            );
+          })}
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
 
 export function CommunityPageContent({ 
   latestJobs,
@@ -376,29 +455,7 @@ export function CommunityPageContent({
           </Card>
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-            <Card>
-              <CardHeader className="pb-3">
-                <CardTitle className="text-base">Age</CardTitle>
-                <CardDescription>Core working-age builder demographic</CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-sm">
-                {[
-                  { label: '20 to 30', pct: 50 },
-                  { label: '30 to 50', pct: 30 },
-                  { label: 'Other', pct: 20 },
-                ].map((item) => (
-                  <div key={item.label} className="space-y-1">
-                    <div className="flex items-center justify-between">
-                      <span className="text-muted-foreground">{item.label}</span>
-                      <span className="font-semibold">{item.pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                    </div>
-                  </div>
-                ))}
-              </CardContent>
-            </Card>
+            <AgeDonutCard />
 
             <Card>
               <CardHeader className="pb-3">
