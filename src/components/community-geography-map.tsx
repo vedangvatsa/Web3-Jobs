@@ -302,11 +302,11 @@ export function CommunityGeographyMap() {
 
       <div className="rounded-md border bg-muted/20 px-3 py-2.5">
         <p className="text-xs font-medium text-muted-foreground">Top 10 Countries / Regions</p>
-        <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
+        <div className="mt-2 grid grid-cols-2 gap-1.5 text-center text-xs sm:grid-cols-5">
           {TOP_COUNTRIES.map((country) => (
             <span
               key={country.name}
-              className="rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
+              className="truncate rounded-md border bg-background px-2 py-1 text-muted-foreground"
             >
               {country.name}
             </span>
