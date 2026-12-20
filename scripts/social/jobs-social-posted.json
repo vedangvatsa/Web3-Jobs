@@ -333729,6 +333729,39 @@
       "attemptId": "ca32e13c-19cb-456c-b859-5a0e2b130680",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 08:24:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AW3kp6QiVZ4UejNkG1wYUEo\"}"
+    },
+    {
+      "slug": "tr180",
+      "company": "Monad Foundation",
+      "title": "Quantitative Researcher",
+      "platform": "bluesky",
+      "postedAt": "2026-12-20T16:23:55.474Z",
+      "expectedText": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/bsky",
+      "snapshot": {
+        "id": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "title": "Quantitative Researcher",
+        "company": "Monad Foundation",
+        "link": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "date": "2026-12-11T19:11:00.169+00:00",
+        "source": "Ashby: Monad Foundation [monad.foundation]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr180"
+      },
+      "payload": {
+        "text": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/bsky",
+        "linkUrl": "https://hashtagweb3.com/tr180/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/tr180.png?v=8",
+        "company": "Monad Foundation",
+        "title": "Quantitative Researcher",
+        "description": "Join Monad Foundation as Quantitative Researcher. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "fe869187-229f-4ec7-acdc-f5dfe7c70801",
+      "verification": "creating"
     }
   ]
 }
