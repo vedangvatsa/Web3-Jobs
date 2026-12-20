@@ -328820,6 +328820,39 @@
       "attemptId": "530471cb-2c77-4a41-bc42-aef0211c6730",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Saturday, 19-Dec-26 17:41:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4G69DiweuvpKq4qEDjgbcl\"}"
+    },
+    {
+      "slug": "mgc",
+      "company": "Liquid",
+      "title": "Member of GTM - Head of Content",
+      "platform": "bluesky",
+      "postedAt": "2026-12-20T01:40:52.806Z",
+      "expectedText": "Liquid is hiring Head of Content: https://hashtagweb3.com/mgc/bsky",
+      "snapshot": {
+        "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "title": "Member of GTM - Head of Content",
+        "company": "Liquid",
+        "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "date": "2026-12-14T18:06:09.443+00:00",
+        "source": "Ashby: Liquid [liquid]",
+        "location": "New York City",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Go-To Market",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgc"
+      },
+      "payload": {
+        "text": "Liquid is hiring Head of Content: https://hashtagweb3.com/mgc/bsky",
+        "linkUrl": "https://hashtagweb3.com/mgc/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mgc.png?v=8",
+        "company": "Liquid",
+        "title": "Member of GTM - Head of Content",
+        "description": "Join Liquid as Member of GTM - Head of Content. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "0b9cf576-8d79-4693-9ad1-fa01e062e276",
+      "verification": "creating"
     }
   ]
 }
