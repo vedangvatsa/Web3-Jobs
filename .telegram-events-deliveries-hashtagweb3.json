@@ -3447,5 +3447,48 @@
     "slotKey": "2026-12-19:evening",
     "messageId": 156805,
     "sentAt": "2026-12-19T22:28:09.973Z"
+  },
+  "1b9d5539-0bfe-42ad-ae49-04e444fddbcb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T09:43:05.561Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-fibe-fintech-festival-berlin",
+        "slug": "fibe-fintech-festival-berlin-2027",
+        "name": "FIBE 2027 Fintech Festival Berlin",
+        "startDate": "2027-04-07T09:00:00.000Z",
+        "keys": [
+          "premier-fibe-fintech-festival-berlin",
+          "page:fibe-fintech-festival-berlin-2027:2027-04-07",
+          "url:fibe-berlin.com/en:2027-04-07",
+          "event:fibe2027fintechfestivalberlin:2027-04-07:berlin"
+        ]
+      },
+      {
+        "id": "premier-unblock",
+        "slug": "unblock-riga",
+        "name": "UNBLOCK 2027",
+        "startDate": "2027-04-07T09:00:00.000Z",
+        "keys": [
+          "premier-unblock",
+          "page:unblock-riga:2027-04-07",
+          "event:unblock2027:2027-04-07:riga"
+        ]
+      },
+      {
+        "id": "premier-ethcc-2027",
+        "slug": "ethcc",
+        "name": "EthCC[10] Cannes 2027",
+        "startDate": "2027-04-12T09:00:00.000Z",
+        "keys": [
+          "premier-ethcc-2027",
+          "page:ethcc:2027-04-12",
+          "event:ethcc10cannes2027:2027-04-12:cannes"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-20:morning"
   }
 }
