@@ -331338,7 +331338,8 @@
         "description": "Join StraitsX as Compliance Manager. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "1a16be4e-9f2c-4f06-9421-c58a624f0694",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n543ux2e722m"
     }
   ]
 }
