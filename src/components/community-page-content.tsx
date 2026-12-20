@@ -3,8 +3,9 @@
 import type { Job, Article, NewsItem } from '@/types';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Briefcase, BookOpen, Newspaper, Send } from 'lucide-react';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
+import { ArrowRight, Briefcase, BookOpen, Check, Newspaper, Send } from 'lucide-react';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { ResponsiveImage } from './responsive-image';
 import { squareGalleryImageSizes, type ResponsiveImagePlan } from '@/lib/responsive-images';
@@ -352,57 +353,147 @@ export function CommunityPageContent({
         </Tabs>
       </section>
 
-      <section id="advertise" className="scroll-mt-28 rounded-xl border bg-card p-6 sm:p-8">
-        <div className="max-w-3xl space-y-2">
-          <h2 className="text-2xl font-bold tracking-tight">Pricing for advertisement posts</h2>
-          <p className="text-sm text-muted-foreground">
-            All major crypto accepted for payments.
+      <section id="advertise" className="scroll-mt-28 space-y-8">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Pricing for advertisement posts
+          </h2>
+          <p className="mt-3 text-muted-foreground">
+            Reach 150,000+ Web3 builders, founders, and job seekers. All major crypto accepted for payments.
           </p>
         </div>
-        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
-            <div>
-              <p className="text-2xl font-bold">$400</p>
-              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per posting</p>
-              <p className="mt-3 text-sm text-muted-foreground">
-                Posting on{' '}
-                <a href="https://t.me/web3hiring" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
-                  t.me/web3hiring
-                </a>{' '}
-                — largest Telegram job channel for web3 jobs (60k subscribers) + website hashtagweb3.com
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
-            <div>
-              <p className="text-2xl font-bold">$900</p>
-              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per posting</p>
-              <p className="mt-3 text-sm text-muted-foreground">
-                Posting on t.me/web3hiring (60,000 subscribers) + dedicated page on website hashtagweb3.com + announcement on Telegram group{' '}
-                <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
-                  t.me/hashtagweb3
-                </a>{' '}
-                (18,000 members) + LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3) + weekly newsletter mention (16,000 subscribers — 35% open rate) + WhatsApp groups (26,000 members)
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
-            <div>
-              <p className="text-2xl font-bold">$1,400</p>
-              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per month</p>
-              <p className="mt-3 text-sm text-muted-foreground">
-                Sticky header placement across all 5,000+ pages on hashtagweb3.com (2,000 visitors/day) for 30 days + 2× full distribution above + dedicated email announcement to 150,000 subscribers
-              </p>
-            </div>
-          </div>
-        </div>
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t pt-5">
-          <p className="text-sm text-muted-foreground">All major crypto accepted for payments.</p>
-          <Button asChild>
-            <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
-              Discuss <ArrowRight className="ml-2 h-4 w-4" />
-            </a>
-          </Button>
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <Card className="flex flex-col">
+            <CardHeader>
+              <CardTitle className="text-lg">Channel Posting</CardTitle>
+              <CardDescription>Telegram + Website</CardDescription>
+              <div className="pt-2">
+                <span className="text-3xl font-bold tracking-tight">$400</span>
+                <span className="ml-1.5 text-sm text-muted-foreground">/ posting</span>
+              </div>
+            </CardHeader>
+            <CardContent className="flex-1">
+              <ul className="space-y-2.5 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>
+                    Posting on{' '}
+                    <a href="https://t.me/web3hiring" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                      t.me/web3hiring
+                    </a>{' '}
+                    (60,000 subscribers)
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>Listing on hashtagweb3.com</span>
+                </li>
+              </ul>
+            </CardContent>
+            <CardFooter>
+              <Button variant="outline" className="w-full" asChild>
+                <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
+                  Discuss <ArrowRight className="ml-2 h-4 w-4" />
+                </a>
+              </Button>
+            </CardFooter>
+          </Card>
+
+          <Card className="flex flex-col border-primary/50 shadow-sm">
+            <CardHeader>
+              <div className="flex items-center justify-between gap-2">
+                <CardTitle className="text-lg">Full Distribution</CardTitle>
+                <Badge variant="secondary">Popular</Badge>
+              </div>
+              <CardDescription>Multi-channel reach</CardDescription>
+              <div className="pt-2">
+                <span className="text-3xl font-bold tracking-tight">$900</span>
+                <span className="ml-1.5 text-sm text-muted-foreground">/ posting</span>
+              </div>
+            </CardHeader>
+            <CardContent className="flex-1">
+              <ul className="space-y-2.5 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>
+                    Posting on{' '}
+                    <a href="https://t.me/web3hiring" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                      t.me/web3hiring
+                    </a>{' '}
+                    (60,000 subscribers)
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>Dedicated page on hashtagweb3.com</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>
+                    Announcement on{' '}
+                    <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                      t.me/hashtagweb3
+                    </a>{' '}
+                    (18,000 members)
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>Weekly newsletter mention (16,000 subscribers — 35% open rate)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>WhatsApp groups (26,000 members)</span>
+                </li>
+              </ul>
+            </CardContent>
+            <CardFooter>
+              <Button className="w-full" asChild>
+                <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
+                  Discuss <ArrowRight className="ml-2 h-4 w-4" />
+                </a>
+              </Button>
+            </CardFooter>
+          </Card>
+
+          <Card className="flex flex-col">
+            <CardHeader>
+              <CardTitle className="text-lg">Header Sponsor</CardTitle>
+              <CardDescription>Sitewide + Email Blast</CardDescription>
+              <div className="pt-2">
+                <span className="text-3xl font-bold tracking-tight">$1,400</span>
+                <span className="ml-1.5 text-sm text-muted-foreground">/ month</span>
+              </div>
+            </CardHeader>
+            <CardContent className="flex-1">
+              <ul className="space-y-2.5 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>Sticky header placement across all 5,000+ pages on hashtagweb3.com (2,000 visitors/day) for 30 days</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>2× full distribution above</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>Dedicated email announcement to 150,000 subscribers</span>
+                </li>
+              </ul>
+            </CardContent>
+            <CardFooter>
+              <Button variant="outline" className="w-full" asChild>
+                <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
+                  Discuss <ArrowRight className="ml-2 h-4 w-4" />
+                </a>
+              </Button>
+            </CardFooter>
+          </Card>
         </div>
       </section>
 
