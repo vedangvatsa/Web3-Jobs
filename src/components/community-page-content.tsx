@@ -352,6 +352,60 @@ export function CommunityPageContent({
         </Tabs>
       </section>
 
+      <section id="advertise" className="scroll-mt-28 rounded-xl border bg-card p-6 sm:p-8">
+        <div className="max-w-3xl space-y-2">
+          <h2 className="text-2xl font-bold tracking-tight">Pricing for advertisement posts</h2>
+          <p className="text-sm text-muted-foreground">
+            All major crypto accepted for payments.
+          </p>
+        </div>
+        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
+            <div>
+              <p className="text-2xl font-bold">$400</p>
+              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per posting</p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Posting on{' '}
+                <a href="https://t.me/web3hiring" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                  t.me/web3hiring
+                </a>{' '}
+                — largest Telegram job channel for web3 jobs (60k subscribers) + website hashtagweb3.com
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
+            <div>
+              <p className="text-2xl font-bold">$900</p>
+              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per posting</p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Posting on t.me/web3hiring (60,000 subscribers) + dedicated page on website hashtagweb3.com + announcement on Telegram group{' '}
+                <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                  t.me/hashtagweb3
+                </a>{' '}
+                (18,000 members) + LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3) + newsletter mention (16,000 subscribers — 35% open rate) + WhatsApp groups (26,000 members)
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
+            <div>
+              <p className="text-2xl font-bold">$1,400</p>
+              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per month</p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Placement on the header of all 5,000+ pages on website hashtagweb3.com (2,000 visitors per day) for a month and all the above 3 times a month + email announcement to 150,000
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t pt-5">
+          <p className="text-sm text-muted-foreground">All major crypto accepted for payments.</p>
+          <Button asChild>
+            <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
+              Discuss <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
+          </Button>
+        </div>
+      </section>
+
     </div>
   );
 }

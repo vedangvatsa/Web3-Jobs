@@ -139,6 +139,18 @@ export function Header() {
           </div>
         </div>
       </div>
+      <div className="border-t bg-muted/40">
+        <div className="site-container flex min-h-9 items-center justify-center py-1.5 text-center text-xs sm:text-sm">
+          <Link
+            href="/community#advertise"
+            prefetch={false}
+            className="text-muted-foreground transition-colors hover:text-foreground"
+          >
+            <span className="font-semibold text-foreground">Advertise here:</span>{' '}
+            Sponsored · [Brand Name] — [1-line pitch] →
+          </Link>
+        </div>
+      </div>
     </header>
   );
 }
