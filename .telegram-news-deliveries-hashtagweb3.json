@@ -3233,5 +3233,36 @@
     "slotKey": "2026-12-20:morning",
     "messageId": 156810,
     "sentAt": "2026-12-20T09:47:41.476Z"
+  },
+  "a4d49047-a6fc-4d15-ba33-98c736fb3542": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T13:14:45.385Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Tether destroys 474 million USDT linked to Iran",
+        "summary": "The company removed the funds from circulation after a judge authorized the liquidation of six Tron wallets.",
+        "link": "https://hashtagweb3.com/iranusdtburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether destroys 474 million USDT after court authorizes liquidation of Iran-linked wallets"
+      },
+      {
+        "index": -1,
+        "headline": "PHP patches two critical vulnerabilities following government website outages",
+        "summary": "Cloudflare reported active attacks on the flaws hours before the security updates became available on October 21.",
+        "link": "https://hashtagweb3.com/phppanic?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "PHP releases emergency patches for two critical bugs after government sites go offline"
+      },
+      {
+        "index": -1,
+        "headline": "Polkadot warns Fearless Wallet users to move funds after leak",
+        "summary": "Four versions of the browser extension sent private keys to an attacker-controlled server.",
+        "link": "https://hashtagweb3.com/fearlesswallet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Polkadot tells Fearless Wallet users to move funds after private-key leak"
+      }
+    ],
+    "slotKey": "2026-12-20:afternoon"
   }
 }
