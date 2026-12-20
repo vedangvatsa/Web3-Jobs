@@ -335088,6 +335088,41 @@
       "attemptId": "61189c75-ddf8-418b-8b5b-df2aaa39f7d7",
       "verification": "verified",
       "postId": "0x8561b041e278e6bca1b9d84deec8ba83042ae060"
+    },
+    {
+      "slug": "tre2",
+      "company": "Kalshi",
+      "title": "Global Treasury",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T19:15:57.949Z",
+      "expectedText": "Kalshi is hiring Global Treasury\n\nhttps://hashtagweb3.com/tre2/fc",
+      "snapshot": {
+        "id": "4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "title": "Global Treasury",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "date": "2026-12-11T18:52:42.509+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tre2"
+      },
+      "payload": {
+        "text": "Kalshi is hiring Global Treasury\n\nhttps://hashtagweb3.com/tre2/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/tre2/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "00f6704d-ef85-4a08-9233-7cdfd4fdae1c",
+      "verification": "creating"
     }
   ]
 }
