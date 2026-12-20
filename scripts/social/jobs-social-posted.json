@@ -331278,6 +331278,34 @@
       "attemptId": "1cefa3de-4ab7-4973-9481-1419aed4d8de",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "cmp385",
+      "company": "StraitsX",
+      "title": "Compliance Manager",
+      "platform": "threads",
+      "postedAt": "2026-12-20T13:09:16.899Z",
+      "expectedText": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/th",
+      "snapshot": {
+        "id": "5077757101",
+        "title": "Compliance Manager",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101",
+        "date": "2026-12-13T22:53:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp385"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/th",
+        "link_attachment": "https://hashtagweb3.com/cmp385/th"
+      },
+      "attemptId": "1e7c3d11-f7d9-4f1e-b876-e4ded6866958",
+      "verification": "creating"
     }
   ]
 }
