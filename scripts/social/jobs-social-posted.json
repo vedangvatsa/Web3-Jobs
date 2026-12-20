@@ -335681,7 +335681,8 @@
       },
       "account": "channel:build",
       "attemptId": "e002f25c-2935-4e2d-8b83-3ef711ae12ad",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x712451668d1a84ac1222e30d2f77444358ec07de"
     }
   ]
 }
