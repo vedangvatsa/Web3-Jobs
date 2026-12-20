@@ -5,18 +5,36 @@ import { useMemo } from 'react';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 // @ts-expect-error untyped topojson-client
 import { feature } from 'topojson-client';
-// @ts-expect-error untyped world-atlas json
 import worldAtlas from 'world-atlas/countries-110m.json';
 
-const REGIONS = [
-  { name: 'Asia', pct: 50, coords: [100, 32] as [number, number], r: 18 },
-  { name: 'North America', pct: 32, coords: [-100, 42] as [number, number], r: 14 },
-  { name: 'Europe', pct: 8, coords: [15, 50] as [number, number], r: 9 },
-  { name: 'Africa & Oceania', pct: 10, coords: [20, 5] as [number, number], r: 10 },
+const COUNTRY_COLORS: Record<string, string> = {
+  '840': '#1e3a8a', // United States (Highest)
+  '702': '#1d4ed8', // Singapore (Very High)
+  '156': '#2563eb', // China (High)
+  '344': '#2563eb', // Hong Kong (High)
+  '356': '#3b82f6', // India (Medium-High)
+  '826': '#60a5fa', // United Kingdom (Medium)
+  '372': '#60a5fa', // Ireland (Medium)
+  '566': '#93c5fd', // Nigeria (Growing)
+  '528': '#93c5fd', // Netherlands (Growing)
+  '036': '#93c5fd', // Australia (Growing)
+};
+
+const TOP_COUNTRIES = [
+  { name: 'United States', color: '#1e3a8a' },
+  { name: 'Singapore', color: '#1d4ed8' },
+  { name: 'China', color: '#2563eb' },
+  { name: 'Hong Kong', color: '#2563eb' },
+  { name: 'India', color: '#3b82f6' },
+  { name: 'United Kingdom', color: '#60a5fa' },
+  { name: 'Ireland', color: '#60a5fa' },
+  { name: 'Nigeria', color: '#93c5fd' },
+  { name: 'Netherlands', color: '#93c5fd' },
+  { name: 'Australia', color: '#93c5fd' },
 ];
 
 export function CommunityGeographyMap() {
-  const { countries, projectedRegions } = useMemo(() => {
+  const countries = useMemo(() => {
     const projection = geoNaturalEarth1().scale(148).translate([390, 200]);
     const pathGenerator = geoPath(projection);
     const geo = feature(
@@ -24,19 +42,16 @@ export function CommunityGeographyMap() {
       (worldAtlas as unknown as { objects: { countries: Parameters<typeof feature>[1] } }).objects.countries
     ) as unknown as { features: Array<{ id?: string; geometry: GeoJSON.Geometry; properties: Record<string, unknown> }> };
 
-    const countryPaths = geo.features
-      .filter((f) => f.id !== '010') // exclude Antarctica
-      .map((f, i) => ({
-        key: f.id ?? i,
-        d: pathGenerator(f as unknown as GeoJSON.Feature) ?? '',
-      }));
-
-    const points = REGIONS.map((reg) => {
-      const pos = projection(reg.coords) ?? [0, 0];
-      return { ...reg, x: pos[0], y: pos[1] };
-    });
-
-    return { countries: countryPaths, projectedRegions: points };
+    return geo.features
+      .filter((f) => f.id !== '010')
+      .map((f, i) => {
+        const id = String(f.id ?? i).padStart(3, '0');
+        return {
+          key: id + '-' + i,
+          d: pathGenerator(f as unknown as GeoJSON.Feature) ?? '',
+          fill: COUNTRY_COLORS[id],
+        };
+      });
   }, []);
 
   return (
@@ -46,61 +61,39 @@ export function CommunityGeographyMap() {
           viewBox="0 0 780 380"
           className="h-52 w-full sm:h-64"
           role="img"
-          aria-label="Global audience map by continent: Asia 50%, North America 32%, Europe 8%, Africa and Oceania 10%"
+          aria-label="Global audience map color-coded from low to high traffic"
         >
-          <g className="fill-muted-foreground/20 stroke-background" strokeWidth="0.5">
+          <g className="stroke-background" strokeWidth="0.5">
             {countries.map((c) => (
-              <path key={c.key} d={c.d} />
+              <path
+                key={c.key}
+                d={c.d}
+                fill={c.fill ?? 'currentColor'}
+                className={c.fill ? undefined : 'text-muted-foreground/20'}
+              />
             ))}
           </g>
-          {projectedRegions.map((reg) => (
-            <g key={reg.name} transform={`translate(${reg.x}, ${reg.y})`}>
-              <circle r={reg.r + 6} className="fill-primary/15" />
-              <circle r={reg.r * 0.45} className="fill-primary" />
-              <text
-                y={-(reg.r + 10)}
-                textAnchor="middle"
-                className="fill-foreground text-[11px] font-semibold"
-              >
-                {reg.name} ({reg.pct}%)
-              </text>
-            </g>
-          ))}
         </svg>
-      </div>
-
-      <div className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
-        {REGIONS.map((reg) => (
-          <div key={reg.name} className="rounded-md border bg-background px-3 py-2">
-            <p className="text-xs text-muted-foreground">{reg.name}</p>
-            <p className="text-base font-bold">{reg.pct}%</p>
-            {reg.name === 'Asia' && (
-              <p className="mt-0.5 text-[11px] text-muted-foreground">SG 26% · CN/HK 18% · IN 6%</p>
-            )}
-          </div>
-        ))}
+        <div className="flex items-center justify-end gap-2 border-t bg-background/70 px-3 py-1.5 text-[11px] text-muted-foreground">
+          <span>Low</span>
+          <div className="h-2 w-24 rounded-full bg-gradient-to-r from-[#93c5fd] via-[#3b82f6] to-[#1e3a8a]" />
+          <span>High</span>
+        </div>
       </div>
 
       <div className="rounded-md border bg-muted/20 px-3 py-2.5">
         <p className="text-xs font-medium text-muted-foreground">Top 10 Countries</p>
         <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
-          {[
-            '1. United States (31.6%)',
-            '2. Singapore (26.2%)',
-            '3. China (9.7%)',
-            '4. Hong Kong (8.6%)',
-            '5. India (5.7%)',
-            '6. United Kingdom (1.6%)',
-            '7. Ireland (1.5%)',
-            '8. Nigeria (1.3%)',
-            '9. Netherlands (1.2%)',
-            '10. Australia (1.2%)',
-          ].map((country) => (
+          {TOP_COUNTRIES.map((country) => (
             <span
-              key={country}
-              className="rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
+              key={country.name}
+              className="inline-flex items-center gap-1.5 rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
             >
-              {country}
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{ backgroundColor: country.color }}
+              />
+              {country.name}
             </span>
           ))}
         </div>
