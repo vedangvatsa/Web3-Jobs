@@ -363,148 +363,80 @@ export function CommunityPageContent({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-          <Card className="lg:col-span-7 flex flex-col justify-between">
-            <CardHeader>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <Card>
+            <CardHeader className="pb-3">
               <CardTitle className="text-base">Geography</CardTitle>
               <CardDescription>Global distribution of Web3 professionals</CardDescription>
             </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="relative overflow-hidden rounded-lg border bg-muted/30 p-3">
-                <svg
-                  viewBox="0 0 800 380"
-                  className="h-48 w-full sm:h-56"
-                  role="img"
-                  aria-label="Global audience distribution map: 50% Europe and Asia, 30% Africa, 10% USA, 10% South America and Australia"
-                >
-                  {/* Simplified world continent silhouettes */}
-                  <g className="fill-muted-foreground/20 stroke-muted-foreground/30" strokeWidth="1">
-                    {/* North America */}
-                    <path d="M95,75 L185,60 L235,95 L220,145 L185,175 L145,175 L115,140 Z" />
-                    {/* South America */}
-                    <path d="M200,195 L250,205 L265,255 L235,325 L205,315 L190,250 Z" />
-                    {/* Europe */}
-                    <path d="M355,65 L430,55 L445,105 L400,120 L360,115 Z" />
-                    {/* Africa */}
-                    <path d="M365,135 L445,135 L475,185 L445,275 L405,285 L370,220 L355,165 Z" />
-                    {/* Asia */}
-                    <path d="M445,55 L635,55 L675,115 L635,175 L555,190 L480,155 L445,115 Z" />
-                    {/* Australia */}
-                    <path d="M605,235 L685,235 L695,290 L635,305 L600,275 Z" />
-                  </g>
-
-                  {/* Region bubbles */}
-                  {/* USA 10% */}
-                  <g transform="translate(160, 120)">
-                    <circle r="18" className="fill-primary/15" />
-                    <circle r="6" className="fill-primary" />
-                    <text y="-22" textAnchor="middle" className="fill-foreground text-[11px] font-semibold">
-                      USA · 10%
-                    </text>
-                  </g>
-
-                  {/* South America & Australia 10% */}
-                  <g transform="translate(228, 252)">
-                    <circle r="16" className="fill-primary/15" />
-                    <circle r="5" className="fill-primary" />
-                    <text y="26" textAnchor="middle" className="fill-foreground text-[11px] font-semibold">
-                      S. America &amp; AU · 10%
-                    </text>
-                  </g>
-                  <g transform="translate(648, 268)">
-                    <circle r="14" className="fill-primary/15" />
-                    <circle r="4.5" className="fill-primary" />
-                  </g>
-
-                  {/* Africa 30% */}
-                  <g transform="translate(415, 200)">
-                    <circle r="28" className="fill-primary/20" />
-                    <circle r="8" className="fill-primary" />
-                    <text y="42" textAnchor="middle" className="fill-foreground text-[11px] font-semibold">
-                      Africa · 30%
-                    </text>
-                  </g>
-
-                  {/* Europe & Asia 50% */}
-                  <g transform="translate(485, 105)">
-                    <circle r="38" className="fill-primary/20" />
-                    <circle r="10" className="fill-primary" />
-                    <text y="-44" textAnchor="middle" className="fill-foreground text-[11px] font-semibold">
-                      Europe &amp; Asia · 50%
-                    </text>
-                  </g>
-                </svg>
-              </div>
-
-              <div className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
-                <div className="rounded-md border bg-background px-3 py-2">
-                  <p className="text-xs text-muted-foreground">Europe &amp; Asia</p>
-                  <p className="text-base font-bold">50%</p>
+            <CardContent className="space-y-3 text-sm">
+              {[
+                { label: 'Europe & Asia', pct: 50 },
+                { label: 'Africa', pct: 30 },
+                { label: 'USA', pct: 10 },
+                { label: 'South America & Australia', pct: 10 },
+              ].map((item) => (
+                <div key={item.label} className="space-y-1">
+                  <div className="flex items-center justify-between">
+                    <span className="text-muted-foreground">{item.label}</span>
+                    <span className="font-semibold">{item.pct}%</span>
+                  </div>
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
+                  </div>
                 </div>
-                <div className="rounded-md border bg-background px-3 py-2">
-                  <p className="text-xs text-muted-foreground">Africa</p>
-                  <p className="text-base font-bold">30%</p>
-                </div>
-                <div className="rounded-md border bg-background px-3 py-2">
-                  <p className="text-xs text-muted-foreground">USA</p>
-                  <p className="text-base font-bold">10%</p>
-                </div>
-                <div className="rounded-md border bg-background px-3 py-2">
-                  <p className="text-xs text-muted-foreground">S. America &amp; AU</p>
-                  <p className="text-base font-bold">10%</p>
-                </div>
-              </div>
+              ))}
             </CardContent>
           </Card>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-            <Card>
-              <CardHeader className="pb-3">
-                <CardTitle className="text-base">Age</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-3 text-sm">
-                {[
-                  { label: '20 to 30', pct: 50 },
-                  { label: '30 to 50', pct: 30 },
-                  { label: 'Other', pct: 20 },
-                ].map((item) => (
-                  <div key={item.label} className="space-y-1">
-                    <div className="flex items-center justify-between">
-                      <span className="text-muted-foreground">{item.label}</span>
-                      <span className="font-semibold">{item.pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                    </div>
+          <Card>
+            <CardHeader className="pb-3">
+              <CardTitle className="text-base">Age</CardTitle>
+              <CardDescription>Core working-age builder demographic</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3 text-sm">
+              {[
+                { label: '20 to 30', pct: 50 },
+                { label: '30 to 50', pct: 30 },
+                { label: 'Other', pct: 20 },
+              ].map((item) => (
+                <div key={item.label} className="space-y-1">
+                  <div className="flex items-center justify-between">
+                    <span className="text-muted-foreground">{item.label}</span>
+                    <span className="font-semibold">{item.pct}%</span>
                   </div>
-                ))}
-              </CardContent>
-            </Card>
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
+                  </div>
+                </div>
+              ))}
+            </CardContent>
+          </Card>
 
-            <Card>
-              <CardHeader className="pb-3">
-                <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-3 text-sm">
-                {[
-                  { label: 'Engineering & Protocol', pct: 45 },
-                  { label: 'Growth & Marketing', pct: 25 },
-                  { label: 'Product, Design & Ops', pct: 15 },
-                  { label: 'Founders, VCs & Execs', pct: 15 },
-                ].map((item) => (
-                  <div key={item.label} className="space-y-1">
-                    <div className="flex items-center justify-between">
-                      <span className="text-muted-foreground">{item.label}</span>
-                      <span className="font-semibold">{item.pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                    </div>
+          <Card>
+            <CardHeader className="pb-3">
+              <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
+              <CardDescription>Technical builders and decision-makers</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3 text-sm">
+              {[
+                { label: 'Engineering & Protocol', pct: 45 },
+                { label: 'Growth & Marketing', pct: 25 },
+                { label: 'Product, Design & Ops', pct: 15 },
+                { label: 'Founders, VCs & Execs', pct: 15 },
+              ].map((item) => (
+                <div key={item.label} className="space-y-1">
+                  <div className="flex items-center justify-between">
+                    <span className="text-muted-foreground">{item.label}</span>
+                    <span className="font-semibold">{item.pct}%</span>
                   </div>
-                ))}
-              </CardContent>
-            </Card>
-          </div>
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
+                  </div>
+                </div>
+              ))}
+            </CardContent>
+          </Card>
         </div>
       </section>
 
