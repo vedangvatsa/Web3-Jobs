@@ -186180,5 +186180,35 @@
     "link": "https://job-boards.greenhouse.io/monzo/jobs/8195253",
     "title": "Senior Third Party Risk Manager",
     "company": "Monzo"
+  },
+  "mgr278": {
+    "id": "8951011002",
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8951011002",
+    "title": "Team Manager",
+    "company": "Figure"
+  },
+  "pm512": {
+    "id": "8384780",
+    "link": "https://stripe.com/jobs/search?gh_jid=8384780",
+    "title": "Product Manager, Payment Methods, EMEA",
+    "company": "Stripe"
+  },
+  "sls548": {
+    "id": "8406680",
+    "link": "https://www.coinbase.com/careers/positions/8406680?gh_jid=8406680",
+    "title": "Senior SEC Reporting Accountant",
+    "company": "Coinbase"
+  },
+  "sls741": {
+    "id": "gs-oracle-184073",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/184073",
+    "title": "Controllers, Accounting Policy, Vice President, New York",
+    "company": "Goldman Sachs"
+  },
+  "int94": {
+    "id": "8938000002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938000002",
+    "title": "Enterprise Initiatives and Governance - Summer 2027 Intern",
+    "company": "iCapital"
   }
 }
