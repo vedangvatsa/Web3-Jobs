@@ -330177,7 +330177,8 @@
       },
       "account": "channel:ai",
       "attemptId": "492192ac-9173-40c8-a328-f7af6a22ddfd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5540ce528ad1580dd67648f792f037626ea0e837"
     }
   ]
 }
