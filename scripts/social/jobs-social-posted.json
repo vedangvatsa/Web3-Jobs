@@ -329321,6 +329321,41 @@
       "attemptId": "02dde5b0-ec78-43ac-9c26-7f3aef5f09d3",
       "verification": "verified",
       "postId": "0x282bafeff5a00bf118cd71a4395b52907c63f4db"
+    },
+    {
+      "slug": "mgc",
+      "company": "Liquid",
+      "title": "Member of GTM - Head of Content",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T01:40:52.806Z",
+      "expectedText": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+      "snapshot": {
+        "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "title": "Member of GTM - Head of Content",
+        "company": "Liquid",
+        "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "date": "2026-12-14T18:06:09.443+00:00",
+        "source": "Ashby: Liquid [liquid]",
+        "location": "New York City",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Go-To Market",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgc"
+      },
+      "payload": {
+        "text": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgc/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "31dde794-746b-4ba4-851b-3116768e625c",
+      "verification": "creating"
     }
   ]
 }
