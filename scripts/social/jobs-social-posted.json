@@ -333273,7 +333273,8 @@
       },
       "account": "channel:founders",
       "attemptId": "29ebb9c9-2053-4892-a55a-07519bb033af",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x18da2d063dc0ca2b786dd3d22aa0ee223cbf12fc"
     }
   ]
 }
