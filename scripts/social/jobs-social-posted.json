@@ -334192,7 +334192,8 @@
       },
       "account": "channel:solana",
       "attemptId": "a0563857-b977-459c-a8e4-9c86a84e0b4a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5b56e7d4465865867ecd749fbe19b837d5a0798a"
     }
   ]
 }
