@@ -337313,7 +337313,8 @@
       },
       "account": "channel:build",
       "attemptId": "ca848359-063b-49bc-8a80-5f9342580846",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbdd18fdca6ea54124bc0cea64665f11bf3408d38"
     }
   ]
 }
