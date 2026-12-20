@@ -329103,7 +329103,8 @@
       },
       "account": "channel:developers",
       "attemptId": "85e9df61-919e-477c-bc21-c4c2ba45d2cd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x284fd556de2d298071ddd3e2f3c65cbf58a7d5ba"
     }
   ]
 }
