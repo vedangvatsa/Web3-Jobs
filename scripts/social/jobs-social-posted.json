@@ -331617,7 +331617,8 @@
       },
       "account": "channel:build",
       "attemptId": "bb9a3c05-b30e-4673-8e8b-e47ddd5a5d7b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc0891b360e810bfd639e8463d44bf49899b45cb4"
     }
   ]
 }
