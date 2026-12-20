@@ -226,13 +226,9 @@ export function CommunityGeographyMap() {
           role="img"
           aria-label="Global audience map color-coded from low to high traffic"
         >
-          <g className="stroke-background" strokeWidth="0.5">
+          <g className="fill-muted-foreground/20 stroke-background" strokeWidth="0.5">
             {countries.map((c) => (
-              <path
-                key={c.key}
-                d={c.d}
-                fill={c.fill ?? '#dbeafe'}
-              />
+              <path key={c.key} d={c.d} />
             ))}
           </g>
           <g>
@@ -250,11 +246,6 @@ export function CommunityGeographyMap() {
             ))}
           </g>
         </svg>
-        <div className="flex items-center justify-end gap-2 border-t bg-background/70 px-3 py-1.5 text-[11px] text-muted-foreground">
-          <span>Low</span>
-          <div className="h-2 w-24 rounded-full bg-gradient-to-r from-[#dbeafe] via-[#3b82f6] to-[#1e3a8a]" />
-          <span>High</span>
-        </div>
       </div>
 
       <div className="rounded-md border bg-muted/20 px-3 py-2.5">
@@ -263,12 +254,8 @@ export function CommunityGeographyMap() {
           {TOP_COUNTRIES.map((country) => (
             <span
               key={country.name}
-              className="inline-flex items-center gap-1.5 rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
+              className="rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
             >
-              <span
-                className="h-2 w-2 rounded-full"
-                style={{ backgroundColor: country.color }}
-              />
               {country.name}
             </span>
           ))}
