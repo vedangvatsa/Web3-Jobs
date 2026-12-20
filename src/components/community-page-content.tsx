@@ -417,22 +417,19 @@ export function CommunityPageContent({
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                   <div>
-                    <span className="font-medium text-foreground">Social media announcement (200k reach):</span>
+                    <span className="font-medium text-foreground">Blast to 200k community across:</span>
                     <ul className="mt-1.5 space-y-1 pl-3 text-xs text-muted-foreground">
                       <li>• LinkedIn — 38,000 followers</li>
                       <li>• Facebook — 25,000 followers</li>
                       <li>• WhatsApp communities — 26,000 members</li>
-                      <li>• Telegram group + channel — 120k</li>
+                      <li>• Telegram group + channel — 100k</li>
+                      <li>• Newsletter — 16,000 subscribers (35% open rate)</li>
                     </ul>
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                   <span>Dedicated page on hashtagweb3.com</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>Weekly newsletter mention (16,000 subscribers — 35% open rate)</span>
                 </li>
               </ul>
             </CardContent>
