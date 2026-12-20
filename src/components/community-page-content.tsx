@@ -416,9 +416,15 @@ export function CommunityPageContent({
               <ul className="space-y-2.5 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>
-                    Social media announcement (200k reach): LinkedIn (38,000 followers), Facebook (25,000 followers), WhatsApp communities (26,000 members), Telegram group + channel (120k)
-                  </span>
+                  <div>
+                    <span className="font-medium text-foreground">Social media announcement (200k reach):</span>
+                    <ul className="mt-1.5 space-y-1 pl-3 text-xs text-muted-foreground">
+                      <li>• LinkedIn — 38,000 followers</li>
+                      <li>• Facebook — 25,000 followers</li>
+                      <li>• WhatsApp communities — 26,000 members</li>
+                      <li>• Telegram group + channel — 120k</li>
+                    </ul>
+                  </div>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
