@@ -331215,6 +331215,36 @@
       "attemptId": "d3ad8a0d-4394-4a61-92ff-1f2ded4d81ae",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cse2",
+      "company": "BitOasis",
+      "title": "Customer Service Executive",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T09:50:18.414Z",
+      "expectedText": "BitOasis is hiring Customer Service Executive: https://hashtagweb3.com/cse2/fb",
+      "snapshot": {
+        "id": "keka-dcx-149861",
+        "title": "Customer Service Executive",
+        "company": "BitOasis",
+        "link": "https://dcx.keka.com/careers/jobdetails/149861",
+        "location": "Amman, Jordan",
+        "department": "Customer Relations",
+        "type": "Full-time",
+        "date": "2026-12-14T07:55:31.710Z",
+        "dateVerified": true,
+        "dateSource": "Keka.JobPosting.publishedOn",
+        "source": "Keka: BitOasis [dcx]",
+        "applyUrl": "https://dcx.keka.com/careers/jobdetails/149861",
+        "active": true,
+        "slug": "cse2"
+      },
+      "payload": {
+        "message": "BitOasis is hiring Customer Service Executive: https://hashtagweb3.com/cse2/fb",
+        "link": "https://hashtagweb3.com/cse2/fb"
+      },
+      "attemptId": "7a2de141-1d5c-472c-9edf-2eeb58618bbf",
+      "verification": "creating"
     }
   ]
 }
