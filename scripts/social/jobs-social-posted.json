@@ -331444,6 +331444,40 @@
       "attemptId": "30e537a7-62dd-4bf2-be7f-102fd84b55db",
       "verification": "verified",
       "postId": "0x1d67f6632537c5e62feed02b1f707840b208f2f6"
+    },
+    {
+      "slug": "cmp385",
+      "company": "StraitsX",
+      "title": "Compliance Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T13:09:16.899Z",
+      "expectedText": "StraitsX is hiring Compliance Manager\n\nhttps://hashtagweb3.com/cmp385/fc",
+      "snapshot": {
+        "id": "5077757101",
+        "title": "Compliance Manager",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101",
+        "date": "2026-12-13T22:53:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp385"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Compliance Manager\n\nhttps://hashtagweb3.com/cmp385/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp385/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "ca57fe91-b523-4b27-b366-dc73c94400ce",
+      "verification": "creating"
     }
   ]
 }
