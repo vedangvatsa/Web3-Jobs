@@ -333203,7 +333203,8 @@
       },
       "account": "channel:developers",
       "attemptId": "e8066e4d-c492-407d-ba2a-0ee06088efd3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x31bc8c8c8293bc2c6c9f85edc05667eca8afd16b"
     }
   ]
 }
