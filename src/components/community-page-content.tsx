@@ -453,6 +453,56 @@ export function CommunityPageContent({
       <section className="space-y-8">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Digital Nomads &amp; Global Mobility
+          </h2>
+          <p className="mt-3 text-muted-foreground">
+            Compare top remote hubs, check visa &amp; passport eligibility, and explore startup societies.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            {
+              title: 'City Rankings & Costs',
+              desc: 'Top 100 cities, living costs, climate, and side-by-side comparisons.',
+              href: '/nomads',
+            },
+            {
+              title: 'Visas & Passports',
+              desc: 'Digital nomad visas and passport entry checker across countries.',
+              href: '/visas',
+            },
+            {
+              title: 'Popups & Societies',
+              desc: 'Network states, popup cities, and builder residencies worldwide.',
+              href: '/popups',
+            },
+            {
+              title: 'Citizenship',
+              desc: 'Citizenship-by-investment programs and global mobility guides.',
+              href: '/citizenship',
+            },
+          ].map((item) => (
+            <Link key={item.href} href={item.href} prefetch={false} className="group block">
+              <Card className="h-full transition-colors group-hover:border-foreground/30">
+                <CardHeader className="pb-2">
+                  <CardTitle className="flex items-center justify-between text-base">
+                    <span>{item.title}</span>
+                    <ArrowRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-foreground" />
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-8">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Audience Demographics
           </h2>
           <p className="mt-3 text-muted-foreground">
