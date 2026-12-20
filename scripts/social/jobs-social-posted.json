@@ -335280,6 +335280,35 @@
       "attemptId": "f89cde1c-a04c-4584-9269-2e632c2cc5ee",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "tre2",
+      "company": "Kalshi",
+      "title": "Global Treasury",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T19:15:57.949Z",
+      "expectedText": "Kalshi is hiring Global Treasury: https://hashtagweb3.com/tre2/fb",
+      "snapshot": {
+        "id": "4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "title": "Global Treasury",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "date": "2026-12-11T18:52:42.509+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tre2"
+      },
+      "payload": {
+        "message": "Kalshi is hiring Global Treasury: https://hashtagweb3.com/tre2/fb",
+        "link": "https://hashtagweb3.com/tre2/fb"
+      },
+      "attemptId": "8ec41ba9-3356-49c8-aa54-30abcc7c861c",
+      "verification": "creating"
     }
   ]
 }
