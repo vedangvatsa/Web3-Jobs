@@ -2216,10 +2216,12 @@
         "articleSlugs": [
           "iranusdtburn"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-20T10:34:34.951Z",
         "buildId": "daily-20261220-50608837525-1",
-        "rolloutId": "daily-20261220-50608837525-1"
+        "rolloutId": "daily-20261220-50608837525-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-20T11:01:33.091Z"
       }
     ]
   }
