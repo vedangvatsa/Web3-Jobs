@@ -336994,6 +336994,39 @@
       "attemptId": "c06f3ff6-bfc8-411d-85fa-6997f17c846e",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 14:50:42 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A7KkdowU9JMbLWeFCYoAVzD\"}"
+    },
+    {
+      "slug": "cm23",
+      "company": "Pave Bank",
+      "title": "Content Marketer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-20T22:49:59.879Z",
+      "expectedText": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/bsky",
+      "snapshot": {
+        "id": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "title": "Content Marketer",
+        "company": "Pave Bank",
+        "link": "https://jobs.ashbyhq.com/PaveBank/dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "date": "2026-12-11T07:31:13.430+00:00",
+        "source": "Ashby: Pave Bank [PaveBank]",
+        "location": "Hybrid (Singapore)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm23"
+      },
+      "payload": {
+        "text": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/bsky",
+        "linkUrl": "https://hashtagweb3.com/cm23/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cm23.png?v=8",
+        "company": "Pave Bank",
+        "title": "Content Marketer",
+        "description": "Join Pave Bank as Content Marketer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "b49333df-35b8-4b25-b9ee-e063e9a2b2ce",
+      "verification": "creating"
     }
   ]
 }
