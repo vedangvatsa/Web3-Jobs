@@ -330071,6 +330071,41 @@
       "attemptId": "d48e4e04-77a9-4efb-b796-3e51834e67d5",
       "verification": "verified",
       "postId": "0x077454b5b0a9f9fb54ec8e30ff74e6c9bf627b0f"
+    },
+    {
+      "slug": "sec283",
+      "company": "Reap",
+      "title": "Head of Security, APAC",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T09:44:27.855Z",
+      "expectedText": "Reap is hiring Head of Security\n\nhttps://hashtagweb3.com/sec283/fc",
+      "snapshot": {
+        "id": "95532750-c381-4a7b-8878-8c05757ef4d5",
+        "title": "Head of Security, APAC",
+        "company": "Reap",
+        "link": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5",
+        "date": "2026-12-14T14:51:06.926+00:00",
+        "source": "Ashby: Reap [reap]",
+        "location": "Remote (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Security & IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec283"
+      },
+      "payload": {
+        "text": "Reap is hiring Head of Security\n\nhttps://hashtagweb3.com/sec283/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sec283/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "fa380b32-e0cf-4c03-a520-f274c2c3261f",
+      "verification": "creating"
     }
   ]
 }
