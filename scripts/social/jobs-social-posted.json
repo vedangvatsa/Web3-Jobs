@@ -329674,7 +329674,8 @@
         "description": "Join Reap as Head of Security, APAC. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "532cb5db-a30f-40a0-8a50-48e281ceab70",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n53qgyhm3h2l"
     }
   ]
 }
