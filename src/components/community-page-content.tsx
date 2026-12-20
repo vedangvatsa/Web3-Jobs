@@ -382,16 +382,16 @@ export function CommunityPageContent({
                 <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
                   t.me/hashtagweb3
                 </a>{' '}
-                (18,000 members) + LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3) + newsletter mention (16,000 subscribers — 35% open rate) + WhatsApp groups (26,000 members)
+                (18,000 members) + LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3) + weekly newsletter mention (16,000 subscribers — 35% open rate) + WhatsApp groups (26,000 members)
               </p>
             </div>
           </div>
           <div className="flex flex-col justify-between rounded-lg border bg-background p-5">
             <div>
-              <p className="text-2xl font-bold">$1,400</p>
+              <p className="text-2xl font-bold">$2,200</p>
               <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">Per month</p>
               <p className="mt-3 text-sm text-muted-foreground">
-                Placement on the header of all 5,000+ pages on website hashtagweb3.com (2,000 visitors per day) for a month and all the above 3 times a month + email announcement to 150,000
+                Sticky header placement across all 5,000+ pages on hashtagweb3.com (2,000 visitors/day) for 30 days + 2× full distribution above + dedicated email announcement to 150,000 subscribers
               </p>
             </div>
           </div>
