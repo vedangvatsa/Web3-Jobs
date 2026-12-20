@@ -332283,7 +332283,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "c2cafb9b-d8fd-495e-aebe-d5d1d1d268c3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb60d5c637d7a4c82720b432fb08e1281e6d352b2"
     }
   ]
 }
