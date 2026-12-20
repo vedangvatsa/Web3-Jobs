@@ -334300,7 +334300,8 @@
       },
       "account": "channel:product",
       "attemptId": "3c045771-3392-47fe-a243-ae480b023881",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x29e3033309383823b599d1c19612be5254c26801"
     }
   ]
 }
