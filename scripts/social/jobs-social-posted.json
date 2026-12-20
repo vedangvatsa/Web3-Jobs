@@ -333699,6 +333699,35 @@
       "attemptId": "de039ca5-19cf-4504-be34-09875a9d26c3",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "tr180",
+      "company": "Monad Foundation",
+      "title": "Quantitative Researcher",
+      "platform": "threads",
+      "postedAt": "2026-12-20T16:23:55.474Z",
+      "expectedText": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/th",
+      "snapshot": {
+        "id": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "title": "Quantitative Researcher",
+        "company": "Monad Foundation",
+        "link": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "date": "2026-12-11T19:11:00.169+00:00",
+        "source": "Ashby: Monad Foundation [monad.foundation]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr180"
+      },
+      "payload": {
+        "text": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/th",
+        "link_attachment": "https://hashtagweb3.com/tr180/th"
+      },
+      "attemptId": "ca32e13c-19cb-456c-b859-5a0e2b130680",
+      "verification": "creating"
     }
   ]
 }
