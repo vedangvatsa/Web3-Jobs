@@ -359,7 +359,7 @@ export function CommunityPageContent({
             Pricing for advertisement posts
           </h2>
           <p className="mt-3 text-muted-foreground">
-            Reach 150,000+ Web3 builders, founders, and job seekers. All major crypto accepted for payments.
+            All major crypto accepted for payments.
           </p>
         </div>
 
