@@ -220,7 +220,7 @@ export function CommunityGeographyMap() {
     <div className="space-y-4">
       <div className="overflow-hidden rounded-lg border bg-muted/25">
         <svg
-          viewBox="85 15 620 340"
+          viewBox="85 15 690 340"
           className="h-auto w-full"
           role="img"
           aria-label="Global audience map across major Web3 hubs"
