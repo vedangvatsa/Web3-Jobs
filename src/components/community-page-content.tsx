@@ -3,7 +3,7 @@
 import type { Job, Article, NewsItem } from '@/types';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Briefcase, BookOpen, Building2, Check, Globe, Landmark, Newspaper, Plane, Send } from 'lucide-react';
+import { ArrowRight, Briefcase, BookOpen, Check, Newspaper, Send } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
@@ -466,47 +466,37 @@ export function CommunityPageContent({
               title: 'City Rankings & Costs',
               desc: 'Top 100 cities, living costs, climate, and side-by-side comparisons.',
               href: '/nomads',
-              icon: Globe,
             },
             {
               title: 'Visas & Passports',
               desc: 'Digital nomad visas and passport entry checker across countries.',
               href: '/visas',
-              icon: Plane,
             },
             {
               title: 'Popups & Societies',
               desc: 'Network states, popup cities, and builder residencies worldwide.',
               href: '/popups',
-              icon: Building2,
             },
             {
               title: 'Citizenship',
               desc: 'Citizenship-by-investment programs and global mobility guides.',
               href: '/citizenship',
-              icon: Landmark,
             },
-          ].map((item) => {
-            const Icon = item.icon;
-            return (
-              <Link key={item.href} href={item.href} prefetch={false} className="group block">
-                <Card className="flex h-full flex-col justify-between transition-all group-hover:border-foreground/30 group-hover:shadow-sm">
-                  <CardHeader className="pb-2">
-                    <div className="mb-3 flex items-center justify-between">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-muted text-foreground">
-                        <Icon className="h-4 w-4" />
-                      </div>
-                      <ArrowRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-foreground" />
-                    </div>
-                    <CardTitle className="text-base">{item.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-sm text-muted-foreground">{item.desc}</p>
-                  </CardContent>
-                </Card>
-              </Link>
-            );
-          })}
+          ].map((item) => (
+            <Link key={item.href} href={item.href} prefetch={false} className="group block">
+              <Card className="flex h-full flex-col justify-between transition-all group-hover:border-foreground/30 group-hover:shadow-sm">
+                <CardHeader className="pb-2">
+                  <CardTitle className="flex items-center justify-between text-base">
+                    <span>{item.title}</span>
+                    <ArrowRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-foreground" />
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
         </div>
       </section>
 

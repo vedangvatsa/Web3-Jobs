@@ -1,5 +1,5 @@
 
-import { BookOpen, BrainCircuit, Calculator, FileSignature, FileText, ListChecks, ClipboardEdit, UserMinus, Milestone, Scale, Users, Rss, Newspaper, BotMessageSquare, Linkedin, Globe, Mic, Building2 } from 'lucide-react';
+import { BookOpen, BrainCircuit, Calculator, FileSignature, FileText, ListChecks, ClipboardEdit, UserMinus, Milestone, Scale, Users, Rss, Newspaper, BotMessageSquare, Linkedin, Globe, Mic, Building2, Coins, TrendingUp, Code2, Landmark, GraduationCap } from 'lucide-react';
 import { XBrandIcon } from '@/components/x-brand-icon';
 
 export const stats = [
@@ -231,6 +231,11 @@ export const resources = [
   { href:"/popups", label:"Startup Societies", icon: Building2 },
   { href:"/work-life-balance-survey", label:"Work-Life Balance Survey", icon: Scale },
   { href:"/company-culture-guide", label:"Company Culture Guide", icon: Users },
+  { href:"/grants", label:"Grants", icon: Coins },
+  { href:"/investors", label:"Investors", icon: TrendingUp },
+  { href:"/cryptoapis", label:"Crypto APIs", icon: Code2 },
+  { href:"/cbdcs", label:"CBDCs Tracker", icon: Landmark },
+  { href:"/learn", label:"Learn Web3", icon: GraduationCap },
 ];
 
 /** Split an array into chunks of the given size. */
