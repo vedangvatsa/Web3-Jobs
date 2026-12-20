@@ -180,7 +180,7 @@ export function JobDetailView({
               </a>
             )}
             <Link href={`/${companySlug}`} className="inline-flex items-center gap-1.5 font-medium hover:text-primary">
-              View all {company.jobCount} roles at {company.name}
+              View all {company.jobCount} role{company.jobCount === 1 ? '' : 's'} at {company.name}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
