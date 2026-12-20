@@ -146,16 +146,16 @@ export function Header() {
             prefetch={false}
             className="transition-colors hover:text-background"
           >
-            <span className="font-semibold text-background">Sponsored:</span>{' '}
-            [Your Brand] - [Short 1-line pitch] →
+            <span className="font-semibold text-background">Sponsor 1:</span>{' '}
+            [Your Brand] - [1-line pitch] →
           </Link>
           <Link
             href="/community#advertise"
             prefetch={false}
             className="transition-colors hover:text-background"
           >
-            <span className="font-semibold text-background">Advertise here:</span>{' '}
-            Reach 200k+ Web3 builders →
+            <span className="font-semibold text-background">Sponsor 2:</span>{' '}
+            Advertise to 200k+ Web3 builders →
           </Link>
         </div>
       </div>
