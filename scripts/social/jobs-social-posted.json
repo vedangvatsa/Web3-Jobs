@@ -333868,7 +333868,8 @@
       },
       "account": "channel:web3",
       "attemptId": "8ff031a8-51fb-4cfe-9e42-e06e5e5b5c6f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xda9fba4aa6e78b73340099c0abeba46586ae21b1"
     }
   ]
 }
