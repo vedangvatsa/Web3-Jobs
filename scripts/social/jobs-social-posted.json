@@ -332016,6 +332016,34 @@
       "attemptId": "1e5f6af6-abfd-484b-a10a-5926989cdbfa",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp385",
+      "company": "StraitsX",
+      "title": "Compliance Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T13:09:16.899Z",
+      "expectedText": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/fb",
+      "snapshot": {
+        "id": "5077757101",
+        "title": "Compliance Manager",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101",
+        "date": "2026-12-13T22:53:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp385"
+      },
+      "payload": {
+        "message": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/fb",
+        "link": "https://hashtagweb3.com/cmp385/fb"
+      },
+      "attemptId": "e989e6fc-cb3b-439e-8f29-02b9b7841890",
+      "verification": "creating"
     }
   ]
 }
