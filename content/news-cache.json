@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-20T01:31:40.077Z",
+  "generatedAt": "2026-12-20T09:42:30.721Z",
   "items": [
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 20 Dec 2026 09:05:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 20 Dec 2026 07:43:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
@@ -56,14 +72,6 @@
       "creator": "Francisco Rodrigues",
       "contentSnippet": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-      "pubDate": "Sat, 19 Dec 2026 05:30:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after m...",
-      "source": "The Block"
     },
     {
       "title": "Binance Expands to U.S. Stocks and ETFs, Enhancing Multi-Asset Access",
@@ -234,14 +242,6 @@
       "source": "The Block"
     },
     {
-      "title": "SEC Reports Surge in IPO and Follow-On Offering Proceeds for 2026",
-      "link": "https://blockchain.news/news/sec-ipo-follow-on-proceeds-2026",
-      "pubDate": "Fri, 18 Dec 2026 16:05:33 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC's latest data shows a 256% increase in IPO proceeds and 32% growth in follow-on offerings for the first three quarters of 2026. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
       "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
@@ -264,14 +264,6 @@
       "creator": "Agent",
       "contentSnippet": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
       "source": "Decrypt"
-    },
-    {
-      "title": "BNB Chain Partners with HKGX to Bring Tokenized Gold Onchain",
-      "link": "https://blockchain.news/news/bnb-chain-hkgx-tokenized-gold",
-      "pubDate": "Fri, 18 Dec 2026 13:13:18 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "BNB Chain collaborates with HKGX to tokenize gold, enabling 24/7 trading, lending, and DeFi integration backed by physical gold in recognized vaults. ...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
@@ -298,6 +290,14 @@
       "source": "Cointelegraph"
     },
     {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "pubDate": "Fri, 18 Dec 2026 11:40:30 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "source": "Decrypt"
+    },
+    {
       "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
       "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
       "pubDate": "Fri, 18 Dec 2026 11:17:06 +0000",
@@ -312,6 +312,14 @@
       "creator": "Helen Partz",
       "contentSnippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "pubDate": "Fri, 18 Dec 2026 10:42:08 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+      "source": "The Block"
     },
     {
       "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
@@ -336,14 +344,6 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devasta...",
       "source": "The Block"
-    },
-    {
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "pubDate": "Fri, 18 Dec 2026 05:30:56 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-      "source": "Coindesk"
     },
     {
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
