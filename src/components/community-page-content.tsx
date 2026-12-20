@@ -417,11 +417,7 @@ export function CommunityPageContent({
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                   <span>
-                    Posting on{' '}
-                    <a href="https://t.me/web3hiring" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
-                      t.me/web3hiring
-                    </a>{' '}
-                    (60,000 subscribers)
+                    Social media announcement (200k reach): LinkedIn (38,000 followers), Facebook (25,000 followers), WhatsApp communities (26,000 members), Telegram group + channel (120k)
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -430,25 +426,7 @@ export function CommunityPageContent({
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>
-                    Announcement on{' '}
-                    <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
-                      t.me/hashtagweb3
-                    </a>{' '}
-                    (18,000 members)
-                  </span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>LinkedIn post (36,000 followers — linkedin.com/company/hashtagweb3)</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                   <span>Weekly newsletter mention (16,000 subscribers — 35% open rate)</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>WhatsApp groups (26,000 members)</span>
                 </li>
               </ul>
             </CardContent>
