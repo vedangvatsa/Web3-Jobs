@@ -336383,7 +336383,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "95223b81-3f27-4f9c-aab7-89523c3e3d5a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x989cc8c69f054597cd0da4059d22f80a75af1c6d"
     }
   ]
 }
