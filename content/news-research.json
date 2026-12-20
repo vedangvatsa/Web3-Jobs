@@ -301133,7 +301133,7 @@
       "id": "6ea724e841ba96b9c4bb",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T19:08:48.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301144,31 +301144,31 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T03:02:03.143Z"
+          "checkedAt": "2026-12-20T09:42:50.168Z"
         },
         {
           "url": "https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T03:02:04.824Z"
+          "checkedAt": "2026-12-20T09:42:47.187Z"
         },
         {
           "url": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T03:02:04.852Z"
+          "checkedAt": "2026-12-20T09:42:47.273Z"
         }
       ],
-      "reviewedAt": "2026-12-18T03:02:25.936Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
         "Find independent reporting confirming the event in: Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "7de77cb06a65cde2aafa": {
       "source": "CryptoSlate",
@@ -301295,28 +301295,28 @@
       "id": "259fc055882b34566ea8",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T16:28:44.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Congress Clears Bill to Restrict China-Linked Cars and Tech\": https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Availability-only GET checks for \"Congress Clears Bill to Restrict China-Linked Cars and Tech\": https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
         {
           "url": "https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech",
           "outcome": "blocked",
-          "status": 429,
+          "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T03:02:04.896Z"
+          "checkedAt": "2026-12-20T09:42:47.347Z"
         }
       ],
-      "reviewedAt": "2026-12-18T03:02:25.936Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Congress Clears Bill to Restrict China-Linked Cars and Tech",
         "Find independent reporting confirming the event in: Congress Clears Bill to Restrict China-Linked Cars and Tech",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "f221c7673c9068c2d3e3": {
       "source": "The Defiant",
@@ -301335,7 +301335,7 @@
       "id": "f221c7673c9068c2d3e3",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T16:15:43.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301346,17 +301346,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:22.873Z"
+          "checkedAt": "2026-12-20T09:42:47.417Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Fine-Tuned AI Models Skew Training Data in Apollo Tests",
         "Find independent reporting confirming the event in: Fine-Tuned AI Models Skew Training Data in Apollo Tests",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "33fc9a853d62e6a3f9b8": {
       "source": "The Defiant",
@@ -301375,7 +301375,7 @@
       "id": "33fc9a853d62e6a3f9b8",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T14:32:29.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301386,17 +301386,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:22.933Z"
+          "checkedAt": "2026-12-20T09:42:47.503Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre",
         "Find independent reporting confirming the event in: DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "4363daaf836e19defa6a": {
       "source": "The Defiant",
@@ -301415,7 +301415,7 @@
       "id": "4363daaf836e19defa6a",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T14:27:30.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301426,17 +301426,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:22.987Z"
+          "checkedAt": "2026-12-20T09:42:47.579Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: How Bloomberg’s Treasury Data Reaches Canton Network",
         "Find independent reporting confirming the event in: How Bloomberg’s Treasury Data Reaches Canton Network",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "2a6d9b1e10a71610af41": {
       "source": "Bitcoin Magazine",
@@ -301483,7 +301483,7 @@
       "id": "1fb98beab75a7ad25f48",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T14:20:58.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301494,17 +301494,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:23.114Z"
+          "checkedAt": "2026-12-20T09:42:47.773Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
         "Find independent reporting confirming the event in: Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "657d796c11ace40434e2": {
       "source": "CoinDesk",
@@ -301733,7 +301733,7 @@
       "id": "72449b9f7abf3339a33e",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T21:01:28.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301744,17 +301744,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:23.283Z"
+          "checkedAt": "2026-12-20T09:42:47.942Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Figure Closes Bond Deal Backed by Tokenized Auto Loans",
         "Find independent reporting confirming the event in: Figure Closes Bond Deal Backed by Tokenized Auto Loans",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "5f4eb5d7397af8524149": {
       "source": "The Defiant",
@@ -301773,28 +301773,28 @@
       "id": "5f4eb5d7397af8524149",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T20:10:29.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Lutnick Says Suspicion Would Warrant Nvidia CEO Probe\": https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Availability-only GET checks for \"Lutnick Says Suspicion Would Warrant Nvidia CEO Probe\": https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
         {
           "url": "https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe",
           "outcome": "blocked",
-          "status": 429,
+          "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T13:44:23.334Z"
+          "checkedAt": "2026-12-20T09:42:48.024Z"
         }
       ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
         "Find independent reporting confirming the event in: Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "2d52f862219d40ed84e6": {
       "source": "Chainwire",
@@ -301834,7 +301834,7 @@
       "id": "04c7caf68292454807b6",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T16:42:30.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301845,17 +301845,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:31.433Z"
+          "checkedAt": "2026-12-20T09:42:48.109Z"
         }
       ],
-      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: BN254 Warning Shows Which Privacy Pools Can Upgrade",
         "Find independent reporting confirming the event in: BN254 Warning Shows Which Privacy Pools Can Upgrade",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "79a411b037d760a6279c": {
       "source": "CryptoSlate",
@@ -301895,7 +301895,7 @@
       "id": "c5d11da08d3dd78a0785",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T16:08:04.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -301906,17 +301906,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:31.505Z"
+          "checkedAt": "2026-12-20T09:42:48.203Z"
         }
       ],
-      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
         "Find independent reporting confirming the event in: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "83fe79c0cd6e2f74a752": {
       "source": "Chainwire",
@@ -302243,7 +302243,7 @@
       "id": "c44a62ba00474562b700",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T21:03:55.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -302254,24 +302254,24 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:40.913Z"
+          "checkedAt": "2026-12-20T09:42:52.305Z"
         },
         {
           "url": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:31.642Z"
+          "checkedAt": "2026-12-20T09:42:48.366Z"
         }
       ],
-      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
         "Find independent reporting confirming the event in: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "5b88434340b306545a74": {
       "source": "Cointelegraph",
@@ -302484,7 +302484,7 @@
       "id": "1a286c71233db09d8e82",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T18:46:46.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
@@ -302495,17 +302495,17 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:31.759Z"
+          "checkedAt": "2026-12-20T09:42:48.512Z"
         }
       ],
-      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Colorado Judge Drops USDT Freeze Requirement for Tether",
         "Find independent reporting confirming the event in: Colorado Judge Drops USDT Freeze Requirement for Tether",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "64ec28eaee00a0d09d0a": {
       "source": "Bitcoin Magazine",
@@ -302550,7 +302550,7 @@
       "id": "761458b7d1c7cc81a48f",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 2,
+      "attempts": 3,
       "expiresAt": "2026-12-20T18:05:02.000Z",
       "lastSeenAt": "2026-12-19T02:02:06.850Z",
       "reason": "source-blocked",
@@ -302561,24 +302561,24 @@
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-19T02:02:24.352Z"
+          "checkedAt": "2026-12-20T09:42:50.589Z"
         },
         {
           "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
           "outcome": "blocked",
           "status": 403,
           "method": "GET",
-          "checkedAt": "2026-12-19T02:02:24.382Z"
+          "checkedAt": "2026-12-20T09:42:48.589Z"
         }
       ],
-      "reviewedAt": "2026-12-19T02:02:41.075Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
         "Find independent reporting confirming the event in: Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-19",
-      "nextReviewDate": "2026-12-20"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "e7995c09c9b7b5336bf1": {
       "source": "Decrypt",
@@ -302686,28 +302686,28 @@
       "id": "6786dcf186c874eb6c88",
       "status": "deferred",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-20T16:44:47.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Ethereum Clients Prepare for a 200M Gas Limit\": https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Availability-only GET checks for \"Ethereum Clients Prepare for a 200M Gas Limit\": https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
         {
           "url": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
           "outcome": "blocked",
-          "status": 403,
+          "status": 429,
           "method": "GET",
-          "checkedAt": "2026-12-18T16:52:31.799Z"
+          "checkedAt": "2026-12-20T09:42:48.654Z"
         }
       ],
-      "reviewedAt": "2026-12-18T16:52:47.465Z",
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Ethereum Clients Prepare for a 200M Gas Limit",
         "Find independent reporting confirming the event in: Ethereum Clients Prepare for a 200M Gas Limit",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "693e348cce7a000b421b": {
       "source": "The Block",
@@ -308908,11 +308908,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "7b631faecfcb2c91668f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-20T01:47:07.664Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-22T12:39:00.000Z",
-      "lastSeenAt": "2026-12-20T01:47:07.664Z"
+      "lastSeenAt": "2026-12-20T01:47:07.664Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts\": https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-20T09:42:50.990Z"
+        }
+      ],
+      "reviewedAt": "2026-12-20T09:43:01.776Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "Find independent reporting confirming the event in: Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-21"
     },
     "e84167414393167eace5": {
       "source": "CryptoSlate",
@@ -600692,6 +600711,334 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-20T09:42:38.542Z",
           "automatic": true
+        },
+        "7b631faecfcb2c91668f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts\": https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:50.990Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+            "Find independent reporting confirming the event in: Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6ea724e841ba96b9c4bb": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding\": https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008 -> HTTP 403; https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan -> HTTP 403; https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:50.168Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.187Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.273Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+            "Find independent reporting confirming the event in: Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "259fc055882b34566ea8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Congress Clears Bill to Restrict China-Linked Cars and Tech\": https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.347Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Congress Clears Bill to Restrict China-Linked Cars and Tech",
+            "Find independent reporting confirming the event in: Congress Clears Bill to Restrict China-Linked Cars and Tech",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f221c7673c9068c2d3e3": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Fine-Tuned AI Models Skew Training Data in Apollo Tests\": https://thedefiant.io/frontier/ai/fine-tuned-ai-models-skew-training-data-in-apollo-tests -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/fine-tuned-ai-models-skew-training-data-in-apollo-tests",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.417Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Fine-Tuned AI Models Skew Training Data in Apollo Tests",
+            "Find independent reporting confirming the event in: Fine-Tuned AI Models Skew Training Data in Apollo Tests",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "33fc9a853d62e6a3f9b8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre\": https://thedefiant.io/converge/regulation/dfsa-sets-stablecoin-reserve-test-for-dubai-financial-centre -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/regulation/dfsa-sets-stablecoin-reserve-test-for-dubai-financial-centre",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.503Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre",
+            "Find independent reporting confirming the event in: DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "4363daaf836e19defa6a": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"How Bloomberg’s Treasury Data Reaches Canton Network\": https://thedefiant.io/converge/infrastructure/how-bloomberg-s-treasury-data-reaches-canton-network -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/infrastructure/how-bloomberg-s-treasury-data-reaches-canton-network",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.579Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: How Bloomberg’s Treasury Data Reaches Canton Network",
+            "Find independent reporting confirming the event in: How Bloomberg’s Treasury Data Reaches Canton Network",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1fb98beab75a7ad25f48": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker\": https://thedefiant.io/frontier/markets/nvidia-gains-5-5-premarket-as-chip-etf-outpaces-s-p-500-tracker -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/markets/nvidia-gains-5-5-premarket-as-chip-etf-outpaces-s-p-500-tracker",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.773Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
+            "Find independent reporting confirming the event in: Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "72449b9f7abf3339a33e": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Figure Closes Bond Deal Backed by Tokenized Auto Loans\": https://thedefiant.io/converge/tradfi-and-fintech/figure-closes-bond-deal-backed-by-tokenized-auto-loans -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/figure-closes-bond-deal-backed-by-tokenized-auto-loans",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:47.942Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Figure Closes Bond Deal Backed by Tokenized Auto Loans",
+            "Find independent reporting confirming the event in: Figure Closes Bond Deal Backed by Tokenized Auto Loans",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "5f4eb5d7397af8524149": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Lutnick Says Suspicion Would Warrant Nvidia CEO Probe\": https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.024Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
+            "Find independent reporting confirming the event in: Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "04c7caf68292454807b6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"BN254 Warning Shows Which Privacy Pools Can Upgrade\": https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.109Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+            "Find independent reporting confirming the event in: BN254 Warning Shows Which Privacy Pools Can Upgrade",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c5d11da08d3dd78a0785": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused\": https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.203Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+            "Find independent reporting confirming the event in: Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "c44a62ba00474562b700": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%\": https://beincrypto.com/why-is-bitcoin-up-today-rally/ -> HTTP 403; https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/why-is-bitcoin-up-today-rally/",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:52.305Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.366Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+            "Find independent reporting confirming the event in: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1a286c71233db09d8e82": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Colorado Judge Drops USDT Freeze Requirement for Tether\": https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.512Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Colorado Judge Drops USDT Freeze Requirement for Tether",
+            "Find independent reporting confirming the event in: Colorado Judge Drops USDT Freeze Requirement for Tether",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "761458b7d1c7cc81a48f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla\": https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969 -> HTTP 403; https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:50.589Z"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.589Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+            "Find independent reporting confirming the event in: Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6786dcf186c874eb6c88": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum Clients Prepare for a 200M Gas Limit\": https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-20T09:42:48.654Z"
+            }
+          ],
+          "reviewedAt": "2026-12-20T09:43:01.776Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum Clients Prepare for a 200M Gas Limit",
+            "Find independent reporting confirming the event in: Ethereum Clients Prepare for a 200M Gas Limit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
         }
       },
       "baselineSlugs": [
