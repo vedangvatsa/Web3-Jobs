@@ -329067,7 +329067,8 @@
       },
       "account": "channel:dev",
       "attemptId": "2bf29e98-d2b7-41d6-ab37-caac66f87222",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8055a529b89bd7276938b2ae9d700d61593155de"
     }
   ]
 }
