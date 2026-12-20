@@ -336901,6 +336901,35 @@
       "attemptId": "0ef4d0a7-eee3-42b3-a8f0-7faa54f232ee",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1128",
+      "company": "Augustus",
+      "title": "Platform Engineer",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T22:42:37.807Z",
+      "expectedText": "Augustus is hiring Platform Engineer: https://hashtagweb3.com/eng1128/fb",
+      "snapshot": {
+        "id": "df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "title": "Platform Engineer",
+        "company": "Augustus",
+        "link": "https://jobs.ashbyhq.com/Augustus/df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "date": "2026-12-11T15:20:26.288+00:00",
+        "source": "Ashby: Augustus [Augustus]",
+        "location": "Berlin",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1128"
+      },
+      "payload": {
+        "message": "Augustus is hiring Platform Engineer: https://hashtagweb3.com/eng1128/fb",
+        "link": "https://hashtagweb3.com/eng1128/fb"
+      },
+      "attemptId": "4868c6ef-8810-4d39-9469-2ec4233caa31",
+      "verification": "creating"
     }
   ]
 }
