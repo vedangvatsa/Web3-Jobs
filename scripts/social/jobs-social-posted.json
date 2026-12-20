@@ -328497,7 +328497,8 @@
       },
       "account": "channel:defi",
       "attemptId": "e319991a-dd59-4b19-bf23-e972ffb90000",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
