@@ -335196,6 +335196,47 @@
       "attemptId": "b1ee99db-caaf-4c06-82fd-c18ea15fbd2e",
       "verification": "verified",
       "postId": "0xc06ea94ce53d69aeecc2ad972e23d0841bf9a8e2"
+    },
+    {
+      "slug": "tre2",
+      "company": "Kalshi",
+      "title": "Global Treasury",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T19:15:57.949Z",
+      "expectedText": "Kalshi is hiring Global Treasury: https://hashtagweb3.com/tre2/li",
+      "snapshot": {
+        "id": "4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "title": "Global Treasury",
+        "company": "Kalshi",
+        "link": "https://jobs.ashbyhq.com/kalshi/4da85d90-0315-45ef-a5c4-4542c8c3f825",
+        "date": "2026-12-11T18:52:42.509+00:00",
+        "source": "Ashby: Kalshi [kalshi]",
+        "location": "New York Office",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Finance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tre2"
+      },
+      "payload": {
+        "text": "Kalshi is hiring Global Treasury: https://hashtagweb3.com/tre2/li",
+        "link": {
+          "url": "https://hashtagweb3.com/tre2/li",
+          "title": "Global Treasury at Kalshi | Hashtag Web3",
+          "description": "Join Kalshi as Global Treasury. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/tre2.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "97053a2c-921d-48a8-8422-118ee2e7aa7b",
+      "verification": "creating"
     }
   ]
 }
