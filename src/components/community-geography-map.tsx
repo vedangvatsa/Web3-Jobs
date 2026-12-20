@@ -221,10 +221,10 @@ export function CommunityGeographyMap() {
     <div className="space-y-4">
       <div className="overflow-hidden rounded-lg border bg-muted/25">
         <svg
-          viewBox="0 0 780 380"
-          className="h-52 w-full sm:h-64"
+          viewBox="85 15 620 340"
+          className="h-auto w-full"
           role="img"
-          aria-label="Global audience map color-coded from low to high traffic"
+          aria-label="Global audience map across major Web3 hubs"
         >
           <g className="fill-muted-foreground/20 stroke-background" strokeWidth="0.5">
             {countries.map((c) => (
