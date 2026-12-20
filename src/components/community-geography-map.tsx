@@ -74,6 +74,9 @@ export function CommunityGeographyMap() {
           <div key={reg.name} className="rounded-md border bg-background px-3 py-2">
             <p className="text-xs text-muted-foreground">{reg.name}</p>
             <p className="text-base font-bold">{reg.pct}%</p>
+            {reg.name === 'Asia' && (
+              <p className="mt-0.5 text-[11px] text-muted-foreground">SG 26% · CN/HK 18% · IN 6%</p>
+            )}
           </div>
         ))}
       </div>
