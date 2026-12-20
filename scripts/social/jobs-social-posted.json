@@ -335928,6 +335928,40 @@
       "attemptId": "4002392d-23c3-463b-9438-30a2253aff76",
       "verification": "verified",
       "postId": "0xa0ab887b75871bb66f345e9a95ea25fd261a69f4"
+    },
+    {
+      "slug": "mgr454",
+      "company": "FalconX",
+      "title": "Finance Transformation Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T19:22:02.045Z",
+      "expectedText": "FalconX is hiring Finance Transformation Manager\n\nhttps://hashtagweb3.com/mgr454/fc",
+      "snapshot": {
+        "id": "4760770005",
+        "title": "Finance Transformation Manager",
+        "company": "FalconX",
+        "link": "https://job-boards.greenhouse.io/falconx/jobs/4760770005",
+        "date": "2026-12-11T11:31:09-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: FalconX [falconx]",
+        "location": "Bangalore, Karnataka, India",
+        "department": "Financial Transformation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr454"
+      },
+      "payload": {
+        "text": "FalconX is hiring Finance Transformation Manager\n\nhttps://hashtagweb3.com/mgr454/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgr454/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "846a1ab0-bf27-4379-96c3-00b843546afc",
+      "verification": "creating"
     }
   ]
 }
