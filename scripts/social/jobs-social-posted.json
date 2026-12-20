@@ -333308,7 +333308,8 @@
       },
       "account": "channel:base",
       "attemptId": "5dce6a9b-a7d6-4b36-82f2-976edb58bcf6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x60ec64c4f7d81b40096e5f2f6fb6286c3500791f"
     }
   ]
 }
