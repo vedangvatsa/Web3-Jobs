@@ -10,6 +10,7 @@ import Image from 'next/image';
 import { ResponsiveImage } from './responsive-image';
 import { squareGalleryImageSizes, type ResponsiveImagePlan } from '@/lib/responsive-images';
 import { MediaCarousel } from './media-carousel';
+import { CommunityGeographyMap } from './community-geography-map';
 import { LogoGridCarousel } from '@/components/logo-grid-carousel';
 import { JobCard } from '@/components/job-card';
 import { NewsCard } from '@/components/news-card';
@@ -363,81 +364,67 @@ export function CommunityPageContent({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          <Card>
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <Card className="lg:col-span-7 flex flex-col justify-between">
             <CardHeader className="pb-3">
               <CardTitle className="text-base">Geography</CardTitle>
-              <CardDescription>Top countries by website active users</CardDescription>
+              <CardDescription>Global audience distribution by continent</CardDescription>
             </CardHeader>
-            <CardContent className="space-y-3 text-sm">
-              {[
-                { label: 'United States', pct: 32 },
-                { label: 'Singapore', pct: 26 },
-                { label: 'China & Hong Kong', pct: 18 },
-                { label: 'India & Europe', pct: 10 },
-                { label: 'Rest of World', pct: 14 },
-              ].map((item) => (
-                <div key={item.label} className="space-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="text-muted-foreground">{item.label}</span>
-                    <span className="font-semibold">{item.pct}%</span>
-                  </div>
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                  </div>
-                </div>
-              ))}
+            <CardContent>
+              <CommunityGeographyMap />
             </CardContent>
           </Card>
 
-          <Card>
-            <CardHeader className="pb-3">
-              <CardTitle className="text-base">Age</CardTitle>
-              <CardDescription>Core working-age builder demographic</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-3 text-sm">
-              {[
-                { label: '20 to 30', pct: 50 },
-                { label: '30 to 50', pct: 30 },
-                { label: 'Other', pct: 20 },
-              ].map((item) => (
-                <div key={item.label} className="space-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="text-muted-foreground">{item.label}</span>
-                    <span className="font-semibold">{item.pct}%</span>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+            <Card>
+              <CardHeader className="pb-3">
+                <CardTitle className="text-base">Age</CardTitle>
+                <CardDescription>Core working-age builder demographic</CardDescription>
+              </CardHeader>
+              <CardContent className="space-y-3 text-sm">
+                {[
+                  { label: '20 to 30', pct: 50 },
+                  { label: '30 to 50', pct: 30 },
+                  { label: 'Other', pct: 20 },
+                ].map((item) => (
+                  <div key={item.label} className="space-y-1">
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">{item.label}</span>
+                      <span className="font-semibold">{item.pct}%</span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
+                    </div>
                   </div>
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                  </div>
-                </div>
-              ))}
-            </CardContent>
-          </Card>
+                ))}
+              </CardContent>
+            </Card>
 
-          <Card>
-            <CardHeader className="pb-3">
-              <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
-              <CardDescription>Technical builders and decision-makers</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-3 text-sm">
-              {[
-                { label: 'Engineering & Protocol', pct: 45 },
-                { label: 'Growth & Marketing', pct: 25 },
-                { label: 'Product, Design & Ops', pct: 15 },
-                { label: 'Founders, VCs & Execs', pct: 15 },
-              ].map((item) => (
-                <div key={item.label} className="space-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="text-muted-foreground">{item.label}</span>
-                    <span className="font-semibold">{item.pct}%</span>
+            <Card>
+              <CardHeader className="pb-3">
+                <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
+                <CardDescription>Technical builders and decision-makers</CardDescription>
+              </CardHeader>
+              <CardContent className="space-y-3 text-sm">
+                {[
+                  { label: 'Engineering & Protocol', pct: 45 },
+                  { label: 'Growth & Marketing', pct: 25 },
+                  { label: 'Product, Design & Ops', pct: 15 },
+                  { label: 'Founders, VCs & Execs', pct: 15 },
+                ].map((item) => (
+                  <div key={item.label} className="space-y-1">
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">{item.label}</span>
+                      <span className="font-semibold">{item.pct}%</span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
+                    </div>
                   </div>
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                    <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                  </div>
-                </div>
-              ))}
-            </CardContent>
-          </Card>
+                ))}
+              </CardContent>
+            </Card>
+          </div>
         </div>
       </section>
 
