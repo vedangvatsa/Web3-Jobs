@@ -367,14 +367,15 @@ export function CommunityPageContent({
           <Card>
             <CardHeader className="pb-3">
               <CardTitle className="text-base">Geography</CardTitle>
-              <CardDescription>Global distribution of Web3 professionals</CardDescription>
+              <CardDescription>Top countries by website active users</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3 text-sm">
               {[
-                { label: 'Europe & Asia', pct: 50 },
-                { label: 'Africa', pct: 30 },
-                { label: 'USA', pct: 10 },
-                { label: 'South America & Australia', pct: 10 },
+                { label: 'United States', pct: 32 },
+                { label: 'Singapore', pct: 26 },
+                { label: 'China & Hong Kong', pct: 18 },
+                { label: 'India & Europe', pct: 10 },
+                { label: 'Rest of World', pct: 14 },
               ].map((item) => (
                 <div key={item.label} className="space-y-1">
                   <div className="flex items-center justify-between">
