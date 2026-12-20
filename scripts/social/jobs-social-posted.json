@@ -334942,7 +334942,8 @@
       },
       "account": "channel:base",
       "attemptId": "5a2af4a7-5363-4d7e-bfa7-ade7449dfff3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2ea13ef5d4745927b9ed746ccf418a782d2fc46f"
     }
   ]
 }
