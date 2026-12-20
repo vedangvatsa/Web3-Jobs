@@ -289,7 +289,7 @@ export function CommunityGeographyMap() {
                 key={b.name}
                 cx={b.x}
                 cy={b.y}
-                r={b.r * 1.45}
+                r={b.r * 2}
                 fill="#2563eb"
                 fillOpacity={0.65}
                 stroke="#ffffff"
