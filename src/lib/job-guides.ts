@@ -1302,12 +1302,14 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
     }
   });
 
-  // Split leading <p><strong>About the role:</strong><br><br>Body...</p> into heading + body
+  // Split leading <p><strong>Heading:</strong><br><br>Body...</p> into heading + body
   $('p').each((_, pEl) => {
     const html = $(pEl).html() || '';
-    const m = html.match(/^\s*<(?:strong|b)>([^<]{3,60}?):?<\/(?:strong|b)>\s*(?:<br\s*\/?>\s*)+([\s\S]+)$/i);
-    if (m && /^(about|overview|role|the role|position|summary|responsibilities|requirements|qualifications|benefits|who you are|what you.?ll do)/i.test(m[1].trim())) {
-      $(pEl).replaceWith(`\n###HEADING###${m[1].trim()}\n<p>${m[2]}</p>`);
+    const m = html.match(/^\s*<(?:strong|b)(?:\s+[^>]*)?>([^<]{3,80}?)<\/(?:strong|b)>\s*(?:<br\s*\/?>\s*)+([\s\S]+)$/i);
+    if (!m) return;
+    const heading = m[1].replace(/&nbsp;/gi, ' ').replace(/:$/, '').trim();
+    if (heading.length >= 3 && !/[.!]$/.test(heading)) {
+      $(pEl).replaceWith(`\n###HEADING###${heading}\n<p>${m[2]}</p>`);
     }
   });
 
