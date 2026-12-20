@@ -337133,7 +337133,8 @@
       },
       "account": "channel:web3",
       "attemptId": "3cf237ee-6dd6-439e-af5e-28b220555060",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbdb21779c9d8c676e653f1bde0d60f5aef97cd36"
     }
   ]
 }
