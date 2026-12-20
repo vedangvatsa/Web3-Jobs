@@ -336311,7 +336311,8 @@
       },
       "account": "channel:web3",
       "attemptId": "f61b3a17-00b3-4713-a70b-c0fdc2ebc184",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9f5cf0246b62ac6e79fd21ba4e98e59db0f64217"
     }
   ]
 }
