@@ -333553,7 +333553,8 @@
       },
       "account": "channel:growth",
       "attemptId": "91a615df-e7d7-4c3e-a196-34a1421eb385",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x78e38ec4a0c6327d92711e4437df9b0d45e598d2"
     }
   ]
 }
