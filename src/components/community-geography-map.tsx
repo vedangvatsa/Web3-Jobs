@@ -156,7 +156,6 @@ const CITY_BUBBLES: Array<{ name: string; coords: [number, number]; r: number }>
   { name: 'Washington DC', coords: [-77.0, 38.9], r: 4 },
   { name: 'Calgary', coords: [-114.1, 51.0], r: 3 },
   { name: 'Panama City', coords: [-79.5, 9.0], r: 3 },
-  { name: 'Lima', coords: [-77.0, -12.0], r: 3.5 },
   { name: 'Montevideo', coords: [-56.2, -34.9], r: 3 },
   { name: 'Porto', coords: [-8.6, 41.2], r: 3 },
   { name: 'Vienna', coords: [16.4, 48.2], r: 3.5 },
