@@ -226,6 +226,9 @@
   "https://hashtagweb3.com/trezorleak?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/suipostquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/babylonstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasestockperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/strategy5b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/pqorbit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -677,6 +680,12 @@
   "Sui says stablecoin transfers signed with post-quantum keys cost no gas",
   "Bitcoin staked on Babylon drops 90% after Kraken exit",
   "Bitcoin staked on Babylon falls 90% as Kraken ends its staking service",
+  "Coinbase launches 57 stock perpetual futures for US traders",
+  "Coinbase launches 57 single-stock perpetual futures for US traders",
+  "Strategy buys 500 bitcoin and expands share buyback limit",
+  "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion",
+  "Ethereum Proposal Limits Finality Votes to 6,144 Validators",
+  "Ethereum quantum proposal would limit finality votes to 6,144 validators",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -903,5 +912,8 @@
   "fp:adjustment|december|difficulty|dropped718|dur|falls718|increas|low|min|november",
   "fp:133|additional|affects114|confirm|customer|expos|for114|information|leak|partner",
   "fp:cost|dsa65|enabl|fee|gasless|pay|post|quantum|resistant|stablecoin",
-  "fp:150|604|babylon|btc|closur|december10|drops90|end|exit|falls90"
+  "fp:150|604|babylon|btc|closur|december10|drops90|end|exit|falls90",
+  "fp:appl|approval|asset|cftc|coinbas|contract|follow|futur|includ|launches57",
+  "fp:238m|alongsid|authorization|buyback|buys500|cap|fil|form8|lift|limit",
+  "fp:144|block|duty|eip8558|finality|limit|maintain|nod|process|proposal"
 ]
