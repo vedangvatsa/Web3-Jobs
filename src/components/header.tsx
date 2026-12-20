@@ -139,18 +139,18 @@ export function Header() {
           </div>
         </div>
       </div>
-      <div className="bg-foreground text-background">
+      <Link
+        href="/community#advertise"
+        prefetch={false}
+        className="block w-full bg-foreground text-background/85 transition-colors hover:text-background"
+      >
         <div className="site-container flex min-h-9 items-center justify-center py-1.5 text-center text-xs sm:text-sm">
-          <Link
-            href="/community#advertise"
-            prefetch={false}
-            className="text-background/85 transition-colors hover:text-background"
-          >
+          <span>
             <span className="font-semibold text-background">Advertise here:</span>{' '}
             Sponsored · [Brand Name] — [1-line pitch] →
-          </Link>
+          </span>
         </div>
-      </div>
+      </Link>
     </header>
   );
 }
