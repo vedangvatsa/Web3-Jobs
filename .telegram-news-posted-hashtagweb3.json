@@ -292,6 +292,9 @@
   "https://hashtagweb3.com/au10tixcut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/mump2p?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cakeflip?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/iranusdtburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/phppanic?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fearlesswallet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -876,6 +879,12 @@
   "Optimum brings mump2p block propagation to Ethereum mainnet with 16 operators",
   "PancakeSwap fee and emission proposal faces 98% opposition",
   "PancakeSwap fee overhaul vote faces 98% opposition before Saturday close",
+  "Tether destroys 474 million USDT linked to Iran",
+  "Tether destroys 474 million USDT after court authorizes liquidation of Iran-linked wallets",
+  "PHP patches two critical vulnerabilities following government website outages",
+  "PHP releases emergency patches for two critical bugs after government sites go offline",
+  "Polkadot warns Fearless Wallet users to move funds after leak",
+  "Polkadot tells Fearless Wallet users to move funds after private-key leak",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1168,5 +1177,8 @@
   "fp:2027|act|ahead|deadlin|effect|federal|finaliz|genius|january|january18",
   "fp:au10tix|breach|coinbas|compromis|cut|dec18|end|exchang|halt|identity",
   "fp:000|block|delivery|deploy|early|faster|gossipsub|mainnet|mump2p|nod",
-  "fp:by69|cak|daily|emission|faces98|fee|increas|liquidity|opposition|overhaul"
+  "fp:by69|cak|daily|emission|faces98|fee|increas|liquidity|opposition|overhaul",
+  "fp:474m|authoriz|circulation|court|destroy|iran|judg|link|liquidation|remov",
+  "fp:activ|attack|availabl|becam|bug|cloudflar|critical|emergency|flaw|follow",
+  "fp:attacker|browser|controll|extension|fearless|four|leak|mov|polkadot|privat"
 ]
