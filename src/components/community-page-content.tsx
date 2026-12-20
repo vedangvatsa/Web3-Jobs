@@ -58,9 +58,9 @@ export function CommunityPageContent({
       <section className="w-full">
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div className="text-center md:text-left">
-            <h1 className="text-3xl sm:text-4xl font-bold mt-2 tracking-tight">Join Our 100k+ Global Community</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold mt-2 tracking-tight">Join Our 200k+ Global Community</h1>
             <p className="mt-4 text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Our community has over 100,000 Web3 professionals who share insights, find jobs, and discuss the latest in the decentralized world.
+              Our community has over 200,000 Web3 professionals who share insights, find jobs, and discuss the latest in the decentralized world.
             </p>
             <a href="https://t.me/hashtagweb3" target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="mt-6 w-full sm:w-auto">
@@ -194,7 +194,7 @@ export function CommunityPageContent({
           <div className="order-1 md:order-2 text-center md:text-left">
             <h2 className="text-3xl sm:text-4xl font-bold mt-2">Promote with Hashtag Web3</h2>
             <p className="mt-4 text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Tap into our network of over 100,000 Web3 professionals. We help you connect with developers, investors, and early adopters through targeted campaigns, content collaborations, and community engagement.
+              Tap into our network of over 200,000 Web3 professionals. We help you connect with developers, investors, and early adopters through targeted campaigns, content collaborations, and community engagement.
             </p>
             <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="mt-6 w-full sm:w-auto">Contact Us <ArrowRight className="ml-2 h-4 w-4" /></Button>
@@ -242,7 +242,7 @@ export function CommunityPageContent({
           <div className="text-center md:text-left">
             <h2 className="text-3xl sm:text-4xl font-bold mt-2">Hire with Hashtag Web3</h2>
             <p className="mt-4 text-muted-foreground text-sm sm:text-base leading-relaxed">
-              We connect leading Web3 companies with our global network of over 100,000 crypto-native professionals. 
+              We connect leading Web3 companies with our global network of over 200,000 crypto-native professionals. 
               Our platform is the go-to source for developers, marketers, and PMs looking for their next role in the decentralized economy.
             </p>
             <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">

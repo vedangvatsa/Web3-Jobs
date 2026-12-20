@@ -263,7 +263,7 @@ export function OfferLetterForm() {
       <CtaBanner
         variant="hire"
         title="Ready to Hire?"
-        description="Now that your offer letter is ready, post your job to reach over 100,000 Web3 professionals."
+        description="Now that your offer letter is ready, post your job to reach over 200,000 Web3 professionals."
         buttonText="Post a Job"
       />
     </div>
