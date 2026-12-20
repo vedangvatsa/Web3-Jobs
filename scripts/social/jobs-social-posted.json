@@ -328065,7 +328065,8 @@
       },
       "account": "profile",
       "attemptId": "5d6fba8d-2f4d-4eec-9e5c-6572146897cc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x883f8627b48264b8c809322afdf68486506ea61d"
     }
   ]
 }
