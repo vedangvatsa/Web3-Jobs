@@ -334870,7 +334870,8 @@
       },
       "account": "channel:build",
       "attemptId": "5ce43a20-3696-4097-be82-65d43c0de42d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x12ec6d5ecc54fc08c75daa032685b46b862e16f4"
     }
   ]
 }
