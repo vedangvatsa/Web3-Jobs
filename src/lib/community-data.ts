@@ -89,6 +89,7 @@ export const mediaLogos = [
 ];
 
 export const hiredCompanies = [
+  { name: 'Moon', src: '/logo/hired/moon.png', alt: 'Moon logo' },
   { name: 'Alemx', src: '/logo/job/alemx.webp', alt: 'Alemx logo' },
   { name: 'Ante', src: '/logo/job/ante.webp', alt: 'Ante logo' },
   { name: 'Bitget', src: '/logo/job/bitget.webp', alt: 'Bitget logo' },
