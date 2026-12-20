@@ -353,6 +353,107 @@ export function CommunityPageContent({
         </Tabs>
       </section>
 
+      <section className="space-y-8">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Audience Demographics
+          </h2>
+          <p className="mt-3 text-muted-foreground">
+            Global Web3 builders, operators, and decision-makers across our channels.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">Geography</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-2.5 text-sm">
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Europe &amp; Asia</span>
+                <span className="font-semibold">50%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Africa</span>
+                <span className="font-semibold">30%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">USA</span>
+                <span className="font-semibold">10%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">South America &amp; Australia</span>
+                <span className="font-semibold">10%</span>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">Age</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-2.5 text-sm">
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">20 to 30</span>
+                <span className="font-semibold">50%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">30 to 50</span>
+                <span className="font-semibold">30%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Other</span>
+                <span className="font-semibold">20%</span>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">Roles</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-2.5 text-sm">
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Engineering &amp; Protocol</span>
+                <span className="font-semibold">45%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Growth &amp; Marketing</span>
+                <span className="font-semibold">25%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Product, Design &amp; Ops</span>
+                <span className="font-semibold">15%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Founders, VCs &amp; Execs</span>
+                <span className="font-semibold">15%</span>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">Experience</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-2.5 text-sm">
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Senior / Lead</span>
+                <span className="font-semibold">45%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Mid-level</span>
+                <span className="font-semibold">35%</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-muted-foreground">Junior / Entry</span>
+                <span className="font-semibold">20%</span>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
       <section id="advertise" className="scroll-mt-28 space-y-8">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
