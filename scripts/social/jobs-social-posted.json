@@ -331053,7 +331053,8 @@
       },
       "account": "channel:product",
       "attemptId": "e27b7ad1-6a9d-4a63-b8f2-592b63e8ef40",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4eefb2d3bddca375ca1ff1470ce908db9a286b7e"
     }
   ]
 }
