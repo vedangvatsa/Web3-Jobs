@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-19T22:28:12.383Z",
+  "generatedAt": "2026-12-20T01:31:40.077Z",
   "items": [
+    {
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "pubDate": "Sat, 19 Dec 2026 23:08:53 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+      "source": "The Block"
+    },
     {
       "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
       "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
@@ -440,14 +448,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors...",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "pubDate": "Thu, 17 Dec 2026 18:05:02 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-      "source": "The Block"
     },
     {
       "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
