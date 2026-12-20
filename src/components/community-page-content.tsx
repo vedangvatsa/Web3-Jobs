@@ -542,7 +542,7 @@ export function CommunityPageContent({
               <ul className="space-y-2.5 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>Sticky header placement across all 5,000+ pages on hashtagweb3.com (2,000 visitors/day) for 30 days</span>
+                  <span>Sticky header placement across all 5,000+ pages on hashtagweb3.com (~2,000 visitors/day) for 30 days</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
