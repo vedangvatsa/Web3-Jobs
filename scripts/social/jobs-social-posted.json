@@ -332961,6 +332961,39 @@
       "attemptId": "92ff883e-4476-44f6-b803-636d85221c4a",
       "verification": "verified",
       "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n54gfunid22q"
+    },
+    {
+      "slug": "pm671",
+      "company": "Open Standard",
+      "title": "Founding Product Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T16:17:43.801Z",
+      "expectedText": "Open Standard is hiring Founding Product Manager\n\nhttps://hashtagweb3.com/pm671/fc",
+      "snapshot": {
+        "id": "fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+        "title": "Founding Product Manager",
+        "company": "Open Standard",
+        "link": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+        "date": "2026-12-11T22:29:56.909+00:00",
+        "source": "Ashby: Open Standard [openstandard]",
+        "location": "San Francisco or New York",
+        "department": "Product",
+        "applyUrl": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd/application",
+        "slug": "pm671",
+        "active": true,
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Open Standard is hiring Founding Product Manager\n\nhttps://hashtagweb3.com/pm671/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm671/fc"
+          }
+        ]
+      },
+      "account": "profile",
+      "attemptId": "c53170a7-ec9b-4b35-901e-7230c7f60be1",
+      "verification": "creating"
     }
   ]
 }
