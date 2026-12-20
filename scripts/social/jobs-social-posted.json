@@ -334374,6 +334374,47 @@
       "attemptId": "1368ba1e-523e-4ca1-bb0f-12a2f5a7c27f",
       "verification": "verified",
       "postId": "0xbfc1ca3d8266efe0a2e0eda1a1c3f89a8c5db6b1"
+    },
+    {
+      "slug": "tr180",
+      "company": "Monad Foundation",
+      "title": "Quantitative Researcher",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T16:23:55.474Z",
+      "expectedText": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/li",
+      "snapshot": {
+        "id": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "title": "Quantitative Researcher",
+        "company": "Monad Foundation",
+        "link": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "date": "2026-12-11T19:11:00.169+00:00",
+        "source": "Ashby: Monad Foundation [monad.foundation]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr180"
+      },
+      "payload": {
+        "text": "Monad Foundation is hiring Quantitative Researcher: https://hashtagweb3.com/tr180/li",
+        "link": {
+          "url": "https://hashtagweb3.com/tr180/li",
+          "title": "Quantitative Researcher at Monad Foundation | Hashtag Web3",
+          "description": "Join Monad Foundation as Quantitative Researcher. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/tr180.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "73bf06c4-25d7-47c6-9a1a-bedcd045e1f8",
+      "verification": "creating"
     }
   ]
 }
