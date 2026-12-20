@@ -113,7 +113,8 @@ jobs:
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
           SES_JOB_ALERTS_RECIPIENTS_FILE: config/ses-job-alerts-recipients.txt
           SES_JOB_ALERTS_MAX_RECIPIENTS: ${{ vars.SES_JOB_ALERTS_MAX_RECIPIENTS || '20000' }}
-          # SES uses EMAIL_FROM when set; SES_FROM_EMAIL is optional override / legacy bare address.
+          # SES uses SES_FROM_EMAIL when set (falling back to EMAIL_FROM).
+          SES_FROM_EMAIL: Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>
           SES_CONFIGURATION_SET: hashtag-transactional-10k
           SES_DAILY_CAP: '20000'
           AWS_REGION: ap-southeast-2

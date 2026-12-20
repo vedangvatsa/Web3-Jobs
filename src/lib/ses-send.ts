@@ -52,7 +52,7 @@ function resolveRegion(env: NodeJS.ProcessEnv): string {
 }
 
 export function resolveSesFrom(env: NodeJS.ProcessEnv = process.env): string {
-  const from = env.EMAIL_FROM?.trim() || env.SES_FROM_EMAIL?.trim() || DEFAULT_EMAIL_FROM;
+  const from = env.SES_FROM_EMAIL?.trim() || env.EMAIL_FROM?.trim() || DEFAULT_EMAIL_FROM;
   assertValidFromHeader(from, 'EMAIL_FROM / SES_FROM_EMAIL');
   return from;
 }
