@@ -82,7 +82,7 @@ export function CommunityGeographyMap() {
       </div>
 
       <div className="rounded-md border bg-muted/20 px-3 py-2.5">
-        <p className="text-xs font-medium text-muted-foreground">Top 10 Countries</p>
+        <p className="text-xs font-medium text-muted-foreground">Top 10 Countries / Regions</p>
         <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
           {TOP_COUNTRIES.map((country) => (
             <span
