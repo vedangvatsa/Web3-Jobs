@@ -329429,6 +329429,41 @@
       "attemptId": "f7b38722-410f-4511-82aa-326bb76f1361",
       "verification": "creating",
       "error": "Farcaster cast failed: 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "slug": "mgc",
+      "company": "Liquid",
+      "title": "Member of GTM - Head of Content",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T01:40:52.806Z",
+      "expectedText": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+      "snapshot": {
+        "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "title": "Member of GTM - Head of Content",
+        "company": "Liquid",
+        "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "date": "2026-12-14T18:06:09.443+00:00",
+        "source": "Ashby: Liquid [liquid]",
+        "location": "New York City",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Go-To Market",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgc"
+      },
+      "payload": {
+        "text": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgc/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "a4d64408-7bd6-4455-828b-a7a2ba46f177",
+      "verification": "creating"
     }
   ]
 }
