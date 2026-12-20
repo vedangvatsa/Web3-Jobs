@@ -11591,5 +11591,121 @@
     "slotKey": "2026-12-20:morning",
     "messageId": 156809,
     "sentAt": "2026-12-20T09:43:24.616Z"
+  },
+  "9a4993e6-8ffe-4560-9ff6-35bc7d30c91f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T13:08:27.762Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5485686008",
+          "title": "Business Development Rep Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5485686008?gh_jid=5485686008",
+          "date": "2026-11-23T15:07:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "20213 S&M - Sales - Square Outside",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls436"
+        },
+        "key": "5485686008",
+        "slug": "sls436",
+        "url": "https://hashtagweb3.com/sls436?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Business Development Rep Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5509946008",
+          "title": "Infrastructure Engineer",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5509946008",
+          "date": "2026-12-14T14:59:45-05:00",
+          "dateVerified": true,
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "New York",
+          "department": "IT/Security",
+          "active": true,
+          "salary": "$150k – $180k/yr",
+          "slug": "infra119"
+        },
+        "key": "5509946008",
+        "slug": "infra119",
+        "url": "https://hashtagweb3.com/infra119?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Infrastructure Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8465140",
+          "title": "Customer Success Manager",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8465140",
+          "date": "2026-12-09T11:38:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Paris",
+          "department": "1340 Customer Success Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr353"
+        },
+        "key": "8465140",
+        "slug": "mgr353",
+        "url": "https://hashtagweb3.com/mgr353?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Customer Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8964330002",
+          "title": "LLM Researcher",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002",
+          "date": "2026-11-30T10:11:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "New York, NY",
+          "department": "Machine Learning",
+          "active": true,
+          "dateVerified": true,
+          "slug": "lr"
+        },
+        "key": "8964330002",
+        "slug": "lr",
+        "url": "https://hashtagweb3.com/lr?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "LLM Researcher"
+      },
+      {
+        "snapshot": {
+          "id": "8947179002",
+          "title": "Transactional Operations - Assistant Vice President / Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8947179002",
+          "date": "2026-11-20T15:37:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Transactional Operations",
+          "active": true,
+          "salary": "$115k – $150k/yr",
+          "dateVerified": true,
+          "slug": "ops287"
+        },
+        "key": "8947179002",
+        "slug": "ops287",
+        "url": "https://hashtagweb3.com/ops287?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Transactional Operations"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/sls436?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Rep Manager</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/infra119?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Infrastructure Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr353?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Manager</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/lr?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">LLM Researcher</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/ops287?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transactional Operations - Assistant Vice President</a>",
+    "slotKey": "2026-12-20:afternoon"
   }
 }
