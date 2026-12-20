@@ -80,6 +80,31 @@ export function CommunityGeographyMap() {
           </div>
         ))}
       </div>
+
+      <div className="rounded-md border bg-muted/20 px-3 py-2.5">
+        <p className="text-xs font-medium text-muted-foreground">Top 10 Countries</p>
+        <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
+          {[
+            '1. United States (31.6%)',
+            '2. Singapore (26.2%)',
+            '3. China (9.7%)',
+            '4. Hong Kong (8.6%)',
+            '5. India (5.7%)',
+            '6. United Kingdom (1.6%)',
+            '7. Ireland (1.5%)',
+            '8. Nigeria (1.3%)',
+            '9. Netherlands (1.2%)',
+            '10. Australia (1.2%)',
+          ].map((country) => (
+            <span
+              key={country}
+              className="rounded-md border bg-background px-2 py-0.5 text-muted-foreground"
+            >
+              {country}
+            </span>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
