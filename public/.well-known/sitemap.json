@@ -2,12 +2,12 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-20T20:51:11.555Z",
+  "generatedAt": "2026-12-20T21:02:51.598Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
   },
-  "count": 6824,
+  "count": 6822,
   "urls": [
     {
       "url": "https://hashtagweb3.com",
@@ -9686,12 +9686,6 @@
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
-    },
-    {
-      "url": "https://hashtagweb3.com/decm",
-      "lastmod": "2026-11-20",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/decoding-web3-salary",
@@ -31914,12 +31908,6 @@
     {
       "url": "https://hashtagweb3.com/sec247",
       "lastmod": "2026-12-07",
-      "changefreq": "daily",
-      "priority": 0.8
-    },
-    {
-      "url": "https://hashtagweb3.com/sec257",
-      "lastmod": "2026-11-20",
       "changefreq": "daily",
       "priority": 0.8
     },
