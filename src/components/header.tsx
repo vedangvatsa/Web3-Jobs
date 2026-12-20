@@ -147,7 +147,7 @@ export function Header() {
         <div className="site-container flex min-h-9 items-center justify-center py-1.5 text-center text-xs sm:text-sm">
           <span>
             <span className="font-semibold text-background">Advertise here:</span>{' '}
-            Sponsored · [Brand Name] — [1-line pitch] →
+            Sponsored · [Brand Name] - [1-line pitch] →
           </span>
         </div>
       </Link>
