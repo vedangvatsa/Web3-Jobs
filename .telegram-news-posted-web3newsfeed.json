@@ -232,6 +232,9 @@
   "https://hashtagweb3.com/iranusdtburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bittensorpq?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/quantummove?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cfxhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/utahkalshidismiss?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binanceint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -695,6 +698,12 @@
   "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
   "$30 Billion in Bitcoin Moved from Quantum-Vulnerable Addresses",
   "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses",
+  "Upbit and Bithumb suspend CFX transfers as Conflux network stalls",
+  "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls",
+  "Utah drops criminal charges against Kalshi after platform exit",
+  "Utah moves to drop 14 criminal charges against Kalshi after it blocks state users",
+  "Binance attributes $6.34 billion theft to fake job interview",
+  "Binance Says $6.34 Billion Hack Began With Fake Job Interview",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -927,5 +936,8 @@
   "fp:144|block|duty|eip8558|finality|limit|maintain|nod|process|proposal",
   "fp:474m|asset|authoriz|burn|court|destroy|iran|issuer|link|liquidat",
   "fp:bittensor|block|cryptography|cutoff|dec17|december17|finaliz|migration|mov|must",
-  "fp:30b|address|chainalysis|expos|issu|leav|mov|nsa|out|post"
+  "fp:30b|address|chainalysis|expos|issu|leav|mov|nsa|out|post",
+  "fp:becaus|bithumb|block|blockchain|cfx|conflux|december13|deposit|fail|freez",
+  "fp:access|against|attorney|block|cas|charg|criminal|dismissal|drop|drop14",
+  "fp:634b|attacker|attribut|began|binanc|campaign|download|dur|fak|fiv"
 ]

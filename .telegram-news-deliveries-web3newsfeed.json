@@ -2633,7 +2633,7 @@
     "sentAt": "2026-12-20T13:10:09.899Z"
   },
   "0b14b327-c8a9-497a-917f-2dbd7db1526b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-20T22:44:10.407Z",
     "stories": [
       {
@@ -2661,6 +2661,8 @@
         "originalTitle": "Binance Says $6.34 Billion Hack Began With Fake Job Interview"
       }
     ],
-    "slotKey": "2026-12-20:evening"
+    "slotKey": "2026-12-20:evening",
+    "messageId": 65907,
+    "sentAt": "2026-12-20T22:44:16.656Z"
   }
 }
