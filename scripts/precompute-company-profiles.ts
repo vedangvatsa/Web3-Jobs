@@ -15,6 +15,7 @@ function main() {
   }
   const files = fs.readdirSync(dir).filter(f => f.endsWith('.md'));
   const map: Record<string, CompanyProfileRow> = {};
+  const branding: Record<string, { website: string; logo?: string }> = {};
 
   for (const file of files) {
     const slug = file.replace('.md', '');
@@ -30,7 +31,25 @@ function main() {
       .replace(/[\r\n]+/g, ' ')
       .trim();
     const description = frontDesc || cleanBody;
-    map[slug] = { website, description };
+    const isVerified = data.verified === true && data.published === true && typeof data.name === 'string' && Boolean(data.name.trim());
+    map[slug] = isVerified
+      ? {
+          name: String(data.name).trim(),
+          website,
+          description,
+          published: true,
+          verified: true,
+          ...(typeof data.checkedAt === 'string' && data.checkedAt ? { checkedAt: data.checkedAt } : {}),
+          ...(data.socialLinks && typeof data.socialLinks === 'object' ? { socialLinks: data.socialLinks as CompanyProfileRow['socialLinks'] } : {}),
+          ...(typeof data.logo === 'string' && data.logo ? { logo: data.logo } : {}),
+        }
+      : { website, description };
+    if (isVerified && website) {
+      branding[slug] = {
+        website,
+        ...(typeof data.logo === 'string' && data.logo ? { logo: data.logo } : {}),
+      };
+    }
   }
 
   const overrideFile = path.join(process.cwd(), 'content/company-profile-overrides.json');
@@ -39,7 +58,6 @@ function main() {
   const optimizationFile = path.join(process.cwd(), 'content/static-image-optimization.json');
   const optimization = fs.existsSync(optimizationFile) ? JSON.parse(fs.readFileSync(optimizationFile, 'utf8')).files as Record<string, { sha256: string; status: string }> : {};
   let updatedProvenance = false;
-  const branding: Record<string, { website: string; logo?: string }> = {};
   for (const [slug, profile] of Object.entries(overrides)) {
     const url = new URL(profile.website || '');
     if (!profile.verified || !profile.published || !profile.name || !profile.description || !profile.checkedAt || url.protocol !== 'https:' || url.username || url.password || url.port || url.pathname !== '/' || url.search || url.hash) throw new Error(`Invalid verified profile: ${slug}`);

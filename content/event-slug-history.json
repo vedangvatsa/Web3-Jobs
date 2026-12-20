@@ -47,57 +47,10 @@
       "ready-for-the-run-pune"
     ]
   },
-  "luma-crypto-8dntupEO60aiWT5": {
-    "slug": "shhlon",
-    "aliases": [
-      "solana-hacker-house-london"
-    ]
-  },
   "luma-batch-KupO2QEcLws6KMf": {
     "slug": "8uhc300o",
     "aliases": [
       "community-call"
-    ]
-  },
-  "w3v-codecup-ai-x-solana-builder-arena-26-11-08": {
-    "slug": "codecup",
-    "aliases": []
-  },
-  "premier-unbanked": {
-    "slug": "the",
-    "aliases": [
-      "unbanked-london"
-    ]
-  },
-  "luma-batch-EB8O1EGWTmiaFIp": {
-    "slug": "horizonlondonsummit",
-    "aliases": []
-  },
-  "luma-batch-aTKfB4uWCos54nU": {
-    "slug": "daslondon2026",
-    "aliases": []
-  },
-  "luma-batch-evtIbEJtZTwhozec": {
-    "slug": "lukka-mugi",
-    "aliases": []
-  },
-  "premier-bitcoinhistorico": {
-    "slug": "bitcoin2",
-    "aliases": [
-      "bitcoin-historico"
-    ]
-  },
-  "premier-bigwhale": {
-    "slug": "the1",
-    "aliases": [
-      "big-whale-geneva-summit"
-    ]
-  },
-  "premier-africastablecoin": {
-    "slug": "ass2",
-    "aliases": [
-      "ass",
-      "africa-stablecoin-summit"
     ]
   },
   "luma-batch-evtKhUrCbu57vTQe": {
@@ -106,51 +59,10 @@
       "bitcoin-hong-kong-meetup-november-2026"
     ]
   },
-  "premier-singapore-blockchain-week-2026": {
-    "slug": "singapore",
-    "aliases": [
-      "luma-crypto-gyijyf0zte2v3qe",
-      "singapore-blockchain-week"
-    ]
-  },
-  "w3v-200ms-26-11-13": {
-    "slug": "200ms",
-    "aliases": []
-  },
-  "luma-batch-tb3bhmuaB0JH86P": {
-    "slug": "london-nov-13",
-    "aliases": []
-  },
-  "w3v-purple-table-breakpoint-edition-26-11-13": {
-    "slug": "purple-table",
-    "aliases": []
-  },
-  "premier-ibt-delhi-2026": {
-    "slug": "ibt-delhi",
-    "aliases": []
-  },
   "w3v-founder-x-vc-summit-demo-day-26-11-14": {
     "slug": "fxvs3",
     "aliases": [
       "founder-vc-summit-demo-day"
-    ]
-  },
-  "premier-ibt-jaipur-2026": {
-    "slug": "ibt-jaipur",
-    "aliases": []
-  },
-  "w3v-blockzero-26-11-15": {
-    "slug": "blockzero",
-    "aliases": []
-  },
-  "premier-breakpoint-2026": {
-    "slug": "solana-breakpoint",
-    "aliases": []
-  },
-  "w3v-breakpoint-trading-battle-26-11-15": {
-    "slug": "btb",
-    "aliases": [
-      "breakpoint-trading-battle"
     ]
   },
   "w3v-founder-x-vc-summit-vip-dinner-26-11-17": {
@@ -158,60 +70,6 @@
     "aliases": [
       "founder-vc-summit-vip-dinner"
     ]
-  },
-  "luma-batch-evt8JjOeNcaN4TA5": {
-    "slug": "xumr6pca",
-    "aliases": [
-      "quantova-web3-ho-chi-minh-city"
-    ]
-  },
-  "w3v-pr1me-london-series-exclusive-dinner-web3-26-11-16": {
-    "slug": "psedwf",
-    "aliases": [
-      "pr1me-london-web3-finance-dinner"
-    ]
-  },
-  "w3v-beyond-frame-immersive-art-activation-render-26-11-16": {
-    "slug": "beyond-frame",
-    "aliases": []
-  },
-  "luma-evt-pJHThGT11BBYohC": {
-    "slug": "cryptomondays-blockchain-futurist-kickoff",
-    "aliases": [
-      "cwsflmcctbyobfck"
-    ]
-  },
-  "premier-ethwomen": {
-    "slug": "ethwomen",
-    "aliases": []
-  },
-  "premier-nabsummit": {
-    "slug": "north",
-    "aliases": [
-      "north-american-blockchain-summit"
-    ]
-  },
-  "luma-batch-evt5ynGGxaokhFV8": {
-    "slug": "hovkpcus",
-    "aliases": [
-      "blockchain-meets-ai"
-    ]
-  },
-  "luma-batch-yCu03jZbXJloNc6": {
-    "slug": "yp556lph",
-    "aliases": [
-      "rayls-london-meetup"
-    ]
-  },
-  "luma-batch-evtAhlboiFVShnZR": {
-    "slug": "66118phy",
-    "aliases": [
-      "swissborg-zurich-meetup"
-    ]
-  },
-  "premier-cryptofest": {
-    "slug": "cryptofest",
-    "aliases": []
   },
   "luma-evt-mPCGxeHyKlTeEgN": {
     "slug": "ubc",
@@ -416,76 +274,16 @@
     "slug": "bitcoin-beginners-2026-10-25",
     "aliases": []
   },
-  "w3v-b-only-26-11-07": {
-    "slug": "b-only",
-    "aliases": []
-  },
-  "discovery-evt-WfbYLayE3xUknIz": {
-    "slug": "md-blockchain-association-virtual-happy-hour",
-    "aliases": []
-  },
-  "w3v-bluechip26-crypto-safety-conference-26-11-10": {
-    "slug": "bluechip26-crypto-safety-conference",
-    "aliases": []
-  },
-  "discovery-evt-BqdpbfI1RojW350": {
-    "slug": "crypto-mondays-culver-city-la-meetup",
-    "aliases": []
-  },
-  "discovery-evt-MRAfeaIFhOGrtMv": {
-    "slug": "get-tech-vibes-get-connected-get-funded",
-    "aliases": []
-  },
-  "discovery-evt-OXTmaGCYwsFUJLV": {
-    "slug": "community-roundtable-2026-11-11",
-    "aliases": []
-  },
-  "discovery-evt-XJ9Iuk18S1g2ZzT": {
-    "slug": "near-x-ondo-mixer-daslondon",
-    "aliases": []
-  },
-  "curated-w3node-conference-hackathon-2026-11-12": {
-    "slug": "w3node-conference-hackathon",
-    "aliases": []
-  },
-  "w3v-solana-demo-day--london-2026": {
-    "slug": "solana-demo-day-london",
-    "aliases": []
-  },
-  "discovery-evt-no4dPWhKPtAMNU0": {
-    "slug": "local-w-m-c-breakpoint-das-edition",
-    "aliases": []
-  },
   "discovery-evt-dqMVS2PrUBDRnF3": {
     "slug": "bitcoin-beginners-2026-11-13",
-    "aliases": []
-  },
-  "w3v-solana-intelligence-summit": {
-    "slug": "solana-intelligence-summit",
-    "aliases": []
-  },
-  "curated-digital-assets-forum-new-york-2026-11-13": {
-    "slug": "digital-assets-forum-new-york",
     "aliases": []
   },
   "curated-ubc-hackathon-2026-11-13": {
     "slug": "ubc-hackathon",
     "aliases": []
   },
-  "w3v-445-crew-x-solana-breakpoint--community-run": {
-    "slug": "445-crew-x-solana-breakpoint-community-run",
-    "aliases": []
-  },
-  "w3v-scale-or-die": {
-    "slug": "scale-or-die",
-    "aliases": []
-  },
   "discovery-evt-gKhtfAiuAFPHESR": {
     "slug": "solana-cup-breakpoint",
-    "aliases": []
-  },
-  "curated-money-shift-crypto-ai-future-money-2026-11-14": {
-    "slug": "money-shift-crypto-ai-future-money",
     "aliases": []
   },
   "discovery-evt-zgDyaoeNsB7r9bo": {
@@ -494,10 +292,6 @@
   },
   "discovery-evt-JgYTRzXo6yWgqCd": {
     "slug": "solana-fitness-zone-dynamic-pilates-breakpoint-2026-11-15",
-    "aliases": []
-  },
-  "discovery-evt-P1laFzLdOaT7vik": {
-    "slug": "tilt-pay-morning-coffee-breakpoint-26",
     "aliases": []
   },
   "discovery-evt-F0ZHBEyHynGIlVo": {
@@ -540,24 +334,12 @@
     "slug": "crypto-cigars",
     "aliases": []
   },
-  "w3v-borneo-blockchain-conference-26-11-18": {
-    "slug": "borneo-blockchain-conference",
-    "aliases": []
-  },
   "discovery-evt-oqwcWOYQmqqNHgi": {
     "slug": "mastering-lightning-ml-season-5-orientation-session",
     "aliases": []
   },
-  "mu-316959157": {
-    "slug": "onchainaustria-weihnachtsfeier-bunker-mode",
-    "aliases": []
-  },
   "discovery-evt-d2jbH5c6zkZDRCH": {
     "slug": "crypto-dinner-rotterdam",
-    "aliases": []
-  },
-  "discovery-evt-JGCnNvxry6bJozI": {
-    "slug": "community-roundtable-2026-11-18",
     "aliases": []
   },
   "curated-global-bitcoin-circular-economies-summit-2026-11-19": {
@@ -824,100 +606,14 @@
       "cryptomondays-berlin-edition-2"
     ]
   },
-  "luma-crypto-i1tMtsPFib0VzBF": {
-    "slug": "convergenc",
-    "aliases": [
-      "convergence-onchain-finance-soiree-das-london"
-    ]
-  },
-  "luma-crypto-Yh2TedbQLKaf52j": {
-    "slug": "cryptouk-36w1",
-    "aliases": []
-  },
-  "luma-crypto-EE9MycFCpEgkV5P": {
-    "slug": "executive-",
-    "aliases": []
-  },
-  "luma-crypto-u6jIcByTmjvnRkM": {
-    "slug": "tbab5uz8",
-    "aliases": [
-      "crypto-what-happens-next"
-    ]
-  },
-  "luma-crypto-ZZpz1OndEAv0JN7": {
-    "slug": "g5h2etb4",
-    "aliases": [
-      "digital-assets-executive-brunch-barcelona-edition"
-    ]
-  },
-  "luma-crypto-Jw3CgPkBftQcFSt": {
-    "slug": "rwa-realiz",
-    "aliases": []
-  },
-  "luma-crypto-1F0DAf4iEFBhM9N": {
-    "slug": "meet-jerse",
-    "aliases": []
-  },
-  "luma-crypto-Q5K80WKUGz3LW6m": {
-    "slug": "shdn5h19",
-    "aliases": [
-      "awic-x-das-london-panel-phantom-assets-counterfeit-tokens-collateral"
-    ]
-  },
-  "luma-crypto-MEbXp19ZPmMKn0A": {
-    "slug": "j8ks5br9",
-    "aliases": [
-      "race-against-machine-ai-quantum-future-bitcoin"
-    ]
-  },
-  "luma-crypto-8VfRDGPg3naAUqD": {
-    "slug": "iclquft2",
-    "aliases": [
-      "stablecoin-networking-evening-luno-blocktower-gtxn"
-    ]
-  },
-  "luma-crypto-pkigd1Z6cz1gtH7": {
-    "slug": "zmw8w5d9",
-    "aliases": [
-      "happy-hour-dc-dao-willo"
-    ]
-  },
   "luma-crypto-o1VjeTTkG1mOb1K": {
     "slug": "no-vibesta",
     "aliases": [
       "no-vibestation-due-breakpoint"
     ]
   },
-  "luma-crypto-05d3N885FABhJ0q": {
-    "slug": "hrem9w27",
-    "aliases": [
-      "crypto-padel-whitebit-play-padel-club-spredo"
-    ]
-  },
-  "luma-crypto-NxGET8DPBle4IYg": {
-    "slug": "xknmwggz",
-    "aliases": [
-      "presentacion-del-club-privado-de-inversion-en-rwa-tutellus-buenos-aires"
-    ]
-  },
-  "luma-crypto-cFBQ9xrFbjI3av2": {
-    "slug": "dspdy7rl",
-    "aliases": [
-      "p777-web3-clouds"
-    ]
-  },
-  "luma-crypto-rvTrhOFrZjU1t4G": {
-    "slug": "xvqy8tmn",
-    "aliases": [
-      "bitcoin-brunch-boro-mclean"
-    ]
-  },
   "luma-crypto-5f8DApeYV9EOQrM": {
     "slug": "solana-fit",
-    "aliases": []
-  },
-  "luma-crypto-hXFJAwhWGjDusCS": {
-    "slug": "draper-dra",
     "aliases": []
   },
   "luma-crypto-0Sn4QB5KWkR4LeX": {
@@ -928,41 +624,9 @@
     "slug": "solana-fitsfz",
     "aliases": []
   },
-  "luma-crypto-4aQg4F5ApsIZFHS": {
-    "slug": "9na7snow",
-    "aliases": [
-      "que-aporta-una-blockchain-regulada-encuentro-139-superpioneros"
-    ]
-  },
   "luma-crypto-QRCPU4eBHlR2IuK": {
     "slug": "money-laye",
     "aliases": []
-  },
-  "luma-crypto-hj7ObeemnBUZFgQ": {
-    "slug": "unofficial",
-    "aliases": []
-  },
-  "luma-crypto-1yFFRNxP28wg7wF": {
-    "slug": "housewarmi",
-    "aliases": [
-      "housewarming-breakpoint-closing-party-akash"
-    ]
-  },
-  "luma-crypto-hlKrPIIiRiniy1E": {
-    "slug": "blockchain-london",
-    "aliases": []
-  },
-  "luma-crypto-CRKd13ywnfX44wC": {
-    "slug": "wynsjfk7",
-    "aliases": [
-      "meetup-crypto-fribourg-novembre"
-    ]
-  },
-  "luma-crypto-CcXIPGvIGnzZuVE": {
-    "slug": "ga6xzn79",
-    "aliases": [
-      "presentacion-del-club-privado-de-inversion-en-rwa-tutellus"
-    ]
   },
   "luma-crypto-Az6et278GZSUI8O": {
     "slug": "airwa",
@@ -1013,10 +677,6 @@
     "aliases": [
       "tacnode-ap"
     ]
-  },
-  "eb-2003199972041": {
-    "slug": "crypto-web3-startups-investors-london-nov-2026",
-    "aliases": []
   },
   "premier-tokenize-ldn-2026": {
     "slug": "ldn",
@@ -1072,160 +732,16 @@
       "get-down-real5"
     ]
   },
-  "luma-crypto-Jgpno16a0UuYooM": {
-    "slug": "scrypt-pri",
-    "aliases": []
-  },
-  "luma-crypto-tRH1FnpmMnJx2bW": {
-    "slug": "blockaid-i",
-    "aliases": []
-  },
   "luma-crypto-7hiETCq4qdL9EWQ": {
     "slug": "p2p-org-ex",
-    "aliases": []
-  },
-  "luma-crypto-A3zqLfP6vOp6cnD": {
-    "slug": "vip-cockta",
-    "aliases": []
-  },
-  "luma-crypto-ugGqEerzi73n9nI": {
-    "slug": "this-is-no",
-    "aliases": []
-  },
-  "luma-crypto-Hcjbsr2MSN7VYhK": {
-    "slug": "meow-tempo",
-    "aliases": []
-  },
-  "luma-crypto-Liq7VpOjydjWXhq": {
-    "slug": "umnbc-elli",
-    "aliases": []
-  },
-  "luma-crypto-d4RUo2u8g9R2eq6": {
-    "slug": "cpl-sydney",
-    "aliases": []
-  },
-  "luma-crypto-ILT0lcMhDtLznT4": {
-    "slug": "cover-dist",
-    "aliases": []
-  },
-  "luma-crypto-cddl1SULAfcK5xe": {
-    "slug": "bitcoin-in4q8",
-    "aliases": []
-  },
-  "luma-crypto-m5g8MgmYbvhwtRD": {
-    "slug": "hardware-w",
-    "aliases": []
-  },
-  "luma-crypto-kZlGyX7VNHESwDy": {
-    "slug": "fireblocks-cape-town",
-    "aliases": []
-  },
-  "luma-crypto-zwksfi53ZkKXlHF": {
-    "slug": "allocators",
-    "aliases": []
-  },
-  "luma-crypto-fdVAGh9PSRKJucQ": {
-    "slug": "scaling-de",
-    "aliases": []
-  },
-  "luma-crypto-K2W8ylv2rhcH5le": {
-    "slug": "building-s",
-    "aliases": []
-  },
-  "luma-crypto-xtQtanDrfpFm7DN": {
-    "slug": "signature",
-    "aliases": []
-  },
-  "luma-crypto-JuE6aAMn2ECiaHd": {
-    "slug": "clearing-h",
-    "aliases": []
-  },
-  "luma-crypto-7IltWQivC8j5b74": {
-    "slug": "das-london",
-    "aliases": []
-  },
-  "luma-crypto-6Wjl4NNNeiQztmp": {
-    "slug": "binance-unzw1",
-    "aliases": []
-  },
-  "luma-crypto-CthSIupC8JiOwpw": {
-    "slug": "demo-day-u",
-    "aliases": []
-  },
-  "luma-crypto-7PvDJrtWRnvrHqy": {
-    "slug": "bitcoin-so",
-    "aliases": []
-  },
-  "luma-crypto-tj0ijNBnsBFVFAC": {
-    "slug": "poker-tour",
     "aliases": []
   },
   "luma-crypto-GP7pouWMNMcBR92": {
     "slug": "whitepaper-brooklyn",
     "aliases": []
   },
-  "luma-crypto-kEZJAuuJhn19a2o": {
-    "slug": "africa-sta",
-    "aliases": []
-  },
-  "luma-crypto-BIDzvybOLJi8PAb": {
-    "slug": "melbourne",
-    "aliases": [
-      "melbourne-trading-workshop"
-    ]
-  },
-  "luma-crypto-NEjSQa8va70OFDy": {
-    "slug": "roorooex-x",
-    "aliases": []
-  },
-  "luma-crypto-Yoy3yVk87jALHRY": {
-    "slug": "geneva-sum",
-    "aliases": []
-  },
-  "luma-crypto-M0D3pED64DdvZ74": {
-    "slug": "bitcoin-su",
-    "aliases": []
-  },
-  "luma-crypto-rwPZdTpHlnISAec": {
-    "slug": "house-sol",
-    "aliases": []
-  },
-  "luma-crypto-zIedZfmBWwr9E70": {
-    "slug": "mexc-tr-co",
-    "aliases": []
-  },
-  "luma-crypto-cDZtAKQWtRAEudC": {
-    "slug": "bitcoin-mede4",
-    "aliases": []
-  },
   "luma-crypto-0hz2AvZ2012eFPh": {
     "slug": "dctrl-free",
-    "aliases": []
-  },
-  "luma-crypto-jPq39opsgYINrhk": {
-    "slug": "scrypt-x-t",
-    "aliases": []
-  },
-  "luma-crypto-FaEFUhwAqZtFqPS": {
-    "slug": "halborn-ex",
-    "aliases": []
-  },
-  "luma-crypto-qIBzJgS2w5kXxpw": {
-    "slug": "w3b-summit",
-    "aliases": []
-  },
-  "luma-crypto-kAR1GryhGs8M6Lb": {
-    "slug": "institutional-capital-tokenized",
-    "aliases": [
-      "institutiof0a"
-    ]
-  },
-  "luma-crypto-FM92ZM0qYfGR9JK": {
-    "slug": "crypto-cur",
-    "aliases": []
-  },
-  "luma-crypto-XVGe9tpSFUjAzTU": {
-    "slug": "jc-bitcoin",
     "aliases": []
   },
   "luma-crypto-a8d6XmtLvVlBCHQ": {
@@ -1234,378 +750,8 @@
       "decentralized-not-unregulated-perps-trading-hyperliquid-canada"
     ]
   },
-  "luma-crypto-bDcxH60c9qvNp0x": {
-    "slug": "whitepapersnr",
-    "aliases": []
-  },
-  "luma-crypto-uHn5eEkF4dMF3hY": {
-    "slug": "breakpointafr",
-    "aliases": []
-  },
-  "luma-crypto-MmhGsDUQyu8iHkD": {
-    "slug": "building-b",
-    "aliases": []
-  },
-  "luma-crypto-VM9zEEwMzJLXDTu": {
-    "slug": "team1-lab",
-    "aliases": []
-  },
-  "luma-crypto-l05GuQoyZmP4HGH": {
-    "slug": "kriptocuma",
-    "aliases": []
-  },
-  "luma-crypto-1RtTRIxQPI2YSJa": {
-    "slug": "crypto-act",
-    "aliases": []
-  },
-  "luma-crypto-sGpLiocp0Wsk3lg": {
-    "slug": "ia-e-block",
-    "aliases": [
-      "ia-e-blockchain-tecnologias-que-estao-transformando-o-futuro-e"
-    ]
-  },
-  "luma-crypto-q2Rc9pFmqZRPNEV": {
-    "slug": "tsc-summit",
-    "aliases": []
-  },
-  "luma-crypto-TFaMLBE3risXt4h": {
-    "slug": "dubai-web3",
-    "aliases": []
-  },
-  "luma-crypto-jzS1MRGvUFXA7gI": {
-    "slug": "superteam",
-    "aliases": []
-  },
-  "luma-crypto-UcrQeIj5OxTAKI0": {
-    "slug": "order-orde",
-    "aliases": []
-  },
-  "luma-crypto-o9kzF8kx051PHBu": {
-    "slug": "pints-pack",
-    "aliases": []
-  },
-  "luma-crypto-AoiUwT63QQkPBHm": {
-    "slug": "frontier-t",
-    "aliases": []
-  },
-  "luma-crypto-ChSpumLSlWNAR5Y": {
-    "slug": "learnathon",
-    "aliases": []
-  },
-  "luma-crypto-dbFZwwaKGYu1SDj": {
-    "slug": "solana-bre",
-    "aliases": []
-  },
-  "luma-crypto-H9zNVfo86pX53Ue": {
-    "slug": "chess-chor",
-    "aliases": []
-  },
-  "luma-crypto-GrtC9TUcGYFirbV": {
-    "slug": "not-your-k",
-    "aliases": []
-  },
-  "luma-crypto-wn8SyNyFo4vuzqM": {
-    "slug": "sunnys-sun",
-    "aliases": []
-  },
-  "luma-crypto-7zyBUy3BQiZJk2X": {
-    "slug": "afternoon",
-    "aliases": []
-  },
-  "luma-crypto-4fE3TpP7GyPkzWU": {
-    "slug": "fish-ships",
-    "aliases": []
-  },
-  "luma-crypto-s03JHXNdmZERJSy": {
-    "slug": "capital-li",
-    "aliases": []
-  },
-  "luma-crypto-zofPb94imH95qhz": {
-    "slug": "la-casa-de",
-    "aliases": []
-  },
-  "luma-crypto-leYDQv336g9Nguo": {
-    "slug": "meteora-su",
-    "aliases": []
-  },
-  "luma-crypto-ClcU6QY4XgmdYq5": {
-    "slug": "table-stri",
-    "aliases": []
-  },
-  "luma-crypto-GrI2hiFtERiAaBW": {
-    "slug": "members-on",
-    "aliases": []
-  },
-  "luma-crypto-29QrT9f31XVpCC5": {
-    "slug": "block-mond",
-    "aliases": []
-  },
-  "luma-crypto-kYuPSeiInDHCqHe": {
-    "slug": "ecox-netwo",
-    "aliases": []
-  },
-  "luma-crypto-C2fgopLuR1HroT9": {
-    "slug": "zebu-live",
-    "aliases": []
-  },
-  "luma-crypto-24qRIAjKeWdqvBj": {
-    "slug": "breakpoint",
-    "aliases": []
-  },
-  "luma-crypto-N3VlwqkgeWkkeCW": {
-    "slug": "swc-debank",
-    "aliases": []
-  },
-  "luma-crypto-mg6jYF5dVcZenvG": {
-    "slug": "meet-your",
-    "aliases": []
-  },
-  "luma-crypto-vQ25oxgh4RE9jQv": {
-    "slug": "london-aft",
-    "aliases": []
-  },
-  "luma-crypto-H8OTGctV3QNO5Pt": {
-    "slug": "breakpoint6sd",
-    "aliases": []
-  },
-  "luma-crypto-BGT9gY5YpWMP3IL": {
-    "slug": "everything",
-    "aliases": []
-  },
-  "luma-crypto-PhJVlFFuDqMRGx1": {
-    "slug": "breakpointbre",
-    "aliases": []
-  },
-  "luma-crypto-LG3nKRAZG1cOiNT": {
-    "slug": "proof-prin",
-    "aliases": []
-  },
-  "luma-crypto-DlT2CLopfW7xbbC": {
-    "slug": "sc-venture",
-    "aliases": [
-      "sc-ventures-lab-crawl-panel-1-future-banking-retail-wealth"
-    ]
-  },
-  "luma-crypto-JTdmTrbmnvT6GcY": {
-    "slug": "sff-buildi",
-    "aliases": []
-  },
-  "luma-crypto-FpFNQRLBkD6PIFx": {
-    "slug": "sc-ventures-lab-crawl-panel-2-future-banking-corporate-institutional",
-    "aliases": [
-      "sc-venturecdj"
-    ]
-  },
-  "luma-crypto-lGPL5HySBC1yYnb": {
-    "slug": "head-down",
-    "aliases": []
-  },
-  "luma-crypto-omFX3gMHWVKnFST": {
-    "slug": "sc-ventures-lab-crawl-panel-4-policy-rewiring-when-ai",
-    "aliases": [
-      "sc-ventureobk"
-    ]
-  },
-  "luma-crypto-tYyO5CueM9bm9x6": {
-    "slug": "sc-ventures-lab-crawl-panel-5-capital-rewiring-where-conviction",
-    "aliases": [
-      "sc-venture1dt"
-    ]
-  },
-  "luma-crypto-HBbc4Hcf58KdQrP": {
-    "slug": "after-u-s",
-    "aliases": []
-  },
-  "luma-crypto-cCUb419pwiogfrQ": {
-    "slug": "digital-as",
-    "aliases": []
-  },
-  "luma-crypto-PGq1YpVrmwWT1uK": {
-    "slug": "sc-ventures-lab-crawl-panel-7-geoeconomic-rewiring-future-cross",
-    "aliases": [
-      "sc-venture3av"
-    ]
-  },
-  "luma-crypto-giXqvVGOIHAxCVI": {
-    "slug": "sff-side-e",
-    "aliases": []
-  },
   "luma-crypto-1qQKoBtjDhui9Zr": {
     "slug": "claude-onc",
-    "aliases": []
-  },
-  "luma-crypto-udHp1B3l3aI4h80": {
-    "slug": "fuze-x-tet",
-    "aliases": []
-  },
-  "luma-crypto-zVGF1SrI2gHsjFf": {
-    "slug": "bootcamp-b",
-    "aliases": []
-  },
-  "luma-crypto-el3DCxHxNa4OelK": {
-    "slug": "metaplex-v",
-    "aliases": []
-  },
-  "luma-crypto-ywJNHtTPDBosiH6": {
-    "slug": "breakpointgbb",
-    "aliases": []
-  },
-  "luma-crypto-0adDopwALbOiBo9": {
-    "slug": "w3-playboo",
-    "aliases": [
-      "w3-playbook-podcast-launch-party-official-breakpoint-afterparty"
-    ]
-  },
-  "luma-crypto-y71DMSAe6j0A8KV": {
-    "slug": "golden-hou",
-    "aliases": []
-  },
-  "luma-crypto-6FkiGAAyZz7ddTQ": {
-    "slug": "web3-event",
-    "aliases": []
-  },
-  "luma-crypto-1hPbHvNfLcCGlpn": {
-    "slug": "door-01-ai",
-    "aliases": []
-  },
-  "luma-crypto-Z4Cw9D6ZEgR2lld": {
-    "slug": "token-talk",
-    "aliases": []
-  },
-  "luma-crypto-BGxl8TUSRQBusYu": {
-    "slug": "cpl-sydneyw27",
-    "aliases": []
-  },
-  "luma-crypto-yYzG8JWUEBXmVJ2": {
-    "slug": "canton-dev",
-    "aliases": []
-  },
-  "luma-crypto-yMTLSDFnA7KsGZH": {
-    "slug": "hyperliquid",
-    "aliases": [
-      "hyperliqui"
-    ]
-  },
-  "luma-crypto-230wowuVejCwAec": {
-    "slug": "stables-sa",
-    "aliases": []
-  },
-  "luma-crypto-t1gF4AR3gRAvYZ9": {
-    "slug": "exclusive",
-    "aliases": []
-  },
-  "luma-crypto-4shDEqlBtzvLBDu": {
-    "slug": "binance-to",
-    "aliases": []
-  },
-  "luma-crypto-Ae0UoXmoQ4ASSVD": {
-    "slug": "team1-fran",
-    "aliases": []
-  },
-  "luma-crypto-BLUJBmNvgVrZUSz": {
-    "slug": "blockchain59u",
-    "aliases": []
-  },
-  "luma-crypto-s1fz5X7DTOXKuj8": {
-    "slug": "ia-e-blockchain-como-essas-tecnologias-estao-criando-novos-negocios",
-    "aliases": [
-      "ia-e-blockdhx"
-    ]
-  },
-  "luma-crypto-O4eHyJeGwaCggZs": {
-    "slug": "tangem-pen",
-    "aliases": []
-  },
-  "luma-crypto-ovK1sIkb2iqgW5B": {
-    "slug": "yellow-car",
-    "aliases": []
-  },
-  "luma-crypto-79xnpm1WrGGSqxH": {
-    "slug": "rewired-fo",
-    "aliases": []
-  },
-  "luma-crypto-ZtFPGULmARZq4SI": {
-    "slug": "awic-x-sff",
-    "aliases": []
-  },
-  "luma-crypto-bfZ17FCVg4VFeoU": {
-    "slug": "digital-asr0v",
-    "aliases": []
-  },
-  "luma-crypto-FsAe4v2BYNX3Dmc": {
-    "slug": "spritz-sta",
-    "aliases": []
-  },
-  "luma-crypto-fKh8Qb0MolZi5Kz": {
-    "slug": "binance-co",
-    "aliases": []
-  },
-  "luma-crypto-GOpafB4LQn64OdT": {
-    "slug": "coctel-trm",
-    "aliases": []
-  },
-  "luma-crypto-hUwAZ1rTT1BmcUX": {
-    "slug": "house-solhos",
-    "aliases": []
-  },
-  "luma-crypto-u6pVAEl2xw4XEpN": {
-    "slug": "blockchain7q5",
-    "aliases": []
-  },
-  "luma-crypto-tiBWtxURlFlv6Da": {
-    "slug": "xapo-bank-london",
-    "aliases": []
-  },
-  "luma-crypto-bBN3U6u8LMVe9yR": {
-    "slug": "tao-social",
-    "aliases": []
-  },
-  "luma-crypto-lK5GG3ihNEj1g0l": {
-    "slug": "tokenize-n",
-    "aliases": []
-  },
-  "luma-crypto-pXCNKwcvHsKlxhB": {
-    "slug": "uilder-mia",
-    "aliases": []
-  },
-  "luma-crypto-tMNTIysivMBeK6e": {
-    "slug": "proof-buil",
-    "aliases": []
-  },
-  "luma-crypto-5pxbkUxGDTawGXK": {
-    "slug": "ubc-kickof",
-    "aliases": []
-  },
-  "luma-crypto-TACYvB4jYwkTqLg": {
-    "slug": "quantum-se",
-    "aliases": []
-  },
-  "luma-crypto-I5G2D23gHT4AIJE": {
-    "slug": "trust-summ",
-    "aliases": []
-  },
-  "luma-crypto-7NKxwmfB1vQFg4C": {
-    "slug": "wealth-tecicv",
-    "aliases": []
-  },
-  "luma-crypto-TCLbxyV9s3mLido": {
-    "slug": "co-working",
-    "aliases": []
-  },
-  "luma-crypto-CNZg5fqDLOWqAgl": {
-    "slug": "designing",
-    "aliases": []
-  },
-  "luma-crypto-EAx8n9L1MlrOuFu": {
-    "slug": "gold-chill",
-    "aliases": []
-  },
-  "luma-crypto-coS2U2JiKYV9Kr3": {
-    "slug": "open-mic-a",
-    "aliases": []
-  },
-  "luma-crypto-HuMElbIy6BCsWy7": {
-    "slug": "official-c",
     "aliases": []
   },
   "luma-crypto-mtGOY2CrC193nlv": {

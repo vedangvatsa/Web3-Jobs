@@ -35,21 +35,6 @@
       "preview": "The Bridge Between TradFi & Digital Assets. The Institutional Summit for Digital Assets. Paris, July 6-7, 2027."
     },
     {
-      "id": "premier-breakpoint-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://solana.com/breakpoint",
-        "fetchedAt": "2026-09-20T00:20:09.392Z",
-        "method": "official-section",
-        "pageTitle": "Breakpoint 2026 — Solana's flagship conference in London",
-        "sha256": "67f5910f7556df07b9cfa57ab9418d15bb92b5fec0bae6558e858076150059ea"
-      },
-      "previousStartDate": "2026-11-15T09:00:00+00:00",
-      "characters": 933,
-      "preview": "## The Token Supercycle Is Here\n\n## Tickets\n\n## General Admission\n\n## Developers\n\n## Students\n\n## Late Bird\n\n## Find ways to take part\n\n## Why Breakpoint\n\nLast year, J.P. Morgan, Goldman Sachs, BlackRock, State Street, and Citigroup all deployed production capital on Solana. At Breakpoint, the teams behind these integrations share what's next - and what they need from builders.\n\n• Balaji SrinivasanNetwork StateCEO and Founder Network School\n\n## Explore events across the Breakpoint ecosystem\n\n• Solana Hacker House - London1–12 NOVEMBER, 202610:00–20:00(opens in a new tab)\n\n• Scale or Die14 NOVEMBER, 202609:30–18:30(opens in a new tab)\n\n• BlockZero 202615 NOVEMBER, 202608:30–17:00(opens in a new tab)\n\n## Highlights from Solana builders at Breakpoint\n\n## Latest announcements\n\n• EventsSolana H"
-    },
-    {
       "id": "premier-binancebw-2026",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -101,98 +86,6 @@
       "previousStartDate": "2027-04-21T09:00:00.000Z",
       "characters": 190,
       "preview": "TOKEN2049 Dubai brings together the global Web3 industry, uniting entrepreneurs, investors, developers, industry insiders and global media, and creates unparalleled networking opportunities."
-    },
-    {
-      "id": "premier-unbanked",
-      "file": "curated-events.json",
-      "name": "The (un)Banked Conference 2026",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://input.global/",
-          "reason": "event-not-matched"
-        },
-        {
-          "url": "https://input.global",
-          "reason": "event-not-matched"
-        }
-      ]
-    },
-    {
-      "id": "premier-bitcoinhistorico",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://bitcoinhistorico.com/",
-        "fetchedAt": "2026-09-20T00:45:22.449Z",
-        "method": "official-section",
-        "pageTitle": "Home - Bitcoin Histórico",
-        "sha256": "365ff7c0ae6aa62541bad6c76ca54dc6ec878abef230e641609baf34f94ac18c"
-      },
-      "previousStartDate": "2026-11-11T09:00:00.000Z",
-      "characters": 1513,
-      "preview": "## A Conference by the National Bitcoin Office of El Salvador\n\nBitcoin Histórico celebrates financial freedom in the heart of San Salvador, itself the living example of the liberation of the people of El Salvador. Participate in two days of immersive activities across the landmarks of our capital.\n\n## National Palace\n\nKeynote speeches live-streamed to giant LED screens on Plaza Gerardo Barrios\n\n## Speakers 2026\n\n## Main Stage\n\n## Max Keiser\n\n## Stacy Herbert\n\n## Jimmy Song\n\n## Giacomo Zucco\n\n## Saifedean Ammous\n\n## Pierre Rochard\n\n## Knut Svanholm\n\n## Jon Atack\n\n## Lina Seiche\n\n## Fadi Elsalameen\n\n## Milena Mayorga\n\n## Isabella Santos\n\n## Julian Liniger\n\n## Seb Gouspillou\n\n## Roman Martínez\n\n## Eric Yakes\n\n## Gerson Martinez\n\n## Katie Ananina\n\n## George McBride\n\n## Pamela Posada\n\n## Bitste"
-    },
-    {
-      "id": "premier-africastablecoin",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://africastablecoinsummit.io/",
-        "fetchedAt": "2026-09-20T00:20:20.984Z",
-        "method": "official-section",
-        "pageTitle": "Africa Stablecoin Summit - Cape Town",
-        "sha256": "c54f40731b778ce9ad9c0808886552f77c75f56fc315f870982ef12419402c79"
-      },
-      "previousStartDate": "2026-11-12T09:00:00.000Z",
-      "characters": 2204,
-      "preview": "## SEE YOU AT AFRICA STABLECOIN SUMMIT 2026\n\nA high-level, summit targeting C-suite executives, regulators, central bankers, stablecoin issuers, and leaders in finance and cross-border trade.\n\n## Summit Objectives\n\n## Advance Institutional Adoption\n\nFacilitate structured engagement between regulators, banks, fintechs, and stablecoin issuers.\n\n## Support Policy Convergence\n\nEncourage dialogue on licensing, supervision, AML/CFT, accounting standards, and cross-border compliance.\n\n## Showcase Proven Use Cases\n\nHighlight enterprise and treasury implementations across trade, remittances, FX, and liquidity management.\n\n## Strengthen Infrastructure\n\nEnable partnerships across custody, payments, liquidity provision, and compliance technology.\n\n## Generate Commercial Outcomes\n\nCreate direct pathway"
-    },
-    {
-      "id": "premier-bigwhale",
-      "file": "curated-events.json",
-      "name": "The Big Whale Summit 2026",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://www.thebigwhale.io/",
-          "reason": "event-not-matched"
-        },
-        {
-          "url": "https://www.thebigwhale.io",
-          "reason": "event-not-matched"
-        }
-      ]
-    },
-    {
-      "id": "premier-nabsummit",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.northamericanblockchainsummit.com/",
-        "fetchedAt": "2026-09-20T00:20:23.048Z",
-        "method": "official-section",
-        "pageTitle": "NABS - The Energy and Digital Infrastructure Conference",
-        "sha256": "1f37d45447e45533ca42a932e7097760da7aa65541edeb65ec2fea3691ff2a1d"
-      },
-      "previousStartDate": "2026-11-18T09:00:00.000Z",
-      "characters": 1770,
-      "preview": "The era of speculation is over. Blueprints reflects our collective mission to finalize the technical, energetic, and regulatory frameworks that will define North American leadership for decades to come. Attend NABS to get hands-on with the people securing our digital future and deploying the next generation of infrastructure.\n\nNABS is the conference for the leaders architecting the future of digital infrastructure. Focused on the core pillars of strategic infrastructure, capital, partnerships, and global leadership, the Summit convenes C-suite executives, policymakers, and innovators to secure and deploy the next generation of North American legacy.\n\nThis is where the industry’s blueprints are refined and the partnerships that drive global scale are solidified.Hosted by the Digital Infrast"
-    },
-    {
-      "id": "premier-cryptofest",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://cryptofest.co.za/",
-        "fetchedAt": "2026-09-20T00:20:23.709Z",
-        "method": "official-section",
-        "pageTitle": "Crypto Fest 2026 | 20 Nov 2026 | 8th Edition | Get Your Tickets",
-        "sha256": "29794c9205f2fa93f2da6fefff23a827042e0414703f8dede43cef72ae164335"
-      },
-      "previousStartDate": "2026-11-20T09:00:00.000Z",
-      "characters": 5815,
-      "preview": "• Previous Events Blockchain Africa Conferences Crypto Fest Strategic Bitcoin Reserve Summit DeFi Conferences\n\n## Cape Town\n\n## Crypto Fest 2026\n\nWelcome to a premier Web3 gathering in the stunning city of Cape Town, South Africa, where we’ll explore blockchain and digital asset innovations with industry-leading speakers and provide valuable networking opportunities.\n\n## Cape Town, South Africa | 8th Edition\n\nGet ready for an unforgettable experience as Crypto Fest, hosted by Bitcoin Events, returns for its highly anticipated eighth edition, set against the breathtaking backdrop of Cape Town, South Africa!\n\nAs Cape Town’s premier annual Web3 event, Crypto Fest brings together a diverse community of innovators, industry leaders, and blockchain enthusiasts to explore the rapidly evolving wor"
     },
     {
       "id": "premier-planx",
@@ -277,22 +170,6 @@
       "preview": "Join the Global Blockchain Show Abu Dhabi 2026 - the premier crypto event uniting top Web3 leaders, innovators & investors across the UAE."
     },
     {
-      "id": "premier-ethwomen",
-      "file": "curated-events.json",
-      "name": "ETHWomen Florida 2026",
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://www.futuristconference.com/",
-          "reason": "event-not-matched"
-        },
-        {
-          "url": "https://www.futuristconference.com",
-          "reason": "event-not-matched"
-        }
-      ]
-    },
-    {
       "id": "premier-bitcoin-treasuries-2026",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -306,21 +183,6 @@
       "previousStartDate": "2026-09-28T08:00:00-04:00",
       "characters": 155,
       "preview": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City."
-    },
-    {
-      "id": "premier-singapore-blockchain-week-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://singaporeblockchainweek.org/",
-        "fetchedAt": "2026-09-20T00:20:46.368Z",
-        "method": "official-section",
-        "pageTitle": "SINGAPORE BLOCKCHAIN WEEK",
-        "sha256": "0785b14f4b4651754a5239a6e378d173b901f5c1afb28dffaa4b6deb5ab93a55"
-      },
-      "previousStartDate": "2026-11-13T09:00:00+08:00",
-      "characters": 6256,
-      "preview": "## World's First Cross Border Blockchain Week\n\n## Gateway to Southeast Asia's Web3 Economy\n\n## 13 November 2026\n\n## 14–17 November 2026\n\n## What to expect\n\nA curated week of institutional programming designed to bridge traditional finance, regulatory frameworks, and Web3 infrastructure.\n\n## Institutional RWA\n\nExplore enterprise-grade Real-World Asset (RWA) tokenization, CBDCs, and the next generation of capital market infrastructure.\n\n## Global Compliance\n\nEngage directly with global policymakers to navigate stablecoin frameworks, digital asset security, and cross-jurisdictional standards.\n\n## Strategic Gateway\n\nCapitalize on the Singapore-Johor economic zone to unlock institutional investment and infrastructure synergies across the pan-regional ecosystem.\n\n## Want to be involved?\n\n## Agen"
     },
     {
       "id": "premier-world-token-congress-2026",
@@ -455,36 +317,6 @@
         "sha256": "ccce6e43a6fe12a78cd1fe368f620279ded4b71c318fb3d886b105abc05e2b77"
       },
       "previousStartDate": "2026-09-26T10:00:00+05:30",
-      "characters": 2664,
-      "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
-    },
-    {
-      "id": "premier-ibt-delhi-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z",
-        "method": "official-section",
-        "pageTitle": "India Blockchain & AI Tour 2026",
-        "sha256": "ccce6e43a6fe12a78cd1fe368f620279ded4b71c318fb3d886b105abc05e2b77"
-      },
-      "previousStartDate": "2026-11-14T10:00:00+05:30",
-      "characters": 2664,
-      "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
-    },
-    {
-      "id": "premier-ibt-jaipur-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z",
-        "method": "official-section",
-        "pageTitle": "India Blockchain & AI Tour 2026",
-        "sha256": "ccce6e43a6fe12a78cd1fe368f620279ded4b71c318fb3d886b105abc05e2b77"
-      },
-      "previousStartDate": "2026-11-15T10:00:00+05:30",
       "characters": 2664,
       "preview": "## India Blockchain & AI Tour 2026\n\n## The Heartbeat of India’s Web3 Revolution - Edition 5\n\n## 1\n\n## MM Hyderabad\n\n## 2\n\n## IBT Chennai\n\n## 3\n\n## IBT Bengaluru\n\n## 4\n\n## IBT Mumbai\n\n## 5\n\n## IBT Pune\n\n## 6\n\n## IBT Goa\n\n## 7\n\n## IBT Delhi\n\n## 8\n\n## IBT Jaipur\n\n## 9\n\n## IBT Lucknow\n\n## 10\n\n## IBT Chandigarh\n\n## Welcome to India Blockchain & AI Tour 2026\n\nWelcome to the 5th Edition of the India Blockchain & AI Tour; our most ambitious journey through the heart of the world’s fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, IBT returns to 10 cities to bridge the gap between global innovation and local grassroots talent.\n\nThis is our biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs. We aren’t just h"
     },

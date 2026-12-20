@@ -157,6 +157,7 @@ export interface Company {
   linkedin?: string;
   twitter?: string;
   crunchbase?: string;
+  github?: string;
  };
 }
 

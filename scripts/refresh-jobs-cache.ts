@@ -202,6 +202,7 @@ interface CachedJob {
   department?: string;
   salary?: string;
   active?: boolean;
+  description?: string;
 }
 
 function formatLeverSalaryRange(range: { min?: number; max?: number; currency?: string; interval?: string } | undefined): string {
@@ -389,6 +390,9 @@ async function refreshJobsCache() {
       if (!key) continue;
       const content = existingDescriptions[existingDescriptionAliases[key] || key];
       if (content) return content;
+    }
+    if (isUsableDescription(job.description)) {
+      return sanitizeJobDescriptionHtml(job.description, job.company, job.title);
     }
     return undefined;
   };

@@ -256,15 +256,105 @@ function jobCardElement(opts: {
   };
 }
 
+function companyTitleFontSize(name: string): number {
+  const len = name.length;
+  if (len <= 12) return 96;
+  if (len <= 20) return 84;
+  if (len <= 32) return 68;
+  return 54;
+}
+
 function companyCardElement(opts: { name: string; jobCount?: number; logoDataUrl: string | null }) {
   const name = truncate(opts.name, 48);
-  const subtitle = 'Web3 careers';
+  const fontSize = companyTitleFontSize(name);
 
-  return jobCardElement({
-    title: subtitle,
-    company: name,
-    logoDataUrl: opts.logoDataUrl,
-  });
+  const logoBlock = opts.logoDataUrl
+    ? {
+        type: 'div',
+        props: {
+          style: {
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            width: 152,
+            height: 152,
+            borderRadius: 34,
+            backgroundColor: '#ffffff',
+            border: '1.5px solid #e2e8f0',
+            padding: 18,
+          },
+          children: [
+            {
+              type: 'img',
+              props: {
+                src: opts.logoDataUrl,
+                width: 116,
+                height: 116,
+                style: { borderRadius: 22 },
+              },
+            },
+          ],
+        },
+      }
+    : null;
+
+  return {
+    type: 'div',
+    props: {
+      style: {
+        width: '100%',
+        height: '100%',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontFamily: 'Inter',
+        backgroundColor: '#f1f5f9',
+      },
+      children: [
+        {
+          type: 'div',
+          props: {
+            style: {
+              width: 1120,
+              height: 550,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              textAlign: 'center',
+              gap: 36,
+              borderRadius: 32,
+              backgroundColor: '#ffffff',
+              border: '1px solid #e2e8f0',
+            },
+            children: [
+              ...(logoBlock ? [logoBlock] : []),
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textAlign: 'center',
+                    fontSize,
+                    fontWeight: 900,
+                    color: '#0f172a',
+                    lineHeight: 1.08,
+                    letterSpacing: -2.5,
+                    maxWidth: 1000,
+                    padding: '0 24px',
+                  },
+                  children: name,
+                },
+              },
+            ],
+          },
+        },
+      ],
+    },
+  };
 }
 
 async function renderPng(element: unknown, font: Buffer): Promise<Buffer> {
@@ -586,11 +676,13 @@ async function renderCompanies(
   await mapPool(companies, CONCURRENCY, async (company) => {
     const slug = getCompanySlug(company.name);
     const key = `company:${slug}`;
-    const withLogo = WITH_LOGOS || Boolean(VERIFIED_BRANDING[slug]?.logo);
-    const logoRel = withLogo ? resolveCompanyLogo(slug) || '' : '';
+    const logoRel = resolveCompanyLogo(slug) || '';
+    const logoDataUrl = logoDataUrlForCompany(company.name);
     const jobCount = 'jobCount' in company ? Number((company as { jobCount?: number }).jobCount || 0) : 0;
-    const assetHash = VERIFIED_BRANDING[slug]?.logo && logoRel ? sha(fs.readFileSync(path.join(ROOT, 'public', logoRel)).toString('base64')) : '';
-    const fingerprint = sha(`${VERSION}|company-age-neutral|${company.name}|${logoRel}${assetHash ? `|${assetHash}` : ''}`);
+    const assetRel = logoDataUrl ? logoRel.replace(/\.(webp|svg)$/i, '.png') : '';
+    const assetFile = assetRel ? path.join(ROOT, 'public', assetRel.replace(/^\//, '')) : '';
+    const assetHash = assetFile && fs.existsSync(assetFile) ? sha(fs.readFileSync(assetFile).toString('base64')) : '';
+    const fingerprint = sha(`${VERSION}|company-logo-title|${company.name}|${logoRel}${assetHash ? `|${assetHash}` : ''}`);
     const outFile = path.join(OUT_COMPANIES, `${slug}.png`);
     if (IF_MISSING && fs.existsSync(outFile) && manifest[key] === fingerprint) {
       skipped += 1;
@@ -605,7 +697,7 @@ async function renderCompanies(
         companyCardElement({
           name: company.name,
           jobCount,
-          logoDataUrl: withLogo ? logoDataUrlForCompany(company.name) : null,
+          logoDataUrl,
         }),
         font,
       );

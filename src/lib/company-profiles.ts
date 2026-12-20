@@ -873,4 +873,6 @@ export const COMPANY_RICH_ABOUT: Record<string, string> = {
 
   "modern-treasury": `Modern Treasury is a multi-rail payment service provider for fiat and stablecoin flows. Its site describes launching in days with one API, sub-accounts, and built-in compliance across ACH, RTP, FedNow, and wire. The company builds payment operations software and programmable money movement infrastructure for businesses that need auditable ledgers, reconciliation, and bank-rail connectivity alongside stablecoin payment capabilities.`,
 
+  "mavryk": `Mavryk Dynamics is the engineering and product builder behind Mavryk Network, a Layer 1 blockchain designed to bridge real-world assets with decentralized finance and power an RWA digital economy. Its product suite includes an investment platform for compliant, fractionalized income-generating real-world assets starting from $50 and the self-custodial Mavryk Wallet for RWAs, DeFi, crypto, and collectibles.`,
+
 };

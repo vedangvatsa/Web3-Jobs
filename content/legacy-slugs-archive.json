@@ -185986,7 +185986,8 @@
     "id": "manual-mavryk-senior-frontend-dev",
     "link": "https://mavrykdynamics.notion.site/Senior-Frontend-Dev-Mavryk-Dynamics-1f5a7b1276ae801b9349fece2bf2a890",
     "company": "Mavryk Dynamics",
-    "title": "Senior Frontend Dev"
+    "title": "Senior Frontend Dev",
+    "newSlug": "fe94"
   },
   "rec50": {
     "id": "/job/New-York-City---remote-first-in-US/Principal-AI---HR-Systems-Partner_JR101218",
@@ -186041,5 +186042,143 @@
     "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042108101",
     "company": "Bybit",
     "title": "Fiat Treasury Management Lead - Turkey"
+  },
+  "edu": {
+    "id": "8404475",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
+    "title": "Education Lead",
+    "company": "Robinhood"
+  },
+  "st": {
+    "id": "5043209101",
+    "link": "https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/5043209101",
+    "title": "SRE Team Lead",
+    "company": "GSR Markets"
+  },
+  "aci": {
+    "id": "8394657",
+    "link": "https://stripe.com/jobs/search?gh_jid=8394657",
+    "title": "Head of AML/CTF - Ireland",
+    "company": "Stripe"
+  },
+  "aso678": {
+    "id": "jpm-oracle-210809359",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359",
+    "title": "2027 Applied Research Associate - Summer Associate",
+    "company": "JPMorgan Chase"
+  },
+  "sls544": {
+    "id": "8405912",
+    "link": "https://job-boards.greenhouse.io/blockchain/jobs/8405912",
+    "title": "Institutional Sales Associate, Crypto Ecosystem",
+    "company": "Blockchain.com"
+  },
+  "eng964": {
+    "id": "10d719e4-a368-4594-8981-d93ee0027bed",
+    "link": "https://jobs.ashbyhq.com/reap/10d719e4-a368-4594-8981-d93ee0027bed",
+    "title": "Engineering Manager, Treasury",
+    "company": "Reap"
+  },
+  "tmcc": {
+    "id": "1d094d92-ca66-45f7-9475-1980a6d32e60",
+    "link": "https://jobs.ashbyhq.com/reap/1d094d92-ca66-45f7-9475-1980a6d32e60",
+    "title": "Transaction Monitoring Lead (Card & Crypto Payments)",
+    "company": "Reap"
+  },
+  "eng866": {
+    "id": "4009844201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009844201",
+    "title": "Application Support Engineer",
+    "company": "dtcpay"
+  },
+  "an150": {
+    "id": "2835423",
+    "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-6",
+    "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+    "company": "Tether"
+  },
+  "sec194": {
+    "id": "4009842201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009842201",
+    "title": "Security Operations Engineer",
+    "company": "dtcpay"
+  },
+  "sec193": {
+    "id": "4009841201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009841201",
+    "title": "Data Security and Compliance Engineer",
+    "company": "dtcpay"
+  },
+  "sec192": {
+    "id": "4009837201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009837201",
+    "title": "Data Security and Compliance Engineer",
+    "company": "dtcpay"
+  },
+  "sec191": {
+    "id": "4009835201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009835201",
+    "title": "Security Operations Engineer",
+    "company": "dtcpay"
+  },
+  "qa111": {
+    "id": "4009834201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009834201",
+    "title": "Penetration Testing Engineer",
+    "company": "dtcpay"
+  },
+  "fst": {
+    "id": "4730800006",
+    "link": "https://www.fireblocks.com/careers/position?gh_jid=4730800006",
+    "title": "Technical Support Team Lead",
+    "company": "Fireblocks"
+  },
+  "eng996": {
+    "id": "5041062101",
+    "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041062101",
+    "title": "TechOps Engineer",
+    "company": "Binance"
+  },
+  "ops193": {
+    "id": "8236540",
+    "link": "https://stripe.com/jobs/search?gh_jid=8236540",
+    "title": "Team Lead (Risk Operations)",
+    "company": "Stripe"
+  },
+  "be131": {
+    "id": "4009821201",
+    "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4009821201",
+    "title": "Java Backend Developer (Payment & Wallet Systems)",
+    "company": "dtcpay"
+  },
+  "eng832": {
+    "id": "8406660",
+    "link": "https://stripe.com/jobs/search?gh_jid=8406660",
+    "title": "Integration Reliability Engineer, Payments",
+    "company": "Stripe"
+  },
+  "pm600": {
+    "id": "8944694002",
+    "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002",
+    "title": "Product Management - Summer 2027 Intern",
+    "company": "iCapital"
+  },
+  "ops195": {
+    "id": "4514676009",
+    "link": "https://job-boards.greenhouse.io/securitize/jobs/4514676009",
+    "title": "Senior Operations Specialist",
+    "company": "Securitize"
+  },
+  "sls547": {
+    "id": "5490541008",
+    "link": "http://block.xyz/careers/jobs/5490541008?gh_jid=5490541008",
+    "title": "Director of GTM Strategy & Operations – Third Party Sales & Partner Distribution",
+    "company": "Block"
+  },
+  "mgr406": {
+    "id": "8195253",
+    "link": "https://job-boards.greenhouse.io/monzo/jobs/8195253",
+    "title": "Senior Third Party Risk Manager",
+    "company": "Monzo"
   }
 }

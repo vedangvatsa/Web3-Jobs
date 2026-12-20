@@ -2,6 +2,7 @@ export interface CompanySocialLinks {
   linkedin?: string;
   twitter?: string;
   crunchbase?: string;
+  github?: string;
 }
 
 export type CompanySocialsMap = Record<string, CompanySocialLinks>;
@@ -15,6 +16,7 @@ export function normalizeOfficialCompanySocial(raw: string): { key: keyof Compan
     if (['linkedin.com', 'de.linkedin.com', 'uk.linkedin.com', 'fr.linkedin.com', 'jp.linkedin.com', 'sg.linkedin.com', 'in.linkedin.com'].includes(host) && /^\/company\/[^/]+\/?$/.test(u.pathname)) key = 'linkedin';
     else if (['x.com', 'twitter.com'].includes(host) && /^\/[a-zA-Z0-9_]{1,15}\/?$/.test(u.pathname) && !/^\/(intent|share|home|login|signup|i|search|explore|settings)\/?$/i.test(u.pathname)) key = 'twitter';
     else if (host === 'crunchbase.com' && /^\/organization\/[^/]+\/?$/.test(u.pathname)) key = 'crunchbase';
+    else if (host === 'github.com' && /^\/[a-zA-Z0-9-]{1,39}\/?$/.test(u.pathname)) key = 'github';
     else return;
     u.search = ''; u.hash = '';
     return { key, url: u.href };

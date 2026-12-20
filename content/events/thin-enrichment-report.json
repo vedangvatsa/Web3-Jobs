@@ -2,28 +2,6 @@
   "applied": true,
   "records": [
     {
-      "id": "premier-unbanked",
-      "words": 190,
-      "source": {
-        "url": "https://theunbanked.finance/london",
-        "fetchedAt": "2026-09-21T05:12:52.990Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "The (un)Banked London 2026",
-        "sha256": "455ef8e286b8db887b5cfa4b4b72564809660aa3b7d1f59c3d22ecdbc1387237"
-      }
-    },
-    {
-      "id": "premier-bigwhale",
-      "words": 200,
-      "source": {
-        "url": "https://www.thebigwhale.io/summit",
-        "fetchedAt": "2026-09-21T05:12:52.991Z",
-        "method": "reviewed-primary-sources",
-        "pageTitle": "The Big Whale Geneva Summit 2026",
-        "sha256": "85103dcff8f4994280966dbc11f91647240d76ae55e016a406a590cef5b44df2"
-      }
-    },
-    {
       "id": "premier-signal-week-2027",
       "words": 226,
       "source": {

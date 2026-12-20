@@ -459,34 +459,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
       },
     ],
   },
-  devconnect: {
-    summaryLead:
-      "Devconnect is the Ethereum Foundation's community gathering built around independent events rather than a single main stage. The current site recaps the 2025 edition in Buenos Aires, held November 17 to 22 at La Rural in Palermo, with more than 14,000 attendees from over 130 countries. It lists over 80 exhibiting teams across eight districts and more than 500 community events around the city. No dates or host city for a 2026 edition are published on the official site. Travelers should check devconnect.org for updates before making travel plans this year.",
-    expectedAttendance: "14,000+ attendees from 130+ countries (2025 edition)",
-    sections: [
-      {
-        heading: "What Devconnect is",
-        content: [
-          "The site describes the Buenos Aires event as the first Ethereum World's Fair, with districts for DeFi, privacy, L2s, social, hardware and wallets, AI, gaming and art. More than 40 events took place inside La Rural, with over 500 community-run events across the city.",
-          "Support came from more than 200 volunteers. Recordings from many 2025 sessions are linked as playlists. No 2026 host city or dates are shown on the homepage.",
-        ],
-      },
-      {
-        heading: "Scale in 2025",
-        content: [
-          "The site reports more than 14,000 attendees from more than 130 countries at the 2025 edition. It lists more than 80 exhibitors and more than 40 indoor events. These figures describe the past edition only.",
-          "For 2026, the site gives no ticket prices, no speaker list and no attendance target. Readers should not rely on third-party dates until the organizers publish them.",
-        ],
-      },
-      {
-        heading: "Planning note",
-        content: [
-          "Since no 2026 details are published, the practical step is to watch devconnect.org for an announcement. Past editions rotated cities, with Istanbul in 2023 and Amsterdam in 2022 also linked.",
-          "Anyone booking travel now should treat timing and location as unconfirmed. Pricing is listed on the official site when announced.",
-        ],
-      },
-    ],
-  },
   "vienna-blockchain-week": {
     summaryLead:
       "Vienna Blockchain Week runs June 2 to 3, 2027 in Vienna, framed as an institutional digital asset and AI gathering. The site reports more than 500 attendees at the 2026 edition, with 80 percent international visitors from over 40 countries and more than 100 speakers. Six themes are listed for 2027, covering institutional assets, stablecoins, tokenization, MiCA regulation, infrastructure and AI in finance. A Super Early Bird ticket window ending August 31 is noted, with sales through events.neob.ai. Pricing is listed on the official site. Banks, asset managers, regulators and infrastructure firms form the stated audience.",

@@ -1870,5 +1870,10 @@
   "mavryk-dynamics": {
     "twitter": "https://x.com/MavrykNetwork",
     "linkedin": "https://www.linkedin.com/company/mavryk-dynamics"
+  },
+  "mavryk": {
+    "twitter": "https://x.com/MavrykDynamics",
+    "linkedin": "https://www.linkedin.com/company/mavryk-dynamics/",
+    "github": "https://github.com/mavrykdynamics"
   }
 }

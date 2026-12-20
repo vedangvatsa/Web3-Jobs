@@ -99,6 +99,8 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'hyperithm': 'https://hyperithm.jp',
  'injective-labs': 'https://injective.com',
  'injective': 'https://injective.com',
+ 'mavryk': 'https://mavrykdynamics.com',
+ 'mavryk-dynamics': 'https://mavrykdynamics.com',
  'loco': 'https://loco.gg',
  'merkle-trade': 'https://merkle.trade',
  'oneplanet': 'https://oneplanetnft.io',
@@ -753,6 +755,9 @@ function normalizeCompanyName(name: string): string {
   if (lower.includes('certik')) {
     return 'certik';
   }
+  if (lower.includes('mavryk')) {
+    return 'mavryk';
+  }
   return name
    .toLowerCase()
    .replace(/\s+inc\.?$/i, '')
@@ -790,6 +795,7 @@ function resolveCanonicalCompanyName(normalized: string, originalName: string): 
   if (normalized === 'jito-labs') return 'Jito Labs';
   if (normalized === 'uniswap-labs') return 'Uniswap Labs';
   if (normalized === 'certik') return 'CertiK';
+  if (normalized === 'mavryk' || normalized === 'mavrykdynamics') return 'Mavryk Dynamics';
   return originalName;
 }
 
