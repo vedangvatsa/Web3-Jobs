@@ -2600,7 +2600,7 @@
     "sentAt": "2026-12-20T09:45:56.049Z"
   },
   "c4a3de89-2087-4c98-9681-eccfee620995": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-20T13:10:00.456Z",
     "stories": [
       {
@@ -2628,6 +2628,8 @@
         "originalTitle": "Chainalysis tracks $30B moving out of quantum-vulnerable Bitcoin addresses"
       }
     ],
-    "slotKey": "2026-12-20:afternoon"
+    "slotKey": "2026-12-20:afternoon",
+    "messageId": 65906,
+    "sentAt": "2026-12-20T13:10:09.899Z"
   }
 }
