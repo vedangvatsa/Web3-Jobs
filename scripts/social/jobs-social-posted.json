@@ -332355,7 +332355,8 @@
       },
       "account": "channel:dev",
       "attemptId": "c9ccd129-fa6a-4c08-974e-2e97e75998d5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6dadbfed0b744fc6829d820e6340c7760646fef6"
     }
   ]
 }
