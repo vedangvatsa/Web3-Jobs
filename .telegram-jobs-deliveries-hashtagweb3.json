@@ -11709,5 +11709,123 @@
     "slotKey": "2026-12-20:afternoon",
     "messageId": 156821,
     "sentAt": "2026-12-20T13:08:30.249Z"
+  },
+  "bb11f89c-eb0c-45e0-83d1-0a0cf5a22487": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T22:41:46.097Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5511920008",
+          "title": "Retail Partner Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5511920008?gh_jid=5511920008",
+          "date": "2026-12-15T17:44:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Sydney, Australia",
+          "department": "20243 S&M - Marketing - Retail",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr518"
+        },
+        "key": "5511920008",
+        "slug": "mgr518",
+        "url": "https://hashtagweb3.com/mgr518?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Retail Partner Manager"
+      },
+      {
+        "snapshot": {
+          "id": "d29f0469-f654-4246-b3ef-7e50d91baafd",
+          "title": "Senior Security Engineer, Threat & Due Diligence",
+          "company": "Aave Labs",
+          "link": "https://jobs.eu.lever.co/aavelabs/d29f0469-f654-4246-b3ef-7e50d91baafd",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Aave Labs [aavelabs]",
+          "location": "Hybrid (Cayman Islands)",
+          "workplaceType": "hybrid",
+          "department": "Engineering",
+          "active": true,
+          "slug": "sec145"
+        },
+        "key": "d29f0469-f654-4246-b3ef-7e50d91baafd",
+        "slug": "sec145",
+        "url": "https://hashtagweb3.com/sec145?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Aave Labs",
+        "title": "Senior Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8961442002",
+          "title": "Board and Governance - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8961442002",
+          "date": "2026-12-11T17:29:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Product Development",
+          "active": true,
+          "salary": "$115k – $145k/yr",
+          "dateVerified": true,
+          "slug": "aso322"
+        },
+        "key": "8961442002",
+        "slug": "aso322",
+        "url": "https://hashtagweb3.com/aso322?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Board and Governance"
+      },
+      {
+        "snapshot": {
+          "id": "4765960005",
+          "title": "Client Service Operations Manager, Creditors Rights (Southfield, MI)",
+          "company": "Proof",
+          "link": "https://www.proofserve.com/careers/4765960005?gh_jid=4765960005",
+          "date": "2026-12-18T14:31:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Proof [proof]",
+          "location": "Southfield, MI",
+          "department": "Operations",
+          "active": true,
+          "salary": "$80k – $100k/yr",
+          "dateVerified": true,
+          "slug": "ops433"
+        },
+        "key": "4765960005",
+        "slug": "ops433",
+        "url": "https://hashtagweb3.com/ops433?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Proof",
+        "title": "Client Service Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "75fb452d-5394-4db2-ba64-16d751be4764",
+          "title": "Financial Crime Compliance Data Scientist, Bulgaria",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/75fb452d-5394-4db2-ba64-16d751be4764",
+          "date": "2026-12-19",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Sofia)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "active": true,
+          "slug": "cmp439"
+        },
+        "key": "75fb452d-5394-4db2-ba64-16d751be4764",
+        "slug": "cmp439",
+        "url": "https://hashtagweb3.com/cmp439?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Financial Crime Compliance Data Scientist"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/mgr518?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Retail Partner Manager</a>\n- Aave Labs is hiring <a href=\"https://hashtagweb3.com/sec145?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Engineer, Threat &amp; Due Diligence</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso322?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Board and Governance</a>\n- Proof is hiring <a href=\"https://hashtagweb3.com/ops433?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Service Operations Manager, Creditors Rights</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp439?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Crime Compliance Data Scientist</a>",
+    "slotKey": "2026-12-20:evening"
   }
 }
