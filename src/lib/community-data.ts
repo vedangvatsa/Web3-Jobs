@@ -130,7 +130,7 @@ export const channels = [
  { icon: Users, title: 'Networking Community', description: '18,000 member Telegram group with spam-bot-moderated topics for community-driven content.' },
  { icon: XBrandIcon, title: 'X & Spotify', description: 'Twitter Spaces with guests like a Pink Floyd member got up to 42k avg listeners. 50k tuned-in to our podcasts.' },
  { icon: Rss, title: 'Telegram Channels', description: '100,000+ subscribers across our Web3 job feed (60,000+), news feed (11,000+), and community channels.' },
- { icon: Newspaper, title: 'Newsletter', description: 'Delivered to 150,000 subscribers, averaging 5,700 views per issue, primarily from Europe and Asia.' },
+ { icon: Newspaper, title: 'Newsletter & Email', description: 'Weekly newsletter with 16,000+ subscribers (35% open rate, ~5,700 views/issue), plus 150,000+ email subscribers for dedicated blasts.' },
  { icon: BotMessageSquare, title: 'Social Messaging', description: 'Regional WhatsApp groups with over 26,000 members including top VCs and founders.' },
  { icon: Linkedin, title: 'Professional Social Circle', description: '38,000+ followers on LinkedIn for broad professional outreach; 35M+ annual post impressions.' },
 ];
