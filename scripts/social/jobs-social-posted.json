@@ -327936,6 +327936,37 @@
       "attemptId": "2b829781-044d-4482-afc0-680c1b522ac3",
       "verification": "verified",
       "postId": "691827047618629_1183113794295854"
+    },
+    {
+      "slug": "pm772",
+      "company": "Animoca Brands",
+      "title": "AI Product Manager",
+      "platform": "x",
+      "postedAt": "2026-12-20T01:32:46.880Z",
+      "expectedText": "Animoca Brands is hiring AI Product Manager\n\nhttps://hashtagweb3.com/pm772/x",
+      "snapshot": {
+        "id": "c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "title": "AI Product Manager",
+        "company": "Animoca Brands",
+        "link": "https://jobs.lever.co/animocabrands/c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "date": "2026-12-15",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Animoca Brands [animocabrands]",
+        "location": "Hong Kong",
+        "workplaceType": "onsite",
+        "department": "Animoca Brands Limited",
+        "active": true,
+        "slug": "pm772"
+      },
+      "payload": {
+        "text": "Animoca Brands is hiring AI Product Manager\n\nhttps://hashtagweb3.com/pm772/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "ffa04700-9996-41d8-bd82-2c62b8069214",
+      "verification": "creating"
     }
   ]
 }
