@@ -335122,7 +335122,8 @@
       },
       "account": "channel:product",
       "attemptId": "00f6704d-ef85-4a08-9233-7cdfd4fdae1c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7fecef1a9a5091d38a3b7678ef609f43aefca3cc"
     }
   ]
 }
