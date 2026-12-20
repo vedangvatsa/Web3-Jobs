@@ -332247,7 +332247,8 @@
       },
       "account": "channel:web3",
       "attemptId": "a81aab0f-fc06-4697-aee6-becebeabee53",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8c5baf1b031536296ae4d61c05f45fb44c7576e7"
     }
   ]
 }
