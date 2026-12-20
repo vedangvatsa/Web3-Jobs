@@ -330213,7 +330213,8 @@
       },
       "account": "channel:product",
       "attemptId": "ce3499ad-9449-46c0-a291-9b9dc0585691",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xae2feb21fa82c0af19f3410136138a72edfdfaaa"
     }
   ]
 }
