@@ -335158,7 +335158,8 @@
       },
       "account": "channel:design",
       "attemptId": "78ccb3a9-a4ae-4b9a-a701-05a63d8d51e9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xae06f4e8fa31f0011801e39022f8547b1c830f94"
     }
   ]
 }
