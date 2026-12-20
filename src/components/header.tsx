@@ -42,7 +42,7 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-30 w-full border-b bg-background">
+    <header className="sticky top-0 z-30 w-full bg-background">
       <Script
         id="site-navigation-schema"
         type="application/ld+json"
@@ -139,14 +139,14 @@ export function Header() {
           </div>
         </div>
       </div>
-      <div className="border-t bg-muted/40">
+      <div className="bg-foreground text-background">
         <div className="site-container flex min-h-9 items-center justify-center py-1.5 text-center text-xs sm:text-sm">
           <Link
             href="/community#advertise"
             prefetch={false}
-            className="text-muted-foreground transition-colors hover:text-foreground"
+            className="text-background/85 transition-colors hover:text-background"
           >
-            <span className="font-semibold text-foreground">Advertise here:</span>{' '}
+            <span className="font-semibold text-background">Advertise here:</span>{' '}
             Sponsored · [Brand Name] — [1-line pitch] →
           </Link>
         </div>
