@@ -332993,7 +332993,8 @@
       },
       "account": "profile",
       "attemptId": "c53170a7-ec9b-4b35-901e-7230c7f60be1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcf13e8d6cef9584c6946407c260a72e405bedc3e"
     }
   ]
 }
