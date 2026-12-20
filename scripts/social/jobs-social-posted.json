@@ -328427,6 +328427,41 @@
       "attemptId": "22d6fd3b-f866-4906-be2a-af562e08bc08",
       "verification": "verified",
       "postId": "0x7c900325bd582c1401c234e810336d1499924237"
+    },
+    {
+      "slug": "pm772",
+      "company": "Animoca Brands",
+      "title": "AI Product Manager",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T01:32:46.880Z",
+      "expectedText": "Animoca Brands is hiring AI Product Manager\n\nhttps://hashtagweb3.com/pm772/fc",
+      "snapshot": {
+        "id": "c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "title": "AI Product Manager",
+        "company": "Animoca Brands",
+        "link": "https://jobs.lever.co/animocabrands/c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "date": "2026-12-15",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Animoca Brands [animocabrands]",
+        "location": "Hong Kong",
+        "workplaceType": "onsite",
+        "department": "Animoca Brands Limited",
+        "active": true,
+        "slug": "pm772"
+      },
+      "payload": {
+        "text": "Animoca Brands is hiring AI Product Manager\n\nhttps://hashtagweb3.com/pm772/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm772/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "864d58a4-ad9a-436b-aa94-b3b48e8fe512",
+      "verification": "creating"
     }
   ]
 }
