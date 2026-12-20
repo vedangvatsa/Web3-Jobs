@@ -343,26 +343,6 @@ export function CommunityPageContent({
         </Carousel>
       </section>
 
-      {/* Promote with Hashtag Web3 */}
-      <section className="w-full">
-        <div className="grid md:grid-cols-2 gap-8 items-center">
-          <LogoGridCarousel
-            logos={partnersLogos}
-            imageVariants={imageVariants}
-            delay={3000}
-            className="order-2 md:order-1"
-          />
-          <div className="order-1 md:order-2 text-center md:text-left">
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Promote with Hashtag Web3</h2>
-            <p className="mt-4 text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Tap into our network of over 200,000 Web3 professionals. We help you connect with developers, investors, and early adopters through targeted campaigns, content collaborations, and community engagement.
-            </p>
-            <a href="https://t.me/web3jobs_rep" target="_blank" rel="noopener noreferrer">
-              <Button size="lg" className="mt-6 w-full sm:w-auto">Contact Us <ArrowRight className="ml-2 h-4 w-4" /></Button>
-            </a>
-          </div>
-        </div>
-      </section>
 
       {/* Testimonials */}
       <section className="w-full">
@@ -529,14 +509,22 @@ export function CommunityPageContent({
         </div>
       </section>
 
-      <section id="advertise" className="scroll-mt-28 space-y-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
-            Pricing for advertisement posts
-          </h2>
-          <p className="mt-3 text-muted-foreground">
-            All major crypto accepted for payments.
-          </p>
+      <section id="advertise" className="scroll-mt-28 space-y-10">
+        <div className="grid items-center gap-8 md:grid-cols-2">
+          <LogoGridCarousel
+            logos={partnersLogos}
+            imageVariants={imageVariants}
+            delay={3000}
+            className="order-2 md:order-1"
+          />
+          <div className="order-1 text-center md:order-2 md:text-left">
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+              Promote with Hashtag Web3
+            </h2>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Tap into our network of over 200,000 Web3 professionals. Connect with developers, investors, and early adopters through targeted campaigns, sticky header placements, and community blasts. All major crypto accepted for payments.
+            </p>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
