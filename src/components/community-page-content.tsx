@@ -112,6 +112,88 @@ function AgeDonutCard() {
   );
 }
 
+function RolesExperienceCard() {
+  const [tab, setTab] = useState<'roles' | 'experience'>('roles');
+  const [activeIdx, setActiveIdx] = useState(0);
+
+  const data = {
+    roles: [
+      { label: 'Engineering & Protocol', pct: 45, detail: 'Solidity, Rust, Frontend, ZK & Infra' },
+      { label: 'Growth & Marketing', pct: 25, detail: 'DevRel, Community, BD & Content' },
+      { label: 'Product, Design & Ops', pct: 15, detail: 'PMs, UI/UX, Legal & Compliance' },
+      { label: 'Founders, VCs & Execs', pct: 15, detail: 'C-Suite, Partners & Hiring Leads' },
+    ],
+    experience: [
+      { label: 'Senior / Lead', pct: 45, detail: '5+ years in Web3 & production systems' },
+      { label: 'Mid-level', pct: 35, detail: '2–5 years shipping dApps & protocols' },
+      { label: 'Junior / Entry', pct: 20, detail: 'Hackathon builders & emerging talent' },
+    ],
+  }[tab];
+
+  return (
+    <Card>
+      <CardHeader className="pb-3">
+        <div className="flex items-center justify-between gap-2">
+          <div>
+            <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
+            <CardDescription>Technical builders and decision-makers</CardDescription>
+          </div>
+          <div className="inline-flex rounded-md border bg-muted/40 p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => { setTab('roles'); setActiveIdx(0); }}
+              className={`rounded px-2 py-1 font-medium transition-colors ${
+                tab === 'roles' ? 'bg-background text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'
+              }`}
+            >
+              Roles
+            </button>
+            <button
+              type="button"
+              onClick={() => { setTab('experience'); setActiveIdx(0); }}
+              className={`rounded px-2 py-1 font-medium transition-colors ${
+                tab === 'experience' ? 'bg-background text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'
+              }`}
+            >
+              Seniority
+            </button>
+          </div>
+        </div>
+      </CardHeader>
+      <CardContent className="space-y-2 text-sm">
+        {data.map((item, i) => {
+          const isActive = activeIdx === i;
+          return (
+            <button
+              key={item.label}
+              type="button"
+              onMouseEnter={() => setActiveIdx(i)}
+              onClick={() => setActiveIdx(i)}
+              className={`w-full rounded-md px-2.5 py-2 text-left transition-colors ${
+                isActive ? 'bg-muted/70' : 'hover:bg-muted/40'
+              }`}
+            >
+              <div className="flex items-center justify-between">
+                <span className="font-medium text-foreground">{item.label}</span>
+                <span className="font-semibold">{item.pct}%</span>
+              </div>
+              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                <div
+                  className="h-full rounded-full bg-primary transition-all duration-300"
+                  style={{ width: `${item.pct}%` }}
+                />
+              </div>
+              {isActive && (
+                <p className="mt-1.5 text-[11px] text-muted-foreground">{item.detail}</p>
+              )}
+            </button>
+          );
+        })}
+      </CardContent>
+    </Card>
+  );
+}
+
 export function CommunityPageContent({ 
   latestJobs,
   latestArticles,
@@ -457,30 +539,7 @@ export function CommunityPageContent({
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
             <AgeDonutCard />
 
-            <Card>
-              <CardHeader className="pb-3">
-                <CardTitle className="text-base">Roles &amp; Experience</CardTitle>
-                <CardDescription>Technical builders and decision-makers</CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-sm">
-                {[
-                  { label: 'Engineering & Protocol', pct: 45 },
-                  { label: 'Growth & Marketing', pct: 25 },
-                  { label: 'Product, Design & Ops', pct: 15 },
-                  { label: 'Founders, VCs & Execs', pct: 15 },
-                ].map((item) => (
-                  <div key={item.label} className="space-y-1">
-                    <div className="flex items-center justify-between">
-                      <span className="text-muted-foreground">{item.label}</span>
-                      <span className="font-semibold">{item.pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                      <div className="h-full rounded-full bg-primary" style={{ width: `${item.pct}%` }} />
-                    </div>
-                  </div>
-                ))}
-              </CardContent>
-            </Card>
+            <RolesExperienceCard />
           </div>
         </div>
       </section>
