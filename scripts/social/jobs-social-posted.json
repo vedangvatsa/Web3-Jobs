@@ -330720,7 +330720,8 @@
       },
       "account": "channel:dev",
       "attemptId": "7c4e3c14-8c9a-4a99-9ac4-157d3d8299e4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5d3eecde4c60b2e68fec978419f809f028a14829"
     }
   ]
 }
