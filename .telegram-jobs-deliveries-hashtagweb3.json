@@ -11471,5 +11471,123 @@
     "slotKey": "2026-12-19:evening",
     "messageId": 156806,
     "sentAt": "2026-12-19T22:28:47.362Z"
+  },
+  "df7bdd49-c9ea-4db7-9c8c-1200b0a8a5d7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T09:43:21.783Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8498950",
+          "title": "Support Engineer",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
+          "date": "2026-12-18T17:04:02-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Denver, CO",
+          "department": "Enterprise Technology Division",
+          "active": true,
+          "salary": "$43 – $50/hr",
+          "slug": "eng1421",
+          "dateVerified": true
+        },
+        "key": "8498950",
+        "slug": "eng1421",
+        "url": "https://hashtagweb3.com/eng1421?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Support Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8239314003",
+          "title": "Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory)",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8239314003",
+          "date": "2026-12-18T19:10:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "San Jose, CA",
+          "department": "Audit-Risk-Compliance Center",
+          "active": true,
+          "salary": "$171k – $257k/yr",
+          "slug": "cmp433",
+          "dateVerified": true
+        },
+        "key": "8239314003",
+        "slug": "cmp433",
+        "url": "https://hashtagweb3.com/cmp433?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Compliance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4765370005",
+          "title": "Operations & Workplace Specialist",
+          "company": "Shakepay",
+          "link": "https://job-boards.greenhouse.io/shakepay/jobs/4765370005",
+          "date": "2026-12-17T06:36:56-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Shakepay [shakepay]",
+          "location": "Montréal, Quebec, Canada",
+          "department": "People and Culture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops410"
+        },
+        "key": "4765370005",
+        "slug": "ops410",
+        "url": "https://hashtagweb3.com/ops410?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Shakepay",
+        "title": "Operations & Workplace Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "1a3501bf-c541-45ae-907f-c326dd18a7e7",
+          "title": "Sr Product Manager - KYT / Travel Rule",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/1a3501bf-c541-45ae-907f-c326dd18a7e7",
+          "date": "2026-12-01T16:33:59.333+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm479"
+        },
+        "key": "1a3501bf-c541-45ae-907f-c326dd18a7e7",
+        "slug": "pm479",
+        "url": "https://hashtagweb3.com/pm479?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Sr Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8220093003",
+          "title": "Sr Data Scientist",
+          "company": "Public",
+          "link": "https://job-boards.greenhouse.io/public/jobs/8220093003",
+          "date": "2026-11-30T18:31:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Public [public]",
+          "location": "New York, NY",
+          "department": "Data",
+          "active": true,
+          "salary": "$160k – $190k/yr",
+          "dateVerified": true,
+          "slug": "ds28"
+        },
+        "key": "8220093003",
+        "slug": "ds28",
+        "url": "https://hashtagweb3.com/ds28?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Public",
+        "title": "Sr Data Scientist"
+      }
+    ],
+    "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng1421?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Support Engineer</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp433?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Manager</a>\n- Shakepay is hiring <a href=\"https://hashtagweb3.com/ops410?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations &amp; Workplace Specialist</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/pm479?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr Product Manager - KYT</a>\n- Public is hiring <a href=\"https://hashtagweb3.com/ds28?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr Data Scientist</a>",
+    "slotKey": "2026-12-20:morning"
   }
 }
