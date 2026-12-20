@@ -329427,7 +329427,8 @@
       },
       "account": "channel:design",
       "attemptId": "f7b38722-410f-4511-82aa-326bb76f1361",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Farcaster cast failed: 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
     }
   ]
 }
