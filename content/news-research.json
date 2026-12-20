@@ -308540,9 +308540,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "cd6d0ead53fa577a436b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-20T01:47:07.664Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-22T02:10:16.000Z",
       "lastSeenAt": "2026-12-20T01:47:07.664Z",
       "articleSlug": "iranusdtburn",
@@ -308568,7 +308568,37 @@
         "updatedAt": "2026-12-20T09:49:18.004Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Restored draft re-audited end to end. Read CryptoSlate and Blockchainreporter coverage, both Justia orders (ECF 114 final default judgment, ECF 117 liquidation order) and both OFAC actions; corrected one sentence to match CryptoSlate wording (sale and payment unconfirmed, not disproved). Quality, formatting and tsc audits pass; all six cited links return HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://blockchainreporter.net/tether-burns-474m-usdt-iran-central-bank/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv02327/660304/117/0.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv02327/660304/114/0.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://ofac.treasury.gov/recent-actions/20260714",
+          "outcome": "read"
+        },
+        {
+          "url": "https://ofac.treasury.gov/recent-actions/20260424",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-20T10:21:20.452Z",
+      "lastReviewedDay": "2026-12-20"
     },
     "2ef60b921d524f1ff34d": {
       "source": "CryptoSlate",
@@ -601063,6 +601093,39 @@
             "Find independent reporting confirming the event in: Ethereum Clients Prepare for a 200M Gas Limit",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "cd6d0ead53fa577a436b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Restored draft re-audited end to end. Read CryptoSlate and Blockchainreporter coverage, both Justia orders (ECF 114 final default judgment, ECF 117 liquidation order) and both OFAC actions; corrected one sentence to match CryptoSlate wording (sale and payment unconfirmed, not disproved). Quality, formatting and tsc audits pass; all six cited links return HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blockchainreporter.net/tether-burns-474m-usdt-iran-central-bank/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv02327/660304/117/0.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv02327/660304/114/0.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ofac.treasury.gov/recent-actions/20260714",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ofac.treasury.gov/recent-actions/20260424",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-20T10:21:20.452Z",
+          "articleSlug": "iranusdtburn"
         }
       },
       "baselineSlugs": [
