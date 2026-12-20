@@ -1,8 +1,16 @@
 [
   {
+    "slug": "iranusdtburn",
+    "title": "Tether destroys 474 million USDT after court authorizes liquidation of Iran-linked wallets",
+    "description": "Tether destroyed 474,308,844 USDT on Dec. 17 across six Tron wallets a federal court tied to Iran's central bank, three weeks after a judge authorized the U.S. Marshals Service to liquidate them.",
+    "category": "News",
+    "publishedDate": "2026-12-20",
+    "image": "/images/news/iranusdtburn.jpg"
+  },
+  {
     "slug": "au10tixcut",
     "title": "Coinbase cuts ties with identity verification provider AU10TIX after data breach",
-    "description": "Coinbase said on Dec. 18 it stopped sharing customer data with identity verification vendor AU10TIX after a breach at the vendor involved records belonging to some of its customers.",
+    "description": "Coinbase said on Dec. 18 it stopped sharing customer data with identity verification vendor AU10TIX after a breach at the vendor involved records belonging...",
     "category": "News",
     "publishedDate": "2026-12-19",
     "image": "/images/news/au10tixcut.jpg"
@@ -10,7 +18,7 @@
   {
     "slug": "binancekucoin",
     "title": "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package",
-    "description": "Binance said it will stop processing transactions involving KuCoin Global and 15 other platforms, a day after the EU adopted its 22nd Russia sanctions package naming the exchange's operator.",
+    "description": "Binance said it will stop processing transactions involving KuCoin Global and 15 other platforms, a day after the EU adopted its 22nd Russia sanctions...",
     "category": "News",
     "publishedDate": "2026-12-19",
     "image": "/images/news/binancekucoin.jpg"
@@ -18,7 +26,7 @@
   {
     "slug": "efcurvebreak",
     "title": "Ethereum Foundation team found a stronger attack on elliptic curve cryptography, Justin Drake says",
-    "description": "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on Dec. 16, and urged large custodians and Tornado Cash users to move funds.",
+    "description": "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on...",
     "category": "News",
     "publishedDate": "2026-12-18",
     "image": "/images/news/efcurvebreak.jpg"
@@ -26,15 +34,7 @@
   {
     "slug": "bittensorpq",
     "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
-    "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum cryptography.",
-    "category": "News",
-    "publishedDate": "2026-12-17",
-    "image": "https://hashtagweb3.com/og-news.png"
-  },
-  {
-    "slug": "coinbasestockperps",
-    "title": "Coinbase launches 57 single-stock perpetual futures for US traders",
-    "description": "Following CFTC certification under filing 2026-132, Coinbase rolled out 57 single-stock perpetual futures contracts tracking Nvidia, Tesla, Apple, SPY, and QQQ.",
+    "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum...",
     "category": "News",
     "publishedDate": "2026-12-17",
     "image": "https://hashtagweb3.com/og-news.png"
