@@ -331827,7 +331827,8 @@
       },
       "account": "channel:ai",
       "attemptId": "4c102886-fae3-40e6-96db-44c841c93359",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x036ebfa63281e69c88999f406ffce99b48d267e8"
     }
   ]
 }
