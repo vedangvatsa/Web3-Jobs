@@ -3266,5 +3266,28 @@
     "slotKey": "2026-12-20:afternoon",
     "messageId": 156823,
     "sentAt": "2026-12-20T13:14:59.508Z"
+  },
+  "dbfe0e9b-45bb-4da7-b9df-4da70c682f55": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T22:45:36.696Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Gnosis Pay Security Breach Exposes Customer Data",
+        "summary": "Unauthorized access to a legacy card system on November 3 compromised user card numbers, addresses, and wallet details.",
+        "link": "https://hashtagweb3.com/gnosisbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Gnosis Pay Breach Exposed Card Numbers, Addresses and Wallet Details"
+      },
+      {
+        "index": -1,
+        "headline": "SEC closes comment period for crypto asset regulation proposal",
+        "summary": "The agency received approximately 140 public submissions and will continue accepting late filings after the October 20 deadline.",
+        "link": "https://hashtagweb3.com/regcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC comment window closes on Reg Crypto with submissions still arriving"
+      }
+    ],
+    "slotKey": "2026-12-20:evening"
   }
 }
