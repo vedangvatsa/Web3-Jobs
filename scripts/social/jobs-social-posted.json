@@ -336563,7 +336563,8 @@
       },
       "account": "channel:base",
       "attemptId": "c0aa5653-bcd4-453b-96f7-e14b036f337f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdfa2b6f73cf447a9a5d992d3a23d98a2f6497fac"
     }
   ]
 }
