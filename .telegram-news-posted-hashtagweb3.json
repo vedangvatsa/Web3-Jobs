@@ -295,6 +295,8 @@
   "https://hashtagweb3.com/iranusdtburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/phppanic?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/fearlesswallet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/gnosisbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/regcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -885,6 +887,10 @@
   "PHP releases emergency patches for two critical bugs after government sites go offline",
   "Polkadot warns Fearless Wallet users to move funds after leak",
   "Polkadot tells Fearless Wallet users to move funds after private-key leak",
+  "Gnosis Pay Security Breach Exposes Customer Data",
+  "Gnosis Pay Breach Exposed Card Numbers, Addresses and Wallet Details",
+  "SEC closes comment period for crypto asset regulation proposal",
+  "SEC comment window closes on Reg Crypto with submissions still arriving",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1180,5 +1186,7 @@
   "fp:by69|cak|daily|emission|faces98|fee|increas|liquidity|opposition|overhaul",
   "fp:474m|authoriz|circulation|court|destroy|iran|judg|link|liquidation|remov",
   "fp:activ|attack|availabl|becam|bug|cloudflar|critical|emergency|flaw|follow",
-  "fp:attacker|browser|controll|extension|fearless|four|leak|mov|polkadot|privat"
+  "fp:attacker|browser|controll|extension|fearless|four|leak|mov|polkadot|privat",
+  "fp:access|address|breach|card|compromis|customer|detail|expos|gnosis|legacy",
+  "fp:accept|agency|approximately140|arriv|asset|comment|continu|deadlin|fil|lat"
 ]
