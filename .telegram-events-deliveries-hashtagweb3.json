@@ -3541,7 +3541,7 @@
     "sentAt": "2026-12-20T13:08:35.177Z"
   },
   "6b5ac381-20d5-4f74-8156-73ae43fd9e9d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-20T22:41:43.251Z",
     "chatId": "@hashtagweb3",
     "threadId": 1454,
@@ -3586,6 +3586,8 @@
         ]
       }
     ],
-    "slotKey": "2026-12-20:evening"
+    "slotKey": "2026-12-20:evening",
+    "messageId": 156824,
+    "sentAt": "2026-12-20T22:41:48.405Z"
   }
 }
