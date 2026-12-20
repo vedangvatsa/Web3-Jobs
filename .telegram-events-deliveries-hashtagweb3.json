@@ -3539,5 +3539,53 @@
     "slotKey": "2026-12-20:afternoon",
     "messageId": 156822,
     "sentAt": "2026-12-20T13:08:35.177Z"
+  },
+  "6b5ac381-20d5-4f74-8156-73ae43fd9e9d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T22:41:43.251Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-LkUNrScTYjnDyYd",
+        "slug": "block-mond",
+        "name": "BLOCK MONDAYS BY ECOX - YOUR BLOCKCHAIN, AI, CRYPTO, WEB3 & TECH - NETWORKING EVENT - TOP SPEAKERS LINE UP..",
+        "startDate": "2026-12-21T14:30:00.000Z",
+        "keys": [
+          "luma-crypto-lkunrsctyjndyyd",
+          "page:block-mond:2026-12-21",
+          "luma:evt-lkunrsctyjndyyd",
+          "luma-url:/ecox-l9ve",
+          "event:blockmondaysbyecoxyourblockchainaicryptoweb3technetworkingeventtopspeakerslineup:2026-12-21:dubai"
+        ]
+      },
+      {
+        "id": "luma-crypto-Io2AJEZilpytAdz",
+        "slug": "new-york-s",
+        "name": "New York Stands With Crypto | Celebrating 2026",
+        "startDate": "2026-12-21T23:00:00.000Z",
+        "keys": [
+          "luma-crypto-io2ajezilpytadz",
+          "page:new-york-s:2026-12-21",
+          "luma:evt-io2ajezilpytadz",
+          "luma-url:/tekpdpzc",
+          "event:newyorkstandswithcryptocelebrating2026:2026-12-21:new york"
+        ]
+      },
+      {
+        "id": "luma-crypto-HDBFHyFZv31UzAo",
+        "slug": "japan-onch",
+        "name": "Japan Onchain Security & Privacy Summit 2026",
+        "startDate": "2026-12-22T05:30:00.000Z",
+        "keys": [
+          "luma-crypto-hdbfhyfzv31uzao",
+          "page:japan-onch:2026-12-22",
+          "luma:evt-hdbfhyfzv31uzao",
+          "luma-url:/ejbqpucz",
+          "event:japanonchainsecurityprivacysummit2026:2026-12-22:minato city"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-20:evening"
   }
 }
