@@ -334050,6 +334050,41 @@
       "attemptId": "1dcfd33f-c349-46c4-9f97-e850c70de29d",
       "verification": "verified",
       "postId": "0x4cdb0fb8fa997997f4b7f831019256ce1e9f5335"
+    },
+    {
+      "slug": "tr180",
+      "company": "Monad Foundation",
+      "title": "Quantitative Researcher",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T16:23:55.474Z",
+      "expectedText": "Monad Foundation is hiring Quantitative Researcher\n\nhttps://hashtagweb3.com/tr180/fc",
+      "snapshot": {
+        "id": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "title": "Quantitative Researcher",
+        "company": "Monad Foundation",
+        "link": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "date": "2026-12-11T19:11:00.169+00:00",
+        "source": "Ashby: Monad Foundation [monad.foundation]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "tr180"
+      },
+      "payload": {
+        "text": "Monad Foundation is hiring Quantitative Researcher\n\nhttps://hashtagweb3.com/tr180/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/tr180/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "6ed0d300-0824-45bb-be2f-f7205659a3f0",
+      "verification": "creating"
     }
   ]
 }
