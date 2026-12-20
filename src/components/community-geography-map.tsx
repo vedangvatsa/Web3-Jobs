@@ -68,15 +68,14 @@ export function CommunityGeographyMap() {
               <path
                 key={c.key}
                 d={c.d}
-                fill={c.fill ?? 'currentColor'}
-                className={c.fill ? undefined : 'text-muted-foreground/20'}
+                fill={c.fill ?? '#dbeafe'}
               />
             ))}
           </g>
         </svg>
         <div className="flex items-center justify-end gap-2 border-t bg-background/70 px-3 py-1.5 text-[11px] text-muted-foreground">
           <span>Low</span>
-          <div className="h-2 w-24 rounded-full bg-gradient-to-r from-[#93c5fd] via-[#3b82f6] to-[#1e3a8a]" />
+          <div className="h-2 w-24 rounded-full bg-gradient-to-r from-[#dbeafe] via-[#3b82f6] to-[#1e3a8a]" />
           <span>High</span>
         </div>
       </div>
