@@ -336349,6 +336349,41 @@
       "attemptId": "b1575fdc-655d-425f-a51f-46b960b350c4",
       "verification": "verified",
       "postId": "0xe3821b8106e5752e342df493ce39799a74887f09"
+    },
+    {
+      "slug": "eng1128",
+      "company": "Augustus",
+      "title": "Platform Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T22:42:37.807Z",
+      "expectedText": "Augustus is hiring Platform Engineer\n\nhttps://hashtagweb3.com/eng1128/fc",
+      "snapshot": {
+        "id": "df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "title": "Platform Engineer",
+        "company": "Augustus",
+        "link": "https://jobs.ashbyhq.com/Augustus/df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "date": "2026-12-11T15:20:26.288+00:00",
+        "source": "Ashby: Augustus [Augustus]",
+        "location": "Berlin",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1128"
+      },
+      "payload": {
+        "text": "Augustus is hiring Platform Engineer\n\nhttps://hashtagweb3.com/eng1128/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1128/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "95223b81-3f27-4f9c-aab7-89523c3e3d5a",
+      "verification": "creating"
     }
   ]
 }
