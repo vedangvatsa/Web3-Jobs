@@ -330683,7 +330683,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "98e6890e-5ffa-41c6-a8af-698fc94dea9f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb40d8e8eb6c54e7e5ecb1ebf03b6413615d23a5a"
     }
   ]
 }
