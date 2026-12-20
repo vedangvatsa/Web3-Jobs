@@ -301542,30 +301542,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "3c1845f89a5d949052cf",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 1,
       "expiresAt": "2026-12-20T08:17:21.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Scroll Narrows Vote on Pivot to Private AI Network\": https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-18T13:44:23.169Z"
-        }
-      ],
-      "reviewedAt": "2026-12-18T13:44:43.637Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Scroll Narrows Vote on Pivot to Private AI Network\": https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Scroll Narrows Vote on Pivot to Private AI Network",
         "Find independent reporting confirming the event in: Scroll Narrows Vote on Pivot to Private AI Network",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-18",
-      "nextReviewDate": "2026-12-19"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-19",
+      "automatic": true
     },
     "7de04b08b1e73f4d7edf": {
       "source": "BeInCrypto",
@@ -301989,11 +301982,17 @@
         "Bankless"
       ],
       "id": "bd6cc5da5609911d0871",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T05:19:56.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "7952a74df3b54ff3b534": {
       "source": "BeInCrypto",
@@ -303090,11 +303089,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "0a8294fa4d7fd0517449",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T09:38:54.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "95a98349ce9fbb8cfa51": {
       "source": "Bankless",
@@ -303111,30 +303116,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "95a98349ce9fbb8cfa51",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 1,
       "expiresAt": "2026-12-20T09:07:51.000Z",
       "lastSeenAt": "2026-12-18T03:01:46.283Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Tacit Opens Its Starfish Privacy Pool on Ethereum\": https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-19T02:02:38.574Z"
-        }
-      ],
-      "reviewedAt": "2026-12-19T02:02:41.076Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Tacit Opens Its Starfish Privacy Pool on Ethereum\": https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Tacit Opens Its Starfish Privacy Pool on Ethereum",
         "Find independent reporting confirming the event in: Tacit Opens Its Starfish Privacy Pool on Ethereum",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-19",
-      "nextReviewDate": "2026-12-20"
+      "lastReviewedDay": "2026-12-20",
+      "nextReviewDate": "2026-12-20",
+      "automatic": true
     },
     "dcc14e98d67163438b87": {
       "source": "The Defiant",
@@ -303151,11 +303149,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "dcc14e98d67163438b87",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T07:24:04.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "e25e0107c17ec767a6f8": {
       "source": "The Block",
@@ -303185,11 +303189,17 @@
         "The Defiant"
       ],
       "id": "e25e0107c17ec767a6f8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T04:35:00.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "84fec6be1119c1586b78": {
       "source": "The Defiant",
@@ -305109,11 +305119,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "29a4a2938f591009503b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T09:11:25.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "a4ccd84e6b6af97a2511": {
       "source": "The Defiant",
@@ -305130,11 +305146,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a4ccd84e6b6af97a2511",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T06:19:51.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "9197c4699dd6fd54fd48": {
       "source": "The Defiant",
@@ -305151,11 +305173,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "9197c4699dd6fd54fd48",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T05:18:28.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "c067b1f3d49361ac9877": {
       "source": "Cointelegraph",
@@ -305179,11 +305207,17 @@
         "The Defiant"
       ],
       "id": "c067b1f3d49361ac9877",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-18T03:01:46.283Z",
       "attempts": 0,
       "expiresAt": "2026-12-20T05:14:29.000Z",
-      "lastSeenAt": "2026-12-18T03:01:46.283Z"
+      "lastSeenAt": "2026-12-18T03:01:46.283Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-20T09:42:38.542Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-20"
     },
     "d75dd80bfb700259a35b": {
       "source": "The Block",
@@ -600578,6 +600612,86 @@
             }
           ],
           "reviewedAt": "2026-12-20T01:48:02.140Z"
+        },
+        "3c1845f89a5d949052cf": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Scroll Narrows Vote on Pivot to Private AI Network\": https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "bd6cc5da5609911d0871": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "0a8294fa4d7fd0517449": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "95a98349ce9fbb8cfa51": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Tacit Opens Its Starfish Privacy Pool on Ethereum\": https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "dcc14e98d67163438b87": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "e25e0107c17ec767a6f8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "29a4a2938f591009503b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "a4ccd84e6b6af97a2511": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "9197c4699dd6fd54fd48": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
+        },
+        "c067b1f3d49361ac9877": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-20T09:42:38.542Z",
+          "automatic": true
         }
       },
       "baselineSlugs": [
