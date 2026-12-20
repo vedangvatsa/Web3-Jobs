@@ -336707,7 +336707,8 @@
       },
       "account": "channel:ai",
       "attemptId": "a7efd64e-3c15-41f0-a525-8cb6c290bc2b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf2835e94f1626c51c35df15c856bdbc236568a19"
     }
   ]
 }
