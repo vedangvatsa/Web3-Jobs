@@ -308544,7 +308544,31 @@
       "firstSeenAt": "2026-12-20T01:47:07.664Z",
       "attempts": 0,
       "expiresAt": "2026-12-22T02:10:16.000Z",
-      "lastSeenAt": "2026-12-20T01:47:07.664Z"
+      "lastSeenAt": "2026-12-20T01:47:07.664Z",
+      "articleSlug": "iranusdtburn",
+      "draftProgress": {
+        "id": "cd6d0ead53fa577a436b",
+        "day": "2026-12-20",
+        "articleSlug": "iranusdtburn",
+        "note": "Read CryptoSlate and Blockchainreporter coverage plus both Justia court orders (ECF 114, ECF 117) via downloaded PDFs. Image and final draft still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://blockchainreporter.net/tether-burns-474m-usdt-iran-central-bank/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv02327/660304/117/0.pdf",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-20T09:49:18.004Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2ef60b921d524f1ff34d": {
       "source": "CryptoSlate",
