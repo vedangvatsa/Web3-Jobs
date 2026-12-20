@@ -447,7 +447,7 @@ export function CommunityPageContent({
           <Card className="lg:col-span-7 flex flex-col justify-between">
             <CardHeader className="pb-3">
               <CardTitle className="text-base">Geography</CardTitle>
-              <CardDescription>Global audience distribution by continent</CardDescription>
+              <CardDescription>Global audience distribution across major Web3 hubs</CardDescription>
             </CardHeader>
             <CardContent>
               <CommunityGeographyMap />
