@@ -5594,22 +5594,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-aad7845026fffb0c"></a>
-
-## #KriptoCuma - #CryptoFriday
-
-- Record: `luma-crypto-fjeCLadJkeFMrar`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-20T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/1yjeh13p>
-
-### About the event
-
-#KriptoCuma Nedir? Yeni insanlarla tanışıp, çok farklı bakış açılarını yakalayabileceğiniz buluşmalarımıza kriptoyla ilgilenen herkes davetli. Öncelikle keyif alıyoruz. Çok şey öğreniyoruz, en önemlisi de sanalda kalmıyor arkadaşlıklarımız, dostluklarımız 3-4 saat boyunca çevrende ayni dili konuşan insanların olması kendini iyi hissettiriyor. Gel, sende bir iyilik yap kendine, bir Cuma katil bize. #KriptoCuma her Cuma Saat 19:00'da Kadiköy Altcointurk | Base'de Kripto Para, NFT ve Blockchain teknolojisi ile ilgilenen farklı kültür ve coğrafyadan insanları ayrım yapmadan #KriptoCuma etkinliğinde bir araya getiriyoruz
-
-What is #CryptoFriday? Even though it's very rare to see physical meetups in the crypto world, we, as a community, have been enjoying our conversations since 2018. Anyone interested in cryptocurrency and blockchain world, meeting new people, different point of views and having fruitful conversations about the market is invited to #CryptoFriday #CryptoFriday every Friday on 19:00 at Altcointurk | Base, Kadıköy
-
 <a id="event-fe077ba6bf19670a"></a>
 
 ## Życie W Standardzie Bitcoina Warszawa
@@ -17001,6 +16985,64 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f16dd88aa254f9b4"></a>
+
+## BLOCK MONDAYS BY ECOX - YOUR BLOCKCHAIN, AI , CRYPTO, WEB3 & TECH - NETWORKING EVENT - TOP SPEAKERS LINE UP...
+
+- Record: `luma-crypto-LkUNrScTYjnDyYd`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-21T14:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/ecox-l9ve>
+
+### About the event
+
+DATE: 21ST Dec
+
+### 6:30 PM - 8:00 PM |
+
+- Welcome networking session
+- Expert insights on AI workflows, automation, prompt architecture, and UAE tech business setup.
+
+8:30 PM - 9:15 PM | Fireside Chat | Special Guests
+
+9:30 PM - 11:00 PM | Open Networking
+
+- High-level networking
+- Business matchmaking
+- Partnership opportunities
+- Community Conversation
+
+### HAVE QUESTIONS ABOUT YOUR BUSINESS? ASK OUR PROFESSIONALS!
+
+- Tec, Ai, Web3, Crypto & Blockchain community - the past, the present, and the future
+
+This is more than an event.
+
+It's community.
+
+It's connection.
+
+It's a lifestyle.
+
+Bring your questions. Meet the right people. Take the next step toward your business goals.
+
+VENUE: Tacenda Dubai
+
+JW Marquis Hotel, 68th Floor
+
+### FREE VALET PARKING
+
+For information and enquiries:
+
++971 56 288 3048
+
+Whether you're an aspiring entrepreneur, a startup founder seeking investment, or an established company looking to expand, connect with professionals, exchange ideas, and discover opportunities to move your business forward.
+
+### DUBAI - NETWORK - GROW
+
+Don't just build your network. Build your business!
+
 <a id="event-45988b67216ba2d1"></a>
 
 ## CryptoMondays Dubai: Christmas Edition 2026 🎄✨
@@ -17036,6 +17078,958 @@ Registration & Entry
 - Ticket Type: Free Approval Request
 - Note: Space is strictly limited to maintain high-quality networking. Please request your approval early to secure your spot!
 
+<a id="event-32db6cbb19bd9a64"></a>
+
+## The Final HASH
+
+- Record: `luma-crypto-Ogdos8uWq9WkivJ`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-21T18:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/ave0jy63>
+
+### About the event
+
+El año se cierra.
+
+El bloque final se escribe juntos.
+
+Final Block 2026
+
+La junta de fin de año de la comunidad.
+
+Si ya eres de los que llevan meses construyendo, debatiendo y HODLeando con nosotros.. este es el momento de cerrar el ciclo como se debe: en persona, con la gente que realmente entiende de qué va esto.
+
+Y si estás empezando, o simplemente sientes curiosidad por el ecosistema crypto y quieres conocer gente real (no solo perfiles de Twitter).. también es tu espacio.
+
+Sin filtros, sin "solo para insiders".
+
+Vamos a:
+
+- Repasar lo que dejó este año
+- Hablar de lo que viene en 2027
+- Conectar con builders, holders y curiosos
+- Y, sobre todo, cerrar el año como se merecen las buenas comunidades: juntos.
+
+Da igual si llevas 5 años o 5 semanas.
+
+Si te interesa el ecosistema, este es el lugar.
+
+El cierre de año puede ser el
+
+Comienzo de nuevas relaciones
+
+¿Te sumas al último bloque del año?
+
+<a id="event-3618cc0e733f088f"></a>
+
+## Markets at the Frontier Andy Kangpan Metalayer
+
+- Record: `luma-crypto-SVLxD6Ors8wDJwC`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-21T22:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/jltlw45x>
+
+### About the event
+
+Fireside chat with Cofounder & GP Andy Kangpan Metalayer Ventures
+
+Andy Kangpan is a Co-Founder and Managing Partner at Metalayer, a quantitative trading and investment firm focused on frontier financial markets. Metalayer operates private and liquid strategies focused on emerging asset classes with a particular emphasis on tokenized assets. The firm also partners with leading institutions as a liquidity provider to support their capital markets needs. Prior to Metalayer, Andy was a Vice President at Two Sigma where he spearheaded the firm's digital asset strategy.
+
+- 5:30 - 6:45 (networking)
+- 6:45 - 7:15 pm (Fireside Chat)
+- 7:15 - 8:30 pm (more networking)
+
+This is the room where the most consequential relationships in finance and digital assets are formed.
+
+Reach out to Global Head of CryptoMondays Institutional for invite and Sponsorship Opportunities.
+
+David@cryptomondays.io or schedule Calendar invite here
+
+CryptoMondays is a global crypto community with 150,000+ members and 60+ chapters worldwide, hosting regular meetups that connect builders, investors, and operators across the Web3 ecosystem. Reach out to David@cryptomondays.io for sponsorship or speaking ops.
+
+<a id="event-a1c2fba6836f6193"></a>
+
+## New York Stands With Crypto \| Celebrating 2026
+
+- Record: `luma-crypto-Io2AJEZilpytAdz`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-21T23:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/tekpdpzc>
+
+### About the event
+
+Join Stand With Crypto New York as we bring together NYC's ecosystem of founders, builders, investors, policy leaders, advocates, and innovators to celebrate an incredible year of progress.
+
+In 2026, Stand With Crypto New York ran a get-out-the-vote program across five congressional districts and generated more advocacy actions than any other state in the country. We hosted a rountable with Congressional Crypto Caucus Co-Chair Congressman Ritchie Torres in the Bronx, connected local founders and students with policymakers, and carried New York's voice to Washington and back.
+
+From the historic passage of the GENIUS Act in 2025 to a year of CLARITY Act advocacy and evolving SEC and CFTC guidance, the digital asset policy landscape continues to evolve. With a new Congress taking office in January, 2027 marks another important chapter for our industry.
+
+As part of the evening, Christian Narvaez the Stand With Crypto New York Chapter President will share brief remarks reflecting on our 2026 milestones, recognizing our volunteers, community partners, and advocates, and sharing our vision for 2027.
+
+This evening is about celebrating the people, partnerships, and collective efforts that made this year's progress possible.
+
+We welcome the entire crypto and digital asset community to join us for an evening of gratitude, great conversations, and meaningful connections. Light bites and drinks will be served.
+
+A big thank you to our partners for making this celebration possible and for their continued support of New York's digital asset community.
+
+Let's close out 2026 together and raise a toast to what's ahead in 2027!
+
+Host
+
+Stand With Crypto Aliiance New York - We are the New York Chapter of America's leading crypto advocacy organization. We're mobilizing the 67 million crypto owners in the U.S. to unlock crypto's innovation potential and foster greater economic freedom.
+
+Learn more & sign up as an advocate -> Stand With Crypto Alliance
+
+### Partners
+
+Rayo Network, a division of Rayo Capital Group, runs global programming for developers, founders, and investors, providing real-time insight and connecting talent with capital.
+
+Since 2021, we've hosted 150+ curated events, hacker houses and founder-led experiences across many U.S. and international hubs like New York City, San Francisco, Miami, Washington DC, CDMX - Mexico, Bogota - Colombia, Buenos Aires - Argentina, Florianopolis - Brazil, Paris - France, Brussels - Netherlands, Bangkok - Thailand & Bangalore - India to name a few.
+
+Follow Rayo on socials
+
+- Stay Connected:
+- Sign up as a Stand With Crypto advocate
+- See our 2027 events calendar
+
+For partnerships email: newyork@standwithcryptoalliance.org
+
+<a id="event-a7f1c95191631a18"></a>
+
+## CryptoMondays Philly - Discussion on Cryptography & AI Risks
+
+- Record: `luma-crypto-v2DP4SBlKxvHwHp`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-21T23:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/3p3c5i08>
+
+### About the event
+
+Join us for our 26th installation of CryptoMondays Philly hosted by Sean from CoinFlask, Mike Ghen, & Matt Rosen. Join founders, developers, investors, and crypto professionals for a relaxed evening of networking and discussion around AI, Bitcoin, DeFi, regulation, and emerging digital asset trends.
+
+Whether you're deeply involved in crypto or simply curious about where AI, Bitcoin, and digital assets are heading, CryptoMondays Philly is designed to be approachable, relaxed, and conversation-driven.
+
+### Featured discussions may include
+
+- Bitcoin treasury strategy
+- AI + crypto infrastructure
+- Stablecoins and regulation
+- DeFi market trends
+- Builder spotlights
+
+### Who Should Attend?
+
+- Crypto founders
+- Developers/builders
+- Investors/traders
+- Students entering web3
+- AI and blockchain enthusiasts
+- Professionals exploring digital assets
+- > Featured Speaker: Matt Rosen
+- >
+- > Discussion Topic: Cryptography & AI Hacks
+- >
+
+> Are you worried about the security of your crypto coins and/or networks among all of the recent AI news and developments? Come discuss and learn about how cryptography actually works to secure crypto coins and networks, what the real risks are, and how you can protect your assets.
+
+>
+
+> More Details to Follow
+
+### Join us for the conversation! Please RSVP as space is limited!
+
+CryptoMondays Philly is part of a global community spanning 40+ cities and 30,000+ members worldwide. We are a recurring monthly meetup focused on crypto, AI, web3, and emerging technology conversations.
+
+> What is CryptoMondays?
+
+>
+
+> CryptoMondays is a five year old DAO project. The mission of the DAO is to bring a Monday evening crypto meetup to every city in the world. Today the DAO is 40 active cities and 30,000 members, making CryptoMondays Philly a chapter of the it the biggest crypto meetup in the world.
+
+<a id="event-1dbe8bf8da702f35"></a>
+
+## Open Day Coworking
+
+- Record: `luma-crypto-RDWrbj7KBV0Kfvv`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-22T05:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/zebk4be2>
+
+### Open Day Coworking
+
+Bring your laptop, grab a coffee, and spend the afternoon working with us!
+
+We're opening Superteam Thailand HQ for a casual coworking day where founders, developers, designers, and builders can work on their projects, exchange ideas, and meet new people.
+
+Whether you're building something, working remotely, or exploring the Solana ecosystem, you're welcome to join us.
+
+We'll also have a casual sharing session where everyone can talk about what they're working on, share their challenges, and explore how Superteam Thailand and fellow builders can help.
+
+### Target Audience
+
+- SuperteamTH builders and members
+- Founders, developers, designers, and creators
+- Anyone interested in building within the Solana ecosystem
+
+### Event (8 December 2026)
+
+- 12:00 - Doors open and coworking begins
+- 15:00 - Sharing session: What are you working on, and how can we help?
+- 15:30 - Continue coworking and casual networking
+- 17:00 - Wrap-up
+
+Feel free to drop by anytime during the event.
+
+### About Superteam Thailand
+
+Superteam is a global accelerator for founders and builders shipping on Solana.
+
+Follow us on X: @SuperteamTH
+
+Photos and videos will be taken throughout the event. By attending, you agree that Superteam Thailand, Solana, and our event partners may use images and footage featuring you in event recaps, social media, and promotional materials. If you'd prefer not to appear, please let a team member know.
+
+Come to work. Stay for the connections.
+
+<a id="event-74c6a23cb8faf77f"></a>
+
+## Japan Onchain Security & Privacy Summit 2026
+
+- Record: `luma-crypto-HDBFHyFZv31UzAo`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-22T05:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/ejbqpucz>
+
+### About the event
+
+（== English below ==）
+
+### オンチェーン金融のセキュリティとプライバシーを、官民で議論する
+
+ステーブルコインやトークン化預金をはじめとするオンチェーン金融の社会実装に向けて、大きい論点である「セキュリティ」と「プライバシー」を正面から扱う、国内初のカンファレンスです。
+
+元デジタル大臣の平 将明 衆議院議員をはじめ、金融庁、三井住友銀行、SMBC日興証券、みんなの銀行、日立製作所、BIPROGY、Progmat、JPYC、Circleなど、官民の第一線で活躍する有識者・実務家が登壇し、制度・技術・運用の三方向から議論します。
+
+### 【イベント概要】
+
+- 日程：2026年12月22日（火）15:00〜19:30（開場 14:30）
+- 会場：東京都港区（※詳細は参加承認後にご案内します）
+- 参加費：無料（事前登録・承認制）
+- 定員：200名程度
+- 共催：株式会社Datachain、au Coincheck Digital Assets株式会社
+- 協賛：Midnight Foundation、TISI株式会社、BIPROGY株式会社、株式会社日立製作所
+- メディアパートナー：NADA NEWS
+
+### ■ こんな方におすすめ
+
+- 金融機関（銀行・信託銀行・証券会社等）の方
+- 決済事業者、カード会社、送金事業者の方
+- ステーブルコインやデジタルアセットの活用を検討する事業会社の方
+- Web3事業者、ブロックチェーン技術企業の方
+
+### 【 来場者限定キャンペーン 】
+
+本イベントにご参加のうえ、2026年12月31日（木）までにau PAYアプリから「αU wallet」に新規登録し、会場でご案内するエントリーフォームからエントリーを完了された方の中から、抽選で1名様に50,000円分のJPYCをプレゼントします。
+
+※応募条件・注意事項の詳細はDatachain公式X のキャンペーン投稿をご確認ください。
+
+### 【タイムテーブル】
+
+※プログラム・登壇者は変更となる可能性があります。
+
+### ■ 基調対談「オンチェーン金融とサイバーセキュリティ」
+
+日本のサイバーセキュリティ政策の現在地と、デジタル資産が社会インフラになるときの論点を、官民連携や国際的なルール形成の観点から語り合います。
+
+### ■ パネルディスカッション「セキュリティインシデントにおける分散型台帳の有効性」
+
+改ざん耐性や可用性を持つ分散型台帳は、集中型システムの弱点を補えるのか。ランサムウェアや障害時の業務継続、鍵管理などオンチェーン固有のリスクまで、銀行とシステムインテグレーターの視点から議論します。
+
+### ■ パネルディスカッション「技術と法制度 ― 秘匿と開示の境界」
+
+ゼロ知識証明などプライバシー技術の現在地と、AML・トラベルルールとの両立。規制当局・法律実務・技術の視点から、取引情報をどこまで秘匿し、誰に開示すべきかを議論します。
+
+### ■ パネルディスカッション「ステーブルコイン決済における取引情報の保護」
+
+ステーブルコイン決済では、取引先・単価・数量が第三者に推測されてしまう。加盟店・事業者側の実務負担や既存決済網との共存も含め、取引情報を守るための実装と運用を議論します。
+
+### ■ パネルディスカッション「パブリック yet プライベート：パブリックブロックチェーンが実現できるオンチェーン金融の可能性」
+
+金融機関の多くがいまもプライベート基盤を選ぶなか、パブリックチェーン上でプライバシーを守りながらオンチェーン金融に取り組むプレイヤーが、その可能性と課題を具体的なユースケースとともに議論します。
+
+### 協賛
+
+TISI株式会社
+
+TISインテックグループのTISIは、金融、製造、流通、サービス、公共、通信など多様な業種で培った知見とAIをはじめとする先進技術を融合し、4,500社以上のお客さまと社会変革と価値創出を推進しています。
+
+300を超えるサービス・ソリューションを国内外で提供し、業務の効率化・高度化を通じて人材不足などの社会課題を解決し、持続可能な社会の実現に取り組んでいます。
+
+- HP：
+
+株式会社日立製作所
+
+日立製作所は、IT、OT（制御・運用技術）、プロダクトを活用した社会イノベーション事業を通じて、社会インフラのデジタル革新を推進しています。デジタルシステム＆サービス、エナジー、モビリティ、コネクティブインダストリーズの4セクターと戦略SIBビジネスユニットを軸にグローバルに事業を展開。Lumadaを中核にデータから価値を創出し、環境・幸福・経済成長が調和する社会の実現と、お客さまや社会の課題解決に貢献します。
+
+- HP：
+- X：
+- Facebook：
+- Linkedin：
+
+BIPROGY株式会社
+
+BIPROGYグループは、日本初の商用コンピューターによって今日の情報社会を拓き、以来60年以上にわたりシステムインテグレーターとして顧客課題を解決し、社会や産業を支えるシステムを構築してきました。
+
+2022年4月1日に日本ユニシス株式会社から会社名（商号）を変更し、新たなPurposeに掲げた持続可能な社会の創出に向けた取り組みを進めています。
+
+私たちは、先見性と洞察力でテクノロジーの持つ可能性を引き出し、誰もが幸せに暮らせる社会づくりを推進する社会的価値創出企業に変革していきます。
+
+- HP：
+- X：
+
+Midnight
+
+Midnightは、機密情報を保護しつつ、検証や規制上の要件を満たす必要があるアプリケーション、企業、機関、およびブロックチェーンエコシステム向けの汎用プライバシーレイヤーとなることを目指して設計された、プライバシー強化型ブロックチェーンです。複数のネットワークにわたりプライバシー機能を拡張するように構築されたMidnightは、決済、デジタルID、資産のトークン化、その他の実世界でのユースケースにおいて、プライバシーとコンプライアンスの実用化を実現します。
+
+- HP：
+
+### メディアパートナー
+
+NADA NEWS（ナダ・ニュース）
+
+2019年に世界最大級のデジタル資産メディア「CoinDesk」の公式日本版としてスタートし、2025年末にNADA NEWSとしてリニューアル。ブロックチェーン技術が創る新たな金融経済の姿と、その変革を牽引するフロントランナーの情報を、投資家やビジネスパーソンへお届けします。 グローバルの動向と国内の独自取材によるニュースに、暗号資産指数「NADA INDICES」のデータを融合。デジタル資産の最前線をNADA NEWS独自の視点で伝えます。
+
+- HP：
+- X：
+
+### 株式会社Datachain
+
+「世界を透過的にひとつのネットワークとして扱えるようにする」を掲げ、2018年の創業期からのブロックチェーン技術のR&Dを土台に、ステーブルコイン、トークン化預金、法人向けWeb3ウォレット、クロスチェーン基盤、オンチェーンプライバシー基盤などの事業を通じて、次世代の金融・決済インフラの社会実装を推進しています。
+
+- HP：
+- X：
+
+### 【注意事項】
+
+- 本イベントへの参加には事前の承認が必要です。会社のメールアドレスでご登録ください。フリーメールでのご登録は承認できない場合があります。
+- イベントの内容およびスケジュールは、予告なく変更となる場合があります。
+- 会場内の設備や備品を破損・紛失された場合は、弁償をお願いする場合があります。
+- 貴重品はご自身で管理してください。盗難・紛失等について、主催者は責任を負いかねます。
+- 当日は写真撮影を行います。撮影した写真は、主催者のWebサイト、SNS、メディア等に掲載する場合があります。あらかじめご了承ください。
+
+### Where the public and private sectors discuss security and privacy in onchain finance
+
+As stablecoins, tokenized deposits and other forms of onchain finance move toward real-world adoption, security and privacy remain the largest hurdles. This is the first conference in Japan to address both head-on.
+
+Masaaki Taira, Member of the House of Representatives and former Minister for Digital Transformation, joins leading experts and practitioners from the Financial Services Agency, Sumitomo Mitsui Banking Corporation, SMBC Nikko Securities, Minna Bank, Hitachi, BIPROGY, Progmat, JPYC and more. Together they will explore the topic from three angles: policy, technology and operations.
+
+### 【Event Overview】
+
+- Date: Tuesday, December 22, 2026, 15:00-19:30 JST (doors open 14:30)
+- Venue: Minato-ku, Tokyo (details will be shared upon registration approval)
+- Admission: Free (registration & approval required)
+- Capacity: Approx. 200
+- Co-hosts: Datachain, Inc.; au Coincheck Digital Assets, Inc.
+- Sponsor: Midnight Foundation; TISI Inc.; BIPROGY Inc.; Hitachi, Ltd.
+- Media Partner: NADA NEWS
+
+### Who Should Attend
+
+- Financial institutions (banks, trust banks, securities firms)
+- Payment service providers, card companies and remittance providers
+- Enterprises exploring the use of stablecoins and digital assets
+- Web3 companies and blockchain technology firms
+
+### 【Timetable】
+
+* The program and speakers are subject to change.
+
+### Sponsors
+
+TISI Inc.
+
+TISI, a member of the TIS INTEC Group, combines extensive industry knowledge gained across a wide range of sectors, including financial services, manufacturing, distribution, services, the public sector, and telecommunications, with advanced technologies such as AI to drive social transformation and create new value in collaboration with more than 4,500 customers.
+
+Offering over 300 services and solutions in Japan and overseas, TISI is committed to addressing societal challenges, including labor shortages, by improving operational efficiency and advancing business capabilities, while contributing to a sustainable society.
+
+- Website:
+
+Hitachi, Ltd.
+
+Hitachi, Ltd. drives digital innovation in social infrastructure through its Social Innovation Business, leveraging IT, OT (Operational Technology), and products. Operating globally across four sectors, Digital Systems & Services, Energy, Mobility, and Connective Industries, together with its Strategic Social Innovation Business Unit, Hitachi creates value from data through Lumada. The company is committed to addressing customer and societal challenges while contributing to a Harmonized Society where the environment, well-being, and economic growth are in balance.
+
+- Website:
+- X：
+- Facebook：
+- Linkedin：
+
+BIPROGY Inc.
+
+The BIPROGY Group helped lay the foundation for today's information society by introducing Japan's first commercial computer.
+
+For more than 60 years, we have worked as a systems integrator to address our customers' challenges and build the systems that support society and industry.
+
+On April 1, 2022, we changed our company name from Nihon Unisys, Ltd. to BIPROGY Inc. Since then, we have been working toward the creation of a sustainable society, as envisioned in our new Purpose.
+
+By combining foresight and insight to unlock the potential of technology, we aim to evolve into a company that creates social value and helps build a society where everyone can thrive.
+
+- Website:
+- X:
+
+Midnight
+
+Midnight is a privacy-enhancing blockchain designed to become the universal privacy layer for applications, businesses, institutions, and blockchain ecosystems that need to protect sensitive information while meeting verification and regulatory requirements. Built to extend privacy capabilities across multiple networks, Midnight makes privacy and compliance practical for payments, digital identity, asset tokenization, and other real-world use cases.
+
+- Website:
+
+### NADA NEWS
+
+Launched in 2019 as the official Japanese edition of CoinDesk, one of the world's leading digital asset media outlets, NADA NEWS was relaunched under its current name at the end of 2025. We deliver insights into the new financial economy being shaped by blockchain technology, and into the frontrunners driving that transformation, to investors and business professionals.
+
+By combining global developments and original reporting from Japan with data from NADA INDICES, our crypto asset index series, NADA NEWS covers the forefront of digital assets from its own unique perspective.
+
+- Website:
+- X:
+
+### Datachain, Inc
+
+Guided by its mission of "Enabling the World to Interact Transparently as One Network," Datachain builds on research and development in blockchain technology since its founding in 2018. Through its businesses in stablecoins, tokenized deposits, enterprise Web3 wallets, cross-chain infrastructure and privacy infrastructure, the company is driving the real-world deployment of next-generation financial and payment infrastructure.
+
+- Website:
+- X:
+
+### 【Important Notice】
+
+- Participation requires approval. Please register with your company email address; registrations with personal email addresses may not be approved.
+- The event content and schedule are subject to change without notice.
+- You may be asked to compensate for any damage to or loss of venue equipment or fixtures.
+- Please look after your personal belongings. The organizers are not responsible for theft or loss.
+- Photographs will be taken during the event and may be published on the organizers' websites, social media and other media.
+
+<a id="event-8f7278bd00586df2"></a>
+
+## 2027年、金融機関・事業会社が知っておくべきオンチェーン金融──ステーブルコイン・トークン化の事業戦略と法務・規制対応を2時間で学ぶ【会場・オンライン同時開催｜NADA NEWS】
+
+- Record: `luma-crypto-3pFxcMs4w5IM2Hk`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T04:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/sh4c9cgl>
+
+### 2027年、金融機関・事業会社が知っておくべきオンチェーン金融
+
+──ステーブルコイン・トークン化の事業戦略と法務・規制対応を、2時間で学ぶ
+
+金融機関・事業会社向け オンチェーン金融研修（2時間）
+
+講師：手塚 孝 氏（Startale Japan 代表取締役CEO）／成本 治男 氏（TMI総合法律事務所 パートナー弁護士）／増田 隆幸（NADA NEWS編集長）
+
+### ■ プログラムを拡充しました
+
+- TMI総合法律事務所 成本治男弁護士によるケーススタディを30分に拡充
+- 本研修オリジナル教材「オンチェーン金融 活用診断シート」を提供
+- 自社の活用可能性を考える「実践編」を新設
+
+### ■ 本研修オリジナル教材「オンチェーン金融 活用診断シート」
+
+自社がオンチェーン金融をどこまで活用できるかを、複数の視点からチェックできる、本研修のために作成したオリジナルの活用診断シートです。金融機関・事業会社のどちらでも使える内容で、当日のワークだけでなく、受講後も社内での事業検討に活用いただけます。
+
+- 受講中に記入：講義を聞きながら、自社に当てはまる項目をチェックしていきます。
+- 実践編で理解を深める：事業機会や商用化の条件をふまえて理解を深め、シートに関するご質問にもお答えします。
+- 受講後も社内で活用：新規事業の検討や、経営・社内への説明の材料として、そのままお使いいただけます。
+
+＜設問の一部＞
+
+Q1 海外との送金・入金で、手数料や着金までの時間に負担がある
+
+Q2 現預金の運用手段を、もう少し広げたい
+
+Q3 保有する不動産・債権・権利などを資金化したい
+
+.....ほか、続きは配布のシートでご確認ください
+
+※オンライン参加の方も対象です。シートの配布と解説は、オンライン配信の時間内に行います。
+
+研修内容について詳しく確認したい方はイベントページもご参照ください。
+
+### ■ 参加方法・ご購入についてのご案内
+
+会場参加の方へ
+
+当日、会場の受付でお申込者のフルネームをお伝えください。あわせてお名刺を2枚ご用意ください。
+
+オンライン参加の方へ
+
+- 配信：Zoomウェビナー（13:00〜14:40）
+- 視聴URL：開催前日までに、ご登録のメールアドレスへ個別にお送りします
+- 視聴にはZoomアカウント（無料）へのサインインが必要です。お申込み時と同じメールアドレスでご用意ください（未登録の方は事前にZoom公式サイトで作成をお願いします）
+- 視聴URLはお一人様専用です。共有はご遠慮ください（同じURLで別の端末から入室すると、先に入室していた方は退出となります）
+- 会社のPCやネットワークの制限で視聴できない場合があります。事前に社内のご担当部署へご確認ください
+- 当社の故意または重大な過失による場合を除き、主催者側の配信トラブルによりご視聴いただけなかった場合は、後日アーカイブのご視聴をもって代えさせていただきます。
+
+録画について
+
+本研修は録画し、後日アーカイブ動画として受講者の皆さまにご案内します。客席を含む会場内の映像・音声・写真等や、質疑応答の際のご発言が含まれることがありますので、あらかじめご了承ください。
+
+団体割引（会場参加・オンライン参加とも、法人で3名以上で20%OFF）をご希望の方へ
+
+同じ会社から3名以上で参加される場合にご利用いただけます。お申込み前に、件名を【団体割引希望】として event@navenue.jp までご連絡ください。クーポンコードをお送りしますので、コードを入力のうえ人数分をお申込みください。
+
+領収書について
+
+お申込み完了時に届くメールに、インボイス（適格請求書）の登録番号入りの領収書（PDF）が添付されます。請求書払いをご希望の場合は、お申込みの前に event@navenue.jp までご相談ください。
+
+### ■ はじめに
+
+オンチェーン金融は、自社の事業にどう関わるのか。2027年に向けて、何を準備すべきか。
+
+ステーブルコインやトークン化預金は、自社の事業に必要なのか。日米の規制改革は、金融機関や事業会社に何をもたらすのか。新たな事業を展開する際には、どのような法務・規制対応が必要になるのか。
+
+本講座では、SBIグループとともに日本のオンチェーン金融基盤を構築するStartale Japanの手塚孝氏と、デジタルアセット領域の法務に精通するTMI総合法律事務所の成本治男弁護士を講師に迎えます。
+
+NADA NEWS編集長の増田隆幸がオンチェーン金融の全体像を整理したうえで、具体的な事業モデルを題材にしたケーススタディを実施。金融業務への活用方法やライセンスの要否、事業者間の連携など、ビジネスと法務の両面から解説します。
+
+さらに、国内外の市場動向や先行企業の競争戦略、実証から商用化への課題を掘り下げ、新規事業の検討や経営・社内への説明に必要な判断材料を提供します。
+
+最後の実践編では、事業開発と法律実務の両面から、オンチェーン金融を自社の事業にどう生かすかを議論し、本研修オリジナルの「オンチェーン金融 活用診断シート」の活用方法を解説します。
+
+### ■ 本講座で学べること
+
+01 オンチェーン金融の全体構造と既存金融との違い
+
+ステーブルコイン、トークン化預金、セキュリティトークン、DeFiの関係を体系的に整理。金融資産のトークン化から金融機能そのもののオンチェーン化へと進む変化を理解します。
+
+02 金融業務への具体的な活用方法
+
+企業の24時間365日の資金管理、プログラマブル決済、デジタル証券の同時決済（DvP）、トークン化資産を活用した担保融資など、具体的な事例から金融業務の変革と新たなビジネスの可能性を学びます。
+
+03 オンチェーン金融の事業化に必要な法務・規制対応
+
+ステーブルコインやトークン化資産を活用した具体的な事業モデルを題材に、ライセンスの要否、自社利用と規制対象となる事業行為の違い、登録事業者との連携など、事業化に伴う法務上の論点を学びます。
+
+04 市場の成長性と日米の規制改革
+
+ステーブルコインやトークン化資産の市場規模、利用実態、2030年に向けた市場予測を分析。米国のGENIUS法・CLARITY法案、日本の電子決済手段・金商法改正・税制の動向と、事業への影響を整理します。
+
+05 オンチェーン金融のビジネスモデルと競争戦略
+
+国内外の先行企業の戦略を比較。ステーブルコイン、ブロックチェーン、カストディ、金融商品、顧客接点を垂直統合する狙いと、新たな収益機会を読み解きます。
+
+06 オンチェーン金融の事業化に向けた課題
+
+既存金融機関での実務経験、オンチェーン金融の事業開発経験、法律実務の知見を踏まえ、技術・制度・既存金融との連携・収益化など、実証から商用化へ進むうえでの課題を学びます。
+
+07 自社事業への導入・活用可能性の評価方法
+
+導入目的、オンチェーン化の対象、事業の成立条件、収益とリスク・責任の分担という4つの視点から、自社事業におけるオンチェーン金融の活用可能性を検討するためのフレームワークを学びます。本研修オリジナルの診断シートを使い、自社に当てはめて考えます。
+
+### ■ 当日のプログラム
+
+13:00〜13:10｜【基礎編】オンチェーン金融の全体像
+
+講師：NADA NEWS編集長 増田 隆幸
+
+（1）オンチェーン金融とは何か
+
+・暗号資産と既存金融の融合
+
+・ステーブルコイン、トークン化預金、セキュリティトークン、DeFiの関係
+
+・オンチェーン金融を支えるインフラと金融機能の全体構造
+
+（2）なぜ金融をオンチェーン化するのか
+
+・既存金融の構造的な課題とブロックチェーンの特性
+
+・金融業務の効率化と新たな金融機能の創出
+
+13:10〜13:40｜【事例編】ケーススタディで学ぶオンチェーン金融の事業化と法務
+
+講師：TMI総合法律事務所 パートナー弁護士 成本 治男 氏 × NADA NEWS編集長 増田 隆幸
+
+実際の企業の取り組みや想定される事業モデルを題材に、オンチェーン金融の活用によるビジネス上のメリットと、事業化に伴う法務・規制上の論点を解説します。
+
+（1）事業会社によるステーブルコインの活用
+
+・取引先への支払い・資金管理への導入
+
+・自社利用と規制対象となる事業行為の違い
+
+（2）ステーブルコインを活用した新規事業
+
+・顧客向け決済サービスの事業モデルとライセンスの要否
+
+・登録事業者との連携の考え方
+
+（3）トークン化資産を活用した金融ビジネス
+
+・デジタル証券とステーブルコインによる同時決済（DvP）
+
+・トークン化資産を活用した担保融資と法務上の論点
+
+13:40〜14:20｜【市場・戦略編】日本と世界におけるオンチェーン金融の未来
+
+講師：Startale Japan 代表取締役CEO 手塚 孝 氏
+
+（1）ステーブルコイン市場の成長と利用実態
+
+・発行残高と回転率から読み解く市場の変化
+
+・決済・資金管理・DeFiにおける利用の拡大
+
+（2）トークン化資産の市場と成長可能性
+
+・トークン化国債・MMFなどの市場拡大と主要商品の比較
+
+・2030年に向けた市場予測と成長に必要な条件
+
+（3）米国の規制改革と金融市場への影響
+
+・GENIUS法、CLARITY法案による規制の枠組み
+
+・CFTC（米商品先物取引委員会）主導の市場整備とDeFiへの影響
+
+（4）日本の制度改革と円建てオンチェーン金融の展望
+
+・電子決済手段、金商法改正、税制の動向と事業への影響
+
+・円建てステーブルコイン（JPYC・JPYSCなど）の動向と流通拡大に向けた課題
+
+（5）先行企業のビジネスモデルと競争戦略
+
+・国内外の先行企業のオンチェーン金融戦略の比較
+
+・ステーブルコイン、ブロックチェーン、金融商品、カストディ、顧客接点を垂直統合する狙い
+
+・JPYSCと金融特化型ブロックチェーン「Strium」による金融インフラ構想
+
+14:20〜14:40｜【実践編】オンチェーン金融、自社の事業にどう生かすか
+
+出演：手塚 孝 氏 × 成本 治男 氏（進行：NADA NEWS編集長 増田 隆幸）
+
+これまでの講義を踏まえ、オンチェーン金融がもたらす事業機会や商用化に向けた課題、金融機関・事業会社が今から備えるべきことについて、事業開発と法律実務の両面から議論します。
+
+（1）オンチェーン金融がもたらす新たな事業機会
+
+・金融機関・事業会社における活用領域と収益機会
+
+・既存の金融業務・サービスが変わる可能性
+
+（2）実証から商用化へ進むための条件
+
+・事業化に伴う技術・制度・ビジネス上の課題
+
+・自社で担うべき機能と、外部サービスの活用・企業間連携
+
+（3）自社の活用可能性を考える
+
+・金融機関・事業会社が今から検討すべきこと
+
+・本研修オリジナル「オンチェーン金融 活用診断シート」の紹介と活用方法の解説（NADA NEWS編集長）
+
+▼ オンライン配信はここまで
+
+14:40〜15:00｜質問タイム・名刺交換（会場参加の方のみ）
+
+講義内容や自社の事業に関わる疑問を、講師に直接質問できます。
+
+※プログラム、タイトル、時間配分は、予告なく変更される場合があります。
+
+※本講座は情報提供を目的としたもので、特定の金融商品・暗号資産の購入や投資を勧めるものではありません。
+
+### ■ こんな方におすすめ
+
+- 金融機関で、デジタル資産・決済・新規事業の企画を担当する方
+- 事業会社の経営企画・事業戦略・新規事業部門で、ステーブルコインやトークン化の活用を検討する方
+- 金融機関・事業会社の法務・コンプライアンス部門で、デジタルアセット関連事業への対応を検討する方
+- オンチェーン金融への対応方針を、経営や社内に説明する立場の方
+- 金融機関向けにブロックチェーン関連のサービスを提供するSIer・コンサルティング会社の方
+
+### ■ 受講特典
+
+- オンチェーン金融 活用診断シート（本研修オリジナル教材）
+- オンチェーン金融解説資料：オンチェーン金融の全体構造、具体的な活用事例、事業化に伴う論点、自社事業への導入・活用を検討するためのフレームワークを整理したオリジナルの解説資料をお送りします。受講後の振り返りや、社内での事業検討・説明に活用できます
+- 講師の講演資料
+- アーカイブ動画
+- 講師への質問：質疑応答の時間に、講義内容や自社の事業に関わる疑問を講師へ質問できます（会場参加の方のみ）
+- 講師との名刺交換：講義後、講師と名刺交換いただけます。オンチェーン金融の事業を進める実務家や、事業化を法務面から支える専門家と直接つながる機会です（会場参加の方のみ）
+
+### ■ 講師紹介
+
+事業を推進する実務家と、事業化を法務面から支える専門家の両方の視点から、オンチェーン金融の可能性と課題を解説します。
+
+手塚 孝 氏
+
+Startale Japan 代表取締役CEO
+
+金融・テクノロジー業界の最前線で20年以上にわたり、日本事業の立ち上げと成長を牽引。シティバンク、HSBC、SBI新生銀行で、日本における事業立ち上げや金融ITプロジェクトを推進。その後、Google Japanで営業統括、ByteDance（TikTok）で副社長として日本事業の成長を牽引しました。
+
+現在はStartale Japan 代表取締役CEOとして、日本市場でのブロックチェーン技術のビジネス活用を推進しています。慶應義塾大学法学部卒、米国ノースウェスタン大学ケロッグ経営大学院MBA。
+
+成本 治男 氏
+
+TMI総合法律事務所 パートナー弁護士
+
+不動産ファンド・証券化その他アセットファイナンス等の伝統的金融分野において豊富な実績を有し、近年は不動産クラウドファンディングや不動産セキュリティトークンなどの分野に多く携わる。現在、東京・シンガポールの2拠点で活動し、RWA、NFT、暗号資産、DePIN、トークンファイナンスなどのWeb3関連のプロジェクトを多くサポートする。(一社)日本セキュリティトークン協会 理事、(一社)日本暗号資産ビジネス協会 NFT部会法律顧問など。
+
+増田 隆幸
+
+NADA NEWS 編集長
+
+広告制作会社、インフォバーン取締役、Business Insider Japanの創刊編集部などを経て、2019年よりCoinDesk JAPANに参画。2023年に編集長に就任。2025年末の「NADA NEWS」創刊に伴い現職。ブロックチェーン／デジタルアセット領域を中心に、ステーブルコインやセキュリティ・トークンを含むオンチェーン金融にフォーカスしている。
+
+### ■ 開催概要
+
+開催日時
+
+2026年12月23日（水）13:00〜15:00（受付開始 12:30）
+
+会場
+
+LODGE（LINEヤフー株式会社）永田町
+
+東京都千代田区紀尾井町1-2 東京ガーデンテラス紀尾井町 17F
+
+東京メトロ永田町駅 9a出口直結／赤坂見附駅 徒歩1分
+
+申込締切
+
+2026年12月22日（火）10:00（会場参加・オンライン参加とも）
+
+講師
+
+手塚 孝 氏（Startale Japan 代表取締役CEO）
+
+成本 治男 氏（TMI総合法律事務所 パートナー弁護士）
+
+増田 隆幸（NADA NEWS編集長）
+
+参加方法
+
+会場参加／オンライン参加（オンライン配信は13:00〜14:40）
+
+参加費（1名あたり）
+
+会場参加 30,000円（税込33,000円）／1名
+
+オンライン参加 20,000円（税込22,000円）／1名
+
+定員
+
+会場参加 50名
+
+主催
+
+NADA NEWS / N.Avenue株式会社
+
+### ■ 個人でお申込みの方へ
+
+企業名・部署名の欄には「個人」、勤務先メールアドレスの欄にはご連絡のつくメールアドレスをご記入ください。業種・職種・役職は「その他」をお選びください。
+
+### ■ キャンセル・返金について
+
+お客さま都合によるキャンセルは、ご連絡いただいた日に応じて次のとおり返金いたします。
+
+- 開催日の8日前（12月15日）まで：全額
+- 7日前〜4日前（12月16日〜19日）：参加費の50%
+- 3日前〜前日（12月20日〜22日）：参加費の20%
+- 開催当日のキャンセル・ご連絡のないご欠席：返金不可
+
+お申込み人数が一定数に満たない場合などで開催を中止するときは、参加費を全額返金いたします。詳しくは、お申込み時の利用規約をご確認ください。
+
+### ■ 特定商取引法に基づく表示
+
+事業者名：N.Avenue株式会社
+
+代表者：代表取締役社長 神本 侑季
+
+所在地：東京都港区元赤坂1-2-7
+
+電話番号：03-6820-2266
+
+お問い合わせ：event@navenue.jp
+
+<a id="event-ef90e79b7daf096f"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (六) 接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+- Record: `luma-crypto-cuKpoGvVrqUy04J`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/mghls0bg>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（六）Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+### About This Forum
+
+台灣市場規模有限，台幣與全球主要計價貨幣（美元、美元穩定幣）之間存在落差，全球加密流動性又分散在多條公鏈與多個交易場所。金融機構或 VASP 若要提供數位資產交易服務，自建撮合引擎與造市能力的成本高，上線初期也難有足夠的市場深度。
+
+作為主題二的收斂場，本場從交易系統技術方案與流動性串接切入，討論兩件事：金融機構如何評估這類交易與流動性基礎設施，以及串接全球流動性時，交易對手、造市商與系統韌性的風險如何控管。
+
+### Key Topics
+
+- 交易系統與流動性取得的模式：自建撮合、技術方案導入、串接外部流動性供應商與聚合器
+- 撮合引擎效能、支援資產範圍與部署方式（雲端／地端）的評估面向
+- 多鏈流動性分散與跨場所滑價：如何取得足夠的市場深度
+- 造市商與流動性供應商的評估：資產透明度、備用流動性與極端行情下的表現
+- 成本結構：建置與月費之外的造市條件、手續費分潤與合約限制
+
+### What You'll Gain
+
+- 交易系統與流動性方案比較框架
+- 造市商與流動性供應商的盡職調查清單
+- 自建、技術方案導入、外部合作的判斷邏輯
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第六場，屬於 主題二｜託管與安全底層。
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
+
 <a id="event-2ca060be28dadf68"></a>
 
 ## Subako Hackathon Vol. 2 – Power your agents with Functions
@@ -17048,6 +18042,267 @@ Registration & Entry
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a52a8feb86e34024"></a>
+
+## DWF Labs HotDesk Wednesday
+
+- Record: `luma-crypto-iVkGwMZO1QAHbw7`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/7k9zcpwr>
+
+### About the event
+
+DWF Labs is opening our Dubai office to portfolio companies for a weekly hot desk opportunity. Connect with the DWF Labs team, work in our premium workspace, and become part of our community for the day.
+
+### What To Expect
+
+- Dedicated desk space in our modern Dubai office
+- High-speed Wi-Fi
+- Networking opportunities with DWF team members
+- Access to pantry facilities
+
+### Important Guidelines
+
+- Access is limited to approved participants only (maximum capacity: 20 desks)
+- Entry requires scanning your personalized QR code (sent after registration approval)
+- No external guests or client meetings permitted
+- Work hours strictly 10:00 AM - 6:00 PM
+- Food consumption allowed only in designated pantry area
+- Participants are responsible for any damage to office property
+- All meeting rooms and pods are available on first-come, first-served basis with priority given to DWF Labs' team members
+
+### Registration Process
+
+1. Complete this registration form
+2. Await approval confirmation email
+3. Upon approval, you'll receive a unique QR code for entry
+4. Present your QR code at the office reception on Wednesday
+
+### Questions?
+
+For any questions about the hot desk program, please contact ab@dwf-labs.com
+
+By registering for this event, you acknowledge and agree to follow all guidelines listed above.
+
+### DWF Labs
+
+DWF Labs is a market-tested investor, ecosystem facilitator, and market maker built to strengthen digital asset infrastructure at scale for the markets of tomorrow. The firm brings together four functions in one place - liquidity, investment and incubation, ecosystem development, and OTC and structured markets - to help institutions, builders, and individuals power the future with liquidity, capital, ideas, and infrastructure.
+
+<a id="event-4e9cc1c8e3d27518"></a>
+
+## OffChain Tokyo x DeltaForesight｜日本円ステーブルコイン「JPYdf」が拓くJPY DeFiの実像
+
+- Record: `luma-crypto-B2jSNAxm5kVK4TB`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T09:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/lijb4dk9>
+
+### About the event
+
+*Please see below for English
+
+*Please note that the presentation will be done in Japanese. If you wish to attend the social mixer portion of the event, please arrive around 7:30pm.
+
+### ■OffChain Tokyo 10月 ミートアップ
+
+> 会場変更がありました:
+
+> WeWork KDX Toranomon（東京都港区虎ノ門1-10-5 KDX虎ノ門1丁目ビル 11F)
+
+12月のOffChain Tokyoは、暗号資産を担保に日本円との価値連動を目指すステーブルコイン「JPYdf」を借り入れられる分散型金融（DeFi）プロトコル「JPY DeFi」を開発するDeltaForesight株式会社を迎えてのミートアップです。当日は、代表取締役CEOの神藤優介氏に、JPY DeFiが目指す日本円ステーブルコインのあり方や今後の展望についてお聴きします。
+
+今回のミートアップはPundi X 様、 Bitcoin.com 様、OKJ 様のご支援によりお届けします！
+
+### 【イベントの流れ】
+
+- DeltaForesight株式会社の紹介
+- 質問タイム
+- 交流
+
+### 【イベント詳細】
+
+開催日: 2026年12月23日（水）
+
+時間: 18:30~20:30
+
+場所: WeWork KDX虎ノ門一丁目 11F ラウンジ
+
+住所: 東京都港区虎ノ門1-10-5 KDX虎ノ門1丁目ビル 11F
+
+参加費: 無料
+
+OffChain TokyoのTelegramグループに参加ください！
+
+皆さんにお会いできるのを楽しみにしてます！
+
+### ■ DeltaForesight について
+
+JPY DeFiは、暗号資産などを担保に、日本円との価値連動を目標とする暗号資産型ステーブルコイン「JPYdf」を借り入れられる分散型金融（DeFi）プロトコルです。DeltaForesightが設計・開発に携わり、2026年10月にEthereumメインネットで公開されました。
+
+### ■ ゲストスピーカー紹介
+
+神藤 優介 - 代表取締役
+
+明治大学在学中に公認会計士試験に全国1位で合格。有限責任監査法人トーマツで暗号資産交換業者等の監査に携わり、メルカリ・メルコインでは暗号資産交換業の登録取得やビットコイン取引サービスの立ち上げに従事。Animoca Brands JapanのCFO・バリデーター事業責任者を経て、DeltaForesight株式会社を創業。現在は、日本円との価値連動を目標とする暗号資産型ステーブルコイン「JPYdf」の基盤となるDeFiプロトコル「JPY DeFi」の設計・開発に携わる。日本暗号資産ビジネス協会（JCBA）税制検討部会幹事。
+
+### ■ スポンサー Pundi X について
+
+Pundi X（プンディエックス）は2017年より世界40カ国以上で活動しており、実際の店舗でブロックチェーン上の取引を行うことを可能にする世界初のPOSソリューションデバイス「XPOS」を開発。2024年より、AI時代のデータをブロックチェーンで公正に流通させるPundiAIプロジェクトを推進しています。
+
+### ■ スポンサー Bitcoin.comについて
+
+Bitcoin.com は メディアや教育コンテンツ、DeFiなどのサービスを提供する総合プラットフォームです。中でも提供しているウォレットは世界でもトップのユーザー数を誇り、web3に新しく流入するユーザーの多くが利用するウォレットとしても知られています。
+
+### ■ スポンサー OKJ について
+
+OKJは、オーケーコイン・ジャパン株式会社が運営する金融庁登録（関東財務局⻑ 第00020号）の国内暗号資産取引所です。
+
+グローバルなOK Groupとローカル運営チームによるジョイントベンチャーとして、グローバル基盤と日本市場に根ざした運営体制を融合し、法令準拠のもと暗号資産取引サービスを展開しています。
+
+創業以来の安心・安全、かつユーザー目線に立ったサービス提供の実現という方針を引き続き重視するとともに、更にグローバルレベルでのサービスをより幅広く、スピーディーに、かつお使い頂きやすい形で提供します。
+
+### ■ Web3 Tokyoについて
+
+Web3市場で、日本と世界をつなぐ新たな学びとビジネスの架け橋となる交流の機会や、グローバルカンファレンスの企画運営をしています。
+
+Web3 Tokyo 公式ページ:
+
+### ■ OffChain Tokyoについて
+
+現在、OffChain Socialの交流イベントは30カ国75都市で開催されており、Web3業界の成長とともにその開催地は増え続けています。イベントは定期的に開催され、時にはスピーカーを交え、時にはただ交流することを目的としています。日本でのOffChainはWeb3 Tokyo のコミュニティ創りとしての役割を果たしています。
+
+OffChain Social公式ページ：
+
+ご参加にあたっての注意事項:
+
+本イベントはWeb3に関心のある方を対象としています。飲食や配布物のみを目的とした参加はご遠慮ください。主催者の判断で、参加の取り消しや退場、今後の参加をお断り（BAN）する場合があります。趣旨をご理解のうえ、ご協力をお願いいたします。
+
+### ■OffChain Tokyo - December, 2026
+
+For this month's OffChain Tokyo, we are hosting a meetup with DeltaForesight, the team behind JPY DeFi, a decentralized finance protocol that lets users borrow JPYdf, a crypto-collateralized stablecoin designed to track the value of the Japanese yen. We will be joined by their CEO, Yusuke Jindo, to discuss JPY DeFi's vision for a yen-pegged stablecoin.
+
+This event is sponsored by PundiX, Bitcoin.com and OKCoin Japan.
+
+【Event Agenda】
+
+- Intro of DeltaForesight
+- QA Time
+- Web3 meet-up
+
+### 【Event Information】
+
+Date: 2026/12/23 Wed.
+
+Time: 6:30~8:30pm
+
+Place: WeWork KDX Toranomon
+
+Address: KDX Toranomon Ichome Building 11F, 1-10-5 Toranomon, Minato-ku, Tokyo
+
+No charge
+
+Join the OffChain Tokyo Telegram group!
+
+Looking forward to seeing you soon!
+
+### ■ About DeltaForesight
+
+JPY DeFi is a decentralized finance (DeFi) protocol that lets users borrow JPYdf, a crypto-asset-backed stablecoin designed to track the value of the Japanese yen, against crypto assets and other collateral. Designed and developed by DeltaForesight, it launched on the Ethereum mainnet in October 2026.
+
+### ■ About our Speaker
+
+Yusuke Shindo | CEO
+
+Jindo passed Japan's CPA exam while still a student at Meiji University, ranking first nationwide. He began his career at Deloitte Touche Tohmatsu LLC, where he audited crypto asset exchanges and other industry players. He later joined Mercari/Mercoin, where he worked on obtaining the company's crypto asset exchange license and launching its Bitcoin trading service. After serving as CFO and head of the validator business at Animoca Brands Japan, he founded DeltaForesight Inc. He now leads the design and development of JPY DeFi, the DeFi protocol underpinning JPYdf, a crypto-asset-backed stablecoin designed to track the value of the Japanese yen.
+
+He also serves as a committee member on the Tax Subcommittee of the Japan Crypto-Asset Business Association (JCBA).
+
+### ■ About our Sponsor - Pundi X
+
+Pundi X has been active in more than 40 countries since 2017 and developed "XPOS," the world's first POS solution device that enables blockchain-based transactions in physical retail stores.
+
+Since 2024, the company has been advancing the PundiAI project, which aims to ensure the fair distribution of data in the AI era through blockchain technology.
+
+### ■ About our Sponsor - Bitcoin.com
+
+Bitcoin.com provides media, educational contents and DeFi services. Their wallet ranks in the top for number of users and it is also well known to be used by many new web3 users.
+
+### ■ About our Sponsor - OKJ
+
+OKJ is a Japanese crypto asset exchange operated by OKCoin Japan Co, Ltd, registered with the Financial Services Agency of Japan (Kanto Local Finance Bureau Director-General Registration No. 00020).
+
+As a joint venture between the global OK Group and a local operating team, OKJ combines a global foundation with operations rooted in the Japanese market, providing crypto asset trading services in full compliance with Japanese laws and regulations.
+
+Since its founding, OKJ has prioritized safe, secure, and user-focused services, and continues to deliver global-level services more broadly, quickly, and conveniently.
+
+### ■ About Web3 Tokyo
+
+Web3 Tokyo bridges the gap between Japan and the global market in business and education through global conferences and opportunities for the community to meet and learn from each other.
+
+Web3 Tokyo Website:
+
+### ■ About OffChain Tokyo
+
+Currently, OffChain Social events are held in 75 cities in 30 countries, and the number of locations continues to grow as the Web3 space grows. Events are held regularly, sometimes with speakers and sometimes just to network. OffChain in Japan is providing the community aspect of Web3 Tokyo.
+
+OffChain Global Website:
+
+Important Notice for Participants
+
+This event is intended for individuals who have an interest in Web3. Recently, we have observed a small number of attendees joining solely for food or giveaways. Please refrain from participating for these purposes alone.
+
+At the organizer's discretion, those who do not align with the event's purpose may have their participation canceled, be asked to leave, or be banned from future events. We appreciate your understanding and cooperation.
+
+<a id="event-d0d009e46c83a00e"></a>
+
+## 홀리씨드 『땡스갓포비트코인』 북콘서트
+
+- Record: `luma-crypto-qf4MqA9BGo82CY2`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T10:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/73urxioy>
+
+### 크리스마스 시즌, 강승구 부대표님과 함께 책으로 마무리하는 2026년
+
+비트코인, 신앙, 그리고 돈에 대한 이야기 - 번역자 강승구 부대표가 직접 전합니다.
+
+### 1부
+
+책 설명 강의 사인회 & 단체사진
+
+### 2부 질의응답
+
+책을 읽고 난 뒤의 질문, 현장에서 직접 물어보세요
+
+추첨으로 사인 책 10권 선물합니다
+
+### 장소 및 일정
+
+> 비트코인 하우스 오리진
+
+>
+
+> 12월 23일 수요일
+
+>
+
+> 오후 7시 - 오후 9시
+
+### 기타 사항
+
+- ORIGIN X는 단순한 모임을 넘어 비트코인의 깊이 있는 교류를 지향합니다. 그만큼 한 분 한 분의 자리가 소중하게 운영되고 있습니다.
+- 이에 따라, 신청 후 별도의 취소 없이 불참하시는 분(No Show)은 향후 밋업 참가가 제한될 수 있습니다. (일정이 변경되시면 꼭 취소를 부탁드립니다)
+
+### 관련 링크
+
+- 오리진엑스 X: ORIGINxBTC
+- 비트코인 하우스 오리진: btchouse.kr
+- 시타델 디스코드 커뮤니티: citadel.sx
+
 <a id="event-99a24fbd5d14c0a5"></a>
 
 ## Tokyo Bitcoin Base 忘年会 — Sats & Cheers
@@ -17059,6 +18314,87 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/fcpapgt8>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-97d8e0614b9780ea"></a>
+
+## PokeDAO Dubai. Tokenizing Culture: Collectibles as an Alternative Asset Class
+
+- Record: `luma-crypto-1F7NONMukA2evo3`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-23T14:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/pokedao_dxb>
+
+### ℹ About
+
+While crypto markets go through cycles, Pokémon cards have steadily appreciated in value over the past 30 years, outperforming Bitcoin as an asset class.
+
+Yet Pokémon cards are rarely discussed as a serious investment category, even within the growing RWA sector.
+
+The latest Pokémon craze has fueled a new wave of speculation, bringing gacha (mystery packs containing Pokémon cards) into the mainstream.
+
+This presents a paradox: an asset class with a decades-long history of appreciation is still largely perceived as a vehicle for short-term speculation.
+
+- What makes Pokémon cards attractive as an alternative asset, and what's missing to bring more liquidity and institutional capital into the market?
+- Can collecting Pokémon cards become a natural entry point into onchain finance for millions of people who have never interacted with crypto?
+
+Join the Deadstock in Dubai to explore these questions, open some packs and meet fellow collectors.
+
+### Agenda
+
+- 6:30-7:30 PM: Guest arrival & networking
+- 7:30-8:00 PM: Panel discussion: Tokenizing Culture: Collectibles as an Alternative Asset Class
+- 8:00-9:00 PM: Networking & gacha experience
+
+### Speakers
+
+- Dominic Jang, Co-founder and Chief Business & Operations Officer @ Deadstock
+- Diigant Mahesh Trivedi, BD & Partnerships Lead - India & MENA @ Monad Foundation
+- Mohammad Shahbaz Alam, Sr. Developer Relations @ MetaMask
+- Moderator: Vaibhavv (Vali) Ali, Growth @ Minds by Animoca Brands, Head for CryptoMondays MENA, India and ASEAN
+
+### Host
+
+Deadstock is a collectibles platform that lets collectors acquire, hold, trade and redeem graded trading cards backed by professionally vaulted physical assets.
+
+Learn more at deadstock.gg.
+
+<a id="event-ff32ada0aaf06b49"></a>
+
+## Tech Community Meetup · Arizona Crypto & Blockchain Builders
+
+- Record: `luma-crypto-zsQr8B7xpOC4AaL`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-24T01:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/3jpdbyu2>
+
+### About the event
+
+The Emerging Tech Center hosts a Tech Community Meetup on Wednesday, December 23, 2026 for the Arizona crypto, Web3, and blockchain community. We're meeting in the Map Room at SaltFire Brewery Co Taphouse - a mid-month gathering to compare notes, show off what you shipped this year, and set the table for what's coming in 2027.
+
+No panels, no slide decks, no formal program. The evening is set aside for substantive conversation and new connections across the Arizona blockchain ecosystem. Builders deep in the weeds, operators between gigs, investors looking for the next thing, founders raising, students breaking in, and the merely curious all welcome.
+
+What's on the table:
+
+- What Arizona crypto and blockchain teams shipped in 2026
+- - Where the Phoenix and statewide Web3 ecosystem is heading in 2027
+- - Hiring, funding, collaboration, and partnership opportunities
+- - Honest talk about what worked this year and what did not
+
+### Event details
+
+When: Wednesday, December 23, 2026 from 6:00 to 9:00 PM MST
+
+Where: SaltFire Brewery Co Taphouse - Map Room, 530 W Broadway Rd, Tempe, AZ 85282
+
+Cost: Free, registration required
+
+Includes: Food and drinks
+
+Hosted by: Emerging Tech Center
+
+With support from: Stand With Crypto Arizona
 
 <a id="event-55c4f67bcf04fd7f"></a>
 
@@ -17101,6 +18437,244 @@ Even though it's very rare to see physical meetups in the crypto world, we, as a
 Anyone interested in cryptocurrency and blockchain world, meeting new people, different point of views and having fruitful conversations about the market is invited to #CryptoFriday
 
 #CryptoFriday every Friday on 19:00 at Altcointurk | Base, Kadıköy
+
+<a id="event-073768e4fb61546b"></a>
+
+## 【世界のお金】ハイパーインフレ国アルゼンチンの生活をレポート。円安の日本はアルゼンチンになるのか⁉︎ビットコインは必要とされるのかLT会
+
+- Record: `luma-crypto-xkrqClFCEEfirxV`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-26T04:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/vkkhw7a6>
+
+### About the event
+
+La descripción del evento en español está abajo!
+
+最近、日本も円安が辛いですよね.
+
+でも、このまま、円安が続いたら日本の生活はどうなるのか？想像したことはありますか？
+
+そんなあなたに、ハイパーインフレし続ける国、アルゼンチンの生活をお伝えします。
+
+・一日一食しかご飯が食べられない。
+
+・ある日突然銀行が閉鎖。預金が下ろせない。
+
+・大統領がオーストリア学派で中央銀行を壊すと主張
+
+・クレジットカード利用税、海外航空券利用税、税、税、税.
+
+これを知れば50年後、最悪の結果に辿り着いた日本の未来がわかるかも.？
+
+【ホスト 】
+
+とかげ大臣：
+
+アルゼンチン人🇦🇷と国際結婚をして、日本の常識を破壊された普通のサラリーマン。
+
+アルゼンチンを旅し、現地の生活とFIATの崩壊を見て、ビットコインも悪くないんじゃ？と思い始める。
+
+アルゼンチン🇦🇷妻:
+
+職業:アルゼンチン人
+
+2020年のコロナショックで、地元がギャングに襲撃されるのを見て、祖国に絶望。夢だった日本に逃げてきて労働する一般人。
+
+なお、一般人だが、給料日には闇両替商でドルに交換するくらいにはサバイバルな環境で育つ。
+
+🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷
+
+【アルゼンチンって？】
+
+・100年前は世界TOP10に入る金持ち国家
+
+・南米でも屈指の技術国家だった(ノーベル賞受賞者南米最多)が衰退
+
+・バラマキ政策でハイパーインフレを起こし、歴史上破産が9回
+
+・銀行が凍結され、預け資産が減らされることがあった
+
+・現在、1日に1回しか食事ができない人が約10%
+
+【このイベントで質問できること】
+
+・ミレイって中央銀行を閉鎖するって言ってたけどどうなったの？
+
+・ミレイって次の選挙勝てるの？
+
+・ペソってずっとインフレしてるけど、現地の人はどうやって貯金してるの？
+
+・アルゼンチン人は今の日本円を信用してるの？
+
+【詳細】
+
+日本では、ビットコインは「ギークのおもちゃか投機」と言われます。しかし、近年日本円は価値の毀損が進んでおり、円安も著しい状況です。
+
+では、FIATが何も信頼できない国では、どんなことが起こるのでしょうか？その例となるアルゼンチンの生活に触れながら、日本の未来も考えてみませんか？その時あなたは本当にビットコインがおもちゃだと言えますか？
+
+アルゼンチンは、人口4,600万人・GDP世界24位の、決して弱小国ではありません。かつては世界有数の金持ち国でした。
+
+それが今、通貨はペソは対円で価値が99.5%消え、貧民街は拡大し、国民の3人に1人が貧困ラインの下で暮らしています。
+
+本会では、実際にアルゼンチンを見てきた主催者が、通貨が壊れた世界で待っているものをルポ形式で共有します。そのうえで、ビットコインに本当に存在意義はあるのかを、参加者のみなさんと一緒に議論します。
+
+【一緒に考えたい問い 】
+
+給料は、ペソとビットコインのどちらでもらいたいですか？
+
+ドルで十分ではないのか？
+
+日本は、アルゼンチンになるのか？
+
+*後半の交流＆議論タイムで話をしましょう！
+
+【プログラム 】
+
+13:00　投票「アルゼンチン人なら給料はペソとビットコイン、どちらでもらいたいですか」
+
+13:05　LT:「僕が見てきたアルゼンチン　〜 通貨が壊れると未来が壊れる〜」
+
+13:20 クイズ　アルゼンチン
+
+君は理不尽なアルゼンチン社会を生き残れるか
+
+13:30 マテ茶休憩タイム
+
+(マテを持参してくれたら茶葉分けます)
+
+14:00　再投票とディスカッション 　　　　「ドルで十分か」「日本はアルゼンチンになるか」「ビットコインはドルに勝るか？」
+
+15:00 アルゼンチン人に質問してみよう会
+
+16:00 交流会
+
+17:00　終了予定
+
+こんな人におすすめ
+
+・なんかこのままだと、日本ってアルゼンチンみたいになるんじゃないの？と思ってるが、周囲に話すと誰も真面目に受け取ってくれず、腐ってるあなた。
+
+・普段Xでしか話せないテーマについてリアルで議論したい人 ・ビットコインは本当に必要なのか、疑ってみたいあなた。
+
+・海外移住に興味があるけど、実際アルゼンチンって住み心地どうなんだろうって思ってるあなた。
+
+・スペイン語に興味があるあなた。
+
+定員：約20〜30名
+
+Japón también está sufriendo por la depreciación del yen..
+
+Pero ¿alguna vez te pusiste a pensar qué pasaría con la vida en Japón si el yen sigue perdiendo valor a este ritmo?
+
+Para eso, te queremos mostrar cómo es vivir en un país que lleva décadas conviviendo con la inflación y la hiperinflación: Argentina.
+
+- Hay personas que solo pueden permitirse comer una vez al día.
+- Un día, de repente, los bancos cierran y no podés retirar tus propios ahorros.
+- El presidente es un economista de la escuela austríaca que propone eliminar el Banco Central.
+- Impuestos por usar tarjetas de crédito, impuestos por comprar pasajes internacionales, impuestos, impuestos e impuestos..
+
+¿Y si conocer esta realidad te permitiera imaginar cómo podría ser Japón dentro de 50 años, en el peor de los escenarios?
+
+🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷
+
+¿Qué es Argentina?
+
+- Hace 100 años, estaba entre los diez países más ricos del mundo.
+- Fue uno de los países tecnológicamente más avanzados de Sudamérica y tiene la mayor cantidad de premios Nobel de la región, pero terminó entrando en una larga decadencia.
+- Las políticas de gasto público descontrolado contribuyeron a generar hiperinflación. El país ha caído en default en nueve ocasiones a lo largo de su historia.
+- Hubo corralitos bancarios y situaciones en las que los ahorros de los ciudadanos quedaron congelados o sufrieron fuertes pérdidas.
+- Actualmente, alrededor del 10 % de la población solo puede permitirse comer una vez al día.
+
+¿Qué vas a poder preguntar en este evento?
+
+- Milei decía que iba a cerrar el Banco Central. ¿Qué pasó finalmente?
+- ¿Milei tiene posibilidades de ganar las próximas elecciones?
+- El peso no para de perder valor. ¿Cómo hacen los argentinos para ahorrar?
+- ¿Los argentinos todavía confían en el yen japonés?
+
+Información sobre el evento
+
+En Japón, Bitcoin todavía suele considerarse un juguete para geeks o un simple instrumento de especulación.
+
+Sin embargo, en los últimos años el yen japonés viene perdiendo poder adquisitivo y se ha depreciado considerablemente frente a otras monedas.
+
+Entonces, ¿qué sucede en un país donde ya nadie confía en su moneda FIAT?
+
+Te invitamos a conocer la vida cotidiana en Argentina, uno de los ejemplos más representativos de esta realidad, y a reflexionar juntos sobre el futuro de Japón.
+
+Después de conocer esta realidad, ¿vas a seguir pensando que Bitcoin es solamente un juguete?
+
+Argentina tiene una población de aproximadamente 46 millones de habitantes y ocupa el puesto 24 en el ranking mundial de economías por PBI. No es precisamente un país insignificante. De hecho, alguna vez estuvo entre los países más ricos del mundo.
+
+Hoy, sin embargo, el peso ha perdido aproximadamente el 99,5 % de su valor frente al yen japonés, las villas miseria siguen creciendo y uno de cada tres argentinos vive por debajo de la línea de pobreza.
+
+En este encuentro, uno de los organizadores, que ha viajado por Argentina y conocido de primera mano su realidad, compartirá sus experiencias en formato de crónica: cómo es vivir en un mundo donde la moneda se ha destruido.
+
+A partir de ahí, debatiremos entre todos si Bitcoin realmente tiene una razón de existir.
+
+Algunas preguntas para debatir
+
+- Si fueras argentino, ¿preferirías cobrar tu sueldo en pesos o en Bitcoin?
+- ¿Acaso no alcanza con tener dólares?
+- ¿Japón podría convertirse en Argentina?
+
+¡Hablemos de estos temas durante el espacio de intercambio y debate!
+
+Los anfitriones
+
+Tokage Daijin (とかげ大臣)
+
+Un oficinista japonés común y corriente, casado con una argentina, que le hizo cuestionar y destruir muchas de las ideas que tenía sobre Japón.
+
+Después de viajar por Argentina y conocer de cerca la vida cotidiana y el deterioro de su moneda, empezó a pensar que quizás Bitcoin no sea una idea tan mala..
+
+Mi esposa argentina 🇦🇷
+
+Durante la crisis del COVID de 2020, vio cómo las bandas criminales atacaban su ciudad natal. Desilusionada con su país, decidió cumplir su sueño de venir a Japón y empezar a trabajar acá.
+
+Una persona común y corriente, aunque criada en un entorno donde cambiar el sueldo a dólares en el mercado informal el mismo día de cobro era parte de la supervivencia cotidiana.
+
+Programa
+
+13:00 - Votación inicial:
+
+«Si fueras argentino, ¿preferirías cobrar tu sueldo en pesos o en Bitcoin?»
+
+13:05 - Charla breve (LT):
+
+«La Argentina que conocí: cuando se destruye la moneda, también se destruye el futuro».
+
+13:20 - Quiz sobre Argentina:
+
+¿Podrías sobrevivir a las absurdidades de la sociedad argentina?
+
+13:30 - Pausa para tomar mate
+
+(Si traés yerba mate, ¡te compartimos un poco!)
+
+14:00 - Segunda votación y debate:
+
+- ¿Alcanza con el dólar?
+- ¿Japón podría convertirse en Argentina?
+- ¿Bitcoin puede ser mejor alternativa que el dólar?
+
+15:00 - ¡Preguntale lo que quieras a una argentina!
+
+16:00 - Espacio de intercambio y networking.
+
+17:00 - Fin del evento.
+
+¿A quiénes les recomendamos este evento?
+
+- A quienes sienten que Japón podría terminar convirtiéndose en Argentina, pero cuando intentan hablar del tema con otras personas, nadie los toma en serio y terminan frustrados.
+- A quienes quieren debatir en persona sobre temas que normalmente solo pueden discutir en X (Twitter).
+- A quienes se preguntan si Bitcoin realmente es necesario y quieren poner a prueba esa idea.
+- A quienes tienen interés en emigrar al extranjero y quieren saber cómo es realmente vivir en Argentina.
+- A quienes tienen interés en el idioma español.
+
+Cupo limitado: aproximadamente 20-30 personas.
 
 <a id="event-0d0a4309b28225c3"></a>
 
@@ -17198,6 +18772,79 @@ JapanOrbs
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b0af6f950687a4a7"></a>
+
+## Hyperliquid & Pádel BCN · presented by Borsa
+
+- Record: `luma-crypto-lsHHBpKwHBcTIQQ`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-27T08:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/9bqrg8bi>
+
+### Torneo de pádel de la comunidad de Hyperliquid en español
+
+> Domingo 27 de diciembre - 10:00 a 14:00 - Pàdel Indoor L'Hospitalet (Barcelona)
+
+>
+
+> Cerramos el año juntando a la comunidad de Hyperliquid en la pista. Juegas, picas algo, conoces a gente que sigue Hyperliquid como tú y te llevas camiseta.
+
+### Cómo funciona
+
+Es un Americano: las parejas cambian en cada partido y cada uno suma sus puntos, así que acabas jugando con todos. Al final, las dos mejores parejas se juegan la final "rey de la pista".
+
+### Para quién
+
+Para todos los niveles. Al apuntarte nos dices tu nivel y montamos grupos parejos, para que nadie se pase 3 horas perdiendo 6-0. ¿No juegas? Vente igualmente: hay sitio para quien solo quiera ver, tomar algo, conocer gente y/o recolectar merch.
+
+### Horario
+
+10:00 - Registro y grupos
+
+10:15 - Bienvenida
+
+10:20 - Americano (rondas de 20 min)
+
+12:45 - Final "rey de la pista"
+
+13:15 - Premios, foto de grupo y comida
+
+### Qué te llevas
+
+- Pack de bienvenida, cortesía de Borsa
+- Camisetas de la comunidad, cortesía de Markets y PiP
+- Trofeo y premios para la pareja ganadora
+- Comida y bebida durante el torneo
+
+### Sponsors
+
+Borsa: terminal de trading sin custodia sobre Hyperliquid. La final se juega en la Pista Borsa.
+
+Valantis: el protocolo detrás de stHYPE. Pone nombre a la Pista Valantis.
+
+Pear Protocol: trading long-short sobre Hyperliquid. Pone nombre a la Pista Pear.
+
+Gracias por apoyar a la comunidad.
+
+### Dónde
+
+Pàdel Indoor L'Hospitalet - C/ Cobalt 85, 08907 L'Hospitalet de Llobregat Pistas cubiertas (da igual si llueve), cafetería y parking gratuito.
+
+### Qué traer
+
+Ropa de deporte.
+
+Gratis. Plazas limitadas: 40 en total, entre quienes juegan y quienes vienen a ver. Las inscripciones se aprueban a mano. Si se llena, te apuntamos en la lista de espera.
+
+Organiza Hyperliquid en Español en colaboración con GoldenPR. Es un evento comunitario e independiente, no un evento oficial de Hyperliquid Labs. Cada participante juega bajo su propia responsabilidad.
+
+¡Os esperamos en la pista!
+
+English
+
+Perps & Pádel BCN: a community padel tournament Sunday, December 27 - 10:00-14:00 - Pàdel Indoor L'Hospitalet (Barcelona) An "Americano" (partners rotate every match) with a "king of the court" final, followed by food, prizes and networking with the Spanish-speaking Hyperliquid community. All levels welcome, and you can also come just to watch and meet people. Free, limited spots, registration on Luma (manual approval). Community-run and independent, not an official Hyperliquid Labs event.
+
 <a id="event-8fc9383c2e52826e"></a>
 
 ## Bitcoin Indonesia Community Meetup Bandung Barat 27 Desember 2026
@@ -17222,6 +18869,61 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9ba4d68ce8147aa4"></a>
+
+## 2026 OnCoin 台灣官方發布晚宴
+
+- Record: `luma-crypto-dm2YQfP2kxd58Je`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-28T10:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/eiacxjou>
+
+### About the event
+
+⫷ 2026 OnCoin 台灣官方品牌發布晚宴｜今晚，我們一起 ON ⫸
+
+當 Web3 內容生態遇見頂尖娛樂巨星，一場點燃台北夜空的跨界盛會即將登場！
+
+OnCoin 作為整合「即時新聞、影音直播、創作者網絡與社群傳播」的次世代 Web3 生態平台，目前全球已匯聚超過 300,000+ 平台用戶與 100,000+ 創作者網絡。繼邀請國際足球巨星小羅（Ronaldinho）擔任品牌大使、並於 TOKEN2049、Coinfest Asia 等國際展會引爆話題後，OnCoin 正式登陸台灣！
+
+我們誠摯邀請您於 12 月 28 日夜晚，蒞臨五星級「台北君悅酒店」，與超過 150 位 Web3 產業領袖、知名 KOL、媒體夥伴及社群成員齊聚一堂。
+
+當晚不僅將揭曉 OnCoin 的生態佈局與未來願景，更重磅邀請台灣綜藝天王「吳宗憲」親臨現場站台獻唱，搭配精緻美饌佳釀與多輪豪華抽獎，為您打造一場兼具產業深度與感官震撼的年度壓軸派對！
+
+【活動亮點】
+
+- 綜藝天王「吳宗憲」重磅站台：台灣本土綜藝天王吳宗憲將親臨發佈會現場！不僅帶來精彩致詞與互動，更將現場獻唱、親自為幸運嘉賓抽出豪華獎項！
+- 揭秘 OnCoin 生態藍圖・搶佔流量新紅利： 由 OnCoin 核心團隊親自主講，深度解析如何透過「即時資訊 × 直播互動 × AI 創作者生態」打造從內容曝光到用戶互動的持續增長閉環，帶您掌握最新市場契機。
+- 五星級交流酒會・150+ 頂尖人脈連結： 現場備有精緻自助餐食與微醺酒水，讓您與交易所代表、投資機構、知名 KOL及媒體朋友零距離對談、拓展商務合作。
+- 三重幸運大抽獎：入場即贈早鳥迎賓小禮並獲得抽獎資格！
+- 紅毯星光大道・專屬攝影留念： 現場設有紅毯拍照區，由專業攝影師捕捉最耀眼的社交瞬間。
+
+【活動資訊】
+
+- 時間：2026 年 12 月 28 日（一）18:30 - 21:30（18:30 開放嘉賓報到）
+- 地點：台北君悅酒店｜君寓一廳（台北市信義區松壽路 2 號）
+- 與會人士：Web3 產業嘉賓、KOL、合作夥伴、媒體及 OnCoin 社群成員
+
+【發佈會流程】
+
+- 18:30 - 19:10｜星光報到、迎賓小禮發放、紅毯拍照 & 餐酒自由交流
+- 19:10 - 19:20｜震撼開場 & 貴賓介紹
+- 19:20 - 19:40｜巨星時刻：綜藝天王吳宗憲致詞、經典金曲獻唱 & 抽出幸運獎項
+- 19:40 - 20:00｜OnCoin 品牌發布：核心生態佈局與未來願景揭曉
+- 20:00 - 21:30｜產業自由交流酒會（穿插豪華抽獎）
+- 21:30｜活動圓滿落幕
+
+【報名須知與溫馨提醒】
+
+- 本活動採報名審核制，因席次有限，提交報名後請靜待主辦單位審核通知。
+- 報到時請出示 Luma 報名 QR Code 掃描入場，並領取迎賓小禮及抽獎券。
+- 建議著 Smart Casual（時尚休閒）或正式商務服裝出席，現場將有專業攝影師進行紅毯與花絮拍攝。
+
+### OnCoin
+
+OnCoin 是一個結合「即時資訊、影音直播、創作者網絡與全球社群分發」的 Web3 綜合內容生態平台，內容涵蓋加密貨幣市場趨勢、項目深度解讀，並延伸至股票、遊戲與體育等多元領域。透過獨創的 AI 驅動創作者生態（OnCoin Bot）與即時直播互動機制，OnCoin 為內容創作者與品牌方建立高效的流量增長閉環。目前平台已累積超過 300,000+ 用戶與 100,000+ 創作者網絡，不僅積極佈局 TOKEN2049、Coinfest Asia 等國際區塊鏈展會，更重磅邀請全球擁有 1.8 億粉絲的足球巨星羅納爾迪尼奧（Ronaldinho）出任品牌大使，持續擴大 Web3 跨界影響力。
+
 <a id="event-d29024ef6c77cfaf"></a>
 
 ## CryptoMondays NYC - The Quantum Threats & Solutions
@@ -17234,6 +18936,116 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4e7105ee3f1f0f32"></a>
+
+## 冬は強気につくってかせご：AIと始めるビットコインアプリ開発超入門講座
+
+- Record: `luma-crypto-mQHzGiN0QdqmwO7`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-29T04:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/ykn26ta6>
+
+### About the event
+
+ビットコインとLightningの仕組みを基礎から学び、AIと一緒に実際に動くアプリを作る3時間の講座です。
+
+ブロックチェーン、鍵とアドレス、トランザクション、チャネル、invoiceといった技術の基本を押さえたうえで、手元のテスト環境でノードを動かし、AIに指示を出して決済アプリを作るところまで進みます。
+
+本物のビットコインは使いません。すべてテスト用のネットワークで行います。
+
+■ 今回作るアプリ
+
+① カフェのLightningレジ（ハンズオン①） カフェのメニューを、Lightningで買えるレジです。 BTCPay Serverを手元のテスト環境（regtest）につなぎ、メニューを選ぶ → QRで払う → 注文完了、までを作ります。
+
+② Lightningお年玉（ハンズオン②）
+
+ポチ袋を選んで5回たたくと金額が決まる、ゲーム風のお年玉アプリです。
+
+LNbitsを使い、受け取る側がQRを読んでsatsを引き出す「配る」仕組み（LNURL-withdraw）を体験します。
+
+■ 日時・会場
+
+2026年12月29日（火）13:00〜16:00
+
+Tokyo Bitcoin Base
+
+定員：15名／参加費：無料
+
+■ プログラム（目安）
+
+13:00　オープニング
+
+13:10　Bitcoin・Lightning超概要
+
+13:35　ハンズオン①：Polar（regtest）でノードを動かし、AIとLightningレジを作る
+
+14:35　開発に使うソフトウェア紹介
+
+14:55　休憩
+
+15:00　ハンズオン②：LNbitsでお年玉アプリを作る（時間に余裕があればテストネット へ）
+
+15:30　アプリ開発の実例と、本格的な開発へ
+
+15:45　まとめと次の一歩
+
+16:00　終了（その後は任意で交流・各自の開発）
+
+■ こんな方に向いています
+
+・エンジニアとしてサービス開発の経験があり、Bitcoinアプリに興味を持った方
+
+・個人開発でバイブコーディングをしていて、Bitcoin決済の導入を試したい方
+
+・プログラミングを勉強し始めたばかりのエンジニア初学者の方
+
+・研究や勉強、趣味でBitcoinを学びたい方
+
+■ 向いていない方
+
+・すでにBitcoinのアプリやサービスを作ったことがある方
+
+・Bitcoinについての基礎的な知識をすでにお持ちの方 （前半は基礎の解説が中心のため、退屈に感じる可能性があります）
+
+■ 持ち物・事前準備
+
+・ノートPC（Mac / Windows / Linux。メモリ16GB以上を推奨）
+
+・Docker Desktop と Polar を、できれば事前にインストールしてきてください
+
+・AIのコーディングツール（Claude Code など、ターミナルでファイルを操作できるもの）
+
+・スマートフォン（ハンズオン②の後半でウォレットを使う場合）
+
+■ ご注意
+
+・今回はお試しの開催です。内容が多いため、今後はパートを分けて別日に開催する可能性があります。
+
+・ハンズオンには時間の制限があります。環境の準備が間に合わない場合は、講師の画面を見ていただく形になることがあります。
+
+■ 講師
+
+押川 拓夢（日本ビットコイン産業株式会社 エンジニア）
+
+X：@Oskwtkm
+
+■ スライドの一部をご紹介
+
+### Event details
+
+Date: Dec 29, 2026, 13:00 (Asia/Tokyo)
+
+Venue: Tokyo Bitcoin Base
+
+Hosts: wokashi, Tokyo Bitcoin Base, ichinaka
+
+Organised by: Tokyo Bitcoin Base (T₿B)
+
+Tickets: Free
+
+Registration: open
+
 <a id="event-4ec50413d9b1b1cb"></a>
 
 ## The Solana Ecosystem Call \| December
@@ -17245,6 +19057,263 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/0j8gx7i1>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-83feee7461e4e01f"></a>
+
+## BUZOKU \| AI & Crypto Meetup
+
+- Record: `luma-crypto-JYNZcXILBBRpuFO`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-30T18:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/1c71d2x0>
+
+### About the event
+
+Meetup | Web3 and AI | Barcelona
+
+Join us in Sant Gervasi for Buzoku, a bi monthly casual meetup for people building in Web3, AI, and digital systems.
+
+What started as a Web3 focused group is now expanding to include AI builders as well.
+
+The format
+
+- No panels
+- No presentations
+- No agenda
+
+We meet at a bar, grab a drink, and talk.
+
+That is it.
+
+Who comes
+
+A mix of:
+
+- Engineers and technical builders
+- Founders and operators
+- Investors and traders
+- Designers and curious minds
+
+Working across:
+
+- Crypto, Web3, and digital assets
+- AI, agents, and applied machine learning
+
+You do not need to be working at the intersection. If you are deep in either space, you will find your people here.
+
+We are also very interested in where AI and crypto meet, including agentic systems, automated finance, and new coordination models.
+
+### What to expect
+
+- Real conversations about what people are actually building
+- War stories, ideas, experiments, and lessons learned
+- A relaxed environment where you can meet people naturally
+
+No pressure to pitch. No structured talks. Just good people and good discussions.
+
+Why join
+
+- Meet high quality builders in Barcelona
+- Exchange ideas without the noise of formal events
+- Find collaborators, hires, or new opportunities
+
+Drinks on us, both alcoholic and non alcoholic
+
+We try to keep the group high signal. If you are actively building or deeply involved in AI or crypto, you will get the most out of it.
+
+<a id="event-2d071872e84b5cd9"></a>
+
+## New Year's Eve · A Year in Review · Arizona Crypto & Emerging Tech
+
+- Record: `luma-crypto-oGoTOLeRMNswBFe`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-01T01:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/6pligiz2>
+
+### About the event
+
+The Emerging Tech Center and Stand With Crypto Arizona are hosting an early New Year's Eve event on Thursday, December 31, 2026, 6:00 to 9:00 PM MST at Orchard Tavern (Lion's Den room) in Phoenix. A Year in Review is a proper send-off for 2026, timed early enough to toast, reflect, and still make your late-night plans across the Valley.
+
+The evening is built around a short, honest look back at what the Arizona crypto, Web3, and emerging-tech community actually did this year: the builds, the policy wins and losses, the door knocking, the phone banks, the Casa Grande drives, the CryptoMondays, the people. A room full of the humans who made 2026 what it was, with food and drinks on us.
+
+### What to expect
+
+- A short Arizona crypto year-in-review (10 minutes, honest, not a victory lap)
+- - Dinner service and full bar from 6:00 PM
+- - Toasts from community members who want to grab the mic
+- - The last community touchpoint of 2026 for the Arizona ecosystem
+
+### Event details
+
+When: Thursday, December 31, 2026 from 6:00 to 9:00 PM MST
+
+Where: Orchard Tavern - Lion's Den room, 7100 N 12th St Bldg One, Phoenix, AZ 85020
+
+Cost: Free, registration required
+
+Includes: Food and drinks
+
+Hosted by: Emerging Tech Center
+
+With support from: Stand With Crypto Arizona
+
+<a id="event-55ff12682fbc3c24"></a>
+
+## Bitcoin Birthday Party
+
+- Record: `luma-crypto-7TcC4oK6DkNw1oT`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-03T21:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/z2v67qzo>
+
+### Bitcoin turns 18 this year!
+
+Join us at DCTRL, 328 West Hastings, for an afternoon of celebrations!
+
+### Schedule
+
+- 2:00pm - Doors Open
+- 2:30pm - Bitcoin Sermon
+- 2pm - Bitcoin Expo
+- 4pm - Panel discussion on Bitcoin cryptographic security
+- 5pm - DJ & Party
+
+### Food & Drinks
+
+DCTRL will provide drinks! Alcohol will be an additional charge.
+
+This event is a potluck style: please bring an appetizer, main dish, dessert, or snack to share with others!
+
+### Event details
+
+Date: Jan 3, 2027, 13:00 (America/Vancouver)
+
+Venue: DCTRL
+
+Hosts: Leo, DCTRL, Tangle
+
+Organised by: Vancouver Bitcoin
+
+Tickets: Free
+
+Registration: open
+
+<a id="event-026b13dc95d983bc"></a>
+
+## CryptoMondays Phoenix \| Welcome 2027
+
+- Record: `luma-crypto-DC2k0gscBX9NEZl`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-05T01:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/krhnt038>
+
+### About the event
+
+Join CryptoMondays Phoenix as we kick off 2027 with Arizona's crypto, Bitcoin, blockchain and emerging technology community.
+
+We're bringing our local affiliated organizations together to share what's ahead in 2027, highlight upcoming events and explore opportunities to get involved.
+
+What's happening this month?
+
+- BitAgents Scottsdale: An exciting announcement about Q1 2027!
+- Stand With Crypto Arizona: A preview of Q1 events and opportunities to get involved.
+- Arizona's emerging technology community: Updates from our local affiliated groups, upcoming events and community initiatives.
+
+No keynote.
+
+No panel.
+
+No pitch.
+
+Just community.
+
+Whether you're a builder, founder, investor, educator, industry professional or simply crypto-curious, come celebrate the new year with us.
+
+Thank you to our sponsors, Stand With Crypto and BitAgents Scottsdale, for supporting our local community.
+
+Let's make 2027 a great year for Arizona!
+
+<a id="event-df0473db642ff444"></a>
+
+## CryptoMondays Vegas • CES Week Kickoff
+
+- Record: `luma-crypto-5qJBCkK6Z9LpACt`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-05T02:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/8cncaxcm>
+
+### About the event
+
+Where crypto meets Las Vegas tech on the Monday of CES week.
+
+Kick off CES week in Las Vegas with CryptoMondays Vegas, a casual evening of crypto intros, live demos, open Q&A, and networking. It's the Monday of CES week (CES 2027 runs Jan 6-9 in Las Vegas), and tech visitors in town for CES are welcome to join the local Bitcoin and crypto community.
+
+### What to Expect
+
+- Live Demo: Watch project demos and explore how crypto, AI, and emerging tech intersect.
+- Founder Spotlight: Hear directly from builders about their vision, products, and tech stack.
+- Interactive Q&A: Get answers directly from presenters and community members on crypto basics, protocols, and tools.
+
+### Who Should Attend?
+
+- Founders & Builders: Network, scout talent, or pitch new ideas to peers.
+- Investors & VCs: Scout early-stage projects at the intersection of crypto, AI, and emerging tech.
+- CES Visitors & Conference Attendees: Kick off CES week with a high-signal side event.
+- Crypto & Tech Curious: Explore emerging Web3 technologies in a welcoming, casual environment.
+
+### Event Details
+
+- Date: Monday, January 4, 2027
+- Time: 6:30 PM - 8:00 PM PT
+- Location: Hop Nuts Brewing - 1120 S Main St #150, Las Vegas, NV 89104 (Arts District)
+- Admission: Free / Open Casual Event
+
+Host & Contact Information
+
+- Host: Alberto De Pablo
+- Email: Alberto@CryptoMondays.io
+- Website: cryptomondays.vegas
+- Socials: LinkedIn | X (@cryptomonvegas)
+
+Interested in speaking or sponsoring a future CryptoMondays event? Fill out the contact form on our website to connect with the team.
+
+Disclaimer & Disclosure
+
+- Not Financial Advice (NFA): Conversations, demos, and opinions shared during this event are strictly for educational and networking purposes. Nothing should be construed as financial, investment, or legal advice. Always DYOR.
+- Independent Event: This meetup is independently organized by CryptoMondays Vegas. We are not affiliated with, sponsored by, or officially endorsed by Hop Nuts Brewing or any other venue.
+
+<a id="event-f53b027234276d2e"></a>
+
+## AI & Quantum After Dark
+
+- Record: `luma-crypto-is1siXVqMubRnxe`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-07T02:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/deit7h0j>
+
+### About the event
+
+PQC Chain Global Launch - Agentic AI Safety Net VIP Reception
+
+Join us for an exclusive evening during CES 2027 in Las Vegas as we unveil PQC Chain, a next-generation post-quantum blockchain designed to provide a secure, verifiable trust infrastructure for agentic AI.
+
+Connect with investors, AI experts, Web3 innovators, entrepreneurs, technology executives and media representatives. Explore the future of AI safety, quantum-resistant security and decentralized trust while enjoying music, wine, delicious food, fresh fruits and desserts.
+
+Date: Wednesday, January 6, 2027
+
+Time: 6:30-9:30 PM PST
+
+Location: Las Vegas, just a 10-minute ride from the Convention Center. Register to receive the address.
+
+Admission: Complimentary with advance registration.
+
+Limited to 100 guests. Reserve your spot today and be part of the future of trusted AI.
 
 <a id="event-bd7204b7c2aa9a19"></a>
 
@@ -17306,6 +19375,189 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6c8e6ea08cd76ffe"></a>
+
+## From Red Flags to Reporting: Suspicious Transactions in Digital Assets
+
+- Record: `luma-crypto-eBZYYRosOfIGuYF`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-12T06:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/35m0u6r2>
+
+### About the event
+
+When a wallet transfer raises a red flag, how does a compliance team decide whether to escalate it? What details make a Suspicious Transaction Report (STR) useful to investigators?
+
+Join the Digital Assets Association (DAA) for a presentation by the Singapore Police Force (SPF) on the role of STRs in combating money laundering and terrorism financing, with insights from reports filed by digital payment token service providers.
+
+In the panel discussion Building a Safer and More Secure Digital Asset Ecosystem, Daniel Lee will moderate a conversation with Desmond Chia and Glen Chee on how digital asset firms assess unusual transaction patterns, document their decisions and explain the grounds for suspicion when filing an STR.
+
+After the panel, join fellow compliance, risk and operations professionals for networking and refreshments.
+
+### Speakers and Moderator
+
+- SPF Speaker - Summer Cheng, Suspicious Transaction Reporting Officer, Singapore Police Force
+- Panellist - Desmond Chia, Director of Digital Assets (Anti-Money Laundering), MetaComp
+- Panellist - Glen Chee, Head of Compliance & Money Laundering Reporting Officer, Coinhako
+- Moderator - Daniel Lee, CEO, Cactus Custody
+
+### Programme (SGT)
+
+- 2:30 PM - Registration
+- 3:00 PM - Opening Address
+- 3:10 PM - Singapore Police Force Presentation
+- 3:45 PM - Panel Discussion - Building a Safer and More Secure Digital Asset Ecosystem
+- 4:30 PM - Networking and Refreshments
+- 5:00 PM - Close
+
+<a id="event-95ed8c4063c97fb8"></a>
+
+## Taco Tech Tuesday: Lovable Edition 🌮🤖 ❤️
+
+- Record: `luma-crypto-AJxgSec5hCADmZB`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-12T22:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/1fn0eg53>
+
+### About the event
+
+Taco Tech Tuesday: Lovable Buildathon Featuring: NEAR and Build City
+
+One evening. One idea. Ship something real.
+
+Join us at The Wilson for a hands-on buildathon with Lovable, NEAR, and Build City. Team up, build live, and demo what you shipped, all in a single night.
+
+Builders, founders, developers, students, and creators welcome. All levels. No prior Lovable experience needed. Bring a laptop and an idea.
+
+- Tuesday, January 12, 2027 - 5:00 to 9:00 PM ET
+- The Wilson, New York City
+- Free - 18+ - 50 builders
+- Open bar hosted with Build City
+
+Lovable Credits
+
+100 Lovable credits will be provided to every registered builder.
+
+### Schedule
+
+5:00 PM, Doors and Check-In
+
+Arrive, check in, meet the room, and start forming teams. Solo builders welcome, teams of up to 4.
+
+5:15 PM, Kickoff
+
+Welcome from Taco Tech Tuesday, NEAR, Lovable, and Build City, plus build rules, judging criteria, and demo format.
+
+5:25 PM, Idea Lock
+
+Lock your idea in one sentence: who it is for, what it does, and why it matters. Need a teammate? We will match you.
+
+5:40 PM, Build
+
+Build live with Lovable from idea to working project. Mentors circulate to unblock scope, product, and demo readiness.
+
+7:10 PM, Submission Freeze
+
+Submit your project name, one-line description, team members, and demo link.
+
+7:15 PM, Live Demos
+
+Demo live to the room and judges. Working product, not slides.
+
+7:45 PM, Judging and Networking
+
+Judges deliberate while you network with builders, partners, and sponsors.
+
+7:55 PM, Winners
+
+Winners announced and judging certificates presented.
+
+8:00 to 9:00 PM, Open Networking
+
+Stay, connect, and plan your next build with the community.
+
+Judges
+
+3 judges from Build City
+
+NEAR AI/ NEAR Legion
+
+NEAR AI Cloud is private AI inference you can verify: open-weight models run inside hardware-secured trusted execution environments (TEEs) built on Intel and NVIDIA confidential computing. Every response is signed inside the enclave and backed by a hardware attestation, so you can check what served your prompt instead of trusting a policy promise.
+
+Lovable, Build Tool Partner
+
+Lovable is an AI-powered platform that lets you go from idea to working app fast, using natural language to create, iterate, and ship.
+
+Build City, Venue Sponsor
+
+Build City is a New York builder community bringing builders together in person to build, demo, and connect. Venue sponsor at The Wilson, hosting the room with open bar.
+
+Taco Tech Tuesday, Host
+
+Taco Tech Tuesday is a Web3 and tech event series founded in March 2022, with a community of over 10,000 members, monthly in New York City and at major conferences including sold-out editions at ETHDenver and Consensus Miami. The taco never leaves.
+
+WristKey Global Solutions, Organizer
+
+WristKey Global Solutions is building a self-custodial software wallet and merchant payments rail, with scoped agent delegation where users set caps, allowlists, and expiry.
+
+Interested in sponsoring, contributing to the prize pool, or becoming a long-term partner of the Taco Tech Tuesday Builder Series? Reach out at gabriel@wristkey.xyz
+
+<a id="event-1756e43c2308dc0b"></a>
+
+## Digital Assets & Finance Executive Dinner
+
+- Record: `luma-crypto-t4c9MLaIItwbgIT`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-12T22:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/fbvffflb>
+
+### About the event
+
+KPMG U.S. and the NYU Blockchain Society are bringing together executives from finance and digital assets for an intimate, invitation-only dinner in Manhattan.
+
+Join us for an evening of great food, exceptional company, and engaging conversation about the topics top of mind for leaders across digital assets and finance.
+
+The evening will include a special keynote as well as remarks from KPMG's Digital Assets practice. Enjoy thoughtful dialogue and an opportunity to connect with peers leading the industry's most consequential initiatives in digital assets and finance.
+
+### Event details
+
+Date: Jan 12, 2027, 17:30 (America/New_York)
+
+Venue: New York, United States
+
+Hosts: Elizabeth Hansson, Fang Zhang
+
+Tickets: Free
+
+Registration: requires approval from the organiser
+
+<a id="event-f5570b3fe656b3c5"></a>
+
+## The Block & Beyond: Congress, Culture & What's Next
+
+- Record: `luma-crypto-WamSh1uiGDOMDSX`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-12T23:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/utyatanw>
+
+### About the event
+
+The Block & Beyond: Congress, Culture & What's Next, presented by BlockVoices in partnership with the Decentralization Research Center, brings together voices from across the digital asset ecosystem for an evening of conversation on the issues shaping the future of crypto, blockchain, and emerging technology.
+
+Featuring perspectives from policy advocates, industry leaders, and cultural innovators, the discussion will explore how legislation, innovation, education, and broader public engagement are evolving.
+
+Join us for an evening of thoughtful dialogue, fresh perspectives, and meaningful connections over light bites and mocktails.
+
+Attendance is limited.
+
+Panel Discussion: The Next Chapter: Crypto, Congress & the Road Ahead
+
+Moderated by Tiffany J. Smith
+
 <a id="event-62fea116781ef934"></a>
 
 ## Healthcare Founders Dinner at J.P Morgan Healthcare Conference Week
@@ -17317,6 +19569,726 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/9w9vhgoa>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9d85a4dde2c7d9ab"></a>
+
+## Crypto Compliance and Legal drinks - Tokyo edition
+
+- Record: `luma-crypto-9xWo8OHU7rkDk9s`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-13T09:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/akab3izh>
+
+### About the event
+
+Tokyo Crypto Compliance and Legal Community Drinks
+
+Join us during on January 13th from 6:30pm onwards for a relaxed evening of drinks and conversation in Tokyo.
+
+This informal meetup is all about bringing people together in a supportive and open environment. It's a chance to connect, share experiences, exchange ideas, and build meaningful relationships across the ecosystem.
+
+There's no agenda, no panels, just good conversations on global regulatory developments, exchange of views on crypto compliance and legal best practices and how to support and advance the ecosystem, and of course a welcoming crowd.
+
+Expect:
+
+- A friendly, inclusive atmosphere
+- Compliance and Legal Conversations across all levels of experience
+- Opportunities to meet others in crypto compliance, policy and legal and adjacent industries
+- A chance to unwind and enjoy the evening
+
+This event is open to everyone who values inclusivity and community. Drinks are pay-as-you-go.
+
+Come by, bring a friend, and let's grow the community together.
+
+Venue: tbc
+
+### About Crypto Compliance and Legal TG
+
+The Crypto Compliance and Legal Telegram Group gathers compliance and legal professionals, founders, police makers and regulators across the globe to discuss latest regulatory trends, support each other, exchange experiences, tips, best practices and new initiatives. It is an invite only group with more than 3,300 members globally.
+
+<a id="event-01218e0a6a33816f"></a>
+
+## From Fixing PCs to AI & Blockchain at 70: An Evening with Dr. Liew VK
+
+- Record: `luma-crypto-GUlVRDspGXUq65s`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-13T10:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/aic-kul-20270113>
+
+### The AI Collective Kuala Lumpur | First Community Gathering of 2027
+
+A Lifetime in Technology. A Curiosity That Never Ages. And a Conversation About Staying Relevant in a World That Never Stops Changing.
+
+What happens when someone who started his technology journey fixing personal computers decades ago finds himself exploring artificial intelligence, blockchain and decentralised finance at the age of 70?
+
+You might expect a story about keeping up with technology.
+
+But there's something much more interesting here.
+
+It's a story about curiosity. About continuous learning. About challenging assumptions around age, experience and the ability to adapt. And about what happens when someone refuses to let the changing world determine the limits of what they can learn.
+
+Technology has never stood still.
+
+We've moved from personal computers and early programming languages to the internet, mobile computing, cloud infrastructure, artificial intelligence, large language models, blockchain and decentralised finance.
+
+Every new technological wave brings opportunities. But it also brings a familiar anxiety.
+
+Am I falling behind?
+
+For founders, entrepreneurs, business leaders, technology professionals and mid-career professionals, staying relevant has become an increasingly important challenge.
+
+New tools emerge almost daily. Skills that were valuable yesterday are being redefined today. Entire industries are reconsidering how they operate, while individuals are trying to understand what they need to learn next.
+
+But perhaps we're asking the wrong question.
+
+Instead of asking how quickly we can keep up with technology, perhaps we should ask how we maintain the curiosity to keep learning.
+
+For our first community gathering of 2027, The AI Collective Kuala Lumpur invites you to an evening with Dr. Liew Voon Kiong (Dr. Liew VK), a Malaysian technology educator, researcher and author whose professional journey offers a rather different perspective on technological change and lifelong learning.
+
+At 70 years old, Dr. Liew isn't simply watching the artificial intelligence and Web3 revolution from the sidelines.
+
+He's actively researching, building, teaching and creating educational resources in these fields.
+
+Starting his technology journey decades ago by fixing personal computers, he went on to develop globally recognised programming tutorial platforms covering Visual Basic and JavaScript. Today, his work extends into artificial intelligence, the mathematics behind AI, blockchain technology and decentralised finance.
+
+Think about that journey for a moment.
+
+From fixing PCs to programming education. From early internet technologies to blockchain. And now, at 70, exploring one of the most transformative technological periods in modern history.
+
+That's the conversation we want to have.
+
+Not another technology presentation telling you which AI tool to use next week. Not another prediction about which industry will disappear. And certainly not another hype-driven discussion about the latest technological buzzword.
+
+Instead, we're bringing together people to explore a much more enduring question:
+
+How do you stay relevant, curious and adaptable when the world keeps reinventing itself?
+
+Join us for an evening of thought-provoking conversation, practical perspectives, audience interaction, dinner and networking with people from across Kuala Lumpur's AI, business and technology communities.
+
+Because your professional journey doesn't have an expiry date.
+
+And curiosity certainly shouldn't.
+
+### ABOUT THE EVENT
+
+FROM FIXING PCs TO AI & BLOCKCHAIN AT 70 is the first community gathering of 2027 hosted by The AI Collective Kuala Lumpur.
+
+The evening features a fireside chat with Dr. Liew Voon Kiong (Dr. Liew VK), moderated by Jane Wai, Founder of J&J Thrive.
+
+The conversation explores lifelong learning, artificial intelligence education, blockchain, technological reinvention and the importance of remaining professionally relevant in an increasingly AI-driven world.
+
+We're particularly interested in the human side of technological progress.
+
+How do people approach unfamiliar technologies? How do experienced professionals adapt when the tools and systems they've spent years working with begin to change? How can someone without a computer science background understand artificial intelligence? And what does it take to remain curious and continue learning throughout an entire career?
+
+Dr. Liew brings a perspective shaped by decades of technological change, from the early days of personal computing and programming education to today's developments in artificial intelligence and decentralised technologies.
+
+His experience provides a fascinating starting point for a conversation that goes beyond the technology itself.
+
+This gathering isn't exclusively for AI specialists, developers or blockchain enthusiasts.
+
+It's for anyone interested in understanding where technology is heading, how to adapt to change and how to remain part of the conversation.
+
+Whether you're building AI applications, leading a business, exploring a career transition, studying technology or simply curious about the world around you, we'd love to have you join us.
+
+### 01 | THE LONG GAME OF TECHNOLOGY
+
+Imagine starting your career when personal computers were still relatively new, watching the internet emerge, learning programming languages that shaped an entire generation of software development, and then finding yourself exploring artificial intelligence and blockchain decades later.
+
+Technology has changed dramatically over that period.
+
+The hardware, software, programming languages, development environments and business models have all evolved.
+
+But some things remain surprisingly consistent.
+
+The importance of understanding fundamentals. The willingness to experiment. The ability to learn from mistakes. And the curiosity to explore something unfamiliar.
+
+Dr. Liew's journey offers an opportunity to reflect on the lessons that emerge from experiencing several generations of technological transformation.
+
+What skills remain valuable regardless of the technology?
+
+What becomes obsolete?
+
+And how do you distinguish between a passing technological trend and a fundamental shift in how the world works?
+
+These are questions worth exploring.
+
+### 02 | LEARNING ARTIFICIAL INTELLIGENCE WITHOUT INTIMIDATION
+
+Artificial intelligence has entered mainstream business conversations.
+
+Almost everyone has heard about ChatGPT, generative AI, machine learning and large language models.
+
+But there's a considerable difference between using an AI application and understanding the technology behind it.
+
+Discussions quickly become more complicated when we move into neural networks, algorithms, mathematical models, statistical foundations and machine learning architectures.
+
+For many people, this is where the intimidation begins.
+
+Do you need a mathematics degree to understand AI? Do you need programming experience to participate in the AI economy? How much technical knowledge should business leaders actually develop?
+
+We'll explore how people can approach complex subjects such as artificial intelligence progressively, develop a better understanding of the underlying concepts and build confidence in learning technologies that may initially appear overwhelming.
+
+Because understanding AI shouldn't be reserved for people who already know how to build it.
+
+### 03 | STAYING RELEVANT IN 2027 AND BEYOND
+
+Artificial intelligence is changing the way organisations operate, how businesses create value and how professionals perform their work.
+
+Entire job functions are evolving. New capabilities are becoming important. Traditional career paths are being reconsidered.
+
+For someone who has spent 15, 20 or 30 years developing expertise in a particular industry, the prospect of technological reinvention can feel daunting.
+
+But staying relevant doesn't necessarily mean abandoning everything you've learned.
+
+It means understanding how existing knowledge, professional experience and transferable skills can work alongside new technologies.
+
+We'll explore the habits, attitudes and approaches that support continuous professional development, independent learning and career longevity.
+
+How do you keep learning without constantly feeling behind?
+
+How do you decide which technologies deserve your attention?
+
+And how can experienced professionals use their existing knowledge as an advantage rather than viewing it as something that needs replacing?
+
+### 04 | UNDERSTANDING AI, BLOCKCHAIN AND DECENTRALISED FINANCE
+
+Artificial intelligence and blockchain are among the technologies attracting significant attention across the global technology and business landscape.
+
+Artificial intelligence is transforming how information is analysed, decisions are supported, processes are automated and new applications are developed.
+
+Blockchain introduces different possibilities around decentralised infrastructure, digital transactions, transparency and new forms of digital ownership.
+
+Decentralised Finance, commonly known as DeFi, explores financial services and applications built using blockchain-based technologies.
+
+These are complex subjects, but understanding their foundations is becoming increasingly valuable.
+
+We'll explore Dr. Liew's current educational and research interests across AI, the mathematics behind AI, blockchain and DeFi, including the challenge of making technical knowledge accessible to a wider audience.
+
+This is an opportunity to move beyond headlines and explore the underlying ideas.
+
+### 05 | LEARNING FROM DIFFERENT GENERATIONS
+
+One of the interesting aspects of this evening is the opportunity to bring together people from different generations and professional backgrounds.
+
+Students entering the technology industry. Young founders building AI startups. Experienced professionals navigating digital transformation. Business leaders exploring automation. Researchers studying emerging technologies.
+
+Everyone approaches technology from a different starting point.
+
+And perhaps that's precisely why these conversations matter.
+
+Someone entering the industry today may have a different understanding of AI tools, while someone who has experienced several technology cycles may recognise patterns that aren't immediately obvious to younger professionals.
+
+Neither perspective is necessarily more valuable than the other.
+
+The opportunity lies in bringing them together.
+
+Because learning shouldn't be restricted by age, experience or professional background.
+
+### FROM FIXING PCs TO AI & BLOCKCHAIN AT 70
+
+Featuring: Dr. Liew Voon Kiong (Dr. Liew VK)
+
+Moderated by: Jane Wai, Founder of J&J Thrive
+
+This is the centrepiece of the evening.
+
+Rather than a conventional technology presentation, we're creating space for an open and engaging conversation about the experiences, decisions and learning philosophy behind Dr. Liew's journey.
+
+We'll explore the evolution of his professional interests, from early computer hardware and programming education to modern artificial intelligence, blockchain and decentralised finance.
+
+The conversation will touch on:
+
+The early days of computing
+
+What was it like starting in technology when personal computers were transforming the way people worked and communicated?
+
+From fixing computers to teaching programming
+
+How did his technology journey evolve into creating educational resources and globally recognised programming tutorial platforms?
+
+Moving into artificial intelligence
+
+What motivated his interest in AI, and how does he approach learning and teaching a field that is evolving so rapidly?
+
+Understanding the mathematics behind AI
+
+Why does mathematics matter in artificial intelligence, and how can people approach the technical foundations without becoming overwhelmed?
+
+Blockchain and decentralised finance
+
+What should people understand about blockchain, DeFi and the broader Web3 ecosystem?
+
+Lifelong learning and career reinvention
+
+What does it take to remain curious, adaptable and professionally relevant throughout a long career?
+
+The future of technology
+
+Which developments deserve our attention as we move further into 2027 and beyond?
+
+And, importantly, we'll leave plenty of room for questions that might not appear on any agenda.
+
+Wednesday, 13 January 2027.
+
+### ABOUT OUR GUEST: DR. LIEW VOON KIONG
+
+Dr. Liew Voon Kiong (Dr. Liew VK) is a Malaysian technology educator, researcher and author known for his contributions to programming education and digital technology learning.
+
+With an academic background spanning business administration, electronic commerce and management, Dr. Liew has spent much of his professional journey making technical knowledge accessible to learners across different generations.
+
+His academic qualifications include:
+
+- Doctor of Business Administration in Electronic Commerce, University of South Australia.
+- Master of Management, University of Malaya.
+
+Dr. Liew became widely recognised through his programming tutorial websites, providing educational resources covering foundational programming technologies including Visual Basic and JavaScript.
+
+His work has since expanded into emerging technology disciplines, with a focus on:
+
+- Artificial Intelligence (AI).
+- AI mathematics and the foundations of machine learning.
+- Blockchain technology.
+- Decentralised Finance (DeFi).
+- Technology education and digital learning.
+
+His current work involves developing educational resources that help people understand complex technological concepts, including the mathematics and underlying principles behind artificial intelligence.
+
+What makes his story particularly interesting is the continued evolution of his interests.
+
+At 70, Dr. Liew remains actively engaged in researching, learning and teaching technologies that have fundamentally changed the world since he first began working with computers.
+
+His journey is a reminder that professional development doesn't have to stop at a certain age, and that curiosity can remain one of the most valuable assets a person possesses.
+
+### ABOUT OUR MODERATOR: JANE WAI
+
+Jane Wai is the Founder of J&J Thrive and will be moderating the fireside conversation with Dr. Liew VK.
+
+Jane will guide the discussion through Dr. Liew's professional journey, his approach to lifelong learning, his current interests in artificial intelligence and blockchain, and the wider implications of technological change for individuals and businesses.
+
+The objective is to create an engaging, accessible and thought-provoking conversation that connects the technical aspects of emerging technologies with the real experiences of people navigating change.
+
+The evening will also include an open audience Q&A, giving attendees an opportunity to ask questions and contribute their own perspectives.
+
+### WHO SHOULD JOIN US?
+
+This gathering is open to the wider community.
+
+You don't need to be an AI expert, software developer or blockchain specialist to attend.
+
+We'd particularly love to welcome:
+
+AI founders and entrepreneurs building AI-powered products, applications, platforms and new business models.
+
+AI practitioners and developers working across artificial intelligence, machine learning, generative AI, large language models, AI agents and software development.
+
+Business owners and executives exploring AI adoption, digital transformation, intelligent automation and the practical application of AI across their organisations.
+
+Mid-career professionals interested in developing new capabilities, navigating technological change and remaining relevant in an increasingly AI-driven economy.
+
+Experienced professionals and industry leaders looking to understand how their existing knowledge and professional experience can translate into emerging technology opportunities.
+
+Technology enthusiasts and programmers interested in the evolution of computing, programming education, artificial intelligence and blockchain.
+
+Blockchain and Web3 professionals exploring decentralised technologies, digital assets, decentralised finance and the future of digital infrastructure.
+
+Educators, researchers and academics interested in artificial intelligence education, AI mathematics, programming and accessible technology learning.
+
+Students and young professionals looking to understand emerging technologies, develop their skills and connect with experienced people from the industry.
+
+Consultants and business strategists working across technology transformation, innovation, business operations and organisational change.
+
+Investors and ecosystem participants interested in AI startups, technology innovation and emerging digital business models.
+
+Curious minds who want to understand more about AI, blockchain and the direction in which technology is heading.
+
+Whether you're building AI, adopting AI, researching AI, teaching AI or simply trying to understand what all the fuss is about, you're welcome.
+
+And if you don't fall into any of those categories? Even better.
+
+Come along, introduce yourself and join the conversation.
+
+The best communities aren't built by bringing together people who are all the same.
+
+They're built by bringing together people who have something different to contribute.
+
+### THE EXPERIENCE
+
+We're keeping the evening deliberately community-focused.
+
+This isn't a large technology conference with back-to-back presentations, lengthy speeches and complicated networking exercises.
+
+It's an opportunity to bring interesting people together around an interesting conversation.
+
+Expect:
+
+An engaging fireside chat
+
+Hear directly from Dr. Liew about his technology journey, professional experiences and current work across artificial intelligence, blockchain and technology education.
+
+Practical perspectives on lifelong learning
+
+Explore how to approach unfamiliar technologies, develop new capabilities and maintain professional relevance throughout different stages of your career.
+
+Accessible discussions about AI and blockchain
+
+Understand the concepts behind emerging technologies without getting lost in unnecessary technical jargon.
+
+Audience participation and open Q&A
+
+Ask questions, challenge perspectives and contribute to the conversation. We want this to be interactive rather than a one-way presentation.
+
+Dinner and informal networking
+
+Enjoy dinner, meet people from Kuala Lumpur's AI and technology communities, exchange experiences and discover what others are working on.
+
+Connections across generations and industries
+
+Meet people with different professional backgrounds, experiences and perspectives. You never know which conversation might introduce you to an entirely new way of thinking.
+
+### Event: FROM FIXING PCs TO AI & BLOCKCHAIN AT 70
+
+Organiser: The AI Collective, Kuala Lumpur Chapter
+
+Event type: AI Community Gathering, Fireside Chat and Networking
+
+Date: Wednesday, 13 January 2027
+
+Time: 6:00 PM - 9:30 PM (MYT, UTC+8)
+
+Venue: To Be Confirmed (TBC)
+
+Location: Kuala Lumpur, Malaysia
+
+Venue address: Exact address shared upon registration approval.
+
+Featured guest: Dr. Liew Voon Kiong (Dr. Liew VK)
+
+Moderator: Jane Wai, Founder of J&J Thrive
+
+Format: Fireside chat, audience Q&A, dinner and networking.
+
+Who can attend: AI practitioners, entrepreneurs, founders, business leaders, technology professionals, educators, researchers, students and anyone interested in artificial intelligence, blockchain and lifelong learning.
+
+Registration: Advance registration required.
+
+Attendance: Subject to registration approval.
+
+Capacity: Limited spaces to maintain an intimate and engaging community experience.
+
+### HOW THE EVENING WILL UNFOLD
+
+We're keeping the programme structured enough to make the most of the evening, while leaving plenty of room for conversations and interaction.
+
+### 18:00 - 18:45 | ARRIVAL, DINNER & MINGLING
+
+Our evening begins with arrivals, dinner and informal introductions.
+
+Take the opportunity to meet fellow attendees, reconnect with familiar faces and get to know people from different parts of Kuala Lumpur's AI, technology and business communities.
+
+Whether you've attended previous AI Collective gatherings or are joining us for the first time, make yourself comfortable.
+
+### 18:45 - 19:00 | WELCOME & COMMUNITY INTRODUCTIONS
+
+A short welcome from The AI Collective Kuala Lumpur.
+
+We'll introduce the evening's guest and moderator, share a little about the community and set the scene for the conversation ahead.
+
+### 19:00 - 19:45 | FIRESIDE CHAT: FROM FIXING PCs TO AI & BLOCKCHAIN AT 70
+
+Dr. Liew VK joins Jane Wai for an engaging discussion about his technology journey, programming education, artificial intelligence, blockchain, DeFi and the importance of lifelong learning.
+
+Explore what it means to remain curious and professionally relevant across decades of technological change.
+
+### 19:45 - 20:15 | OPEN FLOOR Q&A
+
+Now it's your turn.
+
+Bring your questions about AI, blockchain, technology education, career longevity, professional reinvention and the future of technology.
+
+Whether your question is technical, professional or simply driven by curiosity, we'd love to hear it.
+
+### 20:15 - 21:30 | OPEN NETWORKING
+
+Continue the conversations.
+
+Meet other attendees, exchange ideas, make introductions and explore potential collaborations.
+
+Sometimes the most valuable part of an evening happens after the formal discussion ends.
+
+### ABOUT THE AI COLLECTIVE KUALA LUMPUR
+
+The AI Collective is a global, grassroots, non-profit community connecting more than 800,000 pioneers, founders, researchers, operators, builders and technology enthusiasts across chapters worldwide.
+
+The Kuala Lumpur Chapter brings together people from different industries, professional backgrounds and technical disciplines to explore artificial intelligence, emerging technologies, innovation and the practical application of AI across business and society.
+
+Our interests extend beyond the technology itself.
+
+We explore:
+
+Artificial intelligence and generative AI
+
+Understanding the capabilities, limitations and practical applications of modern AI systems, including generative AI and large language models.
+
+AI agents and intelligent automation
+
+Exploring how AI-powered agents and automation are changing business processes, operational models and the way organisations work.
+
+Enterprise AI adoption and transformation
+
+Understanding how businesses can move from AI experimentation to meaningful implementation, operational impact and measurable business outcomes.
+
+AI governance and responsible AI
+
+Discussing the importance of trust, accountability, transparency, security and responsible technology adoption.
+
+Startups and entrepreneurship
+
+Connecting founders, builders and entrepreneurs exploring new products, services, platforms and business models enabled by artificial intelligence.
+
+Emerging technologies
+
+Exploring blockchain, Web3, digital infrastructure and other technologies influencing the future of business and society.
+
+The human side of AI
+
+Understanding how artificial intelligence affects people, organisations, professional development, creativity and the future of work.
+
+We believe meaningful progress happens when different disciplines and perspectives come together.
+
+That means creating opportunities for technical and nontechnical communities to interact, for business leaders to understand what AI can actually deliver, for builders to connect with potential adopters, and for people at different stages of their AI journey to learn from one another.
+
+Through community gatherings, workshops, industry discussions, partnerships and events, The AI Collective Kuala Lumpur aims to contribute to a more connected, informed and collaborative AI ecosystem in Malaysia and Southeast Asia.
+
+And perhaps most importantly, we believe that building a strong community starts with building genuine relationships.
+
+Technology might bring us into the same conversation.
+
+People are what make us stay.
+
+### 🇲🇾 WHY KUALA LUMPUR? WHY NOW?
+
+Kuala Lumpur is becoming an increasingly important meeting point for artificial intelligence, technology innovation, entrepreneurship and digital transformation across Southeast Asia.
+
+Malaysia's growing digital economy is creating opportunities for technology companies, AI startups, established enterprises, investors, researchers and professionals to explore new ways of working, building and collaborating.
+
+From generative AI and intelligent automation to financial technology, healthcare innovation, enterprise AI adoption and digital services, the opportunities are expanding across industries.
+
+But the development of a strong AI ecosystem isn't just about technology infrastructure, investment or the number of startups being established.
+
+It also depends on people.
+
+The founders building new solutions. The engineers developing applications. The business leaders identifying opportunities. The professionals navigating transformation. The educators developing new approaches to learning. And the communities connecting everyone together.
+
+There is also an increasingly important question around accessibility.
+
+How do we ensure that people who didn't grow up with modern technology can still participate in the AI economy?
+
+How do we help experienced professionals adapt without dismissing the knowledge they've accumulated throughout their careers?
+
+How do we make technical education more accessible to people who want to learn but don't know where to start?
+
+These questions matter just as much as the development of the technology itself.
+
+Dr. Liew's journey offers an interesting perspective on these challenges.
+
+His continued engagement with artificial intelligence, blockchain and technology education at 70 demonstrates why lifelong learning and cross-generational knowledge-sharing should be part of the wider conversation about Malaysia's digital future.
+
+This January gathering is another opportunity to bring those perspectives together.
+
+### What is FROM FIXING PCs TO AI & BLOCKCHAIN AT 70?
+
+FROM FIXING PCs TO AI & BLOCKCHAIN AT 70 is an AI community gathering organised by The AI Collective Kuala Lumpur on Wednesday, 13 January 2027. The event features a fireside chat with Malaysian technology educator and researcher Dr. Liew Voon Kiong (Dr. Liew VK), moderated by Jane Wai, Founder of J&J Thrive. The discussion explores artificial intelligence, blockchain, lifelong learning and staying relevant in a rapidly changing technology landscape.
+
+When is the AI Collective Kuala Lumpur event?
+
+The event takes place on Wednesday, 13 January 2027, from 6:00 PM to 9:30 PM Malaysia Time (MYT, UTC+8).
+
+Where is the event being held?
+
+The event will take place in Kuala Lumpur, Malaysia. The exact venue and address are currently to be confirmed and will be shared with approved attendees following registration.
+
+Who is Dr. Liew Voon Kiong?
+
+Dr. Liew Voon Kiong, also known as Dr. Liew VK, is a Malaysian technology educator, researcher and author. He holds a Doctor of Business Administration in Electronic Commerce from the University of South Australia and a Master of Management from the University of Malaya. He is known for his programming tutorial platforms and his current educational work covering artificial intelligence, AI mathematics, blockchain and decentralised finance.
+
+Why is the event called From Fixing PCs to AI & Blockchain at 70?
+
+The title reflects Dr. Liew's technology journey, which began with fixing personal computers and evolved through programming education into his current work exploring artificial intelligence, blockchain and decentralised finance. At 70, he continues to research, build and teach emerging technologies, demonstrating the importance of curiosity and lifelong learning.
+
+What will Dr. Liew discuss during the fireside chat?
+
+The discussion will explore his professional journey, early experiences with computing and programming education, transition into artificial intelligence and blockchain, the mathematics behind AI, decentralised finance, technology education and the importance of staying relevant through continuous learning.
+
+Who is moderating the fireside chat?
+
+The conversation will be moderated by Jane Wai, Founder of J&J Thrive.
+
+What is artificial intelligence, and why should nontechnical professionals understand it?
+
+Artificial intelligence refers to computer systems designed to perform tasks that typically require human-like capabilities, such as recognising patterns, analysing information, generating content and supporting decisions. AI is increasingly influencing industries and professional roles, making basic AI literacy valuable even for people who do not work directly in technology.
+
+Do I need programming or mathematics experience to attend?
+
+No. The event is designed to be accessible to both technical and nontechnical audiences. You do not need programming experience or an advanced understanding of mathematics, artificial intelligence or blockchain to participate.
+
+Is this event suitable for beginners in AI?
+
+Absolutely. If you're curious about artificial intelligence but find technical discussions intimidating, this is an opportunity to explore the subject through an accessible conversation about technology, education and lifelong learning.
+
+What is blockchain and how does it relate to DeFi?
+
+Blockchain is a type of distributed digital ledger technology that allows information and transactions to be recorded and verified across a network. Decentralised Finance (DeFi) refers to financial applications and services built using blockchain-based infrastructure, enabling different approaches to digital financial transactions and services.
+
+Is the event only for people working in AI or technology?
+
+No. The event welcomes entrepreneurs, business owners, executives, consultants, students, educators, researchers, experienced professionals and anyone interested in artificial intelligence, blockchain, innovation and lifelong learning.
+
+Who should attend this AI community gathering in Kuala Lumpur?
+
+AI practitioners, developers, technology professionals, startup founders, entrepreneurs, business leaders, investors, consultants, educators, academics, students, mid-career professionals and anyone interested in understanding emerging technologies and connecting with Kuala Lumpur's AI community.
+
+Is there an opportunity to ask Dr. Liew questions?
+
+Yes. The programme includes a dedicated audience Q&A session from 7:45 PM to 8:15 PM. Attendees can ask questions about AI, blockchain, technology education, career longevity, professional development and emerging technologies.
+
+What is the event programme?
+
+- **6:00 PM:** Arrival, dinner, and mingling
+- **6:45 PM:** Community introductions
+- **7:00 PM - 7:45 PM:** Fireside chat
+- **7:45 PM - 8:15 PM:** Audience Q&A
+- **8:15 PM - 9:30 PM:** Open networking
+
+Do I need to be a member of The AI Collective to attend?
+
+No. Membership is not required. Existing members, friends, partners, colleagues, collaborators and people discovering The AI Collective Kuala Lumpur for the first time are all welcome to register.
+
+How do I register for the event?
+
+Register through the Luma event page. Attendance is subject to registration approval. Approved attendees will receive the exact venue address and relevant event information.
+
+Why should experienced professionals continue learning about AI?
+
+Artificial intelligence is changing how businesses operate, how decisions are made and how professional work is performed. Experienced professionals can combine their existing industry knowledge with an understanding of emerging technologies to identify new opportunities, adapt their capabilities and remain relevant as their industries evolve.
+
+### THE TECHNOLOGY WILL KEEP CHANGING. WILL YOUR CURIOSITY?
+
+There is something fascinating about technological progress.
+
+Every generation believes it is witnessing a defining moment in history.
+
+The people who started with mainframes watched personal computers arrive. Those who learned programming watched the internet transform the world. The internet generation witnessed mobile computing, cloud technology and the explosion of digital platforms.
+
+And now we're navigating artificial intelligence, autonomous agents, decentralised systems and technologies that are changing how we think about work itself.
+
+But there's a common thread running through all these transformations.
+
+The people who continue to explore, question, experiment and learn are the ones who keep finding new possibilities.
+
+Dr. Liew's story is a wonderful reminder of that.
+
+At 70, he's still building, researching and teaching. Still exploring technologies that didn't exist when he first started fixing computers. Still finding reasons to learn something new.
+
+And perhaps that's the real takeaway from this evening.
+
+You don't have to be the youngest person in the room.
+
+You don't have to know everything about the latest technology.
+
+You don't have to reinvent your entire career every time a new tool appears.
+
+But you do have to remain curious.
+
+So, whether you're building your first AI application, exploring blockchain, leading digital transformation, navigating a career transition or simply wondering what comes next, come and join us.
+
+Let's start 2027 with a conversation worth having.
+
+Bring your questions. Bring your curiosity. And perhaps bring someone who could use a little inspiration to start learning something new.
+
+Because the future of technology isn't just about the people creating it.
+
+It's also about everyone willing to learn how to participate in it.
+
+### 6:00 PM - 9:30 PM MYT
+
+Ben's Bangsar Shopping Centre
+
+Located in: Bangsar Shopping Centre
+
+Address : Lot-T-06, Level 3, Bangsar Shopping Centre, 285, Jalan Maarof, 59000 Kuala Lumpur
+
+Featuring Dr. Liew Voon Kiong (Dr. Liew VK).
+
+Moderated by Jane Wai, Founder of J&J Thrive.
+
+### Hosted by The AI Collective Kuala Lumpur
+
+People First. Curiosity Always. Building the Future Together.
+
+Please be advised: Unfortunately, space is very limited at these community events and we can not always accept everyone we would like to. If you are not accepted to this event, please keep applying! We appreciate your application tremendously and we are looking forward to seeing you at a future event very soon!
+
+The AI Collective is a global non-profit building the human layer for the AI era. We unite 500,000+ leaders, builders, and stakeholders across 150+ countries worldwide to democratise the frontier, build trust, and coordinate how society navigates the rapid acceleration of technological progress.
+
+All attendees and organizers at events affiliated with The AI Collective agree to our privacy policy and are subject to our code of conduct.
+
+<a id="event-3b26bc0d1380156f"></a>
+
+## Our Money. Our Future. The Future of Digital Finance
+
+- Record: `luma-crypto-NHae6oMcT9O4jdU`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-13T17:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/nf1ame83>
+
+### About the event
+
+Join us for Our Money. Our Future, a Christmas Networking Soirée bringing together London's Black founders, entrepreneurs, technology professionals and business leaders.
+
+Hosted by YBM App in collaboration with XDC Network, the evening connects people across London's tech ecosystem, including startups, fintech, software development, blockchain, digital assets and the wider entrepreneurial community.
+
+Whether you're building a tech startup, developing digital products, exploring financial technology or looking to connect with like-minded professionals, join us for an evening of networking, fresh ideas and festive celebrations in the heart of London.
+
+### What to expect
+
+- Connect with startup founders, tech professionals, entrepreneurs and business owners.
+- Exchange ideas around technology, digital innovation, fintech and entrepreneurship.
+- Meet people building businesses, digital products and blockchain solutions.
+- Expand your network within London's startup and technology ecosystem.
+- Celebrate the end of the year with good company and meaningful conversations.
+
+### Who's it for?
+
+- Founders, startup teams and aspiring entrepreneurs.
+- Business owners and independent professionals.
+- Professionals working across technology, fintech, finance and digital innovation.
+- Anyone looking to expand their London business network.
+- Friends and allies who want to connect with and support the Black business community.
+
+Come solo or bring a friend. We'd love to see you!
+
+### About the organisers
+
+YBM App | Your Business Matters
+
+YBM App is a UK platform helping people discover and support verified Black-owned businesses, connecting entrepreneurs, business owners and customers across the country.
+
+Join the movement by listing your business or service:
+
+XDC Network
+
+XDC Network is an open-source, enterprise-grade blockchain focused on financial technology and digital innovation. Its key areas include:
+
+- Payments: Cross-border payments and digital financial transactions.
+- Trade finance: Financial infrastructure supporting international trade and business financing.
+- Digital assets: Blockchain-based solutions for real-world asset tokenisation and financial instruments.
+
+Through its London office, XDC Network brings together founders, businesses and professionals across finance, technology and emerging industries.
+
+Let's end the year with good company, fresh connections and new possibilities for 2027.
 
 <a id="event-990376c045b19b6c"></a>
 
@@ -17432,6 +20404,212 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b30509bf0ef00246"></a>
+
+## Antidote Presents: News Night
+
+- Record: `luma-crypto-zyf0fqS9BVrA0K6`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-20T18:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/antidote-ukeh>
+
+### About the event
+
+There's always a lot happening in Bitcoin, and it's not always easy to keep up!
+
+Join us for News Night, an event where we get together to catch up on the latest Bitcoin news.
+
+In each edition, we'll explore one or a few current topics, from protocol updates and security issues to regulation, controversies and anything else we think is worth discussing.
+
+The idea is simple: make Bitcoin news easier to follow and give us a space to discuss it together.
+
+If you already know your way around Bitcoin and want to stay up to date with what's happening in the ecosystem, this event is for you!
+
+For this special edition, we'll be joined by AJ, host of Bitcoin Shipshow, and the talk will be livestreamed on Hivetalk!
+
+You're very welcome to join us in person at Antidote, take part in the discussion and enjoy a beer with us.
+
+A quick note on privacy: only the speaker will be on camera. If you're joining us in person, you won't be filmed, and your voice will only be included in the livestream if you choose to opt in and use the live microphone.
+
+Registration for in person attendance required!
+
+See you there!
+
+<a id="event-24e9129b3059ca1b"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (七) DAT 實戰：企業與高資產客戶的比特幣儲備策略
+
+- Record: `luma-crypto-HvNn2P9RcTEzCQF`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-21T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/lcwd7835>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（七）Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+
+### About This Forum
+
+以 TAAS 與紅樓資本、Comma3 Ventures 合作成立並營運比特幣儲備 DAT 公司的實際經驗為案例，討論上市櫃公司、非上市櫃企業與家族辦公室建立數位資產儲備時，從決策、建置到帳務處理的完整流程。本場也探討金控旗下銀行的企業金融與私人銀行部門，如何回應客戶日益增加的數位資產儲備需求。
+
+### Key Topics
+
+- DAT 的基本概念與市場背景
+- 儲備策略與部位建置：配置思維、進出場節奏與風險控管
+- 會計分類、記帳處理與內控制度設計
+- 董事會決議與資訊揭露
+- 企業金融與私人銀行客戶的儲備需求與服務切入點
+
+### What You'll Gain
+
+- Treasury strategy 討論框架
+- 資產配置新題目的內部討論基礎
+- 與企業客戶對話的新切角
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第七場，屬於 主題三｜DAT、資產代幣化與交易市場。
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
+
 <a id="event-7481e85a4940544d"></a>
 
 ## Future Founders Hackathon
@@ -17443,6 +20621,169 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/rz1yrw27>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-871f9a69586dfd62"></a>
+
+## Paris Onchain – Afterwork #03
+
+- Record: `luma-crypto-GAJGc213qPP4j3k`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-21T18:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/v5njft2o>
+
+### About the event
+
+Paris is going onchain. And we're back for round three.
+
+Paris Onchain returns for its third edition, bringing together founders, builders, investors, operators and students shaping the future of Blockchain and Tech in Paris.
+
+Join us at Avalon Villette for an evening of startup spotlights, meaningful conversations and new connections.
+
+Selected speakers will take the floor to share their projects, insights and opportunities, followed by an open networking session.
+
+No panels. No endless presentations. Just ambitious projects, honest conversations and people building what's next.
+
+Building in DeFi, RWA, payments, infrastructure, AI × crypto, DePIN or something entirely new?
+
+Come tell us what you're building.
+
+Whether you're an experienced industry professional, an aspiring entrepreneur or a student exploring blockchain technology, you're welcome to join the conversation.
+
+### What to expect
+
+- Startup spotlights
+- Founders, builders, investors & operators
+- Students & emerging talent
+- Drinks & informal networking
+- Real conversations about what's next for Web3
+- Avalon Villette, Paris 19e
+
+### Agenda
+
+- 19:00 - Doors & welcome
+- 19:30 - Talks & startup spotlights
+- 20:00 - Drinks & networking
+- 22:00 - Closing
+
+Paris Onchain is free to attend.
+
+Paris Onchain in partnership with Avalon.
+
+<a id="event-5f4c2f8da7185438"></a>
+
+## Proof of Build: Houston Dev Night
+
+- Record: `luma-crypto-hCY3Xukeb0aLjJ0`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-22T00:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/03iu9wx7>
+
+### About the event
+
+Houston builds. Now prove it.
+
+Proof of Build: Houston Dev Night is a monthly night for Houston developers and founders working in AI, blockchain, web, and payments. Every third Thursday at the Ion: free pizza, live 5-minute demos, one focused talk, and the people who ship.
+
+New to it? Don't be shy. Side projects, half-built prototypes, and "just curious" are all welcome.
+
+Run of show (CT)
+
+- 6:00 - Doors open, free pizza and drinks
+- 6:15 - Short talk
+- 6:30-8:00 - Show & Tell (5-minute demos)
+- 8:00-9:00 - Connect, door prizes, and who's hiring
+
+Where: Conference Room 031 at the Ion (4201 Main St), on the lower level at the bottom of the Forum stairs
+
+Getting there: head into the Forum, take the stairs down to the lower level, and look for Conference Room 031.
+
+Want to demo? You need to sign up for a slot first.
+
+Click here and sign up to demo
+
+Presented by
+
+Lumino -
+
+Beezi -
+
+Rocket Network -
+
+TokenRoster -
+
+<a id="event-4eaaf55361d1e6f8"></a>
+
+## The Alabang Ecosystem: University Tour - San Beda Alabang
+
+- Record: `luma-crypto-DxHBXeKABxWMRmu`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-22T00:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/bnfhho14>
+
+### The Alabang Ecosystem: University Tour
+
+January 22, 2027
+
+### 8:30 AM - 6:00 PM
+
+San Beda College Alabang
+
+Where protocol meets intelligence.
+
+The Alabang Ecosystem: University Tour is a full-day gathering for students, builders, founders, developers, communities, startups, technology companies, and innovators exploring the rapidly evolving worlds of Artificial Intelligence, Blockchain, Ethereum, software, digital markets, and emerging technology.
+
+learning → experiencing → building → connecting.
+
+Throughout the day, participants will hear from technology practitioners, ecosystem leaders, founders, developers, and industry professionals while discovering the tools, platforms, companies, and communities shaping the next generation of technology.
+
+### What to Expect
+
+Foundational Sessions
+
+The morning program introduces participants to important concepts shaping today's technology ecosystem.
+
+Topics include:
+
+- Artificial Intelligence Fundamentals
+- Blockchain Fundamentals
+- Specialized Topics
+- Panel Discussions
+
+The goal is to make these concepts understandable even for students who may not come from technical backgrounds.
+
+### Technology & Innovation Expo
+
+Throughout the event, participants will be able to meet technology companies, startups, protocols, communities, and innovative organizations through our Technology & Innovation Expo.
+
+The Expo is designed to familiarize students with real-world technological advancements and connect them directly with companies and innovators.
+
+### Afternoon Breakout Workshops
+
+In the afternoon, the University Tour transitions into multiple simultaneous hands-on breakout rooms.
+
+These smaller sessions are designed for participants who want to go beyond listening and experience the technology themselves.
+
+Current workshop tracks include:
+
+Super Intelligence 101 - A deeper exploration of Artificial Intelligence, intelligent systems, and how emerging AI technologies are changing the way we learn, work, and build.
+
+Vibecoding - Free AI Workshop A hands-on session exploring how AI-assisted development can help participants turn ideas into working applications and prototypes.
+
+Protocol Building An introduction to building within blockchain and decentralized technology ecosystems, including the concepts and tools behind protocols.
+
+### Afternoon Main Hall
+
+While the breakout workshops are running, the Main Hall will continue with conversations and presentations around:
+
+- Technology and Web3 applications
+- Digital markets and careers
+- Entrepreneurship
+- Startup ecosystems
+- Investors' perspectives
+- Emerging opportunities across AI and Blockchain
 
 <a id="event-35ba69a67dcb08d3"></a>
 
@@ -17514,6 +20855,70 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f459bd60d48453a7"></a>
+
+## Meet And Eat Pizzas By KPMG & KRYPTOSPHERE
+
+- Record: `luma-crypto-7ZzDbfApvnj4bXD`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-26T17:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/nqpmhtk5>
+
+### About the event
+
+KRYPTOSPHERE® vous convie au Meet and Eat Pizza de son partenaire KPMG France.
+
+L'occasion parfaite pour :
+
+- Échanger avec les équipes de KPMG
+- Découvrir leurs expertises en blockchain & finance
+- Créer des opportunités (stages, jobs..)
+
+Inscription obligatoire. Nous n'avons que 50 places donc ne tardez pas. Pas de no show, en vous vous inscrivant vous vous engagez à venir. Veuillez prendre une pièce d'identité. Les pizzas sont bien sûr offertes.
+
+Le Mardi 26 Janvier 2026, Tour Eqho, 2 Av. Gambetta, Courbevoie.
+
+### Event details
+
+Date: Jan 26, 2027, 18:30 (Europe/Paris)
+
+Venue: Courbevoie, France
+
+Hosts: Ryan Chakache, KRYPTOSPHERE® FRANCE, KPMG France
+
+Tickets: Free
+
+Registration: requires approval from the organiser
+
+<a id="event-51e7c12ca30f68fd"></a>
+
+## Ethereum Munich #9 🥨 - Crypto & Taxes
+
+- Record: `luma-crypto-XGShkC10j0viAfB`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-26T17:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/fwktvmxz>
+
+### About the event
+
+Servus München,
+
+Two dates are about to matter for your coins. From 2027, the Finanzamt gets your 2026 exchange data via DAC8. And a draft law would end the tax-free holding period for crypto bought from 1 January 2027.
+
+ETH Munich 9 is a Krypto & Steuern night with a crypto Steuerberater: what applies today, what the draft changes, and how to document onchain life (L2s, bridges, airdrops, DeFi).
+
+General info, not tax advice.
+
+Ois is ETH
+
+We are very grateful for our sponsors:
+
+Bitvavo is one of Europe's leading crypto exchanges, serving 2+ million retail users and offering access to 400+ digital assets with deep liquidity, tight spreads and competitive fees. Made in Europe and licensed under MiCAR.
+
+And amazing supporters: Ethereum Foundation's Ethereum Everywhere team.
+
 <a id="event-7dfe2e1c574faa7b"></a>
 
 ## Crypto Drinks - Amsterdam
@@ -17525,6 +20930,44 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/59ycd88v>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-2dd8c6123c3d51e0"></a>
+
+## BitDevs - Socratic Seminar #56
+
+- Record: `luma-crypto-Ay0ASdx1S029VjA`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-27T18:40:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/antidote-1dic>
+
+### BitDevs - Socratic Seminar #55
+
+Join us for the next London BitDevs Socratic Seminar! We'll be covering the latest research, ideas, and developments in Bitcoin and related protocols. This is a highly interactive evening where participants are encouraged to share their insights, ask questions, and collaborate.
+
+### What to Expect
+
+Our discussions are technical, and we don't shy away from diving into the nitty-gritty details. However, each topic will be briefly introduced for those less familiar with the subject matter.
+
+Whether you're an experienced contributor or simply curious to learn more, you're welcome to join the conversation. As long as you have a basic understanding of how Bitcoin works, you'll find something interesting to take home.
+
+### Topics & Suggestions
+
+We will announce the final discussion topics shortly before the event on londonbitdevs.org. If you have a specific topic you'd like to dive into, please leave a comment on the appropriate pull request in our GitHub repo.
+
+### Event Details
+
+- Doors Open: 18:40
+- Seminar Starts: 19:00
+- Late Entry Cutoff: 19:10 (We cannot let you in after this time, so please arrive promptly!)
+- Scheduled End Time: 21:00
+
+### Rules
+
+- We enforce a strict no-photo and no-video policy and adhere to Chatham House Rule, to ensure everyone feels comfortable to attend and speak freely.
+- This is a technical, Bitcoin only event. Other projects and non-technical topics are not discussed.
+
+This seminar is sponsored by Antidote and Brink.
 
 <a id="event-8a8344346b87a370"></a>
 
@@ -17583,6 +21026,34 @@ In the event of cancellation by the organizer, registered attendees will be noti
 - Original page: <https://luma.com/le9bv0sa>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8f0852850a4ae332"></a>
+
+## MIDNIGHT NAIROBI: BUILDERS’ NIGHT
+
+- Record: `luma-crypto-UM52B8xgqcQmSkN`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-29T14:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/v7e0k4jh>
+
+### About the event
+
+Join us for Midnight Nairobi: Builders' Night, an in-person gathering for developers, aspiring builders, Web3 enthusiasts, students and innovators curious about the Midnight ecosystem.
+
+The event also marks the launch of a dedicated Midnight Builders Community in Nairobi, with a long-term vision of supporting developers and innovators building on Midnight across Eastern Africa.
+
+Date: Friday, 29th January 2027
+
+Time: 5:00 PM till late (EAT)
+
+Location: Blockchain Centre NBO, Hurlingham,Maralal Oasis, 4th Floor,Room 401
+
+Connect.
+
+Discover.
+
+Build on Midnight.
 
 <a id="event-6337a85c66bbde32"></a>
 
@@ -17742,6 +21213,54 @@ Ammous氏の回答は、イベント当日に上映するビデオメッセー�
 
 Date: Jan 31, 2027, 14:00 (Asia/Tokyo) Venue: HASEKO - KUMA HALL Hosts: Kensuke ITO, ichinaka Tickets: Free Registration: open Event page:
 
+<a id="event-25333a067434bc97"></a>
+
+## Dean's Distinguished Speaker Series: Forensic Finance and Criminal Crypto Activity
+
+- Record: `luma-crypto-bKUV9LYQMaE2hfG`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-01T10:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/q8n1avep>
+
+### About
+
+In this lecture, Professor John M. Griffin from the McCombs School of Business at The University of Texas at Austin will explore how investigative research can uncover potentially nefarious or questionable activities across financial markets. He will examine areas such as trading and private credit. Notably, the session will also shed light on how criminal funds move through the cryptocurrency ecosystem.
+
+(Refreshments will be provided)
+
+### Speaker
+
+John M. Griffin
+
+James A. Elkins Centennial Chair in Finance
+
+Professor of Finance
+
+McCombs School of Business
+
+The University of Texas at Austin
+
+Moderator
+
+To be announced.
+
+### Event Details
+
+Format: Hybrid > In-person @ Guoco Midtown Network Hub, Level 2 & Online via Zoom
+
+### Programme
+
+6.30PM - 7.30PM: Registration & Networking (In-person attendees)
+
+7.30PM - 9.00PM: Public Lecture & Q&A
+
+### Ticket Information
+
+Free to attend - Registration required - Subject to confirmation
+
+Please feel free to email Nanyang Business School - External Relations team at NBSExternalRelations@ntu.edu.sg should you have any questions :)
+
 <a id="event-13da5bc9394c27fc"></a>
 
 ## Singapore Blockchain Connect : Building Consensus, Creating Connections (Consensus Asia Edition)
@@ -17777,6 +21296,192 @@ Cette troisième édition rassemble 100 investisseurs institutionnels, gérants 
 - **Stratégies de rendement liquide:** Arbitrage, yield farming institutionnel et stratégies de market making.
 - **Régulation et structuration:** Intégration des fonds crypto dans les allocations patrimoniales sous le cadre MiCA.
 - **Perspectives de marché:** Analyse macroéconomique et perspectives d'adoption institutionnelle pour 2027.
+
+<a id="event-780dfc823605baba"></a>
+
+## TDC Welcomes the 120th Congress
+
+- Record: `luma-crypto-QZlQrEIrYyyD8GR`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-03T22:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/ja02zahk>
+
+### About the event
+
+Welcome to the 120th Congress
+
+The Digital Chamber invites you to join us in welcoming the 120th Congress and celebrating the start of a new legislative session.
+
+As a new Congress takes shape, this gathering will bring together members of Congress, congressional staff, and leaders from across the digital asset industry for an evening of networking, conversation, and connection.
+
+Join The Digital Chamber and its member community as we welcome newly elected lawmakers and returning members to Washington, D.C, and look ahead to the opportunities and priorities shaping the future of digital assets and blockchain innovation in the United States.
+
+We look forward to bringing policymakers and industry leaders together to build relationships, exchange perspectives, and continue advancing a strong future for American digital asset innovation.
+
+Please note: The event location is to be announced. Event timing is subject to change.
+
+This event adheres to the standards set by Congress and federal agencies. All aspects comply with applicable gift rules, ethics regulations, and the policies outlined by the House and Senate Ethics Committees, as well as the Office of Government Ethics, ensuring appropriate participation by public officials and staff.
+
+<a id="event-d2c80cc7c3953bb7"></a>
+
+## DAW Dubai
+
+- Record: `luma-crypto-WGeMyYy4ZTCAD50`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-04T04:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/55m5ccvi>
+
+### TICKETS
+
+- For Financial Institutions, Institutional Investors and Government officials - VIP Full Access Pass - Free (subject to approval)
+- For Journalists, Reporters and Publication Editors - Press Pass - Free (subject to approval)
+- For everyone else - VIP Full Access Pass Early Bird - $500 (until 4th January, after that - $800)
+
+Juliet Media are delighted to announce that the DAW global series will take place in Dubai on 4th February 2027.
+
+The series is the forum where capital markets transformation through tokenisation is examined in depth, from issuance and market structure to settlement, custody, liquidity and regulatory alignment.
+
+The underlying foundation of DAW is Global Asset Digitisation Projects, making it the only venue where the commercialisation of tokenising assets is discussed comprehensively and at scale.
+
+The event has a limited number of tickets available and the possibility to apply for complimentary access for certain senior executives from Institutional Banks, Fund Managers, Asset Managers and Hedge Funds whose primary business is investment management, with a minimum of $50m AUM. Not available to solution or service providers i.e. Advisors, Platforms, Custody, Wallets, Exchanges, etc.
+
+<a id="event-2e34997348f2fbd9"></a>
+
+## BCNL Stablecoin Summit - 2nd edition
+
+- Record: `luma-crypto-g1TmZcPA0h2tlnU`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-04T12:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/l97zs6p0>
+
+### About the event
+
+Stablecoins are rapidly transforming the future of payments, finance and digital assets. On February 4, BCNL Foundation & Deloitte bringing together leading companies, financial institutions and industry experts for the second edition of the Stablecoin Summit, hosted once again at Deloitte in Amsterdam.
+
+Following the success of our first edition, which welcomed over 120 professionals and sold out weeks in advance, we're returning with an even more exciting program!
+
+### Bringing the stablecoin industry together
+
+Stablecoins are becoming an increasingly important part of the global financial ecosystem. From cross-border payments and institutional adoption to regulation, infrastructure and real-world use cases, the industry is evolving rapidly.
+
+But where are we today, and what comes next?
+
+During the Stablecoin Summit 2027, we'll bring together leading voices from the stablecoin ecosystem to explore the latest developments, challenges and opportunities.
+
+Expect strong discussions, practical perspectives and valuable connections with professionals working at the forefront of digital finance.
+
+### What to expect
+
+High-level speakers and panel discussions
+
+Hear from leading industry experts, financial institutions and companies driving stablecoin innovation and adoption.
+
+Interactive breakout sessions
+
+Go beyond the mainstage discussions with a dedicated round of breakout sessions, offering the opportunity to explore specific topics and real-world applications in greater depth.
+
+Connect with the industry
+
+Meet professionals from across the stablecoin, blockchain, fintech and financial services ecosystem. Exchange
+
+ideas, discover new opportunities and build business relationships.
+
+Networking drinks
+
+We'll wrap up the summit with networking drinks, giving everyone the opportunity to continue the conversations in a relaxed atmosphere.
+
+### Partners
+
+Utila
+
+Utila is the leading stablecoin and digital asset infrastructure platform for fintechs and enterprises. Utila enables organizations of all sizes to securely build, manage, and scale digital asset operations across stablecoin payments, treasury, trading, tokenization, and beyond. The platform combines institutional-grade MPC wallets, granular policy controls, robust APIs, multi-chain support, payment, HSM support and tokenization engine, and deep integrations with banking, compliance, exchanges, DeFi, and more. Trusted by 400+ industry leaders, Utila processes more than $30B in monthly volume and has secured over $300B in transactions to date.
+
+Visit website
+
+### Become a partner
+
+Interested in becoming a partner of the Stablecoin Summit 2027?
+
+Join us in bringing together leading companies, financial institutions and professionals from across the stablecoin and digital asset industry.
+
+As a partner, you'll benefit from valuable brand exposure, direct access to a relevant industry audience and opportunities to connect with key decision-makers.
+
+Interested in exploring partnership opportunities? Get in touch with us at team@bcnl.foundation
+
+### Event details
+
+Date: Thursday, February 4, 2027
+
+Time: 13:00 - 18:00
+
+Location: Visible after registration
+
+Limited capacity
+
+### Program
+
+The detailed agenda and speaker lineup will be announced soon.
+
+### Secure your spot!
+
+Our previous edition sold out well in advance, and with another strong lineup of speakers and industry professionals expected, we recommend registering early.
+
+Whether you're working in traditional finance, payments, fintech, blockchain or digital assets, the Stablecoin Summit offers an opportunity to stay informed, exchange knowledge and connect with the people driving the industry forward.
+
+Join us on February 4 at Deloitte in Amsterdam for the second edition of the Stablecoin Summit!
+
+<a id="event-31044ffbdd3b3190"></a>
+
+## Met PH Only UP in Manila
+
+- Record: `luma-crypto-ywEwmAxdIsiAO0K`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-06T04:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/5uhiq2xx>
+
+### ONE YEAR. ONE COMMUNITY. ONE METEORA PH
+
+We're celebrating a huge milestone!
+
+On February 6, 2027, Meteora Philippines is bringing the community together for our 1st Anniversary IRL Celebration!
+
+A year of building, learning, sharing knowledge, making connections, and growing together in the crypto space. From our early days to where we are today, this journey wouldn't be possible without every member who has been part of Meteora PH.
+
+This event is more than just an anniversary celebration. It's about bringing together Filipino crypto enthusiasts, degens, LPs, builders, and everyone who shares the same passion for Web3.
+
+Expect good conversations, new connections, shared experiences, of course, a whole lot of Meteora vibes!
+
+Whether you're an experienced LPer, a crypto native, or just starting your Web3 journey, there's a place for you in this community.
+
+One year down, and we're just getting started.
+
+Let's keep building, keep connecting, and keep growing the Filipino crypto community together.
+
+See you on February 6, LPinoys!
+
+Date: February 06, 2026 Location: The Premiere, 12th floor corporate finance plaza comdominum, ruby road, corner topaz road, ortigas center, pasig
+
+<a id="event-28b6fa45766cd372"></a>
+
+## HRF x PubKey: Bitcoin Adoption In Africa \| PubKey NYC
+
+- Record: `luma-crypto-E9FUFleYnjQtip0`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-10T23:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/pubkey-h7ra>
+
+### About the event
+
+Together the Human Rights Foundation and PubKey dive into how Freedom Tech and Bitcoin advance human rights globally.
+
+This time, Pauloes Berhe, Founder & Technical Lead at Btechs and former CEO of the Bitcoin Innovation Hub, will discuss Bitcoin adoption in Africa that have been mysteriously missing in the global mainstream media, and how Bitcoin tech has been empowering people on the ground from his hands-on work in Uganda building Bitcoin infrastructure, and real-world challenges around connectivity, payments, and access to financial tools.
+
+As always, this is a FREE and PUBLIC event with an opportunity to participate in a live audience Q&A with the speakers. You will hear real stories that you don't really see in the mainstream media or a big conference. So don't miss out this time!
 
 <a id="event-27c4b3dd401ccc48"></a>
 
@@ -17817,6 +21522,273 @@ Alyssa will share the story behind each house and what to taste for, with bites 
 
 We can't wait to raise a glass with you.
 
+<a id="event-11fe72a17654451d"></a>
+
+## What the Block Explorer Misses: Using Laundering Intel to Contain Exploits
+
+- Record: `luma-crypto-uTtyPQD9Ceo2WnB`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-11T22:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/fi0r60bv>
+
+### About the event
+
+Welcome to The Studio Talks. When you're building a company, it's hard to know which developments in tech deserve a closer look. For this series, we invite people working on new ideas in AI, blockchain, and beyond to share what they're learning and why it might matter for something you're building.
+
+- Schedule
+- 5:00 PM: Doors open
+- 5:30 PM: Keynote with Julia Hardy
+- 6:30 PM: Networking
+
+### About the keynote
+
+A block explorer can show you where stolen funds went next. What can a protocol team learn from that transfer while there's still time to act?
+
+Julia Hardy will share what her team found as they traced stolen crypto from the first theft address to cashout. Drawing on cases involving North Korean actors, physical threats against crypto holders, and The COM, she'll explain how investigators follow the money and how protocol teams can use those findings to contain an incident as it unfolds.
+
+### About the speaker
+
+Julia Hardy is Co-Founder and Head of Investigations at zeroShadow, where she leads investigations into stolen crypto. She also volunteers with SEAL 911, a team of security researchers who help people facing an active crypto security incident.
+
+### About zeroShadow
+
+Founded by former cybercrime investigators, with $400M+ in crypto recovered, zeroShadow provides proactive defence and critical incident response across digital asset platforms and institutional finance.
+
+The firm delivers services through three dedicated verticals:
+
+- Security Risk Management: Practical governance, infrastructure hardening, and digital asset protection to defend platforms before threats manifest.
+- Threat Intelligence: Direct attribution feeds and real-time transaction screening that enable platforms to anticipate cross-chain risks and intercept illicit activity at the perimeter.
+- Incident Response: Rapid containment and remediation during active exploits, combining live blockchain forensics with coordinated exchange freezes, recovery operations, and formal law enforcement engagement.
+
+### About The Studio
+
+The Studio is Monad Foundation's founder workspace in the heart of Manhattan, where early-stage teams building on Monad work side by side. It is 100% equity-free: zero equity, zero fees. Teams get dedicated desks, hands-on support on pitch, GTM, and fundraising, and direct access to the VCs, angels, and mentors who work from the space alongside them. Interested in building on Monad and want in? Learn more and apply at
+
+### About Monad Foundation
+
+The Monad Foundation is an independent organization dedicated to encouraging the development and adoption of the Monad blockchain protocol, an ultra-high-performant EVM L1 blockchain. Monad offers the best of both worlds: unrivaled performance (10,000 transactions per second) and portability (full-compatibility for Ethereum smart contracts).
+
+### Disclaimer
+
+By attending an event organized by Monad Foundation, you are entering an area where photography, audio and video live-streaming and/or recording may occur. Your entry and presence at such an event constitutes your consent to be photographed, filmed (including live-streamed), and/or otherwise recorded and to the release, publication, exhibition, or reproduction of any and all recorded media of your appearance, voice, and name for any purpose whatsoever in connection with Monad Foundation and its initiatives. By attending the event, you waive and release any claims you may have related to the use of such media of you at the event.
+
+<a id="event-8846f512805de63d"></a>
+
+## Proof of Build: Houston Dev Night
+
+- Record: `luma-crypto-5n1JG0Si1VVEGKv`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-19T00:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/aa75byi8>
+
+### About the event
+
+Houston builds. Now prove it.
+
+Proof of Build: Houston Dev Night is a monthly night for Houston developers and founders working in AI, blockchain, web, and payments. Every third Thursday at the Ion: free pizza, live 5-minute demos, one focused talk, and the people who ship.
+
+New to it? Don't be shy. Side projects, half-built prototypes, and "just curious" are all welcome.
+
+Run of show (CT)
+
+- 6:00 - Doors open, free pizza and drinks
+- 6:15 - Short talk
+- 6:30-8:00 - Show & Tell (5-minute demos)
+- 8:00-9:00 - Connect, door prizes, and who's hiring
+
+Where: Conference Room 031 at the Ion (4201 Main St), on the lower level at the bottom of the Forum stairs
+
+Getting there: head into the Forum, take the stairs down to the lower level, and look for Conference Room 031.
+
+Want to demo? You need to sign up for a slot first.
+
+Click here and sign up to demo
+
+Presented by
+
+Lumino -
+
+Beezi -
+
+Rocket Network -
+
+TokenRoster -
+
+<a id="event-809bb093bf434575"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (八) 資產代幣化與證券業務：從 RWA 到代幣化股票
+
+- Record: `luma-crypto-W7EOVoMevSKkMaH`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-24T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/5p4eha4e>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（八）Forum 08｜ 資產代幣化與證券業務：從 RWA 到代幣化股票
+
+### About This Forum
+
+從 RWA 與代幣化股票等新興資產出發，以美國市場實例探討傳統金融資產上鏈後的產品結構與流通方式，並討論證券商與銀行在發行、保管、經紀與通路中可以扮演的角色。
+
+### Key Topics
+
+- RWA 與 tokenization 的基本結構
+- 代幣化股票的發行、保管與流通機制
+- 美國市場實例與台灣法規下的可行範圍
+- 證券商與銀行可切入的服務角色
+
+### What You'll Gain
+
+- RWA product thinking
+- 證券與產品部門可延伸討論的方向
+- 未來 pilot 題目的初步輪廓
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第八場，屬於 主題三｜DAT、資產代幣化與交易市場。
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
+
 <a id="event-ee2720b4d2c01cce"></a>
 
 ## Crypto Drinks - Amsterdam
@@ -17828,6 +21800,75 @@ We can't wait to raise a glass with you.
 - Original page: <https://luma.com/537kc4ic>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-249544df819cee36"></a>
+
+## Blockstories Horizon 2027: Paris Summit 🇫🇷
+
+- Record: `luma-crypto-BWOS7Gskq61KBeX`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-25T16:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/horizon-paris>
+
+### 2027 - The year ahead in digital assets
+
+On February 25, we're back in Paris to look at the year ahead. Where is the market heading? What does it mean for your roadmap? And who can help you get there?
+
+The program draws on our research. Every week, we speak with the institutions and builders shaping Europe's digital asset market. The questions that come up again and again in those conversations set the agenda for the evening.
+
+You can think of Blockstories Horizon as a strategy offsite for your digital assets team (but with better coffee).
+
+### What you will take away
+
+- A clear view of 2027. Each speaker has seven minutes to explain where their market is heading and what it means for your strategy. No panels, booths or product pitches.
+- New connections. We cap attendance at 100 and personally select each guest for the experience and perspective they bring. After all, a good offsite starts with the right people.
+- A strategy debrief for your team. After the summit, every guest receives a written summary of the key takeaways, ready to share internally.
+
+### Our agenda for the evening
+
+- 5:00pm - Doors open
+- 6:00pm - Seven-minute keynotes with Q&A
+- 8:00pm - Networking over food and drinks
+
+Drawing on our research and conversations with financial institutions across Europe, we're building the evening's keynote program around six questions.
+
+01 - Digital Money
+
+Where do stablecoins and tokenized deposits beat existing rails in 2027?
+
+02 - Fund Tokenization
+
+Issuance is solved, how do you drive utility and distribution for tokenized MMFs and higher-yielding products?
+
+03 - Markets
+
+As new trading venues go live and traditional FMIs connect, where will liquidity in tokenized equities and collateral build first?
+
+04 - Onchain Finance
+
+What's next for vaults and onchain lending markets?
+
+05 - Infrastructure
+
+What are financial institutions choosing to build themselves, and where are they bringing in partners?
+
+06 - Regulation
+
+The MiCA review puts reserves, yield and DeFi on the table. Where is Europe's rulebook heading?
+
+Previous Horizon speakers have included teams from Visa, Digital Asset, Bitwise, Apex Group, Banking Circle, Galaxy, WisdomTree and Steakhouse Financial.
+
+### How do you join the Summit?
+
+Blockstories Horizon Paris Summit is a strictly invitation-only gathering for senior decision-makers leading innovation or digital asset strategy, products and infrastructure at Europe's financial institutions, alongside selected founders and executives from the digital asset industry.
+
+Attendance is free of charge and limited to 100 guests.
+
+- Have an invitation? Confirm your seat as an Invited Guest.
+- Would like to join us? Request an invitation. We review every application personally.
+
+Questions? Reach us at mail@blockstories.io.
 
 <a id="event-0dfc4a9c87dd93a1"></a>
 
@@ -17871,6 +21912,38 @@ Thursday, March 4, 2027 at Otemachi Sankei Plaza, Tokyo. Speakers and program wi
 - Venue: Otemachi Sankei Plaza (directly connected to Otemachi Station)
 - Admission: Free (pre-registration and approval required)
 - Organizer: Pacific Meta Group ■ Registration This event requires pre-registration and approval. Please register with your business email address.
+
+<a id="event-2499a316ffbb30c9"></a>
+
+## Onchain Leaders Gathering II
+
+- Record: `luma-crypto-Idnjctg0mqUT1RZ`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-09T08:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/psk4uisg>
+
+### Onchain Leaders Gathering II
+
+Tuesday, March 9, 2027 - Decentral House
+
+This is a private gathering. Access is strictly reserved for invited guests, Decentral House Business Members, and approved applicants.
+
+Registering here is a request and not a ticket. Each request is reviewed individually, and our team may call you to learn more about your role and your company before confirming.
+
+The full programme will be announced in January. For more information on sponsorship and speaking slots, please visit decentral.house/OLG
+
+### Event details
+
+Date: Mar 9, 2027, 09:00 (Europe/Zurich)
+
+Venue: Decentral House
+
+Hosts: STORM Partners, Decentral House
+
+Tickets: Free
+
+Registration: requires approval from the organiser
 
 <a id="event-90809e8d2212b9ff"></a>
 
@@ -17985,6 +22058,49 @@ ACCOMMODATION Crown Towers Sydney sits in the same building as the venue, so the
 
 VENUE Crown Sydney 1 Barangaroo Ave, Barangaroo NSW 2000 On the harbour at Barangaroo, in the heart of Sydney's financial precinct. Presented by Wave of Innovation, the team behind XRP Gold Coast, XRP London and the ecosystem's flagship regional events. See you in Sydney.
 
+<a id="event-f7e7d3fd9fb93a19"></a>
+
+## Proof of Build: Houston Dev Night
+
+- Record: `luma-crypto-Q53wHOqWixzYulo`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-18T23:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/pjgkvzju>
+
+### About the event
+
+Houston builds. Now prove it.
+
+Proof of Build: Houston Dev Night is a monthly night for Houston developers and founders working in AI, blockchain, web, and payments. Every third Thursday at the Ion: free pizza, live 5-minute demos, one focused talk, and the people who ship.
+
+New to it? Don't be shy. Side projects, half-built prototypes, and "just curious" are all welcome.
+
+Run of show (CT)
+
+- 6:00 - Doors open, free pizza and drinks
+- 6:15 - Short talk
+- 6:30-8:00 - Show & Tell (5-minute demos)
+- 8:00-9:00 - Connect, door prizes, and who's hiring
+
+Where: Conference Room 031 at the Ion (4201 Main St), on the lower level at the bottom of the Forum stairs
+
+Getting there: head into the Forum, take the stairs down to the lower level, and look for Conference Room 031.
+
+Want to demo? You need to sign up for a slot first.
+
+Click here and sign up to demo
+
+Presented by
+
+Lumino -
+
+Beezi -
+
+Rocket Network -
+
+TokenRoster -
+
 <a id="event-aea4122e9e0d9ea0"></a>
 
 ## Web3 Banking Symposium 2027
@@ -17996,6 +22112,179 @@ VENUE Crown Sydney 1 Barangaroo Ave, Barangaroo NSW 2000 On the harbour at Baran
 - Original page: <https://luma.com/web3bankingsymposium27>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-0b5053dcffa56de2"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (九) 國際交易平台在台落地：金融機構與交易平台的合作分工
+
+- Record: `luma-crypto-7BZVez6b1Jn0epE`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-25T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/7z6ass7m>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（九）Forum 09｜ 國際交易平台在台落地：金融機構與交易平台的合作分工
+
+### About This Forum
+
+《虛擬資產服務法》上路後，交易平台在台經營須取得金管會許可，並落實客戶資產分離保管、營業保證金與內部控制等要求，未經許可不得在台招攬。金融機構在這個市場結構中的位置也隨之改變，涵蓋法幣出入金、客戶資金保管，以及保管與交易服務的合作。本場邀請以在台合規落地為目標的國際交易平台，與金融機構共同討論雙方的合作分工與合規要件。
+
+### Key Topics
+
+- 交易平台的許可要件與境外平台在台落地路徑
+- 金融機構在法幣出入金、客戶資金保管與信託中的角色
+- 交易平台與金融機構的合作模式與責任分工
+- 交易對手評估：財務健全、內部控制與營運韌性
+
+### What You'll Gain
+
+- 交易平台合作評估面向
+- 金融機構可承接的服務角色
+- 合作分工與責任邊界的討論基礎
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第九場，屬於 主題三｜DAT、資產代幣化與交易市場。
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
 
 <a id="event-f3dc2ef1b3386f5c"></a>
 
@@ -18054,6 +22343,38 @@ Speakers and partners will be announced soon. Register now to secure your place.
 
 LinkedIn | X | Website
 
+<a id="event-e8b49630dc25305f"></a>
+
+## AI Trades Around the Clock. Can Humans Keep Up?
+
+- Record: `luma-crypto-vco9ZsfWHfLglXf`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-03-30T20:30:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/tbw-nyc-mar>
+
+### About the event
+
+The Big Whale is the leading Market Intelligence provider on Digital Finance, serving 150+ banks, asset managers, fintechs, and digital asset firms.
+
+Join TBW, Pyth and other leading institutional players for an exclusive private event in New York, next to DAS New York.
+
+Markets, collateral and tokenized Treasuries now run 24/7, and AI trades nonstop. Can people, processes and risk teams keep up?
+
+During this exclusive morning, we will bring together asset managers, allocators, banks and trading firms to discuss what round-the-clock markets mean for desks, controls and operations.
+
+Attending? Share your presence with a dedicated visual here!
+
+4:30PM - Welcome & Networking
+
+5:00PM - Panel
+
+5:45PM - Networking & Cocktail
+
+Seats are limited to foster deep, honest discussions and high-quality networking. Priority access will be given to Corporate Members.
+
+Important: doors close at 5:00 PM. It will not be possible to join after that time.
+
 <a id="event-d125c4109339ccf7"></a>
 
 ## Crypto Drinks - Amsterdam
@@ -18065,6 +22386,68 @@ LinkedIn | X | Website
 - Original page: <https://luma.com/kdhuw5yo>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-02678e2ff79cb4c5"></a>
+
+## USC VanEck Digital Assets Conference 2027
+
+- Record: `luma-crypto-f9qFyQ2s33V9Alx`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-04-01T16:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/yevjsdgd>
+
+### About the event
+
+- USC VanEck Digital Assets Conference 2027
+- Bring the World On Chain
+- April 1-2, 2027 - Ginsburg Hall, USC, Los Angeles
+
+Big news: the annual USC VanEck Digital Assets Conference is coming back! Hosted by the USC Marshall VanEck Digital Assets Initiative (VEDA) with the Blockchain@USC student club, it's two days to learn, connect, and meet the people shaping how finance, technology, and AI are moving on chain.
+
+Yes, we got a new name. You might remember us as the VanEck Southern California Blockchain Conference. We've expanded our focus to digital assets, fintech, and AI, with topics like prediction markets, stablecoins and payments, DeFi, tokenization, privacy, and policy.
+
+### Who it's for
+
+- Students: Meet people across finance, tech, and policy, hear how they got there, and get a head start on your career
+- Industry professionals: Connect with peers, see what's next, and meet the next generation of talent
+- Founders and builders: Share what you're working on and find collaborators
+- Faculty and researchers: Trade ideas with practitioners and students
+- Curious minds: No crypto, digital assets, fintech, and AI background needed, just bring your questions
+
+Come for the ideas, stay for the people. We're still building the program, so stay tuned for the agenda and speakers.
+
+Hosted by the USC Marshall VanEck Digital Assets Initiative (VEDA) with the Blockchain@USC student club.
+
+Register to get updates!
+
+<a id="event-008fda09f17f200b"></a>
+
+## DC Frontier Summit
+
+- Record: `luma-crypto-Eb7xK8Zppdl8Bb8`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-04-05T17:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/02qrs1i5>
+
+### About the event
+
+Description: A one-day, single-track, in-person networking event hosted by the web3 and AI community in DC - DC DAO. With a focus on intimacy, it will serve as a forum for high quality discussions for builders and leaders from the fintech ecosystem. Topics of interest for the community are stablecoins, privacy, security, compliance, agents and tokenization. We are eager to connect with our non-policy focused colleagues in the nation's capital because we are bullish about building in the current environment!
+
+Who joined us last year: 250 attendees, 45 speakers, 20 sponsors, 85 builders, 50 CEOs, 100 companies
+
+Previous speakers and sponsors include: Tellor, POKT network, Grove, Toku, Stellar Development Foundation, Sei Labs, Uniswap Foundation, Stacks, a16z, AlphaGrowth, Trust Machines, and more.
+
+Time and Agenda:
+
+1-4 PM: Speakers, Panels & Networking
+
+4-6 PM: Happy Hour
+
+Location: Pubkey DC
+
+Previous Conference videos:
 
 <a id="event-c7b8ca389c664948"></a>
 
@@ -18131,6 +22514,179 @@ Tacnode is the fastest database for building Crypto trading platform. We serve l
 
 Contact: Marketing@tacnode.io
 
+<a id="event-6c8e2275889a908f"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (十) 穩定幣發行架構：金融機構可以扮演什麼角色
+
+- Record: `luma-crypto-Bs61ZQA8jQXKxJK`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-04-22T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/2xy86qnc>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（十）Forum 10｜ 穩定幣發行架構：金融機構可以扮演什麼角色
+
+### About This Forum
+
+《虛擬資產服務法》明定穩定幣發行須取得許可，準備資產須於國內獨立保管且不得支付利息，相關子法仍待公布。本場從穩定幣的發行架構與準備機制出發，借鏡韓國商業銀行與日本企業的導入經驗，討論台灣金控應自行發行、參與生態，還是提供周邊服務。
+
+### Key Topics
+
+- 穩定幣專章重點與子法觀察
+- Stablecoin issuance 基本結構：mint / burn、reserve、governance
+- 韓國銀行業與日本企業導入數位資產的實務經驗
+- 發行、合作、採用三種路徑比較
+
+### What You'll Gain
+
+- Stablecoin strategy options
+- 發行 vs 合作 vs 採用的判斷框架
+- 日韓經驗對照與業務發展初步路徑
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第十場，屬於 主題四｜穩定幣、跨境經驗與集團整合
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
+
 <a id="event-79c6273f4edec27f"></a>
 
 ## RWA SUMMIT DUBAI 2027
@@ -18142,6 +22698,211 @@ Contact: Marketing@tacnode.io
 - Original page: <https://luma.com/rwasummit-dubai>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ef460ecf161204dc"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (十一) 穩定幣收付與跨境結算：支付流程、合規與信任機制
+
+- Record: `luma-crypto-3LYW9yXh0KNg3zp`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-05-20T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/fzgkodvf>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（十一）Forum 11｜ 穩定幣收付與跨境結算：支付流程、合規與信任機制
+
+### About This Forum
+
+從企業收付與跨境結算場景出發，討論穩定幣如何改善資金移轉效率、改變企業 treasury 的運作方式。本場同時說明金融機構在合作前，如何評估一個穩定幣體系的儲備透明度，以及支付流程中的合規要求。
+
+### Key Topics
+
+- 傳統清算與鏈上清算的差異
+- Stablecoin settlement 流程設計與 cross-border payment use case
+- 儲備透明度、proof of reserve 與穩定幣 due diligence
+- 企業客戶 KYB 與轉帳 Travel Rule 的實務架構
+
+### What You'll Gain
+
+- Payment / settlement flow 理解
+- Stablecoin due diligence 基本框架
+- 可導入的跨境支付場景方向
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第十一場，屬於 主題四｜穩定幣、跨境經驗與集團整合
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
+
+<a id="event-425066b2ddddc7a2"></a>
+
+## Milano Blockchain Week
+
+- Record: `luma-crypto-GBRBLOc4Pw4kP2g`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-05-20T08:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/milanoblockchainweek>
+
+### About the event
+
+Milano Blockchain Week 2027
+
+The Italian blockchain conference. 3 days - 3 audiences - 1 industry.
+
+20-22 May 2027 - Museo della Scienza e della Tecnologia, Milano
+
+Thu 20 - Builders Day. Infrastructure, DeFi and the products built on top. For developers, founders, protocol teams.
+
+Fri 21 - Institutional Day. Stablecoins, regulation, tokenization, payments, custody. Banks, asset managers and policymakers in the room.
+
+Sat 22 - Community Day. Workshops, mentoring, community-led sessions. Open to the public, students first.
+
+MBW comes out of four editions of ETHMilan: 3,600+ attendees, 366 speakers, 62 countries.
+
+Pro Pass: All three days
+
+VIP Pass: Pro Pass + priority check-in, VIP area and a private VIP event
+
+Groups: core@mbw.xyz
 
 <a id="event-8822876f2d1c7ee2"></a>
 
@@ -18178,6 +22939,179 @@ An organizer description has not been verified for this record. Any previous cop
 - Original page: <https://luma.com/aidevcon-ldn2027>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-324546d1918ffc72"></a>
+
+## 金融機構數位資產實務轉型 Presented by TAAS - 年度系列講座 (十二) 控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+- Record: `luma-crypto-Lomcy4XDt6oGoP3`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-06-30T06:00:00.000Z
+- Description: Source-backed
+- Original page: <https://luma.com/l6x34qj9>
+
+### 【金融機構數位資產實務轉型】系列講座
+
+Practical Transformation of Digital Assets for Financial Institutions Presented by TAAS
+
+系列講座（十二）Forum 12｜ 控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+### About This Forum
+
+作為年度收斂場，本場整合前十一場的制度、託管、技術、儲備、交易與穩定幣議題，回到金控集團層級，討論以下問題：
+
+### Key Topics
+
+- 集團層級數位資產策略與子公司切入場景：銀行託管、穩定幣收付、代幣化資產、證券商服務
+- 技術架構、供應商選型與內外部分工
+- 董事會治理、風險胃納與主管機關溝通框架
+- 0→1→scale 的導入節奏、pilot 題目選擇與導入後營運
+
+### What You'll Gain
+
+- 集團層級 implementation roadmap 初稿
+- 子公司切入場景評估框架
+- 董事會與主管機關溝通框架
+
+### Suggested Audience
+
+- 銀行（IT / Security / Risk / Digital Banking）
+- 金控與資產管理機構
+- 金融科技與系統整合商
+- 企業 treasury / 財務相關部門
+
+### Sessions
+
+Panel 1｜
+
+討論內容
+
+Panel 2｜
+
+討論內容
+
+### Agenda
+
+14:00 - 14:30｜報到與交流 Registration & Networking
+
+- 14:30 - 14:35｜Opening Remarks
+- 14:35 - 15:20｜Panel 01：
+- 15:20 - 16:05 ｜Panel 02：
+- 16:05 - 17:00｜Closing & Networking
+
+*實際流程將依講者與議程安排調整。
+
+### TAAS
+
+TAAS（Treasury as a Service）致力於構建數位資產時代的企業級財庫管理基礎設施。透過深度整合資產託管（Custody）、穩定幣支付結算（Settlement）、跨境資金流管理（Cross-border）與即時數據審計，我們為全球企業與金融機構提供一套合規、安全且具備高度擴展性的資本運作系統 。 TAAS 不僅是連接傳統金融與區塊鏈網路的戰略中樞 ， 更賦能企業在變動的數位環境中，建立穩健且可持續的數位資產戰略儲備與財務管理能力 。
+
+### Partners
+
+> BitGo
+
+> BitGo 是首屈一指的數位資產解決方案基礎設施供應商，自 2013 年成立以來深受各大機構信賴。提供機構級託管、安全與錢包架構相關專業支援，參與託管、MPC、多重簽名、資產隔離等議題分享，提供金融機構可理解的基礎設施與落地觀點，並支援後續技術與架構層交流。
+
+> 敦陽科技
+
+> 敦陽科技股份有限公司 (Stark Technology, Inc, STI) 是台灣最大的國內系統整合商，我們為超過 2,000 家客戶提供完整的資訊與通訊技術 (ICT) 產品系統整合服務。身為台灣 500 大服務企業之一，我們透過代理和經銷全球頂尖的產品，為各種產業規劃及提供完整的 ICT 解決方案。我們是台灣的公共系統整合商中最穩健且財力最雄厚的公司之一，也是眾人眼中的典範。
+
+> 紅樓資本
+
+> 紅樓資本（Red Building Capital）是台灣首家深耕區塊鏈技術與 Web3.0 的風險投資公司，以 Venture Studio 為核心定位，除了佈局 Sui 生態系、DeFi 及鏈上金融等前瞻領域，更深度參與項目的早期構思與國際募資。紅樓不僅提供股權與代幣投資，更整合法律諮詢、營銷策略及全球資源，透過資源協同效應協助團隊從在地走向國際，全方位提升項目的商業價值。
+
+### About the Program
+
+隨著台灣數位資產相關專法與監管架構逐步發展，金融機構面對的已不只是新市場機會，而是如何在既有法遵、風控與內控制度下，重新理解數位資產在金融體系中的定位與可行性。
+
+數位資產的影響，已逐步從市場與投資層面，延伸到制度、託管、安全、支付清算、資產儲備、合規監控與金融產品設計等實務層面。對金融機構而言，真正需要面對的問題包括：
+
+- 專法與制度發展將如何影響金融機構進入數位資產市場的方式
+- 機構應如何在既有法遵、風控與內控制度下承接數位資產
+- 穩定幣是否將改變未來支付與清算模式
+- 託管、安全與資產隔離應採取何種機構級架構
+- DAT 與資產代幣化是否會成為未來金融機構資產配置與產品設計的一部分
+
+因此，本系列以一年期規劃，透過四大主題、十二場論壇，建立一條從制度理解、基礎設施設計、支付清算應用，到資產儲備與產品延伸的完整路徑，讓金融機構不只理解趨勢，更能在一年內形成實際的評估與導入框架。
+
+### Program Purpose
+
+本系列講座的目的包括：
+
+- 協助台灣金融機構系統性理解數位資產實務轉型的完整架構，從制度、基礎設施到應用層建立整體認知
+- 結合台灣數位資產相關法規與專法發展方向，協助金融機構在既有監管與內控制度下，理解數位資產業務的可行範圍與導入條件
+- 讓參與機構掌握專法、合規、託管、安全、穩定幣、DAT 與資產代幣化等議題的實際導入邏輯，而非僅停留於市場概念
+- 建立金融機構跨部門共同語言，作為策略、法遵、風控、產品與 IT 部門之間的討論基礎
+- 以年度系列講座形式，作為金融機構內部教育訓練與產業知識普及的一環，降低組織導入新型金融基礎設施時的認知落差
+- 提供金融機構從理解、評估到實務規劃的持續交流平台
+- 為後續顧問導入、基礎設施合作、產品設計與商務延伸建立基礎
+
+### Program Positioning
+
+本系列論壇並非泛市場型的加密活動，而是專為金融機構設計的年度實務轉型企劃，同時定位為一套結合台灣金融監管脈絡之教育訓練與產業知識普及機制。
+
+整體內容圍繞三條主線展開：
+
+DAT｜數位資產儲備與配置策略
+
+回應金融機構與企業財務在資產負債表、儲備資產與配置策略上的新需求。
+
+Stablecoin｜支付、清算與資金流轉
+
+回應穩定幣對跨境支付、清算效率與資金管理所帶來的改變。
+
+Custody｜機構級託管與安全基礎設施
+
+回應金融機構在導入數位資產時，對託管、安全、合規與操作流程的需求。
+
+### Series Structure
+
+本系列共分為四大主題、十二場論壇：
+
+主題一｜制度與專法
+
+聚焦制度位置、專法發展、責任邊界與合規要求，建立進場前判斷框架。
+
+- Forum 01｜專法上路前後：金融機構如何理解數位資產的制度位置
+- Forum 02｜合格託管的角色：金融機構應自建、外包，還是混合架構
+- Forum 03｜KYC、AML 與鏈上合規：數位資產風控如何落地
+
+主題二｜託管與安全底層
+
+聚焦託管、安全、授權與系統整合，建立機構級安全與操作架構。
+
+- Forum 04｜MPC、多重簽名與機構級數位資產安全架構
+- Forum 05｜從 API 到操作流程：金融機構如何串接數位資產基礎設施
+- Forum 06｜接軌全球流動性：金融機構如何評估交易系統與流動性基礎設施
+
+主題三｜DAT、RWA 與導入路徑
+
+聚焦資產配置、產品設計與實際導入，讓全年內容收斂為可執行方向。
+
+- Forum 07｜DAT 實戰：企業與高資產客戶的比特幣儲備策略
+- Forum 08｜資產代幣化與證券業務：從 RWA 到代幣化股票
+- Forum 09｜國際交易平台在台落地：金融機構與交易平台的合作分工
+
+主題四｜穩定幣、支付與清算實務
+
+聚焦穩定幣如何從概念進入支付、跨境資金流與清算實務。
+
+- Forum 10｜穩定幣發行架構：金融機構可以扮演什麼角色
+- Forum 11｜穩定幣收付與跨境結算：支付流程、合規與信任機制
+- Forum 12｜控集團的數位資產整合藍圖：從子公司切入到董事會治
+
+*本頁為系列第十二場，屬於 主題四｜穩定幣、跨境經驗與集團整合
+
+### Event Notes
+
+- 本活動採邀請制／審核制，主辦單位保留報名審核、名單確認與最終參與資格之權利。
+- 報名成功會收到 QR Code，活動當日請憑此入場。
+- 為維持現場交流品質，名額有限，額滿後將停止受理。
+- 活動現場將可能進行攝影、錄影、錄音與活動紀錄。報名並出席即視為同意主辦及合作單位於活動紀錄、網站、社群媒體、媒體露出、成果彙整與後續宣傳中合理使用相關影像與照片。
+- 若您對影像使用有特殊需求，請於活動前主動與主辦單位聯繫。
+- 活動內容以教育訓練、知識普及與產業交流為目的，不構成任何投資建議、銷售要約、法律意見或保證。
+- 為保障與會者交流品質，請勿未經同意錄音、錄影、直播或轉載講者與與會者分享內容。
+- 主辦單位保留調整議程、講者、時間、場地與活動形式之權利，如有異動將另行通知。
+- 參與者應遵守現場秩序與主辦單位安排；如有影響活動進行之情形，主辦單位得視情況取消其參與資格。
 
 <a id="event-b5c938d93c0fa7e9"></a>
 
@@ -18925,18 +23859,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-20T17:30:00-07:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/arizona-stock-options-and-futures-investors/events/317181350/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-963fe754aa3b439f"></a>
-
-## Crypto Dinner - Amsterdam
-
-- Record: `luma-evt-DnwWNYAbNYeW8oC`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-20T17:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/dinnerAmsterdam>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

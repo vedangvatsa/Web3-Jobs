@@ -758,10 +758,6 @@
     "slug": "after-hour01k",
     "aliases": []
   },
-  "luma-crypto-fjeCLadJkeFMrar": {
-    "slug": "kriptocuma1yj",
-    "aliases": []
-  },
   "luma-crypto-n3LMjGCm8YPeQoJ": {
     "slug": "zycie-w-st",
     "aliases": []
@@ -3479,7 +3475,10 @@
   },
   "premier-milano-blockchain-week": {
     "slug": "milano-blockchain-week-2027",
-    "aliases": []
+    "aliases": [
+      "milano-blo",
+      "luma-crypto-gbrbloc4pw4kp2g"
+    ]
   },
   "premier-wfis-vietnam": {
     "slug": "wfis-vietnam-2027",
@@ -3533,6 +3532,258 @@
   },
   "premier-ebc-barcelona-2027": {
     "slug": "european-blockchain-convention-2027",
+    "aliases": []
+  },
+  "luma-crypto-LkUNrScTYjnDyYd": {
+    "slug": "block-mond",
+    "aliases": []
+  },
+  "luma-crypto-Ogdos8uWq9WkivJ": {
+    "slug": "final-hash",
+    "aliases": []
+  },
+  "luma-crypto-SVLxD6Ors8wDJwC": {
+    "slug": "markets-fr",
+    "aliases": []
+  },
+  "luma-crypto-Io2AJEZilpytAdz": {
+    "slug": "new-york-s",
+    "aliases": []
+  },
+  "luma-crypto-v2DP4SBlKxvHwHp": {
+    "slug": "cryptomondays-philly-discussion-cryptography-ai-risks",
+    "aliases": [
+      "cryptomond3p3"
+    ]
+  },
+  "luma-crypto-RDWrbj7KBV0Kfvv": {
+    "slug": "open-day-c",
+    "aliases": []
+  },
+  "luma-crypto-HDBFHyFZv31UzAo": {
+    "slug": "japan-onch",
+    "aliases": []
+  },
+  "luma-crypto-3pFxcMs4w5IM2Hk": {
+    "slug": "2-nada-new",
+    "aliases": []
+  },
+  "luma-crypto-iVkGwMZO1QAHbw7": {
+    "slug": "dwf-labs-h",
+    "aliases": []
+  },
+  "luma-crypto-cuKpoGvVrqUy04J": {
+    "slug": "presented",
+    "aliases": []
+  },
+  "luma-crypto-B2jSNAxm5kVK4TB": {
+    "slug": "offchain-t",
+    "aliases": []
+  },
+  "luma-crypto-qf4MqA9BGo82CY2": {
+    "slug": "web3-event",
+    "aliases": []
+  },
+  "luma-crypto-1F7NONMukA2evo3": {
+    "slug": "pokedao-du",
+    "aliases": []
+  },
+  "luma-crypto-zsQr8B7xpOC4AaL": {
+    "slug": "tech-commu-tempe",
+    "aliases": []
+  },
+  "luma-crypto-xkrqClFCEEfirxV": {
+    "slug": "lt",
+    "aliases": [
+      "vkkhw7"
+    ]
+  },
+  "luma-crypto-lsHHBpKwHBcTIQQ": {
+    "slug": "hyperliquid-padel-bcn-presented-borsa",
+    "aliases": [
+      "hyperliqui"
+    ]
+  },
+  "luma-crypto-dm2YQfP2kxd58Je": {
+    "slug": "oncoin",
+    "aliases": []
+  },
+  "luma-crypto-mQHzGiN0QdqmwO7": {
+    "slug": "ai",
+    "aliases": [
+      "ykn26t"
+    ]
+  },
+  "luma-crypto-JYNZcXILBBRpuFO": {
+    "slug": "buzoku-ai",
+    "aliases": []
+  },
+  "luma-crypto-oGoTOLeRMNswBFe": {
+    "slug": "new-years",
+    "aliases": []
+  },
+  "luma-crypto-7TcC4oK6DkNw1oT": {
+    "slug": "bitcoin-bi",
+    "aliases": []
+  },
+  "luma-crypto-DC2k0gscBX9NEZl": {
+    "slug": "cryptomondays-phoenix-welcome",
+    "aliases": [
+      "cryptomondkrh"
+    ]
+  },
+  "luma-crypto-5qJBCkK6Z9LpACt": {
+    "slug": "cryptomondays-vegas-ces-week-kickoff",
+    "aliases": [
+      "cryptomond8cn"
+    ]
+  },
+  "luma-crypto-is1siXVqMubRnxe": {
+    "slug": "ai-quantum",
+    "aliases": []
+  },
+  "luma-crypto-eBZYYRosOfIGuYF": {
+    "slug": "red-flags",
+    "aliases": []
+  },
+  "luma-crypto-AJxgSec5hCADmZB": {
+    "slug": "taco-tech",
+    "aliases": []
+  },
+  "luma-crypto-t4c9MLaIItwbgIT": {
+    "slug": "digital-as",
+    "aliases": []
+  },
+  "luma-crypto-WamSh1uiGDOMDSX": {
+    "slug": "block-beyo",
+    "aliases": []
+  },
+  "luma-crypto-9xWo8OHU7rkDk9s": {
+    "slug": "crypto-comaka",
+    "aliases": []
+  },
+  "luma-crypto-GUlVRDspGXUq65s": {
+    "slug": "fixing-pcs",
+    "aliases": []
+  },
+  "luma-crypto-NHae6oMcT9O4jdU": {
+    "slug": "our-money",
+    "aliases": []
+  },
+  "luma-crypto-zyf0fqS9BVrA0K6": {
+    "slug": "antidote-p-london",
+    "aliases": []
+  },
+  "luma-crypto-HvNn2P9RcTEzCQF": {
+    "slug": "presentedlcw",
+    "aliases": []
+  },
+  "luma-crypto-GAJGc213qPP4j3k": {
+    "slug": "paris-onch",
+    "aliases": []
+  },
+  "luma-crypto-hCY3Xukeb0aLjJ0": {
+    "slug": "proof-buil",
+    "aliases": []
+  },
+  "luma-crypto-DxHBXeKABxWMRmu": {
+    "slug": "alabang-ec",
+    "aliases": []
+  },
+  "luma-crypto-XGShkC10j0viAfB": {
+    "slug": "ethereum-m",
+    "aliases": []
+  },
+  "luma-crypto-7ZzDbfApvnj4bXD": {
+    "slug": "meet-eat-p",
+    "aliases": []
+  },
+  "luma-crypto-Ay0ASdx1S029VjA": {
+    "slug": "bitdevs-so-london",
+    "aliases": []
+  },
+  "luma-crypto-UM52B8xgqcQmSkN": {
+    "slug": "midnight-n",
+    "aliases": []
+  },
+  "luma-crypto-bKUV9LYQMaE2hfG": {
+    "slug": "deans-dist",
+    "aliases": []
+  },
+  "luma-crypto-QZlQrEIrYyyD8GR": {
+    "slug": "tdc-welcom",
+    "aliases": []
+  },
+  "luma-crypto-WGeMyYy4ZTCAD50": {
+    "slug": "daw-dubai",
+    "aliases": []
+  },
+  "luma-crypto-g1TmZcPA0h2tlnU": {
+    "slug": "bcnl-stabl",
+    "aliases": []
+  },
+  "luma-crypto-ywEwmAxdIsiAO0K": {
+    "slug": "met-ph-onl",
+    "aliases": []
+  },
+  "luma-crypto-E9FUFleYnjQtip0": {
+    "slug": "hrf-x-pubk",
+    "aliases": []
+  },
+  "luma-crypto-uTtyPQD9Ceo2WnB": {
+    "slug": "what-block",
+    "aliases": []
+  },
+  "luma-crypto-5n1JG0Si1VVEGKv": {
+    "slug": "proof-builaa7",
+    "aliases": []
+  },
+  "luma-crypto-W7EOVoMevSKkMaH": {
+    "slug": "presented5p4",
+    "aliases": []
+  },
+  "luma-crypto-BWOS7Gskq61KBeX": {
+    "slug": "blockstories-horizon-paris-summit",
+    "aliases": [
+      "blockstori"
+    ]
+  },
+  "luma-crypto-Idnjctg0mqUT1RZ": {
+    "slug": "onchain-le",
+    "aliases": []
+  },
+  "luma-crypto-Q53wHOqWixzYulo": {
+    "slug": "proof-builpjg",
+    "aliases": []
+  },
+  "luma-crypto-7BZVez6b1Jn0epE": {
+    "slug": "presented7z6",
+    "aliases": []
+  },
+  "luma-crypto-vco9ZsfWHfLglXf": {
+    "slug": "ai-trades",
+    "aliases": []
+  },
+  "luma-crypto-f9qFyQ2s33V9Alx": {
+    "slug": "usc-vaneck",
+    "aliases": []
+  },
+  "luma-crypto-Eb7xK8Zppdl8Bb8": {
+    "slug": "dc-frontier-summit",
+    "aliases": [
+      "dc-frontie"
+    ]
+  },
+  "luma-crypto-Bs61ZQA8jQXKxJK": {
+    "slug": "presented2xy",
+    "aliases": []
+  },
+  "luma-crypto-3LYW9yXh0KNg3zp": {
+    "slug": "presentedfzg",
+    "aliases": []
+  },
+  "luma-crypto-Lomcy4XDt6oGoP3": {
+    "slug": "presentedl6x",
     "aliases": []
   }
 }

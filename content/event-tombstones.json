@@ -14128,7 +14128,6 @@
   "luma-crypto-29QrT9f31XVpCC5": {
     "until": "2027-12-20T18:22:58.496Z",
     "slugs": [
-      "block-mond",
       "luma-crypto-29qrt9f31xvpcc5"
     ]
   },
@@ -14266,7 +14265,6 @@
   "luma-crypto-cCUb419pwiogfrQ": {
     "until": "2027-12-20T18:22:58.496Z",
     "slugs": [
-      "digital-as",
       "luma-crypto-ccub419pwiogfrq"
     ]
   },
@@ -14346,7 +14344,6 @@
   "luma-crypto-6FkiGAAyZz7ddTQ": {
     "until": "2027-12-20T18:22:58.496Z",
     "slugs": [
-      "web3-event",
       "luma-crypto-6fkigaayzz7ddtq"
     ]
   },
@@ -14389,7 +14386,6 @@
     "until": "2027-12-20T18:22:58.496Z",
     "slugs": [
       "hyperliquid",
-      "hyperliqui",
       "luma-crypto-ymtlsdfna7ksgzh"
     ]
   },
@@ -14553,7 +14549,6 @@
   "luma-crypto-tMNTIysivMBeK6e": {
     "until": "2027-12-20T18:22:58.496Z",
     "slugs": [
-      "proof-buil",
       "luma-crypto-tmntiysivmbek6e"
     ]
   },
@@ -14702,6 +14697,13 @@
     "slugs": [
       "tilt-pay-morning-coffee-breakpoint-26",
       "discovery-evt-p1lafzldoat7vik"
+    ]
+  },
+  "luma-crypto-fjeCLadJkeFMrar": {
+    "until": "2027-12-20T20:45:40.567Z",
+    "slugs": [
+      "kriptocuma1yj",
+      "luma-crypto-fjecladjkefmrar"
     ]
   }
 }
