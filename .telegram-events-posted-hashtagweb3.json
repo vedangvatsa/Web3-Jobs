@@ -972,5 +972,17 @@
   "event:unblock2027:2027-04-07:riga",
   "premier-ethcc-2027",
   "page:ethcc:2027-04-12",
-  "event:ethcc10cannes2027:2027-04-12:cannes"
+  "event:ethcc10cannes2027:2027-04-12:cannes",
+  "premier-crosstech-fintech-fest",
+  "page:crosstech-fintech-fest-miami:2027-04-14",
+  "url:crosstechpayments.com/fintech-fest-2027:2027-04-14",
+  "event:crosstechfintechfest2027:2027-04-14:miami",
+  "premier-ethglobal-cannes",
+  "page:ethglobal-cannes-2027:2027-04-14",
+  "url:ethglobal.com/events/cannes2027:2027-04-14",
+  "event:ethglobalcannes2027:2027-04-14:cannes",
+  "premier-pragma-cannes",
+  "page:pragma-cannes-2027:2027-04-15",
+  "url:ethglobal.com/events/pragma-cannes2027:2027-04-15",
+  "event:pragmacannes2027:2027-04-15:cannes"
 ]
