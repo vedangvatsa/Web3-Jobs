@@ -334690,7 +334690,8 @@
       },
       "account": "channel:web3",
       "attemptId": "3d42d5f3-54d4-4f01-b01d-cf1ebb9b1f16",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xacde27dc43354f658bb45a6ff0eb416faf063202"
     }
   ]
 }
