@@ -202,7 +202,6 @@ const CITY_BUBBLES: Array<{ name: string; coords: [number, number]; r: number }>
   { name: 'Lausanne', coords: [6.6, 46.5], r: 3.5 },
   { name: 'Lugano', coords: [9.0, 46.0], r: 3.5 },
   { name: 'Belgrade', coords: [20.5, 44.8], r: 3.5 },
-  { name: 'Bucharest', coords: [26.1, 44.4], r: 3 },
   { name: 'Sofia', coords: [23.3, 42.7], r: 3 },
   { name: 'Tbilisi', coords: [44.8, 41.7], r: 3.5 },
   { name: 'Yerevan', coords: [44.5, 40.2], r: 3 },
