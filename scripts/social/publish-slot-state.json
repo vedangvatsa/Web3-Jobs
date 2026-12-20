@@ -2205,6 +2205,22 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-19T03:44:28.634Z"
       }
+    ],
+    "2026-12-20": [
+      {
+        "date": "2026-12-20",
+        "id": "50608837525-1",
+        "sourceCommit": "62d186c252a1031170b6c5167b7cbed7de2f8012",
+        "jobsCheckedAt": "2026-12-20T01:43:58.802Z",
+        "newsCompletedAt": "2026-12-20T10:33:17.065Z",
+        "articleSlugs": [
+          "iranusdtburn"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-20T10:34:34.951Z",
+        "buildId": "daily-20261220-50608837525-1",
+        "rolloutId": "daily-20261220-50608837525-1"
+      }
     ]
   }
 }
