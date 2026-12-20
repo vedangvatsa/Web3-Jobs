@@ -337723,6 +337723,35 @@
       "attemptId": "d8499e79-8919-4fb2-90cc-bd3993bf520d",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cm23",
+      "company": "Pave Bank",
+      "title": "Content Marketer",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T22:49:59.879Z",
+      "expectedText": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/fb",
+      "snapshot": {
+        "id": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "title": "Content Marketer",
+        "company": "Pave Bank",
+        "link": "https://jobs.ashbyhq.com/PaveBank/dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "date": "2026-12-11T07:31:13.430+00:00",
+        "source": "Ashby: Pave Bank [PaveBank]",
+        "location": "Hybrid (Singapore)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm23"
+      },
+      "payload": {
+        "message": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/fb",
+        "link": "https://hashtagweb3.com/cm23/fb"
+      },
+      "attemptId": "cf2dcef8-98b0-40ad-8a2c-4b2862d77cd3",
+      "verification": "creating"
     }
   ]
 }
