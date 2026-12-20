@@ -119,9 +119,8 @@ function RolesExperienceCard() {
   const data = {
     roles: [
       { label: 'Engineering & Protocol', pct: 45, detail: 'Solidity, Rust, Frontend, ZK & Infra' },
-      { label: 'Growth & Marketing', pct: 25, detail: 'DevRel, Community, BD & Content' },
-      { label: 'Product, Design & Ops', pct: 15, detail: 'PMs, UI/UX, Legal & Compliance' },
-      { label: 'Founders, VCs & Execs', pct: 15, detail: 'C-Suite, Partners & Hiring Leads' },
+      { label: 'Growth, Marketing & BD', pct: 30, detail: 'DevRel, Community, Partnerships & Content' },
+      { label: 'Product, Founders & Execs', pct: 25, detail: 'PMs, UI/UX, C-Suite, VCs & Hiring Leads' },
     ],
     experience: [
       { label: 'Senior / Lead', pct: 45, detail: '5+ years in Web3 & production systems' },
@@ -160,7 +159,7 @@ function RolesExperienceCard() {
           </div>
         </div>
       </CardHeader>
-      <CardContent className="min-h-[272px] space-y-2 text-sm">
+      <CardContent className="space-y-2 text-sm">
         {data.map((item, i) => {
           const isActive = activeIdx === i;
           return (
