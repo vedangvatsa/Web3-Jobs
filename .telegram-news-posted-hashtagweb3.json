@@ -289,6 +289,9 @@
   "https://hashtagweb3.com/honeyb?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/charonupgrade?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/occgenius?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/au10tixcut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mump2p?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cakeflip?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -867,6 +870,12 @@
   "Obol ships urgent Charon patch after eMudhra certificate compromise",
   "OCC Finalizes Stablecoin Rules for GENIUS Act",
   "OCC finalizes GENIUS Act stablecoin rules ahead of January deadline",
+  "Coinbase ends data sharing with AU10TIX after vendor breach",
+  "Coinbase cuts ties with identity verification provider AU10TIX after data breach",
+  "Optimum deploys mump2p block propagation on Ethereum mainnet",
+  "Optimum brings mump2p block propagation to Ethereum mainnet with 16 operators",
+  "PancakeSwap fee and emission proposal faces 98% opposition",
+  "PancakeSwap fee overhaul vote faces 98% opposition before Saturday close",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1156,5 +1165,8 @@
   "fp:allocation|annual|community|cut|hous|hsp029|issuanc|keep|lower|month",
   "fp:asset|back|credit|firm|group|honeyb|institution|investment|loan|nectar",
   "fp:address|authority|certificat|charon|compromis|emudhra|follow|involv|mainnet|must",
-  "fp:2027|act|ahead|deadlin|effect|federal|finaliz|genius|january|january18"
+  "fp:2027|act|ahead|deadlin|effect|federal|finaliz|genius|january|january18",
+  "fp:au10tix|breach|coinbas|compromis|cut|dec18|end|exchang|halt|identity",
+  "fp:000|block|delivery|deploy|early|faster|gossipsub|mainnet|mump2p|nod",
+  "fp:by69|cak|daily|emission|faces98|fee|increas|liquidity|opposition|overhaul"
 ]
