@@ -336039,6 +336039,46 @@
       "attemptId": "813dbcf6-db15-4bc1-a9c4-364f203fe66a",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr454",
+      "company": "FalconX",
+      "title": "Finance Transformation Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T19:22:02.045Z",
+      "expectedText": "FalconX is hiring Finance Transformation Manager: https://hashtagweb3.com/mgr454/li",
+      "snapshot": {
+        "id": "4760770005",
+        "title": "Finance Transformation Manager",
+        "company": "FalconX",
+        "link": "https://job-boards.greenhouse.io/falconx/jobs/4760770005",
+        "date": "2026-12-11T11:31:09-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: FalconX [falconx]",
+        "location": "Bangalore, Karnataka, India",
+        "department": "Financial Transformation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr454"
+      },
+      "payload": {
+        "text": "FalconX is hiring Finance Transformation Manager: https://hashtagweb3.com/mgr454/li",
+        "link": {
+          "url": "https://hashtagweb3.com/mgr454/li",
+          "title": "Finance Transformation Manager at FalconX | Hashtag Web3",
+          "description": "Join FalconX as Finance Transformation Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/mgr454.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "baecd71f-2dfe-4748-9fe6-229fcfc5dd59",
+      "verification": "creating"
     }
   ]
 }
