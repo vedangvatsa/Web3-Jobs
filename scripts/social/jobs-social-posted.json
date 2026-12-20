@@ -331547,7 +331547,8 @@
       },
       "account": "channel:dev",
       "attemptId": "cc724679-30c9-451a-893a-a704bad59cb3",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc703204f5af716fa745a0e76480c3dfab7e72e1f"
     }
   ]
 }
