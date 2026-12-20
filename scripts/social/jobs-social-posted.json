@@ -337457,7 +337457,8 @@
       },
       "account": "channel:solana",
       "attemptId": "259fb9fb-0664-4669-92f6-cdc0fa78f9d5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xca6ac9037a392118f47f37ed2b6a6dd1c6251638"
     }
   ]
 }
