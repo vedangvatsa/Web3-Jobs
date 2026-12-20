@@ -634,7 +634,7 @@ export function CommunityPageContent({
 
           <Card className="flex flex-col">
             <CardHeader>
-              <CardTitle className="text-lg">Monthly Sponsor</CardTitle>
+              <CardTitle className="text-lg">Monthly Sponsor (2 slots only)</CardTitle>
               <CardDescription>Sitewide + Email Blast</CardDescription>
               <div className="pt-2">
                 <span className="text-3xl font-bold tracking-tight">$1,400</span>
