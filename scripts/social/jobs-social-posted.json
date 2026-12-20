@@ -328961,6 +328961,41 @@
       "attemptId": "62f81254-290b-400c-9056-8104ee234346",
       "verification": "verified",
       "postId": "0x755c05748ffd6192253e8a7b2b3d88bd1bddbe5b"
+    },
+    {
+      "slug": "mgc",
+      "company": "Liquid",
+      "title": "Member of GTM - Head of Content",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T01:40:52.806Z",
+      "expectedText": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+      "snapshot": {
+        "id": "48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "title": "Member of GTM - Head of Content",
+        "company": "Liquid",
+        "link": "https://jobs.ashbyhq.com/liquid/48c8c52e-561e-4e07-82f1-f7d1af9f7ef8",
+        "date": "2026-12-14T18:06:09.443+00:00",
+        "source": "Ashby: Liquid [liquid]",
+        "location": "New York City",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Go-To Market",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgc"
+      },
+      "payload": {
+        "text": "Liquid is hiring Head of Content\n\nhttps://hashtagweb3.com/mgc/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/mgc/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "896ec290-9598-4405-9d0a-f3ea51207077",
+      "verification": "creating"
     }
   ]
 }
