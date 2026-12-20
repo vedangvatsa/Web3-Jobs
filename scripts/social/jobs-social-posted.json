@@ -331090,7 +331090,8 @@
       },
       "account": "channel:design",
       "attemptId": "63617972-b58a-490c-88e1-4460983d22e6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb7c5a4782b03df3a177df889fb173eb79904f6f7"
     }
   ]
 }
