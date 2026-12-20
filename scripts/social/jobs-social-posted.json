@@ -331305,7 +331305,8 @@
         "link_attachment": "https://hashtagweb3.com/cmp385/th"
       },
       "attemptId": "1e7c3d11-f7d9-4f1e-b876-e4ded6866958",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 05:09:56 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ATB0tGj2y53Ufps4oRZjn6l\"}"
     }
   ]
 }
