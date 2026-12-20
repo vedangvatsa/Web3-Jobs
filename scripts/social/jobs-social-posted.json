@@ -332643,7 +332643,8 @@
       },
       "account": "channel:ai",
       "attemptId": "494098fa-d01f-434f-9be9-034368dd2573",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xaba6c57af97ffe3f356eb5ed2511ebb44b809a8b"
     }
   ]
 }
