@@ -429,7 +429,7 @@ export function CommunityPageContent({
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>Dedicated page on hashtagweb3.com</span>
+                  <span>Popup on all 5000+ website pages for a week + optional landing page on hashtagweb3.com</span>
                 </li>
               </ul>
             </CardContent>
