@@ -337495,6 +337495,41 @@
       "attemptId": "cb4ac5c0-629e-4907-a6c0-e89bac06366d",
       "verification": "verified",
       "postId": "0xada6b48f7a8773cce6e6675ab6747e0f98831a42"
+    },
+    {
+      "slug": "cm23",
+      "company": "Pave Bank",
+      "title": "Content Marketer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T22:49:59.879Z",
+      "expectedText": "Pave Bank is hiring Content Marketer\n\nhttps://hashtagweb3.com/cm23/fc",
+      "snapshot": {
+        "id": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "title": "Content Marketer",
+        "company": "Pave Bank",
+        "link": "https://jobs.ashbyhq.com/PaveBank/dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "date": "2026-12-11T07:31:13.430+00:00",
+        "source": "Ashby: Pave Bank [PaveBank]",
+        "location": "Hybrid (Singapore)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm23"
+      },
+      "payload": {
+        "text": "Pave Bank is hiring Content Marketer\n\nhttps://hashtagweb3.com/cm23/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cm23/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "5bf1ac73-968e-4ca6-816b-2e08145d3b52",
+      "verification": "creating"
     }
   ]
 }
