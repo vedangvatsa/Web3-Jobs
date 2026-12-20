@@ -601776,7 +601776,9 @@
         "total": 38,
         "checkedAt": "2026-12-20T01:47:07.664Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/"
+      ]
     }
   }
 }
