@@ -331407,7 +331407,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "1104b4c6-a546-4554-8ead-4b1b5552089b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb9ba13da393080a743ad3807a7c9de28706b2fb3"
     }
   ]
 }
