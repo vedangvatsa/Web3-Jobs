@@ -331934,6 +331934,46 @@
       "attemptId": "759deef3-3218-4c0b-9e3d-2004c80c0c7e",
       "verification": "verified",
       "postId": "0xb1540f36edd4055d9fcf447ce20efa077e107fa9"
+    },
+    {
+      "slug": "cmp385",
+      "company": "StraitsX",
+      "title": "Compliance Manager",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T13:09:16.899Z",
+      "expectedText": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/li",
+      "snapshot": {
+        "id": "5077757101",
+        "title": "Compliance Manager",
+        "company": "StraitsX",
+        "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101",
+        "date": "2026-12-13T22:53:10-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: StraitsX [straitsx]",
+        "location": "Singapore",
+        "department": "STX - Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cmp385"
+      },
+      "payload": {
+        "text": "StraitsX is hiring Compliance Manager: https://hashtagweb3.com/cmp385/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp385/li",
+          "title": "Compliance Manager at StraitsX | Hashtag Web3",
+          "description": "Join StraitsX as Compliance Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp385.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "343ba1bd-b5e1-47e7-abc8-9661c3d559bf",
+      "verification": "creating"
     }
   ]
 }
