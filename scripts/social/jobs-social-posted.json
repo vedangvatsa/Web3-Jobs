@@ -330371,6 +330371,35 @@
       "attemptId": "69139731-fc7c-4bd0-b3af-32f65a42cdfe",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec283",
+      "company": "Reap",
+      "title": "Head of Security, APAC",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T09:44:27.855Z",
+      "expectedText": "Reap is hiring Head of Security: https://hashtagweb3.com/sec283/fb",
+      "snapshot": {
+        "id": "95532750-c381-4a7b-8878-8c05757ef4d5",
+        "title": "Head of Security, APAC",
+        "company": "Reap",
+        "link": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5",
+        "date": "2026-12-14T14:51:06.926+00:00",
+        "source": "Ashby: Reap [reap]",
+        "location": "Remote (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Security & IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec283"
+      },
+      "payload": {
+        "message": "Reap is hiring Head of Security: https://hashtagweb3.com/sec283/fb",
+        "link": "https://hashtagweb3.com/sec283/fb"
+      },
+      "attemptId": "6cc6097d-d728-4bf2-a4d3-487dc7623965",
+      "verification": "creating"
     }
   ]
 }
