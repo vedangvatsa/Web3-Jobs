@@ -330329,6 +330329,47 @@
       "attemptId": "76b8007c-b6e8-453d-9787-34ade44c0765",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "sec283",
+      "company": "Reap",
+      "title": "Head of Security, APAC",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T09:44:27.855Z",
+      "expectedText": "Reap is hiring Head of Security: https://hashtagweb3.com/sec283/li",
+      "snapshot": {
+        "id": "95532750-c381-4a7b-8878-8c05757ef4d5",
+        "title": "Head of Security, APAC",
+        "company": "Reap",
+        "link": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5",
+        "date": "2026-12-14T14:51:06.926+00:00",
+        "source": "Ashby: Reap [reap]",
+        "location": "Remote (Hong Kong)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Security & IT",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sec283"
+      },
+      "payload": {
+        "text": "Reap is hiring Head of Security: https://hashtagweb3.com/sec283/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sec283/li",
+          "title": "Head of Security, APAC at Reap | Hashtag Web3",
+          "description": "Join Reap as Head of Security, APAC. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sec283.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "69139731-fc7c-4bd0-b3af-32f65a42cdfe",
+      "verification": "creating"
     }
   ]
 }
