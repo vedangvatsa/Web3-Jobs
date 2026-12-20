@@ -21317,5 +21317,121 @@
     "slotKey": "2026-12-20:evening",
     "messageId": 16761,
     "sentAt": "2026-12-20T22:41:38.254Z"
+  },
+  "3d9efa02-e6b9-4ae8-a13d-740f5c1f6da0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T22:41:39.991Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5515480008",
+          "title": "Strategic Sourcing, Material (Principal)",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5515480008",
+          "date": "2026-12-18T14:45:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Engineering, Procurement, and Construction",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ssm2"
+        },
+        "key": "5515480008",
+        "slug": "ssm2",
+        "url": "https://hashtagweb3.com/ssm2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Strategic Sourcing"
+      },
+      {
+        "snapshot": {
+          "id": "5075931101",
+          "title": "Specialist, IT Audit",
+          "company": "Bitpanda",
+          "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5075931101",
+          "date": "2026-12-17T04:07:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bitpanda [bitpanda]",
+          "location": "Vienna, Austria",
+          "department": "Legal & Compliance & Risk",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec302"
+        },
+        "key": "5075931101",
+        "slug": "sec302",
+        "url": "https://hashtagweb3.com/sec302?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitpanda",
+        "title": "Specialist, IT Audit"
+      },
+      {
+        "snapshot": {
+          "id": "8968778002",
+          "title": "Data Strategist",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8968778002?gh_jid=8968778002",
+          "date": "2026-12-02T11:42:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "London, England, United Kingdom",
+          "department": "Sourcing and Vendor Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ds26"
+        },
+        "key": "8968778002",
+        "slug": "ds26",
+        "url": "https://hashtagweb3.com/ds26?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Data Strategist"
+      },
+      {
+        "snapshot": {
+          "id": "4541160009",
+          "title": "Financial Operations Specialist",
+          "company": "VIA",
+          "link": "https://job-boards.greenhouse.io/via99/jobs/4541160009",
+          "date": "2026-12-08T16:56:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: VIA [via99]",
+          "location": "Somerville, MA",
+          "department": "Finance",
+          "active": true,
+          "salary": "$75k – $95k/yr",
+          "dateVerified": true,
+          "slug": "ops235"
+        },
+        "key": "4541160009",
+        "slug": "ops235",
+        "url": "https://hashtagweb3.com/ops235?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "VIA",
+        "title": "Financial Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+          "title": "IT Asset & Logistics Specialist",
+          "company": "Arbitrum",
+          "link": "https://jobs.lever.co/offchainlabs/d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+          "date": "2026-12-07",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Offchain Labs [offchainlabs]",
+          "location": "Nashville, TN",
+          "workplaceType": "onsite",
+          "department": "Engineering",
+          "active": true,
+          "slug": "ops226"
+        },
+        "key": "d0a1afdd-b0d9-4101-8c3f-aa805529da03",
+        "slug": "ops226",
+        "url": "https://hashtagweb3.com/ops226?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Arbitrum",
+        "title": "IT Asset & Logistics Specialist"
+      }
+    ],
+    "message": "- Hut 8 is hiring <a href=\"https://hashtagweb3.com/ssm2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Sourcing</a>\n- Bitpanda is hiring <a href=\"https://hashtagweb3.com/sec302?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist, IT Audit</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/ds26?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Strategist</a>\n- VIA is hiring <a href=\"https://hashtagweb3.com/ops235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Operations Specialist</a>\n- Arbitrum is hiring <a href=\"https://hashtagweb3.com/ops226?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">IT Asset &amp; Logistics Specialist</a>",
+    "slotKey": "2026-12-20:evening"
   }
 }
