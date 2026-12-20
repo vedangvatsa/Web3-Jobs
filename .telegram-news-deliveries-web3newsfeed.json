@@ -2565,5 +2565,36 @@
     "slotKey": "2026-12-19:evening",
     "messageId": 65904,
     "sentAt": "2026-12-19T22:31:05.474Z"
+  },
+  "cd473a1f-6d83-4f64-8da1-aa04649b99e9": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T09:45:49.173Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Coinbase launches 57 stock perpetual futures for US traders",
+        "summary": "Following CFTC approval, the new contracts track major assets including Nvidia, Tesla, Apple, SPY, and QQQ.",
+        "link": "https://hashtagweb3.com/coinbasestockperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase launches 57 single-stock perpetual futures for US traders"
+      },
+      {
+        "index": -1,
+        "headline": "Strategy buys 500 bitcoin and expands share buyback limit",
+        "summary": "A Form 8-K filing reveals the company spent $23.8 million on the purchase alongside raising its buyback authorization.",
+        "link": "https://hashtagweb3.com/strategy5b?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Strategy buys 500 bitcoin, lifts preferred buyback cap to $5 billion"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Proposal Limits Finality Votes to 6,144 Validators",
+        "summary": "Under revised EIP-8558, top-staked nodes process finality while smaller validators maintain block proposal duties.",
+        "link": "https://hashtagweb3.com/pqorbit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum quantum proposal would limit finality votes to 6,144 validators"
+      }
+    ],
+    "slotKey": "2026-12-20:morning"
   }
 }
