@@ -337639,6 +337639,47 @@
       "attemptId": "01a3e632-01e8-4174-bb5d-1a541c94bf26",
       "verification": "verified",
       "postId": "0x50601f0c00e13144e79b67c2e2aabe77188618a8"
+    },
+    {
+      "slug": "cm23",
+      "company": "Pave Bank",
+      "title": "Content Marketer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T22:49:59.879Z",
+      "expectedText": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/li",
+      "snapshot": {
+        "id": "dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "title": "Content Marketer",
+        "company": "Pave Bank",
+        "link": "https://jobs.ashbyhq.com/PaveBank/dbf17213-c49a-4ded-a610-2d3c5c1cd173",
+        "date": "2026-12-11T07:31:13.430+00:00",
+        "source": "Ashby: Pave Bank [PaveBank]",
+        "location": "Hybrid (Singapore)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "cm23"
+      },
+      "payload": {
+        "text": "Pave Bank is hiring Content Marketer: https://hashtagweb3.com/cm23/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cm23/li",
+          "title": "Content Marketer at Pave Bank | Hashtag Web3",
+          "description": "Join Pave Bank as Content Marketer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cm23.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "9c575103-7dcb-4f87-917b-ae2344228ddb",
+      "verification": "creating"
     }
   ]
 }
