@@ -1302,6 +1302,15 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
     }
   });
 
+  // Split leading <p><strong>About the role:</strong><br><br>Body...</p> into heading + body
+  $('p').each((_, pEl) => {
+    const html = $(pEl).html() || '';
+    const m = html.match(/^\s*<(?:strong|b)>([^<]{3,60}?):?<\/(?:strong|b)>\s*(?:<br\s*\/?>\s*)+([\s\S]+)$/i);
+    if (m && /^(about|overview|role|the role|position|summary|responsibilities|requirements|qualifications|benefits|who you are|what you.?ll do)/i.test(m[1].trim())) {
+      $(pEl).replaceWith(`\n###HEADING###${m[1].trim()}\n<p>${m[2]}</p>`);
+    }
+  });
+
   // Convert standalone <strong> or <b> section headers into explicit heading markers.
   // ATS editors often split one heading across adjacent bold elements
   // (<strong>About the O</strong><strong>pportunity</strong>); merge those
