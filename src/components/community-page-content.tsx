@@ -366,7 +366,7 @@ export function CommunityPageContent({
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <Card className="flex flex-col">
             <CardHeader>
-              <CardTitle className="text-lg">Channel Posting</CardTitle>
+              <CardTitle className="text-lg">Standard</CardTitle>
               <CardDescription>Telegram + Website</CardDescription>
               <div className="pt-2">
                 <span className="text-3xl font-bold tracking-tight">$400</span>
@@ -403,7 +403,7 @@ export function CommunityPageContent({
           <Card className="flex flex-col border-primary/50 shadow-sm">
             <CardHeader>
               <div className="flex items-center justify-between gap-2">
-                <CardTitle className="text-lg">Full Distribution</CardTitle>
+                <CardTitle className="text-lg">Growth</CardTitle>
                 <Badge variant="secondary">Popular</Badge>
               </div>
               <CardDescription>Multi-channel reach</CardDescription>
@@ -447,7 +447,7 @@ export function CommunityPageContent({
 
           <Card className="flex flex-col">
             <CardHeader>
-              <CardTitle className="text-lg">Header Sponsor</CardTitle>
+              <CardTitle className="text-lg">Monthly Sponsor</CardTitle>
               <CardDescription>Sitewide + Email Blast</CardDescription>
               <div className="pt-2">
                 <span className="text-3xl font-bold tracking-tight">$1,400</span>
