@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-20T13:08:03.265Z",
+  "generatedAt": "2026-12-20T16:16:32.907Z",
   "items": [
+    {
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "pubDate": "Sun, 20 Dec 2026 15:01:04 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a r...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "pubDate": "Sun, 20 Dec 2026 14:53:50 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+      "source": "The Block"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "creator": "Susie Violet Ward",
+      "contentSnippet": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that ri...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -426,14 +450,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-      "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
-      "source": "The Block"
-    },
-    {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
       "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
       "pubDate": "Thu, 17 Dec 2026 18:46:03 +0000",
@@ -514,14 +530,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 12:30:46 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
       "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
       "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
@@ -591,14 +599,6 @@
       "pubDate": "Tue, 15 Dec 2026 15:54:09 +0000",
       "creator": "Agent",
       "contentSnippet": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "pubDate": "Tue, 15 Dec 2026 14:01:02 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
       "source": "Decrypt"
     },
     {
