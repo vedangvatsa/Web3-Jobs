@@ -333483,7 +333483,8 @@
       },
       "account": "channel:product",
       "attemptId": "8ce1e3f6-7f8c-4abe-b6ae-5053547359f0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2884d4b34610daa4330020d3ab2e9f2f5229e2e3"
     }
   ]
 }
