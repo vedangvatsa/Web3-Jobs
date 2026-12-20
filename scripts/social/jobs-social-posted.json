@@ -333168,7 +333168,8 @@
       },
       "account": "channel:dev",
       "attemptId": "e8b896c6-125e-4955-a9b8-a351c18cb349",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa650105f298096a10e30284198500a473f6b5947"
     }
   ]
 }
