@@ -308475,11 +308475,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f41e0dd9966baa1e73f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-20T01:47:07.664Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-22T16:00:11.000Z",
-      "lastSeenAt": "2026-12-20T01:47:07.664Z"
+      "lastSeenAt": "2026-12-20T01:47:07.664Z",
+      "reason": "opinion",
+      "note": "Read the video page: a promotional video interview where Leon Wankum argues Bitcoin will outperform real estate after the 2028 halving. No concrete event, vote, launch, filing or ruling; it is commentary and price/outperformance predictions.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-20T01:48:02.140Z",
+      "lastReviewedDay": "2026-12-20"
     },
     "cd6d0ead53fa577a436b": {
       "source": "CryptoSlate",
@@ -600556,6 +600566,18 @@
             "Find independent reporting confirming the event in: Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "9f41e0dd9966baa1e73f": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the video page: a promotional video interview where Leon Wankum argues Bitcoin will outperform real estate after the 2028 halving. No concrete event, vote, launch, filing or ruling; it is commentary and price/outperformance predictions.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-20T01:48:02.140Z"
         }
       },
       "baselineSlugs": [
