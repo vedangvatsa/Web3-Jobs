@@ -328887,7 +328887,8 @@
       },
       "account": "profile",
       "attemptId": "a581eac5-a345-4d4a-a438-b6967281bb84",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5f36445ac9d36b8ec06424f84e7cc0b563f034b3"
     }
   ]
 }
