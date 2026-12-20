@@ -336080,6 +336080,34 @@
       "attemptId": "baecd71f-2dfe-4748-9fe6-229fcfc5dd59",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "mgr454",
+      "company": "FalconX",
+      "title": "Finance Transformation Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T19:22:02.045Z",
+      "expectedText": "FalconX is hiring Finance Transformation Manager: https://hashtagweb3.com/mgr454/fb",
+      "snapshot": {
+        "id": "4760770005",
+        "title": "Finance Transformation Manager",
+        "company": "FalconX",
+        "link": "https://job-boards.greenhouse.io/falconx/jobs/4760770005",
+        "date": "2026-12-11T11:31:09-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: FalconX [falconx]",
+        "location": "Bangalore, Karnataka, India",
+        "department": "Financial Transformation",
+        "active": true,
+        "dateVerified": true,
+        "slug": "mgr454"
+      },
+      "payload": {
+        "message": "FalconX is hiring Finance Transformation Manager: https://hashtagweb3.com/mgr454/fb",
+        "link": "https://hashtagweb3.com/mgr454/fb"
+      },
+      "attemptId": "4acdfd8f-fb17-4a8f-bae5-b6dd30739a5f",
+      "verification": "creating"
     }
   ]
 }
