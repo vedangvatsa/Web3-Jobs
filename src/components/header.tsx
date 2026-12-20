@@ -139,18 +139,26 @@ export function Header() {
           </div>
         </div>
       </div>
-      <Link
-        href="/community#advertise"
-        prefetch={false}
-        className="block w-full bg-foreground text-background/85 transition-colors hover:text-background"
-      >
-        <div className="site-container flex min-h-9 items-center justify-center py-1.5 text-center text-xs sm:text-sm">
-          <span>
+      <div className="w-full bg-foreground text-background/85">
+        <div className="site-container flex min-h-9 flex-col items-center justify-between gap-1 py-1.5 text-xs sm:flex-row sm:text-sm">
+          <Link
+            href="/community#advertise"
+            prefetch={false}
+            className="transition-colors hover:text-background"
+          >
+            <span className="font-semibold text-background">Sponsored:</span>{' '}
+            [Your Brand] - [Short 1-line pitch] →
+          </Link>
+          <Link
+            href="/community#advertise"
+            prefetch={false}
+            className="transition-colors hover:text-background"
+          >
             <span className="font-semibold text-background">Advertise here:</span>{' '}
-            Sponsored · [Brand Name] - [1-line pitch] →
-          </span>
+            Reach 200k+ Web3 builders →
+          </Link>
         </div>
-      </Link>
+      </div>
     </header>
   );
 }
