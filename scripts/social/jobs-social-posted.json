@@ -329463,7 +329463,8 @@
       },
       "account": "channel:growth",
       "attemptId": "a4d64408-7bd6-4455-828b-a7a2ba46f177",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0892cec05d36964795400bd4dcfa51565e3279bf"
     }
   ]
 }
