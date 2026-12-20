@@ -333063,7 +333063,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ff2f8647-1a31-4a14-9a0e-5c71df4db3dc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2dc7a8063f51e60bbb95a1e4c97dc975a2f8654b"
     }
   ]
 }
