@@ -335576,7 +335576,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "96d8c610-f2fe-4f43-b385-9064ef7e9968",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd2aea9b5890e2f7d18b0cfcb1ecae2f09be7522a"
     }
   ]
 }
