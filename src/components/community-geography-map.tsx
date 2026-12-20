@@ -33,8 +33,38 @@ const TOP_COUNTRIES = [
   { name: 'Australia', color: '#93c5fd' },
 ];
 
+const CITY_BUBBLES: Array<{ name: string; coords: [number, number]; r: number }> = [
+  { name: 'San Francisco', coords: [-122.4, 37.8], r: 8 },
+  { name: 'New York', coords: [-74.0, 40.7], r: 9 },
+  { name: 'Austin', coords: [-97.7, 30.3], r: 5 },
+  { name: 'Toronto', coords: [-79.4, 43.7], r: 5 },
+  { name: 'Vancouver', coords: [-123.1, 49.3], r: 6 },
+  { name: 'São Paulo', coords: [-46.6, -23.5], r: 9 },
+  { name: 'Buenos Aires', coords: [-58.4, -34.6], r: 5 },
+  { name: 'London', coords: [-0.1, 51.5], r: 7 },
+  { name: 'Dublin', coords: [-6.3, 53.3], r: 5 },
+  { name: 'Amsterdam', coords: [4.9, 52.4], r: 6 },
+  { name: 'Berlin', coords: [13.4, 52.5], r: 5 },
+  { name: 'Paris', coords: [2.3, 48.9], r: 6 },
+  { name: 'Milan', coords: [9.2, 45.5], r: 5 },
+  { name: 'Istanbul', coords: [29.0, 41.0], r: 5 },
+  { name: 'Lagos', coords: [3.4, 6.5], r: 6 },
+  { name: 'Johannesburg', coords: [28.0, -26.2], r: 6 },
+  { name: 'Dubai', coords: [55.3, 25.2], r: 5 },
+  { name: 'Mumbai', coords: [72.9, 19.1], r: 8 },
+  { name: 'New Delhi', coords: [77.2, 28.6], r: 9 },
+  { name: 'Bengaluru', coords: [77.6, 13.0], r: 6 },
+  { name: 'Singapore', coords: [103.8, 1.35], r: 9 },
+  { name: 'Hong Kong', coords: [114.2, 22.3], r: 7 },
+  { name: 'Beijing', coords: [116.4, 39.9], r: 6 },
+  { name: 'Seoul', coords: [127.0, 37.6], r: 6 },
+  { name: 'Tokyo', coords: [139.7, 35.7], r: 6 },
+  { name: 'Sydney', coords: [151.2, -33.9], r: 6 },
+  { name: 'Melbourne', coords: [144.9, -37.8], r: 5 },
+];
+
 export function CommunityGeographyMap() {
-  const countries = useMemo(() => {
+  const { countries, bubbles } = useMemo(() => {
     const projection = geoNaturalEarth1().scale(148).translate([390, 200]);
     const pathGenerator = geoPath(projection);
     const geo = feature(
@@ -42,7 +72,7 @@ export function CommunityGeographyMap() {
       (worldAtlas as unknown as { objects: { countries: Parameters<typeof feature>[1] } }).objects.countries
     ) as unknown as { features: Array<{ id?: string; geometry: GeoJSON.Geometry; properties: Record<string, unknown> }> };
 
-    return geo.features
+    const countryPaths = geo.features
       .filter((f) => f.id !== '010')
       .map((f, i) => {
         const id = String(f.id ?? i).padStart(3, '0');
@@ -52,6 +82,13 @@ export function CommunityGeographyMap() {
           fill: COUNTRY_COLORS[id],
         };
       });
+
+    const cityPoints = CITY_BUBBLES.map((city) => {
+      const pos = projection(city.coords) ?? [0, 0];
+      return { ...city, x: pos[0], y: pos[1] };
+    });
+
+    return { countries: countryPaths, bubbles: cityPoints };
   }, []);
 
   return (
@@ -69,6 +106,20 @@ export function CommunityGeographyMap() {
                 key={c.key}
                 d={c.d}
                 fill={c.fill ?? '#dbeafe'}
+              />
+            ))}
+          </g>
+          <g>
+            {bubbles.map((b) => (
+              <circle
+                key={b.name}
+                cx={b.x}
+                cy={b.y}
+                r={b.r}
+                fill="#2563eb"
+                fillOpacity={0.65}
+                stroke="#ffffff"
+                strokeWidth="0.8"
               />
             ))}
           </g>
