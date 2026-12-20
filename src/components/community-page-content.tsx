@@ -160,7 +160,7 @@ function RolesExperienceCard() {
           </div>
         </div>
       </CardHeader>
-      <CardContent className="space-y-2 text-sm">
+      <CardContent className="min-h-[224px] space-y-2 text-sm">
         {data.map((item, i) => {
           const isActive = activeIdx === i;
           return (
