@@ -334906,7 +334906,8 @@
       },
       "account": "channel:founders",
       "attemptId": "86b21a3a-bfae-4f89-bbf9-2f3ea03d3504",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x72549bd9ac66501d2d3f2c02be76b5834653d51d"
     }
   ]
 }
