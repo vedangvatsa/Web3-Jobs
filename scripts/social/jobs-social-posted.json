@@ -328533,7 +328533,8 @@
       },
       "account": "channel:ai",
       "attemptId": "9b08f18a-108f-484f-beae-8db22f3e0a97",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa6ef9673af66a2ad054507d8fd980ea77f37cc9e"
     }
   ]
 }
