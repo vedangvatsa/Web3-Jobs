@@ -332463,7 +332463,8 @@
       },
       "account": "channel:founders",
       "attemptId": "7311c287-d8ce-4445-b88e-919a84e2c8fd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7feab8e4a3cee080863055db6caa492e0b7c27e5"
     }
   ]
 }
