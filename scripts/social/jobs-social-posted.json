@@ -332928,6 +332928,38 @@
       "attemptId": "8e6f78d8-25b5-481d-b519-7e14947ee81c",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 08:18:23 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AJbC4EEBri4Q0U_-jkdnChG\"}"
+    },
+    {
+      "slug": "pm671",
+      "company": "Open Standard",
+      "title": "Founding Product Manager",
+      "platform": "bluesky",
+      "postedAt": "2026-12-20T16:17:43.801Z",
+      "expectedText": "Open Standard is hiring Founding Product Manager: https://hashtagweb3.com/pm671/bsky",
+      "snapshot": {
+        "id": "fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+        "title": "Founding Product Manager",
+        "company": "Open Standard",
+        "link": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+        "date": "2026-12-11T22:29:56.909+00:00",
+        "source": "Ashby: Open Standard [openstandard]",
+        "location": "San Francisco or New York",
+        "department": "Product",
+        "applyUrl": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd/application",
+        "slug": "pm671",
+        "active": true,
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Open Standard is hiring Founding Product Manager: https://hashtagweb3.com/pm671/bsky",
+        "linkUrl": "https://hashtagweb3.com/pm671/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/pm671.png?v=8",
+        "company": "Open Standard",
+        "title": "Founding Product Manager",
+        "description": "Join Open Standard as Founding Product Manager. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "92ff883e-4476-44f6-b803-636d85221c4a",
+      "verification": "creating"
     }
   ]
 }
