@@ -336859,6 +336859,47 @@
       "attemptId": "296301e4-57e9-43b9-b44e-ae00aa28ad40",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "eng1128",
+      "company": "Augustus",
+      "title": "Platform Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-20T22:42:37.807Z",
+      "expectedText": "Augustus is hiring Platform Engineer: https://hashtagweb3.com/eng1128/li",
+      "snapshot": {
+        "id": "df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "title": "Platform Engineer",
+        "company": "Augustus",
+        "link": "https://jobs.ashbyhq.com/Augustus/df22e3d2-da6e-4abf-9930-28e6e119fb4b",
+        "date": "2026-12-11T15:20:26.288+00:00",
+        "source": "Ashby: Augustus [Augustus]",
+        "location": "Berlin",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1128"
+      },
+      "payload": {
+        "text": "Augustus is hiring Platform Engineer: https://hashtagweb3.com/eng1128/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1128/li",
+          "title": "Platform Engineer at Augustus | Hashtag Web3",
+          "description": "Join Augustus as Platform Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1128.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "0ef4d0a7-eee3-42b3-a8f0-7faa54f232ee",
+      "verification": "creating"
     }
   ]
 }
