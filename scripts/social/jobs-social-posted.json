@@ -332429,6 +332429,41 @@
       "attemptId": "5228401f-3b67-4b58-9474-4fc65c3b7cfa",
       "verification": "verified",
       "postId": "0x17f35a294b7dfac06aae62b0382224a62436157a"
+    },
+    {
+      "slug": "ops352",
+      "company": "Codex",
+      "title": "Lead, Financial Operations",
+      "platform": "farcaster",
+      "postedAt": "2026-12-20T13:14:44.403Z",
+      "expectedText": "Codex is hiring Lead, Financial Operations\n\nhttps://hashtagweb3.com/ops352/fc",
+      "snapshot": {
+        "id": "29145096-c052-4f3f-8c90-e2528739d45c",
+        "title": "Lead, Financial Operations",
+        "company": "Codex",
+        "link": "https://jobs.ashbyhq.com/codex/29145096-c052-4f3f-8c90-e2528739d45c",
+        "date": "2026-12-13T16:58:32.372+00:00",
+        "source": "Ashby: Codex [codex]",
+        "location": "Flexible",
+        "isRemote": null,
+        "workplaceType": null,
+        "department": "Operations",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops352"
+      },
+      "payload": {
+        "text": "Codex is hiring Lead, Financial Operations\n\nhttps://hashtagweb3.com/ops352/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops352/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "7311c287-d8ce-4445-b88e-919a84e2c8fd",
+      "verification": "creating"
     }
   ]
 }
