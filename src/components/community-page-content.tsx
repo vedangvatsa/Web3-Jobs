@@ -253,7 +253,7 @@ export function CommunityPageContent({
             </div>
           </CardContent>
         </Card>
-        <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:gap-x-12 lg:gap-y-10">
+        <div className="grid grid-cols-2 gap-4 sm:gap-8 lg:gap-x-12 lg:gap-y-10">
           {channels.map((channel, i) => (
             <div key={i} className="flex items-start gap-4 sm:gap-6">
               <div className="flex-shrink-0">
