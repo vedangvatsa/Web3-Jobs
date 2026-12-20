@@ -336170,7 +336170,8 @@
         "link_attachment": "https://hashtagweb3.com/eng1128/th"
       },
       "attemptId": "05a6b673-c080-4190-9b2c-a14001f252d8",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 14:43:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AegBHOgd7J5BAHf2nemUn0q\"}"
     }
   ]
 }
