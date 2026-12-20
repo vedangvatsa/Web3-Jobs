@@ -713,7 +713,7 @@ Each entry links to its formatted description and original source file. All stor
 | [Cool Under Pressure: A data centre Tech Day with Altnets, HellermannTyton, Cannon and Gripple.](descriptions.md#event-8a8344346b87a370) | 2027-01-28 | Listing stub (143 chars) |
 | [XRP Community Night Berlin](descriptions.md#event-e1752e2de7c055b2) | 2027-01-28 | Source-backed (1807 chars) |
 | [From Spreadsheets to Agents: A Finance Leaders' Hackathon](descriptions.md#event-2999fdd66b325dc2) | 2027-01-29 | Listing stub (106 chars) |
-| [MIDNIGHT NAIROBI: BUILDERS’ NIGHT](descriptions.md#event-8f0852850a4ae332) | 2027-01-29 | Source-backed (708 chars) |
+| [MIDNIGHT NAIROBI: BUILDERS’ NIGHT](descriptions.md#event-8f0852850a4ae332) | 2027-01-29 | Source-backed (1199 chars) |
 | [Agents & APIs Hackathon - Postman x Anthropic](descriptions.md#event-6337a85c66bbde32) | 2027-01-29 | Listing stub (100 chars) |
 | [Keio ChainHack 2027 – Shaping the Future of AI & Web3](descriptions.md#event-9dffd36c8be6d4ac) | 2027-01-30 | Source-backed (3129 chars) |
 | [Coffee & Bitcoin - Falls Church](descriptions.md#event-374b131fea5c0d6b) | 2027-01-30 | Listing stub (85 chars) |

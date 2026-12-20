@@ -21055,6 +21055,12 @@ Discover.
 
 Build on Midnight.
 
+MIDNIGHT NAIROBI: BUILDERS' NIGHT is a crypto and Web3 community event in Blockchain Centre NBO, Argwings Kodhek Road, Rose Ave, Nairobi, Kenya scheduled for Fri, 29 Jan 2027 14:00 UTC.
+
+The session brings together builders, founders, developers, and ecosystem participants for structured programming, technical discussions, and in-person networking.
+
+Attendees can check the official event page for schedule updates, venue access instructions, and registration availability before arriving.
+
 <a id="event-6337a85c66bbde32"></a>
 
 ## Agents & APIs Hackathon - Postman x Anthropic
