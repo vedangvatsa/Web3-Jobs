@@ -2631,5 +2631,36 @@
     "slotKey": "2026-12-20:afternoon",
     "messageId": 65906,
     "sentAt": "2026-12-20T13:10:09.899Z"
+  },
+  "0b14b327-c8a9-497a-917f-2dbd7db1526b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T22:44:10.407Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Upbit and Bithumb suspend CFX transfers as Conflux network stalls",
+        "summary": "The platforms stopped deposits and withdrawals on December 13 because the blockchain failed to generate blocks for several hours.",
+        "link": "https://hashtagweb3.com/cfxhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Upbit and Bithumb freeze CFX transfers as Conflux block production stalls"
+      },
+      {
+        "index": -1,
+        "headline": "Utah drops criminal charges against Kalshi after platform exit",
+        "summary": "The state attorney general requested dismissal of the case after the exchange blocked access for Utah residents.",
+        "link": "https://hashtagweb3.com/utahkalshidismiss?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Utah moves to drop 14 criminal charges against Kalshi after it blocks state users"
+      },
+      {
+        "index": -1,
+        "headline": "Binance attributes $6.34 billion theft to fake job interview",
+        "summary": "Attackers used a poisoned software download during a five-month campaign to steal funds on October 29.",
+        "link": "https://hashtagweb3.com/binanceint?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Says $6.34 Billion Hack Began With Fake Job Interview"
+      }
+    ],
+    "slotKey": "2026-12-20:evening"
   }
 }
