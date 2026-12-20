@@ -336743,7 +336743,8 @@
       },
       "account": "channel:product",
       "attemptId": "de5c27f4-84da-4ebe-860b-060f37e4ebce",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa201e000db4db8a8d76a6f78b3363ffb68b57a2c"
     }
   ]
 }
