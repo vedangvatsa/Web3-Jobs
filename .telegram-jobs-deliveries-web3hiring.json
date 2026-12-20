@@ -20963,5 +20963,121 @@
     "slotKey": "2026-12-20:morning",
     "messageId": 277,
     "sentAt": "2026-12-20T09:43:15.714Z"
+  },
+  "60588b9d-1f22-4bc2-ba8c-32899e488d1d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-20T13:08:18.289Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8411167",
+          "title": "Director of Conduct & Compliance Risk",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8411167",
+          "date": "2026-12-03T12:22:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "Dublin",
+          "department": "Risk & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp255"
+        },
+        "key": "8411167",
+        "slug": "cmp255",
+        "url": "https://hashtagweb3.com/cmp255?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Director of Conduct & Compliance Risk"
+      },
+      {
+        "snapshot": {
+          "id": "4527030009",
+          "title": "Senior Android Engineer",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4527030009",
+          "date": "2026-12-01T08:28:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "Remote (US)",
+          "department": "Software Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng698"
+        },
+        "key": "4527030009",
+        "slug": "eng698",
+        "url": "https://hashtagweb3.com/eng698?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Senior Android Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5498495008",
+          "title": "Settlements Execution Lead",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5498495008?gh_jid=5498495008",
+          "date": "2026-12-04T14:12:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "New York, NY, United States of America",
+          "department": "30314 Project Mazi",
+          "active": true,
+          "salary": "$217.8k – $326.8k/yr",
+          "dateVerified": true,
+          "slug": "se2"
+        },
+        "key": "5498495008",
+        "slug": "se2",
+        "url": "https://hashtagweb3.com/se2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Settlements Execution Lead"
+      },
+      {
+        "snapshot": {
+          "id": "03d54ac4-6a08-468f-9ce4-b6fd21da5620",
+          "title": "Business Administration Manager",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/03d54ac4-6a08-468f-9ce4-b6fd21da5620",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Limassol",
+          "workplaceType": "onsite",
+          "department": "Client Relations and Business Development",
+          "active": true,
+          "slug": "mgr227"
+        },
+        "key": "03d54ac4-6a08-468f-9ce4-b6fd21da5620",
+        "slug": "mgr227",
+        "url": "https://hashtagweb3.com/mgr227?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Business Administration Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4010334201",
+          "title": "Merchant Onboarding & Operations Analyst",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010334201",
+          "date": "2026-12-08T03:39:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ob25"
+        },
+        "key": "4010334201",
+        "slug": "ob25",
+        "url": "https://hashtagweb3.com/ob25?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Merchant Onboarding & Operations Analyst"
+      }
+    ],
+    "message": "- Monzo is hiring <a href=\"https://hashtagweb3.com/cmp255?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director of Conduct &amp; Compliance Risk</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/eng698?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Android Engineer</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/se2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Settlements Execution Lead</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/mgr227?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Administration Manager</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/ob25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Merchant Onboarding &amp; Operations Analyst</a>",
+    "slotKey": "2026-12-20:afternoon"
   }
 }
