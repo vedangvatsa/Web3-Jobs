@@ -333448,7 +333448,8 @@
       },
       "account": "channel:ai",
       "attemptId": "7b6b7955-2c4c-495e-850c-e98f723a4acf",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdf95be95d3aba2573ea8d4c2d1cfb910795b7c5e"
     }
   ]
 }
