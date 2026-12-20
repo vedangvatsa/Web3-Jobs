@@ -366,7 +366,7 @@ export function CommunityPageContent({
 
       {/* Testimonials */}
       <section className="w-full">
-        <h2 className="text-2xl sm:text-3xl font-bold text-center mb-4 sm:mb-6">What Our Community Says</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-center mb-4 sm:mb-6">Testimonials</h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:items-stretch">
           {testimonials.map((testimonial, i) => (
             <Card
