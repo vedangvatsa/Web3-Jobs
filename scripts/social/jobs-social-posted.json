@@ -328727,6 +328727,35 @@
       "attemptId": "827909fb-f77d-4db2-8e19-4f53ad4ec4ca",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "pm772",
+      "company": "Animoca Brands",
+      "title": "AI Product Manager",
+      "platform": "facebook",
+      "postedAt": "2026-12-20T01:32:46.880Z",
+      "expectedText": "Animoca Brands is hiring AI Product Manager: https://hashtagweb3.com/pm772/fb",
+      "snapshot": {
+        "id": "c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "title": "AI Product Manager",
+        "company": "Animoca Brands",
+        "link": "https://jobs.lever.co/animocabrands/c3d9db47-ba20-4526-8221-52396aebcaf5",
+        "date": "2026-12-15",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Animoca Brands [animocabrands]",
+        "location": "Hong Kong",
+        "workplaceType": "onsite",
+        "department": "Animoca Brands Limited",
+        "active": true,
+        "slug": "pm772"
+      },
+      "payload": {
+        "message": "Animoca Brands is hiring AI Product Manager: https://hashtagweb3.com/pm772/fb",
+        "link": "https://hashtagweb3.com/pm772/fb"
+      },
+      "attemptId": "41c02023-11cf-4fff-bee7-359d4eda1e48",
+      "verification": "creating"
     }
   ]
 }
