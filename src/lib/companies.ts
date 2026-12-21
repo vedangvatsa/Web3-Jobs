@@ -524,7 +524,7 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'asymmetric-research': 'https://asymmetric.re',
  'wormhole': 'https://wormhole.com',
  'hylo': 'https://hylo.xyz',
- 'fin': 'https://fin.xyz',
+ 'fin': 'https://www.fin.tech',
  'perle': 'https://perle.xyz',
  'streamflow': 'https://streamflow.finance',
  'equa-network': 'https://equa.network',
