@@ -238,6 +238,9 @@
   "https://hashtagweb3.com/akash?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/canadastablecoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/osmosis?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bojrate?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/waystone?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasew9?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -713,6 +716,12 @@
   "Canada Opens 60-Day Consultation on Draft Stablecoin Rules",
   "Osmosis stops OSMO inflation to fund staking with protocol revenue",
   "Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue",
+  "Bank of Japan raises interest rate to 1.5 percent",
+  "Bank of Japan raises key interest rate to 1.5%, highest since 1995",
+  "Bitcoin developers propose Waystone cryptography update",
+  "Bitcoin developers publish Waystone proposal dropping Tripwire",
+  "Coinbase sets January 2027 deadline for mandatory W-9 forms",
+  "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -951,5 +960,8 @@
   "fp:634b|attacker|attribut|began|binanc|campaign|download|dur|fak|fiv",
   "fp:akash|akt|cosmo|governanc|migrat|migration|mov|network|one|open",
   "fp:canada|consultation|custodian|day|draft|issuer|local|mandat|one|opens60",
-  "fp:approval|creation|end|fee|inflation|osmo|osmosis|pass|proposal1053|protocol"
+  "fp:approval|creation|end|fee|inflation|osmo|osmosis|pass|proposal1053|protocol",
+  "fp:000|abov|approv|bank|basis|highest|hik|increas|interest|japan",
+  "fp:cryptography|dropp|exclud|propos|proposal|protocol|publish|remov|revis|rul",
+  "fp:avoid24|backup|coinbas|cryptocurrency|customer|deadlin|federal|form|jan1|january2027"
 ]
