@@ -297,6 +297,9 @@
   "https://hashtagweb3.com/fearlesswallet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/gnosisbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/regcrypto?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/robinhooddubai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/alpenglowlive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -891,6 +894,12 @@
   "Gnosis Pay Breach Exposed Card Numbers, Addresses and Wallet Details",
   "SEC closes comment period for crypto asset regulation proposal",
   "SEC comment window closes on Reg Crypto with submissions still arriving",
+  "Binance Allocates $6.34 Billion to Cover Stolen Customer Funds",
+  "Binance Sets Aside $6.34 Billion to Cover Hack Losses",
+  "Robinhood Receives Regulatory Approval for Dubai Expansion",
+  "Robinhood wins Dubai license for 2027 Middle East launch",
+  "Solana Alpenglow update cuts transaction finality to 150 milliseconds",
+  "Solana Alpenglow goes live on mainnet, cutting finality to 150 milliseconds",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1188,5 +1197,8 @@
   "fp:activ|attack|availabl|becam|bug|cloudflar|critical|emergency|flaw|follow",
   "fp:attacker|browser|controll|extension|fearless|four|leak|mov|polkadot|privat",
   "fp:access|address|breach|card|compromis|customer|detail|expos|gnosis|legacy",
-  "fp:accept|agency|approximately140|arriv|asset|comment|continu|deadlin|fil|lat"
+  "fp:accept|agency|approximately140|arriv|asset|comment|continu|deadlin|fil|lat",
+  "fp:634b|allocat|asid|balanc|binanc|corporat|cover|customer|cyberattack|exchang",
+  "fp:approval|asset|authoriz|class|custody|dfsa|dubai|east|expansion|for2027",
+  "fp:alpenglow|beta|confirmation|cut|cutt|finality|goe|liv|mainnet|millisecond"
 ]

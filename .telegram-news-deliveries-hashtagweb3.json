@@ -3293,7 +3293,7 @@
     "sentAt": "2026-12-20T22:45:51.273Z"
   },
   "d18b15a7-f186-4a13-b7fa-7d3291dce1f7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T11:11:00.485Z",
     "stories": [
       {
@@ -3321,6 +3321,8 @@
         "originalTitle": "Solana Alpenglow goes live on mainnet, cutting finality to 150 milliseconds"
       }
     ],
-    "slotKey": "2026-12-21:morning"
+    "slotKey": "2026-12-21:morning",
+    "messageId": 156831,
+    "sentAt": "2026-12-21T11:11:09.531Z"
   }
 }
