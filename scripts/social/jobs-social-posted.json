@@ -339401,6 +339401,39 @@
       "attemptId": "5565f013-77a5-486e-bd6e-3a9fc93ea46f",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 21-Dec-26 03:08:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ACZhBugOa2GPZiUlyU39mac\"}"
+    },
+    {
+      "slug": "rec106",
+      "company": "Airtm",
+      "title": "Senior Recruiter",
+      "platform": "bluesky",
+      "postedAt": "2026-12-21T11:08:09.980Z",
+      "expectedText": "Airtm is hiring Senior Recruiter: https://hashtagweb3.com/rec106/bsky",
+      "snapshot": {
+        "id": "b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "title": "Senior Recruiter",
+        "company": "Airtm",
+        "link": "https://jobs.lever.co/airtm/b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Airtm [airtm]",
+        "location": "Remote (LATAM)",
+        "workplaceType": "remote",
+        "department": "Operations Team",
+        "active": true,
+        "slug": "rec106"
+      },
+      "payload": {
+        "text": "Airtm is hiring Senior Recruiter: https://hashtagweb3.com/rec106/bsky",
+        "linkUrl": "https://hashtagweb3.com/rec106/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/rec106.png?v=8",
+        "company": "Airtm",
+        "title": "Senior Recruiter",
+        "description": "Join Airtm as Senior Recruiter. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "372ec640-a9cf-4eee-b1f7-ebd3f8c7d021",
+      "verification": "creating"
     }
   ]
 }
