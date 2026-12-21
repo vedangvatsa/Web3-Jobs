@@ -339150,7 +339150,8 @@
       },
       "account": "channel:ai",
       "attemptId": "ac5ca60b-97c4-4d10-b854-6c9e14dd2d69",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5e0b71440e07ee13b234f8f665a72c72ccbc4a05"
     }
   ]
 }
